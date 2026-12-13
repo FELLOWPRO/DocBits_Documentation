@@ -440,3 +440,5 @@ A tabela `public.documents` foi projetada para armazenar e gerenciar metadados e
 - **Função**: armazenamento de avisos.
 - **Conteúdo típico**: estrutura JSONB com mensagens de aviso.
 ```
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

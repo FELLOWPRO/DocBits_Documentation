@@ -32,3 +32,5 @@ Este cartão de fluxo de trabalho foi concebido para comparar a informação do 
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho **Fornecedor na fatura** assegura que o fornecedor correto está a faturar a ordem de compra, ajudando a prevenir discrepâncias e erros no processo de compras. Ao verificar automaticamente a informação do fornecedor, as organizações podem simplificar o seu processo de aprovação de faturas e reduzir o risco de fraude ou de erros na faturação de fornecedores.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

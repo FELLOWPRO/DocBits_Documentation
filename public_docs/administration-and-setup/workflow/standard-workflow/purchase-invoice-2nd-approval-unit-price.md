@@ -22,3 +22,5 @@ Este título indica que a regra está configurada para gerir a fase de segunda a
 * **Ensure Accuracy and Compliance**: Esta regra é fundamental para garantir que o processo de faturação é exato e está em conformidade com os termos acordados. Ao desencadear uma revisão sempre que existe uma discrepância nos preços unitários, o sistema ajuda a prevenir erros financeiros ou possíveis fraudes.
 * **Streamline Approvals**: A automatização da atribuição para revisão com base em discrepâncias específicas ajuda a simplificar o processo de aprovação e garante que os problemas são prontamente resolvidos pelo pessoal adequado.
 * **Financial Oversight**: A exigência de uma segunda aprovação, especialmente com base na correspondência de preços, reforça os controlos financeiros e a responsabilização dentro da organização.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

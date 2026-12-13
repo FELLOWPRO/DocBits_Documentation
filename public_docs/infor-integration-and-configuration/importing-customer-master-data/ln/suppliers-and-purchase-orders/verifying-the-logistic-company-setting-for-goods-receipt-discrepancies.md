@@ -31,3 +31,5 @@ Os pontos de integração entre diferentes módulos (Compras, Armazenagem, Finan
 ### 5. Consulte a documentação e o suporte:
 
 Se as verificações internas não resolverem o problema, consulte a documentação do seu sistema ou entre em contato com a equipe de suporte do ERP. Ela poderá ajudar a verificar se o código da empresa logística está configurado corretamente ou se são necessárias etapas de configuração adicionais.
+
+**Guias relacionados** · [Fornecedores e Pedidos de Compra](README.md) · [Mapeamentos de campos](../../field-mappings.md)

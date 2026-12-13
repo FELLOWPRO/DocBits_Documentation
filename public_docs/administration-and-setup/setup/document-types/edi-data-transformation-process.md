@@ -108,3 +108,5 @@ O fluxo completo é: EDI original → JSON estruturado → XML intermédio → X
 As vistas mostram uma configuração e uma versão existentes. As definições variam consoante o tipo de documento e o formato. Valide as alterações num rascunho antes da ativação.
 
 As imagens mostram as etapas em português e a versão ativa da configuração em modo só de leitura. Os nomes técnicos dos editores, os identificadores de atributos e o código de configuração mantêm-se como na versão ilustrada.
+
+**Guias relacionados** · [Tipos de Documento](README.md)

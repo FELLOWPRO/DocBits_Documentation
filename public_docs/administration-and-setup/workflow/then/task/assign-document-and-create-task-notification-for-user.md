@@ -73,3 +73,5 @@ O cartão de fluxo de trabalho "Assign Document and Create Task/Notification for
 **Resultado esperado e contraexemplo:** Verifique se tanto a atribuição do documento quanto a tarefa/notificação existem para o usuário selecionado, com as prioridades pretendidas.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

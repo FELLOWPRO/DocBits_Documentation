@@ -16,3 +16,5 @@ Se o montante total for **1500**, as regras avaliadas serão:
 
 * **Regra 1**: Total Amount <= 1000 (não corresponde)
 * **Regra 2**: Total Amount <= 2000 (corresponde) → A árvore de decisão deixa de avaliar mais regras e aplica **GROUP_2**.
+
+**Guias relacionados** · [Árvores de Decisão](../decision-trees.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/masterclass/decision-table-routing.md)

@@ -480,3 +480,5 @@ As listas abaixo mostram, para cada elemento de origem, o destino no XML estrutu
   * **Pode aparecer várias vezes**: Não.
 
 </details>
+
+**Guias relacionados** · [Peppol BIS Billing 3.0](README.md)

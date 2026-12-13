@@ -2,11 +2,13 @@
 
 [AI Table](README.md) · [Structured Output para tabelas](structured-output.md)
 
-## Série de vídeos
+## Série de vídeos {#video-series}
 
 Vídeos curtos para o dia a dia. Veja-os por ordem ou salte para o que precisar.
 
 ### 1. Ler a tabela de IA
+
+[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/b2c9338ea687/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/b2c9338ea687/pt.vtt) · *Idioma do vídeo · inglês*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
 
@@ -14,11 +16,15 @@ O que vê no ecrã de validação e o que faz cada ícone, coluna e botão. Cerc
 
 ### 2. Corrigir uma coluna e ensinar o DocBits
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
 
 Como escolher a coluna certa, dar instruções à IA, testar uma alteração e mantê-la para as faturas seguintes. Cerca de 1,7 minutos.
 
 ### 3. Três problemas típicos
+
+*Idioma do vídeo · inglês*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
@@ -26,11 +32,15 @@ Uma coluna preenche três campos, um preço unitário errado e linhas adicionais
 
 ### 4. Desconto, imposto e linhas com quantidade zero
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
 
 Desconto e imposto em falta em faturas canadianas e britânicas, e linhas que não foram expedidas. Cerca de 1,4 minutos.
 
 ### 5. O que a IA já lê corretamente
+
+[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.vtt) · *Idioma do vídeo · inglês*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
 
@@ -38,11 +48,13 @@ Cinco layouts de fatura invulgares que o DocBits lê corretamente sem qualquer a
 
 ### 6. O Assistente e quem pode alterar o quê
 
+[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.vtt) · *Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
 
 Como o Assistente ajuda com a tabela de IA, como sugerir uma melhoria e o que só os administradores podem alterar.
 
-## Vídeo para administradores: alterar uma coluna
+## Vídeo para administradores: alterar uma coluna {#admin-column}
 
 **Versão de revisão 2 · Inglês · 3 minutos e 11 segundos.** Este vídeo para administradores está disponível para revisão; a aprovação final está pendente.
 

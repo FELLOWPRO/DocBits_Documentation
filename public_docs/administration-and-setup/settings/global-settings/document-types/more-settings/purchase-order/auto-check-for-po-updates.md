@@ -37,3 +37,5 @@ Quando **Verificação automática de atualizações de PO** está ativada, apar
 {% hint style="warning" %}
 Uma atualização substitui os dados da ordem de compra no documento pelos dados atuais do ERP. Verifique o resultado da correspondência depois de uma atualização, especialmente quando **Atualização automática dos dados de PO** está ativada.
 {% endhint %}
+
+**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../../../workflow/masterclass/tolerances-and-po.md)

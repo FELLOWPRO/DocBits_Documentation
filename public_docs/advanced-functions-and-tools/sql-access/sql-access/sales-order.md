@@ -224,3 +224,5 @@ A tabela `public.sales_order` foi projetada para capturar e armazenar informaç�
 * **Significado**: identificador do usuário que marcou a entrada como excluída.
 * **Função**: campo técnico.
 * **Conteúdo típico**: pode ser `NULL`.
+
+**Guias relacionados** · [Linha de pedido de compra](purchase-order-line.md) · [Acesso SQL](README.md)

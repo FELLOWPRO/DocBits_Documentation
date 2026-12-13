@@ -55,3 +55,5 @@ Este cartão de fluxo de trabalho compara a unidade de medida dos itens da tabel
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Unit of Measure" assegura que os itens são cotados ou faturados na unidade esperada. As linhas sem unidade de medida guardada são ignoradas em vez de serem contadas como diferenças, e a versão 3 alarga a verificação da tabela de preços de itens de fornecedor às linhas da ordem de compra.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](../compare-with-purchase-order/po-matching-complete-guide.md)

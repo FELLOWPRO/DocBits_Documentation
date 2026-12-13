@@ -2,6 +2,8 @@
 
 Quando chega uma reclamação por danos ou uma inspeção, reúne rapidamente os documentos de uma expedição, mesmo a partir de uma digitalização, e vê as diferenças entre os documentos antes de se perderem provas.
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
 _Demonstração com dados inventados · Inglês · 1:32 min · Full HD_

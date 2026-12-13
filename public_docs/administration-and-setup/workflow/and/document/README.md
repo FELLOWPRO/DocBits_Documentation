@@ -13,3 +13,5 @@ Os cartões desta categoria no seletor **Adicionar cartão** do Workflow Builder
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · versão 2
 
 Selecione as suborganizações is-one-of e configuradas `Demo North` e `Demo South`. Um documento pertencente a qualquer uma das unidades selecionadas é aprovado; `Demo Default` falha. Isto verifica a suborganização do documento; isso não muda isso.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

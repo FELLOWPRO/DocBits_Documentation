@@ -130,3 +130,5 @@ Agora verifico os dois valores, as contas do razão e os centros de custos em co
 Guardo a contabilização e espero pela confirmação. De seguida, volto a carregar a fatura. Ambos os centros de custos, as percentagens e os valores continuam lá. Também verifico o total e o saldo remanescente após recarregar.
 
 <figure><img src="../../.gitbook/assets/customer-save-pt-accounting-email-v2.png" alt="Imputação guardada e verificada após reabrir"><figcaption><p>Imputação guardada e verificada após reabrir</p></figcaption></figure>
+
+**Guias relacionados** · [Ecrã de validação](validation-screen/README.md) · [Verificar uma fatura em 5 minutos](../../practice/invoice-check.md)

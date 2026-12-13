@@ -22,3 +22,5 @@ Continue para as opções e a configuração. Verifique toda a ligação antes d
 ## Arquivar ficheiros
 
 Se a ligação suportar arquivo, configure-o nas opções de importação. Verifique se a conta pode escrever na pasta de arquivo e teste o comportamento com um ficheiro de exemplo. O antigo formulário separado de arquivo foi substituído pelo assistente atual.
+
+**Guias relacionados** · [Importar](../../../administration-and-setup/settings/document-processing/import/README.md)

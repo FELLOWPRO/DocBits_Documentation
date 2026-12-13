@@ -128,3 +128,5 @@ A tabela `public.electronic_document_extraction_attributes` parece gerenciar atr
 * **Observação**: registra quem executou a ação de exclusão.
 
 Esta documentação oferece uma visão geral detalhada da estrutura da tabela e de suas colunas, facilitando a compreensão e o uso por desenvolvedores e administradores de banco de dados.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

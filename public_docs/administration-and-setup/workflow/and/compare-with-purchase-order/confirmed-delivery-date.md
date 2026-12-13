@@ -35,3 +35,5 @@ Este cartão de fluxo de trabalho foi concebido para verificar se as datas de en
 ## **Conclusão**
 
 O cartão de fluxo de trabalho **"Data de entrega confirmada vs. data de entrega aceita"** ajuda as organizações a manter a aderência aos calendários de entrega acordados ao automatizar a comparação entre datas de entrega confirmadas e aceites. Esta abordagem proativa à gestão de entregas melhora a eficiência operacional, reduz atrasos e promove uma melhor colaboração ao longo da cadeia de abastecimento.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

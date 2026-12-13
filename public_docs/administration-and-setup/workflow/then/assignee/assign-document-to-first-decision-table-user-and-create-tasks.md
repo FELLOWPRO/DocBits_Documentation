@@ -51,3 +51,5 @@ Os utilizadores provêm de uma tabela de decisão avaliada anteriormente no mesm
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Assign Document to First Decision Table User and Create Tasks" combina uma responsabilidade clara pelo documento com informação para todas as pessoas indicadas pela tabela de decisão. É útil quando uma pessoa deverá ser responsável pelo documento, enquanto outras precisam de ser envolvidas ou mantidas a par.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

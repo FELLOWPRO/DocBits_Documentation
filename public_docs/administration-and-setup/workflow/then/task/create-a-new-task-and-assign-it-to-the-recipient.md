@@ -66,3 +66,5 @@ O cartão de fluxo de trabalho **"Criar tarefa com substituto"** assegura uma de
 **Resultado esperado e contra-exemplo:** Quando um comprador pode ser resolvido, a nova tarefa é atribuída a esse usuário. Se a função não puder ser resolvida, o substituto configurado será usado. Verifique a propriedade real da tarefa; um destinatário principal ausente não é prova de que o usuário substituto existe ou de que uma tarefa foi criada.
 
 Esta é uma configuração de teste ilustrativa e resultado esperado; não foi executado. Use dados e destinatários configurados na sua organização de teste.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

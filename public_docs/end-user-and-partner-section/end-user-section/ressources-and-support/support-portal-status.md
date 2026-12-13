@@ -28,3 +28,5 @@ Para lhe dar uma melhor visibilidade sobre suas solicitações, aqui está o que
   – Esta solicitação é válida, mas não está em nosso roadmap atual. Manteremos em arquivo para priorização futura.
 * **Spam**\
   – Este ticket foi identificado como não relacionado ao produto (por exemplo, bot ou consulta não relacionada) e foi fechado.
+
+**Guias relacionados** · [Suporte ao Usuário](user-support.md)

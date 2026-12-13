@@ -67,3 +67,5 @@ O cartão de fluxo de trabalho **Operador de documentos para suborganizações**
 **Resultado esperado e contra-exemplo:** Um documento em `Demo North` é aprovado. Um documento em `Demo South` falha.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

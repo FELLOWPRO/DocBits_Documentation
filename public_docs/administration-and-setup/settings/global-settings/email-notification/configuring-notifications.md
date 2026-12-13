@@ -6,7 +6,7 @@ As notificações por e-mail podem avisar os destinatários quando um documento 
 
 Em **Configurações**, escolha **Comunicação e Notificações → Notificação por e-mail**. A lista mostra as regras existentes com o respetivo tipo de documento, estado, prioridade, atraso, destinatário e última alteração. Selecione **Novo** para criar uma regra.
 
-<figure><img src="../../../../.gitbook/assets/dbdc181-notification-list-en.png" alt="Lista de configurações de notificação por e-mail com o botão Novo acima da tabela de regras"><figcaption><p>Selecione Novo para configurar uma notificação por e-mail.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc181-notification-list-en.png" alt="Lista de configurações de notificação por e-mail com o botão Novo acima da tabela de regras"><figcaption><p><em>Imagem · inglês</em> — Selecione Novo para configurar uma notificação por e-mail.</p></figcaption></figure>
 
 ## Configurar uma regra
 
@@ -25,11 +25,11 @@ A caixa de diálogo **Novo** contém os seguintes controlos:
 | **Endereço de email** | Introduza um endereço válido quando a opção de destinatário atribuído estiver desativada. |
 | **Reenviar notificação sobre reatribuição** | Envia novamente se o documento for atribuído a outra pessoa, para que o novo responsável também seja informado. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc181-notification-create-en.png" alt="Formulário de nova notificação por e-mail com nome, tipo de documento, modelo, estado, prioridade, temporização, destinatário e Salvar"><figcaption><p>Escolha um tipo de documento e o respetivo modelo de e-mail e, depois, defina o acionador e o destinatário.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc181-notification-create-en.png" alt="Formulário de nova notificação por e-mail com nome, tipo de documento, modelo, estado, prioridade, temporização, destinatário e Salvar"><figcaption><p><em>Imagem · inglês</em> — Escolha um tipo de documento e o respetivo modelo de e-mail e, depois, defina o acionador e o destinatário.</p></figcaption></figure>
 
 Quando **Enviar e-mail para usuário/grupo atribuído** está selecionado, o campo fixo **Endereço de email** desaparece. O interruptor de repetição muda a etiqueta de **Não repita** para **Repita**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc181-notification-recipient-repeat-en.png" alt="Formulário de notificação com Repita ativado e Enviar e-mail para usuário/grupo atribuído selecionado"><figcaption><p>Use a opção de destinatário atribuído quando o responsável pelo documento deve receber o e-mail.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc181-notification-recipient-repeat-en.png" alt="Formulário de notificação com Repita ativado e Enviar e-mail para usuário/grupo atribuído selecionado"><figcaption><p><em>Imagem · inglês</em> — Use a opção de destinatário atribuído quando o responsável pelo documento deve receber o e-mail.</p></figcaption></figure>
 
 Selecione **Salvar** para adicionar a regra à lista, ou **Cancelar** para descartar o rascunho. Se **Selecione o modelo de e-mail** não tiver opções, crie primeiro um modelo para o tipo de documento selecionado e volte depois a esta caixa de diálogo.
 

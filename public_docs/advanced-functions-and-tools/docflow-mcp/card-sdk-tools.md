@@ -299,3 +299,5 @@ Depois que um administrador da organização aprova um cartão de parceiro, ele 
 
 Se você não for o autor original do cartão, revise o código-fonte (e, quando a 1.1 for lançada, use o visualizador de código-fonte do cartão de parceiro) antes de aprová-lo.
 {% endhint %}
+
+**Guias relacionados** · [DocFlow MCP](README.md)

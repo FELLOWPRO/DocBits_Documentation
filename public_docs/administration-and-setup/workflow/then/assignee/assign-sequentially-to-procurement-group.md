@@ -45,3 +45,5 @@ O cartão de fluxo de trabalho "Assign the Document Sequentially to the Procurem
 **Resultado esperado e contraexemplo:** O documento recebe a atribuição do grupo de compras com prioridade `10`. Verifique se as atribuições posteriores usam as prioridades numéricas mais altas pretendidas.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

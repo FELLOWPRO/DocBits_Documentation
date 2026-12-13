@@ -8,9 +8,9 @@ Para encontrar a hierarquia de mapeamento no aplicativo atual:
 2. Selecione **E-Doc** no cartão desse tipo de documento. A próxima visualização agrupa as partes de mapeamento disponíveis por formato de documento eletrônico.
 3. Encontre **EDI** na lista de formatos e expanda o grupo. A hierarquia ilustrada contém **Structure Descriptor**, **Transformação**, **Pré-visualização** e **Caminhos de extração**. As colunas mostram o nome, o status, o tipo, a versão e a data da última modificação de cada parte.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Cartão do tipo de documento Fatura com o link E-Doc no rodapé"><figcaption>Selecione E-Doc no cartão do tipo de documento relevante. Este exemplo usa Fatura.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Cartão do tipo de documento Fatura com o link E-Doc no rodapé"><figcaption><em>Imagem · inglês</em> — Selecione E-Doc no cartão do tipo de documento relevante. Este exemplo usa Fatura.</figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Grupo de mapeamento EDI expandido com Structure Descriptor, Transformação, Pré-visualização e Caminhos de extração, mostrando os tipos JSON e XSLT"><figcaption>O grupo EDI expandido. A coluna Status mostra se um arquivo é a versão padrão (Default) ou uma versão personalizada (Custom) da sua organização.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Grupo de mapeamento EDI expandido com Structure Descriptor, Transformação, Pré-visualização e Caminhos de extração, mostrando os tipos JSON e XSLT"><figcaption><em>Imagem · inglês</em> — O grupo EDI expandido. A coluna Status mostra se um arquivo é a versão padrão (Default) ou uma versão personalizada (Custom) da sua organização.</figcaption></figure>
 
 Abra a página do tipo de mensagem com o qual você trabalha:
 

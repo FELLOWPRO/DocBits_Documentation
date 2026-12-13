@@ -112,3 +112,5 @@ A `public.lookup_table` foi projetada para armazenar metadados sobre diversas pr
 * **Significado**: identificador de uma suborganização dentro da organização principal.
 * **Função**: chave estrangeira, potencialmente vinculada a uma tabela de suborganizações.
 * **Conteúdo típico**: uma string UUID que representa a suborganização, possivelmente nulo se não for aplicável.
+
+**Guias relacionados** · [Configuração de lookup](lookup-configuration.md) · [Acesso SQL](README.md)

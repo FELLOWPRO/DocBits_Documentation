@@ -39,3 +39,5 @@ Deve ficar como o seguinte:
 2. Faça o upload do arquivo de **Mapeamento LN** editado com as novas atualizações.
 
 ## Se você ainda encontrar o **Erro ao exportar documento para LN** com o código de status **500**, entre em contato conosco
+
+**Guias relacionados** · [Erro de Exportação: "Erro ao Exportar Documento para LN. Código de Status: 500"](README.md)

@@ -43,3 +43,5 @@ O cartão de fluxo de trabalho **"Invert checkbox \[Field Name]"** oferece uma f
 **Resultado esperado e contra-exemplo:** Uma execução torna `true`; uma segunda execução torna `false` novamente. Use a caixa de seleção Definir quando as novas tentativas sempre devem deixar o mesmo valor.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Compreender e configurar cartões de workflow](../../card-reference-standard.md)

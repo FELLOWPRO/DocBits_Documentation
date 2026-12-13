@@ -76,3 +76,5 @@ A tabela `public.document_extracted_data` foi projetada para armazenar dados ext
 
 Este modelo de dados estruturado permite o armazenamento e a recuperação eficientes de dados relacionados a documentos, oferecendo suporte a diversas aplicações, do processamento de faturas à gestão de conformidade.
 ```
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

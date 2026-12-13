@@ -47,3 +47,5 @@ Este documento descreve o fluxo de trabalho para encomendar materiais a forneced
 * As discrepâncias nos detalhes da encomenda ou da fatura devem ser resolvidas prontamente para evitar atrasos.
 
 <figure><img src="../../.gitbook/assets/workflow-material-pt.png" alt="Exemplo de fluxo de encomendas de materiais, confirmações, receções de mercadorias e faturas entre fornecedor, compras, IDM, DocBits e contabilidade. Adapte as verificações e as integrações à sua configuração."><figcaption><p>Exemplo de fluxo de encomendas de materiais, confirmações, receções de mercadorias e faturas entre fornecedor, compras, IDM, DocBits e contabilidade. Adapte as verificações e as integrações à sua configuração.</p></figcaption></figure>
+
+**Guias relacionados** · [Quando é executado o meu workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](workflow-troubleshooting.md)

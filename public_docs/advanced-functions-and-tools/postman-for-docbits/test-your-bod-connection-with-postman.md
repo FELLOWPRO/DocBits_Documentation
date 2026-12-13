@@ -10,22 +10,22 @@ Esta página explica como verificar o processamento bem-sucedido do seu BOD (Bus
 
 1.  Vá para **Settings → Sistema e Administração → Integração e SSO**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_integration.png)
+    Abra as configurações de integração · [Integração e SSO](../../administration-and-setup/settings/global-settings/integration/README.md)
 2.  Você pode copiar manualmente sua **Chave de API** ou clicar no botão de copiar para copiá-la para a área de transferência.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_1.png)
+    Copie apenas a chave do sistema pretendido. Não a inclua em exemplos ou capturas de tela. · [Gestão de chaves API](../../administration-and-setup/settings/global-settings/integration/api-key-management.md)
 
 ### **Baixando o Arquivo de Mapeamento BOD**
 
 1.  Vá para **Settings → Document Processing → Exportar**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Compare a configuração de exportação com o guia · [Exportação](../../administration-and-setup/settings/document-processing/export.md)
 2.  Na coluna **Ações** da entrada de exportação relevante, clique no menu de três pontos e selecione **Edit**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_2.png)
+    Verifique se a entrada corresponde ao tipo de documento e ao sistema de destino.
 3.  Localize o **Arquivo de mapeamento BOD** e clique no botão **Download** para salvá-lo.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_3.png)
+    Compare o arquivo baixado com o guia · [Criar um ficheiro de mapeamento BOD](../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
 
 ## Teste o Endpoint no Postman
 
@@ -64,3 +64,5 @@ Esta página explica como verificar o processamento bem-sucedido do seu BOD (Bus
     Verifique a resposta para confirmar que seu BOD foi processado com sucesso.
 
     ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_9.png)
+
+**Guias relacionados** · [Postman para o DocBits](README.md)

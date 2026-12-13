@@ -32,3 +32,5 @@
 
 
 Ao entender o fluxo de trabalho do documento e os requisitos de dados e aplicar as melhores práticas na configuração de campos, você pode garantir que seu sistema de processamento de documentos funcione de maneira eficiente e precisa. Isso ajudará a melhorar a qualidade dos seus dados, otimizar o fluxo de trabalho e aumentar o desempenho geral do seu negócio.
+
+**Guias relacionados** · [Campos](README.md)

@@ -47,3 +47,5 @@ Este cartão é ideal para gerentes de documentos e administradores que precisam
 * Um usuário faz upload de um documento que pode ser uma "Fatura" ou "Nota de Débito". Usando o operador "É", o cartão confirma que o documento corresponde a um dos tipos selecionados, permitindo que o sistema aplique as regras e categorizações apropriadas.
 
 Ao usar o cartão "Validação de Múltiplos Tipos de Documento", as organizações podem aprimorar a flexibilidade do fluxo de trabalho, automatizar a categorização e garantir que os documentos sejam tratados adequadamente mesmo quando vários tipos são aplicáveis.
+
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../workflow-execution-model.md)

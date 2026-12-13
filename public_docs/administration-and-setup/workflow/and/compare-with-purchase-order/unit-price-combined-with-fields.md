@@ -44,3 +44,5 @@ Este cartão de fluxo de trabalho foi concebido para avaliar se o preço unitár
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho "Unit Price Combined with Fields" assegura que as condições de preços são cumpridas ao avaliar o valor combinado do preço unitário e de um campo especificado. Ao automatizar esta comparação, as organizações podem assegurar consistência e assinalar discrepâncias nos preços ou nas quantidades antes de avançar com a aprovação, ajudando a simplificar os processos de compras e financeiros.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

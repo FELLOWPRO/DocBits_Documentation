@@ -34,3 +34,5 @@ Cada grupo é mostrado como uma seção expansível que lista os usuários atrib
 * Use o menu de três pontos para remover um mapeamento.
 
 Se um usuário não consegue ver os fornecedores pelos quais é responsável, verifique se está mapeado para o grupo de fornecedores correspondente.
+
+**Guias relacionados** · [Configuração do Fornecedor](README.md)

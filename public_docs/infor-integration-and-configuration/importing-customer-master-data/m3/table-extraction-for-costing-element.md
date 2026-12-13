@@ -39,9 +39,9 @@ Remova do CSV copiado as colunas que não sejam relevantes. Reveja algumas linha
 5. Reveja **On Conflict**, **Replace All** e **Auto Generate Id** com o seu administrador antes de carregar. Estas opções podem alterar dados importados já existentes. **Cancel** fecha a caixa de diálogo sem importar; **Upload** inicia a importação depois de o CSV e as opções terem sido verificados.
 6. Após a importação, abra a nova entrada em **Imported** e confirme que os códigos e as descrições esperados dos elementos de custo estão visíveis.
 
-<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Ecrã atual do DocBits Lookup Master Data (em inglês) com o grupo Imported e o respetivo botão plus"><figcaption><p>O botão plus junto a Imported abre a caixa de diálogo de carregamento de CSV.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Ecrã atual do DocBits Lookup Master Data (em inglês) com o grupo Imported e o respetivo botão plus"><figcaption><p><em>Imagem · inglês</em> — O botão plus junto a Imported abre a caixa de diálogo de carregamento de CSV.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Caixa de diálogo atual Upload CSV (em inglês) com Data Type, File, Delimiter, On Conflict, Replace All e Auto Generate Id"><figcaption><p>Faça corresponder o delimitador ao seu ficheiro e reveja as opções de substituição antes de carregar.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Caixa de diálogo atual Upload CSV (em inglês) com Data Type, File, Delimiter, On Conflict, Replace All e Auto Generate Id"><figcaption><p><em>Imagem · inglês</em> — Faça corresponder o delimitador ao seu ficheiro e reveja as opções de substituição antes de carregar.</p></figcaption></figure>
 
 ## 4. Verificar a definição de extração
 
@@ -50,3 +50,5 @@ Abra **Settings → Document Processing → Classification and Extraction → Ex
 <figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Ecrã atual do DocBits Classification and Extraction, secção Extraction, com a definição Table extraction for costing element"><figcaption><p>A definição encontra-se na secção Extraction de Classification and Extraction.</p></figcaption></figure>
 
 As capturas de ecrã do Sandbox das caixas de diálogo Lookup Master Data e Upload CSV mostram os controlos atuais na organização sintética **DocBits Documentation Test A**. Durante a preparação deste guia não foi carregada nenhuma exportação do M3 nem nenhum CSV, pelo que o resultado da importação tem de ser verificado no seu próprio ambiente.
+
+**Guias relacionados** · [M3](README.md) · [Mapeamentos de campos](../field-mappings.md)

@@ -41,3 +41,5 @@ Compare as linhas lidas com a fatura. A imagem seguinte mostra linhas já extra�
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-pt.png" alt="Linhas da fatura fictícia lidas automaticamente na validação."><figcaption><p>Linhas da fatura fictícia lidas automaticamente na validação.</p></figcaption></figure>
 
 Após guardar o treino pretendido, teste outros documentos do mesmo fornecedor. Uma fatura não comprova uma extração fiável para todos os layouts.
+
+**Guias relacionados** · [Treinar campos de linha e tabelas](README.md) · [Treino de documentos](../README.md)

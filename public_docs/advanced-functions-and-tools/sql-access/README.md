@@ -64,3 +64,5 @@ Este exemplo mostra como agrupar os valores totais pela semana em que foram cria
 ## Recursos adicionais
 
 Para obter ajuda adicional ou configurações avançadas, entre em contato com nossa equipe de suporte ou acesse nosso treinamento completo em vídeo na seção de ajuda.
+
+**Guias relacionados** · [Conectar via banco de dados somente leitura](../powerbi/connect-via-read-only-database.md)

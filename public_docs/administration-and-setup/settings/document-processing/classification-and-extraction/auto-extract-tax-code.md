@@ -37,3 +37,5 @@ Os códigos acima são os que a lógica automática usa. Aqui não se descreve s
 {% endhint %}
 
 Os revisores ainda podem alterar o código de imposto no ecrã de validação antes de aprovar um documento.
+
+**Guias relacionados** · [Classificação e extração](README.md)

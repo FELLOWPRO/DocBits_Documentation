@@ -77,3 +77,5 @@ O cartão de fluxo de trabalho **"Assign Document to User"** facilita o encaminh
 **Resultado esperado e contra-exemplo:** O documento está atribuído a esse usuário. Confirme a atribuição do documento resultante; este cartão por si só não cria uma tarefa de revisão separada.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

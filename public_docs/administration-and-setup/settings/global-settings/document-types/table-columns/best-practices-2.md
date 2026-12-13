@@ -31,3 +31,5 @@ Depois de uma alteração, reinicie um documento existente do tipo de documento 
 ## Uma tabela por estrutura de itens de linha
 
 Crie uma segunda tabela somente quando um tipo de documento realmente tiver duas tabelas independentes (por exemplo, linhas de itens e uma tabela separada de encargos). Tabelas extras vazias aparecem em todos os documentos do tipo.
+
+**Guias relacionados** · [Colunas de tabela](README.md)

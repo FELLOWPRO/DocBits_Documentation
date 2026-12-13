@@ -42,3 +42,5 @@ Este cartão de fluxo de trabalho inicia um fluxo de trabalho (acionador) quando
 ## Conclusão:
 
 O cartão "Supplier status changed" liga a gestão de fornecedores aos fluxos de trabalho. Aprovações, rejeições e outras alterações de estado podem acionar diretamente notificações e passos de acompanhamento, pelo que a integração de fornecedores não depende de verificações manuais.
+
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../workflow-execution-model.md)

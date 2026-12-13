@@ -6,6 +6,8 @@ description: Pergunte ao Claude porque está uma fatura em espera e obtenha um p
 
 Passe menos tempo a encontrar o documento, a procurar no respetivo histórico e a perguntar a alguém o que correu mal. Peça ao Claude para reunir as evidências disponíveis.
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Abrir o leitor de vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Continue com:
 > Compare os campos afetados com o documento original. O que devo verificar antes de o corrigir?
 
 ## Um breve olhar sobre o dia de trabalho
+
+*Idioma do vídeo · inglês*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

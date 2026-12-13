@@ -38,3 +38,5 @@ Este cartão de fluxo de trabalho verifica se uma tabela do documento contém um
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Column Exists in Table" verifica a estrutura de uma tabela do documento antes de os seus dados serem utilizados. Colocado antes de outros cartões de tabela, ajuda a assegurar que esses cartões só são executados em documentos que contêm a coluna esperada.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

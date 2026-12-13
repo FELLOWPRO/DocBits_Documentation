@@ -51,3 +51,5 @@ Introduza esse Logical ID na secção correspondente do ficheiro de mapeamento B
 Arraste o ficheiro para a configuração de exportação do DocBits, em Configurações → Exportação.
 
 ![](https://lh7-us.googleusercontent.com/AqCo7QgC-kaAxbaIJD8MYeKGLBXbwGVJPGx9\_2yfUp3R2MYxJPowVAjnO80uxQ9qMDxNoXy1eY3WH-mEpaeWwatwi91edm\_0lS9Hg93FSAjQGtDAR5y7Ptce-ARfetSiXIBJKiGwujSggVXXHUhG77U)
+
+**Guias relacionados** · [Exportação para Infor](README.md)

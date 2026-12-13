@@ -11,3 +11,5 @@ Um workflow pode ser iniciado com estes dois cartões. Aqui você decide com qua
 <figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-pt.png" alt="Campos do cartão na versão apresentada. Os campos ainda não estão configurados." width="563"><figcaption><p>Campos do cartão na versão apresentada. Os campos ainda não estão configurados.</p></figcaption></figure>
 
 Este cartão também pode ser usado para especificar vários tipos de documento que o workflow deve afetar.
+
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../workflow-execution-model.md)

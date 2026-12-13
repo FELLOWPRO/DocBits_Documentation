@@ -27,3 +27,5 @@ Depois de descarregar o ficheiro da API ION da Infor, carregue-o em Configuraç�
 ![](https://lh7-us.googleusercontent.com/ONyqYFVhCO3PTyBM6Y-OLrwdXGSQgYBoq4M-7Uof7XKjNhYvemhbjtjcgT4mKZ2-dVc4TWkesSgOWwXGf\_a4xLj0X27Y7ZloQSwTD0ey1yIUBNkkvcTX8rf6l24ljltClVoVCJlUWsyVxmzMhWdLDnI)
 
 \
+
+**Guias relacionados** · [Exportação para Infor](README.md)

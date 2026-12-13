@@ -37,3 +37,5 @@ Este cartão de fluxo de trabalho foi concebido para comparar IDs de itens entre
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho "Item ID Comparison" assegura que os IDs de itens nos documentos estão alinhados com os das ordens de compra. Isto ajuda a prevenir discrepâncias nas listagens de itens e garante que os itens corretos são processados de acordo com a ordem de compra. A capacidade de comparar com base em algumas ou em todas as instâncias proporciona flexibilidade para diferentes casos de utilização, melhorando a precisão e a eficiência dos fluxos de compras.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

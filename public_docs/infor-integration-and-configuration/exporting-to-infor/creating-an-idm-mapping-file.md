@@ -201,3 +201,5 @@ Certifique-se de que o nome apareça exatamente assim no Arquivo de Mapeamento I
 Quando o arquivo estiver pronto, carregue-o na sua configuração de exportação no DocBits. Ela está disponível em Settings → Export.
 
 ![](https://lh7-us.googleusercontent.com/rUHhvImiWamK6JxnWSPL4JEioAJq3AmvdsubJDo-DoDV9F_i5mZ42YDnjqZUYKYSJu1Cetc_4fLwlvvmoZXYIzmBf3hoyW6RjfP9HQ8FkNDhW1IbLHvNTCHWFRaeCECdZ97u79-Eu37TvzqnqGPEayM)
+
+**Guias relacionados** · [Exportação para Infor](README.md)

@@ -26,3 +26,5 @@ Este cartão é útil para assegurar que todo o processo é tratado com o mesmo 
 * É feita uma encomenda, depois chega a confirmação de encomenda e por fim é emitida a fatura. Todo o processo de encomenda é realizado com um único fornecedor. Se tal não acontecer, o cartão pode determinar imediatamente que existem discrepâncias entre os fornecedores, assegurando assim que não são efetuados pagamentos incorretos e que a fatura só é processada com o fornecedor que também esteve envolvido em todo o processo.
 
 Ao utilizar o cartão "Supplier on Invoice … Supplier on Purchase Order", as empresas podem automatizar a verificação dos fornecedores que emitem faturas e das respetivas confirmações de encomenda.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

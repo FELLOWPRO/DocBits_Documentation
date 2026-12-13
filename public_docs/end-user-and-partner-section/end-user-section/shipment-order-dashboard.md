@@ -15,3 +15,5 @@ Neste vídeo em português, um administrador pesquisa uma linha de exemplo pelo 
 [Abrir o vídeo com legendas em português e transcrição](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/shipment-order-search-admin/v1/pt.html).
 
 As três linhas contêm dados fictícios criados para esta demonstração. A pesquisa por **DEMO-INSERT-40** mostra a entrega **DEMO-9F2416-DL-102**, a referência de encomenda **DEMO-9F2416-PO-202**, a quantidade enviada **600** e o armazém **DEMO-WH-9F2416**. Os estados provêm dos dados de exemplo importados. A quantidade enviada, por si só, não confirma a receção completa. O vídeo demonstra a pesquisa e verificação de dados de envio existentes; não cria um ASN, não abre uma encomenda de compra associada nem regista uma receção de mercadorias.
+
+**Guias relacionados** · [Filtrar documentos](dashboard/filtering-documents.md)

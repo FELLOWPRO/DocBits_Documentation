@@ -24,3 +24,5 @@ Este título indica que a regra se refere especificamente ao tratamento de fatur
 * **Enhanced Financial Oversight**: A exigência de uma aprovação secundária para a verificação das quantidades reforça os controlos financeiros e a responsabilização dentro da organização.
 
 Esta configuração exemplifica como a automação de fluxos de trabalho pode ser utilizada para melhorar a eficiência operacional e garantir a integridade financeira, em particular na gestão de processos de compra complexos dentro de uma empresa.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

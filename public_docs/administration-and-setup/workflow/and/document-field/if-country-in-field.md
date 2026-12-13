@@ -41,3 +41,5 @@ Trate separadamente campos ausentes e valores de país vazios; eles podem devolv
 O problema de conversão ISO para entradas como `DE` e `DEU` é independente. Substituir códigos ISO por nomes completos de países não resolve o erro de seleção de região.
 
 Os grupos disponíveis, incluindo UE, Schengen e NAFTA, vêm da implementação do cartão. Confirme os países incluídos na sua versão antes de usar um grupo numa regra de negócio.
+
+**Guias relacionados** · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Compreender e configurar cartões de workflow](../../card-reference-standard.md)

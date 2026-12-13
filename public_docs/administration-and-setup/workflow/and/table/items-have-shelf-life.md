@@ -29,3 +29,5 @@ Este cartão é adequado para equipas de controlo de qualidade, gestores de inve
 * Um utilizador configura o cartão para verificar se **todos os itens** têm um prazo de validade **superior ou igual a 30 dias**. Se todos os itens cumprirem esta condição, o fluxo de trabalho prossegue, confirmando que todos os itens têm prazo de validade suficiente para venda ou distribuição.
 
 Ao utilizar o cartão "Shelf Life Validation", as organizações podem impor padrões de prazo de validade, manter a qualidade dos produtos e assegurar a precisão do fluxo de trabalho com base nas condições de prazo de validade dos itens.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

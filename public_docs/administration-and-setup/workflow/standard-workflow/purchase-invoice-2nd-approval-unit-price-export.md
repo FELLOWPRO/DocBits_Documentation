@@ -24,3 +24,5 @@ Este título indica que a regra está configurada para gerir a fase de segunda a
 * **Enhance Compliance and Oversight**: A exigência de uma segunda aprovação para a verificação dos preços acrescenta uma camada extra de supervisão, fundamental para a conformidade com as políticas e os controlos financeiros.
 
 Esta regra é um exemplo de como a automação de fluxos de trabalho pode ser utilizada eficazmente para garantir um tratamento preciso e eficiente dos documentos financeiros dentro de uma organização, em particular no contexto de grandes volumes de transações que exigem uma validação minuciosa.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

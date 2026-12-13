@@ -29,3 +29,5 @@ Este cartão é ideal para analistas de dados, equipas de controlo de qualidade 
 * Um utilizador configura o cartão para verificar se os valores na coluna "Current Stock" são **superiores ou iguais a (≥)** aos valores na coluna "Minimum Stock Level" na tabela "Inventory". Se todos os valores cumprirem esta condição, o fluxo de trabalho prossegue, confirmando que os níveis de stock são adequados.
 
 Ao utilizar o cartão "Column Value Comparison", as organizações podem assegurar a consistência dos dados, manter padrões de qualidade e validar relações de dados dentro das tabelas.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

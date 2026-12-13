@@ -48,3 +48,5 @@ O cartão de fluxo de trabalho "Single Assigned User Condition" é essencial par
 **Resultado esperado e contra-exemplo:** Um documento atribuído a esse usuário é aprovado; outro usuário atribuído falha.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

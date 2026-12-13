@@ -48,3 +48,5 @@ O cartão de fluxo de trabalho "Text Presence in Field" é uma ferramenta simple
 **Resultado esperado e contra-exemplo:** `Please start manual review` passa. `Ready for export` não contém o texto selecionado e falha.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Compreender e configurar cartões de workflow](../../card-reference-standard.md)

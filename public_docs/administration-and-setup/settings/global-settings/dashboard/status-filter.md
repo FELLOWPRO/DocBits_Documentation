@@ -10,7 +10,7 @@ Abra **Configurações → Sistema e Administração → Painel**, expanda **Fil
 * **Estático** mostra uma lista predefinida e mais curta.
 * **Personalizado** permite escolher os status de que a sua organização precisa.
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Lista Estilo de filtro de status mostrando as opções Todos, Estático e Personalizado"><figcaption><p>Os três estilos de filtro de status.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Lista Estilo de filtro de status mostrando as opções Todos, Estático e Personalizado"><figcaption><p><em>Imagem · inglês</em> — Os três estilos de filtro de status.</p></figcaption></figure>
 
 Uma alteração do estilo é salva assim que você a seleciona.
 
@@ -26,7 +26,7 @@ Os administradores da organização definem o padrão da organização. Quando o
 4. Selecione **Aplicar** para salvar a seleção. Uma seleção vazia restaura **Todos**.
 5. Volte ao painel para usar as opções de status configuradas.
 
-<figure><img src="../../../../.gitbook/assets/prior-u015-en.png" alt="Configurações do filtro de status do painel com Personalizado selecionado, o seletor de status e o botão Aplicar."><figcaption><p>Personalizado selecionado, com o seletor de status e o botão Aplicar.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u015-en.png" alt="Configurações do filtro de status do painel com Personalizado selecionado, o seletor de status e o botão Aplicar."><figcaption><p><em>Imagem · inglês</em> — Personalizado selecionado, com o seletor de status e o botão Aplicar.</p></figcaption></figure>
 
 ## Restaurar as opções padrão
 

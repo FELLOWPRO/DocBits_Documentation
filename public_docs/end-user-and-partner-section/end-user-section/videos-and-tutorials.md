@@ -47,3 +47,5 @@ Selecione **Reconhecer** depois de ver o vídeo. Passa a estar marcado como vist
 {% hint style="info" %}
 As capturas de ecrã mostram a organização de teste do DocBits com a aplicação configurada em português.
 {% endhint %}
+
+**Guias relacionados** · [Secção Utilizador Final](README.md)

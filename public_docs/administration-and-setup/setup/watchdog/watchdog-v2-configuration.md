@@ -246,3 +246,5 @@ Visão geral de todas as configurações de exportação ativas com o status da 
 * Monitore a data e hora da última conexão bem-sucedida
 * Gerencie as configurações diretamente na lista (editar, copiar, excluir)
 * Copie configurações em lote entre suborganizações
+
+**Guias relacionados** · [WatchDog](README.md)

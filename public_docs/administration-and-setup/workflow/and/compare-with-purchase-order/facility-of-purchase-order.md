@@ -46,3 +46,5 @@ A correspondência da ordem de compra deverá ser executada antes deste cartão.
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Facility of Purchase Order" disponibiliza a instalação dos bens encomendados como condição do fluxo de trabalho. Isto permite que um único fluxo de trabalho trate de forma diferente documentos de instalações diferentes, com base nos dados da ordem de compra e não no que está impresso no documento.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

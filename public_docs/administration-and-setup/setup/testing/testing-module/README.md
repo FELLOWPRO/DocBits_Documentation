@@ -35,7 +35,7 @@ Use-o quando quiser:
 
 ## Quem pode usar
 
-O módulo está disponível para os **administradores da organização** (veja [Privilégios de administrador](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/users/admin-privileges)).
+O módulo está disponível para os **administradores da organização** (veja [Privilégios de administrador](../../../settings/global-settings/groups-users-and-permissions/users/admin-privileges.md)).
 Ele fica desativado em todas as organizações até que um administrador da organização o ative.
 
 1. Abra **Configurações**. Na barra lateral, em **Sistema e administração**, selecione **Testing**.

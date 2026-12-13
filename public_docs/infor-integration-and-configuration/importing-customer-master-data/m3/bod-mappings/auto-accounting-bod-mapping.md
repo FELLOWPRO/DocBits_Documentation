@@ -88,3 +88,5 @@ Quando uma fatura é classificada como fatura de custo, o DocBits propõe linhas
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Guias relacionados** · [Mapeamentos de campos](../../field-mappings.md) · [Mapeamentos BOD](README.md)

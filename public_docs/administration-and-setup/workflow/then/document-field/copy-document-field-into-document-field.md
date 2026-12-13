@@ -32,3 +32,5 @@ Este cartão de fluxo de trabalho copia o conteúdo de um campo do documento par
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Copy Document Field into Document Field" transfere valores entre campos sem trabalho manual. Mantém os campos relacionados consistentes e permite que os passos seguintes de um fluxo de trabalho utilizem um valor com o nome de campo que esperam.
+
+**Guias relacionados** · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Compreender e configurar cartões de workflow](../../card-reference-standard.md)

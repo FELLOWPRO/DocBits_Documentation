@@ -177,3 +177,5 @@ Para importar dados, siga estas etapas:
 7.  Se você verificou que todas as informações estão corretas, pode iniciar o processo de importação clicando no botão **"Execute"**.
 
     <figure><img src="../.gitbook/assets/import_csv_5.png" alt=""><figcaption></figcaption></figure>
+
+**Guias relacionados** · [Mapeamentos de campos](../infor-integration-and-configuration/importing-customer-master-data/field-mappings.md) · [Importar dados mestre](../infor-integration-and-configuration/importing-customer-master-data/README.md)

@@ -46,3 +46,5 @@ O cartão de fluxo de trabalho **"Atribuir documento à suborganização corresp
 **Resultado esperado e contra-exemplo:** Um valor de campo correspondente seleciona `Demo North`. Um nome desconhecido usa `Demo Default`; teste o substituto antes de ativar o fluxo de trabalho.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

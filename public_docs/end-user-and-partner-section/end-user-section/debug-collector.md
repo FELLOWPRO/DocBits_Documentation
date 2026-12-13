@@ -35,3 +35,5 @@ Se quiser uma cópia local da captura, use **Copy Debug Data** para copiar o JSO
 <mark>Revise a captura antes de enviar se estava trabalhando com documentos contendo dados de clientes. Identificadores de documento visíveis nas URLs aparecerão no relatório.</mark>
 
 Abra o relatório de diagnóstico nas opções de suporte, descreva o problema e verifique as informações recolhidas antes de as partilhar. O relatório reúne evidências; por si só, não determina a causa.
+
+**Guias relacionados** · [Suporte ao Usuário](ressources-and-support/user-support.md)

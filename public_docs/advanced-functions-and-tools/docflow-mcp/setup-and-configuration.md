@@ -159,3 +159,5 @@ Depois de configurar seu cliente, teste a conexão chamando a ferramenta `list_w
 {% hint style="info" %}
 Se você receber erros de autenticação, verifique se a chave de API está correta e se o cabeçalho `Authorization` está sendo enviado. Alguns clientes MCP exigem reinicialização após a alteração da configuração.
 {% endhint %}
+
+**Guias relacionados** · [DocFlow MCP](README.md)

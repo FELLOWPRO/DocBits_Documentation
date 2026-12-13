@@ -72,3 +72,5 @@ O cartão de fluxo de trabalho "Assign Document to Procurement Group and Create 
 **Resultado esperado e contra-exemplo:** O alvo de aquisição configurado recebe a atribuição documentada e a tarefa/notificação. Verifique ambos e suas prioridades no resultado.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

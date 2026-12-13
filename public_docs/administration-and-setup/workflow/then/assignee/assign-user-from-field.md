@@ -46,3 +46,5 @@ O cartão de fluxo de trabalho **"Atribuir usuário do campo com substituto"** a
 **Resultado esperado e contra-exemplo:** Um valor de campo válido seleciona esse usuário. Um valor vazio ou não resolvível usa o substituto configurado; verifique ambos os casos.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

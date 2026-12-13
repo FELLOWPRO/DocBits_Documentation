@@ -201,3 +201,5 @@ Verifique explicitamente cada ligação de resultado, incluindo o encaminhamento
 Reveja as definições de exportação, as opções de validação e o tratamento de tarefas pendentes à luz dos seus requisitos. Uma ação de exportação configurada ou um registo de nó bem-sucedido não comprova a receção num sistema externo.
 
 Valide o workflow adaptado num ambiente de teste autorizado, incluindo cada resultado relevante das condições e os casos de dados de atribuição em falta. Estes exemplos de produção foram consultados sem serem alterados nem executados novamente.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

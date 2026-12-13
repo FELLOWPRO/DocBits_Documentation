@@ -60,3 +60,5 @@ O cartão de fluxo de trabalho **"Change Entries in Table"** permite atualizaç�
 **Resultado esperado e contra-exemplo:** Uma quantidade existente de `2` torna-se `3`. Repetir esta ação produz `4`, portanto, use-o somente quando for pretendida adição repetida.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

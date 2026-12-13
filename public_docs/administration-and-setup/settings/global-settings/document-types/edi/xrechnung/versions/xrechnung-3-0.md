@@ -126,3 +126,5 @@ O XSLT de TRANSFORMATION substitui o valor numérico de `TypeCode` por um rótul
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Guias relacionados** · [Visão geral do XRechnung](../README.md)

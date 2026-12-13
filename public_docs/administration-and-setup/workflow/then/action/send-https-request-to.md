@@ -51,3 +51,5 @@ O cartão de fluxo de trabalho **"Send HTTPS Request"** permite aos utilizadores
 ## Conclusão:
 
 O cartão de fluxo de trabalho **"Send HTTPS Request"** simplifica a integração de APIs ao permitir aos utilizadores fazer pedidos personalizados a serviços externos diretamente a partir dos seus fluxos de trabalho. Ao automatizar o processo de envio de pedidos HTTPS e a gestão de respostas, este cartão melhora a flexibilidade e a funcionalidade do fluxo de trabalho.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

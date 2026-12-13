@@ -8,9 +8,9 @@ Para encontrar as configurações de uma fatura:
 2. Localize o cartão **Invoice** e selecione o ícone de engrenagem (**More Settings**).
 3. Abra a seção **Purchase Order** para revisar as opções de correspondência e validação.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>O cartão Invoice. Use o ícone de engrenagem para abrir as More Settings; os demais controles se aplicam ao tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Imagem · inglês</em> — O cartão Invoice. Use o ícone de engrenagem para abrir as More Settings; os demais controles se aplicam ao tipo de documento.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>A seção Purchase Order nas More Settings, mostrada fechada. Expanda o cabeçalho para ver as opções.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Imagem · inglês</em> — A seção Purchase Order nas More Settings, mostrada fechada. Expanda o cabeçalho para ver as opções.</p></figcaption></figure>
 
 Comece pelas regras de correspondência e pelas tolerâncias e depois ajuste o comportamento em torno da correspondência e da exportação:
 

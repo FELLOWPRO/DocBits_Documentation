@@ -9,3 +9,5 @@ Prima o ícone seguinte para consultar os itens de linha da fatura.
 ![](https://lh7-us.googleusercontent.com/pbvFiudy0xpItlMyi2h047J3edFK7Vmz5zxJqk5q82XVwT42EHnCdscu-P0I-Yg4L9Fv7iA9dIipiJY5FlUMFxsXHNTftgodKWiXRRLeQoAcTfxkfySVWxqBzMvrJfx\_eFijHC-Mnz7laYSrr3utkSI)
 
 Compare os itens de linha com os que exportou através da contabilidade automática.
+
+**Guias relacionados** · [Contabilidade automática](README.md)

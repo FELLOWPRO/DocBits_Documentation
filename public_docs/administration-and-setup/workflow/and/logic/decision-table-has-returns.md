@@ -47,3 +47,5 @@ Este cartão é ideal para fluxos de trabalho que envolvem lógica condicional o
 * Um utilizador configura o cartão para verificar a tabela de decisão **"Regras de processamento de faturas"** quanto a valores de retorno. O **Booleano** está definido como **True**, indicando que os dados de retorno (por exemplo, requisitos de aprovação) serão utilizados em cartões posteriores para orientar as decisões do fluxo de trabalho.
 
 Ao utilizar o cartão "Decision Table Check", as organizações podem melhorar a flexibilidade do fluxo de trabalho, simplificar o processamento baseado em regras e assegurar consistência na tomada de decisões ao longo dos fluxos de trabalho automatizados.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../../workflow-execution-model.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

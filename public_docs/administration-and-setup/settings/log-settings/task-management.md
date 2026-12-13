@@ -26,3 +26,5 @@ Selecione o botão de atualização na coluna **Start now**. O DocBits confirma 
 {% hint style="warning" %}
 Uma tarefa iniciada manualmente é executada para toda a sua organização, para além do seu agendamento normal. Inicie uma tarefa apenas se souber o que ela faz e não inicie a mesma tarefa repetidamente enquanto ainda estiver em execução. Se não tiver a certeza de que tarefa executar, pergunte primeiro ao suporte do DocBits.
 {% endhint %}
+
+**Guias relacionados** · [Registo de atividade](README.md)

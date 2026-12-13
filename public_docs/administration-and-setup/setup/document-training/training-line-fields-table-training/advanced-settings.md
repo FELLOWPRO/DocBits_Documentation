@@ -94,3 +94,5 @@ Use as _Configurações Avançadas_ para ensinar ao DocBits como lidar com preci
 * Ordem reversa de dados agrupados
 
 Habilitar essas opções durante o treinamento garante que o DocBits lembre o layout correto para futuros documentos do mesmo fornecedor.
+
+**Guias relacionados** · [Treinar campos de linha e tabelas](README.md) · [Treino de documentos](../README.md)

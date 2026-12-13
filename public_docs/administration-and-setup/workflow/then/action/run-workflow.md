@@ -42,3 +42,5 @@ O cartão **"Executar fluxo de trabalho"** oferece uma forma cómoda e eficiente
 **Resultado esperado e contra-exemplo:** O fluxo de trabalho selecionado é invocado em seu contexto de execução suportado. Verifique seu próprio log e resultado de campo; não o vincule de volta ao pai em um loop.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

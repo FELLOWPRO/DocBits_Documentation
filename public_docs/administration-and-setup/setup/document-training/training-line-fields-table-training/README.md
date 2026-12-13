@@ -61,3 +61,5 @@ Utilize o modo de correção quando:
 * **Ajustar manualmente os valores** nas colunas mapeadas, por exemplo para corrigir posições incorretas.
 * **Eliminar linhas** que não devem fazer parte da tabela.
 * **Adicionar linhas** que não foram detetadas na extração.
+
+**Guias relacionados** · [Treino de documentos](../README.md)

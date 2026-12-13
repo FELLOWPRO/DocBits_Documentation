@@ -36,3 +36,5 @@ O cartão de fluxo de trabalho **"Aprovar o documento"** é um componente fundam
 **Resultado esperado e contraexemplo:** A ação aprova esse documento. Um documento que não cumpra uma condição anterior nunca atinge esta ação; a aprovação por si só não é prova de uma exportação de ERP concluída.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

@@ -1,6 +1,6 @@
 # Registos do Fluxo de Trabalho
 
-Para explicações narradas da vista avançada de registos, veja [Encontrar a execução relevante](advanced-workflow-builder/videos.md#find-the-relevant-execution) e [Seguir nós e diagnosticar](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose). Ambos os capítulos estão disponíveis em inglês e alemão, com ficheiros de legendas e transcrições.
+Para explicações narradas da vista avançada de registos, veja [Encontrar a execução relevante](advanced-workflow-videos.md#find-the-relevant-execution) e [Seguir nós e diagnosticar](advanced-workflow-videos.md#trace-nodes-and-diagnose).
 
 ## **Visão Geral**
 
@@ -8,39 +8,39 @@ Os **Registos do Fluxo de Trabalho** permitem aos utilizadores analisar quais Wo
 
 ## **Aceder aos Registos do Fluxo de Trabalho**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4" %}
 
-**Vídeo:** Ler os registos do Workflow · 1:34 · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.vtt)
+**Vídeo:** Ler os registos do Workflow · 1:25 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.vtt)
 
 <details>
 
 <summary>Transcrição</summary>
 
-**Abrir os registos do Workflow** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=0.25)
+**Abrir os registos do Workflow** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=0.25)
 
 Cada documento guarda os registos dos Workflows que nele foram executados. No Dashboard do documento, abra as ações de um documento e escolha Workflow Logs.
 
-**Execuções e os seus resultados** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=12.15)
+**Execuções e os seus resultados** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=10.683)
 
 No topo vê quantas execuções houve e quantas terminaram com um erro, uma condição falhada ou sucesso. Abaixo, cada execução é listada com o seu Workflow, hora, duração e resultado.
 
-**O percurso de uma execução** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=25.716)
+**O percurso de uma execução** · [0:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=22.25)
 
 Arraste o divisor para a esquerda para dar mais espaço aos registos. Depois clique numa execução para ver o percurso que seguiu. Cada cartão mostra o seu resultado: verde para sucesso, laranja para uma condição falhada, vermelho para um erro. Aqui o cartão And terminou com uma condição falhada, pelo que o cartão Then seguinte não foi executado.
 
-**Porque um cartão terminou assim** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=45.35)
+**Porque um cartão terminou assim** · [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=42.783)
 
 Selecione um cartão para ler o seu registo. Ele indica o que o cartão comparou e porque terminou assim. Aqui, o documento está pronto para validação, mas o cartão espera uma segunda aprovação pendente.
 
-**Um erro e o seu motivo** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=58.283)
+**Um erro e o seu motivo** · [0:53](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=53.616)
 
 Uma execução que termina com um erro mostra o cartão que falhou a vermelho. Aqui o cartão And não conseguiu ler a morada de entrega do documento. Dados em falta são sempre um erro, pelo que o cartão Then seguinte não foi executado.
 
-**Encontrar execuções** · [1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=73.216)
+**Encontrar execuções** · [1:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=66.85)
 
 Com muitas execuções, use a pesquisa para encontrar um Workflow pelo nome e o botão de filtro para restringir a lista por estado ou data.
 
-**Nota sobre o limite de execuções** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=83.116)
+**Nota sobre o limite de execuções** · [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pt.mp4#t=76.01599999999999)
 
 Aparece uma nota no topo quando um Workflow atingiu o seu limite de execuções neste documento. O vídeo sobre limites de execução explica-o.
 

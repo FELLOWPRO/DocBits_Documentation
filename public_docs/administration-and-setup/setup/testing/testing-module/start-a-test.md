@@ -88,8 +88,8 @@ interface.
 
 ## Iniciar a partir de um assistente de IA (MCP)
 
-Se o seu assistente de IA estiver conectado ao DocBits (veja [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)
-e [Configurar o DocBits com Claude ou Codex](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex)):
+Se o seu assistente de IA estiver conectado ao DocBits (veja [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)
+e [Configurar o DocBits com Claude ou Codex](../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md)):
 
 1. Permita inícios a partir de fora em uma aba do navegador (veja acima).
 2. Peça ao assistente, por exemplo: *"Liste as minhas entradas de teste do DocBits e inicie 'Fatura LT-2026-0001 pronta para validação'

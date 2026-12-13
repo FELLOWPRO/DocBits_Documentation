@@ -67,3 +67,5 @@ A correspondência da ordem de compra deverá ser executada antes deste cartão.
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Purchase Order Column and Extracted Table Column" verifica uma única coluna de itens de linha em relação à ordem de compra associada, linha a linha. Pode ser utilizado para qualquer coluna que exista em ambos os lados, e a versão 3 abrange também os casos em que os dois lados utilizam códigos diferentes para o mesmo valor.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

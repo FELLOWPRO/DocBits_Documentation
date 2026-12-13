@@ -45,3 +45,5 @@ O cartão de fluxo de trabalho **Tipo de documento** permite que um fluxo de tra
 **Resultado esperado e contra-exemplo:** Uma fatura é aprovada. Uma nota de crédito não passa nesta condição.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

@@ -80,3 +80,5 @@ A tabela `public.sub_organisation_cache` parece armazenar informações em cache
 * **Observação**: este campo oferece suporte à exclusão lógica, permitindo recuperar entradas excluídas, se necessário.
 
 Esta documentação oferece uma visão geral detalhada da estrutura e da finalidade da tabela `public.sub_organisation_cache`, facilitando a compreensão e o uso por desenvolvedores e administradores de banco de dados.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

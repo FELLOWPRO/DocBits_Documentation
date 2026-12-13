@@ -21,3 +21,5 @@ Se o montante total for **1500**, as regras avaliadas serão:
 * **Regra 5**: Total Amount <= 3000 (corresponde)
 
 Uma vez que são correspondidas várias regras (**Regra 2**, **Regra 3**, **Regra 4**, **Regra 5**), a árvore de decisão devolverá **falso**, porque a política **Única** garante que apenas uma regra pode corresponder.
+
+**Guias relacionados** · [Árvores de Decisão](../decision-trees.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/masterclass/decision-table-routing.md)

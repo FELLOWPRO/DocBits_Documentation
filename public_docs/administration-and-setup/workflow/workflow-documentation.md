@@ -168,3 +168,5 @@ Após calcular as sobretaxas, você pode querer notificar um usuário específic
 Dependendo das configurações, o usuário recebe uma nova tarefa atribuída no DocBits e, opcionalmente, um e-mail para notificá-lo sobre sua nova tarefa.
 
 As imagens atualizadas mostram rascunhos de condições e ações sem guardar. Adapte os perfis e as condições à sua organização.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](workflow-troubleshooting.md)

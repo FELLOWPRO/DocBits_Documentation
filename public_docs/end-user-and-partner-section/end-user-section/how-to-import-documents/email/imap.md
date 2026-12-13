@@ -10,3 +10,5 @@ A ter em conta
 
 * Introduza todas as informações necessárias na interface. Outras informações, como servidor e porta, dependem do fornecedor (uma pesquisa rápida na internet ajuda).
 * Pasta e Mover importados têm aqui a mesma função. A pasta não pode ser desativada, mas se ficar vazia é usada a caixa de entrada por predefinição.
+
+**Guias relacionados** · [Importar](../../../../administration-and-setup/settings/document-processing/import/README.md)

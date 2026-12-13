@@ -34,3 +34,5 @@ Este cartão de fluxo de trabalho acrescenta o grupo responsável pela instalaç
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Assign Sequentially to Facility Group" coloca a equipa responsável pela instalação numa posição definida de uma aprovação sequencial. Em conjunto com outros cartões sequenciais, permite cadeias de aprovação em que a equipa da instalação é um de vários passos.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

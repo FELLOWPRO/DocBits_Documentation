@@ -4,7 +4,7 @@
 
 As configurações do Painel permitem que os administradores controlem como o painel do DocBits se comporta para a organização: quando os filtros são limpos, quem pode atribuir ou reiniciar documentos, quais filtros de status são oferecidos e por quanto tempo os pedidos entregues permanecem visíveis. As alterações afetam todos os usuários da organização, portanto combine-as com as pessoas que trabalham no painel todos os dias.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controles gerais do painel para redefinição de filtros, atualização automática e exportação de dados do painel, seguidos das permissões de Ação e dos controles de documentos"><figcaption><p>As seções Em geral e Ação das configurações do Painel.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controles gerais do painel para redefinição de filtros, atualização automática e exportação de dados do painel, seguidos das permissões de Ação e dos controles de documentos"><figcaption><p><em>Imagem · inglês</em> — As seções Em geral e Ação das configurações do Painel.</p></figcaption></figure>
 
 ## Acessando as configurações do Painel
 
@@ -59,7 +59,7 @@ Para exportar dados do painel, a opção **Exportar dados do painel** na seção
 
 O **Estilo de filtro de status** controla quais filtros de status o painel oferece: **Todos**, **Estático** (uma lista predefinida e mais curta) ou **Personalizado** (os status que você escolhe e salva com **Aplicar**). Os passos estão descritos em [Filtro de status do painel](status-filter.md).
 
-<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtros do painel com o estilo Personalizado, seleção de status e Aplicar, seguidos de Visibilidade dos pedidos entregues"><figcaption><p>A seção Filtros e a configuração do Painel de Remessa Avançada.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtros do painel com o estilo Personalizado, seleção de status e Aplicar, seguidos de Visibilidade dos pedidos entregues"><figcaption><p><em>Imagem · inglês</em> — A seção Filtros e a configuração do Painel de Remessa Avançada.</p></figcaption></figure>
 
 ## Painel de Remessa Avançada
 

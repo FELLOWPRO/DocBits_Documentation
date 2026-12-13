@@ -112,3 +112,5 @@ A tabela `public.email_template` foi projetada para armazenar modelos de e-mail 
 - **Conteúdo típico**: strings que indicam o tipo de documento.
 - **Observação**: pode estar relacionado ao formato ou à categoria do conteúdo do e-mail.
 ```
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

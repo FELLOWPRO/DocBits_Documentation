@@ -11,3 +11,5 @@ Tutorial de correspondência de pedidos de compra do DocBits: correspondência a
 {% endembed %}
 
 Saiba como nossa inteligência de enxame de IA especial em **DocBits** o conduz por todo o processo e como você pode usar nossa documentação para encontrar rapidamente soluções para problemas ou incertezas. Junte-se aos muitos clientes satisfeitos que otimizaram seus processos com **DocBits**.
+
+**Guias relacionados** · [Curso](README.md)

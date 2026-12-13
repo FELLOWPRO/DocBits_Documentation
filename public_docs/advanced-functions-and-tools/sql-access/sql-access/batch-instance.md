@@ -58,3 +58,5 @@ A tabela `public.batch_instance` foi projetada para armazenar informações sobr
 * **Conteúdo típico**: um valor booleano, normalmente `False` se a instância estiver ativa, por exemplo, `False`.
 
 Esta documentação oferece uma visão geral completa da tabela `public.batch_instance`, detalhando a finalidade e a estrutura de cada coluna, o que é fundamental para desenvolvedores que trabalham com este modelo de dados.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

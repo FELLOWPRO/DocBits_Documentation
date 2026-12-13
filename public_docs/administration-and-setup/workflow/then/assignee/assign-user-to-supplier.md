@@ -27,3 +27,5 @@ Este cartão de fluxo de trabalho define o utilizador atribuído de um fornecedo
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Assign User to Supplier" atribui automaticamente a cada fornecedor um contacto responsável quando o respetivo estado muda, por exemplo após o registo. Os passos seguintes, como e-mails para o utilizador atribuído, podem basear-se nesta atribuição.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

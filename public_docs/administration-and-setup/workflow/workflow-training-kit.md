@@ -49,3 +49,5 @@ Advanced 测试成功表示提供的测试数据得到了处理。模拟操作�
 解压 v2，用 prepare_inputs.py 调整组织并执行 verify_results.py。decision-table-setup.json 是搭建指引，acceptance-record-template.json 是记录模板，两者都不是工作流导入文件。导入前确认未启用状态。
 
 [学习路径](workflow-learning-path.md)
+
+**如何测试总额缺失的情况？** · [审批和工作流](../../practice/50-cases.md#set-5)

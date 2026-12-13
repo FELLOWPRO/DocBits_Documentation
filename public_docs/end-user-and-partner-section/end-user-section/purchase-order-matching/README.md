@@ -1,20 +1,22 @@
 # 采购订单匹配界面
 
+**采购订单不匹配** · 核对编号、供应商和单位。总计 118 欧元，已匹配 50 欧元，还剩 68 欧元。 [高级顾问 · 排查采购订单差异](../../../practice/50-cases.md#chat-4)
+
 使用 **PO Matching** 将为文档加载的采购订单行与已提取的发票行进行比较。采购订单数据可能来自 ERP 集成或其他已配置的导入。该界面会同时显示文档和两个表格，方便你在保存或导出前核对编号、数量、价格和差异。
 
 ## 将发票行与采购订单匹配
 
 该演练从已识别的采购订单号和三条已匹配的发票行开始。随后会展示作为例外的手动搜索、一次故意建立的错误关联、一次部分匹配、自动匹配和保存。重新加载后请检查结果；保存匹配本身并不会批准发票或将其导出。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/zh.mp4" %}
 
-[观看带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[观看带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/zh.html)
 
 {% hint style="info" %}
 该录屏使用合成测试数据，包含三条已提取的发票行及其采购订单。纸张、档案盒和配送费合计为 118 欧元净额。完全匹配时显示已匹配 118 欧元，没有未结项目。
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>完全匹配：三条发票行均已关联，已匹配 118 欧元，未结 0 欧元。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-zh.png" alt="完全匹配：三条发票行均已关联，已匹配 118 欧元，未结 0 欧元。"><figcaption><p>完全匹配：三条发票行均已关联，已匹配 118 欧元，未结 0 欧元。</p></figcaption></figure>
 
 ## 查找并检查采购订单
 
@@ -23,9 +25,9 @@
 3. 选择表格上方的采购订单号以检查其行项目。编号旁的刷新图标会重新加载该订单的数据。重新加载可能取决于已配置的集成。
 4. 将每条采购订单行与发票及其已提取的表格进行比较。**+** 会打开现有的匹配详情；它本身不会将该行与发票关联。
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>手动搜索会显示测试采购订单的三条行项目。需要时可以使用筛选器；已识别的订单号不需要再次搜索。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-zh.png" alt="手动搜索会显示测试采购订单的三条行项目。需要时可以使用筛选器；已识别的订单号不需要再次搜索。"><figcaption><p>手动搜索会显示测试采购订单的三条行项目。需要时可以使用筛选器；已识别的订单号不需要再次搜索。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>部分匹配：纸张对应的 50 欧元已匹配；68 欧元仍未结。部分匹配并不意味着固定的百分之五十阈值。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-zh.png" alt="部分匹配：纸张对应的 50 欧元已匹配；68 欧元仍未结。部分匹配并不意味着固定的百分之五十阈值。"><figcaption><p>部分匹配：纸张对应的 50 欧元已匹配；68 欧元仍未结。部分匹配并不意味着固定的百分之五十阈值。</p></figcaption></figure>
 
 ## 匹配行并审核结果
 

@@ -70,3 +70,5 @@ DocBits MCP 工具的说明见 [DocBits MCP](../../../advanced-functions-and-too
 * [训练行字段／表格训练](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [AI Table](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Log Settings](../../../administration-and-setup/settings/log-settings/README.md)
+
+**系统用什么方法提取了该值？** · [排查故障](../../../practice/50-cases.md#set-6)

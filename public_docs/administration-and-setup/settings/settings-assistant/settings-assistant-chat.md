@@ -175,3 +175,5 @@
 * [Settings Assistant](README.md)
 * [分析仪表板](../../analytics-dashboard/README.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**如何核对建议的更改？** · [运维和交接](../../../practice/50-cases.md#set-9) · [组织管理员 · 更改二维码提取设置](../../../practice/50-cases.md#chat-5)

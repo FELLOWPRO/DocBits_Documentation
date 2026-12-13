@@ -14,3 +14,5 @@ DocBits 导入教程：上传文档、拖放以及手动与自动分类
 * 文件处理完成后，状态将变为“准备验证”。此时，您可以开始验证流程。
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-zh.png" alt="手动导入文档窗口。"><figcaption><p>手动导入文档窗口。</p></figcaption></figure>
+
+**如何上传单张发票？** · [导入和搜索](../../../practice/50-cases.md#set-1)

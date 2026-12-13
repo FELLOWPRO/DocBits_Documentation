@@ -60,3 +60,5 @@
 
 * [Settings Assistant：聊天可以做什么](settings-assistant-chat.md)
 * [公司信息](../global-settings/company-information/README.md)
+
+**为什么没有灯泡图标？** · [连接和权限](../../../practice/50-cases.md#set-4)

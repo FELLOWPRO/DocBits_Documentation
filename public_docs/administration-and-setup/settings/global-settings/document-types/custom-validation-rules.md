@@ -315,3 +315,5 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 * [Transformation Rules](transformation-rules/) — 在校验之前更正这些值
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — 选择文档所使用的布局
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — 每个字段的校验设置
+
+**如何把发票号设为必填项？** · [字段和规则](../../../../practice/50-cases.md#set-3)

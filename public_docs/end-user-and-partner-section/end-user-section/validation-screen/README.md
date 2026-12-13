@@ -1,5 +1,9 @@
 # 验证界面
 
+将 OCR 文本与原件对照，再查找标记该字段的规则。
+
+[15 分钟核对第一张发票](../../../practice/first-invoice.md) · [页眉字段检查：数据来源](header-field-check.md) · [规则执行日志](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## 以审核人员身份更正并保存发票
 
 将发票原件与字段和三条行项目进行比较，更正发票号码，保存后重新加载以确认存储的值。录屏使用合成电子发票和普通审核账户。保存本次更正与提取训练、审批和导出是不同操作。

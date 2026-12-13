@@ -7,3 +7,5 @@
 Windows/Linux 使用 Ctrl，macOS 使用 Cmd。浏览器或操作系统的快捷键可能优先生效。
 
 搜索、文档操作和已保存视图的说明请参阅[仪表板指南](README.md)。
+
+**为什么仪表板显示了其他文档？** · [排查故障](../../../practice/50-cases.md#set-6)

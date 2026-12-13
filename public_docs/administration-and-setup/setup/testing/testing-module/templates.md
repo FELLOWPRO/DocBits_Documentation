@@ -76,3 +76,5 @@
 指向该模板的输入仍留在列表中；请编辑或删除它们。之后您可以再次保存一个 ID 相同的模板。内置模板和默认模板无法删除。
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-zh.png" alt="删除模板的确认对话框"><figcaption><p>删除模板的确认对话框。</p></figcaption></figure>
+
+**哪种模板适合这项测试？** · [运行测试](../../../../practice/50-cases.md#set-8)

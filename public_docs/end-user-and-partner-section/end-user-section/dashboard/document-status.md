@@ -56,3 +56,5 @@
 重新加载后，我检查任务是否已保存并分配给了正确的人。在查明原因之前，任务会保持开启状态。创建任务本身并不等于导出成功。
 
 <figure><img src="../../../.gitbook/assets/customer-verify-zh-recovery-export-v1.png" alt="已保存并分配给管理员的交接任务"><figcaption><p>已保存并分配给管理员的交接任务</p></figcaption></figure>
+
+**当前状态是什么意思？** · [导入和搜索](../../../practice/50-cases.md#set-1)

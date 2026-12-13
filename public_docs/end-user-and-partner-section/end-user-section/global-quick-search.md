@@ -47,3 +47,5 @@
 | <kbd>↑</kbd> / <kbd>↓</kbd> | 在结果之间移动 |
 | <kbd>Enter</kbd> | 打开高亮显示的结果 |
 | <kbd>Esc</kbd> | 关闭弹窗 |
+
+**如何按发票号搜索？** · [导入和搜索](../../practice/50-cases.md#set-1)

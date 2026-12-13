@@ -105,3 +105,5 @@ DocBits 中的公司信息、订阅计划与审计日志
 * **公司偏好**（日期模式和金额格式）：[公司偏好](company-preferences.md)。
 * **应用程序颜色**（界面的主色）属于 **设置 → 组织与访问 → 外观**：[定义应用程序颜色](defining-app-color-in-company-settings.md)和[外观](../../appearance.md)。
 * **订阅计划和用量**在 **设置 → 订阅计划**（`/settings/subscriptions`）下有单独页面：[订阅计划](../subscription-plan.md)。
+
+**当前使用哪个组织？** · [运维和交接](../../../../practice/50-cases.md#set-9)

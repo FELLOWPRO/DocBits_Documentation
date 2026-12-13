@@ -42,3 +42,5 @@ DocBits 群组与权限教程：设置用户角色、访问权限并保护您的
 
 * [访问控制](access-control.md)：权限矩阵。
 * [故障排查](troubleshooting.md)：用户看不到文档或操作时。
+
+**如何启用用户组权限？** · [运维和交接](../../../../../practice/50-cases.md#set-9)

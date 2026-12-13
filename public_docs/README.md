@@ -1,5 +1,15 @@
 # DocBits
 
+[15 分钟核对第一张发票](practice/first-invoice.md) · [按任务查找 50 个实践案例](practice/50-cases.md) · [示例](advanced-functions-and-tools/docbits-mcp/examples.md)
+
+**[您想在 DocBits 中做什么？](practice/README.md)**
+
+* [客户](practice/README.md#role-1) · 查找并核对发票
+* [初级顾问](practice/README.md#role-2) · 配置文档类型
+* [高级顾问](practice/README.md#role-3) · 排查问题
+* [组织管理员](practice/README.md#role-4) · 检查权限和日常运行情况
+* [合作伙伴](practice/README.md#role-5) · 准备客户验收
+
 **DocBits. 为雄心留出空间。**
 
 从 OCR/IDP 走到业务逻辑、审批与 Advanced Workflows 的演进之旅。

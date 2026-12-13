@@ -1,5 +1,9 @@
 # 如何导入文档
 
+再次上传前先检查筛选条件和上次成功导入的时间。
+
+[手动导入](manual-import.md) · [导入](../../../administration-and-setup/settings/document-processing/import/README.md) · [15 分钟核对第一张发票](../../../practice/first-invoice.md)
+
 ## 从收据到准备审查的文件
 
 <figure><img src="../../../.gitbook/assets/process-import-zh-20261028.png" alt="导入文档: 从接收到处理再到审核。"><figcaption><p>从接收到处理再到审核。 该图是示意性的；您组织的活动设置决定了实际行为。</p></figcaption></figure>

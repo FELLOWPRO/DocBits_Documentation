@@ -78,3 +78,5 @@ Bei LN-Antworten mit HTTP 500 hilft zusätzlich die [LN-Exportfehler-Anleitung](
 Verfolgen Sie dieselbe Rechnung vom DocBits-Exportversuch über ION-Nachricht und Transformation, soweit verwendet, sowie IDM-Dokument, soweit verwendet, bis zum endgültigen ERP-Datensatz oder zur Ablehnung. Halten Sie Zeitstempel mit Zeitzone, Konfigurations-/Mapping-Version, Korrelationskennungen, beobachteten Status und verantwortliches System fest.
 
 Verwenden Sie die Kennungen der konfigurierten Schnittstellen. Diese Checkliste setzt kein bestimmtes Logfeld voraus und verspricht keinen automatischen Callback. Bestätigen Sie die Ergebnisverarbeitung Ihrer Implementierung vor dem Produktivstart.
+
+**Welche Verbindung fehlt noch?** · [Infor und Export](../../practice/50-cases.md#set-7)

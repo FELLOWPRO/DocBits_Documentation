@@ -106,3 +106,5 @@ Aufruf und Beispiel stehen auf der Seite [Für Entwickler](for-developers.md).
 In Sandbox und Produktion ist die Anzeige **Umgebung** rot. Tests, die Daten ändern, brauchen bei jedem Start eine
 ausdrückliche Bestätigung, und Export-, Lösch- oder Freigabeschritte sind gesperrt, solange das Template nicht erklärt, dass
 es Daten schreibt. Führen Sie schreibende Tests möglichst in einer Testumgebung aus.
+
+**Wie starte ich den Test im richtigen Tab?** · [Testlauf](../../../../practice/50-cases.md#set-8)

@@ -56,3 +56,5 @@ Bei einer zweiten Rechnung zeigt die Liste einen Exportfehler. Ich öffne den St
 Nach dem erneuten Laden kontrolliere ich, dass die Aufgabe gespeichert und der richtigen Person zugewiesen ist. Die Aufgabe bleibt offen, bis die Ursache geklärt wurde. Eine angelegte Aufgabe ist noch kein erfolgreicher Export.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-de-recovery-export-v1.png" alt="Gespeicherte Übergabe an den Administrator"><figcaption><p>Gespeicherte Übergabe an den Administrator</p></figcaption></figure>
+
+**Was bedeutet der aktuelle Status?** · [Import und Suche](../../../practice/50-cases.md#set-1)

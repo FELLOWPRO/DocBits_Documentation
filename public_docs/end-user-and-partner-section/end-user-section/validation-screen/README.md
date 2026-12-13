@@ -1,5 +1,9 @@
 # Validierungsbildschirm
 
+Vergleichen Sie OCR-Text und Original. Suchen Sie danach die beanstandete Regel.
+
+[Die erste Rechnung in 15 Minuten](../../../practice/first-invoice.md) · [Kopffeld-Check: Woher die Daten kommen](header-field-check.md) · [Regelausführungsprotokolle](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Rechnung als Prüfer korrigieren und speichern
 
 Vergleichen Sie die Originalrechnung mit den Feldern und drei Positionen, korrigieren Sie die Rechnungsnummer und prüfen Sie den gespeicherten Wert nach dem Neuladen. Die Aufnahme verwendet eine synthetische elektronische Rechnung und ein normales Prüferkonto. Diese Korrektur zu speichern ist getrennt von Extraktionstraining, Freigabe und Export.

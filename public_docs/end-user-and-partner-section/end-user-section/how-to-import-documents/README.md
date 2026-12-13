@@ -1,5 +1,9 @@
 # So importieren Sie Dokumente
 
+Prüfen Sie Filter und den letzten erfolgreichen Import, bevor Sie erneut hochladen.
+
+[Manueller Import](manual-import.md) · [Importieren](../../../administration-and-setup/settings/document-processing/import/README.md) · [Die erste Rechnung in 15 Minuten](../../../practice/first-invoice.md)
+
 ## Vom Eingang zum prüfbaren Dokument
 
 <figure><img src="../../../.gitbook/assets/process-import-de-20261028.png" alt="Dokumente importieren: Vom Eingang über die Verarbeitung bis zur Prüfung."><figcaption><p>Vom Eingang über die Verarbeitung bis zur Prüfung. Die Grafik ist schematisch; maßgeblich sind die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>

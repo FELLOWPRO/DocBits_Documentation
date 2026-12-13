@@ -23,3 +23,5 @@ Dieses deutsche Video zeigt das Supportformular über den Eintrag **Support** in
 [Video mit deutschen Untertiteln und Transkript öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/support-request-draft-admin/v1/de.html).
 
 Das Video demonstriert die Vorbereitung und das Verwerfen einer Anfrage. Es wird kein Ticket gesendet und keine Eingangsbestätigung gezeigt. Die Beispieladresse `demo.support@example.invalid` dient ausschließlich der Demonstration.
+
+**Wie melde ich eine fehlende Anleitung?** · [Betrieb und Übergabe](../../../practice/50-cases.md#set-9)

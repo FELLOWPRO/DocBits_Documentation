@@ -84,3 +84,5 @@ löschen Sie sie. Ein Template mit derselben ID können Sie später wieder speic
 lassen sich nicht löschen.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-de.png" alt="Rückfrage Template löschen"><figcaption><p>Rückfrage Template löschen.</p></figcaption></figure>
+
+**Welche Vorlage passt zum Test?** · [Testlauf](../../../../practice/50-cases.md#set-8)

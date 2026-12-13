@@ -1,20 +1,22 @@
 # Bildschirm für den Bestellabgleich
 
+**Bestellung stimmt nicht** · Prüfen Sie Nummer, Lieferant und Einheit. Bei 118 EUR und 50 EUR zugeordnet bleiben 68 EUR offen. [Senior Consulting · Abweichungen beim Bestellabgleich](../../../practice/50-cases.md#chat-4)
+
 Mit **PO Matching** lassen sich die für ein Dokument geladenen Bestellpositionen mit den extrahierten Rechnungspositionen vergleichen. Die Bestelldaten können aus einer ERP-Integration oder einem anderen konfigurierten Import stammen. Der Bildschirm zeigt das Dokument neben den beiden Tabellen, sodass Nummern, Mengen, Preise und Abweichungen vor dem Speichern oder Exportieren geprüft werden können.
 
 ## Rechnungspositionen einer Bestellung zuordnen
 
 Der Rundgang beginnt mit einer erkannten Bestellnummer und drei zugeordneten Rechnungspositionen. Danach werden die manuelle Suche als Ausnahme, eine absichtlich falsche Verbindung, ein Teilabgleich, der automatische Abgleich und das Speichern gezeigt. Das Ergebnis nach dem Neuladen prüfen; das Speichern eines Abgleichs gibt die Rechnung weder frei noch exportiert es sie.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/de.mp4" %}
 
-[Video mit Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Video mit Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/de.html)
 
 {% hint style="info" %}
 Die Aufnahme verwendet synthetische Testdaten mit drei extrahierten Rechnungspositionen und der zugehörigen Bestellung. Papier, Archivboxen und Lieferung ergeben zusammen 118 EUR netto. Der vollständige Abgleich zeigt 118 EUR abgestimmt und nichts offen.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Vollständiger Abgleich: alle drei Rechnungspositionen sind verbunden, 118 EUR abgestimmt und 0 EUR offen.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-de.png" alt="Vollständiger Abgleich: alle drei Rechnungspositionen sind verbunden, 118 EUR abgestimmt und 0 EUR offen."><figcaption><p>Vollständiger Abgleich: alle drei Rechnungspositionen sind verbunden, 118 EUR abgestimmt und 0 EUR offen.</p></figcaption></figure>
 
 ## Bestellung suchen und prüfen
 
@@ -23,9 +25,9 @@ Die Aufnahme verwendet synthetische Testdaten mit drei extrahierten Rechnungspos
 3. Eine Bestellnummer oberhalb der Tabelle auswählen, um ihre Positionen zu prüfen. Das Aktualisierungssymbol neben der Nummer lädt die Daten dieser Bestellung neu. Ein Neuladen kann von der konfigurierten Integration abhängen.
 4. Jede Bestellposition mit der Rechnung und ihrer extrahierten Tabelle vergleichen. Das **+** öffnet vorhandene Abgleichdetails; es verbindet die Position nicht selbst mit der Rechnung.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>Die manuelle Suche zeigt die drei Positionen der Testbestellung. Bei Bedarf die Filter verwenden; eine erkannte Bestellnummer erfordert keine zweite Suche.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-de.png" alt="Die manuelle Suche zeigt die drei Positionen der Testbestellung. Bei Bedarf die Filter verwenden; eine erkannte Bestellnummer erfordert keine zweite Suche."><figcaption><p>Die manuelle Suche zeigt die drei Positionen der Testbestellung. Bei Bedarf die Filter verwenden; eine erkannte Bestellnummer erfordert keine zweite Suche.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Teilabgleich: Papier ist mit 50 EUR abgestimmt; 68 EUR bleiben offen. Ein Teilabgleich bedeutet keine feste Schwelle von fünfzig Prozent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-de.png" alt="Teilabgleich: Papier ist mit 50 EUR abgestimmt; 68 EUR bleiben offen. Ein Teilabgleich bedeutet keine feste Schwelle von fünfzig Prozent."><figcaption><p>Teilabgleich: Papier ist mit 50 EUR abgestimmt; 68 EUR bleiben offen. Ein Teilabgleich bedeutet keine feste Schwelle von fünfzig Prozent.</p></figcaption></figure>
 
 ## Positionen zuordnen und das Ergebnis prüfen
 

@@ -64,3 +64,5 @@ Nennen Sie die Einstellung oder die Aufgabe, die Sie abschließen möchten. Hat 
 
 * [Einstellungs-Assistent: Was der Chat kann](settings-assistant-chat.md)
 * [Unternehmensinformationen](../global-settings/company-information/README.md)
+
+**Warum fehlt die Glühbirne?** · [Verbindungen und Rechte](../../../practice/50-cases.md#set-4)

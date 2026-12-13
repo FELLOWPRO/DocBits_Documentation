@@ -14,3 +14,5 @@ DocBits Import-Tutorial: Dokumente hochladen, Drag & Drop + manuelle vs. automat
 * Sobald die Datei verarbeitet wurde, erhält sie den Status „Ready For Validation“. Sie können nun den Validierungsprozess starten.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-de.png" alt="Deutscher Dialog zum manuellen Dokumentimport."><figcaption><p>Deutscher Dialog zum manuellen Dokumentimport.</p></figcaption></figure>
+
+**Wie lade ich eine Rechnung einmalig hoch?** · [Import und Suche](../../../practice/50-cases.md#set-1)

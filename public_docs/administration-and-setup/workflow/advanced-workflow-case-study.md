@@ -70,3 +70,5 @@ Ersetzen Sie die Routenmarkierung für Ihren Geschäftsprozess durch konfigurier
 Führen Sie alle sieben Fälle aus. Halten Sie Ausgang von amount, gewählte Route, Statusmeldung, complete und Gesamtergebnis fest. Nehmen Sie Test und echten Dokumentlauf getrennt ab; einen Fehlerweg trotz erfolgreichem Abschluss nicht als fehlerfreien Lauf markieren.
 
 [Lernweg](workflow-learning-path.md)
+
+**Was passiert bei genau 1.000 EUR?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5)

@@ -45,3 +45,5 @@ Um dieses Problem zu beheben, deaktivieren Sie die E-Text-Funktion—entweder f�
 2.  Deaktivieren Sie unter **Allgemeine OCR-Einstellungen** die Option **E-Text verwenden, falls verfügbar**.
 
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-de.png" alt="Allgemeine OCR-Einstellungen mit der Option zur Verwendung von E-Text."><figcaption><p>Allgemeine OCR-Einstellungen mit der Option zur Verwendung von E-Text.</p></figcaption></figure>
+
+**Warum fehlt Text im OCR-Ergebnis?** · [Belegprüfung](../../../../practice/50-cases.md#set-2)

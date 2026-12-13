@@ -65,3 +65,5 @@ Ein erfolgreicher Advanced-Test bestätigt die Verarbeitung der Testdaten. Simul
 Entpacken Sie v2, passen Sie die Organisation mit prepare_inputs.py an und führen Sie verify_results.py aus. Verwenden Sie decision-table-setup.json als Aufbauhilfe und acceptance-record-template.json als Protokollvorlage; beide sind keine Workflow-Importdateien. Prüfen Sie vor dem Import den inaktiven Zustand.
 
 [Lernweg](workflow-learning-path.md)
+
+**Wie teste ich eine fehlende Summe?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5)

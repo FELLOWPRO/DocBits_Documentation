@@ -1,5 +1,15 @@
 # DocBits
 
+[Die erste Rechnung in 15 Minuten](practice/first-invoice.md) · [50 Praxisfälle nach Aufgabe](practice/50-cases.md) · [Beispiele](advanced-functions-and-tools/docbits-mcp/examples.md)
+
+**[Was möchten Sie in DocBits tun?](practice/README.md)**
+
+* [Kunde](practice/README.md#role-1) · Rechnung finden und prüfen
+* [Junior Consultant](practice/README.md#role-2) · Dokumenttyp einrichten
+* [Senior Consultant](practice/README.md#role-3) · Fehler eingrenzen
+* [Organisationsadmin](practice/README.md#role-4) · Zugriffe und Betrieb prüfen
+* [Partner](practice/README.md#role-5) · Kundenabnahme vorbereiten
+
 **DocBits. Make room for ambition.**
 
 Von OCR und IDP zu Geschäftslogik, Freigaben und Advanced Workflows.

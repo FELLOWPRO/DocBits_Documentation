@@ -99,3 +99,5 @@ Die Details listen diese Felder auf: **outcome**, **executed**, **rule_type**, *
 * [Transformationsregeln](transformation-rules/README.md)
 * [Regelbedingungen (Applies when)](rule-conditions-applies-when.md)
 * [Layout-Auswahlregeln](layout-manager/layout-selection-rules.md)
+
+**Welche Regel hat das Feld markiert?** · [Fehleranalyse](../../../../practice/50-cases.md#set-6) · [Senior Consulting · eine Regel nachvollziehen](../../../../practice/50-cases.md#chat-3)

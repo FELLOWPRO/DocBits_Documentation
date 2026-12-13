@@ -40,3 +40,5 @@ Für ein vorhandenes Feld gibt es keinen Bearbeitungsdialog. Der Name, den Benut
 **Neue Gruppe erstellen** in der Seitenüberschrift fragt nach einem **Namen** (ohne Leerzeichen) und einem **Titel** und legt die Gruppe sofort an. Eine selbst angelegte Gruppe lässt sich mit dem Papierkorb-Symbol in ihrer Überschrift löschen; Standardgruppen nicht. Um Felder zwischen Gruppen zu verschieben, markieren Sie sie in der ersten Spalte und wählen **Feldgruppe neu zuordnen**.
 
 Mehr zur Feldliste und zur Suche steht unter [Felder](README.md).
+
+**Wo lege ich ein Feld an?** · [Felder und Regeln](../../../../../practice/50-cases.md#set-3) · [Junior Consulting · Gutschriften einrichten](../../../../../practice/50-cases.md#chat-2)

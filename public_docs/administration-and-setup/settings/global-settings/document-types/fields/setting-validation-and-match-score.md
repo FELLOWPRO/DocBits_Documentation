@@ -32,3 +32,5 @@ Der Wert **MATCH SCORE** ist der minimale MATCH SCORE (0 bis 100), den ein Wert 
 Ein Feld wird in dieser Reihenfolge geprüft: **Erforderlich** (Wert fehlt), dann **Überprüfung erforderlich**, dann die Schwellenwerte für OCR und MATCH SCORE.
 
 Zu den anderen Spalten siehe [Felder](README.md) und [Feldeigenschaften konfigurieren](configuring-field-properties-1.md).
+
+**Wann gilt ein Treffer als sicher?** · [Fehleranalyse](../../../../../practice/50-cases.md#set-6)

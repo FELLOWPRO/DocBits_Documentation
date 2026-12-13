@@ -75,3 +75,5 @@ Die Datei öffnet sich direkt in Excel (UTF-8). Zeiten stehen in UTC. Sie enthä
 vertraulichen Werte, keine Seiteninhalte.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-de.png" alt="CSV exportieren in der Werkzeugleiste der Protokolle"><figcaption><p>CSV exportieren in der Werkzeugleiste der Protokolle.</p></figcaption></figure>
+
+**Welcher Schritt ist zuerst fehlgeschlagen?** · [Testlauf](../../../../practice/50-cases.md#set-8)

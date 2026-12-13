@@ -73,3 +73,5 @@ Gesamtbetrag = Nettobetrag + Steuerbetrag
 ```
 
 <mark style="color:red;">**Hinweis:**</mark> Wenn der extrahierte Wert und der validierte Wert nicht übereinstimmen, kann das Dokument nicht weiter verarbeitet werden. Ein **Betragsabweichung**-Fehler wird für das entsprechende Feld angezeigt.
+
+**Was blockiert die Validierung?** · [Belegprüfung](../../../practice/50-cases.md#set-2)

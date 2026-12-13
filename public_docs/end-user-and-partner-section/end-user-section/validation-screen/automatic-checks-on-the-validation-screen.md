@@ -73,3 +73,5 @@ Totaalbedrag = Nettobedrag + Belastingbedrag
 ```
 
 <mark style="color:red;">**Opmerking:**</mark> Als de geëxtraheerde waarde en de gevalideerde waarde niet overeenkomen, kan het document niet verder worden verwerkt. Een **Bedragen Mismatch** fout zal verschijnen voor het overeenkomstige veld.
+
+**Wat blokkeert de validatie?** · [Documentcontrole](../../../practice/50-cases.md#set-2)

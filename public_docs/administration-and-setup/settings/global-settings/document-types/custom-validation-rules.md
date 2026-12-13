@@ -328,3 +328,5 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 * [Transformatieregels](transformation-rules/) — waarden corrigeren voordat ze worden gevalideerd
 * [Lay-outselectieregels](layout-manager/layout-selection-rules.md) — de lay-out kiezen die een document gebruikt
 * [Validatie en matchscore instellen](fields/setting-validation-and-match-score.md) — validatie-instellingen per veld
+
+**Hoe maak ik het factuurnummer verplicht?** · [Velden en regels](../../../../practice/50-cases.md#set-3)

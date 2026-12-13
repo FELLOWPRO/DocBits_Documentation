@@ -40,3 +40,5 @@ HF_InvoiceCurrency=currency
 ```
 
 Controleer belastingen in de werkelijk verzonden gegevens; zie [LN-belastingcodes](export-tax-codes-to-ln.md). Voltooi de [checklist](../integration-checklist.md) voor productie. Deze factuurconfiguratie maakt geen leveranciers aan vanuit het portaal.
+
+**Hoe controleer ik de LN-configuratie?** · [Infor en export](../../../practice/50-cases.md#set-7)

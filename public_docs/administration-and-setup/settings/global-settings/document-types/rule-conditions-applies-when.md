@@ -232,3 +232,5 @@ De logboeken kunnen worden doorzocht op **Rule key**, **Rule ID** of **Document*
 | De regel is van toepassing op te veel documenten | Regels zijn gecombineerd met **ANY** in plaats van **All** | Controleer de keuzelijst van elke groep |
 | Tabelkolommen ontbreken in de kiezer | De regel draait eenmaal per document | Gebruik het niveau **Table line** (validatie) of de scope **Table column** (transformatie) |
 | De voorwaarde werkte in de voorvertoning maar niet op het document | De voorvertoning gebruikte waarden die u had getypt | Test met **Test rule** op een echt document, of controleer het logspoor |
+
+**Wanneer moet de regel gelden?** · [Velden en regels](../../../../practice/50-cases.md#set-3)

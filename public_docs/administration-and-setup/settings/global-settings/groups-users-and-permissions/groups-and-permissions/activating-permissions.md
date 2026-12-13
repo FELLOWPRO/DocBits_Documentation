@@ -42,3 +42,5 @@ Het in- of uitschakelen van het machtigingssysteem is een belangrijke beslissing
 
 * [Toegangscontrole](access-control.md) voor de machtigingenmatrix.
 * [Problemen oplossen](troubleshooting.md) als gebruikers geen documenten of acties kunnen zien.
+
+**Hoe activeer ik groepsrechten?** · [Beheer en overdracht](../../../../../practice/50-cases.md#set-9)

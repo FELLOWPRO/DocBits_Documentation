@@ -72,3 +72,5 @@ Voorbeeld uit de praktijk: de AI schrijft het regeltotaal in `CHARGES`. Elke rij
 ### De tabelcontroles uitschakelen
 
 Instellingen → Documenttypen → *uw type* → Meer instellingen → **Tabelvalidatie overslaan** markeert de tabel van elk document van dat type als geldig: regeltotaalafwijkingen en lege verplichte kolommen worden niet meer gemeld. De koptekstcontroles (totaal = netto + belasting) blijven bestaan. Gebruik dit alleen voor documenttypen waarvan de tabellen informatief zijn en niet naar het ERP worden geëxporteerd.
+
+**Waarom ontbreken rijen op pagina twee?** · [Foutanalyse](../../../practice/50-cases.md#set-6)

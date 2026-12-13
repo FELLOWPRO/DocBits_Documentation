@@ -1,5 +1,9 @@
 # Validatiescherm
 
+Vergelijk de OCR-tekst met het origineel en zoek de regel die het veld markeerde.
+
+[Uw eerste factuur in 15 minuten](../../../practice/first-invoice.md) · [Koptekstveldcontrole: waar de gegevens vandaan komen](header-field-check.md) · [Regeluitvoeringslogboeken](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Een factuur corrigeren en opslaan als beoordelaar
 
 Vergelijk de oorspronkelijke factuur met de velden en drie factuurregels, corrigeer het factuurnummer, sla op en laad opnieuw om de opgeslagen waarde te controleren. De opname gebruikt een synthetische elektronische factuur en een gewoon beoordelaarsaccount. Deze correctie opslaan staat los van extractietraining, goedkeuring en export.

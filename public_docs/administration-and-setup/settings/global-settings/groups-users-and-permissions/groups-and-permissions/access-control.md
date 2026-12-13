@@ -161,3 +161,5 @@ Volg nu één concreet document — de factuur **INV-4711**, die **Maria heeft g
 * **No Access** verwijdert een actie (Verwijderen) of verbergt een veld (`CUSTOMER_DISCOUNT`) voor de hele groep.
 * **Read Only** houdt een veld zichtbaar ter referentie (`TOTAL_AMOUNT`) maar voorkomt wijzigingen.
 * Twee personen in **dezelfde groep** kunnen **verschillende rechten op dezelfde factuur** hebben, puur door wie hem heeft geüpload en aan wie hij is toegewezen.
+
+**Welke groep ziet facturen?** · [Verbindingen en rechten](../../../../../practice/50-cases.md#set-4)

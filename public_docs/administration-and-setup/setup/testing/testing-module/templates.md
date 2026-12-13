@@ -83,3 +83,5 @@ Invoer die naar het sjabloon verwees, blijft in de lijst staan; bewerk of verwij
 ID opslaan. Ingebouwde sjablonen en standaardsjablonen kunnen niet worden verwijderd.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-nl.png" alt="Bevestiging Sjabloon verwijderen"><figcaption><p>Bevestiging Sjabloon verwijderen.</p></figcaption></figure>
+
+**Welk sjabloon past bij de test?** · [Testuitvoering](../../../../practice/50-cases.md#set-8)

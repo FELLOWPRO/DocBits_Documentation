@@ -15,3 +15,5 @@ Een gedeactiveerd type is niet meer beschikbaar voor verwerking. Controleer voor
 {% endhint %}
 
 Een **nieuw aangemaakt aangepast documenttype is standaard inactief**. Zet **Activeren** aan nadat u de wizard voor het aanmaken hebt voltooid, anders verwerkt het type geen documenten. DocBits levert de standaarddocumenttypes, die niet kunnen worden verwijderd. U kunt ook aangepaste types aanmaken en beheren, en ze verwijderen met het prullenbakpictogram op hun kaart (zie [Documenttypen](README.md#een-aangepast-documenttype-verwijderen)). Zie [Documenttypes toevoegen en bewerken](adding-editing-document-types.md) voor de volgende installatiestappen en [Tabelkolommen](table-columns/README.md) om geëxtraheerde regelitems te configureren.
+
+**Is het documenttype actief?** · [Velden en regels](../../../../practice/50-cases.md#set-3) · [Junior consultant · creditnota’s instellen](../../../../practice/50-cases.md#chat-2)

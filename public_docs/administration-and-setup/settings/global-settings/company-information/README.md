@@ -103,3 +103,5 @@ Zie [Instellingenassistent](../../settings-assistant/README.md).
 * **Bedrijfsvoorkeuren** (datumpatroon en bedragformaat): [Bedrijfsvoorkeuren](company-preferences.md).
 * **App-kleur** (de primaire kleur van de interface) maakt deel uit van **Instellingen → Organisatie & Toegang → Appearance**: [De App-kleur definiëren](defining-app-color-in-company-settings.md) en [Appearance](../../appearance.md).
 * **Abonnementsplan en verbruik** hebben een eigen pagina onder **Instellingen → Abonnementsplan** (`/settings/subscriptions`): [Abonnement](../subscription-plan/README.md).
+
+**Welke organisatie is actief?** · [Beheer en overdracht](../../../../practice/50-cases.md#set-9)

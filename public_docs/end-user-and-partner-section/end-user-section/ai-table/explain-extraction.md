@@ -38,3 +38,5 @@ Deze uitleg hoort bij de module **Analytics Dashboard**. Zonder modulelicentie, 
 {% hint style="info" %}
 Niet elke omgebroken omschrijvingsregel kan met een instructie worden hersteld. Als regels van één artikel over meerdere rijen zijn verdeeld, bewerk dan de rijen of gebruik de klassieke tabeltraining.
 {% endhint %}
+
+**Hoe zijn de tabelrijen herkend?** · [Documentcontrole](../../../practice/50-cases.md#set-2)

@@ -1,20 +1,22 @@
 # Inkooporder Matching Scherm
 
+**Afwijkende inkooporder** · Controleer nummer, leverancier en eenheid. Van 118 EUR blijft na koppeling van 50 EUR nog 68 EUR open. [Senior consultant · afwijking bij een inkooporder](../../../practice/50-cases.md#chat-4)
+
 Gebruik **PO Matching** om de inkooporderregels die voor een document zijn geladen te vergelijken met de geëxtraheerde factuurregels. De inkoopordergegevens kunnen afkomstig zijn uit een ERP-integratie of een andere geconfigureerde import. Het scherm toont het document naast de twee tabellen, zodat u nummers, hoeveelheden, prijzen en verschillen kunt controleren voordat u opslaat of exporteert.
 
 ## Factuurregels aan een inkooporder koppelen
 
 De rondleiding begint met een herkend inkoopordernummer en drie gekoppelde factuurregels. Daarna volgen handmatig zoeken als uitzondering, een opzettelijk verkeerde koppeling, een gedeeltelijke match, automatisch matchen en opslaan. Controleer het resultaat na het opnieuw laden; het opslaan van een match keurt de factuur niet goed en exporteert haar ook niet.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/nl.mp4" %}
 
-[Bekijk de video met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Bekijk de video met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/nl.html)
 
 {% hint style="info" %}
 De opname gebruikt synthetische testgegevens met drie geëxtraheerde factuurregels en de bijbehorende inkooporder. Papier, archiefdozen en levering bedragen samen EUR 118 netto. De volledige match toont EUR 118 gematcht en niets open.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Volledige match: alle drie de factuurregels zijn gekoppeld, met EUR 118 gematcht en EUR 0 open.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-nl.png" alt="Volledige match: alle drie de factuurregels zijn gekoppeld, met EUR 118 gematcht en EUR 0 open."><figcaption><p>Volledige match: alle drie de factuurregels zijn gekoppeld, met EUR 118 gematcht en EUR 0 open.</p></figcaption></figure>
 
 ## Een inkooporder vinden en inspecteren
 
@@ -23,9 +25,9 @@ De opname gebruikt synthetische testgegevens met drie geëxtraheerde factuurrege
 3. Selecteer een inkoopordernummer boven de tabel om de regels ervan te bekijken. Het ververspictogram naast het nummer herlaadt de gegevens van die order. Een herlading kan afhangen van de geconfigureerde integratie.
 4. Vergelijk elke inkooporderregel met de factuur en de geëxtraheerde tabel. De **+** opent bestaande matchdetails; hij koppelt de regel niet zelf aan de factuur.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>Handmatig zoeken toont de drie regels van de testinkooporder. Gebruik zo nodig de filters; een herkend ordernummer vereist geen tweede zoekopdracht.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-nl.png" alt="Handmatig zoeken toont de drie regels van de testinkooporder. Gebruik zo nodig de filters; een herkend ordernummer vereist geen tweede zoekopdracht."><figcaption><p>Handmatig zoeken toont de drie regels van de testinkooporder. Gebruik zo nodig de filters; een herkend ordernummer vereist geen tweede zoekopdracht.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Gedeeltelijke match: papier is voor EUR 50 gematcht; EUR 68 staat nog open. Een gedeeltelijke match betekent geen vaste grens van vijftig procent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-nl.png" alt="Gedeeltelijke match: papier is voor EUR 50 gematcht; EUR 68 staat nog open. Een gedeeltelijke match betekent geen vaste grens van vijftig procent."><figcaption><p>Gedeeltelijke match: papier is voor EUR 50 gematcht; EUR 68 staat nog open. Een gedeeltelijke match betekent geen vaste grens van vijftig procent.</p></figcaption></figure>
 
 ## Regels koppelen en het resultaat controleren
 

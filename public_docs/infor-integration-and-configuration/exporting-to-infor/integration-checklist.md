@@ -29,3 +29,5 @@ Aanmaken en wijzigen vanuit het portaal vereisen aparte tests voor aanmaak, wijz
 Controleer omgeving, endpoint, inloggegevens en rechten. Volg bij ontbrekende belasting de payload en transformaties tot de ERP-validatie. Vergelijk voor datums bron, interpretatie en export. Controleer bij bestellingen verwijzingen en import; bij kosten het proces zonder bestelling in [CSD](csd/README.md#facturen-zonder-bestelling).
 
 Volg dezelfde factuur via DocBits, eventueel ION en IDM, naar het ERP-record of de weigering. Noteer tijdstempels met tijdzone, mappingversie, correlatie en status per systeem. ION HTTP-succes of een IDM-document bewijst geen ERP-acceptatie. Zoek vóór herhaling naar een bestaand record en bevestig het geconfigureerde retourkanaal zonder een automatische callback te veronderstellen.
+
+**Welke verbinding ontbreekt?** · [Infor en export](../../practice/50-cases.md#set-7)

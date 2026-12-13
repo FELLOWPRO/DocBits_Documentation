@@ -45,3 +45,5 @@ DocBits bewaart uw tabbladen in uw gebruikersinstellingen, zodat ze er bij het v
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-invoice-tab-nl-20261011.png" alt="Tabblad documenttype Factuur geselecteerd op het Dashboard in het Nederlands, met het verwijderpictogram zichtbaar"><figcaption><p>Kies het tabblad om het typefilter toe te passen; gebruik × om het tabblad te verwijderen.</p></figcaption></figure>
 
 Als het menu **+** geen typen toont, vraag dan een beheerder om te controleren welke documenttypen actief zijn voor je organisatie. Zie [Documenttypen](../../../administration-and-setup/settings/global-settings/document-types/README.md). Om een combinatie van filters te bewaren voor later, zie [Persoonlijke Dashboards](personal-dashboards.md).
+
+**Welk filter verbergt het document?** · [Importeren en zoeken](../../../practice/50-cases.md#set-1)

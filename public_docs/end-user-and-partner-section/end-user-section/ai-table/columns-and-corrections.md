@@ -43,3 +43,5 @@ DocBits maakt de tabel direct opnieuw op, alleen voor dit document. Als de gekoz
 | **Tabelkolom herstellen** | Haalt elke kolom terug die u hebt verwijderd. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-nl.png" alt="Dialoogvenster Kolommeninstellingen met twee lijsten"><figcaption><p>Kolommeninstellingen: verplaats kolommen met de pijlknoppen van <em>Beschikbare kolommen</em> naar <em>Kolommen in tabel</em> en kies daarna <strong>Klaar</strong>.</p></figcaption></figure>
+
+**Hoe controleer ik een verschoven kolom?** · [Documentcontrole](../../../practice/50-cases.md#set-2)

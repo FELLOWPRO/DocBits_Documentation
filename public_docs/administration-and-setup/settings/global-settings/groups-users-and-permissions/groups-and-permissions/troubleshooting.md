@@ -55,3 +55,5 @@ Als machtigingen onlangs zijn gewijzigd of gebruikers tussen groepen zijn verpla
 {% hint style="warning" %}
 Experimenteer niet met brede machtigingen op een live groep. Maak een testgroep en een testgebruiker om wijzigingen uit te proberen, of gebruik een testorganisatie, want een groep met brede machtigingen geeft haar leden toegang tot echte documenten.
 {% endhint %}
+
+**Waarom kan ik wel lezen maar niet goedkeuren?** · [Verbindingen en rechten](../../../../../practice/50-cases.md#set-4)

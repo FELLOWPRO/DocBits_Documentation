@@ -1,5 +1,9 @@
 # DocBits MCP
 
+Uw functie geeft geen rechten. U hebt toegang tot de instellingen nodig en de assistent moet zijn ingeschakeld. In een document licht de validatieassistent blokkerende velden toe. MCP gebruikt de rechten van het gekoppelde account.
+
+[Voorbeelden](examples.md) · [50 praktijkvoorbeelden per taak](../../practice/50-cases.md) · [Instellingenassistent](../../administration-and-setup/settings/settings-assistant/README.md)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/docbits-mcp-admin/v1/nl.mp4" %}
 
 DocBits biedt een **Model Context Protocol (MCP)**-server waarmee AI-assistenten met uw documenten, extractie, zoekopdrachten, analyses en configuratie kunnen werken — rechtstreeks vanuit een chat- of codeersessie. Elke MCP-compatibele client kan verbinding maken: **Claude Code**, **Claude Desktop**, **Google Gemini CLI**, **OpenAI Codex** of een eigen integratie.

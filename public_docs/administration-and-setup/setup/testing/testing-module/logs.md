@@ -82,3 +82,5 @@ The file opens directly in Excel (UTF-8). Times are in UTC. It contains the same
 sensitive values, no page content.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv.png" alt="Export CSV in the Logs toolbar"><figcaption><p>Export CSV in the Logs toolbar.</p></figcaption></figure>
+
+**Which step failed first?** · [Test run](../../../../practice/50-cases.md#set-8)

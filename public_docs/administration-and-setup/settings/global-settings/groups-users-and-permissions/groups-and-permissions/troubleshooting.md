@@ -55,3 +55,5 @@ If permissions were changed recently or users moved between groups, check that t
 {% hint style="warning" %}
 Do not experiment with broad permissions on a live group. Create a test group and a test user to try changes, or use a test organization, because a group with broad permissions gives its members access to real documents.
 {% endhint %}
+
+**Why can I read but not approve?** · [Connections and access](../../../../../practice/50-cases.md#set-4)

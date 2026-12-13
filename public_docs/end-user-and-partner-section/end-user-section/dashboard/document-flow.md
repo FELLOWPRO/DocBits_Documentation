@@ -34,3 +34,5 @@ Select a process card to inspect its details and available logs.
 | Logs     | Available technical task messages      |
 
 For a waiting or failed step, inspect its messages before restarting processing.
+
+**Where can I see the last processing step?** · [Import and search](../../../practice/50-cases.md#set-1)

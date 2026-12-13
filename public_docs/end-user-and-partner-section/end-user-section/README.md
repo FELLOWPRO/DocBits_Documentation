@@ -1,5 +1,9 @@
 # End User Section
 
+Check the organisation and invoice status first. Open the document and compare the highlighted area with the original. If you cannot open Settings, send the document ID and time to your admin.
+
+[Your first invoice in 15 minutes](../../practice/first-invoice.md) · [Manual Import](how-to-import-documents/manual-import.md) · [Global Quick Search](global-quick-search.md) · [Validation Screen](validation-screen/README.md) · [Purchase Order Matching Screen](purchase-order-matching.md) · [50 practical cases by task](../../practice/50-cases.md)
+
 ### Getting Started
 
 * **Login and Navigation:** How to access Docbits and navigate through the interface.

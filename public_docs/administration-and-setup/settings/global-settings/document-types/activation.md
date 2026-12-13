@@ -15,3 +15,5 @@ A deactivated type is no longer available for processing. Before you switch off 
 {% endhint %}
 
 A **newly created custom document type is inactive by default**. Switch on **Activate** after you finish the creation wizard, otherwise the type processes no documents. DocBits provides the default document types, which cannot be deleted. You can also create and manage custom types, and delete them with the trash icon on their card (see [Document Types](README.md#delete-a-custom-document-type)). See [Adding and Editing Document Types](adding-editing-document-types.md) for the next setup steps and [Table Columns](table-columns/README.md) to configure extracted line items.
+
+**Is the document type active?** · [Fields and rules](../../../../practice/50-cases.md#set-3) · [Junior consultant · set up credit notes](../../../../practice/50-cases.md#chat-2)

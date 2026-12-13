@@ -60,3 +60,5 @@ Replace routing markers with configured assignment and approval actions for your
 Run all seven cases. Record amount output, chosen route, status message, complete and overall result. Accept tests and actual document execution separately; do not mark a handled error as an error-free run just because completion succeeds.
 
 [Learning path](./)
+
+**What happens at exactly EUR 1,000?** · [Approval and workflow](../../../practice/50-cases.md#set-5)

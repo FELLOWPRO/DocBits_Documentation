@@ -32,3 +32,5 @@ The **Match Score** value is the minimum match score (0 to 100) a value needs. I
 A field is checked in this order: **Required** (value missing), then **Force Validation**, then the OCR and Match Score thresholds.
 
 For the other columns see [Fields](README.md) and [Configuring Field Properties](configuring-field-properties-1.md).
+
+**When is a match reliable?** · [Troubleshooting](../../../../../practice/50-cases.md#set-6)

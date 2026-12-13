@@ -1,5 +1,9 @@
 # Validation Screen
 
+Compare the OCR text with the original, then find the rule that flagged the field.
+
+[Your first invoice in 15 minutes](../../../practice/first-invoice.md) · [Header Field Check: Where the Data Comes From](header-field-check.md) · [Rule Execution Logs](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Correct and save an invoice as a reviewer
 
 Compare the original invoice with its fields and three line items, correct the invoice number, save and reload to verify the stored value. The recording uses a synthetic electronic invoice and an ordinary reviewer account. Saving this correction is separate from extraction training, approval and export.

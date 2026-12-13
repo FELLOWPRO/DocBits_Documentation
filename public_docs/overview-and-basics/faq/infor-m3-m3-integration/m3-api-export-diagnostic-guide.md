@@ -89,3 +89,5 @@ If the issue isn’t resolved after following the above steps:
 3. **Escalate** to a developer:
    * Include all data and findings
    * Highlight suspected problem areas
+
+**Why did M3 reject the invoice?** · [Infor and export](../../../practice/50-cases.md#set-7)

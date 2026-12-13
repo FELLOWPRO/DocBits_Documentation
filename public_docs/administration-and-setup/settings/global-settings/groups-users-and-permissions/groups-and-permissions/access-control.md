@@ -161,3 +161,5 @@ Now follow one real document — invoice **INV-4711**, which **Maria uploaded** 
 * **No Access** removes an action (Delete) or hides a field (`CUSTOMER_DISCOUNT`) for the entire group.
 * **Read Only** keeps a field visible for reference (`TOTAL_AMOUNT`) but prevents changes.
 * Two people in the **same group** can have **different rights on the same invoice**, purely because of who uploaded it and who it is assigned to.
+
+**Which group can see invoices?** · [Connections and access](../../../../../practice/50-cases.md#set-4)

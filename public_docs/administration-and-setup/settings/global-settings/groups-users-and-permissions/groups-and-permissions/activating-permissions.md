@@ -42,3 +42,5 @@ Enabling or disabling the permission system is an important decision based on yo
 
 * [Access Control](access-control.md) for the permission matrix.
 * [Troubleshooting](troubleshooting.md) if users cannot see documents or actions.
+
+**How do I enable group permissions?** · [Operations and handover](../../../../../practice/50-cases.md#set-9)

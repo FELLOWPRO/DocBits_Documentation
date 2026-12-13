@@ -47,3 +47,5 @@ If the eight visible results aren't enough, click the **View all results** link 
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Move between results |
 | <kbd>Enter</kbd> | Open the highlighted result |
 | <kbd>Esc</kbd> | Close the modal |
+
+**How do I search by invoice number?** · [Import and search](../../practice/50-cases.md#set-1)

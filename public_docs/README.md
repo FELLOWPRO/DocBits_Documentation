@@ -1,5 +1,15 @@
 # DocBits
 
+[Your first invoice in 15 minutes](practice/first-invoice.md) · [50 practical cases by task](practice/50-cases.md) · [Examples](advanced-functions-and-tools/docbits-mcp/examples.md)
+
+**[What do you want to do in DocBits?](practice/README.md)**
+
+* [Customer](practice/README.md#role-1) · Find and check an invoice
+* [Junior consultant](practice/README.md#role-2) · Set up a document type
+* [Senior consultant](practice/README.md#role-3) · Isolate a problem
+* [Organisation admin](practice/README.md#role-4) · Review access and operations
+* [Partner](practice/README.md#role-5) · Prepare for customer acceptance
+
 **DocBits. Make room for ambition.**
 
 From OCR and IDP to business logic, approvals and Advanced Workflows: discover the evolution of DocBits.
@@ -39,7 +49,7 @@ Below is a summary of its unique features and benefits:
    * Facilitates automatic booking to ledger accounts.
    * Allows splitting of amounts by department.
    * Supports the definition of ledger accounts by the accounts payable team.
-5. **Integrated Validation and** [**Approval**](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/broken-reference/README.md) **Processes**
+5. **Integrated Validation and** [**Approval**](administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) **Processes**
    * Provides integrated validation processes to ensure data accuracy.
    * Features approval [workflows](administration-and-setup/workflow/) to streamline document handling.
 6. **Seamless Integration**

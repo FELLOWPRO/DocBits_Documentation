@@ -31,3 +31,5 @@ An administrator can open **Settings → Document Processing → OCR Settings �
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207.png" alt="General OCR settings with the organization-wide Use E-Text if available switch"><figcaption><p>Use the organization setting when the issue affects documents from multiple suppliers.</p></figcaption></figure>
 
 If the text is still absent after reprocessing, review the scan quality and contact your DocBits administrator or support with the document ID and the page number. Do not send a sensitive document in a public support request.
+
+**Why is text missing from the OCR result?** · [Document review](../../../../practice/50-cases.md#set-2)

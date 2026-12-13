@@ -1,5 +1,9 @@
 # Settings
 
+Check pending imports and exports daily. Group errors by source and rule weekly. Review group permissions and delegations monthly. Record the organisation, original value and expected effect for each change.
+
+[What do you want to do in DocBits?](../../practice/README.md) · [Settings Assistant](settings-assistant/README.md) · [50 practical cases by task](../../practice/50-cases.md)
+
 Need help with a setting? Ask the [Settings Assistant](settings-assistant/README.md).
 
 ## Video tutorial: Settings hub and modules

@@ -13,3 +13,4 @@ Once clicked, the following ticket form will be displayed to you.
 
 This is where you will fill in your details as well as describe the error. You can also ,if applicable, attach a screenshot of the issue and attach a relevant file.
 
+**How do I report a missing guide?** · [Operations and handover](../../../practice/50-cases.md#set-9)

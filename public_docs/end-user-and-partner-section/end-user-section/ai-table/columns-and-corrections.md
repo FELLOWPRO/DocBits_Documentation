@@ -43,3 +43,5 @@ DocBits reformats the table at once, for this document only. If the column you p
 | **Restore Table Column**                                  | Brings back every column you deleted.                                                                                                                                                                         |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-en.png" alt="Columns settings dialog with two lists"><figcaption><p>Columns settings: move columns from <em>Available columns</em> to <em>Columns in table</em> with the arrow buttons, then choose <strong>Done</strong>.</p></figcaption></figure>
+
+**How do I check a misplaced column?** · [Document review](../../../practice/50-cases.md#set-2)

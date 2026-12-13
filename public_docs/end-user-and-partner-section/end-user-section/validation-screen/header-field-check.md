@@ -94,3 +94,5 @@ In the report, such a field is marked red. The **Action** column shows the maste
 * **Reason:** the status of the field. The (i) icon explains why the value is what it is.
 * Long values are shortened with … — hover to see the full value.
 * **Empty optional fields:** below the table DocBits states how many optional fields are still empty. **Show** lists them as rows, so you can check them against the document; **Hide** folds them back into the count. Empty required fields are always listed.
+
+**Which header fields differ from the original?** · [Document review](../../../practice/50-cases.md#set-2)

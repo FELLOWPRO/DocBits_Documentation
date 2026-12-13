@@ -33,3 +33,5 @@ Remembered values are kept over the reload, except values you marked as secret (
 * The test continues in the same browser tab and with the same user. If the browser does not let the tab save the
   progress (for example because storage is blocked), the reload step fails before the page is reloaded.
 * The test needs template schema 1.3, which the editor sets when you add the step.
+
+**How do I resume after reloading?** · [Test run](../../../../practice/50-cases.md#set-8)

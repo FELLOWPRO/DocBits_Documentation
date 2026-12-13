@@ -175,3 +175,5 @@ A question can have up to 4000 characters, a conversation keeps the last 50 turn
 * [Settings Assistant](README.md)
 * [Analytics Dashboard](../../analytics-dashboard/README.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**How do I review a proposed change?** · [Operations and handover](../../../practice/50-cases.md#set-9) · [Organisation admin · change QR code extraction](../../../practice/50-cases.md#chat-5)

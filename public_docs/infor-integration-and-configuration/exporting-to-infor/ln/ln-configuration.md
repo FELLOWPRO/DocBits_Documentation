@@ -68,3 +68,5 @@ A field shown in the DocBits invoice must also be included in the applicable exp
 Run the [LN and CSD integration checklist](../integration-checklist.md) with authorised non-production invoices. Check DocBits, ION where used, IDM where used, and the receiving LN record or rejection. Keep the approved mapping version and test result in the implementation records.
 
 This invoice configuration does not create suppliers/business partners from portal registration. For that separate requirement, see [Supplier Portal and Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).
+
+**How do I verify the LN configuration?** · [Infor and export](../../../practice/50-cases.md#set-7)

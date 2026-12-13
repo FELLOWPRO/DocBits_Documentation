@@ -64,3 +64,5 @@ Mention the setting or the task you want to complete. If an answer has no useful
 
 * [Settings Assistant: What the Chat Can Do](settings-assistant-chat.md)
 * [Company Information](../global-settings/company-information/README.md)
+
+**Why is the light bulb missing?** · [Connections and access](../../../practice/50-cases.md#set-4)

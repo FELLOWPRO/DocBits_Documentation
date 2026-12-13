@@ -70,3 +70,5 @@ The DocBits MCP tools are described under [DocBits MCP](../../../advanced-functi
 * [Training Line Fields / Table Training](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [AI Table](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Log Settings](../../../administration-and-setup/settings/log-settings/README.md)
+
+**Which method extracted this value?** · [Troubleshooting](../../../practice/50-cases.md#set-6)

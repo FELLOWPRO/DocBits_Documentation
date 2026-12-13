@@ -42,3 +42,5 @@ There is no edit dialog for an existing field. The name users see is an input fi
 **Create new group** in the page header asks for a **Name** (no spaces) and a **Title** and creates the group immediately. A group you created can be deleted with the trash icon in its header; default groups cannot. To move fields between groups, tick them in the first column and choose **Reassign Field Group**.
 
 More about the field list and search is in [Fields](README.md).
+
+**Where do I add a field?** · [Fields and rules](../../../../../practice/50-cases.md#set-3) · [Junior consultant · set up credit notes](../../../../../practice/50-cases.md#chat-2)

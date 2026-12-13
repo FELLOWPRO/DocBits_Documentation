@@ -32,3 +32,5 @@
 字段的检查顺序为：**Required**（值缺失），然后是 **Force Validation**，再然后是 OCR 和 Match Score 阈值。
 
 有关其他列，请参阅[字段](README.md)和[配置字段属性](configuring-field-properties-1.md)。
+
+**何时可以认为匹配结果可靠？** · [排查故障](../../../../../practice/50-cases.md#set-6)

@@ -1,5 +1,9 @@
 # 设置
 
+每天检查待处理的导入和导出。每周按来源和规则汇总错误。每月检查组权限和审批代理设置。每次更改都要记录组织、原值和预期效果。
+
+[您想在 DocBits 中做什么？](../../practice/README.md) · [设置助手](settings-assistant/README.md) · [按任务查找 50 个实践案例](../../practice/50-cases.md)
+
 需要某个设置的帮助？请询问 [Settings Assistant](settings-assistant/README.md)。
 
 ## 视频教程：设置总览与模块

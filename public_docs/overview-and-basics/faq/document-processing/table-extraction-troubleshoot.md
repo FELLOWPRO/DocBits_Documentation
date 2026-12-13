@@ -72,3 +72,5 @@
 ### 关闭表格检查
 
 Settings → Document Types → *your type* → More Settings → **Skip table validation**（跳过表格验证）会将该类型每份文档的表格标记为有效：系统不再报告行总额不匹配和必填列为空的问题。页眉检查（总额 = 净额 + 税额）仍会执行。此设置仅适用于表格仅供参考且不会导出到 ERP 的文档类型。
+
+**为什么第二页缺少明细行？** · [排查故障](../../../practice/50-cases.md#set-6)

@@ -1,5 +1,9 @@
 # DocBits MCP
 
+岗位名称不代表系统权限。使用设置助手需要有权访问设置，且组织已启用助手。文档中的验证助手可以解释阻止处理的字段。MCP 使用所连接账户的权限。
+
+[示例](examples.md) · [按任务查找 50 个实践案例](../../practice/50-cases.md) · [设置助手](../../administration-and-setup/settings/settings-assistant/README.md)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/docbits-mcp-admin/v1/zh.mp4" %}
 
 DocBits 提供了一个 **Model Context Protocol (MCP)** 服务器，让 AI 助手可以直接在聊天或编码会话中处理您的文档、提取、搜索、分析和配置。任何兼容 MCP 的客户端都可以连接：**Claude Code**、**Claude Desktop**、**Google Gemini CLI**、**OpenAI Codex**，或任何自定义集成。

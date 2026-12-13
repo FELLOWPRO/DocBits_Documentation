@@ -73,3 +73,5 @@ Total amount = Net amount + Tax Amount
 ```
 
 <mark style="color:red;">**注意：**</mark> 如果提取值与验证后的值不匹配，则无法继续处理该文档。相应字段会显示 **Amounts Mismatch**（金额不匹配）错误。
+
+**什么原因阻止了验证？** · [核对单据](../../../practice/50-cases.md#set-2)

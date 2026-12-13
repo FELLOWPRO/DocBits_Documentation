@@ -67,3 +67,5 @@
 敏感值，也没有页面内容。
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-zh.png" alt="日志工具栏中的“导出 CSV”"><figcaption><p>日志工具栏中的“导出 CSV”。</p></figcaption></figure>
+
+**哪个步骤最先失败？** · [运行测试](../../../../practice/50-cases.md#set-8)

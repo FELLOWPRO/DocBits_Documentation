@@ -60,3 +60,5 @@ flowchart LR
 运行全部七个用例，记录 amount 出口、所选路径、状态消息、complete 和整体结果。分别验收测试与真实文档运行；不能因完成节点成功就把已处理错误记录为无错误运行。
 
 [学习路径](workflow-learning-path.md)
+
+**金额正好为 1,000 欧元时会怎样？** · [审批和工作流](../../practice/50-cases.md#set-5)

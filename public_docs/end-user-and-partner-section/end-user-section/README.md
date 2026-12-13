@@ -1,5 +1,9 @@
 # 终端用户部分
 
+先确认组织和发票状态。打开文档，将标记区域与原件进行比较。若无权访问设置，请将文档 ID 和时间告知管理员。
+
+[15 分钟核对第一张发票](../../practice/first-invoice.md) · [手动导入](how-to-import-documents/manual-import.md) · [全局快速搜索](global-quick-search.md) · [验证界面](validation-screen/README.md) · [采购订单匹配界面](purchase-order-matching/README.md) · [按任务查找 50 个实践案例](../../practice/50-cases.md)
+
 ### 开始使用
 
 * **登录和导航：** 如何访问 DocBits 并浏览界面。

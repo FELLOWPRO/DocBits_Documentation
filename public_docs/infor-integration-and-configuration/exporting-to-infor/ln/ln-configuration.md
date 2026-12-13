@@ -40,3 +40,5 @@ HF_InvoiceCurrency=currency
 ```
 
 请检查实际发送的税字段；参阅 [LN 税码](export-tax-codes-to-ln.md)。上线前完成[检查清单](../integration-checklist.md)。此发票配置不会通过门户创建供应商。
+
+**如何检查 LN 配置？** · [Infor 和导出](../../../practice/50-cases.md#set-7)

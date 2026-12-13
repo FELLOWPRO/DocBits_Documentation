@@ -42,3 +42,5 @@
     <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-zh.png" alt="包含电子文本选项的常规 OCR 设置。"><figcaption><p>包含电子文本选项的常规 OCR 设置。</p></figcaption></figure>
 
 图片使用具有可用 OCR 文本的虚构发票。它们展示界面控件，并非复现文本缺失的故障。
+
+**为什么 OCR 结果缺少文字？** · [核对单据](../../../../practice/50-cases.md#set-2)

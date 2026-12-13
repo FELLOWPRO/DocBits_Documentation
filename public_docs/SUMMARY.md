@@ -3,6 +3,9 @@
 ## 概述与基础 <a href="#overview-and-basics" id="overview-and-basics"></a>
 
 * [DocBits](README.md)
+* [您想在 DocBits 中做什么？](practice/README.md)
+  * [15 分钟核对第一张发票](practice/first-invoice.md)
+  * [按任务查找 50 个实践案例](practice/50-cases.md)
   * [DocBits 的主要功能](overview-and-basics/readme/key-features-of-docbits.md)
 * [视频库](video-library.md)
 * [功能视频](feature-videos/README.md)

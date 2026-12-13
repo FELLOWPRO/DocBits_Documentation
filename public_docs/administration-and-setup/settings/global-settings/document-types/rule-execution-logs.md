@@ -99,3 +99,5 @@ DocBits 不会一次列出某个文档类型的所有条目。您需要先说明
 * [转换规则](transformation-rules/README.md)
 * [规则条件（应用条件）](rule-conditions-applies-when.md)
 * [布局选择规则](layout-manager/layout-selection-rules.md)
+
+**哪条规则标记了字段？** · [排查故障](../../../../practice/50-cases.md#set-6) · [高级顾问 · 追踪验证规则](../../../../practice/50-cases.md#chat-3)

@@ -78,3 +78,5 @@ DocBits 中的主数据来源、值列表与主数据设置
 <figure><img src="../../../../../.gitbook/assets/site-complete-lov-config-dialog-zh.png" alt="中文 LOV 查找配置空白表单；界面中的“外场”在此指输出字段（Out Field），HEADER、LINE 是上下文标识。未创建配置。"><figcaption><p>中文 LOV 查找配置空白表单；界面中的“外场”在此指输出字段（Out Field），HEADER、LINE 是上下文标识。未创建配置。</p></figcaption></figure>
 
 要创建级联下拉列表，请在展开的 LOV 配置中选择 **Create**，然后选择 **Lookup Field** 和 **Filter Field**。筛选字段的值会缩小查找返回的选项范围。你也可以设置静态的 **Filter Value**，并将字段标记为 **Required**。使用行上的三点菜单编辑或删除自定义筛选字段。
+
+**哪个主数据记录提供此值？** · [字段和规则](../../../../../practice/50-cases.md#set-3)

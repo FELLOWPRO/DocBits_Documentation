@@ -43,3 +43,5 @@ DocBits 会立即重新排列表格，此更改仅适用于当前文档。如果
 | **Restore Table Column**                                  | 恢复所有已删除的列。 |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-en.png" alt="包含两个列表的 Columns settings 对话框"><figcaption><p>Columns settings：使用箭头按钮将列从 <em>Available columns</em> 移至 <em>Columns in table</em>，然后选择 <strong>Done</strong>。</p></figcaption></figure>
+
+**如何检查错位的列？** · [核对单据](../../../practice/50-cases.md#set-2)

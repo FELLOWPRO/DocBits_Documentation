@@ -47,3 +47,5 @@ DocBits 会将您的标签页与用户设置一起保存，因此下次打开 Da
 <figure><img src="../../../.gitbook/assets/dbdc167_invoice_tab_en.png" alt="Invoice document type tab selected on the English Dashboard, with its remove icon visible"><figcaption>选择该标签页以应用类型筛选；使用 × 移除标签页。</figcaption></figure>
 
 如果 **+** 菜单中没有类型，请让管理员检查您的组织当前启用了哪些文档类型。请参阅 [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md)。要保存筛选器组合以备后用，请参阅 [Personal Dashboards](personal-dashboards.md)。
+
+**哪个筛选条件隐藏了文档？** · [导入和搜索](../../../practice/50-cases.md#set-1)

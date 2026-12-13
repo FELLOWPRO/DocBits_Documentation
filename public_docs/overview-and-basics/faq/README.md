@@ -1,5 +1,9 @@
 # 常见问题解答
 
+遇到了什么问题？
+
+[您想在 DocBits 中做什么？](../../practice/README.md) · [按任务查找 50 个实践案例](../../practice/50-cases.md) · [创建工单](../../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)
+
 ## 常见问题解答 - FAQ
 
 欢迎来到常见问题解答页面！以下是各个类别的链接，可帮助您快速找到所需信息。

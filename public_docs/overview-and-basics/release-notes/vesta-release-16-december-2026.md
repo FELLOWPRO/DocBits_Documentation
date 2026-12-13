@@ -58,7 +58,7 @@ Select a reason for manual intervention, narrow the period and document type, th
 
 ## Partners and consulting
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/en.mp4" %}
 
 **How much time could you free up for customers?** Ask Company Brain a question in everyday language to find the relevant passage in an uploaded customer guide. Use DocBits chat to check settings and MCP to compare target fields and prepare open questions for handover. The customer checks receipt in the ERP and approves changes.
 

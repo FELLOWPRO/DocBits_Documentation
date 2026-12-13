@@ -36,6 +36,22 @@ class RuntimeContracts(unittest.TestCase):
             self.assertEqual(endpoint.call_args_list[-1].args[1]['urls'], ['https://docs.docbits.com/a'])
             self.assertNotIn('::warning::', self.output.getvalue())
 
+    def test_verify_uses_published_guide_with_duplicate_course_slug(self):
+        for lang, slug in sync.LANG_URL_SLUG.items():
+            root = sync.BASE_DOCS_URL + ('/' + slug if slug else '')
+            guide = root + '/end-user-and-partner-section/ai-table'
+            course = root + '/end-user-and-partner-section/end-user-section/course/ai-table'
+            child = guide + '/explain-extraction'
+            with self.subTest(lang=lang), patch.object(sync, '_live_urls', return_value={guide, course, child}):
+                self.assertEqual(sync.full_url(sync.VERIFY_PAGE, lang), guide)
+                self.assertEqual(sync.full_url(sync.VERIFY_PAGE + '/explain-extraction', lang), child)
+                self.assertEqual(sync.full_url('end-user-and-partner-section/end-user-section/course/ai-table', lang), course)
+                with patch.object(sync, '_call_endpoint', return_value={'hits': [{'url': child}]}):
+                    sync.verify_lang(lang, dry_run=False)
+                with patch.object(sync, '_call_endpoint', return_value={'hits': [{'url': course}]}):
+                    with self.assertRaises(SystemExit):
+                        sync.verify_lang(lang, dry_run=False)
+
     def test_verify_passes_all_supported_languages(self):
         for lang in sync.VERIFY_QUERIES:
             with self.subTest(lang=lang):

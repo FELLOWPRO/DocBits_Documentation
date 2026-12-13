@@ -9,6 +9,11 @@ on:
       - ".github/scripts/test_docs_search_sync*.py"
       - ".github/workflows/docs-search-service-contract.yml"
   workflow_dispatch:
+    inputs:
+      verify_search:
+        description: Check live search relevance in all nine languages after preflight
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,4 +37,13 @@ jobs:
         env:
           DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
           DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
-        run: python .github/scripts/docs_search_sync.py preflight --lang all
+          VERIFY_SEARCH: ${{ inputs.verify_search }}
+        run: |
+          python .github/scripts/docs_search_sync.py preflight --lang all
+          if [ "$VERIFY_SEARCH" = true ]; then
+            failed=0
+            for lang in main de es fr it nl pl pt zh; do
+              python .github/scripts/docs_search_sync.py verify --lang "$lang" || failed=1
+            done
+            exit "$failed"
+          fi

@@ -55,3 +55,5 @@ Questo documento delinea il piano di test per l'automazione delle fatture utiliz
 
 * **Aggiornamento della Formazione**: Offrire una sessione di aggiornamento della formazione se necessario.
 * **Piano di Supporto**: Sviluppare un piano di supporto per la fase iniziale di go-live per garantire una transizione fluida.
+
+**Come documento il collaudo con il cliente?** · [Gestione e consegna](../../practice/50-cases.md#set-9)

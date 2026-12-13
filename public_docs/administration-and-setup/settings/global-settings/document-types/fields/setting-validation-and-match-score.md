@@ -32,3 +32,5 @@ Il valore **Punteggio di corrispondenza** è il punteggio minimo di corrisponden
 Un campo viene controllato in quest’ordine: **Obbligatorio** (valore mancante), poi **Convalida forzata**, poi le soglie OCR e Punteggio di corrispondenza.
 
 Per le altre colonne vedi [Campi](README.md) e [Configurazione delle proprietà dei campi](configuring-field-properties-1.md).
+
+**Quando è affidabile una corrispondenza?** · [Diagnosi](../../../../../practice/50-cases.md#set-6)

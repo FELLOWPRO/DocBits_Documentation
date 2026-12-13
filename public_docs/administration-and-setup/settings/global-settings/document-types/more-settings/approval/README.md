@@ -79,3 +79,5 @@ Vedi [Navigare nel Layout Builder](../../layout-manager/navigating-the-layout-ma
 - [Gruppi, utenti e permessi](../../../groups-users-and-permissions/README.md)
 - [Storia dell’approvazione](approval-history.md)
 - [Timbro di approvazione](approval-stamp.md)
+
+**Chi dà la seconda approvazione?** · [Approvazione e workflow](../../../../../../practice/50-cases.md#set-5)

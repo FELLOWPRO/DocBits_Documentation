@@ -73,3 +73,5 @@ Importo totale = Importo netto + Importo dell'imposta
 ```
 
 <mark style="color:red;">**Nota:**</mark> Se il valore estratto e il valore validato non corrispondono, il documento non può essere elaborato ulteriormente. Si verificherà un errore di **Discrepanza degli importi** per il campo corrispondente.
+
+**Cosa blocca la convalida?** · [Controllo del documento](../../../practice/50-cases.md#set-2)

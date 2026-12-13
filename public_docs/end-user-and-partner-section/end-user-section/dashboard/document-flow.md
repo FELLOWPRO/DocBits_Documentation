@@ -36,3 +36,5 @@ Selezionare una scheda per consultarne i dettagli e i registri disponibili.
 Esaminare i messaggi di una fase in attesa o non riuscita prima di riavviare l’elaborazione. Alcuni titoli diagnostici possono restare in inglese nel prodotto.
 
 I dettagli di ogni fase presentano componente di elaborazione, stato, durata e registri tecnici disponibili.
+
+**Dove vedo l’ultimo passaggio?** · [Importazione e ricerca](../../../practice/50-cases.md#set-1)

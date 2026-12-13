@@ -112,3 +112,5 @@ La chiamata e un esempio si trovano in [Per sviluppatori](for-developers.md).
 In sandbox e in produzione il badge **Ambiente** è rosso. I test che modificano dati richiedono una conferma esplicita a ogni
 avvio e i passaggi di esportazione, eliminazione o approvazione vengono bloccati, a meno che il modello non dichiari di scrivere dati. Se possibile, eseguire
 i test che scrivono in un ambiente di test.
+
+**Come avvio il test nella scheda corretta?** · [Esecuzione dei test](../../../../practice/50-cases.md#set-8)

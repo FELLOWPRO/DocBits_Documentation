@@ -334,3 +334,5 @@ Campo intestazione · Errore · *Ordine d'acquisto* · Si applica quando *Import
 * [Transformation Rules](transformation-rules/) — correggi i valori prima che vengano convalidati
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — scegli il layout usato da un documento
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — impostazioni di convalida per campo
+
+**Come rendo obbligatorio il numero di fattura?** · [Campi e regole](../../../../practice/50-cases.md#set-3)

@@ -17,3 +17,5 @@ Una volta cliccato, ti verrà mostrato il seguente modulo di ticket.
 ![](https://lh7-us.googleusercontent.com/DxlkEirrpbtGXs8R6gHD9MtaUqd5mY9L1ya1PdGIwZIHnuoj0wflDML6ZjYzrHxqXos-0uwhMAJI69\_zhO92dNWrwAmYpPwAe2C8sHvo0Tf8f8PG7SktBv4JiY6QfxxDNtO55S3xmQsze48ZophpDPc)
 
 Qui dovrai compilare i tuoi dettagli e descrivere l'errore. Puoi anche, se applicabile, allegare uno screenshot del problema e un file rilevante.
+
+**Come segnalo una guida mancante?** · [Gestione e consegna](../../../practice/50-cases.md#set-9)

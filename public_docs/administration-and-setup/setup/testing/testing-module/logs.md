@@ -72,3 +72,5 @@ Il file si apre direttamente in Excel (UTF-8). Gli orari sono in UTC. Contiene l
 riservato, nessun contenuto delle pagine.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-it.png" alt="Esporta CSV nella barra degli strumenti dei Log"><figcaption><p>Esporta CSV nella barra degli strumenti dei Log.</p></figcaption></figure>
+
+**Qual è il primo passaggio fallito?** · [Esecuzione dei test](../../../../practice/50-cases.md#set-8)

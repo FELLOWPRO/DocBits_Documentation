@@ -29,3 +29,5 @@ L’impostazione vale per un solo tipo di documento. Decidi chi può vedere le d
 ## Controllare il risultato
 
 Approva o rifiuta un documento di prova di questo tipo, apri la sua vista di approvazione e confronta la storia con ciò che hai fatto: revisore, ora e nota. Se non è visibile alcuna storia, controlla il tipo di documento, lo stato del flusso, l’interruttore e i permessi di visualizzazione.
+
+**Chi ha già deciso?** · [Approvazione e workflow](../../../../../../practice/50-cases.md#set-5)

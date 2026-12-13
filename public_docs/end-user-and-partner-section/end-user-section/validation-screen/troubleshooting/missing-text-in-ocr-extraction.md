@@ -45,3 +45,5 @@ Per risolvere questo problema, disabilita la funzione E-Text—sia per il [forni
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-it.png" alt="Impostazioni OCR generali con l’opzione di utilizzo del testo elettronico."><figcaption><p>Impostazioni OCR generali con l’opzione di utilizzo del testo elettronico.</p></figcaption></figure>
 
 Le immagini utilizzano una fattura fittizia con testo OCR disponibile. Illustrano verifiche dell’interfaccia, non un incidente riprodotto di testo mancante.
+
+**Perché manca parte del testo OCR?** · [Controllo del documento](../../../../practice/50-cases.md#set-2)

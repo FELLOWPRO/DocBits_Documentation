@@ -29,3 +29,5 @@ Creazione e modifica dal portale richiedono test separati per creazione, cambiam
 Controllare ambiente, endpoint, credenziali e permessi. Se manca un’imposta, seguire payload e trasformazioni fino alla validazione ERP. Per le date confrontare fonte, interpretazione ed esportazione. Per gli ordini controllare riferimenti e importazione; per i costi il processo senza ordine [CSD](csd/README.md#fatture-senza-ordine).
 
 Seguire la stessa fattura in DocBits, ION e IDM se usati, fino al record ERP o al rifiuto. Annotare timestamp con fuso, versione del mapping, correlazione e stato di ogni sistema. HTTP corretto di ION o un documento IDM non provano l’accettazione ERP. Cercare un record esistente prima di riprovare e confermare il ritorno configurato, senza presumere un callback automatico.
+
+**Quale connessione manca?** · [Infor ed esportazione](../../practice/50-cases.md#set-7)

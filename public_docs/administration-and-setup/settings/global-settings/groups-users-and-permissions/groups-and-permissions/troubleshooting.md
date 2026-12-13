@@ -55,3 +55,5 @@ Se i permessi sono stati modificati di recente o gli utenti sono stati spostati 
 {% hint style="warning" %}
 Non sperimentare permessi ampi su un gruppo in produzione. Crea un gruppo di prova e un utente di prova per provare le modifiche, oppure usa un'organizzazione di prova, perché un gruppo con permessi ampi dà ai suoi membri accesso a documenti reali.
 {% endhint %}
+
+**Perché posso leggere ma non approvare?** · [Connessioni e accesso](../../../../../practice/50-cases.md#set-4)

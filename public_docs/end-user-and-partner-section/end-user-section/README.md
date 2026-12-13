@@ -1,5 +1,9 @@
 # Sezione utente finale
 
+Controlla l’organizzazione e lo stato della fattura. Apri il documento e confronta l’area evidenziata con l’originale. Se non puoi accedere alle impostazioni, comunica all’amministratore l’ID del documento e l’ora.
+
+[La prima fattura in 15 minuti](../../practice/first-invoice.md) · [Importazione Manuale](how-to-import-documents/manual-import.md) · [Ricerca Rapida Globale](global-quick-search.md) · [Schermo di validazione](validation-screen/README.md) · [Schermata di Abbinamento Ordini di Acquisto](purchase-order-matching/README.md) · [50 casi pratici per attività](../../practice/50-cases.md)
+
 ### Per iniziare
 
 * **Accesso e Navigazione:** Come accedere a Docbits e navigare attraverso l'interfaccia.

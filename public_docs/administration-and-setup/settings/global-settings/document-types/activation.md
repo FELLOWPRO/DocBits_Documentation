@@ -15,3 +15,5 @@ Un tipo disattivato non è più disponibile per l'elaborazione. Prima di disatti
 {% endhint %}
 
 Un **tipo di documento personalizzato appena creato è inattivo per impostazione predefinita**. Attiva **Attivare** al termine della procedura guidata di creazione, altrimenti il tipo non elabora alcun documento. DocBits fornisce i tipi di documento predefiniti, che non possono essere eliminati. Puoi anche creare e gestire tipi personalizzati ed eliminarli con l'icona del cestino sulla loro scheda (vedi [Tipi di documento](README.md#eliminare-un-tipo-di-documento-personalizzato)). Consulta [Aggiungere e modificare tipi di documento](adding-editing-document-types.md) per i passaggi successivi della configurazione e [Colonne della tabella](table-columns/README.md) per configurare le righe estratte.
+
+**Il tipo di documento è attivo?** · [Campi e regole](../../../../practice/50-cases.md#set-3) · [Consulente junior · configurare le note di credito](../../../../practice/50-cases.md#chat-2)

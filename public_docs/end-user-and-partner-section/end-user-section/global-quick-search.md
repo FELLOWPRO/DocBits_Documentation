@@ -47,3 +47,5 @@ Se gli otto risultati visibili non bastano, clicca sul link **Vedi tutti i risul
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Muoviti tra i risultati |
 | <kbd>Invio</kbd> | Apri il risultato evidenziato |
 | <kbd>Esc</kbd> | Chiudi la finestra |
+
+**Come cerco per numero di fattura?** · [Importazione e ricerca](../../practice/50-cases.md#set-1)

@@ -14,3 +14,5 @@ DocBits Tutorial sull'importazione: caricamento di documenti, trascinamento dell
 * Una volta che il file è stato elaborato, riceverà lo stato di "Pronto per la convalida". Ora puoi avviare il processo di convalida.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-it.png" alt="Finestra di importazione manuale dei documenti."><figcaption><p>Finestra di importazione manuale dei documenti.</p></figcaption></figure>
+
+**Come carico una singola fattura?** · [Importazione e ricerca](../../../practice/50-cases.md#set-1)

@@ -232,3 +232,5 @@ I log possono essere cercati per **Rule key**, **Rule ID** o **Document** e filt
 | La regola si applica a troppi documenti | Le righe sono state combinate con **ANY** invece di **All** | Controllare il selettore di ogni gruppo |
 | Le colonne della tabella mancano nel selettore | La regola viene eseguita una volta per documento | Usare il livello **Table line** (convalida) o l'ambito **Table column** (trasformazione) |
 | La condizione funzionava nell'anteprima ma non sul documento | L'anteprima usava valori digitati manualmente | Testare con **Test rule** su un documento reale, oppure controllare la traccia nei log |
+
+**Quando si applica la regola?** · [Campi e regole](../../../../practice/50-cases.md#set-3)

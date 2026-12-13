@@ -83,3 +83,5 @@ Se il problema non è risolto dopo aver seguito i passaggi precedenti:
 3. **Segnala** a uno sviluppatore:
    * Includi tutti i dati e le scoperte
    * Evidenzia le aree del problema sospettate
+
+**Perché M3 ha rifiutato la fattura?** · [Infor ed esportazione](../../../practice/50-cases.md#set-7)

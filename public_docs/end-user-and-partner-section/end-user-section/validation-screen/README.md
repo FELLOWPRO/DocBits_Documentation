@@ -1,5 +1,9 @@
 # Schermo di validazione
 
+Confronta il testo OCR con l’originale e individua la regola che ha segnalato il campo.
+
+[La prima fattura in 15 minuti](../../../practice/first-invoice.md) · [Controllo dei campi di intestazione: da dove provengono i dati](header-field-check.md) · [Log di esecuzione delle regole](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Correggere e salvare una fattura come revisora
 
 Confronta la fattura originale con i campi e le tre righe, correggi il numero, salva e ricarica per verificare il valore memorizzato. Il video usa una fattura elettronica sintetica e un normale account di revisione. Salvare questa correzione è distinto dall’addestramento dell’estrazione, dall’approvazione e dall’esportazione.

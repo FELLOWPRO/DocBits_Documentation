@@ -49,3 +49,5 @@ Un test Advanced riuscito conferma l’elaborazione degli input forniti. Le azio
 Estrarre v2, adattare l’organizzazione con prepare_inputs.py ed eseguire verify_results.py. decision-table-setup.json guida la configurazione e acceptance-record-template.json è un modello di verbale; nessuno importa workflow. Confermare lo stato inattivo prima dell’importazione.
 
 [Percorso](workflow-learning-path.md)
+
+**Come provo un totale mancante?** · [Approvazione e workflow](../../practice/50-cases.md#set-5)

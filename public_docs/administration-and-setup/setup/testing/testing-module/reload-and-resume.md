@@ -33,3 +33,5 @@ I valori memorizzati vengono conservati durante il ricaricamento, tranne quelli 
 * Il test prosegue nella stessa scheda del browser e con lo stesso utente. Se il browser non consente alla scheda di salvare
   l'avanzamento (ad esempio perché l'archiviazione è bloccata), il passaggio di ricaricamento non riesce prima che la pagina venga ricaricata.
 * Il test richiede lo schema di modello 1.3, che l'editor imposta quando si aggiunge il passaggio.
+
+**Come riprendo dopo il ricaricamento?** · [Esecuzione dei test](../../../../practice/50-cases.md#set-8)

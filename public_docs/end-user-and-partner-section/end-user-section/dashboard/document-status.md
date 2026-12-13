@@ -56,3 +56,5 @@ W zadaniach dokumentu tworzę konkretne zadanie dla naszego administratora test�
 Po ponownym załadowaniu sprawdzam, czy zadanie zostało zapisane i przypisane do właściwej osoby. Zadanie pozostaje otwarte do momentu wyjaśnienia przyczyny. Utworzenie zadania nie jest jeszcze udanym eksportem.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-pl-recovery-export-v1.png" alt="Zapisane zadanie przekazania przypisane administratorowi"><figcaption><p>Zapisane zadanie przekazania przypisane administratorowi</p></figcaption></figure>
+
+**Co oznacza bieżący status?** · [Import i wyszukiwanie](../../../practice/50-cases.md#set-1)

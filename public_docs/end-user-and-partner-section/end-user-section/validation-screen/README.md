@@ -1,5 +1,9 @@
 # Ekran walidacji
 
+Porównaj tekst OCR z oryginałem i znajdź regułę, która oznaczyła pole.
+
+[Pierwsza faktura w 15 minut](../../../practice/first-invoice.md) · [Kontrola pól nagłówka: skąd pochodzą dane](header-field-check.md) · [Logi wykonania reguł](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Poprawianie i zapisywanie faktury jako osoba sprawdzająca
 
 Porównaj oryginalną fakturę z polami i trzema pozycjami, popraw numer faktury, zapisz i wczytaj ponownie, aby sprawdzić zachowaną wartość. Nagranie wykorzystuje syntetyczną fakturę elektroniczną oraz zwykłe konto osoby sprawdzającej. Zapis tej korekty jest odrębny od uczenia ekstrakcji, zatwierdzania i eksportu.

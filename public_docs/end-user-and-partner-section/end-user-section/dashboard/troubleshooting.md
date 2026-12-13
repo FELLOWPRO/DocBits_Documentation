@@ -7,3 +7,5 @@ Najpierw sprawdź organizację, aktywny widok, typ dokumentu, szukany tekst i fi
 Używaj Ctrl w Windows/Linux i Cmd w macOS. Skróty przeglądarki lub systemu mogą mieć pierwszeństwo.
 
 Wyszukiwanie, działania i widoki opisuje [przewodnik po pulpicie](README.md).
+
+**Dlaczego panel pokazuje inne dokumenty?** · [Diagnostyka](../../../practice/50-cases.md#set-6)

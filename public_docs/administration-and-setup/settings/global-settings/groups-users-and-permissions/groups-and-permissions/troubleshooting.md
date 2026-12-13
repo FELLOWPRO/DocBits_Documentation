@@ -55,3 +55,5 @@ Jeśli uprawnienia zostały niedawno zmienione lub użytkownicy przeszli między
 {% hint style="warning" %}
 Nie eksperymentuj z szerokimi uprawnieniami w działającej grupie. Utwórz grupę testową i użytkownika testowego do wypróbowania zmian albo użyj organizacji testowej, ponieważ grupa z szerokimi uprawnieniami daje jej członkom dostęp do prawdziwych dokumentów.
 {% endhint %}
+
+**Dlaczego mogę czytać, ale nie zatwierdzać?** · [Połączenia i dostęp](../../../../../practice/50-cases.md#set-4)

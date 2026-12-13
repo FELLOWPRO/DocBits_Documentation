@@ -49,3 +49,5 @@ Pomyślny test Advanced potwierdza przetworzenie dostarczonych danych. Symulowan
 Rozpakuj v2, dostosuj organizację przez prepare_inputs.py i uruchom verify_results.py. decision-table-setup.json opisuje konfigurację, acceptance-record-template.json to wzór protokołu; żaden nie importuje workflow. Potwierdź nieaktywny stan przed importem.
 
 [Ścieżka nauki](workflow-learning-path.md)
+
+**Jak przetestować brak sumy?** · [Zatwierdzanie i przepływ pracy](../../practice/50-cases.md#set-5)

@@ -32,3 +32,5 @@ Wartość **Wynik dopasowania** to minimalny wynik dopasowania (od 0 do 100), ja
 Pole jest sprawdzane w tej kolejności: **Wymagany** (brak wartości), następnie **Wymuszenie walidacji**, a potem progi OCR i Wyniku dopasowania.
 
 Informacje o pozostałych kolumnach znajdziesz w [Pola](README.md) i [Konfigurowanie właściwości pól](configuring-field-properties-1.md).
+
+**Kiedy dopasowanie jest wiarygodne?** · [Diagnostyka](../../../../../practice/50-cases.md#set-6)

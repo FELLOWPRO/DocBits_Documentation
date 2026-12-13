@@ -72,3 +72,5 @@ Plik otwiera się bezpośrednio w programie Excel (UTF-8). Czasy podano w UTC. Z
 wartości wrażliwych i bez zawartości stron.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-pl.png" alt="Eksportuj CSV na pasku narzędzi Dziennika"><figcaption><p>Eksportuj CSV na pasku narzędzi Dziennika.</p></figcaption></figure>
+
+**Który krok nie powiódł się jako pierwszy?** · [Przebieg testu](../../../../practice/50-cases.md#set-8)

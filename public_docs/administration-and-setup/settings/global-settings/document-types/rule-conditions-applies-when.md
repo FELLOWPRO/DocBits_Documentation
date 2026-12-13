@@ -232,3 +232,5 @@ Logi można przeszukiwać według **Rule key**, **Rule ID** lub **Document** ora
 | Reguła ma zastosowanie do zbyt wielu dokumentów | Linie połączono przez **ANY** zamiast **All** | Sprawdź selektor każdej grupy |
 | W selektorze brakuje kolumn tabeli | Reguła działa raz na dokument | Użyj poziomu **Table line** (walidacja) lub zakresu **Table column** (transformacja) |
 | Warunek działał w podglądzie, ale nie na dokumencie | Podgląd używał wartości wpisanych przez Ciebie | Przetestuj za pomocą **Test rule** na rzeczywistym dokumencie lub sprawdź ślad w logu |
+
+**Kiedy stosować regułę?** · [Pola i reguły](../../../../practice/50-cases.md#set-3)

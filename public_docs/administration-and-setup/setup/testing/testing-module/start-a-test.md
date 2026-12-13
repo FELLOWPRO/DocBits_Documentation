@@ -112,3 +112,5 @@ Wywołanie i przykład znajdziesz na stronie [Dla programistów](for-developers.
 W środowiskach sandbox i produkcyjnym znacznik **Środowisko** jest czerwony. Testy zmieniające dane wymagają wyraźnego potwierdzenia przy
 każdym uruchomieniu, a kroki eksportowania, usuwania i zatwierdzania są blokowane, chyba że szablon deklaruje, że zapisuje dane. Testy
 zapisujące dane uruchamiaj w miarę możliwości w środowisku testowym.
+
+**Jak uruchomić test we właściwej karcie?** · [Przebieg testu](../../../../practice/50-cases.md#set-8)

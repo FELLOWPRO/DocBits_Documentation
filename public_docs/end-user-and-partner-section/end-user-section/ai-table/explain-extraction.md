@@ -38,3 +38,5 @@ Te wyjaśnienia należą do modułu **Panel analityczny**. Bez licencji na modu�
 {% hint style="info" %}
 Nie każdy zawinięty wiersz opisu da się naprawić instrukcją. Jeśli wiersze jednej pozycji są rozbite na kilka wierszy, edytuj wiersze lub użyj klasycznego szkolenia tabeli.
 {% endhint %}
+
+**Jak wykryto wiersze tabeli?** · [Weryfikacja dokumentu](../../../practice/50-cases.md#set-2)

@@ -1,5 +1,9 @@
 # Sekcja użytkownika końcowego
 
+Sprawdź organizację i status faktury. Otwórz dokument i porównaj zaznaczony obszar z oryginałem. Jeśli nie masz dostępu do ustawień, podaj administratorowi identyfikator dokumentu i godzinę.
+
+[Pierwsza faktura w 15 minut](../../practice/first-invoice.md) · [Ręczny Import](how-to-import-documents/manual-import.md) · [Globalne Szybkie Wyszukiwanie](global-quick-search.md) · [Ekran walidacji](validation-screen/README.md) · [Ekran dopasowywania zamówień zakupu](purchase-order-matching/README.md) · [50 przykładów według zadania](../../practice/50-cases.md)
+
 ### Rozpoczęcie
 
 * **Logowanie i Nawigacja:** Jak uzyskać dostęp do Docbits i poruszać się po interfejsie.

@@ -328,3 +328,5 @@ Header field · Error · *Purchase Order* · Dotyczy, gdy *Total Amount* greater
 * [Reguły transformacji](transformation-rules/) — poprawianie wartości przed ich walidacją
 * [Reguły wyboru układu](layout-manager/layout-selection-rules.md) — wybór układu używanego przez dokument
 * [Ustawianie walidacji i wyniku dopasowania](fields/setting-validation-and-match-score.md) — ustawienia walidacji dla każdego pola
+
+**Jak ustawić numer faktury jako wymagany?** · [Pola i reguły](../../../../practice/50-cases.md#set-3)

@@ -42,3 +42,5 @@ Włączenie lub wyłączenie systemu uprawnień to ważna decyzja oparta na wyma
 
 * [Kontrola Dostępu](access-control.md) — macierz uprawnień.
 * [Rozwiązywanie problemów](troubleshooting.md) — gdy użytkownicy nie widzą dokumentów lub akcji.
+
+**Jak włączyć uprawnienia grupy?** · [Obsługa i przekazanie](../../../../../practice/50-cases.md#set-9)

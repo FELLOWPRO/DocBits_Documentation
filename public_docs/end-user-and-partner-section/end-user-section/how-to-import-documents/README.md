@@ -1,5 +1,9 @@
 # Jak importować dokumenty
 
+Przed ponownym przesłaniem sprawdź filtry i ostatni udany import.
+
+[Ręczny Import](manual-import.md) · [Import](../../../administration-and-setup/settings/document-processing/import/README.md) · [Pierwsza faktura w 15 minut](../../../practice/first-invoice.md)
+
 ## Od paragonu po dokument gotowy do przeglądu
 
 <figure><img src="../../../.gitbook/assets/process-import-pl-20261028.png" alt="Importuj dokumenty: Od odbioru przez przetwarzanie do weryfikacji."><figcaption><p>Od odbioru przez przetwarzanie do weryfikacji. Schemat ma charakter schematyczny; aktywne ustawienia Twojej organizacji określają rzeczywiste zachowanie.</p></figcaption></figure>

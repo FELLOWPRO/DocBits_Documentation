@@ -43,3 +43,5 @@ DocBits od razu formatuje tabelę na nowo, tylko dla tego dokumentu. Jeśli wybr
 | **Przywróć kolumnę tabeli** | Przywraca każdą usuniętą kolumnę. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-pl.png" alt="Okno Ustawienia kolumn z dwiema listami"><figcaption><p>Ustawienia kolumn: przenieś kolumny z listy <em>Dostępne kolumny</em> do <em>Kolumny w tabeli</em> za pomocą przycisków strzałek, a następnie wybierz <strong>Zrobione</strong>.</p></figcaption></figure>
+
+**Jak sprawdzić przesuniętą kolumnę?** · [Weryfikacja dokumentu](../../../practice/50-cases.md#set-2)

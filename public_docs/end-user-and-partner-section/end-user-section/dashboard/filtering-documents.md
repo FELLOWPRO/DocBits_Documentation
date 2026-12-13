@@ -45,3 +45,5 @@ DocBits zapisuje karty w Twoich ustawieniach użytkownika, więc wracają przy n
 <figure><img src="../../../.gitbook/assets/filtering-documents-invoice-tab-pl-20261010.png" alt="Karta typu dokumentu Faktura wybrana w polskim Panelu z widoczną ikoną usuwania"><figcaption>Wybierz kartę, aby zastosować filtr typu; użyj ×, aby usunąć kartę.</figcaption></figure>
 
 Jeśli menu **+** nie zawiera żadnych typów, poproś administratora o sprawdzenie, które typy dokumentów są aktywne dla Twojej organizacji. Zobacz [Typy dokumentów](../../../administration-and-setup/settings/global-settings/document-types/README.md). Aby zapisać kombinację filtrów na później, zobacz [Osobiste Panele](personal-dashboards.md).
+
+**Który filtr ukrywa dokument?** · [Import i wyszukiwanie](../../../practice/50-cases.md#set-1)

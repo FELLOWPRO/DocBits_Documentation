@@ -33,3 +33,5 @@ Zapamiętane wartości są zachowywane po ponownym załadowaniu, z wyjątkiem wa
 * Test jest kontynuowany w tej samej karcie przeglądarki i z tym samym użytkownikiem. Jeśli przeglądarka nie pozwala karcie zapisać
   postępu (na przykład z powodu zablokowanej pamięci), krok ponownego załadowania kończy się niepowodzeniem, zanim strona zostanie załadowana ponownie.
 * Test wymaga schematu szablonu 1.3, który edytor ustawia po dodaniu tego kroku.
+
+**Jak wznowić test po odświeżeniu?** · [Przebieg testu](../../../../practice/50-cases.md#set-8)

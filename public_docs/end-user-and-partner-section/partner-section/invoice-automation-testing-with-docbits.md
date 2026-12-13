@@ -55,3 +55,5 @@ Dokument ten przedstawia plan testów automatyzacji faktur przy użyciu DocBits 
 
 * **Odświeżenie Szkolenia**: Oferuj sesję odświeżającą szkolenie, jeśli to konieczne.
 * **Plan Wsparcia**: Opracuj plan wsparcia na początkowy etap uruchomienia, aby zapewnić płynne przejście.
+
+**Jak udokumentować odbiór u klienta?** · [Obsługa i przekazanie](../../practice/50-cases.md#set-9)

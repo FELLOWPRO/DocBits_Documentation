@@ -105,3 +105,5 @@ Zobacz [Asystent ustawień](../../settings-assistant/README.md).
 * **Preferencje firmy** (wzór daty i format kwot): [Preferencje firmy](company-preferences.md).
 * **App-Color** (kolor podstawowy interfejsu) należy do **Ustawienia → Organizacja i dostęp → Wygląd**: [Definiowanie koloru aplikacji](defining-app-color-in-company-settings.md) oraz [Wygląd](../../appearance.md).
 * **Plan subskrypcji i zużycie** mają własną stronę w **Ustawienia → Plan subskrypcji** (`/settings/subscriptions`): [Plan subskrypcji](../subscription-plan/README.md).
+
+**Która organizacja jest aktywna?** · [Obsługa i przekazanie](../../../../practice/50-cases.md#set-9)

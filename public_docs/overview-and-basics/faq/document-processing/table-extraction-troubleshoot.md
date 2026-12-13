@@ -72,3 +72,5 @@ Przykład z praktyki: AI wpisuje sumę pozycji do kolumny `CHARGES`. Każdy wier
 ### Wyłączanie kontroli tabeli
 
 Ustawienia → Typy dokumentów → *Twój typ* → Więcej ustawień → **Pomiń walidację tabeli** oznacza tabelę każdego dokumentu tego typu jako poprawną: niezgodności sum pozycji i puste wymagane kolumny nie są już zgłaszane. Kontrole nagłówka (suma = netto + podatek) pozostają. Używaj tej opcji tylko dla typów dokumentów, których tabele mają charakter informacyjny i nie są eksportowane do systemu ERP.
+
+**Dlaczego brakuje wierszy na drugiej stronie?** · [Diagnostyka](../../../practice/50-cases.md#set-6)

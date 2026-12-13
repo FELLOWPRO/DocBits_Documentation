@@ -36,3 +36,5 @@ Wybierz kartę, aby sprawdzić dostępne szczegóły i dzienniki.
 Przed ponownym uruchomieniem zbadaj komunikaty etapu oczekującego lub zakończonego błędem. Niektóre nagłówki diagnostyczne produktu mogą pozostać w języku angielskim.
 
 Szczegóły etapu pokazują komponent przetwarzania, status, czas i dostępne dzienniki techniczne.
+
+**Gdzie znajdę ostatni krok przetwarzania?** · [Import i wyszukiwanie](../../../practice/50-cases.md#set-1)

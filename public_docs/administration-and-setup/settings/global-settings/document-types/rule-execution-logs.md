@@ -99,3 +99,5 @@ Szczegóły zawierają pola: **outcome**, **executed**, **rule_type**, **rule_ke
 * [Reguły transformacji](transformation-rules/README.md)
 * [Warunki reguł (Applies when)](rule-conditions-applies-when.md)
 * [Reguły wyboru układu](layout-manager/layout-selection-rules.md)
+
+**Która reguła oznaczyła pole?** · [Diagnostyka](../../../../practice/50-cases.md#set-6) · [Starszy konsultant · sprawdzanie reguły](../../../../practice/50-cases.md#chat-3)

@@ -14,3 +14,5 @@ DocBits Samouczek importowania: przesyłanie dokumentów, przeciąganie i upuszc
 * Po przetworzeniu pliku otrzyma on status „Gotowy do walidacji”. Możesz teraz rozpocząć proces walidacji.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-pl.png" alt="Okno ręcznego importu dokumentów."><figcaption><p>Okno ręcznego importu dokumentów.</p></figcaption></figure>
+
+**Jak przesłać jedną fakturę?** · [Import i wyszukiwanie](../../../practice/50-cases.md#set-1)

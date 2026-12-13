@@ -45,3 +45,5 @@ Aby rozwiązać ten problem, wyłącz funkcję E-Text—dla [konkretnego dostawc
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-pl.png" alt="Ogólne ustawienia OCR z opcją tekstu elektronicznego."><figcaption><p>Ogólne ustawienia OCR z opcją tekstu elektronicznego.</p></figcaption></figure>
 
 Obrazy wykorzystują fikcyjną fakturę z dostępnym tekstem OCR. Pokazują elementy interfejsu, a nie odtworzony incydent brakującego tekstu.
+
+**Dlaczego brakuje tekstu w wyniku OCR?** · [Weryfikacja dokumentu](../../../../practice/50-cases.md#set-2)

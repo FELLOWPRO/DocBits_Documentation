@@ -193,3 +193,8 @@ redirects:
     administration-and-setup/workflow/advanced-workflow-builder/videos: administration-and-setup/workflow/advanced-workflow-videos.md
     administration-and-setup/touchless-intelligence: administration-and-setup/analytics-dashboard/touchless-intelligence/README.md
     administration-and-setup/touchless-po-matching-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md
+    end-user-and-partner-section/end-user-section/review-quote-details/purchase-order-matching-tools: end-user-and-partner-section/end-user-section/purchase-order-matching/purchase-order-matching-tools.md
+    end-user-and-partner-section/end-user-section/review-quote-details/discounts: end-user-and-partner-section/end-user-section/purchase-order-matching/discounts.md
+    end-user-and-partner-section/end-user-section/review-quote-details/automatic-purchase-order-data-matching: end-user-and-partner-section/end-user-section/purchase-order-matching/automatic-purchase-order-data-matching.md
+    end-user-and-partner-section/end-user-section/review-quote-details/supplier-item-number-map: end-user-and-partner-section/end-user-section/purchase-order-matching/supplier-item-number-map.md
+    end-user-and-partner-section/end-user-section/review-quote-details/keyboard-shortcuts: end-user-and-partner-section/end-user-section/purchase-order-matching/keyboard-shortcuts.md

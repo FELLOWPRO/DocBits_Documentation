@@ -1,5 +1,9 @@
 # Paramètres
 
+[Configuration et recette](../../practice/implementation.md) · [Automatisation des Tests de Factures avec DocBits](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 Vérifiez chaque jour les imports et exports en attente. Chaque semaine, regroupez les erreurs par source et règle. Chaque mois, contrôlez les droits des groupes et les délégations. Notez l’organisation, la valeur initiale et l’effet attendu de chaque changement.
 
 [Que voulez-vous faire dans DocBits ?](../../practice/README.md) · [Assistant de paramètres](settings-assistant/README.md) · [50 cas pratiques par tâche](../../practice/50-cases.md)

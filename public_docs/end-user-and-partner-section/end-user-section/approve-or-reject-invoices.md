@@ -1,5 +1,7 @@
 # Approuver ou rejeter une facture
 
+[Vérifier une facture en 5 minutes](../../practice/invoice-check.md) · [Diagnostic par symptôme](../../practice/diagnosis.md) · [Statut des documents](dashboard/document-status.md)
+
 ## Ce qui suit une décision d’approbation commerciale
 
 <figure><img src="../../.gitbook/assets/process-approval-fr-20261028.png" alt="Approuver ou rejeter la facture: Distinguer contrôle, décision et transmission ultérieure."><figcaption><p>Distinguer contrôle, décision et transmission ultérieure. Le diagramme est schématique ; les paramètres actifs de votre organisation déterminent le comportement réel.</p></figcaption></figure>

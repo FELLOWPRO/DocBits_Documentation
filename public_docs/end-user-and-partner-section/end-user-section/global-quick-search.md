@@ -1,5 +1,7 @@
 # Recherche Rapide Globale
 
+Utilisez Ctrl/Cmd + K pour les pages et le tableau de bord pour les documents. Combinez les filtres avec AND ou OR. Les champs extraits nécessitent la recherche plein texte. [20 exemples de recherche](../../practice/search-examples.md) · [Recherche rapide](dashboard/quick-search.md)
+
 La Recherche Rapide Globale est un lanceur accessible au clavier qui retrouve les pages, paramètres, tableaux de bord et fonctionnalités à l'intérieur des pages depuis n'importe où dans DocBits. Elle remplace la navigation dans la barre latérale quand vous savez déjà où vous voulez aller.
 
 ## Comment y accéder

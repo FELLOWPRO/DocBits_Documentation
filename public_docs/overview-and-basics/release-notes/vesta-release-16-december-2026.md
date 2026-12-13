@@ -58,7 +58,7 @@ Selecione um motivo de intervenção manual, o período e o tipo de documento. A
 
 ## Parceiros e consultoria
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/pt.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/pt.mp4" %}
 
 **Quanto tempo pode dedicar aos clientes?** Pergunte ao Company Brain onde encontrar a informação no guia do cliente carregado. O chat DocBits ajuda a verificar as configurações. Com MCP, compare campos de destino e prepare questões pendentes para a entrega. O cliente confirma a receção no ERP e aprova as alterações.
 

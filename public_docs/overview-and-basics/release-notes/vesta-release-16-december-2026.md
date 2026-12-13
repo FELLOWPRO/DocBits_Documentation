@@ -4,7 +4,7 @@
 
 Este avance refleja el entorno de pruebas del 11 de diciembre. La disponibilidad depende de la versión final, los módulos activos y los permisos.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v5/es.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v6/es.mp4" %}
 
 ## Nuevas funciones
 

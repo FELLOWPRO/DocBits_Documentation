@@ -106,3 +106,5 @@ The `public.organisation_document_type` table is designed to manage and store in
 - **Note**: Provides additional context for organization structure.
 
 ```
+
+**Related guides** · [Document type](document-type.md) · [SQL Access](README.md)

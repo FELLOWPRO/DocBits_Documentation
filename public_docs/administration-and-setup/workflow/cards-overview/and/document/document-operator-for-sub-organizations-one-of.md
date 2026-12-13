@@ -58,3 +58,5 @@ For a comparison with a single sub-organization, the card **Document Operator fo
 ## Conclusion:
 
 The "Document Operator for Sub-Organizations one of" workflow card lets one condition cover several sub-organizations at once. This keeps workflows short when several sub-organizations share the same processing rules, and makes sure documents are handled in the correct organizational context.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

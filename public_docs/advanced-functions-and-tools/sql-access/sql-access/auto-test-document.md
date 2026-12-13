@@ -85,3 +85,5 @@ The `public.auto_test_document` table is designed to store metadata and extracti
 - **Note**: Provides a reference to the physical file associated with the document entry.
 
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

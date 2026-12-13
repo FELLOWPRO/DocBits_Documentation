@@ -44,3 +44,5 @@ To open the Prompt Variables popup, click the **cogwheel icon** located next to 
 * **Delete Icon (Trashcan):** When multiple key-value pairs exist, all pairs except the first show a small trashcan icon to delete that specific pair.
 * **Clear Button:** Resets the popup by clearing all key-value pairs and values entered.
 * **Save Button :** Saves all the defined variables and their values for the current prompt.
+
+**Related guides** · [DocBits Operator](README.md)

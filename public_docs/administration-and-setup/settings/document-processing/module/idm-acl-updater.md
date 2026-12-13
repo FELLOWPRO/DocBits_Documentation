@@ -35,3 +35,5 @@ A wrong mapping gives exported documents the wrong access rights in Infor IDM. T
 {% endhint %}
 
 <figure><img src="../../../../.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Add IDM ACL Mapping dialog with the fields IDM Document Type, Current IDM ACL status and New IDM ACL status, and the buttons Cancel and Save"><figcaption><p>A new mapping is entered in the Add IDM ACL Mapping dialog.</p></figcaption></figure>
+
+**Related guides** · [Module](README.md)

@@ -140,3 +140,5 @@ The `public.field_validation_rules` table appears to store metadata and validati
 - **Role**: Descriptive field.
 - **Typical Contents**: Text, often null in the example data.
 ```
+
+**Related guides** · [Document extracted data](document-extracted-data.md) · [SQL Access](README.md)

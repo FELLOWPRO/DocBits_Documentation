@@ -123,3 +123,5 @@ Open **Settings → Document Processing → Lookup Master Data → BOD Input dat
 <figure><img src="../../../.gitbook/assets/dbdc-185187-purchase-order-en-20261029.png" alt="English DocBits Lookup Master Data Purchase Order view with search controls; record rows are outside the captured area."><figcaption><p>Purchase Order verification view in Dev. The record rows are outside this image; this is not evidence of an M3 import.</p></figcaption></figure>
 
 The English Dev views were inspected on 29 October 2026 without running an M3 job, importing a file or changing master data. Record rows are excluded from the images; the images demonstrate where to check, not a completed transfer. If an expected record is missing, check EVS006 history, ION routing, the BOD mapping and the DocBits organisation before rerunning.
+
+**Related guides** · [M3](README.md) · [Field Mappings](../field-mappings.md)

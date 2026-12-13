@@ -67,3 +67,5 @@ The **"Set Field to Text"** workflow card offers a straightforward way to automa
 **Expected result and counterexample:** The field contains exactly `manual review`. A subsequent equals condition can use that value; it is a document field rather than an organization variable.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

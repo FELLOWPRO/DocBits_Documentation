@@ -2,7 +2,7 @@ name: Check all documentation languages
 on:
   push:
     branches: [main, de, es, fr, it, nl, pl, pt, zh]
-    paths: ['public_docs/**', '.gitbook.yaml', 'script/quality/audit_docs.py', '.github/workflows/docs-audit.yml']
+    paths: ['public_docs/**', '.gitbook.yaml', 'script/quality/audit_docs.py', 'script/quality/test_audit_docs.py', '.github/workflows/docs-audit.yml']
   workflow_dispatch:
 permissions:
   contents: read

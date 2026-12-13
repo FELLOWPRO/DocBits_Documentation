@@ -4,3 +4,5 @@ This section offers a detailed overview of all invoices. It includes a search ba
 
 
 The invoice dashboard requires the relevant feature and permissions. If access is denied, ask your administrator to check availability for your organization and role.
+
+**Related guides** · [Document Status](dashboard/document-status.md) · [Quick Search](dashboard/quick-search.md)

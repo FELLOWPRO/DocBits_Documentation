@@ -16,3 +16,5 @@ If the total amount is **1500**, the rules evaluated will be:
 
 * **Rule 1**: Total Amount <= 1000 (does not match)
 * **Rule 2**: Total Amount <= 2000 (matches) → The decision tree stops evaluating further rules and applies **GROUP_2**.
+
+**Related guides** · [Decision Trees](README.md) · [P1: Trace a decision table through to assignment](../../../workflow/workflow-learning-path/decision-table-routing.md)

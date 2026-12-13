@@ -121,3 +121,5 @@ The `public.document_report` table is designed to store detailed information abo
 - **Role**: Foreign Key
 - **Typical Contents**: A UUID linking to a sub-organization.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

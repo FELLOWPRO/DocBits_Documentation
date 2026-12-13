@@ -37,3 +37,5 @@ The codes above are the ones the automatic logic uses. Whether they can be chang
 {% endhint %}
 
 Reviewers can still change the tax code on the validation screen before approving a document.
+
+**Related guides** · [Classification And Extraction](README.md)

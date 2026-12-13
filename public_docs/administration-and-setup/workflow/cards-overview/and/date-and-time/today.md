@@ -39,3 +39,5 @@ This workflow card compares today's date with a date set on the card. It can be 
 ## Conclusion:
 
 The "Today" workflow card makes the calendar date a workflow condition. Date-based rules, such as a start or end date for a process, can be set up once and take effect automatically.
+
+**Related guides** · [When does my workflow run?](../../../workflow-learning-path/workflow-execution-model.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

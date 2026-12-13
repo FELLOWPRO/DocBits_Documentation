@@ -50,3 +50,5 @@ Open **Settings → Document Processing → Classification and Extraction → Ex
 <figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Current DocBits Classification and Extraction screen, Extraction section, showing the Table extraction for costing element setting"><figcaption><p>The setting is in the Extraction section of Classification and Extraction.</p></figcaption></figure>
 
 The Sandbox screenshots of the Lookup Master Data and Upload CSV dialogs show the current controls in the synthetic **DocBits Documentation Test A** organisation. No M3 export or CSV was uploaded while preparing this guide, so the import outcome must be checked in your own environment.
+
+**Related guides** · [M3](README.md) · [Field Mappings](../field-mappings.md)

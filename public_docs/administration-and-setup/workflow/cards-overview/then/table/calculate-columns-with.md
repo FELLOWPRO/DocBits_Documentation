@@ -53,3 +53,5 @@ Versions 1 and 2 of the card have the same settings and work the same way.
 ## Conclusion:
 
 The "Calculate Columns with" workflow card adds calculated values to table rows automatically. Line totals and similar values are available for the following cards and for the export without manual calculation.
+
+**Related guides** · [P1: Calculate table columns and check regex dependencies](../../../workflow-learning-path/table-calculations.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

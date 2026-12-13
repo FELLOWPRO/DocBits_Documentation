@@ -54,3 +54,5 @@ This workflow card compares the unit price on each line of a document with a pri
 ## Conclusion:
 
 The "Unit Price to Supplier Item Price" workflow card checks quoted prices against the managed price or the last price paid. Lines without a price on either side are skipped, so a single incomplete line does not decide the result, and a document without any comparable line is reported as missing data.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

@@ -17,3 +17,5 @@ Clearing the cache does not delete any documents or settings. Data that was cach
 {% hint style="info" %}
 **Clear Cache** is the only action on this page. There are no switches or time limits for individual caches.
 {% endhint %}
+
+**Related guides** · [Infrastructure](infrastructure.md)

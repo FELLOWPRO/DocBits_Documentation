@@ -77,3 +77,5 @@ The **"Create Field-Based Task or Notification"** workflow card streamlines task
 **Expected result and counterexample:** A resolvable user in the field receives the task. An empty or unresolvable field uses the configured fallback; test both paths.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

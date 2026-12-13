@@ -17,3 +17,4 @@ When working within the field validation section, users can utilize these shortc
 * **Control + T / Alt + T** – Jumps directly to the table section of the document.
 * **Control + plus (+) / Alt + plus (+)** Creates a new Table Line.
 
+**Related guides** · [Validation Screen](README.md) · [Check an invoice in 5 minutes](../../../practice/invoice-check.md)

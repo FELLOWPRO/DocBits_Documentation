@@ -18,3 +18,4 @@ Once clicked, the following ticket form will be displayed to you.
 
 This is where you will fill in your details as well as describe the error. You can also ,if applicable, attach a screenshot of the issue and attach a relevant file.
 
+**Related guides** · [User Support](../ressources-and-support/user-support.md) · [Support Portal Status](../ressources-and-support/support-portal-status.md)

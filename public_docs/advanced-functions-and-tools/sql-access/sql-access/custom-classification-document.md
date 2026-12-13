@@ -72,3 +72,5 @@ The `public.custom_classification_document` table is designed to store detailed 
 * **Typical Contents**: A boolean value (`True` or `False`) showing the deletion status of the document entry.
 
 This table provides a robust structure for managing document data, ensuring each document can be uniquely identified, associated with an organization, and tracked through its lifecycle of creation and modification.
+
+**Related guides** · [Document type](document-type.md) · [SQL Access](README.md)

@@ -37,3 +37,5 @@ When **Auto check for PO updates** is on, a second switch, **Auto update PO data
 {% hint style="warning" %}
 A refresh replaces the purchase order data on the document with the current data from the ERP. Check the matching result after a refresh, especially when **Auto update PO data** is on.
 {% endhint %}
+
+**Related guides** · [Purchase Order Matching Rules](purchase-order-matching-rules.md) · [Make tolerance and PO reference direction explicit](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

@@ -128,3 +128,5 @@ The `public.electronic_document_extraction_attributes` table appears to manage a
 * **Note**: Tracks who performed the deletion action.
 
 This documentation provides a detailed overview of the table structure and its columns, facilitating better understanding and utilization by developers and database administrators.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

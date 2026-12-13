@@ -27,3 +27,5 @@ In the Entra application's SAML setup, download **Federation Metadata XML**. Mic
 ## 4. Test the sign-in
 
 Ask the assigned test user to start a new browser session and sign in through the configured Microsoft account. Check that the user reaches the intended DocBits organisation and has the expected access. If sign-in fails, compare the Entity ID, ACS URL, tenant, assignments, claims and metadata in both systems before changing the configuration.
+
+**Related guides** · [Configuring Single Sign-On (SSO)](../README.md) · [Connect DocBits with Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

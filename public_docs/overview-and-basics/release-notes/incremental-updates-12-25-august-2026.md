@@ -322,3 +322,5 @@ no customer-facing changes._
 - Table lines with zero quantity are skipped in mismatch checks instead of
   producing false mismatches.
 - When required PO-match columns are missing, the result names them.
+
+**Related guides** · [Release Notes](README.md) · [DocBits Release Lifecycle Strategy](../docbits-release-lifecycle-strategy.md)

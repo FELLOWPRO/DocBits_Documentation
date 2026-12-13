@@ -39,3 +39,5 @@ This workflow card checks whether the current date and time lie inside or outsid
 ## Conclusion:
 
 The "Date or Time" workflow card makes the time of the run a workflow condition. Steps can be limited to fixed hours or a single planned window without changing the workflow each time.
+
+**Related guides** · [When does my workflow run?](../../../workflow-learning-path/workflow-execution-model.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

@@ -154,3 +154,5 @@ The `public.additional_charge_costing_element` table is designed to manage and s
 * **Meaning**: Identifier of the user who marked the record as deleted.
 * **Role**: Administrative field.
 * **Typical Contents**: A string representing the user ID, potentially `None` if not deleted.
+
+**Related guides** · [Purchase Order line](purchase-order-line.md) · [SQL Access](README.md)

@@ -56,3 +56,5 @@ Purchase order matching should run before this card. Without a matched purchase 
 ## Conclusion:
 
 The "Unit Price Tolerance per Base Price" workflow card applies a price-dependent tolerance to the unit price comparison with the purchase order. This allows a tight tolerance for low-priced items and a wider one for high-priced items with a single card.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

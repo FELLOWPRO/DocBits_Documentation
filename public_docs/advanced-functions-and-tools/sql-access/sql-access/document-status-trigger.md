@@ -86,3 +86,5 @@ The `public.document_status_trigger` table is designed to manage and track the s
 * **Typical Contents**: Boolean values, `True` or `False`.
 
 This table provides a structured approach to managing document statuses and associated triggers within an organization's workflow system, ensuring that actions can be taken automatically as documents progress through various states.
+
+**Related guides** · [public.document\_log](public.document_log.md) · [SQL Access](README.md)

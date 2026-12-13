@@ -33,3 +33,5 @@ While the service is off, the filters and log table cannot show events. The empt
 | **Export** | Download the current audit log data as a JSON file. |
 
 The summary cards show total, created, updated, and deleted actions for the selected filters. In the table, **Timestamp** shows when an event happened, **User** identifies the actor, **Action** names the change, and **Resource** identifies the affected item. Open a row's details control to inspect the recorded change. If no events appear, check that the service is enabled and widen the time range before changing the other filters.
+
+**Related guides** · [Activity Logging](README.md)

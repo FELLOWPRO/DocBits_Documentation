@@ -43,3 +43,5 @@ This workflow card checks whether a column of the purchase order data is empty. 
 ## Conclusion:
 
 The "Purchase Order Column Empty" workflow card checks the completeness of the purchase order data itself. It helps to stop documents early when the purchase order lacks a value that approval, export or other workflow steps depend on.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

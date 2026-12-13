@@ -53,4 +53,4 @@ This document provides detailed information on how DocBits integrates with Infor
 
 \
 
-
+**Related guides** · [M3](README.md) · [M3 API Export Diagnostic Guide](../../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

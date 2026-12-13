@@ -221,3 +221,5 @@ not listed (Auto Accounting `1.21.1`, Ideas `0.3.1`, OCR `1.10.3`, Operator
 - Document lookups work on older text-mapped indices.
 - The token cache is scoped to the token and organisation pair, so switching
   organisations cannot serve results under the previous context.
+
+**Related guides** · [Release Notes](README.md) · [DocBits Release Lifecycle Strategy](../docbits-release-lifecycle-strategy.md)

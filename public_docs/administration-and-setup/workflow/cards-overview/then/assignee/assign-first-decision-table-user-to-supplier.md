@@ -37,3 +37,5 @@ Like **Assign User to Supplier**, the card does not work on a document: it is me
 ## Conclusion:
 
 The "Assign First Decision Table User to Supplier" workflow card assigns a responsible contact to a supplier according to rules kept in a decision table. The optional email lets the returned users know about the supplier right away.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

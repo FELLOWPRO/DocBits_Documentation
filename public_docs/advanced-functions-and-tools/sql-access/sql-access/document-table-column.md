@@ -115,3 +115,5 @@ The `public.document_table_column` table appears to be designed to store metadat
 - **Note**: Helps in managing soft deletions without removing data physically.
 
 ```
+
+**Related guides** · [Document extracted data](document-extracted-data.md) · [SQL Access](README.md)

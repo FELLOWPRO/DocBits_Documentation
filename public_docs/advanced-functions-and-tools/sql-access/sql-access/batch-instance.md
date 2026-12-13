@@ -58,3 +58,5 @@ The `public.batch_instance` table is designed to store information about various
 * **Typical Contents**: A boolean value, typically `False` if the instance is active, e.g., `False`.
 
 This documentation provides a comprehensive overview of the `public.batch_instance` table, detailing the purpose and structure of each column, which is crucial for developers working with this data model.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

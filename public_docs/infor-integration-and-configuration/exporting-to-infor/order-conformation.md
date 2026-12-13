@@ -203,3 +203,5 @@ TNV_InvoiceTable_name=InvoiceRows
 {% hint style="info" %}
 See here a [sample](https://github.com/Fellow-Consulting-AG/docbits/tree/main/M3_CaptureDocumentToProcessPurchaseOrder2.xml) Infor OS Workflow - Update 11th June 2024
 {% endhint %}
+
+**Related guides** · [Exporting to INFOR](README.md)

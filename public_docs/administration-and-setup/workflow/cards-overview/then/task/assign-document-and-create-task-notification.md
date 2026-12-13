@@ -79,3 +79,5 @@ The "Assign Document and Create Task/Notification Based on Decision Table" workf
 **Expected result and counterexample:** The matching returned assignee receives the documented document assignment and task/notification. Verify both results; an empty table return is not a successful assignment.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

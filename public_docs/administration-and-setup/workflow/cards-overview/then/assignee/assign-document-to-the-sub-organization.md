@@ -39,3 +39,5 @@ The **"Assign Document to Sub-Organization"** workflow card ensures that documen
 **Expected result and counterexample:** The document belongs to the selected suborganization after the action. Confirm the target before enabling the workflow because suborganization access rules may differ.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

@@ -94,3 +94,5 @@ The `public.tfidf_preferences` table appears to be designed to store preferences
 
 This documentation provides a detailed overview of the purpose and structure of the `public.tfidf_preferences` table, assisting developers in understanding how to interact with and utilize this data effectively.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

@@ -73,3 +73,5 @@ The "Assign Document and Create Task/Notification for User" workflow card ensure
 **Expected result and counterexample:** Check that both the document assignment and the task/notification exist for the selected user, with the intended priorities.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

@@ -36,3 +36,5 @@ The **"Reject the Document"** workflow card is an essential tool for controlling
 **Expected result and counterexample:** The document is rejected. A valid document must follow a different branch and must not execute this action.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

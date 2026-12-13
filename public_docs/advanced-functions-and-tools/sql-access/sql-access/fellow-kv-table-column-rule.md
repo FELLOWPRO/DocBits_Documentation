@@ -188,3 +188,5 @@ The `public.fellow_kv_table_column_rule` table appears to be designed for storin
 * **Role**: Boolean flag.
 * **Typical Contents**: `True` or `False`.
 * **Note**: Helps in identifying recently added rules.
+
+**Related guides** · [Document extracted data](document-extracted-data.md) · [SQL Access](README.md)

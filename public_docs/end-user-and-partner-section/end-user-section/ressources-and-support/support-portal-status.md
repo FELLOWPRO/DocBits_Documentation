@@ -28,3 +28,5 @@ To give you better visibility into your requests, here’s what each ticket stat
   – This request is valid but isn’t in our current roadmap. We’ll keep it on file for future prioritization.
 * **Spam**\
   – This ticket was identified as non–product-related (e.g. bot or unrelated inquiry) and has been closed.
+
+**Related guides** · [User Support](user-support.md)

@@ -246,3 +246,5 @@ Overview of all active export configurations with connection status.
 * Monitor the last successful connection timestamp
 * Manage configurations inline (edit, copy, delete)
 * Bulk copy configurations across sub-organisations
+
+**Related guides** · [WatchDog](README.md)

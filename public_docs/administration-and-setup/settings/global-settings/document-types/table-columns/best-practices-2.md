@@ -31,3 +31,5 @@ After a change, restart one existing document of the document type and open it: 
 ## One table per line-item structure
 
 Create a second table only when a document type really has two independent tables (for example item lines and a separate charges table). Extra empty tables show up on every document of the type.
+
+**Related guides** · [Table Columns](README.md)

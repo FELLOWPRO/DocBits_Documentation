@@ -60,3 +60,5 @@ To add a new field within a group:
 #### **Final Step: Adding Fields to the Layout**
 
 After configuring List of Values fields, **make sure to add them to the layout using the Layout Builder**. If fields are not added to the layout, they will not be available for use.
+
+**Related guides** · [Document Types](README.md)

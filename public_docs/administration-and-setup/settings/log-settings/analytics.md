@@ -61,3 +61,5 @@ Where this card is available, its environment badge identifies the scope of the 
 For an available entry, click its message to expand the stack trace. The row actions copy that entry as JSON or copy its stack trace. A trace link appears only when the entry has a trace ID.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-js-errors-controls-en-20261030.png" alt="English Dev JS Errors with Stack Traces card showing no entries and a disabled Copy all JSON button"><figcaption><p>Empty Dev error list: Copy all JSON is disabled.</p></figcaption></figure>
+
+**Related guides** · [Activity Logging](README.md)

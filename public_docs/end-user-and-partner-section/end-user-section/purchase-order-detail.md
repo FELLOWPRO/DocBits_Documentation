@@ -47,7 +47,7 @@ The table below the order data lists one row per ordered line item:
 
 ### Charges of a line
 
-If additional charges (for example freight or handling charges) are distributed to a line, a charges icon appears in the first column of that line. Click the icon to open or hide a sub-table with the charges of the line. The sub-table shows the **Charge ID**, the **Amount**, the **Charge Type**, and the **Purchase Order number** the charge belongs to. Charges are extracted from the purchase order document; how they are compared with invoice charges is described in the [Purchase Order Matching Tools](purchase-order-matching/purchase-order-matching-tools.md) and in [Compare Total Charges](../../administration-and-setup/workflow/cards-overview/and/compare-with-purchase-order/compare-total-charges.md).
+If additional charges (for example freight or handling charges) are distributed to a line, a charges icon appears in the first column of that line. Click the icon to open or hide a sub-table with the charges of the line. The sub-table shows the **Charge ID**, the **Amount**, the **Charge Type**, and the **Purchase Order number** the charge belongs to. Charges are extracted from the purchase order document; how they are compared with invoice charges is described in the [Purchase Order Matching Tools](review-quote-details/purchase-order-matching-tools.md) and in [Compare Total Charges](../../administration-and-setup/workflow/cards-overview/and/compare-with-purchase-order/compare-total-charges.md).
 
 ## Document preview
 
@@ -60,4 +60,4 @@ If the purchase order number in the address of the page does not exist in your o
 ## Related pages
 
 - [Purchase Order Dashboard](purchase-order-dashboard.md) — find and filter purchase orders.
-- [Purchase Order Matching Screen](purchase-order-matching/README.md) — compare an invoice with a purchase order.
+- [Purchase Order Matching Screen](purchase-order-matching.md) — compare an invoice with a purchase order.

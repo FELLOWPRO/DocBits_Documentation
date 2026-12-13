@@ -126,3 +126,5 @@ The `public.lookup_configuration` table is designed to store configuration setti
 * **Meaning**: Additional details about the context for the lookup.
 * **Role**: Descriptive field for extended context information.
 * **Typical Contents**: Often `None`, used for additional context description.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

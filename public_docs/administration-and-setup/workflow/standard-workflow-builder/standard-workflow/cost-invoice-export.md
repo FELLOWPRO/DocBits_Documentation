@@ -23,3 +23,5 @@ This title indicates that the rule is specifically configured for managing cost 
 * **Integration and Reporting**: The export action suggests that once invoices are fully approved, they may be integrated into other systems for further processing or analysis, which is critical for financial reporting and audits.
 
 This kind of rule is vital for organizations that deal with various types of invoices and need to ensure that each type is handled according to specific protocols. It reduces the risk of errors and ensures compliance with internal controls and external regulations.
+
+**Related guides** · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md) · [Diagnose workflow problems systematically](../../workflow-learning-path/workflow-troubleshooting.md)

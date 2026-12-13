@@ -88,3 +88,5 @@ When an invoice is classified as a cost invoice, DocBits proposes accounting lin
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Related guides** · [Field Mappings](../../field-mappings.md) · [BOD-Mappings](README.md)

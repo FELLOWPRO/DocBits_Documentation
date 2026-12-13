@@ -219,3 +219,5 @@ To link the Tax Line with the Cost Line:
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt="Export mapping configuration with TaxLine added to InvoiceCostFields and the entry ICF_TaxLine=TF_position highlighted"><figcaption></figcaption></figure>
+
+**Related guides** · [Infor LN Integration](README.md) · [Exporting to INFOR](../README.md)

@@ -136,3 +136,5 @@ Logging out of the DocBits **web app does not disconnect the MCP** — the MCP h
 | `401` after connecting | Token expired and no refresh token (API-key mode never refreshes) — reconnect / re-login. |
 | Tools missing | Your user/API key may lack permission for those features; check your DocBits role. |
 | Wrong data / region | Make sure you used **your** region's endpoint (EU vs US). |
+
+**Related guides** · [DocBits MCP](README.md)

@@ -131,3 +131,5 @@ If your tenant ships per-division RemitToPartyMaster BODs and depends on the con
 ### I want every supplier bank account synced, not just the last one. How?
 
 Enable the preference `ALLOW_MULTIPLE_SUPPLIER_ACCOUNTS_SYNC`. With the flag on, every `FinancialParty` entry on the BOD is persisted to the `supplier_account` table (IBAN, financial-account ID, currency code, preference indicator). The legacy `bank_id` header column continues to hold the last entry for backwards compatibility.
+
+**Related guides** · [Field Mappings](../../field-mappings.md) · [BOD-Mappings](README.md)

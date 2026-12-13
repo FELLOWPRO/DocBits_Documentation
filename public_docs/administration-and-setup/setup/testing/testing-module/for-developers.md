@@ -60,7 +60,7 @@ const { log_id } = await res.json();
 // poll `${API}/testing/logs/${log_id}` until the result is PASS, FAIL or BLOCKED
 ```
 
-Use your region's API host (see [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp) for the host list).
+Use your region's API host (see [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md) for the host list).
 CSV of the logs: `GET /testing/logs/export.csv` (same filters as the list) and `GET /testing/logs/<log_id>/export.csv`.
 
 ## Start by opening a start link

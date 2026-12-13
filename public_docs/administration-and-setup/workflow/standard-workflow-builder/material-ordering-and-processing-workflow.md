@@ -47,3 +47,5 @@ This document outlines the workflow for ordering materials from suppliers, recei
 * Discrepancies in order or invoice details must be resolved promptly to avoid delays.
 
 <figure><img src="../../../.gitbook/assets/embed.svg" alt="Swimlane process diagram of ordering materials from suppliers across Purchasing-INFOR, DocBits, IDM and Supplier lanes"><figcaption></figcaption></figure>
+
+**Related guides** · [When does my workflow run?](../workflow-learning-path/workflow-execution-model.md) · [Diagnose workflow problems systematically](../workflow-learning-path/workflow-troubleshooting.md)

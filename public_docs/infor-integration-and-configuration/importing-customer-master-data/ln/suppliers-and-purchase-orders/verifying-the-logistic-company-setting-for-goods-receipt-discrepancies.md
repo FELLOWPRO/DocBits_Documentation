@@ -32,3 +32,4 @@ Integration points between different modules (Purchasing, Warehousing, Finance) 
 
 If internal checks fail to resolve the issue, consult your system documentation or reach out to your ERP support team. They can help verify if the logistic company code is set up correctly or if additional configuration steps are needed.
 
+**Related guides** · [Suppliers and Purchase Orders](README.md) · [Field Mappings](../../field-mappings.md)

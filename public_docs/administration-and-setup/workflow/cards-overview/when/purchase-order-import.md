@@ -34,3 +34,5 @@ This workflow card starts a workflow (trigger) when a purchase order is imported
 ## Conclusion:
 
 The "Purchase order import" card lets workflows react as soon as purchase order data is created or updated, without waiting for a document. This keeps follow-up processes in step with the purchase orders coming from the ERP system.
+
+**Related guides** · [Change status without restarting your workflow](../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md)

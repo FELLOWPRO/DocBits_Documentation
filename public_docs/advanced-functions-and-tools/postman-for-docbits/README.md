@@ -53,3 +53,5 @@ Use the operation’s exact HTTP method, path, required parameters and request b
 Start with an authorized read-only **GET** operation. **POST**, **PUT** and **DELETE** can change data; use them only for the intended, authorized task. A successful `/version` response does not demonstrate that an authenticated request, upload or data change will succeed.
 
 The current Dev documentation, its empty authorization controls and the unauthenticated `/version` response were checked. No API key, organization data or document was used. Authenticated reads, uploads, user creation, updates and deletions were not executed, and no request was tested in the Postman application.
+
+**Related guides** · [Test your BOD connection with Postman](test-your-bod-connection-with-postman.md)

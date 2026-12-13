@@ -37,3 +37,5 @@ If you encounter any issues or have suggestions during testing, please contact t
 ***
 
 **Note**: This page will be updated regularly to reflect the latest information about testing availability and upcoming updates in the Sandbox environment.
+
+**Related guides** · [Release Notes](README.md) · [DocBits Release Lifecycle Strategy](../docbits-release-lifecycle-strategy.md)

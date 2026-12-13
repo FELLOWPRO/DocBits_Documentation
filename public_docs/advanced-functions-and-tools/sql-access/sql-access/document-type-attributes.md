@@ -82,3 +82,5 @@ The `public.document_type_attributes` table appears to be designed for managing 
 ```
 
 This documentation provides a structured overview of the `public.document_type_attributes` table, allowing developers to understand the purpose and usage of each column.
+
+**Related guides** · [Document type](document-type.md) · [SQL Access](README.md)

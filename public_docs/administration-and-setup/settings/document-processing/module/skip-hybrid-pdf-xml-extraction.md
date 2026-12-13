@@ -49,3 +49,5 @@ For EU/DE organizations, leave this setting **disabled**. Under the 2025 e-invoi
 * **US customers / no e-invoice mandate**: enable it so the familiar PDF is the primary processing document while the embedded e-invoice stays archived.
 * **Mixed/PDF-first workflows**: enable it where downstream processes, validation, or review rely on the PDF layout rather than the XML.
 * **EU/DE compliance**: leave it disabled so structured e-invoice data drives processing, as required.
+
+**Related guides** · [Module](README.md)

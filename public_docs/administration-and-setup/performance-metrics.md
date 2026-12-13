@@ -62,6 +62,6 @@ Each chart has a download menu (Download SVG, Download PNG, Download CSV) on its
 
 ## Related pages
 
-* [Analytics Dashboard](analytics-dashboard.md) — detailed processing times per document, supplier, and document type.
+* [Analytics Dashboard](analytics-dashboard/README.md) — detailed processing times per document, supplier, and document type.
 * [Log Settings](settings/log-settings/README.md) — the underlying event log with filters and export.
 * [Report Page](report-page.md) — document counts, changed fields, and export statistics.

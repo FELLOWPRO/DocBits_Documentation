@@ -128,3 +128,5 @@ The `public.lookup_field_configuration` table appears to be a configuration tabl
 * **Typical Contents**: A UUID string or `None` if not deleted.
 
 This documentation provides a detailed view into the structure and purpose of each column in the `public.lookup_field_configuration` table, offering developers a comprehensive understanding of how lookup fields are configured and managed within the system.
+
+**Related guides** · [Lookup Configuration](lookup-configuration.md) · [SQL Access](README.md)

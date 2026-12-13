@@ -37,3 +37,5 @@ This example corrects a known extraction pattern; it does not prove OCR accuracy
 ## Why two Affix steps?
 
  The current editor requires a separate source field for position-dependent steps such as **Find & replace**, even when **Run only once per document** is on. The two prefix steps above work on the same field. After correction, its value no longer starts with `060`, so the condition skips it on subsequent saves.
+
+**Related guides** · [Transformation Rules](README.md)

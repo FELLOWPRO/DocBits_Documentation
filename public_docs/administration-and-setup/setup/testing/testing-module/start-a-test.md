@@ -88,8 +88,8 @@ language.
 
 ## Start from an AI assistant (MCP)
 
-If your AI assistant is connected to DocBits (see [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)
-and [Configure DocBits with Claude or Codex](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex)):
+If your AI assistant is connected to DocBits (see [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)
+and [Configure DocBits with Claude or Codex](../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md)):
 
 1. Allow starts from outside in a browser tab (see above).
 2. Ask the assistant, for example: *"List my DocBits test inputs and start 'Invoice LT-2026-0001 ready for validation'

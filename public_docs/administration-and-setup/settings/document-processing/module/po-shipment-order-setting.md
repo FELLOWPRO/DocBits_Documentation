@@ -46,3 +46,5 @@ Once enabled, the PO Shipment Order section becomes visible in the Purchase Orde
 *   **Late Indicator**
 
     Displays the number of days the delivery is late based on the **Promised Delivery Date**.
+
+**Related guides** · [Module](README.md)

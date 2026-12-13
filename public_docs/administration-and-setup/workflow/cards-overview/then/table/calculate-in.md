@@ -76,3 +76,5 @@ The **"Calculate with Regex Dependency"** workflow card provides a powerful way 
 **Expected result and counterexample:** A selected row with `2` and `10` receives `20`. A nonmatching row must be checked separately to confirm it was not selected for calculation.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Calculate table columns and check regex dependencies](../../../workflow-learning-path/table-calculations.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

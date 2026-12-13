@@ -65,3 +65,5 @@ Never put a password, an API key or a one-time code into the message, a screensh
 {% endhint %}
 
 Select **Send** to submit the ticket, or **Cancel** to discard the draft. DocBits confirms when the ticket has been sent.
+
+**Related guides** · [User Support](../ressources-and-support/user-support.md) · [Support Portal Status](../ressources-and-support/support-portal-status.md)

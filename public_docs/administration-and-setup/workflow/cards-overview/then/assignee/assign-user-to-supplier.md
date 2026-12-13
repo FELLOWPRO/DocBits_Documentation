@@ -27,3 +27,5 @@ This workflow card sets the assigned user of a registered supplier. The assigned
 ## Conclusion:
 
 The "Assign User to Supplier" workflow card gives every supplier a responsible contact automatically when its status changes, for example after registration. Later steps, such as emails to the assigned user, can build on this assignment.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

@@ -46,3 +46,5 @@ The **"Assign User from Field with Fallback"** workflow card ensures that a task
 **Expected result and counterexample:** A valid field value selects that user. An empty or unresolvable value uses the configured fallback; verify both cases.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

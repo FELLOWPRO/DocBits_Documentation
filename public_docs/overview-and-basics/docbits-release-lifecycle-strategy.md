@@ -161,3 +161,5 @@ NOVA is recycled for development of the next release, R1.2 in this example. VEST
 ### Is a major or minor release guaranteed every three to four months?
 
 No. The approximate 3–4 month cadence for major and minor releases introduced through NOVA is a current planning estimate, not a guaranteed schedule or a maximum duration. Rollover and recycling of NOVA require both release readiness and acceptance from all customers. If either condition requires more time, the cycle will be extended and may exceed four months. FELLOWPRO communicates each planned rollover in advance.
+
+**Related guides** · [Release Notes](release-notes/README.md)

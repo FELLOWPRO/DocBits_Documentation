@@ -105,3 +105,5 @@ The `public.inbound_emails` table is designed to store and manage information ab
 * **Meaning**: Timestamp for when the record was marked as deleted.
 * **Role**: Metadata field.
 * **Typical Contents**: A datetime value indicating the deletion time, or a default date if not applicable, e.g., `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Related guides** · [Document Import log](document-import-log.md) · [SQL Access](README.md)

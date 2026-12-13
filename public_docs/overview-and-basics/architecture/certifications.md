@@ -57,3 +57,5 @@ The GDPR is a regulation in EU law on data protection and privacy in the Europea
 ---
 
 For additional documentation — DPA templates, sub-processor lists, penetration-test summaries or security questionnaires — reach out to **compliance@fellowpro.com** or your DocBits customer success contact.
+
+**Related guides** · [Data Storage, Retention and Deletion](../../security/data-storage-and-retention.md)

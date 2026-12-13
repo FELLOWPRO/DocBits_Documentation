@@ -42,3 +42,5 @@ The **"Run Workflow"** card offers a convenient and efficient way to link workfl
 **Expected result and counterexample:** The selected workflow is invoked in its supported execution context. Verify its own log and field result; do not link it back to the parent in a loop.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

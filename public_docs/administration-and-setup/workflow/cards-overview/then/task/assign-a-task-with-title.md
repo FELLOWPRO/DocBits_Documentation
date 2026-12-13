@@ -76,3 +76,5 @@ The **"Assign Task / Notification from Decision Table"** workflow card automates
 **Expected result and counterexample:** The resulting task is assigned according to that returned assignee. Test an unmatched rule separately and inspect the card log.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

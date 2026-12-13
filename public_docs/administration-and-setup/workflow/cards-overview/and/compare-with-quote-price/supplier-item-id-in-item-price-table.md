@@ -39,3 +39,5 @@ This workflow card checks whether the supplier item IDs on the lines of a docume
 ## Conclusion:
 
 The "Supplier Item ID in Item Price Table" workflow card shows whether the items on a document are known in the supplier item price table. It can serve as a first check in a quote workflow, so that the later price, item number and unit of measure comparisons only run for documents whose items have price data.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

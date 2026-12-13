@@ -31,3 +31,5 @@ For **Any** to apply, all matching rules must return the same **Return Group**. 
 | 3    | Total Amount <= 3000 | GROUP_B     |
 
 If the total amount is **800**, rules 1 and 2 match. Both return **GROUP_A**, so the result is **GROUP_A**. Rule 3 does not match, because only the rules whose conditions are true count.
+
+**Related guides** · [Decision Trees](README.md) · [P1: Trace a decision table through to assignment](../../../workflow/workflow-learning-path/decision-table-routing.md)

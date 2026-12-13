@@ -299,3 +299,5 @@ Once an organisation admin approves a partner card, it becomes available to ever
 
 If you are not the original author of the card, review the source (and, once 1.1 ships, use the partner card source viewer) before approving it.
 {% endhint %}
+
+**Related guides** · [Workflows & Cards (DocFlow)](README.md)

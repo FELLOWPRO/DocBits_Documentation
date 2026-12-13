@@ -42,3 +42,5 @@ This workflow card starts a workflow (trigger) when the status of a supplier cha
 ## Conclusion:
 
 The "Supplier status changed" card connects supplier management with workflows. Approvals, rejections and other status changes can directly trigger notifications and follow-up steps, so supplier onboarding does not depend on manual checks.
+
+**Related guides** · [Change status without restarting your workflow](../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md)

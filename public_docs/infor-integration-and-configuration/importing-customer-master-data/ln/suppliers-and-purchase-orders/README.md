@@ -113,3 +113,5 @@ Check Infor ION for successful delivery to the intended DocBits organisation. Th
 <figure><img src="../../../../.gitbook/assets/dbdc-185187-purchase-order-en-20261029.png" alt="English DocBits Lookup Master Data Purchase Order view with search controls; record rows are outside the captured area."><figcaption><p>Purchase Order verification view in Dev. Compare the test order and company with LN and ION.</p></figcaption></figure>
 
 The English Dev views were inspected on 29 October 2026 without publishing a BOD, importing a file or changing master data. Record rows are excluded from the images; these images demonstrate where to check, not a completed LN transfer. If the expected record is missing, check LN publishing logs, ION routing, organisation and BOD mapping before rerunning.
+
+**Related guides** · [LN](../README.md) · [Field Mappings](../../field-mappings.md)

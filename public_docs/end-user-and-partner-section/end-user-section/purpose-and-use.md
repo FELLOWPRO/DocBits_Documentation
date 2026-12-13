@@ -42,3 +42,5 @@ The validation screen in DocBits is designed to verify the accuracy and complete
 * **User Guidance**:
   * **Error Messages**: Provides specific and understandable error messages when entries do not comply with requirements.
   * **Help and Hints**: Offers help texts or tooltips to assist users in entering data correctly.
+
+**Related guides** · [Document Flow](dashboard/document-flow.md)

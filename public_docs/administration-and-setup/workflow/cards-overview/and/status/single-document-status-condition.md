@@ -65,3 +65,4 @@ For example, invoices are assigned only while they are ready for validation: the
 
 </details>
 
+**Related guides** · [Change status without restarting your workflow](../../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../../workflow-learning-path/workflow-execution-model.md)

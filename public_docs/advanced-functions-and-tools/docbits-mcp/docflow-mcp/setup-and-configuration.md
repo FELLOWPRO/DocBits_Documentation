@@ -159,3 +159,5 @@ After configuring your client, test the connection by calling the `list_workflow
 {% hint style="info" %}
 If you get authentication errors, verify that your API key is correct and that the `Authorization` header is being sent. Some MCP clients require you to restart after changing configuration.
 {% endhint %}
+
+**Related guides** · [Workflows & Cards (DocFlow)](README.md)

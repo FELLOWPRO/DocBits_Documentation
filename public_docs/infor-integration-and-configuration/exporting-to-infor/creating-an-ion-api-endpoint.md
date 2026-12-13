@@ -26,3 +26,5 @@ Enter a **Configuration Title**, choose the **Document Type**, and select a **Su
 After the administrator validates the ION route, save the configuration and test one non-production document. Check its status in DocBits and Infor ION. A saved form or API metadata entry does not prove a successful export.
 
 The documentation check inspected the list and new form without uploading files, saving, activating a configuration, testing a connection or exporting a document. No Infor tenant login, endpoint configuration or document-flow test was performed.
+
+**Related guides** · [Exporting to INFOR](README.md)

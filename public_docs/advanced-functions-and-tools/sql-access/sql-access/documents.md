@@ -440,3 +440,5 @@ The `public.documents` table is designed to store and manage metadata and proces
 - **Role**: Warning storage.
 - **Typical Contents**: JSONB structure with warning messages.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

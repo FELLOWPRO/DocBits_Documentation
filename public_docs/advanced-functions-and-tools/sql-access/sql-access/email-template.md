@@ -112,3 +112,5 @@ The `public.email_template` table is designed to store email templates used with
 - **Typical Contents**: Strings indicating the document type.
 - **Note**: Could relate to the format or category of the email content.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

@@ -67,3 +67,5 @@ The **"Set Checkbox"** workflow card is a simple and effective automation tool t
 **Expected result and counterexample:** The field becomes checked. Run the action with `false` in a separate test when you need to clear the flag.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

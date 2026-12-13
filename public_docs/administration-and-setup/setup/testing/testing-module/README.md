@@ -35,7 +35,7 @@ Use it when you want to:
 
 ## Who can use it
 
-The module is available to **organisation admins** (see [Admin Privileges](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/users/admin-privileges)).
+The module is available to **organisation admins** (see [Admin Privileges](../../../settings/global-settings/groups-users-and-permissions/users/admin-privileges.md)).
 It is switched off for every organisation until an organisation admin switches it on.
 
 1. Open **Settings**. In the sidebar, under **System & Administration**, select **Testing**.

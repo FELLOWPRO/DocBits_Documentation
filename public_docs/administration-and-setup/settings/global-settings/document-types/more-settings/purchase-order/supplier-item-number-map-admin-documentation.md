@@ -32,3 +32,5 @@ The table cannot be edited in place. Delete an assignment when it is wrong, beca
 {% hint style="warning" %}
 Deleting an entry cannot be undone from this table. Check the supplier ID and both item numbers before you confirm.
 {% endhint %}
+
+**Related guides** · [Purchase Order Matching Rules](purchase-order-matching-rules.md) · [Make tolerance and PO reference direction explicit](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

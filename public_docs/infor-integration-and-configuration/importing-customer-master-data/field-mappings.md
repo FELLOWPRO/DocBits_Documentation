@@ -126,4 +126,4 @@ Below you will find the necessary field mappings for importing master data, from
 }
 ```
 
-
+**Related guides** · [Importing Master Data](README.md)

@@ -121,3 +121,5 @@ Use these tools to increase extraction accuracy and reduce manual work:
 * **Manual Row Selection**: When rows aren’t structured cleanly, and parts of the content fall into the wrong columns.
 * **Column Mapping**: When the automatically detected column names don’t match your structure or need refinement.
 * **Regex Rules**: When table headers vary slightly across documents from the same supplier or OCR introduces inconsistencies.
+
+**Related guides** · [Training Line Fields/Table Training](README.md) · [Document Training](../README.md)

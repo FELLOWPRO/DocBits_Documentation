@@ -19,9 +19,4 @@ Make sure the following are installed on the host system:
 * **CPU**: 1–2 cores per container. For concurrent flows: 2–4 cores.
 * **Disk**: 2–3 GB for image and logs&#x20;
 
-
-
-
-
-
-
+**Related guides** · [Infor Infrastructure](../infor-infrastructure.md)

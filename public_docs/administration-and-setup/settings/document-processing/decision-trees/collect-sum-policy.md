@@ -27,3 +27,5 @@ Since the **Collect (sum)** policy is applied, we sum the **Return Values** of t
 * 5 + 4 + 3 = **12**
 
 Thus, the result returned by the decision tree would be **12**, which is the sum of all matching return values.
+
+**Related guides** · [Decision Trees](README.md) · [P1: Trace a decision table through to assignment](../../../workflow/workflow-learning-path/decision-table-routing.md)

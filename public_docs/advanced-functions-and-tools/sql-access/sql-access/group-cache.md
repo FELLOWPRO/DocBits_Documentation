@@ -88,3 +88,5 @@ The `public.group_cache` table appears to manage cached information related to o
 * **Note**: Determines access or visibility restrictions on group-related documents, potentially used for security or organizational policy enforcement.
 
 This documentation provides a comprehensive overview of the `public.group_cache` table, with detailed insights into each column's function and its role in the database schema.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

@@ -88,3 +88,5 @@ The **"Create Task or Notification"** workflow card is a versatile tool for mana
 **Expected result and counterexample:** The selected user receives the new task. Confirm the task title and assignee; the task remains to be completed by the reviewer.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

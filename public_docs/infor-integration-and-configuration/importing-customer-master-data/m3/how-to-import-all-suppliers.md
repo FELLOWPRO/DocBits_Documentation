@@ -57,3 +57,5 @@ The screenshot shows synthetic Sandbox data already present in Test A. No M3 ten
 If the Supplier Portal is in use (the **Supplier Management** entry appears in the main menu), the imported suppliers appear there as well, because both views read the same supplier master data. Search by supplier name or number with **Search by Name, Number**.
 
 <figure><img src="../../../.gitbook/assets/supplier-search-native-en-20261102.png" alt="Supplier Management search control labelled Search by Name, Number, with the filter icon"><figcaption><p>Supplier Management search control.</p></figcaption></figure>
+
+**Related guides** · [M3](README.md) · [Field Mappings](../field-mappings.md)

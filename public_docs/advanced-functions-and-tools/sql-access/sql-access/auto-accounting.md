@@ -96,3 +96,5 @@ The `public.auto_accounting` table appears to be designed for managing and stori
 * **Note**: Helps in associating transactions with specific documents or records for traceability.
 
 This documentation provides a detailed overview of the `public.auto_accounting` table, describing its structure and the purpose of each column to aid developers and database administrators in understanding and utilizing the data effectively.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

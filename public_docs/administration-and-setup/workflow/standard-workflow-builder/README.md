@@ -188,3 +188,5 @@ The **Templates** button in the workflow toolbar opens the **Workflow Templates*
 * See what each card does in the **Cards** section.
 * Combine cards into proven solutions with the **Workflow Pattern Guides**.
 * For branching flows with parallel paths (Wait ALL / Wait ANY / OR), use the **Advanced Workflow** builder.
+
+**Related guides** · [When does my workflow run?](../workflow-learning-path/workflow-execution-model.md) · [Diagnose workflow problems systematically](../workflow-learning-path/workflow-troubleshooting.md)

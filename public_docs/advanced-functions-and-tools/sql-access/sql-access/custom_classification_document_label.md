@@ -78,3 +78,5 @@ The `public.custom_classification_document_label` table is designed to manage an
 * **Role**: Technical Field
 * **Typical Contents**: A boolean value (`True` or `False`).
 * **Note**: Supports soft deletion practices, allowing logical removal of data without physical deletion from the database.
+
+**Related guides** · [Document type](document-type.md) · [SQL Access](README.md)

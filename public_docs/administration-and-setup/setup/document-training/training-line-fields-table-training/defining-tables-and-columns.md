@@ -45,3 +45,5 @@ Compare the extracted line items with the original document. This image shows th
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10.png" alt="Automatically extracted line items of the fictional invoice in validation."><figcaption><p>Automatically extracted line items of the fictional invoice in validation.</p></figcaption></figure>
 
 Use **Save Rules** when you intend to retain the training, then test it with further documents from the same supplier. One example does not establish reliable extraction for other layouts.
+
+**Related guides** · [Training Line Fields/Table Training](README.md) · [Document Training](../README.md)

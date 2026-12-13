@@ -39,3 +39,5 @@ Purchase order matching should run before this card. Without a matched purchase 
 ## Conclusion:
 
 The "Purchase Order Full Match" workflow card summarises the purchase order comparison of a document in one condition. Documents that agree with their purchase order on every line can pass automatically, while any difference outside the tolerances is reported as an unmet condition and missing comparison data as missing data, never as a match.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

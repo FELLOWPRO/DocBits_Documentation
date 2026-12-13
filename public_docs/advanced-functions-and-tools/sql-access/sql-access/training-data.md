@@ -150,3 +150,5 @@ The `public.training_data` table appears to be designed for storing various docu
 * **Role**: Technical field.
 * **Typical Contents**: Boolean value (`True` or `False`).
 * **Note**: Differentiates from general training samples, focusing on table data.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

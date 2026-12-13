@@ -76,3 +76,5 @@ The `public.document_extracted_data` table is designed to store extracted data f
 
 This structured data model allows for efficient storage and retrieval of document-related data, supporting a range of applications from invoice processing to compliance management.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

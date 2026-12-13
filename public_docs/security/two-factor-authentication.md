@@ -94,3 +94,5 @@ If your organisation **requires** MFA, you cannot log in with a password until a
 ## Passwordless sign-in (optional)
 
 Once you have a passkey, you can sign in **without typing your password** using **Sign in with a passkey** on the login screen. Your password keeps working as a fallback. Passwordless requires the passkey to verify you (Touch ID / Windows Hello / PIN), so it is both quicker and phishing-resistant.
+
+**Related guides** · [Getting Access and Signing In](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Secure Storage of Credentials](secure-storage-of-credentials.md)

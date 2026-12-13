@@ -331,3 +331,5 @@ The order is then **Exported** and shows the ERP order number. If the hand-over 
 To stop an order (e.g. a duplicate or not a real order), open the arrow next to **Approve and export** and click **Reject**. Add a reason if you like. Nothing is handed over to the ERP.
 
 If DocBits detects that an order may be a **duplicate** of an earlier one (same customer and PO number, or very similar positions), a banner offers **Reject as duplicate**, **View Duplicates** and **Proceed Anyway**.
+
+**Related guides** · [Purchase Order Matching Tools](review-quote-details/purchase-order-matching-tools.md) · [Make tolerance and PO reference direction explicit](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

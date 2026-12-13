@@ -10,3 +10,5 @@ Things to Note
 
 * Input all needed information into the UI. Other information like the server, port, etc. depends on the host (a quick Google search should help).
 * Folder and Move-Imported have the same function here. Folder can not be disabled, but will use Inbox by default if left empty.
+
+**Related guides** · [Import](../../../../administration-and-setup/settings/document-processing/import/README.md)

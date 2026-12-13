@@ -201,3 +201,5 @@ Check every result connection explicitly, including failed_condition routing and
 Review export settings, validation choices and pending-task handling against your own requirements. A configured export action or a successful node record is not evidence of receipt by an external system.
 
 Validate the adapted workflow in an authorized test environment, including each relevant condition outcome and missing assignment data. These production examples were read without changing or re-running them.
+
+**Related guides** · [Understand and configure workflow cards](../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../workflow-logs.md)

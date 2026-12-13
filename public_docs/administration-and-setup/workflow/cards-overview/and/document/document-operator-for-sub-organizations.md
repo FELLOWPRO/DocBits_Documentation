@@ -67,3 +67,5 @@ The **Document Operator for Sub-Organizations** workflow card runs actions only 
 **Expected result and counterexample:** A document in `Demo North` passes. A document in `Demo South` fails.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

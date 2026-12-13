@@ -25,3 +25,5 @@ Inspect the card log, export history, document status and authorized test destin
 **Expected result and counterexample:** The action requests export through that alternate configuration and checks pending tasks. Verify the export result and test destination separately. Disabling alternate export causes a failed condition; an absent activation setting or configuration is not a successful export. Do not run this example against an accounting destination.
 
 This is an illustrative test configuration and expected outcome; it was not executed. Use data and recipients configured in your test organization.
+
+**Related guides** · [P1: Choose export variants, pending-task checks and final status](../../../workflow-learning-path/export-lifecycle.md) · [Workflow Logs](../../../workflow-logs.md)

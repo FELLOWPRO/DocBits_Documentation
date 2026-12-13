@@ -43,3 +43,5 @@ The **"Invert checkbox \[Field Name]"** workflow card offers a simple yet powerf
 **Expected result and counterexample:** One execution makes it `true`; a second execution makes it `false` again. Use Set checkbox instead when retries must always leave the same value.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

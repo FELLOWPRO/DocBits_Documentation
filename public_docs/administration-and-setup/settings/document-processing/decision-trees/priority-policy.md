@@ -15,3 +15,5 @@ If the total amount is **1500**, the rules evaluated will be:
 * **Rule 5**: Total Amount <= 5000 (matches)
 
 Several rules match this amount, and DocBits applies the matching rule with the highest priority. **Rule 5** carries priority 1, so the decision tree returns **GROUP_5**.
+
+**Related guides** · [Decision Trees](README.md) · [P1: Trace a decision table through to assignment](../../../workflow/workflow-learning-path/decision-table-routing.md)

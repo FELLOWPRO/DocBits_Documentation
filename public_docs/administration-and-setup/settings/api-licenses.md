@@ -7,3 +7,5 @@ The **API Licenses** page lists all third-party software packages used by DocBit
 You find it in **Settings → System & Administration → System Licenses**. The menu entry is called **System Licenses**; the page it opens is titled **API Licenses**.
 
 Use it, for example, when your legal or compliance team asks which open-source licenses apply to the software DocBits is built on. Only administrators can open it.
+
+**Related guides** · [API Key Management](global-settings/integration/api-key-management.md)

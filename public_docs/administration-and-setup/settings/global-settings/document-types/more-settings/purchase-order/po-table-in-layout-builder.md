@@ -50,3 +50,5 @@ You find it in the **Layout Builder**: select the **PO Tables** element on the c
 The option only changes the display. The stored value stays the per-item price, because approving the document saves it as the approved unit price.
 
 The checkbox is only offered on approval layouts. Validation layouts have no charge comparison table, so the option does not appear there. Existing approval layouts keep the current display until you clear the checkbox.
+
+**Related guides** · [Purchase Order Matching Rules](purchase-order-matching-rules.md) · [Make tolerance and PO reference direction explicit](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

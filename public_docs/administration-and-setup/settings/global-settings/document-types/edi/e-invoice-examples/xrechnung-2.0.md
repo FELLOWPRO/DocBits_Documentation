@@ -13,3 +13,5 @@ These historical examples show the invoice in external destination systems. Chec
 ## Export to Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (177).png" alt="Historical example of a received supplier invoice in Infor M3. The external ERP interface uses English."><figcaption><p>Historical example of a received supplier invoice in Infor M3. The external ERP interface uses English.</p></figcaption></figure>
+
+**Related guides** · [E-Invoice examples](README.md)

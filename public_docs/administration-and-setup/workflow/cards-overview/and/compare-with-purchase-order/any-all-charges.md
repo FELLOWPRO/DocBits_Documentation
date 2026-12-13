@@ -100,3 +100,5 @@ Version 2 also compares per charge and combines the results document-wide with t
 ## **Conclusion:**
 
 The "Any / All Charges" card automates the check that the additional costs invoiced or confirmed match the additional costs ordered. Because absence of charges on both sides counts as agreement on versions 3 and 4, documents without additional costs pass without manual intervention, while charges that appear on only one side are held back for review unless that is deliberately allowed.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

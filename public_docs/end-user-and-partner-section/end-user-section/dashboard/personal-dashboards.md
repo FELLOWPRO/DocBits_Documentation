@@ -19,3 +19,5 @@ The visibility setting controls who can use the view. Each person still sees onl
 Use the view badge to select a saved dashboard or return to the default view. After changing your own view, choose **Save Dashboard Changes** when that action becomes available. It is unavailable when nothing has changed or when another person shared the view with you.
 
 Use the edit control for a view you own to change its name or sharing settings. Use its delete control and confirm only when you want to remove the saved view. Removing a view does not delete the documents. To adapt somebody else's shared view, create a new view of your own.
+
+**Related guides** · [Quick Search](quick-search.md) · [Document Status](document-status.md)

@@ -1,5 +1,9 @@
 # Instellingen
 
+[Inrichting en acceptatie](../../practice/implementation.md) · [Factuurautomatiseringstest met DocBits](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 Controleer dagelijks openstaande imports en exports. Groepeer fouten wekelijks per bron en regel. Controleer maandelijks groepsrechten en vervanging. Noteer bij elke wijziging de organisatie, de oude waarde en het verwachte effect.
 
 [Wat wilt u doen in DocBits?](../../practice/README.md) · [Instellingenassistent](settings-assistant/README.md) · [50 praktijkvoorbeelden per taak](../../practice/50-cases.md)

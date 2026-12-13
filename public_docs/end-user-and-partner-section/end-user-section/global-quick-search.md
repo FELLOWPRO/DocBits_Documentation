@@ -1,5 +1,7 @@
 # Globale Snelzoek
 
+Gebruik Ctrl/Cmd + K voor pagina’s en het dashboard voor documenten. Combineer filters met AND of OR. Voor geëxtraheerde velden is zoeken in volledige tekst vereist. [20 zoekvoorbeelden](../../practice/search-examples.md) · [Snel zoeken](dashboard/quick-search.md)
+
 Globale Snelzoek is een snelstarter via het toetsenbord die pagina's, instellingen, dashboards en functies binnen pagina's overal in DocBits vindt. Het vervangt het doorklikken in de zijbalk wanneer u al weet waar u heen wilt.
 
 ## Hoe te openen

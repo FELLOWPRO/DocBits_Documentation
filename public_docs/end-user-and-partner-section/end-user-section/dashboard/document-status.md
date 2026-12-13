@@ -1,5 +1,25 @@
 # Documentstatus
 
+De rollen zijn voorbeelden. De zichtbare namen en statussen hangen af van de modules en workflow.
+
+| Status | Controle | Verantwoordelijke | Volgende stap |
+| --- | --- | --- | --- |
+| `new` · `classified` · `running` · `validating` · `restarted` · `restart_in_progress` | Verwerking | Beheerders | [Documentstroom](document-flow.md) |
+| `ready_for_review` · `in_review` · `ready_for_validation` | Te valideren | Boekhouding | [Validatiescherm](../validation-screen/README.md) |
+| `workflow` · `pending_workflow_execution` · `pending_data_fetch` | Verwerking | Beheerders | [Workflow](../../../administration-and-setup/workflow/README.md) |
+| `on_hold` · `pending_confirmation` | Wacht op antwoord | Gebruikers | [Documentstroom](document-flow.md) |
+| `Pending Input` | Wacht op antwoord | Gebruikers | [Pending Input](../pending-input.md) |
+| `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Goedkeuring | Gebruikers | [Goedkeuringsgeschiedenis](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `rejected` | Fout | Boekhouding | [Goedkeuringsgeschiedenis](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Export | Beheerders | [Exporteren](../../../administration-and-setup/settings/document-processing/export.md) |
+| `exporting` · `ai_exporting` · `restart_export` | Export | Beheerders | [Documentstroom](document-flow.md) |
+| `pending_vertex_verification` · `vertex_invoice_verification` | Belasting | Boekhouding | [Documentstroom](document-flow.md) |
+| `vertex_tax_rejected` | Fout | Boekhouding | [Documentstroom](document-flow.md) |
+| `error` · `export_error` | Fout | Beheerders | [Foutweergave](../error-page.md) |
+| `finished` · `exported` · `archived` | Afgerond | Boekhouding | [Checklist voor LN- en CSD-integraties](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+
+Vergelijk bestemming, tijdstip en externe ID voordat u opnieuw verzendt. [Hulp per probleem](../../../practice/diagnosis.md)
+
 ## Drie statusvragen in plaats van één statusketen
 
 <figure><img src="../../../.gitbook/assets/process-status-nl-20261028.png" alt="Classificeer de documentstatus correct: Verwerking, goedkeuring en export zijn verschillende toestanden."><figcaption><p>Verwerking, goedkeuring en export zijn verschillende toestanden. Het diagram is schematisch; de actieve instellingen van uw organisatie bepalen het daadwerkelijke gedrag.</p></figcaption></figure>
@@ -29,7 +49,6 @@ Open een rij om in het validatiescherm te werken. Het actiemenu biedt toegestane
 Selecteer meerdere documenten met de selectievakjes en open het menu in de tabelkop voor toegestane bulkacties, zoals toewijzen, samenvoegen, herstarten, export herstarten of verwijderen. Controleer de selectie en iedere bevestiging. Deze acties kunnen documenten wijzigen; een weergave opslaan wijzigt alleen de presentatie van de werklijst.
 
 De [dashboardhandleiding](README.md) beschrijft zoeken, documentacties en opgeslagen weergaven.
-
 
 ## Videohandleiding: Geblokkeerde facturen verder verwerken
 

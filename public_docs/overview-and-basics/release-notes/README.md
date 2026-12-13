@@ -1,5 +1,11 @@
 # Releaseopmerkingen
 
+| Release | Doelgroep | Taak |
+| --- | --- | --- |
+| [VESTA decemberrelease V2612 (Gepland)](vesta-release-16-december-2026.md) | Gebruikers · Beheerders | [Een factuur goedkeuren of afwijzen](../../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) · [Workflow](../../administration-and-setup/workflow/README.md) |
+| [VESTA novemberrelease V2611](vesta-hotfix-18-november-2026.md) | Beheerders | [Documenttypes](../../administration-and-setup/settings/global-settings/document-types/README.md) |
+| [NOVA novemberrelease N2611](nova-minor-release-4-november-2026.md) | Beheerders | [Instellingen](../../administration-and-setup/settings/README.md) |
+
 > **VESTA decemberrelease V2612** · [16 december 2026 · Gepland](vesta-release-16-december-2026.md)
 > Sinds 8 december 2026 beschikbaar in de sandbox. De uitrol naar productie staat gepland voor woensdag 16 december 2026.
 
@@ -68,6 +74,11 @@ Eerdere VESTA-hotfix-opmerkingen:
 * [21–25 juni 2026](incremental-updates-21-25-june-2026.md)
 
 De oorspronkelijke release-aankondigingen blijven hieronder ter referentie.
+
+## Archief · 2024–2026
+
+<details>
+<summary>Archief · R1.0 / 2026 / 2025 / 2024</summary>
 
 ## **Release R1.0 13/14 juni 2026**
 
@@ -455,7 +466,6 @@ De oorspronkelijke release-aankondigingen blijven hieronder ter referentie.
 *   **Walkthrough:**\
     Een begeleide walkthrough is nu beschikbaar om gebruikers te helpen verschillende delen van de applicatie gemakkelijker te navigeren en begrijpen. Dit is vooral nuttig voor het inwerken van nieuwe gebruikers of het verkennen van onbekende functies.
 
-
     <figure><img src="../../.gitbook/assets/image (430).png" alt=""><figcaption></figcaption></figure>
 * **Verbeteringen aan Beslisboom:**\
   Er zijn verbeteringen aangebracht aan de beslisboominterface, inclusief een intuïtievere functie voor het toevoegen van rijen — nu bovenaan de boom geplaatst — om onderhoud en bewerking te vereenvoudigen.
@@ -463,7 +473,6 @@ De oorspronkelijke release-aankondigingen blijven hieronder ter referentie.
   Nieuwe AI-aangedreven tools zoals DocOperator helpen bij het automatiseren van repetitieve taken, wat de efficiëntie verbetert en handmatige inspanning bij documentworkflows vermindert.
 *   **Elektronische Document Voorbeeld Optie:**\
     Een voorbeeldfunctie is toegevoegd voor elektronische documenten (eDocs), waardoor gebruikers wijzigingen direct binnen de instellingen kunnen testen en bekijken voordat ze worden geïmplementeerd.\\
-
 
     <figure><img src="../../.gitbook/assets/image (3) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 * **Nieuwe Taalondersteuning – Chinees:**\
@@ -486,7 +495,6 @@ De oorspronkelijke release-aankondigingen blijven hieronder ter referentie.
 *   **Watchdog Verbeteringen:**\
     Watchdog-configuratie is verplaatst naar de hoofdapplicatie-UI, wat het gemakkelijker maakt om te beheren. Extra functionaliteiten zijn ook geïntroduceerd voor betere monitoring en controle.\\
 
-
     <figure><img src="../../.gitbook/assets/image (4) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 * **Verbeteringen voor Regelafwijzing:**\
   Het afwijzen van een regelitem vereist nu dat gebruikers een reden opgeven, wat betere traceerbaarheid en verantwoordelijkheid in beoordelingsworkflows garandeert.
@@ -494,7 +502,6 @@ De oorspronkelijke release-aankondigingen blijven hieronder ter referentie.
   Een nieuwe instellingenweergave toont de AI-modellen die zijn toegewezen aan specifieke leveranciers, samen met een optie om ze te resetten. Dit verbetert transparantie en beheerbaarheid van leverancier-gebaseerde AI-configuraties.
 *   **Verbeteringen aan Document Log:**\
     De documentlogboeken bevatten nu meer gedetailleerde informatie om betere auditing en troubleshooting te ondersteunen.
-
 
     <figure><img src="../../.gitbook/assets/image (5) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 * **PNG en JPG Ondersteuning:**\
@@ -1138,3 +1145,5 @@ In de komende release zal een belangrijke verbetering aan de classificatie- en e
 #### Operationele Wijzigingen:
 
 ▪ Meerdere ontwikkelingsfasen samengevoegd in de sandbox en stage branches, wat een aanzienlijke integratie van nieuwe functies en fixes weerspiegelt.
+
+</details>

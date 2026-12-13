@@ -1,5 +1,7 @@
 # Videotheek
 
+[Validatiescherm](end-user-and-partner-section/end-user-section/validation-screen/README.md) · Gebruikers · 1:36 · [Hoofdstukken en ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/nl.html) · [Transcript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/nl.txt)
+
 **[Bekijk alle video’s in de speler →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/36815467f9d6d7ef/index.html)**
 
 Kies een onderwerp en klik op een titel om de video te openen. De speler toont alleen Nederlandstalige video’s.

@@ -1,5 +1,7 @@
 # Handmatige Import
 
+[Een factuur in 5 minuten controleren](../../../practice/invoice-check.md) · [Hulp per probleem](../../../practice/diagnosis.md) · [Documentstatus](../dashboard/document-status.md)
+
 Als je documenten handmatig wilt importeren in DocBits, volg dan deze eenvoudige stappen:
 
 {% embed url="https://youtu.be/5_11Q0JbeaU" %}
@@ -13,6 +15,10 @@ DocBits Tutorial importeren: documenten uploaden, slepen en neerzetten + handmat
 * Nadat de bestanden zijn geüpload, krijgen ze de initiële status "Running". Tijdens deze tijd wordt de upload verwerkt en is het niet mogelijk om het bestand te bewerken. De verwerkingstijd kan variëren afhankelijk van de grootte en complexiteit van het bestand.
 * Zodra het bestand is verwerkt, krijgt het de status "Ready For Validation". Je kunt nu het validatieproces starten.
 
-<figure><img src="../../../.gitbook/assets/s150-manual-import1-nl.png" alt="Venster voor handmatige documentimport."><figcaption><p>Venster voor handmatige documentimport.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-manual-import1-nl.png" alt="Venster voor handmatige documentimport."><figcaption><p>① Bestand kiezen</p></figcaption></figure>
+
+② [Snel zoeken](../dashboard/quick-search.md) · `status=ready_for_validation`
+
+<figure><img src="../../../.gitbook/assets/s150-quick_search_05_status-nl.png" alt="Een filter op de technische status ready_for_validation invoeren."><figcaption><p>② Een filter op de technische status ready_for_validation invoeren.</p></figcaption></figure>
 
 **Hoe upload ik één factuur?** · [Importeren en zoeken](../../../practice/50-cases.md#set-1)

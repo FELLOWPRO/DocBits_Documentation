@@ -1,5 +1,7 @@
 # Validatiescherm
 
+[Videotheek](../../../video-library.md) · Gebruikers · 1:36 · [Hoofdstukken en ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/nl.html) · [Transcript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/nl.txt)
+
 Vergelijk de OCR-tekst met het origineel en zoek de regel die het veld markeerde.
 
 [Uw eerste factuur in 15 minuten](../../../practice/first-invoice.md) · [Koptekstveldcontrole: waar de gegevens vandaan komen](header-field-check.md) · [Regeluitvoeringslogboeken](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)

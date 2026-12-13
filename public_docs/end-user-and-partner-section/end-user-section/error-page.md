@@ -1,5 +1,7 @@
 # Foutweergave
 
+[Een factuur in 5 minuten controleren](../../practice/invoice-check.md) · [Hulp per probleem](../../practice/diagnosis.md) · [Documentstatus](dashboard/document-status.md)
+
 Als de verwerking mislukt, kunt u in de foutweergave de betrokken fase, de melding en de beschikbare uitzondering onderzoeken.
 
 ## Details onderzoeken

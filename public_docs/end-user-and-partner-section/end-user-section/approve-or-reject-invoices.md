@@ -1,5 +1,7 @@
 # Een factuur goedkeuren of afwijzen
 
+[Een factuur in 5 minuten controleren](../../practice/invoice-check.md) · [Hulp per probleem](../../practice/diagnosis.md) · [Documentstatus](dashboard/document-status.md)
+
 ## Wat volgt op een goedkeuringsbesluit van een bedrijf
 
 <figure><img src="../../.gitbook/assets/process-approval-nl-20261028.png" alt="Factuur goedkeuren of afwijzen: Controle, beslissing en verdere overdracht onderscheiden."><figcaption><p>Controle, beslissing en verdere overdracht onderscheiden. Het diagram is schematisch; de actieve instellingen van uw organisatie bepalen het daadwerkelijke gedrag.</p></figcaption></figure>

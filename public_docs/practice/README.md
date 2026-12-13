@@ -1,5 +1,7 @@
 # Wat wilt u doen in DocBits?
 
+[Een factuur in 5 minuten controleren](invoice-check.md) · [20 zoekvoorbeelden](search-examples.md) · [Hulp per probleem](diagnosis.md) · [Inrichting en acceptatie](implementation.md)
+
 [Uw eerste factuur in 15 minuten](first-invoice.md) · [50 praktijkvoorbeelden per taak](50-cases.md) · [Voorbeelden](../advanced-functions-and-tools/docbits-mcp/examples.md)
 
 ## Wat gaat er mis?

@@ -13,14 +13,16 @@ Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il 
 ## Pianificare la propria sostituzione
 
 1. In **La mia delegazione**, seleziona il pulsante **Istituire una delegazione**. Il campo **Persona rappresentata** ha il valore fisso **Voi**.
-2. Nel campo **Periodo**, scegli un solo intervallo. Comprende giornate intere nel fuso orario indicato, incluso l’ultimo giorno. Per aggiungere un altro periodo, riapri la finestra di dialogo.
+2. Scegli giornate intere o specifica gli orari di inizio e fine nel fuso orario indicato. Per le giornate intere è incluso anche l’ultimo giorno. Le date seguono il formato del tuo account.
 3. In **Delegare**, cerca per nome e seleziona una persona disponibile.
-4. Controlla l’anteprima. Solo se il periodo comprende la giornata odierna, **Attualmente aperte: N** indica il numero di approvazioni attualmente in sospeso. Se il numero è zero, non viene visualizzato. Per i periodi futuri non sono previste stime.
-5. Seleziona **Salva il vice**. La delega termina automaticamente alla fine dell’ultimo giorno.
+4. Verifica nell’anteprima quante approvazioni in sospeso può gestire la persona scelta. DocBits controlla di nuovo i permessi al momento dell’approvazione.
+5. Salva la delega. Termina automaticamente al momento scelto.
 
 ![Nuova delega con e-mail attivata](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
-Solo una persona al giorno può sostituirti. Se i periodi si sovrappongono e la regola esistente è disponibile, DocBits mostra il nome di chi ti sostituisce e il relativo periodo. Seleziona **Aprire la delega esistente** o modifica le date.
+Una delega può iniziare appena termina la precedente. In caso di sovrapposizione, apri la delega esistente o modifica gli orari.
+
+Puoi indicare una persona di riserva. Subentra solo quando attivi la sostituzione. Questa operazione elimina la nota di consegna precedente.
 
 ### Avvisi e commenti
 
@@ -37,7 +39,7 @@ Apri la voce nel calendario. Seleziona **vice responsabile editoriale** per modi
 ## Approvare per conto di altre persone
 
 {% hint style="info" %}
-Passa il puntatore sull’icona arancione della delega nella dashboard per vedere chi sostituisci. Fai clic per mostrare solo le approvazioni in sospeso che puoi gestire per queste persone. Fai di nuovo clic per rimuovere il filtro. Se tutte le deleghe iniziano in futuro, l’icona è grigia. Un clic filtra l’elenco nella dashboard. L’elenco resta vuoto fino all’inizio della prima delega. Per gestire le deleghe, usa il menu laterale.
+Passa il puntatore sull’icona arancione della delega nella dashboard per vedere chi sostituisci. Fai clic per mostrare solo le approvazioni in sospeso che puoi gestire per queste persone. Fai di nuovo clic per rimuovere il filtro. Se tutte le deleghe iniziano in futuro, l’icona è grigia. Un clic filtra l’elenco nella dashboard. L’elenco resta vuoto fino all’inizio della prima delega. Per gestire le deleghe, usa il menu laterale. Il numero sull’icona indica quante approvazioni puoi gestire. Se sostituisci più persone, seleziona l’icona e scegli una persona o tutte.
 {% endhint %}
 
 ![Dashboard filtrata per due persone](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,9 +88,9 @@ Se disattivi la funzione, le voci di menu e le pagine scompaiono. Le regole salv
 
 Come amministratore dell’organizzazione, apri **Delegazioni > La mia squadra > Organigramma > Schede**. L’assegnazione consente al responsabile di gestire le deleghe del proprio team. Non concede accesso ai documenti né diritti di approvazione.
 
-Se la tua organizzazione ha attivato l’assistente per le impostazioni, come amministratore puoi aprirlo nella vista delle tue deleghe, nella vista del team e nell’organigramma. Chiedi come assegnare un responsabile, usare i suggerimenti dei gruppi o importare un file CSV. Apporta tu le modifiche nell’organigramma.
+Se la tua organizzazione ha attivato l’assistente per le impostazioni, come amministratore puoi aprirlo nella vista delle tue deleghe, nella vista del team e nell’organigramma. Chiedi come assegnare un responsabile, usare i suggerimenti dei gruppi o importare un file CSV. Apporta tu le modifiche nell’organigramma. Per condividere dati del team con l’assistente, seleziona i dati riepilogativi o la struttura senza nomi.
 
-* **Posizionare una scheda.** Trascina una persona da **Senza manager** in uno spazio libero dell’organigramma. Sposta la scheda nella posizione desiderata. Il browser memorizza la posizione per il tuo account e la tua organizzazione. Per salvare il rapporto gerarchico del team, rilascia la scheda su quella del responsabile.
+* **Posizionare una scheda.** Trascina una persona da **Senza manager** in uno spazio libero dell’organigramma. Sposta la scheda nella posizione desiderata. DocBits memorizza la posizione per il tuo account in questa organizzazione. Per salvare il rapporto gerarchico del team, rilascia la scheda su quella del responsabile.
 * **Creare un collegamento.** Traccia una linea dal punto di connessione inferiore della scheda del responsabile a quello superiore della scheda del membro del team. Puoi anche partire dall’alto della scheda del membro del team e trascinare la linea fino al responsabile.
 * **Rimuovere un collegamento.** Fai clic sulla linea e poi su **×**. Per ripristinare il collegamento, seleziona **Disfare**.
 * **Assegnare le persone.** Trascina una persona da **Senza manager** sulla scheda del responsabile. Per assegnare più persone, seleziona i nomi, scegli **Assegna selezione** e cerca il responsabile.

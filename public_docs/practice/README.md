@@ -1,5 +1,7 @@
 # Was möchten Sie in DocBits tun?
 
+[Rechnung prüfen in 5 Minuten](invoice-check.md) · [20 Suchbeispiele](search-examples.md) · [Fehlerhilfe nach Symptom](diagnosis.md) · [Einrichtung und Abnahme](implementation.md)
+
 [Die erste Rechnung in 15 Minuten](first-invoice.md) · [50 Praxisfälle nach Aufgabe](50-cases.md) · [Beispiele](../advanced-functions-and-tools/docbits-mcp/examples.md)
 
 ## Was funktioniert gerade nicht?

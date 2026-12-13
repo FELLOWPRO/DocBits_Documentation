@@ -1,5 +1,7 @@
 # Rechnung genehmigen oder ablehnen
 
+[Rechnung prüfen in 5 Minuten](../../practice/invoice-check.md) · [Fehlerhilfe nach Symptom](../../practice/diagnosis.md) · [Dokumentstatus](dashboard/document-status.md)
+
 ## Wie die fachliche Entscheidung weiterwirkt
 
 <figure><img src="../../.gitbook/assets/process-approval-de-20261028.png" alt="Rechnung genehmigen oder ablehnen: Prüfung, Entscheidung und nachgelagerte Übergabe unterscheiden."><figcaption><p>Prüfung, Entscheidung und nachgelagerte Übergabe unterscheiden. Die Grafik ist schematisch; maßgeblich sind die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>

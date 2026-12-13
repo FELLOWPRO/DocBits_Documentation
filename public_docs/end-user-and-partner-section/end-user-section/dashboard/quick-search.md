@@ -1,5 +1,7 @@
 # Schnellsuche
 
+Suchen Sie Seiten mit Strg/Cmd + K und Belege im Dashboard. Kombinieren Sie dort Bedingungen mit AND oder OR. Extrahierte Felder erfordern die Volltextsuche. [20 Suchbeispiele](../../../practice/search-examples.md) · [Globale Schnellsuche](../global-quick-search.md)
+
 Die **Schnellsuche** ist der schnellste Weg, um Dokumente im Dashboard zu finden. Sie
 geben ein, wonach Sie suchen — einen Namen, einen Status, einen Betrag, ein Datum — und die
 Dokumentliste wird sofort gefiltert.

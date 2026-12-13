@@ -1,5 +1,7 @@
 # Globale Schnellsuche
 
+Suchen Sie Seiten mit Strg/Cmd + K und Belege im Dashboard. Kombinieren Sie dort Bedingungen mit AND oder OR. Extrahierte Felder erfordern die Volltextsuche. [20 Suchbeispiele](../../practice/search-examples.md) · [Schnellsuche](dashboard/quick-search.md)
+
 Die Globale Schnellsuche ist ein über die Tastatur aufrufbarer Starter, der Seiten, Einstellungen, Dashboards und Funktionen innerhalb von Seiten von überall in DocBits findet. Sie ersetzt das Durchklicken der Seitenleiste, wenn Sie bereits wissen, wohin Sie möchten.
 
 ## Aufrufen

@@ -1,5 +1,11 @@
 # Versionshinweise
 
+| Release | Zielgruppe | Aufgabe |
+| --- | --- | --- |
+| [VESTA Dezember-Release V2612 (Geplant)](vesta-release-16-december-2026.md) | Anwender · Administration | [Rechnung genehmigen oder ablehnen](../../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) · [Workflow](../../administration-and-setup/workflow/README.md) |
+| [VESTA November-Release V2611](vesta-hotfix-18-november-2026.md) | Administration | [Dokumenttypen](../../administration-and-setup/settings/global-settings/document-types/README.md) |
+| [NOVA November-Release N2611](nova-minor-release-4-november-2026.md) | Administration | [Einstellungen](../../administration-and-setup/settings/README.md) |
+
 > **VESTA Dezember-Release V2612** · [16. Dezember 2026 · Geplant](vesta-release-16-december-2026.md)
 > Seit dem 8. Dezember 2026 in der Sandbox. Der Produktionswechsel ist für Mittwoch, den 16. Dezember 2026, geplant.
 
@@ -68,6 +74,11 @@ Frühere VESTA-Hotfix-Hinweise:
 * [21.–25. Juni 2026](incremental-updates-21-25-june-2026.md)
 
 Die ursprünglichen Release-Ankündigungen bleiben unten als Referenz erhalten.
+
+## Archiv · 2024–2026
+
+<details>
+<summary>Archiv · R1.0 / 2026 / 2025 / 2024</summary>
 
 ## **Release R1.0 13./14. Juni 2026**
 
@@ -1091,3 +1102,5 @@ Im kommenden Release wird eine wesentliche Erweiterung der Klassifizierungs- und
 #### Betriebliche Änderungen:
 
 ▪ Mehrere Entwicklungsstufen wurden in die Sandbox- und Stage-Branches gemergt, was eine umfassende Integration neuer Funktionen und Fehlerbehebungen widerspiegelt.
+
+</details>

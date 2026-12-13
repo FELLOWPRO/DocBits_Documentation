@@ -1,5 +1,14 @@
 # DocBits
 
+**[Rechnung prüfen in 5 Minuten](practice/invoice-check.md)** · **[Fehlerhilfe nach Symptom](practice/diagnosis.md)**
+
+| Zielgruppe | Aufgabe |
+| --- | --- |
+| [Anwender](end-user-and-partner-section/end-user-section/README.md) | [Erste Schritte und Anmeldung](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 Suchbeispiele](practice/search-examples.md) · [Rechnung genehmigen oder ablehnen](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [Administration](administration-and-setup/settings/README.md) | [Einrichtung und Abnahme](practice/implementation.md) · [Gruppen, Benutzer und Berechtigungen](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [Partner](end-user-and-partner-section/partner-section/README.md) | [Rechnungsautomatisierung mit DocBits testen](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [Checkliste für LN- und CSD-Integrationen](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [Entwicklung](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [Daten mit der DocBits API importieren und exportieren](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [Die erste Rechnung in 15 Minuten](practice/first-invoice.md) · [50 Praxisfälle nach Aufgabe](practice/50-cases.md) · [Beispiele](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[Was möchten Sie in DocBits tun?](practice/README.md)**
@@ -40,7 +49,6 @@ Nachfolgend finden Sie eine Zusammenfassung der besonderen Funktionen und Vortei
    * Kann unstrukturierte Daten sowohl auf Kopf- als auch auf Positionsebene extrahieren.
 2. **Schwarmintelligenz**
    * Beiträge vieler Nutzer fließen in das Training der Klassifizierungs- und Extraktionsmodelle ein.
-   * Erreicht eine Genauigkeit von über 96 % bei der Datenextraktion und Klassifizierung.
 3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
    * Automatisiert den Abgleich von Bestellungen mit eingehenden Rechnungen.
    * Stellt korrekte Finanztransaktionen sicher und behebt Abweichungen zeitnah.
@@ -56,17 +64,15 @@ Nachfolgend finden Sie eine Zusammenfassung der besonderen Funktionen und Vortei
    * Lässt sich nahtlos in Infor IDM (Intelligent Document Management) und Infor ERP (Enterprise Resource Planning) integrieren, einschließlich [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) und [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
    * Unterstützt den Datenimport per [E-Mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) oder [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) sowie den Export in die jeweiligen ERP-Module.
 7. **Benutzerfreundliche Oberfläche**
-   * Bietet eine moderne und einfache Benutzeroberfläche, die für Einrichtung und Wartung keine IT-Ressourcen erfordert.
-   * Enthält ein interaktives Dashboard mit unbegrenzt vielen Dokumenttypen und benutzerdefinierten extrahierten Spalten.
+   * [Schnellsuche](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Validierungsbildschirm](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Sichere Cloud-Lösung**
-   * Wird in einer sicheren Cloud in Deutschland gehostet und gewährleistet so Datenschutz und Datensicherheit.
+   * [Speicherorte nach Region](security/data-storage-and-retention.md)
    * Erleichtert die Migration von Altlösungen.
 
 **Vorteile**
 
 * **Effizienz**: Automatisiert wiederkehrende Aufgaben und reduziert manuelle Eingaben und Fehler.
 * **Genauigkeit**: Hohe Genauigkeit bei der Datenextraktion und Dokumentklassifizierung.
-* **Skalierbarkeit**: Kann unbegrenzt viele Dokumenttypen und Dokumentmengen verarbeiten.
 * **Compliance**: Führt einen Prüfpfad für Compliance und Prüfungen.
 * **Kosteneinsparungen**: Reduziert den Bedarf an physischer Ablage und manueller Verarbeitung.
 

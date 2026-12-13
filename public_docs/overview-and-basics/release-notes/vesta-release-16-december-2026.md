@@ -8,6 +8,14 @@ This preview reflects the sandbox as of 11 December. Availability depends on the
 
 V2612 introduces two OCR versions in DocBits, **Nexus** and **Nexus Classic**.
 
+### Approval delegation
+
+**Preview · V2612 availability pending**
+
+You can choose a deputy to approve documents on your behalf during a set period, including the last day of your absence. If someone is unexpectedly unavailable, a team lead can arrange immediate cover. Documents stay assigned to the original approver. The approval history records who acted on whose behalf.
+
+[Set up approval delegation and manage team cover](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Company Brain
 
 Ask questions across your organisation’s documents and open the source passages to check the answers. For example, compare a product specification with supplier certificates to find out which certificate expires next and which one has no expiry date.
@@ -27,12 +35,6 @@ Your organisation needs an **AI Workforce** subscription. An administrator grant
 QA confirmed one export to **Infor M3** in the sandbox. Processing pasted orders can still stall. The fix awaits sandbox verification, and other ERP destinations remain unconfirmed.
 
 [Order Intake](../../end-user-and-partner-section/end-user-section/order-intake.md) · [How to activate](../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate) · [Check a new order](../../end-user-and-partner-section/end-user-section/order-intake.md#check-a-new-order) · [Set up the ERP export (administrators)](../../end-user-and-partner-section/end-user-section/order-intake.md#set-up-the-erp-export-administrators)
-
-### Approval delegation
-
-**Preview · V2612 availability pending**
-
-Choose who can handle your personal approvals during leave. For an unexpected absence, a team lead can set up immediate cover. [Approval delegation](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
 
 ### From a Touchless Intelligence report to the documents
 

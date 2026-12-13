@@ -826,6 +826,23 @@ def _ingest_newly_published_pages(
         )
 
 
+def run_guides(lang: str, *, dry_run: bool) -> None:
+    """Refresh a fixed set of public pages. Never reconcile a partial tree."""
+    published = published_paths_from_summary()
+    live = _live_urls(lang)
+    files = ("practice/README.md", "practice/first-invoice.md", "practice/50-cases.md",
+             AI_TABLE_SOURCE + "/README.md")
+    paths = [os.path.join(README_ROOT, path) for path in files]
+    for path in paths:
+        rel = published_rel_path(path)
+        if path not in published or not rel or not live or full_url(rel, lang) not in live:
+            raise SystemExit(f"Cannot confirm publication of {path} in {lang}")
+    ref = "HEAD" if lang == "main" else "origin/" + lang
+    commit_sha = _run_git(["rev-parse", ref]).strip()
+    for path in paths:
+        ingest_md_file(path, lang, commit_sha, dry_run=dry_run, published=published)
+
+
 def run_full(lang: str, *, reconcile_only: bool, dry_run: bool) -> None:
     commit_sha = _run_git(["rev-parse", "HEAD"]).strip()
     published_set = published_paths_from_summary()
@@ -919,7 +936,7 @@ def verify_lang(lang: str, *, dry_run: bool) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["diff", "full", "purge", "verify", "preflight"])
+    parser.add_argument("mode", choices=["diff", "guides", "full", "purge", "verify", "preflight"])
     parser.add_argument("--lang", required=True)
     parser.add_argument("--before")
     parser.add_argument("--after")
@@ -962,6 +979,9 @@ def main() -> None:
     if args.mode == "preflight":
         return
 
+    if args.mode == "guides":
+        run_guides(args.lang, dry_run=args.dry_run)
+        return
     if args.mode == "purge":
         purge_lang(args.lang, dry_run=args.dry_run)
         return

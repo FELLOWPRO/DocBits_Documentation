@@ -36,6 +36,27 @@ class RuntimeContracts(unittest.TestCase):
             self.assertEqual(endpoint.call_args_list[-1].args[1]['urls'], ['https://docs.docbits.com/a'])
             self.assertNotIn('::warning::', self.output.getvalue())
 
+    def test_guides_refresh_requires_published_urls_and_never_reconciles(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder = Path(root) / "readme"
+            files = ["practice/README.md", "practice/first-invoice.md", "practice/50-cases.md",
+                     sync.AI_TABLE_SOURCE + "/README.md", "other.md"]
+            for name in files:
+                (folder / name).parent.mkdir(parents=True, exist_ok=True)
+                (folder / name).write_text("# Test")
+            (folder / "SUMMARY.md").write_text("".join(f"* [Page]({name})\n" for name in files))
+            base = sync.BASE_DOCS_URL + "/portuguese/"
+            live = {base + "overview-and-basics/practice" + part for part in ("", "/first-invoice", "/50-cases")}
+            with patch.object(sync, "REPO_ROOT", root), patch.object(sync, "_live_urls", return_value=live), patch.object(sync, "_run_git", return_value="sha") as git, patch.object(sync, "_call_endpoint") as endpoint:
+                with self.assertRaises(SystemExit):
+                    sync.run_guides("pt", dry_run=False)
+                endpoint.assert_not_called()
+                live.add(base + sync.AI_TABLE_PUBLIC)
+                sync.run_guides("pt", dry_run=False)
+                git.assert_called_once_with(["rev-parse", "origin/pt"])
+                self.assertEqual([c.args[0] for c in endpoint.call_args_list], ["/docs/ingest"] * 4)
+                self.assertEqual({c.args[1]["url"] for c in endpoint.call_args_list}, live)
+
     def test_verify_uses_published_guide_with_duplicate_course_slug(self):
         for lang, slug in sync.LANG_URL_SLUG.items():
             root = sync.BASE_DOCS_URL + ('/' + slug if slug else '')

@@ -8,7 +8,7 @@ name: Docs Search Sync
 #   ingests the new URL before deleting the old one; a SUMMARY.md change
 #   also ingests any page newly reachable from it (even if that page's
 #   own file wasn't touched in this push).
-# - nightly schedule AND workflow_dispatch: the SAME full ingest +
+# - nightly schedule AND default workflow_dispatch: the SAME full ingest +
 #   reconcile per lang (hash-skip keeps re-ingesting unchanged pages
 #   cheap — no re-embedding). This is the safety net for whatever a
 #   diff-based push step could miss: a squash-merge whose `before` SHA
@@ -39,7 +39,12 @@ on:
       - "public_docs/**"
   schedule:
     - cron: "17 3 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      guides_only:
+        description: Refresh only the published practice and AI Table guides without reconciliation
+        type: boolean
+        default: false
 
 env:
   PYTHONUNBUFFERED: "1"
@@ -143,7 +148,17 @@ jobs:
           mkdir -p _lang
           git archive "origin/$SYNC_LANG" public_docs | tar -x -C _lang
 
+      - name: Refresh practice and AI Table guides
+        if: inputs.guides_only == true
+        env:
+          DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
+          DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
+          SYNC_LANG: ${{ matrix.lang }}
+          DOCS_ROOT: ${{ matrix.root }}
+        run: python3 .github/scripts/docs_search_sync.py guides --lang "$SYNC_LANG"
+
       - name: Full ingest + reconcile
+        if: inputs.guides_only != true
         env:
           DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
           DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}

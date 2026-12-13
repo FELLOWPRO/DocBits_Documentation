@@ -56,7 +56,7 @@ Selecteer een reden voor handmatige verwerking, een periode en een documenttype.
 
 ## Partners en advies
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/nl.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v3/nl.mp4" %}
 
 **Hoeveel tijd houd je over voor klanten?** Vraag Company Brain naar de juiste passage in de geüploade klanthandleiding. De DocBits-chat helpt instellingen controleren. Gebruik MCP om doelvelden te vergelijken en open punten voor de overdracht te verzamelen. De klant controleert de ontvangst in het ERP en keurt wijzigingen goed.
 

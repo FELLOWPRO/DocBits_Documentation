@@ -1,5 +1,14 @@
 # DocBits
 
+**[Check an invoice in 5 minutes](practice/invoice-check.md)** · **[Troubleshoot by symptom](practice/diagnosis.md)**
+
+| Audience | Task |
+| --- | --- |
+| [Users](end-user-and-partner-section/end-user-section/README.md) | [Getting Access and Signing In](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 search examples](practice/search-examples.md) · [Approve or reject an invoice](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [Administrators](administration-and-setup/settings/README.md) | [Setup and acceptance](practice/implementation.md) · [Groups, Users and Permissions](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [Partners](end-user-and-partner-section/partner-section/README.md) | [Invoice Automation Testing with DocBits](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [LN and CSD Integration Checklist](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [Developers](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [Import and export data with the DocBits API](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [Your first invoice in 15 minutes](practice/first-invoice.md) · [50 practical cases by task](practice/50-cases.md) · [Examples](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[What do you want to do in DocBits?](practice/README.md)**
@@ -40,7 +49,6 @@ Below is a summary of its unique features and benefits:
    * Capable of extracting unstructured data at both header and line levels.
 2. **Swarm Intelligence**
    * Input from a wide range of users helps train the classification and extraction models.
-   * Provides over 96% accuracy in data extraction and classification.
 3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching.md)
    * Automates the reconciliation of purchase orders with incoming invoices.
    * Ensures accurate financial transactions and promptly addresses discrepancies.
@@ -56,17 +64,15 @@ Below is a summary of its unique features and benefits:
    * Integrates seamlessly with Infor IDM (Intelligent Document Management) and Infor ERP (Enterprise Resource Planning) systems, including [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) and [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
    * Supports data import through [email](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) or [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) connection and export to relevant ERP modules.
 7. **User-Friendly Interface**
-   * Offers a modern and simple UI that requires no IT resources for setup and maintenance.
-   * Features an interactive dashboard with unlimited document types and custom extracted columns.
+   * [Quick Search](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Validation Screen](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Secure Cloud-Based Solution**
-   * Hosted on a secure cloud in Germany, ensuring data privacy and security.
+   * [Storage by region](security/data-storage-and-retention.md)
    * Facilitates easy migration from legacy solutions.
 
 **Benefits**
 
 * **Efficiency**: Automates repetitive tasks, reducing manual entry and errors.
 * **Accuracy**: High accuracy in data extraction and document classification.
-* **Scalability**: Can handle unlimited document types and volumes.
 * **Compliance**: Maintains an audit trail for compliance and review.
 * **Cost Savings**: Reduces the need for physical storage and manual processing.
 

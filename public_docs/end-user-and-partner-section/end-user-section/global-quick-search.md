@@ -1,5 +1,7 @@
 # Global Quick Search
 
+Use Ctrl/Cmd + K for pages and the dashboard for documents. Combine filters with AND or OR. Extracted fields require full-text search. [20 search examples](../../practice/search-examples.md) · [Quick Search](dashboard/quick-search.md)
+
 Global Quick Search is a keyboard-driven launcher that finds pages, settings, dashboards, and in-page features from anywhere in DocBits. It replaces clicking through the sidebar when you already know what you want.
 
 ## How to access

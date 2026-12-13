@@ -1,5 +1,7 @@
 # Video library
 
+[Validation Screen](end-user-and-partner-section/end-user-section/validation-screen/README.md) · Users · 1:39 · [Chapters and subtitles](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/en.html) · [Transcript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/en.txt)
+
 **[Browse all videos in the player →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html)**
 
 Choose a topic and select a title to open the video. The player only shows videos in English.

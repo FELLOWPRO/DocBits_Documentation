@@ -1,5 +1,7 @@
 # Quick Search
 
+Use Ctrl/Cmd + K for pages and the dashboard for documents. Combine filters with AND or OR. Extracted fields require full-text search. [20 search examples](../../../practice/search-examples.md) · [Global Quick Search](../global-quick-search.md)
+
 **Quick Search** is the fastest way to find documents on the Dashboard. You type what you're looking for — a name, a status, an amount, a date — and the document list filters instantly.
 
 This guide is organised the way the search is built up:

@@ -1,5 +1,7 @@
 # Validation Screen
 
+[Video library](../../../video-library.md) · Users · 1:39 · [Chapters and subtitles](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/en.html) · [Transcript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/en.txt)
+
 Compare the OCR text with the original, then find the rule that flagged the field.
 
 [Your first invoice in 15 minutes](../../../practice/first-invoice.md) · [Header Field Check: Where the Data Comes From](header-field-check.md) · [Rule Execution Logs](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)

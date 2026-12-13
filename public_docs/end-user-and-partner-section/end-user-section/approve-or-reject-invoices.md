@@ -1,5 +1,7 @@
 # Approve or reject an invoice
 
+[Check an invoice in 5 minutes](../../practice/invoice-check.md) · [Troubleshoot by symptom](../../practice/diagnosis.md) · [Document Status](dashboard/document-status.md)
+
 ## What follows a business approval decision
 
 <figure><img src="../../.gitbook/assets/process-approval-en-20261028.png" alt="Approve or reject invoice: Distinguish between examination, decision and subsequent handover."><figcaption><p>Distinguish between examination, decision and subsequent handover. The diagram is schematic; the active settings of your organization determine the actual behavior.</p></figcaption></figure>

@@ -1,5 +1,25 @@
 # Document Status
 
+These are typical responsibilities. Labels and visible technical states depend on your modules and workflow.
+
+| Status | Check | Owner | Next step |
+| --- | --- | --- | --- |
+| `new` · `classified` · `running` · `validating` · `restarted` · `restart_in_progress` | Processing | Administrators | [Document Flow](document-flow.md) |
+| `ready_for_review` · `in_review` · `ready_for_validation` | Ready for validation | Accounting | [Validation Screen](../validation-screen/README.md) |
+| `workflow` · `pending_workflow_execution` · `pending_data_fetch` | Processing | Administrators | [Workflow](../../../administration-and-setup/workflow/README.md) |
+| `on_hold` · `pending_confirmation` | Waiting for input | Users | [Document Flow](document-flow.md) |
+| `Pending Input` | Waiting for input | Users | [Pending Input](../pending-input.md) |
+| `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Approval | Users | [Approval History](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `rejected` | Error | Accounting | [Approval History](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Export | Administrators | [Export](../../../administration-and-setup/settings/document-processing/export/README.md) |
+| `exporting` · `ai_exporting` · `restart_export` | Export | Administrators | [Document Flow](document-flow.md) |
+| `pending_vertex_verification` · `vertex_invoice_verification` | Tax | Accounting | [Document Flow](document-flow.md) |
+| `vertex_tax_rejected` | Error | Accounting | [Document Flow](document-flow.md) |
+| `error` · `export_error` | Error | Administrators | [Error](../error-page.md) |
+| `finished` · `exported` · `archived` | Finished | Accounting | [LN and CSD Integration Checklist](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+
+Compare destination, time and external ID before sending again. [Troubleshoot by symptom](../../../practice/diagnosis.md)
+
 ## Three status questions instead of a single status chain
 
 <figure><img src="../../../.gitbook/assets/process-status-en-20261028.png" alt="Classify document status correctly: Processing, approval and export are different states."><figcaption><p>Processing, approval and export are different states. The diagram is schematic; the active settings of your organization determine the actual behavior.</p></figcaption></figure>
@@ -29,7 +49,6 @@ Open a document row to work in the validation screen. Use the row's **Actions** 
 Select the checkboxes for several documents and open the menu in the table header for permitted bulk actions, such as assignment, merging, restart, restart export or deletion. Check the selection and confirmation carefully. These actions can change documents; saving a view only changes how the worklist is displayed.
 
 For searching, document actions and saved views, return to the [dashboard guide](README.md).
-
 
 ## Video tutorial: Resolve blocked invoices
 

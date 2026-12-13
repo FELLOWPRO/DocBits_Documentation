@@ -1,5 +1,9 @@
 # Settings
 
+[Setup and acceptance](../../practice/implementation.md) · [Invoice Automation Testing with DocBits](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 Check pending imports and exports daily. Group errors by source and rule weekly. Review group permissions and delegations monthly. Record the organisation, original value and expected effect for each change.
 
 [What do you want to do in DocBits?](../../practice/README.md) · [Settings Assistant](settings-assistant/README.md) · [50 practical cases by task](../../practice/50-cases.md)

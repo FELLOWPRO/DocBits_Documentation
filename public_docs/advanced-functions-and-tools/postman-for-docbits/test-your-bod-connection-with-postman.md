@@ -10,22 +10,22 @@ Questa pagina spiega come verificare l'elaborazione riuscita del tuo BOD (Busine
 
 1.  Vai a **Settings → Sistema e Amministrazione → Integrazione e SSO**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_integration.png)
+    Apri le impostazioni di integrazione · [Integrazione e SSO](../../administration-and-setup/settings/global-settings/integration/README.md)
 2.  Puoi copiare manualmente la tua **Chiave API** oppure cliccare sul pulsante di copia per copiarla negli appunti.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_1.png)
+    Copia solo la chiave del sistema previsto. Non includerla negli esempi o nelle schermate. · [Gestione delle chiavi API](../../administration-and-setup/settings/global-settings/integration/api-key-management.md)
 
 ### **Scaricare il File di mappatura BOD**
 
 1.  Vai a **Settings → Elaborazione dei documenti → Esportazione**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../administration-and-setup/settings/document-processing/export.md)
 2.  Nella colonna **Azioni** della voce di esportazione pertinente, clicca sul menu a tre punti e seleziona **Edit**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_2.png)
+    Controlla che la voce corrisponda al tipo di documento e al sistema di destinazione.
 3.  Trova il **File di mappatura BOD** e clicca sul pulsante **Scaricare** per salvarlo.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_3.png)
+    Confronta il file scaricato con la guida · [Creazione di un file di mappatura BOD](../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
 
 ## Testa l'Endpoint in Postman
 

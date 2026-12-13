@@ -102,7 +102,7 @@
 1. Aprire **DocBits**.
 2.  Navigare in **Impostazioni > Elaborazione documenti > Esporta**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export.md)
 3. Creare una nuova esportazione:
    * **Seleziona**: **Infor IDM + ION BOD**.
    * **Titolo**: Scegliere un titolo significativo.
@@ -118,7 +118,7 @@
 1. Aprire **DocBits**.
 2.  Navigare in **Impostazioni > Elaborazione documenti > Esporta**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export.md)
 3. Creare una nuova esportazione:
    * **Seleziona**: **Infor IDM + M3 (API)**.
    * **Titolo**: Scegliere un titolo significativo.
@@ -134,7 +134,7 @@
 1. Aprire **DocBits**.
 2.  Navigare in **Impostazioni > Elaborazione documenti > Esporta**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export.md)
 3. Creare una nuova esportazione:
    * **Seleziona**: **Infor IDM + M3 (API)**.
    * **Titolo**: Scegliere un titolo significativo.

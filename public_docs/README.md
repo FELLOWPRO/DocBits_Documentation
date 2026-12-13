@@ -1,5 +1,14 @@
 # DocBits
 
+**[Een factuur in 5 minuten controleren](practice/invoice-check.md)** · **[Hulp per probleem](practice/diagnosis.md)**
+
+| Doelgroep | Taak |
+| --- | --- |
+| [Gebruikers](end-user-and-partner-section/end-user-section/README.md) | [Toegang verkrijgen en inloggen](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 zoekvoorbeelden](practice/search-examples.md) · [Een factuur goedkeuren of afwijzen](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [Beheerders](administration-and-setup/settings/README.md) | [Inrichting en acceptatie](practice/implementation.md) · [Groepen, gebruikers en machtigingen](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [Partners](end-user-and-partner-section/partner-section/README.md) | [Factuurautomatiseringstest met DocBits](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [Checklist voor LN- en CSD-integraties](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [Ontwikkelaars](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [Gegevens importeren en exporteren met de DocBits API](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [Uw eerste factuur in 15 minuten](practice/first-invoice.md) · [50 praktijkvoorbeelden per taak](practice/50-cases.md) · [Voorbeelden](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[Wat wilt u doen in DocBits?](practice/README.md)**
@@ -41,7 +50,6 @@ Hieronder vindt u een overzicht van de unieke kenmerken en voordelen:
 2. **Zwermintelligentie**
    * Benut de kracht van AI-zwermintelligentie om gemeenschappelijke voordelen te bieden aan klanten.
    * Verbetert de training van classificatie- en extractiemodellen met input van een breed scala aan gebruikers.
-   * Levert meer dan 96% nauwkeurigheid bij gegevensextractie en classificatie.
 3. [**PO-matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
    * Automatiseert de afstemming van inkooporders met binnenkomende facturen.
    * Zorgt voor nauwkeurige financiële transacties en lost afwijkingen snel op.
@@ -57,17 +65,15 @@ Hieronder vindt u een overzicht van de unieke kenmerken en voordelen:
    * Integreert naadloos met Infor IDM (Intelligent Document Management) en Infor ERP-systemen (Enterprise Resource Planning), waaronder [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) en [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
    * Ondersteunt gegevensimport via [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) of [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) en export naar relevante ERP-modules.
 7. **Gebruiksvriendelijke interface**
-   * Biedt een moderne en eenvoudige gebruikersinterface die geen IT-bronnen vereist voor installatie en onderhoud.
-   * Beschikt over een interactief dashboard met onbeperkte documenttypen en aangepaste geëxtraheerde kolommen.
+   * [Snel zoeken](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Validatiescherm](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Veilige cloudgebaseerde oplossing**
-   * Gehost in een veilige cloud in Duitsland, wat zorgt voor gegevensprivacy en -beveiliging.
+   * [Opslag per regio](security/data-storage-and-retention.md)
    * Vergemakkelijkt de eenvoudige migratie van verouderde oplossingen.
 
 **Voordelen**
 
 * **Efficiëntie**: Automatiseert repetitieve taken, waardoor handmatige invoer en fouten worden verminderd.
 * **Nauwkeurigheid**: Hoge nauwkeurigheid bij gegevensextractie en documentclassificatie.
-* **Schaalbaarheid**: Kan onbeperkte documenttypen en -volumes verwerken.
 * **Naleving**: Handhaaft een controletraject voor naleving en beoordeling.
 * **Kostenbesparing**: Vermindert de noodzaak van fysieke opslag en handmatige verwerking.
 

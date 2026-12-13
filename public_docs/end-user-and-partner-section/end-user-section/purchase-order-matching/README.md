@@ -1,5 +1,7 @@
 # Inkooporder Matching Scherm
 
+[Een factuur in 5 minuten controleren](../../../practice/invoice-check.md) · [Hulp per probleem](../../../practice/diagnosis.md) · [Documentstatus](../dashboard/document-status.md)
+
 **Afwijkende inkooporder** · Controleer nummer, leverancier en eenheid. Van 118 EUR blijft na koppeling van 50 EUR nog 68 EUR open. [Senior consultant · afwijking bij een inkooporder](../../../practice/50-cases.md#chat-4)
 
 Gebruik **PO Matching** om de inkooporderregels die voor een document zijn geladen te vergelijken met de geëxtraheerde factuurregels. De inkoopordergegevens kunnen afkomstig zijn uit een ERP-integratie of een andere geconfigureerde import. Het scherm toont het document naast de twee tabellen, zodat u nummers, hoeveelheden, prijzen en verschillen kunt controleren voordat u opslaat of exporteert.

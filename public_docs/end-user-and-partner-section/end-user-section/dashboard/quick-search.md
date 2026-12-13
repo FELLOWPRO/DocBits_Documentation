@@ -1,5 +1,7 @@
 # Snel zoeken
 
+Gebruik Ctrl/Cmd + K voor pagina’s en het dashboard voor documenten. Combineer filters met AND of OR. Voor geëxtraheerde velden is zoeken in volledige tekst vereist. [20 zoekvoorbeelden](../../../practice/search-examples.md) · [Globale Snelzoek](../global-quick-search.md)
+
 **Snel zoeken** (Quick Search) is de snelste manier om documenten op het dashboard te vinden. U typt wat u zoekt — een naam, een status, een bedrag, een datum — en de
 documentlijst filtert direct.
 

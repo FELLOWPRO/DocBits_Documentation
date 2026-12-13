@@ -54,6 +54,28 @@ Wählen Sie einen Grund für manuelle Eingriffe, grenzen Sie Zeitraum und Dokume
 * **Bestellpositionen prüfen.** PDF und Bestelldaten lassen sich nebeneinander unabhängig scrollen. Auf schmalen Bildschirmen steht das PDF über den Daten. Pro Dokumenttyp lässt sich die Auswahl auf abgleichbare Positionen beschränken und über „Alle anzeigen“ erweitern. Der Standardpfad ist geprüft. Für den aktivierten Filter fehlt der vollständige Durchlauf. [Dashboard für Bestellungen](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Herkunft eines Werts nachvollziehen.** Die Historie eines Kopffelds kann zeigen, wann Extraktion, Regel, Skript oder Stammdaten den Wert geliefert haben. Einzelne Abfolgen sind noch in Prüfung. Skripte können auf den Originalinhalt einer E-Rechnung zugreifen, auch auf Angaben, die in der Ansicht fehlen. Die Auswahl dieses Felds in den Regeleditoren ist noch in Prüfung.
 
+## Partner und Consulting
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/de.mp4" %}
+
+**Wie viel Zeit bleibt für die Beratung?** Eine Frage in Alltagssprache führt mit Company Brain zur passenden Stelle im hinterlegten Kundenleitfaden. Der DocBits-Chat hilft bei der Prüfung der Konfiguration. Über MCP lassen sich Feldziele vergleichen und offene Fragen für die Übergabe zusammenstellen. Der Kunde prüft den Empfang im ERP und gibt die Änderungen frei.
+
+> Planbeispiel für eine wiederkehrende Einrichtung mit bestehender Infor-Verbindung, geprüftem Feldprofil und vorbereiteter Vorlage. Die Werte sind Schätzungen. Eine Zeitstudie steht noch aus.
+
+| Manuell | Mit Chat | Mit MCP |
+| ---: | ---: | ---: |
+| 240 Min. | 175 Min. | 159 Min. |
+
+Im Beispiel sinkt die geschätzte Zeit für den Feldabgleich von 60 auf 32 Minuten. Dieser Teil ist in der Gesamtrechnung bereits enthalten.
+
+Bei zehn vollständigen Einrichtungen wären mit MCP rechnerisch 13,5 Stunden pro Monat frei. Vorbereitung und Nacharbeit sind noch abzuziehen.
+
+[**Testing-Modul**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · Ein gespeicherter Test lässt sich in DocBits oder über einen angebundenen MCP-Agenten wiederholt starten und auswerten. So entfällt das erneute Zusammenstellen der Prüfschritte. Dieser mögliche Zeitgewinn kommt in der Rechnung nicht vor. Juniors können in Alltagssprache fragen, statt Menüpfade und Feldnamen auswendig zu lernen.
+
+Für das Infor-Beispiel müssen die Funktionen freigeschaltet und die nötigen Rechte vorhanden sein. Für den Teststart über MCP aktiviert ein Organisationsadmin unter **Einstellungen → Testing → Eingaben** die Option **Start von außen erlauben** und lässt den Tab offen.
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [Einstellungs-Assistent](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## Verbesserungen
 
 Im Layout-Editor lassen sich Änderungen rückgängig machen, wiederholen und in der Vorschau prüfen. Dashboard-Exporte enthalten Beträge als Zahlen und Datumsangaben als Excel-Datumswerte. So können Sie direkt rechnen und sortieren.

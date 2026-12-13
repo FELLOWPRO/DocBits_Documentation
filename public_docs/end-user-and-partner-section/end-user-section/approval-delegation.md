@@ -13,14 +13,16 @@ Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertr
 ## Planowanie zastępstwa na czas swojej nieobecności
 
 1. Na stronie **Moja delegacja** wybierz przycisk **Skonfiguruj delegację**. Pole **Osoba reprezentowana** ma stałą wartość **Ty**.
-2. W polu **Okres** wybierz dokładnie jeden okres. Obejmuje on pełne dni we wskazanej strefie czasowej, łącznie z ostatnim dniem. Aby dodać kolejny okres, ponownie otwórz okno dialogowe.
+2. Wybierz całe dni albo podaj godzinę rozpoczęcia i zakończenia we wskazanej strefie czasowej. Przy pełnych dniach okres obejmuje również ostatni dzień. Format daty zależy od ustawień konta.
 3. W polu **Delegat** wyszukaj osobę po imieniu lub nazwisku i wybierz kogoś, kto jest dostępny.
-4. Sprawdź podgląd. Tylko jeśli okres obejmuje dzisiejszy dzień, wskaźnik **Aktualnie otwarte: N** podaje liczbę spraw oczekujących obecnie na zatwierdzenie. Jeśli wynosi ona zero, liczba się nie pojawia. Dla przyszłych okresów nie ma prognoz.
-5. Wybierz **Zastępca ratownika**. Zastępstwo kończy się automatycznie po upływie ostatniego dnia.
+4. W podglądzie sprawdź, ile oczekujących zatwierdzeń może obsłużyć zastępca. DocBits ponownie sprawdza uprawnienia przy zatwierdzaniu.
+5. Zapisz zastępstwo. Zakończy się automatycznie w wybranym terminie.
 
 ![Nowe zastępstwo z włączonym powiadomieniem e-mail](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
-Każdego dnia może Cię zastępować tylko jedna osoba. Jeśli okresy się pokrywają i istniejąca reguła jest dostępna, DocBits wyświetla imię i nazwisko zastępcy oraz okres zastępstwa. Wybierz **Otwórz istniejącą delegację** lub zmień daty.
+Kolejne zastępstwo może rozpocząć się tuż po poprzednim. Jeśli terminy się pokrywają, otwórz istniejące zastępstwo lub zmień godziny.
+
+Możesz wskazać osobę rezerwową. Przejmie obowiązki dopiero po aktywacji zastępstwa rezerwowego. Poprzednia notatka dotycząca przekazania obowiązków zostanie wtedy usunięta.
 
 ### Powiadomienia i komentarze
 
@@ -37,7 +39,7 @@ Otwórz wpis w kalendarzu. Wybierz **Edytuj zastępcę**, aby zmienić okres. Je
 ## Zatwierdzanie w imieniu innych osób
 
 {% hint style="info" %}
-Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo zastępujesz. Kliknij, aby wyświetlić tylko oczekujące zatwierdzenia, które możesz obsłużyć w imieniu tych osób. Kliknij ponownie, aby wyłączyć filtr. Jeśli wszystkie zastępstwa rozpoczną się później, ikona jest szara. Kliknij ją, aby przefiltrować listę na pulpicie. Lista pozostanie pusta do początku pierwszego zastępstwa. Zastępstwami możesz zarządzać w menu bocznym.
+Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo zastępujesz. Kliknij, aby wyświetlić tylko oczekujące zatwierdzenia, które możesz obsłużyć w imieniu tych osób. Kliknij ponownie, aby wyłączyć filtr. Jeśli wszystkie zastępstwa rozpoczną się później, ikona jest szara. Kliknij ją, aby przefiltrować listę na pulpicie. Lista pozostanie pusta do początku pierwszego zastępstwa. Zastępstwami możesz zarządzać w menu bocznym. Liczba na ikonie wskazuje, ile zatwierdzeń możesz obsłużyć. Jeśli zastępujesz kilka osób, kliknij ikonę i wybierz jedną osobę lub wszystkie.
 {% endhint %}
 
 ![Pulpit z filtrem dla dwóch zastępowanych osób](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,9 +88,9 @@ Po wyłączeniu funkcji znikają pozycje menu i strony. Zapisane reguły pozosta
 
 Jako administrator organizacji otwórz **Delegacje > Mój zespół > Schemat organizacyjny > Karty**. Przypisanie pozwala kierownikowi zarządzać zastępstwami we własnym zespole. Nie daje dostępu do dokumentów ani uprawnień do zatwierdzania.
 
-Jeśli organizacja włączyła asystenta ustawień, jako administrator organizacji możesz go otworzyć w widoku swoich zastępstw, w widoku zespołu i na schemacie organizacyjnym. Zapytaj, jak przypisać przełożonego, skorzystać z sugestii grup lub zaimportować plik CSV. Zmiany na schemacie wprowadzasz samodzielnie.
+Jeśli organizacja włączyła asystenta ustawień, jako administrator organizacji możesz go otworzyć w widoku swoich zastępstw, w widoku zespołu i na schemacie organizacyjnym. Zapytaj, jak przypisać przełożonego, skorzystać z sugestii grup lub zaimportować plik CSV. Zmiany na schemacie wprowadzasz samodzielnie. Aby udostępnić asystentowi dane zespołu, wybierz podsumowanie liczbowe lub strukturę bez imion i nazwisk.
 
-* **Umieszczanie karty.** Przeciągnij osobę z listy **Bez menedżera** na wolne miejsce na schemacie organizacyjnym. Przesuń kartę w wybrane miejsce. Przeglądarka zapamięta położenie dla Twojego konta i organizacji. Aby zapisać zależność służbową w zespole, upuść kartę na karcie przełożonego.
+* **Umieszczanie karty.** Przeciągnij osobę z listy **Bez menedżera** na wolne miejsce na schemacie organizacyjnym. Przesuń kartę w wybrane miejsce. DocBits zapisuje położenie dla Twojego konta w tej organizacji. Aby zapisać zależność służbową w zespole, upuść kartę na karcie przełożonego.
 * **Tworzenie połączenia.** Przeciągnij linię od dolnego punktu połączenia na karcie kierownika do górnego punktu na karcie członka zespołu. Możesz też zacząć u góry karty członka zespołu i przeciągnąć linię do kierownika.
 * **Usuwanie połączenia.** Kliknij linię, a następnie **×**. Aby przywrócić połączenie, wybierz **Anulować**.
 * **Przypisywanie osób.** Przeciągnij osobę z listy **Bez menedżera** na kartę kierownika. Aby przypisać kilka osób, zaznacz ich imiona i nazwiska, wybierz **Przypisz wybór** i wyszukaj kierownika.

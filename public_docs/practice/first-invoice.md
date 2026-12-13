@@ -8,15 +8,13 @@ Laden Sie das Übungspaket herunter und öffnen Sie die Musterrechnung. Prüfen 
 
 **WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow-Übungspaket](../administration-and-setup/workflow/workflow-training-kit.md)
 
-[Kunde · Rechnungen fehlen](50-cases.md#chat-1)
-
 ## 3–6 min · Manueller Import
 
 Importieren Sie die PDF einmal in die Testorganisation. Notieren Sie die Dokument-ID. Prüfen Sie bei Verzögerung den Verlauf und suchen Sie nach der Nummer, bevor Sie einen zweiten Import erwägen.
 
 [Manueller Import](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) · [Dokumentstatus](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) · [Dokument-Flow](../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)
 
-[Junior Consulting · Gutschriften einrichten](50-cases.md#chat-2)
+[Kunde · Rechnungen fehlen](50-cases.md#chat-1)
 
 ## 6–10 min · Validierungsbildschirm
 
@@ -33,8 +31,6 @@ Vergleichen Sie beide Positionen mit dem Original. Bei einer Abweichung zuerst O
 ## 10–15 min · Advanced-Geschäftsfall: Rechnungsrouting
 
 Lesen Sie die gespeicherten Testantworten. Die Grenze im Übungspaket liegt bei mehr als 1.000 EUR. Für die Musterrechnung ist eine Prüfung vorgesehen. Simulierte Aktionen belegen keine Freigabe und keine ERP-Buchung.
-
-[Organisationsadmin · QR-Erkennung ändern](50-cases.md#chat-5)
 
 [Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Rechnungsfreigaben konfigurieren und testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Genehmigungsverlauf](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 

@@ -102,7 +102,7 @@
 1. Öffnen Sie **DocBits**.
 2.  Navigieren Sie zu **Einstellungen > Dokumentenverarbeitung > Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergleichen Sie die Exportkonfiguration mit der Anleitung · [Export](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Erstellen Sie einen neuen Export:
    * **Auswählen**: **Infor IDM + ION BOD**.
    * **Titel**: Wählen Sie einen aussagekräftigen Titel.
@@ -118,7 +118,7 @@
 1. Öffnen Sie **DocBits**.
 2.  Navigieren Sie zu **Einstellungen > Dokumentenverarbeitung > Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergleichen Sie die Exportkonfiguration mit der Anleitung · [Export](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Erstellen Sie einen neuen Export:
    * **Auswählen**: **Infor IDM + M3 (API)**.
    * **Titel**: Wählen Sie einen aussagekräftigen Titel.
@@ -134,7 +134,7 @@
 1. Öffnen Sie **DocBits**.
 2.  Navigieren Sie zu **Einstellungen > Dokumentenverarbeitung > Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergleichen Sie die Exportkonfiguration mit der Anleitung · [Export](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Erstellen Sie einen neuen Export:
    * **Auswählen**: **Infor IDM + M3 (API)**.
    * **Titel**: Wählen Sie einen aussagekräftigen Titel.

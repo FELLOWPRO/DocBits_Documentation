@@ -8,15 +8,13 @@ Download het oefenpakket en open de voorbeeldfactuur. Controleer nummer en valut
 
 **WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow-oefenpakket](../administration-and-setup/workflow/workflow-training-kit.md)
 
-[Klant · facturen ontbreken](50-cases.md#chat-1)
-
 ## 3–6 min · Handmatige Import
 
 Importeer de pdf één keer in de testorganisatie. Noteer het document-ID. Duurt het langer dan verwacht, bekijk dan de historie en zoek op nummer voordat u opnieuw uploadt.
 
 [Handmatige Import](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) · [Documentstatus](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) · [Documentstroom](../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)
 
-[Junior consultant · creditnota’s instellen](50-cases.md#chat-2)
+[Klant · facturen ontbreken](50-cases.md#chat-1)
 
 ## 6–10 min · Validatiescherm
 
@@ -33,8 +31,6 @@ Vergelijk beide regels met het origineel. Controleer bij verschillen achtereenvo
 ## 10–15 min · Advanced-praktijkvoorbeeld: factuurrouting
 
 Bekijk de opgeslagen testresultaten. Bedragen boven 1.000 EUR gaan ter controle, ook deze factuur. Een simulatie bewijst geen goedkeuring of boeking in het ERP.
-
-[Organisatiebeheerder · QR-code-extractie wijzigen](50-cases.md#chat-5)
 
 [Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Factuurgoedkeuringen configureren en testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Goedkeuringsgeschiedenis](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 

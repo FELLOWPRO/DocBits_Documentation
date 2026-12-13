@@ -1,5 +1,9 @@
 # FAQ
 
+Qual è il problema?
+
+[Cosa vuoi fare in DocBits?](../../practice/README.md) · [50 casi pratici per attività](../../practice/50-cases.md) · [Crea un ticket](../../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)
+
 ## FAQ - Domande Frequenti
 
 Benvenuti nella pagina delle FAQ! Qui di seguito troverete collegamenti a varie categorie che possono aiutarvi a trovare rapidamente le informazioni di cui avete bisogno.
@@ -37,4 +41,3 @@ Linee guida e FAQ relative all'integrazione di DocBits con Infor M3, importazion
 {% content-ref url="infor-m3-m3-integration/" %}
 [infor-m3-m3-integration](infor-m3-m3-integration/)
 {% endcontent-ref %}
-

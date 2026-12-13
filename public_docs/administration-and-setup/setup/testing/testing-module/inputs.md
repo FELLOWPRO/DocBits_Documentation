@@ -50,3 +50,5 @@ nell'editor e confermare. L'eliminazione di un input non elimina i relativi log.
 Se la propria organizzazione gestisce **casi di test**, il collegamento **Casi di test** nel menu dei filtri della scheda Input elenca
 i casi e mostra quali hanno un modello. Un caso senza modello può essere confermato manualmente da una persona autorizzata.
 {% endhint %}
+
+**Come aggiungo un secondo file di esempio?** · [Esecuzione dei test](../../../../practice/50-cases.md#set-8)

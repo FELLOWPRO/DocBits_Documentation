@@ -201,3 +201,5 @@ Il video mostra l'indirizzo in entrata di DocBits (distinto da una casella di po
 * Limita la casella ai mittenti approvati, salva e riapri l'impostazione per verificare che l'elenco dei mittenti sia stato mantenuto.
 * Nel registro controlla oggetto, mittente e allegato, poi apri il documento creato e confronta nome del file, numero di fattura, fornitore e importo. Un'importazione riuscita non dice nulla su un'approvazione o su una registrazione ERP.
 * Per un messaggio rifiutato, cerca nel registro in entrata con il filtro degli errori. I dettagli indicano la causa (ad esempio un mittente non approvato). Controlla l'elenco dei mittenti e, per gli errori tecnici, consegna al supporto l'ID di tracciamento e il messaggio di errore invece di avviare più volte l'importazione.
+
+**Quali email vengono importate?** · [Connessioni e accesso](../../../../practice/50-cases.md#set-4) · Dove controllo la cartella FTP? [Cliente · mancano delle fatture](../../../../practice/50-cases.md#chat-1)

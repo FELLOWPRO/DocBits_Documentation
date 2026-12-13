@@ -43,3 +43,5 @@ DocBits riformatta subito la tabella, solo per questo documento. Se la colonna s
 | **Ripristino della colonna della tabella** | Riporta tutte le colonne che hai eliminato. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-it.png" alt="Finestra Impostazioni delle colonne con due elenchi"><figcaption><p>Impostazioni delle colonne: sposta le colonne da <em>Colonne disponibili</em> a <em>Colonne della tabella</em> con i pulsanti a freccia, poi scegli <strong>Fatto</strong>.</p></figcaption></figure>
+
+**Come controllo una colonna spostata?** · [Controllo del documento](../../../practice/50-cases.md#set-2)

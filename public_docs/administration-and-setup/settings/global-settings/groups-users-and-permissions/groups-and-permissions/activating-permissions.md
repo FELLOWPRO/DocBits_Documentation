@@ -42,3 +42,5 @@ Abilitare o disabilitare il sistema di permessi è una decisione importante, bas
 
 * [Controllo Accessi](access-control.md) per la matrice dei permessi.
 * [Risoluzione dei problemi](troubleshooting.md) se gli utenti non riescono a vedere documenti o azioni.
+
+**Come attivo i permessi del gruppo?** · [Gestione e consegna](../../../../../practice/50-cases.md#set-9)

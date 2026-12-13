@@ -56,3 +56,5 @@ Tra le attività del documento, creo un’attività precisa per il nostro ammini
 Dopo aver ricaricato, verifico che l'attività sia salvata e assegnata alla persona giusta. L'attività rimane aperta finché la causa non viene chiarita. Creare un'attività non equivale ancora a un'esportazione riuscita.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-it-recovery-export-v1.png" alt="Attività salvata e assegnata all’amministratore"><figcaption><p>Attività salvata e assegnata all’amministratore</p></figcaption></figure>
+
+**Cosa significa lo stato attuale?** · [Importazione e ricerca](../../../practice/50-cases.md#set-1)

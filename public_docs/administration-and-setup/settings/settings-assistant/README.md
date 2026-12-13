@@ -64,3 +64,5 @@ Indica l'impostazione o l'attività che vuoi completare. Se una risposta non ha 
 
 * [Settings Assistant: cosa può fare la chat](settings-assistant-chat.md)
 * [Company Information](../global-settings/company-information/README.md)
+
+**Perché manca la lampadina?** · [Connessioni e accesso](../../../practice/50-cases.md#set-4)

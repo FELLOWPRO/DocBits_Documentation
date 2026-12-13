@@ -1,5 +1,9 @@
 # Impostazioni
 
+Verifica ogni giorno importazioni ed esportazioni in sospeso. Ogni settimana raggruppa gli errori per origine e regola. Ogni mese controlla i permessi dei gruppi e le deleghe. Registra organizzazione, valore iniziale ed effetto previsto di ogni modifica.
+
+[Cosa vuoi fare in DocBits?](../../practice/README.md) · [Assistente impostazioni](settings-assistant/README.md) · [50 casi pratici per attività](../../practice/50-cases.md)
+
 Serve aiuto su un'impostazione? Chiedi al [Settings Assistant](settings-assistant/README.md).
 
 ## Video tutorial: panoramica delle Impostazioni e dei moduli

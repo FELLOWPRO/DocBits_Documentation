@@ -1,5 +1,9 @@
 # Come Importare Documenti
 
+Controlla i filtri e l’ultima importazione riuscita prima di ricaricare il file.
+
+[Importazione Manuale](manual-import.md) · [Importazione](../../../administration-and-setup/settings/document-processing/import/README.md) · [La prima fattura in 15 minuti](../../../practice/first-invoice.md)
+
 ## Dalla ricevuta a un documento pronto per la revisione
 
 <figure><img src="../../../.gitbook/assets/process-import-it-20261028.png" alt="Importa documenti: Dalla ricezione all&#x27;elaborazione fino alla revisione."><figcaption><p>Dalla ricezione all&#x27;elaborazione fino alla revisione. Il diagramma è schematico; le impostazioni attive della tua organizzazione determinano il comportamento effettivo.</p></figcaption></figure>

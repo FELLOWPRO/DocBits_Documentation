@@ -80,3 +80,5 @@ Seleziona **Creare** per salvare la configurazione. Espandila per esaminarne i c
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-it-20261101.png" alt="Modulo LOV vuoto Creare la configurazione dei dati master con set di dati, tipo di contesto, campo etichetta di ricerca, campo valore di ricerca, Fuori campo, Annulla e Creare"><figcaption><p>Collega il valore di un set di dati e la sua etichetta visibile a un campo del documento.</p></figcaption></figure>
 
 Per creare menu a tendina concatenati, seleziona **Creare** dentro una configurazione LOV espansa e scegli un **Campo Di Ricerca** e un **Campo Filtro**. Il valore del campo filtro restringe le scelte restituite dalla ricerca. Puoi anche impostare un **Valore Del Filtro** fisso e contrassegnare un campo come **Richiesto**. Usa il menu a tre punti della riga per modificare o eliminare un campo filtro personalizzato.
+
+**Quale anagrafica fornisce il valore?** · [Campi e regole](../../../../../practice/50-cases.md#set-3)

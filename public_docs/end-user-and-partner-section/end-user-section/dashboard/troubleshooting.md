@@ -7,3 +7,5 @@ Controlla prima organizzazione, vista attiva, tipo di documento, testo cercato e
 Usa Ctrl su Windows/Linux e Cmd su macOS. Le scorciatoie del browser o del sistema possono avere la precedenza.
 
 La [guida alla dashboard](README.md) descrive ricerca, azioni e viste salvate.
+
+**Perché la dashboard mostra altri documenti?** · [Diagnosi](../../../practice/50-cases.md#set-6)

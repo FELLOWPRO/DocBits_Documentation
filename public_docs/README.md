@@ -1,5 +1,15 @@
 # DocBits
 
+[La prima fattura in 15 minuti](practice/first-invoice.md) · [50 casi pratici per attività](practice/50-cases.md) · [Esempi](advanced-functions-and-tools/docbits-mcp/examples.md)
+
+**[Cosa vuoi fare in DocBits?](practice/README.md)**
+
+* [Cliente](practice/README.md#role-1) · Trovare e verificare una fattura
+* [Consulente junior](practice/README.md#role-2) · Configurare un tipo di documento
+* [Consulente senior](practice/README.md#role-3) · Individuare un errore
+* [Amministratore dell’organizzazione](practice/README.md#role-4) · Controllare accessi e operazioni
+* [Partner](practice/README.md#role-5) · Preparare il collaudo con il cliente
+
 **DocBits. Fai spazio all’ambizione.**
 
 Da OCR e IDP alla logica di business, alle approvazioni e ad Advanced Workflows.

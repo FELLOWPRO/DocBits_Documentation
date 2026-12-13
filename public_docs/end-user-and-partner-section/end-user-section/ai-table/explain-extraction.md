@@ -38,3 +38,5 @@ Queste spiegazioni appartengono al modulo **Dashboard di analisi**. Senza la lic
 {% hint style="info" %}
 Non ogni riga di descrizione andata a capo può essere riparata con un'istruzione. Se le righe di un articolo sono suddivise in più righe di tabella, modifica le righe oppure usa l'addestramento classico della tabella.
 {% endhint %}
+
+**Come sono state rilevate le righe?** · [Controllo del documento](../../../practice/50-cases.md#set-2)

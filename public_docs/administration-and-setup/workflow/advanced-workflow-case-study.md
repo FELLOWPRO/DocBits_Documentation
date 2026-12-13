@@ -60,3 +60,5 @@ Sostituire i marcatori con assegnazioni e azioni di approvazione configurate. Co
 Eseguire i sette casi e registrare uscita amount, percorso, stato, complete e risultato totale. Collaudare test ed esecuzione reale separatamente. Un errore gestito non diventa un’esecuzione senza errori perché complete riesce.
 
 [Percorso](workflow-learning-path.md)
+
+**Cosa succede a esattamente 1.000 EUR?** · [Approvazione e workflow](../../practice/50-cases.md#set-5)

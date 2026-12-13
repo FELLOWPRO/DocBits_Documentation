@@ -83,3 +83,5 @@ Gli input che puntavano al modello restano nell'elenco; modificarli o eliminarli
 stesso ID. I modelli integrati e predefiniti non possono essere eliminati.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-it.png" alt="Conferma di eliminazione del modello"><figcaption><p>Conferma di eliminazione del modello.</p></figcaption></figure>
+
+**Quale modello uso per il test?** · [Esecuzione dei test](../../../../practice/50-cases.md#set-8)

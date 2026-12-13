@@ -1,20 +1,22 @@
 # Schermata di Abbinamento Ordini di Acquisto
 
+**Ordine non corrispondente** · Verifica numero, fornitore e unità. Se abbini 50 EUR su 118 EUR, restano 68 EUR. [Consulente senior · differenze in un ordine](../../../practice/50-cases.md#chat-4)
+
 Usa **PO Matching** per confrontare le righe dell’ordine di acquisto caricate per un documento con le righe di fattura estratte. I dati dell’ordine di acquisto possono provenire da un’integrazione ERP o da un’altra importazione configurata. La schermata mostra il documento accanto alle due tabelle, così puoi controllare numeri, quantità, prezzi e differenze prima di salvare o esportare.
 
 ## Abbinare le righe della fattura a un ordine di acquisto
 
 La dimostrazione parte da un numero di ordine di acquisto riconosciuto e da tre righe di fattura abbinate. Mostra poi la ricerca manuale come eccezione, un collegamento volutamente errato, un abbinamento parziale, l’abbinamento automatico e il salvataggio. Controlla il risultato dopo aver ricaricato: salvare un abbinamento non approva né esporta la fattura.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/it.mp4" %}
 
-[Guarda il video con i sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Guarda il video con i sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/it.html)
 
 {% hint style="info" %}
 La registrazione usa dati di test sintetici con tre righe di fattura estratte e il relativo ordine di acquisto. Carta, scatole per archivio e consegna ammontano a 118 EUR netti. L’abbinamento completo mostra 118 EUR abbinati e nessun importo aperto.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Abbinamento completo: tutte e tre le righe di fattura sono collegate, con 118 EUR abbinati e 0 EUR aperti.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-it.png" alt="Abbinamento completo: tutte e tre le righe di fattura sono collegate, con 118 EUR abbinati e 0 EUR aperti."><figcaption><p>Abbinamento completo: tutte e tre le righe di fattura sono collegate, con 118 EUR abbinati e 0 EUR aperti.</p></figcaption></figure>
 
 ## Trovare e ispezionare un ordine di acquisto
 
@@ -23,9 +25,9 @@ La registrazione usa dati di test sintetici con tre righe di fattura estratte e 
 3. Seleziona un numero di ordine di acquisto sopra la tabella per ispezionarne le righe. L’icona di aggiornamento accanto al numero ricarica i dati di quell’ordine. Un ricaricamento può dipendere dall’integrazione configurata.
 4. Confronta ogni riga dell’ordine di acquisto con la fattura e la sua tabella estratta. Il **+** apre i dettagli degli abbinamenti esistenti; non collega da solo la riga alla fattura.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>La ricerca manuale mostra le tre righe dell’ordine di acquisto di prova. Usa i filtri quando serve; un numero d’ordine riconosciuto non richiede una seconda ricerca.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-it.png" alt="La ricerca manuale mostra le tre righe dell’ordine di acquisto di prova. Usa i filtri quando serve; un numero d’ordine riconosciuto non richiede una seconda ricerca."><figcaption><p>La ricerca manuale mostra le tre righe dell’ordine di acquisto di prova. Usa i filtri quando serve; un numero d’ordine riconosciuto non richiede una seconda ricerca.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Abbinamento parziale: la carta corrisponde a 50 EUR abbinati; restano aperti 68 EUR. Un abbinamento parziale non significa una soglia fissa del cinquanta per cento.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-it.png" alt="Abbinamento parziale: la carta corrisponde a 50 EUR abbinati; restano aperti 68 EUR. Un abbinamento parziale non significa una soglia fissa del cinquanta per cento."><figcaption><p>Abbinamento parziale: la carta corrisponde a 50 EUR abbinati; restano aperti 68 EUR. Un abbinamento parziale non significa una soglia fissa del cinquanta per cento.</p></figcaption></figure>
 
 ## Abbinare le righe e rivedere il risultato
 

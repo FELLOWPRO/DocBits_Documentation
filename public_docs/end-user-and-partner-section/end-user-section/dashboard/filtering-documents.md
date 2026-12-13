@@ -45,3 +45,5 @@ DocBits salva le tue schede nelle impostazioni utente, quindi sono di nuovo pres
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-invoice-tab-it-20261011.png" alt="Scheda del tipo di documento Fattura selezionata nel Cruscotto in italiano con l'icona di rimozione visibile"><figcaption><p>Scegli la scheda per applicare il filtro di tipo; usa × per rimuovere la scheda.</p></figcaption></figure>
 
 Se il menu **+** non mostra tipi, chiedi a un amministratore di verificare quali tipi di documento sono attivi per la tua organizzazione. Vedi [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md). Per salvare una combinazione di filtri per dopo, vedi [Cruscotti personali](personal-dashboards.md).
+
+**Quale filtro nasconde il documento?** · [Importazione e ricerca](../../../practice/50-cases.md#set-1)

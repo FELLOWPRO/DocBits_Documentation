@@ -40,3 +40,5 @@ Per un campo esistente non esiste una finestra di modifica. Il nome che gli uten
 **Creare un nuovo gruppo** nell’intestazione della pagina richiede un **Nome** (senza spazi) e un **Titolo** e crea subito il gruppo. Un gruppo creato da te può essere eliminato con l’icona del cestino nella sua intestazione; i gruppi predefiniti no. Per spostare campi tra gruppi, selezionali nella prima colonna e scegli **Riassegnare il gruppo di campo**.
 
 Maggiori informazioni sull’elenco dei campi e sulla ricerca sono in [Campi](README.md).
+
+**Dove aggiungo un campo?** · [Campi e regole](../../../../../practice/50-cases.md#set-3) · [Consulente junior · configurare le note di credito](../../../../../practice/50-cases.md#chat-2)

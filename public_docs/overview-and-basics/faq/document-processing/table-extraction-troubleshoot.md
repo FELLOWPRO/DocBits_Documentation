@@ -72,3 +72,5 @@ Esempio riscontrato nella pratica: l'AI scrive il totale della riga in `CHARGES`
 ### Disattivare i controlli sulla tabella
 
 Impostazioni → Tipi di Documento → *il tuo tipo* → Altre impostazioni → **Salta la validazione della tabella** contrassegna come valida la tabella di ogni documento di quel tipo: le discrepanze del totale riga e le colonne obbligatorie vuote non vengono più segnalate. I controlli dell'intestazione (totale = netto + imposta) restano attivi. Usala solo per i tipi di documento le cui tabelle sono puramente informative e non vengono esportate nell'ERP.
+
+**Perché mancano righe nella seconda pagina?** · [Diagnosi](../../../practice/50-cases.md#set-6)

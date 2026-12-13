@@ -253,3 +253,5 @@ The logs can be searched by **Rule key**, **Rule ID** or **Document**, and filte
 | The rule applies to too many documents                      | Lines were combined with **ANY** instead of **All**      | Check the selector of each group                                                         |
 | Table columns are missing from the picker                   | The rule runs once per document                          | Use the level **Table line** (validation) or the scope **Table column** (transformation) |
 | The condition worked in the preview but not on the document | The preview used values you typed                        | Test with **Test rule** on a real document, or check the log trace                       |
+
+**When should the rule apply?** · [Fields and rules](../../../../practice/50-cases.md#set-3)

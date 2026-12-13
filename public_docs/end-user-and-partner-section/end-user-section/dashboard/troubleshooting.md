@@ -7,3 +7,5 @@ Check the organization, active view, document type, search text and filter badge
 Use Ctrl on Windows/Linux and Cmd on macOS for the shortcuts below. Browser or operating-system shortcuts may take priority.
 
 For searching, document actions and saved views, return to the [dashboard guide](README.md).
+
+**Why does the dashboard show different documents?** · [Troubleshooting](../../../practice/50-cases.md#set-6)

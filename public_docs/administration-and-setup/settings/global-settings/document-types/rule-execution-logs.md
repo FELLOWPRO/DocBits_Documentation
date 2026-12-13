@@ -99,3 +99,5 @@ The details list these fields: **outcome**, **executed**, **rule_type**, **rule_
 * [Transformation Rules](transformation-rules/README.md)
 * [Rule Conditions (Applies when)](rule-conditions-applies-when.md)
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md)
+
+**Which rule flagged the field?** · [Troubleshooting](../../../../practice/50-cases.md#set-6) · [Senior consultant · trace a rule](../../../../practice/50-cases.md#chat-3)

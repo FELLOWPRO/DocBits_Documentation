@@ -56,3 +56,5 @@ In the document tasks, I create a clear handoff task for our test administrator.
 After reloading, I verify that the task is saved and assigned to the right person. The task remains open until the cause is clarified. Creating a task is not yet a successful export.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-en-recovery-export-v1.png" alt="Saved handoff assigned to the administrator"><figcaption><p>Saved handoff assigned to the administrator</p></figcaption></figure>
+
+**What does this status mean?** · [Import and search](../../../practice/50-cases.md#set-1)

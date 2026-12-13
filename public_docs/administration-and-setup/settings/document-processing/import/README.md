@@ -201,3 +201,5 @@ The video shows the incoming DocBits address (separate from a connected mailbox)
 * Restrict the inbox to approved senders, save, and reopen the setting to confirm the sender list was kept.
 * In the log, check subject, sender and attachment, then open the created document and compare file name, invoice number, supplier and amount. A successful import says nothing about approval or an ERP booking.
 * For a rejected message, search the inbound log with the error filter. The details name the cause (for example an unapproved sender). Check the sender list and, for technical errors, pass the trace ID and the error message on to support instead of triggering the import repeatedly.
+
+**Which emails are imported?** · [Connections and access](../../../../practice/50-cases.md#set-4) · Where do I check the FTP folder? [Customer · invoices are missing](../../../../practice/50-cases.md#chat-1)

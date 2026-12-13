@@ -1,5 +1,9 @@
 # DocBits MCP
 
+Your job title does not grant access. The settings assistant must be enabled and you need access to Settings. In a document, the validation assistant explains blocking fields. MCP uses the rights of the connected account.
+
+[Examples](examples.md) · [50 practical cases by task](../../practice/50-cases.md) · [Settings Assistant](../../administration-and-setup/settings/settings-assistant/README.md)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/docbits-mcp-admin/v2/en.mp4" %}
 
 DocBits exposes a **Model Context Protocol (MCP)** server that lets AI assistants work with your documents, extraction, search, analytics, and configuration — directly from a chat or coding session. Any MCP-compatible client can connect: **Claude Code**, **Claude Desktop**, **Google Gemini CLI**, **OpenAI Codex**, or any custom integration.

@@ -315,3 +315,5 @@ Copy these rules as a starting point. Field and column keys are those of the sta
 * [Transformation Rules](transformation-rules/) — correct values before they are validated
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — choose the layout a document uses
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — validation settings per field
+
+**How do I make the invoice number mandatory?** · [Fields and rules](../../../../practice/50-cases.md#set-3)

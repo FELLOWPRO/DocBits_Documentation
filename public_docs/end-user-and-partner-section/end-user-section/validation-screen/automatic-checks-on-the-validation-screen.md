@@ -73,3 +73,5 @@ Total amount = Net amount + Tax Amount
 ```
 
 <mark style="color:red;">**Note:**</mark> If the extracted value and the validated value do not match, the document cannot be processed further. An **Amounts Mismatch** error will appear for the corresponding field.
+
+**What is blocking validation?** · [Document review](../../../practice/50-cases.md#set-2)

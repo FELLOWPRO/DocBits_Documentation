@@ -38,3 +38,5 @@ These explanations belong to the **Analytics Dashboard** module. Without the mod
 {% hint style="info" %}
 Not every wrapped description line can be repaired with an instruction. If lines of one item are split into several rows, edit the rows or use the classic table training.
 {% endhint %}
+
+**How were the table rows detected?** · [Document review](../../../practice/50-cases.md#set-2)

@@ -78,3 +78,5 @@ For LN HTTP 500 responses, also see the [LN export-error guide](../../overview-a
 Follow the same invoice through the DocBits export attempt, ION message and transformation where used, IDM document where used, and the final ERP record or rejection. Record timestamps with timezone, configuration/mapping version, correlation identifiers, observed status and the responsible system.
 
 Use the identifiers provided by the configured interfaces; this checklist does not require a particular log field or promise an automatic callback. Confirm the result handling for your implementation before go-live.
+
+**Which connection is missing?** · [Infor and export](../../practice/50-cases.md#set-7)

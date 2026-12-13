@@ -47,3 +47,5 @@ DocBits stores your tabs with your user settings, so they are back the next time
 <figure><img src="../../../.gitbook/assets/dbdc167_invoice_tab_en.png" alt="Invoice document type tab selected on the English Dashboard, with its remove icon visible"><figcaption>Choose the tab to apply the type filter; use × to remove the tab.</figcaption></figure>
 
 If the **+** menu has no types, ask an administrator to check which document types are active for your organization. See [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md). To save a combination of filters for later, see [Personal Dashboards](personal-dashboards.md).
+
+**Which filter hides the document?** · [Import and search](../../../practice/50-cases.md#set-1)

@@ -29,3 +29,5 @@ The setting applies to one document type. Decide who may see the decisions befor
 ## Check the result
 
 Approve or reject a test document of this type, open its approval view and compare the history with what you did: reviewer, time and note. If no history is visible, check the document type, the state of the workflow, the switch and the viewing permissions.
+
+**Who has already decided?** · [Approval and workflow](../../../../../../practice/50-cases.md#set-5)

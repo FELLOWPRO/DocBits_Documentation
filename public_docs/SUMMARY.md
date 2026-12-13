@@ -3,6 +3,9 @@
 ## Overview and Basics
 
 * [DocBits](README.md)
+* [What do you want to do in DocBits?](practice/README.md)
+  * [Your first invoice in 15 minutes](practice/first-invoice.md)
+  * [50 practical cases by task](practice/50-cases.md)
   * [Key Features of DocBits](overview-and-basics/readme/key-features-of-docbits.md)
 * [Video library](video-library.md)
 * [Feature videos](feature-videos/README.md)

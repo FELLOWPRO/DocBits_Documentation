@@ -105,3 +105,5 @@ See [Settings Assistant](../../settings-assistant/README.md).
 * **Company Preferences** (date pattern and amount format): [Company Preferences](company-preferences.md).
 * **App-Color** (the primary colour of the interface) is part of **Settings → Organization & Access → Appearance**: [Defining the App-Color](defining-app-color-in-company-settings.md) and [Appearance](../../appearance.md).
 * **Subscription Plan and usage** have their own page under **Settings → Subscription Plan** (`/settings/subscriptions`): [Subscription Plan](../subscription-plan.md).
+
+**Which organisation is active?** · [Operations and handover](../../../../practice/50-cases.md#set-9)

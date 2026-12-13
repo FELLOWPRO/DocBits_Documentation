@@ -56,3 +56,4 @@ This document outlines the testing plan for invoice automation using DocBits wit
 * **Training Refresh**: Offer a refresher training session if necessary.
 * **Support Plan**: Develop a support plan for the initial go-live phase to ensure smooth transition.
 
+**How do I document customer acceptance?** · [Operations and handover](../../practice/50-cases.md#set-9)

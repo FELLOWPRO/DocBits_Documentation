@@ -51,3 +51,5 @@ A successful Advanced test confirms processing of the supplied test data. Simula
 Extract v2, adapt the organization with prepare\_inputs.py and run verify\_results.py. Use decision-table-setup.json as setup guidance and acceptance-record-template.json as a record template; neither is a workflow import. Confirm the disabled state before importing.
 
 [Learning path](./)
+
+**How do I test a missing total?** · [Approval and workflow](../../../practice/50-cases.md#set-5)

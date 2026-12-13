@@ -165,3 +165,5 @@ By assembling these three components—Trigger, Condition, and Action—the DocB
 ## Learning path from beginner to expert
 
 [Learning path from beginner to expert](workflow-learning-path/). Work through the levels in order. Reading alone is insufficient: finish each level with your own configuration, a checkable expectation and evidence. P0 prevents basic execution mistakes; P1 develops data handling, business decisions and integrations.
+
+**When does the workflow start?** · [Approval and workflow](../../practice/50-cases.md#set-5) · [Validate a workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=short-workflow-validate)

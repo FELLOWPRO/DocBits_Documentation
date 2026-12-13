@@ -1,5 +1,7 @@
 # Purchase Order Matching Screen
 
+**Purchase order mismatch** · Check the number, supplier and unit. Matching EUR 50 of EUR 118 leaves EUR 68 open. [Senior consultant · investigate a purchase order mismatch](../../practice/50-cases.md#chat-4)
+
 Use **PO Matching** to compare the purchase order lines loaded for a document with its extracted invoice lines. The purchase order data may come from an ERP integration or another configured import. The screen shows the document alongside the two tables so you can check numbers, quantities, prices, and differences before saving or exporting.
 
 ## Match invoice lines to a purchase order

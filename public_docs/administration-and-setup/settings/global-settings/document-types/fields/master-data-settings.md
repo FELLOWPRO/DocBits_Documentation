@@ -80,3 +80,5 @@ Select **Create** to save the configuration. Expand it to inspect its fields, or
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-en-20261101.png" alt="Empty Create Master Data Config form for LOV with dataset, context, Lookup Label Field, Lookup Value Field, Out Field, Cancel and Create"><figcaption><p>Connect a dataset value and its visible label to a document field.</p></figcaption></figure>
 
 To make dependent dropdowns, select **Create** inside an expanded LOV configuration and choose a **Lookup Field** and **Filter Field**. The filter field's value narrows the choices returned by the lookup. You can also set a static **Filter Value** and mark a field **Required**. Use the row's three-dot menu to edit or delete a custom filter field.
+
+**Which master record supplies this value?** · [Fields and rules](../../../../../practice/50-cases.md#set-3)

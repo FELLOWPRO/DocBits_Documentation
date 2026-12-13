@@ -112,3 +112,5 @@ The call and an example are on [For Developers](for-developers.md).
 On sandbox and production the **Environment** badge is red. Tests that change data need an explicit confirmation at
 every start, and export, delete or approve steps are blocked unless the template declares that it writes data. Run
 writing tests on a test environment where possible.
+
+**How do I start the test in the correct tab?** · [Test run](../../../../practice/50-cases.md#set-8)

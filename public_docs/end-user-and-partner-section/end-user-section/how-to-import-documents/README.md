@@ -1,5 +1,9 @@
 # How to Import Documents
 
+Check filters and the last successful import before uploading again.
+
+[Manual Import](manual-import.md) · [Import](../../../administration-and-setup/settings/document-processing/import/README.md) · [Your first invoice in 15 minutes](../../../practice/first-invoice.md)
+
 ## From receipt to a document ready for review
 
 <figure><img src="../../../.gitbook/assets/process-import-en-20261028.png" alt="Import documents: From receipt through processing to review."><figcaption><p>From receipt through processing to review. The diagram is schematic; the active settings of your organization determine the actual behavior.</p></figcaption></figure>
@@ -27,4 +31,3 @@ DocBits Import Tutorial: Upload Documents, Drag & Drop + Manual vs Automatic Cla
 {% endembed %}
 
 A guide to uploading documents to DocBits.
-

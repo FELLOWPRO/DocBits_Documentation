@@ -12,4 +12,4 @@ You will be required to upload an ION API file as well as an IDM Mapping file.
 
 How to obtain these has been discussed earlier in this documentation. ION API file and IDM Mapping file.
 
-
+**Did the document reach IDM?** · [Infor and export](../../practice/50-cases.md#set-7)

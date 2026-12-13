@@ -122,3 +122,5 @@ Inputs that pointed to the template stay in the list; edit or delete them. You c
 same ID again. Built-in and default templates cannot be deleted.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog.png" alt="Delete template confirmation"><figcaption><p>Delete template confirmation.</p></figcaption></figure>
+
+**Which template fits my test?** · [Test run](../../../../practice/50-cases.md#set-8)

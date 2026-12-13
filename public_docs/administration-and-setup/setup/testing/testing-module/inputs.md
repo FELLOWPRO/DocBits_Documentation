@@ -50,3 +50,5 @@ editor and confirm. Deleting an input does not delete its logs.
 If your organisation keeps **test cases**, the **Test cases** link in the filter menu of the Inputs tab lists their
 cases and shows which have a template. A case without a template can be confirmed manually by an authorised person.
 {% endhint %}
+
+**How do I add a second sample file?** · [Test run](../../../../practice/50-cases.md#set-8)

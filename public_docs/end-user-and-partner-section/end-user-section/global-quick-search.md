@@ -1,5 +1,7 @@
 # Globalne Szybkie Wyszukiwanie
 
+Użyj Ctrl/Cmd + K do stron, a pulpitu do dokumentów. Łącz filtry przez AND lub OR. Wyodrębnione pola wymagają wyszukiwania pełnotekstowego. [20 przykładów wyszukiwania](../../practice/search-examples.md) · [Szybkie wyszukiwanie](dashboard/quick-search.md)
+
 Globalne Szybkie Wyszukiwanie to dostępny z klawiatury moduł startowy, który znajduje strony, ustawienia, pulpity i funkcje wewnątrz stron z dowolnego miejsca w DocBits. Zastępuje przewijanie paska bocznego, gdy już wiesz, dokąd chcesz przejść.
 
 ## Jak otworzyć

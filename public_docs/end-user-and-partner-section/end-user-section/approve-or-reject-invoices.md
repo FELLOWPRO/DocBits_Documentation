@@ -1,5 +1,7 @@
 # Zatwierdź lub odrzuć fakturę
 
+[Sprawdź fakturę w 5 minut](../../practice/invoice-check.md) · [Diagnostyka według objawów](../../practice/diagnosis.md) · [Status dokumentów](dashboard/document-status.md)
+
 ## Co następuje po decyzji o zatwierdzeniu działalności gospodarczej
 
 <figure><img src="../../.gitbook/assets/process-approval-pl-20261028.png" alt="Zatwierdź lub odrzuć fakturę: Rozróżnij weryfikację, decyzję i dalsze przekazanie."><figcaption><p>Rozróżnij weryfikację, decyzję i dalsze przekazanie. Schemat ma charakter schematyczny; aktywne ustawienia Twojej organizacji określają rzeczywiste zachowanie.</p></figcaption></figure>

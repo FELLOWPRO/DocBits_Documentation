@@ -1,5 +1,7 @@
 # Ekran walidacji
 
+[Biblioteka filmów](../../../video-library.md) · Użytkownicy · 1:26 · [Rozdziały i napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/pl.html) · [Transkrypcja](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/pl.txt)
+
 Porównaj tekst OCR z oryginałem i znajdź regułę, która oznaczyła pole.
 
 [Pierwsza faktura w 15 minut](../../../practice/first-invoice.md) · [Kontrola pól nagłówka: skąd pochodzą dane](header-field-check.md) · [Logi wykonania reguł](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)

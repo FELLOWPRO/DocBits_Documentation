@@ -1,5 +1,11 @@
 # Notatki do wydania
 
+| Release | Odbiorcy | Zadanie |
+| --- | --- | --- |
+| [VESTA · Wydanie grudniowe V2612 (Planowane)](vesta-release-16-december-2026.md) | Użytkownicy · Administratorzy | [Zatwierdź lub odrzuć fakturę](../../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) · [Przepływ pracy](../../administration-and-setup/workflow/README.md) |
+| [VESTA · Wydanie listopadowe V2611](vesta-hotfix-18-november-2026.md) | Administratorzy | [Typy dokumentów](../../administration-and-setup/settings/global-settings/document-types/README.md) |
+| [NOVA Wydanie listopadowe N2611](nova-minor-release-4-november-2026.md) | Administratorzy | [Ustawienia](../../administration-and-setup/settings/README.md) |
+
 > **VESTA · Wydanie grudniowe V2612** · [16 grudnia 2026 r. · Planowane](vesta-release-16-december-2026.md)
 > W środowisku testowym od 8 grudnia 2026 r. Wdrożenie produkcyjne zaplanowano na środę 16 grudnia 2026 r.
 
@@ -68,6 +74,11 @@ Wcześniejsze notatki dotyczące wydań poprawek VESTA:
 * [21–25 czerwca 2026](incremental-updates-21-25-june-2026.md)
 
 Oryginalne ogłoszenia dotyczące wydań pozostają poniżej w celach referencyjnych.
+
+## Archiwum · 2024–2026
+
+<details>
+<summary>Archiwum · R1.0 / 2026 / 2025 / 2024</summary>
 
 ## **Release R1.0 13/14 czerwca 2026**
 
@@ -1091,3 +1102,5 @@ W nadchodzącym wydaniu zostanie wprowadzone istotne ulepszenie możliwości kla
 #### Zmiany operacyjne:
 
 ▪ Scalono wiele etapów rozwojowych do gałęzi sandbox i stage, co odzwierciedla znaczącą integrację nowych funkcji i poprawek.
+
+</details>

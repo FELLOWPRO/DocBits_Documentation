@@ -1,5 +1,7 @@
 # Szybkie wyszukiwanie
 
+Użyj Ctrl/Cmd + K do stron, a pulpitu do dokumentów. Łącz filtry przez AND lub OR. Wyodrębnione pola wymagają wyszukiwania pełnotekstowego. [20 przykładów wyszukiwania](../../../practice/search-examples.md) · [Globalne Szybkie Wyszukiwanie](../global-quick-search.md)
+
 **Szybkie wyszukiwanie** (Quick Search) to najszybszy sposób na znalezienie dokumentów na pulpicie (Dashboard). Wpisujesz, czego szukasz — nazwę, status, kwotę, datę — a lista dokumentów filtruje się natychmiast.
 
 Ten przewodnik jest ułożony tak, jak zbudowane jest wyszukiwanie:

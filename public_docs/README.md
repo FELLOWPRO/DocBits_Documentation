@@ -1,5 +1,14 @@
 # DocBits
 
+**[Sprawdź fakturę w 5 minut](practice/invoice-check.md)** · **[Diagnostyka według objawów](practice/diagnosis.md)**
+
+| Odbiorcy | Zadanie |
+| --- | --- |
+| [Użytkownicy](end-user-and-partner-section/end-user-section/README.md) | [Uzyskiwanie dostępu i logowanie](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 przykładów wyszukiwania](practice/search-examples.md) · [Zatwierdź lub odrzuć fakturę](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [Administratorzy](administration-and-setup/settings/README.md) | [Konfiguracja i odbiór](practice/implementation.md) · [Grupy, użytkownicy i uprawnienia](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [Partnerzy](end-user-and-partner-section/partner-section/README.md) | [Automatyzacja Testów Faktur z DocBits](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [Lista kontrolna integracji LN i CSD](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [Programiści](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [Import i eksport danych przez API DocBits](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [Pierwsza faktura w 15 minut](practice/first-invoice.md) · [50 przykładów według zadania](practice/50-cases.md) · [Przykłady](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[Co chcesz zrobić w DocBits?](practice/README.md)**
@@ -41,7 +50,6 @@ Poniżej znajduje się podsumowanie unikalnych funkcji i korzyści:
 2. **Swarm Intelligence**
    * Wykorzystuje moc inteligencji roju AI, aby zapewniać wspólne korzyści wszystkim klientom.
    * Usprawnia trenowanie modeli klasyfikacji i ekstrakcji dzięki danym od szerokiego grona użytkowników.
-   * Zapewnia ponad 96% dokładności ekstrakcji danych i klasyfikacji.
 3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
    * Automatyzuje uzgadnianie zamówień zakupu z przychodzącymi fakturami.
    * Zapewnia prawidłowość transakcji finansowych i szybko wykrywa rozbieżności.
@@ -57,17 +65,15 @@ Poniżej znajduje się podsumowanie unikalnych funkcji i korzyści:
    * Integruje się bezproblemowo z systemami Infor IDM (Intelligent Document Management) i Infor ERP (Enterprise Resource Planning), w tym z [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) i [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
    * Obsługuje import danych przez połączenie [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) lub [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) oraz eksport do odpowiednich modułów ERP.
 7. **Przyjazny interfejs użytkownika**
-   * Oferuje nowoczesny i prosty interfejs, który nie wymaga zasobów IT do konfiguracji i utrzymania.
-   * Zawiera interaktywny dashboard z nieograniczoną liczbą typów dokumentów i własnych kolumn z wyodrębnionymi danymi.
+   * [Szybkie wyszukiwanie](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Ekran walidacji](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Bezpieczne rozwiązanie w chmurze**
-   * Hostowane w bezpiecznej chmurze w Niemczech, co zapewnia prywatność i bezpieczeństwo danych.
+   * [Przechowywanie według regionu](security/data-storage-and-retention.md)
    * Ułatwia migrację z dotychczasowych rozwiązań.
 
 **Korzyści**
 
 * **Wydajność**: Automatyzuje powtarzalne zadania, ograniczając ręczne wprowadzanie danych i błędy.
 * **Dokładność**: Wysoka dokładność ekstrakcji danych i klasyfikacji dokumentów.
-* **Skalowalność**: Obsługuje nieograniczoną liczbę typów dokumentów i dowolne wolumeny.
 * **Zgodność**: Zachowuje ścieżkę audytu na potrzeby zgodności i kontroli.
 * **Oszczędności**: Zmniejsza potrzebę fizycznego przechowywania i ręcznego przetwarzania.
 

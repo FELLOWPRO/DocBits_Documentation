@@ -1,5 +1,7 @@
 # Widok błędu
 
+[Sprawdź fakturę w 5 minut](../../practice/invoice-check.md) · [Diagnostyka według objawów](../../practice/diagnosis.md) · [Status dokumentów](dashboard/document-status.md)
+
 W przypadku niepowodzenia przetwarzania widok błędu pozwala sprawdzić etap, komunikat i dostępny wyjątek.
 
 ## Badanie szczegółów

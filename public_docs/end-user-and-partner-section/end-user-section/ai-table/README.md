@@ -9,7 +9,7 @@ Utilisez AI Table pour vérifier les lignes extraites, corriger les colonnes et 
 * [Étiquettes de tableau AI](ai-table-tags.md)
 * [Expliquer l'extraction et diagnostiquer](explain-extraction.md)
 * [Assistant et droits](assistant-and-permissions.md)
-* [Vidéos](../course/ai-table.md)
+* [Vidéos](videos.md)
 
 <figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Illustration isométrique d'un lecteur de tableau : une tête de lecture avec une cartouche d'instructions parcourt le tableau d'un document, un panneau de raccordement branche chaque colonne renvoyée sur une colonne configurée, et les colonnes configurées se dressent comme des bacs dotés chacun d'un bouton Use AI à trois positions."><figcaption><p>L'IA lit le tableau et renvoie des colonnes. Chaque colonne renvoyée est associée à une colonne de tableau configurée (une colonne renvoyée sans association reste masquée), chaque colonne configurée a son propre réglage Use AI (Default, Yes ou No), et les instructions IA ainsi que <strong>Save as training</strong> déterminent la façon dont les documents suivants de la mise en page fournisseur sont lus.</p></figcaption></figure>
 
@@ -89,12 +89,12 @@ Continuez ici : [Assistant et droits](assistant-and-permissions.md).
 
 ## Série de vidéos
 
-Continuez ici : [Vidéos](../course/ai-table.md).
+Continuez ici : [Vidéos](videos.md#video-series).
 
 
 ## Vidéo administrateur : modifier une colonne
 
-Continuez ici : [Vidéos](../course/ai-table.md).
+Continuez ici : [Vidéos](videos.md#admin-column).
 
 ## Pages associées
 

@@ -8,15 +8,13 @@ Téléchargez le kit de formation et ouvrez la facture d’exercice. Vérifiez l
 
 **WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Kit de formation aux workflows](../administration-and-setup/workflow/workflow-training-kit.md)
 
-[Client · des factures manquent](50-cases.md#chat-1)
-
 ## 3–6 min · Importation Manuelle
 
 Importez le PDF une seule fois dans l’organisation de test. Notez l’identifiant. Si le traitement tarde, consultez l’historique et recherchez le numéro avant tout nouvel import.
 
 [Importation Manuelle](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) · [Statut des documents](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) · [Flux du document](../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)
 
-[Consultant junior · configurer les avoirs](50-cases.md#chat-2)
+[Client · des factures manquent](50-cases.md#chat-1)
 
 ## 6–10 min · Écran de validation
 
@@ -33,8 +31,6 @@ Comparez les deux lignes à l’original. En cas d’écart, vérifiez dans l’
 ## 10–15 min · Cas Advanced : acheminement des factures
 
 Consultez les réponses enregistrées. Les montants supérieurs à 1 000 EUR, dont celui de cette facture, sont soumis à vérification. La simulation ne prouve ni l’approbation ni la comptabilisation dans l’ERP.
-
-[Administrateur de l’organisation · modifier l’extraction des codes QR](50-cases.md#chat-5)
 
 [Cas Advanced : acheminement des factures](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Configurer et tester les approbations de factures](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Historique de l'approbation](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 

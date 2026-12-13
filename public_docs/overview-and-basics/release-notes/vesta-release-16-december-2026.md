@@ -54,6 +54,28 @@ Seleccione el motivo de intervención manual, el período y el tipo de documento
 * **Revisar líneas de pedido.** El PDF y los datos del pedido se desplazan por separado. En pantallas estrechas el PDF aparece encima de los datos. Un ajuste por tipo de documento limita la selección a líneas conciliables, con opción de verlas todas. Se probó la selección predeterminada. Queda pendiente el recorrido completo con el filtro activado. [Panel de órdenes de compra](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Rastrear un valor.** El historial de un campo de cabecera puede mostrar si un valor procede de la extracción, una regla, un script o los datos maestros. Algunas secuencias siguen en revisión. Los scripts pueden leer el contenido electrónico original, incluso datos ausentes de la representación visual. La selección de este campo en los editores de reglas sigue en revisión.
 
+## Socios y consultoría
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/es.mp4" %}
+
+**¿Cuánto tiempo puedes dedicar a tus clientes?** Pregunta a Company Brain para encontrar la fuente en la guía del cliente cargada. El chat de DocBits ayuda a revisar ajustes. MCP permite comparar campos de destino y preparar las preguntas pendientes. El cliente verifica la recepción en el ERP y aprueba los cambios.
+
+> Estimación para configuraciones recurrentes con conexión Infor existente, perfil de campos validado y plantilla preparada. Aún no hay un estudio de tiempos.
+
+| Manual | Con chat | Con MCP |
+| ---: | ---: | ---: |
+| 240 min | 175 min | 159 min |
+
+En este ejemplo, comparar los campos llevaría 32 minutos en lugar de 60. El total ya incluye este ahorro.
+
+Diez configuraciones completas con MCP podrían liberar 13,5 horas mensuales antes de descontar preparación y correcciones.
+
+[**Módulo de pruebas**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · Repite y revisa una prueba guardada en DocBits o con un agente MCP conectado. El cálculo excluye el tiempo adicional que podrías ahorrar al reutilizar los pasos. Los consultores júnior pueden preguntar sin memorizar menús ni campos.
+
+El ejemplo de Infor requiere las funciones y los permisos correspondientes. Para lanzar pruebas con MCP, un administrador de la organización habilita el inicio externo en **Configuración → Testing → Entradas** y deja abierta la pestaña.
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [Asistente de configuración](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## Mejoras
 
 El editor de diseños permite deshacer, rehacer y previsualizar cambios. Las exportaciones del panel guardan los importes como números y las fechas como fechas de Excel para facilitar los cálculos y la ordenación.

@@ -23,3 +23,5 @@ Après correction, les contrôles doivent être répétés. Une simple affectati
 ## Validation et intégration
 
 Le chemin final du schéma transmet les informations validées vers **Infor IDM** et **LN**. Les connexions, les messages et la gestion des erreurs doivent correspondre à votre installation. Contrôlez le résultat dans chaque système cible ; la présence d’une flèche dans ce schéma ne garantit pas l’exportation, l’écriture comptable ou le paiement.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

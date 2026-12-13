@@ -49,3 +49,5 @@ Pour les organisations de l'UE/d'Allemagne, laissez ce paramètre **désactivé*
 * **Clients américains / sans obligation de facture électronique** : activez-la pour que le PDF habituel soit le document de traitement principal tandis que la facture électronique intégrée reste archivée.
 * **Flux mixtes/orientés PDF** : activez-la lorsque les processus en aval, la validation ou la révision reposent sur la mise en page du PDF plutôt que sur le XML.
 * **Conformité UE/Allemagne** : laissez-la désactivée pour que les données structurées de la facture électronique pilotent le traitement, comme l'exige la réglementation.
+
+**Guides associés** · [Module](README.md)

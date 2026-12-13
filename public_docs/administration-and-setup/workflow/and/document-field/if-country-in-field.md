@@ -41,3 +41,5 @@ Traitez séparément les champs absents et les valeurs de pays vides ; ils peuve
 Le problème de conversion ISO pour les valeurs telles que `DE` et `DEU` est distinct. Remplacer les codes ISO par les noms de pays complets ne résout pas l’erreur de sélection de région.
 
 Les groupes proposés, notamment UE, Schengen et NAFTA, proviennent de l’implémentation de la carte. Vérifiez les pays inclus dans votre version avant d’utiliser un groupe dans une règle métier.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

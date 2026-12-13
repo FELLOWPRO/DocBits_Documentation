@@ -41,3 +41,5 @@
 ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/8fbed442-7deb-4c1e-9295-5038fe124331.png)
 
 Après avoir terminé toutes ces étapes, vous avez activé le BOD pour importer tous les fournisseurs depuis la table CIDMAS. Après quelques minutes, vous devriez voir le fournisseur dans DocBits.
+
+**Guides associés** · [M3](README.md) · [Mappage des champs](../field-mappings.md)

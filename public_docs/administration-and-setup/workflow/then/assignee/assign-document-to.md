@@ -40,3 +40,5 @@ La carte de workflow **« Attribuer un document à \[Utilisateur/groupe] en fon
 **Résultat attendu et contre-exemple :** L'utilisateur ou le groupe renvoyé devient le destinataire du document. Un résultat de table de décision vide doit être diagnostiqué séparément.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

@@ -60,3 +60,5 @@ La carte de workflow **« Change Entries in Table »** permet des mises à jour 
 **Résultat attendu et contre-exemple :** Une quantité existante de `2` devient `3`. La répétition de cette action produit `4`, utilisez-la donc uniquement lorsque des ajouts répétés sont prévus.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

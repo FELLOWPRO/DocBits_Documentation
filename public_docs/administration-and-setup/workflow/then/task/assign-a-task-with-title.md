@@ -76,3 +76,5 @@ La carte de workflow **« Attribuer une tâche/notification à partir de la tab
 **Résultat attendu et contre-exemple :** La tâche résultante est affectée en fonction du destinataire renvoyé. Testez séparément une règle inégalée et inspectez le journal de la carte.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

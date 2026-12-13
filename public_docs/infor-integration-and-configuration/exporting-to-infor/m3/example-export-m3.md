@@ -726,3 +726,5 @@ CNRF_PPUN = TF_unit_code_price
 CNRF_TCHG = TF_charges
 CNRF_CDC1 = TF_discount
 ```
+
+**Guides associés** · [M3](README.md) · [Guide de diagnostic d'exportation de l'API M3](../../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

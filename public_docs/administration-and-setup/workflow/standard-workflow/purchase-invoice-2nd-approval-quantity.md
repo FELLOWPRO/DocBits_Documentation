@@ -24,3 +24,5 @@ Ce titre indique que la règle concerne spécifiquement le traitement des factur
 * **Supervision financière renforcée** : Exiger une approbation secondaire pour les vérifications de quantité renforce les contrôles financiers et la responsabilité au sein de l'organisation.
 
 Cette configuration illustre comment l'automatisation des flux de travail peut être utilisée pour améliorer l'efficacité opérationnelle et garantir l'intégrité financière, en particulier dans la gestion de processus d'achat complexes au sein d'une entreprise.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

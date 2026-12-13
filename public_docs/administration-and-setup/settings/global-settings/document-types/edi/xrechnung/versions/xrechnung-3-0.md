@@ -126,3 +126,5 @@ La XSLT TRANSFORMATION substitue la valeur numérique de `TypeCode` par un libel
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Guides associés** · [Aperçu de XRechnung](../README.md)

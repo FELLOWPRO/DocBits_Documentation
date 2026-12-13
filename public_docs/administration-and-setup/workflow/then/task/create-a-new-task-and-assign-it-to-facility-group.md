@@ -55,3 +55,5 @@ Pour une carte qui attribue en outre le document au groupe d'établissement dans
 ## Conclusion :
 
 La carte de workflow « Create a New Task and assign it to Facility Group » intègre au processus l'équipe de l'établissement concerné sans modifier la personne à laquelle le document est attribué. Une seule carte couvre tous les établissements, à condition que les groupes d'utilisateurs suivent un schéma de nommage cohérent comprenant le code d'établissement.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

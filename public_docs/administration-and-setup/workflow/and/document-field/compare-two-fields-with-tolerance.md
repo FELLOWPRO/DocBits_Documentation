@@ -60,3 +60,5 @@ La carte de workflow « Compare Two Fields with Tolerance » est un outil puissa
 **Résultat attendu et contre-exemple :** La différence est `3`, elle est donc dans la tolérance. Avec `110` et `100`, la différence est `10` et la condition d'égalité avec tolérance échoue.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

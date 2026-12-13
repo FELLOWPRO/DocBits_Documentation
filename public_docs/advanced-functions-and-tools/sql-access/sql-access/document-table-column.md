@@ -115,3 +115,5 @@ La table `public.document_table_column` semble conçue pour stocker des métadon
 - **Remarque** : aide à gérer les suppressions logiques sans supprimer physiquement les données.
 
 ```
+
+**Guides associés** · [Données extraites du document](document-extracted-data.md) · [Accès SQL](README.md)

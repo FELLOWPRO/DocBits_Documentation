@@ -299,3 +299,5 @@ Dès qu'un administrateur d'organisation approuve une carte partenaire, celle-ci
 
 Si vous n'êtes pas l'auteur d'origine de la carte, examinez le code source (et, une fois la version 1.1 disponible, utilisez la visionneuse du code source des cartes partenaires) avant de l'approuver.
 {% endhint %}
+
+**Guides associés** · [DocFlow MCP](README.md)

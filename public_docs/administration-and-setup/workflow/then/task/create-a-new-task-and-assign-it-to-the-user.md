@@ -88,3 +88,5 @@ La carte de workflow **« Créer une tâche ou une notification »** est un outi
 **Résultat attendu et contre-exemple :** L'utilisateur sélectionné reçoit la nouvelle tâche. Confirmez le titre de la tâche et le responsable ; la tâche reste à accomplir par l’examinateur.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

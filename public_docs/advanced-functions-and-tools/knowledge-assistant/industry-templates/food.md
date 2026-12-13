@@ -2,6 +2,8 @@
 
 Avant un audit, vous vérifiez de manière ciblée des chiffres et des versions de documents, avec les documents d'origine juste à côté : par exemple un certificat fournisseur, une spécification ou un relevé CCP, dès que ces documents se trouvent dans votre base de connaissances.
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 
 _Démonstration avec des données inventées · Anglais · 1:55 min · Full HD_

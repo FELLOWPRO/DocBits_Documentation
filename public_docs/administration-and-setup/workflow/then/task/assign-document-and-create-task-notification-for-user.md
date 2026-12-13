@@ -73,3 +73,5 @@ La carte de workflow « Assign Document and Create Task/Notification for User »
 **Résultat attendu et contre-exemple :** Vérifiez que l'affectation du document et la tâche/notification existent pour l'utilisateur sélectionné, avec les priorités prévues.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

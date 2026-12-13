@@ -35,3 +35,5 @@ Si vous voulez une copie locale de l'instantané, utilisez **Copy Debug Data** p
 <mark>Relisez l'instantané avant de l'envoyer si vous traitiez des documents contenant des données clients. Les identifiants de documents visibles dans les URLs apparaîtront dans le rapport.</mark>
 
 Ouvrez le rapport de diagnostic depuis les commandes d’assistance, décrivez le problème et vérifiez les informations recueillies avant de les partager. Le rapport rassemble des preuves ; il n’identifie pas à lui seul la cause.
+
+**Guides associés** · [Support Utilisateur](ressources-and-support/user-support.md)

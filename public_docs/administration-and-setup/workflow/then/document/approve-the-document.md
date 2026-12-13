@@ -36,3 +36,5 @@ La carte de workflow **« Approuver le document »** est un composant clé pour 
 **Résultat attendu et contre-exemple :** L'action approuve ce document. Un document qui ne répond pas à une condition antérieure n'atteint jamais cette action ; l’approbation à elle seule ne constitue pas la preuve d’une exportation ERP terminée.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

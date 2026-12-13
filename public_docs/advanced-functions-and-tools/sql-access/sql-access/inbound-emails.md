@@ -105,3 +105,5 @@ La table `public.inbound_emails` est conçue pour stocker et gérer les informat
 * **Signification** : horodatage du marquage de l'enregistrement comme supprimé.
 * **Rôle** : champ de métadonnées.
 * **Contenu typique** : une valeur datetime indiquant l'heure de suppression, ou une date par défaut si non applicable, par ex. `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Guides associés** · [Journal d’importation des documents](document-import-log.md) · [Accès SQL](README.md)

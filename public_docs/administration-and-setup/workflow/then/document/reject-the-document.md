@@ -36,3 +36,5 @@ La carte de workflow **« Rejeter le document »** est un outil essentiel pour c
 **Résultat attendu et contre-exemple :** Le document est rejeté. Un document valide doit suivre une branche différente et ne doit pas exécuter cette action.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

@@ -10,3 +10,5 @@ Choisissez IMAP comme protocole et saisissez les informations de votre fournisse
 
 * Saisissez toutes les informations nécessaires dans l’interface. Les autres informations, comme le serveur ou le port, dépendent de l’hébergeur (une recherche rapide sur Internet peut aider).
 * Dossier et Déplacer les importés ont ici la même fonction. Le dossier ne peut pas être désactivé ; s’il reste vide, la boîte de réception est utilisée par défaut.
+
+**Guides associés** · [Importation](../../../../administration-and-setup/settings/document-processing/import/README.md)

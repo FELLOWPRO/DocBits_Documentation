@@ -135,7 +135,7 @@ Après la mise en service d'une règle de transformation pour le tableau d'un fo
 * [Document Trace](touchless-document-trace.md)
 * [Change Proposals et rapports](touchless-change-proposals.md)
 * [Règles de correspondance des bons de commande](../../settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
-* [PO Matching Cards : guide complet](../../workflow/cards-overview/po-matching-complete-guide.md)
+* [PO Matching Cards : guide complet](../../workflow/and/compare-with-purchase-order/po-matching-complete-guide.md)
 
 <!-- Documentation review 2026-11-04: extraction quality vs process outcomes; KPI and terminal-outcome definitions checked against DocBits_API c51f350c728acb8ac964098d15f7b006bce273f4, module/automation_intelligence/kpi.py and bucket.py. Existing native screenshots retained and checked separately from illustrative examples. -->
 

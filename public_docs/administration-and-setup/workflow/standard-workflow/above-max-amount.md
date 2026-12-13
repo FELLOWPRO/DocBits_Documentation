@@ -26,3 +26,5 @@ Ce titre indique que la règle est conçue pour gérer les cas où le total de l
 L'objectif de cette règle est de garantir que les factures qui dépassent certains seuils financiers sont examinées par des approbateurs disposant des niveaux d'autorisation appropriés. Cela contribue à maintenir le contrôle et la supervision financière, en garantissant que les dépenses sont examinées par du personnel disposant des limites d'approbation requises, protégeant ainsi l'organisation contre les dépenses non autorisées ou inappropriées.
 
 Cette règle, comme la précédente, aide à automatiser le flux de travail, réduisant l'effort manuel et améliorant la conformité aux politiques financières de l'organisation. C'est un exemple de la manière dont l'automatisation des flux de travail peut être utilisée efficacement pour gérer des processus financiers complexes au sein d'une entreprise.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

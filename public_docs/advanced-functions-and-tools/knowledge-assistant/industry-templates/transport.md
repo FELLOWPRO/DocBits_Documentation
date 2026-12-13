@@ -2,6 +2,8 @@
 
 Lorsqu'une réclamation pour dommage ou un contrôle arrive, vous réunissez rapidement les documents d'un envoi, même à partir d'une numérisation, et vous voyez les différences entre les pièces avant que des preuves ne soient perdues.
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
 _Démonstration avec des données inventées · Anglais · 1:32 min · Full HD_

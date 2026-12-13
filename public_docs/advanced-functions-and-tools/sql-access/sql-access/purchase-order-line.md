@@ -259,3 +259,5 @@ La table `public.purchase_order_line` est conçue pour stocker des informations 
 * **Signification** : montant étendu de la ligne.
 * **Rôle** : champ descriptif.
 * **Contenu typique** : une valeur numérique représentant le montant étendu, qui peut être égal à total\_amount si aucune remise ni aucun frais supplémentaire ne s'applique.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

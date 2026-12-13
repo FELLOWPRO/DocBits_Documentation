@@ -98,3 +98,5 @@ La section **Utilisation de l'abonnement** (sous-titre : Surveillez l'utilisatio
 Par défaut, le tableau couvre le mois civil en cours. Utilisez **Sélectionner** pour ouvrir un calendrier et choisir une autre plage, puis confirmez avec **OK** (ou quittez avec **Fermer**). La sélection d'un seul jour ne rapporte que ce jour. Pour trier, cliquez sur la petite flèche vers le haut ou vers le bas à côté du libellé de **Type**, **From**, **To** ou **Remaining tokens** ; un clic sur le libellé lui-même ne trie pas.
 
 <figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-fr.png" alt="Tableau Utilisation de l'abonnement avec le calendrier Sélectionner ouvert"><figcaption><p>Le calendrier Sélectionner pour choisir une autre période.</p></figcaption></figure>
+
+**Guides associés** · [Paramètres globaux](../README.md)

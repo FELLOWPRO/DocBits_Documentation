@@ -38,3 +38,5 @@ Cette carte de workflow vérifie si un tableau du document contient une colonne 
 ## Conclusion :
 
 La carte de workflow « Column Exists in Table » vérifie la structure d'un tableau du document avant que ses données ne soient utilisées. Placée avant d'autres cartes de tableau, elle permet de s'assurer que ces cartes ne s'exécutent que sur les documents comportant la colonne attendue.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

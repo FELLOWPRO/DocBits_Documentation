@@ -39,3 +39,5 @@ Cette carte de workflow compare la date du jour à une date définie sur la cart
 ## Conclusion :
 
 La carte de workflow « Today » fait de la date du calendrier une condition de workflow. Les règles basées sur une date, comme une date de début ou de fin d'un processus, peuvent être configurées une seule fois et s'appliquent automatiquement.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../../workflow-execution-model.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

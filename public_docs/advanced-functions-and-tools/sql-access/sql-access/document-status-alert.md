@@ -140,3 +140,5 @@ La table `public.document_status_alert` semble conçue pour gérer les alertes l
 * **Signification** : identifiant du modèle d'e-mail utilisé pour l'alerte.
 * **Rôle** : clé étrangère (supposée).
 * **Contenu typique** : généralement un UUID ; les données d'exemple affichent `None`, ce qui indique que ce champ peut être facultatif.
+
+**Guides associés** · [public.document\_log](public.document_log.md) · [Accès SQL](README.md)

@@ -37,3 +37,5 @@ Cette carte de workflow est conçue pour comparer les identifiants d'article (it
 ## **Conclusion :**
 
 La carte de workflow « Item ID Comparison » garantit que les item ID des documents sont alignés sur ceux des bons de commande. Cela aide à prévenir les écarts dans les listes d'articles et garantit que les bons articles sont traités conformément au bon de commande. La possibilité de comparer en fonction d'une ou de toutes les occurrences offre de la flexibilité dans différents cas d'usage, améliorant l'exactitude et l'efficacité des workflows d'approvisionnement.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

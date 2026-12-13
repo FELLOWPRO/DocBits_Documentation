@@ -35,3 +35,5 @@ Cette carte de workflow est conçue pour vérifier que les dates de livraison co
 ## **Conclusion**
 
 La carte de workflow **« Date de livraison confirmée par rapport à la date de livraison acceptée »** aide les organisations à respecter les calendriers de livraison convenus en automatisant la comparaison des dates de livraison confirmées et acceptées. Cette approche proactive de la gestion des livraisons améliore l'efficacité opérationnelle, réduit les retards et favorise une meilleure collaboration tout au long de la chaîne d'approvisionnement.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

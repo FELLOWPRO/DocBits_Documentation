@@ -39,3 +39,5 @@ Le rapprochement de bon de commande devrait s'exécuter avant cette carte. Sans 
 ## Conclusion :
 
 La carte de workflow « Purchase Order Full Match » résume en une seule condition la comparaison d'un document avec son bon de commande. Les documents qui concordent avec leur bon de commande sur chaque ligne peuvent passer automatiquement, tandis que tout écart hors tolérance est signalé comme une condition non satisfaite et toute donnée de comparaison manquante comme une donnée manquante, jamais comme une correspondance.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

@@ -88,3 +88,5 @@ Quand une facture est classée comme facture de frais, DocBits propose des ligne
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Guides associés** · [Mappage des champs](../../field-mappings.md) · [Mappages BOD](README.md)

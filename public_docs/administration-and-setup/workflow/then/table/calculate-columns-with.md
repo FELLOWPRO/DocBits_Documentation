@@ -53,3 +53,5 @@ Les versions 1 et 2 de la carte ont les mêmes paramètres et fonctionnent de la
 ## Conclusion :
 
 La carte de workflow « Calculate Columns with » ajoute automatiquement des valeurs calculées aux lignes du tableau. Les totaux de ligne et les valeurs similaires sont disponibles pour les cartes suivantes et pour l'export, sans calcul manuel.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

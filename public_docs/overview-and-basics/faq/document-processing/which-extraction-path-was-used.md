@@ -35,7 +35,7 @@ Avec un accès API ou MCP, vous pouvez poser les mêmes questions par programmat
 | Refaire l'extraction sur ce document | `extract_table_ai(doc_id)` (IA) ou `restart_document(doc_id)` (pipeline complet). |
 | Qu'a consigné le pipeline pour ce document ? | `get_document_logs(doc_id)` |
 
-Les outils du DocBits MCP sont décrits sous [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp) (documentation en anglais).
+Les outils du DocBits MCP sont décrits sous [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md) (documentation en anglais).
 
 ## 4. Lisez les journaux
 

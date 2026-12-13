@@ -130,3 +130,5 @@ Maintenant, je vérifie ensemble les deux montants, les comptes généraux et le
 J'enregistre la répartition et j'attends la confirmation. Ensuite, je recharge la facture. Les deux centres de coûts, les pourcentages et les montants sont toujours présents. Je vérifie aussi le total et le reste à répartir après le rechargement.
 
 <figure><img src="../../.gitbook/assets/customer-save-fr-accounting-email-v2.png" alt="Imputation enregistrée et vérifiée après réouverture"><figcaption><p>Imputation enregistrée et vérifiée après réouverture</p></figcaption></figure>
+
+**Guides associés** · [Écran de validation](validation-screen/README.md) · [Vérifier une facture en 5 minutes](../../practice/invoice-check.md)

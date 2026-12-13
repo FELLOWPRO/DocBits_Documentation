@@ -332,3 +332,5 @@ La commande est ensuite **Exporté** et affiche le numéro de commande ERP. Si l
 Pour arrêter une commande (p. ex. un doublon ou un message qui n'est pas une vraie commande), ouvrez la flèche à côté de **Approuver et exporter** et cliquez sur **Rejeter**. Ajoutez une raison si vous le souhaitez. Rien n'est transmis à l'ERP.
 
 Si DocBits détecte qu'une commande pourrait être un **doublon** d'une commande antérieure (même client et même numéro de commande, ou positions très similaires), une bannière propose **Rejeter comme doublon**, **Voir les doublons** et **Poursuivre quand même**.
+
+**Guides associés** · [Outils de Correspondance de Bon de Commande](purchase-order-matching/purchase-order-matching-tools.md) · [préciser la référence des tolérances et comparaisons PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

@@ -27,3 +27,5 @@ Cette carte est particulièrement utile aux équipes d'approvisionnement, aux pl
 * Un bon de commande est catégorisé comme « IGR ». Le système utilise l'opérateur « Equals » pour vérifier que ce type de commande correspond à la classification prévue pour le traitement.
 
 En utilisant la carte « Compare with Purchase Order: Order Type », les organisations peuvent automatiser la validation des types de commande, garantissant la cohérence des priorités de traitement et réduisant les erreurs de classification manuelle.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

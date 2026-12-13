@@ -47,3 +47,5 @@ Cette carte est idéale pour les gestionnaires de documents et les administrateu
 * Un utilisateur télécharge un document qui pourrait être soit une "Facture" soit un "Avoir." En utilisant l'opérateur "Est", la carte confirme que le document correspond à l'un des types sélectionnés, permettant au système d'appliquer les règles et la catégorisation appropriées.
 
 En utilisant la carte "Validation de plusieurs types de documents", les organisations peuvent améliorer la flexibilité du flux de travail, automatiser la catégorisation et garantir que les documents sont correctement traités même lorsque plusieurs types sont applicables.
+
+**Guides associés** · [Changer le statut sans relancer votre Workflow](../masterclass/status-and-reentry.md) · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md)

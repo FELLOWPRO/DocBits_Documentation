@@ -44,3 +44,5 @@ Cette carte de workflow est conçue pour évaluer si le prix unitaire, combiné 
 ## **Conclusion :**
 
 La carte de workflow « Unit Price Combined with Fields » garantit que les conditions de tarification sont satisfaites en évaluant la valeur combinée du prix unitaire et d'un champ spécifié. En automatisant cette comparaison, les organisations peuvent garantir la cohérence et signaler les écarts de prix ou de quantité avant de procéder à l'approbation, contribuant à rationaliser les processus d'approvisionnement et financiers.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

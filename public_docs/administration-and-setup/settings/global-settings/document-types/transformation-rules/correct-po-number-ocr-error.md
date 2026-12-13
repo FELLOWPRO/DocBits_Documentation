@@ -4,6 +4,8 @@ Le troisième caractère de `06O123` est la **lettre O**. Si l'extraction produi
 
 ## Présentation vidéo
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.mp4" %}
 La vidéo (en anglais) montre la correction du préfixe, cinq cas d'aperçu et le résultat enregistré dans le document.
 {% endembed %}
@@ -35,3 +37,5 @@ Cet exemple corrige un schéma d'extraction connu. Il ne prouve ni la précision
 ## Pourquoi deux étapes d'affixe ?
 
 L'éditeur actuel exige un champ source distinct pour les étapes dépendant de la position, comme **Rechercher et remplacer**, même avec **Exécuter une seule fois par document** activé. Les deux étapes de préfixe fonctionnent sur le même champ. Après correction, la valeur ne commence plus par `060` : la condition empêche donc une nouvelle modification lors des enregistrements suivants.
+
+**Guides associés** · [Règles de transformation](README.md)

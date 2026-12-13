@@ -108,3 +108,5 @@ Le parcours complet est : EDI brut → JSON structuré → XML intermédiaire �
 Les vues montrent une configuration et une version existantes. Les paramètres varient selon le type de document et le format. Validez les modifications dans un brouillon avant leur activation.
 
 Certaines mentions, telles que Custom et Default, correspondent à l’interface actuelle du produit. Les identifiants techniques des attributs et le code de configuration restent inchangés.
+
+**Guides associés** · [Types de Document](README.md)

@@ -201,3 +201,5 @@ Vérifiez explicitement chaque connexion de résultat, y compris le routage fail
 Examinez les paramètres d’export, les choix de validation et le traitement des tâches en attente selon vos exigences. Une action d’export configurée ou une trace de nœud réussie ne prouve pas la réception par un système externe.
 
 Validez le workflow adapté dans un environnement de test autorisé, y compris chaque résultat de condition pertinent et les données d’affectation manquantes. Ces exemples de production ont été lus sans être modifiés ni réexécutés.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

@@ -79,3 +79,5 @@ La carte de workflow « Assign Document and Create Task/Notification Based on De
 **Résultat attendu et contre-exemple :** Le destinataire correspondant renvoyé reçoit l'affectation du document documenté et la tâche/notification. Vérifiez les deux résultats ; un retour de table vide n'est pas une affectation réussie.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

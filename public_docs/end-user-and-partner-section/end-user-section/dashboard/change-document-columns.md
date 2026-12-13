@@ -10,3 +10,5 @@
 Dans votre propre tableau de bord enregistré, enregistrez aussi les changements avant de demander un export. Les colonnes exportées proviennent de la vue enregistrée. Fermez ou annulez la boîte de dialogue pour quitter sans appliquer les modifications. Les colonnes disponibles dépendent du type de document et de la configuration de l’organisation.
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-fr.png" alt="Choisissez et ordonnez les informations affichées dans les paramètres des colonnes."><figcaption><p>Choisissez et ordonnez les informations affichées dans les paramètres des colonnes.</p></figcaption></figure>
+
+**Guides associés** · [Recherche rapide](quick-search.md) · [Statut des documents](document-status.md)

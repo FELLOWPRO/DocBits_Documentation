@@ -6,6 +6,8 @@ description: Trouvez les paramètres DocBits avec Claude et comprenez l’effet 
 
 Commencez par la tâche que vous devez accomplir, même si vous ne connaissez pas le nom du paramètre. Demandez à Claude de trouver la configuration concernée et d’expliquer sa valeur actuelle.
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [Ouvrir le lecteur vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

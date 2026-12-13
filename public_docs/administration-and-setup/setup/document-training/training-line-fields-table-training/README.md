@@ -61,3 +61,5 @@ Use Correction Mode when:
 * **Ajustez manuellement les valeurs** dans les colonnes mappées (par exemple, corrigez les mauvais placements).
 * **Supprimez les lignes** qui ne devraient pas faire partie du tableau.
 * **Ajoutez les lignes** qui ont été entièrement manquées lors de l'extraction.
+
+**Guides associés** · [Entraînement des documents](../README.md)

@@ -36,3 +36,5 @@ Utilisez cette URL partout où Infor OS demande la spécification de l'API / Swa
 {% hint style="info" %}
 Tout le reste de l'intégration — authentification (clé d'API / jeton), points de terminaison et charges utiles — reste inchangé. Seul le dialecte de la spécification que vous importez dans Infor diffère.
 {% endhint %}
+
+**Guides associés** · [Export M3](m3-export.md) · [Cours](README.md)

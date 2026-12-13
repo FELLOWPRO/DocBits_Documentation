@@ -100,3 +100,5 @@ La table `public.document_log` est conçue pour suivre l'historique et les chang
 * **Contenu typique** : chaînes telles que `running`, `ready_for_validation`, `error`, représentant des états de document.
 
 Cette documentation offre un aperçu de la table `public.document_log`, en détaillant la finalité et la structure de chaque colonne, ce qui est essentiel pour les développeurs qui gèrent les flux de traitement des documents et assurent la traçabilité des audits.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

@@ -182,3 +182,5 @@ Enregistrez avec **Enregistrer le flux de travail**, ou enregistrez la dispositi
 - Découvrez ce que fait chaque carte dans la section **Cartes**.
 - Combinez des cartes en solutions éprouvées avec les **Guides des modèles de flux**.
 - Pour des flux avec branches et chemins parallèles (Wait ALL / Wait ANY / OR), utilisez le constructeur **Flux de travail avancé**.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](workflow-troubleshooting.md)

@@ -80,3 +80,5 @@ La table `public.sub_organisation_cache` semble stocker des informations mises e
 * **Remarque** : ce champ prend en charge la suppression logique et permet de récupérer les entrées supprimées si nécessaire.
 
 Cette documentation offre un aperçu détaillé de la structure et de la finalité de la table `public.sub_organisation_cache` et facilite sa compréhension et son utilisation par les développeurs et les administrateurs de bases de données.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

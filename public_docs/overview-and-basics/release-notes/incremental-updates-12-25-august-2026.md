@@ -388,3 +388,5 @@ visible par le client._
   contrôles d'écart au lieu de produire de faux écarts.
 - Lorsque des colonnes obligatoires du rapprochement PO manquent, le résultat
   les nomme.
+
+**Guides associés** · [Notes de version](README.md) · [Stratégie de cycle de vie des versions DocBits](../docbits-release-lifecycle-strategy.md)

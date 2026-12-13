@@ -110,3 +110,5 @@ Les options de suppression et de clôture sont enregistrées dès que vous chois
 * **Visibilité de la charge de travail** : Activez également Nombre de tâches dans le tableau de bord lorsque l'équipe doit voir sur le tableau de bord quels documents ont encore des tâches ouvertes.
 * **Tâches que seuls un administrateur ou une décision doivent clôturer** : Réglez **Clôture des tâches par les non-administrateurs** sur **Réservé aux administrateurs** ou **Administrateurs et utilisateurs assignés**, et **Suppression de tâches par les non-administrateurs** sur **Aucun**, lorsque les utilisateurs ne doivent pas retirer des tâches qui n'ont pas réellement été traitées.
 * **Configurations mono-utilisateur ou entièrement automatisées** : Vous pouvez la laisser désactivée si personne n'a besoin d'attribuer des documents ni de suivre des tâches.
+
+**Guides associés** · [Module](README.md)

@@ -235,3 +235,5 @@ Pour les dépôts privés, incluez un jeton GitHub :
 ```
 
 Après l'importation, les cartes passent automatiquement par la validation. Vérifiez leur statut avec `sdk_list_submissions` et approuvez-les avec `sdk_approve_card`.
+
+**Guides associés** · [DocFlow MCP](README.md)

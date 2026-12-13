@@ -166,3 +166,5 @@ La table `public.ftp_import_configurations` est conçue pour stocker les détail
 ```
 
 Cette documentation permet de comprendre l'ensemble des colonnes de la table `public.ftp_import_configurations` en expliquant leur finalité, leur rôle et leur contenu typique, à partir des données fournies et des noms de colonnes.
+
+**Guides associés** · [Journal d’importation des documents](document-import-log.md) · [Accès SQL](README.md)

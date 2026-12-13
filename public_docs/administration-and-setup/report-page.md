@@ -58,3 +58,5 @@ Sous le graphique se trouvent quatre cartes. Elles sont repliées par défaut ; 
 <figure><img src="../.gitbook/assets/report-status-statistic-fr.png" alt="La carte Statistique d'état développée, avec les colonnes Type, Statut et Nombre"><figcaption><p><strong>Statistique d'état</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-fr.png" alt="Statistiques d'exportation avec une organisation existante développée. Les noms des organisations et les valeurs des lignes sont masqués ; cette image présente des statistiques existantes."><figcaption><p><strong>Statistiques d'exportation</strong> avec une organisation existante développée. Les noms des organisations et les valeurs des lignes sont masqués ; cette image présente des statistiques existantes.</p></figcaption></figure>
+
+**Guides associés** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

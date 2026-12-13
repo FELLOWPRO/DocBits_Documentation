@@ -20,3 +20,5 @@ L’affectation demande un examen. Elle ne vaut ni approbation, ni correction du
 ## Vérifier l’exemple
 
 Testez un écart avec un acheteur résoluble, puis un acheteur absent avec un repli valide. Contrôlez l’affectation réelle du document. Ajoutez un cas sans écart et un cas avec repli invalide pour vérifier les limites. Ces tests décrivent les contrôles à effectuer ; ils n’ont pas été exécutés dans cette page.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

@@ -80,3 +80,5 @@ La table `sub_document_type` est conçue pour stocker des informations détaill�
 - **Rôle** : technique.
 - **Contenu typique** : `True` ou `False` indiquant l'état de suppression (par ex. `False`).
 ```
+
+**Guides associés** · [Type de document](document-type.md) · [Accès SQL](README.md)

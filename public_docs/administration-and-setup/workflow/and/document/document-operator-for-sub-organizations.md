@@ -67,3 +67,5 @@ La carte de workflow **Opérateur de documents pour les sous-organisations** n'e
 **Résultat attendu et contre-exemple :** Un document en `Demo North` est réussi. Un document dans `Demo South` échoue.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

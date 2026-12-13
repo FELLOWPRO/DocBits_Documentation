@@ -53,3 +53,5 @@ Une facture indique des frais de 500 $ dans le champ « total charges ». Les fr
 ## **Conclusion :**
 
 La carte de workflow « Compare Total Charges » garantit que les frais des documents sont alignés sur ceux des bons de commande, en tenant compte des niveaux de tolérance spécifiés. Cela aide les organisations à automatiser le processus de vérification, à identifier les écarts en amont et à mieux maîtriser les processus liés aux frais.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

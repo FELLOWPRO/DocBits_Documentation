@@ -44,3 +44,5 @@ L'écran de validation dans DocBits est conçu pour vérifier l'exactitude et l'
   * **Aide et conseils**: Offre des textes d'aide ou des infobulles pour aider les utilisateurs à entrer correctement les données.
 
 En résumé, l'écran de validation dans DocBits est essentiel pour garantir la qualité des données extraites, faciliter la détection et la correction précoces des erreurs, et améliorer l'efficacité globale des flux de travail de traitement des données.
+
+**Guides associés** · [Flux du document](dashboard/document-flow.md)

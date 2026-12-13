@@ -23,3 +23,5 @@ Pour travailler avec des tableaux dans la section de validation des champs, ces 
 * **Flèche Gauche** – Déplace le curseur vers la colonne précédente dans la même ligne.
 * **Flèche Haut** – Déplace le curseur vers la ligne au-dessus dans le tableau.
 * **Flèche Bas** – Déplace le curseur vers la ligne en dessous dans le tableau.
+
+**Guides associés** · [Écran de validation](README.md) · [Vérifier une facture en 5 minutes](../../../practice/invoice-check.md)

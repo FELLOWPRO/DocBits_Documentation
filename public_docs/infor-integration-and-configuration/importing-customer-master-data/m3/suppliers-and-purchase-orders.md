@@ -111,3 +111,5 @@ Vous serez redirigé vers le menu suivant, où vous devrez changer le verbe BOD 
 Une fois que vous aurez déclenché les BOD, vous recevrez une notification le confirmant.
 
 Si cela est fait avec succès, les tableaux Fournisseur et Bon de commande devraient maintenant être disponibles sous Paramètres → Recherche de données de base.
+
+**Guides associés** · [M3](README.md) · [Mappage des champs](../field-mappings.md)

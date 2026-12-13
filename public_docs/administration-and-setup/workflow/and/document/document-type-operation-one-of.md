@@ -45,3 +45,5 @@ La carte de workflow **Type de document Opération une des** achemine ou bloque 
 **Résultat attendu et contre-exemple :** Un `Invoice` réussit ; un `Order` ne le fait pas.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

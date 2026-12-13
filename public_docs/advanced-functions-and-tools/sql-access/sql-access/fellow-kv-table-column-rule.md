@@ -188,3 +188,5 @@ La table `public.fellow_kv_table_column_rule` semble conçue pour stocker des r�
 * **Rôle** : indicateur booléen.
 * **Contenu typique** : `True` ou `False`.
 * **Remarque** : aide à repérer les règles ajoutées récemment.
+
+**Guides associés** · [Données extraites du document](document-extracted-data.md) · [Accès SQL](README.md)

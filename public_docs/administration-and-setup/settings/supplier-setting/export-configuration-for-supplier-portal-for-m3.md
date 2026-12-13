@@ -255,3 +255,5 @@ Une valeur traduite à l'aide d'une liste :
     }]
 }]
 ```
+
+**Guides associés** · [Paramètres du Fournisseur](README.md)

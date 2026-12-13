@@ -14,3 +14,5 @@ Pour les clients exécutant l'opérateur DocBits sur site, la séquence suivante
    * Pour chaque étape - succès ou échec - l'agent enregistre des journaux détaillés (actions, statuts, horodatages). À la fin, il compile le journal complet et l'état final.
 7. **Retour et affichage des résultats**
    * L'agent envoie les journaux et l'état à DocBits. L'historique d'exécution du flux de travail d'origine est mis à jour, et les utilisateurs peuvent consulter les détails dans l'onglet **Journaux du flux de travail**.
+
+**Guides associés** · [Déclenchement des invites avec un flux de travail](README.md)

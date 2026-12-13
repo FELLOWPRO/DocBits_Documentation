@@ -46,3 +46,5 @@ Le rapprochement de bon de commande devrait s'exécuter avant cette carte. Sans 
 ## Conclusion :
 
 La carte de workflow « Facility of Purchase Order » met l'établissement des marchandises commandées à disposition comme condition de workflow. Un même workflow peut ainsi traiter différemment les documents destinés à différents établissements, en se fondant sur les données du bon de commande plutôt que sur ce qui est imprimé sur le document.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

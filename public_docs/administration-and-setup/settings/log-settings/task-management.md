@@ -28,3 +28,5 @@ Sélectionnez le bouton d'actualisation dans la colonne **Start now**. DocBits c
 {% hint style="warning" %}
 Une tâche démarrée à la main s'exécute pour l'ensemble de votre organisation, en plus de sa planification normale. Ne démarrez une tâche que si vous savez ce qu'elle fait, et ne démarrez pas plusieurs fois la même tâche tant qu'elle est en cours d'exécution. Si vous ne savez pas quelle tâche exécuter, demandez d'abord au support DocBits.
 {% endhint %}
+
+**Guides associés** · [Journal d’activité](README.md)

@@ -19,7 +19,7 @@ La page comporte six onglets. **Flux de documents** s'ouvre par défaut. Chaque 
 
 L'onglet **Flux de documents** montre un schéma statique du chemin que suit un document. Il n'est pas animé.
 
-<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-fr.png" alt="Schéma du flux de documents de la boîte e-mail, du dossier FTP et du téléversement Web jusqu'à l'API, l'OCR, l'extraction, le PO Matching, l'Auto Accounting et l'export, avec la barre des stockages de données"><figcaption><p>L'onglet Flux de documents.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-document-flow-20261207-fr.png" alt="Schéma du flux de documents de la boîte e-mail, du dossier FTP et du téléversement Web jusqu'à l'API, l'OCR, l'extraction, le PO Matching, l'Auto Accounting et l'export, avec la barre des stockages de données"><figcaption><p>L'onglet Flux de documents.</p></figcaption></figure>
 
 * **Entrée :** **boîte de réception**, **Dossier FTP** et **Téléchargement W…** (Web upload). E-mail et FTP affichent un compteur tel que « 2 of 3 active », ou « not set up », ainsi qu'un badge de région ; un clic ouvre **Chaînes d'importation**. Web upload est toujours actif.
 * **Étapes :** API, OCR, Extraction, PO Matching, Auto Accounting et Export.
@@ -31,7 +31,7 @@ PO Matching et Auto Accounting sont facultatifs. Chacun porte une pastille **Act
 
 L'onglet **Chaînes d'importation** liste les sources qui alimentent votre organisation. Utilisez le commutateur en haut pour afficher **FTP folder** ou **Email inbox**. Le bouton **Edit** ouvre les paramètres d'import, où vous les modifiez.
 
-<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-fr.png" alt="Onglet Chaînes d'importation avec le commutateur Dossier FTP, la bannière de région et une source inactive"><figcaption><p>L'onglet Chaînes d'importation avec les dossiers FTP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-import-channels-20261207-fr.png" alt="Onglet Chaînes d'importation avec le commutateur Dossier FTP, la bannière de région et une source inactive"><figcaption><p>L'onglet Chaînes d'importation avec les dossiers FTP.</p></figcaption></figure>
 
 * **FTP folder :** une bannière de région indique si la cible FTP s'exécute dans la région de votre organisation et nomme l'hôte cible. En dessous, chaque source affiche son type et l'URL du serveur, une pastille **Active** ou **Inactive**, le répertoire d'import, le répertoire d'archive, l'inclusion éventuelle des sous-dossiers et une région forcée si elle est définie. Les identifiants ne sont jamais affichés.
 * **Email inbox :** chaque boîte aux lettres affiche son adresse, son protocole, son dossier, s'il s'agit d'une boîte partagée, et une pastille **Active** ou **Inactive**.
@@ -50,7 +50,7 @@ L'onglet **Index de recherche** montre dans quelle mesure vos documents sont ind
 
 L'onglet **Architecture** représente la plateforme sous forme de voies de cartes de composants : Edge / Web, Core API, Import, Background Services, Modules, Data et Authentication. Des flèches montrent les connexions entre les cartes. Il n'y a ni commutateur de vue ni commande live ou lecture ; le schéma est un instantané pris à l'ouverture de l'onglet.
 
-<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-fr.png" alt="Onglet Architecture avec les voies de composants, les badges de région et les pastilles d'état"><figcaption><p>L'onglet Architecture.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-architecture-20261207-fr.png" alt="Onglet Architecture avec les voies de composants, les badges de région et les pastilles d'état"><figcaption><p>L'onglet Architecture.</p></figcaption></figure>
 
 Une bannière au-dessus du schéma résume le contrôle des régions :
 
@@ -76,7 +76,7 @@ Les cartes de Full-Text Search, DocFlow, Auto-Accounting et DocNet portent une p
 
 L'onglet **Traitement** montre quand chaque étape du traitement des documents s'est exécutée pour la dernière fois pour votre organisation. **Rafraîchir** recharge les chiffres.
 
-<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-fr.png" alt="Onglet Traitement avec les étapes de traitement, les heures de dernière exécution et les badges d'état"><figcaption><p>L'onglet Traitement.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-processing-20261207-fr.png" alt="Onglet Traitement avec les étapes de traitement, les heures de dernière exécution et les badges d'état"><figcaption><p>L'onglet Traitement.</p></figcaption></figure>
 
 | Colonne | Description |
 |--------|-------------|
@@ -96,7 +96,7 @@ Comme les erreurs et les tâches ouvertes sont comptées séparément, une étap
 
 L'onglet **Tâches planifiées** liste les tâches de fond récurrentes qui maintiennent DocBits en fonctionnement, par exemple les rafraîchissements de cache, les alertes d'état, les délais d'expiration des documents et les synchronisations sortantes. Ces tâches appartiennent à l'ensemble de l'instance DocBits, pas à votre organisation ; la liste est donc la même pour toutes les organisations de l'instance. **Rafraîchir** recharge les chiffres.
 
-<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-fr.png" alt="Onglet Tâches planifiées listant les tâches de fond avec la dernière exécution et le statut"><figcaption><p>L'onglet Tâches planifiées.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-scheduled-tasks-20261207-fr.png" alt="Onglet Tâches planifiées listant les tâches de fond avec la dernière exécution et le statut"><figcaption><p>L'onglet Tâches planifiées.</p></figcaption></figure>
 
 | Colonne | Description |
 |--------|-------------|
@@ -109,3 +109,5 @@ L'onglet **Tâches planifiées** liste les tâches de fond récurrentes qui main
 | **On schedule** (vert) | La tâche s'exécute à l'intervalle prévu. |
 | **Delayed** (rouge) | La prochaine exécution est en retard. Analysez-la ou signalez-la au support. |
 | **Unknown** (gris) | L'état de la planification n'a pas pu être déterminé. |
+
+**Guides associés** · [Flux du document](../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) · [Infrastructure Infor](../../overview-and-basics/infor-infrastructure.md)

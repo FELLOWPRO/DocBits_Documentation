@@ -49,3 +49,5 @@ La carte de workflow « Assigned Group Condition » est essentielle pour gérer 
 **Résultat attendu et contre-exemple :** Un document attribué à `Demo Finance` est réussi. L'attribution à un utilisateur individuel n'établit pas à elle seule l'appartenance à ce groupe d'attribution de documents sélectionné.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

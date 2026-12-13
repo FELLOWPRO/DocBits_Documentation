@@ -28,3 +28,5 @@ Dans **Type de déploiement**, choisissez le déploiement cloud ou sur site adap
 Une fois que l'administrateur a validé l'acheminement ION, enregistrez la configuration et testez un document hors production. Vérifiez son état dans DocBits et dans Infor ION. Un formulaire enregistré ou une entrée dans les métadonnées d'API ne prouve pas une exportation réussie.
 
 La vérification de la documentation a uniquement consulté la liste et le nouveau formulaire. Aucun fichier envoyé, enregistrement, activation, test de connexion, accès à un tenant Infor ou export réel de document n'a été effectué.
+
+**Guides associés** · [Export vers Infor](README.md)

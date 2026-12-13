@@ -60,3 +60,5 @@ Pour ajouter un nouveau champ dans un groupe :
 #### **Dernière étape : ajouter les champs à la mise en page**
 
 Après avoir configuré les champs de la liste de valeurs, **veillez à les ajouter à la mise en page avec le Layout Builder**. Si les champs ne sont pas ajoutés à la mise en page, ils ne seront pas disponibles.
+
+**Guides associés** · [Types de Document](README.md)

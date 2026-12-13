@@ -15,3 +15,5 @@ Si le montant total est de **1500**, les règles évaluées seront :
 * **Règle 5** : Total Amount <= 5000 (correspond)
 
 Étant donné que la priorité est appliquée dans l'ordre **5, 4, 3, 2, 1**, la règle correspondante ayant la priorité la plus élevée sera la **Règle 5** (**GROUP_5**). L'arbre de décision renverra **GROUP_5**, car la **Règle 5** a la priorité la plus élevée (priorité 1).
+
+**Guides associés** · [Arbres de décision](../decision-trees.md) · [P1 : suivre la table de décision jusqu’à l’affectation](../../../workflow/masterclass/decision-table-routing.md)

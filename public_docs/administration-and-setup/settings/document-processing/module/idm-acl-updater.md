@@ -16,7 +16,7 @@ Pour activer le module IDM ACL Updater :
 
 La recherche dans les paramètres trouve rapidement l'entrée : saisissez `IDM ACL`.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/idm-acl-updater-module-en.png" alt="Paramètres Document Integration avec l'interrupteur IDM ACL Updater activé, le champ ION-Mapping File et le tableau des correspondances d'ACL"><figcaption><p>Le module se trouve dans la section Type de document de Document Integration. Une fois activé, le champ ION-Mapping File et le tableau des correspondances apparaissent.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/idm-acl-updater-module-en.png" alt="Paramètres Document Integration avec l'interrupteur IDM ACL Updater activé, le champ ION-Mapping File et le tableau des correspondances d'ACL"><figcaption><p><em>Illustration · anglais</em> — Le module se trouve dans la section Type de document de Document Integration. Une fois activé, le champ ION-Mapping File et le tableau des correspondances apparaissent.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/idm-acl-updater-module-en.png -->
 
 ### Ajouter des informations ACL
@@ -35,5 +35,7 @@ Sélectionnez **Save** pour enregistrer la correspondance, ou **Cancel** pour fe
 Une correspondance erronée donne aux documents exportés de mauvais droits d'accès dans Infor IDM. Testez d'abord une correspondance avec un type de document non critique.
 {% endhint %}
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Boîte de dialogue Add IDM ACL Mapping avec les champs IDM Document Type, Current IDM ACL status et New IDM ACL status, et les boutons Cancel et Save"><figcaption><p>Une nouvelle correspondance se saisit dans la boîte de dialogue Add IDM ACL Mapping.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Boîte de dialogue Add IDM ACL Mapping avec les champs IDM Document Type, Current IDM ACL status et New IDM ACL status, et les boutons Cancel et Save"><figcaption><p><em>Illustration · anglais</em> — Une nouvelle correspondance se saisit dans la boîte de dialogue Add IDM ACL Mapping.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/idm-acl-mapping-dialog-en.png -->
+
+**Guides associés** · [Module](README.md)

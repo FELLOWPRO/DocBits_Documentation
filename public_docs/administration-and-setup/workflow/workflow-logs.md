@@ -1,6 +1,6 @@
 # Journaux de workflow
 
-Pour des explications commentées de la vue avancée des journaux, regardez [Find the relevant execution](advanced-workflow-builder/videos.md#find-the-relevant-execution) et [Trace nodes and diagnose](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose). Les deux chapitres sont disponibles en anglais et en allemand, avec fichiers de sous-titres et transcriptions.
+Pour des explications commentées de la vue avancée des journaux, regardez [Trouver la bonne exécution](advanced-workflow-videos.md#find-the-relevant-execution) et [Suivre les nœuds et diagnostiquer](advanced-workflow-videos.md#trace-nodes-and-diagnose).
 
 ## **Aperçu**
 
@@ -8,39 +8,39 @@ Les **Workflow Logs** permettent aux utilisateurs d'analyser quels Workflows ont
 
 ## **Accès aux Workflow Logs**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4" %}
 
-**Vidéo :** Lire les journaux de workflow · 1:34 · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.vtt)
+**Vidéo :** Lire les journaux de workflow · 1:38 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.vtt)
 
 <details>
 
 <summary>Transcription</summary>
 
-**Ouvrir les journaux de workflow** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=0.25)
+**Ouvrir les journaux de workflow** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=0.25)
 
 Chaque document conserve les journaux des Workflows qui se sont exécutés sur lui. Dans le Dashboard des documents, ouvrez les actions d'un document et choisissez Workflow Logs.
 
-**Exécutions et leurs résultats** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=12.15)
+**Exécutions et leurs résultats** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=10.95)
 
 En haut, vous voyez combien d'exécutions ont eu lieu et combien se sont terminées par une erreur, une condition non remplie ou un succès. En dessous, chaque exécution est listée avec son Workflow, son heure, sa durée et son résultat.
 
-**Le chemin d'une exécution** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=25.716)
+**Le chemin d'une exécution** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=25.716)
 
 Faites glisser le séparateur vers la gauche pour donner plus de place aux journaux. Cliquez ensuite sur une exécution pour voir le chemin qu'elle a suivi. Chaque carte affiche son résultat : vert pour un succès, orange pour une condition non remplie, rouge pour une erreur. Ici, la carte And s'est terminée par une condition non remplie, donc la carte Then qui la suit ne s'est pas exécutée.
 
-**Pourquoi une carte s'est terminée ainsi** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=45.35)
+**Pourquoi une carte s'est terminée ainsi** · [0:48](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=48.15)
 
 Sélectionnez une carte pour lire son journal. Il indique ce que la carte a comparé et pourquoi elle s'est terminée ainsi. Ici, le document est prêt pour la validation, mais la carte attend le statut « deuxième approbation en attente ».
 
-**Une erreur et sa raison** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=58.283)
+**Une erreur et sa raison** · [1:02](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=62.45)
 
 Une exécution qui se termine par une erreur affiche en rouge la carte en échec. Ici, la carte And n'a pas pu lire l'adresse de livraison dans le document. Une donnée manquante est toujours une erreur, donc la carte Then qui la suit ne s'est pas exécutée.
 
-**Trouver des exécutions** · [1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=73.216)
+**Trouver des exécutions** · [1:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=78.083)
 
 Lorsque les exécutions sont nombreuses, utilisez la recherche pour trouver un Workflow par son nom, et le bouton de filtre pour réduire la liste par statut ou par date.
 
-**Note sur la limite d'exécution** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=83.116)
+**Note sur la limite d'exécution** · [1:28](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/fr.mp4#t=88.51599999999999)
 
 Une note apparaît en haut lorsqu'un Workflow a atteint sa limite d'exécution sur ce document. La vidéo sur les limites d'exécution l'explique.
 

@@ -76,3 +76,5 @@ La table `public.document_extracted_data` sert à stocker les données extraites
 
 Ce modèle de données structuré permet un stockage et une récupération efficaces des données liées aux documents, et prend en charge un large éventail d'applications, du traitement des factures à la gestion de la conformité.
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

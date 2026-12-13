@@ -19,3 +19,5 @@ L'écran de correspondance de commande d'achat a des raccourcis dédiés pour ra
 * **Control + C** – Sélectionne des lignes de commande d'achat pour commencer à les mapper aux lignes de facture, préparant le processus de mappage.
 * **Control + V** – Mappe les lignes de commande d'achat sélectionnées aux lignes de facture, liant les données efficacement.
 * **Option + Shift + Clic Gauche** – Sélectionne toutes les lignes de commande d'achat entre la première ligne sélectionnée et la dernière ligne sélectionnée, simplifiant le processus de sélection en masse.
+
+**Guides associés** · [Règles de Correspondance des Bons de Commande](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

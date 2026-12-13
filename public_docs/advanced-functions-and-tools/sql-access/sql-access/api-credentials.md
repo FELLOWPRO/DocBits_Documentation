@@ -92,3 +92,5 @@ La table `public.api_credentials` sert à stocker et à gérer les informations 
 - **Rôle** : champ technique.
 - **Contenu typique** : une chaîne de caractères représentant l'ID de l'utilisateur, ou `None`.
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

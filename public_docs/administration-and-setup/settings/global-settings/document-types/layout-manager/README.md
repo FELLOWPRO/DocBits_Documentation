@@ -1,6 +1,6 @@
 # Gestionnaire de mise en page
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules pour le type de document Facture : les onglets Layouts et Selection rules, la pastille du type de document, les onglets d’écran Validation des champs, Approbation, Rejeter et Revoir, les cartes de mise en page avec leur badge Sur mesure et les actions Edit, Cloner et Delete, ainsi que le bouton New layout"><figcaption>Le Gestionnaire de mise en page pour le type de document Facture.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules pour le type de document Facture : les onglets Layouts et Selection rules, la pastille du type de document, les onglets d’écran Validation des champs, Approbation, Rejeter et Revoir, les cartes de mise en page avec leur badge Sur mesure et les actions Edit, Cloner et Delete, ainsi que le bouton New layout"><figcaption><em>Illustration · anglais</em> — Le Gestionnaire de mise en page pour le type de document Facture.</figcaption></figure>
 
 Le **Gestionnaire de mise en page** détermine l’aspect d’un type de document pour les personnes qui valident, approuvent, rejettent et révisent les documents : quels champs et quels groupes apparaissent à l’écran, dans quel ordre, et comment chaque champ se comporte. Chaque type de document possède ses propres mises en page.
 

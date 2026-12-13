@@ -33,3 +33,5 @@ Tant que le service est désactivé, les filtres et le tableau du journal ne peu
 | **Export** | Télécharge les données actuelles du journal d'audit dans un fichier JSON. |
 
 Les cartes de résumé affichent le nombre total d'actions ainsi que les actions créées, mises à jour et supprimées pour les filtres sélectionnés. Dans le tableau, **Timestamp** indique quand un événement a eu lieu, **User** identifie l'acteur, **Action** nomme la modification et **Resource** identifie l'élément concerné. Ouvrez le contrôle de détails d'une ligne pour examiner la modification enregistrée. Si aucun événement n'apparaît, vérifiez que le service est activé et élargissez la plage de temps avant de modifier les autres filtres.
+
+**Guides associés** · [Journal d’activité](README.md)

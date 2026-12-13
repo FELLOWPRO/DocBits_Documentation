@@ -39,3 +39,5 @@ Il devrait ressembler à ceci :
 2. Téléchargez le fichier de mappage LN édité avec les nouvelles mises à jour.
 
 ## Si vous rencontrez toujours l'**Erreur d'exportation du document vers LN** avec le code d'état **500**, veuillez nous contacter
+
+**Guides associés** · [Erreur d'exportation : "Erreur lors de l'exportation du document vers LN. Code d'état : 500"](README.md)

@@ -67,3 +67,5 @@ La carte de workflow **« Set Checkbox »** est un outil d'automatisation simple
 **Résultat attendu et contre-exemple :** Le champ devient coché. Exécutez l'action avec `false` dans un test séparé lorsque vous devez effacer l'indicateur.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

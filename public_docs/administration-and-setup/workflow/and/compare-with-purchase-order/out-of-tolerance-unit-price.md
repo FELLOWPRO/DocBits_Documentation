@@ -42,3 +42,5 @@ Cette carte de workflow est conçue pour évaluer si la valeur combinée des pri
 ## **Conclusion :**
 
 La carte de workflow « Out of Tolerance Unit Prices Combined with Fields » aide à garantir que les valeurs de prix et de champs sont alignées sur les règles métier. En automatisant cette vérification, les organisations peuvent identifier les écarts en amont du processus, garantissant que tout prix unitaire hors tolérance est signalé pour examen ou action nécessaire.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

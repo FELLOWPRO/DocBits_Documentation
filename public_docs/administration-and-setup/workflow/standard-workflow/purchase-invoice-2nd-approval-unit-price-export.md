@@ -24,3 +24,5 @@ Ce titre indique que la règle est mise en place pour gérer la seconde phase d'
 * **Renforcer la conformité et la supervision** : Exiger une seconde approbation pour la vérification des prix ajoute une couche supplémentaire de supervision, ce qui est essentiel pour la conformité aux politiques et contrôles financiers.
 
 Cette règle est un exemple de la manière dont l'automatisation des flux de travail peut être utilisée efficacement pour garantir un traitement précis et efficient des documents financiers au sein d'une organisation, en particulier dans le contexte de grands volumes de transactions nécessitant une validation méticuleuse.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

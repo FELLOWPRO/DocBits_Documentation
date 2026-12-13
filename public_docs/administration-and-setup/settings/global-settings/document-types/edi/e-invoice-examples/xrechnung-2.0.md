@@ -13,3 +13,5 @@ Ces exemples historiques montrent la facture dans les systèmes destinataires ex
 ## Exportation vers Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Exemple historique d’une facture fournisseur reçue dans Infor M3. L’interface ERP externe utilise l’anglais."><figcaption><p>Exemple historique d’une facture fournisseur reçue dans Infor M3. L’interface ERP externe utilise l’anglais.</p></figcaption></figure>
+
+**Guides associés** · [Exemples de Factures Électroniques](README.md)

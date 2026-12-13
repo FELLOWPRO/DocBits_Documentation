@@ -31,3 +31,5 @@ Cette carte est particulièrement utile dans les scénarios nécessitant une log
 * Un utilisateur configure la carte pour comparer les colonnes « Quantity » et « Threshold » d'une table « Stock » avec la condition **Quantité ≥ Seuil**. Cette comparaison n'a lieu que si la colonne « Item Code » correspond au motif regex pour des formats de code spécifiques, comme **^A\d{3}$** (indiquant un code d'article commençant par « A » suivi de trois chiffres).
 
 En utilisant la carte « Conditional Column Comparison », les organisations peuvent créer des comparaisons avancées dépendantes de motifs au sein des ensembles de données, permettant un traitement fin des données et une précision accrue dans les workflows conditionnels.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

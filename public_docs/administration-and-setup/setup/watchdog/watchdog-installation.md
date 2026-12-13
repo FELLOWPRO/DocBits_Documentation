@@ -102,3 +102,5 @@ Cette vue montre Hors ligne dans l’environnement de test ; elle ne constitue p
 ## Ancienne configuration V1
 
 Le fichier local `watchdog-config.json` appartient aux anciennes configurations V1. Il n’est pas un fichier à télécharger obligatoirement pour la configuration moderne par API illustrée ici. Si vous maintenez une installation ancienne, identifiez sa version et son mode de configuration avant une migration. Les anciennes captures V1 ne décrivent pas les formulaires actuels.
+
+**Guides associés** · [WatchDog](README.md)

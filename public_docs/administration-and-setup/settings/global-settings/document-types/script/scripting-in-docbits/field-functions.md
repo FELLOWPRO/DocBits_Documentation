@@ -384,3 +384,5 @@ except ValueError:
 | `score_description` | string | Description du score |
 | `page` | int | Numéro de page où le champ a été trouvé |
 | `rule` | string | Règle d'extraction qui a été appliquée |
+
+**Guides associés** · [Scripting dans DocBits](README.md)

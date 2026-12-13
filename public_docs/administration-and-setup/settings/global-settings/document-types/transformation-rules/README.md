@@ -2,7 +2,7 @@
 
 ## De la valeur extraite à la vérification en aval
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Une valeur extraite devient une valeur traitée de manière spécifique. Le schéma est schématique ; les paramètres actifs de votre organisation déterminent le comportement réel.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Illustration · anglais</em> — Une valeur extraite devient une valeur traitée de manière spécifique. Le schéma est schématique ; les paramètres actifs de votre organisation déterminent le comportement réel.</p></figcaption></figure>
 
 Une transformation modifie des données existantes ; elle n'exécute pas à nouveau l'OCR. Elle lit une entrée, vérifie sa condition, exécute les étapes configurées et réécrit le résultat. Si la condition n'est pas remplie, la règle est ignorée.
 

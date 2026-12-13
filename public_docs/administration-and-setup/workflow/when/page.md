@@ -49,3 +49,5 @@ Cette carte est utile pour les gestionnaires de documents et les administrateurs
 * Un utilisateur télécharge un document étiqueté comme "Note de Débit." En utilisant l'opérateur "Est", la carte confirme que le type de document est effectivement "Note de Débit", permettant au système d'appliquer des règles de traitement pertinentes et de le catégoriser de manière appropriée.
 
 En déployant la carte "Type de Document", les organisations peuvent automatiser la classification des documents, garantir la cohérence dans la gestion des documents et améliorer l'efficacité des flux de travail de gestion des documents.
+
+**Guides associés** · [Changer le statut sans relancer votre Workflow](../masterclass/status-and-reentry.md) · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md)

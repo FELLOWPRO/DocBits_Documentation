@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Remarque**</mark> : Si le XPath n'est pas disponible, le XPath de repli sera utilisé.
+
+**Guides associés** · [Mappage des champs](../../field-mappings.md) · [Mappages BOD](README.md)

@@ -29,3 +29,5 @@ Cette carte est idéale pour les analystes de données, les équipes de contrôl
 * Un utilisateur configure la carte pour vérifier si les valeurs de la colonne « Current Stock » sont **supérieures ou égales à (≥)** aux valeurs de la colonne « Minimum Stock Level » dans la table « Inventory ». Si toutes les valeurs satisfont cette condition, le workflow se poursuit, confirmant que les niveaux de stock sont adéquats.
 
 En utilisant la carte « Column Value Comparison », les organisations peuvent garantir la cohérence des données, maintenir des normes de qualité et valider les relations entre données au sein des tableaux.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

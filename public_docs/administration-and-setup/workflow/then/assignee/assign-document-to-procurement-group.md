@@ -38,3 +38,5 @@ La carte de workflow **« Assign to Procurement Group »** offre un moyen simple
 **Résultat attendu et contre-exemple :** Le document est affecté à ce groupe d'approvisionnement. Un groupe ordinaire portant un nom similaire ne doit pas être considéré comme étant la même cible configurée.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

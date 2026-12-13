@@ -86,3 +86,5 @@ La table `public.document_status_trigger` sert à gérer et à suivre le statut 
 * **Contenu typique** : des valeurs booléennes, `True` ou `False`.
 
 Cette table offre une approche structurée de la gestion des statuts de documents et des déclencheurs associés dans le système de workflow d'une organisation, garantissant que des actions peuvent être exécutées automatiquement à mesure que les documents progressent dans leurs différents états.
+
+**Guides associés** · [public.document\_log](public.document_log.md) · [Accès SQL](README.md)

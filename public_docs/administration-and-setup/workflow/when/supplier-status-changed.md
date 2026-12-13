@@ -42,3 +42,5 @@ Cette carte de workflow démarre un workflow (déclencheur) lorsque le statut d'
 ## Conclusion :
 
 La carte « Supplier status changed » relie la gestion des fournisseurs aux workflows. Les approbations, les rejets et les autres changements de statut peuvent déclencher directement des notifications et des étapes de suivi ; l'intégration des fournisseurs ne dépend ainsi plus de contrôles manuels.
+
+**Guides associés** · [Changer le statut sans relancer votre Workflow](../masterclass/status-and-reentry.md) · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md)

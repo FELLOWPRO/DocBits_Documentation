@@ -480,3 +480,5 @@ Les listes ci-dessous indiquent, pour chaque élément source, la cible dans le 
   * **Peut apparaître plusieurs fois** : Non.
 
 </details>
+
+**Guides associés** · [Peppol BIS Billing 3.0](README.md)

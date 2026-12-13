@@ -17,3 +17,5 @@ Le vidage du cache ne supprime ni documents ni paramètres. Les données qui ét
 {% hint style="info" %}
 **Effacer le cache** est la seule action de cette page. Il n'existe ni commutateurs ni limites de durée pour des caches individuels.
 {% endhint %}
+
+**Guides associés** · [Infrastructure](infrastructure.md)

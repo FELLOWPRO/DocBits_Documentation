@@ -58,3 +58,5 @@ Pour comparer avec une seule sous-organisation, la carte **Document Operator for
 ## Conclusion :
 
 La carte de workflow « Document Operator for Sub-Organizations one of » permet à une seule condition de couvrir plusieurs sous-organisations à la fois. Les workflows restent ainsi courts lorsque plusieurs sous-organisations partagent les mêmes règles de traitement, et les documents sont traités dans le bon contexte organisationnel.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

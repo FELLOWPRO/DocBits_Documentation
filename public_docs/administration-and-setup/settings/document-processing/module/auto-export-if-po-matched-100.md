@@ -38,3 +38,5 @@ Moins d'étapes manuelles pour les factures entièrement rapprochées de leur bo
 ## Quand utiliser cette fonction
 
 À utiliser pour des volumes élevés d'achats courants dont les quantités et les prix sont stables, par exemple des livraisons régulières des mêmes fournisseurs, et lorsque les factures entièrement rapprochées doivent être exportées sans contrôle supplémentaire. L'interrupteur s'adresse à un administrateur financier qui fait confiance aux règles de rapprochement PO.
+
+**Guides associés** · [Module](README.md)

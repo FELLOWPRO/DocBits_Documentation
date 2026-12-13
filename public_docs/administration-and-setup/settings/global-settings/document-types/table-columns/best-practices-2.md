@@ -31,3 +31,5 @@ Après une modification, redémarrez un document existant du type de document et
 ## Une table par structure de lignes
 
 Ne créez une seconde table que si un type de document comporte réellement deux tables indépendantes (par exemple des lignes d'articles et une table distincte de frais). Les tables vides supplémentaires apparaissent sur chaque document du type.
+
+**Guides associés** · [Colonnes de tableau](README.md)

@@ -106,3 +106,5 @@ La table `public.organisation_document_type` est conçue pour gérer et stocker 
 - **Remarque** : apporte un contexte supplémentaire sur la structure de l'organisation.
 
 ```
+
+**Guides associés** · [Type de document](document-type.md) · [Accès SQL](README.md)

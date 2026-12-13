@@ -201,3 +201,5 @@ Assurez-vous que le nom apparaît de cette façon dans le fichier de mappage IDM
 Une fois le fichier préparé, téléchargez-le dans votre configuration d'exportation dans DocBits. Elle est disponible sous Paramètres → Exporter.
 
 ![](https://lh7-us.googleusercontent.com/rUHhvImiWamK6JxnWSPL4JEioAJq3AmvdsubJDo-DoDV9F_i5mZ42YDnjqZUYKYSJu1Cetc_4fLwlvvmoZXYIzmBf3hoyW6RjfP9HQ8FkNDhW1IbLHvNTCHWFRaeCECdZ97u79-Eu37TvzqnqGPEayM)
+
+**Guides associés** · [Export vers Infor](README.md)

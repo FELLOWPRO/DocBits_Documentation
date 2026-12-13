@@ -53,3 +53,5 @@ Cette carte de workflow est conçue pour comparer des champs spécifiques — **
 ## **Conclusion**
 
 La carte de workflow « \[Unit Price/Discount/Quantity] in Order Confirmation » offre une solution pratique pour garantir la cohérence des documents. En signalant automatiquement les écarts et en écrivant le texte pertinent dans des champs spécifiés, elle améliore l'efficacité et réduit les erreurs dans les processus de gestion des commandes.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

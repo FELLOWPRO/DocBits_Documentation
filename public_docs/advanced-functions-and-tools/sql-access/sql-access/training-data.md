@@ -150,3 +150,5 @@ La table `public.training_data` semble conçue pour stocker diverses données re
 * **Rôle** : champ technique.
 * **Contenu typique** : une valeur booléenne (`True` ou `False`).
 * **Remarque** : se distingue des échantillons d'entraînement généraux en se concentrant sur les données de tableau.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

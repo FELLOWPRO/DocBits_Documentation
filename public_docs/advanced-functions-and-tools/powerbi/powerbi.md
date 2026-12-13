@@ -81,3 +81,5 @@ L’actualisation planifiée dépend de la licence ou de la capacité de l’esp
 [Documentation officielle — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Documentation officielle — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Guides associés** · [Se connecter via la base de données en lecture seule](connect-via-read-only-database.md) · [Accès SQL](../sql-access/sql-access/README.md)

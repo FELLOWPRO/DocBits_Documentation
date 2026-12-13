@@ -7,3 +7,5 @@ La page **Licences D'API** des paramètres répertorie tous les packages logicie
 Vous la trouvez dans **Paramètres → Système et administration → Licences système**. L'entrée de menu s'appelle **Licences système** ; la page qu'elle ouvre s'intitule **Licences D'API**.
 
 Utilisez-la, par exemple, lorsque votre service juridique ou de conformité demande quelles licences open source s'appliquent aux logiciels sur lesquels DocBits est construit. Seuls les administrateurs peuvent l'ouvrir.
+
+**Guides associés** · [Gestion des clés API](global-settings/integration/api-key-management.md)

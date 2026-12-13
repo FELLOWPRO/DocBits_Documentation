@@ -51,3 +51,5 @@ Les utilisateurs proviennent d'une table de décision évaluée plus tôt dans l
 ## Conclusion :
 
 La carte de workflow « Assign Document to First Decision Table User and Create Tasks » associe une responsabilité claire pour le document à l'information de toutes les personnes désignées par la table de décision. Elle est utile lorsqu'une personne devrait prendre en charge le document tandis que d'autres doivent être impliquées ou tenues informées.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

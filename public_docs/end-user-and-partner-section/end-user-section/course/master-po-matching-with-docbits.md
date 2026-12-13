@@ -9,3 +9,5 @@ Découvrez dans cette vidéo comment gérer professionnellement les divergences 
 {% embed url="https://youtu.be/TUd0z7m70Y4" %}
 
 Découvrez comment notre intelligence artificielle spéciale en essaim dans **DocBits** vous guide à travers tout le processus et comment vous pouvez utiliser notre documentation pour trouver rapidement des solutions aux problèmes ou aux incertitudes. Rejoignez les nombreux clients satisfaits qui ont optimisé leurs processus avec **DocBits**.
+
+**Guides associés** · [Cours](README.md)

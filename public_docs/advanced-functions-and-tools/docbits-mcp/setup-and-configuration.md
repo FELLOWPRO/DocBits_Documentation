@@ -136,3 +136,5 @@ Se déconnecter de l'**application web DocBits ne déconnecte pas le MCP** — l
 | `401` après la connexion | Le jeton a expiré et il n'y a pas de jeton d'actualisation (le mode clé d'API ne se renouvelle jamais) — reconnectez-vous. |
 | Outils manquants | Votre utilisateur/clé d'API n'a peut-être pas l'autorisation pour ces fonctionnalités ; vérifiez votre rôle DocBits. |
 | Mauvaises données / mauvaise région | Assurez-vous d'avoir utilisé le point de terminaison de **votre** région (UE ou États-Unis). |
+
+**Guides associés** · [DocBits MCP](README.md)

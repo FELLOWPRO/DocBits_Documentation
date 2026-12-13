@@ -49,3 +49,5 @@ La barre reste affichée et sa liste suit la page. Sélectionnez **Sélectionner
 En mode **Utiliser l'application**, un clic est un vrai clic : il peut enregistrer, supprimer ou envoyer des données dans votre organisation.
 Revenez avec **Sélectionner maintenant** avant de cliquer sur quoi que ce soit que vous ne souhaitez pas faire.
 {% endhint %}
+
+**Guides associés** · [Module Testing](README.md)

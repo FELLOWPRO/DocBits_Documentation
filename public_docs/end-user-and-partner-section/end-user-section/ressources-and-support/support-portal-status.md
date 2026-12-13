@@ -28,3 +28,5 @@ Pour vous donner une meilleure visibilité sur vos demandes, voici ce que signif
   – Cette demande est valide mais n'est pas dans notre feuille de route actuelle. Nous la garderons en dossier pour une future priorisation.
 * **Spam**\
   – Ce ticket a été identifié comme non lié au produit (par exemple, bot ou demande non pertinente) et a été fermé.
+
+**Guides associés** · [Support Utilisateur](user-support.md)

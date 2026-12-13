@@ -31,3 +31,5 @@ Pour que la politique **N'importe quel** s'applique, toutes les règles correspo
 | 3    | Total Amount <= 3000 | GROUP_B     |
 
 Si le montant total est de **800**, les règles 1 et 2 correspondent. Toutes deux renvoient **GROUP_A** ; le résultat est donc **GROUP_A**. La règle 3 ne correspond pas, car seules comptent les règles dont les conditions sont vraies.
+
+**Guides associés** · [Arbres de décision](../decision-trees.md) · [P1 : suivre la table de décision jusqu’à l’affectation](../../../workflow/masterclass/decision-table-routing.md)

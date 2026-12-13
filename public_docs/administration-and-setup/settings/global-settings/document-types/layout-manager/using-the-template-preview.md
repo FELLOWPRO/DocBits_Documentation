@@ -10,7 +10,7 @@ Les exemples utilisent le type de document **Facture** et l’une de ses mises e
 
 Le générateur comporte trois zones : le panneau de gauche avec les onglets **Structure**, **Fields** et **Elements**, le canevas au milieu et le panneau **Properties** à droite. L’en-tête affiche le nom de la mise en page ainsi que les sélecteurs **Document Type** et **Layout type**.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="Le Layout Builder pour une mise en page Field Validation de la facture : le panneau de gauche avec les onglets Structure, Fields et Elements, le canevas au milieu avec les onglets Main layout et Table et le bouton Document, et le panneau Properties à droite."><figcaption><p>Le Layout Builder : structure et champs à gauche, canevas de la mise en page au milieu, propriétés à droite.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="Le Layout Builder pour une mise en page Field Validation de la facture : le panneau de gauche avec les onglets Structure, Fields et Elements, le canevas au milieu avec les onglets Main layout et Table et le bouton Document, et le panneau Properties à droite."><figcaption><p><em>Illustration · anglais</em> — Le Layout Builder : structure et champs à gauche, canevas de la mise en page au milieu, propriétés à droite.</p></figcaption></figure>
 
 ## Le canevas : Main layout et Table
 
@@ -38,17 +38,17 @@ Sélectionnez **Upload** (le bouton flèche vers le haut) dans l’en-tête du p
 
 Conservez comme exemple un document typique du type que vous configurez, afin que ce que vous voyez corresponde à l’aspect des documents de production. Le bouton d’import n’est pas proposé sur les mises en page **System** en lecture seule.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="Le panneau Document du Layout Builder avec la zone d’import ouverte : l’en-tête du panneau avec les boutons zoom avant, zoom arrière, import et fermer, et une zone de dépôt intitulée Drag and Drop file(s) here avec un bouton Upload."><figcaption><p>Remplacement du document d’exemple dans le panneau Document.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="Le panneau Document du Layout Builder avec la zone d’import ouverte : l’en-tête du panneau avec les boutons zoom avant, zoom arrière, import et fermer, et une zone de dépôt intitulée Drag and Drop file(s) here avec un bouton Upload."><figcaption><p><em>Illustration · anglais</em> — Remplacement du document d’exemple dans le panneau Document.</p></figcaption></figure>
 
 ## Ajouter des éléments et ajuster des champs
 
 - L’onglet **Elements** liste les **Groups** de la mise en page et la palette **Form Elements** — Text, Label, Check Box, Horizontal Separator, Multi Check Box, Table Of Checkboxes et d’autres. Faites glisser un élément sur le canevas pour l’ajouter.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="L’onglet Elements du panneau de gauche du Layout Builder avec la section Groups et la palette Form Elements, listant Text, Label, Check Box, Horizontal Separator, Multi Check Box et Table Of Checkboxes."><figcaption><p>L’onglet Elements : groupes de la mise en page et palette Form Elements.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="L’onglet Elements du panneau de gauche du Layout Builder avec la section Groups et la palette Form Elements, listant Text, Label, Check Box, Horizontal Separator, Multi Check Box et Table Of Checkboxes."><figcaption><p><em>Illustration · anglais</em> — L’onglet Elements : groupes de la mise en page et palette Form Elements.</p></figcaption></figure>
 
 - Le panneau **Properties** à droite affiche les paramètres du champ sélectionné en quatre sections : **Display**, **Behaviour**, **Values & lists** et **Automation**. Le nom technique du champ apparaît au-dessus de ces sections. Les options disponibles sont décrites dans [Configuration des propriétés des champs](configuring-field-properties.md).
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="Le Layout Builder avec le champ Invoice number sélectionné sur le canevas et son panneau Properties à droite, affichant le nom de champ invoice_id et les sections Display, Behaviour, Values and lists et Automation."><figcaption><p>Le panneau Properties d’un champ sélectionné.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="Le Layout Builder avec le champ Invoice number sélectionné sur le canevas et son panneau Properties à droite, affichant le nom de champ invoice_id et les sections Display, Behaviour, Values and lists et Automation."><figcaption><p><em>Illustration · anglais</em> — Le panneau Properties d’un champ sélectionné.</p></figcaption></figure>
 
 ## Enregistrer vos modifications
 

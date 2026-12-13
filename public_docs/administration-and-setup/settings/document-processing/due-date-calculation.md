@@ -132,3 +132,5 @@ Les chiffres qui précèdent les deux derniers constituent le pourcentage d'esco
 | `510` | 0,5 % d'escompte si payé sous 10 jours |
 | `545` | 0,5 % d'escompte si payé sous 45 jours |
 | `0` | Aucun escompte |
+
+**Guides associés** · [Traitement des documents](README.md)

@@ -27,3 +27,5 @@ Cette carte est particulièrement utile dans les scénarios où les workflows do
 * Un utilisateur configure la carte pour envoyer une requête POST à un système externe de gestion des commandes avec une charge utile contenant les détails d'une nouvelle commande. Des en-têtes personnalisés sont ajoutés pour inclure des jetons d'authentification d'API. La carte est configurée pour ne se poursuivre que si le code de statut de la réponse est 201 (Created). Si le code de statut diffère, le workflow déclenche une notification d'erreur pour une intervention manuelle.
 
 En utilisant la carte « Send HTTPS Request », les organisations peuvent automatiser les intégrations externes, améliorer la communication entre les systèmes et rationaliser les workflows complexes.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../../workflow-execution-model.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

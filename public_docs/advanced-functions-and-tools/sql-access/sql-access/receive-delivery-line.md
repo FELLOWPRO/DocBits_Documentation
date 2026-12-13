@@ -224,3 +224,5 @@ La table `public.receive_delivery_line` semble être un enregistrement détaill�
 * **Signification** : identifiant de l'utilisateur qui a marqué l'enregistrement comme supprimé.
 * **Rôle** : champ d'audit.
 * **Contenu typique** : UUID de l'utilisateur, souvent null.
+
+**Guides associés** · [Ligne de commande fournisseur](purchase-order-line.md) · [Accès SQL](README.md)

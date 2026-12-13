@@ -64,3 +64,5 @@ Cet exemple montre comment regrouper les montants totaux par semaine de créatio
 ## Ressources supplémentaires
 
 Pour obtenir de l'aide ou des configurations avancées, veuillez contacter notre équipe d'assistance ou consulter notre formation vidéo complète disponible dans la section d'aide.
+
+**Guides associés** · [Se connecter via la base de données en lecture seule](../powerbi/connect-via-read-only-database.md)

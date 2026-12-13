@@ -168,3 +168,5 @@ Après avoir calculé les surcharges, vous pouvez vouloir notifier un utilisateu
 Selon les paramètres, l'utilisateur se voit assigner une nouvelle tâche dans DocBits et, en option, un e-mail pour l'informer de sa nouvelle tâche.
 
 Les images actualisées montrent des brouillons non enregistrés de conditions et d’actions. Adaptez les rôles et conditions à votre organisation.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](workflow-troubleshooting.md)

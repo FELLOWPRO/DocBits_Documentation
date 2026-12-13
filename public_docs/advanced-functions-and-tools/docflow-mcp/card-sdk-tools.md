@@ -299,3 +299,5 @@ Zodra een organisatiebeheerder een partnerkaart goedkeurt, wordt deze beschikbaa
 
 Als u niet de oorspronkelijke auteur van de kaart bent, controleer dan de broncode (en gebruik, zodra 1.1 is uitgebracht, de bronweergave van partnerkaarten) voordat u de kaart goedkeurt.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [DocFlow MCP](README.md)

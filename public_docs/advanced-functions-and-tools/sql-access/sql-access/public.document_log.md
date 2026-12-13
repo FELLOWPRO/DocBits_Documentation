@@ -100,3 +100,5 @@ De tabel `public.document_log` is bedoeld om de historie en statuswijzigingen va
 * **Typische inhoud**: Tekenreeksen zoals `running`, `ready_for_validation`, `error`, die documentstatussen vertegenwoordigen.
 
 Deze documentatie geeft een overzicht van de tabel `public.document_log` en beschrijft het doel en de structuur van elke kolom, wat van groot belang is voor ontwikkelaars die documentworkflows beheren en audittrails onderhouden.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

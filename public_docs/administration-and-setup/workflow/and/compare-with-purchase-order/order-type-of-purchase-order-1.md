@@ -27,3 +27,5 @@ Deze kaart is met name waardevol voor inkoopteams, voorraadplanners en operation
 * Een inkooporder is gecategoriseerd als "IGR". Het systeem gebruikt de operator "Equals" om te verifiëren dat dit ordertype overeenkomt met de beoogde classificatie voor verwerking.
 
 Door de kaart "Compare with Purchase Order: Order Type" te gebruiken, kunnen organisaties de validatie van ordertypen automatiseren, wat zorgt voor consistentie in verwerkingsprioriteiten en handmatige classificatiefouten vermindert.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

@@ -11,3 +11,5 @@ Met deze twee kaarten kan een workflow worden gestart. Hier kunt u bepalen met w
 <figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-nl.png" alt="Kaartvelden in de getoonde versie. De velden zijn nog niet ingevuld." width="563"><figcaption><p>Kaartvelden in de getoonde versie. De velden zijn nog niet ingevuld.</p></figcaption></figure>
 
 Deze kaart kan ook worden gebruikt om meerdere documenttypen op te geven waarop de workflow van toepassing moet zijn.
+
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md)

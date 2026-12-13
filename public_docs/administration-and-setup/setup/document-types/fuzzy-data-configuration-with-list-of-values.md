@@ -60,3 +60,5 @@ Om een nieuw veld binnen een groep toe te voegen:
 #### **Laatste Stap: Velden Toevoegen aan de Layout**
 
 Na het configureren van Lijst van Waarden velden, **zorg ervoor dat u ze toevoegt aan de layout met behulp van de Layout Builder**. Als velden niet aan de layout worden toegevoegd, zijn ze niet beschikbaar voor gebruik.
+
+**Gerelateerde handleidingen** · [Documenttypen](README.md)

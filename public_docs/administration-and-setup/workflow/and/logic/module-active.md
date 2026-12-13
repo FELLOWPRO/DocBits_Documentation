@@ -23,3 +23,5 @@ Deze kaart is met name nuttig voor beheerders of systeembeheerders die workflows
 * Een gebruiker configureert de kaart om te controleren of de module **"Documentverwerking"** **actief is.** Als de module actief is, gaat de workflow verder en worden geautomatiseerde documentverwerkingstaken getriggerd. Als de module inactief is, stopt de workflow, wat onnodige acties voorkomt.
 
 Door de kaart "Module Active Check" te gebruiken, kunnen organisaties de betrouwbaarheid van workflows verbeteren, fouten door inactieve modules voorkomen en ervoor zorgen dat processen aansluiten op de systeemconfiguratie.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

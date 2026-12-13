@@ -47,3 +47,5 @@ Selecteer **Erkennen** wanneer u de video hebt bekeken. Daarmee geldt hij alleen
 {% hint style="info" %}
 De schermafbeeldingen tonen de DocBits-testorganisatie met de applicatie ingesteld op Nederlands.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Eindgebruikerssectie](README.md)

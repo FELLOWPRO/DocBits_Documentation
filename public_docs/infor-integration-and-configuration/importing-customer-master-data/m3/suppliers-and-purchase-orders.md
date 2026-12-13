@@ -111,3 +111,5 @@ U wordt naar het volgende menu gebracht, waar u het werkwoord BOD moet wijzigen 
 Zodra u de BOD's activeert, ontvangt u een melding waarin dit wordt bevestigd.
 
 Als dit succesvol is gedaan, zouden de leveranciers- en inkoopordertabellen nu beschikbaar moeten zijn onder Instellingen → Mastergegevens opzoeken.
+
+**Gerelateerde handleidingen** · [M3](README.md) · [Veldmappings](../field-mappings.md)

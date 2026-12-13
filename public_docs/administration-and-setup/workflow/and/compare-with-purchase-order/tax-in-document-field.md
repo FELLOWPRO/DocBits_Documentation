@@ -50,3 +50,5 @@ Deze workflow-kaart is ontworpen om te evalueren of de btw-waarde in een documen
 ## **Conclusie:**
 
 De workflow-kaart "Tax in Document Field Comparison" zorgt ervoor dat btw-waarden in documenten overeenkomen met inkooporderdetails, waarbij kleine afwijkingen op basis van opgegeven toleranties worden toegestaan. Door deze controle te automatiseren, kunnen organisaties fouten in btw-berekeningen minimaliseren en inkoopprocessen stroomlijnen, wat de noodzaak van handmatige interventie of goedkeuringen vermindert.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

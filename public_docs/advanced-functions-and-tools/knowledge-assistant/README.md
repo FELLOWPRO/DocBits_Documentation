@@ -6,11 +6,15 @@ Company Brain is het deel van DocBits dat met uw eigen documenten werkt: contrac
 
 Daarna gaat de kennis aan het werk. Een agent neemt een terugkerende vraag over, een automatisering levert haar elke maandag af, en de kennisgrafiek toont wat er over documenten heen bij elkaar hoort.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _Demo met verzonnen gegevens · Engels · 1:23 min · FullHD_
 
 [Video met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
+
+[▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/057cdfc62477/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/057cdfc62477/nl.vtt) · *Videotaal · Engels*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
@@ -20,7 +24,7 @@ _Company Brain: van gedeelde kennis naar agentautomatisering · Engels · 2:22 m
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-nl.png" alt="Company Brain met de tabbladen Chat, Kennisbank, Agenten, Automatiseringen, Gereedschapskist, Gedeelde ruimte en Instellingen, en een lege chat met het invoerveld"><figcaption><p>Company Brain in de DocBits-client: bovenaan de tabbladen, daaronder een lege chat.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chatantwoord over een wijzigingsopdracht met rechts het bronvoorbeeld met het gescande document en de aantekening Found on page 1"><figcaption><p>Een antwoord met zijn bron: het document opent naast de chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chatantwoord over een wijzigingsopdracht met rechts het bronvoorbeeld met het gescande document en de aantekening Found on page 1"><figcaption><p><em>Afbeelding · Engels</em> — Een antwoord met zijn bron: het document opent naast de chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Alle voorbeelden in dit gedeelte gebruiken **verzonnen demogegevens**: fictieve bedrijven, documentnummers, bedragen en waarden. Ze laten alleen zien hoe de assistent werkt. Het zijn geen klantgegevens en geen belofte van resultaten met uw documenten.

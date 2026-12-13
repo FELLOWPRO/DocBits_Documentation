@@ -130,3 +130,5 @@ Nu controleer ik de twee bedragen, grootboekrekeningen en kostenplaatsen samen. 
 Ik sla de verdeling op en wacht op de bevestiging. Daarna laad ik de factuur opnieuw. Beide kostenplaatsen, de percentages en de bedragen zijn er nog steeds. Ik controleer ook het totaal en het resterende saldo na het herladen.
 
 <figure><img src="../../.gitbook/assets/customer-save-nl-accounting-email-v2.png" alt="Boekingsverdeling opgeslagen en na heropenen gecontroleerd"><figcaption><p>Boekingsverdeling opgeslagen en na heropenen gecontroleerd</p></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Validatiescherm](validation-screen/README.md) · [Een factuur in 5 minuten controleren](../../practice/invoice-check.md)

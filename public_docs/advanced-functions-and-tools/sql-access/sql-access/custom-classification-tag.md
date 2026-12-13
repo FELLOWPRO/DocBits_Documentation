@@ -63,3 +63,5 @@ De tabel `public.custom_classification_tag` is bedoeld om aangepaste classificat
 * **Betekenis**: Een vlag die aangeeft of de classificatietag als verwijderd is gemarkeerd.
 * **Rol**: Technisch veld.
 * **Typische inhoud**: Een booleaanse waarde (`True` of `False`), waarbij `False` betekent dat de tag actief is en `True` aangeeft dat deze is verwijderd of gedeactiveerd.
+
+**Gerelateerde handleidingen** · [Documenttype](document-type.md) · [SQL Toegang (Detail)](README.md)

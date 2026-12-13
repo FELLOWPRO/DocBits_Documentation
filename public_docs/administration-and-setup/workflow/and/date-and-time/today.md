@@ -39,3 +39,5 @@ Deze workflowkaart vergelijkt de datum van vandaag met een datum die op de kaart
 ## Conclusie:
 
 De workflowkaart "Today" maakt van de kalenderdatum een workflowvoorwaarde. Datumgebaseerde regels, zoals een start- of einddatum voor een proces, kunnen eenmalig worden ingesteld en gaan automatisch in.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

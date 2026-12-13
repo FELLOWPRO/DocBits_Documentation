@@ -136,3 +136,5 @@ Afmelden bij de DocBits-**webapp verbreekt de MCP-verbinding niet** — de MCP b
 | `401` na het verbinden | Token verlopen en geen vernieuwingstoken (de API-sleutelmodus vernieuwt nooit) — maak opnieuw verbinding / meld u opnieuw aan. |
 | Tools ontbreken | Uw gebruiker/API-sleutel heeft mogelijk geen rechten voor die functies; controleer uw DocBits-rol. |
 | Verkeerde gegevens / regio | Zorg dat u het endpoint van **uw** regio hebt gebruikt (EU of US). |
+
+**Gerelateerde handleidingen** · [DocBits MCP](README.md)

@@ -40,7 +40,7 @@ Geschikte opgeslagen tabelregels kunnen de tabelextractie voor het betreffende s
 
 De diagnosehandleiding [Welk extractiepad is gebruikt?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) legt tabbladen, bronaanduidingen en protocollen uit. De pagina [AI model](ai-model.md) legt de organisatiestandaard en de sjabloongebonden afwijkingen uit.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificatie en extractie met General, Classification Rules en AI Models, plus Document Splitting en Document Processing"><figcaption><p>General bevat de verwerkingsinstellingen. AI Models is hier zichtbaar omdat de module is ingeschakeld; de aangepaste classificatiemodellen staan los van de selectie van de extractielaag.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificatie en extractie met General, Classification Rules en AI Models, plus Document Splitting en Document Processing"><figcaption><p><em>Afbeelding · Engels</em> — General bevat de verwerkingsinstellingen. AI Models is hier zichtbaar omdat de module is ingeschakeld; de aangepaste classificatiemodellen staan los van de selectie van de extractielaag.</p></figcaption></figure>
 
 {% hint style="warning" %}
 Instellingen hier gelden voor de hele organisatie en voor documenten die daarna worden verwerkt. Start een document opnieuw om het met een gewijzigde instelling opnieuw te extraheren.
@@ -57,7 +57,7 @@ Het tabblad **General** groepeert de instellingen in uitklapbare secties. De mee
 * **Do not split uploaded documents** – de standaard; het document wordt als één bestand verwerkt.
 * **Split by Barcode/QR-Code** – het document wordt bij elke gedetecteerde barcode gesplitst.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting met splitsen op barcode en QR-code, geselecteerde barcodetypen en het verborgen veld Barcode Pattern"><figcaption><p>Controleer de splitsingsmethode en de barcodetypen voordat je ze wijzigt.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting met splitsen op barcode en QR-code, geselecteerde barcodetypen en het verborgen veld Barcode Pattern"><figcaption><p><em>Afbeelding · Engels</em> — Controleer de splitsingsmethode en de barcodetypen voordat je ze wijzigt.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 Wanneer **Split by Barcode/QR-Code** is geselecteerd, verschijnen er twee velden bij:
@@ -73,7 +73,7 @@ Na een geslaagde splitsing wordt het bovenliggende document verwijderd en gaan d
 
 **Pages to process** beperkt hoeveel pagina's per document worden ge-OCR'd, geclassificeerd en geëxtraheerd.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing met Pages to process op 10 en de uitleg dat latere pagina's opgeslagen en alleen-lezen blijven"><figcaption><p>Dit voorbeeld heeft een limiet van 10 verwerkte pagina's. Het veld legt uit dat leeg of 0 alle pagina's betekent; de getoonde waarde is niet gewijzigd.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing met Pages to process op 10 en de uitleg dat latere pagina's opgeslagen en alleen-lezen blijven"><figcaption><p><em>Afbeelding · Engels</em> — Dit voorbeeld heeft een limiet van 10 verwerkte pagina's. Het veld legt uit dat leeg of 0 alle pagina's betekent; de getoonde waarde is niet gewijzigd.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-processing-en-20261030.png -->
 
 * Leeg of **0** betekent dat alle pagina's worden verwerkt.
@@ -83,7 +83,7 @@ Na een geslaagde splitsing wordt het bovenliggende document verwijderd en gaan d
 
 Twee schakelaars bepalen hoe bedragen worden vergeleken met stamgegevens en inkooporders.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting met Allow Rounding During Amount Comparison en Require Exact Match for Amount Comparison"><figcaption><p>De twee schakelaars voor bedragvergelijking staan in dit voorbeeld uit. Controleer het beoogde beleid voordat je een van beide omzet.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting met Allow Rounding During Amount Comparison en Require Exact Match for Amount Comparison"><figcaption><p><em>Afbeelding · Engels</em> — De twee schakelaars voor bedragvergelijking staan in dit voorbeeld uit. Controleer het beoogde beleid voordat je een van beide omzet.</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
 | Allow Rounding | Require Exact Match | Toegestaan verschil bij het vergelijken van bedragen |
@@ -107,7 +107,7 @@ Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen 
 
 Je kunt tabellen uit documenten extraheren door **Table Extraction** of **AI Table Extraction** in te schakelen. Een getrainde tabel (of die nu AI-gebaseerd of handmatig is) is altijd gekoppeld aan een specifieke leverancier.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Bedieningselementen voor tabelextractie op basis van regels en AI, visiemodus, gestructureerde extractie, verborgen velden en de AI-modelselector"><figcaption><p>De selectie van de extractielaag staat in General → Extraction.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Bedieningselementen voor tabelextractie op basis van regels en AI, visiemodus, gestructureerde extractie, verborgen velden en de AI-modelselector"><figcaption><p><em>Afbeelding · Engels</em> — De selectie van de extractielaag staat in General → Extraction.</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** Activeert regelgebaseerde tabelextractie. Tabellen worden per leverancier getraind op het validatiescherm (*Go to table extraction view*).\
@@ -122,7 +122,7 @@ Meer informatie over trainen vind je [hier](../../../setup/document-training/tra
 * **Hybrid (text and images)** – Tekstlaag en pagina-afbeelding worden in dezelfde aanvraag gecombineerd.
 * **Auto (decided per document)** – DocBits kiest per document voor alleen tekst of voor hybride invoer.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Huidige Engelse Vision-keuzelijst met Off (text only), Images only, Hybrid (text and images) en Auto (decided per document)"><figcaption><p>De vier invoermodi van het Vision-menu.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Huidige Engelse Vision-keuzelijst met Off (text only), Images only, Hybrid (text and images) en Auto (decided per document)"><figcaption><p><em>Afbeelding · Engels</em> — De vier invoermodi van het Vision-menu.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** De schakelaar bepaalt de standaard voor gestructureerde uitvoer van de organisatie. De gevraagde kolommen hangen af van de keuze in drie standen onder Use AI; sjabloonafwijkingen en leverancierstraining spelen ook mee. Lees de volledige [handleiding voor configuratie, voorbeeld en praktijkvoorbeeld](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) voor Structured Output for Tables.
@@ -197,7 +197,7 @@ Opmerkingen:
 
 De lijst met ondersteunde **ZUGFeRD**-versies vind je [hier](../../global-settings/document-types/edi/zugferd/README.md).
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document met de schakelaar Process Unsupported ZUGFeRD PDF"><figcaption><p>Electronic Document bevat de optie voor niet-ondersteunde ZUGFeRD-PDF's. De getoonde stand is een bestaande instelling; er is voor deze opname geen documentverwerking uitgevoerd.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document met de schakelaar Process Unsupported ZUGFeRD PDF"><figcaption><p><em>Afbeelding · Engels</em> — Electronic Document bevat de optie voor niet-ondersteunde ZUGFeRD-PDF's. De getoonde stand is een bestaande instelling; er is voor deze opname geen documentverwerking uitgevoerd.</p></figcaption></figure>
 <!-- English source image: dbdc-193-electronic-document-en-20261030.png -->
 
 ## Classification Rules
@@ -206,7 +206,7 @@ Het tabblad **Classification Rules** toont de regels die tijdens de verwerking a
 
 Schakel naar het tabblad door boven aan de pagina op **Classification Rules** te klikken.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules met Search by column, Add en de koppen van de regeltabel"><figcaption><p>Zoek bestaande regels of kies Add om een regel voor te bereiden.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules met Search by column, Add en de koppen van de regeltabel"><figcaption><p><em>Afbeelding · Engels</em> — Zoek bestaande regels of kies Add om een regel voor te bereiden.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 De tabel heeft één rij per regel, met deze kolommen:
@@ -224,7 +224,7 @@ Het zoekveld boven de tabel filtert alle kolommen, inclusief de weergegeven labe
 
 1.  Klik boven de tabel op **Add**.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leeg dialoogvenster Configure classification Rule met Pattern, Show help, Type, organisatie, documenttype, Cancel en Save"><figcaption><p>Add opent dit lege regelformulier.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leeg dialoogvenster Configure classification Rule met Pattern, Show help, Type, organisatie, documenttype, Cancel en Save"><figcaption><p><em>Afbeelding · Engels</em> — Add opent dit lege regelformulier.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Vul de velden in:
    * **Pattern** (verplicht) – de regex waarnaar de regel zoekt.
@@ -243,7 +243,7 @@ De schakelaar **Show help** onder het patroonveld opent een inline naslagwerk me
 * **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
 * **Gmail** – `Email + Folder › Folder › Email › Id`
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Patroonhulp met de bronnaamindelingen van O365 en Gmail, voorbeelden van reguliere expressies en tips voor matchen"><figcaption><p>Show help legt uit tegen welke bronnaam de regex wordt vergeleken. Het naslagwerk en de voorbeelden worden getoond zonder een regel in te voeren of op te slaan.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Patroonhulp met de bronnaamindelingen van O365 en Gmail, voorbeelden van reguliere expressies en tips voor matchen"><figcaption><p><em>Afbeelding · Engels</em> — Show help legt uit tegen welke bronnaam de regex wordt vergeleken. Het naslagwerk en de voorbeelden worden getoond zonder een regel in te voeren of op te slaan.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rule-pattern-help-en-20261030.png -->
 
 Voorbeelden uit het paneel:
@@ -275,7 +275,7 @@ De regel wordt direct uit de lijst verwijderd. Het verwijderen van een regel ver
 
 Het tabblad **AI Models** toont de aangepast getrainde modellen die beschikbaar zijn voor documentclassificatie en hun labels. Het verschijnt alleen wanneer de module voor modellen en labels voor je organisatie is ingeschakeld.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Tab AI Models geselecteerd met No Record Found in de huidige organisatie"><figcaption><p>AI Models is een optioneel tabblad voor aangepaste classificatiemodellen en labels. In deze organisatie leverde de geslaagde lijstopvraag geen modellen op; dat zegt niets over de instelling van de extractielaag.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Tab AI Models geselecteerd met No Record Found in de huidige organisatie"><figcaption><p><em>Afbeelding · Engels</em> — AI Models is een optioneel tabblad voor aangepaste classificatiemodellen en labels. In deze organisatie leverde de geslaagde lijstopvraag geen modellen op; dat zegt niets over de instelling van de extractielaag.</p></figcaption></figure>
 <!-- English source image: dbdc-193-ai-models-empty-en-20261030.png -->
 
 Is er geen aangepast model voor de organisatie beschikbaar, dan toont het tabblad *No Record Found!*.

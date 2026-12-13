@@ -10,6 +10,8 @@ Beschrijf het proces dat u wilt automatiseren en werk het samen met Claude door.
 
 Begin met een regel die u al in uw bedrijf gebruikt. Hier gaan facturen boven 1,000 naar beoordeling, terwijl totalen van 1,000 of minder de standaardroute volgen. Claude helpt de beslissingen uit te leggen en een aangepaste voorwaarde te testen. Daarna kunt u de gekoppelde flow inspecteren in de DocBits Workflow Builder.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.mp4" %}
 
 [Bekijk met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.html)
@@ -19,6 +21,8 @@ Begin met een regel die u al in uw bedrijf gebruikt. Hier gaan facturen boven 1,
 De acht tests in de video dekken de aangepaste voorwaarde. De workflow die in DocBits wordt getoond, is een concept dat met standaardkaarten is gebouwd. Controleer en installeer de aangepaste kaart afzonderlijk, en test het volledige proces in uw omgeving voordat u activeert.
 
 ## Workflowplanning: uitleg
+
+*Videotaal · Engels*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflows-feature/v1/en.mp4" %}
 
@@ -36,7 +40,7 @@ Vraag Claude een testresultaat uit te leggen wanneer een route zich anders gedra
 
 ## Verder in de documentatie
 
-- [Workflows en kaarten met DocFlow MCP](../docflow-mcp/README.md)
-- [Workflow-tools](../docflow-mcp/workflow-tools.md)
-- [Card SDK-tools voor ontwikkelaars](../docflow-mcp/card-sdk-tools.md)
+- [Workflows en kaarten met DocFlow MCP](../../docflow-mcp/README.md)
+- [Workflow-tools](../../docflow-mcp/workflow-tools.md)
+- [Card SDK-tools voor ontwikkelaars](../../docflow-mcp/card-sdk-tools.md)
 - [Bekijk alle video-voorbeelden](README.md)

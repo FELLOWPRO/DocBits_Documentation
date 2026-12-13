@@ -42,3 +42,5 @@ Deze workflowkaart start een workflow (trigger) wanneer de status van een levera
 ## Conclusie:
 
 De kaart "Supplier status changed" verbindt het leveranciersbeheer met workflows. Goedkeuringen, afwijzingen en andere statuswijzigingen kunnen direct meldingen en vervolgstappen in gang zetten, zodat de onboarding van leveranciers niet van handmatige controles afhangt.
+
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md)

@@ -8,4 +8,4 @@ Als u de foutmelding **"Kostenelementen zijn niet correct geconfigureerd. Vraag 
    * In dit geval, ga naar de configuratiepagina en stel de vereiste kostenelementen in.
    * Configuratiepagina:
 
-[Tabel Extractie voor kostenelement](https://docs.docbits.com/infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element)
+[Tabel Extractie voor kostenelement](../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)

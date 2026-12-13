@@ -6,6 +6,8 @@ description: Vind DocBits-instellingen via Claude en begrijp wat een configurati
 
 Begin bij de taak die u moet uitvoeren, ook als u de naam van de instelling niet kent. Vraag Claude de relevante configuratie te vinden en de huidige waarde ervan uit te leggen.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [Open de videospeler](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

@@ -17,3 +17,5 @@ Het wissen van de cache verwijdert geen documenten of instellingen. Gegevens die
 {% hint style="info" %}
 **Clear Cache** is de enige actie op deze pagina. Er zijn geen schakelaars of tijdslimieten voor afzonderlijke caches.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Infrastructuur](infrastructure.md)

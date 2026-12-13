@@ -45,3 +45,5 @@ De workflow-kaart "Assign the Document Sequentially to the Procurement Group" zo
 **Verwacht resultaat en tegenvoorbeeld:** Het document krijgt de toewijzing van de inkoopgroep met prioriteit `10`. Controleer of latere toewijzingen de beoogde hogere numerieke prioriteiten gebruiken.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

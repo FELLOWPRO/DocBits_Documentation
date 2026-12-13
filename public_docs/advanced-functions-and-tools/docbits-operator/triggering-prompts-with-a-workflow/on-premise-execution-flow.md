@@ -14,3 +14,5 @@ Voor klanten die DocBits Operator on‑premises uitvoeren, beschrijft de volgend
    * Voor elke stap - succes of mislukking - registreert de agent gedetailleerde logs (acties, statussen, tijdstempels). Na voltooiing compileert het de volledige log en de definitieve status.
 7. **Resultaat Terugkeer & Weergave**
    * De agent stuurt de logs en status terug naar DocBits. De uitvoeringsgeschiedenis van de oorspronkelijke workflow wordt bijgewerkt en gebruikers kunnen details bekijken in het **Workflow Logs** tabblad.
+
+**Gerelateerde handleidingen** · [Het activeren van prompts met een workflow](README.md)

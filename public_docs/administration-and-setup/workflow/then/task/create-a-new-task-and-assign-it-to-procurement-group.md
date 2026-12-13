@@ -64,3 +64,5 @@ De workflow-kaart "Create Task for Procurement Group" zorgt ervoor dat taken aut
 **Verwacht resultaat en tegenvoorbeeld:** Er wordt een taak aangemaakt voor de geselecteerde inkoopgroep. Controleer de taakopdrachtgever en -beschrijving; creatie alleen bevestigt niet dat de variantie is opgelost.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

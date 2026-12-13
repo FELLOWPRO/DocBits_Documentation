@@ -17,3 +17,5 @@ Ga in DocBits naar Instellingen → Documenttypen. Klik onder “Aangepaste docu
 De stap “Regex” toont de bestaande regexmodellen, elk met oorsprong en patroon, en een knop “Toevoegen” om een nieuw regexmodel te maken. Gebruik het actiemenu aan het einde van de rij om dat item te beheren. Klik op “Volgende” om verder te gaan met “Velden en groepen”.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-nl-20261006.png" alt="Stap Regex met de knop Toevoegen en een tabel met drie regexmodellen, met oorsprong, patroon en acties"><figcaption><p>Bestaande regexmodellen met oorsprong en patroon. “Toevoegen” maakt een nieuw model.</p></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Documenttypen](README.md)

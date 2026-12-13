@@ -250,3 +250,5 @@ De tabel `public.field` is ontworpen om metadata en configuratie te beheren voor
 
 Deze documentatie biedt een gedetailleerd overzicht van de structuur en het doel van elke kolom binnen de tabel `public.field`. Het dient als gids voor ontwikkelaars om het gegevensmodel en de toepassing ervan in het systeem te begrijpen.
 ```
+
+**Gerelateerde handleidingen** · [Geëxtraheerde documentgegevens](document-extracted-data.md) · [SQL Toegang (Detail)](README.md)

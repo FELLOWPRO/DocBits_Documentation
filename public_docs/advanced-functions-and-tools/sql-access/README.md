@@ -64,3 +64,5 @@ Dit voorbeeld laat zien hoe u totaalbedragen groepeert per week waarin ze zijn a
 ## Aanvullende bronnen
 
 Neem voor verdere hulp of geavanceerde configuraties contact op met ons supportteam of bekijk onze uitgebreide videotrainingen in het helpgedeelte.
+
+**Gerelateerde handleidingen** · [Verbinden via Alleen-Lezen Database](../powerbi/connect-via-read-only-database.md)

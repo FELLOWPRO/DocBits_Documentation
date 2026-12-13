@@ -76,3 +76,5 @@ De tabel `public.document_extracted_data` is ontworpen om geëxtraheerde gegeven
 
 Dit gestructureerde gegevensmodel maakt efficiënte opslag en opvraging van documentgerelateerde gegevens mogelijk, ter ondersteuning van een reeks toepassingen van factuurverwerking tot compliancebeheer.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

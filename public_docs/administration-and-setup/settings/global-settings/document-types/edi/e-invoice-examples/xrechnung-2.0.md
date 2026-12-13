@@ -13,3 +13,5 @@ Deze historische voorbeelden tonen de factuur in de externe doelsystemen. Gebrui
 ## Export naar Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Historisch voorbeeld van de ontvangen leveranciersfactuur in Infor M3. De externe ERP-interface gebruikt Engels."><figcaption><p>Historisch voorbeeld van de ontvangen leveranciersfactuur in Infor M3. De externe ERP-interface gebruikt Engels.</p></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Voorbeelden van e-facturen](README.md)

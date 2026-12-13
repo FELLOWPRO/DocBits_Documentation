@@ -54,9 +54,9 @@ Gebruik de schakelaar **Active/Inactive** op de scriptkaart. De wijziging wordt 
 4. Test het gewijzigde script door representatieve documenten te verwerken in een testomgeving (de editor heeft geen knop **Test**). Is het klaar, selecteer dan in **Version History** het vinkjepictogram bij het concept om die versie actief te maken. DocBits waarschuwt dat niet-opgeslagen wijzigingen verloren gaan wanneer u een andere versie activeert.
 5. Ga terug naar de scriptlijst en controleer de schakelaar **Active/Inactive** van de kaart. De versie met het label **ACTIVE** in Version History is de geselecteerde versie; de schakelaar op de kaart bepaalt of het script draait.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc157-script-published-version-en.png" alt="Gepubliceerde scriptversie in alleen-lezen weergave met de melding dat ze als concept moet worden gekloond"><figcaption><p>Een gepubliceerde versie kan niet rechtstreeks worden bewerkt. Maak met het potlood in Version History een concept aan.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc157-script-published-version-en.png" alt="Gepubliceerde scriptversie in alleen-lezen weergave met de melding dat ze als concept moet worden gekloond"><figcaption><p><em>Afbeelding · Engels</em> — Een gepubliceerde versie kan niet rechtstreeks worden bewerkt. Maak met het potlood in Version History een concept aan.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc157-script-editable-draft-en.png" alt="Bewerkbaar concept in Version History naast de momenteel actieve scriptversie"><figcaption><p>Sla het concept op en controleer het voordat u het de actieve versie maakt.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc157-script-editable-draft-en.png" alt="Bewerkbaar concept in Version History naast de momenteel actieve scriptversie"><figcaption><p><em>Afbeelding · Engels</em> — Sla het concept op en controleer het voordat u het de actieve versie maakt.</p></figcaption></figure>
 
 ### Version History
 

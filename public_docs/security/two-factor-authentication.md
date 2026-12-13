@@ -95,3 +95,5 @@ Bewaar herstelcodes veilig en afzonderlijk van het authenticatieapparaat. Elke c
 Stel e-mailverificatie in via het venster voor tweefactorauthenticatie. Voer de code in die u op uw eigen account ontvangt en doorloop de bedoelde bevestiging.
 
 Stel een authenticator-app in via het tweefactorvenster. Bewaar het geheim uitsluitend in de goedgekeurde app en bevestig met de huidige tijdelijke code.
+
+**Gerelateerde handleidingen** · [Toegang verkrijgen en inloggen](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Veilige opslag van inloggegevens](secure-storage-of-credentials.md)

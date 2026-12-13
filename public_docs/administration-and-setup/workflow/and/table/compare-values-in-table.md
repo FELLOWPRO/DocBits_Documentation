@@ -29,3 +29,5 @@ Deze kaart is ideaal voor data-analisten, kwaliteitscontroleteams of nalevingsfu
 * Een gebruiker configureert de kaart om te controleren of de waarden in de kolom "Current Stock" **groter dan of gelijk zijn aan (≥)** de waarden in de kolom "Minimum Stock Level" in de tabel "Inventory". Als alle waarden aan deze voorwaarde voldoen, gaat de workflow verder, wat bevestigt dat de voorraadniveaus toereikend zijn.
 
 Door de kaart "Column Value Comparison" te gebruiken, kunnen organisaties gegevensconsistentie waarborgen, kwaliteitsnormen handhaven en gegevensrelaties binnen tabellen valideren.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

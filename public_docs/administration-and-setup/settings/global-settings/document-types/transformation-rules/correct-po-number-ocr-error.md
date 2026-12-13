@@ -25,3 +25,5 @@ Dit voorbeeld herstelt een bekend extractiepatroon. Het bewijst niet de nauwkeur
 ## Waarom twee affixstappen?
 
 De huidige editor vereist een apart bronveld voor positieafhankelijke stappen zoals **Zoeken en vervangen**, ook als **Slechts eenmaal per document uitvoeren** aanstaat. De twee voorvoegselstappen werken op hetzelfde veld. Na de correctie begint de waarde niet meer met `060`, waardoor de voorwaarde verdere wijzigingen bij opnieuw opslaan voorkomt.
+
+**Gerelateerde handleidingen** · [Transformatieregels](README.md)

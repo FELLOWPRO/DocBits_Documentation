@@ -2,7 +2,7 @@
 
 ## Van geëxtraheerde waarde naar controle in de keten
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Een geëxtraheerde waarde wordt een specifiek bewerkte waarde. Het diagram is schematisch; de actieve instellingen van uw organisatie bepalen het werkelijke gedrag.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Afbeelding · Engels</em> — Een geëxtraheerde waarde wordt een specifiek bewerkte waarde. Het diagram is schematisch; de actieve instellingen van uw organisatie bepalen het werkelijke gedrag.</p></figcaption></figure>
 
 Een transformatie wijzigt bestaande gegevens; zij voert niet opnieuw OCR uit. Zij leest een invoer, controleert de voorwaarde, voert de geconfigureerde stappen uit en schrijft het resultaat terug. Als de voorwaarde niet is vervuld, wordt de regel overgeslagen.
 
@@ -15,7 +15,7 @@ Een transformatie wijzigt bestaande gegevens; zij voert niet opnieuw OCR uit. Zi
 
 **Controleer op herhalingen:** Een regel mag zijn al voorbereide waarde niet bij elke opslag opnieuw wijzigen. Gebruik geschikte idempotente stappen, een ongewijzigde bron of de bedoelde eenmalige uitvoering. De details en voorbeelden volgen hieronder; [PO matching rules](../more-settings/purchase-order/purchase-order-matching-rules.md) leggen de verdere toewijzing uit.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/nl.mp4" %}
 
 ## Praktijkvoorbeeld
 

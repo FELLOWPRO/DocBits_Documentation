@@ -85,3 +85,5 @@ De tabel `public.auto_test_document` is bedoeld om metagegevens en extractieresu
 - **Opmerking**: Biedt een verwijzing naar het fysieke bestand dat bij de documentvermelding hoort.
 
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

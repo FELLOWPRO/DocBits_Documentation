@@ -51,3 +51,5 @@ De gebruikers komen uit een beslissingstabel die eerder in dezelfde workflow wor
 ## Conclusie:
 
 De workflowkaart "Assign Document to First Decision Table User and Create Tasks" combineert een duidelijke verantwoordelijkheid voor het document met informatie voor iedereen die de beslissingstabel noemt. De kaart is nuttig wanneer één persoon eigenaar van het document hoort te zijn, terwijl anderen erbij betrokken of op de hoogte gehouden horen te worden.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

@@ -67,3 +67,5 @@ Raadpleeg vóór een upload de momenteel gedocumenteerde bewerking. Als deze mul
 Haal het pad en de verplichte velden uit de huidige API-specificatie en laat de gebruikerswijziging inhoudelijk controleren voordat u die uitvoert. Deze handleiding gebruikt geen echte gebruikers- of organisatiegegevens en bewijst geen geslaagde wijziging van een e-mailadres.
 
 De huidige Dev-API-specificatie, de versieaanvraag zonder authenticatie en de werkelijke Nederlandstalige DocBits-weergaven van het sleutelbeheer en het lege formulier zijn gecontroleerd. Voor de controle van de weergaven zijn het bevoegde testaccount en leesverzoeken voor UI-metagegevens gebruikt. Er zijn geen sleutels of gebruikers aangemaakt, geen uploads uitgevoerd en geen gegevens gewijzigd of verwijderd. Zakelijke API-bewerkingen op documenten of gebruikersrecords zijn niet getest. In de Postman-toepassing zelf is geen verzoek getest.
+
+**Gerelateerde handleidingen** · [Test uw BOD-verbinding met Postman](test-your-bod-connection-with-postman.md)

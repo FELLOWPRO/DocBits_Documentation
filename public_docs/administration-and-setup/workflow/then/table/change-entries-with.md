@@ -60,3 +60,5 @@ De workflow-kaart **"Change Entries in Table"** maakt geautomatiseerde updates v
 **Verwacht resultaat en tegenvoorbeeld:** Een bestaande hoeveelheid van `2` wordt `3`. Het herhalen van deze actie levert `4` op, dus gebruik deze alleen als herhaalde optelling is bedoeld.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

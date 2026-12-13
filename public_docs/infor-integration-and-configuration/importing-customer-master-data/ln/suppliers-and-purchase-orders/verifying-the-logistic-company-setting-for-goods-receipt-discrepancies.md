@@ -34,3 +34,4 @@ Integraties tussen modules zoals Inkoop, Magazijnbeheer en Financiën vereisen c
 
 Raadpleeg bij aanhoudende problemen de systeemdocumentatie of het ERP-ondersteuningsteam. Zij kunnen de bedrijfsconfiguratie controleren en bepalen of aanvullende instellingen nodig zijn.
 
+**Gerelateerde handleidingen** · [Leveranciers en inkooporders](README.md) · [Veldmappings](../../field-mappings.md)

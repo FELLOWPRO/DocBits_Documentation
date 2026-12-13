@@ -33,3 +33,5 @@ Zolang de dienst uit staat, kunnen de filters en de logtabel geen gebeurtenissen
 | **Export** | Downloadt de huidige auditloggegevens als een JSON-bestand. |
 
 De samenvattingskaarten tonen het totaal en het aantal aangemaakte, bijgewerkte en verwijderde acties voor de gekozen filters. In de tabel toont **Timestamp** wanneer een gebeurtenis plaatsvond, identificeert **User** de actor, benoemt **Action** de wijziging en identificeert **Resource** het betrokken item. Open de detailbediening van een rij om de vastgelegde wijziging te bekijken. Als er geen gebeurtenissen verschijnen, controleer dan of de dienst is ingeschakeld en verruim het tijdsbereik voordat u de andere filters wijzigt.
+
+**Gerelateerde handleidingen** · [Loginstellingen](README.md)

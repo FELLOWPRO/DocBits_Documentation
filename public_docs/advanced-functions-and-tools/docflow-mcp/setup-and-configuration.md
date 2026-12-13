@@ -159,3 +159,5 @@ Na het configureren van uw client kunt u de verbinding testen door de `list_work
 {% hint style="info" %}
 Als u authenticatiefouten krijgt, controleer dan of uw API-sleutel correct is en of de `Authorization`-header wordt meegestuurd. Sommige MCP-clients vereisen een herstart na het wijzigen van de configuratie.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [DocFlow MCP](README.md)

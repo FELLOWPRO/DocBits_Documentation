@@ -26,3 +26,5 @@ Deze kaart is nuttig om ervoor te zorgen dat het gehele proces met dezelfde leve
 * Er wordt een order geplaatst, vervolgens komt de orderbevestiging en daarna wordt de factuur uitgegeven. Het gehele bestelproces wordt met één leverancier uitgevoerd. Is dit niet het geval, dan kan de kaart direct vaststellen dat er afwijkingen zijn tussen de leveranciers en zorgt hij er zo voor dat er geen onjuiste betalingen worden gedaan en dat de factuur alleen wordt gedaan met de leverancier die ook bij het gehele proces betrokken was.
 
 Door de kaart "Supplier on Invoice … Supplier on Purchase Order" te gebruiken, kunnen bedrijven de verificatie automatiseren van leveranciers die facturen uitgeven en de bijbehorende orderbevestigingen.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

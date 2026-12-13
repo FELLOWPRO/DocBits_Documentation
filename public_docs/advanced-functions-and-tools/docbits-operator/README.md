@@ -14,7 +14,7 @@ DocBits Operator voert taken uit op basis van instructies van gebruikers. Een in
 
 Gebruik het invoerveld onderaan het scherm om het verwachte resultaat en de te nemen stappen te beschrijven. Schrijf variabelen tussen accolades, zoals `{invoice_number}` of `{url}`. De tandwielknop opent het venster om namen en waarden van variabelen te definiëren.
 
-<figure><img src="../../.gitbook/assets/site-extra-docbits-operator-en.png" alt="Interface van DocBits Operator met een leeg instructieveld. Er is geen taak gestart."><figcaption><p>Interface van DocBits Operator met een leeg instructieveld. Er is geen taak gestart.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-docbits-operator-en.png" alt="Interface van DocBits Operator met een leeg instructieveld. Er is geen taak gestart."><figcaption><p><em>Afbeelding · Engels</em> — Interface van DocBits Operator met een leeg instructieveld. Er is geen taak gestart.</p></figcaption></figure>
 
 De pijl start de uitvoering. Het downloadpictogram opent het venster om de prompt op te slaan en het prullenbakpictogram wist het gesprek. Het openen van het opslagvenster slaat geen sjabloon op.
 
@@ -24,7 +24,7 @@ Zie de [Prompt-schrijfgids](prompt-writing-guide.md) voor voorbeelden.
 
 Voer in het opslagvenster een **promptnaam** in. De optie voor openbaar delen regelt het delen van het sjabloon. Gebruik bij het voorbereiden van een gedeeld sjabloon variabelenamen in de instructie en lever vóór elke uitvoering de benodigde waarden aan.
 
-<figure><img src="../../.gitbook/assets/site-extra-operator-prompt-dialog-en.png" alt="Leeg opslagvenster voor prompts. Er zijn geen waarden ingevoerd en de laatste knop Save is niet gebruikt."><figcaption><p>Leeg opslagvenster voor prompts. Er zijn geen waarden ingevoerd en de laatste knop Save is niet gebruikt.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-operator-prompt-dialog-en.png" alt="Leeg opslagvenster voor prompts. Er zijn geen waarden ingevoerd en de laatste knop Save is niet gebruikt."><figcaption><p><em>Afbeelding · Engels</em> — Leeg opslagvenster voor prompts. Er zijn geen waarden ingevoerd en de laatste knop Save is niet gebruikt.</p></figcaption></figure>
 
 Indien ingeschakeld opent de knop voor het bewerken van variabelen de variabelendefinities. De opslagknop slaat het sjabloon op. Gebruik het kruisje rechtsboven om het venster te sluiten zonder op te slaan.
 

@@ -57,3 +57,5 @@ Deze workflowkaart voegt de groep die verantwoordelijk is voor de faciliteit van
 ## Conclusie:
 
 De workflowkaart "Assign to Facility Group and Create a Task/Notification" plaatst het verantwoordelijke faciliteitsteam op een vastgelegde positie in een sequentiële goedkeuring en geeft het een duidelijke taak voor zijn stap. Eén kaart dekt alle faciliteiten af, zolang de gebruikersgroepen een consistent naamgevingsschema met de faciliteitscode in hun naam volgen.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

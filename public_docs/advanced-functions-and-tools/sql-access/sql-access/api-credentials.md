@@ -92,3 +92,5 @@ De tabel `public.api_credentials` is bedoeld om gegevens over API-credentials op
 - **Rol**: Technisch veld.
 - **Typische inhoud**: Een tekenreeks die de ID van de gebruiker vertegenwoordigt, of `None`.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

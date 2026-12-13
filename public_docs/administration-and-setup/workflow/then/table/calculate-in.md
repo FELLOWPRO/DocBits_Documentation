@@ -76,3 +76,5 @@ De workflow-kaart **"Bereken met Regex-afhankelijkheid"** biedt een krachtige ma
 **Verwacht resultaat en tegenvoorbeeld:** Een geselecteerde rij met `2` en `10` ontvangt `20`. Een niet-overeenkomende rij moet afzonderlijk worden gecontroleerd om te bevestigen dat deze niet voor berekening is geselecteerd.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

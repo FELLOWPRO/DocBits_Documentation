@@ -168,3 +168,5 @@ Nadat u de toeslagen heeft berekend, wilt u mogelijk een specifieke gebruiker in
 Afhankelijk van de instellingen krijgt de gebruiker een nieuwe taak in DocBits toegewezen en optioneel een e-mail om hen op de hoogte te stellen van hun nieuwe taak.
 
 De bijgewerkte afbeeldingen tonen niet-opgeslagen concepten van voorwaarden en acties. Pas rollen en voorwaarden aan uw eigen organisatie aan.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](workflow-troubleshooting.md)

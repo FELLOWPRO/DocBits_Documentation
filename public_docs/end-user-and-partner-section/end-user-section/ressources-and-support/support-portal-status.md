@@ -28,3 +28,5 @@ Om je beter inzicht te geven in je verzoeken, hier is wat elke ticketstatus bete
   – Dit verzoek is geldig, maar staat niet op onze huidige roadmap. We zullen het archiveren voor toekomstige prioritering.
 * **Spam**\
   – Dit ticket is geïdentificeerd als niet-productgerelateerd (bijv. bot of niet-gerelateerde vraag) en is gesloten.
+
+**Gerelateerde handleidingen** · [Gebruikersondersteuning](user-support.md)

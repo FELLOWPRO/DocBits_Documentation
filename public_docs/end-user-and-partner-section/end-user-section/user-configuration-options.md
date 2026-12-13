@@ -32,3 +32,5 @@ In dit gedeelte kunt u de volgende voorkeuren aanpassen:
 **Uitloggen**
 
 * **Uitloggen:** Klik hier om veilig uit te loggen uit uw account.
+
+**Gerelateerde handleidingen** · [Toegang verkrijgen en inloggen](getting-access-and-signing-in.md)

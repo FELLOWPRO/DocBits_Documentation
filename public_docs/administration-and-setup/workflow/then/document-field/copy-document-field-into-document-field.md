@@ -32,3 +32,5 @@ Deze workflowkaart kopieert de inhoud van een documentveld naar een ander docume
 ## Conclusie:
 
 De workflowkaart "Copy Document Field into Document Field" draagt waarden zonder handmatig werk over tussen velden. Ze houdt samenhangende velden consistent en zorgt ervoor dat latere stappen van een workflow een waarde kunnen gebruiken onder de veldnaam die ze verwachten.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

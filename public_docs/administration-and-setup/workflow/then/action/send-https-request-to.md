@@ -47,3 +47,5 @@ Met de workflow-kaart **"Send HTTPS Request"** kunnen gebruikers HTTPS-verzoeken
 ## Conclusie:
 
 De workflow-kaart **"Send HTTPS Request"** vereenvoudigt API-integratie doordat gebruikers aangepaste verzoeken naar externe diensten kunnen doen, rechtstreeks vanuit hun workflows. Door het proces van het verzenden van HTTPS-verzoeken en het beheren van responses te automatiseren, verbetert deze kaart de flexibiliteit en functionaliteit van de workflow.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

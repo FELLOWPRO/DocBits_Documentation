@@ -150,3 +150,5 @@ Overzicht van alle actieve exportconfiguraties met verbindingsstatus.
 * Bewaak het tijdstip van de laatste geslaagde verbinding
 * Beheer configuraties direct in de lijst (bewerken, kopiëren, verwijderen)
 * Kopieer configuraties in bulk naar andere suborganisaties
+
+**Gerelateerde handleidingen** · [WatchDog](README.md)

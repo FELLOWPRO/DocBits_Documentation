@@ -28,3 +28,5 @@
 * Valideer de veldconfiguratie door veel documenten te verwerken en te controleren of de vastgelegde gegevens aan de eisen voldoen.
 
 Door de documentworkflow en gegevensvereisten te begrijpen en deze werkwijzen toe te passen, kan uw documentverwerkingssysteem efficiënt en nauwkeurig functioneren. Dit verbetert de gegevenskwaliteit, de workflow en de algehele bedrijfsprestaties.
+
+**Gerelateerde handleidingen** · [Velden](README.md)

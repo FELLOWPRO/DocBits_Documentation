@@ -84,3 +84,5 @@ De tabel `public.ephesoft_po_matching` is ontworpen voor het opslaan en beheren 
 * **Betekenis**: Vlag die aangeeft of het record als verwijderd is gemarkeerd.
 * **Rol**: Technisch veld voor soft-deletion.
 * **Typische Inhoud**: Boolean, `true` als het record is verwijderd, anders `false`.
+
+**Gerelateerde handleidingen** · [Inkooporderregel](purchase-order-line.md) · [SQL Toegang (Detail)](README.md)

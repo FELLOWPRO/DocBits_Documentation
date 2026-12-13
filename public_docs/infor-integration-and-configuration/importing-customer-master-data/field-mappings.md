@@ -125,3 +125,5 @@ Hieronder vindt u de benodigde veldtoewijzingen voor het importeren van stamgege
     "TaxRateFree": "number(concat('0',//DataArea/LnTaxCode/SingularRatesGroup/SingularRate[2]/RateNumeric))*100"
 }
 ```
+
+**Gerelateerde handleidingen** · [Stamgegevens importeren](README.md)

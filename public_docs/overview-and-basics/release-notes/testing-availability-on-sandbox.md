@@ -39,3 +39,5 @@ Neem bij problemen of suggesties tijdens het testen contact op met het ondersteu
 ***
 
 **Opmerking**: deze pagina wordt regelmatig bijgewerkt met informatie over beschikbare tests en geplande updates in de sandboxomgeving.
+
+**Gerelateerde handleidingen** · [Releaseopmerkingen](README.md) · [DocBits-releaselevenscyclusstrategie](../docbits-release-lifecycle-strategy.md)

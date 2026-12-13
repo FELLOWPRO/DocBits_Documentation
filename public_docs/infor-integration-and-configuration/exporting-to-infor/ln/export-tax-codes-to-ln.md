@@ -229,3 +229,5 @@ Om de Tax Line aan de Cost Line te koppelen:
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt="Exportmappingbestand met de vermelding ICF_TaxLine naast de factuurkostenvelden"><figcaption>Exportmapping: ICF_TaxLine = TF_position</figcaption></figure>
+
+**Gerelateerde handleidingen** · [Integratie met Infor LN](README.md) · [Exporteren naar Infor](../README.md)

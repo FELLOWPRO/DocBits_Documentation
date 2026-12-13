@@ -126,3 +126,5 @@ De tabel `public.lookup_configuration` is bedoeld om configuratie-instellingen v
 * **Betekenis**: Aanvullende details over de context van de opzoeking.
 * **Rol**: Beschrijvend veld voor uitgebreide contextinformatie.
 * **Typische inhoud**: Vaak `None`, gebruikt voor een aanvullende contextbeschrijving.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

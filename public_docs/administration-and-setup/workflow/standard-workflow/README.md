@@ -34,3 +34,5 @@
 * Door de hele workflow heen zijn er verschillende beslispunten waar een factuur kan worden goedgekeurd, afgewezen of teruggestuurd voor aanvullende informatie. Na vertragingen worden meldingen verstuurd, zodat een tijdige verwerking is gewaarborgd.
 
 Deze workflows worden opgenomen in de standaardworkflow
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

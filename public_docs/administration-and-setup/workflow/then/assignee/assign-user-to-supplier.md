@@ -27,3 +27,5 @@ Deze workflowkaart stelt de toegewezen gebruiker van een geregistreerde leveranc
 ## Conclusie:
 
 De workflowkaart "Assign User to Supplier" geeft elke leverancier automatisch een verantwoordelijke contactpersoon wanneer de status ervan verandert, bijvoorbeeld na de registratie. Latere stappen, zoals e-mails aan de toegewezen gebruiker, kunnen op deze toewijzing voortbouwen.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

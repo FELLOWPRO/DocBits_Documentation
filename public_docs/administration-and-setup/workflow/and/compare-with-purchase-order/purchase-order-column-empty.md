@@ -43,3 +43,5 @@ Deze workflowkaart controleert of een kolom van de inkoopordergegevens leeg is. 
 ## Conclusie:
 
 De workflowkaart "Purchase Order Column Empty" controleert de volledigheid van de inkoopordergegevens zelf. Ze helpt om documenten vroeg tegen te houden wanneer de inkooporder een waarde mist waarvan goedkeuring, export of andere workflowstappen afhangen.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

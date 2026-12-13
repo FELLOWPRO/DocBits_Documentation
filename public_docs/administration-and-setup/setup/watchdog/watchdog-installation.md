@@ -134,3 +134,5 @@ De onderstaande V1-installatiemethode met lokale configuratiebestanden is **vero
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Download Configuration"><figcaption></figcaption></figure>
 
 </details>
+
+**Gerelateerde handleidingen** · [WatchDog](README.md)

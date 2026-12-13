@@ -22,3 +22,5 @@ Upload nu uw factuur die overeenkomt met het aantal en de eenheidsprijzen van de
 De PO en factuurregelitems moeten automatisch overeenkomen. Selecteer vervolgens eenvoudigweg de exportoptie en controleer of het document zonder fouten wordt geëxporteerd. Als u toch een exportfout tegenkomt, maak dan een ticket aan zodat het DocBits ondersteuningsteam u kan helpen. Als u niet zeker weet hoe u een ticket moet aanmaken in DocBits, raadpleeg dan onze DocBits Overzichtsdocumentatie voor hulp.
 
 \\
+
+**Gerelateerde handleidingen** · [Testen](README.md)

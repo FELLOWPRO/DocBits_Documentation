@@ -27,3 +27,5 @@ Omdat het **Verzamel (som)**-beleid wordt toegepast, tellen we de **Return Value
 * 5 + 4 + 3 = **12**
 
 Het resultaat dat door de beslissingsboom wordt geretourneerd is dus **12**, wat de som is van alle overeenkomende retourwaarden.
+
+**Gerelateerde handleidingen** · [Beslissingsbomen](../decision-trees.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)

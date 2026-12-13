@@ -18,6 +18,8 @@ Claude gebruikt de machtigingen van uw DocBits-account. De ERP-records waarover 
 
 Begin met een inkooporder en vraag Claude die te controleren aan de hand van de leveringsbonnen en facturen. U kunt in hetzelfde gesprek doorvragen op elk verschil en vragen welke documenten zijn gebruikt.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Bekijk met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Als uw records overeengekomen leverdata en werkelijke ontvangstdata bevatten, pr
 > Welke leveranciers hebben na de overeengekomen datum geleverd? Toon de te late leveringen in een grafiek. Vermeld de records waar datums ontbreken, zodat ik weet wat u niet kon verifiëren.
 
 ## Infor-inzichten en ochtendbriefings: uitleg
+
+*Videotaal · Engels*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

@@ -251,3 +251,5 @@ Ideas `0.3.1`, OCR `1.10.3`, Operator `1.42.1`, PO Match `1.59.3`, FTP
 - De tokencache is beperkt tot het paar van token en organisatie, zodat het
   wisselen van organisatie geen resultaten meer kan opleveren onder de vorige
   context.
+
+**Gerelateerde handleidingen** · [Releaseopmerkingen](README.md) · [DocBits-releaselevenscyclusstrategie](../docbits-release-lifecycle-strategy.md)

@@ -81,3 +81,5 @@ De tabel `public.preferences` is bedoeld voor het opslaan van configuratie-inste
 
 De tabel `public.preferences` biedt een flexibele en uitgebreide manier om configuratie-instellingen voor verschillende organisatorische entiteiten te beheren, zodat voorkeuren dynamisch kunnen worden aangepast en in de tijd kunnen worden gevolgd.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

@@ -34,3 +34,5 @@ Deze workflowkaart voegt de groep die verantwoordelijk is voor de faciliteit van
 ## Conclusie:
 
 De workflowkaart "Assign Sequentially to Facility Group" plaatst het verantwoordelijke faciliteitsteam op een vastgelegde positie in een sequentiële goedkeuring. Samen met andere sequentiële kaarten maakt ze goedkeuringsketens mogelijk waarin het faciliteitsteam een van meerdere stappen is.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

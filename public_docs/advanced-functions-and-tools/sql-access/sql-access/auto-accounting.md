@@ -96,3 +96,5 @@ De tabel `public.auto_accounting` lijkt bedoeld te zijn voor het beheren en opsl
 * **Opmerking**: Helpt transacties aan specifieke documenten of records te koppelen voor traceerbaarheid.
 
 Deze documentatie geeft een gedetailleerd overzicht van de tabel `public.auto_accounting` en beschrijft de structuur en het doel van elke kolom, zodat ontwikkelaars en databasebeheerders de gegevens effectief kunnen begrijpen en gebruiken.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

@@ -161,3 +161,5 @@ NOVA wordt hergebruikt voor de ontwikkeling van de volgende release, in dit voor
 ### Is een major of minor release elke drie tot vier maanden gegarandeerd?
 
 Nee. De frequentie van ongeveer 3–4 maanden voor major en minor releases die via NOVA worden geïntroduceerd, is een huidige planningsschatting, geen gegarandeerd schema en geen maximale duur. Voor de rollover en het hergebruik van NOVA zijn zowel de gereedheid van de release als de acceptatie door alle klanten vereist. Als een van beide voorwaarden meer tijd vergt, wordt de cyclus verlengd en kan deze langer dan vier maanden duren. FELLOWPRO communiceert elke geplande rollover vooraf.
+
+**Gerelateerde handleidingen** · [Releaseopmerkingen](release-notes/README.md)

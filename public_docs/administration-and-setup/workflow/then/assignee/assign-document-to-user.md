@@ -77,3 +77,5 @@ De workflow-kaart **"Assign Document to User"** faciliteert efficiënte document
 **Verwacht resultaat en tegenvoorbeeld:** Het document is toegewezen aan die gebruiker. Bevestig de resulterende documenttoewijzing; deze kaart creëert op zichzelf geen aparte beoordelingstaak.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

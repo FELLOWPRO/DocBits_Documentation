@@ -83,3 +83,5 @@ Als beide opties zijn ingeschakeld, voert DocBits de extractie uit in deze volgo
 {% hint style="info" %}
 Voor de beste resultaten en consistent gedrag schakelt u beide opties in. DocBits gebruikt dan zowel regelgebaseerde als AI-gebaseerde methoden in combinatie tijdens de headerextractie.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Documentverwerking](README.md)

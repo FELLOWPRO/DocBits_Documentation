@@ -176,3 +176,5 @@ Sla op met **Workflow opslaan**, of sla de lay-out op als herbruikbare template 
 - Bekijk in het **Kaarten**-gedeelte wat elke kaart doet.
 - Combineer kaarten tot beproefde oplossingen met de **Handleidingen voor workflowpatronen**.
 - Voor vertakkende flows met parallelle paden (Wait ALL / Wait ANY / OR) gebruikt u de **Geavanceerde workflow** builder.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](workflow-troubleshooting.md)

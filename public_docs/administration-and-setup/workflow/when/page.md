@@ -49,3 +49,5 @@ Deze kaart is handig voor documentbeheerders en beheerders die moeten controlere
 * Een gebruiker uploadt een document dat is gelabeld als een "Debitnota." Met behulp van de "Is" operator bevestigt de kaart dat het documenttype inderdaad "Debitnota" is, waardoor het systeem relevante verwerkingsregels kan toepassen en het passend kan categoriseren.
 
 Door de kaart "Documenttype" in te zetten, kunnen organisaties de classificatie van documenten automatiseren, consistentie in de verwerking van documenten waarborgen en de efficiëntie van documentbeheerworkflows verbeteren.
+
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md)

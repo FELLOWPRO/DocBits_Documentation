@@ -9,3 +9,5 @@ Druk op het volgende pictogram om de afzonderlijke regelitems van de factuur te 
 ![](https://lh7-us.googleusercontent.com/pbvFiudy0xpItlMyi2h047J3edFK7Vmz5zxJqk5q82XVwT42EHnCdscu-P0I-Yg4L9Fv7iA9dIipiJY5FlUMFxsXHNTftgodKWiXRRLeQoAcTfxkfySVWxqBzMvrJfx_eFijHC-Mnz7laYSrr3utkSI)
 
 Hier kunt u de regelitems bevestigen met wat u heeft geëxporteerd met behulp van automatische boekhouding.
+
+**Gerelateerde handleidingen** · [Automatische boeking](README.md)

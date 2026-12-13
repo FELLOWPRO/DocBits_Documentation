@@ -40,3 +40,5 @@ Deze workflow-kaart is ontworpen om het ordertype van een inkooporder te vergeli
 ## **Conclusie:**
 
 De workflow-kaart "Order Type of Purchase Order" zorgt ervoor dat inkooporders correct worden geclassificeerd volgens hun opgegeven ordertype. Door de vergelijking van ordertypen te automatiseren, kunnen organisaties ervoor zorgen dat inkooporders volgens hun verwachte classificaties worden verwerkt, wat helpt om naleving af te dwingen en inkoopworkflows te stroomlijnen.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

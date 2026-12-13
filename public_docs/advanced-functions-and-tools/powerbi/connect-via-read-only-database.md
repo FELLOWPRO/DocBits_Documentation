@@ -85,3 +85,5 @@ Geplande vernieuwing hangt af van de licentie of capaciteit van de werkruimte, d
 [Officiële documentatie — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Officiële documentatie — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](../sql-access/sql-access/README.md)

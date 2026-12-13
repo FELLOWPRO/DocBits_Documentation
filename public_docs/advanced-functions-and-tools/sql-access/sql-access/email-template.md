@@ -112,3 +112,5 @@ De tabel `public.email_template` is ontworpen om e-mailtemplates op te slaan die
 - **Typische Inhoud**: Reeksen die het documenttype aangeven.
 - **Opmerking**: Zou gerelateerd kunnen zijn aan het formaat of de categorie van de e-mailinhoud.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

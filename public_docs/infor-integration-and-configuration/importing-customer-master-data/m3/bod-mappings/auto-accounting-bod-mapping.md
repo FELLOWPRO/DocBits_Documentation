@@ -88,3 +88,5 @@ Wanneer een factuur als kostenfactuur wordt geclassificeerd, stelt DocBits boeki
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Gerelateerde handleidingen** · [Veldmappings](../../field-mappings.md) · [BOD-mappings](README.md)

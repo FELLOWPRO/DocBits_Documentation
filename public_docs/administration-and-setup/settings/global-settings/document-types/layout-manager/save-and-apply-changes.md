@@ -34,7 +34,7 @@ Voor het laatste geval biedt de dialoog **Remove missing fields** en **Remove mi
 
 Als u de Lay-Outbouwer met niet-opgeslagen wijzigingen probeert te verlaten, vraagt DocBits **Discard changes?**. Selecteer **Cancel** om te blijven en op te slaan, of **OK** om weg te gaan zonder op te slaan. Dezelfde vraag verschijnt wanneer u van documenttype, van lay-outtype of, in de op herkomst gebaseerde builder, van herkomst wisselt. Sluit u het browsertabblad, dan waarschuwt de browser zelf.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-en.png" alt="Dialoogvenster dat vraagt om het verlaten van de Lay-Outbouwer met niet-opgeslagen wijzigingen te bevestigen"><figcaption>Bevestiging bij het weggaan met niet-opgeslagen wijzigingen.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-en.png" alt="Dialoogvenster dat vraagt om het verlaten van de Lay-Outbouwer met niet-opgeslagen wijzigingen te bevestigen"><figcaption><em>Afbeelding · Engels</em> — Bevestiging bij het weggaan met niet-opgeslagen wijzigingen.</figcaption></figure>
 
 ## Overige acties in de kopbalk
 

@@ -57,3 +57,5 @@ De AVG (GDPR) is een verordening in het EU-recht over gegevensbescherming en pri
 ---
 
 Voor aanvullende documentatie — verwerkersovereenkomsten, sub-processor-lijsten, samenvattingen van pentests of security-vragenlijsten — neem contact op met **compliance@fellowpro.com** of met je DocBits Customer Success-contactpersoon.
+
+**Gerelateerde handleidingen** · [Gegevensopslag, bewaartermijnen en verwijdering](../../security/data-storage-and-retention.md)

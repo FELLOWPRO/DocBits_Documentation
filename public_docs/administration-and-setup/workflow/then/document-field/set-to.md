@@ -67,3 +67,5 @@ De workflow-kaart **"Stel veld in op tekst"** biedt een eenvoudige manier om het
 **Verwacht resultaat en tegenvoorbeeld:** Het veld bevat exact `manual review`. Een volgende gelijkheidsvoorwaarde kan die waarde gebruiken; het is een documentveld en geen organisatievariabele.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

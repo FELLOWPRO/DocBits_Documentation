@@ -106,3 +106,5 @@ De tabel `public.organisation_document_type` is bedoeld voor het beheren en opsl
 - **Opmerking**: Biedt extra context voor de organisatiestructuur.
 
 ```
+
+**Gerelateerde handleidingen** · [Documenttype](document-type.md) · [SQL Toegang (Detail)](README.md)

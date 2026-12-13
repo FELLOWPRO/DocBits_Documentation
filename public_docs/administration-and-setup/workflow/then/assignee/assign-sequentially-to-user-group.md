@@ -66,3 +66,5 @@ De workflow-kaart "**Wijs het document opeenvolgend toe aan de gebruiker/groep o
 **Verwacht resultaat en tegenvoorbeeld:** De geretourneerde verantwoordelijke wordt gebruikt voor opeenvolgende documenttoewijzing. Als er geen passende retourwaarde is, mag u niet uitgaan van een standaard verantwoordelijke; inspecteer het resultaat en het geconfigureerde fallback-gedrag van deze versie.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

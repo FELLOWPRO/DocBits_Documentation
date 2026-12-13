@@ -39,3 +39,5 @@ In eenvoudigere termen, naarmate het aantal uitstaande documenten toeneemt, daal
 **Wanneer de Telling Wordt Gereset**
 
 De teller van uitstaande documenten wordt op nul gezet als er meer dan het resetinterval (**1500** seconden) is verstreken sinds de laatste update. Dit mechanisme zorgt ervoor dat geen enkele klant eindeloos uitstaande documenten kan accumuleren en de systeembronnen kan monopolizeren. Door de teller periodiek te resetten, garanderen we dat elke klant een eerlijke hoeveelheid verwerkingstijd krijgt.
+
+**Gerelateerde handleidingen** · [Documentstatus](dashboard/document-status.md)

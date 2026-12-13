@@ -105,3 +105,5 @@ De tabel `public.inbound_emails` is ontworpen om informatie op te slaan en te be
 * **Betekenis**: Tijdstempel van wanneer het record als verwijderd is gemarkeerd.
 * **Rol**: Metagegevensveld.
 * **Typische Inhoud**: Een datetime-waarde die de verwijderingstijd aangeeft, of een standaarddatum indien niet van toepassing, bijv. `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Gerelateerde handleidingen** · [Logboek voor documentimport](document-import-log.md) · [SQL Toegang (Detail)](README.md)

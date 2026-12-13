@@ -47,3 +47,5 @@ Deze kaart is ideaal voor documentbeheerders en beheerders die ervoor moeten zor
 * Een gebruiker uploadt een document dat ofwel een "Factuur" of "Debitnota" kan zijn. Door de "Is" operator te gebruiken, bevestigt de kaart dat het document overeenkomt met een van de geselecteerde typen, waardoor het systeem de juiste regels en categorisatie kan toepassen.
 
 Door gebruik te maken van de kaart "Validatie van meerdere documenttypen" kunnen organisaties de flexibiliteit van workflows verbeteren, categorisatie automatiseren en ervoor zorgen dat documenten correct worden afgehandeld, zelfs wanneer meerdere typen van toepassing zijn.
+
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md)

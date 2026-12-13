@@ -36,3 +36,5 @@ De workflow-kaart **"Weiger het document"** is een essentieel hulpmiddel voor he
 **Verwacht resultaat en tegenvoorbeeld:** Het document wordt afgewezen. Een geldig document moet een andere tak volgen en mag deze actie niet uitvoeren.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

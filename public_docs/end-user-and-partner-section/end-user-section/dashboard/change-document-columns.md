@@ -10,3 +10,5 @@
 Sla bij een eigen opgeslagen dashboard ook de wijzigingen op vóór een tabelexport. De geëxporteerde kolommen komen uit de opgeslagen weergave. Sluit of annuleer het venster om zonder wijzigingen te vertrekken. Beschikbare kolommen hangen af van documenttype en organisatieconfiguratie.
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-nl.png" alt="Kies en orden de tabelinformatie in de kolominstellingen."><figcaption><p>Kies en orden de tabelinformatie in de kolominstellingen.</p></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Snel zoeken](quick-search.md) · [Documentstatus](document-status.md)

@@ -39,3 +39,5 @@ Deze workflowkaart controleert of de huidige datum en tijd binnen of buiten een 
 ## Conclusie:
 
 De workflowkaart "Date or Time" maakt van het tijdstip van de uitvoering een workflowvoorwaarde. Stappen kunnen worden beperkt tot vaste uren of één gepland tijdvenster zonder de workflow telkens te wijzigen.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

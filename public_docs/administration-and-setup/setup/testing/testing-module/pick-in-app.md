@@ -49,3 +49,5 @@ De balk blijft staan en de lijst ervan volgt de pagina. Selecteer **Nu kiezen** 
 In de modus **De app gebruiken** is een klik een echte klik: hij kan gegevens in uw organisatie opslaan, verwijderen of verzenden.
 Schakel terug met **Nu kiezen** voordat u op iets klikt wat u niet wilt uitvoeren.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Testing-module](README.md)

@@ -72,3 +72,5 @@ De workflow-kaart "Assign Document to Procurement Group and Create Task/Notifica
 **Verwacht resultaat en tegenvoorbeeld:** Het geconfigureerde inkoopdoel ontvangt de gedocumenteerde opdracht en taak/melding. Controleer beide en hun prioriteiten in het resultaat.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

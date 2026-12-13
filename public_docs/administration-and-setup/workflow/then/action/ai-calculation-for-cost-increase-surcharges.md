@@ -29,3 +29,5 @@ In de kaarttestmodus wordt het aanroep overgeslagen en wordt succes gesimuleerd.
 **Verwacht resultaat en tegenvoorbeeld:** Een succesvolle servicereactie markeert de kaart succesvol; een time-out of een mislukte reactie veroorzaakt een kaartfout. Bekijk de documentvelden en het berekeningsresultaat afzonderlijk. De kaarttestmodus simuleert succes en roept de service niet op, zodat er geen echt toeslagresultaat kan worden bewezen.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

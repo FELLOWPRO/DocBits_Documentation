@@ -49,3 +49,5 @@ Laat deze instelling voor EU/Duitse organisaties **uitgeschakeld**. Volgens de e
 * **VS-klanten / geen e-factuurverplichting**: schakel in zodat de vertrouwde PDF het primaire verwerkingsdocument is terwijl de ingebedde e-factuur gearchiveerd blijft.
 * **Gemengde/PDF-first-workflows**: schakel in wanneer downstream-processen, validatie of beoordeling afhankelijk zijn van de PDF-lay-out in plaats van de XML.
 * **EU/Duitse compliance**: laat uitgeschakeld zodat gestructureerde e-factuurgegevens de verwerking aandrijven, zoals vereist.
+
+**Gerelateerde handleidingen** · [Module](README.md)

@@ -23,3 +23,5 @@ Deze kaart is nuttig in scenario's waarin gerandomiseerde workflow-paden nodig z
 * Een gebruiker configureert de kaart met een **kans van 30%**. Wanneer de workflow deze kaart bereikt, is er een waarschijnlijkheid van 30% dat de workflow doorgaat naar de volgende stap. Deze opzet is ideaal voor scenario's waarin willekeurige steekproeven of gedeeltelijke verwerking gewenst is.
 
 Door de kaart "Conditional Continuation" te gebruiken, kunnen organisaties gecontroleerde willekeur in workflows introduceren, procesexperimenten faciliteren en de besluitvorming met probabilistische voorwaarden verbeteren.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

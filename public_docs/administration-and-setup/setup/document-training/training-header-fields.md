@@ -25,3 +25,5 @@ Zodra alle noodzakelijke velden zijn ingevuld, **klik op "Regels opslaan"** om d
 Na het opslaan is uw document klaar om te worden geëxporteerd - en de volgende keer zal DocBits automatisch de getrainde velden extraheren.
 
 Test na het bedoelde opslaan van de training andere documenten van dezelfde leverancier. Export hangt ook af van validatie en de geconfigureerde workflow.
+
+**Gerelateerde handleidingen** · [Documenttraining](README.md)

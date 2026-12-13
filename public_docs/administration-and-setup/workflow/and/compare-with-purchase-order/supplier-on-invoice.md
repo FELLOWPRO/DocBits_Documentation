@@ -32,3 +32,5 @@ Deze workflow-kaart is ontworpen om de leveranciersinformatie op een factuur te 
 ## **Conclusie:**
 
 De workflow-kaart **Leverancier op factuur** zorgt ervoor dat de juiste leverancier voor de inkooporder factureert, wat helpt afwijkingen en fouten in het inkoopproces te voorkomen. Door leveranciersinformatie automatisch te verifiëren, kunnen organisaties hun factuurgoedkeuringsproces stroomlijnen en het risico op fraude of fouten in leveranciersfacturatie verminderen.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

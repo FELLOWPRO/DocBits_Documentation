@@ -76,3 +76,5 @@ De workflow-kaart **"Taak/melding toewijzen vanuit beslissingstabel"** automatis
 **Verwacht resultaat en tegenvoorbeeld:** De resulterende taak wordt toegewezen op basis van de geretourneerde toegewezen persoon. Test een ongeëvenaarde regel afzonderlijk en inspecteer het kaartlogboek.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

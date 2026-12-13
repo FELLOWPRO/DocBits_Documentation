@@ -12,3 +12,5 @@ De **Card SDK** stelt partners en ontwikkelaars in staat om aangepaste workflow-
 - **Inzendingen** — volg de status van kaarten die u hebt ingediend.
 
 Zodra ze zijn gevalideerd en geaccepteerd, verschijnen uw aangepaste kaarten in de **Kaart toevoegen**-bibliotheek naast de ingebouwde kaarten.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](workflow-troubleshooting.md)

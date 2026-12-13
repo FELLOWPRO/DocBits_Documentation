@@ -100,3 +100,5 @@ Ook versie 2 vergelijkt per kost en voegt de resultaten documentbreed samen met 
 ## **Conclusie:**
 
 De kaart "Any / All Charges" automatiseert de controle dat de gefactureerde of bevestigde bijkomende kosten overeenkomen met de bestelde bijkomende kosten. Omdat het ontbreken van kosten aan beide zijden in versie 3 en 4 als overeenstemming geldt, lopen documenten zonder bijkomende kosten zonder handmatig ingrijpen door, terwijl kosten die aan slechts één zijde voorkomen ter controle worden tegengehouden, tenzij dat uitdrukkelijk wordt toegestaan.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

@@ -53,3 +53,5 @@ Versie 1 en 2 van de kaart hebben dezelfde instellingen en werken op dezelfde ma
 ## Conclusie:
 
 De workflowkaart "Calculate Columns with" voegt automatisch berekende waarden toe aan tabelrijen. Regeltotalen en vergelijkbare waarden zijn beschikbaar voor de volgende kaarten en voor de export, zonder handmatige berekening.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

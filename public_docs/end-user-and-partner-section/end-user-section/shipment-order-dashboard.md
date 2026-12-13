@@ -15,3 +15,5 @@ In deze Nederlandstalige video zoekt een beheerder een voorbeeldregel op artikel
 [Open de video met Nederlandse ondertiteling en transcript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/shipment-order-search-admin/v1/nl.html).
 
 De drie regels bevatten fictieve voorbeeldgegevens die voor deze demonstratie zijn aangemaakt. Zoeken naar **DEMO-INSERT-40** toont levering **DEMO-9F2416-DL-102**, orderreferentie **DEMO-9F2416-PO-202**, verzonden hoeveelheid **600** en magazijn **DEMO-WH-9F2416**. De statussen komen uit de geïmporteerde voorbeeldgegevens. Een verzonden hoeveelheid bevestigt op zichzelf geen volledige ontvangst. De video toont het zoeken en controleren van bestaande verzendgegevens; er wordt geen ASN aangemaakt, geen gekoppelde inkooporder geopend en geen goederenontvangst geboekt.
+
+**Gerelateerde handleidingen** · [Documenten filteren](dashboard/filtering-documents.md)

@@ -58,3 +58,5 @@ Voor een vergelijking met precies één suborganisatie kan de kaart **Document O
 ## Conclusie:
 
 Met de workflowkaart "Document Operator for Sub-Organizations one of" dekt één voorwaarde meerdere suborganisaties tegelijk af. Dat houdt workflows kort wanneer meerdere suborganisaties dezelfde verwerkingsregels hebben, en zorgt ervoor dat documenten in de juiste organisatorische context worden behandeld.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

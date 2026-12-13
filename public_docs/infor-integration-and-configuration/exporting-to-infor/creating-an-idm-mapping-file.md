@@ -201,3 +201,5 @@ Zorg ervoor dat de naam in het IDM-mappingbestand precies zo is opgenomen.
 Zodra het bestand gereed is, uploadt u het naar uw exportconfiguratie in DocBits. Deze is beschikbaar onder Settings → Export.
 
 ![](https://lh7-us.googleusercontent.com/rUHhvImiWamK6JxnWSPL4JEioAJq3AmvdsubJDo-DoDV9F_i5mZ42YDnjqZUYKYSJu1Cetc_4fLwlvvmoZXYIzmBf3hoyW6RjfP9HQ8FkNDhW1IbLHvNTCHWFRaeCECdZ97u79-Eu37TvzqnqGPEayM)
+
+**Gerelateerde handleidingen** · [Exporteren naar Infor](README.md)

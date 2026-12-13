@@ -82,3 +82,5 @@ De tabel `public.document_type_attributes` is ontworpen voor het beheren van att
 ```
 
 Deze documentatie biedt een gestructureerd overzicht van de tabel `public.document_type_attributes`, waardoor ontwikkelaars het doel en het gebruik van elke kolom kunnen begrijpen.
+
+**Gerelateerde handleidingen** · [Documenttype](document-type.md) · [SQL Toegang (Detail)](README.md)

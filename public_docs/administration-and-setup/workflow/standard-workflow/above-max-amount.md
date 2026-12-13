@@ -26,3 +26,5 @@ Deze titel geeft aan dat de regel is ontworpen om gevallen te beheren waarin het
 Het doel van deze regel is ervoor te zorgen dat facturen die bepaalde financiële drempels overschrijden, worden beoordeeld door goedkeurders met de juiste autorisatieniveaus. Dit helpt bij het handhaven van financiële controle en toezicht, waarbij wordt gewaarborgd dat uitgaven worden beoordeeld door personeel met de vereiste goedkeuringslimieten, waardoor de organisatie wordt beschermd tegen ongeoorloofde of ongepaste uitgaven.
 
 Deze regel, net als de vorige, helpt de workflow te automatiseren, vermindert handmatig werk en verbetert de naleving van het financiële beleid van de organisatie. Het is een voorbeeld van hoe workflowautomatisering effectief kan worden gebruikt om complexe financiële processen binnen een bedrijf te beheren.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

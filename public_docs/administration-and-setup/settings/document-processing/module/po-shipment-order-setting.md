@@ -44,3 +44,5 @@ Eenmaal ingeschakeld, wordt de sectie PO Shipment Order zichtbaar in de interfac
 *   **Late Indicator**
 
     Geeft het aantal dagen weer dat de levering te laat is op basis van de **Promised Delivery Date**.
+
+**Gerelateerde handleidingen** · [Module](README.md)

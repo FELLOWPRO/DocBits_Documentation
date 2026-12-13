@@ -57,3 +57,5 @@ Gebruik Correctiemodus wanneer:
 * **Waarden handmatig aanpassen** in gemapte kolommen (bijv. verkeerd geplaatste items corrigeren).
 * **Rijen verwijderen** die geen deel moeten uitmaken van de tabel.
 * **Rijen toevoegen** die tijdens de extractie volledig zijn gemist.
+
+**Gerelateerde handleidingen** · [Documenttraining](../README.md)

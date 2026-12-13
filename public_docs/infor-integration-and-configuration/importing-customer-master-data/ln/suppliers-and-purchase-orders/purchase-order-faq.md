@@ -88,3 +88,5 @@ Controleer Staging in de sessie _BOD Implementation Registration (bobod1100m000)
 **Waarom zie ik updates van PurchaseOrderBOD soms niet zoals verwacht?**
 
 Bij onjuiste instellingen voor Public, Staging of Synchronous Processing, of een aangepaste implementatie die niet bij uw procesvereisten past, worden updates mogelijk niet naar verwachting geactiveerd. Controleer in de sessie _bobod1100m000_ of alle parameters bij uw gewenste proces passen.
+
+**Gerelateerde handleidingen** · [Leveranciers en inkooporders](README.md) · [Veldmappings](../../field-mappings.md)

@@ -126,3 +126,5 @@ De TRANSFORMATION-XSLT vervangt de numerieke `TypeCode`-waarde door een leesbaar
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Gerelateerde handleidingen** · [XRechnung Overzicht](README.md)

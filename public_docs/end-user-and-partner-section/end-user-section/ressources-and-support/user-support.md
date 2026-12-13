@@ -23,3 +23,5 @@ Binnen het Validatiescherm kunt u direct tickets aanmaken voor het specifieke do
 <figure><img src="../../../.gitbook/assets/s150-user-support4-nl.png" alt="Ondersteuningsformulier vóór verzending."><figcaption><p>Ondersteuningsformulier vóór verzending.</p></figcaption></figure>
 
 {% embed url="https://www.youtube.com/watch?v=zkpFu8Q1Z-A" %}
+
+**Gerelateerde handleidingen** · [Status van het ondersteuningsportaal](support-portal-status.md)

@@ -45,3 +45,5 @@ Als de **PO-tabel** ontbreekt of is verwijderd, volg dan deze stappen:
 Zodra toegevoegd en ingeschakeld, zal de **PO-tabel** zichtbaar zijn in de **Layout Builder** en het **Validatiescherm** wanneer er een **aankooporder** beschikbaar is voor een factuur.
 
 ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FvDUUXZQhtPS1TkaqeHm1%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250210133655.jpg%3Falt%3Dmedia%26token%3D3bebdb16-d12a-4224-b4e6-a3cb1fa60b9f\&width=768\&dpr=4\&quality=100\&sign=aa88173a\&sv=2)
+
+**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../../../workflow/masterclass/tolerances-and-po.md)

@@ -22,3 +22,5 @@ Ga verder met de opties en configuratie. Controleer de hele verbinding voordat u
 ## Bestanden archiveren
 
 Als de verbinding archivering ondersteunt, stelt u dit in bij de importopties. Controleer of het account naar de archiefmap kan schrijven en test het gedrag met een voorbeeldbestand. Het oude afzonderlijke archiveringsformulier is vervangen door de huidige wizard.
+
+**Gerelateerde handleidingen** · [Importeren](../../../administration-and-setup/settings/document-processing/import/README.md)

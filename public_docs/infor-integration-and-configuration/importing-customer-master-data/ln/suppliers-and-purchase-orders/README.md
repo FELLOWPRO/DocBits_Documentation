@@ -103,3 +103,5 @@ Klik daarna op PROCESS om de BOD's te activeren. Een melding op het scherm beves
 Als de publicatie is geslaagd, zijn de tabellen voor leveranciers en inkooporders beschikbaar onder Settings → Master Data Lookup.
 
 \\
+
+**Gerelateerde handleidingen** · [LN](../README.md) · [Veldmappings](../../field-mappings.md)

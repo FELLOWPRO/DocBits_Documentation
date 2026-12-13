@@ -140,3 +140,5 @@ De tabel `public.field_validation_rules` lijkt metadata en validatieregels op te
 - **Rol**: Beschrijvend veld.
 - **Typische Inhoud**: Tekst, vaak null in de voorbeeldgegevens.
 ```
+
+**Gerelateerde handleidingen** · [Geëxtraheerde documentgegevens](document-extracted-data.md) · [SQL Toegang (Detail)](README.md)

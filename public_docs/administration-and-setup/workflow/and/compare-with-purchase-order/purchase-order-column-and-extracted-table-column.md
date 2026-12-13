@@ -67,3 +67,5 @@ De inkoopordermatching hoort vóór deze kaart te lopen. Zonder gematchte inkoop
 ## Conclusie:
 
 De workflowkaart "Purchase Order Column and Extracted Table Column" controleert één kolom van de regelitems rij voor rij tegen de gematchte inkooporder. De kaart kan worden gebruikt voor elke kolom die aan beide zijden bestaat, en versie 3 dekt ook gevallen af waarin beide zijden verschillende codes voor dezelfde waarde gebruiken.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

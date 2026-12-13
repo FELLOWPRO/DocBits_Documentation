@@ -27,3 +27,5 @@ Nadat u het bestand ION API van Infor heeft gedownload, kunt u het uploaden door
 ![](https://lh7-us.googleusercontent.com/ONyqYFVhCO3PTyBM6Y-OLrwdXGSQgYBoq4M-7Uof7XKjNhYvemhbjtjcgT4mKZ2-dVc4TWkesSgOWwXGf_a4xLj0X27Y7ZloQSwTD0ey1yIUBNkkvcTX8rf6l24ljltClVoVCJlUWsyVxmzMhWdLDnI)
 
 \\
+
+**Gerelateerde handleidingen** · [Exporteren naar Infor](README.md)

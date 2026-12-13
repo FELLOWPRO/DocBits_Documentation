@@ -29,3 +29,5 @@
 **Met de workflowkaart**
 
 * U kunt het proces ook automatiseren met de workflowkaart **Alternate Export**. Stel de kaart in om de alternatieve exportlogica op uw workflow toe te passen.
+
+**Gerelateerde handleidingen** · [Exporteren in DocBits](README.md)

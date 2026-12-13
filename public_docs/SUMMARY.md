@@ -149,6 +149,7 @@
   * [AI Tabel Tags](end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md)
   * [Extractie uitleggen en problemen onderzoeken](end-user-and-partner-section/end-user-section/ai-table/explain-extraction.md)
   * [Assistent en rechten](end-user-and-partner-section/end-user-section/ai-table/assistant-and-permissions.md)
+  * [Video's](end-user-and-partner-section/end-user-section/ai-table/videos.md)
 
 ## Administratie en instelling <a href="#administration-and-setup" id="administration-and-setup"></a>
 

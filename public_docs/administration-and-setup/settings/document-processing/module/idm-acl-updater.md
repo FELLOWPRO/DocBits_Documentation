@@ -30,3 +30,5 @@ Om ACL-informatie toe te voegen, klik je op de **Toevoegen** knop. Je kunt vervo
 {% hint style="warning" %}
 Een onjuiste koppeling geeft geëxporteerde documenten de verkeerde toegangsrechten in Infor IDM. Test een koppeling eerst met een niet-kritiek documenttype.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Module](README.md)

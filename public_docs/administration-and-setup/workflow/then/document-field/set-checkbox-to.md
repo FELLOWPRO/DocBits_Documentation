@@ -67,3 +67,5 @@ De workflow-kaart **"Set Checkbox"** is een eenvoudig en effectief automatiserin
 **Verwacht resultaat en tegenvoorbeeld:** Het veld wordt aangevinkt. Voer de actie uit met `false` in een afzonderlijke test wanneer u de vlag moet wissen.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

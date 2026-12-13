@@ -22,3 +22,5 @@ Deze regel behandelt de tweede goedkeuringsfase van een inkoopfactuur en control
 * **Nauwkeurigheid en naleving**: de regel helpt facturatie af te stemmen op gemaakte afspraken. Een controle bij afwijkende eenheidsprijzen helpt financiële fouten en mogelijke fraude te voorkomen.
 * **Snellere goedkeuring**: automatische toewijzing bij specifieke afwijkingen zorgt dat de juiste medewerker problemen snel kan beoordelen.
 * **Financiële controle**: een tweede goedkeuring op basis van prijsvergelijking versterkt het toezicht en de verantwoording binnen de organisatie.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

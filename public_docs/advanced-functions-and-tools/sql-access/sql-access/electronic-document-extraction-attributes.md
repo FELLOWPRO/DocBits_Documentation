@@ -128,3 +128,5 @@ De tabel `public.electronic_document_extraction_attributes` beheert attributen d
 * **Opmerking**: Houdt bij wie de verwijderingsactie heeft uitgevoerd.
 
 Deze documentatie biedt een gedetailleerd overzicht van de tabelstructuur en de kolommen, wat een beter begrip en gebruik door ontwikkelaars en databasebeheerders mogelijk maakt.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

@@ -6,6 +6,8 @@ description: Zie hoe DocBits MCP en Claude document- en ERP-context omzetten in 
 
 Stel een vraag over uw werk. Laat Claude de DocBits-informatie gebruiken waartoe u toegang hebt om uit te leggen wat er gebeurt, een grafiek te maken of de volgende stap te helpen plannen.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 
 [Open de videospeler met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.html)

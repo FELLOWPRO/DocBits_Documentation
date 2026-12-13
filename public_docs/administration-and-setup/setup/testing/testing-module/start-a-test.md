@@ -86,8 +86,8 @@ Via de **?** naast de tabbladen en in het startdialoogvenster opent u de bijbeho
 
 ## Starten vanuit een AI-assistent (MCP)
 
-Als uw AI-assistent met DocBits is verbonden (zie [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)
-en [DocBits configureren met Claude of Codex](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex)):
+Als uw AI-assistent met DocBits is verbonden (zie [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)
+en [DocBits configureren met Claude of Codex](../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md)):
 
 1. Sta starten van buitenaf toe in een browsertabblad (zie hierboven).
 2. Vraag de assistent bijvoorbeeld: *"Toon mijn DocBits-testinvoer en start 'Factuur LT-2026-0001 gereed voor validatie'

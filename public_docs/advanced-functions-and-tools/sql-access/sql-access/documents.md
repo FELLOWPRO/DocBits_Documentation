@@ -440,3 +440,5 @@ De tabel `public.documents` is ontworpen voor het opslaan en beheren van metadat
 - **Rol**: Waarschuwingsopslag.
 - **Typische Inhoud**: JSONB-structuur met waarschuwingsberichten.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

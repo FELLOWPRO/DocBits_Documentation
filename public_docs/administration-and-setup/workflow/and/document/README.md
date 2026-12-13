@@ -13,3 +13,5 @@ De kaarten van deze categorie in de **Kaart toevoegen**-kiezer van de Workflow B
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · versie 2
 
 Selecteer is-een-van en geconfigureerde suborganisaties `Demo North` en `Demo South`. Een document dat tot een van de geselecteerde eenheden behoort, gaat voorbij; `Demo Default` mislukt. Hiermee wordt de documentsuborganisatie gecontroleerd; het verandert het niet.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

@@ -179,3 +179,5 @@ Wanneer u de BOD's wilt publiceren, selecteert u PROCESS.
 Het eindresultaat zou u een vergelijkbare tabel moeten opleveren in uw DocBits-omgeving.
 
 ![Documentenlijst in DocBits met de geïmporteerde documenten voor belastingcodes en hun verwerkingsstatus](https://lh7-us.googleusercontent.com/4wK-mfKl0UNqvp5ngolE54miiwAKxAcOERO2mSDWzZ5t838VhFZrZGzCMeIyg7WDPpHvNzkeWRJV7ZZdsaxwXiFS9uxm29QZUYHhs9gU2v6QgSz07vfjpHXW3oTb5ZiiiTjI93gmV9MDTHbNWJmrvHY)
+
+**Gerelateerde handleidingen** · [LN](README.md) · [Veldmappings](../field-mappings.md)

@@ -188,3 +188,5 @@ De tabel `public.fellow_kv_table_column_rule` lijkt te zijn ontworpen voor het o
 * **Rol**: Boolean vlag.
 * **Typische Inhoud**: `True` of `False`.
 * **Opmerking**: Helpt bij het identificeren van recent toegevoegde regels.
+
+**Gerelateerde handleidingen** · [Geëxtraheerde documentgegevens](document-extracted-data.md) · [SQL Toegang (Detail)](README.md)

@@ -41,3 +41,5 @@ Behandel ontbrekende velden en lege landwaarden afzonderlijk; ze kunnen een resu
 Het ISO-conversieprobleem bij invoer zoals `DE` en `DEU` staat hier los van. ISO-codes vervangen door volledige landnamen verhelpt de fout in de regioselectie niet.
 
 De aangeboden groepen, waaronder EU, Schengen en NAFTA, komen uit de kaartimplementatie. Controleer welke landen uw versie bevat voordat u een groep in een bedrijfsregel gebruikt.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

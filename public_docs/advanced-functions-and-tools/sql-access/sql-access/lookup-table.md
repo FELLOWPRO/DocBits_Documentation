@@ -112,3 +112,5 @@ De tabel `public.lookup_table` is bedoeld om metagegevens op te slaan over diver
 * **Betekenis**: Identifier voor een suborganisatie binnen de hoofdorganisatie.
 * **Rol**: Refererende sleutel, die mogelijk naar een suborganisatietabel verwijst.
 * **Typische inhoud**: Een UUID-tekenreeks die de suborganisatie vertegenwoordigt, mogelijk null als niet van toepassing.
+
+**Gerelateerde handleidingen** · [Opzoekconfiguratie](lookup-configuration.md) · [SQL Toegang (Detail)](README.md)

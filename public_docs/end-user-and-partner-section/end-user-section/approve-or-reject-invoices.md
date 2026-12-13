@@ -1,5 +1,7 @@
 # Aprovar ou rejeitar uma fatura
 
+[Verificar uma fatura em 5 minutos](../../practice/invoice-check.md) · [Diagnóstico por sintoma](../../practice/diagnosis.md) · [Estado dos documentos](dashboard/document-status.md)
+
 ## O que se segue a uma decisão de aprovação comercial
 
 <figure><img src="../../.gitbook/assets/process-approval-pt-20261028.png" alt="Aprovar ou rejeitar fatura: Distinguir verificação, decisão e transmissão posterior."><figcaption><p>Distinguir verificação, decisão e transmissão posterior. O diagrama é esquemático; as configurações ativas da sua organização determinam o comportamento real.</p></figcaption></figure>

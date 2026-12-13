@@ -1,5 +1,7 @@
 # Tela de Correspondência de Ordem de Compra
 
+[Verificar uma fatura em 5 minutos](../../../practice/invoice-check.md) · [Diagnóstico por sintoma](../../../practice/diagnosis.md) · [Estado dos documentos](../dashboard/document-status.md)
+
 **Divergência na encomenda** · Verifique número, fornecedor e unidade. Se associar 50 EUR de 118 EUR, ficam por associar 68 EUR. [Consultoria sênior · divergência em um pedido](../../../practice/50-cases.md#chat-4)
 
 Utilize **PO Matching** para comparar as linhas da ordem de compra carregadas para um documento com as linhas da fatura extraídas desse documento. Os dados da ordem de compra podem vir de uma integração com o ERP ou de outra importação configurada. O ecrã mostra o documento ao lado das duas tabelas, para que possa verificar números, quantidades, preços e diferenças antes de guardar ou exportar.

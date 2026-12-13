@@ -83,8 +83,12 @@ def inspect(lang, pages, files, shared=None):
             if url.scheme or url.netloc:
                 continue
             dest = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if not url.path.startswith("/") else unquote(url.path[1:])
-            target = next((name for name in (dest, dest + ".md", dest + "/README.md")
-                           if name in files), None)
+            # GitBook directory links such as ./#step refer to the index.
+            # A legacy sibling foo.md can coexist with the published foo/README.md.
+            candidates = (dest, dest + "/README.md", dest + ".md")
+            if url.path.endswith("/"):
+                candidates = (dest + "/README.md", dest + ".md")
+            target = next((name for name in candidates if name in files), None)
             if target is None:
                 report("missing-target", path, dest)
             elif target.endswith(".md") and target not in published:

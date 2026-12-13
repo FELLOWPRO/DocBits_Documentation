@@ -57,3 +57,14 @@ class DocsQuality(unittest.TestCase):
                                           ".gitbook/assets/old image.png"]])
         data["en"]["assets"].append(".gitbook/assets/old image.png")
         self.assertEqual(compare(data), [])
+
+    def test_published_directory_wins_over_stale_sibling(self):
+        pages = {"SUMMARY.md": "* [A](foo/README.md)\n* [B](foo/b.md)",
+                 "foo/README.md": "# Overview\n\n[Step](./#step) [B](b.md)",
+                 "foo/b.md": "# B\n\n[Overview](./)",
+                 "foo.md": "# Old copy"}
+        _, issues, _ = inspect("en", pages, set(pages))
+        self.assertEqual(issues, [])
+        pages["foo/b.md"] = "# B\n\n[Old](../foo.md)"
+        _, issues, _ = inspect("en", pages, set(pages))
+        self.assertCountEqual([row[1] for row in issues], ["unpublished-target", "no-related-page"])

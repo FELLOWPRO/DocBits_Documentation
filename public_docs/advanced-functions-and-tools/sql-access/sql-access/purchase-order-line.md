@@ -259,3 +259,5 @@ La tabella `public.purchase_order_line` è progettata per memorizzare informazio
 * **Significato**: importo esteso della riga.
 * **Ruolo**: campo descrittivo.
 * **Contenuto tipico**: un valore numerico che rappresenta l'importo esteso, che può essere uguale a total\_amount se non si applicano sconti o addebiti aggiuntivi.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

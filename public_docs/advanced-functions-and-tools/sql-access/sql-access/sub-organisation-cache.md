@@ -80,3 +80,5 @@ La tabella `public.sub_organisation_cache` sembra memorizzare le informazioni in
 * **Nota**: questo campo supporta l'eliminazione logica (soft delete), consentendo se necessario il ripristino delle voci eliminate.
 
 Questa documentazione offre una panoramica dettagliata della struttura e dello scopo della tabella `public.sub_organisation_cache`, facilitandone la comprensione e l'uso da parte di sviluppatori e amministratori di database.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

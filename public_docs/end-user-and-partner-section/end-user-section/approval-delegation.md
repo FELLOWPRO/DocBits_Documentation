@@ -16,6 +16,8 @@ Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il 
 
 ![Deleghe nella barra laterale compressa con il sottomenu aperto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+*Immagine · tedesco*
+
 ## Pianificare la propria sostituzione
 
 1. In **La mia delegazione**, seleziona il pulsante **Istituire una delegazione**. Il campo **Persona rappresentata** ha il valore fisso **Voi**.
@@ -25,6 +27,8 @@ Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il 
 5. Seleziona **Salva il vice**. La delega termina automaticamente alla fine dell’ultimo giorno.
 
 ![Nuova delega con e-mail attivata](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+
+*Immagine · tedesco*
 
 Solo una persona al giorno può sostituirti. Se i periodi si sovrappongono e la regola esistente è disponibile, DocBits mostra il nome di chi ti sostituisce e il relativo periodo. Seleziona **Aprire la delega esistente** o modifica le date.
 
@@ -48,11 +52,15 @@ Passa il puntatore sull’icona arancione della delega nella dashboard per veder
 
 ![Dashboard filtrata per due persone](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
+*Immagine · tedesco*
+
 1. Apri il documento con il tuo account. Verifica nel modulo di approvazione per conto di chi agisci e a quale livello.
 2. Controlla il documento. Come delegato puoi usare solo **Approvare** e **Approvare e correggere**. Le opzioni **Rifiuto**, **In sospeso** e **Rifiutare e correggere** sono escluse.
 3. Consulta la cronologia delle approvazioni. Indica che hai preso tu la decisione e mostra per conto di chi hai approvato il documento.
 
 ![Cronologia delle approvazioni con il delegato e la persona rappresentata](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
+
+*Immagine · tedesco*
 
 ### Quando la delega non si applica
 
@@ -73,6 +81,8 @@ In una vista memorizzata nella cache, una nuova delega potrebbe comparire solo a
 
 ![Calendario del team di quattro settimane con filtri per ambito e stato](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
 
+*Immagine · tedesco*
+
 {% hint style="warning" %}
 **Senza vice** non implica automaticamente **Scoperto oggi**. Perché venga segnalata una mancata copertura, l’assenza della persona per oggi deve essere confermata e non deve esserci una delega efficace. In produzione non è attualmente collegata alcuna fonte di dati sulle assenze. Senza questi dati, la vista delle assenze scoperte non mostra alcun caso. Verifica personalmente le assenze note nel calendario.
 {% endhint %}
@@ -85,6 +95,8 @@ Solo gli amministratori dell’organizzazione possono attivare e disattivare la 
 2. Apri la sezione **Delega nel flusso di lavoro di approvazione** e attiva **Abilitare le deleghe**.
 
 ![Interruttore delle deleghe nelle informazioni sulla società](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
+
+*Immagine · tedesco*
 
 Se disattivi la funzione, le voci di menu e le pagine scompaiono. Le regole salvate vengono mantenute. DocBits torna a verificare le approvazioni come prima dell’attivazione. Nessuno può più approvare per delega.
 
@@ -102,6 +114,8 @@ Se la tua organizzazione ha attivato l’assistente per le impostazioni, come am
 DocBits rifiuta le assegnazioni che creano un ciclo, superano la profondità massima della gerarchia o attribuiscono a una persona più responsabili diretti. Le opzioni **Importa CSV** e **Suggerimenti dai gruppi** in **Creare organizzazione** offrono un punto di partenza. Controlla le assegnazioni prima di applicarle.
 
 ![Organigramma con punti di connessione e persone senza responsabile](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+
+*Immagine · tedesco*
 
 ## Pagine correlate
 

@@ -111,3 +111,5 @@ Verrai portato al menu seguente, dove dovrai cambiare il verbo BOD in Sync e qui
 Una volta attivati i BOD, riceverai una notifica di conferma.
 
 Se eseguito correttamente, le tabelle Fornitore e Ordine d'acquisto dovrebbero ora essere disponibili in Impostazioni → Ricerca dati anagrafici.
+
+**Guide correlate** · [M3](README.md) · [Mappature dei campi](../field-mappings.md)

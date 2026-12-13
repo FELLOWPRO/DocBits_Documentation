@@ -65,3 +65,4 @@ Per esempio, le fatture vengono assegnate solo finché sono pronte per la conval
 
 </details>
 
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md)

@@ -11,3 +11,5 @@ Un workflow può essere avviato con queste due carte. Qui puoi decidere con qual
 <figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-it.png" alt="Campi della scheda nella versione visualizzata. I campi non sono ancora configurati." width="563"><figcaption><p>Campi della scheda nella versione visualizzata. I campi non sono ancora configurati.</p></figcaption></figure>
 
 Questa carta può anche essere utilizzata per specificare più tipi di documento che il workflow deve influenzare.
+
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md)

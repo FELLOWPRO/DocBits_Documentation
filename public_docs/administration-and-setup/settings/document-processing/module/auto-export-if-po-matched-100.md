@@ -36,3 +36,5 @@ Meno passaggi manuali per le fatture che corrispondono completamente al proprio 
 ## Quando utilizzarla
 
 Usala per volumi elevati di acquisti ricorrenti con quantità e prezzi coerenti, ad esempio consegne periodiche degli stessi fornitori, e quando le fatture completamente abbinate devono essere esportate senza un ulteriore controllo. L'interruttore è pensato per un amministratore finanziario che si fida delle regole di PO Matching.
+
+**Guide correlate** · [Modulo](README.md)

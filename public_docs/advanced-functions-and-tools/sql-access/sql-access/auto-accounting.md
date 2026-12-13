@@ -96,3 +96,5 @@ La tabella `public.auto_accounting` è progettata per gestire e memorizzare i da
 * **Nota**: aiuta ad associare le transazioni a documenti o record specifici per garantirne la tracciabilità.
 
 Questa documentazione offre una panoramica dettagliata della tabella `public.auto_accounting`, descrivendone la struttura e lo scopo di ciascuna colonna, per aiutare sviluppatori e amministratori di database a comprendere e utilizzare i dati in modo efficace.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

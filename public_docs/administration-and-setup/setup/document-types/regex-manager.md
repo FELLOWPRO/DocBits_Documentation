@@ -17,3 +17,5 @@ In DocBits vai a Impostazioni → Tipi di documento. In “Tipi di documento per
 Il passaggio “Regex” mostra i modelli regex esistenti, ciascuno con origine e modello, e un pulsante “Aggiungi” per creare un nuovo modello. Usa il menu delle azioni a fine riga per gestire la voce. Fai clic su “Avanti” per proseguire con “Campi e gruppi”.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-it-20261006.png" alt="Passaggio Regex con il pulsante Aggiungi e una tabella con tre modelli regex, con origine, modello e azioni"><figcaption><p>Modelli regex esistenti con origine e modello. “Aggiungi” ne crea uno nuovo.</p></figcaption></figure>
+
+**Guide correlate** · [Tipi di Documento](README.md)

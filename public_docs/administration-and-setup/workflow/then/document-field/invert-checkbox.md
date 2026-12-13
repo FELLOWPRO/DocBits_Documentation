@@ -43,3 +43,5 @@ La scheda di workflow **"Invert checkbox \[Field Name]"** offre uno strumento di
 **Risultato atteso e controesempio:** Un'esecuzione rende `true`; una seconda esecuzione lo fa nuovamente `false`. Utilizzare invece la casella di controllo Imposta quando i nuovi tentativi devono lasciare sempre lo stesso valore.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

@@ -9,19 +9,19 @@ Le preferenze aziendali definiscono il formato di visualizzazione di date e impo
 
 La modifica vale per l'intera organizzazione: informa quindi il tuo team prima di cambiarla. Se i tuoi documenti vengono esportati verso un altro sistema, controlla un'esportazione di prova dopo aver modificato questi valori.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-panel-en-20260928.png" alt="Sezione Preferenze aziendali espansa con Date Pattern, Amount Formatting e un proprio pulsante Salva"><figcaption><p>Le due preferenze aziendali e il relativo pulsante Salva.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-panel-en-20260928.png" alt="Sezione Preferenze aziendali espansa con Date Pattern, Amount Formatting e un proprio pulsante Salva"><figcaption><p><em>Immagine · inglese</em> — Le due preferenze aziendali e il relativo pulsante Salva.</p></figcaption></figure>
 
 ## Scegliere un modello di data
 
 Apri **Date Pattern** e seleziona l'ordine e il separatore che desideri per le date visualizzate. Ad esempio, un'opzione mostra giorno, mese e anno a quattro cifre con i punti; un'altra mette il mese per primo e usa le barre oblique. L'elenco in DocBits mostra tutti i modelli disponibili e le etichette provengono da DocBits.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-date-options-en-20260928.png" alt="Elenco a discesa Date Pattern con i modelli di data disponibili"><figcaption><p>Seleziona un modello di data adatto alla tua organizzazione.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-date-options-en-20260928.png" alt="Elenco a discesa Date Pattern con i modelli di data disponibili"><figcaption><p><em>Immagine · inglese</em> — Seleziona un modello di data adatto alla tua organizzazione.</p></figcaption></figure>
 
 ## Scegliere la formattazione degli importi
 
 Apri **Amount Formatting** e seleziona il formato regionale utilizzato dalla tua organizzazione. L'elenco offre i formati regionali disponibili, ad esempio per Germania, Stati Uniti, Gran Bretagna o Francia; le etichette esatte provengono da DocBits.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Elenco a discesa Amount Formatting con le opzioni di formato regionale"><figcaption><p>Seleziona un formato regionale per gli importi.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Elenco a discesa Amount Formatting con le opzioni di formato regionale"><figcaption><p><em>Immagine · inglese</em> — Seleziona un formato regionale per gli importi.</p></figcaption></figure>
 
 Dopo ogni modifica fai clic su **Salva** all'interno di **Preferenze aziendali**. Questo pulsante è distinto dal pulsante Salva di **Informazioni sulla società** che si trova sopra.
 

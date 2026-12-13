@@ -23,7 +23,7 @@ Se non sei sicuro che il tuo tenant Infor usi Ming.le Portal V1 o il più recent
 
 Accedi a DocBits come amministratore e apri **Impostazioni → Sistema e amministrazione → Integrazione e SSO**. La pagina ha due sezioni SSO: **Impostazioni del fornitore di servizi SSO** (i valori di DocBits per il tuo IdP) e **Impostazioni del fornitore di servizi di identità** (dove carichi i metadati del tuo IdP).
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-46-sso-service-provider-en-20261103.png" alt="Impostazioni del fornitore di servizi SSO con i campi di sola lettura Entity ID, SLO Url e SSO Url, un pulsante di copia per ogni campo e i pulsanti Scarica il certificato e Scarica i metadati"><figcaption><p>Impostazioni del fornitore di servizi SSO. Usa i valori della tua organizzazione.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc-46-sso-service-provider-en-20261103.png" alt="Impostazioni del fornitore di servizi SSO con i campi di sola lettura Entity ID, SLO Url e SSO Url, un pulsante di copia per ogni campo e i pulsanti Scarica il certificato e Scarica i metadati"><figcaption><p><em>Immagine · inglese</em> — Impostazioni del fornitore di servizi SSO. Usa i valori della tua organizzazione.</p></figcaption></figure>
 
 ## Passaggi generali
 

@@ -9,3 +9,5 @@ Premere l'icona seguente per visualizzare le singole voci della fattura.
 ![](https://lh7-us.googleusercontent.com/pbvFiudy0xpItlMyi2h047J3edFK7Vmz5zxJqk5q82XVwT42EHnCdscu-P0I-Yg4L9Fv7iA9dIipiJY5FlUMFxsXHNTftgodKWiXRRLeQoAcTfxkfySVWxqBzMvrJfx\_eFijHC-Mnz7laYSrr3utkSI)
 
 Qui puoi confermare le voci con ciò che hai esportato utilizzando la contabilità automatica.
+
+**Guide correlate** · [Contabilità Automatica](README.md)

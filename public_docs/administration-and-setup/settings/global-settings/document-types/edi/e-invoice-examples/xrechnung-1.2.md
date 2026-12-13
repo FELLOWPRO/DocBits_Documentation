@@ -15,3 +15,5 @@ Gli attributi del documento mostrano i valori che DocBits ha estratto dal file, 
 ## Esportazione verso Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Riga della griglia Infor per una fattura fornitore con importo, nome del fornitore e ID di correlazione"><figcaption><p>La fattura come riga di fattura fornitore in Infor M3.</p></figcaption></figure>
+
+**Guide correlate** · [Esempi di Fatture Elettroniche](README.md)

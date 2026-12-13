@@ -1,6 +1,6 @@
 # Cliente DocBits con Infor in locale
 
-Per inviare dati al cliente Infor onPremise offriamo due modalità: Site2Site con IPsec o [WatchDog](https://docs.docbits.com/administration-and-setup/setup/watchdog)
+Per inviare dati al cliente Infor onPremise offriamo due modalità: Site2Site con IPsec o [WatchDog](../../administration-and-setup/setup/watchdog/README.md)
 
 Invio Dati al Cliente Infor On-Premise
 

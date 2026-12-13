@@ -40,3 +40,5 @@ Questa scheda del workflow confronta il codice articolo di ogni riga di un docum
 ## Conclusione:
 
 La scheda del workflow "Item ID to Quote Item ID" garantisce che gli articoli di un documento corrispondano agli articoli a cui si riferisce la tabella dei prezzi degli articoli del fornitore. Le righe senza dati di prezzo vengono saltate anziché essere conteggiate come differenze, così il risultato riflette solo le righe che possono effettivamente essere confrontate.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](../compare-with-purchase-order/po-matching-complete-guide.md)

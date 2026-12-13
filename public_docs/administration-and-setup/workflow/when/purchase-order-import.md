@@ -34,3 +34,5 @@ Questa scheda del workflow avvia un workflow (trigger) quando un ordine di acqui
 ## Conclusione:
 
 La scheda "Purchase order import" consente ai workflow di reagire non appena i dati di un ordine di acquisto vengono creati o aggiornati, senza attendere un documento. In questo modo i processi successivi restano allineati agli ordini di acquisto provenienti dal sistema ERP.
+
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md)

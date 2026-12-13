@@ -108,3 +108,5 @@ Il flusso completo è: EDI originale → JSON strutturato → XML intermedio →
 Le viste mostrano una configurazione e una versione esistenti. Le impostazioni variano in base al tipo di documento e al formato. Convalidare le modifiche in una bozza prima dell’attivazione.
 
 Nella versione dell’interfaccia illustrata, l’intestazione Version del pannello delle versioni resta in inglese. Gli identificatori tecnici degli attributi e il codice di configurazione restano invariati.
+
+**Guide correlate** · [Tipi di Documento](README.md)

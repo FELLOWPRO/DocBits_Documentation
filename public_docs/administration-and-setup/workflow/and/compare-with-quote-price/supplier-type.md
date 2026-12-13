@@ -32,3 +32,5 @@ Questa scheda del workflow verifica il tipo di fornitore degli articoli nei dati
 ## Conclusione:
 
 La scheda del workflow "Supplier Type" consente a un workflow per le offerte di ramificarsi in base al tipo di fornitore degli articoli, così che gli articoli a contratto, gestiti e non gestiti possano essere trattati ciascuno con le proprie regole.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](../compare-with-purchase-order/po-matching-complete-guide.md)

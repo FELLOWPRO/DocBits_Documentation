@@ -67,3 +67,5 @@ Prima di caricare un documento, consultare l’operazione attualmente documentat
 Ricavare il percorso e i campi obbligatori dalla specifica attuale dell’API e far verificare la modifica dell’utente prima di eseguirla. Questa guida non usa dati reali di utenti o organizzazioni e non dimostra una modifica dell’indirizzo e-mail riuscita.
 
 Sono state verificate la specifica attuale dell’API Dev, la richiesta di versione senza autenticazione e le viste reali di DocBits in italiano della gestione delle chiavi e del modulo vuoto. Per verificare le viste sono stati usati l’account di test autorizzato e letture dei metadati dell’interfaccia. Non sono state eseguite creazioni di chiavi, caricamenti, creazioni di utenti, modifiche o eliminazioni. Non sono state provate operazioni applicative dell’API su documenti o record utente. Non è stata provata alcuna richiesta nell’applicazione Postman.
+
+**Guide correlate** · [Testa la tua connessione BOD con Postman](test-your-bod-connection-with-postman.md)

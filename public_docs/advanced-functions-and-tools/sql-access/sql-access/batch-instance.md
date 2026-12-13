@@ -58,3 +58,5 @@ La tabella `public.batch_instance` è progettata per memorizzare informazioni su
 * **Contenuto tipico**: un valore booleano, di norma `False` se l'istanza è attiva, ad esempio `False`.
 
 Questa documentazione offre una panoramica completa della tabella `public.batch_instance`, descrivendo lo scopo e la struttura di ciascuna colonna, fondamentale per gli sviluppatori che lavorano con questo modello di dati.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

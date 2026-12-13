@@ -27,3 +27,5 @@ Nella configurazione SAML dell'applicazione Entra scarica **Federation Metadata 
 ## 4. Provare l'accesso
 
 Chiedi all'utente di prova assegnato di avviare una nuova sessione del browser e di accedere tramite l'account Microsoft configurato. Verifica che l'utente raggiunga l'organizzazione DocBits prevista e abbia l'accesso atteso. Se l'accesso non riesce, confronta Entity ID, URL ACS, tenant, assegnazioni, claim e metadati in entrambi i sistemi prima di modificare la configurazione.
+
+**Guide correlate** · [Configurare il Single Sign-On (SSO)](../README.md) · [Collegare DocBits a Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

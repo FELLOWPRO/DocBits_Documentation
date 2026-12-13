@@ -140,3 +140,5 @@ La tabella `public.field_validation_rules` sembra memorizzare i metadati e le re
 - **Ruolo**: campo descrittivo.
 - **Contenuto tipico**: testo, spesso null nei dati di esempio.
 ```
+
+**Guide correlate** · [Dati estratti dal documento](document-extracted-data.md) · [Accesso SQL](README.md)

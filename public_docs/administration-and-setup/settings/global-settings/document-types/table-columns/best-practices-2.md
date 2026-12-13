@@ -31,3 +31,5 @@ Dopo una modifica, riavvia un documento esistente del tipo di documento e aprilo
 ## Una tabella per ogni struttura di voci di riga
 
 Crea una seconda tabella solo quando un tipo di documento ha davvero due tabelle indipendenti (ad esempio le righe articolo e una tabella separata degli oneri). Le tabelle vuote in più compaiono su ogni documento di quel tipo.
+
+**Guide correlate** · [Colonne della Tabella](README.md)

@@ -60,3 +60,5 @@ Per aggiungere un nuovo campo all'interno di un gruppo:
 #### **Ultimo passaggio: aggiungere i campi al layout**
 
 Dopo aver configurato i campi List of Values, **assicurati di aggiungerli al layout tramite il Layout Builder**. Se i campi non vengono aggiunti al layout, non saranno disponibili per l'uso.
+
+**Guide correlate** · [Tipi di Documento](README.md)

@@ -151,3 +151,5 @@ Gestisci i modelli di trasformazione usati dalle esportazioni. Identifica modell
 <figure><img src="../../../.gitbook/assets/native-watchdog-xslt-new-dialog-it-20261023.png" alt="Editor XSLT vuoto con Nome del modello e Contenuto XSLT. I nomi configurati visibili sullo sfondo sono mascherati. Nessun contenuto, modello o risultato di validazione è stato salvato."><figcaption><p>Editor XSLT vuoto con Nome del modello e Contenuto XSLT. I nomi configurati visibili sullo sfondo sono mascherati. Nessun contenuto, modello o risultato di validazione è stato salvato.</p></figcaption></figure>
 
 La verifica ha aperto viste e moduli vuoti e li ha chiusi senza salvataggi. Non ha eseguito importazioni, esportazioni, aggiornamenti o riavvii del servizio.
+
+**Guide correlate** · [WatchDog](README.md)

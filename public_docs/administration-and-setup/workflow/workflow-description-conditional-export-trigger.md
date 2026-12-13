@@ -48,3 +48,5 @@ rules:
     actions:
       - operation: "StartExport"
 ```
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](workflow-troubleshooting.md)

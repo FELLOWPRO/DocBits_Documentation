@@ -140,3 +140,5 @@ La tabella `public.document_status_alert` è progettata per gestire gli avvisi r
 * **Significato**: identificatore del modello e-mail utilizzato per l'avviso.
 * **Ruolo**: chiave esterna (presunta).
 * **Contenuto tipico**: di norma un UUID; i dati di esempio mostrano `None`, il che indica che questo campo potrebbe essere facoltativo.
+
+**Guide correlate** · [public.document\_log](public.document_log.md) · [Accesso SQL](README.md)

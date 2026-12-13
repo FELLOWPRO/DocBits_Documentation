@@ -47,3 +47,5 @@ Questa carta è ideale per i gestori e gli amministratori documentali che devono
 * Un utente carica un documento che potrebbe essere sia una "Fattura" che una "Nota di Debito". Utilizzando l'operatore "È", la carta conferma che il documento corrisponde a uno dei tipi selezionati, consentendo al sistema di applicare le regole e la categorizzazione appropriate.
 
 Utilizzando la carta "Validazione di Più Tipi di Documenti", le organizzazioni possono migliorare la flessibilità del flusso di lavoro, automatizzare la categorizzazione e garantire che i documenti siano gestiti correttamente anche quando sono applicabili più tipi.
+
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md)

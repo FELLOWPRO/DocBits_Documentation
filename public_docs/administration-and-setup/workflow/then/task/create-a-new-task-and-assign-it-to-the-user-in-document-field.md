@@ -77,3 +77,5 @@ La scheda di workflow **"Crea attività o notifica basata sul campo"** semplific
 **Risultato atteso e controesempio:** Un utente risolvibile nel campo riceve l'attività. Un campo vuoto o irrisolvibile utilizza il fallback configurato; testare entrambi i percorsi.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

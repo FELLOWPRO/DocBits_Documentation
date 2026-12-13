@@ -13,3 +13,5 @@ Le schede di questa categoria nel selettore **Aggiungi carta** del Workflow Buil
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · versione 2
 
 Selezionare è una delle organizzazioni secondarie configurate `Demo North` e `Demo South`. Passa un documento appartenente ad una delle unità selezionate; `Demo Default` fallisce. Questo controlla la sottoorganizzazione del documento; non lo cambia.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

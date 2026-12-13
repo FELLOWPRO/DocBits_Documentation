@@ -176,3 +176,5 @@ Salva con **Salva flusso di lavoro**, oppure salva il layout come template riuti
 - Scopri cosa fa ogni scheda nella sezione **Schede**.
 - Combina le schede in soluzioni collaudate con le **Guide ai modelli di flusso**.
 - Per flussi con ramificazioni e percorsi paralleli (Wait ALL / Wait ANY / OR), usa il builder **Flusso di lavoro avanzato**.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](workflow-troubleshooting.md)

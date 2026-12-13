@@ -67,3 +67,5 @@ La scheda di workflow **"Imposta campo su testo"** offre un modo diretto per aut
 **Risultato atteso e controesempio:** Il campo contiene esattamente `manual review`. Una successiva condizione di uguaglianza può utilizzare quel valore; è un campo del documento piuttosto che una variabile dell'organizzazione.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

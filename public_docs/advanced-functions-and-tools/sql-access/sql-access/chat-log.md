@@ -100,3 +100,5 @@ La tabella `public.chat_log` è progettata per memorizzare lo storico dei messag
 * **Contenuto tipico**: una stringa che indica il tipo di chat, eventualmente per classificare i messaggi (ad esempio 'text', 'image', 'system').
 
 Questa documentazione offre una panoramica dettagliata della struttura della tabella `public.chat_log`, aiutando gli sviluppatori a comprendere lo scopo di ciascuna colonna e il suo ruolo nel sistema.
+
+**Guide correlate** · [public.document\_log](public.document_log.md) · [Accesso SQL](README.md)

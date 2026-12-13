@@ -58,3 +58,5 @@ Sotto il grafico sono presenti quattro schede. Sono chiuse per impostazione pred
 <figure><img src="../.gitbook/assets/report-status-statistic-it.png" alt="La scheda Statistica di stato espansa con le colonne Tipo, Stato e Numero"><figcaption><p><strong>Statistica di stato</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-it.png" alt="Statistica di esportazione con la sezione di un’organizzazione esistente espansa. I nomi delle organizzazioni e i valori delle righe sono mascherati; l’immagine mostra statistiche esistenti."><figcaption><p>Statistica di esportazione con la sezione di un’organizzazione esistente espansa. I nomi delle organizzazioni e i valori delle righe sono mascherati; l’immagine mostra statistiche esistenti.</p></figcaption></figure>
+
+**Guide correlate** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

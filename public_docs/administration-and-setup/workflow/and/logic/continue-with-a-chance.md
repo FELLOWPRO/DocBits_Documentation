@@ -23,3 +23,5 @@ Questa scheda è utile negli scenari in cui sono necessari percorsi di workflow 
 * Un utente configura la scheda con una **probabilità del 30%**. Quando il workflow raggiunge questa scheda, c'è una probabilità del 30% che il workflow proceda al passaggio successivo. Questa configurazione è ideale per scenari in cui si desidera un campionamento casuale o un'elaborazione parziale.
 
 Utilizzando la scheda "Conditional Continuation", le organizzazioni possono introdurre casualità controllata nei workflow, facilitare esperimenti di processo e migliorare il processo decisionale con condizioni probabilistiche.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

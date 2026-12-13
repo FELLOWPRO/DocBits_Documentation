@@ -224,3 +224,5 @@ La tabella `public.sales_order` è progettata per acquisire e memorizzare le inf
 * **Significato**: identificatore dell'utente che ha contrassegnato la voce come eliminata.
 * **Ruolo**: campo tecnico.
 * **Contenuto tipico**: può essere `NULL`.
+
+**Guide correlate** · [Riga dell’ordine di acquisto](purchase-order-line.md) · [Accesso SQL](README.md)

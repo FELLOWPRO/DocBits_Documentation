@@ -44,3 +44,5 @@ Per aprire il popup delle Variabili del Prompt, clicca sull'icona a **ruota dent
 * **Icona Elimina (Cestino):** Quando esistono più coppie chiave-valore, tutte le coppie tranne la prima mostrano un'icona di cestino per eliminare quella specifica coppia.
 * **Pulsante Cancella:** Reimposta il popup cancellando tutte le coppie chiave-valore e i valori inseriti.
 * **Pulsante Salva:** Salva tutte le variabili definite e i loro valori per il prompt corrente.
+
+**Guide correlate** · [Operatore DocBits](README.md)

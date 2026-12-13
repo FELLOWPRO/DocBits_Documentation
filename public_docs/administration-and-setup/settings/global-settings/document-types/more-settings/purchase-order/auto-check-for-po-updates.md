@@ -37,3 +37,5 @@ Quando **Controllo automatico degli aggiornamenti PO** è attivo, sotto di esso 
 {% hint style="warning" %}
 Un aggiornamento sostituisce i dati dell'ordine di acquisto nel documento con i dati attuali dell'ERP. Controlla il risultato dell'abbinamento dopo un aggiornamento, soprattutto quando **Aggiorna automaticamente i dati PO** è attivo.
 {% endhint %}
+
+**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../../../workflow/masterclass/tolerances-and-po.md)

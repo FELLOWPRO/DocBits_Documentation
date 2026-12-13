@@ -18,6 +18,8 @@ Claude usa i permessi del tuo account DocBits. I record ERP su cui puoi fare dom
 
 Parti da un ordine di acquisto e chiedi a Claude di verificarlo rispetto ai documenti di consegna e alle fatture. Puoi approfondire qualsiasi differenza nella stessa conversazione e chiedere quali documenti ha usato.
 
+*Lingua del video · inglese*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Guarda con i sottotitoli in inglese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Se i tuoi record includono le date di consegna concordate e le date di ricezione
 > Quali fornitori hanno consegnato dopo la data concordata? Mostra le consegne in ritardo in un grafico. Elenca i record in cui mancano le date, così so cosa non hai potuto verificare.
 
 ## Infor insights e briefing mattutini: video esplicativo
+
+*Lingua del video · inglese*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

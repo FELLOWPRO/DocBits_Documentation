@@ -9,3 +9,5 @@ Il Carosello Video appare nel Dashboard di Preparazione mentre i documenti vengo
 ## Come si usa
 
 I suggerimenti scorrono uno dopo l'altro con una breve didascalia sotto. Clicca sui punti sotto il video per saltare a un suggerimento specifico. Non c'è audio — leggi la didascalia per capire di cosa parla ogni suggerimento.
+
+**Guide correlate** · [Ricerca rapida](quick-search.md) · [Stato dei documenti](document-status.md)

@@ -53,3 +53,5 @@ Questa scheda di workflow è progettata per confrontare campi specifici — **Pr
 ## **Conclusione**
 
 La scheda di workflow "\[Unit Price/Discount/Quantity] in Order Confirmation" fornisce una soluzione pratica per garantire la coerenza dei documenti. Segnalando automaticamente le discrepanze e scrivendo il testo pertinente nei campi specificati, migliora l'efficienza e riduce gli errori nei processi di gestione degli ordini.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

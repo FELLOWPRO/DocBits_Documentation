@@ -55,3 +55,5 @@ Questa scheda del workflow confronta l'unità di misura degli articoli nella tab
 ## Conclusione:
 
 La scheda del workflow "Unit of Measure" garantisce che gli articoli vengano offerti o fatturati nell'unità prevista. Le righe senza un'unità di misura memorizzata vengono saltate anziché essere conteggiate come differenze, e la versione 3 estende la verifica dalla tabella dei prezzi degli articoli del fornitore alle righe dell'ordine di acquisto.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](../compare-with-purchase-order/po-matching-complete-guide.md)

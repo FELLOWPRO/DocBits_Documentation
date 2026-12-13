@@ -224,3 +224,5 @@ La tabella `public.receive_delivery_line` sembra essere un registro dettagliato 
 * **Significato**: identificatore dell'utente che ha contrassegnato il record come eliminato.
 * **Ruolo**: campo di audit.
 * **Contenuto tipico**: UUID dell'utente, spesso null.
+
+**Guide correlate** · [Riga dell’ordine di acquisto](purchase-order-line.md) · [Accesso SQL](README.md)

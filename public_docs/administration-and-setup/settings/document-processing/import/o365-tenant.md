@@ -26,18 +26,18 @@ Apri **Impostazioni** → **Elaborazione Documenti** → **Importazione** → **
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-it.png" alt="Scheda Importazione di e-mail con Nuovo, il pulsante del registro e l'elenco delle connessioni"><figcaption><p>La scheda <strong>Importazione di e-mail</strong>: <strong>Nuovo</strong> avvia la procedura guidata della connessione. Nomi delle caselle e indirizzi sono valori di esempio.</p></figcaption></figure>
 
-Seleziona **OAuth Office365 - Tenant** in **Protocol** e scegli **Document Routing** per la destinazione prevista. Compila i campi del tenant forniti dal tuo amministratore:
+Seleziona **OAuth Office365 - Tenant** in **Protocollo** e scegli **Instradamento dei documenti** per la destinazione prevista. Compila i campi del tenant forniti dal tuo amministratore:
 
 | Campo DocBits    | Inserisci                                                             |
 | ---------------- | --------------------------------------------------------------------- |
-| Tenant ID        | Directory (tenant) ID del tenant Entra previsto.                      |
-| Client App ID    | Application (client) ID dell'applicazione registrata.                 |
-| Client App Value | Il Value del client secret di quella registrazione.                   |
-| Tenant Type      | L'ambiente cloud del tenant, ad esempio Commercial o GCC High. Seleziona il valore che corrisponde al tuo cloud Microsoft 365; il menu a discesa in DocBits elenca i tipi disponibili. |
+| ID inquilino        | Directory (tenant) ID del tenant Entra previsto.                      |
+| ID app client    | Application (client) ID dell'applicazione registrata.                 |
+| Valore dell’app client | Il Value del client secret di quella registrazione.                   |
+| Tipo di inquilino      | L'ambiente cloud del tenant, ad esempio Commercial o GCC High. Seleziona il valore che corrisponde al tuo cloud Microsoft 365; il menu a discesa in DocBits elenca i tipi disponibili. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Procedura guidata con OAuth Office365 - Tenant, instradamento DocBits, tre campi credenziali vuoti, tipo di tenant Commercial, Test connection e Save."><figcaption><p>La variante Tenant ha un proprio modulo di credenziali. Questo esempio usa l'instradamento DocBits e il tipo di tenant Commercial; tutti e tre i campi credenziali sono vuoti. Test connection e Save non sono stati usati per questa acquisizione della documentazione.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/office365-tenant-20261213-it.png" alt="Scegli OAuth Office365 - Tenant e verifica l’instradamento dei documenti prima di inserire le credenziali."><figcaption><p>Scegli OAuth Office365 - Tenant e verifica l’instradamento dei documenti prima di inserire le credenziali.</p></figcaption></figure>
 
-Usa **Test connection** con le credenziali del tenant autorizzate prima di **Save**. Il test contatta il servizio configurato; Save invia la configurazione del tenant. Un test di connessione riuscito non dimostra che un messaggio o un documento sia stato importato. Se stai solo ispezionando il modulo, usa **Cancel** o il controllo di chiusura.
+Usa **Collegamento di prova** con le credenziali del tenant autorizzate prima di **Salva**. Il test contatta il servizio configurato. Salva invia la configurazione del tenant. Un test di connessione riuscito non dimostra che un messaggio o un documento sia stato importato. Se stai solo ispezionando il modulo, usa **Cancel** o il controllo di chiusura.
 
 ## 4. Verificare l'origine salvata
 

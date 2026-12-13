@@ -182,3 +182,5 @@ La tabella `public.rest_api_lookup_configurations` è progettata per memorizzare
 * **Ruolo**: campo descrittivo.
 * **Contenuto tipico**: valori booleani come `False`.
 * **Nota**: determina se la configurazione si adatta ai dati che cambiano.
+
+**Guide correlate** · [Configurazione delle ricerche](lookup-configuration.md) · [Accesso SQL](README.md)

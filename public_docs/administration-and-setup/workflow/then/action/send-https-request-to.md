@@ -51,3 +51,5 @@ La scheda di workflow **"Send HTTPS Request"** consente agli utenti di inviare r
 ## Conclusione:
 
 La scheda di workflow **"Send HTTPS Request"** semplifica l'integrazione delle API consentendo agli utenti di effettuare richieste personalizzate a servizi esterni direttamente dai loro workflow. Automatizzando il processo di invio delle richieste HTTPS e di gestione delle risposte, questa scheda migliora la flessibilità e la funzionalità del workflow.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

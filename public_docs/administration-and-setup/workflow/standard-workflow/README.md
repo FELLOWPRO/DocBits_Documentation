@@ -23,3 +23,5 @@ In caso di differenze sono previsti controllo finanziario nell’abbinamento e r
 ## Tempi e sistemi destinatari
 
 La notifica dopo **due giorni** è una scelta di questo esempio, non un termine o SLA universale. Il nodo finale indica **Infor IDM e LN**; il diagramma non dimostra una scrittura riuscita, una registrazione contabile o un pagamento. Verifica dati trasferiti, esiti e gestione degli errori prima dell’uso operativo.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

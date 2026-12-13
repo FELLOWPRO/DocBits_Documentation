@@ -374,3 +374,5 @@ avuto modifiche visibili ai clienti._
 - Le righe di tabella con quantità zero vengono saltate nei controlli di
   mancata corrispondenza invece di produrre falsi mismatch.
 - Quando mancano colonne obbligatorie del PO match, il risultato le nomina.
+
+**Guide correlate** · [Note di rilascio](README.md) · [Strategia del ciclo di vita delle release di DocBits](../docbits-release-lifecycle-strategy.md)

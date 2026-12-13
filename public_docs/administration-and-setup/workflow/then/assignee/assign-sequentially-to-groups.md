@@ -45,3 +45,5 @@ La scheda di workflow "Assign the Document Sequentially to Groups" garantisce un
 **Risultato atteso e controesempio:** Il documento riceve le assegnazioni del gruppo selezionato con quella priorità. Testare una seconda priorità separatamente quando i gruppi devono occupare fasi diverse.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

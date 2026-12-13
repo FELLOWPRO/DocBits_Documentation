@@ -4,3 +4,4 @@ Non perdere l'occasione di ottimizzare il tuo flusso di lavoro e aumentare la pr
 
 {% embed url="https://youtu.be/RCbq-wA8aTQ" %}
 
+**Guide correlate** · [Creare la tua app personalizzata in Infor OS](create-your-custom-app-in-infor-os.md) · [Corso](README.md)

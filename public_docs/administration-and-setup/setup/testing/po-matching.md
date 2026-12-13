@@ -22,3 +22,5 @@ Ora carica la fattura che corrisponde alla quantità e ai prezzi unitari dell'or
 Le voci PO e le voci della fattura dovrebbero corrispondere automaticamente, quindi seleziona semplicemente l'opzione di esportazione e controlla se il documento viene esportato o meno senza errori. Se riscontri un errore di esportazione, crea un ticket per il team di supporto DocBits per aiutarti. Se non sei sicuro su come creare un ticket in DocBits, consulta la nostra documentazione Panoramica DocBits per assistenza.
 
 \
+
+**Guide correlate** · [Test](README.md)

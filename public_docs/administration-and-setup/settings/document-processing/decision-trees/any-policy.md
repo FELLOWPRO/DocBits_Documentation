@@ -31,3 +31,5 @@ Affinché **Qualsiasi** si applichi, tutte le regole corrispondenti devono resti
 | 3 | Total Amount <= 3000 | GROUP_B |
 
 Se l'importo totale è **800**, corrispondono le regole 1 e 2. Entrambe restituiscono **GROUP_A**, quindi il risultato è **GROUP_A**. La regola 3 non corrisponde, perché contano solo le regole le cui condizioni sono vere.
+
+**Guide correlate** · [Alberi decisionali](../decision-trees.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/masterclass/decision-table-routing.md)

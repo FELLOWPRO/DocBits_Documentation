@@ -88,3 +88,5 @@ Quando una fattura viene classificata come fattura di costo, DocBits propone rig
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Guide correlate** · [Mappature dei campi](../../field-mappings.md) · [Mappature BOD](README.md)

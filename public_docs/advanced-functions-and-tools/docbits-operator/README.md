@@ -43,3 +43,5 @@ Il comando di ingrandimento apre una vista dettagliata quando disponibile.
 <figure><img src="../../.gitbook/assets/Detailed view .jpg" alt="Icona per espandere la vista dettagliata."><figcaption><p>Icona per espandere la vista dettagliata.</p></figcaption></figure>
 
 Questa pagina illustra soltanto la schermata iniziale, il modulo di salvataggio vuoto e icone senza testo. Non è stata inviata alcuna istruzione, non è stato salvato alcun prompt e non è stata eseguita alcuna operazione esterna durante le riprese.
+
+**Guide correlate** · [Guida alla Scrittura dei Prompts](prompt-writing-guide.md) · [Attivazione dei Prompts con un Workflow](triggering-prompts-with-a-workflow/README.md)

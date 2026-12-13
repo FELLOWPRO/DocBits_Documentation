@@ -32,3 +32,5 @@ Questa scheda di workflow è progettata per confrontare le informazioni sul forn
 ## **Conclusione:**
 
 La scheda di workflow **Fornitore su fattura** garantisce che il fornitore corretto stia fatturando l'ordine d'acquisto, aiutando a prevenire discrepanze ed errori nel processo di approvvigionamento. Verificando automaticamente le informazioni sul fornitore, le organizzazioni possono semplificare il processo di approvazione delle fatture e ridurre il rischio di frodi o errori nella fatturazione dei fornitori.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

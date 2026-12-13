@@ -19,7 +19,7 @@ La pagina ha sei schede. **Document flow** si apre per impostazione predefinita.
 
 La scheda **Document flow** mostra un diagramma statico del percorso che un documento compie. Non è animato.
 
-<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-it.png" alt="Diagramma del flusso dei documenti da Casella di posta elettronica, cartella FTP e Caricamento via web attraverso API, OCR, Estrazione, Corrispondenza PO, Contabilità auto ed Esportazione, con la barra Archivi di dati"><figcaption><p>La scheda Flusso dei documenti.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-document-flow-20261207-it.png" alt="Diagramma del flusso dei documenti da Casella di posta elettronica, cartella FTP e Caricamento via web attraverso API, OCR, Estrazione, Corrispondenza PO, Contabilità auto ed Esportazione, con la barra Archivi di dati"><figcaption><p>La scheda Flusso dei documenti.</p></figcaption></figure>
 
 * **Ingresso:** **Email inbox**, **FTP folder** e **Web upload**. Email e FTP mostrano un contatore come "2 of 3 active" oppure "not set up", più un badge di regione; facendo clic su di essi si apre **Import channels**. Web upload è sempre attivo.
 * **Fasi:** API, OCR, Extraction, PO Matching, Auto Accounting ed Export.
@@ -31,7 +31,7 @@ PO Matching e Auto Accounting sono opzionali. Ciascuna porta un chip **Active** 
 
 La scheda **Import channels** elenca le sorgenti che alimentano la tua organizzazione. Usa l'interruttore in alto per mostrare **FTP folder** oppure **Email inbox**. Il pulsante **Edit** apre le impostazioni di importazione, dove le modifichi.
 
-<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-it.png" alt="Scheda Canali di importazione con l'interruttore cartella FTP, il banner della regione e una sorgente inattiva"><figcaption><p>La scheda Canali di importazione con le cartelle FTP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-import-channels-20261207-it.png" alt="Scheda Canali di importazione con l'interruttore cartella FTP, il banner della regione e una sorgente inattiva"><figcaption><p>La scheda Canali di importazione con le cartelle FTP.</p></figcaption></figure>
 
 * **FTP folder:** un banner di regione mostra se la destinazione FTP viene eseguita nella regione della tua organizzazione e ne indica l'host. Sotto, ogni sorgente mostra il tipo e l'URL del server, un chip **Active** o **Inactive**, la directory di importazione, la directory di archivio, se le sottocartelle sono incluse e un'eventuale regione forzata, se impostata. Le credenziali non vengono mai mostrate.
 * **Email inbox:** ogni casella mostra il proprio indirizzo, il protocollo, la cartella, se si tratta di una casella condivisa e un chip **Active** o **Inactive**.
@@ -50,7 +50,7 @@ La scheda **Search index** mostra fino a che punto i tuoi documenti sono indiciz
 
 La scheda **Architecture** rappresenta la piattaforma come corsie di schede dei componenti: Edge / Web, Core API, Import, Background Services, Modules, Data e Authentication. Le frecce mostrano le connessioni tra le schede. Non c'è un interruttore di vista né un comando live o di riproduzione; il diagramma è un'istantanea acquisita quando apri la scheda.
 
-<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-it.png" alt="Scheda Architettura con le corsie dei componenti, i badge di regione e i punti di stato"><figcaption><p>La scheda Architettura.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-architecture-20261207-it.png" alt="Scheda Architettura con le corsie dei componenti, i badge di regione e i punti di stato"><figcaption><p>La scheda Architettura.</p></figcaption></figure>
 
 Un banner sopra il diagramma riassume il controllo delle regioni:
 
@@ -76,7 +76,7 @@ Le schede di Full-Text Search, DocFlow, Auto-Accounting e DocNet riportano un ch
 
 La scheda **Processing** mostra quando è stata eseguita l'ultima volta ciascuna fase di elaborazione dei documenti della propria organizzazione. **Refresh** ricarica i valori.
 
-<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-it.png" alt="Scheda Elaborazione con le fasi di elaborazione, le ultime esecuzioni e i badge di stato"><figcaption><p>La scheda Elaborazione.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-processing-20261207-it.png" alt="Scheda Elaborazione con le fasi di elaborazione, le ultime esecuzioni e i badge di stato"><figcaption><p>La scheda Elaborazione.</p></figcaption></figure>
 
 | Column | Description |
 |--------|-------------|
@@ -96,7 +96,7 @@ Poiché errori e attività aperte vengono contati separatamente, una fase può m
 
 La scheda **Scheduled Tasks** elenca le attività in background ricorrenti che mantengono DocBits in funzione, per esempio aggiornamenti della cache, avvisi di stato, timeout dei documenti e sincronizzazioni in uscita. Questi job appartengono all'intera istanza di DocBits, non alla tua organizzazione, perciò l'elenco è lo stesso per ogni organizzazione su di essa. **Refresh** ricarica i valori.
 
-<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-it.png" alt="Scheda Attività programmate con l'elenco dei job in background, ultima esecuzione e stato"><figcaption><p>La scheda Attività programmate.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-scheduled-tasks-20261207-it.png" alt="Scheda Attività programmate con l'elenco dei job in background, ultima esecuzione e stato"><figcaption><p>La scheda Attività programmate.</p></figcaption></figure>
 
 | Column | Description |
 |--------|-------------|
@@ -109,3 +109,5 @@ La scheda **Scheduled Tasks** elenca le attività in background ricorrenti che m
 | **On schedule** (verde) | L'attività viene eseguita all'intervallo previsto. |
 | **Delayed** (rosso) | La prossima esecuzione è in ritardo. Analizzarla o segnalarla al supporto. |
 | **Unknown** (grigio) | Non è stato possibile determinare lo stato della pianificazione. |
+
+**Guide correlate** · [Flusso del documento](../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) · [Infor Infrastruttura](../../overview-and-basics/infor-infrastructure.md)

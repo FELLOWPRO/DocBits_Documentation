@@ -179,3 +179,5 @@ Quando desideri pubblicare i BOD, seleziona PROCESS.
 Il risultato finale dovrebbe darti una tabella simile nel tuo ambiente DocBits.
 
 ![Elenco dei documenti in DocBits con i documenti dei codici imposta importati e il loro stato di elaborazione](https://lh7-us.googleusercontent.com/4wK-mfKl0UNqvp5ngolE54miiwAKxAcOERO2mSDWzZ5t838VhFZrZGzCMeIyg7WDPpHvNzkeWRJV7ZZdsaxwXiFS9uxm29QZUYHhs9gU2v6QgSz07vfjpHXW3oTb5ZiiiTjI93gmV9MDTHbNWJmrvHY)
+
+**Guide correlate** · [LN](README.md) · [Mappature dei campi](../field-mappings.md)

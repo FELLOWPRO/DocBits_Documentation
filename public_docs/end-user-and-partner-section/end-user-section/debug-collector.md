@@ -35,3 +35,5 @@ Se vuoi una copia locale dell'istantanea, usa **Copy Debug Data** per copiare il
 <mark>Rivedi l'istantanea prima di inviarla se stavi lavorando con documenti che contengono dati cliente. Gli identificativi di documento visibili negli URL compariranno nel report.</mark>
 
 Aprire il rapporto diagnostico dai comandi di assistenza, descrivere il problema e controllare le informazioni raccolte prima di condividerle. Il rapporto raccoglie evidenze; da solo non identifica la causa.
+
+**Guide correlate** · [Supporto Utente](ressources-and-support/user-support.md)

@@ -23,3 +23,5 @@ Per lavorare con le tabelle nella sezione di validazione dei campi, sono disponi
 * **Arrow Left** – Sposta il cursore alla colonna precedente all'interno della stessa riga.
 * **Arrow Up** – Sposta il cursore alla riga sopra all'interno della tabella.
 * **Arrow Down** – Sposta il cursore alla riga sotto all'interno della tabella.
+
+**Guide correlate** · [Schermo di validazione](README.md) · [Verificare una fattura in 5 minuti](../../../practice/invoice-check.md)

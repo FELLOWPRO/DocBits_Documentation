@@ -80,3 +80,5 @@ Definendo correttamente il \{{magic\_link\}} nei tuoi modelli di email, puoi gar
 \
 
 Questa documentazione fornisce istruzioni passo-passo per gli amministratori su come definire e utilizzare il \{{magic\_link\}} nei modelli di email, assicurando che le email siano sia funzionali che visivamente attraenti.
+
+**Guide correlate** · [Impostazione del Fornitore](README.md)

@@ -77,3 +77,5 @@ La scheda di workflow **"Assign Document to User"** facilita un instradamento ef
 **Risultato atteso e controesempio:** Il documento viene assegnato a quell'utente. Confermare l'assegnazione del documento risultante; questa scheda non crea di per sé un'attività di revisione separata.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

@@ -72,3 +72,5 @@ La scheda di workflow "Assign Document to Procurement Group and Create Task/Noti
 **Risultato atteso e controesempio:** L'obiettivo di approvvigionamento configurato riceve l'assegnazione documentata e l'attività/notifica. Verificare entrambi e le loro priorità nel risultato.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

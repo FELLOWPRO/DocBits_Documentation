@@ -66,3 +66,5 @@ La scheda di workflow **"Crea attività con fallback"** garantisce una delega de
 **Risultato atteso e controesempio:** Quando un acquirente può essere risolto, la nuova attività viene assegnata a quell'utente. Se non è possibile risolvere il ruolo, viene utilizzato il fallback configurato. Verificare l'effettiva proprietà dell'attività; un destinatario principale mancante non è una prova dell'esistenza dell'utente fallback o della creazione di un'attività.
 
 Questa è una configurazione di test illustrativa e il risultato atteso; non è stato eseguito. Utilizza dati e destinatari configurati nella tua organizzazione di test.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

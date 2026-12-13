@@ -24,3 +24,5 @@ Questa scheda è particolarmente utile negli scenari in cui una tabella contiene
 * Un utente imposta la scheda per verificare le voci nella colonna "Email Address" della tabella "Customers", utilizzando un pattern regex per i formati email validi. Se almeno un indirizzo email nella colonna corrisponde al pattern, la scheda attiverà il passaggio successivo del workflow, garantendo che il sistema elabori la voce valida.
 
 Utilizzando la scheda "Regex Pattern Matching", le organizzazioni possono automatizzare i workflow in base a validazioni dinamiche basate su pattern, semplificando i processi e garantendo che solo le voci pertinenti attivino ulteriori azioni.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

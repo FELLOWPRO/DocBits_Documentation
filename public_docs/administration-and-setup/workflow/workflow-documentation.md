@@ -168,3 +168,5 @@ Dopo aver calcolato i sovrapprezzi, potresti voler notificare a un utente specif
 A seconda delle impostazioni, all'utente viene assegnata una nuova attività in DocBits e, facoltativamente, un'email per notificargli la nuova attività.
 
 Le immagini aggiornate mostrano bozze non salvate di condizioni e azioni. Adattare ruoli e condizioni alla propria organizzazione.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](workflow-troubleshooting.md)

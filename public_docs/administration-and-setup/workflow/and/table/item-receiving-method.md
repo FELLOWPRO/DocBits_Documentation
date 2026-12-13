@@ -25,3 +25,5 @@ Questa scheda è ideale per i responsabili di magazzino, i coordinatori dell'inv
 * Un utente configura la scheda per verificare se **tutti gli articoli** hanno il metodo di ricezione **uguale a "Consegna Diretta"**. Se ogni articolo soddisfa questa condizione, il workflow procede, confermando che tutti gli articoli sono destinati alla consegna diretta.
 
 Utilizzando la scheda "Receiving Method Validation", le organizzazioni possono garantire la conformità ai protocolli di ricezione, migliorare i workflow logistici e mantenere l'accuratezza nella gestione degli articoli in base a specifici metodi di ricezione.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

@@ -32,3 +32,5 @@
 
 
 Comprendendo il flusso di lavoro dei documenti e i requisiti dei dati e applicando le migliori pratiche nella configurazione dei campi, è possibile garantire che il sistema di elaborazione dei documenti funzioni in modo efficiente e accurato. Ciò aiuterà a migliorare la qualità dei dati, ottimizzare il flusso di lavoro e aumentare le prestazioni complessive dell'azienda.
+
+**Guide correlate** · [Campi](README.md)

@@ -17,3 +17,5 @@ Se il destinatario non può essere risolto, verifica l’uso del ripiego configu
 In un’organizzazione di prova configura la fonte del destinatario e l’utente sintetico `Demo Reviewer A` come ripiego. Verifica separatamente un destinatario risolvibile e uno non risolvibile, controllando assegnazione finale e log del workflow.
 
 L’immagine mostra campi non configurati. Questo è un esempio da eseguire e verificare nella propria organizzazione di test; durante la revisione non è stata eseguita alcuna assegnazione.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

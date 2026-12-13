@@ -207,3 +207,5 @@ TNV_InvoiceTable_name=InvoiceRows
 {% hint style="info" %}
 Ecco un [esempio](../../.gitbook/assets/M3_CaptureDocumentToProcessPurchaseOrder2.xml) del Workflow di Infor OS - Aggiornato 11 giugno 2024
 {% endhint %}
+
+**Guide correlate** · [Esportazione verso Infor](README.md)

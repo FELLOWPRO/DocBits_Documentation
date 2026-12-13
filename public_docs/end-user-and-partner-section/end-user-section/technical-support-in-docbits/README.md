@@ -17,3 +17,5 @@ Questa funzionalità si trova nel menu sopra l'area di anteprima del documento, 
 Una volta cliccato, ti verrà mostrato il seguente modulo per il ticket.
 
 Qui inserirai i tuoi dettagli e descriverai l'errore. Puoi anche, se applicabile, allegare uno screenshot del problema e un file pertinente.
+
+**Guide correlate** · [Supporto Utente](../ressources-and-support/user-support.md) · [Stato del Portale di Supporto](../ressources-and-support/support-portal-status.md)

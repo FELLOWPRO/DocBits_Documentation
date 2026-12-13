@@ -31,3 +31,5 @@ Questa scheda è particolarmente utile negli scenari in cui è richiesta una log
 * Un utente configura la scheda per confrontare le colonne "Quantity" e "Threshold" in una tabella "Stock" con la condizione **Quantità ≥ Soglia**. Questo confronto avviene solo se la colonna "Item Code" corrisponde al pattern regex per formati di codice specifici, come **^A\d{3}$** (che indica un codice articolo che inizia con "A" seguito da tre cifre).
 
 Utilizzando la scheda "Conditional Column Comparison", le organizzazioni possono creare confronti avanzati e dipendenti da pattern all'interno dei dataset, consentendo un'elaborazione dei dati ottimizzata e una maggiore accuratezza nei workflow condizionali.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

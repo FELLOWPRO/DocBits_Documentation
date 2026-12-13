@@ -112,3 +112,5 @@ La tabella `public.email_template` è progettata per memorizzare i modelli e-mai
 - **Contenuto tipico**: stringhe che indicano il tipo di documento.
 - **Nota**: potrebbe riferirsi al formato o alla categoria del contenuto dell'e-mail.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

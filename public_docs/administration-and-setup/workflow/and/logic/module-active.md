@@ -23,3 +23,5 @@ Questa scheda è particolarmente utile per gli amministratori o i gestori di sis
 * Un utente configura la scheda per verificare se il modulo **"Elaborazione documenti"** **è attivo**. Se il modulo è attivo, il workflow prosegue, attivando attività automatizzate di elaborazione dei documenti. Se il modulo è inattivo, il workflow si arresta, prevenendo azioni non necessarie.
 
 Utilizzando la scheda "Module Active Check", le organizzazioni possono migliorare l'affidabilità dei workflow, evitare errori dovuti a moduli inattivi e garantire che i processi siano allineati con la configurazione del sistema.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

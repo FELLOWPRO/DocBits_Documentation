@@ -51,3 +51,5 @@ Gli utenti provengono da una tabella delle decisioni valutata in precedenza nell
 ## Conclusione:
 
 La scheda del workflow "Assign Document to First Decision Table User and Create Tasks" unisce una chiara responsabilità per il documento all'informazione di tutte le persone indicate dalla tabella delle decisioni. È utile quando una persona dovrebbe essere titolare del documento mentre altre dovrebbero essere coinvolte o tenute aggiornate.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

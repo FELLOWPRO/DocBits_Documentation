@@ -60,3 +60,5 @@ La scheda di workflow **"Change Entries in Table"** consente aggiornamenti autom
 **Risultato atteso e controesempio:** Una quantità esistente di `2` diventa `3`. Ripetendo questa azione si produce `4`, quindi usalo solo quando è prevista l'aggiunta ripetuta.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

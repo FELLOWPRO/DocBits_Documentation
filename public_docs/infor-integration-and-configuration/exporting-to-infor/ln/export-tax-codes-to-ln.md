@@ -221,3 +221,5 @@ Per collegare la Linea Fiscale con la Linea di Costo:
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt=""><figcaption></figcaption></figure>
 
 Le immagini native aggiornate mostrano soltanto i punti di accesso e i moduli vuoti. Le illustrazioni storiche dei dettagli vanno confrontate con la versione in uso; questa revisione non ha configurato campi d’imposta, modificato layout o eseguito un’esportazione LN.
+
+**Guide correlate** · [Integrazione con Infor LN](README.md) · [Esportazione verso Infor](../README.md)

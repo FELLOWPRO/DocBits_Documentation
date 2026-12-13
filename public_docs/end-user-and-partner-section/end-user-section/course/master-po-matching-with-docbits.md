@@ -9,3 +9,5 @@ Scopri in questo video come gestire professionalmente le discrepanze durante l'a
 {% embed url="https://youtu.be/TUd0z7m70Y4" %}
 
 Scopri come la nostra speciale intelligenza collettiva AI in **DocBits** ti guida attraverso l'intero processo e come puoi utilizzare la nostra documentazione per trovare rapidamente soluzioni a problemi o incertezze. Unisciti ai molti clienti soddisfatti che hanno ottimizzato i loro processi con **DocBits**.
+
+**Guide correlate** · [Corso](README.md)

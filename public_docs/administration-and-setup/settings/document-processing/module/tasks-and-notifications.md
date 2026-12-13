@@ -110,3 +110,5 @@ Le opzioni di eliminazione e completamento vengono salvate non appena scegli un 
 * **Visibilità del carico di lavoro**: Attiva anche Conteggio attività nel cruscotto quando il team deve vedere nel cruscotto quali documenti hanno ancora attività aperte.
 * **Attività che solo un amministratore o una decisione devono chiudere**: Imposta **Completamento attività da parte di non amministratori** su **Solo per amministratori** o **Amministratori e utenti assegnati**, ed **Eliminazione attività da parte di non amministratori** su **Nessuna**, quando gli utenti non devono rimuovere attività che non sono state effettivamente svolte.
 * **Configurazioni a utente singolo o completamente automatizzate**: Puoi lasciarla disattivata se nessuno deve assegnare documenti o monitorare attività.
+
+**Guide correlate** · [Modulo](README.md)

@@ -41,3 +41,5 @@ Confrontare le righe estratte con la fattura. L’immagine seguente mostra le ri
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-it.png" alt="Righe estratte automaticamente dalla fattura fittizia nella convalida."><figcaption><p>Righe estratte automaticamente dalla fattura fittizia nella convalida.</p></figcaption></figure>
 
 Dopo il salvataggio previsto, provare altri documenti dello stesso fornitore. Una sola fattura non dimostra un’estrazione affidabile per tutti i layout.
+
+**Guide correlate** · [Addestramento dei campi di riga e delle tabelle](README.md) · [Addestramento dei documenti](../README.md)

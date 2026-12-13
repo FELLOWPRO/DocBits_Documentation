@@ -440,3 +440,5 @@ La tabella `public.documents` è progettata per memorizzare e gestire i metadati
 - **Ruolo**: archiviazione degli avvisi.
 - **Contenuto tipico**: struttura JSONB con i messaggi di avviso.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

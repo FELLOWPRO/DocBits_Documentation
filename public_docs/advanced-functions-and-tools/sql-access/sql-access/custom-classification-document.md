@@ -72,3 +72,5 @@ La tabella `public.custom_classification_document` è progettata per memorizzare
 * **Contenuto tipico**: un valore booleano (`True` o `False`) che mostra lo stato di eliminazione della voce di documento.
 
 Questa tabella offre una struttura solida per la gestione dei dati dei documenti: garantisce che ogni documento possa essere identificato in modo univoco, associato a un'organizzazione e tracciato lungo il ciclo di creazione e modifica.
+
+**Guide correlate** · [Tipo di documento](document-type.md) · [Accesso SQL](README.md)

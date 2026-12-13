@@ -66,3 +66,5 @@ La scheda di workflow "**Assegnare il documento in sequenza all'utente/gruppo in
 **Risultato atteso e controesempio:** L'assegnatario restituito viene utilizzato per l'assegnazione sequenziale dei documenti. In assenza di rendimento corrispondente, non presupporre un assegnatario predefinito; controllare il risultato e il comportamento di fallback configurato di questa versione.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

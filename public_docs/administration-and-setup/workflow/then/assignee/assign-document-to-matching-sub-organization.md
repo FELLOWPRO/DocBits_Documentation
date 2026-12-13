@@ -46,3 +46,5 @@ La scheda di workflow **"Assegna documento alla sottoorganizzazione corrisponden
 **Risultato previsto e controesempio:** Un valore di campo corrispondente seleziona `Demo North`. Un nome sconosciuto utilizza `Demo Default`; testare il fallback prima di abilitare il flusso di lavoro.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

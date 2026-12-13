@@ -46,3 +46,5 @@ L'abbinamento dell'ordine di acquisto dovrebbe essere eseguito prima di questa s
 ## Conclusione:
 
 La scheda del workflow "Facility of Purchase Order" rende disponibile la struttura della merce ordinata come condizione del workflow. In questo modo un unico workflow può trattare in modo diverso i documenti destinati a strutture diverse, basandosi sui dati dell'ordine di acquisto anziché su quanto stampato sul documento.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

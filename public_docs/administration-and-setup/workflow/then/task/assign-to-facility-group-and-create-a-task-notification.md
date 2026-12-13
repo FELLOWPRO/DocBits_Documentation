@@ -57,3 +57,5 @@ Questa scheda del workflow aggiunge all'assegnazione sequenziale del documento i
 ## Conclusione:
 
 La scheda del workflow "Assign to Facility Group and Create a Task/Notification" colloca il team della struttura responsabile in una posizione definita all'interno di un'approvazione sequenziale e gli affida un compito chiaro per il suo passaggio. Una sola scheda copre tutte le strutture, a condizione che i gruppi di utenti seguano uno schema di denominazione coerente con il codice della struttura nel nome.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

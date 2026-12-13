@@ -39,3 +39,5 @@ Questa scheda del workflow verifica se la data e l'ora attuali si trovano all'in
 ## Conclusione:
 
 La scheda del workflow "Date or Time" rende il momento dell'esecuzione una condizione del workflow. I passaggi possono essere limitati a orari fissi o a un'unica finestra pianificata senza modificare ogni volta il workflow.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

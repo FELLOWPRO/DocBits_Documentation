@@ -26,3 +26,5 @@ Questo titolo indica che la regola è progettata per gestire i casi in cui il to
 Lo scopo di questa regola è garantire che le fatture che superano determinate soglie finanziarie vengano esaminate da approvatori con i livelli di autorizzazione appropriati. Questo aiuta a mantenere il controllo e la supervisione finanziaria, assicurando che le spese vengano esaminate da personale con i limiti di approvazione richiesti, tutelando così l'organizzazione da spese non autorizzate o inappropriate.
 
 Questa regola, come la precedente, aiuta ad automatizzare il workflow, riducendo lo sforzo manuale e migliorando la conformità alle politiche finanziarie dell'organizzazione. È un esempio di come l'automazione dei workflow possa essere utilizzata efficacemente per gestire processi finanziari complessi all'interno di un'azienda.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

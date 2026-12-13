@@ -44,3 +44,5 @@ La schermata di validazione in DocBits è progettata per verificare l'accuratezz
   * **Aiuto e Suggerimenti**: Offre testi di aiuto o suggerimenti per assistere gli utenti nell'inserimento corretto dei dati.
 
 In sintesi, la schermata di validazione in DocBits è fondamentale per garantire la qualità dei dati estratti, facilitare l'individuazione e la correzione precoce degli errori e migliorare l'efficienza complessiva dei flussi di lavoro di elaborazione dei dati.
+
+**Guide correlate** · [Flusso del documento](dashboard/document-flow.md)

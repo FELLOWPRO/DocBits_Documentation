@@ -73,3 +73,5 @@ La scheda di workflow "Assign Document and Create Task/Notification for User" ga
 **Risultato atteso e controesempio:** Verificare che esistano sia l'assegnazione del documento che l'attività/notifica per l'utente selezionato, con le priorità previste.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

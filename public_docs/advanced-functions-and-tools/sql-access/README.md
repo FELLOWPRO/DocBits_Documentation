@@ -64,3 +64,5 @@ Questo esempio mostra come raggruppare gli importi totali in base alla settimana
 ## Risorse aggiuntive
 
 Per ulteriore assistenza o configurazioni avanzate, rivolgiti al nostro team di supporto o consulta i nostri completi video di formazione disponibili nella sezione della guida.
+
+**Guide correlate** · [Collegamento tramite database in sola lettura](../powerbi/connect-via-read-only-database.md)

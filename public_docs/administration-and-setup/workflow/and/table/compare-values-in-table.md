@@ -29,3 +29,5 @@ Questa scheda è ideale per analisti di dati, team di controllo qualità o respo
 * Un utente configura la scheda per verificare se i valori nella colonna "Current Stock" sono **maggiori o uguali (≥)** ai valori nella colonna "Minimum Stock Level" nella tabella "Inventory". Se tutti i valori soddisfano questa condizione, il workflow procede, confermando che i livelli di stock sono adeguati.
 
 Utilizzando la scheda "Column Value Comparison", le organizzazioni possono garantire la coerenza dei dati, mantenere gli standard di qualità e validare le relazioni tra i dati all'interno delle tabelle.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

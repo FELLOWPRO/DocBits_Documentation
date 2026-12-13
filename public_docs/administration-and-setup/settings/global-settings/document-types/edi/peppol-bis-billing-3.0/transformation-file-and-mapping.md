@@ -480,3 +480,5 @@ Gli elenchi seguenti mostrano, per ogni elemento sorgente, la destinazione nell'
   * **Può apparire più volte**: No.
 
 </details>
+
+**Guide correlate** · [Peppol BIS Billing 3.0](README.md)

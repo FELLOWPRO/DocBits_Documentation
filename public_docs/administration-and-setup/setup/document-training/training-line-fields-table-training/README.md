@@ -61,3 +61,5 @@ Utilizzare la modalità di correzione quando:
 * **Regola manualmente i valori** nelle colonne mappate (ad esempio, correggi gli errori di posizionamento).
 * **Elimina le righe** che non dovrebbero far parte della tabella.
 * **Aggiungi righe** che sono state completamente perse durante l'estrazione.
+
+**Guide correlate** · [Addestramento dei documenti](../README.md)

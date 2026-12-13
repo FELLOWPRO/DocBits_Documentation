@@ -12,3 +12,5 @@ Il **Card SDK** consente a partner e sviluppatori di creare schede di workflow p
 - **Invii** — monitora lo stato delle schede che hai inviato.
 
 Una volta validate e accettate, le tue schede personalizzate appaiono nella libreria **Aggiungi scheda** insieme alle schede integrate.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](workflow-troubleshooting.md)

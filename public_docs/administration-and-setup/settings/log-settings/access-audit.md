@@ -33,3 +33,5 @@ Finché il servizio è disattivato, i filtri e la tabella dei log non possono mo
 | **Export** | Scarica i dati attuali del log di audit in un file JSON. |
 
 Le schede di riepilogo mostrano le azioni totali, create, aggiornate ed eliminate per i filtri selezionati. Nella tabella **TIMESTAMP** indica quando un evento ha avuto luogo, **USER** identifica l'autore, **ACTION** nomina la modifica e **RESOURCE** identifica l'elemento interessato. Apri il controllo dei dettagli di una riga per esaminare la modifica registrata. Se non compaiono eventi, verifica che il servizio sia attivo e amplia l'intervallo di tempo prima di modificare gli altri filtri.
+
+**Guide correlate** · [Registro attività](README.md)

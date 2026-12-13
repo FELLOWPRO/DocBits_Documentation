@@ -260,3 +260,5 @@ ai clienti._
   di tipo testo.
 - La cache dei token è delimitata alla coppia token-organizzazione, così il
   cambio di organizzazione non può servire risultati nel contesto precedente.
+
+**Guide correlate** · [Note di rilascio](README.md) · [Strategia del ciclo di vita delle release di DocBits](../docbits-release-lifecycle-strategy.md)

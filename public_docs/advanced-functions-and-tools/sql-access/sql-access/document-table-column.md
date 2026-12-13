@@ -115,3 +115,5 @@ La tabella `public.document_table_column` è progettata per memorizzare i metada
 - **Nota**: aiuta a gestire le eliminazioni logiche senza rimuovere fisicamente i dati.
 
 ```
+
+**Guide correlate** · [Dati estratti dal documento](document-extracted-data.md) · [Accesso SQL](README.md)

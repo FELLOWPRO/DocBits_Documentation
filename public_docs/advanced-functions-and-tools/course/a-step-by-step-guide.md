@@ -6,3 +6,4 @@ Questo passaggio fondamentale garantisce una connessione e un'autenticazione sen
 
 {% embed url="https://youtu.be/y0AwsU5-Dcg" %}
 
+**Guide correlate** · [Collegare DocBits a Infor SSO](connect-docbits-with-infor-sso.md) · [Corso](README.md)

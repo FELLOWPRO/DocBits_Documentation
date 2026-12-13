@@ -52,8 +52,8 @@ Utilizzare queste guide passo-passo insieme alle note di rilascio per comprender
 
 * [Scegliere l'automazione giusta — incluso dove si inseriscono le Regole di abbinamento degli ordini di acquisto](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/it.mp4)
 * [Regole di trasformazione](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/it.mp4)
-* [Regole di convalida personalizzate (Video in inglese)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4)
-* [Layout e regole di selezione (Video in inglese)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4)
+* [Regole di convalida personalizzate (Video in italiano)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/it.mp4)
+* [Layout e regole di selezione (Video in inglese)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/d5871fa5d56c/it.mp4)
 * [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v1/it.mp4)
 * [Convalida delle fatture elettroniche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/it.mp4)
 * [Utenti e accesso amministratore](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/it.mp4)
@@ -63,12 +63,12 @@ Utilizzare queste guide passo-passo insieme alle note di rilascio per comprender
 
 Questi video sono in inglese. Guardare la serie completa o scegliere l'argomento necessario.
 
-1. [Leggere la tabella AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
+1. [Leggere la tabella AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/a7283e312877/it.mp4)
 2. [Correggere una colonna e insegnare a DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
 3. [Tre problemi tipici](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
 4. [Righe di sconto, imposta e quantità zero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [Cosa legge già correttamente l'AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
-6. [L'Assistente e chi può modificare cosa](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+5. [Cosa legge già correttamente l'AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.mp4)
+6. [L'Assistente e chi può modificare cosa](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4)
 
 Per screenshot e istruzioni dettagliate, vedere la [guida AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 
@@ -85,7 +85,7 @@ Un amministratore dell'organizzazione abilita l'Assistente di convalida separata
 
 ## Trasforma le correzioni ripetute in miglioramenti dell'automazione
 
-La dashboard esistente di [Touchless Intelligence](../../administration-and-setup/touchless-intelligence.md) acquisisce un processo di revisione e follow-up:
+La dashboard esistente di [Touchless Intelligence](../../administration-and-setup/analytics-dashboard/touchless-intelligence/README.md) acquisisce un processo di revisione e follow-up:
 
 * **Proposte di regole apprese.** Le correzioni manuali ripetute possono suggerire una [regola di trasformazione](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/). Gli amministratori vedono cosa scriverebbe, gli esempi di supporto e i documenti su cui sostituirebbe un valore accettato dal team. Una proposta viene revisionata prima di diventare una regola attiva.
 * **Richieste di miglioramento dai revisori.** Gli utenti possono inviare un miglioramento dall'assistente documenti affinché un amministratore lo revisioni in Touchless Intelligence. La richiesta mantiene insieme la spiegazione e la decisione.
@@ -125,7 +125,7 @@ Per i passaggi di configurazione, gli esempi e i test, vedere [Regole di convali
 * **Rifiutare con una motivazione registrata.** Un revisore autorizzato può rifiutare un documento idoneo dal report di convalida. Il report prepara una motivazione basata sui suoi errori affinché il revisore la verifichi prima della conferma.
 * **Ulteriori correzioni di formato.** Le fatture CII della utility EDNA vengono riconosciute e le correzioni alla mappatura IVA di XRechnung migliorano il modo in cui i valori delle fatture pertinenti raggiungono i campi DocBits.
 
-Vedere [Regole di convalida dei documenti elettronici](../../administration-and-setup/settings/document-processing/e-documents/validation-rules.md).
+Vedere [Regole di convalida dei documenti elettronici](../../administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md).
 
 ## Importazioni FTP/SFTP ed e-mail
 

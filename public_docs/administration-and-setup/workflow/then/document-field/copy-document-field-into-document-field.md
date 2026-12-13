@@ -32,3 +32,5 @@ Questa scheda del workflow copia il contenuto di un campo del documento in un al
 ## Conclusione:
 
 La scheda del workflow "Copy Document Field into Document Field" trasferisce valori tra campi senza lavoro manuale. Mantiene coerenti i campi correlati e consente ai passaggi successivi di un workflow di utilizzare un valore con il nome di campo che si aspettano.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

@@ -64,3 +64,5 @@ Questa pagina spiega come verificare l'elaborazione riuscita del tuo BOD (Busine
     Controlla la risposta per confermare che il tuo BOD sia stato elaborato con successo.
 
     ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_9.png)
+
+**Guide correlate** · [Postman per DocBits](README.md)

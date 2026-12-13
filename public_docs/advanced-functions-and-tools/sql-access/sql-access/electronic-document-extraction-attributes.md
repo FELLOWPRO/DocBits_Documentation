@@ -128,3 +128,5 @@ La tabella `public.electronic_document_extraction_attributes` gestisce gli attri
 * **Nota**: traccia chi ha eseguito l'azione di eliminazione.
 
 Questa documentazione offre una panoramica dettagliata della struttura della tabella e delle sue colonne, per favorirne la comprensione e l'utilizzo da parte di sviluppatori e amministratori di database.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

@@ -9,7 +9,7 @@ periodo._
 
 ## Novità principali
 
-- **Un'unica connessione per gli assistenti AI ([DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)).** Un unico gateway
+- **Un'unica connessione per gli assistenti AI ([DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)).** Un unico gateway
   unificato serve ora tutti gli strumenti DocBits — incluso DocFlow — attraverso
   l'API principale, così gli assistenti AI (Claude, Gemini CLI, Codex) si
   connettono tramite un unico endpoint affidabile anziché tramite diversi.

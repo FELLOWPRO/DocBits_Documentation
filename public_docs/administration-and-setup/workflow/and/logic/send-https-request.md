@@ -27,3 +27,5 @@ Questa scheda è particolarmente utile negli scenari in cui i workflow devono in
 * Un utente configura la scheda per inviare una richiesta POST a un sistema esterno di gestione degli ordini con un payload contenente i dettagli di un nuovo ordine. Vengono aggiunti header personalizzati per includere i token di autenticazione dell'API. La scheda è impostata per proseguire solo se il codice di stato della risposta è 201 (Created). Se il codice di stato è diverso, il workflow attiva una notifica di errore per l'intervento manuale.
 
 Utilizzando la scheda "Send HTTPS Request", le organizzazioni possono automatizzare le integrazioni esterne, migliorare la comunicazione tra i sistemi e semplificare i workflow complessi.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

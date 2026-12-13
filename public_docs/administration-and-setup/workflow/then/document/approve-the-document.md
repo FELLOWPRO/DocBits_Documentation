@@ -36,3 +36,5 @@ La scheda di workflow **"Approvare il documento"** è un componente chiave per a
 **Risultato atteso e controesempio:** L'azione approva quel documento. Un documento che non soddisfa una condizione precedente non raggiunge mai questa azione; la sola approvazione non costituisce la prova del completamento dell'esportazione ERP.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

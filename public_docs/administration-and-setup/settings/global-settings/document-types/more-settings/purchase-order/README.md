@@ -8,9 +8,9 @@ Per trovare le impostazioni di una fattura:
 2. Trova la scheda **Invoice** e seleziona l'icona a ingranaggio (**More Settings**).
 3. Apri la sezione **Purchase Order** per esaminare le opzioni di abbinamento e validazione.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>La scheda Invoice. Usa l'icona a ingranaggio per aprire More Settings; gli altri controlli si applicano al tipo di documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Immagine · inglese</em> — La scheda Invoice. Usa l'icona a ingranaggio per aprire More Settings; gli altri controlli si applicano al tipo di documento.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>La sezione Purchase Order in More Settings, mostrata chiusa. Espandi l'intestazione per vedere le opzioni;.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Immagine · inglese</em> — La sezione Purchase Order in More Settings, mostrata chiusa. Espandi l'intestazione per vedere le opzioni;.</p></figcaption></figure>
 
 Inizia con le regole di abbinamento e le tolleranze, poi regola il comportamento di abbinamento ed esportazione:
 

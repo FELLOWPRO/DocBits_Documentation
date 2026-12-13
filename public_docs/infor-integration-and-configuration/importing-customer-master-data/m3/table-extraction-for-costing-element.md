@@ -39,9 +39,9 @@ Rimuovi dalla copia CSV le colonne non pertinenti. Controlla alcune righe, inclu
 5. Controlla **On Conflict**, **Replace All** e **Auto Generate Id** con il tuo amministratore prima del caricamento. Queste scelte possono modificare i dati importati esistenti. **Cancel** chiude la finestra senza importare; **Upload** avvia l'importazione dopo la verifica del CSV e delle opzioni.
 6. Dopo l'importazione, apri la nuova voce sotto **Imported** e verifica che siano visibili i codici e le descrizioni degli elementi di costo attesi.
 
-<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Schermata attuale di DocBits Lookup Master Data con il gruppo Imported e il relativo pulsante più"><figcaption><p>Il pulsante più accanto a Imported apre la finestra di caricamento del CSV.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Schermata attuale di DocBits Lookup Master Data con il gruppo Imported e il relativo pulsante più"><figcaption><p><em>Immagine · inglese</em> — Il pulsante più accanto a Imported apre la finestra di caricamento del CSV.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Finestra attuale Upload CSV con Data Type, File, Delimiter, On Conflict, Replace All e Auto Generate Id"><figcaption><p>Adatta il delimitatore al tuo file e controlla le opzioni di sostituzione prima del caricamento.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Finestra attuale Upload CSV con Data Type, File, Delimiter, On Conflict, Replace All e Auto Generate Id"><figcaption><p><em>Immagine · inglese</em> — Adatta il delimitatore al tuo file e controlla le opzioni di sostituzione prima del caricamento.</p></figcaption></figure>
 
 ## 4. Verificare l'impostazione di estrazione
 
@@ -50,3 +50,5 @@ Apri **Impostazioni → Elaborazione documenti → Classificazione ed estrazione
 <figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Schermata attuale di DocBits Classificazione ed estrazione, sezione Estrazione, con l'impostazione Estrazione tabella per il costo"><figcaption><p>L'impostazione si trova nella sezione Estrazione di Classificazione ed estrazione.</p></figcaption></figure>
 
 Le schermate della Sandbox delle finestre Lookup Master Data e Upload CSV mostrano i controlli attuali nell'organizzazione sintetica **DocBits Documentation Test A**. Durante la preparazione di questa guida non è stato caricato alcun export M3 né alcun CSV, quindi l'esito dell'importazione deve essere verificato nel tuo ambiente.
+
+**Guide correlate** · [M3](README.md) · [Mappature dei campi](../field-mappings.md)

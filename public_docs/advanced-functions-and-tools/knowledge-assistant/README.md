@@ -6,6 +6,8 @@ Company Brain è la parte di DocBits che lavora con i tuoi documenti: contratti,
 
 Poi la conoscenza si mette al lavoro. Un agente si occupa di una domanda ricorrente, un'automazione la consegna ogni lunedì e il grafo della conoscenza mostra che cosa è collegato tra i documenti.
 
+*Lingua del video · inglese*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _Demo con dati inventati · Inglese · 1:23 min · Full HD_

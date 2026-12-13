@@ -42,3 +42,5 @@ Questa scheda di workflow è progettata per valutare se il valore combinato dei 
 ## **Conclusione:**
 
 La scheda di workflow "Out of Tolerance Unit Prices Combined with Fields" aiuta a garantire che i valori di prezzo e dei campi siano allineati alle regole aziendali. Automatizzando questo controllo, le organizzazioni possono identificare le discrepanze precocemente nel processo, garantendo che eventuali prezzi unitari fuori tolleranza vengano segnalati per la revisione o l'azione necessaria.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

@@ -24,3 +24,5 @@ Questa scheda è ideale nei casi in cui è richiesta uniformità dei dati, come 
 * Un utente imposta la scheda per verificare la colonna "Phone Number" nella tabella "Contacts", utilizzando un pattern regex per validare i formati dei numeri di telefono. Se ogni voce di numero di telefono nella colonna corrisponde al pattern, la scheda attiverà il passaggio successivo del workflow, confermando la formattazione uniforme dei dati.
 
 Utilizzando la scheda "All Values Regex Pattern Matching", le organizzazioni possono applicare standard rigorosi sui dati e migliorare l'accuratezza del workflow, garantendo che ogni voce in una colonna specificata soddisfi il formato richiesto prima di proseguire.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

@@ -49,3 +49,5 @@ La barra rimane e il suo elenco segue la pagina. Selezionare **Seleziona ora** p
 Nella modalità **Usa l'app** un clic è un clic reale: può salvare, eliminare o inviare dati nella propria organizzazione.
 Tornare a **Seleziona ora** prima di fare clic su qualcosa che non si desidera eseguire.
 {% endhint %}
+
+**Guide correlate** · [Modulo Testing](README.md)

@@ -6,6 +6,8 @@ description: Chiedi a Claude perché una fattura è in attesa e ottieni dai tuoi
 
 Riduci il tempo che passi a cercare il documento, a esaminarne la cronologia e a chiedere a qualcuno cosa è andato storto. Chiedi a Claude di riunire le prove disponibili.
 
+*Lingua del video · inglese*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Apri il lettore video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Poi chiedi:
 > Confronta i campi interessati con il documento originale. Cosa devo controllare prima di correggerlo?
 
 ## Uno sguardo alla giornata lavorativa
+
+*Lingua del video · inglese*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

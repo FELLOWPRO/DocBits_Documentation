@@ -19,3 +19,5 @@ La schermata di corrispondenza PO ha scorciatoie dedicate per semplificare il pr
 * **Control + C** – Seleziona righe dell'ordine di acquisto per iniziare a mappare alle righe della fattura, impostando il processo di mappatura.
 * **Control + V** – Mappa le righe dell'ordine di acquisto selezionate alle righe della fattura, collegando i dati in modo efficiente.
 * **Option + Shift + Left Click** – Seleziona tutte le righe dell'ordine di acquisto tra la prima riga selezionata e l'ultima riga selezionata, semplificando il processo di selezione in blocco.
+
+**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

@@ -53,3 +53,5 @@ Una fattura elenca un costo di $500 nel campo "total charges". Il costo corrispo
 ## **Conclusione:**
 
 La scheda di workflow "Compare Total Charges" garantisce che i costi nei documenti siano allineati a quelli negli ordini d'acquisto, tenendo conto dei livelli di tolleranza specificati. Ciò aiuta le organizzazioni ad automatizzare il processo di verifica, a identificare precocemente le discrepanze e a mantenere un migliore controllo sui processi relativi ai costi.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

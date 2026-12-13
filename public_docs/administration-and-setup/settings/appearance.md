@@ -31,7 +31,7 @@ Sotto la barra la pagina mostra queste schede, dall'alto in basso. Sugli schermi
 
 Un solo **Save** copre tutte le schede. Non esiste un salvataggio separato per l'App-Color.
 
-<figure><img src="../.gitbook/assets/appearance-page-20261207-it.png" alt="Pagina Aspetto con la barra superiore, le schede Modelli, Colore dell'app, Generale e Colori e il pannello Anteprima"><figcaption><p>La pagina Aspetto: barra superiore con Importa JSON, Esportazione, Reimposta il tema e Salva, le schede a sinistra e l'Anteprima a destra.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-page-20261207-it.png" alt="Pagina Aspetto con la barra superiore, le schede Modelli, Colore dell'app, Generale e Colori e il pannello Anteprima"><figcaption><p>La pagina Aspetto: barra superiore con Importa JSON, Esportazione, Reimposta il tema e Salva, le schede a sinistra e l'Anteprima a destra.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Organisation themes are not available for this organisation.** Se la pagina mostra questo avviso, il servizio dei temi non risponde per la tua organizzazione, cosa che accade quando l'organizzazione non è sul canale di rilascio Nova (vedi [Company Information](global-settings/company-information/README.md)). Applicare i template, salvare e reimpostare il tema sono quindi disattivati e resta attivo il tema predefinito di DocBits. La scheda App-Color continua a funzionare e può ancora essere salvata.
@@ -41,7 +41,7 @@ Un solo **Save** copre tutte le schede. Non esiste un salvataggio separato per l
 
 Ogni colore ha un campione (cliccalo per aprire il selettore di colore del browser) e accanto un campo esadecimale in cui puoi digitare o incollare. Lascia un colore vuoto per mantenere il valore predefinito di DocBits per quel colore: il campo mostra il valore predefinito come segnaposto e il campione ha un bordo tratteggiato finché è vuoto. Il pulsante di cancellazione accanto a un campo lo svuota di nuovo. Passa tra le schede **Light** / **Dark** per impostare l'altra modalità; un colore che non imposti per la modalità scura mantiene il proprio valore predefinito DocBits per lo scuro e non copia il valore chiaro.
 
-<figure><img src="../.gitbook/assets/appearance-colours-dark-20261207-it.png" alt="Scheda Colori con la modalità Buio selezionata accanto all'Anteprima"><figcaption><p>La scheda Colori con la modalità Buio (Leggero / Buio). L'Anteprima mostra il risultato in modalità scura.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-colours-dark-20261207-it.png" alt="Scheda Colori con la modalità Buio selezionata accanto all'Anteprima"><figcaption><p>La scheda Colori con la modalità Buio (Leggero / Buio). L'Anteprima mostra il risultato in modalità scura.</p></figcaption></figure>
 
 {% hint style="info" %}
 I colori si inseriscono in esadecimale: `#rrggbb` oppure `#rrggbbaa` (con alfa). Nomi di colore e valori `rgb()` non sono accettati, anche se il messaggio di errore del campo cita `rgb()`.
@@ -64,7 +64,7 @@ Per un design token che i controlli qui sopra non espongono direttamente (ad ese
 
 Un override per riga, `--token: value`, al massimo 100 righe, ogni valore fino a 64 caratteri. Una riga non valida (sintassi errata, token duplicato, token sconosciuto, token che non può essere personalizzato, valore vietato o troppo lungo, oppure valore che non corrisponde a ciò che il token si aspetta) viene elencata come errore sotto il riquadro. **Finché una riga è non valida, il tema non può essere salvato né esportato**: correggi o elimina prima la riga. Un'App-Color modificata può comunque essere salvata nel frattempo.
 
-<figure><img src="../.gitbook/assets/appearance-overrides-error-20261207-it.png" alt="Campo Sovrascritture avanzate con una riga non valida, il messaggio di errore e il pulsante Salva disattivato"><figcaption><p>Una riga di override non valida mostra un errore («Riga 1: scrivi un --token: valore per riga.») e mantiene disattivato Salva.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-overrides-error-20261207-it.png" alt="Campo Sovrascritture avanzate con una riga non valida, il messaggio di errore e il pulsante Salva disattivato"><figcaption><p>Una riga di override non valida mostra un errore («Riga 1: scrivi un --token: valore per riga.») e mantiene disattivato Salva.</p></figcaption></figure>
 
 ## Anteprima
 
@@ -78,7 +78,7 @@ L'unica eccezione è l'**App-Color**: mentre digiti o scegli un colore, DocBits 
 * **Reset theme** chiede conferma («Remove the organisation theme and return to the default look?»), poi rimuove il tema salvato dell'organizzazione e riporta tutti al tema predefinito di DocBits. **Non** cambia l'App-Color; per quella usa il pulsante **Reset** della scheda App-Color. Una reimpostazione non può essere annullata dalla pagina: i colori vanno reinseriti o reimportati.
 * Un salvataggio o una reimpostazione che fallisce elenca il problema sopra l'editor e lascia la pagina com'era.
 
-<figure><img src="../.gitbook/assets/appearance-reset-dialog-20261207-it.png" alt="Finestra di conferma per rimuovere il tema dell'organizzazione"><figcaption><p>La finestra di conferma Reimposta il tema. Annulla lascia invariato il tema salvato.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-reset-dialog-20261207-it.png" alt="Finestra di conferma per rimuovere il tema dell'organizzazione"><figcaption><p>La finestra di conferma Reimposta il tema. Annulla lascia invariato il tema salvato.</p></figcaption></figure>
 
 Non ci sono controlli di contrasto prima del salvataggio; vedi [Suggerimenti](#suggerimenti).
 

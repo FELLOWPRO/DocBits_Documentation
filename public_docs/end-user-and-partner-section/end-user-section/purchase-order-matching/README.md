@@ -1,5 +1,7 @@
 # Bildschirm für den Bestellabgleich
 
+[Rechnung prüfen in 5 Minuten](../../../practice/invoice-check.md) · [Fehlerhilfe nach Symptom](../../../practice/diagnosis.md) · [Dokumentstatus](../dashboard/document-status.md)
+
 **Bestellung stimmt nicht** · Prüfen Sie Nummer, Lieferant und Einheit. Bei 118 EUR und 50 EUR zugeordnet bleiben 68 EUR offen. [Senior Consulting · Abweichungen beim Bestellabgleich](../../../practice/50-cases.md#chat-4)
 
 Mit **PO Matching** lassen sich die für ein Dokument geladenen Bestellpositionen mit den extrahierten Rechnungspositionen vergleichen. Die Bestelldaten können aus einer ERP-Integration oder einem anderen konfigurierten Import stammen. Der Bildschirm zeigt das Dokument neben den beiden Tabellen, sodass Nummern, Mengen, Preise und Abweichungen vor dem Speichern oder Exportieren geprüft werden können.

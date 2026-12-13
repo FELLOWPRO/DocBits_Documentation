@@ -1,5 +1,9 @@
 # Einstellungen
 
+[Einrichtung und Abnahme](../../practice/implementation.md) · [Rechnungsautomatisierung mit DocBits testen](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 Täglich offene Importe und Exporte prüfen. Wöchentlich Fehler nach Quelle und Regel gruppieren. Monatlich Gruppenrechte und Vertretungen kontrollieren. Für jede Änderung Organisation, bisherigen Wert und erwartete Wirkung dokumentieren.
 
 [Was möchten Sie in DocBits tun?](../../practice/README.md) · [Einstellungs-Assistent](settings-assistant/README.md) · [50 Praxisfälle nach Aufgabe](../../practice/50-cases.md)

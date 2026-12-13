@@ -1,5 +1,7 @@
 # Videothek
 
+[Validierungsbildschirm](end-user-and-partner-section/end-user-section/validation-screen/README.md) · Anwender · 1:36 · [Kapitel und Untertitel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/de.html) · [Transkript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/de.txt)
+
 **[Alle Videos im Player durchblättern →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html)**
 
 Suchen Sie nach einem Begriff wie „Fristen“ oder „Rechnung“. Mit **Thema** und **Zielgruppe** grenzen Sie die Auswahl ein. **Zurück** und **Weiter** wechseln zwischen den Treffern.

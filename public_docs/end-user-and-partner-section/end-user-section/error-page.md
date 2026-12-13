@@ -1,5 +1,7 @@
 # Fehleransicht
 
+[Rechnung prüfen in 5 Minuten](../../practice/invoice-check.md) · [Fehlerhilfe nach Symptom](../../practice/diagnosis.md) · [Dokumentstatus](dashboard/document-status.md)
+
 Wenn die Dokumentverarbeitung fehlschlägt, hilft die **Fehleransicht** bei der Diagnose. Sie zeigt die betroffene Verarbeitung, eine **Nachricht** und eine **Ausnahme**, soweit solche Details vorliegen.
 
 ## Fehlerdetails lesen

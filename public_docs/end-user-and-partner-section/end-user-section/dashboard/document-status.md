@@ -1,5 +1,25 @@
 # Dokumentstatus
 
+Typische Zuständigkeiten im Beispiel. Je nach Modul und Workflow zeigt die Oberfläche andere Bezeichnungen oder nur einen Teil der technischen Zustände.
+
+| Status | Prüfung | Verantwortlich | Nächster Schritt |
+| --- | --- | --- | --- |
+| `new` · `classified` · `running` · `validating` · `restarted` · `restart_in_progress` | Bearbeitung | Administration | [Dokument-Flow](document-flow.md) |
+| `ready_for_review` · `in_review` · `ready_for_validation` | Zu prüfen | Buchhaltung | [Validierungsbildschirm](../validation-screen/README.md) |
+| `workflow` · `pending_workflow_execution` · `pending_data_fetch` | Bearbeitung | Administration | [Workflow](../../../administration-and-setup/workflow/README.md) |
+| `on_hold` · `pending_confirmation` | Rückfrage | Anwender | [Dokument-Flow](document-flow.md) |
+| `Pending Input` | Rückfrage | Anwender | [Pending Input](../pending-input.md) |
+| `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Freigabe | Anwender | [Genehmigungsverlauf](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `rejected` | Fehler | Buchhaltung | [Genehmigungsverlauf](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Export | Administration | [Export](../../../administration-and-setup/settings/document-processing/export/README.md) |
+| `exporting` · `ai_exporting` · `restart_export` | Export | Administration | [Dokument-Flow](document-flow.md) |
+| `pending_vertex_verification` · `vertex_invoice_verification` | Steuer | Buchhaltung | [Dokument-Flow](document-flow.md) |
+| `vertex_tax_rejected` | Fehler | Buchhaltung | [Dokument-Flow](document-flow.md) |
+| `error` · `export_error` | Fehler | Administration | [Fehler](../error-page.md) |
+| `finished` · `exported` · `archived` | Erledigt | Buchhaltung | [Checkliste für LN- und CSD-Integrationen](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+
+Vergleichen Sie Ziel, Zeitpunkt und externe ID vor einem erneuten Versand. [Fehlerhilfe nach Symptom](../../../practice/diagnosis.md)
+
 ## Drei Statusfragen statt einer einzigen Statuskette
 
 <figure><img src="../../../.gitbook/assets/process-status-de-20261028.png" alt="Dokumentstatus richtig einordnen: Verarbeitung, Genehmigung und Export sind unterschiedliche Zustände."><figcaption><p>Verarbeitung, Genehmigung und Export sind unterschiedliche Zustände. Die Grafik ist schematisch; maßgeblich sind die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>
@@ -29,7 +49,6 @@ Ein Dokument kann außerdem auf eine Antwort von Kolleginnen und Kollegen warten
 Wählen Sie mehrere Dokumente über ihre Kontrollkästchen aus und öffnen Sie das Menü im Tabellenkopf für erlaubte Sammelaktionen, etwa Zuweisen, Zusammenführen, Neustart, Exportneustart oder Löschen. Prüfen Sie Auswahl und Bestätigung sorgfältig. Diese Aktionen können Dokumente verändern; das Speichern einer Ansicht ändert nur die Darstellung der Arbeitsliste.
 
 Suche, Dokumentaktionen und gespeicherte Ansichten erklärt die [Dashboard-Anleitung](README.md).
-
 
 ## Videoanleitung: Blockierte Rechnungen gezielt weiterbearbeiten
 

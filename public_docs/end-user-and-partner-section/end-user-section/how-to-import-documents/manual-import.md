@@ -1,5 +1,7 @@
 # Importazione Manuale
 
+[Verificare una fattura in 5 minuti](../../../practice/invoice-check.md) · [Diagnosi per sintomo](../../../practice/diagnosis.md) · [Stato dei documenti](../dashboard/document-status.md)
+
 Se desideri importare documenti manualmente in DocBits, segui questi semplici passaggi:
 
 {% embed url="https://youtu.be/5_11Q0JbeaU" %}
@@ -13,6 +15,10 @@ DocBits Tutorial sull'importazione: caricamento di documenti, trascinamento dell
 * Dopo che i file sono stati caricati, avranno lo stato iniziale di "In esecuzione". Durante questo periodo, il caricamento viene elaborato e non è possibile modificare il file. Il tempo di elaborazione può variare a seconda delle dimensioni e della complessità del file.
 * Una volta che il file è stato elaborato, riceverà lo stato di "Pronto per la convalida". Ora puoi avviare il processo di convalida.
 
-<figure><img src="../../../.gitbook/assets/s150-manual-import1-it.png" alt="Finestra di importazione manuale dei documenti."><figcaption><p>Finestra di importazione manuale dei documenti.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-manual-import1-it.png" alt="Finestra di importazione manuale dei documenti."><figcaption><p>① Selezionare il file</p></figcaption></figure>
+
+② [Ricerca rapida](../dashboard/quick-search.md) · `status=ready_for_validation`
+
+<figure><img src="../../../.gitbook/assets/s150-quick_search_05_status-it.png" alt="Inserimento del filtro sullo stato tecnico ready_for_validation."><figcaption><p>② Inserimento del filtro sullo stato tecnico ready_for_validation.</p></figcaption></figure>
 
 **Come carico una singola fattura?** · [Importazione e ricerca](../../../practice/50-cases.md#set-1)

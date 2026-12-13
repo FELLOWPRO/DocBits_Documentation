@@ -1,5 +1,11 @@
 # Note di rilascio
 
+| Release | Destinatari | Attività |
+| --- | --- | --- |
+| [VESTA · Versione di dicembre V2612 (Prevista)](vesta-release-16-december-2026.md) | Utenti · Amministrazione | [Approvare o rifiutare una fattura](../../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) · [Flusso di lavoro](../../administration-and-setup/workflow/README.md) |
+| [VESTA · Versione di novembre V2611](vesta-hotfix-18-november-2026.md) | Amministrazione | [Tipi di documento](../../administration-and-setup/settings/global-settings/document-types/README.md) |
+| [NOVA Rilascio di novembre N2611](nova-minor-release-4-november-2026.md) | Amministrazione | [Impostazioni](../../administration-and-setup/settings/README.md) |
+
 > **VESTA · Versione di dicembre V2612** · [16 dicembre 2026 · Prevista](vesta-release-16-december-2026.md)
 > Disponibile nell’ambiente di prova dall’8 dicembre 2026. Il passaggio in produzione è previsto per mercoledì 16 dicembre 2026.
 
@@ -68,6 +74,11 @@ Note degli hotfix VESTA precedenti:
 * [21–25 giugno 2026](incremental-updates-21-25-june-2026.md)
 
 Gli annunci di rilascio originali rimangono di seguito per riferimento.
+
+## Archivio · 2024–2026
+
+<details>
+<summary>Archivio · R1.0 / 2026 / 2025 / 2024</summary>
 
 ## **Release R1.0 13/14 giugno 2026**
 
@@ -1091,3 +1102,5 @@ Nella prossima release verrà introdotto un importante miglioramento delle capac
 #### Modifiche operative:
 
 ▪ Uniti più stadi di sviluppo nei branch sandbox e stage, a testimonianza di una significativa integrazione di nuove funzionalità e correzioni.
+
+</details>

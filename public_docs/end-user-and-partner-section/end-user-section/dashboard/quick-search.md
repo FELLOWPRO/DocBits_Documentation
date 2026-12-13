@@ -1,5 +1,7 @@
 # Ricerca rapida
 
+Usare Ctrl/Cmd + K per le pagine e il dashboard per i documenti. Combinare i filtri con AND o OR. I campi estratti richiedono la ricerca a testo completo. [20 esempi di ricerca](../../../practice/search-examples.md) · [Ricerca Rapida Globale](../global-quick-search.md)
+
 La **Ricerca rapida** è il modo più veloce per trovare i documenti nella Dashboard. Digiti ciò che cerchi — un nome, uno stato, un importo, una data — e
 l'elenco dei documenti si filtra all'istante.
 

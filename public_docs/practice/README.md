@@ -1,5 +1,7 @@
 # Cosa vuoi fare in DocBits?
 
+[Verificare una fattura in 5 minuti](invoice-check.md) · [20 esempi di ricerca](search-examples.md) · [Diagnosi per sintomo](diagnosis.md) · [Configurazione e collaudo](implementation.md)
+
 [La prima fattura in 15 minuti](first-invoice.md) · [50 casi pratici per attività](50-cases.md) · [Esempi](../advanced-functions-and-tools/docbits-mcp/examples.md)
 
 ## Qual è il problema?

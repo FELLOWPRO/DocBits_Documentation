@@ -1,5 +1,7 @@
 # Ricerca Rapida Globale
 
+Usare Ctrl/Cmd + K per le pagine e il dashboard per i documenti. Combinare i filtri con AND o OR. I campi estratti richiedono la ricerca a testo completo. [20 esempi di ricerca](../../practice/search-examples.md) · [Ricerca rapida](dashboard/quick-search.md)
+
 La Ricerca Rapida Globale è un avviatore accessibile da tastiera che trova pagine, impostazioni, dashboard e funzioni all'interno delle pagine da ovunque in DocBits. Sostituisce la navigazione nella barra laterale quando sai già dove vuoi andare.
 
 ## Come accedere

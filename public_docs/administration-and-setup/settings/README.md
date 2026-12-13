@@ -1,5 +1,9 @@
 # Impostazioni
 
+[Configurazione e collaudo](../../practice/implementation.md) · [Automazione dei Test delle Fatture con DocBits](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 Verifica ogni giorno importazioni ed esportazioni in sospeso. Ogni settimana raggruppa gli errori per origine e regola. Ogni mese controlla i permessi dei gruppi e le deleghe. Registra organizzazione, valore iniziale ed effetto previsto di ogni modifica.
 
 [Cosa vuoi fare in DocBits?](../../practice/README.md) · [Assistente impostazioni](settings-assistant/README.md) · [50 casi pratici per attività](../../practice/50-cases.md)

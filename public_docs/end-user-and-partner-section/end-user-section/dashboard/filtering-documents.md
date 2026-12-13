@@ -45,3 +45,5 @@ DocBits guarda tus pestañas en la configuración de usuario, por lo que vuelven
 <figure><img src="../../../.gitbook/assets/filtering-documents-invoice-tab-es-20261010.png" alt="Pestaña del tipo de documento Factura seleccionada en el Panel en español, con su icono de eliminación visible"><figcaption>Elige la pestaña para aplicar el filtro de tipo; usa × para quitar la pestaña.</figcaption></figure>
 
 Si el menú **+** no muestra tipos, pide a un administrador que compruebe qué tipos de documento están activos para tu organización. Consulta [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md). Para guardar una combinación de filtros y reutilizarla más tarde, consulta [Paneles personales](personal-dashboards.md).
+
+**¿Qué filtro oculta el documento?** · [Importación y búsqueda](../../../practice/50-cases.md#set-1)

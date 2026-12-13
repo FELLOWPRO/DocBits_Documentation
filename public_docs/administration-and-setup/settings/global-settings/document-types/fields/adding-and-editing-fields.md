@@ -42,3 +42,5 @@ No existe un cuadro de diálogo de edición para un campo existente. El nombre q
 **Crear un nuevo grupo** en la cabecera de la página solicita un **Nombre** (sin espacios) y un **Título** y crea el grupo de inmediato. Un grupo creado por usted se puede eliminar con el icono de papelera de su cabecera; los grupos predeterminados no. Para mover campos entre grupos, márquelos en la primera columna y elija **Reasignar el grupo de campo**.
 
 Encontrará más información sobre la lista de campos y la búsqueda en [Campos](README.md).
+
+**¿Dónde añado un campo?** · [Campos y reglas](../../../../../practice/50-cases.md#set-3) · [Consultoría júnior · configurar notas de crédito](../../../../../practice/50-cases.md#chat-2)

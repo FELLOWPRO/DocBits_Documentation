@@ -83,3 +83,5 @@ Las entradas que apuntaban a la plantilla permanecen en la lista; edítelas o el
 mismo ID. Las plantillas integradas y predeterminadas no se pueden eliminar.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-es.png" alt="Confirmación de Eliminar plantilla"><figcaption><p>Confirmación de Eliminar plantilla.</p></figcaption></figure>
+
+**¿Qué plantilla corresponde a la prueba?** · [Ejecución de pruebas](../../../../practice/50-cases.md#set-8)

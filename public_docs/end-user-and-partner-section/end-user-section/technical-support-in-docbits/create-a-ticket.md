@@ -15,3 +15,5 @@ Una vez hecho clic, se mostrará el siguiente formulario de ticket.
 ![](https://lh7-us.googleusercontent.com/DxlkEirrpbtGXs8R6gHD9MtaUqd5mY9L1ya1PdGIwZIHnuoj0wflDML6ZjYzrHxqXos-0uwhMAJI69_zhO92dNWrwAmYpPwAe2C8sHvo0Tf8f8PG7SktBv4JiY6QfxxDNtO55S3xmQsze48ZophpDPc)
 
 Aquí es donde completarás tus detalles y describirás el error. También puedes, si corresponde, adjuntar una captura de pantalla del problema y un archivo relevante.
+
+**¿Cómo aviso de que falta una guía?** · [Operación y entrega](../../../practice/50-cases.md#set-9)

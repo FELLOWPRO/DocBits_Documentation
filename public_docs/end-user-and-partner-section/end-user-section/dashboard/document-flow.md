@@ -37,3 +37,5 @@ Revise los mensajes de una etapa pendiente o fallida antes de reiniciar el proce
 
 
 Los detalles de cada etapa muestran el componente de procesamiento, el estado, la duración y los registros técnicos disponibles.
+
+**¿Dónde veo el último paso del proceso?** · [Importación y búsqueda](../../../practice/50-cases.md#set-1)

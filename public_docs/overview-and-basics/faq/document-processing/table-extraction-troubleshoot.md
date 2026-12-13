@@ -72,3 +72,5 @@ Ejemplo visto en la práctica: la IA escribe el total de la línea en `CHARGES`.
 ### Desactivar las comprobaciones de tabla
 
 Configuración → Tipos de documentos → *tu tipo* → Más ajustes → **Omitir validación de tabla** (*Skip table validation*) marca como válida la tabla de todos los documentos de ese tipo: las discrepancias del total de línea y las columnas obligatorias vacías dejan de notificarse. Las comprobaciones de cabecera (total = neto + impuesto) se mantienen. Úsalo solo para tipos de documento cuyas tablas son informativas y no se exportan al ERP.
+
+**¿Por qué faltan filas en la segunda página?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

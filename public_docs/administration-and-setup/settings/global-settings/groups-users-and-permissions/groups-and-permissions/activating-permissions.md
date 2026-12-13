@@ -44,3 +44,5 @@ Habilitar o deshabilitar el sistema de permisos es una decisión importante que 
 
 * [Control de Acceso](access-control.md) para la matriz de permisos.
 * [Solución de problemas](troubleshooting.md) si los usuarios no pueden ver documentos o acciones.
+
+**¿Cómo activo los permisos del grupo?** · [Operación y entrega](../../../../../practice/50-cases.md#set-9)

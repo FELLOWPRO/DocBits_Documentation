@@ -83,3 +83,5 @@ Si el problema no se resuelve después de seguir los pasos anteriores:
 3. **Escale** a un desarrollador:
    * Incluya todos los datos y hallazgos
    * Destaque áreas de problema sospechosas
+
+**¿Por qué rechazó M3 la factura?** · [Infor y exportación](../../../practice/50-cases.md#set-7)

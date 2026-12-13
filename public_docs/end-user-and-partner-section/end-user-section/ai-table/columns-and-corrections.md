@@ -43,3 +43,5 @@ DocBits reformatea la tabla de inmediato, solo para este documento. Si la column
 | **Restaurar columna de tabla** | Recupera todas las columnas que has eliminado. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-es.png" alt="Diálogo Configuración de columnas con dos listas"><figcaption><p>Configuración de columnas: mueve columnas de <em>Columnas disponibles</em> a <em>Columnas en la tabla</em> con los botones de flecha y elige después <strong>Hecho</strong>.</p></figcaption></figure>
+
+**¿Cómo reviso una columna desplazada?** · [Revisión del documento](../../../practice/50-cases.md#set-2)

@@ -80,3 +80,5 @@ Seleccione **Crear** para guardar la configuración. Expándala para inspecciona
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-es-20261101.png" alt="Formulario LOV vacío Crear configuración de datos maestros con conjunto de datos, tipo de contexto, campo de etiqueta de búsqueda, campo de valor de búsqueda, campo exterior, Cancelar y Crear"><figcaption><p>Conecte un valor del conjunto de datos y su etiqueta visible con un campo del documento.</p></figcaption></figure>
 
 Para crear listas desplegables dependientes, seleccione **Crear** dentro de una configuración LOV expandida y elija un **Lookup FieldCampo de búsqueda** y un **Campo De Filtro**. El valor del campo de filtro limita las opciones que devuelve la búsqueda. También puede definir un **Valor Del Filtro** estático y marcar un campo como **Requerido**. Use el menú de tres puntos de la fila para editar o eliminar un campo de filtro personalizado.
+
+**¿Qué registro maestro aporta el valor?** · [Campos y reglas](../../../../../practice/50-cases.md#set-3)

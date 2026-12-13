@@ -29,3 +29,5 @@ La creación y modificación de proveedores desde el portal necesitan pruebas se
 Ante un fallo, compruebe entorno, endpoint, credenciales y permisos. Si falta un impuesto, siga el payload y cada transformación hasta la validación del ERP. Para fechas, compare origen, interpretación y exportación. Para pedidos, revise referencias e importación; para facturas de costes, el proceso sin pedido de [CSD](csd/README.md#facturas-sin-pedido).
 
 Siga la misma factura por DocBits, ION e IDM cuando se utilicen y el registro o rechazo del ERP. Anote fecha/hora con zona, versión del mapping, correlación y estado de cada sistema. HTTP correcto de ION o un documento IDM no prueban la aceptación del ERP. Busque un registro existente antes de repetir; confirme el canal de retorno configurado, sin asumir un callback automático.
+
+**¿Qué conexión falta?** · [Infor y exportación](../../practice/50-cases.md#set-7)

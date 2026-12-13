@@ -161,3 +161,5 @@ Ahora siga un documento concreto — la factura **INV-4711**, que **Maria cargó
 * **No Access** elimina una acción (Eliminar) u oculta un campo (`CUSTOMER_DISCOUNT`) para todo el grupo.
 * **Read Only** mantiene un campo visible como referencia (`TOTAL_AMOUNT`) pero impide cambios.
 * Dos personas del **mismo grupo** pueden tener **derechos diferentes sobre la misma factura**, únicamente por quién la cargó y a quién está asignada.
+
+**¿Qué grupo puede ver facturas?** · [Conexiones y acceso](../../../../../practice/50-cases.md#set-4)

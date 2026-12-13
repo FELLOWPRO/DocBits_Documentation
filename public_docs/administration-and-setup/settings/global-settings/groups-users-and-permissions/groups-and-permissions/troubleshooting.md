@@ -55,3 +55,5 @@ Si los permisos se cambiaron recientemente o los usuarios se movieron entre grup
 {% hint style="warning" %}
 No experimente con permisos amplios en un grupo en producción. Cree un grupo de prueba y un usuario de prueba para probar los cambios, o use una organización de prueba, porque un grupo con permisos amplios da a sus miembros acceso a documentos reales.
 {% endhint %}
+
+**¿Por qué puedo leer pero no aprobar?** · [Conexiones y acceso](../../../../../practice/50-cases.md#set-4)

@@ -1,20 +1,22 @@
 # Pantalla de Coincidencia de Órdenes de Compra
 
+**El pedido no coincide** · Compruebe número, proveedor y unidad. Si se concilian 50 EUR de 118 EUR, quedan 68 EUR. [Consultoría sénior · diferencias en un pedido](../../../practice/50-cases.md#chat-4)
+
 Use **PO Matching** para comparar las líneas de orden de compra cargadas para un documento con sus líneas de factura extraídas. Los datos de la orden de compra pueden proceder de una integración con el ERP u otra importación configurada. La pantalla muestra el documento junto a las dos tablas para que pueda comprobar números, cantidades, precios y diferencias antes de guardar o exportar.
 
 ## Vincular líneas de factura con una orden de compra
 
 El recorrido comienza con un número de orden de compra reconocido y tres líneas de factura coincidentes. Después muestra la búsqueda manual como excepción, una conexión incorrecta intencionada, una coincidencia parcial, la coincidencia automática y el guardado. Compruebe el resultado después de recargar; guardar una coincidencia no aprueba ni exporta la factura por sí solo.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/es.mp4" %}
 
-[Ver el vídeo con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Ver el vídeo con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/es.html)
 
 {% hint style="info" %}
 La grabación utiliza datos de prueba sintéticos con tres líneas de factura extraídas y su orden de compra. El papel, las cajas de archivo y el transporte suman 118 EUR netos. La coincidencia completa muestra 118 EUR conciliados y ningún importe pendiente.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Coincidencia completa: las tres líneas de factura están conectadas, con 118 EUR conciliados y 0 EUR pendientes.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-es.png" alt="Coincidencia completa: las tres líneas de factura están conectadas, con 118 EUR conciliados y 0 EUR pendientes."><figcaption><p>Coincidencia completa: las tres líneas de factura están conectadas, con 118 EUR conciliados y 0 EUR pendientes.</p></figcaption></figure>
 
 ## Buscar e inspeccionar una orden de compra
 
@@ -23,9 +25,9 @@ La grabación utiliza datos de prueba sintéticos con tres líneas de factura ex
 3. Seleccione un número de orden de compra sobre la tabla para inspeccionar sus líneas. El icono de actualización junto al número vuelve a cargar los datos de esa orden. Una recarga puede depender de la integración configurada.
 4. Compare cada línea de orden de compra con la factura y su tabla extraída. El **+** abre los detalles de coincidencia existentes; no conecta por sí solo la línea con la factura.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>La búsqueda manual muestra las tres líneas de la orden de compra de prueba. Use los filtros cuando sea necesario; un número de orden reconocido no requiere una segunda búsqueda.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-es.png" alt="La búsqueda manual muestra las tres líneas de la orden de compra de prueba. Use los filtros cuando sea necesario; un número de orden reconocido no requiere una segunda búsqueda."><figcaption><p>La búsqueda manual muestra las tres líneas de la orden de compra de prueba. Use los filtros cuando sea necesario; un número de orden reconocido no requiere una segunda búsqueda.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Coincidencia parcial: el papel suministra 50 EUR conciliados; quedan 68 EUR pendientes. Una coincidencia parcial no significa un umbral fijo del cincuenta por ciento.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-es.png" alt="Coincidencia parcial: el papel suministra 50 EUR conciliados; quedan 68 EUR pendientes. Una coincidencia parcial no significa un umbral fijo del cincuenta por ciento."><figcaption><p>Coincidencia parcial: el papel suministra 50 EUR conciliados; quedan 68 EUR pendientes. Una coincidencia parcial no significa un umbral fijo del cincuenta por ciento.</p></figcaption></figure>
 
 ## Vincular líneas y revisar el resultado
 

@@ -105,3 +105,5 @@ Consulte [Asistente de configuración](../../settings-assistant/README.md).
 * **Preferencias de la empresa** (patrón de fecha y formato de cantidad): [Preferencias de la empresa](company-preferences.md).
 * El **color de la aplicación** (el color principal de la interfaz) forma parte de **Ajustes → Organización y Acceso → Appearance**: [Definir el color de la aplicación](defining-app-color-in-company-settings.md) y [Appearance](../../appearance.md).
 * El **plan de suscripción y el uso** tienen su propia página en **Ajustes → Plan de suscripción** (`/settings/subscriptions`): [Plan de suscripción](../subscription-plan/README.md).
+
+**¿Qué organización está activa?** · [Operación y entrega](../../../../practice/50-cases.md#set-9)

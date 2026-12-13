@@ -49,3 +49,5 @@ Una prueba Advanced correcta confirma el procesamiento de los datos suministrado
 Extraiga v2, adapte organización con prepare_inputs.py y ejecute verify_results.py. decision-table-setup.json es una guía y acceptance-record-template.json una plantilla de registro; ninguno importa workflows. Confirme el estado inactivo antes de importar.
 
 [Ruta de aprendizaje](workflow-learning-path.md)
+
+**¿Cómo pruebo la ausencia de importe total?** · [Aprobación y flujo](../../practice/50-cases.md#set-5)

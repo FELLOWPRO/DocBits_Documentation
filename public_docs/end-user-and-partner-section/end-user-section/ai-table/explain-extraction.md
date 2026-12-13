@@ -38,3 +38,5 @@ Estas explicaciones pertenecen al módulo **Panel de análisis**. Sin la licenci
 {% hint style="info" %}
 No todas las líneas de descripción que continúan en la línea siguiente se pueden reparar con una instrucción. Si las líneas de un mismo artículo se dividen en varias filas, edita las filas o usa el entrenamiento de tabla clásico.
 {% endhint %}
+
+**¿Cómo se detectaron las filas?** · [Revisión del documento](../../../practice/50-cases.md#set-2)

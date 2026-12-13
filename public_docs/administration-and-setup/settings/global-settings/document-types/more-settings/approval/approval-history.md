@@ -29,3 +29,5 @@ El ajuste se aplica a un tipo de documento. Decida quién puede ver las decision
 ## Comprobar el resultado
 
 Apruebe o rechace un documento de prueba de este tipo, abra su vista de aprobación y compare el historial con lo que hizo: revisor, hora y nota. Si no se ve ningún historial, compruebe el tipo de documento, el estado del flujo, el interruptor y los permisos de visualización.
+
+**¿Quién ha decidido ya?** · [Aprobación y flujo](../../../../../../practice/50-cases.md#set-5)

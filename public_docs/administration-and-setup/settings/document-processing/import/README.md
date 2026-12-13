@@ -201,3 +201,5 @@ El vídeo muestra la dirección entrante de DocBits (distinta de un buzón conec
 * Restrinja la Inbox a los remitentes aprobados, guarde y vuelva a abrir el ajuste para confirmar que se ha conservado la lista de remitentes.
 * En el registro, compruebe el asunto, el remitente y el archivo adjunto; después abra el documento creado y compare el nombre del archivo, el número de factura, el proveedor y el importe. Una importación correcta no dice nada sobre una aprobación ni sobre una contabilización en el ERP.
 * Ante un mensaje rechazado, busque en el registro de entrada con el filtro de errores. Los detalles indican la causa (por ejemplo, un remitente no aprobado). Compruebe la lista de remitentes y, ante errores técnicos, entregue al soporte el identificador de seguimiento y el mensaje de error en lugar de desencadenar la importación varias veces.
+
+**¿Qué correos se importan?** · [Conexiones y acceso](../../../../practice/50-cases.md#set-4) · ¿Dónde compruebo la carpeta FTP? [Cliente · faltan facturas](../../../../practice/50-cases.md#chat-1)

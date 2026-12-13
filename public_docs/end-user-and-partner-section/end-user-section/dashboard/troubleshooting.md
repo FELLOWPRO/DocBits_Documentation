@@ -7,3 +7,5 @@ Compruebe organización, vista activa, tipo de documento, texto de búsqueda y f
 Use Ctrl en Windows/Linux y Cmd en macOS. Los atajos del navegador o sistema pueden tener prioridad.
 
 Consulte búsqueda, acciones y vistas guardadas en la [guía del panel](README.md).
+
+**¿Por qué el panel muestra otros documentos?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

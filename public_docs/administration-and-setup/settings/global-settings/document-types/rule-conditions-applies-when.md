@@ -232,3 +232,5 @@ Los registros se pueden buscar por **Rule key**, **Rule ID** o **Document**, y f
 | La regla se aplica a demasiados documentos | Las líneas se combinaron con **ANY** en lugar de **All** | Revise el selector de cada grupo |
 | Faltan columnas de tabla en el selector | La regla se ejecuta una vez por documento | Utilice el nivel **Table line** (validación) o el ámbito **Table column** (transformación) |
 | La condición funcionó en la vista previa pero no en el documento | La vista previa usó valores que usted escribió | Pruebe con **Test rule** en un documento real o revise el rastro del registro |
+
+**¿Cuándo se debe aplicar la regla?** · [Campos y reglas](../../../../practice/50-cases.md#set-3)

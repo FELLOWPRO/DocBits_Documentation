@@ -60,3 +60,5 @@ Sustituya los marcadores por asignaciones y acciones de aprobación configuradas
 Ejecute los siete casos y registre salida de amount, ruta, estado, complete y resultado global. Acepte test y ejecución real por separado. Un error tratado no equivale a ejecución sin errores aunque complete tenga éxito.
 
 [Ruta de aprendizaje](workflow-learning-path.md)
+
+**¿Qué ocurre con exactamente 1.000 EUR?** · [Aprobación y flujo](../../practice/50-cases.md#set-5)

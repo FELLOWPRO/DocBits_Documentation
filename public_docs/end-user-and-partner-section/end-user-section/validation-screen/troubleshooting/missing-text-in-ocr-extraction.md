@@ -64,3 +64,5 @@ Para resolver este problema, desactive la función E-Text—ya sea para el [prov
 
 
 Las imágenes usan una factura ficticia con texto OCR disponible. Muestran comprobaciones de la interfaz, no un incidente reproducido de texto ausente.
+
+**¿Por qué falta texto en el OCR?** · [Revisión del documento](../../../../practice/50-cases.md#set-2)

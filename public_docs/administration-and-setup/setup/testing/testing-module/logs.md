@@ -72,3 +72,5 @@ El archivo se abre directamente en Excel (UTF-8). Las horas están en UTC. Conti
 valores confidenciales ni contenido de páginas.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-es.png" alt="Exportar CSV en la barra de herramientas de Registros"><figcaption><p>Exportar CSV en la barra de herramientas de Registros.</p></figcaption></figure>
+
+**¿Qué paso falló primero?** · [Ejecución de pruebas](../../../../practice/50-cases.md#set-8)

@@ -33,3 +33,5 @@ Los valores memorizados se conservan tras la recarga, excepto los que haya marca
 * La prueba continúa en la misma pestaña del navegador y con el mismo usuario. Si el navegador no permite que la pestaña guarde el
   progreso (por ejemplo, porque el almacenamiento está bloqueado), el paso de recarga falla antes de recargar la página.
 * La prueba requiere el schema 1.3 de plantilla, que el editor establece al agregar el paso.
+
+**¿Cómo continúo tras recargar?** · [Ejecución de pruebas](../../../../practice/50-cases.md#set-8)

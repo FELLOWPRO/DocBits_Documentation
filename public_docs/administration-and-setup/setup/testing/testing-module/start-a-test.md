@@ -112,3 +112,5 @@ La llamada y un ejemplo están en [Para desarrolladores](for-developers.md).
 En sandbox y producción, el distintivo **Entorno** es rojo. Las pruebas que modifican datos requieren una confirmación explícita en
 cada inicio, y los pasos de exportar, eliminar o aprobar se bloquean a menos que la plantilla declare que escribe datos. Ejecute
 las pruebas que escriben en un entorno de pruebas siempre que sea posible.
+
+**¿Cómo inicio la prueba en la pestaña correcta?** · [Ejecución de pruebas](../../../../practice/50-cases.md#set-8)

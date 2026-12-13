@@ -50,3 +50,5 @@ editor y confirme. Eliminar una entrada no elimina sus registros.
 Si su organización mantiene **casos de prueba**, el enlace **Casos de prueba** del menú de filtros de la pestaña Entradas muestra sus
 casos e indica cuáles tienen una plantilla. Una persona autorizada puede confirmar manualmente un caso sin plantilla.
 {% endhint %}
+
+**¿Cómo añado otro archivo de ejemplo?** · [Ejecución de pruebas](../../../../practice/50-cases.md#set-8)

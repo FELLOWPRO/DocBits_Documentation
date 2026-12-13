@@ -440,3 +440,5 @@ Die Tabelle `public.documents` speichert und verwaltet Metadaten und Verarbeitun
 - **Rolle**: Warnungsspeicher.
 - **Typischer Inhalt**: JSONB-Struktur mit Warnmeldungen.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

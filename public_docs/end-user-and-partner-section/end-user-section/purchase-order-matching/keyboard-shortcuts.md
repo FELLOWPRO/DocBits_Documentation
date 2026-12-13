@@ -19,3 +19,5 @@ Der PO-Abgleich-Bildschirm hat spezielle Tastenkombinationen, um den Abgleichpro
 * **Control + C** – Wählt Bestellzeilen aus, um mit der Zuordnung zu Rechnungszeilen zu beginnen und den Zuordnungsprozess einzurichten.
 * **Control + V** – Ordnet die ausgewählten Bestellzeilen den Rechnungszeilen zu und verknüpft die Daten effizient.
 * **Option + Shift + Linksklick** – Wählt alle Bestellzeilen zwischen der ersten und der letzten ausgewählten Zeile aus und vereinfacht den Auswahlprozess für mehrere Einträge.
+
+**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

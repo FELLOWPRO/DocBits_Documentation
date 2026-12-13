@@ -42,3 +42,5 @@ Diese Workflow-Karte startet einen Workflow (Auslöser), wenn sich der Status ei
 ## Fazit:
 
 Die Karte „Supplier status changed“ verbindet die Lieferantenverwaltung mit Workflows. Genehmigungen, Ablehnungen und andere Statusänderungen können direkt Benachrichtigungen und Folgeschritte auslösen, sodass das Lieferanten-Onboarding nicht von manuellen Prüfungen abhängt.
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../workflow-execution-model.md)

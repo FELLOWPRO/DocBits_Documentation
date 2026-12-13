@@ -115,3 +115,5 @@ Die Tabelle `public.document_table_column` dient offenbar der Speicherung von Me
 - **Hinweis**: Hilft bei der Verwaltung weicher Löschungen, ohne Daten physisch zu entfernen.
 
 ```
+
+**Passende Anleitungen** · [Extrahierte Dokumentdaten](document-extracted-data.md) · [SQL-Zugriff](README.md)

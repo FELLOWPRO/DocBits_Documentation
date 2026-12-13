@@ -32,3 +32,5 @@ Die Übersichtskarten fassen die Treffer für die gewählten Filter zusammen: **
 Die manuelle Aktualisierung lädt passende Einträge einmal nach; die automatische Aktualisierung hält die geöffnete Liste aktuell. Über den Export können Sie Protokolldaten als JSON-Datei herunterladen. Die Seitengröße bestimmt, wie viele Einträge pro Seite angezeigt werden.
 
 Bei deaktivierter Protokollierung kann ein Hinweisdialog die erfassten Aktionen und den Nutzen des Dienstes erklären. Schließen Sie diesen Hinweis, bleibt der Dienst deaktiviert. Die Aktivierungsaktion im Hinweis oder auf der Seite ändert die Organisationseinstellung. Erfasste Ereignisse können Benutzeraktivität, IP-Adressen, Zeitstempel und Änderungen im Vorher-Nachher-Vergleich enthalten. Ein leeres Protokoll ist kein Nachweis, dass der Dienst erfolgreich aktiviert wurde.
+
+**Passende Anleitungen** · [Aktivitätsprotokollierung](README.md)

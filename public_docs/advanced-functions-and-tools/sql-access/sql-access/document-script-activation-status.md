@@ -86,3 +86,5 @@ Die Tabelle `public.document_script_activation_status` dient der Verwaltung des 
 * **Rolle**: Fremdschlüssel, verweist vermutlich auf eine Skripttabelle.
 * **Typischer Inhalt**: UUID, die das Skript identifiziert, z. B. `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`.
 * **Hinweis**: Verknüpft den Aktivierungsstatus mit einem bestimmten Skript.
+
+**Passende Anleitungen** · [public.document\_log](public.document_log.md) · [SQL-Zugriff](README.md)

@@ -61,3 +61,5 @@ Verwenden Sie den Korrekturmodus, wenn:
 * **Werte in zugeordneten Spalten manuell anpassen**, beispielsweise falsche Zuordnungen korrigieren.
 * **Zeilen löschen**, die nicht zur Tabelle gehören.
 * **Zeilen hinzufügen**, die bei der Extraktion vollständig übersehen wurden.
+
+**Passende Anleitungen** · [Dokumententraining](../README.md)

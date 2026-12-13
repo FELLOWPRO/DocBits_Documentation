@@ -24,3 +24,5 @@ Dieser Titel weist darauf hin, dass die Regel zur Verwaltung der zweiten Genehmi
 * **Compliance und Aufsicht verbessern**: Die Anforderung einer zweiten Genehmigung zur Mengenüberprüfung fügt eine zusätzliche Aufsichtsebene hinzu, die für die Einhaltung von Finanzrichtlinien und -kontrollen entscheidend ist.
 
 Diese Regel ist ein klares Beispiel dafür, wie Workflow-Automatisierung effektiv eingesetzt werden kann, um eine präzise und effiziente Bearbeitung von Finanzdokumenten innerhalb einer Organisation sicherzustellen, insbesondere im Kontext von Einkaufsprozessen mit großen Transaktionsvolumina, die eine sorgfältige Validierung erfordern.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

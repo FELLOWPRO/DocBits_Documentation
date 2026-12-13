@@ -26,3 +26,5 @@ Dieser Titel weist darauf hin, dass die Regel dafür ausgelegt ist, Fälle zu ve
 Der Zweck dieser Regel besteht darin, sicherzustellen, dass Rechnungen, die bestimmte finanzielle Schwellenwerte überschreiten, von Genehmigern mit den entsprechenden Autorisierungsstufen geprüft werden. Dies hilft, die finanzielle Kontrolle und Aufsicht zu wahren, indem sichergestellt wird, dass Ausgaben von Personal mit den erforderlichen Genehmigungsgrenzen geprüft werden, und schützt so die Organisation vor unbefugten oder unangemessenen Ausgaben.
 
 Diese Regel hilft wie die vorherige, den Workflow zu automatisieren, den manuellen Aufwand zu reduzieren und die Einhaltung der Finanzrichtlinien der Organisation zu verbessern. Sie ist ein Beispiel dafür, wie Workflow-Automatisierung effektiv zur Verwaltung komplexer Finanzprozesse innerhalb eines Unternehmens eingesetzt werden kann.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

@@ -126,4 +126,4 @@ Nachfolgend finden Sie die erforderlichen Feldzuordnungen für den Import von St
 }
 ```
 
-
+**Passende Anleitungen** · [Stammdaten importieren](README.md)

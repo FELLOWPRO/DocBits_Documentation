@@ -14,3 +14,5 @@ Im deutschen Video sucht ein Administrator eine Beispielposition über die Artik
 [Video mit deutschen Untertiteln und Transkript öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/shipment-order-search-admin/v1/de.html).
 
 Die drei Positionen stammen aus eigens angelegten fiktiven Beispieldaten. Die Suche nach **DEMO-INSERT-40** zeigt die Lieferung **DEMO-9F2416-DL-102** mit dem Bestellbezug **DEMO-9F2416-PO-202**, der versendeten Menge **600** und dem Lagerhaus **DEMO-WH-9F2416**. Importierte Statuswerte wie **partially received** erscheinen in dieser Aufnahme auf Englisch. Eine versendete Menge allein bestätigt keinen vollständigen Wareneingang. Das Video zeigt das Suchen und Prüfen vorhandener Versanddaten; es erstellt kein Lieferavis, öffnet keinen verknüpften Bestelldatensatz und bucht keinen Wareneingang.
+
+**Passende Anleitungen** · [Dokumente filtern](dashboard/filtering-documents.md)

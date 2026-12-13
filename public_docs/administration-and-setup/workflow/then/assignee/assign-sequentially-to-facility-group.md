@@ -34,3 +34,5 @@ Diese Workflow-Karte fügt die Gruppe, die für die Einrichtung der Bestellung d
 ## Fazit:
 
 Die Workflow-Karte „Assign Sequentially to Facility Group“ setzt das zuständige Einrichtungsteam an eine festgelegte Position in einer sequenziellen Genehmigung. Zusammen mit anderen sequenziellen Karten ermöglicht sie Genehmigungsketten, in denen das Einrichtungsteam einer von mehreren Schritten ist.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

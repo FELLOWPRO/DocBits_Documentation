@@ -63,3 +63,5 @@ Die Tabelle `public.custom_classification_tag` dient der Verwaltung benutzerdefi
 * **Bedeutung**: Ein Kennzeichen, das angibt, ob das Klassifizierungs-Tag als gelöscht markiert wurde.
 * **Rolle**: Technisches Feld.
 * **Typischer Inhalt**: Ein boolescher Wert (`True` oder `False`), wobei `False` bedeutet, dass das Tag aktiv ist, und `True`, dass es gelöscht oder deaktiviert wurde.
+
+**Passende Anleitungen** · [Dokumenttyp](document-type.md) · [SQL-Zugriff](README.md)

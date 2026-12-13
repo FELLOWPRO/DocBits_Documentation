@@ -31,3 +31,5 @@ Starten Sie nach einer Änderung ein bestehendes Dokument des Dokumenttyps neu u
 ## Eine Tabelle pro Positionsstruktur
 
 Legen Sie eine zweite Tabelle nur an, wenn ein Dokumenttyp tatsächlich zwei voneinander unabhängige Tabellen hat (zum Beispiel Artikelzeilen und eine separate Tabelle für Nebenkosten). Zusätzliche leere Tabellen erscheinen bei jedem Dokument des Typs.
+
+**Passende Anleitungen** · [Tabellenspalten](README.md)

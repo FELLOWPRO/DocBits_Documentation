@@ -79,3 +79,5 @@ Wann einer von mehreren Belegstatus passen darf und wie ich die Statusliste als 
 [Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/de-theme-v4.html)
 
 [Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/de.txt)
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../../workflow-execution-model.md)

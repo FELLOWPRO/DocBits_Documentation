@@ -50,3 +50,5 @@ Die entscheidende Zuordnung ist `IRF_ReceiptLine = TF_delivery_line`. Die zuvor 
 2. Prüfen Sie vor dem erneuten Export, ob die Bestellung eine gültige Liefernummer hat und die Exportzuordnung korrekt ist.
 3. Starten Sie den Export erneut.
 4. Prüfen Sie das Exportergebnis und den Dokumentstatus. Wenn der Export weiterhin fehlschlägt, wenden Sie sich mit den Fehlerdetails an den Support, um mögliche Konfigurations- oder Systemprobleme weiter untersuchen zu lassen.
+
+**Passende Anleitungen** · [Exportfehler: "Fehler beim Exportieren des Dokuments nach LN. Statuscode: 500"](README.md)

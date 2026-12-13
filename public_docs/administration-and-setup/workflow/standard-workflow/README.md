@@ -34,3 +34,5 @@
 * Im gesamten Workflow gibt es verschiedene Entscheidungspunkte, an denen eine Rechnung genehmigt, abgelehnt oder zur Beschaffung zusätzlicher Informationen zurückgesendet werden kann. Nach Verzögerungen werden Benachrichtigungen versendet, um eine zeitnahe Verarbeitung sicherzustellen.
 
 Diese Workflows werden in den Standard Workflow aufgenommen.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

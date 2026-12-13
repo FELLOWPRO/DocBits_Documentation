@@ -50,3 +50,5 @@ Diese Workflow-Karte ist darauf ausgelegt auszuwerten, ob der Steuerwert in eine
 ## **Fazit:**
 
 Die Workflow-Karte "Tax in Document Field Comparison" stellt sicher, dass die Steuerwerte in Dokumenten mit den Bestelldetails übereinstimmen, und lässt dabei geringfügige Abweichungen auf Basis festgelegter Toleranzen zu. Durch die Automatisierung dieser Prüfung können Organisationen Fehler bei Steuerberechnungen minimieren und Beschaffungsprozesse optimieren, wodurch der Bedarf an manuellen Eingriffen oder Freigaben reduziert wird.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

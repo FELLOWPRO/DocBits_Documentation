@@ -48,3 +48,5 @@ Die Workflow-Karte **„Dokument dem Disponenten/Käufer zuordnen“** stellt si
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein auflösbarer Empfänger erhält den Auftrag. Wenn der Empfänger nicht aufgelöst werden kann, wird der konfigurierte Fallback verwendet. Überprüfen Sie beide Pfade.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

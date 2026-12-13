@@ -100,3 +100,5 @@ Die Tabelle `public.chat_log` dient offenbar der Speicherung des Verlaufs von Ch
 * **Typischer Inhalt**: Eine Zeichenfolge, die den Chat-Typ angibt und Nachrichten möglicherweise kategorisiert (z. B. 'text', 'image', 'system').
 
 Diese Dokumentation bietet einen detaillierten Überblick über die Struktur der Tabelle `public.chat_log` und hilft Entwicklern, den Zweck jeder Spalte und ihre Rolle im System zu verstehen.
+
+**Passende Anleitungen** · [public.document\_log](public.document_log.md) · [SQL-Zugriff](README.md)

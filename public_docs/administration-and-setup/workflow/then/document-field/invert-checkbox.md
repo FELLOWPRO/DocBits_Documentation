@@ -43,3 +43,5 @@ Die Workflow-Karte **"Invert checkbox \[Field Name]"** bietet ein einfaches, abe
 **Erwartetes Ergebnis und Gegenbeispiel:** Eine Ausführung ergibt `true`; eine zweite Ausführung macht es wieder `false`. Verwenden Sie stattdessen das Kontrollkästchen „Setzen“, wenn bei Wiederholungsversuchen immer derselbe Wert übrig bleiben muss.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

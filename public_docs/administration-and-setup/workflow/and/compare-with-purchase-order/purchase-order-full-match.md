@@ -39,3 +39,5 @@ Der Bestellabgleich sollte vor dieser Karte laufen. Ohne zugeordnete Bestellung 
 ## Fazit:
 
 Die Workflow-Karte „Purchase Order Full Match“ fasst den Bestellvergleich eines Dokuments in einer Bedingung zusammen. Dokumente, die in jeder Position mit ihrer Bestellung übereinstimmen, können automatisch durchlaufen, während jede Abweichung außerhalb der Toleranzen als nicht erfüllte Bedingung und fehlende Vergleichsdaten als fehlende Daten gemeldet werden, niemals als Übereinstimmung.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

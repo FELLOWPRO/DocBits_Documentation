@@ -92,3 +92,5 @@ Verwenden Sie die _Erweiterten Einstellungen_, um DocBits beizubringen, wie komp
 * Umgekehrte Reihenfolge gruppierte Daten
 
 Durch Aktivieren dieser Optionen während des Trainings stellt DocBits sicher, dass die richtige Struktur für zukünftige Dokumente desselben Lieferanten gespeichert wird.
+
+**Passende Anleitungen** · [Positionsfelder und Tabellen trainieren](README.md) · [Dokumententraining](../README.md)

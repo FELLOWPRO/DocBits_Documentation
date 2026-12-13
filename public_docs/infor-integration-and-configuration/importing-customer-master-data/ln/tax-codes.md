@@ -179,3 +179,5 @@ Wenn Sie die BODs veröffentlichen möchten, wählen Sie PROCESS.
 Das Endergebnis sollte Ihnen eine ähnliche Tabelle in Ihrer DocBits-Umgebung liefern.
 
 ![Dokumentenliste in DocBits mit den importierten Steuercode-Dokumenten und ihrem Verarbeitungsstatus](https://lh7-us.googleusercontent.com/4wK-mfKl0UNqvp5ngolE54miiwAKxAcOERO2mSDWzZ5t838VhFZrZGzCMeIyg7WDPpHvNzkeWRJV7ZZdsaxwXiFS9uxm29QZUYHhs9gU2v6QgSz07vfjpHXW3oTb5ZiiiTjI93gmV9MDTHbNWJmrvHY)
+
+**Passende Anleitungen** · [LN](README.md) · [Feldzuordnungen](../field-mappings.md)

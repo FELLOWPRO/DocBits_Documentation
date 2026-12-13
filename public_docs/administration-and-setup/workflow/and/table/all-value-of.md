@@ -24,3 +24,5 @@ Diese Karte eignet sich ideal für Fälle, in denen Datenuniformität erforderli
 * Ein Benutzer stellt die Karte so ein, dass sie die Spalte "Phone Number" in der Tabelle "Contacts" prüft, und verwendet ein Regex-Muster zur Validierung von Telefonnummernformaten. Stimmt jeder Telefonnummerneintrag in der Spalte mit dem Muster überein, löst die Karte den nächsten Schritt im Workflow aus und bestätigt so eine einheitliche Datenformatierung.
 
 Durch die Verwendung der Karte "All Values Regex Pattern Matching" können Organisationen strenge Datenstandards durchsetzen und die Workflow-Genauigkeit verbessern, indem sichergestellt wird, dass jeder Eintrag in einer angegebenen Spalte das erforderliche Format erfüllt, bevor fortgefahren wird.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

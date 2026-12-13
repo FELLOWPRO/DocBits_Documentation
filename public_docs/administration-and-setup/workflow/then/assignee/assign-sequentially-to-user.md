@@ -45,3 +45,5 @@ Die Workflow-Karte "Assign the Document Sequentially to User" sorgt für eine or
 **Erwartetes Ergebnis und Gegenbeispiel:** Die Zuweisungen tragen die konfigurierten Prioritäten; Der niedrigere numerische Wert hat die höhere Priorität. Überprüfen Sie die Reihenfolge der Aufgaben, nicht nur die Reihenfolge der Karten auf der Leinwand.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

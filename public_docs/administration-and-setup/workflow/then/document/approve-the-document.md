@@ -36,3 +36,5 @@ Die Workflow-Karte **„Dokument genehmigen“** ist eine zentrale Komponente f�
 **Erwartetes Ergebnis und Gegenbeispiel:** Die Aktion genehmigt dieses Dokument. Ein Dokument, das eine frühere Bedingung nicht erfüllt, erreicht diese Aktion nie; Die Genehmigung allein ist kein Beweis für einen abgeschlossenen ERP-Export.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

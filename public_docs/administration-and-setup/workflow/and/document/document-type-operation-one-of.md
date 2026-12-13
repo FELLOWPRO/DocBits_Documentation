@@ -45,3 +45,5 @@ Die Workflow-Karte **Document Type Operation one of** leitet ein Dokument anhand
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein `Invoice` besteht; ein `Order` nicht.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

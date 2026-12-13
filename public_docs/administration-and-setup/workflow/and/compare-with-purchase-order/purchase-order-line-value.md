@@ -44,3 +44,5 @@ Der Bestellabgleich sollte vor dieser Karte laufen. Ohne zugeordnete Bestellung 
 ## Fazit:
 
 Die Workflow-Karte „Purchase Order Line Value“ bringt Daten der Bestellpositionen als einfache Bedingung in den Workflow. So kann ein Workflow darauf reagieren, wie die Waren bestellt wurden, auch wenn diese Information nicht auf dem Dokument selbst erscheint.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

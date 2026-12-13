@@ -72,3 +72,5 @@ Die Tabelle `public.custom_classification_document` dient der Speicherung detail
 * **Typischer Inhalt**: Ein boolescher Wert (`True` oder `False`), der den Löschstatus des Dokumenteintrags zeigt.
 
 Diese Tabelle bietet eine robuste Struktur für die Verwaltung von Dokumentdaten. Sie stellt sicher, dass jedes Dokument eindeutig identifiziert, einer Organisation zugeordnet und über seinen Lebenszyklus von Erstellung und Änderung hinweg nachverfolgt werden kann.
+
+**Passende Anleitungen** · [Dokumenttyp](document-type.md) · [SQL-Zugriff](README.md)

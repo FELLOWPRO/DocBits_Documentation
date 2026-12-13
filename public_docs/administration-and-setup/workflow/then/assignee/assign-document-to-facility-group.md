@@ -35,3 +35,5 @@ Für eine Zuweisung, die einer Reihenfolge von Genehmigern hinzugefügt statt di
 ## Fazit:
 
 Die Workflow-Karte „Assign Document to Facility Group“ leitet Dokumente an das Team der Einrichtung weiter, für die sie bestellt wurden. Eine Karte deckt alle Einrichtungen ab, sofern die Benutzergruppen einem einheitlichen Namensschema mit dem Einrichtungscode im Namen folgen.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

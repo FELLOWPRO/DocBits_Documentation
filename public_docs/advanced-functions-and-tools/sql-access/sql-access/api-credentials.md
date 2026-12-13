@@ -92,3 +92,5 @@ Die Tabelle `public.api_credentials` dient der Speicherung und Verwaltung von AP
 - **Rolle**: Technisches Feld.
 - **Typischer Inhalt**: Eine Zeichenfolge, die die Benutzer-ID darstellt, oder `None`.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

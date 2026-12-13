@@ -58,3 +58,5 @@ Unter dem Diagramm befinden sich vier Karten. Sie sind standardmäßig eingeklap
 <figure><img src="../.gitbook/assets/report-status-statistic-de.png" alt="Die aufgeklappte Karte Status-Statistik mit den Spalten Typ, Status und Anzahl"><figcaption><p><strong>Status-Statistik</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-de.png" alt="Die Karte Statistik exportieren mit einem aufgeklappten Bereich für eine bestehende Organisation. Organisationsnamen und Zeilenwerte sind unkenntlich gemacht; das Bild zeigt vorhandene Statistiken."><figcaption><p>Die Karte Statistik exportieren mit einem aufgeklappten Bereich für eine bestehende Organisation. Organisationsnamen und Zeilenwerte sind unkenntlich gemacht; das Bild zeigt vorhandene Statistiken.</p></figcaption></figure>
+
+**Passende Anleitungen** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

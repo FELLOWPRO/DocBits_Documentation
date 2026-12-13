@@ -45,3 +45,5 @@ Diese Workflow-Karte prüft, ob das aktuelle Datum und die aktuelle Uhrzeit inne
 ## Fazit:
 
 Die Workflow-Karte „Date or Time“ macht den Zeitpunkt der Ausführung zu einer Workflow-Bedingung. Schritte können auf feste Zeiten oder ein einzelnes geplantes Zeitfenster beschränkt werden, ohne den Workflow jedes Mal zu ändern.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../../workflow-execution-model.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

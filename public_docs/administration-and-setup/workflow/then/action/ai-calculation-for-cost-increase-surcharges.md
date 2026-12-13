@@ -29,3 +29,5 @@ Im Kartentestmodus wird der Aufruf übersprungen und ein Erfolg simuliert. Dies 
 **Erwartetes Ergebnis und Gegenbeispiel:** Eine erfolgreiche Serviceantwort markiert die Karte als erfolgreich; Eine Zeitüberschreitung oder eine erfolglose Antwort führt zu einem Kartenfehler. Überprüfen Sie die Dokumentfelder und das Berechnungsergebnis separat. Der Kartentestmodus simuliert den Erfolg und ruft den Dienst nicht auf, sodass kein echtes Zuschlagsergebnis nachgewiesen werden kann.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

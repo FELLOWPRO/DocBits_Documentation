@@ -52,4 +52,4 @@ Ziehen Sie die Datei per Drag-and-drop in Ihre Exportkonfiguration in DocBits. D
 
 ![](https://lh7-us.googleusercontent.com/AqCo7QgC-kaAxbaIJD8MYeKGLBXbwGVJPGx9\_2yfUp3R2MYxJPowVAjnO80uxQ9qMDxNoXy1eY3WH-mEpaeWwatwi91edm\_0lS9Hg93FSAjQGtDAR5y7Ptce-ARfetSiXIBJKiGwujSggVXXHUhG77U)
 
-
+**Passende Anleitungen** · [Export nach Infor](README.md)

@@ -13,3 +13,5 @@ Die **Dokument**-Karten im **Karte hinzufügen**-Picker des Workflow-Builders (�
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · Version 2
 
 Wählen Sie eine der konfigurierten Unterorganisationen `Demo North` und `Demo South` aus. Ein Dokument, das zu einer der ausgewählten Einheiten gehört, wird bestanden. `Demo Default` schlägt fehl. Dadurch wird die Unterorganisation des Dokuments überprüft. es ändert es nicht.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

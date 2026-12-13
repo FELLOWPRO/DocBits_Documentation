@@ -44,3 +44,5 @@ Diese Workflow-Karte ist darauf ausgelegt auszuwerten, ob der Stückpreis in Kom
 ## **Fazit:**
 
 Die Workflow-Karte "Unit Price Combined with Fields" stellt sicher, dass Preisbedingungen erfüllt werden, indem sie den kombinierten Wert aus Stückpreis und einem angegebenen Feld auswertet. Durch die Automatisierung dieses Vergleichs können Organisationen Konsistenz sicherstellen und Abweichungen bei Preisen oder Mengen markieren, bevor mit der Freigabe fortgefahren wird, und so Beschaffungs- und Finanzprozesse optimieren.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

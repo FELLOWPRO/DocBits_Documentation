@@ -1,6 +1,6 @@
 # Layout-Manager
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts und Auswahlregeln für den Dokumenttyp Invoice: die Tabs Layouts und Auswahlregeln, der Chip Dokumenttyp, die Bildschirm-Tabs Feldvalidierung, Genehmigung, Ablehnen und Review, die Layout-Karten mit dem Badge Benutzerdefiniert und den Aktionen Edit, Klon und Delete sowie der Button New layout"><figcaption>Der Layout-Manager für den Dokumenttyp Invoice.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts und Auswahlregeln für den Dokumenttyp Invoice: die Tabs Layouts und Auswahlregeln, der Chip Dokumenttyp, die Bildschirm-Tabs Feldvalidierung, Genehmigung, Ablehnen und Review, die Layout-Karten mit dem Badge Benutzerdefiniert und den Aktionen Edit, Klon und Delete sowie der Button New layout"><figcaption><em>Abbildung · Englisch</em> — Der Layout-Manager für den Dokumenttyp Invoice.</figcaption></figure>
 
 Der **Layout-Manager** bestimmt, wie ein Dokumenttyp für die Personen aussieht, die Dokumente validieren, genehmigen, ablehnen und prüfen: welche Felder und Gruppen auf dem Bildschirm erscheinen, in welcher Reihenfolge und wie sich jedes Feld verhält. Jeder Dokumenttyp hat eigene Layouts.
 

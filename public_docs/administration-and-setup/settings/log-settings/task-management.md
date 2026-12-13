@@ -26,3 +26,5 @@ Wählen Sie die Aktualisieren-Schaltfläche in der Spalte **Start now**. DocBits
 {% hint style="warning" %}
 Eine von Hand gestartete Aufgabe läuft zusätzlich zu ihrem normalen Zeitplan für Ihre gesamte Organisation. Starten Sie eine Aufgabe nur, wenn Sie wissen, was sie tut, und starten Sie dieselbe Aufgabe nicht wiederholt, solange sie noch läuft. Wenn Sie nicht sicher sind, welche Aufgabe Sie ausführen sollen, fragen Sie zuerst den DocBits-Support.
 {% endhint %}
+
+**Passende Anleitungen** · [Aktivitätsprotokollierung](README.md)

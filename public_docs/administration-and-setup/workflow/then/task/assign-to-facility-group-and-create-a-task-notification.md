@@ -57,3 +57,5 @@ Diese Workflow-Karte fügt die Gruppe, die für die Einrichtung der Bestellung d
 ## Fazit:
 
 Die Workflow-Karte „Assign to Facility Group and Create a Task/Notification“ setzt das zuständige Einrichtungsteam an eine festgelegte Position in einer sequenziellen Genehmigung und gibt ihm eine klare Aufgabe für seinen Schritt. Eine Karte deckt alle Einrichtungen ab, sofern die Benutzergruppen einem einheitlichen Namensschema mit dem Einrichtungscode im Namen folgen.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

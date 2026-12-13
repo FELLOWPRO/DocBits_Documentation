@@ -27,3 +27,5 @@ Diese Karte ist besonders nützlich in Szenarien, in denen Workflows mit externe
 * Ein Benutzer konfiguriert die Karte so, dass sie eine POST-Anfrage an ein externes Auftragsmanagementsystem mit einer Nutzlast sendet, die neue Auftragsdetails enthält. Es werden benutzerdefinierte Header hinzugefügt, um API-Authentifizierungstoken einzubinden. Die Karte ist so eingestellt, dass sie nur fortfährt, wenn der Antwort-Statuscode 201 (Created) lautet. Weicht der Statuscode ab, löst der Workflow eine Fehlerbenachrichtigung für einen manuellen Eingriff aus.
 
 Durch die Verwendung der Karte "Send HTTPS Request" können Organisationen externe Integrationen automatisieren, die Kommunikation zwischen Systemen verbessern und komplexe Workflows optimieren.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../../workflow-execution-model.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

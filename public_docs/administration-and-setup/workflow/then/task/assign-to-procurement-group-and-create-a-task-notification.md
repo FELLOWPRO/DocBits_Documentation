@@ -72,3 +72,5 @@ Die Workflow-Karte "Assign Document to Procurement Group and Create Task/Notific
 **Erwartetes Ergebnis und Gegenbeispiel:** Das konfigurierte Beschaffungsziel erhält den dokumentierten Auftrag und die Aufgabe/Benachrichtigung. Überprüfen Sie beide und ihre Prioritäten im Ergebnis.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

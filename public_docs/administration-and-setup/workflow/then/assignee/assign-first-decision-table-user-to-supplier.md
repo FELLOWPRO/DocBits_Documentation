@@ -37,3 +37,5 @@ Wie **Assign User to Supplier** arbeitet die Karte nicht mit einem Dokument: Sie
 ## Fazit:
 
 Die Workflow-Karte „Assign First Decision Table User to Supplier“ weist einem Lieferanten einen zuständigen Ansprechpartner nach Regeln zu, die in einer Entscheidungstabelle gepflegt werden. Die optionale E-Mail informiert die zurückgegebenen Benutzer sofort über den Lieferanten.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

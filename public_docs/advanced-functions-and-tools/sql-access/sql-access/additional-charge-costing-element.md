@@ -154,3 +154,5 @@ Die Tabelle `public.additional_charge_costing_element` dient der Verwaltung und 
 * **Bedeutung**: Bezeichner des Benutzers, der den Datensatz als gelöscht markiert hat.
 * **Rolle**: Administratives Feld.
 * **Typischer Inhalt**: Eine Zeichenfolge, die die Benutzer-ID darstellt, gegebenenfalls `None`, wenn nicht gelöscht.
+
+**Passende Anleitungen** · [Bestellposition](purchase-order-line.md) · [SQL-Zugriff](README.md)

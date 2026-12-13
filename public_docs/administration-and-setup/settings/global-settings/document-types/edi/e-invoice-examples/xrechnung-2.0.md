@@ -13,3 +13,5 @@ Diese historischen Beispiele zeigen die Rechnung in externen Zielsystemen. Prüf
 ## Export nach Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Historisches Beispiel einer empfangenen Lieferantenrechnung in Infor M3. Die externe ERP-Oberfläche verwendet Englisch."><figcaption><p>Historisches Beispiel einer empfangenen Lieferantenrechnung in Infor M3. Die externe ERP-Oberfläche verwendet Englisch.</p></figcaption></figure>
+
+**Passende Anleitungen** · [E-Rechnungs-Beispiele](README.md)

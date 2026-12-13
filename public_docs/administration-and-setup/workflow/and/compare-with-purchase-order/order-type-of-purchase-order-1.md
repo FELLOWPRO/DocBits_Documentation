@@ -27,3 +27,5 @@ Diese Karte ist besonders wertvoll für Beschaffungsteams, Bestandsplaner und Be
 * Eine Bestellung ist als "IGR" kategorisiert. Das System verwendet den Operator "Gleich", um zu überprüfen, ob dieser Auftragstyp mit der für die Verarbeitung vorgesehenen Klassifizierung übereinstimmt.
 
 Durch die Verwendung der Karte "Compare with Purchase Order: Order Type" können Organisationen die Validierung von Auftragstypen automatisieren, eine konsistente Priorisierung bei der Verarbeitung sicherstellen und manuelle Klassifizierungsfehler reduzieren.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

@@ -53,3 +53,5 @@ Die Versionen 1 und 2 der Karte haben dieselben Einstellungen und arbeiten gleic
 ## Fazit:
 
 Die Workflow-Karte „Calculate Columns with“ ergänzt Tabellenzeilen automatisch um berechnete Werte. Zeilensummen und ähnliche Werte stehen den folgenden Karten und dem Export ohne manuelle Berechnung zur Verfügung.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

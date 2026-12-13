@@ -84,3 +84,5 @@ Die Tabelle `public.ephesoft_po_matching` speichert und verwaltet Daten zum Abgl
 * **Bedeutung**: Kennzeichen, das angibt, ob der Datensatz als gelöscht markiert ist.
 * **Rolle**: Technisches Feld für das logische Löschen.
 * **Typischer Inhalt**: Boolescher Wert, `true`, wenn der Datensatz gelöscht ist, sonst `false`.
+
+**Passende Anleitungen** · [Bestellposition](purchase-order-line.md) · [SQL-Zugriff](README.md)

@@ -80,3 +80,5 @@ Die Tabelle `public.sub_organisation_cache` speichert offenbar zwischengespeiche
 * **Hinweis**: Dieses Feld unterstützt das „Soft Delete“ und ermöglicht bei Bedarf die Wiederherstellung gelöschter Einträge.
 
 Diese Dokumentation bietet einen detaillierten Überblick über Aufbau und Zweck der Tabelle `public.sub_organisation_cache` und erleichtert Entwicklern und Datenbankadministratoren das Verständnis und die Nutzung.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

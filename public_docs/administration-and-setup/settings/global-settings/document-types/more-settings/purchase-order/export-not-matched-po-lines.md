@@ -21,3 +21,5 @@ Eine Bestellung hat drei Zeilen, aber der Lieferant sendet eine Auftragsbestäti
 * **in den Export aufgenommen**, wenn die Einstellung aktiviert ist.
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-de-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-de-light-20261029.png" alt="Exportumfang bei drei Bestellzeilen, von denen eine zugeordnet ist"></picture><figcaption><p>Der Exportumfang bei drei Bestellzeilen, von denen eine zugeordnet ist.</p></figcaption></figure>
+
+**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../../../workflow/masterclass/tolerances-and-po.md)

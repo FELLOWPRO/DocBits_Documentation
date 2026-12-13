@@ -55,3 +55,5 @@ Für eine Karte, die das Dokument im Rahmen einer sequenziellen Zuweisung zusät
 ## Fazit:
 
 Die Workflow-Karte „Create a New Task and assign it to Facility Group“ bezieht das Team der richtigen Einrichtung in den Prozess ein, ohne zu ändern, wem das Dokument zugewiesen ist. Eine Karte deckt alle Einrichtungen ab, sofern die Benutzergruppen einem einheitlichen Namensschema mit dem Einrichtungscode im Namen folgen.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

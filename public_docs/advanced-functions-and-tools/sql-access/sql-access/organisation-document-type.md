@@ -106,3 +106,5 @@ Die Tabelle `public.organisation_document_type` verwaltet und speichert Informat
 - **Hinweis**: Liefert zusätzlichen Kontext zur Organisationsstruktur.
 
 ```
+
+**Passende Anleitungen** · [Dokumenttyp](document-type.md) · [SQL-Zugriff](README.md)

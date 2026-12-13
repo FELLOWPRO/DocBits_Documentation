@@ -55,3 +55,5 @@ Diese Workflow-Karte vergleicht die Mengeneinheit der Artikel in der Dokumenttab
 ## Fazit:
 
 Die Workflow-Karte „Unit of Measure“ stellt sicher, dass Artikel in der erwarteten Einheit angeboten oder in Rechnung gestellt werden. Zeilen ohne gespeicherte Mengeneinheit werden übersprungen, statt als Abweichungen gezählt zu werden, und Version 3 erweitert die Prüfung von der Artikelpreistabelle des Lieferanten auf Bestellpositionen.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](../compare-with-purchase-order/po-matching-complete-guide.md)

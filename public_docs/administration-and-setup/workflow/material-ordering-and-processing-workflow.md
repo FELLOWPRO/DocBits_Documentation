@@ -47,3 +47,5 @@ Dieses Dokument beschreibt den Workflow für die Bestellung von Materialien bei 
 * Abweichungen bei Bestell- oder Rechnungsdetails müssen umgehend gelöst werden, um Verzögerungen zu vermeiden.
 
 <figure><img src="../../.gitbook/assets/embed (1).svg" alt=""><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](workflow-troubleshooting.md)

@@ -39,3 +39,5 @@ Diese Workflow-Karte vergleicht das heutige Datum mit einem auf der Karte einget
 ## Fazit:
 
 Die Workflow-Karte „Today“ macht das Kalenderdatum zu einer Workflow-Bedingung. Datumsbasierte Regeln, etwa ein Start- oder Enddatum für einen Prozess, können einmal eingerichtet werden und greifen dann automatisch.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../../workflow-execution-model.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

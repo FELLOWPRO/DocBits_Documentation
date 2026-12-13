@@ -45,3 +45,5 @@ Vergleichen Sie die extrahierten Positionen mit dem Original. Die folgende Abbil
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-de.png" alt="Extrahierte Positionen der fiktiven Rechnung in der deutschen Validierungsansicht."><figcaption><p>Extrahierte Positionen der fiktiven Rechnung in der deutschen Validierungsansicht.</p></figcaption></figure>
 
 Mit **Regeln speichern** hinterlegen Sie das beabsichtigte Training. Testen Sie gespeicherte Regeln anschließend an weiteren Dokumenten desselben Lieferanten. Ein einzelnes Beispiel belegt noch keine zuverlässige Erkennung anderer Layouts.
+
+**Passende Anleitungen** · [Positionsfelder und Tabellen trainieren](README.md) · [Dokumententraining](../README.md)

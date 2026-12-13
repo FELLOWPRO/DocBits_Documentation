@@ -25,3 +25,5 @@ Diese Karte eignet sich ideal für Lagerleiter, Bestandskoordinatoren oder Logis
 * Ein Benutzer konfiguriert die Karte so, dass sie prüft, ob **alle Artikel** die Wareneingangsmethode **gleich „Direkte Lieferung“** haben. Erfüllt jeder Artikel diese Bedingung, wird der Workflow fortgesetzt und bestätigt, dass alle Artikel für die Direktlieferung vorgesehen sind.
 
 Durch die Verwendung der Karte "Receiving Method Validation" können Organisationen die Einhaltung von Wareneingangsprotokollen sicherstellen, Logistik-Workflows verbessern und die Genauigkeit bei der Artikelbehandlung auf Basis bestimmter Wareneingangsmethoden wahren.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

@@ -7,3 +7,5 @@ Wenn Sie die Fehlermeldung **"Kostenelemente sind nicht ordnungsgemäß konfigur
 2. **Fehlende Konfiguration:** Die Kostenelemente wurden noch nicht konfiguriert.
    * In diesem Fall gehen Sie zur Konfigurationsseite und richten Sie die erforderlichen Kostenelemente ein.
    * Konfigurationsseite:
+
+**Passende Anleitungen** · [Infor M3 (M3 Integration)](README.md)

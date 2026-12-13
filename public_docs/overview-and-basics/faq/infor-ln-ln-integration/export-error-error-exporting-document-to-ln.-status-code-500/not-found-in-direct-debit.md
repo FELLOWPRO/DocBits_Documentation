@@ -44,3 +44,5 @@ Es sollte wie folgt aussehen:
 2. Laden Sie die bearbeitete **LN-Mapping**-Datei mit den neuen Aktualisierungen hoch.
 
 ## Falls weiterhin der Fehler **Error exporting document to LN** mit dem Statuscode **500** auftritt, wenden Sie sich bitte an uns
+
+**Passende Anleitungen** · [Exportfehler: "Fehler beim Exportieren des Dokuments nach LN. Statuscode: 500"](README.md)

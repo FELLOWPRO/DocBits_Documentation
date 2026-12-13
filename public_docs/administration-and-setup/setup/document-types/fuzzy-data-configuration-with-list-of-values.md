@@ -60,3 +60,5 @@ Um ein neues Feld in einer Gruppe hinzuzufügen:
 #### **Letzter Schritt: Felder zum Layout hinzufügen**
 
 Nachdem Sie die List-of-Values-Felder konfiguriert haben, **fügen Sie sie unbedingt mit dem Layout Builder zum Layout hinzu**. Felder, die nicht zum Layout hinzugefügt wurden, stehen nicht zur Verfügung.
+
+**Passende Anleitungen** · [Dokumenttypen](README.md)

@@ -53,3 +53,5 @@ Diese Workflow-Karte ist darauf ausgelegt, bestimmte Felder – **Stückpreis**,
 ## **Fazit**
 
 Die Workflow-Karte "\[Unit Price/Discount/Quantity] in Order Confirmation" bietet eine praktische Lösung, um die Konsistenz von Dokumenten sicherzustellen. Indem sie Abweichungen automatisch markiert und relevanten Text in festgelegte Felder schreibt, steigert sie die Effizienz und reduziert Fehler in den Prozessen des Auftragsmanagements.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

@@ -255,3 +255,5 @@ Accounting `1.21.1`, Ideas `0.3.1`, OCR `1.10.3`, Operator `1.42.1`, PO Match
 - Der Token-Cache ist auf das Paar aus Token und Organisation begrenzt,
   sodass ein Organisationswechsel keine Ergebnisse mehr unter dem vorherigen
   Kontext liefern kann.
+
+**Passende Anleitungen** · [Versionshinweise](README.md) · [DocBits Release-Lebenszyklus-Strategie](../docbits-release-lifecycle-strategy.md)

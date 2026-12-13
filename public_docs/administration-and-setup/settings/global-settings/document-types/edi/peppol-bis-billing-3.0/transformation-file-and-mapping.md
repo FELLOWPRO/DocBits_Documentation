@@ -480,3 +480,5 @@ Die folgenden Listen zeigen für jedes Quellelement das Ziel im strukturierten X
   * **Kann mehrfach vorkommen**: Nein.
 
 </details>
+
+**Passende Anleitungen** · [Peppol BIS Billing 3.0](README.md)

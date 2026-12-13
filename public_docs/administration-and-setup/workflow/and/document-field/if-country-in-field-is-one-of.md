@@ -34,3 +34,5 @@ Die Ländernamen in Codeformat sind feste Eingabewerte für dieses Beispiel.
 Behandeln Sie fehlende Felder und leere Länderwerte gesondert; sie können einen Status für fehlende Daten statt einer normalen Nichtübereinstimmung liefern.
 
 Die Quellcodeprüfung des Entwicklungsstands vom 22. Oktober 2026 zeigt bei ISO-Eingaben wie `DE` und `DEU` einen Umwandlungsfehler. Die Beispiele verwenden deshalb vollständige Ländernamen. Prüfen Sie die Verarbeitung von ISO-Codes für Ihre installierte Version separat.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

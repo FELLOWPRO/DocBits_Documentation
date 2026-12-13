@@ -61,14 +61,14 @@ Verwenden Sie diese Walkthroughs ergänzend zu den Versionshinweisen, um die zug
 
 ### AI Table: sechs kurze Videos
 
-Diese Videos sind auf Englisch. Sehen Sie sich die gesamte Serie an oder wählen Sie das benötigte Thema.
+Die Teile 1, 2, 3 und 5 sind auf Deutsch, die Teile 4 und 6 auf Englisch. Sehen Sie sich die gesamte Serie an oder wählen Sie das benötigte Thema.
 
-1. [Die AI-Tabelle lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
-2. [Eine Spalte korrigieren und DocBits daraus lernen lassen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Drei typische Probleme](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
+1. [Die AI-Tabelle lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/de.mp4)
+2. [Eine Spalte korrigieren und DocBits daraus lernen lassen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/de.mp4)
+3. [Zwei typische Probleme](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/de.mp4)
 4. [Rabatt-, Steuer- und Nullmengenzeilen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [Was die AI bereits korrekt liest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
-6. [Der Assistent und wer was ändern kann](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+5. [Was die AI bereits korrekt liest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/de.mp4)
+6. [Der Assistent und wer was ändern kann](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Deutsch](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
 
 Screenshots und detaillierte Anweisungen finden Sie im [AI-Table-Handbuch](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 
@@ -85,7 +85,7 @@ Ein Organisationsadministrator aktiviert den Validierungsassistenten unabhängig
 
 ## Wiederholte Korrekturen in Automatisierungsverbesserungen umwandeln
 
-Das bestehende [Touchless Intelligence](../../administration-and-setup/touchless-intelligence.md)-Dashboard erhält einen Prüf- und Nachverfolgungsprozess:
+Das bestehende [Touchless Intelligence](../../administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)-Dashboard erhält einen Prüf- und Nachverfolgungsprozess:
 
 * **Gelernte Regelvorschläge.** Wiederholte manuelle Korrekturen können eine [Transformationsregel](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) vorschlagen. Administratoren sehen, was die Regel schreiben würde, die unterstützenden Beispiele und die Dokumente, bei denen sie einen vom Team akzeptierten Wert ersetzen würde. Ein Vorschlag wird geprüft, bevor er zu einer aktiven Regel wird.
 * **Verbesserungsanfragen von Prüfern.** Benutzer können im Dokumentassistenten einen Verbesserungsvorschlag einreichen, den ein Administrator in Touchless Intelligence prüft. Erklärung und Entscheidung bleiben zusammen mit der Anfrage gespeichert.
@@ -125,7 +125,7 @@ Informationen zu Einrichtungsschritten, Beispielen und Tests finden Sie unter [B
 * **Ablehnung mit dokumentiertem Grund.** Ein berechtigter Prüfer kann ein Dokument direkt aus dem Validierungsbericht ablehnen, sofern es die Voraussetzungen dafür erfüllt. Aus den festgestellten Fehlern bereitet der Bericht eine Begründung vor, die der Prüfer vor der Bestätigung kontrolliert.
 * **Weitere Formatkorrekturen.** EDNA-Utility-CII-Rechnungen werden erkannt, und Korrekturen an der XRechnung-Umsatzsteuer-Zuordnung verbessern, wie relevante Rechnungswerte in DocBits-Felder gelangen.
 
-Siehe [E-Dokumenten-Validierungsregeln](../../administration-and-setup/settings/document-processing/e-documents/validation-rules.md).
+Siehe [E-Dokumenten-Validierungsregeln](../../administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md).
 
 ## FTP/SFTP- und E-Mail-Importe
 

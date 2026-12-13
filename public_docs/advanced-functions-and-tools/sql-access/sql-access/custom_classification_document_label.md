@@ -78,3 +78,5 @@ Die Tabelle `public.custom_classification_document_label` dient der Verwaltung u
 * **Rolle**: Technisches Feld
 * **Typischer Inhalt**: Ein boolescher Wert (`True` oder `False`).
 * **Hinweis**: Unterstützt das weiche Löschen (Soft Delete), also das logische Entfernen von Daten ohne physisches Löschen aus der Datenbank.
+
+**Passende Anleitungen** · [Dokumenttyp](document-type.md) · [SQL-Zugriff](README.md)

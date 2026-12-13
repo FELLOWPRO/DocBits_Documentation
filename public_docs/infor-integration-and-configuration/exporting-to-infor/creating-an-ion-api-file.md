@@ -28,4 +28,4 @@ Sobald Sie die ION-API-Datei von Infor heruntergeladen haben, können Sie sie ho
 
 \
 
-
+**Passende Anleitungen** · [Export nach Infor](README.md)

@@ -88,3 +88,5 @@ Wenn eine Rechnung als Kostenrechnung klassifiziert wird, schlägt DocBits Buchu
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Passende Anleitungen** · [Feldzuordnungen](../../field-mappings.md) · [BOD-Mappings](README.md)

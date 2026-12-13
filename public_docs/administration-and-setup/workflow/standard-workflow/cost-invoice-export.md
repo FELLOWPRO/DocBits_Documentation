@@ -23,3 +23,5 @@ Dieser Titel weist darauf hin, dass die Regel speziell für die Verwaltung von K
 * **Integration und Berichterstattung**: Die Export-Aktion legt nahe, dass vollständig genehmigte Rechnungen zur weiteren Verarbeitung oder Analyse in andere Systeme integriert werden können, was für die Finanzberichterstattung und Audits entscheidend ist.
 
 Diese Art von Regel ist für Organisationen unverzichtbar, die mit verschiedenen Rechnungsarten umgehen und sicherstellen müssen, dass jede Art gemäß bestimmten Protokollen behandelt wird. Sie reduziert das Fehlerrisiko und gewährleistet die Einhaltung interner Kontrollen und externer Vorschriften.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

@@ -35,3 +35,5 @@ Diese Workflow-Karte ist darauf ausgelegt zu überprüfen, ob die bestätigten L
 ## **Fazit**
 
 Die Workflow-Karte **„Bestätigter Liefertermin vs. akzeptierter Liefertermin“** hilft Organisationen, die Einhaltung vereinbarter Lieferpläne aufrechtzuerhalten, indem sie den Vergleich bestätigter und akzeptierter Lieferdaten automatisiert. Dieser proaktive Ansatz im Liefermanagement steigert die betriebliche Effizienz, reduziert Verzögerungen und fördert eine bessere Zusammenarbeit über die gesamte Lieferkette hinweg.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

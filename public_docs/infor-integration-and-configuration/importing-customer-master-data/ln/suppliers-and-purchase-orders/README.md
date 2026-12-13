@@ -103,3 +103,5 @@ Klicken Sie anschließend auf die Schaltfläche PROCESS, damit die BODs ausgelö
 Bei erfolgreicher Ausführung sollten die Tabellen für Lieferanten und Bestellungen nun unter Settings → Master Data Lookup verfügbar sein.
 
 \\
+
+**Passende Anleitungen** · [LN](../README.md) · [Feldzuordnungen](../../field-mappings.md)

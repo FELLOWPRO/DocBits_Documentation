@@ -10,6 +10,8 @@ Den Prozess beschreiben, der automatisiert werden soll, und ihn mit Claude durch
 
 Mit einer Regel beginnen, die im eigenen Unternehmen bereits gilt. Hier gehen Rechnungen über 1,000 zur Prüfung, während Beträge von 1,000 oder weniger den Standardweg nehmen. Claude hilft, die Entscheidungen zu erklären und eine benutzerdefinierte Bedingung zu testen. Anschließend lässt sich der verbundene Ablauf im DocBits Workflow Builder prüfen.
 
+*Videosprache · Englisch*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.mp4" %}
 
 [Videoplayer mit englischen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.html)
@@ -19,6 +21,8 @@ Mit einer Regel beginnen, die im eigenen Unternehmen bereits gilt. Hier gehen Re
 Die acht Tests im Video decken die benutzerdefinierte Bedingung ab. Der in DocBits gezeigte Workflow ist ein Entwurf aus Standard-Cards. Die benutzerdefinierte Card separat prüfen und installieren und den gesamten Prozess vor der Aktivierung in der eigenen Umgebung testen.
 
 ## Workflow-Planung: Erklärvideo
+
+*Videosprache · Englisch*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflows-feature/v1/en.mp4" %}
 
@@ -36,7 +40,7 @@ Claude um die Erklärung eines Testergebnisses bitten, wenn sich eine Route ande
 
 ## Weiter in der Dokumentation
 
-- [Workflows & Cards mit DocFlow MCP](../docflow-mcp/README.md)
-- [Workflow-Tools](../docflow-mcp/workflow-tools.md)
-- [Card-SDK-Tools für Entwickler](../docflow-mcp/card-sdk-tools.md)
+- [Workflows & Cards mit DocFlow MCP](../../docflow-mcp/README.md)
+- [Workflow-Tools](../../docflow-mcp/workflow-tools.md)
+- [Card-SDK-Tools für Entwickler](../../docflow-mcp/card-sdk-tools.md)
 - [Alle Video-Beispiele ansehen](README.md)

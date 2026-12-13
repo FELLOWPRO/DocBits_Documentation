@@ -49,3 +49,5 @@ Für EU/DE-Organisationen sollte diese Einstellung **deaktiviert** bleiben. Nach
 * **US-Kunden / keine E-Rechnungspflicht**: aktivieren, damit das vertraute PDF das primäre Verarbeitungsdokument ist, während die eingebettete E-Rechnung archiviert bleibt.
 * **Gemischte/PDF-first-Workflows**: aktivieren, wenn nachgelagerte Prozesse, Validierung oder Prüfung auf dem PDF-Layout statt auf dem XML beruhen.
 * **EU/DE-Compliance**: deaktiviert lassen, damit strukturierte E-Rechnungsdaten die Verarbeitung steuern, wie gefordert.
+
+**Passende Anleitungen** · [Modul](README.md)

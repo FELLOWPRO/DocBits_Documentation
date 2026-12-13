@@ -40,3 +40,5 @@ Diese Workflow-Karte vergleicht die Artikelnummer in jeder Zeile eines Dokuments
 ## Fazit:
 
 Die Workflow-Karte „Item ID to Quote Item ID“ stellt sicher, dass die Artikel eines Dokuments mit den Artikeln übereinstimmen, auf die sich die Artikelpreistabelle des Lieferanten bezieht. Zeilen ohne Preisdaten werden übersprungen, statt als Abweichungen gezählt zu werden, sodass das Ergebnis nur Zeilen widerspiegelt, die tatsächlich verglichen werden können.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](../compare-with-purchase-order/po-matching-complete-guide.md)

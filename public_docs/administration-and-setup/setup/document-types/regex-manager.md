@@ -17,3 +17,5 @@ Gehen Sie in DocBits zu Einstellungen → Dokumenttypen. Klicken Sie unter „Be
 Der Schritt „Regex“ zeigt die bereits vorhandenen Regex-Modelle mit Herkunft und Muster sowie die Schaltfläche „hinzufügen“, mit der Sie ein neues Regex-Modell anlegen. Über das Aktionsmenü am Zeilenende verwalten Sie den jeweiligen Eintrag. Mit „Weiter“ gelangen Sie zu „Felder und Gruppen“.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-de-20261006.png" alt="Schritt „Regex“ mit der Schaltfläche „hinzufügen“ und einer Tabelle mit drei Regex-Modellen, Herkunft, Muster und Aktionen"><figcaption><p>Vorhandene Regex-Modelle mit Herkunft und Muster. Mit „hinzufügen“ legen Sie ein neues an.</p></figcaption></figure>
+
+**Passende Anleitungen** · [Dokumenttypen](README.md)

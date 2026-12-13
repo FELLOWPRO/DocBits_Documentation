@@ -42,3 +42,5 @@ Die Karte **„Workflow ausführen“** bietet eine komfortable und effiziente M
 **Erwartetes Ergebnis und Gegenbeispiel:** Der ausgewählte Workflow wird in seinem unterstützten Ausführungskontext aufgerufen. Überprüfen Sie das eigene Protokoll und das Feldergebnis. Verknüpfen Sie es nicht in einer Schleife mit dem übergeordneten Element.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

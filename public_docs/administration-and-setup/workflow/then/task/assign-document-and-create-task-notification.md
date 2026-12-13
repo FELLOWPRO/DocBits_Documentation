@@ -79,3 +79,5 @@ Die Workflow-Karte "Assign Document and Create Task/Notification Based on Decisi
 **Erwartetes Ergebnis und Gegenbeispiel:** Der übereinstimmende zurückgegebene Beauftragte erhält die dokumentierte Dokumentzuweisung und Aufgabe/Benachrichtigung. Überprüfen Sie beide Ergebnisse. Eine leere Tabellenrückgabe ist keine erfolgreiche Zuweisung.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

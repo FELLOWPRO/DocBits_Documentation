@@ -43,3 +43,5 @@ Diese Workflow-Karte prüft, ob eine Spalte der Bestelldaten leer ist. Sie betra
 ## Fazit:
 
 Die Workflow-Karte „Purchase Order Column Empty“ prüft die Vollständigkeit der Bestelldaten selbst. Sie hilft, Dokumente frühzeitig anzuhalten, wenn der Bestellung ein Wert fehlt, von dem die Genehmigung, der Export oder andere Workflow-Schritte abhängen.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

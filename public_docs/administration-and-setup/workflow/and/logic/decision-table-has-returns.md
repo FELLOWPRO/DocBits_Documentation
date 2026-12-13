@@ -47,3 +47,5 @@ Diese Karte eignet sich ideal für Workflows mit bedingter Logik oder Entscheidu
 * Ein Benutzer konfiguriert die Karte so, dass sie die Entscheidungstabelle **„Regeln zur Rechnungsbearbeitung“** auf Rückgabewerte prüft. Der **Boolescher Wert** ist auf **True** gesetzt, was angibt, dass die Rückgabedaten (z. B. Freigabeanforderungen) in späteren Karten genutzt werden, um Workflow-Entscheidungen zu steuern.
 
 Durch die Verwendung der Karte "Decision Table Check" können Organisationen die Flexibilität von Workflows erhöhen, die regelbasierte Verarbeitung optimieren und Konsistenz bei der Entscheidungsfindung über automatisierte Workflows hinweg sicherstellen.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../../workflow-execution-model.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

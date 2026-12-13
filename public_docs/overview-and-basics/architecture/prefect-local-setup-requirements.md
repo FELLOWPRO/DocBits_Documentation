@@ -18,3 +18,5 @@ Stellen Sie sicher, dass auf dem Hostsystem Folgendes installiert ist:
 * **RAM**: 1–2 GB pro Container. Bei mehreren Flows: 2–4 GB.
 * **CPU**: 1–2 Kerne pro Container. Bei parallelen Flows: 2–4 Kerne.
 * **Festplatte**: 2–3 GB für Image und Logs&#x20;
+
+**Passende Anleitungen** · [Infor-Infrastruktur](../infor-infrastructure.md)

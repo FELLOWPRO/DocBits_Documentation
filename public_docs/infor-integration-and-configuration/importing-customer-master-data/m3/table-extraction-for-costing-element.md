@@ -57,3 +57,5 @@ _**„Costing elements are not properly configured. Please ask your admin to con
   *   **ID automatisch generieren**: Stellen Sie sicher, dass diese Option **aktiviert** ist\\
 
       <figure><img src="../../../.gitbook/assets/upload-csv-dialog-20261207-de.png" alt="Der Dialog CSV hochladen mit Datenart, Datei, Begrenzungszeichen, Zum Konflikt, Alle ersetzen und ID automatisch generieren"><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [M3](README.md) · [Feldzuordnungen](../field-mappings.md)

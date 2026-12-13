@@ -148,3 +148,5 @@ Die Tabelle `public.document_import_log` dient dazu, die Details von Dokumentimp
 
 Diese Dokumentation bietet einen detaillierten Überblick über die Tabelle `public.document_import_log` und ihre Spalten, die für das Verständnis und die Verwaltung von Dokumentimporten im System wesentlich sind.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

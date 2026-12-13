@@ -128,3 +128,5 @@ Die Tabelle `public.lookup_field_configuration` ist offenbar eine Konfigurations
 * **Typischer Inhalt**: Eine UUID-Zeichenfolge oder `None`, wenn nicht gelöscht.
 
 Diese Dokumentation bietet einen detaillierten Einblick in Struktur und Zweck jeder Spalte der Tabelle `public.lookup_field_configuration` und vermittelt Entwicklern ein umfassendes Verständnis davon, wie Lookup-Felder im System konfiguriert und verwaltet werden.
+
+**Passende Anleitungen** · [Abfragekonfiguration](lookup-configuration.md) · [SQL-Zugriff](README.md)

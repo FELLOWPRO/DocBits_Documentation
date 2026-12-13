@@ -17,3 +17,5 @@ Das Leeren des Caches löscht weder Dokumente noch Einstellungen. Daten, die im 
 {% hint style="info" %}
 **Cache löschen** ist die einzige Aktion auf dieser Seite. Es gibt keine Schalter oder Zeitlimits für einzelne Caches.
 {% endhint %}
+
+**Passende Anleitungen** · [Infrastruktur](infrastructure.md)

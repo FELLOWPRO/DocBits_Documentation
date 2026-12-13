@@ -9,3 +9,5 @@ Gehen Sie zu **Einstellungen → Modul → Document Integration** (Seitenleisten
 Wenn Sie **BOD Connection Stream** einschalten, öffnet sich ein Bestätigungsdialog; bestätigen Sie ihn, um die Verbindung anzulegen. DocBits zeigt dann einen **Stream Name** an. Das Feld ist schreibgeschützt; kopieren Sie den Namen mit dem Kopiersymbol daneben. Wechseln Sie nun zu Infor _→ OS  → ION  → Data Flows._ Dort müssen Sie einen neuen Data Flow einrichten, der den Stream Name verwendet. Er sollte etwa wie folgt aussehen:
 
 <figure><img src="../../.gitbook/assets/image (225).png" alt="ION-Data-Flow-Diagramm von einem M3-Schritt über Clean Line Numbers zu einem DocBits-Sandbox-Schritt"><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [Export nach Infor](README.md)

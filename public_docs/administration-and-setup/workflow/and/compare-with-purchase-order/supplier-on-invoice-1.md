@@ -26,3 +26,5 @@ Diese Karte ist hilfreich, um sicherzustellen, dass der gesamte Prozess mit dems
 * Eine Bestellung wird aufgegeben, dann kommt die Auftragsbestätigung und anschließend wird die Rechnung ausgestellt. Der gesamte Bestellprozess wird mit einem Lieferanten durchgeführt. Ist dies nicht der Fall, kann die Karte sofort feststellen, dass es Abweichungen zwischen den Lieferanten gibt, und stellt so sicher, dass keine fehlerhaften Zahlungen erfolgen und die Rechnung nur mit dem Lieferanten abgewickelt wird, der auch am gesamten Prozess beteiligt war.
 
 Durch die Verwendung der Karte „Supplier on Invoice … Supplier on Purchase Order“ können Unternehmen die Überprüfung der Lieferanten, die Rechnungen ausstellen, und der zugehörigen Auftragsbestätigungen automatisieren.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

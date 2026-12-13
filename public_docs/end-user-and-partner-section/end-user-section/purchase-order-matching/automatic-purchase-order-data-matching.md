@@ -29,3 +29,5 @@ Docbits ist ein fortschrittliches System, das entwickelt wurde, um den Abgleich 
 * **Keine Übereinstimmung (No Match):** Erhebliche Abweichungen bei einem oder mehreren Datenpunkten, die eine sofortige Korrektur oder weitere Untersuchung erfordern.
 
 Die präzise Definition dieser Regeln und die Festlegung der Toleranzgrenzen sind entscheidend für die Effizienz des automatischen Abgleichs und die Reduzierung manueller Eingriffe. Docbits ermöglicht eine flexible Konfiguration dieser Parameter, um den Anforderungen verschiedener Unternehmen und Branchen gerecht zu werden.
+
+**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

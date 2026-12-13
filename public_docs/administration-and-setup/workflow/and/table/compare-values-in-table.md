@@ -29,3 +29,5 @@ Diese Karte eignet sich ideal für Datenanalysten, Qualitätskontrollteams oder 
 * Ein Benutzer konfiguriert die Karte so, dass sie prüft, ob die Werte in der Spalte "Current Stock" **größer oder gleich (≥)** den Werten in der Spalte "Minimum Stock Level" in der Tabelle "Inventory" sind. Erfüllen alle Werte diese Bedingung, wird der Workflow fortgesetzt und bestätigt, dass die Lagerbestände ausreichend sind.
 
 Durch die Verwendung der Karte "Column Value Comparison" können Organisationen Datenkonsistenz sicherstellen, Qualitätsstandards wahren und Datenbeziehungen innerhalb von Tabellen validieren.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

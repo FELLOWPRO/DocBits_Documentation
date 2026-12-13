@@ -32,3 +32,4 @@ Schnittstellen zwischen verschiedenen Modulen (Einkauf, Lagerverwaltung, Finanze
 
 Wenn interne Prüfungen das Problem nicht lösen, ziehen Sie Ihre Systemdokumentation zurate oder wenden Sie sich an Ihr ERP-Support-Team. Es kann prüfen, ob der Code der Logistikgesellschaft korrekt eingerichtet ist oder ob weitere Konfigurationsschritte erforderlich sind.
 
+**Passende Anleitungen** · [Lieferanten und Bestellungen](README.md) · [Feldzuordnungen](../../field-mappings.md)

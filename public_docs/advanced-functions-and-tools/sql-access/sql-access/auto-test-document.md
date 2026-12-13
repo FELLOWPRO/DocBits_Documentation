@@ -85,3 +85,5 @@ Die Tabelle `public.auto_test_document` dient der Speicherung von Metadaten und 
 - **Hinweis**: Stellt einen Verweis auf die physische Datei bereit, die zum Dokumenteintrag gehört.
 
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

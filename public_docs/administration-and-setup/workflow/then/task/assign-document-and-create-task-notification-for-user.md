@@ -73,3 +73,5 @@ Die Workflow-Karte "Assign Document and Create Task/Notification for User" stell
 **Erwartetes Ergebnis und Gegenbeispiel:** Überprüfen Sie, ob sowohl die Dokumentzuweisung als auch die Aufgabe/Benachrichtigung für den ausgewählten Benutzer mit den vorgesehenen Prioritäten vorhanden sind.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

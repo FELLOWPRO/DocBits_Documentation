@@ -32,3 +32,5 @@
 
 
 Durch das Verständnis des Beleg-Workflows und der Datenanforderungen sowie die Anwendung von Best Practices bei der Feldkonfiguration können Sie sicherstellen, dass Ihr Belegverarbeitungssystem effizient und genau funktioniert. Dies trägt dazu bei, die Qualität Ihrer Daten zu verbessern, den Workflow zu optimieren und die Gesamtleistung Ihres Unternehmens zu steigern.
+
+**Passende Anleitungen** · [Felder](README.md)

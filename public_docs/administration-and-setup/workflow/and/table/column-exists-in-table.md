@@ -38,3 +38,5 @@ Diese Workflow-Karte prüft, ob eine Dokumenttabelle eine bestimmte Spalte enth�
 ## Fazit:
 
 Die Workflow-Karte „Column Exists in Table“ prüft den Aufbau einer Dokumenttabelle, bevor ihre Daten verwendet werden. Vor anderen Tabellenkarten platziert, hilft sie sicherzustellen, dass diese Karten nur für Dokumente laufen, die die erwartete Spalte enthalten.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

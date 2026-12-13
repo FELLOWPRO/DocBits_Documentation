@@ -136,3 +136,5 @@ Das Abmelden aus der DocBits-**Web-App trennt den MCP nicht** – der MCP hält 
 | `401` nach dem Verbinden | Das Token ist abgelaufen und es gibt kein Refresh-Token (der API-Schlüssel-Modus erneuert nie) – erneut verbinden / anmelden. |
 | Tools fehlen | Ihrem Benutzer bzw. API-Schlüssel fehlt möglicherweise die Berechtigung für diese Funktionen; prüfen Sie Ihre DocBits-Rolle. |
 | Falsche Daten / Region | Stellen Sie sicher, dass Sie den Endpunkt **Ihrer** Region (EU oder US) verwendet haben. |
+
+**Passende Anleitungen** · [DocBits MCP](README.md)

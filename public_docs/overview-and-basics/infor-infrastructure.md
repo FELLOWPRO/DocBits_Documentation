@@ -27,3 +27,5 @@ Die Verbindung zu unseren Servern erfolgt ausschließlich über HTTPS. Die über
 Flexibilität ist entscheidend, und wir bieten sowohl Cloud- als auch On-Premise-Lösungen an. Mit unserer On-Premise-Option müssen keine Ports geöffnet werden, sodass die Sicherheit Ihres Netzwerks uneingeschränkt erhalten bleibt. Ob in der Cloud oder im eigenen Haus – wir haben für Sie die passende Lösung.
 
 <figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt=""><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [Verbinden Sie DocBits mit Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastruktur](../administration-and-setup/settings/infrastructure.md)

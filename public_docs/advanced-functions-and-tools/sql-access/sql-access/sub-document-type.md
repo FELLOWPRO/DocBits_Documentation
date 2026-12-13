@@ -80,3 +80,5 @@ Die Tabelle `sub_document_type` speichert detaillierte Informationen zu verschie
 - **Rolle**: Technisch.
 - **Typischer Inhalt**: `True` oder `False`, das den Löschstatus angibt (z. B. `False`).
 ```
+
+**Passende Anleitungen** · [Dokumenttyp](document-type.md) · [SQL-Zugriff](README.md)

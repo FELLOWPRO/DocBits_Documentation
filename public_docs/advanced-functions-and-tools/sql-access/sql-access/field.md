@@ -250,3 +250,5 @@ Die Tabelle `public.field` dient offenbar der Verwaltung von Metadaten und Konfi
 
 Diese Dokumentation bietet einen detaillierten Überblick über Struktur und Zweck jeder Spalte der Tabelle `public.field`. Sie dient Entwicklern als Leitfaden, um das Datenmodell und seine Anwendung im System zu verstehen.
 ```
+
+**Passende Anleitungen** · [Extrahierte Dokumentdaten](document-extracted-data.md) · [SQL-Zugriff](README.md)

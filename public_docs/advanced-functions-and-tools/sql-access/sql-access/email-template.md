@@ -112,3 +112,5 @@ Die Tabelle `public.email_template` speichert E-Mail-Vorlagen, die im System ver
 - **Typischer Inhalt**: Zeichenfolgen, die den Dokumenttyp angeben.
 - **Hinweis**: Kann sich auf das Format oder die Kategorie des E-Mail-Inhalts beziehen.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

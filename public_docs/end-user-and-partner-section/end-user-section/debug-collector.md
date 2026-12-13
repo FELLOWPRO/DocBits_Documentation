@@ -33,3 +33,5 @@ Wenn Sie eine lokale Kopie der Momentaufnahme möchten, verwenden Sie **Copy Deb
 * Es verlässt nichts den Browser, bevor Sie auf **Send Report** klicken — die Tastenkombination öffnet nur den Dialog.
 
 <mark>Prüfen Sie die Momentaufnahme vor dem Senden, falls Sie mit Dokumenten gearbeitet haben, die Kundendaten enthalten. Dokument-IDs, die in URLs sichtbar sind, erscheinen auch im Bericht.</mark>
+
+**Passende Anleitungen** · [Benutzer-Support](ressources-and-support/user-support.md)

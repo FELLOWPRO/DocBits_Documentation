@@ -14,3 +14,5 @@ Für Kunden, die den DocBits Operator lokal ausführen, beschreibt die folgende 
    * Für jeden Schritt - Erfolg oder Misserfolg - zeichnet der Agent detaillierte Protokolle auf (Aktionen, Status, Zeitstempel). Nach Abschluss erstellt er das vollständige Protokoll und den endgültigen Status.
 7. **Ergebnisrückgabe & Anzeige**
    * Der Agent sendet die Protokolle und den Status an DocBits zurück. Die Laufhistorie des ursprünglichen Workflows wird aktualisiert, und Benutzer können Details im **Workflow-Protokoll**-Tab überprüfen.
+
+**Passende Anleitungen** · [Auslösen von Aufforderungen mit einem Workflow](README.md)

@@ -76,3 +76,5 @@ Die Tabelle `public.document_extracted_data` dient der Speicherung extrahierter 
 
 Dieses strukturierte Datenmodell ermöglicht die effiziente Speicherung und Abfrage dokumentbezogener Daten und unterstützt Anwendungen von der Rechnungsverarbeitung bis zum Compliance-Management.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

@@ -66,3 +66,5 @@ Die Workflow-Karte **„Aufgabe mit Fallback erstellen“** sorgt durch die Inte
 **Erwartetes Ergebnis und Gegenbeispiel:** Wenn ein Käufer gelöst werden kann, wird die neue Aufgabe diesem Benutzer zugewiesen. Wenn die Rolle nicht aufgelöst werden kann, wird der konfigurierte Fallback verwendet. Überprüfen Sie den tatsächlichen Aufgabeneigentümer. Ein fehlender primärer Empfänger ist kein Beweis dafür, dass der Fallback-Benutzer existiert oder dass eine Aufgabe erstellt wurde.
 
 Dies ist eine beispielhafte Testkonfiguration und das erwartete Ergebnis. es wurde nicht ausgeführt. Verwenden Sie die in Ihrer Testorganisation konfigurierten Daten und Empfänger.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

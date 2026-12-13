@@ -111,3 +111,5 @@ Sie werden zum folgenden Menü weitergeleitet, in dem Sie BOD Verb auf Sync änd
 Sobald Sie die BODs auslösen, erhalten Sie eine Benachrichtigung zur Bestätigung.
 
 Bei erfolgreicher Durchführung sollten die Tabellen für Lieferanten und Bestellungen nun unter Settings → Master Data Lookup verfügbar sein.
+
+**Passende Anleitungen** · [M3](README.md) · [Feldzuordnungen](../field-mappings.md)

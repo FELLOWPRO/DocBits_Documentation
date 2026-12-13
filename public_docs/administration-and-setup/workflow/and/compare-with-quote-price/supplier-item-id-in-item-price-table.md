@@ -39,3 +39,5 @@ Diese Workflow-Karte prüft, ob die Lieferantenartikel-IDs in den Positionen ein
 ## Fazit:
 
 Die Workflow-Karte „Supplier Item ID in Item Price Table“ zeigt, ob die Artikel eines Dokuments in der Artikelpreistabelle des Lieferanten bekannt sind. Sie kann als erste Prüfung in einem Angebots-Workflow dienen, sodass die späteren Vergleiche von Preis, Artikelnummer und Mengeneinheit nur für Dokumente laufen, deren Artikel Preisdaten haben.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](../compare-with-purchase-order/po-matching-complete-guide.md)

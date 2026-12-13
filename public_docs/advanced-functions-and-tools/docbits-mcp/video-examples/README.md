@@ -6,6 +6,8 @@ description: Sehen, wie DocBits MCP und Claude Dokument- und ERP-Kontext in nüt
 
 Eine Frage zur eigenen Arbeit stellen. Claude die zugänglichen DocBits-Informationen nutzen lassen, um zu erklären, was gerade geschieht, ein Diagramm zu erstellen oder den nächsten Schritt mitzuplanen.
 
+*Videosprache · Englisch*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 
 [Videoplayer mit englischen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.html)

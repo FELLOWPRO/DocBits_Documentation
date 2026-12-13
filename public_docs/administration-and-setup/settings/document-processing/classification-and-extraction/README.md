@@ -59,7 +59,7 @@ Der Tab **General** fasst Einstellungen in aufklappbaren Abschnitten zusammen. D
 * **Do not split uploaded documents** – die Standardeinstellung; das Dokument wird als eine Datei verarbeitet.
 * **Split by Barcode/QR-Code** – das Dokument wird an jedem erkannten Barcode geteilt.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting mit Aufteilung nach Barcode und QR-Code, gewählten Barcode-Typen und dem unkenntlich gemachten Feld Barcode Pattern"><figcaption><p>Prüfen Sie die Aufteilungsmethode und die Barcode-Typen, bevor Sie sie ändern.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting mit Aufteilung nach Barcode und QR-Code, gewählten Barcode-Typen und dem unkenntlich gemachten Feld Barcode Pattern"><figcaption><p><em>Abbildung · Englisch</em> — Prüfen Sie die Aufteilungsmethode und die Barcode-Typen, bevor Sie sie ändern.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 Ist **Split by Barcode/QR-Code** gewählt, erscheinen zwei weitere Felder:
@@ -75,7 +75,7 @@ Nach einer erfolgreichen Aufteilung wird das Ausgangsdokument gelöscht, und die
 
 **Pages to process** begrenzt, wie viele Seiten pro Dokument per OCR erkannt, klassifiziert und extrahiert werden.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing mit Pages to process auf 10 und dem Hinweis, dass spätere Seiten gespeichert und schreibgeschützt bleiben"><figcaption><p>Dieses Beispiel hat ein Limit von 10 verarbeiteten Seiten. Das Feld erklärt, dass leer oder 0 alle Seiten bedeutet; der angezeigte Wert wurde nicht geändert.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing mit Pages to process auf 10 und dem Hinweis, dass spätere Seiten gespeichert und schreibgeschützt bleiben"><figcaption><p><em>Abbildung · Englisch</em> — Dieses Beispiel hat ein Limit von 10 verarbeiteten Seiten. Das Feld erklärt, dass leer oder 0 alle Seiten bedeutet; der angezeigte Wert wurde nicht geändert.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-processing-en-20261030.png -->
 
 * Leer oder **0** bedeutet, dass alle Seiten verarbeitet werden.
@@ -122,7 +122,7 @@ Mehr zum Training erfahren Sie [hier](../../../setup/document-training/training-
 * **Hybrid (text and images)** – Textlayer und Seitenbild werden in derselben Anfrage kombiniert.
 * **Auto (decided per document)** – DocBits wählt für jedes Dokument Texteingabe oder Hybrid.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Aktuelles englisches Vision-Dropdown mit Off (text only), Images only, Hybrid (text and images) und Auto (decided per document)"><figcaption><p>Die vier Eingabemodi.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Aktuelles englisches Vision-Dropdown mit Off (text only), Images only, Hybrid (text and images) und Auto (decided per document)"><figcaption><p><em>Abbildung · Englisch</em> — Die vier Eingabemodi.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** Der Schalter setzt den Organisationsstandard für strukturierte Ausgabe. Welche Spalten angefordert werden, hängt von der dreistufigen Use AI-Auswahl ab; auch Vorlagenüberschreibungen und Lieferantentraining wirken mit. Lesen Sie die vollständige [Anleitung zu Konfiguration, Vorschau und Beispiel](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) für Structured Output für Tabellen.
@@ -222,7 +222,7 @@ Das Suchfeld über der Tabelle filtert alle Spalten, einschließlich der Anzeige
 
 1.  Klicken Sie über der Tabelle auf **Add**.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leerer Dialog Configure classification Rule mit Pattern, Show help, Type, Organisation, Dokumenttyp, Cancel und Save"><figcaption><p>Add öffnet dieses leere Regelformular.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leerer Dialog Configure classification Rule mit Pattern, Show help, Type, Organisation, Dokumenttyp, Cancel und Save"><figcaption><p><em>Abbildung · Englisch</em> — Add öffnet dieses leere Regelformular.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Füllen Sie die Felder aus:
    * **Pattern** (erforderlich) – der Regex, nach dem die Regel sucht.
@@ -241,7 +241,7 @@ Der Schalter **Show help** unter dem Musterfeld öffnet eine Inline-Referenz mit
 * **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
 * **Gmail** – `Email + Folder › Folder › Email › Id`
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Musterhilfe mit den Quellnamen-Formaten für O365 und Gmail, Beispielen für reguläre Ausdrücke und Hinweisen zum Abgleich"><figcaption><p>Add öffnet dieses leere Regelformular.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Musterhilfe mit den Quellnamen-Formaten für O365 und Gmail, Beispielen für reguläre Ausdrücke und Hinweisen zum Abgleich"><figcaption><p><em>Abbildung · Englisch</em> — Add öffnet dieses leere Regelformular.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rule-pattern-help-en-20261030.png -->
 
 Beispiele im Panel:

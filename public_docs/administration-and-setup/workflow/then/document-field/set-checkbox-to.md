@@ -67,3 +67,5 @@ Die Workflow-Karte **"Set Checkbox"** ist ein einfaches und effektives Automatis
 **Erwartetes Ergebnis und Gegenbeispiel:** Das Feld wird überprüft. Führen Sie die Aktion mit `false` in einem separaten Test aus, wenn Sie die Flagge löschen müssen.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

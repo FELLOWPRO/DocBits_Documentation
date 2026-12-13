@@ -40,3 +40,5 @@ Die Workflow-Karte **„Dokument basierend auf Entscheidungstabelle \[Benutzer/G
 **Erwartetes Ergebnis und Gegenbeispiel:** Der zurückgegebene Benutzer oder die zurückgegebene Gruppe wird zum Dokumentverantwortlichen. Ein leeres Entscheidungstabellenergebnis muss separat diagnostiziert werden.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

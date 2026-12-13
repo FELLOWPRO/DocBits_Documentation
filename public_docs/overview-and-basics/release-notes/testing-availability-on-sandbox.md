@@ -37,3 +37,5 @@ Wenn beim Testen Probleme auftreten oder Sie Verbesserungsvorschläge haben, wen
 ***
 
 **Hinweis**: Diese Seite wird regelmäßig aktualisiert, um die aktuellsten Informationen zur Testverfügbarkeit und zu anstehenden Updates in der Sandbox-Umgebung wiederzugeben.
+
+**Passende Anleitungen** · [Versionshinweise](README.md) · [DocBits Release-Lebenszyklus-Strategie](../docbits-release-lifecycle-strategy.md)

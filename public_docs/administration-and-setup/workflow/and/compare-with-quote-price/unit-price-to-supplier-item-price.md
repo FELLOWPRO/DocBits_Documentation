@@ -54,3 +54,5 @@ Diese Workflow-Karte vergleicht den Einzelpreis in jeder Zeile eines Dokuments m
 ## Fazit:
 
 Die Workflow-Karte „Unit Price to Supplier Item Price“ prüft angebotene Preise gegen den verwalteten Preis oder den zuletzt gezahlten Preis. Zeilen ohne Preis auf einer der beiden Seiten werden übersprungen, sodass eine einzelne unvollständige Zeile nicht über das Ergebnis entscheidet, und ein Dokument ohne vergleichbare Zeile wird als fehlende Daten gemeldet.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](../compare-with-purchase-order/po-matching-complete-guide.md)

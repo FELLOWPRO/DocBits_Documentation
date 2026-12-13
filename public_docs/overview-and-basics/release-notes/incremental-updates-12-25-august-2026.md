@@ -372,3 +372,5 @@ Sprache. Nicht aufgeführte Services hatten keine für Kunden sichtbaren
 - Tabellenzeilen mit Menge null werden bei Abweichungsprüfungen übersprungen,
   statt falsche Abweichungen zu erzeugen.
 - Fehlen erforderliche PO-Match-Spalten, nennt das Ergebnis sie beim Namen.
+
+**Passende Anleitungen** · [Versionshinweise](README.md) · [DocBits Release-Lebenszyklus-Strategie](../docbits-release-lifecycle-strategy.md)

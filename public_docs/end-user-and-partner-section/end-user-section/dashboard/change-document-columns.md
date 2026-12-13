@@ -10,3 +10,5 @@
 Speichern Sie bei einem eigenen gespeicherten Dashboard auch dessen Änderungen, bevor Sie einen Tabellenexport anfordern. Die Exportspalten stammen aus der gespeicherten Ansicht. Schließen oder verwerfen Sie den Dialog, wenn Sie Änderungen nicht anwenden möchten. Verfügbare Spalten können vom Dokumenttyp und der Organisationskonfiguration abhängen.
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-de.png" alt="In den Spalteneinstellungen wählen und ordnen Sie die Informationen der Tabelle."><figcaption><p>In den Spalteneinstellungen wählen und ordnen Sie die Informationen der Tabelle.</p></figcaption></figure>
+
+**Passende Anleitungen** · [Schnellsuche](quick-search.md) · [Dokumentstatus](document-status.md)

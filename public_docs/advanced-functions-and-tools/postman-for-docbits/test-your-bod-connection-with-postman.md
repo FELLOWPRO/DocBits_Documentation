@@ -64,3 +64,5 @@ Diese Seite erklärt, wie Sie die erfolgreiche Verarbeitung Ihres BOD (Business 
     Überprüfen Sie die Antwort, um zu bestätigen, dass Ihr BOD erfolgreich verarbeitet wurde.
 
     ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_9.png)
+
+**Passende Anleitungen** · [Postman für DocBits](README.md)

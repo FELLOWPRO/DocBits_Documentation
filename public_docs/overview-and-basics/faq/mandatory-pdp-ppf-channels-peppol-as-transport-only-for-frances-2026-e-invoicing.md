@@ -34,3 +34,5 @@ Die folgenden Schaubilder stammen aus der früheren Beschreibung des API-Service
 <figure><img src="../../.gitbook/assets/Picture 3.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Picture 4.png" alt=""><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [FAQ](README.md)

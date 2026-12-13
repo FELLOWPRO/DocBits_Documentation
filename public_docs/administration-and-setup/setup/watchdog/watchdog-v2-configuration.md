@@ -150,3 +150,5 @@ Verwalten Sie XSLT-Transformationsvorlagen, die für XML-Exporte verwendet werde
 * Überwachen Sie den Zeitstempel der letzten erfolgreichen Verbindung
 * Verwalten Sie Konfigurationen direkt in der Liste (bearbeiten, kopieren, löschen)
 * Konfigurationen gesammelt über Unterorganisationen hinweg kopieren
+
+**Passende Anleitungen** · [WatchDog](README.md)

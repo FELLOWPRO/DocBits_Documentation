@@ -134,3 +134,5 @@ Die folgende V1-Einrichtungsmethode mit lokalen Konfigurationsdateien ist **vera
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Konfiguration herunterladen"><figcaption></figcaption></figure>
 
 </details>
+
+**Passende Anleitungen** · [WatchDog](README.md)

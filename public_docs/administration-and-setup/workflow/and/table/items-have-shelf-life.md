@@ -29,3 +29,5 @@ Diese Karte eignet sich für Qualitätskontrollteams, Bestandsverantwortliche od
 * Ein Benutzer konfiguriert die Karte so, dass sie prüft, ob **alle Artikel** eine Haltbarkeit von **größer oder gleich 30 Tagen** haben. Erfüllt jeder Artikel diese Bedingung, wird der Workflow fortgesetzt und bestätigt, dass alle Artikel eine ausreichende Haltbarkeit für den Verkauf oder die Verteilung haben.
 
 Durch die Verwendung der Karte "Shelf Life Validation" können Organisationen Haltbarkeitsstandards durchsetzen, die Produktqualität wahren und die Workflow-Genauigkeit auf Basis der Haltbarkeitsbedingungen von Artikeln sicherstellen.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

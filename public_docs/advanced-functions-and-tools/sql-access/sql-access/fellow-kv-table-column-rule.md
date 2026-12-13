@@ -188,3 +188,5 @@ Die Tabelle `public.fellow_kv_table_column_rule` dient offenbar dazu, Regeln und
 * **Rolle**: Boolesches Kennzeichen.
 * **Typischer Inhalt**: `True` oder `False`.
 * **Hinweis**: Hilft, kürzlich hinzugefügte Regeln zu erkennen.
+
+**Passende Anleitungen** · [Extrahierte Dokumentdaten](document-extracted-data.md) · [SQL-Zugriff](README.md)

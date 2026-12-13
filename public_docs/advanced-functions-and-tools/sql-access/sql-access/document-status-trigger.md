@@ -86,3 +86,5 @@ Die Tabelle `public.document_status_trigger` dient der Verwaltung und Nachverfol
 * **Typischer Inhalt**: Boolesche Werte, `True` oder `False`.
 
 Diese Tabelle bietet einen strukturierten Ansatz zur Verwaltung von Dokumentstatus und zugehörigen Triggern im Workflow-System einer Organisation und stellt sicher, dass Aktionen automatisch ausgeführt werden können, sobald Dokumente verschiedene Zustände durchlaufen.
+
+**Passende Anleitungen** · [public.document\_log](public.document_log.md) · [SQL-Zugriff](README.md)

@@ -121,3 +121,5 @@ Die Tabelle `public.document_report` dient der Speicherung detaillierter Informa
 - **Rolle**: Fremdschlüssel
 - **Typischer Inhalt**: Eine UUID, die auf eine Unterorganisation verweist.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

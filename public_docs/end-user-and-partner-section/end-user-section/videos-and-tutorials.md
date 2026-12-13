@@ -47,3 +47,5 @@ Wählen Sie **Zur Kenntnis genommen**, wenn Sie das Video angesehen haben. Damit
 {% hint style="info" %}
 Die Screenshots zeigen die DocBits-Testorganisation mit deutscher Spracheinstellung in der Anwendung.
 {% endhint %}
+
+**Passende Anleitungen** · [Endnutzerbereich](README.md)

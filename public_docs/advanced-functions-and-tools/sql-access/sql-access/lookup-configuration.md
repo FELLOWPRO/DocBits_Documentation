@@ -126,3 +126,5 @@ Die Tabelle `public.lookup_configuration` speichert Konfigurationseinstellungen 
 * **Bedeutung**: Zusätzliche Details zum Kontext des Lookups.
 * **Rolle**: Beschreibendes Feld für erweiterte Kontextinformationen.
 * **Typischer Inhalt**: Häufig `None`, wird für eine zusätzliche Kontextbeschreibung verwendet.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

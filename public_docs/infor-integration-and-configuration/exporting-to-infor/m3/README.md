@@ -102,7 +102,7 @@
 1. Ouvrez **DocBits**.
 2.  Naviguez vers **Paramètres > Traitement des documents > Exporter**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vérifiez la configuration de l’export dans le guide · [Exportation](../../../administration-and-setup/settings/document-processing/export.md)
 3. Créez une nouvelle exportation :
    * **Sélectionner** : **Infor IDM + ION BOD**.
    * **Titre** : Choisissez un titre significatif.
@@ -118,7 +118,7 @@
 1. Ouvrez **DocBits**.
 2.  Naviguez vers **Paramètres > Traitement des documents > Exporter**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vérifiez la configuration de l’export dans le guide · [Exportation](../../../administration-and-setup/settings/document-processing/export.md)
 3. Créez une nouvelle exportation :
    * **Sélectionner** : **Infor IDM + M3 (API)**.
    * **Titre** : Choisissez un titre significatif.
@@ -134,7 +134,7 @@
 1. Ouvrez **DocBits**.
 2.  Naviguez vers **Paramètres > Traitement des documents > Exporter**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vérifiez la configuration de l’export dans le guide · [Exportation](../../../administration-and-setup/settings/document-processing/export.md)
 3. Créez une nouvelle exportation :
    * **Sélectionner** : **Infor IDM + M3 (API)**.
    * **Titre** : Choisissez un titre significatif.

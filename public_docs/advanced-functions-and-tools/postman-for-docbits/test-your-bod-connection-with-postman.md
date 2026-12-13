@@ -10,22 +10,22 @@ Cette page explique comment vérifier le traitement réussi de votre BOD (Busine
 
 1.  Allez dans **Settings → Système et Administration → Intégration et SSO**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_integration.png)
+    Ouvrez les paramètres d’intégration · [Intégration et SSO](../../administration-and-setup/settings/global-settings/integration/README.md)
 2.  Vous pouvez soit copier manuellement votre **clé API**, soit cliquer sur le bouton de copie pour la copier dans votre presse-papiers.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_1.png)
+    Copiez uniquement la clé du système visé. Ne la faites pas figurer dans les exemples ou les captures. · [Gestion des clés API](../../administration-and-setup/settings/global-settings/integration/api-key-management.md)
 
 ### **Télécharger le Fichier de mappage BOD**
 
 1.  Allez dans **Settings → Document Processing → Exporter**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vérifiez la configuration de l’export dans le guide · [Exportation](../../administration-and-setup/settings/document-processing/export.md)
 2.  Dans la colonne **Actions** de l'entrée d'exportation pertinente, cliquez sur le menu à trois points et sélectionnez **Éditer**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_2.png)
+    Vérifiez que la ligne correspond au type de document et au système cible.
 3.  Localisez le **Fichier de mappage BOD** et cliquez sur le bouton **Télécharger** pour l'enregistrer.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_3.png)
+    Comparez le fichier téléchargé avec le guide · [Créer un fichier de mappage BOD](../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
 
 ## Testez le Point de Terminaison dans Postman
 

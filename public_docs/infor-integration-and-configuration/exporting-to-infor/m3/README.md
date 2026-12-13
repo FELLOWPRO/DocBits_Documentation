@@ -97,12 +97,12 @@
 
 ## Schritt 4: Export in DocBits konfigurieren
 
-### On-Premise:
+### On-Premises
 
 1. Öffnen Sie **DocBits**.
 2.  Navigieren Sie zu **Einstellungen > Dokumentenverarbeitung > Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Prüfen Sie für den BOD-Export die Verbindung zu ION · [Export](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Erstellen Sie einen neuen Export:
    * **Auswählen**: **Infor IDM + ION BOD**.
    * **Titel**: Wählen Sie einen aussagekräftigen Titel.
@@ -110,15 +110,15 @@
    * **Unterorganisation**: Kann leer gelassen werden oder auf eine bestimmte Unterorganisation gesetzt werden, falls erforderlich.
 4. **Laden Sie die erforderlichen Dateien hoch**:
    * **ION Mapping File**: Diese finden Sie unter **Infor OS → API Gateway → Authorized Apps**. Suchen Sie nach der **DocBits** App, öffnen Sie sie und laden Sie die Credentials herunter.
-   * **IDM Mapping File**: (Geben Sie den relevanten Dateipfad oder Speicherort an).
-   * **BOD Mapping File**: (Geben Sie den relevanten Dateipfad oder Speicherort an).
+   * **IDM Mapping File**: Verwenden Sie die für diesen Dokumenttyp und die Zielumgebung erstellte Zuordnungsdatei.
+   * **BOD Mapping File**: Verwenden Sie die für diesen Dokumenttyp und die Zielumgebung erstellte Zuordnungsdatei.
 
-### Cloud:
+### Cloud
 
 1. Öffnen Sie **DocBits**.
 2.  Navigieren Sie zu **Einstellungen > Dokumentenverarbeitung > Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Prüfen Sie für die Cloud-Variante den M3-API-Export · [Export](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Erstellen Sie einen neuen Export:
    * **Auswählen**: **Infor IDM + M3 (API)**.
    * **Titel**: Wählen Sie einen aussagekräftigen Titel.
@@ -126,15 +126,15 @@
    * **Unterorganisation**: Kann leer gelassen werden oder auf eine bestimmte Unterorganisation gesetzt werden, falls erforderlich.
 4. **Laden Sie die erforderlichen Dateien hoch**:
    * **ION Mapping File**: Diese finden Sie unter **Infor OS → API Gateway → Authorized Apps**. Suchen Sie nach der **DocBits** App, öffnen Sie sie und laden Sie die Credentials herunter.
-   * **IDM Mapping File**: (Geben Sie den relevanten Dateipfad oder Speicherort an).
-   * **M3 Mapping File**: (Geben Sie den relevanten Dateipfad oder Speicherort an).
+   * **IDM Mapping File**: Verwenden Sie die für diesen Dokumenttyp und die Zielumgebung erstellte Zuordnungsdatei.
+   * **M3 Mapping File**: Verwenden Sie die für diesen Dokumenttyp und die Zielumgebung erstellte Zuordnungsdatei.
 
-### Cloud mit toml:
+### Cloud mit TOML
 
 1. Öffnen Sie **DocBits**.
 2.  Navigieren Sie zu **Einstellungen > Dokumentenverarbeitung > Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Prüfen Sie vor dem Hochladen die Zuordnung der TOML-Datei zum Dokumenttyp · [Export](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Erstellen Sie einen neuen Export:
    * **Auswählen**: **Infor IDM + M3 (API)**.
    * **Titel**: Wählen Sie einen aussagekräftigen Titel.
@@ -142,5 +142,5 @@
    * **Unterorganisation**: Kann leer gelassen werden oder auf eine bestimmte Unterorganisation gesetzt werden, falls erforderlich.
 4. **Laden Sie die erforderlichen Dateien hoch**:
    * **ION Mapping File**: Diese finden Sie unter **Infor OS → API Gateway → Authorized Apps**. Suchen Sie nach der **DocBits** App, öffnen Sie sie und laden Sie die Credentials herunter.
-   * **IDM Mapping File**: (Geben Sie den relevanten Dateipfad oder Speicherort an).
-   * **M3 toml Mapping File**: (Geben Sie den relevanten Dateipfad oder Speicherort an).
+   * **IDM Mapping File**: Verwenden Sie die für diesen Dokumenttyp und die Zielumgebung erstellte Zuordnungsdatei.
+   * **M3 toml Mapping File**: Verwenden Sie die für diesen Dokumenttyp und die Zielumgebung erstellte Zuordnungsdatei.

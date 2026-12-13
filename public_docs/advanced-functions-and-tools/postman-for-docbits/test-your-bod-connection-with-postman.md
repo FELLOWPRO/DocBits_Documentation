@@ -10,22 +10,22 @@ Diese Seite erklärt, wie Sie die erfolgreiche Verarbeitung Ihres BOD (Business 
 
 1.  Gehen Sie zu **Settings → System & Administration → Integration & SSO**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_integration.png)
+    Öffnen Sie die Integrationseinstellungen · [Integration und SSO](../../administration-and-setup/settings/global-settings/integration/README.md)
 2.  Sie können entweder Ihren **API-Schlüssel** manuell kopieren oder auf die Schaltfläche "Kopieren" klicken, um ihn in Ihre Zwischenablage zu kopieren.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_1.png)
+    Kopieren Sie nur den Schlüssel für das vorgesehene System. Nehmen Sie ihn nicht in Beispiele oder Bildschirmfotos auf. · [API-Schlüsselverwaltung](../../administration-and-setup/settings/global-settings/integration/api-key-management.md)
 
 ### **Herunterladen der BOD-Mapping-Datei**
 
 1.  Gehen Sie zu **Settings → Document Processing → Export**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergleichen Sie die Exportkonfiguration mit der Anleitung · [Export](../../administration-and-setup/settings/document-processing/export/README.md)
 2.  Klicken Sie in der **Aktionen**-Spalte des relevanten Exporteintrags auf das Drei-Punkte-Menü und wählen Sie **Edit**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_2.png)
+    Prüfen Sie vor dem Öffnen, ob der Eintrag zum gewünschten Dokumenttyp und Zielsystem gehört.
 3.  Suchen Sie die **BOD-Mapping-Datei** und klicken Sie auf die Schaltfläche **Herunterladen**, um sie zu speichern.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_3.png)
+    Vergleichen Sie die heruntergeladene Zuordnung mit der Anleitung · [BOD-Zuordnungsdatei erstellen](../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
 
 ## Testen Sie den Endpunkt in Postman
 

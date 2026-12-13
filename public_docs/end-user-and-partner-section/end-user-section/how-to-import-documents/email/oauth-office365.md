@@ -30,6 +30,6 @@ Als je wilt dat de e-mailimport toegang krijgt tot een inbox of een map van een 
 
 (In het venster heet de schakelaar **E-mails naar een andere map verplaatsen**.)
 
-Als je alle e-mails wilt importeren, niet alleen de ongelezen, en ze naar de prullenbak wilt verplaatsen, activeer dit dan. Zo niet, dan controleert het alleen op ongelezen e-mails, importeert de documenten, stelt de e-mail in op gelezen en laat het op de huidige plaats. Dezelfde optie wordt beschreven op de pagina [Importeren](../../../../administration-and-setup/settings/document-processing/import.md).
+Als je alle e-mails wilt importeren, niet alleen de ongelezen, en ze naar de prullenbak wilt verplaatsen, activeer dit dan. Zo niet, dan controleert het alleen op ongelezen e-mails, importeert de documenten, stelt de e-mail in op gelezen en laat het op de huidige plaats. Dezelfde optie wordt beschreven op de pagina [Importeren](../../../../administration-and-setup/settings/document-processing/import/README.md).
 
 In het geval dat je een foutmelding ontvangt die aangeeft dat je niet de rechten hebt om zo'n verbinding tot stand te brengen, moet iemand met beheerdersrechten binnen Azure deze verbinding autoriseren. Voor meer informatie, bezoek de volgende pagina: [https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps)

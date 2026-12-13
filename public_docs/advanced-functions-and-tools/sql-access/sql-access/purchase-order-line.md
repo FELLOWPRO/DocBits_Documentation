@@ -259,3 +259,5 @@ De tabel `public.purchase_order_line` is bedoeld voor het opslaan van gedetaille
 * **Betekenis**: Uitgebreid bedrag (extended amount) voor de orderregel.
 * **Rol**: Beschrijvend veld.
 * **Typische inhoud**: Een numerieke waarde die het uitgebreide bedrag weergeeft, dat gelijk kan zijn aan total\_amount als er geen kortingen of extra kosten gelden.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

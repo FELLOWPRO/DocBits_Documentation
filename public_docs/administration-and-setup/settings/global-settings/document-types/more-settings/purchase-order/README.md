@@ -8,9 +8,9 @@ Zo vindt u de instellingen voor een factuur:
 2. Zoek de kaart **Invoice** en selecteer het tandwielpictogram (**More Settings**).
 3. Open het gedeelte **Purchase Order** om de opties voor matching en validatie te bekijken.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>De kaart Invoice. Met het tandwielpictogram opent u More Settings; de overige bedieningselementen gelden voor het documenttype.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Afbeelding · Engels</em> — De kaart Invoice. Met het tandwielpictogram opent u More Settings; de overige bedieningselementen gelden voor het documenttype.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>Het gedeelte Purchase Order in More Settings, gesloten weergegeven. Klap de kopregel open om de opties te zien;</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Afbeelding · Engels</em> — Het gedeelte Purchase Order in More Settings, gesloten weergegeven. Klap de kopregel open om de opties te zien;</p></figcaption></figure>
 
 Begin met de matchingregels en toleranties en pas daarna het gedrag rond matching en export aan:
 

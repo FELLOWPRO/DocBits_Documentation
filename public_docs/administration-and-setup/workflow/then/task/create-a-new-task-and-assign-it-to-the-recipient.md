@@ -66,3 +66,5 @@ De workflow-kaart **"Taak maken met terugval"** zorgt voor een naadloze taakdele
 **Verwacht resultaat en tegenvoorbeeld:** Wanneer een koper kan worden opgelost, wordt de nieuwe taak aan die gebruiker toegewezen. Als de rol niet kan worden opgelost, wordt de geconfigureerde fallback gebruikt. Verifieer het daadwerkelijke taakeigendom; een ontbrekende primaire ontvanger is geen bewijs dat de reservegebruiker bestaat of dat er een taak is gemaakt.
 
 Dit is een illustratieve testconfiguratie en verwachte uitkomst; het werd niet uitgevoerd. Gebruik gegevens en ontvangers die in uw testorganisatie zijn geconfigureerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

@@ -49,3 +49,5 @@ Deze workflowkaart start een workflow (trigger) volgens een tijdschema, vergelij
 ## Conclusie:
 
 De kaart "Scheduled workflow start" voert workflows op vaste tijdstippen uit in plaats van bij elke gebeurtenis. Omdat elke uitvoering alleen de documenten oppakt die sinds de vorige uitvoering zijn gewijzigd, blijft de regelmatige verwerking gericht op nieuw werk.
+
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md)

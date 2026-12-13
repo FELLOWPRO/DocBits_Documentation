@@ -2,7 +2,7 @@
 
 De pagina zelf heet **Model Trainen**. Alleen beheerders kunnen hem openen.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-page-en-20261010.png" alt="Pagina Train Model van het documenttype Invoice met voorbeeldmetrics, Import, Train model, Test classification en de lijst met trainingsdocumenten"><figcaption><p>De pagina Train Model toont de voorbeeldmetrics, de acties Import, Train model en Test classification en de lijst met trainingsdocumenten.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-page-en-20261010.png" alt="Pagina Train Model van het documenttype Invoice met voorbeeldmetrics, Import, Train model, Test classification en de lijst met trainingsdocumenten"><figcaption><p><em>Afbeelding · Engels</em> — De pagina Train Model toont de voorbeeldmetrics, de acties Import, Train model en Test classification en de lijst met trainingsdocumenten.</p></figcaption></figure>
 
 ## Overzicht
 

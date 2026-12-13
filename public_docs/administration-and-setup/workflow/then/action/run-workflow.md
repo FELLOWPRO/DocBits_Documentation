@@ -42,3 +42,5 @@ De kaart **"Werkstroom uitvoeren"** biedt een handige en efficiënte manier om w
 **Verwacht resultaat en tegenvoorbeeld:** De geselecteerde werkstroom wordt aangeroepen in de ondersteunde uitvoeringscontext. Controleer het eigen log- en veldresultaat; koppel het niet in een lus terug aan de ouder.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

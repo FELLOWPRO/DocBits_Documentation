@@ -38,3 +38,5 @@ De workflow-kaart **"Assign to Procurement Group"** biedt een eenvoudige maar ef
 **Verwacht resultaat en tegenvoorbeeld:** Het document is toegewezen aan die inkoopgroep. Er mag niet worden aangenomen dat een gelijknamige gewone groep hetzelfde geconfigureerde doel is.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

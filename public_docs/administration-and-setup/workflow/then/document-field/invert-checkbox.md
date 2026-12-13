@@ -43,3 +43,5 @@ De workflow-kaart **"Invert checkbox \[Field Name]"** biedt een eenvoudig maar k
 **Verwacht resultaat en tegenvoorbeeld:** Eén uitvoering maakt het `true`; een tweede uitvoering maakt het weer `false`. Gebruik in plaats daarvan het selectievakje Set wanneer nieuwe pogingen altijd dezelfde waarde moeten behouden.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

@@ -10,22 +10,22 @@ Deze pagina legt uit hoe u de succesvolle verwerking van uw BOD (Business Object
 
 1.  Ga naar **Settings → Systeem & Beheer → Integratie en SSO**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_integration.png)
+    Open de integratie-instellingen · [Integratie en SSO](../../administration-and-setup/settings/global-settings/integration/README.md)
 2.  U kunt uw **API-sleutel** handmatig kopiëren of op de kopieerknop klikken om deze naar uw klembord te kopiëren.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_1.png)
+    Kopieer alleen de sleutel voor het bedoelde systeem. Neem deze niet op in voorbeelden of schermafbeeldingen. · [API-sleutels beheren](../../administration-and-setup/settings/global-settings/integration/api-key-management.md)
 
 ### **Downloaden van het BOD-mappingbestand**
 
 1.  Ga naar **Settings → Document Processing → Exporteren**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../administration-and-setup/settings/document-processing/export.md)
 2.  In de kolom **Acties** van de relevante exportvermelding, klik op het menu met drie stippen en selecteer **Bewerking**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_2.png)
+    Controleer of de regel bij het documenttype en het doelsysteem hoort.
 3.  Zoek het **BOD-mappingbestand** en klik op de **Download**-knop om het op te slaan.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_3.png)
+    Vergelijk het gedownloade bestand met de handleiding · [Een BOD-mappingbestand maken](../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
 
 ## Test de Endpoint in Postman
 
@@ -64,3 +64,5 @@ Deze pagina legt uit hoe u de succesvolle verwerking van uw BOD (Business Object
     Controleer de reactie om te bevestigen dat uw BOD succesvol is verwerkt.
 
     ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_9.png)
+
+**Gerelateerde handleidingen** · [Postman voor DocBits](README.md)

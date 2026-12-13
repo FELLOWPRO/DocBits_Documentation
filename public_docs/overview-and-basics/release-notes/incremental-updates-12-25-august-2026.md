@@ -361,3 +361,5 @@ zichtbaar zijn voor klanten._
 - Tabelregels met hoeveelheid nul worden overgeslagen in de
   mismatch-controles in plaats van onterechte mismatches op te leveren.
 - Wanneer verplichte PO-matchkolommen ontbreken, benoemt het resultaat ze.
+
+**Gerelateerde handleidingen** · [Releaseopmerkingen](README.md) · [DocBits-releaselevenscyclusstrategie](../docbits-release-lifecycle-strategy.md)

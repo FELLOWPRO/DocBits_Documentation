@@ -65,3 +65,4 @@ Bijvoorbeeld: facturen worden alleen toegewezen zolang ze klaar voor validatie z
 
 </details>
 
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md)

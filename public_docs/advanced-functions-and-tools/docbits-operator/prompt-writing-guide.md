@@ -44,3 +44,5 @@ Om de Prompt Variabelen pop-up te openen, klik je op het **tandwielicoon** naast
 * **Verwijder Pictogram (Prullenbak):** Wanneer er meerdere sleutel-waardeparen bestaan, tonen alle paren behalve de eerste een klein prullenbakpictogram om dat specifieke paar te verwijderen.
 * **Wissen Knop:** Reset de pop-up door alle sleutel-waardeparen en ingevoerde waarden te wissen.
 * **Opslaan Knop :** Slaat alle gedefinieerde variabelen en hun waarden op voor de huidige prompt.
+
+**Gerelateerde handleidingen** · [DocBits Operator](README.md)

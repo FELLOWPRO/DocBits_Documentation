@@ -24,3 +24,5 @@ Deze kaart is ideaal voor gevallen waarin data-uniformiteit vereist is, zoals he
 * Een gebruiker stelt de kaart in om de kolom "Phone Number" in de tabel "Contacts" te controleren, met behulp van een regex-patroon om telefoonnummerformaten te valideren. Als elke telefoonnummervermelding in de kolom overeenkomt met het patroon, triggert de kaart de volgende stap in de workflow, wat een uniforme gegevensopmaak bevestigt.
 
 Door de kaart "All Values Regex Pattern Matching" te gebruiken, kunnen organisaties strikte datastandaarden afdwingen en de workflow-nauwkeurigheid verbeteren, en zo ervoor zorgen dat elke vermelding in een opgegeven kolom aan het vereiste formaat voldoet voordat er wordt verdergegaan.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

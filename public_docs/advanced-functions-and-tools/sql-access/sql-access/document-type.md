@@ -97,3 +97,5 @@ De tabel `public.document_type` is ontworpen om informatie op te slaan over vers
 - **Rol**: Statusveld.
 - **Typische Inhoud**: Boolean waarde (`True` of `False`) die de verwijderingsstatus aangeeft.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

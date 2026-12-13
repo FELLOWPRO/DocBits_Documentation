@@ -60,3 +60,5 @@ Deze workflowkaart controleert of een selectievakjeveld op het document aangevin
 ## Conclusie:
 
 De workflowkaart "Checkbox is checked" maakt van een selectievakje op het document een workflowvoorwaarde. Zo kan een workflow wachten op een handmatige stap, zoals een afgeronde controle, voordat de volgende acties worden uitgevoerd.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

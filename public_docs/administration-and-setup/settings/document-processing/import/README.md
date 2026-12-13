@@ -127,17 +127,17 @@ Als een bijlage niet kan worden geïmporteerd en de optie **“Beantwoord deze e
 1. Klik op **Nieuw** in **E-mail importeren** en selecteer **IMAP** onder **Protocol**.
 2. Voer in **Email Server Setup** de servernaam, poort, encryptie (**SSL** of **TLS**), gebruikersnaam, het e-mailadres en het wachtwoord in. Gebruik de waarden die uw mailprovider vereist; poort 993 is de gebruikelijke poort voor IMAP via SSL, maar moet overeenkomen met uw provider.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup met protocol, server, poort, encryptie, accountgegevens en Next"><figcaption><p>Vul de vereiste server- en accountvelden in voordat u op Next klikt. Het wachtwoordgedeelte is afgeschermd; in dit voorbeeld zijn geen mailboxgegevens verzonden.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup met protocol, server, poort, encryptie, accountgegevens en Next"><figcaption><p><em>Afbeelding · Engels</em> — Vul de vereiste server- en accountvelden in voordat u op Next klikt. Het wachtwoordgedeelte is afgeschermd; in dit voorbeeld zijn geen mailboxgegevens verzonden.</p></figcaption></figure>
 
 Het kopieerpictogram naast **Password** kopieert het ingevoerde wachtwoord naar het klembord. Met **Annuleren** of het sluitpictogram verlaat u deze wizard voor een nieuwe verbinding zonder op te slaan.
 
 3. Klik op **Volgende** om **Options** te openen. Kies of u **Merge attached documents** of **Block duplicate filename import** wilt gebruiken. Met **Email Notification** schakelt u een bevestigingsmail na de import in; schakel dit alleen in wanneer dat gedrag bedoeld is.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Stap IMAP Options met samenvoegen van bijlagen, filteren op dubbele bestandsnamen, e-mailmelding, Back en Next"><figcaption><p>Options scheidt het importgedrag van de e-mailmelding. Beide selectievakjes en de meldingsschakelaar staan uit in dit niet-opgeslagen voorbeeld.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Stap IMAP Options met samenvoegen van bijlagen, filteren op dubbele bestandsnamen, e-mailmelding, Back en Next"><figcaption><p><em>Afbeelding · Engels</em> — Options scheidt het importgedrag van de e-mailmelding. Beide selectievakjes en de meldingsschakelaar staan uit in dit niet-opgeslagen voorbeeld.</p></figcaption></figure>
 
 4. Klik op **Volgende** om **Config** te openen. Selecteer de vereiste **Suborganisaties**, controleer de bestaande **API-sleutel**, stel de ontvanger voor importfouten in en controleer **Document Routing**. Vouw **Advanced Settings** alleen uit wanneer het proces extra opties nodig heeft.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Stap IMAP Config met organisatie, afgeschermde API Key, foutmeldingen, Document Routing, Advanced Settings en Save"><figcaption><p>Config brengt de organisatietoewijzing, de bestaande sleutel, foutmeldingen en de routering samen. De sleutel is afgeschermd en Save is niet gebruikt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Stap IMAP Config met organisatie, afgeschermde API Key, foutmeldingen, Document Routing, Advanced Settings en Save"><figcaption><p><em>Afbeelding · Engels</em> — Config brengt de organisatietoewijzing, de bestaande sleutel, foutmeldingen en de routering samen. De sleutel is afgeschermd en Save is niet gebruikt.</p></figcaption></figure>
 
 In **Config** toont het oogpictogram de bestaande **API-sleutel** of verbergt deze, en **Kopiëren** kopieert de sleutel naar het klembord. Geen van beide bedieningselementen genereert een nieuwe sleutel.
 
@@ -154,7 +154,7 @@ Het menu **Actions** van de opgeslagen verbinding biedt **Test Connection**, **C
 1. Klik op **Nieuw** in **E-mail importeren** en selecteer **OAuth Office365** onder **Protocol**. Selecteer **OAuth Office365 - Tenant** voor een door een beheerder beheerde tenant-applicatie en volg [O365 Tenant](o365-tenant.md).
 2. Controleer **Document Routing** vóór de authenticatie.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365-configuratie met Document Routing en de knop Authenticate vóór de Microsoft-authenticatie"><figcaption><p>Selecteer de route vóór Authenticate. Deze weergave is van vóór de aanmelding; er is geen Microsoft-authenticatie gestart.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365-configuratie met Document Routing en de knop Authenticate vóór de Microsoft-authenticatie"><figcaption><p><em>Afbeelding · Engels</em> — Selecteer de route vóór Authenticate. Deze weergave is van vóór de aanmelding; er is geen Microsoft-authenticatie gestart.</p></figcaption></figure>
 
 3. Klik op **Authenticate** wanneer de postvakverbinding is geautoriseerd. Rond de Microsoft-aanmelding met apparaatcode af met de code die DocBits toont, ga daarna terug en selecteer **Finish Authentication**.
 4. Controleer na de authenticatie de opties voor organisatie, map, gedeeld postvak, verplaatsmap en foutmeldingen die voor de verbinding worden aangeboden. Gebruik **Volgende** om verder te gaan naar **Config** zodra dit beschikbaar is en sla daarna de gewenste instellingen op.

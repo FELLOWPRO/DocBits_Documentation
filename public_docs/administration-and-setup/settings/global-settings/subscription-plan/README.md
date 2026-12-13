@@ -92,3 +92,5 @@ De sectie **Subscription Usage** (ondertitel: Monitor your token and workflow us
 | **Remaining tokens** | Het resterende tegoed van uw actieve abonnement. Deze waarde hangt niet af van de geselecteerde periode en kan negatief zijn wanneer meer tokens zijn gebruikt dan inbegrepen waren. |
 
 Standaard dekt de tabel de huidige kalendermaand. Gebruik **Select** om een kalender te openen en een ander bereik te kiezen, en bevestig met **OK** (of sluit met **Close**). Als u één dag selecteert, wordt alleen die dag gerapporteerd. Om te sorteren klikt u op het kleine pijltje omhoog of omlaag naast het label van **Type**, **From**, **To** of **Remaining tokens**; klikken op het label zelf sorteert niet.
+
+**Gerelateerde handleidingen** · [Algemene instellingen](../README.md)

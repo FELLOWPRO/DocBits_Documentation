@@ -34,3 +34,5 @@ Beweeg de aanwijzer over een eigen dashboard in de weergaveknop om de pictogramm
 ## Een dashboard verwijderen
 
 Kies het prullenbakpictogram van een eigen dashboard en bevestig met **Verwijderen**. Een weergave verwijderen verwijdert niet de documenten waarnaar deze verwees. Een dashboard dat iemand anders met u heeft gedeeld, kunt u openen en gebruiken, maar niet in uw account wijzigen of verwijderen.
+
+**Gerelateerde handleidingen** · [Snel zoeken](quick-search.md) · [Documentstatus](document-status.md)

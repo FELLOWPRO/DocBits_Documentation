@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-nl.svg" alt="WatchDog: mapbewaking, verwerking in DocBits en exportbestemmingen."><figcaption><p>WatchDog: mapbewaking, verwerking in DocBits en exportbestemmingen.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infographic over WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infographic over WatchDog"><figcaption><em>Afbeelding · Engels</em> — </figcaption></figure>
 
 **WatchDog** is een Windows-gebaseerde on-premise service die lokale mappen controleert op binnenkomende documenten, deze ter verwerking uploadt naar de DocBits Cloud en voltooide documenten terug exporteert naar lokale mappen of ERP-systemen.
 

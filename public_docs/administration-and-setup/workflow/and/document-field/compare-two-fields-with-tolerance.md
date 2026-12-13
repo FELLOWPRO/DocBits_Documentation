@@ -60,3 +60,5 @@ De workflow-kaart "Compare Two Fields with Tolerance" is een krachtig hulpmiddel
 **Verwacht resultaat en tegenvoorbeeld:** Het verschil is `3`, dus het valt binnen de tolerantie. Met `110` en `100` is het verschil `10` en mislukt de voorwaarde van gelijkheid met tolerantie.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

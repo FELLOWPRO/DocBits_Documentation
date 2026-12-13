@@ -17,3 +17,5 @@ Deze functie bevindt zich in het menu boven het documentvoorbeeldgebied, zoals h
 Zodra je klikt, wordt het volgende ticketformulier aan je getoond.
 
 Hier vul je je gegevens in en beschrijf je de fout. Je kunt ook, indien van toepassing, een screenshot van het probleem bijvoegen en een relevant bestand toevoegen.
+
+**Gerelateerde handleidingen** · [Gebruikersondersteuning](../ressources-and-support/user-support.md) · [Status van het ondersteuningsportaal](../ressources-and-support/support-portal-status.md)

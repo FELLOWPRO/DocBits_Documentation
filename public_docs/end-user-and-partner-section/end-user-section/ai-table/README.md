@@ -89,12 +89,12 @@ Lees hier verder: [Assistent en rechten](assistant-and-permissions.md).
 
 ## Videoserie
 
-Lees hier verder: [Video's](videos.md).
+Lees hier verder: [Video's](videos.md#video-series).
 
 
 ## Beheerdersvideo: een kolom wijzigen
 
-Lees hier verder: [Video's](videos.md).
+Lees hier verder: [Video's](videos.md#admin-column).
 
 ## Gerelateerde pagina's
 

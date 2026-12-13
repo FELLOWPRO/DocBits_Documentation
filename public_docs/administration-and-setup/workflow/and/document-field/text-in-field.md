@@ -48,3 +48,5 @@ De workflow-kaart "Text Presence in Field" is een eenvoudig maar krachtig hulpmi
 **Verwacht resultaat en tegenvoorbeeld:** `Please start manual review` geslaagd. `Ready for export` bevat de geselecteerde tekst niet en mislukt.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md) · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md)

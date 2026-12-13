@@ -108,3 +108,5 @@ Het volledige proces is: onbewerkte EDI → gestructureerde JSON → tussenligge
 De weergaven tonen een bestaande configuratie en versie. De instellingen verschillen per documenttype en formaat. Valideer wijzigingen in een concept voordat u ze activeert.
 
 De afbeeldingen tonen de Nederlandstalige proceskaarten en de actieve, alleen-lezen configuratieversie. De tabnaam Builder, technische attribuutnamen en configuratiecode zijn overgenomen uit de geïllustreerde productversie.
+
+**Gerelateerde handleidingen** · [Documenttypen](README.md)

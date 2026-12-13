@@ -70,3 +70,5 @@ Na bevestiging dat de **Inkooporder** een **Leveringsnummer** heeft en ervoor zo
    * Als de export succesvol is, zou het probleem opgelost moeten zijn.
 4. **Verdere onderzoek (indien het probleem aanhoudt):**
    * Als het probleem aanhoudt na het opnieuw proberen van de export, neem dan contact op met de ondersteuning voor verder onderzoek naar mogelijke configuratie- of systeemproblemen.
+
+**Gerelateerde handleidingen** · [Export Fout: "Fout bij exporteren van document naar LN. Statuscode: 500"](README.md)

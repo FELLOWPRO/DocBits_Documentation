@@ -10,3 +10,5 @@ Let op
 
 * Voer alle benodigde informatie in de interface in. Andere gegevens, zoals server en poort, hangen af van de host (een snelle zoekopdracht op internet helpt).
 * Map en Geïmporteerde verplaatsen hebben hier dezelfde functie. De map kan niet worden uitgeschakeld; blijft deze leeg, dan wordt standaard de Postvak IN gebruikt.
+
+**Gerelateerde handleidingen** · [Importeren](../../../../administration-and-setup/settings/document-processing/import/README.md)

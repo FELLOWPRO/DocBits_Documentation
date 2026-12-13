@@ -45,3 +45,5 @@ De workflow-kaart **Documenttype Bewerking één van** leidt een document door o
 **Verwacht resultaat en tegenvoorbeeld:** Een `Invoice` is geslaagd; een `Order` niet.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

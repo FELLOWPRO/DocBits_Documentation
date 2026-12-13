@@ -154,3 +154,5 @@ De tabel `public.additional_charge_costing_element` is bedoeld om informatie ove
 * **Betekenis**: Identifier van de gebruiker die het record als verwijderd heeft gemarkeerd.
 * **Rol**: Administratief veld.
 * **Typische inhoud**: Een tekenreeks die de gebruikers-ID vertegenwoordigt, mogelijk `None` als het record niet is verwijderd.
+
+**Gerelateerde handleidingen** · [Inkooporderregel](purchase-order-line.md) · [SQL Toegang (Detail)](README.md)

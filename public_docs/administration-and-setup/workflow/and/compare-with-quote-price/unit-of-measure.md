@@ -55,3 +55,5 @@ Deze workflowkaart vergelijkt de maateenheid van de artikelen in de documenttabe
 ## Conclusie:
 
 De workflowkaart "Unit of Measure" zorgt ervoor dat artikelen in de verwachte eenheid worden geoffreerd of gefactureerd. Regels zonder opgeslagen maateenheid worden overgeslagen in plaats van als verschil te worden geteld, en versie 3 breidt de controle uit van de prijstabel voor leveranciersartikelen naar inkooporderregels.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](../compare-with-purchase-order/po-matching-complete-guide.md)

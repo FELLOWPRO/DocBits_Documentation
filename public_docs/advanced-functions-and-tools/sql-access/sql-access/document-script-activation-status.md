@@ -86,3 +86,5 @@ De tabel `public.document_script_activation_status` is ontworpen om de activatie
 * **Rol**: Vreemde sleutel, waarschijnlijk verwijzend naar een scripttabel.
 * **Typische Inhoud**: UUID die het script identificeert, bijv. `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`.
 * **Opmerking**: Koppelt de activatiestatus aan een specifiek script.
+
+**Gerelateerde handleidingen** · [public.document_log](public.document_log.md) · [SQL Toegang (Detail)](README.md)

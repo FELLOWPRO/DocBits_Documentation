@@ -52,8 +52,8 @@ Gebruik deze handleidingen naast de releasenotes om de gerelateerde functies en 
 
 * [Kies de juiste automatisering — inclusief waar Inkoopordermatchingsregels passen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/nl.mp4)
 * [Transformatieregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/nl.mp4)
-* [Aangepaste validatieregels (Engelse video)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4)
-* [Lay-outs en selectieregels (Engelse video)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4)
+* [Aangepaste validatieregels (Nederlandse video)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/nl.mp4)
+* [Lay-outs en selectieregels (Engelse video)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/af7e20230693/nl.mp4)
 * [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v1/nl.mp4)
 * [Validatie van e-facturen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/nl.mp4)
 * [Gebruikers en beheerderstoegang](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/nl.mp4)
@@ -63,12 +63,12 @@ Gebruik deze handleidingen naast de releasenotes om de gerelateerde functies en 
 
 Deze video's zijn in het Engels. Bekijk de volledige serie of kies het onderwerp dat u nodig heeft.
 
-1. [Lees de AI-tabel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
+1. [Lees de AI-tabel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/22efd38ef446/nl.mp4)
 2. [Corrigeer een kolom en leer DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
 3. [Drie typische problemen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
 4. [Kortings-, belasting- en nulhoeveelheidsregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
-6. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+5. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4)
+6. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4)
 
 Raadpleeg de [AI Table-handleiding](../../end-user-and-partner-section/end-user-section/ai-table/README.md) voor screenshots en gedetailleerde instructies.
 
@@ -85,7 +85,7 @@ Een organisatiebeheerder schakelt de Validatieassistent apart in van de Instelli
 
 ## Herhaalde correcties omzetten in verbeteringen van de automatisering
 
-Het bestaande [Touchless Intelligence](../../administration-and-setup/touchless-intelligence.md)-dashboard krijgt een review- en opvolgingsproces:
+Het bestaande [Touchless Intelligence](../../administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)-dashboard krijgt een review- en opvolgingsproces:
 
 * **Voorgestelde geleerde regels.** Herhaalde handmatige correcties kunnen een [transformatieregel](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) voorstellen. Beheerders zien wat de regel zou schrijven, de ondersteunende voorbeelden en de documenten waarop deze een door het team geaccepteerde waarde zou vervangen. Een voorstel wordt beoordeeld voordat het een actieve regel wordt.
 * **Verbeterverzoeken van reviewers.** Gebruikers kunnen een verbetering indienen vanuit de documentassistent voor beoordeling door een beheerder in Touchless Intelligence. Het verzoek houdt de uitleg en het besluit bij elkaar.
@@ -125,7 +125,7 @@ Zie [Aangepaste validatieregels](../../administration-and-setup/settings/global-
 * **Weiger met een vastgelegde reden.** Een bevoegde reviewer kan een geschikt document weigeren vanuit het validatierapport. Het rapport stelt een reden op uit de fouten voor de reviewer om te controleren voordat deze wordt bevestigd.
 * **Verdere formaatcorrecties.** EDNA utility CII-facturen worden herkend, en correcties aan de XRechnung-btw-mapping verbeteren hoe relevante factuurwaarden DocBits-velden bereiken.
 
-Zie [E-documentvalidatieregels](../../administration-and-setup/settings/document-processing/e-documents/validation-rules.md).
+Zie [E-documentvalidatieregels](../../administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md).
 
 ## FTP/SFTP- en e-mailimports
 

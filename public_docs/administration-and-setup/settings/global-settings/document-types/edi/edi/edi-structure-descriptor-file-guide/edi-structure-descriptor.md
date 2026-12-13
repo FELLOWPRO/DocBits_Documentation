@@ -84,3 +84,5 @@ Elke sleutel op het hoogste niveau is een segmentgroep. `fields` noemt de segmen
     }
 }
 ```
+
+**Gerelateerde handleidingen** · [EDI Structuur Descriptor Bestand Gids](README.md)

@@ -182,3 +182,5 @@ De tabel `public.rest_api_lookup_configurations` is bedoeld voor het opslaan van
 * **Rol**: Beschrijvend veld.
 * **Typische inhoud**: Boolean-waarden zoals `False`.
 * **Opmerking**: Bepaalt of de configuratie zich aanpast aan veranderende gegevens.
+
+**Gerelateerde handleidingen** · [Opzoekconfiguratie](lookup-configuration.md) · [SQL Toegang (Detail)](README.md)

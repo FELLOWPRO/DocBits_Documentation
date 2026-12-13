@@ -72,3 +72,5 @@ De tabel `public.custom_classification_document` is bedoeld om gedetailleerde in
 * **Typische inhoud**: Een booleaanse waarde (`True` of `False`) die de verwijderstatus van de documentvermelding toont.
 
 Deze tabel biedt een robuuste structuur voor het beheren van documentgegevens, waarbij elk document uniek kan worden geïdentificeerd, aan een organisatie kan worden gekoppeld en gedurende de levenscyclus van aanmaak en wijziging kan worden gevolgd.
+
+**Gerelateerde handleidingen** · [Documenttype](document-type.md) · [SQL Toegang (Detail)](README.md)

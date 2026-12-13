@@ -9,3 +9,5 @@ DocBits is een cloudoplossing voor documentverwerking die kunstmatige intelligen
 * Gegevensextractie: DocBits haalt belangrijke gegevens uit documenten en zet ongestructureerde informatie om in gestructureerde gegevens die u in uw workflow kunt gebruiken.
 * Machinelearning: het systeem leert voortdurend en verbetert zijn herkenningsnauwkeurigheid met elk verwerkt document.
 * Zwermintelligentie: DocBits gebruikt zwermintelligentie om het leervermogen te verbeteren en een systeem te creëren dat zichzelf verder ontwikkelt.
+
+**Gerelateerde handleidingen** · [Wat wilt u doen in DocBits?](../../practice/README.md) · [Videotheek](../../video-library.md)

@@ -35,7 +35,7 @@ Gebruik de module wanneer u het volgende wilt:
 
 ## Wie de module kan gebruiken
 
-De module is beschikbaar voor **organisatiebeheerders** (zie [Beheerdersrechten](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/users/admin-privileges)).
+De module is beschikbaar voor **organisatiebeheerders** (zie [Beheerdersrechten](../../../settings/global-settings/groups-users-and-permissions/users/admin-privileges.md)).
 De module staat voor elke organisatie uit totdat een organisatiebeheerder deze inschakelt.
 
 1. Open **Instellingen**. Selecteer in de zijbalk onder **Systeem & Beheer** de optie **Testing**.

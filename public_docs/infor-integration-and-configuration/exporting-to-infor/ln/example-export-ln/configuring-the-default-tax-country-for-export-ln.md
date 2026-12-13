@@ -93,7 +93,4 @@ HF_TaxCountry=tax_country_1
 
 Met deze stappen kunt u de mapping van het belastingland aanpassen aan uw behoeften.
 
-
-
-
-
+**Gerelateerde handleidingen** · [Voorbeeld van LN-export](README.md) · [Exporteren naar Infor](../../README.md)

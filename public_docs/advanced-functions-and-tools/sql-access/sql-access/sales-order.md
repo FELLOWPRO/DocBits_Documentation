@@ -224,3 +224,5 @@ De tabel `public.sales_order` is bedoeld voor het vastleggen en opslaan van info
 * **Betekenis**: Identificatie van de gebruiker die het item als verwijderd heeft gemarkeerd.
 * **Rol**: Technisch veld.
 * **Typische inhoud**: Kan `NULL` zijn.
+
+**Gerelateerde handleidingen** · [Inkooporderregel](purchase-order-line.md) · [SQL Toegang (Detail)](README.md)

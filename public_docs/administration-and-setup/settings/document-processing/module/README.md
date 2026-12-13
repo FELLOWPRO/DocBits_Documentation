@@ -98,7 +98,7 @@ Het Touchless-rapport toont hoeveel documenten zonder verwerkingsingreep zijn do
 
 De vier velden onder de schakelaar **Contactloze intelligentie** worden getoond zolang **Analyse-dashboard** aan staat. Onder de schakelaars herinnert een hint eraan dat een leeg veld de standaardwaarde gebruikt (70 %, 6 min, 40 per uur, EUR). DocBits slaat een veld op zodra u het verlaat en slaat geen waarde op die het niet kan gebruiken: een rode melding onder het veld betekent dat de waarde niet is opgeslagen. Een decimale komma of punt wordt geaccepteerd.
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="De schakelaar Touchless Intelligence van de kaart Dashboards met de hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” en de velden Touchless target (pure rate) met een procentteken, Minutes per AP intervention met het achtervoegsel min, Cost per AP hour en Currency (ISO code)."><figcaption><p>De velden van het Touchless-rapport staan onder de schakelaar Touchless Intelligence.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="De schakelaar Touchless Intelligence van de kaart Dashboards met de hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” en de velden Touchless target (pure rate) met een procentteken, Minutes per AP intervention met het achtervoegsel min, Cost per AP hour en Currency (ISO code)."><figcaption><p><em>Afbeelding · Engels</em> — De velden van het Touchless-rapport staan onder de schakelaar Touchless Intelligence.</p></figcaption></figure>
 
 | Instelling | Standaard | Toegestane waarden | Wat het regelt |
 |---------|-----------|----------------|------------------|

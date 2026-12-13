@@ -2,6 +2,8 @@
 
 Voor een audit controleert u gericht cijfers en documentversies, met de originele documenten er direct naast: bijvoorbeeld een leverancierscertificaat, een specificatie of een CCP-registratie, zodra deze documenten in uw kennisbank staan.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 
 _Demo met verzonnen gegevens · Engels · 1:55 min · Full HD_

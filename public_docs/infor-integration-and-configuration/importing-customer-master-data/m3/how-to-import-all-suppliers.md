@@ -38,6 +38,8 @@
 
 * [ ] Selecteer in het volgende venster “Sync” en Next.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/8fbed442-7deb-4c1e-9295-5038fe124331.png)
+Controleer eerst het leveranciersbericht · [Leveranciers-BOD-mapping](bod-mappings/supplier-bod-mapping.md)
 
 Na het voltooien van al deze stappen heb je de BOD geactiveerd om alle leveranciers uit tabel CIDMAS te importeren. Na enkele minuten zou je de leveranciers in DocBits moeten zien. \\
+
+**Gerelateerde handleidingen** · [M3](README.md) · [Veldmappings](../field-mappings.md)

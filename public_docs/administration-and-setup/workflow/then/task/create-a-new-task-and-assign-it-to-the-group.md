@@ -81,3 +81,5 @@ De workflow-kaart **"Groepstaak of melding maken"** vereenvoudigt het taak- en m
 **Verwacht resultaat en tegenvoorbeeld:** De groep ontvangt de taak. Bevestig de titel en verantwoordelijke in de takenlijst; e-mailbezorging is een aparte controle als deze is ingeschakeld.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

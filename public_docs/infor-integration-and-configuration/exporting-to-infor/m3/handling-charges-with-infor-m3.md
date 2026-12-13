@@ -52,3 +52,5 @@ Dit document beschrijft hoe DocBits met Infor M3 samenwerkt om kosten op facture
 | Kostenoperator            | Relevantie moet nog worden bepaald                            |
 
 \\
+
+**Gerelateerde handleidingen** · [M3](README.md) · [Diagnosehandleiding voor M3-API-export](../../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

@@ -32,3 +32,5 @@ Deze workflowkaart controleert het leverancierstype van de artikelen in de prijs
 ## Conclusie:
 
 Met de workflowkaart "Supplier Type" kan een offerteworkflow vertakken op het leverancierstype van de artikelen, zodat contractartikelen, beheerde en niet-beheerde artikelen elk met hun eigen regels kunnen worden behandeld.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](../compare-with-purchase-order/po-matching-complete-guide.md)

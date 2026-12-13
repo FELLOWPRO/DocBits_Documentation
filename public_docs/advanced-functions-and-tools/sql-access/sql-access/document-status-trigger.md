@@ -86,3 +86,5 @@ De tabel `public.document_status_trigger` is ontworpen om de status van document
 * **Typische Inhoud**: Boolean waarden, `True` of `False`.
 
 Deze tabel biedt een gestructureerde aanpak voor het beheren van documentstatussen en bijbehorende triggers binnen het workflow-systeem van een organisatie, waardoor acties automatisch kunnen worden ondernomen naarmate documenten door verschillende statussen vorderen.
+
+**Gerelateerde handleidingen** · [public.document_log](public.document_log.md) · [SQL Toegang (Detail)](README.md)

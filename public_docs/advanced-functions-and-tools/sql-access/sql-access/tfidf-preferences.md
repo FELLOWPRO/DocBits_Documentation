@@ -94,3 +94,5 @@ De tabel `public.tfidf_preferences` is kennelijk bedoeld voor het opslaan van vo
 
 Deze documentatie geeft een gedetailleerd overzicht van het doel en de structuur van de tabel `public.tfidf_preferences` en helpt ontwikkelaars te begrijpen hoe zij deze gegevens effectief kunnen gebruiken.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

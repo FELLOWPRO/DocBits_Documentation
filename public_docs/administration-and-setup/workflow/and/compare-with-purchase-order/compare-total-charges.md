@@ -53,3 +53,5 @@ Een factuur vermeldt kosten van $500 in het veld "total charges". De bijbehorend
 ## **Conclusie:**
 
 De workflow-kaart "Compare Total Charges" zorgt ervoor dat de kosten in documenten overeenkomen met die in inkooporders, rekening houdend met opgegeven tolerantieniveaus. Dit helpt organisaties het verificatieproces te automatiseren, afwijkingen vroegtijdig te identificeren en betere controle over kostengerelateerde processen te behouden.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

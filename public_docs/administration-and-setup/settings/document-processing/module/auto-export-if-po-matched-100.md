@@ -35,3 +35,5 @@ Minder handmatige stappen voor facturen die volledig met hun PO overeenkomen: de
 ## Wanneer gebruiken?
 
 Gebruik het voor grote aantallen routinematige inkopen waarbij hoeveelheden en prijzen consistent zijn, bijvoorbeeld terugkerende leveringen van dezelfde leveranciers, en waarbij volledig gematchte facturen zonder verdere controle moeten worden geëxporteerd. De schakelaar is bedoeld voor een financieel beheerder die de PO-matchingregels vertrouwt.
+
+**Gerelateerde handleidingen** · [Module](README.md)

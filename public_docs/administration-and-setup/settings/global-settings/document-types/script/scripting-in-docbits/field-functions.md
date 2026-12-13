@@ -384,3 +384,5 @@ except ValueError:
 | `score_description` | string | Beschrijving van de score |
 | `page` | int | Paginanummer waar het veld is gevonden |
 | `rule` | string | Toegepaste extractieregel |
+
+**Gerelateerde handleidingen** · [Scripts in DocBits](README.md)

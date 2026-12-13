@@ -100,3 +100,5 @@ De tabel `public.chat_log` lijkt bedoeld te zijn voor het opslaan van de geschie
 * **Typische inhoud**: Een tekenreeks die het type chat aangeeft en berichten mogelijk categoriseert (bijv. 'text', 'image', 'system').
 
 Deze documentatie geeft een gedetailleerd overzicht van de structuur van de tabel `public.chat_log` en helpt ontwikkelaars het doel van elke kolom en de rol ervan in het systeem te begrijpen.
+
+**Gerelateerde handleidingen** · [public.document_log](public.document_log.md) · [SQL Toegang (Detail)](README.md)

@@ -177,3 +177,5 @@ Om gegevens te importeren, volg je deze stappen:
 7.  Als je hebt gecontroleerd dat alle informatie correct is, kun je het importproces starten door op de **"Execute"** knop te klikken.
 
     <figure><img src="../.gitbook/assets/import_csv_5.png" alt=""><figcaption></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Veldmappings](../infor-integration-and-configuration/importing-customer-master-data/field-mappings.md) · [Stamgegevens importeren](../infor-integration-and-configuration/importing-customer-master-data/README.md)

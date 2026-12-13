@@ -255,3 +255,5 @@ Een waarde die via een lijst wordt vertaald:
     }]
 }]
 ```
+
+**Gerelateerde handleidingen** · [Leverancier Instelling](README.md)

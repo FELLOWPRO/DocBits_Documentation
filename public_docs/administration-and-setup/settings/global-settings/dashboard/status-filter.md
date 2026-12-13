@@ -10,7 +10,7 @@ Open **Settings → System & Administration → Dashboard**, klap **Filters** ui
 * **Static** toont een vooraf gedefinieerde, kortere lijst.
 * **Custom** laat u de statussen kiezen die uw organisatie nodig heeft.
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Keuzelijst Status filter style met de opties All, Static en Custom"><figcaption><p>De drie stijlen van het statusfilter.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Keuzelijst Status filter style met de opties All, Static en Custom"><figcaption><p><em>Afbeelding · Engels</em> — De drie stijlen van het statusfilter.</p></figcaption></figure>
 
 Een wijziging van de stijl wordt opgeslagen zodra u de optie selecteert.
 

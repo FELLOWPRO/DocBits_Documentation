@@ -181,3 +181,5 @@ ICF_Quantity1=TF_quantity
 ICF_Quantity2=TF_quantity2
 ```
 ````
+
+**Gerelateerde handleidingen** · [Integratie met Infor LN](../README.md) · [Exporteren naar Infor](../../README.md)

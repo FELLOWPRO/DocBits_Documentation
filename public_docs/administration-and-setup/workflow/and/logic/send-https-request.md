@@ -27,3 +27,5 @@ Deze kaart is met name nuttig in scenario's waarin workflows moeten communiceren
 * Een gebruiker configureert de kaart om een POST-verzoek te verzenden naar een extern orderbeheersysteem met een payload die nieuwe orderdetails bevat. Aangepaste headers worden toegevoegd om API-authenticatietokens op te nemen. De kaart is ingesteld om alleen verder te gaan als de responsstatuscode 201 (Created) is. Als de statuscode anders is, triggert de workflow een foutmelding voor handmatige interventie.
 
 Door de kaart "Send HTTPS Request" te gebruiken, kunnen organisaties externe integraties automatiseren, de communicatie tussen systemen verbeteren en complexe workflows stroomlijnen.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

@@ -49,3 +49,5 @@ De workflow-kaart "Assigned Group Condition" is essentieel voor het beheren van 
 **Verwacht resultaat en tegenvoorbeeld:** Een document toegewezen aan `Demo Finance` is geslaagd. Toewijzing aan een individuele gebruiker alleen betekent niet dat u lid bent van deze geselecteerde documenttoewijzingsgroep.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

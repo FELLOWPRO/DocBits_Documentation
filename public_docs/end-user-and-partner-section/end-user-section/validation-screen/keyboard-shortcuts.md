@@ -23,3 +23,5 @@ Voor het werken met tabellen in de veldenvalidatie sectie zijn deze extra snelto
 * **Arrow Left** – Verplaatst de cursor naar de vorige kolom binnen dezelfde rij.
 * **Arrow Up** – Verplaatst de cursor naar de rij erboven binnen de tabel.
 * **Arrow Down** – Verplaatst de cursor naar de rij eronder binnen de tabel.
+
+**Gerelateerde handleidingen** · [Validatiescherm](README.md) · [Een factuur in 5 minuten controleren](../../../practice/invoice-check.md)

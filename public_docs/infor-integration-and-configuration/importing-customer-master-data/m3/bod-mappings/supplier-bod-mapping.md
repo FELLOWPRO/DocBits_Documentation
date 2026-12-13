@@ -131,3 +131,5 @@ Als jouw tenant per-divisie RemitToPartyMaster-BODs verzendt en afhankelijk is v
 ### Ik wil elke leveranciers-bankrekening synchroniseren, niet alleen de laatste. Hoe?
 
 Schakel de preference `ALLOW_MULTIPLE_SUPPLIER_ACCOUNTS_SYNC` in. Met de vlag aan wordt elke `FinancialParty` uit de BOD opgeslagen in de `supplier_account`-tabel (IBAN, financiële rekening-ID, valutacode, preference-indicator). De legacy-kolom `bank_id` op de header blijft de laatste entry behouden voor achterwaartse compatibiliteit.
+
+**Gerelateerde handleidingen** · [Veldmappings](../../field-mappings.md) · [BOD-mappings](README.md)

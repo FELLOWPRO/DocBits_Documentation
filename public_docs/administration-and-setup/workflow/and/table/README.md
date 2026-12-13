@@ -23,3 +23,5 @@ Selecteer tabel `lines`, kolom `article_number` en de bestaande operator. Er kom
 `CONDITION_COMPARE_TABLE_DATE_TO_CURRENT_DATE` · versie 2
 
 Voor referentiedatum `2026-10-21` vergelijkt u tabel `lines`, kolom `delivery_date`, later dan, Alle en nuldagentolerantie. Rijen gedateerd `2026-10-22` en `2026-10-23` voldoen aan de vergelijking. Een rij gedateerd `2026-10-20` zorgt ervoor dat alles mislukt. Test ontbrekende en ongeldige datums afzonderlijk.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

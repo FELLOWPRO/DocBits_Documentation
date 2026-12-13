@@ -93,7 +93,7 @@
 * Zodra alle nodes zijn toegevoegd en geconfigureerd, klik op **Save**.
 * Activeer de flow om de setup te voltooien.
 
-![Gegevensstroom in ION Desk met de knooppunten DocBits_Demo_to_M3, het toewijzingsknooppunt, het M3-knooppunt en het foutknooppunt in een rij verbonden en de knop REMOVE CONNECTION POINTS boven het werkvlak](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_11%20\(1\).png)
+Controleer in ION Desk of het geactiveerde pad van de DocBits-bron naar de juiste M3-bestemming loopt.
 
 ## Stap 4: Export configureren in DocBits
 
@@ -102,7 +102,7 @@
 1. Open **DocBits**.
 2.  Navigeer naar **Instellingen > Documentverwerking > Exporteren**.
 
-    ![Instellingenpagina in DocBits met de uitgeklapte navigatiegroep Document Processing en de items Documents, Expiry, Import, Rule Management, OCR Settings, Classification and Extraction, Master Data Lookup, List of Values en Module](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export.md)
 3. Maak een nieuwe export aan:
    * **Selecteren**: **Infor IDM + ION BOD**.
    * **Titel**: Kies een betekenisvolle titel.
@@ -118,7 +118,7 @@
 1. Open **DocBits**.
 2.  Navigeer naar **Instellingen > Documentverwerking > Exporteren**.
 
-    ![Instellingenpagina in DocBits met de uitgeklapte navigatiegroep Document Processing en de items Documents, Expiry, Import, Rule Management, OCR Settings, Classification and Extraction, Master Data Lookup, List of Values en Module](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export.md)
 3. Maak een nieuwe export aan:
    * **Selecteren**: **Infor IDM + M3 (API)**.
    * **Titel**: Kies een betekenisvolle titel.
@@ -134,7 +134,7 @@
 1. Open **DocBits**.
 2.  Navigeer naar **Instellingen > Documentverwerking > Exporteren**.
 
-    ![Instellingenpagina in DocBits met de uitgeklapte navigatiegroep Document Processing en de items Documents, Expiry, Import, Rule Management, OCR Settings, Classification and Extraction, Master Data Lookup, List of Values en Module](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export.md)
 3. Maak een nieuwe export aan:
    * **Selecteren**: **Infor IDM + M3 (API)**.
    * **Titel**: Kies een betekenisvolle titel.

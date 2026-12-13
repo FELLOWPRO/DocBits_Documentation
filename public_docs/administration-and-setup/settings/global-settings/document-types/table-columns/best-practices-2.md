@@ -31,3 +31,5 @@ Start na een wijziging één bestaand document van het documenttype opnieuw en o
 ## Eén tabel per regelitemstructuur
 
 Maak alleen een tweede tabel aan wanneer een documenttype echt twee onafhankelijke tabellen heeft (bijvoorbeeld artikelregels en een aparte kostentabel). Extra lege tabellen verschijnen op elk document van het type.
+
+**Gerelateerde handleidingen** · [Tabelkolommen](README.md)

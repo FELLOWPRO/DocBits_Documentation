@@ -39,9 +39,9 @@ Verwijder niet-relevante kolommen uit de CSV-kopie. Controleer vóór het import
 5. Controleer **On Conflict**, **Replace All** en **Auto Generate Id** samen met uw beheerder voordat u uploadt. Deze keuzes kunnen bestaande geïmporteerde gegevens wijzigen. **Cancel** sluit het dialoogvenster zonder te importeren; **Upload** start de import nadat het CSV-bestand en de opties zijn gecontroleerd.
 6. Open na de import het nieuwe item onder **Imported** en controleer of de verwachte kostenelementcodes en omschrijvingen zichtbaar zijn.
 
-<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Actueel Engelstalig DocBits-scherm Lookup Master Data met de groep Imported en de plusknop"><figcaption><p>De plusknop naast Imported opent het uploaddialoogvenster voor CSV-bestanden.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Actueel Engelstalig DocBits-scherm Lookup Master Data met de groep Imported en de plusknop"><figcaption><p><em>Afbeelding · Engels</em> — De plusknop naast Imported opent het uploaddialoogvenster voor CSV-bestanden.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Actueel Engelstalig dialoogvenster Upload CSV met Data Type, File, Delimiter, On Conflict, Replace All en Auto Generate Id"><figcaption><p>Stem het scheidingsteken af op uw bestand en controleer de vervangingsopties voordat u uploadt.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Actueel Engelstalig dialoogvenster Upload CSV met Data Type, File, Delimiter, On Conflict, Replace All en Auto Generate Id"><figcaption><p><em>Afbeelding · Engels</em> — Stem het scheidingsteken af op uw bestand en controleer de vervangingsopties voordat u uploadt.</p></figcaption></figure>
 
 ## 4. De extractie-instelling controleren
 
@@ -50,3 +50,5 @@ Open **Instellingen → Documentverwerking → Classificatie en extractie → Ex
 <figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Actueel DocBits-scherm Classificatie en extractie, sectie Extractie, met de instelling Table extraction for costing element"><figcaption><p>De instelling staat in de sectie Extractie van Classificatie en extractie.</p></figcaption></figure>
 
 De Sandbox-schermafbeeldingen van de dialoogvensters Lookup Master Data en Upload CSV tonen de huidige bedieningselementen in de synthetische organisatie **DocBits Documentation Test A**. Bij het opstellen van deze handleiding is geen M3-export of CSV-bestand geüpload; controleer het resultaat van de import daarom in uw eigen omgeving.
+
+**Gerelateerde handleidingen** · [M3](README.md) · [Veldmappings](../field-mappings.md)

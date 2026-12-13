@@ -99,3 +99,5 @@ Het tabblad **Scheduled Tasks** vermeldt de terugkerende achtergrondtaken die Do
 | **On schedule** (groen) | De taak loopt volgens het verwachte interval. |
 | **Delayed** (rood) | De volgende uitvoering is te laat. Onderzoek dit of meld het bij de support. |
 | **Unknown** (grijs) | De status van het schema kon niet worden vastgesteld. |
+
+**Gerelateerde handleidingen** · [Documentstroom](../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) · [Infor Infrastructuur](../../overview-and-basics/infor-infrastructure.md)

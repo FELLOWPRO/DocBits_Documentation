@@ -32,3 +32,5 @@ De tabel kan niet ter plaatse worden bewerkt. Verwijder een koppeling wanneer di
 {% hint style="warning" %}
 Het verwijderen van een vermelding kan vanuit deze tabel niet ongedaan worden gemaakt. Controleer het leveranciers-ID en beide artikelnummers voordat u bevestigt.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../../../workflow/masterclass/tolerances-and-po.md)

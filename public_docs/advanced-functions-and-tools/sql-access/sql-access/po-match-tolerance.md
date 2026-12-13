@@ -107,3 +107,5 @@ De tabel `public.po_match_tolerance` is bedoeld voor het beheren en opslaan van 
 * **Typische inhoud**: Een tekenreeks, vaak 'value', die het type tolerantiemaat aangeeft.
 
 Deze documentatie geeft een gedetailleerd overzicht van elk veld in de tabel `public.po_match_tolerance` en biedt inzicht in de mogelijke inhoud en de rol van deze velden in het beheer van inkooporders.
+
+**Gerelateerde handleidingen** · [Inkooporderregel](purchase-order-line.md) · [SQL Toegang (Detail)](README.md)

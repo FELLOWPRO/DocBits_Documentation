@@ -201,3 +201,5 @@ Controleer elke resultaatverbinding expliciet, inclusief failed_condition-routin
 Controleer exportinstellingen, validatiekeuzes en de behandeling van openstaande taken aan de hand van uw eigen eisen. Een geconfigureerde exportactie of geslaagd knooppuntrecord bewijst geen ontvangst door een extern systeem.
 
 Valideer de aangepaste workflow in een toegestane testomgeving, inclusief elk relevant voorwaarderesultaat en ontbrekende toewijzingsgegevens. Deze productievoorbeelden zijn gelezen zonder ze te wijzigen of opnieuw uit te voeren.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

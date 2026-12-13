@@ -25,3 +25,5 @@ Inspecteer het kaartlogboek, de exportgeschiedenis, de documentstatus en de geau
 **Verwacht resultaat en tegenvoorbeeld:** De actieverzoeken worden via die alternatieve configuratie geëxporteerd en controleren openstaande taken. Controleer het exportresultaat en de testbestemming afzonderlijk. Het uitschakelen van alternatieve export veroorzaakt een mislukte toestand; een ontbrekende activeringsinstelling of -configuratie is geen succesvolle export. Voer dit voorbeeld niet uit op een boekhoudbestemming.
 
 Dit is een illustratieve testconfiguratie en verwachte uitkomst; het werd niet uitgevoerd. Gebruik gegevens en ontvangers die in uw testorganisatie zijn geconfigureerd.
+
+**Gerelateerde handleidingen** · [P1: Exportvarianten, open taken en eindstatus kiezen](../../masterclass/export-lifecycle.md) · [Workflowlogboeken](../../workflow-logs.md)

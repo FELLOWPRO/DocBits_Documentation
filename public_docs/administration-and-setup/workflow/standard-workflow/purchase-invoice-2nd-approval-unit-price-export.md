@@ -24,3 +24,5 @@ Deze titel geeft aan dat de regel is opgezet om de tweede goedkeuringsfase van i
 * **Naleving en toezicht verbeteren**: Het vereisen van een tweede goedkeuring voor prijsverificatie voegt een extra laag toezicht toe, wat cruciaal is voor de naleving van financieel beleid en financiële controles.
 
 Deze regel is een voorbeeld van hoe workflowautomatisering effectief kan worden ingezet om een nauwkeurige en efficiënte afhandeling van financiële documenten binnen een organisatie te waarborgen, met name in de context van grote transactievolumes die zorgvuldige validatie vereisen.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

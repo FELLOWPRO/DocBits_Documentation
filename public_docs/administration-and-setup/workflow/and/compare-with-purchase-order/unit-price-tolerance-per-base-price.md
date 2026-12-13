@@ -56,3 +56,5 @@ De inkoopordermatching hoort vóór deze kaart te lopen. Zonder gematchte inkoop
 ## Conclusie:
 
 De workflowkaart "Unit Price Tolerance per Base Price" past bij de vergelijking van de eenheidsprijs met de inkooporder een prijsafhankelijke tolerantie toe. Zo is met één kaart een krappe tolerantie voor goedkope artikelen en een ruimere voor dure artikelen mogelijk.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

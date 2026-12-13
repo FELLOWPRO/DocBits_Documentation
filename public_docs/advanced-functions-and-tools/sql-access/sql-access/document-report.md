@@ -121,3 +121,5 @@ De tabel `public.document_report` is ontworpen om gedetailleerde informatie op t
 - **Rol**: Vreemde Sleutel (Foreign Key)
 - **Typische Inhoud**: Een UUID die linkt naar een suborganisatie.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

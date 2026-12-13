@@ -39,3 +39,5 @@ Deze workflowkaart controleert of de leveranciersartikel-ID's op de regels van e
 ## Conclusie:
 
 De workflowkaart "Supplier Item ID in Item Price Table" laat zien of de artikelen op een document bekend zijn in de prijstabel voor leveranciersartikelen. De kaart kan dienen als eerste controle in een offerteworkflow, zodat de latere vergelijkingen van prijs, artikelnummer en maateenheid alleen worden uitgevoerd voor documenten waarvan de artikelen prijsgegevens hebben.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](../compare-with-purchase-order/po-matching-complete-guide.md)

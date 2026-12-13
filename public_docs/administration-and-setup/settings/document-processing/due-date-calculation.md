@@ -105,7 +105,7 @@ Gebruik **Betalingstermijn wordt overschreven** om uw eigen betekenis voor een b
 
 ## Ondersteunde formaten
 
-<figure><img src="../../../.gitbook/assets/core6846-supported-formats-nl.png" alt="Ondersteunde betalingsvoorwaarde- en kortingsformaten"><figcaption><p>Ondersteunde betalingsvoorwaarde- en kortingsformaten</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-formats-20261213-nl.png" alt="Ondersteunde codes voor betalingstermijnen en kortingen. De kolom Betekenis toont in deze versie Engelse tekst. De tabellen hieronder geven de Nederlandse uitleg."><figcaption><p>Ondersteunde codes voor betalingstermijnen en kortingen. De kolom Betekenis toont in deze versie Engelse tekst. De tabellen hieronder geven de Nederlandse uitleg.</p></figcaption></figure>
 
 DocBits herkent de volgende betalingsvoorwaarde- en kortingscodes.
 
@@ -134,3 +134,5 @@ De cijfers vóór de laatste twee zijn het kortingspercentage, de laatste twee c
 | `510` | 0,5% korting bij betaling binnen 10 dagen |
 | `545` | 0,5% korting bij betaling binnen 45 dagen |
 | `0` | Geen korting |
+
+**Gerelateerde handleidingen** · [Documentverwerking](README.md)

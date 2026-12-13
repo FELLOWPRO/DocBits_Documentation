@@ -114,3 +114,5 @@ De tabel `public.document_table_column` lijkt te zijn ontworpen om metadata op t
 - **Typische Inhoud**: `True` of `False`.
 - **Opmerking**: Helpt bij het beheren van soft-deletions zonder gegevens fysiek te verwijderen.
 ```
+
+**Gerelateerde handleidingen** · [Geëxtraheerde documentgegevens](document-extracted-data.md) · [SQL Toegang (Detail)](README.md)

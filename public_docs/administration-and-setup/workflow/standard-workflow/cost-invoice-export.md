@@ -23,3 +23,5 @@ Deze titel geeft aan dat de regel specifiek is geconfigureerd voor het beheren v
 * **Integratie en rapportage**: De exportactie suggereert dat zodra facturen volledig zijn goedgekeurd, ze kunnen worden geïntegreerd in andere systemen voor verdere verwerking of analyse, wat cruciaal is voor financiële rapportage en audits.
 
 Dit soort regels is van essentieel belang voor organisaties die met verschillende soorten facturen te maken hebben en ervoor moeten zorgen dat elk type volgens specifieke protocollen wordt afgehandeld. Het vermindert het risico op fouten en waarborgt de naleving van interne controles en externe regelgeving.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

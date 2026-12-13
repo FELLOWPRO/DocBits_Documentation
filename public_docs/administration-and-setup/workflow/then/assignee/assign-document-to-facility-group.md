@@ -35,3 +35,5 @@ Voor een toewijzing die aan een reeks goedkeurders wordt toegevoegd in plaats va
 ## Conclusie:
 
 De workflowkaart "Assign Document to Facility Group" stuurt documenten naar het team van de faciliteit waarvoor ze zijn besteld. Eén kaart dekt alle faciliteiten af, zolang de gebruikersgroepen een consistent naamgevingsschema met de faciliteitscode in hun naam volgen.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

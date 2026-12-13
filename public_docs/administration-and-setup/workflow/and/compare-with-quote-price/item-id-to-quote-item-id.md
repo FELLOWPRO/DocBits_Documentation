@@ -40,3 +40,5 @@ Deze workflowkaart vergelijkt het artikelnummer op elke regel van een document m
 ## Conclusie:
 
 De workflowkaart "Item ID to Quote Item ID" zorgt ervoor dat de artikelen op een document overeenkomen met de artikelen waarop de prijstabel voor leveranciersartikelen betrekking heeft. Regels zonder prijsgegevens worden overgeslagen in plaats van als verschil te worden geteld, zodat het resultaat alleen regels weerspiegelt die daadwerkelijk kunnen worden vergeleken.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](../compare-with-purchase-order/po-matching-complete-guide.md)

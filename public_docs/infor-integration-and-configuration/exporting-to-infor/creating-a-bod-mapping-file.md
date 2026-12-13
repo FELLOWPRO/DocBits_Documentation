@@ -51,3 +51,5 @@ Voeg vervolgens deze logische ID in de juiste sectie van het BOD-toewijzingsbest
 Sleep het bestand naar uw exportconfiguratie in DocBits. Dit is beschikbaar via Instellingen → Exporteren.
 
 ![](https://lh7-us.googleusercontent.com/AqCo7QgC-kaAxbaIJD8MYeKGLBXbwGVJPGx9_2yfUp3R2MYxJPowVAjnO80uxQ9qMDxNoXy1eY3WH-mEpaeWwatwi91edm_0lS9Hg93FSAjQGtDAR5y7Ptce-ARfetSiXIBJKiGwujSggVXXHUhG77U)
+
+**Gerelateerde handleidingen** · [Exporteren naar Infor](README.md)

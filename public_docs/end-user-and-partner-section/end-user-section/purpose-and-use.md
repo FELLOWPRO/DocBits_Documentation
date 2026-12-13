@@ -44,3 +44,5 @@ Het validatiescherm in DocBits is ontworpen om de nauwkeurigheid en volledigheid
   * **Hulp en Tips**: Biedt helpt teksten of tooltips om gebruikers te helpen gegevens correct in te voeren.
 
 Samenvattend is het validatiescherm in DocBits essentieel voor het waarborgen van de kwaliteit van geëxtraheerde gegevens, het faciliteren van vroege foutdetectie en -correctie, en het verbeteren van de algehele efficiëntie van gegevensverwerkingsworkflows.
+
+**Gerelateerde handleidingen** · [Documentstroom](dashboard/document-flow.md)

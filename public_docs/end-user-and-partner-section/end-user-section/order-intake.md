@@ -332,3 +332,5 @@ Daarna heeft de bestelling de status **Geëxporteerd** en toont ze het ordernumm
 Om een bestelling te stoppen (bijvoorbeeld een duplicaat of geen echte bestelling), opent u de pijl naast **Goedkeuren en exporteren** en klikt u op **Afwijzen**. Voeg desgewenst een reden toe. Er wordt niets aan het ERP overgedragen.
 
 Herkent DocBits dat een bestelling mogelijk een **duplicaat** van een eerdere bestelling is (dezelfde klant en hetzelfde bestelnummer, of zeer vergelijkbare posities), dan biedt een banner **Afwijzen als duplicaat**, **Duplicaten bekijken** en **Ga toch door**.
+
+**Gerelateerde handleidingen** · [Inkooporder Matching Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

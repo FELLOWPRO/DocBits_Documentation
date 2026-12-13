@@ -224,3 +224,5 @@ De tabel `public.receive_delivery_line` lijkt een gedetailleerd register te zijn
 * **Betekenis**: Identificatie van de gebruiker die het record als verwijderd heeft gemarkeerd.
 * **Rol**: Auditveld.
 * **Typische inhoud**: UUID van de gebruiker, vaak null.
+
+**Gerelateerde handleidingen** · [Inkooporderregel](purchase-order-line.md) · [SQL Toegang (Detail)](README.md)

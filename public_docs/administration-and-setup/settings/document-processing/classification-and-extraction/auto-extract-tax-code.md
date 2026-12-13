@@ -37,3 +37,5 @@ De bovenstaande codes zijn die welke de automatische logica gebruikt. Of ze per 
 {% endhint %}
 
 Beoordelaars kunnen de belastingcode op het validatiescherm nog steeds wijzigen voordat ze een document goedkeuren.
+
+**Gerelateerde handleidingen** · [Classificatie en extractie](README.md)

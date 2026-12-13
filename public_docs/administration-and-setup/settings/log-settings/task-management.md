@@ -28,3 +28,5 @@ Selecteer de vernieuwknop in de kolom **Start now**. DocBits bevestigt met de me
 {% hint style="warning" %}
 Een met de hand gestarte taak wordt voor uw hele organisatie uitgevoerd, naast het normale schema. Start een taak alleen als u weet wat hij doet en start dezelfde taak niet herhaaldelijk terwijl hij nog loopt. Weet u niet zeker welke taak u moet uitvoeren, vraag dan eerst DocBits-support.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [Loginstellingen](README.md)

@@ -38,3 +38,5 @@ Deze workflowkaart controleert of een documenttabel een bepaalde kolom bevat. De
 ## Conclusie:
 
 De workflowkaart "Column Exists in Table" controleert de indeling van een documenttabel voordat de gegevens ervan worden gebruikt. Vóór andere tabelkaarten geplaatst, helpt ze ervoor te zorgen dat die kaarten alleen worden uitgevoerd op documenten die de verwachte kolom bevatten.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

@@ -15,3 +15,5 @@ De documentattributen tonen de waarden die DocBits uit het bestand heeft geëxtr
 ## Export naar Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Rij in het Infor-raster voor een leveranciersfactuur met bedrag, leveranciersnaam en correlatie-ID"><figcaption><p>De factuur als leveranciersfactuurrij in Infor M3.</p></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Voorbeelden van e-facturen](README.md)

@@ -148,3 +148,5 @@ De tabel `public.document_import_log` is ontworpen om de details van documentimp
 
 Deze documentatie biedt een gedetailleerd overzicht van de tabel `public.document_import_log` en de kolommen ervan, die essentieel zijn voor het begrijpen en beheren van documentimporten binnen het systeem.
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

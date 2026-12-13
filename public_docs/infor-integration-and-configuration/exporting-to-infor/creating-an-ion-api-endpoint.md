@@ -28,3 +28,5 @@ Kies bij **Implementatietype** de cloud- of lokale implementatie die bij uw omge
 Nadat de beheerder de ION-route heeft gevalideerd, slaat u de configuratie op en test u één document buiten productie. Controleer de status ervan in DocBits en in Infor ION. Een opgeslagen formulier of een API-metadata-item bewijst geen geslaagde export.
 
 Voor deze documentatiecontrole zijn alleen de lijst en het nieuwe formulier bekeken. Er zijn geen bestanden geüpload, configuraties opgeslagen of geactiveerd, verbindingen getest, Infor-tenants geopend of documenten daadwerkelijk geëxporteerd.
+
+**Gerelateerde handleidingen** · [Exporteren naar Infor](README.md)

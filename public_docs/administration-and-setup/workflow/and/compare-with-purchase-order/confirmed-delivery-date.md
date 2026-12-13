@@ -35,3 +35,5 @@ Deze workflow-kaart is ontworpen om te verifiëren dat bevestigde leverdata op f
 ## **Conclusie**
 
 De workflow-kaart **"Bevestigde leverdatum versus geaccepteerde leverdatum"** helpt organisaties zich te houden aan afgesproken leverschema's door de vergelijking van bevestigde en geaccepteerde leverdata te automatiseren. Deze proactieve benadering van leverbeheer verbetert de operationele efficiëntie, vermindert vertragingen en bevordert betere samenwerking in de toeleveringsketen.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

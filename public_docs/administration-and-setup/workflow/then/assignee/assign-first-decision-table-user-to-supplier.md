@@ -37,3 +37,5 @@ Net als **Assign User to Supplier** werkt de kaart niet op een document: ze is b
 ## Conclusie:
 
 De workflowkaart "Assign First Decision Table User to Supplier" wijst een leverancier een verantwoordelijke contactpersoon toe volgens regels die in een beslissingstabel worden bijgehouden. Met de optionele e-mail zijn de geretourneerde gebruikers direct op de hoogte van de leverancier.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

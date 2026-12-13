@@ -58,3 +58,5 @@ De tabel `public.batch_instance` is bedoeld om informatie over verschillende bat
 * **Typische inhoud**: Een booleaanse waarde, meestal `False` als de instantie actief is, bijv. `False`.
 
 Deze documentatie geeft een uitgebreid overzicht van de tabel `public.batch_instance` en beschrijft het doel en de structuur van elke kolom, wat van cruciaal belang is voor ontwikkelaars die met dit datamodel werken.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

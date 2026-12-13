@@ -78,3 +78,5 @@ De tabel `public.custom_classification_document_label` is ontworpen om associati
 * **Rol**: Technisch Veld
 * **Typische Inhoud**: Een boolean waarde (`True` of `False`).
 * **Opmerking**: Ondersteunt soft-deletion praktijken, waardoor logische verwijdering van gegevens mogelijk is zonder fysieke verwijdering uit de database.
+
+**Gerelateerde handleidingen** · [Documenttype](document-type.md) · [SQL Toegang (Detail)](README.md)

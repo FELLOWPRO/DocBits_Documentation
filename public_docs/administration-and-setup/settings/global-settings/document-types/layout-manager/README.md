@@ -1,6 +1,6 @@
 # Lay-outbeheer
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules voor het documenttype Invoice: de tabbladen Layouts en Selection rules, de chip Document Type, de schermtabbladen Field Validation, Approval, Reject en Review, de lay-outkaarten met hun badge Custom en de acties Edit, Clone en Delete, en de knop New layout"><figcaption>De Layout Manager voor het documenttype Invoice.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules voor het documenttype Invoice: de tabbladen Layouts en Selection rules, de chip Document Type, de schermtabbladen Field Validation, Approval, Reject en Review, de lay-outkaarten met hun badge Custom en de acties Edit, Clone en Delete, en de knop New layout"><figcaption><em>Afbeelding · Engels</em> — De Layout Manager voor het documenttype Invoice.</figcaption></figure>
 
 De **Layout Manager** bepaalt hoe een documenttype eruitziet voor de mensen die documenten valideren, goedkeuren, afwijzen en beoordelen: welke velden en groepen op het scherm verschijnen, in welke volgorde, en hoe elk veld zich gedraagt. Elk documenttype heeft zijn eigen lay-outs.
 

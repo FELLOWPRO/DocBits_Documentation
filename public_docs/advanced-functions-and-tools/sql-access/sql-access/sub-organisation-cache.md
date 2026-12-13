@@ -80,3 +80,5 @@ De tabel `public.sub_organisation_cache` slaat kennelijk gecachte informatie op 
 * **Opmerking**: Dit veld ondersteunt soft delete, waardoor verwijderde items zo nodig kunnen worden hersteld.
 
 Deze documentatie geeft een gedetailleerd overzicht van de structuur en het doel van de tabel `public.sub_organisation_cache`, zodat ontwikkelaars en databasebeheerders de tabel beter kunnen begrijpen en gebruiken.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

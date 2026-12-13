@@ -39,3 +39,5 @@ De inkoopordermatching hoort vóór deze kaart te lopen. Zonder gematchte inkoop
 ## Conclusie:
 
 De workflowkaart "Purchase Order Full Match" vat de inkoopordervergelijking van een document samen in één voorwaarde. Documenten die op elke regel met hun inkooporder overeenkomen, kunnen automatisch doorgaan, terwijl elk verschil buiten de toleranties als niet voldane voorwaarde wordt gemeld en ontbrekende vergelijkingsgegevens als ontbrekende gegevens, nooit als overeenkomst.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

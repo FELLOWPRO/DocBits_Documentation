@@ -37,3 +37,5 @@ Deze workflow-kaart is ontworpen om item-ID's tussen een inkooporder en een gere
 ## **Conclusie:**
 
 De workflow-kaart "Item ID Comparison" zorgt ervoor dat de item-ID's in documenten overeenkomen met die in inkooporders. Dit helpt afwijkingen in itemvermeldingen te voorkomen en zorgt ervoor dat de juiste items volgens de inkooporder worden verwerkt. De mogelijkheid om op basis van elke of alle gevallen te vergelijken, biedt flexibiliteit in verschillende gebruikssituaties, wat de nauwkeurigheid en efficiëntie van inkoopworkflows verbetert.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

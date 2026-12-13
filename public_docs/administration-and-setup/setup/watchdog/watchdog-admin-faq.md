@@ -265,3 +265,5 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 **Logniveau:** DEBUG, INFO, WARNING, ERROR
 
 **Externe logs:** WatchDog stuurt logs ook naar DocBits (zichtbaar op het tabblad Logs) en optioneel naar de cloudlogging van Logtail.
+
+**Gerelateerde handleidingen** · [WatchDog](README.md)

@@ -26,3 +26,5 @@ Deze titel duidt op een regel voor facturen waarvan het totaalbedrag kleiner dan
 Deze regel stroomlijnt factuurgoedkeuring door facturen op basis van hun bedrag aan de juiste goedkeurder toe te wijzen. Alleen facturen binnen de ingestelde grens worden zo afgehandeld. Dit ondersteunt financiële controles en versnelt de workflow door handmatige controles te verminderen.
 
 \\
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

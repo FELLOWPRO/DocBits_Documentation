@@ -13,3 +13,5 @@
 <figure><img src="../../../../.gitbook/assets/docbits_notification_card_2.png" alt="Docbits Melding Card 2"><figcaption></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/image (12) (1) (2) (1).png" alt=""><figcaption></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Module](README.md)

@@ -67,3 +67,5 @@ De workflow-kaart **Documentoperator voor suborganisaties** voert acties alleen 
 **Verwacht resultaat en tegenvoorbeeld:** Een document in `Demo North` is geslaagd. Een document in `Demo South` mislukt.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [Workflowkaarten begrijpen en configureren](../../card-reference-standard.md) · [Workflowlogboeken](../../workflow-logs.md)

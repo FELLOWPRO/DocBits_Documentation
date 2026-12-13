@@ -111,3 +111,5 @@ De opties voor verwijderen en afsluiten worden opgeslagen zodra u een waarde kie
 * **Zicht op werklast**: Schakel ook Aantal taken op het dashboard in wanneer het team op het Dashboard moet zien welke documenten nog openstaande taken hebben.
 * **Taken die alleen beheerders of een beslissing mogen afsluiten**: Stel **Taken voltooien door niet-beheerders** in op **Alleen voor beheerders** of **Beheerders en toegewezen gebruikers**, en **Taken verwijderen door niet-beheerders** op **Geen**, wanneer gebruikers geen taken mogen verwijderen die niet echt zijn afgehandeld.
 * **Eén-gebruiker- of volledig geautomatiseerde opstellingen**: U kunt deze uitgeschakeld laten als niemand documenten hoeft toe te wijzen of taken hoeft te volgen.
+
+**Gerelateerde handleidingen** · [Module](README.md)

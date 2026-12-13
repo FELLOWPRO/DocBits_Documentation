@@ -80,3 +80,5 @@ Door de \{{magic\_link\}} correct te definiëren in uw e-mailsjablonen, zorgt u 
 \
 
 Deze documentatie biedt beheerders stapsgewijze instructies voor het definiëren en gebruiken van de \{{magic\_link\}} in e-mailsjablonen, zodat e-mails zowel functioneel als visueel aantrekkelijk zijn.
+
+**Gerelateerde handleidingen** · [Leverancier Instelling](README.md)

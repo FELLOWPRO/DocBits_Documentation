@@ -6,6 +6,8 @@ description: Vraag Claude waarom een factuur wacht en krijg een duidelijke volge
 
 Besteed minder tijd aan het zoeken van het document, het doorzoeken van de geschiedenis en het vragen aan anderen wat er misging. Vraag Claude de beschikbare bewijzen samen te brengen.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Open de videospeler](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Vraag daarna:
 > Vergelijk de betrokken velden met het originele document. Wat moet ik controleren voordat ik het corrigeer?
 
 ## Een snelle blik op de werkdag
+
+*Videotaal · Engels*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

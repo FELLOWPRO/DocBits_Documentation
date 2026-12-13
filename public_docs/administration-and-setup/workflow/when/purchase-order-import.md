@@ -34,3 +34,5 @@ Deze workflowkaart start een workflow (trigger) wanneer een inkooporder in DocBi
 ## Conclusie:
 
 Met de kaart "Purchase order import" kunnen workflows reageren zodra inkoopordergegevens worden aangemaakt of bijgewerkt, zonder op een document te wachten. Zo blijven vervolgprocessen in de pas met de inkooporders die uit het ERP-systeem komen.
+
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md)

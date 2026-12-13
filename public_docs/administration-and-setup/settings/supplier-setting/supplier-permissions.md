@@ -34,3 +34,5 @@ Elke groep wordt weergegeven als een uitklapbaar gedeelte met de toegewezen gebr
 * Gebruik het menu met drie puntjes om een koppeling te verwijderen.
 
 Kan een gebruiker de leveranciers waarvoor hij verantwoordelijk is niet zien, controleer dan of hij aan de bijbehorende leveranciersgroep is gekoppeld.
+
+**Gerelateerde handleidingen** · [Leverancier Instelling](README.md)

@@ -46,3 +46,5 @@ De inkoopordermatching hoort vóór deze kaart te lopen. Zonder gematchte inkoop
 ## Conclusie:
 
 De workflowkaart "Facility of Purchase Order" maakt de faciliteit van de bestelde goederen beschikbaar als workflowvoorwaarde. Zo kan één workflow documenten voor verschillende faciliteiten verschillend behandelen, op basis van de inkoopordergegevens in plaats van wat er op het document staat.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

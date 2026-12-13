@@ -481,3 +481,4 @@ De onderstaande lijsten tonen per bronelement het doel in de gestructureerde XML
 
 </details>
 
+**Gerelateerde handleidingen** · [Peppol BIS Billing 3.0](README.md)

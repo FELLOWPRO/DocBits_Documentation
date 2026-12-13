@@ -24,3 +24,5 @@ Deze kaart is met name nuttig voor scenario's waarin een tabel gegevens bevat di
 * Een gebruiker stelt de kaart in om vermeldingen in de kolom "Email Address" van de tabel "Customers" te controleren, met behulp van een regex-patroon voor geldige e-mailformaten. Als ten minste één e-mailadres in de kolom overeenkomt met het patroon, triggert de kaart de volgende workflow-stap, zodat het systeem de geldige vermelding verwerkt.
 
 Door de kaart "Regex Pattern Matching" te gebruiken, kunnen organisaties workflows automatiseren op basis van dynamische, patroongebaseerde validaties, processen stroomlijnen en ervoor zorgen dat alleen relevante vermeldingen verdere acties triggeren.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

@@ -9,3 +9,5 @@ Ontdek in deze video hoe je professioneel omgaat met discrepanties tijdens PO-ma
 {% embed url="https://youtu.be/TUd0z7m70Y4" %}
 
 Leer hoe onze speciale AI-swarmintelligentie in **DocBits** je door het hele proces leidt en hoe je onze documentatie kunt gebruiken om snel oplossingen te vinden voor problemen of onzekerheden. Sluit je aan bij de vele tevreden klanten die hun processen hebben geoptimaliseerd met **DocBits**.
+
+**Gerelateerde handleidingen** · [Cursus](README.md)

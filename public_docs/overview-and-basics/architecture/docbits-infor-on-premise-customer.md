@@ -1,6 +1,6 @@
 # DocBits Infor on Premise-klant
 
-Om gegevens naar een Infor onPremise-klant te sturen bieden wij twee mogelijkheden: Site2Site met IPsec of [WatchDog](https://docs.docbits.com/administration-and-setup/setup/watchdog)
+Om gegevens naar een Infor onPremise-klant te sturen bieden wij twee mogelijkheden: Site2Site met IPsec of [WatchDog](../../administration-and-setup/setup/watchdog/README.md)
 
 Gegevens verzenden naar een Infor On-Premise-klant
 

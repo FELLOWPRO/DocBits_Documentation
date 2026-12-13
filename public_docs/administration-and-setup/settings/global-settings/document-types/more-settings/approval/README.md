@@ -62,7 +62,7 @@ Met **Goedkeuren vóór export** aan toont het paneel naast elke goedkeuringssta
 
 Een link verschijnt alleen wanneer de bijbehorende stap is ingeschakeld. De rij **Design In Review Form** wordt getoond zolang **Goedkeuren vóór export** aan staat; de rij **Design Reject Form** is altijd beschikbaar in het paneel. Het paneel in het voorbeeld hierboven heeft **Goedkeuren vóór export** aan, en toont dus al de link **DESIGN APPROVAL FORM** plus de rijen **Design In Review Form** en **Design Reject Form**:
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Paneel Goedkeuring en afwijzing met de link DESIGN APPROVAL FORM en de rijen Design In Review Form en Design Reject Form"><figcaption>De goedkeuringsstappen en hun Design-links. Elke link opent de formulierbouwer voor die stap.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Paneel Goedkeuring en afwijzing met de link DESIGN APPROVAL FORM en de rijen Design In Review Form en Design Reject Form"><figcaption><em>Afbeelding · Engels</em> — De goedkeuringsstappen en hun Design-links. Elke link opent de formulierbouwer voor die stap.</figcaption></figure>
 
 Een link selecteren opent de **formulierbouwer** voor dat formulier. Het is dezelfde bouwer die voor documentlay-outs wordt gebruikt: de bovenbalk begint met de keuzelijst voor taal en herkomst (hier **DEFAULT**), gevolgd door een gekleurde badge die het formulier noemt dat u bewerkt — **Approval**, **Review** of **Reject**. Het linkerpaneel heeft drie tabbladen:
 

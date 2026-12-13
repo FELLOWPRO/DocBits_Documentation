@@ -150,3 +150,5 @@ De tabel `public.training_data` is kennelijk bedoeld voor het opslaan van uiteen
 * **Rol**: Technisch veld.
 * **Typische inhoud**: Boolean-waarde (`True` of `False`).
 * **Opmerking**: Maakt onderscheid met algemene trainingsvoorbeelden en richt zich op tabelgegevens.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

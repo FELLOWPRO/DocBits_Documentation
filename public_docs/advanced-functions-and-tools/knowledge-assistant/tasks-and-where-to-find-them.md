@@ -47,7 +47,7 @@ Kolom Status: **Available** werkt in onze tests. **Limited** werkt met de genoem
 1. Open **Settings** → **Module** → **Document Integration**.
 2. Zoek de kaart **Company Brain** en schakel die in. De kaart vermeldt: "Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations." en "After you switch this on, Company Brain appears in the left menu."
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: de kaart Company Brain met beschrijving en een ingeschakelde schakelaar"><figcaption><p>De kaart Company Brain onder Document Integration.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: de kaart Company Brain met beschrijving en een ingeschakelde schakelaar"><figcaption><p><em>Afbeelding · Engels</em> — De kaart Company Brain onder Document Integration.</p></figcaption></figure>
 
 {% hint style="info" %}
 Ontbreekt het item **Company Brain** in het linkermenu, dan is de module niet ingeschakeld voor uw organisatie. Vraag het uw beheerder.
@@ -86,7 +86,7 @@ De kennisbank toont zijn documenten in een lijst met naam, tags en status. **Add
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-nl.png" alt="Lijst met kennisbanken met op elke kaart een beschrijving en het aantal documenten"><figcaption><p>De kennisbanken van uw organisatie.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Documentlijst van een kennisbank met het geopende menu Add Document met Upload Document, Upload Folder en Online Edit"><figcaption><p>Het menu Add Document.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Documentlijst van een kennisbank met het geopende menu Add Document met Upload Document, Upload Folder en Online Edit"><figcaption><p><em>Afbeelding · Engels</em> — Het menu Add Document.</p></figcaption></figure>
 
 1. Knowledge Base → open een kennisbank → **Add Document** → **Upload Document**.
 2. Kies bestanden. Op de bevestigingspagina kunt u tags en opties instellen, bijvoorbeeld of er een samenvatting wordt gemaakt. Kies daarna **Upload and parse**.
@@ -109,7 +109,7 @@ Opmerkingen over bestanden:
 
 Klik op een document om de details te zien: **Basic info**, **Custom metadata**, **Summary** en **File Content** met **Preview** en **View Chunks**. Het pipelinesymbool boven in de details opent de **Processing pipeline**. Die toont de duur, de hoofdfasen en de fasen in een tijdlijn: **Document parsing**, **Chunking**, **Vectorization**, **Multimodal recognition** en **Post-processing**. Het informatiesymbool toont welke parseerconfiguratie de run gebruikte, bijvoorbeeld "Using knowledge base defaults".
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Verwerkingspipeline van een document met status Done, duur, hoofdfasen, een tijdlijn van de fasen en de tooltip Parse config for this run: Using knowledge base defaults"><figcaption><p>De verwerkingspipeline van een voltooid document.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Verwerkingspipeline van een document met status Done, duur, hoofdfasen, een tijdlijn van de fasen en de tooltip Parse config for this run: Using knowledge base defaults"><figcaption><p><em>Afbeelding · Engels</em> — De verwerkingspipeline van een voltooid document.</p></figcaption></figure>
 
 Wordt een stilstand gedetecteerd, dan verschijnt een melding: "No progress for N minutes; this may be stuck". Eindigt een stilstand automatisch, dan luidt de foutmelding "task stuck in processing…". Gebruik **Rebuild Document** om het opnieuw te proberen. Deze meldingen zagen wij in eerdere testversies.
 
@@ -151,7 +151,7 @@ De modellen voor embedding, samenvatting en beeldverwerking zijn vooraf ingestel
 
 Selecteer documenten met de selectievakjes. Een balk onderaan toont hoeveel documenten zijn geselecteerd en de acties **Download selected**, **Rebuild Document**, **Batch Tag**, **Move to folder** en **Delete selected**.
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Documentlijst met twee geselecteerde documenten en de actiebalk met Download selected, Rebuild Document, Batch Tag, Move to folder en Delete selected"><figcaption><p>De actiebalk voor geselecteerde documenten.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Documentlijst met twee geselecteerde documenten en de actiebalk met Download selected, Rebuild Document, Batch Tag, Move to folder en Delete selected"><figcaption><p><em>Afbeelding · Engels</em> — De actiebalk voor geselecteerde documenten.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Delete selected** verwijdert de geselecteerde documenten. Controleer de selectie voordat u bevestigt.

@@ -29,3 +29,5 @@ Deze kaart is geschikt voor kwaliteitscontroleteams, voorraadmanagers of nalevin
 * Een gebruiker configureert de kaart om te controleren of **alle artikelen** een houdbaarheid **groter dan of gelijk aan 30 dagen** hebben. Als elk item aan deze voorwaarde voldoet, gaat de workflow verder, wat bevestigt dat alle items voldoende houdbaarheid hebben voor verkoop of distributie.
 
 Door de kaart "Shelf Life Validation" te gebruiken, kunnen organisaties houdbaarheidsnormen afdwingen, productkwaliteit behouden en workflow-nauwkeurigheid waarborgen op basis van houdbaarheidsvoorwaarden van items.
+
+**Gerelateerde handleidingen** · [P1: Tabelkolommen berekenen en regex-afhankelijkheid controleren](../../masterclass/table-calculations.md) · [Field is, Docfield is of Compare two Fields kiezen](../../masterclass/field-conditions.md)

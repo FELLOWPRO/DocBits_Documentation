@@ -55,3 +55,5 @@ Voor een kaart die het document daarnaast als onderdeel van een sequentiële toe
 ## Conclusie:
 
 De workflowkaart "Create a New Task and assign it to Facility Group" betrekt het team van de juiste faciliteit bij het proces zonder te veranderen aan wie het document is toegewezen. Eén kaart dekt alle faciliteiten af, zolang de gebruikersgroepen een consistent naamgevingsschema met de faciliteitscode in hun naam volgen.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

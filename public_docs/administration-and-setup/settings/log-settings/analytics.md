@@ -57,3 +57,5 @@ Als er geen gegevens beschikbaar zijn, probeer dan een ruimer **Tijdsbereik** of
 Als deze kaart beschikbaar is, geeft het omgevingslabel aan op welke omgeving de fouten betrekking hebben, bijvoorbeeld **dev alleen**. De kaart bevat recente browseruitzonderingen, begrensd tot 24 uur. **Kopieer alle JSON-bestanden** kopieert de vermeldingen die momenteel in deze kaart zijn geladen, niet het volledige gebeurtenissenlog. De actie plaatst JSON-tekst op het klembord. De knop is uitgeschakeld als de lijst leeg is.
 
 Klik bij een beschikbare vermelding op het bericht om de stacktrace uit te klappen. Met de rijacties kopieert u die vermelding als JSON of kopieert u de stacktrace. Een tracelink verschijnt alleen als de vermelding een trace-ID heeft.
+
+**Gerelateerde handleidingen** · [Loginstellingen](README.md)

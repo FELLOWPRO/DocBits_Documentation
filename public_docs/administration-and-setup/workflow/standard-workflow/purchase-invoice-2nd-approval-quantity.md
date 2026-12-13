@@ -24,3 +24,5 @@ Deze regel behandelt inkoopfacturen tijdens een tweede goedkeuringsfase en richt
 * **Sterkere financiële controle**: een tweede goedkeuring voor de controle van aantallen versterkt het toezicht en de verantwoording binnen de organisatie.
 
 Dit voorbeeld laat zien hoe workflowautomatisering de efficiëntie en financiële betrouwbaarheid kan verbeteren bij complexe inkoopprocessen.
+
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](../workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](../workflow-troubleshooting.md)

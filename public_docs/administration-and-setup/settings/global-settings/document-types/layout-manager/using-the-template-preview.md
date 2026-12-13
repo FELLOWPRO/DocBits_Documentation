@@ -10,7 +10,7 @@ De voorbeelden gebruiken het documenttype **Invoice** en een van de **Field Vali
 
 De builder heeft drie gebieden: het paneel links met de tabbladen **Structure**, **Fields** en **Elements**, het canvas in het midden en het paneel **Properties** rechts. De kopbalk toont de lay-outnaam samen met de keuzelijsten **Document Type** en **Layout type**.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="De Layout Builder voor een Field Validation-lay-out van Invoice: het linkerpaneel met de tabbladen Structure, Fields en Elements, het canvas in het midden met de tabbladen Main layout en Table en de knop Document, en het paneel Properties rechts."><figcaption><p>De Layout Builder: structuur en velden links, het lay-outcanvas in het midden, eigenschappen rechts.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="De Layout Builder voor een Field Validation-lay-out van Invoice: het linkerpaneel met de tabbladen Structure, Fields en Elements, het canvas in het midden met de tabbladen Main layout en Table en de knop Document, en het paneel Properties rechts."><figcaption><p><em>Afbeelding · Engels</em> — De Layout Builder: structuur en velden links, het lay-outcanvas in het midden, eigenschappen rechts.</p></figcaption></figure>
 
 ## Het canvas: Main layout en Table
 
@@ -38,17 +38,17 @@ Selecteer **Upload** (de knop met de pijl omhoog) in de kop van het paneel. Het 
 
 Houd een typisch document van het type dat u configureert als voorbeeld, zodat wat u ziet overeenkomt met hoe productiedocumenten eruitzien. De uploadknop wordt niet aangeboden bij alleen-lezen **System**-lay-outs.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="Het paneel Document van de Layout Builder met het uploadgebied geopend: de paneelkop met de knoppen zoom in, zoom out, upload en sluiten, en een dropzone met het opschrift Drag and Drop file(s) here met een knop Upload."><figcaption><p>Het voorbeelddocument vervangen in het paneel Document.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="Het paneel Document van de Layout Builder met het uploadgebied geopend: de paneelkop met de knoppen zoom in, zoom out, upload en sluiten, en een dropzone met het opschrift Drag and Drop file(s) here met een knop Upload."><figcaption><p><em>Afbeelding · Engels</em> — Het voorbeelddocument vervangen in het paneel Document.</p></figcaption></figure>
 
 ## Elementen toevoegen en velden aanpassen
 
 - Het tabblad **Elements** toont de **Groups** van de lay-out en het palet **Form Elements** — Text, Label, Check Box, Horizontal Separator, Multi Check Box, Table Of Checkboxes en meer. Sleep een element naar het canvas om het toe te voegen.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="Het tabblad Elements van het linkerpaneel van de Layout Builder met de sectie Groups en het palet Form Elements met Text, Label, Check Box, Horizontal Separator, Multi Check Box en Table Of Checkboxes."><figcaption><p>Het tabblad Elements: de groepen van de lay-out en het palet Form Elements.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="Het tabblad Elements van het linkerpaneel van de Layout Builder met de sectie Groups en het palet Form Elements met Text, Label, Check Box, Horizontal Separator, Multi Check Box en Table Of Checkboxes."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Elements: de groepen van de lay-out en het palet Form Elements.</p></figcaption></figure>
 
 - Het paneel **Properties** rechts toont de instellingen van het geselecteerde veld in vier secties: **Display**, **Behaviour**, **Values &amp; lists** en **Automation**. De technische veldnaam staat boven deze secties. De beschikbare opties worden beschreven in [Veldeigenschappen configureren](configuring-field-properties.md).
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="De Layout Builder met het veld Invoice number geselecteerd op het canvas en het paneel Properties rechts met de veldnaam invoice_id en de secties Display, Behaviour, Values en lists en Automation."><figcaption><p>Het paneel Properties van een geselecteerd veld.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="De Layout Builder met het veld Invoice number geselecteerd op het canvas en het paneel Properties rechts met de veldnaam invoice_id en de secties Display, Behaviour, Values en lists en Automation."><figcaption><p><em>Afbeelding · Engels</em> — Het paneel Properties van een geselecteerd veld.</p></figcaption></figure>
 
 ## Uw wijzigingen opslaan
 

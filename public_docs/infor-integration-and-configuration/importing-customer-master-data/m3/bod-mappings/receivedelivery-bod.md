@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Opmerking**</mark>: Als het XPath niet beschikbaar is, wordt het fallback-XPath gebruikt.
+
+**Gerelateerde handleidingen** · [Veldmappings](../../field-mappings.md) · [BOD-mappings](README.md)

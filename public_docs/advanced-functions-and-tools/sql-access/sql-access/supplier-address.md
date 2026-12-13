@@ -123,3 +123,5 @@ De tabel `public.supplier_address` is bedoeld voor het opslaan van informatie ov
 - **Typische inhoud**: UUID die het record vertegenwoordigt.
 
 ```
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

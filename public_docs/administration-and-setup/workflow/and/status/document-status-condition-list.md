@@ -65,3 +65,4 @@ Bijvoorbeeld: de herinnering gaat uit zolang een factuur Klaar voor validatie of
 
 </details>
 
+**Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../../masterclass/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-execution-model.md)

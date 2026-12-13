@@ -28,3 +28,5 @@ Dit beleid verzamelt alle overeenkomende regels en selecteert ofwel het **minimu
 3. Als de optie **Verzamelen (tellen)** is geselecteerd, telt het resultaat het **aantal overeenkomende regels**.
    * Voor dezelfde evaluatie als hierboven is het resultaat:
    * **Resultaat**: **3** (aangezien 3 regels overeenkwamen).
+
+**Gerelateerde handleidingen** · [Beslissingsbomen](../decision-trees.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)

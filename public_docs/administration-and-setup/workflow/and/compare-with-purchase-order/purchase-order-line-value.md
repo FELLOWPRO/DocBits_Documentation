@@ -44,3 +44,5 @@ De inkoopordermatching hoort vóór deze kaart te lopen. Zonder gematchte inkoop
 ## Conclusie:
 
 De workflowkaart "Purchase Order Line Value" brengt gegevens van inkooporderregels als eenvoudige voorwaarde in de workflow. Zo kan een workflow reageren op de manier waarop de goederen zijn besteld, ook wanneer die informatie niet op het document zelf staat.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

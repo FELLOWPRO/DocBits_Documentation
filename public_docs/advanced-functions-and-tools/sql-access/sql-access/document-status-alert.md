@@ -140,3 +140,5 @@ De tabel `public.document_status_alert` lijkt te zijn ontworpen voor het beheren
 * **Betekenis**: Identificatie voor de e-mailtemplate die voor de melding wordt gebruikt.
 * **Rol**: Vreemde sleutel (verondersteld).
 * **Typische Inhoud**: Meestal een UUID; voorbeeldgegevens tonen `None`, wat aangeeft dat dit veld optioneel kan zijn.
+
+**Gerelateerde handleidingen** · [public.document_log](public.document_log.md) · [SQL Toegang (Detail)](README.md)

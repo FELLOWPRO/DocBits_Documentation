@@ -27,3 +27,5 @@ Verbindingen met onze servers gebruiken uitsluitend HTTPS. De gegevens worden ti
 Flexibiliteit is de sleutel, en we bieden zowel cloud- als on-premise oplossingen. Met onze on-premise optie is er geen behoefte om poorten te openen, waardoor de netwerkbeveiliging intact blijft. Of je nu in de cloud bent of alles intern houdt, wij hebben je gedekt.
 
 <figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt=""><figcaption></figcaption></figure>
+
+**Gerelateerde handleidingen** · [DocBits met Infor-SSO verbinden](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastructuur](../administration-and-setup/settings/infrastructure.md)

@@ -27,3 +27,5 @@ Download in de SAML-instelling van de Entra-toepassing de **Federation Metadata 
 ## 4. De aanmelding testen
 
 Vraag de toegewezen testgebruiker een nieuwe browsersessie te starten en zich aan te melden via het geconfigureerde Microsoft-account. Controleer of de gebruiker in de bedoelde DocBits-organisatie terechtkomt en de verwachte toegang heeft. Mislukt de aanmelding, vergelijk dan de Entity ID, de ACS-URL, de tenant, de toewijzingen, de claims en de metadata in beide systemen voordat u de configuratie wijzigt.
+
+**Gerelateerde handleidingen** · [Single Sign-On (SSO) configureren](../README.md) · [DocBits met Infor-SSO verbinden](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

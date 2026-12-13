@@ -70,4 +70,4 @@ Elke groep wordt afzonderlijk geconfigureerd, dus twee groepen kunnen verschille
 **Leeg = alleen organisatiebeheerders.** Als voor een groep geen tab is aangevinkt, zien de leden van die groep geen van de afgeschermde tabs; alleen organisatiebeheerders houden er toegang toe.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Groepsdetails met de sectie Menu tabs"><figcaption><p>Als u een groep selecteert, openen de details ervan, inclusief de sectie <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Groepsdetails met de sectie Menu tabs"><figcaption><p><em>Afbeelding · Engels</em> — Als u een groep selecteert, openen de details ervan, inclusief de sectie <strong>Menu tabs</strong>.</p></figcaption></figure>

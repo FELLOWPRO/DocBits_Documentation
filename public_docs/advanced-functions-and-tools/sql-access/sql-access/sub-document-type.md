@@ -80,3 +80,5 @@ De tabel `sub_document_type` is bedoeld voor het opslaan van gedetailleerde info
 - **Rol**: Technisch.
 - **Typische inhoud**: `True` of `False` als aanduiding van de verwijderstatus (bijv. `False`).
 ```
+
+**Gerelateerde handleidingen** · [Documenttype](document-type.md) · [SQL Toegang (Detail)](README.md)

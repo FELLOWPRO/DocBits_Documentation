@@ -60,3 +60,5 @@ Onder de grafiek staan vier kaarten. Deze zijn standaard samengevouwen. Selectee
 <figure><img src="../.gitbook/assets/report-status-statistic-nl.png" alt="De uitgevouwen kaart Statusstatistiek met de kolommen Type, Status en Graaf."><figcaption><p><strong>Statusstatistiek</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-nl.png" alt="Exportstatistieken met een uitgevouwen gedeelte voor een bestaande organisatie. Organisatienamen en rijwaarden zijn gemaskeerd; de afbeelding toont bestaande statistieken."><figcaption><p><strong>Exportstatistieken</strong> met een uitgevouwen gedeelte voor een bestaande organisatie. Organisatienamen en rijwaarden zijn gemaskeerd; de afbeelding toont bestaande statistieken.</p></figcaption></figure>
+
+**Gerelateerde handleidingen** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

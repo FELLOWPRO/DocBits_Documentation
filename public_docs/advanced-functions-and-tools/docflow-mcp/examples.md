@@ -235,3 +235,5 @@ Voor privérepositories voegt u een GitHub-token toe:
 ```
 
 Na het importeren doorlopen de kaarten automatisch de validatie. Controleer hun status met `sdk_list_submissions` en keur ze goed met `sdk_approve_card`.
+
+**Gerelateerde handleidingen** · [DocFlow MCP](README.md)

@@ -54,3 +54,5 @@ Deze workflowkaart vergelijkt de eenheidsprijs op elke regel van een document me
 ## Conclusie:
 
 De workflowkaart "Unit Price to Supplier Item Price" controleert geoffreerde prijzen tegen de beheerde prijs of de laatst betaalde prijs. Regels zonder prijs aan een van beide zijden worden overgeslagen, zodat één onvolledige regel niet over het resultaat beslist, en een document zonder enige vergelijkbare regel wordt als ontbrekende gegevens gemeld.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](../compare-with-purchase-order/po-matching-complete-guide.md)

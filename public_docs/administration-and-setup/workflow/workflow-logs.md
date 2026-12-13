@@ -1,6 +1,6 @@
 # Workflowlogboeken
 
-Voor gesproken uitleg over de geavanceerde logweergave bekijkt u [De juiste uitvoering vinden](advanced-workflow-builder/videos.md#find-the-relevant-execution) en [Knooppunten volgen en onderzoeken](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose). Beide hoofdstukken zijn beschikbaar in het Engels en het Duits, met ondertitelbestanden en transcripties.
+Voor gesproken uitleg over de geavanceerde logweergave bekijkt u [De juiste uitvoering vinden](advanced-workflow-videos.md#find-the-relevant-execution) en [Knooppunten volgen en onderzoeken](advanced-workflow-videos.md#trace-nodes-and-diagnose).
 
 ## **Overzicht**
 
@@ -8,39 +8,39 @@ Met de **Workflow Logs** kunnen gebruikers analyseren welke workflows voor een d
 
 ## **Toegang tot Workflow Logs**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4" %}
 
-**Video:** De workflowlogboeken lezen · 1:34 · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.vtt)
+**Video:** De workflowlogboeken lezen · 1:36 · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.vtt)
 
 <details>
 
 <summary>Transcriptie</summary>
 
-**De workflowlogboeken openen** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=0.25)
+**De workflowlogboeken openen** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=0.25)
 
 Elk document bewaart de logboeken van de workflows die erop liepen. Open in het documentdashboard de acties van een document en kies Workflow Logs.
 
-**Uitvoeringen en hun resultaten** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=12.15)
+**Uitvoeringen en hun resultaten** · [0:11](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=11.416)
 
 Bovenaan ziet u hoeveel uitvoeringen er waren en hoeveel ervan eindigden met een fout, een niet-vervulde voorwaarde of succes. Daaronder staat elke uitvoering met de workflow, de tijd, de duur en het resultaat.
 
-**Het pad van één uitvoering** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=25.716)
+**Het pad van één uitvoering** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=25.316)
 
 Sleep de scheidingslijn naar links om de logboeken meer ruimte te geven. Klik dan op een uitvoering om het pad te zien dat ze volgde. Elke kaart toont haar resultaat: groen voor succes, oranje voor een niet-vervulde voorwaarde, rood voor een fout. Hier eindigde de And-kaart met een niet-vervulde voorwaarde, dus de Then-kaart erna liep niet.
 
-**Waarom een kaart zo eindigde** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=45.35)
+**Waarom een kaart zo eindigde** · [0:47](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=47.35)
 
 Selecteer een kaart om haar logboek te lezen. Dat zegt wat de kaart vergeleek en waarom ze zo eindigde. Hier is het document klaar voor validatie, maar de kaart verwacht een nog openstaande tweede goedkeuring.
 
-**Een fout en de oorzaak** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=58.283)
+**Een fout en de oorzaak** · [1:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=60.916)
 
 Een uitvoering die met een fout eindigt, toont de falende kaart in rood. Hier kon de And-kaart het bezorgadres niet uit het document lezen. Ontbrekende gegevens zijn altijd een fout, dus de Then-kaart erna liep niet.
 
-**Uitvoeringen vinden** · [1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=73.216)
+**Uitvoeringen vinden** · [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=76.083)
 
 Bij veel uitvoeringen gebruikt u de zoekfunctie om een workflow op naam te vinden, en de filterknop om de lijst op status of datum te beperken.
 
-**Melding over de uitvoeringslimiet** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=83.116)
+**Melding over de uitvoeringslimiet** · [1:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/nl.mp4#t=85.71600000000001)
 
 Bovenaan verschijnt een melding wanneer een workflow op dit document zijn uitvoeringslimiet heeft bereikt. De video over uitvoeringslimieten legt dat uit.
 

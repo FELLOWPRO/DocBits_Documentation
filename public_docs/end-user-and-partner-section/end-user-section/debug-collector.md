@@ -35,3 +35,5 @@ Wilt u een lokale kopie van de momentopname, gebruik dan **Copy Debug Data** om 
 <mark>Controleer de momentopname voordat u deze verstuurt als u met documenten werkte die klantgegevens bevatten. Document-ID's die zichtbaar zijn in URLs verschijnen in het rapport.</mark>
 
 Open het diagnostische rapport via de ondersteuningsopties, beschrijf het probleem en controleer de verzamelde informatie voordat u deze deelt. Het rapport verzamelt bewijsmateriaal; het stelt op zichzelf geen oorzaak vast.
+
+**Gerelateerde handleidingen** · [Gebruikersondersteuning](ressources-and-support/user-support.md)

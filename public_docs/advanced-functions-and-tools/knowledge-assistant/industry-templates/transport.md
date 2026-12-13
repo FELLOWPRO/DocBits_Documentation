@@ -2,6 +2,8 @@
 
 Komt er een schadeclaim of een inspectie binnen, dan hebt u de documenten van een zending snel bij elkaar, ook uit een scan, en ziet u verschillen tussen de papieren voordat bewijs verloren gaat.
 
+*Videotaal · Engels*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
 _Demo met verzonnen gegevens · Engels · 1:32 min · Full HD_

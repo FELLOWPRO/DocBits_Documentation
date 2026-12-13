@@ -88,3 +88,5 @@ De tabel `public.group_cache` beheert gecachte informatie met betrekking tot org
 * **Opmerking**: Bepaalt toegangs- of zichtbaarheidsbeperkingen op groepsgerelateerde documenten, mogelijk gebruikt voor beveiliging of handhaving van organisatorisch beleid.
 
 Deze documentatie biedt een uitgebreid overzicht van de tabel `public.group_cache`, met gedetailleerd inzicht in de functie van elke kolom en de rol ervan in het databaseschema.
+
+**Gerelateerde handleidingen** · [SQL Toegang (Detail)](README.md) · [Verbinden via Alleen-Lezen Database](../../powerbi/connect-via-read-only-database.md)

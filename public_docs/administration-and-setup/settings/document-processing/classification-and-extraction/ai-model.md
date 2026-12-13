@@ -9,7 +9,7 @@ De modelkeuze beïnvloedt de extractiekwaliteit, de verwerkingstijd en de tokenk
 
 1.  Ga naar **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Het gedeelte Extraction van de instellingen voor Classification and Extraction met het geopende menu AI Model"><figcaption><p>Het menu <strong>AI Model</strong> in de extractie-instellingen.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Het gedeelte Extraction van de instellingen voor Classification and Extraction met het geopende menu AI Model"><figcaption><p><em>Afbeelding · Engels</em> — Het menu <strong>AI Model</strong> in de extractie-instellingen.</p></figcaption></figure>
 2.  Vouw **Extraction** uit en zoek de instelling **AI Model**.
 
 

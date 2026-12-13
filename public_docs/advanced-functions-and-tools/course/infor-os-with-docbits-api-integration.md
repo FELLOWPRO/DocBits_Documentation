@@ -36,3 +36,5 @@ Gebruik die URL overal waar Infor OS om de API-/Swagger-specificatie vraagt. Doo
 {% hint style="info" %}
 Al het andere aan de integratie (authenticatie met API key/token, endpoints en payloads) blijft ongewijzigd. Alleen het specificatiedialect dat u in Infor importeert, verschilt.
 {% endhint %}
+
+**Gerelateerde handleidingen** · [M3-export](m3-export.md) · [Cursus](README.md)

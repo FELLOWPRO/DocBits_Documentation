@@ -128,3 +128,5 @@ De tabel `public.lookup_field_configuration` lijkt een configuratietabel te zijn
 * **Typische inhoud**: Een UUID-tekenreeks of `None` als niet verwijderd.
 
 Deze documentatie geeft een gedetailleerd inzicht in de structuur en het doel van elke kolom in de tabel `public.lookup_field_configuration` en biedt ontwikkelaars een volledig beeld van hoe opzoekvelden in het systeem worden geconfigureerd en beheerd.
+
+**Gerelateerde handleidingen** · [Opzoekconfiguratie](lookup-configuration.md) · [SQL Toegang (Detail)](README.md)

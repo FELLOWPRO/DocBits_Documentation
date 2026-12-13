@@ -48,3 +48,5 @@ De workflow-kaart **"Document toewijzen aan disponent/koper"** zorgt ervoor dat 
 **Verwacht resultaat en tegenvoorbeeld:** Een oplosbare ontvanger ontvangt de opdracht. Als de ontvanger niet kan worden opgelost, wordt de geconfigureerde fallback gebruikt. Controleer beide paden.
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
+
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)

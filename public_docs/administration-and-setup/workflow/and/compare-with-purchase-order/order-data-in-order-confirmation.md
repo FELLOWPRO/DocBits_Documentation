@@ -53,3 +53,5 @@ Deze workflow-kaart is ontworpen om specifieke velden — **Eenheidsprijs**, **K
 ## **Conclusie**
 
 De workflow-kaart "\[Unit Price/Discount/Quantity] in Order Confirmation" biedt een praktische oplossing om documentconsistentie te waarborgen. Door automatisch afwijkingen te markeren en relevante tekst in opgegeven velden te schrijven, verhoogt hij de efficiëntie en vermindert hij fouten in orderbeheerprocessen.
+
+**Gerelateerde handleidingen** · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../masterclass/tolerances-and-po.md) · [PO-matchingkaarten - Volledige gids](po-matching-complete-guide.md)

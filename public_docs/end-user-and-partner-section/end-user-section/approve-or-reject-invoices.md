@@ -1,5 +1,7 @@
 # Aprobar o rechazar una factura
 
+[Revise una factura en 5 minutos](../../practice/invoice-check.md) · [Diagnóstico por síntoma](../../practice/diagnosis.md) · [Estado del documento](dashboard/document-status.md)
+
 ## ¿Qué sigue a una decisión de aprobación comercial?
 
 <figure><img src="../../.gitbook/assets/process-approval-es-20261028.png" alt="Aprobar o rechazar factura: Distinguir entre examen, decisión y posterior entrega."><figcaption><p>Distinguir entre examen, decisión y posterior entrega. El diagrama es esquemático; La configuración activa de su organización determina el comportamiento real.</p></figcaption></figure>

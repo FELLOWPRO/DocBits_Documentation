@@ -1,5 +1,9 @@
 # Configuración
 
+[Configuración y aceptación](../../practice/implementation.md) · [Pruebas de Automatización de Facturas con DocBits](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 Revise las importaciones y exportaciones pendientes a diario. Agrupe los errores por origen y regla cada semana. Revise permisos de grupo y delegaciones cada mes. Registre organización, valor anterior y efecto previsto de cada cambio.
 
 [¿Qué quiere hacer en DocBits?](../../practice/README.md) · [Asistente de configuración](settings-assistant/README.md) · [50 casos prácticos por tarea](../../practice/50-cases.md)

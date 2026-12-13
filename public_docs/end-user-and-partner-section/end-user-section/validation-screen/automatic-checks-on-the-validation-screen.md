@@ -73,3 +73,5 @@ Montante total = Valor líquido + Valor do imposto
 ```
 
 <mark style="color:red;">**Nota:**</mark> Se o valor extraído e o valor validado não corresponderem, o documento não poderá ser processado. Um erro de **Incompatibilidade de Montantes** aparecerá para o campo correspondente.
+
+**O que bloqueia a validação?** · [Verificação de documentos](../../../practice/50-cases.md#set-2)

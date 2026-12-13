@@ -175,3 +175,5 @@ Uma pergunta pode ter até 4000 caracteres, uma conversa guarda as últimas 50 i
 * [Assistente de Configurações](README.md)
 * [Painel de Análises](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**Como verifico uma proposta de alteração?** · [Operação e entrega](../../../practice/50-cases.md#set-9) · [Administração da organização · alterar a extração de códigos QR](../../../practice/50-cases.md#chat-5)

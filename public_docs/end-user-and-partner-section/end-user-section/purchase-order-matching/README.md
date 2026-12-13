@@ -1,20 +1,22 @@
 # Tela de Correspondência de Ordem de Compra
 
+**Divergência na encomenda** · Verifique número, fornecedor e unidade. Se associar 50 EUR de 118 EUR, ficam por associar 68 EUR. [Consultoria sênior · divergência em um pedido](../../../practice/50-cases.md#chat-4)
+
 Utilize **PO Matching** para comparar as linhas da ordem de compra carregadas para um documento com as linhas da fatura extraídas desse documento. Os dados da ordem de compra podem vir de uma integração com o ERP ou de outra importação configurada. O ecrã mostra o documento ao lado das duas tabelas, para que possa verificar números, quantidades, preços e diferenças antes de guardar ou exportar.
 
 ## Corresponder linhas da fatura a uma ordem de compra
 
 O exemplo começa com um número de ordem de compra reconhecido e três linhas da fatura correspondidas. Mostra depois a pesquisa manual como exceção, uma ligação incorreta intencional, uma correspondência parcial, a correspondência automática e a gravação. Verifique o resultado depois de recarregar; guardar uma correspondência não aprova nem exporta a fatura por si só.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/pt.mp4" %}
 
-[Ver o vídeo com legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Ver o vídeo com legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/pt.html)
 
 {% hint style="info" %}
 A gravação utiliza dados de teste sintéticos com três linhas de fatura extraídas e a respetiva ordem de compra. Papel, caixas de arquivo e entrega totalizam 118 EUR líquidos. A correspondência completa mostra 118 EUR correspondidos e nada em aberto.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Correspondência completa: as três linhas da fatura estão ligadas, com 118 EUR correspondidos e 0 EUR em aberto.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-pt.png" alt="Correspondência completa: as três linhas da fatura estão ligadas, com 118 EUR correspondidos e 0 EUR em aberto."><figcaption><p>Correspondência completa: as três linhas da fatura estão ligadas, com 118 EUR correspondidos e 0 EUR em aberto.</p></figcaption></figure>
 
 ## Encontrar e inspecionar uma ordem de compra
 
@@ -23,9 +25,9 @@ A gravação utiliza dados de teste sintéticos com três linhas de fatura extra
 3. Selecione um número de ordem de compra acima da tabela para inspecionar as respetivas linhas. O ícone de atualização junto do número recarrega os dados dessa ordem. Uma recarga pode depender da integração configurada.
 4. Compare cada linha da ordem de compra com a fatura e a tabela extraída. O **+** abre os detalhes de correspondência existentes; não liga, por si só, a linha à fatura.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>A pesquisa manual mostra as três linhas da ordem de compra de teste. Utilize os filtros quando for necessário; um número de ordem reconhecido não exige uma segunda pesquisa.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-pt.png" alt="A pesquisa manual mostra as três linhas da ordem de compra de teste. Utilize os filtros quando for necessário; um número de ordem reconhecido não exige uma segunda pesquisa."><figcaption><p>A pesquisa manual mostra as três linhas da ordem de compra de teste. Utilize os filtros quando for necessário; um número de ordem reconhecido não exige uma segunda pesquisa.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Correspondência parcial: o papel representa EUR 50 correspondidos; EUR 68 permanecem em aberto. Uma correspondência parcial não significa um limite fixo de cinquenta por cento.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-pt.png" alt="Correspondência parcial: o papel representa EUR 50 correspondidos; EUR 68 permanecem em aberto. Uma correspondência parcial não significa um limite fixo de cinquenta por cento."><figcaption><p>Correspondência parcial: o papel representa EUR 50 correspondidos; EUR 68 permanecem em aberto. Uma correspondência parcial não significa um limite fixo de cinquenta por cento.</p></figcaption></figure>
 
 ## Corresponder linhas e rever o resultado
 

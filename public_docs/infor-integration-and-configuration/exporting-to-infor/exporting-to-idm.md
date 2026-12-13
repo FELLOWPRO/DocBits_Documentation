@@ -11,3 +11,5 @@ Carregue um ficheiro da API ION e um ficheiro de mapeamento IDM.
 ![](https://lh7-us.googleusercontent.com/AVoWKz3ocf-1KTrXCGmUmxQzY8brTeR0aIaBAvaB6rV5Otb\_BjYOCm0rzoAXV-ZNxcs\_95yZARY\_MiKPm8-FXDU9oOSQslpc\_JmtiF6dLaaPTQ8TwslL8xySiz2FefX1op73oOQHOfEs\_Yq-RKcmdv4)
 
 A obtenção destes ficheiros é descrita anteriormente nesta documentação: ficheiro da API ION e ficheiro de mapeamento IDM.
+
+**O documento chegou ao IDM?** · [Infor e exportação](../../practice/50-cases.md#set-7)

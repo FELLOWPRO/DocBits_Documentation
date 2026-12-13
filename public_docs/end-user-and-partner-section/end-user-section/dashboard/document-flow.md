@@ -36,3 +36,5 @@ Selecione um cartão para consultar os detalhes e registos disponíveis.
 Investigue as mensagens de uma etapa em espera ou com erro antes de reiniciar o processamento. Alguns títulos de diagnóstico podem permanecer em inglês no produto.
 
 Os detalhes de uma etapa mostram o componente de processamento, o estado, a duração e os registos técnicos disponíveis.
+
+**Onde vejo o último passo do processamento?** · [Importação e pesquisa](../../../practice/50-cases.md#set-1)

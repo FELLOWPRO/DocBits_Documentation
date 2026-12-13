@@ -7,3 +7,5 @@ Verifique primeiro a organização, a vista ativa, o tipo de documento, o texto 
 Use Ctrl em Windows/Linux e Cmd em macOS. Os atalhos do navegador ou sistema podem ter prioridade.
 
 O [guia do painel](README.md) descreve pesquisa, ações e vistas guardadas.
+
+**Porque mostra o painel outros documentos?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

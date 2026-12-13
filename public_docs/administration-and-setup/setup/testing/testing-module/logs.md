@@ -72,3 +72,5 @@ O arquivo abre diretamente no Excel (UTF-8). Os horários estão em UTC. Ele con
 valor sensível, nenhum conteúdo de página.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-pt.png" alt="Exportar CSV na barra de ferramentas de Registros"><figcaption><p>Exportar CSV na barra de ferramentas de Registros.</p></figcaption></figure>
+
+**Qual foi o primeiro passo a falhar?** · [Execução de testes](../../../../practice/50-cases.md#set-8)

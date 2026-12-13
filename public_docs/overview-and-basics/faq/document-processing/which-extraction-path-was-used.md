@@ -70,3 +70,5 @@ As ferramentas do DocBits MCP estão descritas na secção *DocBits MCP* da docu
 * [Treino de campos de linha / Treino de tabelas](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [Tabela de IA](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Definições de registos](../../../administration-and-setup/settings/log-settings/README.md)
+
+**Que método extraiu o valor?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

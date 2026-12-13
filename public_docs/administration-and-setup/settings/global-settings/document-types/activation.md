@@ -15,3 +15,5 @@ Um tipo desativado deixa de estar disponível para processamento. Antes de desat
 {% endhint %}
 
 Um **tipo de documento personalizado recém-criado fica inativo por padrão**. Ative **Ativar** depois de concluir o assistente de criação; caso contrário, o tipo não processa nenhum documento. O DocBits fornece os tipos de documento padrão, que não podem ser excluídos. Você também pode criar e gerenciar tipos personalizados e excluí-los com o ícone de lixeira no cartão (consulte [Tipos de documentos](README.md#excluir-um-tipo-de-documento-personalizado)). Consulte [Adicionar e editar tipos de documentos](adding-editing-document-types.md) para ver os próximos passos da configuração e [Colunas da tabela](table-columns/README.md) para configurar os itens de linha extraídos.
+
+**O tipo de documento está ativo?** · [Campos e regras](../../../../practice/50-cases.md#set-3) · [Consultoria júnior · configurar notas de crédito](../../../../practice/50-cases.md#chat-2)

@@ -203,3 +203,5 @@ O vídeo mostra o endereço de entrada do DocBits (distinto de uma caixa de corr
 * Restrinja a caixa de entrada a remetentes aprovados, guarde e volte a abrir a definição para confirmar que a lista de remetentes foi mantida.
 * No registo, verifique o assunto, o remetente e o anexo; depois abra o documento criado e compare o nome do ficheiro, o número da fatura, o fornecedor e o valor. Uma importação bem-sucedida não diz nada sobre uma aprovação ou um registo no ERP.
 * Para uma mensagem rejeitada, pesquise no registo de entrada com o filtro de erros. Os detalhes indicam a causa (por exemplo, um remetente não aprovado). Verifique a lista de remetentes e, em caso de erros técnicos, entregue o ID de rastreio e a mensagem de erro ao suporte em vez de acionar a importação repetidamente.
+
+**Que mensagens de correio são importadas?** · [Ligações e acesso](../../../../practice/50-cases.md#set-4) · Onde verifico a pasta FTP? [Cliente · faltam faturas](../../../../practice/50-cases.md#chat-1)

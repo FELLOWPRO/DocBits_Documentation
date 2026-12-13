@@ -29,3 +29,5 @@ A configuração aplica-se a um tipo de documento. Decida quem pode ver as decis
 ## Verificar o resultado
 
 Aprove ou rejeite um documento de teste deste tipo, abra a vista de aprovação dele e compare o histórico com o que você fez: revisor, hora e nota. Se nenhum histórico estiver visível, verifique o tipo de documento, o estado do fluxo, o interruptor e as permissões de visualização.
+
+**Quem já decidiu?** · [Aprovação e fluxo de trabalho](../../../../../../practice/50-cases.md#set-5)

@@ -165,3 +165,5 @@ Ao reunir esses três componentes—Gatilho, Condição e Ação—o Motor de Fl
 ## Percurso de principiante a especialista
 
 [Percurso de principiante a especialista](workflow-learning-path.md). Percorra os níveis por ordem. Ler não basta: cada nível termina com configuração própria, expectativa verificável e provas. P0 evita erros fundamentais de execução; P1 aprofunda dados, decisões de negócio e integrações.
+
+**Quando começa o fluxo?** · [Aprovação e fluxo de trabalho](../../practice/50-cases.md#set-5) · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/4a66f115ff05dbc3/index.html?v=short-workflow-validate)

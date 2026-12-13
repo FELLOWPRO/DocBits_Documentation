@@ -42,3 +42,5 @@ Ativar ou desativar o sistema de permissões é uma decisão importante, baseada
 
 * [Controle de Acesso](access-control.md) para a matriz de permissões.
 * [Resolução de problemas](troubleshooting.md) se os usuários não conseguirem ver documentos ou ações.
+
+**Como ativo permissões de grupo?** · [Operação e entrega](../../../../../practice/50-cases.md#set-9)

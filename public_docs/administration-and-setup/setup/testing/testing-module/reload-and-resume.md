@@ -33,3 +33,5 @@ Os valores memorizados são mantidos durante o recarregamento, exceto os valores
 * O teste continua na mesma aba do navegador e com o mesmo usuário. Se o navegador não deixar a aba salvar o
   progresso (por exemplo, porque o armazenamento está bloqueado), a etapa de recarregamento falha antes de a página ser recarregada.
 * O teste exige o schema de modelo 1.3, que o editor define quando você adiciona a etapa.
+
+**Como retomo após recarregar?** · [Execução de testes](../../../../practice/50-cases.md#set-8)

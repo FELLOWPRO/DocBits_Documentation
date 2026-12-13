@@ -95,3 +95,5 @@ No relatório, esse campo é marcado em vermelho. A coluna **Ação** mostra o r
 * **Motivo:** o status do campo. O ícone (i) explica por que o valor é o que é. Se constar *O campo não existia*, o campo não estava presente no documento.
 * Valores longos são encurtados com … — passe o mouse para ver o valor completo.
 * **Campos opcionais vazios:** abaixo da tabela, o DocBits indica quantos campos opcionais ainda estão vazios. **Mostrar** lista-os como linhas, para os comparar com o documento; **Ocultar** volta a resumi-los na contagem. Os campos obrigatórios vazios são sempre listados.
+
+**Que campos do cabeçalho diferem do original?** · [Verificação de documentos](../../../practice/50-cases.md#set-2)

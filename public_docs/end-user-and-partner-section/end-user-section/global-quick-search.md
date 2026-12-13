@@ -47,3 +47,5 @@ Se os oito resultados visíveis não forem suficientes, clique no link **Ver tod
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Mover entre os resultados |
 | <kbd>Enter</kbd> | Abrir o resultado destacado |
 | <kbd>Esc</kbd> | Fechar a janela |
+
+**Como pesquiso pelo número da fatura?** · [Importação e pesquisa](../../practice/50-cases.md#set-1)

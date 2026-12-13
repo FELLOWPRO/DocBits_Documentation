@@ -32,3 +32,5 @@ O valor de **Pontuação de correspondência** é a pontuação mínima de corre
 Um campo é verificado nesta ordem: **Obrigatório** (valor ausente), depois **Forçar validação** e, por fim, os limites de OCR e de pontuação de correspondência.
 
 Para as outras colunas, veja [Campos](README.md) e [Configurar as propriedades dos campos](configuring-field-properties-1.md).
+
+**Quando é fiável uma correspondência?** · [Diagnóstico](../../../../../practice/50-cases.md#set-6)

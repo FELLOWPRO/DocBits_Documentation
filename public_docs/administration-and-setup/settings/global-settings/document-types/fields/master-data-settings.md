@@ -80,3 +80,5 @@ Selecione **Criar** para guardar a configuração. Expanda-a para ver os respeti
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-pt-20261101.png" alt="Formulário LOV vazio Criar configuração de dados mestre com conjunto de dados, tipo de contexto, campo de rótulo de pesquisa, campo de valor de pesquisa, Fora do campo, Cancelar e Criar"><figcaption><p>Ligue o valor de um conjunto de dados e o respetivo rótulo visível a um campo do documento.</p></figcaption></figure>
 
 Para criar listas dependentes, selecione **Criar** dentro de uma configuração LOV expandida e escolha um **Campo de pesquisa** e um **Campo de filtro**. O valor do campo de filtro limita as opções devolvidas pela pesquisa. Também pode definir um **Valor do filtro** fixo e marcar um campo como **Obrigatório**. Use o menu de três pontos da linha para editar ou eliminar um campo de filtro personalizado.
+
+**Que registo mestre fornece o valor?** · [Campos e regras](../../../../../practice/50-cases.md#set-3)

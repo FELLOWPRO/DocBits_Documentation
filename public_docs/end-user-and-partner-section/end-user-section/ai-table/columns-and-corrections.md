@@ -43,3 +43,5 @@ O DocBits reformata a tabela imediatamente, somente para este documento. Se a co
 | **Restaurar coluna da tabela** | Traz de volta todas as colunas que você excluiu. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-pt.png" alt="Caixa de diálogo Configurações de colunas com duas listas"><figcaption><p>Configurações de colunas: mova colunas de <em>Colunas disponíveis</em> para <em>Colunas na tabela</em> com os botões de seta e depois escolha <strong>Feito</strong>.</p></figcaption></figure>
+
+**Como verifico uma coluna deslocada?** · [Verificação de documentos](../../../practice/50-cases.md#set-2)

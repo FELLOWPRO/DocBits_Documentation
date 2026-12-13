@@ -49,3 +49,5 @@ Para resolver esse problema, desative o recurso E-Text—seja para o [fornecedor
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-pt.png" alt="Definições gerais de OCR com opção de texto eletrónico."><figcaption><p>Definições gerais de OCR com opção de texto eletrónico.</p></figcaption></figure>
 
 As imagens utilizam uma fatura fictícia com texto OCR disponível. Mostram controlos da interface, não um incidente reproduzido de texto em falta.
+
+**Por que falta texto no resultado do OCR?** · [Verificação de documentos](../../../../practice/50-cases.md#set-2)

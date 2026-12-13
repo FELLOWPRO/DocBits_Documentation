@@ -99,3 +99,5 @@ Os detalhes listam estes campos: **outcome**, **executed**, **rule_type**, **rul
 * [Regras de transformação](transformation-rules/README.md)
 * [Condições da Regra (Applies when)](rule-conditions-applies-when.md)
 * [Regras de Seleção de Layout](layout-manager/layout-selection-rules.md)
+
+**Que regra assinalou o campo?** · [Diagnóstico](../../../../practice/50-cases.md#set-6) · [Consultoria sênior · verificar uma regra](../../../../practice/50-cases.md#chat-3)

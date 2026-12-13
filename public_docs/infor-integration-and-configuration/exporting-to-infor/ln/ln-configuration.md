@@ -40,3 +40,5 @@ HF_InvoiceCurrency=currency
 ```
 
 Confira os impostos nos dados efetivamente enviados; veja [códigos fiscais LN](export-tax-codes-to-ln.md). Conclua a [lista de verificação](../integration-checklist.md) antes da produção. Esta configuração de faturas não cria fornecedores a partir do portal.
+
+**Como verifico a configuração do LN?** · [Infor e exportação](../../../practice/50-cases.md#set-7)

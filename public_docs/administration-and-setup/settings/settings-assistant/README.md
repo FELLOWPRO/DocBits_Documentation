@@ -64,3 +64,5 @@ Mencione a configuração ou a tarefa que quer concluir. Se uma resposta não ti
 
 * [Assistente de Configurações: o que o chat pode fazer](settings-assistant-chat.md)
 * [Informações da empresa](../global-settings/company-information/README.md)
+
+**Porque não aparece a lâmpada?** · [Ligações e acesso](../../../practice/50-cases.md#set-4)

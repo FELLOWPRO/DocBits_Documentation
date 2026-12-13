@@ -45,3 +45,5 @@ O DocBits guarda as suas abas nas definições de utilizador, por isso voltam a 
 <figure><img src="../../../.gitbook/assets/dbdc167_invoice-tab_pt_20261010.png" alt="Aba do tipo de documento Fatura selecionada no painel em português, com o ícone de remoção visível"><figcaption>Escolha a aba para aplicar o filtro de tipo; use × para remover a aba.</figcaption></figure>
 
 Se o menu **+** não tiver tipos, peça a um administrador para verificar quais tipos de documento estão ativos para a sua organização. Consulte [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md). Para salvar uma combinação de filtros para usar mais tarde, consulte [Painéis pessoais](personal-dashboards.md).
+
+**Que filtro oculta o documento?** · [Importação e pesquisa](../../../practice/50-cases.md#set-1)

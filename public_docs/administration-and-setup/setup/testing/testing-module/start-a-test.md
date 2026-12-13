@@ -112,3 +112,5 @@ A chamada e um exemplo estão em [Para desenvolvedores](for-developers.md).
 Em sandbox e produção, o selo **Ambiente** fica vermelho. Os testes que alteram dados precisam de uma confirmação explícita a
 cada início, e as etapas de exportação, exclusão ou aprovação são bloqueadas, a menos que o modelo declare que grava dados. Execute
 testes que gravam dados em um ambiente de teste sempre que possível.
+
+**Como inicio o teste no separador certo?** · [Execução de testes](../../../../practice/50-cases.md#set-8)

@@ -56,3 +56,5 @@ Dans les tâches du document, je crée une tâche précise pour notre administra
 Après le rechargement, je vérifie que la tâche est enregistrée et assignée à la bonne personne. La tâche reste ouverte jusqu'à ce que la cause soit clarifiée. Créer une tâche n'est pas encore une exportation réussie.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-fr-recovery-export-v1.png" alt="Tâche de transmission enregistrée et attribuée à l’administrateur"><figcaption><p>Tâche de transmission enregistrée et attribuée à l’administrateur</p></figcaption></figure>
+
+**Que signifie le statut actuel ?** · [Import et recherche](../../../practice/50-cases.md#set-1)

@@ -328,3 +328,5 @@ Champ d'en-tête · Erreur · *Bon de commande* · S'applique lorsque *Montant t
 * [Règles de transformation](transformation-rules/) : corrigez les valeurs avant leur validation
 * [Règles de sélection de mise en page](layout-manager/layout-selection-rules.md) : choisissez la mise en page utilisée par un document
 * [Paramétrage de la validation et du score de correspondance](fields/setting-validation-and-match-score.md) : paramètres de validation par champ
+
+**Comment rendre le numéro de facture obligatoire ?** · [Champs et règles](../../../../practice/50-cases.md#set-3)

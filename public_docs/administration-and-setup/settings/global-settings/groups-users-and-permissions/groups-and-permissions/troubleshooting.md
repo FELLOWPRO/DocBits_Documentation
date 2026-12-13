@@ -63,3 +63,5 @@ Si des autorisations ont été modifiées récemment ou si des utilisateurs ont 
 {% hint style="warning" %}
 N'expérimentez pas avec des autorisations étendues sur un groupe en production. Créez un groupe de test et un utilisateur de test pour essayer les modifications, ou utilisez une organisation de test, car un groupe aux autorisations étendues donne à ses membres l'accès à de vrais documents.
 {% endhint %}
+
+**Pourquoi puis-je lire sans pouvoir approuver ?** · [Connexions et accès](../../../../../practice/50-cases.md#set-4)

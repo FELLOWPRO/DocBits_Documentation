@@ -55,3 +55,5 @@ Ce document décrit le plan de test pour l'automatisation des factures utilisant
 
 * **Rafraîchissement de la Formation** : Proposez une session de formation de rafraîchissement si nécessaire.
 * **Plan de Support** : Développez un plan de support pour la phase de lancement initial afin d'assurer une transition en douceur.
+
+**Comment consigner la recette client ?** · [Exploitation et transmission](../../practice/50-cases.md#set-9)

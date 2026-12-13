@@ -75,3 +75,5 @@ Voir [Naviguer dans le Layout Builder](../../layout-manager/navigating-the-layou
 - [Groupes, utilisateurs et autorisations](../../../groups-users-and-permissions/README.md)
 - [Historique de l’approbation](approval-history.md)
 - [Cachet d’approbation](approval-stamp.md)
+
+**Qui donne la deuxième approbation ?** · [Approbation et workflow](../../../../../../practice/50-cases.md#set-5)

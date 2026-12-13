@@ -1,5 +1,9 @@
 # Écran de validation
 
+Comparez le texte OCR à l’original, puis identifiez la règle concernée.
+
+[Votre première facture en 15 minutes](../../../practice/first-invoice.md) · [Contrôle des champs d'en-tête : d'où viennent les données](header-field-check.md) · [Journaux d'exécution des règles](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Corriger et enregistrer une facture en tant que vérificatrice
 
 Comparez la facture originale avec les champs et les trois lignes, corrigez le numéro de facture, enregistrez puis rechargez pour vérifier la valeur conservée. La vidéo utilise une facture électronique synthétique et un compte de vérification ordinaire. Cet enregistrement est distinct de l’apprentissage de l’extraction, de l’approbation et de l’exportation.

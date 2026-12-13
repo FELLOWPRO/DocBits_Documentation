@@ -45,3 +45,5 @@ Pour résoudre ce problème, désactivez la fonctionnalité E-Text—soit pour l
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-fr.png" alt="Paramètres OCR généraux avec l’option d’utilisation du texte électronique."><figcaption><p>Paramètres OCR généraux avec l’option d’utilisation du texte électronique.</p></figcaption></figure>
 
 Les images utilisent une facture fictive avec du texte OCR disponible. Elles illustrent des vérifications de l’interface, pas un incident reproduit de texte manquant.
+
+**Pourquoi le texte OCR est-il incomplet ?** · [Vérification du document](../../../../practice/50-cases.md#set-2)

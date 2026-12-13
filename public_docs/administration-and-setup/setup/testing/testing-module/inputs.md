@@ -50,3 +50,5 @@ l'éditeur et confirmez. La suppression d'une entrée ne supprime pas ses journa
 Si votre organisation gère des **cas de test**, le lien **Cas de test** du menu de filtre de l'onglet Entrées liste leurs
 cas et indique lesquels ont un modèle. Un cas sans modèle peut être confirmé manuellement par une personne autorisée.
 {% endhint %}
+
+**Comment ajouter un deuxième fichier ?** · [Exécution des tests](../../../../practice/50-cases.md#set-8)

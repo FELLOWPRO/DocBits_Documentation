@@ -201,3 +201,5 @@ La vidéo présente l'adresse DocBits entrante (distincte d'une boîte aux lettr
 * Limitez la boîte de réception aux expéditeurs approuvés, enregistrez, puis rouvrez le paramètre pour confirmer que la liste des expéditeurs a été conservée.
 * Dans le journal, vérifiez l'objet, l'expéditeur et la pièce jointe, puis ouvrez le document créé et comparez le nom du fichier, le numéro de facture, le fournisseur et le montant. Une importation réussie ne dit rien sur une approbation ni sur une écriture ERP.
 * Pour un message rejeté, recherchez-le dans le journal des e-mails entrants avec le filtre d'erreur. Les détails nomment la cause (par exemple un expéditeur non approuvé). Vérifiez la liste des expéditeurs et, pour les erreurs techniques, transmettez l'ID de trace et le message d'erreur au support au lieu de déclencher l'importation à plusieurs reprises.
+
+**Quels e-mails sont importés ?** · [Connexions et accès](../../../../practice/50-cases.md#set-4) · Où vérifier le dossier FTP ? [Client · des factures manquent](../../../../practice/50-cases.md#chat-1)

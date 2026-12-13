@@ -83,3 +83,5 @@ Les entrées qui pointaient vers le modèle restent dans la liste ; modifiez-les
 même ID. Les modèles intégrés et par défaut ne peuvent pas être supprimés.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-fr.png" alt="Confirmation de suppression du modèle"><figcaption><p>Confirmation de suppression du modèle.</p></figcaption></figure>
+
+**Quel modèle convient au test ?** · [Exécution des tests](../../../../practice/50-cases.md#set-8)

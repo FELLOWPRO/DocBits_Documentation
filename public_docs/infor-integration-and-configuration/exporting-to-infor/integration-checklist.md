@@ -29,3 +29,5 @@ La création et modification depuis le portail nécessitent des tests séparés 
 Vérifiez environnement, endpoint, identifiants et droits. Si une taxe manque, suivez le payload et chaque transformation jusqu’à la validation ERP. Pour une date, comparez source, interprétation et export. Pour une commande, contrôlez références et import ; pour les coûts, le processus sans commande [CSD](csd/README.md#factures-sans-commande).
 
 Suivez la même facture dans DocBits, ION et IDM si utilisés, puis la fiche ERP ou son rejet. Notez horodatage avec fuseau, version du mapping, corrélation et statut par système. Un succès HTTP ION ou une fiche IDM ne prouve pas l’acceptation ERP. Recherchez un enregistrement existant avant tout nouvel envoi et confirmez le retour configuré, sans supposer de callback automatique.
+
+**Quelle connexion manque ?** · [Infor et export](../../practice/50-cases.md#set-7)

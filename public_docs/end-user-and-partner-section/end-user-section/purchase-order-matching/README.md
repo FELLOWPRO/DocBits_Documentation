@@ -1,20 +1,22 @@
 # Écran de Correspondance des Bons de Commande
 
+**Écart sur la commande** · Vérifiez numéro, fournisseur et unité. Sur 118 EUR, si 50 EUR sont rapprochés, il reste 68 EUR. [Consultant senior · écart sur un bon de commande](../../../practice/50-cases.md#chat-4)
+
 Utilisez **PO Matching** pour comparer les lignes de bon de commande chargées pour un document avec les lignes de facture extraites. Les données du bon de commande peuvent provenir d’une intégration ERP ou d’un autre import configuré. L’écran affiche le document à côté des deux tableaux afin que vous puissiez vérifier les montants, les quantités, les prix et les écarts avant d’enregistrer ou d’exporter.
 
 ## Rapprocher les lignes de facture d’un bon de commande
 
 Le parcours commence par un numéro de bon de commande reconnu et trois lignes de facture rapprochées. Il présente ensuite la recherche manuelle comme exception, une connexion volontairement erronée, un rapprochement partiel, le rapprochement automatique et l’enregistrement. Vérifiez le résultat après rechargement ; enregistrer un rapprochement n’approuve ni n’exporte la facture en soi.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/fr.mp4" %}
 
-[Regarder la vidéo avec les sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Regarder la vidéo avec les sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/fr.html)
 
 {% hint style="info" %}
 La vidéo utilise des données de test synthétiques avec trois lignes de facture extraites et leur bon de commande. Le papier, les boîtes d’archives et la livraison totalisent 118 EUR net. Le rapprochement complet affiche 118 EUR rapprochés et aucun montant en suspens.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Rapprochement complet : les trois lignes de facture sont liées, avec 118 EUR rapprochés et 0 EUR en suspens.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-fr.png" alt="Rapprochement complet : les trois lignes de facture sont liées, avec 118 EUR rapprochés et 0 EUR en suspens."><figcaption><p>Rapprochement complet : les trois lignes de facture sont liées, avec 118 EUR rapprochés et 0 EUR en suspens.</p></figcaption></figure>
 
 ## Rechercher et inspecter un bon de commande
 
@@ -23,9 +25,9 @@ La vidéo utilise des données de test synthétiques avec trois lignes de factur
 3. Sélectionnez un numéro de bon de commande au-dessus du tableau pour inspecter ses lignes. L’icône de rafraîchissement à côté du numéro recharge les données de cette commande. Un rechargement peut dépendre de l’intégration configurée.
 4. Comparez chaque ligne de bon de commande avec la facture et son tableau extrait. Le **+** ouvre les détails de rapprochement existants ; il ne lie pas lui-même la ligne à la facture.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>La recherche manuelle affiche les trois lignes du bon de commande de test. Utilisez les filtres si nécessaire ; un numéro de commande reconnu ne nécessite pas une seconde recherche.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-fr.png" alt="La recherche manuelle affiche les trois lignes du bon de commande de test. Utilisez les filtres si nécessaire ; un numéro de commande reconnu ne nécessite pas une seconde recherche."><figcaption><p>La recherche manuelle affiche les trois lignes du bon de commande de test. Utilisez les filtres si nécessaire ; un numéro de commande reconnu ne nécessite pas une seconde recherche.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Rapprochement partiel : le papier représente 50 EUR rapprochés ; 68 EUR restent en suspens. Un rapprochement partiel ne signifie pas un seuil fixe de cinquante pour cent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-fr.png" alt="Rapprochement partiel : le papier représente 50 EUR rapprochés ; 68 EUR restent en suspens. Un rapprochement partiel ne signifie pas un seuil fixe de cinquante pour cent."><figcaption><p>Rapprochement partiel : le papier représente 50 EUR rapprochés ; 68 EUR restent en suspens. Un rapprochement partiel ne signifie pas un seuil fixe de cinquante pour cent.</p></figcaption></figure>
 
 ## Rapprocher les lignes et vérifier le résultat
 

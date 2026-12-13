@@ -42,3 +42,5 @@ Il n’existe pas de boîte de dialogue de modification pour un champ existant. 
 **Créer un nouveau groupe** dans l’en-tête de la page demande un **Nom** (sans espaces) et un **Titre** et crée le groupe immédiatement. Un groupe que vous avez créé peut être supprimé avec l’icône de corbeille de son en-tête ; les groupes par défaut ne le peuvent pas. Pour déplacer des champs entre des groupes, cochez-les dans la première colonne et choisissez **Réaffecter le groupe de champ**.
 
 Pour en savoir plus sur la liste des champs et la recherche, voir [Champs](README.md).
+
+**Où ajouter un champ ?** · [Champs et règles](../../../../../practice/50-cases.md#set-3) · [Consultant junior · configurer les avoirs](../../../../../practice/50-cases.md#chat-2)

@@ -60,3 +60,5 @@ Remplacez les marqueurs par des affectations et actions d’approbation configur
 Exécutez les sept cas et notez sortie amount, chemin, statut, complete et résultat global. Validez séparément test et exécution réelle. Une erreur traitée ne devient pas une exécution sans erreur parce que complete réussit.
 
 [Parcours](workflow-learning-path.md)
+
+**Que se passe-t-il à exactement 1 000 EUR ?** · [Approbation et workflow](../../practice/50-cases.md#set-5)

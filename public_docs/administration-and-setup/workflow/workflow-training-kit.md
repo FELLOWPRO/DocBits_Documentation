@@ -49,3 +49,5 @@ Un test Advanced réussi confirme le traitement des données fournies. Les actio
 Extrayez v2, adaptez l’organisation avec prepare_inputs.py puis lancez verify_results.py. decision-table-setup.json est une aide de configuration et acceptance-record-template.json un modèle de compte rendu ; aucun n’importe des workflows. Confirmez l’état inactif avant import.
 
 [Parcours](workflow-learning-path.md)
+
+**Comment tester un total absent ?** · [Approbation et workflow](../../practice/50-cases.md#set-5)

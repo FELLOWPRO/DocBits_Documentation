@@ -32,3 +32,5 @@ La valeur **Score de correspondance** est le score de correspondance minimal (0 
 Un champ est contrôlé dans cet ordre : **Obligatoire** (valeur manquante), puis **Validation forcée**, puis les seuils OCR et Score de correspondance.
 
 Pour les autres colonnes, voir [Champs](README.md) et [Configuration des propriétés de champ](configuring-field-properties-1.md).
+
+**Quand une correspondance est-elle fiable ?** · [Diagnostic](../../../../../practice/50-cases.md#set-6)

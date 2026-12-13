@@ -15,3 +15,5 @@ Un type désactivé n’est plus disponible pour le traitement. Avant de désact
 {% endhint %}
 
 Un **type de document personnalisé nouvellement créé est inactif par défaut**. Activez **Activer** après avoir terminé l’assistant de création, sinon le type ne traite aucun document. DocBits fournit les types de documents par défaut, qui ne peuvent pas être supprimés. Vous pouvez également créer et gérer des types personnalisés, et les supprimer avec l’icône de corbeille de leur carte (voir [Types de documents](README.md#supprimer-un-type-de-document-personnalise)). Consultez [Ajouter/Modifier des Types de Documents](adding-editing-document-types.md) pour les étapes de configuration suivantes et [Colonnes de tableau](table-columns/README.md) pour configurer les lignes d'articles extraites.
+
+**Le type de document est-il actif ?** · [Champs et règles](../../../../practice/50-cases.md#set-3) · [Consultant junior · configurer les avoirs](../../../../practice/50-cases.md#chat-2)

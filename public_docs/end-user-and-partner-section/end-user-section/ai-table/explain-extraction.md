@@ -38,3 +38,5 @@ Ces explications relèvent du module **Tableau de bord analytique**. Sans licenc
 {% hint style="info" %}
 Toutes les lignes de description réparties sur plusieurs lignes ne peuvent pas être corrigées par une instruction. Si les lignes d'un même article sont réparties sur plusieurs lignes du tableau, modifiez les lignes ou utilisez l'entraînement de tableau classique.
 {% endhint %}
+
+**Comment les lignes ont-elles été détectées ?** · [Vérification du document](../../../practice/50-cases.md#set-2)

@@ -7,3 +7,5 @@ Vérifiez d’abord l’organisation, la vue active, le type de document, le tex
 Utilisez Ctrl sous Windows/Linux et Cmd sous macOS. Les raccourcis du navigateur ou du système peuvent avoir la priorité.
 
 Le [guide du tableau de bord](README.md) présente la recherche, les actions et les vues enregistrées.
+
+**Pourquoi le tableau de bord affiche-t-il d’autres documents ?** · [Diagnostic](../../../practice/50-cases.md#set-6)

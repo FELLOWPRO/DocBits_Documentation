@@ -70,3 +70,5 @@ Les outils du DocBits MCP sont décrits sous [DocBits MCP](https://docs.docbits.
 * [Champs de ligne de formation / Formation de table](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [Tableau AI](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Paramètres de journal](../../../administration-and-setup/settings/log-settings/README.md)
+
+**Quelle méthode a extrait la valeur ?** · [Diagnostic](../../../practice/50-cases.md#set-6)

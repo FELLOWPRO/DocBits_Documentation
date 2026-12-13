@@ -112,3 +112,5 @@ L'appel et un exemple figurent sur la page [Pour les développeurs](for-develope
 En sandbox et en production, le badge **Environnement** est rouge. Les tests qui modifient des données nécessitent une confirmation explicite à
 chaque démarrage, et les étapes d'exportation, de suppression ou d'approbation sont bloquées tant que le modèle ne déclare pas qu'il écrit des données. Exécutez
 si possible les tests d'écriture dans un environnement de test.
+
+**Comment lancer le test dans le bon onglet ?** · [Exécution des tests](../../../../practice/50-cases.md#set-8)

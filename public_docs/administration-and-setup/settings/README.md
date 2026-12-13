@@ -1,5 +1,9 @@
 # Paramètres
 
+Vérifiez chaque jour les imports et exports en attente. Chaque semaine, regroupez les erreurs par source et règle. Chaque mois, contrôlez les droits des groupes et les délégations. Notez l’organisation, la valeur initiale et l’effet attendu de chaque changement.
+
+[Que voulez-vous faire dans DocBits ?](../../practice/README.md) · [Assistant de paramètres](settings-assistant/README.md) · [50 cas pratiques par tâche](../../practice/50-cases.md)
+
 Besoin d'aide sur un paramètre ? Interrogez le [Settings Assistant](settings-assistant/README.md).
 
 ## Tutoriel vidéo : vue d'ensemble des Paramètres et modules

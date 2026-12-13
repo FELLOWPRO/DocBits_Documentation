@@ -80,3 +80,5 @@ Sélectionnez **Créer** pour enregistrer la configuration. Dépliez-la pour exa
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-fr-20261101.png" alt="Formulaire LOV vide Créer une configuration de données de base avec jeu de données, type de contexte, champ d'étiquette de consultation, champ de valeur de recherche, Hors champ, Annuler et Créer"><figcaption><p>Reliez la valeur d'un jeu de données et son étiquette visible à un champ du document.</p></figcaption></figure>
 
 Pour créer des listes déroulantes dépendantes, sélectionnez **Créer** dans une configuration LOV dépliée et choisissez un **Champ de recherche** et un **Champ du filtre**. La valeur du champ de filtre restreint les choix renvoyés par la recherche. Vous pouvez également définir une **Valeur du filtre** fixe et marquer un champ comme **Requis**. Utilisez le menu à trois points de la ligne pour modifier ou supprimer un champ de filtre personnalisé.
+
+**Quelle fiche fournit la valeur ?** · [Champs et règles](../../../../../practice/50-cases.md#set-3)

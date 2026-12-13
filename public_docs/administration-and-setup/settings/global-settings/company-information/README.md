@@ -105,3 +105,5 @@ Voir [Assistant de configuration](../../settings-assistant/README.md).
 * **Préférences de l’entreprise** (modèle de date et format des montants) : [Préférences de l’entreprise](company-preferences.md).
 * **Couleur de l’application** (la couleur principale de l’interface) fait partie de **Paramètres → Organisation et accès → Apparence** : [Définir la couleur de l’application](defining-app-color-in-company-settings.md) et [Apparence](../../appearance.md).
 * **Le plan d’abonnement et l’utilisation** ont leur propre page sous **Paramètres → Plan d’abonnement** (`/settings/subscriptions`) : [Plan d’abonnement](../subscription-plan/README.md).
+
+**Quelle organisation est active ?** · [Exploitation et transmission](../../../../practice/50-cases.md#set-9)

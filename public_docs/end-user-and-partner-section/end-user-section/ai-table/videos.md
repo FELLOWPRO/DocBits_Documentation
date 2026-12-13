@@ -44,9 +44,7 @@ Cinco diseños de factura poco habituales que DocBits lee bien sin ayuda, y qué
 
 ### 6. El asistente y quién puede cambiar qué
 
-*Idioma del vídeo · inglés*
-
-[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.vtt) · *Idioma del vídeo · inglés*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
 

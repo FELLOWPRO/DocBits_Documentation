@@ -4,6 +4,8 @@
 
 Questa anteprima riflette l’ambiente di prova all’11 dicembre. La disponibilità dipende dalla versione finale, dai moduli attivi e dalle autorizzazioni.
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v2612-it.mp4" %}
+
 ## Nuove funzionalità
 
 Con V2612, DocBits introduce due versioni OCR, **Nexus** e **Nexus Classic**.

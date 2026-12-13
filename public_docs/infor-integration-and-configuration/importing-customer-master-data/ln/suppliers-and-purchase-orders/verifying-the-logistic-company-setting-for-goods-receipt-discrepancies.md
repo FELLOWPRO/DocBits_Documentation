@@ -31,3 +31,5 @@ Les points d'intégration entre les différents modules (achats, entreposage, fi
 ### 5. Consulter la documentation et le support :
 
 Si les vérifications internes ne permettent pas de résoudre le problème, consultez la documentation de votre système ou contactez votre équipe de support ERP. Elle pourra vous aider à vérifier si le code de la société logistique est correctement configuré ou si des étapes de configuration supplémentaires sont nécessaires.
+
+**Guides associés** · [Fournisseurs et bons de commande](README.md) · [Mappage des champs](../../field-mappings.md)

@@ -97,3 +97,5 @@ La table `public.document_type` est conçue pour stocker des informations relati
 - **Rôle** : champ d'état.
 - **Contenu typique** : valeur booléenne (`True` ou `False`) indiquant l'état de suppression.
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

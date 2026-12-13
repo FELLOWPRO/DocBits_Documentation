@@ -227,3 +227,5 @@ Pour Wait ALL, contrôlez chaque source et résultat connecté. Pour ANY ou OR, 
 Notez workflow, référence documentaire, horodatage, nœud et message exact. Corrigez données ou configuration, puis testez un scénario reproductible. Enregistrez et vérifiez l’activation. Comparez une nouvelle exécution à l’ancienne ; les anciens journaux conservent le comportement antérieur.
 
 </details>
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](workflow-troubleshooting.md)

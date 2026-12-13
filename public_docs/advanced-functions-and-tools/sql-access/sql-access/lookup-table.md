@@ -112,3 +112,5 @@ La table `public.lookup_table` est conçue pour stocker des métadonnées sur di
 * **Signification** : identifiant d'une sous-organisation au sein de l'organisation principale.
 * **Rôle** : clé étrangère, renvoyant éventuellement à une table de sous-organisations.
 * **Contenu typique** : une chaîne UUID représentant la sous-organisation, éventuellement null si non applicable.
+
+**Guides associés** · [Configuration des recherches](lookup-configuration.md) · [Accès SQL](README.md)

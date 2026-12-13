@@ -64,3 +64,5 @@ La carte de workflow « Create Task for Procurement Group » garantit que les t�
 **Résultat attendu et contre-exemple :** Une tâche est créée pour le groupe d'approvisionnement sélectionné. Vérifiez le responsable de la tâche et sa description ; la création à elle seule ne confirme pas que l’écart a été résolu.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

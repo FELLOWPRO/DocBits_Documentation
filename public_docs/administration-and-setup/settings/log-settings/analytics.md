@@ -57,3 +57,5 @@ Si aucune donnée n’est disponible, essayez une **Période** plus large ou moi
 Lorsque cette carte est disponible, son badge d’environnement indique le périmètre des erreurs, par exemple **dev seulement**. La carte répertorie les exceptions récentes du navigateur, limitées à 24 heures. **Copier tout le JSON** copie les entrées actuellement chargées dans cette carte, et non le journal complet des événements. Le bouton est désactivé lorsque la liste est vide.
 
 Pour une entrée disponible, cliquez sur le message pour développer la trace de pile. Les actions de la ligne permettent de copier cette entrée en JSON ou de copier sa trace de pile. Un lien de trace apparaît uniquement si l’entrée possède un identifiant de trace.
+
+**Guides associés** · [Journal d’activité](README.md)

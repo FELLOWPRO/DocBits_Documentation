@@ -140,3 +140,5 @@ La table `public.field_validation_rules` semble stocker les métadonnées et les
 - **Rôle** : champ descriptif.
 - **Contenu typique** : texte, souvent null dans les données d'exemple.
 ```
+
+**Guides associés** · [Données extraites du document](document-extracted-data.md) · [Accès SQL](README.md)

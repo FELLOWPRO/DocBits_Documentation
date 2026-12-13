@@ -57,3 +57,5 @@ Cette carte de workflow ajoute le groupe responsable de l'établissement du bon 
 ## Conclusion :
 
 La carte de workflow « Assign to Facility Group and Create a Task/Notification » place l'équipe d'établissement responsable à une position définie dans une approbation séquentielle et lui confie une tâche claire pour son étape. Une seule carte couvre tous les établissements, à condition que les groupes d'utilisateurs suivent un schéma de nommage cohérent comprenant le code d'établissement.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

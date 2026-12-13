@@ -29,3 +29,5 @@ Cette carte convient aux équipes de contrôle qualité, aux gestionnaires de st
 * Un utilisateur configure la carte pour vérifier si **tous les articles** ont une durée de conservation **supérieure ou égale à 30 jours**. Si chaque article satisfait cette condition, le workflow se poursuit, confirmant que tous les articles ont une durée de conservation suffisante pour la vente ou la distribution.
 
 En utilisant la carte « Shelf Life Validation », les organisations peuvent appliquer des normes de durée de conservation, maintenir la qualité des produits et garantir l'exactitude du workflow en fonction des conditions de durée de conservation des articles.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

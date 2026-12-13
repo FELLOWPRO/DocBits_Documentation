@@ -72,3 +72,5 @@ La table `public.custom_classification_document` sert à stocker des information
 * **Contenu typique** : une valeur booléenne (`True` ou `False`) indiquant l'état de suppression de l'entrée du document.
 
 Cette table fournit une structure robuste pour gérer les données de documents, garantissant que chaque document peut être identifié de manière unique, associé à une organisation et suivi tout au long de son cycle de vie, de la création aux modifications.
+
+**Guides associés** · [Type de document](document-type.md) · [Accès SQL](README.md)

@@ -40,3 +40,5 @@ Cette carte de workflow est conçue pour comparer le type de commande d'un bon d
 ## **Conclusion :**
 
 La carte de workflow « Order Type of Purchase Order » garantit que les bons de commande sont classés correctement selon leur type de commande spécifié. En automatisant la comparaison des types de commande, les organisations peuvent garantir que les bons de commande sont traités selon leurs classifications attendues, contribuant à faire respecter la conformité et à rationaliser les workflows d'approvisionnement.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

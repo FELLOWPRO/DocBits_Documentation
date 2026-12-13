@@ -26,3 +26,5 @@ Cette carte est utile pour garantir que l'ensemble du processus est traité avec
 * Une commande est passée, puis la confirmation de commande arrive et la facture est ensuite émise. L'ensemble du processus de commande est réalisé avec un seul fournisseur. Si ce n'est pas le cas, la carte peut immédiatement déterminer qu'il existe des écarts entre les fournisseurs et garantit ainsi qu'aucun paiement incorrect n'est effectué et que la facture n'est honorée qu'avec le fournisseur qui était également impliqué dans l'ensemble du processus.
 
 En utilisant la carte « Supplier on Invoice … Supplier on Purchase Order », les entreprises peuvent automatiser la vérification des fournisseurs qui émettent des factures et des confirmations de commande associées.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

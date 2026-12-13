@@ -65,4 +65,4 @@ Chaque groupe est configuré séparément ; deux groupes peuvent donc voir des o
 **Vide = administrateurs de l'organisation uniquement.** Si aucun onglet n'est coché pour un groupe, les membres de ce groupe ne voient aucun des onglets protégés ; seuls les administrateurs de l'organisation y conservent l'accès.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Détails du groupe avec la section Menu tabs"><figcaption><p>La sélection d'un groupe ouvre ses détails, y compris la section <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Détails du groupe avec la section Menu tabs"><figcaption><p><em>Illustration · anglais</em> — La sélection d'un groupe ouvre ses détails, y compris la section <strong>Menu tabs</strong>.</p></figcaption></figure>

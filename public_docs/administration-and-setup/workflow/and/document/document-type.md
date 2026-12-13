@@ -45,3 +45,5 @@ La carte de workflow **Type de document** permet à un workflow de ne se poursui
 **Résultat attendu et contre-exemple :** Une facture est acceptée. Un avoir ne remplit pas cette condition.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

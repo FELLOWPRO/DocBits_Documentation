@@ -23,3 +23,5 @@ Cette carte est particulièrement utile aux administrateurs ou aux gestionnaires
 * Un utilisateur configure la carte pour vérifier si le module **« Traitement des documents »** **est actif.** Si le module est actif, le workflow se poursuit en déclenchant des tâches automatisées de traitement des documents. Si le module est inactif, le workflow s'arrête, évitant des actions inutiles.
 
 En utilisant la carte « Module Active Check », les organisations peuvent améliorer la fiabilité du workflow, éviter les erreurs dues à des modules inactifs et garantir que les processus sont alignés sur la configuration du système.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../../workflow-execution-model.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

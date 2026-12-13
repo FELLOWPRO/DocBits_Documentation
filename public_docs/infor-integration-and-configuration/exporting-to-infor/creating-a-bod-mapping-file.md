@@ -51,3 +51,5 @@ Insérez ensuite ce ID logique dans la section appropriée du fichier de mappage
 Faites glisser et déposez le fichier dans votre configuration d'exportation dans DocBits. Ceci est disponible dans Paramètres → Exporter.
 
 ![](https://lh7-us.googleusercontent.com/AqCo7QgC-kaAxbaIJD8MYeKGLBXbwGVJPGx9\_2yfUp3R2MYxJPowVAjnO80uxQ9qMDxNoXy1eY3WH-mEpaeWwatwi91edm\_0lS9Hg93FSAjQGtDAR5y7Ptce-ARfetSiXIBJKiGwujSggVXXHUhG77U)
+
+**Guides associés** · [Export vers Infor](README.md)

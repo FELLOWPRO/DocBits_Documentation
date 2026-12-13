@@ -27,3 +27,5 @@ Cette carte de workflow définit l'utilisateur affecté à un fournisseur enregi
 ## Conclusion :
 
 La carte de workflow « Assign User to Supplier » attribue automatiquement un interlocuteur responsable à chaque fournisseur lorsque son statut change, par exemple après l'inscription. Les étapes ultérieures, comme les e-mails à l'utilisateur affecté, peuvent s'appuyer sur cette affectation.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

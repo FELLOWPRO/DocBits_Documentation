@@ -78,3 +78,5 @@ La table `public.custom_classification_document_label` sert à gérer et à stoc
 * **Rôle** : champ technique
 * **Contenu typique** : une valeur booléenne (`True` ou `False`).
 * **Remarque** : prend en charge les pratiques de suppression logique, permettant de retirer logiquement des données sans les supprimer physiquement de la base de données.
+
+**Guides associés** · [Type de document](document-type.md) · [Accès SQL](README.md)

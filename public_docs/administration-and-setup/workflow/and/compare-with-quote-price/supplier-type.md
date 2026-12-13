@@ -32,3 +32,5 @@ Cette carte de workflow vérifie le type de fournisseur des articles figurant da
 ## Conclusion :
 
 La carte de workflow « Supplier Type » permet à un workflow de devis de se ramifier selon le type de fournisseur des articles, afin que les articles sous contrat, gérés et non gérés puissent chacun être traités selon leurs propres règles.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](../compare-with-purchase-order/po-matching-complete-guide.md)

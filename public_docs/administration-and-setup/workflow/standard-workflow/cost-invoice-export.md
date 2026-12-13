@@ -23,3 +23,5 @@ Ce titre indique que la règle est spécifiquement configurée pour gérer les f
 * **Intégration et reporting** : L'action d'exportation suggère qu'une fois les factures entièrement approuvées, elles peuvent être intégrées à d'autres systèmes pour un traitement ou une analyse ultérieurs, ce qui est essentiel pour le reporting financier et les audits.
 
 Ce type de règle est vital pour les organisations qui traitent différents types de factures et doivent garantir que chaque type est traité selon des protocoles spécifiques. Elle réduit le risque d'erreurs et garantit la conformité aux contrôles internes et aux réglementations externes.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

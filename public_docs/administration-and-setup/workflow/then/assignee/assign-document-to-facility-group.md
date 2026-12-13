@@ -35,3 +35,5 @@ Pour une attribution ajoutée à une séquence d'approbateurs au lieu d'être ef
 ## Conclusion :
 
 La carte de workflow « Assign Document to Facility Group » achemine les documents vers l'équipe de l'établissement pour lequel ils ont été commandés. Une seule carte couvre tous les établissements, à condition que les groupes d'utilisateurs suivent un schéma de nommage cohérent comprenant le code d'établissement.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

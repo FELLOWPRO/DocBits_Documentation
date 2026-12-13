@@ -25,3 +25,5 @@ Une fois que tous les champs nécessaires ont été pré-remplis, **cliquez sur 
 Après avoir sauvegardé, votre document est prêt à être exporté — et la prochaine fois, DocBits extraira automatiquement les champs formés.
 
 Après l’enregistrement d’un entraînement prévu, testez d’autres documents du même fournisseur. L’export dépend aussi de la validation et du workflow configuré.
+
+**Guides associés** · [Entraînement des documents](README.md)

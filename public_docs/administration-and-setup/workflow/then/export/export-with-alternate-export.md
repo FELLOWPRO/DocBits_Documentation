@@ -25,3 +25,5 @@ Inspectez le journal de la carte, l’historique des exportations, l’état du 
 **Résultat attendu et contre-exemple :** L'action demande l'exportation via cette configuration alternative et vérifie les tâches en attente. Vérifiez le résultat de l'exportation et la destination du test séparément. La désactivation de l'exportation alternative entraîne une condition d'échec ; un paramètre ou une configuration d’activation absent ne constitue pas une exportation réussie. N'exécutez pas cet exemple sur une destination comptable.
 
 Il s'agit d'une configuration de test illustrative et du résultat attendu ; il n'a pas été exécuté. Utilisez les données et les destinataires configurés dans votre organisation de test.
+
+**Guides associés** · [P1 : choisir l’export, les tâches ouvertes et le statut final](../../masterclass/export-lifecycle.md) · [Journaux de workflow](../../workflow-logs.md)

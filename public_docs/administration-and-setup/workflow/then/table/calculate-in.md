@@ -76,3 +76,5 @@ La carte de workflow **« Calculer avec la dépendance Regex »** offre un moyen
 **Résultat attendu et contre-exemple :** Une ligne sélectionnée avec `2` et `10` reçoit `20`. Une ligne non correspondante doit être vérifiée séparément pour confirmer qu'elle n'a pas été sélectionnée pour le calcul.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

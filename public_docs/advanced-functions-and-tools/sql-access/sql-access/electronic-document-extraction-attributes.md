@@ -128,3 +128,5 @@ La table `public.electronic_document_extraction_attributes` semble gérer les at
 * **Remarque** : permet de savoir qui a effectué la suppression.
 
 Cette documentation offre un aperçu détaillé de la structure de la table et de ses colonnes, afin de faciliter la compréhension et l'utilisation par les développeurs et les administrateurs de bases de données.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

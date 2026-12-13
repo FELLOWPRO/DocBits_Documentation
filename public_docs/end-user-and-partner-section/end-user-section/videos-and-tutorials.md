@@ -47,3 +47,5 @@ Sélectionnez **Reconnaître** lorsque vous avez regardé la vidéo. Elle est al
 {% hint style="info" %}
 Les captures d'écran montrent l'organisation de test DocBits avec l'application configurée en français.
 {% endhint %}
+
+**Guides associés** · [Section utilisateur final](README.md)

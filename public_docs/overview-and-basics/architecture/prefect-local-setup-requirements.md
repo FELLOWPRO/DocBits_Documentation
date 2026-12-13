@@ -18,3 +18,5 @@ Assurez-vous que les éléments suivants sont installés sur le système hôte :
 * **RAM** : 1 à 2 Go par conteneur. Pour plusieurs flux : 2 à 4 Go.
 * **CPU** : 1 à 2 cœurs par conteneur. Pour des flux simultanés : 2 à 4 cœurs.
 * **Disque** : 2 à 3 Go pour l'image et les journaux&#x20;
+
+**Guides associés** · [Infrastructure Infor](../infor-infrastructure.md)

@@ -77,3 +77,5 @@ La carte de workflow **« Assign Document to User »** facilite un acheminement 
 **Résultat attendu et contre-exemple :** Le document est attribué à cet utilisateur. Confirmez l'affectation du document résultant ; cette carte ne crée pas en elle-même une tâche de révision distincte.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

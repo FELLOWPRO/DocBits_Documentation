@@ -32,3 +32,5 @@ Le tableau ne peut pas être modifié directement. Supprimez une correspondance 
 {% hint style="warning" %}
 La suppression d'une entrée ne peut pas être annulée depuis ce tableau. Vérifiez l'ID fournisseur et les deux numéros d'article avant de confirmer.
 {% endhint %}
+
+**Guides associés** · [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../../../workflow/masterclass/tolerances-and-po.md)

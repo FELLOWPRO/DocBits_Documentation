@@ -15,7 +15,7 @@ _Pour un exemple complet avec le détail des segments, consultez_ [_Structure De
 
 1. Accédez à **Paramètres → Traitement des documents → Types de documents** et ouvrez **E-Doc** pour le type de document que vous souhaitez configurer (par exemple _Bon de commande_). Ces fichiers sont normalement gérés par des administrateurs.
 
-    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Ancienne vue de la page E-Doc avec le format EDI déplié et la ligne JSON STRUCTURE DESCRIPTOR listée au-dessus de TRANSFORMATION, PREVIEW et EXTRACTION PATHS"><figcaption>Ouvrez E-Doc pour votre type de document ; le format EDI liste ses fichiers de configuration.</figcaption></figure>
+    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Ancienne vue de la page E-Doc avec le format EDI déplié et la ligne JSON STRUCTURE DESCRIPTOR listée au-dessus de TRANSFORMATION, PREVIEW et EXTRACTION PATHS"><figcaption><em>Illustration · anglais</em> — Ouvrez E-Doc pour votre type de document ; le format EDI liste ses fichiers de configuration.</figcaption></figure>
 
 2. Dépliez le format **EDI**. Ses étapes sont affichées sous forme de cartes de pipeline, et le descripteur de structure est listé avec les autres attributs du format.
 3. Sélectionnez le **descripteur de structure** (type JSON) pour l'ouvrir.
@@ -30,7 +30,7 @@ La liste déroulante **Version** de l'en-tête présente les versions du fichier
 * **Activer les modifications** : cliquez sur l'icône de validation ✅ d'un brouillon pour approuver et publier vos modifications.
   * <mark style="color:red;">**Note**</mark> : l'activation d'une nouvelle version **désactive automatiquement** la précédente.
 
-<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Ancienne vue de l'éditeur JSON Structure Descriptor avec la liste des versions à gauche, la version 1 marquée Active et une icône crayon permettant de créer un brouillon"><figcaption>Le fichier Structure Descriptor et sa liste des versions ; le crayon crée un brouillon que vous pouvez modifier.</figcaption></figure>
+<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Ancienne vue de l'éditeur JSON Structure Descriptor avec la liste des versions à gauche, la version 1 marquée Active et une icône crayon permettant de créer un brouillon"><figcaption><em>Illustration · anglais</em> — Le fichier Structure Descriptor et sa liste des versions ; le crayon crée un brouillon que vous pouvez modifier.</figcaption></figure>
 
 ## 3. Tester avec un document d'exemple (sortie analysée)
 
@@ -42,7 +42,7 @@ Le sélecteur **Document d'exemple** et **Exécuter toutes les étapes** vous pe
 * Ouvrez le fichier **Structure Descriptor** comme décrit ci-dessus.
 * Sous **Document d'exemple**, choisissez le fichier importé dans la liste des derniers documents, ou collez son ID ou son URL.
 
-    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Ancienne vue de la page Structure Descriptor avec le panneau de test ouvert, montrant le champ de saisie Document Id et le bouton Test" width="560"><figcaption>Le panneau de test dans l'ancienne vue ; aujourd'hui, vous choisissez un document d'exemple et cliquez sur Exécuter toutes les étapes.</figcaption></figure></div>
+    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Ancienne vue de la page Structure Descriptor avec le panneau de test ouvert, montrant le champ de saisie Document Id et le bouton Test" width="560"><figcaption><em>Illustration · anglais</em> — Le panneau de test dans l'ancienne vue ; aujourd'hui, vous choisissez un document d'exemple et cliquez sur Exécuter toutes les étapes.</figcaption></figure></div>
 
 * Cliquez sur **Exécuter toutes les étapes**.
 * La **sortie structurée** obtenue s'affiche à côté de l'éditeur.

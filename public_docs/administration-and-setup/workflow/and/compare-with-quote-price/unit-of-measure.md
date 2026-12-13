@@ -55,3 +55,5 @@ Cette carte de workflow compare l'unité de mesure des articles du tableau du do
 ## Conclusion :
 
 La carte de workflow « Unit of Measure » permet de s'assurer que les articles sont proposés dans les devis ou facturés dans l'unité attendue. Les lignes sans unité de mesure enregistrée sont ignorées au lieu d'être comptées comme des écarts, et la version 3 étend le contrôle de la table des prix des articles fournisseurs aux lignes de bon de commande.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](../compare-with-purchase-order/po-matching-complete-guide.md)

@@ -107,3 +107,5 @@ La table `public.po_match_tolerance` est conçue pour gérer et stocker les nive
 * **Contenu typique** : une chaîne, souvent 'value', indiquant le type de mesure de la tolérance.
 
 Cette documentation offre un aperçu détaillé de chaque champ de la table `public.po_match_tolerance` et éclaire leur contenu possible ainsi que leur rôle dans le contexte de la gestion des commandes d'achat.
+
+**Guides associés** · [Ligne de commande fournisseur](purchase-order-line.md) · [Accès SQL](README.md)

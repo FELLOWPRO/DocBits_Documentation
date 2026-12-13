@@ -67,3 +67,5 @@ Avant un téléversement, consultez l’opération actuellement documentée. Si 
 Déterminez le chemin et les champs obligatoires à partir de la spécification actuelle de l’API et faites vérifier le changement concernant l’utilisateur avant de l’exécuter. Ce guide n’utilise pas de données réelles d’utilisateurs ou d’organisations et ne démontre pas une modification réussie d’adresse e-mail.
 
 La spécification actuelle de l’API Dev, la requête de version sans authentification et les vues réelles de DocBits en français de la gestion des clés et du formulaire vide ont été vérifiées. Le compte de test autorisé et des lectures de métadonnées de l’interface ont été utilisés pour vérifier les vues. Aucune création de clé, aucun téléversement, aucune création d’utilisateur, aucune modification ni suppression n’ont été exécutés. Les opérations métier de l’API sur des documents ou des fiches utilisateur n’ont pas été testées. Aucune requête n’a été testée dans l’application Postman.
+
+**Guides associés** · [Testez votre connexion BOD avec Postman](test-your-bod-connection-with-postman.md)

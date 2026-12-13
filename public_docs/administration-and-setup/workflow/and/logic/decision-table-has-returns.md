@@ -47,3 +47,5 @@ Cette carte est idéale pour les workflows impliquant une logique conditionnelle
 * Un utilisateur configure la carte pour vérifier les valeurs de retour de la table de décision **« Règles de traitement des factures »**. Le **Booléen** est défini sur **True**, indiquant que les données de retour (par ex. les exigences d'approbation) seront utilisées dans les cartes ultérieures pour guider les décisions du workflow.
 
 En utilisant la carte « Decision Table Check », les organisations peuvent renforcer la flexibilité du workflow, rationaliser le traitement fondé sur des règles et garantir la cohérence de la prise de décision au sein des workflows automatisés.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../../workflow-execution-model.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

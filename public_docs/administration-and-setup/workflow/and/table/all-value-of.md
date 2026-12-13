@@ -24,3 +24,5 @@ Cette carte est idéale pour les cas où l'uniformité des données est requise,
 * Un utilisateur configure la carte pour vérifier la colonne « Phone Number » de la table « Contacts », à l'aide d'un motif regex pour valider les formats de numéros de téléphone. Si chaque entrée de numéro de téléphone de la colonne correspond au motif, la carte déclenche l'étape suivante du workflow, confirmant un formatage uniforme des données.
 
 En utilisant la carte « All Values Regex Pattern Matching », les organisations peuvent appliquer des normes de données strictes et améliorer l'exactitude du workflow, garantissant que chaque entrée d'une colonne spécifiée satisfait le format requis avant de poursuivre.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

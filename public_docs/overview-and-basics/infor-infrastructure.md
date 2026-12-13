@@ -27,3 +27,5 @@ Les connexions à nos serveurs utilisent uniquement HTTPS. Les données sont chi
 La flexibilité est essentielle, et nous offrons à la fois des solutions cloud et sur site. Avec notre option sur site, il n'est pas nécessaire d'ouvrir des ports, garantissant que la sécurité de votre réseau reste intacte. Que vous soyez dans le cloud ou que vous gardiez les choses en interne, nous avons ce qu'il vous faut.
 
 <figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt=""><figcaption></figcaption></figure>
+
+**Guides associés** · [Connecter DocBits avec Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastructure](../administration-and-setup/settings/infrastructure.md)

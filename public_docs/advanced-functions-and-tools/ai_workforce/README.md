@@ -1,6 +1,6 @@
 # AI Workforce
 
-<figure><img src="../../.gitbook/assets/docnet-agents-infographic-en.png" alt="AI Workforce Agents Infographic"><figcaption><p>Le système multi-agents de DocBits pour le traitement autonome des documents</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/docnet-agents-infographic-en.png" alt="AI Workforce Agents Infographic"><figcaption><p><em>Illustration · anglais</em> — Le système multi-agents de DocBits pour le traitement autonome des documents</p></figcaption></figure>
 
 ## Vue d'ensemble
 

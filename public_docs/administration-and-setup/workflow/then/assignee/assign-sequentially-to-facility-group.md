@@ -34,3 +34,5 @@ Cette carte de workflow ajoute le groupe responsable de l'établissement du bon 
 ## Conclusion :
 
 La carte de workflow « Assign Sequentially to Facility Group » place l'équipe d'établissement responsable à une position définie dans une approbation séquentielle. Combinée à d'autres cartes séquentielles, elle permet des chaînes d'approbation dans lesquelles l'équipe d'établissement constitue l'une des étapes.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

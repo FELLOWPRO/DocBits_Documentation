@@ -67,3 +67,5 @@ La carte de workflow **« Définir le champ sur Texte »** offre un moyen simple
 **Résultat attendu et contre-exemple :** Le champ contient exactement `manual review`. Une condition égale ultérieure peut utiliser cette valeur ; il s'agit d'un champ de document plutôt que d'une variable d'organisation.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

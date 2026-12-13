@@ -43,3 +43,5 @@ Cette carte de workflow vérifie si une colonne des données du bon de commande 
 ## Conclusion :
 
 La carte de workflow « Purchase Order Column Empty » vérifie l'exhaustivité des données du bon de commande lui-même. Elle permet d'arrêter tôt les documents lorsque le bon de commande ne contient pas une valeur dont dépendent l'approbation, l'export ou d'autres étapes du workflow.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

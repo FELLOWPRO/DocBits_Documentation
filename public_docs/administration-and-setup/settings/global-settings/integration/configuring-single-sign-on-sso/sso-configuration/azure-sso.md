@@ -27,3 +27,5 @@ Dans la configuration SAML de l'application Entra, téléchargez le **Federation
 ## 4. Tester la connexion
 
 Demandez à l'utilisateur de test affecté de démarrer une nouvelle session de navigateur et de se connecter avec le compte Microsoft configuré. Vérifiez que l'utilisateur accède à l'organisation DocBits prévue et dispose des accès attendus. Si la connexion échoue, comparez l'Entity ID, l'URL ACS, le tenant, les affectations, les claims et les métadonnées dans les deux systèmes avant de modifier la configuration.
+
+**Guides associés** · [Configurer l’authentification unique (SSO)](../README.md) · [Connecter DocBits avec Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

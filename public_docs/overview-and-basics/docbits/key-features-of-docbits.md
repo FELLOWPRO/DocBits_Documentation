@@ -9,3 +9,5 @@ DocBits est une solution de capture de documents basée sur le cloud qui exploit
 * Extraction de données : DocBits extrait des données critiques des documents, transformant des informations non structurées en données structurées pouvant être intégrées à votre flux de travail.
 * Apprentissage automatique : le système apprend continuellement et améliore sa précision de reconnaissance avec chaque document traité, ce qui le rend plus performant au fil du temps.
 * Intelligence en essaim : DocBits utilise l'intelligence en essaim pour améliorer ses capacités d'apprentissage, créant ainsi un système qui s'améliore de lui-même.
+
+**Guides associés** · [Que voulez-vous faire dans DocBits ?](../../practice/README.md) · [Vidéothèque](../../video-library.md)

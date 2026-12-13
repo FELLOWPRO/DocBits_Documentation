@@ -64,3 +64,5 @@ Les filtres se combinent : vous pouvez réduire, par exemple, à « Amélioratio
 Le menu d'une carte (bouton à trois points) permet de modifier ou supprimer une idée que vous avez soumise.
 
 <mark>Le Tableau d'Idées sert au retour produit, pas aux rapports d'incident. Utilisez un ticket de support pour les problèmes qui bloquent votre travail aujourd'hui.</mark>
+
+**Guides associés** · [Support Utilisateur](ressources-and-support/user-support.md)

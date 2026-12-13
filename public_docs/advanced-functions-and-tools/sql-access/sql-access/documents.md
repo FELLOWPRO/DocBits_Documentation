@@ -440,3 +440,5 @@ La table `public.documents` est conçue pour stocker et gérer les métadonnées
 - **Rôle** : stockage des avertissements.
 - **Contenu typique** : structure JSONB avec les messages d'avertissement.
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

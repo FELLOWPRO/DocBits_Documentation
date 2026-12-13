@@ -27,3 +27,5 @@ La facture du fournisseur est capturée dans DocBits, puis rapprochée des donn�
 **IDM** assure l’archivage illustré ; **DocBits** intervient dans la capture, le contrôle et le rapprochement. Le chemin vers la comptabilité représente la transmission prévue des informations validées. Vérifiez séparément l’archivage et le résultat comptable dans les systèmes cibles. Ce schéma ne prouve aucune exportation réussie ni aucun paiement.
 
 <figure><img src="../../.gitbook/assets/workflow-material-fr.png" alt="Exemple de traitement des commandes de matériaux, confirmations, réceptions et factures entre fournisseur, achats, IDM, DocBits et comptabilité. Adaptez les contrôles et les connexions à votre configuration."><figcaption><p>Exemple de traitement des commandes de matériaux, confirmations, réceptions et factures entre fournisseur, achats, IDM, DocBits et comptabilité. Adaptez les contrôles et les connexions à votre configuration.</p></figcaption></figure>
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](workflow-troubleshooting.md)

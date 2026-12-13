@@ -32,3 +32,5 @@
 
 
 En comprenant le flux de travail des documents et les exigences en matière de données et en appliquant les meilleures pratiques de configuration des champs, vous pouvez vous assurer que votre système de traitement de documents fonctionne de manière efficace et précise. Cela contribuera à améliorer la qualité de vos données, à optimiser le flux de travail et à augmenter la performance globale de votre entreprise.
+
+**Guides associés** · [Champs](README.md)

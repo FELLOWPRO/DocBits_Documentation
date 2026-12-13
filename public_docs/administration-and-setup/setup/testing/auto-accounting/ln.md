@@ -9,3 +9,5 @@ Appuyez sur l'icône suivante pour afficher les lignes de détail individuels de
 ![](https://lh7-us.googleusercontent.com/pbvFiudy0xpItlMyi2h047J3edFK7Vmz5zxJqk5q82XVwT42EHnCdscu-P0I-Yg4L9Fv7iA9dIipiJY5FlUMFxsXHNTftgodKWiXRRLeQoAcTfxkfySVWxqBzMvrJfx\_eFijHC-Mnz7laYSrr3utkSI)
 
 Ici, vous pouvez confirmer les lignes de détail avec ce que vous avez exporté à l'aide de la comptabilité automatique.
+
+**Guides associés** · [Tester la comptabilité automatique](README.md)

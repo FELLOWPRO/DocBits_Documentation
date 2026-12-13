@@ -51,3 +51,5 @@ La carte de workflow **« Send HTTPS Request »** permet aux utilisateurs d'envo
 ## Conclusion :
 
 La carte de workflow **« Send HTTPS Request »** simplifie l'intégration d'API en permettant aux utilisateurs d'effectuer des requêtes personnalisées vers des services externes directement depuis leurs workflows. En automatisant le processus d'envoi de requêtes HTTPS et la gestion des réponses, cette carte améliore la flexibilité et la fonctionnalité du workflow.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

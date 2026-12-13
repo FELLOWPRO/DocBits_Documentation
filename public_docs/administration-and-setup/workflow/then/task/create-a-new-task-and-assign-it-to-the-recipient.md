@@ -66,3 +66,5 @@ La carte de workflow **« Créer une tâche avec repli »** assure une délégat
 **Résultat attendu et contre-exemple :** Lorsqu'un acheteur peut être résolu, la nouvelle tâche est attribuée à cet utilisateur. Si le rôle ne peut pas être résolu, la solution de secours configurée est utilisée. Vérifier la propriété réelle des tâches ; un destinataire principal manquant ne prouve pas que l'utilisateur de secours existe ou qu'une tâche a été créée.
 
 Il s'agit d'une configuration de test illustrative et du résultat attendu ; il n'a pas été exécuté. Utilisez les données et les destinataires configurés dans votre organisation de test.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

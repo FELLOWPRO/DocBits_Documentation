@@ -100,3 +100,5 @@ La version 2 compare elle aussi frais par frais et fusionne les résultats à l'
 ## **Conclusion :**
 
 La carte « Any / All Charges » automatise la vérification que les frais annexes facturés ou confirmés correspondent aux frais annexes commandés. Comme l'absence de frais des deux côtés vaut accord en versions 3 et 4, les documents sans frais annexes passent sans intervention manuelle, tandis que les frais n'apparaissant que d'un seul côté sont retenus pour vérification, sauf si cela est délibérément autorisé.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

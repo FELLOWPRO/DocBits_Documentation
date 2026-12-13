@@ -18,6 +18,8 @@ Claude utilise les autorisations de votre compte DocBits. Les enregistrements ER
 
 Partez d’un bon de commande et demandez à Claude de le comparer aux bons de livraison et aux factures. Vous pouvez revenir sur tout écart dans la même conversation et demander quels documents ont été utilisés.
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Regarder avec les sous-titres anglais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Si vos enregistrements contiennent les dates de livraison convenues et les dates
 > Quels fournisseurs ont livré après la date convenue ? Affiche les livraisons en retard dans un graphique. Liste les enregistrements dont les dates manquent, pour que je sache ce que tu n’as pas pu vérifier.
 
 ## Analyses Infor et briefings matinaux : vidéo explicative
+
+*Langue de la vidéo · anglais*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

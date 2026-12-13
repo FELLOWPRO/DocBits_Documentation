@@ -39,3 +39,5 @@ Une fois activée, la section PO Ordre d'expédition devient visible dans l'inte
 *   **Indicateur de retard**
 
     Affiche le nombre de jours de retard de livraison basé sur la **Date de livraison promise**.
+
+**Guides associés** · [Module](README.md)

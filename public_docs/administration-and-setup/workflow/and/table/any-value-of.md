@@ -24,3 +24,5 @@ Cette carte est particulièrement utile dans les scénarios où un tableau conti
 * Un utilisateur configure la carte pour vérifier les entrées de la colonne « Email Address » de la table « Customers », à l'aide d'un motif regex pour les formats d'e-mail valides. Si au moins une adresse e-mail de la colonne correspond au motif, la carte déclenche l'étape suivante du workflow, garantissant que le système traite l'entrée valide.
 
 En utilisant la carte « Regex Pattern Matching », les organisations peuvent automatiser des workflows fondés sur des validations dynamiques basées sur des motifs, rationalisant les processus et garantissant que seules les entrées pertinentes déclenchent des actions supplémentaires.
+
+**Guides associés** · [P1 : calculer les colonnes et contrôler les dépendances regex](../../masterclass/table-calculations.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

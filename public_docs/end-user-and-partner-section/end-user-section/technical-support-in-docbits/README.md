@@ -17,3 +17,5 @@ Cette fonctionnalité est située dans le menu au-dessus de la zone d'aperçu du
 Une fois cliqué, le formulaire de ticket suivant vous sera affiché.
 
 C'est ici que vous remplirez vos coordonnées ainsi que décrirez l'erreur. Vous pouvez également, si applicable, joindre une capture d'écran du problème et attacher un fichier pertinent.
+
+**Guides associés** · [Support Utilisateur](../ressources-and-support/user-support.md) · [État du Portail de Support](../ressources-and-support/support-portal-status.md)

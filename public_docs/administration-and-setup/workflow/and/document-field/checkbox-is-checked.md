@@ -60,3 +60,5 @@ Cette carte de workflow vérifie si un champ case à cocher du document est coch
 ## Conclusion :
 
 La carte de workflow « Checkbox is checked » transforme une case à cocher du document en condition de workflow. Un workflow peut ainsi attendre une étape manuelle, comme une révision terminée, avant que les actions suivantes ne s'exécutent.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

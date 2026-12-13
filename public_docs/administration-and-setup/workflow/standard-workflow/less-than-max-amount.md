@@ -26,3 +26,5 @@ Ce titre suggère que la règle ou la condition mise en place est conçue pour g
 Cette configuration est conçue pour rationaliser le processus d'approbation des factures en dirigeant automatiquement les factures vers l'approbateur approprié en fonction du montant et en garantissant que seules celles situées dans un certain seuil sont traitées de cette manière automatisée. Elle aide à gérer les contrôles financiers et accélère le flux de travail en réduisant les vérifications manuelles pour chaque facture.
 
 \
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-troubleshooting.md)

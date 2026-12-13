@@ -31,7 +31,7 @@ Sous l'en-tête, la page affiche les cartes suivantes, de haut en bas. Sur les g
 
 Un seul **Enregistrer** couvre toutes les cartes. Il n'existe pas d'enregistrement séparé pour l'App-Color.
 
-<figure><img src="../.gitbook/assets/appearance-page-20261207-fr.png" alt="Page Apparence avec la barre d'en-tête, les cartes Modèles, Couleur de l'application, Général et Couleurs et le panneau Aperçu"><figcaption><p>La page Apparence : barre d'en-tête avec Importer du JSON, Exporter, Réinitialiser le thème et Enregistrer, les cartes à gauche et l'Aperçu à droite.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-page-20261207-fr.png" alt="Page Apparence avec la barre d'en-tête, les cartes Modèles, Couleur de l'application, Général et Couleurs et le panneau Aperçu"><figcaption><p>La page Apparence : barre d'en-tête avec Importer du JSON, Exporter, Réinitialiser le thème et Enregistrer, les cartes à gauche et l'Aperçu à droite.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Les thèmes d'organisation ne sont pas disponibles pour cette organisation.** Si la page affiche cet avis, le service de thèmes ne répond pas pour votre organisation, ce qui se produit lorsque l'organisation n'est pas sur le [canal de publication](global-settings/company-information/README.md#release-channel) Nova. L'application de modèles, l'enregistrement et la réinitialisation du thème sont alors désactivés et le thème DocBits par défaut reste actif. La carte App-Color continue de fonctionner et peut toujours être enregistrée.
@@ -41,7 +41,7 @@ Un seul **Enregistrer** couvre toutes les cartes. Il n'existe pas d'enregistreme
 
 Chaque couleur dispose d'un échantillon (cliquez dessus pour ouvrir le sélecteur de couleur du navigateur) et d'un champ hexadécimal à côté dans lequel vous pouvez saisir ou coller une valeur. Laissez une couleur vide pour conserver la valeur DocBits par défaut de cette couleur : le champ affiche la valeur par défaut comme texte indicatif et l'échantillon a une bordure pointillée tant qu'il est vide. Le bouton d'effacement à côté d'un champ le vide à nouveau. Basculez entre les onglets **Lumière** / **Sombre** pour régler l'autre mode ; une couleur que vous ne définissez pas en mode sombre conserve sa propre valeur DocBits par défaut pour le sombre et ne reprend pas la valeur claire.
 
-<figure><img src="../.gitbook/assets/appearance-colours-dark-20261207-fr.png" alt="Carte Couleurs sur l'onglet Sombre à côté de l'Aperçu"><figcaption><p>La carte Couleurs sur l'onglet Sombre. L'Aperçu montre le résultat en mode sombre.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-colours-dark-20261207-fr.png" alt="Carte Couleurs sur l'onglet Sombre à côté de l'Aperçu"><figcaption><p>La carte Couleurs sur l'onglet Sombre. L'Aperçu montre le résultat en mode sombre.</p></figcaption></figure>
 
 {% hint style="info" %}
 Les couleurs sont saisies en hexadécimal : `#rrggbb` ou `#rrggbbaa` (avec alpha). Les noms de couleur et les valeurs `rgb()` ne sont pas acceptés, même si le message d'erreur du champ mentionne `rgb()`.
@@ -64,7 +64,7 @@ Pour un jeton de conception que les contrôles ci-dessus n'exposent pas directem
 
 Une surcharge par ligne, `--token: value`, 100 lignes au maximum, chaque valeur étant limitée à 64 caractères. Une ligne invalide (syntaxe incorrecte, jeton en double, jeton inconnu, jeton non personnalisable, valeur interdite ou trop longue, ou valeur ne correspondant pas à ce qu'attend le jeton) est signalée comme erreur sous la zone de saisie. **Tant qu'une ligne est invalide, le thème ne peut être ni enregistré ni exporté** : corrigez ou supprimez d'abord la ligne. Une App-Color modifiée peut néanmoins être enregistrée entre-temps.
 
-<figure><img src="../.gitbook/assets/appearance-overrides-error-20261207-fr.png" alt="Champ Remplacements avancés avec une ligne invalide, le message d'erreur et le bouton Enregistrer désactivé"><figcaption><p>Une ligne de remplacement invalide affiche une erreur et laisse Enregistrer désactivé.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-overrides-error-20261207-fr.png" alt="Champ Remplacements avancés avec une ligne invalide, le message d'erreur et le bouton Enregistrer désactivé"><figcaption><p>Une ligne de remplacement invalide affiche une erreur et laisse Enregistrer désactivé.</p></figcaption></figure>
 
 ## Aperçu
 
@@ -78,7 +78,7 @@ La seule exception est l'**App-Color** : pendant que vous saisissez ou choisisse
 * **Réinitialiser le thème** demande une confirmation (« Supprimer le thème d'organisation et revenir à l'apparence par défaut ? »), puis supprime le thème d'organisation enregistré et ramène tout le monde au thème DocBits par défaut. Cela ne modifie **pas** l'App-Color ; utilisez pour cela le bouton **Réinitialiser** de la carte **Couleur de l'application**. Une réinitialisation ne peut pas être annulée depuis la page : les couleurs doivent être saisies à nouveau ou réimportées.
 * Un enregistrement ou une réinitialisation qui échoue affiche le problème au-dessus de l'éditeur et laisse la page en l'état.
 
-<figure><img src="../.gitbook/assets/appearance-reset-dialog-20261207-fr.png" alt="Boîte de dialogue de confirmation pour supprimer le thème d'organisation"><figcaption><p>La boîte de dialogue de confirmation Réinitialiser le thème. Annuler laisse le thème enregistré intact.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-reset-dialog-20261207-fr.png" alt="Boîte de dialogue de confirmation pour supprimer le thème d'organisation"><figcaption><p>La boîte de dialogue de confirmation Réinitialiser le thème. Annuler laisse le thème enregistré intact.</p></figcaption></figure>
 
 Aucun contrôle de contraste n'est effectué avant l'enregistrement ; voir [Conseils](#conseils).
 

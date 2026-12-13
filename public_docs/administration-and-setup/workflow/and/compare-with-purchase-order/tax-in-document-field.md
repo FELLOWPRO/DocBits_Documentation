@@ -50,3 +50,5 @@ Cette carte de workflow est conçue pour évaluer si la valeur de taxe d'un cham
 ## **Conclusion :**
 
 La carte de workflow « Tax in Document Field Comparison » garantit que les valeurs de taxe des documents sont alignées sur les détails des bons de commande, en autorisant des écarts mineurs selon les tolérances spécifiées. En automatisant cette vérification, les organisations peuvent réduire les erreurs dans les calculs de taxe et rationaliser les processus d'approvisionnement, diminuant le besoin d'interventions ou d'approbations manuelles.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

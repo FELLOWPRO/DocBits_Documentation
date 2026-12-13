@@ -42,3 +42,5 @@ La carte **« Exécuter le workflow »** offre un moyen pratique et efficace d
 **Résultat attendu et contre-exemple :** Le workflow sélectionné est invoqué dans son contexte d'exécution pris en charge. Vérifier son propre journal et son résultat de champ ; ne le reliez pas au parent dans une boucle.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

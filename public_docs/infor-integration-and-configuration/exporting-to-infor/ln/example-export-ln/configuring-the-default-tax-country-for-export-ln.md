@@ -91,3 +91,5 @@ HF_TaxCountry=tax_country_1
 * **Utilisez un mappage dynamique de champ** si le pays fiscal varie selon le document.
 
 En suivant ces étapes, vous pouvez modifier avec succès le mappage du pays fiscal pour l'adapter à vos besoins.
+
+**Guides associés** · [Exemple d'exportation LN](README.md) · [Export vers Infor](../../README.md)

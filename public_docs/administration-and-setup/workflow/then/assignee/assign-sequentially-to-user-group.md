@@ -66,3 +66,5 @@ La carte de workflow « **Attribuer le document de manière séquentielle à l'u
 **Résultat attendu et contre-exemple :** Le destinataire renvoyé est utilisé pour l'affectation séquentielle des documents. En l’absence de retour correspondant, ne supposez pas un responsable par défaut ; inspectez le résultat et le comportement de repli configuré de cette version.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

@@ -154,3 +154,5 @@ La table `public.additional_charge_costing_element` sert à gérer et à stocker
 * **Signification** : l'identifiant de l'utilisateur qui a marqué l'enregistrement comme supprimé.
 * **Rôle** : champ administratif.
 * **Contenu typique** : une chaîne représentant l'ID de l'utilisateur, éventuellement `None` s'il n'est pas supprimé.
+
+**Guides associés** · [Ligne de commande fournisseur](purchase-order-line.md) · [Accès SQL](README.md)

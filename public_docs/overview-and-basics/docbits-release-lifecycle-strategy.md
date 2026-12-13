@@ -161,3 +161,5 @@ NOVA est réaffecté au développement de la version suivante, R1.2 dans cet exe
 ### Une version majeure ou mineure est-elle garantie tous les trois à quatre mois ?
 
 Non. La cadence d'environ 3 à 4 mois pour les versions majeures et mineures introduites via NOVA est une estimation de planification actuelle, et non un calendrier garanti ni une durée maximale. La bascule et la réaffectation de NOVA nécessitent à la fois que la version soit prête et que tous les clients aient donné leur acceptation. Si l'une ou l'autre de ces conditions demande plus de temps, le cycle sera prolongé et pourra dépasser quatre mois. FELLOWPRO communique chaque bascule prévue à l'avance.
+
+**Guides associés** · [Notes de version](release-notes/README.md)

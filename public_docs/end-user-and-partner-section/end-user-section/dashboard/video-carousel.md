@@ -9,3 +9,5 @@ Le Carrousel Vidéo apparaît sur le Tableau de Bord de Préparation pendant l'i
 ## Utilisation
 
 Les astuces se jouent les unes après les autres avec une courte légende en dessous. Cliquez sur les points sous la vidéo pour aller à une astuce précise. Il n'y a pas de son — lisez la légende pour savoir de quoi parle chaque astuce.
+
+**Guides associés** · [Recherche rapide](quick-search.md) · [Statut des documents](document-status.md)

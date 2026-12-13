@@ -34,3 +34,5 @@ Survolez un tableau de bord qui vous appartient dans le bouton de vue pour affic
 ## Supprimer un tableau de bord
 
 Choisissez l’icône de corbeille d’un tableau de bord qui vous appartient et confirmez avec **Supprimer**. Retirer une vue ne supprime pas les documents auxquels elle renvoyait. Un tableau de bord qu’une autre personne a partagé avec vous peut être ouvert et utilisé, mais pas modifié ni supprimé dans votre compte.
+
+**Guides associés** · [Recherche rapide](quick-search.md) · [Statut des documents](document-status.md)

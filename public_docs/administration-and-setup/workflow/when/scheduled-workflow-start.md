@@ -49,3 +49,5 @@ Cette carte de workflow démarre un workflow (déclencheur) selon une planificat
 ## Conclusion :
 
 La carte « Scheduled workflow start » exécute les workflows à heures fixes plutôt qu'à chaque événement. Comme chaque exécution ne prend en compte que les documents modifiés depuis l'exécution précédente, les traitements réguliers restent concentrés sur le nouveau travail.
+
+**Guides associés** · [Changer le statut sans relancer votre Workflow](../masterclass/status-and-reentry.md) · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md)

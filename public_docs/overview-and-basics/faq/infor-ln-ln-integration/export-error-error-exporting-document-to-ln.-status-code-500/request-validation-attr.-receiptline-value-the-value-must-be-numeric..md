@@ -70,3 +70,5 @@ Après avoir confirmé que la **Commande d'achat** a un **Numéro de livraison**
    * Si l'exportation est réussie, le problème devrait être résolu.
 4. **Investigation supplémentaire (si le problème persiste):**
    * Si le problème persiste après la nouvelle tentative d'exportation, contactez le support pour une investigation supplémentaire sur d'éventuelles configurations ou problèmes système.
+
+**Guides associés** · [Erreur d'exportation : "Erreur lors de l'exportation du document vers LN. Code d'état : 500"](README.md)

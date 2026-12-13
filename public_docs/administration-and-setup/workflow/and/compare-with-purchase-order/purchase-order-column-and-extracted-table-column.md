@@ -67,3 +67,5 @@ Le rapprochement de bon de commande devrait s'exécuter avant cette carte. Sans 
 ## Conclusion :
 
 La carte de workflow « Purchase Order Column and Extracted Table Column » vérifie une colonne de postes par rapport au bon de commande rapproché, ligne par ligne. Elle peut être utilisée pour toute colonne présente des deux côtés, et la version 3 couvre aussi les cas où les deux côtés utilisent des codes différents pour une même valeur.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

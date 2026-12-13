@@ -40,3 +40,5 @@ Cette carte de workflow compare le numéro d'article de chaque ligne d'un docume
 ## Conclusion :
 
 La carte de workflow « Item ID to Quote Item ID » permet de s'assurer que les articles d'un document correspondent aux articles auxquels se rapporte la table des prix des articles fournisseurs. Les lignes sans données de prix sont ignorées au lieu d'être comptées comme des écarts ; le résultat ne reflète donc que les lignes réellement comparables.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](../compare-with-purchase-order/po-matching-complete-guide.md)

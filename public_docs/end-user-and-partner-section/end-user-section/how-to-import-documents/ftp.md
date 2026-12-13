@@ -22,3 +22,5 @@ Passez aux options et à la configuration. Vérifiez toute la connexion avant de
 ## Archivage des fichiers
 
 Si la connexion propose l’archivage, configurez-le dans les options d’import. Vérifiez que le compte peut écrire dans le dossier d’archive et testez le comportement avec un fichier d’exemple. L’ancien formulaire d’archivage séparé est remplacé par l’assistant actuel.
+
+**Guides associés** · [Importation](../../../administration-and-setup/settings/document-processing/import/README.md)

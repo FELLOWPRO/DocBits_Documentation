@@ -44,3 +44,5 @@ Pour ouvrir le popup des variables de prompt, cliquez sur l'icône **roue denté
 * **Icône de Suppression (Poubelle) :** Lorsque plusieurs paires clé-valeur existent, toutes les paires, sauf la première, affichent une petite icône de poubelle pour supprimer cette paire spécifique.
 * **Bouton Effacer :** Réinitialise le popup en effaçant toutes les paires clé-valeur et les valeurs saisies.
 * **Bouton Enregistrer :** Enregistre toutes les variables définies et leurs valeurs pour le prompt actuel.
+
+**Guides associés** · [DocBits Operator](README.md)

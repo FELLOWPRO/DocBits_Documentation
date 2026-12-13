@@ -39,3 +39,5 @@ En termes plus simples, à mesure que le nombre de documents en attente augmente
 **Quand le Compteur est Réinitialisé**
 
 Le compteur des documents en attente est réinitialisé à zéro si plus que l'intervalle de réinitialisation (**1500** secondes) s'est écoulé depuis la dernière mise à jour. Ce mécanisme garantit qu'aucun client ne puisse accumuler indéfiniment des documents en attente et monopoliser les ressources du système. En réinitialisant périodiquement le compteur, nous garantissons que chaque client obtienne une part équitable de temps de traitement.
+
+**Guides associés** · [Statut des documents](dashboard/document-status.md)

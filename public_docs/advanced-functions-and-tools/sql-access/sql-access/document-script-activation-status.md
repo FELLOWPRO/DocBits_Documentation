@@ -86,3 +86,5 @@ La table `public.document_script_activation_status` sert à gérer l'état d'act
 * **Rôle** : clé étrangère, référençant vraisemblablement une table de scripts.
 * **Contenu typique** : un UUID qui identifie le script, par ex. `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`.
 * **Remarque** : relie l'état d'activation à un script précis.
+
+**Guides associés** · [public.document\_log](public.document_log.md) · [Accès SQL](README.md)

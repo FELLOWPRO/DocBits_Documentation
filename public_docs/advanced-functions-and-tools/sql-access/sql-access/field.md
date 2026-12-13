@@ -250,3 +250,5 @@ La table `public.field` semble conçue pour gérer les métadonnées et la confi
 
 Cette documentation offre un aperçu détaillé de la structure et de la finalité de chaque colonne de la table `public.field`. Elle sert de guide aux développeurs pour comprendre le modèle de données et son application dans le système.
 ```
+
+**Guides associés** · [Données extraites du document](document-extracted-data.md) · [Accès SQL](README.md)

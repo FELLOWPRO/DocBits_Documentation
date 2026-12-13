@@ -103,3 +103,5 @@ Cela fait, cliquez sur le bouton PROCESS et les BOD seront déclenchés. Un mess
 Si l'opération a réussi, les tables Supplier et Purchase Order doivent maintenant être disponibles sous Settings → Master Data Lookup.
 
 \\
+
+**Guides associés** · [LN](../README.md) · [Mappage des champs](../../field-mappings.md)

@@ -34,3 +34,5 @@ Cette carte de workflow démarre un workflow (déclencheur) lorsqu'un bon de com
 ## Conclusion :
 
 La carte « Purchase order import » permet aux workflows de réagir dès que des données de bon de commande sont créées ou mises à jour, sans attendre de document. Les processus de suivi restent ainsi synchronisés avec les bons de commande provenant du système ERP.
+
+**Guides associés** · [Changer le statut sans relancer votre Workflow](../masterclass/status-and-reentry.md) · [Quand mon workflow s’exécute-t-il ?](../workflow-execution-model.md)

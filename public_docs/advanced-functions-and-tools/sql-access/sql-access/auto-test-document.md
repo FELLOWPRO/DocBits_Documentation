@@ -85,3 +85,5 @@ La table `public.auto_test_document` sert à stocker les métadonnées et les r�
 - **Remarque** : fournit une référence au fichier physique associé à l'entrée du document.
 
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

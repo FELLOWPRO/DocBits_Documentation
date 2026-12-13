@@ -29,3 +29,5 @@ Docbits est un système avancé conçu pour automatiser la correspondance des do
 * **Aucune Correspondance :** Écarts significatifs dans un ou plusieurs points de données nécessitant une correction immédiate ou une enquête plus approfondie.
 
 La définition précise de ces règles et la fixation des limites de tolérance sont cruciales pour l'efficacité de la correspondance automatique et la réduction des interventions manuelles. Docbits permet une configuration flexible de ces paramètres pour répondre aux besoins de diverses entreprises et industries.
+
+**Guides associés** · [Règles de Correspondance des Bons de Commande](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

@@ -81,3 +81,5 @@ La table `public.preferences` est conçue pour stocker les paramètres de config
 
 La table `public.preferences` offre un moyen souple et complet de gérer les paramètres de configuration de différentes entités organisationnelles, ce qui permet d'ajuster et de suivre les préférences de manière dynamique dans le temps.
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

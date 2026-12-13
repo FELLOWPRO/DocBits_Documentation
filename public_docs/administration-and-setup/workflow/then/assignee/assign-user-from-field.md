@@ -46,3 +46,5 @@ La carte de workflow **« Attribuer un utilisateur à partir du champ avec repl
 **Résultat attendu et contre-exemple :** Une valeur de champ valide sélectionne cet utilisateur. Une valeur vide ou insoluble utilise la solution de repli configurée ; vérifier les deux cas.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

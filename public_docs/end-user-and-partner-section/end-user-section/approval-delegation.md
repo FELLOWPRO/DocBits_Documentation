@@ -16,6 +16,8 @@ Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles
 
 ![Délégations dans la barre latérale réduite avec le sous-menu ouvert](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+*Illustration · allemand*
+
 ## Prévoir votre remplacement
 
 1. Dans **Ma délégation**, sélectionnez le bouton **Mettre en place une délégation**. La valeur du champ **Personne représentée** est fixée à **Toi**.
@@ -25,6 +27,8 @@ Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles
 5. Sélectionnez **Sauver le député**. La délégation prend fin automatiquement à l’issue du dernier jour.
 
 ![Nouvelle délégation avec envoi par e-mail activé](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+
+*Illustration · allemand*
 
 Une seule personne peut vous remplacer par jour. Si les périodes se chevauchent et que la règle existante est disponible, DocBits affiche le nom de la personne qui vous remplace et la période correspondante. Sélectionnez **Ouvrir la délégation existante** ou modifiez les dates.
 
@@ -48,11 +52,15 @@ Survolez l’icône orange de délégation du tableau de bord pour voir qui vous
 
 ![Tableau de bord filtré sur deux personnes](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
+*Illustration · allemand*
+
 1. Ouvrez le document avec votre propre compte. Vérifiez dans le formulaire d’approbation au nom de qui et à quel niveau vous intervenez.
 2. Vérifiez le document. En tant que suppléant, vous ne pouvez utiliser que **Approuver** et **Approuver et corriger**. Les actions **Rejeter**, **En attente** et **Rejeter et corriger** sont exclues.
 3. Consultez l’historique des approbations. Il vous identifie comme l’auteur de la décision et indique au nom de qui vous avez approuvé le document.
 
 ![Historique des approbations indiquant le suppléant et la personne représentée](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
+
+*Illustration · allemand*
 
 ### Quand la délégation ne s’applique pas
 
@@ -73,6 +81,8 @@ Dans une vue mise en cache, une nouvelle délégation peut n’apparaître qu’
 
 ![Calendrier d’équipe sur quatre semaines avec filtres de portée et de statut](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
 
+*Illustration · allemand*
+
 {% hint style="warning" %}
 Le statut **Sans adjoint** n’implique pas automatiquement **Découvert aujourd'hui**. Pour qu’une absence de couverture soit signalée, il faut que l’absence de la personne soit confirmée pour aujourd’hui et qu’aucun remplacement ne soit effectif. En production, aucune source de données sur les absences n’est actuellement connectée. Sans ces données, la vue des absences non couvertes ne présente aucun cas. Vérifiez vous-même les absences connues dans le calendrier.
 {% endhint %}
@@ -85,6 +95,8 @@ Seuls les administrateurs de l’organisation peuvent activer et désactiver la 
 2. Ouvrez la section **Délégation dans le processus d'approbation** et activez **Activer les délégations**.
 
 ![Interrupteur des délégations dans les informations sur l’entreprise](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
+
+*Illustration · allemand*
 
 La désactivation masque les entrées de menu et les pages. Les règles enregistrées sont conservées. DocBits vérifie à nouveau les approbations comme avant l’activation. Personne ne peut plus approuver par délégation.
 
@@ -102,6 +114,8 @@ Si votre organisation a activé l’assistant de configuration, vous pouvez l’
 DocBits refuse les rattachements qui créent une boucle, dépassent la profondeur maximale de la hiérarchie ou attribuent plusieurs responsables directs à une personne. Pour commencer, utilisez **Importer un fichier CSV** et **Suggestions de groupes** dans **Créer une organisation**. Vérifiez les rattachements avant de les appliquer.
 
 ![Organigramme avec points de connexion et personnes sans responsable](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+
+*Illustration · allemand*
 
 ## Pages connexes
 

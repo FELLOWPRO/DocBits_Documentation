@@ -44,3 +44,5 @@ Le rapprochement de bon de commande devrait s'exécuter avant cette carte. Sans 
 ## Conclusion :
 
 La carte de workflow « Purchase Order Line Value » intègre les données des lignes de bon de commande au workflow sous la forme d'une condition simple. Elle permet à un workflow de réagir à la manière dont les marchandises ont été commandées, même lorsque cette information ne figure pas sur le document lui-même.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

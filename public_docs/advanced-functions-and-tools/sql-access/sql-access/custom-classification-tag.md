@@ -63,3 +63,5 @@ La table `public.custom_classification_tag` sert à gérer les balises de classi
 * **Signification** : un indicateur précisant si la balise de classification a été marquée comme supprimée.
 * **Rôle** : champ technique.
 * **Contenu typique** : une valeur booléenne (`True` ou `False`), où `False` signifie que la balise est active et `True` qu'elle a été supprimée ou désactivée.
+
+**Guides associés** · [Type de document](document-type.md) · [Accès SQL](README.md)

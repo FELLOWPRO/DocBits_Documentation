@@ -6,6 +6,8 @@ description: Demandez à Claude pourquoi une facture est en attente et obtenez u
 
 Passez moins de temps à chercher le document, à parcourir son historique et à demander à quelqu’un ce qui s’est mal passé. Demandez à Claude de rassembler les éléments disponibles.
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Ouvrir le lecteur vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Poursuivez avec :
 > Compare les champs concernés avec le document d’origine. Que dois-je vérifier avant de le corriger ?
 
 ## Un aperçu rapide de la journée de travail
+
+*Langue de la vidéo · anglais*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

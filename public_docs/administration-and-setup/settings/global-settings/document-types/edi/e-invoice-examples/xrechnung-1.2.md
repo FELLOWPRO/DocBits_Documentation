@@ -15,3 +15,5 @@ Les attributs du document affichent les valeurs que DocBits a extraites du fichi
 ## Export vers Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Ligne de grille Infor pour une facture fournisseur avec montant, nom du fournisseur et ID de corrélation"><figcaption><p>La facture sous forme de ligne de facture fournisseur dans Infor M3.</p></figcaption></figure>
+
+**Guides associés** · [Exemples de Factures Électroniques](README.md)

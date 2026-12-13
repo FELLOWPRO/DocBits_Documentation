@@ -57,3 +57,5 @@ Le RGPD est un règlement du droit de l'UE sur la protection des données et la 
 ---
 
 Pour toute documentation supplémentaire — modèles de DPA, listes de sous-traitants, synthèses de tests d'intrusion ou questionnaires de sécurité — contactez **compliance@fellowpro.com** ou votre interlocuteur DocBits Customer Success.
+
+**Guides associés** · [Stockage, conservation et suppression des données](../../security/data-storage-and-retention.md)

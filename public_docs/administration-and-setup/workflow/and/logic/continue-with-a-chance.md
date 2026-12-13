@@ -23,3 +23,5 @@ Cette carte est utile dans les scénarios nécessitant des chemins de workflow a
 * Un utilisateur configure la carte avec une **probabilité de 30 %**. Lorsque le workflow atteint cette carte, il y a une probabilité de 30 % que le workflow passe à l'étape suivante. Cette configuration est idéale pour les scénarios où un échantillonnage aléatoire ou un traitement partiel est souhaité.
 
 En utilisant la carte « Conditional Continuation », les organisations peuvent introduire une part d'aléatoire contrôlée dans les workflows, faciliter les expériences de processus et améliorer la prise de décision grâce à des conditions probabilistes.
+
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../../workflow-execution-model.md) · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

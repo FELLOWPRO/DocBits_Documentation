@@ -10,6 +10,8 @@ Décrivez le processus que vous souhaitez automatiser et examinez-le avec Claude
 
 Partez d’une règle que vous appliquez déjà dans votre activité. Ici, les factures supérieures à 1 000 passent en revue, tandis que les totaux de 1 000 ou moins suivent le circuit standard. Claude vous aide à expliquer les décisions et à tester une condition personnalisée. Vous pouvez ensuite inspecter le flux connecté dans le DocBits Workflow Builder.
 
+*Langue de la vidéo · anglais*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.mp4" %}
 
 [Regarder avec les sous-titres anglais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.html)
@@ -19,6 +21,8 @@ Partez d’une règle que vous appliquez déjà dans votre activité. Ici, les f
 Les huit tests de la vidéo couvrent la condition personnalisée. Le Workflow présenté dans DocBits est un brouillon construit avec des cartes standard. Examinez et installez la carte personnalisée séparément, puis testez l’ensemble du processus dans votre environnement avant activation.
 
 ## Planification de Workflow : vidéo explicative
+
+*Langue de la vidéo · anglais*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflows-feature/v1/en.mp4" %}
 
@@ -36,7 +40,7 @@ Demandez à Claude d’expliquer un résultat de test lorsqu’un circuit se com
 
 ## Continuer dans la documentation
 
-- [Workflows et cartes avec DocFlow MCP](../docflow-mcp/README.md)
-- [Outils Workflow](../docflow-mcp/workflow-tools.md)
-- [Outils Card SDK pour les développeurs](../docflow-mcp/card-sdk-tools.md)
+- [Workflows et cartes avec DocFlow MCP](../../docflow-mcp/README.md)
+- [Outils Workflow](../../docflow-mcp/workflow-tools.md)
+- [Outils Card SDK pour les développeurs](../../docflow-mcp/card-sdk-tools.md)
 - [Voir tous les exemples vidéo](README.md)

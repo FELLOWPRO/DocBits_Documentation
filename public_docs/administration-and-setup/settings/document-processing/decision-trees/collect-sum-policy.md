@@ -27,3 +27,5 @@ Pour la valeur d'entrée **Total Amount = 2500**, l'évaluation des règles sera
 * 5 + 4 + 3 = **12**
 
 Ainsi, le résultat renvoyé par l'arbre de décision serait **12**, qui est la somme de toutes les valeurs de retour correspondantes.
+
+**Guides associés** · [Arbres de décision](../decision-trees.md) · [P1 : suivre la table de décision jusqu’à l’affectation](../../../workflow/masterclass/decision-table-routing.md)

@@ -37,3 +37,5 @@ Comme **Assign User to Supplier**, la carte ne travaille pas sur un document : e
 ## Conclusion :
 
 La carte de workflow « Assign First Decision Table User to Supplier » affecte un interlocuteur responsable à un fournisseur selon des règles gérées dans une table de décision. L'e-mail facultatif permet d'informer immédiatement les utilisateurs renvoyés au sujet du fournisseur.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

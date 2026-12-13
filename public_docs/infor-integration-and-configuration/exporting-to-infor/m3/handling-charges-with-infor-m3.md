@@ -53,3 +53,4 @@ Ce document fournit des informations détaillées sur la manière dont DocBits s
 
 \
 
+**Guides associés** · [M3](README.md) · [Guide de diagnostic d'exportation de l'API M3](../../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

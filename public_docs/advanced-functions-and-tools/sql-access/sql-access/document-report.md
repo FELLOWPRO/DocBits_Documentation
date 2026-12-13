@@ -121,3 +121,5 @@ La table `public.document_report` sert à stocker des informations détaillées 
 - **Rôle** : clé étrangère
 - **Contenu typique** : un UUID renvoyant à une sous-organisation.
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

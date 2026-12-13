@@ -182,3 +182,5 @@ La table `public.rest_api_lookup_configurations` est conçue pour stocker les co
 * **Rôle** : champ descriptif.
 * **Contenu typique** : valeurs booléennes comme `False`.
 * **Remarque** : détermine si la configuration s'adapte à l'évolution des données.
+
+**Guides associés** · [Configuration des recherches](lookup-configuration.md) · [Accès SQL](README.md)

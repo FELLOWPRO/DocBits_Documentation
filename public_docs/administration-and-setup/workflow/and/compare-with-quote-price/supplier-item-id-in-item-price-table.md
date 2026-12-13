@@ -39,3 +39,5 @@ Cette carte de workflow vérifie si les numéros d'article fournisseur figurant 
 ## Conclusion :
 
 La carte de workflow « Supplier Item ID in Item Price Table » indique si les articles d'un document sont connus dans la table des prix des articles fournisseurs. Elle peut servir de premier contrôle dans un workflow de devis, afin que les comparaisons ultérieures de prix, de numéro d'article et d'unité de mesure ne s'exécutent que pour les documents dont les articles disposent de données de prix.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](../compare-with-purchase-order/po-matching-complete-guide.md)

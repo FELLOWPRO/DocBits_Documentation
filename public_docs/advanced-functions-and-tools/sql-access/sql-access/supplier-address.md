@@ -123,3 +123,5 @@ La table `public.supplier_address` est conçue pour stocker les informations rel
 - **Contenu typique** : un UUID représentant l'enregistrement.
 
 ```
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

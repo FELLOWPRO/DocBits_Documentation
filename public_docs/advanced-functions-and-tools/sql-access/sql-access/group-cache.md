@@ -88,3 +88,5 @@ La table `public.group_cache` semble gérer des informations mises en cache rela
 * **Remarque** : détermine les restrictions d'accès ou de visibilité sur les documents liés au groupe, éventuellement utilisé pour appliquer des politiques de sécurité ou d'organisation.
 
 Cette documentation offre un aperçu complet de la table `public.group_cache`, avec des informations détaillées sur la fonction de chaque colonne et son rôle dans le schéma de la base de données.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

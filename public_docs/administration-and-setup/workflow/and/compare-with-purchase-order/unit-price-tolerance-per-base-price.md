@@ -56,3 +56,5 @@ Le rapprochement de bon de commande devrait s'exécuter avant cette carte. Sans 
 ## Conclusion :
 
 La carte de workflow « Unit Price Tolerance per Base Price » applique une tolérance dépendant du prix à la comparaison des prix unitaires avec le bon de commande. Une seule carte permet ainsi une tolérance étroite pour les articles bon marché et une tolérance plus large pour les articles chers.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

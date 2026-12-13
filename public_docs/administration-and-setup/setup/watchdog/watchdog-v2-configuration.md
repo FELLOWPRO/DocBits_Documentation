@@ -159,3 +159,5 @@ Renseignez **Nom du modèle** et **Contenu XSLT**. **Valider par rapport à** ch
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-xslt-new-dialog-fr.png" alt="Éditeur initial de Gérer les modèles XSLT, avec Nom du modèle, Contenu XSLT et Valider par rapport à. Les noms des modèles existants sont masqués ; l’éditeur est vide et aucune validation ni sauvegarde n’a été exécutée."><figcaption><p>Éditeur initial de Gérer les modèles XSLT, avec Nom du modèle, Contenu XSLT et Valider par rapport à. Les noms des modèles existants sont masqués ; l’éditeur est vide et aucune validation ni sauvegarde n’a été exécutée.</p></figcaption></figure>
 
 Associez le modèle depuis la configuration d’exportation lorsque la méthode le demande. Examinez les utilisations d’un modèle partagé avant de le modifier. Les images montrent des vues initiales ; aucune configuration n’a été enregistrée, aucune transformation n’a été exécutée et aucune exportation n’a été lancée pendant la prise de vue.
+
+**Guides associés** · [WatchDog](README.md)

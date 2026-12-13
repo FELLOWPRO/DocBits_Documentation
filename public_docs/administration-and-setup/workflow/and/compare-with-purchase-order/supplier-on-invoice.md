@@ -32,3 +32,5 @@ Cette carte de workflow est conçue pour comparer les informations du fournisseu
 ## **Conclusion :**
 
 La carte de workflow **Fournisseur sur facture** garantit que le bon fournisseur facture le bon de commande, contribuant à prévenir les écarts et les erreurs dans le processus d'approvisionnement. En vérifiant automatiquement les informations du fournisseur, les organisations peuvent rationaliser leur processus d'approbation des factures et réduire le risque de fraude ou d'erreurs dans la facturation fournisseur.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](po-matching-complete-guide.md)

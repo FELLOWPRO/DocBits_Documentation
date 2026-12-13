@@ -19,3 +19,5 @@ Les anciennes désignations Disponent et Purchaser ne décrivent pas les champs 
 Configurez une source de destinataire et un utilisateur de test autorisé comme repli. Avec un destinataire résoluble, vérifiez l’affectation du document à celui-ci. Dans un second cas, rendez la source non résoluble et vérifiez l’affectation au repli configuré. Contrôlez aussi le comportement lorsque le repli est absent ou invalide.
 
 Il s’agit d’un exemple de configuration et de résultats attendus. Aucun de ces cas n’a été exécuté pour cette illustration. L’action affecte un document ; elle ne prouve ni la création d’une tâche ni l’envoi d’une notification.
+
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../masterclass/assignment-task-sequential.md) · [Journaux de workflow](../../workflow-logs.md)

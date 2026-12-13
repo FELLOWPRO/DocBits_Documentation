@@ -47,7 +47,7 @@ Colonne État : **Disponible** fonctionne lors de nos tests. **Limité** fonctio
 1. Ouvrez **Settings** → **Module** → **Document Integration**.
 2. Trouvez la carte **Company Brain** et activez-la. La carte indique : « Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations. » et « After you switch this on, Company Brain appears in the left menu. »
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration : la carte Company Brain avec sa description et un commutateur activé"><figcaption><p>La carte Company Brain sous Document Integration.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration : la carte Company Brain avec sa description et un commutateur activé"><figcaption><p><em>Illustration · anglais</em> — La carte Company Brain sous Document Integration.</p></figcaption></figure>
 
 {% hint style="info" %}
 Si l'entrée **Company Brain** est absente du menu de gauche, le module n'est pas activé pour votre organisation. Demandez à votre administrateur.
@@ -86,7 +86,7 @@ La base de connaissances affiche ses documents dans une liste avec nom, étiquet
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-fr.png" alt="Liste des bases de connaissances avec une description et un nombre de documents sur chaque carte"><figcaption><p>Les bases de connaissances de votre organisation.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Liste des documents d'une base de connaissances avec le menu Add Document ouvert montrant Upload Document, Upload Folder et Online Edit"><figcaption><p>Le menu Add Document.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Liste des documents d'une base de connaissances avec le menu Add Document ouvert montrant Upload Document, Upload Folder et Online Edit"><figcaption><p><em>Illustration · anglais</em> — Le menu Add Document.</p></figcaption></figure>
 
 1. Knowledge Base → ouvrez une base de connaissances → **Add Document** → **Upload Document**.
 2. Choisissez des fichiers. Sur la page de confirmation, vous pouvez définir des étiquettes et des options, par exemple si un résumé est créé. Choisissez ensuite **Upload and parse**.
@@ -109,7 +109,7 @@ Remarques sur les fichiers :
 
 Cliquez sur un document pour voir ses détails : **Basic info**, **Custom metadata**, **Summary** et **File Content** avec **Preview** et **View Chunks**. Le symbole de pipeline en haut des détails ouvre le **Processing pipeline**. Il affiche la durée, les étapes principales et les étapes dans une chronologie : **Document parsing**, **Chunking**, **Vectorization**, **Multimodal recognition** et **Post-processing**. Le symbole d'information indique quelle configuration d'analyse l'exécution a utilisée, par exemple « Using knowledge base defaults ».
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Pipeline de traitement d'un document avec l'état Done, la durée, les étapes principales, une chronologie des étapes et l'info-bulle Parse config for this run : Using knowledge base defaults"><figcaption><p>Le pipeline de traitement d'un document terminé.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Pipeline de traitement d'un document avec l'état Done, la durée, les étapes principales, une chronologie des étapes et l'info-bulle Parse config for this run : Using knowledge base defaults"><figcaption><p><em>Illustration · anglais</em> — Le pipeline de traitement d'un document terminé.</p></figcaption></figure>
 
 Lorsqu'un blocage est détecté, un avis apparaît : « No progress for N minutes; this may be stuck ». Lorsqu'un blocage se termine automatiquement, le message d'erreur indique « task stuck in processing… ». Utilisez **Rebuild Document** pour réessayer. Nous avons vu ces messages dans des versions de test antérieures.
 
@@ -151,7 +151,7 @@ Les modèles d'embedding, de synthèse et de traitement des images sont prédéf
 
 Sélectionnez des documents avec les cases à cocher. Une barre en bas indique combien sont sélectionnés et les actions **Download selected**, **Rebuild Document**, **Batch Tag**, **Move to folder** et **Delete selected**.
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Liste des documents avec deux documents sélectionnés et la barre d'actions avec Download selected, Rebuild Document, Batch Tag, Move to folder et Delete selected"><figcaption><p>La barre d'actions pour les documents sélectionnés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Liste des documents avec deux documents sélectionnés et la barre d'actions avec Download selected, Rebuild Document, Batch Tag, Move to folder et Delete selected"><figcaption><p><em>Illustration · anglais</em> — La barre d'actions pour les documents sélectionnés.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Delete selected** supprime les documents sélectionnés. Vérifiez la sélection avant de confirmer.

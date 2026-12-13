@@ -44,3 +44,5 @@ Créez les visuels à partir des tables autorisées, vérifiez les relations et 
 Après publication du fichier `.pbix` dans le service Power BI, vérifiez les paramètres du modèle sémantique, les identifiants et la connexion à la passerelle. Pour un accès ODBC via une passerelle, celle-ci doit disposer du pilote, du DSN et d’un accès réseau appropriés. La fréquence et la disponibilité de l’actualisation dépendent notamment de la licence, de la capacité et du mode de connexion.
 
 Suivez la [documentation Microsoft de l’actualisation planifiée](https://learn.microsoft.com/fr-fr/power-bi/connect-data/refresh-scheduled-refresh) et vérifiez l’historique après un premier essai autorisé. L’enregistrement d’un horaire ne prouve pas la réussite d’une actualisation.
+
+**Guides associés** · [Accès SQL](../sql-access/sql-access/README.md)

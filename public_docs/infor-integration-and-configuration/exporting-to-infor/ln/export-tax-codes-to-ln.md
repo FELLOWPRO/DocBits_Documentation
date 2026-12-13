@@ -219,3 +219,5 @@ Pour lier la ligne de taxe à la ligne de coût :
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt="Fichier de mappage d'export avec l'entrée ICF_TaxLine à côté des champs de coût de facture"><figcaption>Mappage d'export : ICF_TaxLine = TF_position</figcaption></figure>
+
+**Guides associés** · [Intégration avec Infor LN](README.md) · [Export vers Infor](../README.md)

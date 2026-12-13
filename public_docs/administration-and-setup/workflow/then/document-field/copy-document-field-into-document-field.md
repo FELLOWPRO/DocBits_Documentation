@@ -32,3 +32,5 @@ Cette carte de workflow copie le contenu d'un champ de document dans un autre ch
 ## Conclusion :
 
 La carte de workflow « Copy Document Field into Document Field » transfère des valeurs entre champs sans intervention manuelle. Elle maintient la cohérence entre champs liés et permet aux étapes ultérieures d'un workflow d'utiliser une valeur sous le nom de champ qu'elles attendent.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

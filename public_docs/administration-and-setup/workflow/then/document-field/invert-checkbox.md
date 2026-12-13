@@ -43,3 +43,5 @@ La carte de workflow **« Invert checkbox \[Field Name] »** offre un outil d'au
 **Résultat attendu et contre-exemple :** Une exécution donne `true` ; une seconde exécution le rend à nouveau `false`. Utilisez plutôt la case à cocher Définir lorsque les tentatives doivent toujours laisser la même valeur.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [choisir Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md)

@@ -263,3 +263,5 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 **Niveau de journalisation :** DEBUG, INFO, WARNING, ERROR
 
 **Journaux distants :** WatchDog envoie également ses journaux à DocBits (consultables dans l'onglet Journaux) et, en option, au service de journalisation cloud Logtail.
+
+**Guides associés** · [WatchDog](README.md)

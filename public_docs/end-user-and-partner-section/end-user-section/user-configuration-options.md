@@ -32,3 +32,5 @@ Dans cette section, vous pouvez ajuster les préférences suivantes :
 **Se Déconnecter**
 
 * **Se Déconnecter :** Cliquez ici pour vous déconnecter en toute sécurité de votre compte.
+
+**Guides associés** · [Accéder à DocBits et se connecter](getting-access-and-signing-in.md)

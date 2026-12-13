@@ -268,3 +268,5 @@ client._
 - Le cache de jetons est limité au couple jeton-organisation, de sorte qu'un
   changement d'organisation ne peut plus servir de résultats sous le contexte
   précédent.
+
+**Guides associés** · [Notes de version](README.md) · [Stratégie de cycle de vie des versions DocBits](../docbits-release-lifecycle-strategy.md)

@@ -17,3 +17,5 @@ Ouvrez **Paramètres → Exporter** et définissez la configuration adaptée au 
 Si le document remplit le statut configuré et que l’option est disponible dans son flux, choisissez la destination alternative dans l’écran de rapprochement des commandes. La carte de workflow correspondante permet également de configurer cette destination et ses conditions d’utilisation.
 
 Pendant cette vérification, aucune destination n’a été créée, aucun réglage n’a été enregistré et aucune exportation n’a été exécutée.
+
+**Guides associés** · [Exportation dans DocBits](README.md)

@@ -42,7 +42,7 @@ Des règles de tableau enregistrées appropriées peuvent déterminer l'extracti
 
 Le guide de diagnostic [Quel chemin d'extraction a été utilisé ?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) explique les onglets, les identifiants de source et les journaux. La page [Modèle d'IA](ai-model.md) explique la norme de l'organisation et les dérogations liées aux modèles.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification et extraction avec General, Classification Rules et AI Models, plus Document Splitting et Document Processing"><figcaption><p>General contient les paramètres de traitement. AI Models est visible ici parce que le module est activé ; ses modèles de classification personnalisés sont distincts du sélecteur de niveau d'extraction.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification et extraction avec General, Classification Rules et AI Models, plus Document Splitting et Document Processing"><figcaption><p><em>Illustration · anglais</em> — General contient les paramètres de traitement. AI Models est visible ici parce que le module est activé ; ses modèles de classification personnalisés sont distincts du sélecteur de niveau d'extraction.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png -->
 
 ## General
@@ -60,7 +60,7 @@ L'onglet **General** regroupe les paramètres en sections repliables. La plupart
 * **Do not split uploaded documents** – le réglage par défaut ; le document est traité comme un seul fichier.
 * **Split by Barcode/QR-Code** – le document est divisé à chaque code-barres détecté.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting avec la division par code-barres et par code QR, les types de codes-barres sélectionnés et le champ Barcode Pattern masqué"><figcaption><p>Vérifiez la méthode de division et les types de codes-barres avant de les modifier.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting avec la division par code-barres et par code QR, les types de codes-barres sélectionnés et le champ Barcode Pattern masqué"><figcaption><p><em>Illustration · anglais</em> — Vérifiez la méthode de division et les types de codes-barres avant de les modifier.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png -->
 
 Lorsque **Split by Barcode/QR-Code** est sélectionné, deux champs supplémentaires apparaissent :
@@ -76,7 +76,7 @@ Après une division réussie, le document parent est supprimé et les pages cont
 
 **Pages to process** limite le nombre de pages océrisées, classifiées et extraites par document.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing avec Pages to process réglé sur 10 et l'explication que les pages suivantes restent stockées et en lecture seule"><figcaption><p>Cet exemple a une limite de 10 pages traitées. Le champ explique que vide ou 0 signifie toutes les pages ; la valeur affichée n'a pas été modifiée.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing avec Pages to process réglé sur 10 et l'explication que les pages suivantes restent stockées et en lecture seule"><figcaption><p><em>Illustration · anglais</em> — Cet exemple a une limite de 10 pages traitées. Le champ explique que vide ou 0 signifie toutes les pages ; la valeur affichée n'a pas été modifiée.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png -->
 
 * Vide ou **0** signifie que toutes les pages sont traitées.
@@ -86,7 +86,7 @@ Après une division réussie, le document parent est supprimé et les pages cont
 
 Deux interrupteurs contrôlent la comparaison des montants avec les données de base et les bons de commande.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting avec Allow Rounding During Amount Comparison et Require Exact Match for Amount Comparison"><figcaption><p>Les deux interrupteurs de comparaison des montants sont désactivés dans cet exemple. Vérifiez la politique attendue avant de modifier l'un des deux.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting avec Allow Rounding During Amount Comparison et Require Exact Match for Amount Comparison"><figcaption><p><em>Illustration · anglais</em> — Les deux interrupteurs de comparaison des montants sont désactivés dans cet exemple. Vérifiez la politique attendue avant de modifier l'un des deux.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png -->
 
 | Allow Rounding | Require Exact Match | Écart admis lors de la comparaison des montants |
@@ -110,7 +110,7 @@ Un seul des deux interrupteurs peut être actif à la fois ; activer l'un désac
 
 Vous pouvez extraire des tableaux des documents en activant soit **Table Extraction**, soit **AI Table Extraction**. Un tableau entraîné (qu'il soit basé sur l'IA ou manuel) est toujours lié à un fournisseur précis.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Contrôles d'extraction pour l'extraction de tableaux par règles et par IA, le mode vision, l'extraction structurée, les champs masqués et le sélecteur de modèle d'IA"><figcaption><p>Le sélecteur de niveau d'extraction se trouve dans General → Extraction.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Contrôles d'extraction pour l'extraction de tableaux par règles et par IA, le mode vision, l'extraction structurée, les champs masqués et le sélecteur de modèle d'IA"><figcaption><p><em>Illustration · anglais</em> — Le sélecteur de niveau d'extraction se trouve dans General → Extraction.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction :** active l'extraction de tableaux basée sur des règles. Les tableaux sont entraînés par fournisseur sur l'écran de validation (*Go to table extraction view*).\
@@ -125,7 +125,7 @@ En savoir plus sur l'entraînement [ici](../../../setup/document-training/traini
 * **Hybrid (text and images)** – La couche de texte et l'image de la page sont combinées dans la même requête.
 * **Auto (decided per document)** – DocBits choisit, pour chaque document, l'entrée texte seule ou hybride.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Liste déroulante Vision actuelle en anglais montrant Off (text only), Images only, Hybrid (text and images) et Auto (decided per document)"><figcaption><p>Les quatre modes d'entrée.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Liste déroulante Vision actuelle en anglais montrant Off (text only), Images only, Hybrid (text and images) et Auto (decided per document)"><figcaption><p><em>Illustration · anglais</em> — Les quatre modes d'entrée.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI) :** l'interrupteur définit la valeur par défaut de l'organisation pour la sortie structurée. Les colonnes demandées dépendent de la sélection Use AI à trois états ; les dérogations de modèle et l'entraînement fournisseur comptent aussi. Lisez le [guide complet de configuration, d'aperçu et d'exemple](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) pour Structured Output for Tables.
@@ -200,7 +200,7 @@ Remarques :
 
 La liste des versions **ZUGFeRD** prises en charge se trouve [ici](../../global-settings/document-types/edi/zugferd/README.md).
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document avec l'interrupteur Process Unsupported ZUGFeRD PDF"><figcaption><p>Electronic Document contient l'option pour les PDF ZUGFeRD non pris en charge. L'état affiché correspond à un paramètre existant ; aucun traitement de document n'a été effectué pour cette capture.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document avec l'interrupteur Process Unsupported ZUGFeRD PDF"><figcaption><p><em>Illustration · anglais</em> — Electronic Document contient l'option pour les PDF ZUGFeRD non pris en charge. L'état affiché correspond à un paramètre existant ; aucun traitement de document n'a été effectué pour cette capture.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png -->
 
 ## Classification Rules
@@ -209,7 +209,7 @@ L'onglet **Classification Rules** liste les règles qui attribuent automatiqueme
 
 Basculez vers cet onglet en cliquant sur **Classification Rules** en haut de la page.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules avec Search by column, Add et les en-têtes du tableau des règles"><figcaption><p>Recherchez des règles existantes ou choisissez Add pour préparer une règle.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules avec Search by column, Add et les en-têtes du tableau des règles"><figcaption><p><em>Illustration · anglais</em> — Recherchez des règles existantes ou choisissez Add pour préparer une règle.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png -->
 
 Le tableau contient une ligne par règle, avec les colonnes suivantes :
@@ -227,7 +227,7 @@ Le champ de recherche au-dessus du tableau filtre toutes les colonnes, y compris
 
 1.  Cliquez sur **Add** au-dessus du tableau.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Boîte de dialogue Configure classification Rule vide avec Pattern, Show help, Type, organisation, type de document, Cancel et Save"><figcaption><p>Add ouvre ce formulaire de règle vide.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Boîte de dialogue Configure classification Rule vide avec Pattern, Show help, Type, organisation, type de document, Cancel et Save"><figcaption><p><em>Illustration · anglais</em> — Add ouvre ce formulaire de règle vide.</p></figcaption></figure>
     <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png -->
 2. Renseignez les champs :
    * **Pattern** (obligatoire) – la regex que la règle recherche.
@@ -246,7 +246,7 @@ L'interrupteur **Show help** sous le champ de motif ouvre une référence intég
 * **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
 * **Gmail** – `Email + Folder › Folder › Email › Id`
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Aide sur les motifs montrant les formats de nom de source O365 et Gmail, des exemples d'expressions régulières et des conseils de correspondance"><figcaption><p>Show help explique quel nom de source la regex compare. La référence et les exemples sont affichés sans saisir ni enregistrer de règle.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Aide sur les motifs montrant les formats de nom de source O365 et Gmail, des exemples d'expressions régulières et des conseils de correspondance"><figcaption><p><em>Illustration · anglais</em> — Show help explique quel nom de source la regex compare. La référence et les exemples sont affichés sans saisir ni enregistrer de règle.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png -->
 
 Exemples donnés dans le panneau :
@@ -278,7 +278,7 @@ La règle est retirée immédiatement de la liste. Supprimer une règle ne modif
 
 L'onglet **AI Models** affiche les modèles entraînés sur mesure disponibles pour la classification des documents et leurs libellés. Il n'apparaît que lorsque le module des modèles et libellés est activé pour votre organisation.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Onglet AI Models sélectionné avec No Record Found dans l'organisation actuelle"><figcaption><p>AI Models est un onglet facultatif pour les modèles de classification personnalisés et les libellés. Dans cette organisation, la lecture réussie de la liste n'a renvoyé aucun modèle ; cela ne décrit pas le paramètre de niveau d'extraction.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Onglet AI Models sélectionné avec No Record Found dans l'organisation actuelle"><figcaption><p><em>Illustration · anglais</em> — AI Models est un onglet facultatif pour les modèles de classification personnalisés et les libellés. Dans cette organisation, la lecture réussie de la liste n'a renvoyé aucun modèle ; cela ne décrit pas le paramètre de niveau d'extraction.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png -->
 
 Si aucun modèle personnalisé n'est disponible pour l'organisation, l'onglet affiche *No Record Found!*.

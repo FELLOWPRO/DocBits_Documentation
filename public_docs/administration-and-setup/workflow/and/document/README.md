@@ -13,3 +13,5 @@ Les cartes de cette catégorie dans le sélecteur **Ajouter une carte** du Workf
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · version 2
 
 Sélectionnez l'une des sous-organisations configurées `Demo North` et `Demo South`. Un document appartenant à l'une ou l'autre des unités sélectionnées est accepté ; `Demo Default` échoue. Cela vérifie la sous-organisation du document ; cela ne le change pas.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

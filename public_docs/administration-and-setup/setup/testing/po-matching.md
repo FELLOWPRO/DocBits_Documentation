@@ -22,3 +22,5 @@ Téléversez maintenant votre facture qui correspond à la quantité et aux prix
 Les lignes de détail PO et de facture doivent automatiquement correspondre, puis sélectionnez simplement l'option d'exportation et vérifiez si le document est exporté ou non sans aucune erreur. Si vous rencontrez une erreur d'exportation, créez un ticket pour que l'équipe d'assistance DocBits vous aide. Si vous ne savez pas comment créer un ticket dans DocBits, veuillez consulter notre documentation de présentation DocBits pour obtenir de l'aide.
 
 \
+
+**Guides associés** · [Tests](README.md)

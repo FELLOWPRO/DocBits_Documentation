@@ -54,3 +54,5 @@ Cette carte de workflow compare le prix unitaire de chaque ligne d'un document �
 ## Conclusion :
 
 La carte de workflow « Unit Price to Supplier Item Price » vérifie les prix proposés dans les devis par rapport au prix géré ou au dernier prix payé. Les lignes sans prix d'un côté ou de l'autre sont ignorées ; une seule ligne incomplète ne décide donc pas du résultat, et un document sans aucune ligne comparable est signalé comme données manquantes.
+
+**Guides associés** · [préciser la référence des tolérances et comparaisons PO](../../masterclass/tolerances-and-po.md) · [Cartes de correspondance de bon de commande - Guide complet](../compare-with-purchase-order/po-matching-complete-guide.md)

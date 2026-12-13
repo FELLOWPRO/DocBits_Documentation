@@ -95,3 +95,5 @@ Conservez les codes de secours dans un endroit sûr, séparé du dispositif d’
 Configurez la vérification par courriel dans le dialogue d’authentification à deux facteurs. Saisissez le code reçu sur votre propre compte et effectuez la confirmation prévue.
 
 Configurez une application d’authentification dans le dialogue des deux facteurs. Enregistrez le secret uniquement dans votre application approuvée et confirmez avec le code temporaire actuel.
+
+**Guides associés** · [Accéder à DocBits et se connecter](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Stockage sécurisé des identifiants](secure-storage-of-credentials.md)

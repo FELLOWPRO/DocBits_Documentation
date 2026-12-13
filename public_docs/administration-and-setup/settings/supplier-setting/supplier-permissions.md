@@ -34,3 +34,5 @@ Chaque groupe est présenté sous la forme d'une section extensible répertorian
 * Utilisez le menu à trois points pour supprimer un mappage.
 
 Si un utilisateur ne voit pas les fournisseurs dont il est responsable, vérifiez qu'il est associé au groupe de fournisseurs correspondant.
+
+**Guides associés** · [Paramètres du Fournisseur](README.md)

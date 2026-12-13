@@ -179,3 +179,5 @@ Lorsque vous souhaitez publier les BOD, sélectionnez PROCESS.
 Le résultat final devrait vous donner une table similaire dans votre environnement DocBits.
 
 ![Liste des documents dans DocBits avec les documents de codes de taxe importés et leur statut de traitement](https://lh7-us.googleusercontent.com/4wK-mfKl0UNqvp5ngolE54miiwAKxAcOERO2mSDWzZ5t838VhFZrZGzCMeIyg7WDPpHvNzkeWRJV7ZZdsaxwXiFS9uxm29QZUYHhs9gU2v6QgSz07vfjpHXW3oTb5ZiiiTjI93gmV9MDTHbNWJmrvHY)
+
+**Guides associés** · [LN](README.md) · [Mappage des champs](../field-mappings.md)

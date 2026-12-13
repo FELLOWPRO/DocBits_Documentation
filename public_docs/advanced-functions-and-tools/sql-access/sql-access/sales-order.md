@@ -224,3 +224,5 @@ La table `public.sales_order` est conçue pour capturer et stocker les informati
 * **Signification** : identifiant de l'utilisateur qui a marqué l'entrée comme supprimée.
 * **Rôle** : champ technique.
 * **Contenu typique** : peut être `NULL`.
+
+**Guides associés** · [Ligne de commande fournisseur](purchase-order-line.md) · [Accès SQL](README.md)

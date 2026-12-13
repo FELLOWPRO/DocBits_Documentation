@@ -84,3 +84,5 @@ La table `public.ephesoft_po_matching` est conçue pour stocker et gérer les do
 * **Signification** : indicateur précisant si l'enregistrement est marqué comme supprimé.
 * **Rôle** : champ technique pour la suppression logique.
 * **Contenu typique** : booléen, `true` si l'enregistrement est supprimé, `false` sinon.
+
+**Guides associés** · [Ligne de commande fournisseur](purchase-order-line.md) · [Accès SQL](README.md)

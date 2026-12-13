@@ -29,3 +29,5 @@ En mode test de carte, l'appel est ignoré et le succès est simulé. Ceci est u
 **Résultat attendu et contre-exemple :** Une réponse de service réussie marque la carte comme réussie ; un délai d'attente ou une réponse infructueuse produit une erreur de carte. Inspectez les champs du document et le résultat du calcul séparément. Le mode de test de carte simule le succès et n'appelle pas le service, il ne peut donc pas prouver un réel résultat de supplément.
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
+
+**Guides associés** · [Comprendre et configurer les cartes de workflow](../../card-reference-standard.md) · [Journaux de workflow](../../workflow-logs.md)

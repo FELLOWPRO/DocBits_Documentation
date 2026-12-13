@@ -37,3 +37,5 @@ Les codes ci-dessus sont ceux qu'utilise la logique automatique. La possibilité
 {% endhint %}
 
 Les vérificateurs peuvent toujours modifier le code fiscal sur l'écran de validation avant d'approuver un document.
+
+**Guides associés** · [Classification et extraction](README.md)

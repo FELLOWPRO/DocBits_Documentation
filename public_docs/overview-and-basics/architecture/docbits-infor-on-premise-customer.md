@@ -1,6 +1,6 @@
 # DocBits Infor sur le client sur site
 
-Pour envoyer des données à un client Infor sur site, nous proposons deux méthodes : Site à Site avec IPsec ou [WatchDog](https://docs.docbits.com/administration-and-setup/setup/watchdog)
+Pour envoyer des données à un client Infor sur site, nous proposons deux méthodes : Site à Site avec IPsec ou [WatchDog](../../administration-and-setup/setup/watchdog/README.md)
 
 Envoi de données à un client Infor sur site
 

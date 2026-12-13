@@ -58,3 +58,5 @@ La table `public.batch_instance` sert à stocker des informations sur les diffé
 * **Contenu typique** : une valeur booléenne, généralement `False` si l'instance est active, par ex. `False`.
 
 Cette documentation offre un aperçu complet de la table `public.batch_instance`, en détaillant l'objectif et la structure de chaque colonne, ce qui est essentiel pour les développeurs travaillant avec ce modèle de données.
+
+**Guides associés** · [Accès SQL](README.md) · [Se connecter via la base de données en lecture seule](../../powerbi/connect-via-read-only-database.md)

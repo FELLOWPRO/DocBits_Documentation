@@ -6,6 +6,8 @@ Esta antevisão reflete o ambiente de testes em 11 de dezembro. A disponibilidad
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v6/pt.mp4" %}
 
+**00:24 · eDocs** — A validação KoSIT assinala a falta da referência do comprador numa XRechnung.
+
 ## Novas funcionalidades
 
 Com a versão V2612, o DocBits introduz duas versões de OCR, **Nexus** e **Nexus Classic**.

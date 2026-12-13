@@ -47,3 +47,5 @@ This card is ideal for document managers and administrators who need to ensure t
 * A user uploads a document that could be either an "Invoice" or "Debit Note." Using the "Is" operator, the card confirms that the document matches one of the selected types, allowing the system to apply the appropriate rules and categorization.
 
 By using the "Multiple Document Type Validation" card, organizations can enhance workflow flexibility, automate categorization, and ensure that documents are properly handled even when multiple types are applicable.
+
+**Related guides** · [Change status without restarting your workflow](../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md)

@@ -100,3 +100,5 @@ The `public.document_log` table is designed to track the history and status chan
 * **Typical Contents**: Strings such as `running`, `ready_for_validation`, `error`, representing document states.
 
 This documentation provides an overview of the `public.document_log` table, detailing the purpose and structure of each column, which is critical for developers managing document workflows and maintaining audit trails.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

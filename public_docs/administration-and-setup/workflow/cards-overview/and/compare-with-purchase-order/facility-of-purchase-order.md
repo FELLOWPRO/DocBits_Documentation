@@ -46,3 +46,5 @@ Purchase order matching should run before this card. Without a matched purchase 
 ## Conclusion:
 
 The "Facility of Purchase Order" workflow card makes the facility of the ordered goods available as a workflow condition. This lets one workflow treat documents for different facilities differently, based on the purchase order data rather than on what is printed on the document.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

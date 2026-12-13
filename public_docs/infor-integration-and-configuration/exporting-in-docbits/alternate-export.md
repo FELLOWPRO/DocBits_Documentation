@@ -29,3 +29,5 @@
 **With the Workflow Card**
 
 * The **Alternate Export** workflow card can also be used to automate this process. Configure the card as needed to apply the alternate export logic to your workflow.
+
+**Related guides** · [Exporting in DocBits](README.md)

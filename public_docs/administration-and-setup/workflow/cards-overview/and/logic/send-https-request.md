@@ -27,3 +27,5 @@ This card is particularly useful in scenarios where workflows need to interact w
 * A user configures the card to send a POST request to an external order management system with a payload containing new order details. Custom headers are added to include API authentication tokens. The card is set to continue only if the response status code is 201 (Created). If the status code differs, the workflow triggers an error notification for manual intervention.
 
 By using the "Send HTTPS Request" card, organizations can automate external integrations, improve communication between systems, and streamline complex workflows.
+
+**Related guides** · [When does my workflow run?](../../../workflow-learning-path/workflow-execution-model.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

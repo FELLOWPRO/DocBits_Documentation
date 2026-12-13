@@ -60,3 +60,5 @@ This workflow card checks whether a checkbox field on the document is checked or
 ## Conclusion:
 
 The "Checkbox is checked" workflow card turns a checkbox on the document into a workflow condition. This lets a workflow wait for a manual step, such as a completed review, before the following actions run.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

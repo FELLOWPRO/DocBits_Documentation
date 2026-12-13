@@ -19,3 +19,5 @@ Inside the Validation Screen you can directly create tickets for the particular 
 <figure><img src="../../../.gitbook/assets/s150-user-support4.png" alt="English support form before submission."><figcaption><p>English support form before submission.</p></figcaption></figure>
 
 {% embed url="https://www.youtube.com/watch?v=zkpFu8Q1Z-A" %}
+
+**Related guides** · [Support Portal Status](support-portal-status.md)

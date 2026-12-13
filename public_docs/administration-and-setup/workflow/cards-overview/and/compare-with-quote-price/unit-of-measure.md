@@ -55,3 +55,5 @@ This workflow card compares the unit of measure of the items in the document tab
 ## Conclusion:
 
 The "Unit of Measure" workflow card makes sure that items are quoted or invoiced in the expected unit. Lines without a stored unit of measure are skipped instead of being counted as differences, and version 3 extends the check from the supplier item price table to purchase order lines.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

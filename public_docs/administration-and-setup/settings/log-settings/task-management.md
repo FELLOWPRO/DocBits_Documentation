@@ -28,3 +28,5 @@ Select the refresh button in the **Start now** column. DocBits confirms with the
 {% hint style="warning" %}
 A task started by hand runs for your whole organization, in addition to its normal schedule. Only start a task if you know what it does, and do not start the same task repeatedly while it is still running. If you are unsure which task to run, ask DocBits support first.
 {% endhint %}
+
+**Related guides** · [Activity Logging](README.md)

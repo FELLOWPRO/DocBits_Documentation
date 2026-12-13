@@ -13,3 +13,5 @@ The cards in this category, shown in the **Add Card** library of the Workflow Bu
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · version 2
 
 Select is-one-of and configured suborganizations `Demo North` and `Demo South`. A document belonging to either selected unit passes; `Demo Default` fails. This checks the document suborganization; it does not change it.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

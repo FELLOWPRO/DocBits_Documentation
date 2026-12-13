@@ -31,3 +31,5 @@ This card compares confirmed delivery dates on invoices or shipping documents wi
 ## **Example Scenario**
 
 * An invoice lists a confirmed delivery date of June 10th, while the master data lookup table specifies an accepted delivery date of June 15th. Using the **Is Not** operator, the card flags the discrepancy for review, allowing the logistics team to investigate the cause and adjust schedules accordingly.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

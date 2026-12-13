@@ -34,3 +34,5 @@ In this section, you can adjust the following preferences:
 **Logout**
 
 * **Logout:** Click here to securely log out of your account.
+
+**Related guides** · [Getting Access and Signing In](getting-access-and-signing-in.md)

@@ -112,3 +112,5 @@ The `public.lookup_table` is designed to store metadata about various properties
 * **Meaning**: Identifier for a sub-organization within the main organization.
 * **Role**: Foreign key, potentially linking to a sub-organization table.
 * **Typical Contents**: A UUID string representing the sub-organization, potentially null if not applicable.
+
+**Related guides** · [Lookup Configuration](lookup-configuration.md) · [SQL Access](README.md)

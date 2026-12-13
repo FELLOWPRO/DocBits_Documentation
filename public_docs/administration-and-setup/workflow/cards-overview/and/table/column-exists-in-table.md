@@ -38,3 +38,5 @@ This workflow card checks whether a document table contains a specific column. I
 ## Conclusion:
 
 The "Column Exists in Table" workflow card checks the layout of a document table before its data is used. Placed before other table cards, it helps make sure that those cards only run on documents that carry the expected column.
+
+**Related guides** · [P1: Calculate table columns and check regex dependencies](../../../workflow-learning-path/table-calculations.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

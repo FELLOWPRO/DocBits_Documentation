@@ -44,3 +44,5 @@ Purchase order matching should run before this card. Without a matched purchase 
 ## Conclusion:
 
 The "Purchase Order Line Value" workflow card brings purchase order line data into the workflow as a simple condition. It lets a workflow react to how the goods were ordered, even when that information does not appear on the document itself.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

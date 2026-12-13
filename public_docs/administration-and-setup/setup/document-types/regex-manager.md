@@ -17,3 +17,5 @@ To find this feature in DocBits, navigate to Settings → Document Types. Under 
 The “Regex” step shows the regex models that already exist, each with its origin and pattern, and an “Add” button for creating a new regex model. Use the actions menu at the end of a row to manage that entry. Click “Next” to continue with “Fields & groups”.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-en-20261006.png" alt="Regex step with the Add button and a table of three regex models with origin, pattern and actions"><figcaption><p>Existing regex models with origin and pattern. “Add” creates a new one.</p></figcaption></figure>
+
+**Related guides** · [Document Types](README.md)

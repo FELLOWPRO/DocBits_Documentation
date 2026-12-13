@@ -28,3 +28,5 @@ This policy collects all matching rules and either selects the **minimum**, **ma
 3. If the **Collect (count)** option is selected, the result will count the **number of matching rules**.
    * For the same evaluation as above, the result will be:
    * **Result**: **3** (since 3 rules matched).
+
+**Related guides** · [Decision Trees](README.md) · [P1: Trace a decision table through to assignment](../../../workflow/workflow-learning-path/decision-table-routing.md)

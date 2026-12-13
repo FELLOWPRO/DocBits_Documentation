@@ -70,3 +70,5 @@ After confirming that the **Purchase Order** has a **Delivery Number** and ensur
    * If the export is successful, the issue should be resolved.
 4. **Further Investigation (if the problem persists):**
    * If the issue persists after retrying the export, contact support for further investigation into possible configuration or system issues.
+
+**Related guides** · [Export Error: "Error Exporting Document to LN. Status Code: 500"](README.md)

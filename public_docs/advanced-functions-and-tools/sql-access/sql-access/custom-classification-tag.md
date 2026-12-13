@@ -63,3 +63,5 @@ The `public.custom_classification_tag` table is designed to manage custom classi
 * **Meaning**: A flag indicating whether the classification tag has been marked as deleted.
 * **Role**: Technical field.
 * **Typical Contents**: A boolean value (`True` or `False`), where `False` means the tag is active and `True` indicates it has been deleted or deactivated.
+
+**Related guides** · [Document type](document-type.md) · [SQL Access](README.md)

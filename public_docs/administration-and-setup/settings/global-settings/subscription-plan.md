@@ -98,3 +98,5 @@ The **Subscription Usage** section (subtitle: Monitor your token and workflow us
 By default the table covers the current calendar month. Use **Select** to open a calendar and choose another range, then confirm with **OK** (or leave with **Close**). Selecting a single day reports that day only. To sort, click the small up or down arrow beside the label of **Type**, **From**, **To** or **Remaining tokens**; clicking the label itself does not sort.
 
 <figure><img src="../../../.gitbook/assets/subscriptions-usage-calendar-20261207.png" alt="Subscription Usage table with the Select calendar open"><figcaption><p>The Select calendar for choosing another period.</p></figcaption></figure>
+
+**Related guides** · [Global Settings](README.md)

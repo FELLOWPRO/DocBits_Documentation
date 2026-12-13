@@ -21,3 +21,5 @@ If the total amount is **1500**, the rules evaluated will be:
 * **Rule 5**: Total Amount <= 3000 (matches)
 
 Since multiple rules are matched (**Rule 2**, **Rule 3**, **Rule 4**, **Rule 5**), the decision tree will return **false** because the **Unique** policy ensures only one rule can match.
+
+**Related guides** · [Decision Trees](README.md) · [P1: Trace a decision table through to assignment](../../../workflow/workflow-learning-path/decision-table-routing.md)

@@ -39,3 +39,5 @@ In simpler terms, as the number of pending documents increases, the priority lev
 **When the Counter is Reset**
 
 The pending documents counter is reset to zero if more than the reset interval (**1500** seconds) has passed since the last update. This mechanism ensures that no customer can accumulate pending documents endlessly and hog the system resources. By periodically resetting the counter, we guarantee that every customer gets a fair share of processing time.
+
+**Related guides** · [Document Status](dashboard/document-status.md)

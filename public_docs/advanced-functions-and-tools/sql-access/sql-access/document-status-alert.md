@@ -140,3 +140,5 @@ The `public.document_status_alert` table appears to be designed for managing ale
 * **Meaning**: Identifier for the email template used for the alert.
 * **Role**: Foreign key (assumed).
 * **Typical Contents**: Typically a UUID; example data shows `None`, indicating this field might be optional.
+
+**Related guides** · [public.document\_log](public.document_log.md) · [SQL Access](README.md)

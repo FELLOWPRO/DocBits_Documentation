@@ -51,3 +51,5 @@ The users come from a decision table that is evaluated earlier in the same workf
 ## Conclusion:
 
 The "Assign Document to First Decision Table User and Create Tasks" workflow card combines a clear responsibility for the document with information for everyone the decision table names. It is useful when one person should own the document while others need to be involved or kept up to date.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

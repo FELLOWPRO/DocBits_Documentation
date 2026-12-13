@@ -96,7 +96,7 @@ The existing [Touchless Intelligence](../../administration-and-setup/analytics-d
 
 ## Settings Assistant: additional actions and page explanations
 
-The [Settings Assistant](../../administration-and-setup/settings/global-settings/company-information/settings-assistant/), including proactive email/FTP health warnings, already shipped in VESTA. NOVA adds actions and context to that existing experience:
+The [Settings Assistant](../../administration-and-setup/settings/settings-assistant/README.md), including proactive email/FTP health warnings, already shipped in VESTA. NOVA adds actions and context to that existing experience:
 
 * **Connection actions from a health notice.** Open the affected connection, review the available action and confirm it from the assistant. Health notices can also be dismissed. The basic per-channel warning cards and their error/retry information already exist in VESTA.
 * **Visible deactivation history.** Where recorded, a disabled import shows when it was switched off and by whom.
@@ -137,7 +137,7 @@ See [E-Document Validation Rules](../../administration-and-setup/settings/docume
 * **Signed email support.** Opaque-signed S/MIME messages containing invoices can be unpacked rather than skipped.
 * **Email configuration history and state.** Import settings show who last saved or activated a configuration. The inbound-email switch reflects the stored active state, including a newly saved configuration.
 
-See [FTP Import](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) and [Test an FTP Import Connection](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+See [FTP Import](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) and [Test an FTP Import Connection](../../administration-and-setup/settings/document-processing/import/README.md#ftp-import).
 
 ## Document processing and extraction
 

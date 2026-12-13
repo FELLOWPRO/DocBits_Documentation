@@ -41,3 +41,5 @@ Handle missing fields and empty country values separately; they can return a mis
 The ISO conversion issue for inputs such as `DE` and `DEU` is separate. Replacing ISO codes with full country names does not resolve the region-selection error.
 
 The offered groups, including EU, Schengen and NAFTA, come from the card implementation. Check the country membership implemented in your version before using a group for a business rule.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

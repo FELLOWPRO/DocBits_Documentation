@@ -150,3 +150,5 @@ The following V1 setup method using local config files is **deprecated**. Use th
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Download Configuration"><figcaption></figcaption></figure>
 
 </details>
+
+**Related guides** · [WatchDog](README.md)

@@ -127,3 +127,5 @@ Now I check the two amounts, general ledger accounts, and cost centers together.
 I save the allocation and wait for confirmation. Then I reload the invoice. Both cost centers, the percentages, and the amounts are still there. I also check the total and the remaining balance after reloading.
 
 <figure><img src="../../.gitbook/assets/customer-save-en-accounting-email-v1.png" alt="Allocation saved and verified after reopening"><figcaption><p>Allocation saved and verified after reopening</p></figcaption></figure>
+
+**Related guides** · [Validation Screen](validation-screen/README.md) · [Check an invoice in 5 minutes](../../practice/invoice-check.md)

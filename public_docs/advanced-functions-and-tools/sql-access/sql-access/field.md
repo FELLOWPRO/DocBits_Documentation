@@ -250,3 +250,5 @@ The `public.field` table appears to be designed to manage metadata and configura
 
 This documentation provides a detailed overview of the structure and purpose of each column within the `public.field` table. It serves as a guide for developers to understand the data model and its application in the system.
 ```
+
+**Related guides** · [Document extracted data](document-extracted-data.md) · [SQL Access](README.md)

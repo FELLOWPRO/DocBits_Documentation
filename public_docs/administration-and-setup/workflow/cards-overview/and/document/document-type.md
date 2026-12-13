@@ -45,3 +45,5 @@ The **Document Type** workflow card lets a workflow proceed only for the documen
 **Expected result and counterexample:** An invoice passes. A credit note does not pass this condition.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

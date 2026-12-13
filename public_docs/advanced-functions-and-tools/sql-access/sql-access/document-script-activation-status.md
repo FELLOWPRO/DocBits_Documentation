@@ -86,3 +86,5 @@ The `public.document_script_activation_status` table is designed to manage the a
 * **Role**: Foreign key, likely referencing a script table.
 * **Typical Contents**: UUID that identifies the script, e.g., `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`.
 * **Note**: Links the activation status to a specific script.
+
+**Related guides** · [public.document\_log](public.document_log.md) · [SQL Access](README.md)

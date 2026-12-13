@@ -106,3 +106,5 @@ The complete flow is raw EDI → structured JSON → intermediate XML → standa
 
 
 The views show an existing configuration and version. Settings vary by document type and format. Validate changes in a draft before activation.
+
+**Related guides** · [Document Types](README.md)

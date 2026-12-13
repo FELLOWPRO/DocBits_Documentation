@@ -224,3 +224,5 @@ The `public.receive_delivery_line` table appears to be a detailed record of deli
 * **Meaning**: Identifier for the user who marked the record as deleted.
 * **Role**: Audit Field.
 * **Typical Contents**: UUID of the user, often null.
+
+**Related guides** · [Purchase Order line](purchase-order-line.md) · [SQL Access](README.md)

@@ -61,3 +61,5 @@ Use Correction Mode when:
 * **Manually adjust values** in mapped columns (e.g., fix misplacements).
 * **Delete rows** that shouldn’t be part of the table.
 * **Add rows** that were missed entirely during extraction.
+
+**Related guides** · [Document Training](../README.md)

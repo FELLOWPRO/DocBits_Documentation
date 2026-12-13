@@ -34,3 +34,5 @@ The country names shown as code are fixed input values for this example.
 Handle missing fields and empty country values separately; they can return a missing-data result rather than an ordinary non-match.
 
 Source inspection of the development version dated 22 October 2026 shows a conversion error for ISO inputs such as `DE` and `DEU`. These examples therefore use full country names. Check ISO-code handling separately in your installed version.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

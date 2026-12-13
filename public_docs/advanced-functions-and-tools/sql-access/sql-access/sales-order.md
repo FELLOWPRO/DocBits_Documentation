@@ -224,3 +224,5 @@ The `public.sales_order` table is designed to capture and store information rela
 * **Meaning**: Identifier of the user who marked the entry as deleted.
 * **Role**: Technical field.
 * **Typical Contents**: May be `NULL`.
+
+**Related guides** · [Purchase Order line](purchase-order-line.md) · [SQL Access](README.md)

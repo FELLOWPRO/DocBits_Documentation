@@ -34,7 +34,7 @@ With DocBits MCP an assistant can, on your behalf:
 
 ## Tools Overview
 
-DocBits MCP groups well over a hundred tools into the categories below (the exact number grows with every release; your assistant lists the current set). Most mirror existing DocBits REST endpoints, see the [API Reference](../../) for request/response detail. An assistant picks the right tool automatically from your request; the tables are a map of what is available.
+DocBits MCP groups well over a hundred tools into the categories below (the exact number grows with every release; your assistant lists the current set). Most mirror existing DocBits REST endpoints, see the [API Reference](https://api.docbits.com/docs) for request/response detail. An assistant picks the right tool automatically from your request; the tables are a map of what is available.
 
 ### Documents & Processing
 

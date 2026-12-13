@@ -84,3 +84,5 @@ Each top-level key is a segment group. `fields` lists the segments that belong t
     }
 }
 ```
+
+**Related guides** · [EDI Structure Descriptor File Guide](README.md)

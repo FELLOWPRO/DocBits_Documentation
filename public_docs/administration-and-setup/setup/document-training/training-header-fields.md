@@ -23,3 +23,5 @@ Once all necessary fields have been populated, **click "Save Rules"** to store t
 <div align="left"><figure><img src="../../../.gitbook/assets/header_field_training_2.png" alt="Validation screen with an arrow pointing to the Save Rules button next to Export and PO Match" width="375"><figcaption></figcaption></figure></div>
 
 After saving training, test further documents from the same supplier. Export readiness also depends on validation and the configured workflow.
+
+**Related guides** · [Document Training](README.md)

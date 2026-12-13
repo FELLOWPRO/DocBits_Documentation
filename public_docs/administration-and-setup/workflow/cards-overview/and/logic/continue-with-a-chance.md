@@ -23,3 +23,5 @@ This card is useful in scenarios where randomized workflow paths are needed, suc
 * A user configures the card with a **chance of 30%**. When the workflow reaches this card, there is a 30% probability that the workflow will proceed to the next step. This setup is ideal for scenarios where random sampling or partial processing is desired.
 
 By using the "Conditional Continuation" card, organizations can introduce controlled randomness into workflows, facilitate process experiments, and enhance decision-making with probabilistic conditions.
+
+**Related guides** · [When does my workflow run?](../../../workflow-learning-path/workflow-execution-model.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

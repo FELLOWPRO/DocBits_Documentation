@@ -84,3 +84,5 @@ The `public.ephesoft_po_matching` table is designed to store and manage data rel
 * **Meaning**: Flag indicating whether the record is marked as deleted.
 * **Role**: Technical field for soft deletion.
 * **Typical Contents**: Boolean, `true` if the record is deleted, `false` otherwise.
+
+**Related guides** · [Purchase Order line](purchase-order-line.md) · [SQL Access](README.md)

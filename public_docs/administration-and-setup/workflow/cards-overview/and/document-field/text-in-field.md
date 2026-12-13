@@ -48,3 +48,5 @@ The "Text Presence in Field" workflow card is a simple yet powerful tool for doc
 **Expected result and counterexample:** `Please start manual review` passes. `Ready for export` does not contain the selected text and fails.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

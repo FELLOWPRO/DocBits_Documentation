@@ -259,3 +259,5 @@ The `public.purchase_order_line` table is designed to store detailed information
 * **Meaning**: Extended amount for the line item.
 * **Role**: Descriptive field.
 * **Typical Contents**: A numeric value representing the extended amount, which may be equal to total\_amount if no discounts or additional charges apply.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

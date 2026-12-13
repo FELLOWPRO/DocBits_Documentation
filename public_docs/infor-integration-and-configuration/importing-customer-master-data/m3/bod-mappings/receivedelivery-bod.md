@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Note**</mark>: If the XPath is unavailable, the fallback XPath will be used.
+
+**Related guides** · [Field Mappings](../../field-mappings.md) · [BOD-Mappings](README.md)

@@ -49,3 +49,5 @@ The bar stays and its list follows the page. Select **Pick now** to pick again.
 In **Use the app** mode a click is a real click: it can save, delete or send data in your organisation.
 Switch back with **Pick now** before you click anything you do not want to do.
 {% endhint %}
+
+**Related guides** · [Testing Module](README.md)

@@ -60,3 +60,5 @@ The **"Change Entries in Table"** workflow card enables automated updates to dat
 **Expected result and counterexample:** An existing quantity of `2` becomes `3`. Repeating this action produces `4`, so use it only when repeated addition is intended.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Calculate table columns and check regex dependencies](../../../workflow-learning-path/table-calculations.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

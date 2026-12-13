@@ -40,3 +40,5 @@ This workflow card compares the item number on each line of a document with the 
 ## Conclusion:
 
 The "Item ID to Quote Item ID" workflow card makes sure that the items on a document match the items the supplier item price table refers to. Lines without price data are skipped instead of being counted as differences, so the result only reflects lines that can actually be compared.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

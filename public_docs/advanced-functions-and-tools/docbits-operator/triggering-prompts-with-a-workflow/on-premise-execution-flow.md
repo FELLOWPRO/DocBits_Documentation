@@ -17,3 +17,4 @@ For customers running DocBits Operator on‑premises, the following sequence des
 7. **Result Return & Display**
    * The agent sends the logs and status back to DocBits. The originating workflow’s run history is updated, and users can review details in the **Workflow Logs** tab.
 
+**Related guides** · [Triggering Prompts with a Workflow](README.md)

@@ -164,3 +164,5 @@ After calculating the surcharges you might want to notify a specific user to aut
 <figure><img src="../../../.gitbook/assets/workflow-notification-card-20261207.png" alt="Then card: Create a new Task/Notification and assign it to a user, notify the user via email"><figcaption></figcaption></figure>
 
 Depending on settings, the user gets assigned a new task in DocBits and optionally an email to notify them of their new task.
+
+**Related guides** · [When does my workflow run?](../workflow-learning-path/workflow-execution-model.md) · [Diagnose workflow problems systematically](../workflow-learning-path/workflow-troubleshooting.md)

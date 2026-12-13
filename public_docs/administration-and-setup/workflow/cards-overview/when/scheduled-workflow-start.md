@@ -49,3 +49,5 @@ This workflow card starts a workflow (trigger) on a time schedule, similar to a 
 ## Conclusion:
 
 The "Scheduled workflow start" card runs workflows at fixed times instead of on every event. Because each run only picks up the documents that changed since the previous run, regular processing stays focused on new work.
+
+**Related guides** · [Change status without restarting your workflow](../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md)

@@ -132,3 +132,5 @@ The digits before the last two are the discount percentage, the last two digits 
 | `510` | 0.5% discount if paid within 10 days |
 | `545` | 0.5% discount if paid within 45 days |
 | `0`   | No discount                          |
+
+**Related guides** · [Document Processing](README.md)

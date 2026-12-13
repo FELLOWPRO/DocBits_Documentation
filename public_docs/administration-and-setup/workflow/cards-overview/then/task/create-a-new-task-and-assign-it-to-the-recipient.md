@@ -66,3 +66,5 @@ The **"Create Task with Fallback"** workflow card ensures seamless task delegati
 **Expected result and counterexample:** When a purchaser can be resolved, the new task is assigned to that user. If the role cannot be resolved, the configured fallback is used. Verify actual task ownership; a missing primary recipient is not proof that the fallback user exists or that a task was created.
 
 This is an illustrative test configuration and expected outcome; it was not executed. Use data and recipients configured in your test organization.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

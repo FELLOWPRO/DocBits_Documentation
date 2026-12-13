@@ -34,3 +34,5 @@ Each group is shown as an expandable section listing its assigned users with a m
 * Use the three-dot menu to remove a mapping.
 
 If a user cannot see the suppliers they are responsible for, check that they are mapped to the corresponding supplier group.
+
+**Related guides** · [Supplier Setting](README.md)

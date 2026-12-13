@@ -49,3 +49,5 @@ This card is useful for document managers and administrators who need to ensure 
 * A user uploads a document labeled as a "Debit Note." Using the "Is" operator, the card confirms that the document type is indeed "Debit Note," allowing the system to apply relevant processing rules and categorize it appropriately.
 
 By deploying the "Document Type" card, organizations can automate document classification, ensure consistency in document handling, and improve the efficiency of document management workflows.
+
+**Related guides** · [Change status without restarting your workflow](../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md)

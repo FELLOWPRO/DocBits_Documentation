@@ -33,3 +33,5 @@ If you want the email import to access an inbox or a folder of a shared mailbox,
 If you want to import all emails, not just the unread ones, and have them moved to trash then activate this. If not, it will only check for unread emails, import the documents, set the email to read and leave it in its current place.
 
 In the event of you receiving an error message indicating you do not have the rights to establish such a connection, someone with admin rights within Azure would need to authorize this connection. For more information, visit the following page: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps
+
+**Related guides** · [Manual Import](../manual-import.md) · [How to Import Documents](../README.md)

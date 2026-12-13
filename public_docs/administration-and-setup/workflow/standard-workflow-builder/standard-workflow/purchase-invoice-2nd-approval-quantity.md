@@ -22,3 +22,5 @@ This title indicates that the rule pertains specifically to handling purchase in
 * **Accuracy and Compliance**: The rule is vital for ensuring that the invoicing process is accurate and aligns with the terms agreed upon in the purchase order. It helps prevent financial discrepancies and potential inventory errors.
 * **Streamlined Approvals**: Automating the review process for specific discrepancies helps streamline approvals and ensures that any issues are quickly addressed by the appropriate personnel.
 * **Enhanced Financial Oversight**: Requiring a secondary approval for quantity verifications strengthens financial controls and accountability within the organization.
+
+**Related guides** · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md) · [Diagnose workflow problems systematically](../../workflow-learning-path/workflow-troubleshooting.md)

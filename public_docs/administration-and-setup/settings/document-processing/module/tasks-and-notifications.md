@@ -113,3 +113,5 @@ The deletion and completion options are saved as soon as you choose a value.
 * **Workload visibility**: Also enable Dashboard Tasks Count when the team should see on the Dashboard which documents still have open tasks.
 * **Tasks that only admins or a decision should close**: Set **Non-admin task completion** to **Admins only** or **Admins and assigned users**, and **Non-admin task deletion** to **None**, when users must not remove tasks that were not actually done.
 * **Single-user or fully automated setups**: You can leave it off if no one needs to assign documents or track tasks.
+
+**Related guides** · [Module](README.md)

@@ -23,3 +23,5 @@ Select table `lines`, column `article_number` and the exists operator. A populat
 `CONDITION_COMPARE_TABLE_DATE_TO_CURRENT_DATE` · version 2
 
 For reference date `2026-10-21`, compare table `lines`, column `delivery_date`, later-than, All, and zero day tolerance. Rows dated `2026-10-22` and `2026-10-23` satisfy the comparison. A row dated `2026-10-20` makes All fail. Test missing and invalid dates separately.
+
+**Related guides** · [P1: Calculate table columns and check regex dependencies](../../../workflow-learning-path/table-calculations.md) · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md)

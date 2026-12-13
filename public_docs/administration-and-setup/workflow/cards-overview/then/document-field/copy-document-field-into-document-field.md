@@ -32,3 +32,5 @@ This workflow card copies the content of one document field into another documen
 ## Conclusion:
 
 The "Copy Document Field into Document Field" workflow card transfers values between fields without manual work. It keeps related fields consistent and lets later steps of a workflow use a value under the field name they expect.
+
+**Related guides** · [Choose Field is, Docfield is or Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md)

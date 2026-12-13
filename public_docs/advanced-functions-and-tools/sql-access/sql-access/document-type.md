@@ -97,3 +97,5 @@ The `public.document_type` table is designed to store information related to var
 - **Role**: Status Field.
 - **Typical Contents**: Boolean value (`True` or `False`) indicating the deletion status.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

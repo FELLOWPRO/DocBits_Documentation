@@ -22,3 +22,5 @@ Select **Next** to continue to **Options** and **Config**. Check the complete co
 ## File archiving
 
 If the connection offers file archiving, configure it in the import options. Specify the archive directory and check that the import account can write to it. Test with a sample file to confirm that successful import produces the intended archive behavior. The old separate archive form has been replaced by the current wizard.
+
+**Related guides** · [Import](../../../administration-and-setup/settings/document-processing/import/README.md)

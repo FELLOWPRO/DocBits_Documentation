@@ -55,3 +55,5 @@ For a card that also assigns the document to the facility group as part of a seq
 ## Conclusion:
 
 The "Create a New Task and assign it to Facility Group" workflow card brings the team of the right facility into the process without changing who the document is assigned to. One card covers all facilities, as long as the user groups follow a consistent naming scheme with the facility code in their names.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

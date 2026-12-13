@@ -29,3 +29,5 @@ In card-testing mode, the call is skipped and success is simulated. This is usef
 **Expected result and counterexample:** A successful service response marks the card successful; a timeout or unsuccessful response produces a card error. Inspect the document fields and calculation result separately. Card-testing mode simulates success and does not call the service, so it cannot prove a real surcharge result.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

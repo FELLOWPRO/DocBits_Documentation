@@ -88,3 +88,5 @@ In the _BOD Implementation Registration (bobod1100m000)_ session, check the Stag
 **Are there any scenarios where I might not see the PurchaseOrderBOD updates as expected?**
 
 Yes. If the BOD is not configured properly (wrong settings in Public, Staging, or Synchronous Processing) or if it’s a custom BOD implementation not aligned with your process requirements, updates may not trigger as expected. Review your configuration in the _bobod1100m000_ session and ensure all parameters match your intended process flow.
+
+**Related guides** · [Suppliers and Purchase Orders](README.md) · [Field Mappings](../../field-mappings.md)

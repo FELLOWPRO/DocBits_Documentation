@@ -27,3 +27,5 @@ Connections to our servers use HTTPS only. Data is encrypted in transit.
 Flexibility is key, and we offer both cloud and on-premise solutions. With our on-premise option, there’s no need to open any ports, ensuring that your network security remains uncompromised. Whether you’re in the cloud or keeping things in-house, we’ve got you covered.
 
 <figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt="On-premise architecture diagram: local file storage, watchdog, scanner and local Infor connect through a firewall to the cloud firewall on port 443 and Kubernetes"><figcaption></figcaption></figure>
+
+**Related guides** · [Connect DocBits with Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastructure](../administration-and-setup/settings/infrastructure.md)

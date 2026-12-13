@@ -17,6 +17,10 @@ MEDIA = re.compile(r"(?:^|[-_/.])(en|de|es|fr|it|nl|pl|pt|zh)(?:-\d{4,8})?\.(?:p
 VERSION = re.compile(r"^(https://docbits-videos\.fra1\.cdn\.digitaloceanspaces\.com/.*)/v(\d+)/([^/]+)\.mp4$")
 
 
+SHARED = ("https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/"
+          "refs/heads/main/public_docs/")
+
+
 class Tags(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -46,12 +50,13 @@ def canonical(path):
     return re.sub(r"(?:/README)?\.md$", "", path)
 
 
-def inspect(lang, pages, files):
+def inspect(lang, pages, files, shared=None):
     problems, versions = [], []
     def report(kind, page, target=""):
         problems.append([lang, kind, page, target])
 
     nav = [unquote(x) for x in links(pages["SUMMARY.md"]) if x and x.endswith(".md") and not urlsplit(x).scheme]
+    published = set(nav)
     for path, count in collections.Counter(nav).items():
         if count > 1:
             report("duplicate-navigation", path)
@@ -61,6 +66,7 @@ def inspect(lang, pages, files):
         body = pages[path]
         if not re.sub(r"(?ms)\A---\s*\n.*?\n---\s*\n", "", body).strip().partition("\n")[2].strip():
             report("heading-only", path)
+        has_next = False
         for href in set(links(body)):
             url = urlsplit(href)
             if not url.path:
@@ -71,11 +77,22 @@ def inspect(lang, pages, files):
             match = VERSION.fullmatch(href)
             if match:
                 versions.append((match[1], int(match[2]), lang, path))
+            if shared is not None and href.startswith(SHARED):
+                asset = unquote(urlsplit(href[len(SHARED):]).path)
+                shared.append([lang, path, asset])
             if url.scheme or url.netloc:
                 continue
             dest = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if not url.path.startswith("/") else unquote(url.path[1:])
-            if not any(candidate in files for candidate in (dest, dest + ".md", dest + "/README.md")):
+            target = next((name for name in (dest, dest + ".md", dest + "/README.md")
+                           if name in files), None)
+            if target is None:
                 report("missing-target", path, dest)
+            elif target.endswith(".md") and target not in published:
+                report("unpublished-target", path, target)
+            elif target in published and target in pages and target != path:
+                has_next = True
+        if not has_next:
+            report("no-related-page", path)
     return {canonical(x) for x in nav}, problems, versions
 
 
@@ -84,15 +101,22 @@ def snapshot(folder, lang):
     files = {f.removeprefix("public_docs/") for f in files if f}
     root = Path(folder) / "public_docs"
     pages = {f: (root / f).read_text() for f in files if f.endswith(".md") and not f.startswith(".gitbook/") and (root / f).is_file()}
-    topics, issues, videos = inspect(lang, pages, files)
+    shared = []
+    topics, issues, videos = inspect(lang, pages, files, shared)
     if not topics:
         raise ValueError(f"{lang}: no navigation entries")
-    return {"topics": sorted(topics), "issues": issues, "videos": videos}
+    return {"topics": sorted(topics), "issues": issues, "videos": videos,
+            "shared": shared,
+            "assets": sorted(f for f in files if f.startswith(".gitbook/assets/")) if lang == "en" else []}
 
 
 def compare(data):
     issues = [i for d in data.values() for i in d["issues"]]
+    assets = set(data["en"].get("assets", []))
     for lang, d in data.items():
+        for _, page, asset in d.get("shared", []):
+            if asset not in assets:
+                issues.append([lang, "missing-shared-asset", page, asset])
         for topic in set(data["en"]["topics"]) - set(d["topics"]):
             issues.append([lang, "check-translation", topic, ""])
     videos = [v for d in data.values() for v in d["videos"]]
@@ -121,8 +145,11 @@ if __name__ == "__main__":
         (opts.out / "report.json").write_text(json.dumps(issues, ensure_ascii=False, indent=2))
         for kind, count in sorted(collections.Counter(i[1] for i in issues).items()):
             print(f"::warning::{kind}: {count} — see report.json")
-        # Existing language-specific slugs and media versions require a human decision.
-        if any(kind in ("missing-page", "duplicate-navigation") or
-               (kind == "missing-target" and path.startswith("practice/"))
-               for _, kind, path, _ in issues):
-            raise SystemExit("Broken navigation or practice guide link")
+        # Filenames and cross-language version differences are review hints.
+        blocking = {"missing-page", "duplicate-navigation", "missing-target",
+                    "unpublished-target", "heading-only", "no-related-page", "missing-shared-asset"}
+        failures = [row for row in issues if row[1] in blocking]
+        for language, kind, page, target in failures[:30]:
+            print(f"::error::{language} {kind} {page} {target}")
+        if failures:
+            raise SystemExit(f"{len(failures)} navigation or content errors. See report.json")

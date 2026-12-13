@@ -19,3 +19,5 @@ The PO matching screen has dedicated shortcuts to streamline the matching proces
 * **Control + C / Alt + C** – Selects purchase order rows to begin mapping to invoice lines, setting up the mapping process.
 * **Control + V / Alt + V** – Maps the selected purchase order lines to the invoice lines, linking data efficiently.
 * **Control + Shift + Left Click** – Selects all purchase order lines, simplifying the bulk selection process.
+
+**Related guides** · [Purchase Order Matching Screen](../purchase-order-matching.md) · [Review quote details and line prices](README.md)

@@ -34,3 +34,5 @@ Check the data types, date interpretation and row counts before building visuals
 Publish the report to Power BI Service when it is ready. Scheduled refresh depends on the workspace license/capacity and the connection mode. Configure a reachable gateway for the ODBC source, including the appropriate driver, DSN and credentials. Run a refresh and inspect its history before relying on the schedule.
 
 [ODBC connector documentation](https://learn.microsoft.com/en-us/power-query/connectors/odbc) · [Scheduled refresh documentation](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Related guides** · [Connect via Read-Only Database](connect-via-read-only-database.md) · [SQL Access](../sql-access/sql-access/README.md)

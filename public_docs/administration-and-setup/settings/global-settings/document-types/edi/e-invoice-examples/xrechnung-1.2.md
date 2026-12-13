@@ -15,3 +15,5 @@ The document attributes show the values that DocBits extracted from the file, su
 ## Export to Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Infor grid row for a supplier invoice with amount, supplier name and correlation ID"><figcaption><p>The invoice as a supplier invoice row in Infor M3.</p></figcaption></figure>
+
+**Related guides** · [E-Invoice examples](README.md)

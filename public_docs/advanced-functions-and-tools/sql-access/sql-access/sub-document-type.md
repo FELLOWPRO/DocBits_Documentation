@@ -80,3 +80,5 @@ The `sub_document_type` table is designed to store detailed information about va
 - **Role**: Technical.
 - **Typical Contents**: `True` or `False` indicating deletion status (e.g., `False`).
 ```
+
+**Related guides** · [Document type](document-type.md) · [SQL Access](README.md)

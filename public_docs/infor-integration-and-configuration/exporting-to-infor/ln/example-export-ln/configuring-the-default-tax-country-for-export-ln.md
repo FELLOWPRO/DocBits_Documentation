@@ -91,3 +91,5 @@ HF_TaxCountry=tax_country_1
 * **Use a dynamic field mapping** if the Tax Country varies per document.
 
 By following these steps, you can successfully modify the Tax Country mapping to fit your needs.
+
+**Related guides** · [Example Export LN](README.md) · [Exporting to INFOR](../../README.md)

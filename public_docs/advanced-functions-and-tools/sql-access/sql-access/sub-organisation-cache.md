@@ -80,3 +80,5 @@ The `public.sub_organisation_cache` table appears to store cached information ab
 * **Note**: This field supports soft-deletion, enabling recovery of deleted entries if needed.
 
 This documentation provides a detailed overview of the `public.sub_organisation_cache` table's structure and purpose, facilitating understanding and usage by developers and database administrators.
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

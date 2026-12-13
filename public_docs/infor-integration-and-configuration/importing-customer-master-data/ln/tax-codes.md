@@ -180,4 +180,4 @@ The end result should give you a similar table in your DocBits environment.
 
 ![Document list in DocBits showing the imported tax code documents with their processing status](https://lh7-us.googleusercontent.com/4wK-mfKl0UNqvp5ngolE54miiwAKxAcOERO2mSDWzZ5t838VhFZrZGzCMeIyg7WDPpHvNzkeWRJV7ZZdsaxwXiFS9uxm29QZUYHhs9gU2v6QgSz07vfjpHXW3oTb5ZiiiTjI93gmV9MDTHbNWJmrvHY)
 
-
+**Related guides** · [LN](README.md) · [Field Mappings](../field-mappings.md)

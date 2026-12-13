@@ -35,3 +35,5 @@ Fewer manual steps for invoices that fully match their PO: the match and the exp
 ## When to use this feature
 
 Use it for high volumes of routine purchases where quantities and prices are consistent, for example recurring deliveries from the same suppliers, and where fully matched invoices should be exported without a further check. The switch is meant for a finance administrator who trusts the PO matching rules.
+
+**Related guides** · [Module](README.md)

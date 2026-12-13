@@ -81,3 +81,5 @@ The `public.preferences` table is designed to store configuration settings and p
 
 The `public.preferences` table provides a flexible and comprehensive way to manage configuration settings across different organizational entities, ensuring that preferences can be dynamically adjusted and tracked over time.
 ```
+
+**Related guides** · [SQL Access](README.md) · [Connect via Read-Only Database](../../powerbi/connect-via-read-only-database.md)

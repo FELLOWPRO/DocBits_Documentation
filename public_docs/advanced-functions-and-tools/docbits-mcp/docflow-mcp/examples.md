@@ -235,3 +235,5 @@ For private repositories, include a GitHub token:
 ```
 
 After import, the cards go through validation automatically. Check their status with `sdk_list_submissions` and approve them with `sdk_approve_card`.
+
+**Related guides** · [Workflows & Cards (DocFlow)](README.md)

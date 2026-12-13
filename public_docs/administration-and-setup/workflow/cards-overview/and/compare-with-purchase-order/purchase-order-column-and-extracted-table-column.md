@@ -67,3 +67,5 @@ Purchase order matching should run before this card. Without a matched purchase 
 ## Conclusion:
 
 The "Purchase Order Column and Extracted Table Column" workflow card checks a single line item column against the matched purchase order, row by row. It can be used for any column that exists on both sides, and version 3 also covers cases where the two sides use different codes for the same value.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

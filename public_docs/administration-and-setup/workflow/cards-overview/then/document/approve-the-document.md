@@ -36,3 +36,5 @@ The **"Approve the Document"** workflow card is a key component for automating d
 **Expected result and counterexample:** The action approves that document. A document failing an earlier condition never reaches this action; approval alone is not proof of a completed ERP export.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [Understand and configure workflow cards](../../../workflow-learning-path/card-reference-standard.md) · [Workflow Logs](../../../workflow-logs.md)

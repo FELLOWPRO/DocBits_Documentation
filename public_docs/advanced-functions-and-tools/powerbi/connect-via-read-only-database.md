@@ -85,3 +85,5 @@ Scheduled refresh depends on the workspace license/capacity, connector and conne
 [Official documentation — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Official documentation — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Related guides** · [Connect via ClickHouse](powerbi.md) · [SQL Access](../sql-access/sql-access/README.md)

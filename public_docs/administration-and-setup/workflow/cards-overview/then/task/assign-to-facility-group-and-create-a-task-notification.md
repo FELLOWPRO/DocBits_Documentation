@@ -57,3 +57,5 @@ This workflow card adds the group responsible for the facility of the document's
 ## Conclusion:
 
 The "Assign to Facility Group and Create a Task/Notification" workflow card places the responsible facility team at a defined position in a sequential approval and gives it a clear task for its step. One card covers all facilities, as long as the user groups follow a consistent naming scheme with the facility code in their names.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

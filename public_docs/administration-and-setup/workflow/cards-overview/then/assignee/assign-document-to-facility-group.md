@@ -35,3 +35,5 @@ For an assignment that is added to a sequence of approvers instead of being made
 ## Conclusion:
 
 The "Assign Document to Facility Group" workflow card routes documents to the team of the facility they were ordered for. One card covers all facilities, as long as the user groups follow a consistent naming scheme with the facility code in their names.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

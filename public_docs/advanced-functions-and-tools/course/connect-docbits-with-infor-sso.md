@@ -4,4 +4,4 @@ Don’t miss out on the chance to optimize your workflow and boost productivity.
 
 {% embed url="https://youtu.be/RCbq-wA8aTQ" %}
 
-
+**Related guides** · [Create your Custom App in Infor OS](create-your-custom-app-in-infor-os.md) · [Course](README.md)

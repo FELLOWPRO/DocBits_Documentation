@@ -481,3 +481,4 @@ The lists below show, for each source element, the target in the structured XML 
 
 </details>
 
+**Related guides** · [Peppol BIS Billing 3.0](README.md)

@@ -40,3 +40,5 @@ The **"Assign document to \[User/group] based on decision table"** workflow card
 **Expected result and counterexample:** The returned user or group becomes the document assignee. An empty decision-table result must be diagnosed separately.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

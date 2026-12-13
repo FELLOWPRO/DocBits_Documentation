@@ -166,3 +166,5 @@ The `public.ftp_import_configurations` table is designed to store configuration 
 ```
 
 This documentation provides a comprehensive understanding of each column in the `public.ftp_import_configurations` table, explaining its purpose, role, and typical contents, based on the given data and column names.
+
+**Related guides** · [Document Import log](document-import-log.md) · [SQL Access](README.md)

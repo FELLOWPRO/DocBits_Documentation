@@ -14,3 +14,5 @@ When working in your own saved dashboard, also save its changes before requestin
 <figure><img src="../../../.gitbook/assets/dashboard-column-dialog-native-en-20261102.png" alt="Native English Columns settings dialog with hidden and visible columns, two search fields, arrows, Cancel and Done"><figcaption>The current Columns settings dialog provides separate hidden and visible lists and searches. Use Cancel to leave without applying changes.</figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns.png" alt="Column settings let you choose and order the information shown in the table."><figcaption><p>Column settings let you choose and order the information shown in the table.</p></figcaption></figure>
+
+**Related guides** · [Quick Search](quick-search.md) · [Document Status](document-status.md)

@@ -58,3 +58,5 @@ Below the chart are four cards. They are closed by default; select a header to o
 <figure><img src="../.gitbook/assets/report-status-statistic-en.png" alt="The expanded Status statistic card with the columns Type, Status and Count"><figcaption><p><strong>Status statistic</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-en-20261103.png" alt="Export statistic with an existing organisation section expanded. Organisation names and row values are masked; this image shows existing statistics."><figcaption><p>Export statistic with an existing organisation section expanded. Organisation names and row values are masked; this image shows existing statistics.</p></figcaption></figure>
+
+**Related guides** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md) · [Performance Metrics](performance-metrics.md)

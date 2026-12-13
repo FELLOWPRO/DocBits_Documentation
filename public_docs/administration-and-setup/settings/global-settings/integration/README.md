@@ -20,4 +20,4 @@ The **Integration & SSO** page is where administrators let other systems and ide
 
 ## Plan an integration
 
-Before you configure an integration, identify which systems need to exchange data and which workflows you want to automate. Use one API key per system, so that you can switch one off without disturbing the others. See [Best practices](best-practices.md) and [Troubleshooting Common Issues](troubleshooting-common-issues.md).
+Before you configure an integration, identify which systems need to exchange data and which workflows you want to automate. Use one API key per system, so that you can switch one off without disturbing the others. See [API key management](api-key-management.md) and [Troubleshooting Common Issues](troubleshooting-common-issues.md).

@@ -573,7 +573,7 @@ DocBits now includes full support for ZUGFeRD versions 2.1 and above, enabling s
 * **Flexibility**: Whether you're working with basic, comfort, or extended profiles within the ZUGFeRD standard, DocBits provides tools to manage each level of invoice complexity.
 * **Future-Proofing**: With support for newer versions, DocBits ensures that businesses remain compliant with evolving e-invoicing regulations across EU member states and beyond.
 
-By incorporating ZUGFeRD 2.1 and newer standards, DocBits simplifies cross-border transactions and aligns with modern business needs, making it an essential tool for organizations prioritizing digital transformation and regulatory compliance. [Explore ZUGFeRD versions and their DocBits mappings](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/zugferd)
+By incorporating ZUGFeRD 2.1 and newer standards, DocBits simplifies cross-border transactions and aligns with modern business needs, making it an essential tool for organizations prioritizing digital transformation and regulatory compliance. [Explore ZUGFeRD versions and their DocBits mappings](../../administration-and-setup/settings/global-settings/document-types/edi/zugferd/README.md)
 
 ### External API Integration for Enhanced Document Processing
 
@@ -587,7 +587,7 @@ For organizations with multiple sub-organizations enabled, DocBits now introduce
 
 ### Document Visibility Based on Group Permissions
 
-DocBits introduces enhanced document visibility controls, enabling more precise access management for non-admin users through group-based permissions. This feature allows administrators to define which documents are visible to specific users or groups, ensuring streamlined workflows and improved data security. Admin users can assign documents to specific groups, granting visibility only to users within those groups. This ensures that users see only the documents relevant to their role or team, reducing clutter and enhancing focus. [Learn more](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions)
+DocBits introduces enhanced document visibility controls, enabling more precise access management for non-admin users through group-based permissions. This feature allows administrators to define which documents are visible to specific users or groups, ensuring streamlined workflows and improved data security. Admin users can assign documents to specific groups, granting visibility only to users within those groups. This ensures that users see only the documents relevant to their role or team, reducing clutter and enhancing focus. [Learn more](../../administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/README.md)
 
 <figure><img src="../../.gitbook/assets/Group Based Permission.png" alt="Group permissions dialog for TAX_TEAM with view, update, delete and approval options and Only assigned documents highlighted"><figcaption><p>Only assigned documents is enabled in the highlighted group-permissions option for TAX_TEAM.</p></figcaption></figure>
 
@@ -611,7 +611,7 @@ DocBits introduces a powerful Sequential Workflow and Approval History feature, 
 
 ### SFTP/FTP Documents Archive Enhancement
 
-The SFTP/FTP Documents Archive enhancement in DocBits builds on the existing import functionality, introducing a seamless method for archiving files after they’ve been processed. A new setting in the FTP import configuration allows users to enable or disable file archiving. Once files are successfully ingested and processed in DocBits, they will be automatically archived to a designated folder on the SFTP/FTP server if the option is enabled. This ensures processed files are preserved for record-keeping without cluttering the active import directories. [Learn more](https://docs.docbits.com/end-user-and-partner-section/end-user-section/how-to-import-documents/ftp)
+The SFTP/FTP Documents Archive enhancement in DocBits builds on the existing import functionality, introducing a seamless method for archiving files after they’ve been processed. A new setting in the FTP import configuration allows users to enable or disable file archiving. Once files are successfully ingested and processed in DocBits, they will be automatically archived to a designated folder on the SFTP/FTP server if the option is enabled. This ensures processed files are preserved for record-keeping without cluttering the active import directories. [Learn more](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md)
 
 <figure><img src="../../.gitbook/assets/SFTPArchieve.png" alt="Add new Data dialog for an SFTP import with Archive after Import enabled and an Archive Directory field"><figcaption><p>Archive after Import is enabled in this historical SFTP example; the Archive Directory control is visible.</p></figcaption></figure>
 

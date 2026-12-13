@@ -74,3 +74,5 @@ The "Assign Document and Create Task/Notification for Group" workflow card ensur
 **Expected result and counterexample:** Check the group document assignment and the task/notification separately. A task alone is not evidence of a completed document approval.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

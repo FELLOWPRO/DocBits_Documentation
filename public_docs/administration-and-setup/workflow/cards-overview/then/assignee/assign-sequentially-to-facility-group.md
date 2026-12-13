@@ -34,3 +34,5 @@ This workflow card adds the group responsible for the facility of the document's
 ## Conclusion:
 
 The "Assign Sequentially to Facility Group" workflow card places the responsible facility team at a defined position in a sequential approval. Together with other sequential cards it allows approval chains in which the facility team is one of several steps.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

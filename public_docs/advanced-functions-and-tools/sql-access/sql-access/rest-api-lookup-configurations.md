@@ -182,3 +182,5 @@ The `public.rest_api_lookup_configurations` table is designed to store configura
 * **Role**: Descriptive field.
 * **Typical Contents**: Boolean values like `False`.
 * **Note**: Determines if the configuration adjusts to changing data.
+
+**Related guides** · [Lookup Configuration](lookup-configuration.md) · [SQL Access](README.md)

@@ -32,3 +32,5 @@ This workflow card checks the supplier type of the items in the supplier item pr
 ## Conclusion:
 
 The "Supplier Type" workflow card lets a quote workflow branch on the supplier type of the items, so that contract, managed and non-managed items can each be handled with their own rules.
+
+**Related guides** · [Make tolerance and PO reference direction explicit](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching Cards - Complete Guide](../../po-matching-complete-guide.md)

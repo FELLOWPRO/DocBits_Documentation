@@ -21,3 +21,5 @@ A purchase order has three lines, but the supplier sends an order confirmation w
 * **included in the export** if the setting is enabled.
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-en-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-en-light-20261029.png" alt="Understand export scope with three purchase order lines"></picture><figcaption><p>The export scope with three purchase order lines, one of them matched.</p></figcaption></figure>
+
+**Related guides** · [Purchase Order Matching Rules](purchase-order-matching-rules.md) · [Make tolerance and PO reference direction explicit](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

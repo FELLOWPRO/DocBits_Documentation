@@ -38,3 +38,5 @@ The **"Assign to Procurement Group"** workflow card provides a simple yet effect
 **Expected result and counterexample:** The document is assigned to that procurement group. A similarly named ordinary group must not be assumed to be the same configured target.
 
 This is an illustrative configuration and expected outcome. Use fields, users and groups configured in your test organization; it is not a claim that this example was executed.
+
+**Related guides** · [P1: Distinguish assignment, tasks and sequential approval](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

@@ -6,4 +6,4 @@ This foundational step ensures a seamless connection and authentication between 
 
 {% embed url="https://youtu.be/y0AwsU5-Dcg" %}
 
-
+**Related guides** · [Connect DocBits with Infor SSO](connect-docbits-with-infor-sso.md) · [Course](README.md)

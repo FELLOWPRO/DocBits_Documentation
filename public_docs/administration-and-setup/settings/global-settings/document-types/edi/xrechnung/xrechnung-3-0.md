@@ -126,3 +126,5 @@ The TRANSFORMATION XSLT substitutes the numeric `TypeCode` value with a friendly
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Related guides** · [XRechnung Overview](README.md)

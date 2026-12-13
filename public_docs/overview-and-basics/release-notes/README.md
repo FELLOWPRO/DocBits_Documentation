@@ -1,5 +1,11 @@
 # Release Notes
 
+| Release | Audience | Task |
+| --- | --- | --- |
+| [VESTA December Release V2612 (Planned)](vesta-release-16-december-2026.md) | Users · Administrators | [Approve or reject an invoice](../../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) · [Workflow](../../administration-and-setup/workflow/README.md) |
+| [VESTA November Release V2611](vesta-hotfix-18-november-2026.md) | Administrators | [Document Types](../../administration-and-setup/settings/global-settings/document-types/README.md) |
+| [NOVA November Release N2611](nova-minor-release-4-november-2026.md) | Administrators | [Settings](../../administration-and-setup/settings/README.md) |
+
 Screenshots illustrate the release described in each section. They are historical examples; menus and settings may differ in later versions. Use the linked feature guides for current configuration instructions.
 
 > **VESTA December Release V2612** · [16 December 2026 · Planned](vesta-release-16-december-2026.md)
@@ -70,6 +76,11 @@ Earlier VESTA hotfix notes:
 * [21–25 June 2026](incremental-updates-21-25-june-2026.md)
 
 The original release announcements remain below for reference.
+
+## Archive · 2024–2026
+
+<details>
+<summary>Archive · R1.0 / 2026 / 2025 / 2024</summary>
 
 ## **Release R1.0 13/14 June 2026**
 
@@ -1091,3 +1102,5 @@ In the upcoming release, a significant enhancement to the classification and ext
 #### Operational Changes:
 
 ▪ Merged multiple development stages into the sandbox and stage branches, reflecting a significant integration of new features and fixes.
+
+</details>

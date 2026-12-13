@@ -1,5 +1,7 @@
 # Error view
 
+[Check an invoice in 5 minutes](../../practice/invoice-check.md) · [Troubleshoot by symptom](../../practice/diagnosis.md) · [Document Status](dashboard/document-status.md)
+
 When document processing fails, the **Error** view supports diagnosis. It shows the affected processing step, **Message** and **Exception** where details are available.
 
 ## Read the details

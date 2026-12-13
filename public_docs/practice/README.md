@@ -1,5 +1,7 @@
 # What do you want to do in DocBits?
 
+[Check an invoice in 5 minutes](invoice-check.md) · [20 search examples](search-examples.md) · [Troubleshoot by symptom](diagnosis.md) · [Setup and acceptance](implementation.md)
+
 [Your first invoice in 15 minutes](first-invoice.md) · [50 practical cases by task](50-cases.md) · [Examples](../advanced-functions-and-tools/docbits-mcp/examples.md)
 
 ## What went wrong?

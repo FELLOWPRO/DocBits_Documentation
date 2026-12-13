@@ -106,3 +106,5 @@ A secção **Uso da assinatura** (subtítulo: monitorize a utilização de token
 Por predefinição, a tabela abrange o mês civil atual. Use **Selecione** para abrir um calendário e escolher outro intervalo, e confirme com **OK** (ou saia com **Fechar**). Selecionar um único dia comunica apenas esse dia. Para ordenar, clique na pequena seta para cima ou para baixo junto à etiqueta de **Tipo**, **De**, **Para** ou **Fichas restantes**; clicar na própria etiqueta não ordena.
 
 <figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-pt.png" alt="Tabela Uso da assinatura com o calendário Selecione aberto"><figcaption><p>O calendário para escolher outro período.</p></figcaption></figure>
+
+**Guias relacionados** · [Configurações globais](../README.md)

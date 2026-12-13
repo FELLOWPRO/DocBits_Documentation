@@ -178,3 +178,5 @@ Guarde com **Salvar fluxo de trabalho** ou guarde o esquema como um modelo reuti
 - Veja o que cada cartão faz na secção **Cartas**.
 - Combine cartões em soluções comprovadas com os **Guias de padrões de fluxos**.
 - Para fluxos com ramificações e caminhos paralelos (Wait ALL / Wait ANY / OR), utilize o construtor **Fluxo de trabalho avançado**.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](workflow-troubleshooting.md)

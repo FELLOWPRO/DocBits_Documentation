@@ -57,3 +57,5 @@ Se não houver dados disponíveis, tente ampliar **Intervalo de tempo** ou usar 
 Quando esse cartão está disponível, sua etiqueta de ambiente identifica o escopo dos erros, por exemplo **dev apenas**. O cartão lista exceções recentes do navegador, limitadas a 24 horas. **Copiar todo o JSON** copia as entradas atualmente carregadas nesse cartão, em vez do registro completo de eventos. O botão fica desativado quando não há entradas.
 
 Para uma entrada disponível, clique na mensagem para expandir o rastreamento de pilha. As ações da linha copiam essa entrada como JSON ou copiam seu rastreamento de pilha. Um link de rastreamento só aparece se a entrada tiver um identificador de rastreamento.
+
+**Guias relacionados** · [Registo de atividade](README.md)

@@ -23,3 +23,5 @@ Para trabalhar com tabelas na seção de validação de campo, estes atalhos adi
 * **Arrow Left** – Move o cursor para a coluna anterior dentro da mesma linha.
 * **Arrow Up** – Move o cursor para a linha acima dentro da tabela.
 * **Arrow Down** – Move o cursor para a linha abaixo dentro da tabela.
+
+**Guias relacionados** · [Ecrã de validação](README.md) · [Verificar uma fatura em 5 minutos](../../../practice/invoice-check.md)

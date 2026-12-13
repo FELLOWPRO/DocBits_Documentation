@@ -6,6 +6,8 @@ description: Veja como o DocBits MCP e o Claude transformam o contexto de docume
 
 Faça uma pergunta sobre o seu trabalho. Deixe o Claude utilizar as informações do DocBits a que tem acesso para explicar o que está a acontecer, criar um gráfico ou ajudar a planear o passo seguinte.
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 
 [Abrir o leitor de vídeo com legendas em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.html)

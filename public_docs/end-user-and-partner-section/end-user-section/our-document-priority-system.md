@@ -39,3 +39,5 @@ Em termos mais simples, à medida que o número de documentos pendentes aumenta,
 **Quando o Contador é Redefinido**
 
 O contador de documentos pendentes é redefinido para zero se mais do que o intervalo de redefinição (**1500** segundos) tiver passado desde a última atualização. Este mecanismo garante que nenhum cliente possa acumular documentos pendentes indefinidamente e monopolizar os recursos do sistema. Ao redefinir periodicamente o contador, garantimos que cada cliente receba uma parte justa do tempo de processamento.
+
+**Guias relacionados** · [Estado dos documentos](dashboard/document-status.md)

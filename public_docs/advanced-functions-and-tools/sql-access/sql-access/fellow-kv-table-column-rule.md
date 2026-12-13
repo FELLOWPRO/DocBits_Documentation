@@ -188,3 +188,5 @@ A tabela `public.fellow_kv_table_column_rule` parece ter sido projetada para arm
 * **Função**: indicador booleano.
 * **Conteúdo típico**: `True` ou `False`.
 * **Observação**: ajuda a identificar regras adicionadas recentemente.
+
+**Guias relacionados** · [Dados extraídos do documento](document-extracted-data.md) · [Acesso SQL](README.md)

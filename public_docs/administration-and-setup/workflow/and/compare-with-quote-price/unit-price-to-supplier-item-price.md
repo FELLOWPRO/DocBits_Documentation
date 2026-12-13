@@ -54,3 +54,5 @@ Este cartão de fluxo de trabalho compara o preço unitário de cada linha de um
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Unit Price to Supplier Item Price" verifica os preços cotados em relação ao preço gerido ou ao último preço pago. As linhas sem preço em qualquer dos lados são ignoradas, pelo que uma única linha incompleta não decide o resultado, e um documento sem nenhuma linha comparável é comunicado como dados em falta.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](../compare-with-purchase-order/po-matching-complete-guide.md)

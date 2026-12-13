@@ -40,3 +40,5 @@ Este cartão de fluxo de trabalho foi concebido para comparar o tipo de encomend
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho "Order Type of Purchase Order" assegura que as ordens de compra são classificadas corretamente de acordo com o seu tipo de encomenda especificado. Ao automatizar a comparação dos tipos de encomenda, as organizações podem garantir que as ordens de compra são processadas de acordo com as classificações esperadas, ajudando a impor conformidade e a simplificar os fluxos de compras.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

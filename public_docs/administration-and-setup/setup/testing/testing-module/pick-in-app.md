@@ -49,3 +49,5 @@ A barra permanece e a sua lista acompanha a página. Selecione **Escolher agora*
 No modo **Usar o aplicativo**, um clique é um clique real: ele pode salvar, excluir ou enviar dados na sua organização.
 Volte com **Escolher agora** antes de clicar em qualquer coisa que você não queira fazer.
 {% endhint %}
+
+**Guias relacionados** · [Módulo Testing](README.md)

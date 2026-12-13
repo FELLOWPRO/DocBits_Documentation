@@ -66,3 +66,5 @@ O cartão de fluxo de trabalho "**Atribuir o documento sequencialmente ao usuár
 **Resultado esperado e contra-exemplo:** O responsável retornado é usado para atribuição sequencial de documentos. Sem retorno correspondente, não assuma um responsável padrão; inspecione o resultado e configure o comportamento de fallback desta versão.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

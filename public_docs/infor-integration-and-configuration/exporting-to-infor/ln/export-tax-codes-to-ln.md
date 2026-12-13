@@ -219,3 +219,5 @@ Para vincular a Linha Fiscal com a Linha de Custo:
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt="Ficheiro de mapeamento de exportação com a entrada ICF_TaxLine junto aos campos de custo da fatura"><figcaption></figcaption></figure>
+
+**Guias relacionados** · [Integração com Infor LN](README.md) · [Exportação para Infor](../README.md)

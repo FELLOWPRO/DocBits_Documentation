@@ -15,3 +15,5 @@ Os atributos do documento mostram os valores que o DocBits extraiu do arquivo, c
 ## Exportação para o Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Linha da grade do Infor para uma fatura de fornecedor com valor, nome do fornecedor e ID de correlação"><figcaption><p>A fatura como linha de fatura de fornecedor no Infor M3.</p></figcaption></figure>
+
+**Guias relacionados** · [Exemplos de Fatura Eletrônica](README.md)

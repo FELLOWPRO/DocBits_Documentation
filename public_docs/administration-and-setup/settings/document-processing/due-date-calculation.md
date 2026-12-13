@@ -132,3 +132,5 @@ Os dígitos antes dos dois últimos são a percentagem de desconto; os dois últ
 | `510` | 0,5% de desconto se pago em 10 dias |
 | `545` | 0,5% de desconto se pago em 45 dias |
 | `0` | Sem desconto |
+
+**Guias relacionados** · [Processamento de Documentos](README.md)

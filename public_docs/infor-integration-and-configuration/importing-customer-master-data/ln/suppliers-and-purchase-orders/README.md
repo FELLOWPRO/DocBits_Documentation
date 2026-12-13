@@ -103,3 +103,5 @@ Depois disso, clique no botão PROCESS e os BODs serão acionados. Uma mensagem 
 Se tudo correu bem, as tabelas de Fornecedores e de Pedidos de Compra agora devem estar disponíveis em Configurações → Master Data Lookup.
 
 \\
+
+**Guias relacionados** · [LN](../README.md) · [Mapeamentos de campos](../../field-mappings.md)

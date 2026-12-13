@@ -84,3 +84,5 @@ Cada chave de nível superior é um grupo de segmentos. `fields` lista os segmen
     }
 }
 ```
+
+**Guias relacionados** · [Guia do Arquivo de Descritor de Estrutura EDI](README.md)

@@ -17,3 +17,5 @@ Esta funcionalidade está localizada no menu acima da área de visualização do
 Uma vez clicado, o seguinte formulário de ticket será exibido para você.
 
 É aqui que você preencherá seus dados e descreverá o erro. Você também pode, se aplicável, anexar uma captura de tela do problema e anexar um arquivo relevante.
+
+**Guias relacionados** · [Suporte ao Usuário](../ressources-and-support/user-support.md) · [Status do Portal de Suporte](../ressources-and-support/support-portal-status.md)

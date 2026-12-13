@@ -366,3 +366,5 @@ serviços não listados não tiveram alterações visíveis para o cliente._
   divergência em vez de produzirem falsas divergências.
 - Quando faltam colunas obrigatórias da correspondência de PO, o resultado
   indica quais são.
+
+**Guias relacionados** · [Notas de Lançamento](README.md) · [Estratégia de ciclo de vida de releases do DocBits](../docbits-release-lifecycle-strategy.md)

@@ -255,3 +255,5 @@ Ideas `0.3.1`, OCR `1.10.3`, Operator `1.42.1`, PO Match `1.59.3`, FTP
   texto.
 - A cache de tokens está limitada ao par token/organização, pelo que mudar de
   organização não pode servir resultados no contexto anterior.
+
+**Guias relacionados** · [Notas de Lançamento](README.md) · [Estratégia de ciclo de vida de releases do DocBits](../docbits-release-lifecycle-strategy.md)

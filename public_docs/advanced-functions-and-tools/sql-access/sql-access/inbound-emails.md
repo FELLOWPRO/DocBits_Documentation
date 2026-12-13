@@ -105,3 +105,5 @@ A tabela `public.inbound_emails` foi projetada para armazenar e gerenciar inform
 * **Significado**: timestamp de quando o registro foi marcado como excluído.
 * **Função**: campo de metadados.
 * **Conteúdo típico**: um valor de data e hora que indica o momento da exclusão, ou uma data padrão se não for aplicável, por exemplo `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Guias relacionados** · [Log de importação de documentos](document-import-log.md) · [Acesso SQL](README.md)

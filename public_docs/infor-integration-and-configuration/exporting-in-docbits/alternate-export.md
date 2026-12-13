@@ -29,3 +29,5 @@
 **Com o card de fluxo de trabalho**
 
 * O card de fluxo de trabalho **Alternate Export** também pode ser usado para automatizar esse processo. Configure o card conforme necessário para aplicar a lógica da exportação alternativa ao seu fluxo de trabalho.
+
+**Guias relacionados** · [Exportar no DocBits](README.md)

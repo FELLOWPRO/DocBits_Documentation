@@ -106,3 +106,5 @@ Para obter os melhores resultados e um comportamento consistente, ative ambas as
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/ocr-header-20261207-pt.png" alt="Configurações de OCR para campos de cabeçalho: extração por regras e por IA, com a ordem de execução indicada."><figcaption><p>Configurações de OCR para campos de cabeçalho: extração por regras e por IA, com a ordem de execução indicada.</p></figcaption></figure>
+
+**Guias relacionados** · [Processamento de Documentos](README.md)

@@ -86,3 +86,5 @@ A tabela `public.document_status_trigger` foi projetada para gerenciar e acompan
 * **Conteúdo típico**: valores booleanos, `True` ou `False`.
 
 Esta tabela oferece uma abordagem estruturada para gerenciar os status de documentos e os gatilhos associados no sistema de fluxo de trabalho de uma organização, garantindo que ações possam ser executadas automaticamente à medida que os documentos avançam pelos diversos estados.
+
+**Guias relacionados** · [public.document\_log](public.document_log.md) · [Acesso SQL](README.md)

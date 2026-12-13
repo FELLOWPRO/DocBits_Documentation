@@ -150,3 +150,5 @@ O método de configuração V1 abaixo, com arquivos de configuração locais, es
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Baixar configuração"><figcaption></figcaption></figure>
 
 </details>
+
+**Guias relacionados** · [WatchDog](README.md)

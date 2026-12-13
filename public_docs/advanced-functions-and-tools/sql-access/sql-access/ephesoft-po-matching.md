@@ -84,3 +84,5 @@ A tabela `public.ephesoft_po_matching` foi projetada para armazenar e gerenciar 
 * **Significado**: indicador que informa se o registro está marcado como excluído.
 * **Função**: campo técnico para exclusão lógica.
 * **Conteúdo típico**: booleano, `true` se o registro foi excluído e `false` caso contrário.
+
+**Guias relacionados** · [Linha de pedido de compra](purchase-order-line.md) · [Acesso SQL](README.md)

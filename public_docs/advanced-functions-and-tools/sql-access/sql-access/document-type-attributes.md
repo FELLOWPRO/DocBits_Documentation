@@ -82,3 +82,5 @@ A tabela `public.document_type_attributes` parece ter sido projetada para gerenc
 ```
 
 Esta documentação oferece uma visão geral estruturada da tabela `public.document_type_attributes`, permitindo que os desenvolvedores entendam a finalidade e o uso de cada coluna.
+
+**Guias relacionados** · [Tipo de documento](document-type.md) · [Acesso SQL](README.md)

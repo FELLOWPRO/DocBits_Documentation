@@ -53,3 +53,5 @@ Uma fatura indica um encargo de 500 $ no campo "total charges". O encargo corres
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho "Compare Total Charges" assegura que os encargos nos documentos estão alinhados com os das ordens de compra, considerando os níveis de tolerância especificados. Isto ajuda as organizações a automatizar o processo de verificação, a identificar discrepâncias antecipadamente e a manter um melhor controlo sobre os processos relacionados com encargos.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

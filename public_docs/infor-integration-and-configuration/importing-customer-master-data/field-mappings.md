@@ -125,3 +125,5 @@ Abaixo encontrará os mapeamentos de campos necessários para importar dados mes
     "TaxRateFree": "number(concat('0',//DataArea/LnTaxCode/SingularRatesGroup/SingularRate[2]/RateNumeric))*100"
 }
 ```
+
+**Guias relacionados** · [Importar dados mestre](README.md)

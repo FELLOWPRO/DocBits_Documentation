@@ -33,3 +33,5 @@ Enquanto o serviço estiver desativado, os filtros e a tabela de logs não poder
 | **Export** | Baixa os dados atuais do log de auditoria como um arquivo JSON. |
 
 Os cartões de resumo mostram as ações totais, criadas, atualizadas e excluídas para os filtros selecionados. Na tabela, **TIMESTAMP** mostra quando um evento ocorreu, **USER** identifica o autor, **ACTION** nomeia a alteração e **RESOURCE** identifica o item afetado. Abra o controle de detalhes de uma linha para inspecionar a alteração registrada. Se nenhum evento aparecer, verifique se o serviço está ativado e amplie o intervalo de tempo antes de alterar os outros filtros.
+
+**Guias relacionados** · [Registo de atividade](README.md)

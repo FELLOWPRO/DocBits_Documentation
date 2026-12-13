@@ -227,3 +227,5 @@ Em Wait ALL, verifique cada origem e resultado ligado. Em ANY ou OR, procure uma
 Registe workflow, referência do documento, horário, nó e mensagem exata. Corrija configuração ou dados e teste um cenário repetível. Guarde e verifique a ativação. Compare uma execução nova com a anterior; registos antigos conservam o comportamento anterior.
 
 </details>
+
+**Guias relacionados** · [Quando é executado o meu workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](workflow-troubleshooting.md)

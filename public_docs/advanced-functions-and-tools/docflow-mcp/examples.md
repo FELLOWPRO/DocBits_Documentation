@@ -235,3 +235,5 @@ Para repositórios privados, inclua um token do GitHub:
 ```
 
 Após a importação, os cards passam pela validação automaticamente. Verifique o status com `sdk_list_submissions` e aprove-os com `sdk_approve_card`.
+
+**Guias relacionados** · [DocFlow MCP](README.md)

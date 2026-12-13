@@ -34,3 +34,5 @@ Este cartão de fluxo de trabalho inicia um fluxo de trabalho (acionador) quando
 ## Conclusão:
 
 O cartão "Purchase order import" permite que os fluxos de trabalho reajam assim que os dados de uma ordem de compra são criados ou atualizados, sem esperar por um documento. Assim, os processos de acompanhamento mantêm-se sincronizados com as ordens de compra provenientes do sistema ERP.
+
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../workflow-execution-model.md)

@@ -64,3 +64,5 @@ O cartão de fluxo de trabalho "Create Task for Procurement Group" assegura que 
 **Resultado esperado e contra-exemplo:** Uma tarefa é criada para o grupo de compras selecionado. Verifique o responsável pela tarefa e a descrição; a criação por si só não confirma que a variação foi resolvida.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

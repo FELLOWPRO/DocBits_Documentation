@@ -58,3 +58,5 @@ Abaixo do gráfico existem quatro cartões. Estão fechados por predefinição; 
 <figure><img src="../.gitbook/assets/report-status-statistic-pt.png" alt="O cartão Estatística de status expandido, com as colunas Tipo, Status e Contar"><figcaption><p><strong>Estatística de status</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-pt.png" alt="Estatística de exportação com uma organização existente expandida. Os nomes das organizações e os valores das linhas estão mascarados; a imagem mostra estatísticas existentes."><figcaption><p><strong>Estatística de exportação</strong> com uma organização existente expandida. Os nomes das organizações e os valores das linhas estão mascarados; a imagem mostra estatísticas existentes.</p></figcaption></figure>
+
+**Guias relacionados** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

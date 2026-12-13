@@ -24,3 +24,5 @@ Este cartão é particularmente útil para cenários em que uma tabela contém d
 * Um utilizador configura o cartão para verificar entradas na coluna "Email Address" da tabela "Customers", utilizando um padrão regex para formatos de e-mail válidos. Se pelo menos um endereço de e-mail na coluna corresponder ao padrão, o cartão aciona o passo seguinte do fluxo de trabalho, assegurando que o sistema processa a entrada válida.
 
 Ao utilizar o cartão "Regex Pattern Matching", as organizações podem automatizar fluxos de trabalho com base em validações dinâmicas baseadas em padrões, simplificando processos e assegurando que apenas as entradas relevantes acionam ações adicionais.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

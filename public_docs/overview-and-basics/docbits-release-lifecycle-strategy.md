@@ -161,3 +161,5 @@ O NOVA é reaproveitado para o desenvolvimento da próxima release, a R1.2 neste
 ### Há garantia de uma release maior ou menor a cada três a quatro meses?
 
 Não. A cadência aproximada de 3–4 meses para releases maiores e menores introduzidas por meio do NOVA é uma estimativa de planejamento atual, não um cronograma garantido nem uma duração máxima. O rollover e o reaproveitamento do NOVA exigem tanto a prontidão da release quanto a aceitação de todos os clientes. Se qualquer uma dessas condições exigir mais tempo, o ciclo será prorrogado e poderá ultrapassar quatro meses. A FELLOWPRO comunica cada rollover planejado com antecedência.
+
+**Guias relacionados** · [Notas de Lançamento](release-notes/README.md)

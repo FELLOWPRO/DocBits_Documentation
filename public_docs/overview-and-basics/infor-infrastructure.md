@@ -27,3 +27,5 @@ A comunicação com nossos servidores usa apenas HTTPS. Os dados são criptograf
 A flexibilidade é fundamental, e oferecemos soluções tanto em nuvem quanto on-premise. Com nossa opção on-premise, não há necessidade de abrir portas, garantindo que a segurança da sua rede permaneça intacta. Seja na nuvem ou mantendo as coisas internas, estamos aqui para ajudar.
 
 <figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt=""><figcaption></figcaption></figure>
+
+**Guias relacionados** · [Conectar DocBits com Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infraestrutura](../administration-and-setup/settings/infrastructure.md)

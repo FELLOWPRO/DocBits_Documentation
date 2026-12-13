@@ -29,3 +29,5 @@ No modo de teste de cartão, a chamada é ignorada e o sucesso é simulado. Isso
 **Resultado esperado e contra-exemplo:** Uma resposta de serviço bem-sucedida marca o cartão como bem-sucedido; um tempo limite ou uma resposta malsucedida produz um erro no cartão. Inspecione os campos do documento e o resultado do cálculo separadamente. O modo de teste de cartão simula o sucesso e não chama o serviço, portanto não pode comprovar um resultado real de sobretaxa.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

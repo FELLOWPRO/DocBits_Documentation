@@ -4,7 +4,7 @@ O DocBits guarda alguns dados temporariamente numa cache para que as páginas ca
 
 Abra **Configurações → Sistema e Administração → Licenças do Sistema → Gerenciamento de Cache**. A página está disponível para administradores.
 
-<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Página Gerenciamento de Cache com o botão Clear Cache"><figcaption><p>Gerenciamento de Cache com o botão Clear Cache.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Página Gerenciamento de Cache com o botão Clear Cache"><figcaption><p><em>Imagem · inglês</em> — Gerenciamento de Cache com o botão Clear Cache.</p></figcaption></figure>
 
 ## Limpar a cache
 
@@ -17,3 +17,5 @@ Limpar a cache não elimina documentos nem configurações. Os dados que estavam
 {% hint style="info" %}
 **Clear Cache** é a única ação desta página. Não há interruptores nem limites de tempo para caches individuais.
 {% endhint %}
+
+**Guias relacionados** · [Infraestrutura](infrastructure.md)

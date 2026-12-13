@@ -48,3 +48,5 @@ O cartão de fluxo de trabalho "Assigned User Condition" é uma ferramenta cruci
 **Resultado esperado e contra-exemplo:** Um documento atribuído a `Demo Reviewer B` é aprovado; um atribuído a um usuário diferente falha.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

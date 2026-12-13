@@ -6,7 +6,7 @@ description: Consultar, pesquisar, importar e manter os dados mestres que o DocB
 
 **Pesquisar Dados Mestres** (inglês: **Lookup Master Data**) é o local onde vê e mantém os dados de referência com os quais o DocBits compara os valores extraídos dos documentos: fornecedores, ordens de compra, receções de mercadorias e as suas próprias listas. Dados mestres corretos tornam fiáveis o PO matching, a validação de fornecedores e o preenchimento automático de campos. Abra a página em **Configurações → Processamento de Documentos → Pesquisar Dados Mestres** (grupo **Processamento de Documentos** da barra lateral). A página está disponível apenas para administradores.
 
-<figure><img src="../../../../.gitbook/assets/master-data-overview-20261207-pt.png" alt="Página Pesquisar Dados Mestres com os grupos Dados de entrada do BOD, Dados da API do ERP, Importado e Dados Mestres do DocBits à esquerda e a tabela Fornecedor com pesquisa, Ações e paginação à direita"><figcaption><p>A página <strong>Pesquisar Dados Mestres</strong>: os quatro grupos de dados à esquerda (<strong>Dados de entrada do BOD</strong>, <strong>Dados da API do ERP</strong>, <strong>Importado</strong>, <strong>Dados Mestres do DocBits</strong>) e a tabela <strong>Fornecedor</strong> à direita. Os valores da tabela estão ocultados.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/master-data-overview-20261207-pt.png" alt="Página Pesquisar Dados Mestres com os grupos Dados de entrada do BOD, Dados da API do ERP, Importado e Dados Mestres do DocBits à esquerda e a tabela Fornecedor com pesquisa, Ações e paginação à direita"><figcaption><p>A página <strong>Pesquisar Dados Mestres</strong>: os quatro grupos de dados à esquerda (<strong>Dados de entrada do BOD</strong>, <strong>Dados da API do ERP</strong>, <strong>Importado</strong>, <strong>Dados Mestres do DocBits</strong>) e a tabela <strong>Fornecedor</strong> à direita. Os valores da tabela estão ocultados.</p></figcaption></figure>
 
 Páginas relacionadas no mesmo menu: [Lista de Valores](list-of-values.md) e [Gerenciamento de regras](rule-manager/README.md).
 
@@ -30,7 +30,7 @@ Ao selecionar uma tabela, esta abre-se à direita. Os separadores podem ser fech
 * **Paginação** — controlos para a primeira, anterior, seguinte e última página.
 * **Ações** — menu com quatro entradas:
 
-<figure><img src="../../../../.gitbook/assets/master-data-actions-menu-20261207-pt.png" alt="Menu Ações de uma tabela de dados mestres com Baixar como CSV, Atualizar alias, Ocultar colunas vazias e Atualizar rótulo de coluna personalizado"><figcaption><p>O menu <strong>Ações</strong> de uma tabela.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/master-data-actions-menu-20261207-pt.png" alt="Menu Ações de uma tabela de dados mestres com Baixar como CSV, Atualizar alias, Ocultar colunas vazias e Atualizar rótulo de coluna personalizado"><figcaption><p>O menu <strong>Ações</strong> de uma tabela.</p></figcaption></figure>
 
   * **Baixar como CSV** — exporta a tabela.
   * **Atualizar alias** — escolha uma tabela (**Select Table**) e introduza um **Alias**, um nome de apresentação, para que os usuários reconheçam a tabela.
@@ -41,7 +41,7 @@ Ao selecionar uma tabela, esta abre-se à direita. Os separadores podem ser fech
 
 Use **+** junto a **Importado** para carregar a sua própria tabela.
 
-<figure><img src="../../../../.gitbook/assets/master-data-upload-csv-20261207-pt.png" alt="Caixa de diálogo Carregar CSV com Tipo de dados, Arquivo, Delimitador, Sobre Conflito, Substituir tudo e Gerar ID automaticamente"><figcaption><p>A caixa de diálogo <strong>Carregar CSV</strong> com as predefinições: delimitador <code>;</code> e <strong>Sobre Conflito</strong> REPLACE.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/master-data-upload-csv-20261207-pt.png" alt="Caixa de diálogo Carregar CSV com Tipo de dados, Arquivo, Delimitador, Sobre Conflito, Substituir tudo e Gerar ID automaticamente"><figcaption><p>A caixa de diálogo <strong>Carregar CSV</strong> com as predefinições: delimitador <code>;</code> e <strong>Sobre Conflito</strong> REPLACE.</p></figcaption></figure>
 
 | Campo | Significado | Predefinição |
 |-------|-------------|--------------|
@@ -56,7 +56,7 @@ Use **+** junto a **Importado** para carregar a sua própria tabela.
 
 Clique em **Configurações** (ícone de engrenagem) no canto inferior esquerdo do painel de fontes de dados. Não existe botão de guardar: cada alteração é guardada de imediato.
 
-<figure><img src="../../../../.gitbook/assets/master-data-settings-20261207-pt.png" alt="Separador Configurações com o interruptor BOD do fornecedor e o Assistente para Exclusão de Pedidos de Compra com a lista Excluir pedido de compra após aberta"><figcaption><p>O separador <strong>Configurações</strong> com a lista <strong>Excluir pedido de compra após</strong> aberta. Nada foi selecionado.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/master-data-settings-20261207-pt.png" alt="Separador Configurações com o interruptor BOD do fornecedor e o Assistente para Exclusão de Pedidos de Compra com a lista Excluir pedido de compra após aberta"><figcaption><p>O separador <strong>Configurações</strong> com a lista <strong>Excluir pedido de compra após</strong> aberta. Nada foi selecionado.</p></figcaption></figure>
 
 ### BOD do fornecedor
 

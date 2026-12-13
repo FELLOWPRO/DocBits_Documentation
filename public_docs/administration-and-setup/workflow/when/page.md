@@ -49,3 +49,5 @@ Este cartão é útil para gerentes de documentos e administradores que precisam
 * Um usuário faz upload de um documento rotulado como "Nota de Débito". Usando o operador "É", o cartão confirma que o tipo de documento é realmente "Nota de Débito", permitindo que o sistema aplique regras de processamento relevantes e o categorize adequadamente.
 
 Ao implantar o cartão "Tipo de Documento", as organizações podem automatizar a classificação de documentos, garantir consistência no manuseio de documentos e melhorar a eficiência dos fluxos de trabalho de gerenciamento de documentos.
+
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../workflow-execution-model.md)

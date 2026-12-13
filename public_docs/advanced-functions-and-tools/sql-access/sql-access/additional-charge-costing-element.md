@@ -154,3 +154,5 @@ A tabela `public.additional_charge_costing_element` foi projetada para gerenciar
 * **Significado**: identificador do usuário que marcou o registro como excluído.
 * **Função**: campo administrativo.
 * **Conteúdo típico**: uma string que representa o ID do usuário, possivelmente `None` se não foi excluído.
+
+**Guias relacionados** · [Linha de pedido de compra](purchase-order-line.md) · [Acesso SQL](README.md)

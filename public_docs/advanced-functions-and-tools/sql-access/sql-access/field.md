@@ -250,3 +250,5 @@ A tabela `public.field` parece ter sido projetada para gerenciar metadados e con
 
 Esta documentação oferece uma visão geral detalhada da estrutura e da finalidade de cada coluna da tabela `public.field`. Serve como guia para que os desenvolvedores entendam o modelo de dados e sua aplicação no sistema.
 ```
+
+**Guias relacionados** · [Dados extraídos do documento](document-extracted-data.md) · [Acesso SQL](README.md)

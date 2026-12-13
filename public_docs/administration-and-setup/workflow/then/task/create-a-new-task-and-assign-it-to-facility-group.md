@@ -55,3 +55,5 @@ Para um cartão que também atribui o documento ao grupo da instalação no âmb
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Create a New Task and assign it to Facility Group" envolve no processo a equipa da instalação certa sem alterar a quem o documento está atribuído. Um único cartão abrange todas as instalações, desde que os grupos de utilizadores sigam um esquema de nomes consistente, com o código da instalação no nome.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

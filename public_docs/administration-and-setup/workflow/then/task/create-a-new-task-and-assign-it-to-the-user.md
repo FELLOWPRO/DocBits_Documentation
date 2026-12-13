@@ -88,3 +88,5 @@ O cartão de fluxo de trabalho **"Criar tarefa ou notificação"** é uma ferram
 **Resultado esperado e contraexemplo:** O usuário selecionado recebe a nova tarefa. Confirme o título da tarefa e o responsável; a tarefa ainda precisa ser concluída pelo revisor.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

@@ -35,3 +35,5 @@ Menos passos manuais para as faturas que correspondem totalmente ao seu PO: a co
 ## Quando utilizar esta funcionalidade
 
 Use-a para grandes volumes de compras de rotina em que as quantidades e os preços são consistentes, por exemplo entregas recorrentes dos mesmos fornecedores, e em que as faturas totalmente correspondidas devem ser exportadas sem uma verificação adicional. O interruptor destina-se a um administrador financeiro que confia nas regras de correspondência com o PO.
+
+**Guias relacionados** · [Módulos](README.md)

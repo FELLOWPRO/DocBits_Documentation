@@ -40,3 +40,5 @@ Este cartão de fluxo de trabalho compara o número do item de cada linha de um 
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Item ID to Quote Item ID" assegura que os itens de um documento correspondem aos itens a que a tabela de preços de itens de fornecedor se refere. As linhas sem dados de preços são ignoradas em vez de serem contadas como diferenças, pelo que o resultado reflete apenas as linhas que podem efetivamente ser comparadas.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](../compare-with-purchase-order/po-matching-complete-guide.md)

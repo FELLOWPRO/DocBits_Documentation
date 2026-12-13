@@ -77,3 +77,5 @@ O cartão de fluxo de trabalho **"Criar tarefa ou notificação baseada em campo
 **Resultado esperado e contraexemplo:** Um usuário resolvível no campo recebe a tarefa. Um campo vazio ou não resolvível usa o substituto configurado; teste os dois caminhos.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

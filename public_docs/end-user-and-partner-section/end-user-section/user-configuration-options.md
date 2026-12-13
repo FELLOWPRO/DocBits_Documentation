@@ -32,3 +32,5 @@ Nesta seção, você pode ajustar as seguintes preferências:
 **Sair**
 
 * **Sair:** Clique aqui para sair de sua conta com segurança.
+
+**Guias relacionados** · [Obter acesso e iniciar sessão](getting-access-and-signing-in.md)

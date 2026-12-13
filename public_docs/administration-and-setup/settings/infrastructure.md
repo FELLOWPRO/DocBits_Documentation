@@ -17,7 +17,7 @@ A página tem seis abas. **Document flow** abre por predefinição. Cada aba pod
 
 ## Document flow
 
-<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-pt.png" alt="Diagrama do fluxo de documentos da caixa de entrada de e-mail, da pasta FTP e do envio para a Web, passando por API, OCR, Extração, Correspondência de PO, Contabilidade Automática e Exportação, com a barra de armazenamento de dados"><figcaption><p>A aba Fluxo de documentos.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-document-flow-20261207-pt.png" alt="Diagrama do fluxo de documentos da caixa de entrada de e-mail, da pasta FTP e do envio para a Web, passando por API, OCR, Extração, Correspondência de PO, Contabilidade Automática e Exportação, com a barra de armazenamento de dados"><figcaption><p>A aba Fluxo de documentos.</p></figcaption></figure>
 
 A aba **Document flow** mostra um diagrama estático do caminho que um documento percorre. Não é animado.
 
@@ -29,7 +29,7 @@ PO Matching e Auto Accounting são opcionais. Cada um tem um selo **Active** ou 
 
 ## Import channels
 
-<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-pt.png" alt="Aba Canais de importação com o interruptor Pasta FTP, o aviso de região e uma fonte inativa"><figcaption><p>A aba Canais de importação com as pastas FTP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-import-channels-20261207-pt.png" alt="Aba Canais de importação com o interruptor Pasta FTP, o aviso de região e uma fonte inativa"><figcaption><p>A aba Canais de importação com as pastas FTP.</p></figcaption></figure>
 
 A aba **Import channels** lista as fontes que alimentam a sua organização. Use o interruptor no topo para mostrar **FTP folder** ou **Email inbox**. O botão **Edit** abre as configurações de importação, onde as altera.
 
@@ -48,7 +48,7 @@ A aba **Search index** mostra até que ponto os seus documentos estão indexados
 
 ## Architecture
 
-<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-pt.png" alt="Aba Arquitetura com as faixas de componentes, os selos de região e os pontos de estado"><figcaption><p>A aba Arquitetura.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-architecture-20261207-pt.png" alt="Aba Arquitetura com as faixas de componentes, os selos de região e os pontos de estado"><figcaption><p>A aba Arquitetura.</p></figcaption></figure>
 
 A aba **Architecture** desenha a plataforma como faixas de cartões de componentes: Edge / Web, Core API, Import, Background Services, Modules, Data e Authentication. As setas mostram as ligações entre os cartões. Não há comutador de vista nem controlo de reprodução ao vivo; o diagrama é um instantâneo tirado quando abre a aba.
 
@@ -74,7 +74,7 @@ Os cartões de Full-Text Search, DocFlow, Auto-Accounting e DocNet têm um selo 
 
 ## Processing
 
-<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-pt.png" alt="Aba Processamento com as etapas, as últimas execuções e os selos de estado"><figcaption><p>A aba Processamento.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-processing-20261207-pt.png" alt="Aba Processamento com as etapas, as últimas execuções e os selos de estado"><figcaption><p>A aba Processamento.</p></figcaption></figure>
 
 A aba **Processing** mostra quando cada etapa do processamento de documentos foi executada pela última vez para a sua organização. **Refresh** recarrega os valores.
 
@@ -94,7 +94,7 @@ Como os erros e as tarefas abertas são contados em separado, uma etapa pode mos
 
 ## Scheduled Tasks
 
-<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-pt.png" alt="Aba Tarefas Agendadas com a lista das tarefas em segundo plano, a última execução e o estado"><figcaption><p>A aba Tarefas Agendadas.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-scheduled-tasks-20261207-pt.png" alt="Aba Tarefas Agendadas com a lista das tarefas em segundo plano, a última execução e o estado"><figcaption><p>A aba Tarefas Agendadas.</p></figcaption></figure>
 
 A aba **Scheduled Tasks** lista as tarefas de fundo recorrentes que mantêm o DocBits a funcionar, por exemplo atualizações de cache, alertas de estado, tempos limite de documentos e sincronizações de saída. Estas tarefas pertencem a toda a instância do DocBits, não à sua organização, pelo que a lista é a mesma para todas as organizações nela. **Refresh** recarrega os valores.
 
@@ -109,3 +109,5 @@ A aba **Scheduled Tasks** lista as tarefas de fundo recorrentes que mantêm o Do
 | **On schedule** (verde) | A tarefa é executada no intervalo esperado. |
 | **Delayed** (vermelho) | A próxima execução está atrasada. Investigue ou comunique ao suporte. |
 | **Unknown** (cinzento) | Não foi possível determinar o estado do agendamento. |
+
+**Guias relacionados** · [Fluxo do documento](../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) · [Infraestrutura Infor](../../overview-and-basics/infor-infrastructure.md)

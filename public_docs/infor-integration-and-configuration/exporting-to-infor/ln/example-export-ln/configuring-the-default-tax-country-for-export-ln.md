@@ -91,3 +91,5 @@ HF_TaxCountry=tax_country_1
 * **Use um mapeamento de campo dinâmico** se o país de imposto variar de documento para documento.
 
 Seguindo essas etapas, você pode alterar o mapeamento do país de imposto de acordo com as suas necessidades.
+
+**Guias relacionados** · [Exemplo de Exportação para o LN](README.md) · [Exportação para Infor](../../README.md)

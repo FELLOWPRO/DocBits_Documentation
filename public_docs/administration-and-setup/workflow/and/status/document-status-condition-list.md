@@ -65,3 +65,4 @@ Por exemplo, o lembrete sai enquanto uma fatura está em Pronto para validação
 
 </details>
 
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../../workflow-execution-model.md)

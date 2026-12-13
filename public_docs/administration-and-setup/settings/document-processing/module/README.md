@@ -98,7 +98,7 @@ O relatório Touchless mostra quantos documentos passaram sem uma intervenção 
 
 Os quatro campos abaixo do interruptor **Inteligência sem contato** são exibidos enquanto **Painel de análise** está ligado. Sob os interruptores, uma dica lembra que um campo vazio usa o padrão (70 %, 6 min, 40 por hora, EUR). O DocBits salva um campo assim que você sai dele e não salva um valor que não consiga usar: uma mensagem vermelha sob o campo significa que o valor não foi salvo. Uma vírgula ou um ponto decimal é aceito.
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="O interruptor Touchless Intelligence do cartão Dashboards com a indicação “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” e os campos Touchless target (pure rate) com um sinal de percentagem, Minutes per AP intervention com o sufixo min, Cost per AP hour e Currency (ISO code)."><figcaption><p>Os campos do relatório Touchless aparecem abaixo do interruptor Touchless Intelligence.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="O interruptor Touchless Intelligence do cartão Dashboards com a indicação “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” e os campos Touchless target (pure rate) com um sinal de percentagem, Minutes per AP intervention com o sufixo min, Cost per AP hour e Currency (ISO code)."><figcaption><p><em>Imagem · inglês</em> — Os campos do relatório Touchless aparecem abaixo do interruptor Touchless Intelligence.</p></figcaption></figure>
 
 | Configuração | Padrão | Valores permitidos | O que controla |
 |---------|---------|----------------|------------------|

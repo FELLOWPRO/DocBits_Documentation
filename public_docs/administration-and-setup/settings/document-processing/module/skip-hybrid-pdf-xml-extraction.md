@@ -49,3 +49,5 @@ Para organizações da UE/Alemanha, deixe esta configuração **desativada**. De
 * **Clientes dos EUA / sem obrigação de fatura eletrônica**: ative-o para que o PDF habitual seja o documento de processamento principal enquanto a fatura eletrônica incorporada permanece arquivada.
 * **Fluxos de trabalho mistos/centrados em PDF**: ative-o quando os processos posteriores, a validação ou a revisão dependerem do layout do PDF em vez do XML.
 * **Conformidade UE/Alemanha**: deixe-o desativado para que os dados estruturados da fatura eletrônica conduzam o processamento, conforme exigido.
+
+**Guias relacionados** · [Módulos](README.md)

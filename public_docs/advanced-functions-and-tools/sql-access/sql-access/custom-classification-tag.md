@@ -63,3 +63,5 @@ A tabela `public.custom_classification_tag` foi projetada para gerenciar tags de
 * **Significado**: um indicador que informa se a tag de classificação foi marcada como excluída.
 * **Função**: campo técnico.
 * **Conteúdo típico**: um valor booleano (`True` ou `False`), em que `False` significa que a tag está ativa e `True` indica que ela foi excluída ou desativada.
+
+**Guias relacionados** · [Tipo de documento](document-type.md) · [Acesso SQL](README.md)

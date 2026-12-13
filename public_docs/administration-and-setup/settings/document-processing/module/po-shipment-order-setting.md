@@ -38,3 +38,5 @@ Uma vez habilitada, a seção Ordem de Remessa de PO se torna visível na interf
 *   **Indicador de Atraso**
 
     Mostra o número de dias de atraso na entrega com base na **Data de Entrega Prometida**.
+
+**Guias relacionados** · [Módulos](README.md)

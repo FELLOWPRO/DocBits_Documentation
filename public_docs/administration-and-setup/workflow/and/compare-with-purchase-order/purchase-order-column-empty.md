@@ -43,3 +43,5 @@ Este cartão de fluxo de trabalho verifica se uma coluna dos dados da ordem de c
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Purchase Order Column Empty" verifica a integridade dos próprios dados da ordem de compra. Ajuda a parar documentos numa fase inicial quando falta à ordem de compra um valor de que dependem a aprovação, a exportação ou outros passos do fluxo de trabalho.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

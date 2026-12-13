@@ -39,3 +39,5 @@ A correspondência da ordem de compra deverá ser executada antes deste cartão.
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Purchase Order Full Match" resume numa única condição a comparação de um documento com a ordem de compra. Os documentos que concordam com a respetiva ordem de compra em todas as linhas podem passar automaticamente, enquanto qualquer diferença fora das tolerâncias é comunicada como condição não satisfeita e os dados de comparação em falta como dados em falta, nunca como correspondência.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

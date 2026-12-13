@@ -39,3 +39,5 @@ Este cartão de fluxo de trabalho verifica se os IDs de item do fornecedor nas l
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Supplier Item ID in Item Price Table" mostra se os itens de um documento são conhecidos na tabela de preços de itens de fornecedor. Pode servir como primeira verificação num fluxo de trabalho de cotações, de modo que as comparações posteriores de preço, número do item e unidade de medida só sejam executadas para documentos cujos itens tenham dados de preços.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](../compare-with-purchase-order/po-matching-complete-guide.md)

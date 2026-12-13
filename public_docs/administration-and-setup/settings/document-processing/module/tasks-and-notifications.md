@@ -111,3 +111,5 @@ As opções de exclusão e conclusão são salvas assim que você escolhe um val
 * **Visibilidade da carga de trabalho**: Ative também a Contagem de tarefas do painel quando a equipe precisar ver no painel quais documentos ainda têm tarefas em aberto.
 * **Tarefas que só um administrador ou uma decisão devem encerrar**: Defina **Conclusão de tarefas por não administradores** como **Apenas para administradores** ou **Administradores e usuários atribuídos**, e **Exclusão de tarefas por não administradores** como **Nenhum**, quando os usuários não puderem remover tarefas que não foram realmente realizadas.
 * **Configurações de usuário único ou totalmente automatizadas**: Você pode deixar desativado se ninguém precisar atribuir documentos ou acompanhar tarefas.
+
+**Guias relacionados** · [Módulos](README.md)

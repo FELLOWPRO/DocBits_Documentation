@@ -95,3 +95,5 @@ Guarde os códigos de recuperação em segurança e separados do dispositivo de 
 Configure a verificação por e-mail na janela de autenticação de dois fatores. Introduza o código recebido na sua própria conta e execute a confirmação prevista.
 
 Configure uma aplicação autenticadora na janela de autenticação de dois fatores. Guarde o segredo apenas na aplicação aprovada e confirme com o código temporário atual.
+
+**Guias relacionados** · [Obter acesso e iniciar sessão](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Armazenamento seguro de credenciais](secure-storage-of-credentials.md)

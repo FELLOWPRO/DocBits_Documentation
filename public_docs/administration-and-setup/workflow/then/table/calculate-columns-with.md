@@ -53,3 +53,5 @@ As versões 1 e 2 do cartão têm as mesmas definições e funcionam da mesma fo
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Calculate Columns with" acrescenta automaticamente valores calculados às linhas da tabela. Os totais de linha e valores semelhantes ficam disponíveis para os cartões seguintes e para a exportação, sem cálculo manual.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

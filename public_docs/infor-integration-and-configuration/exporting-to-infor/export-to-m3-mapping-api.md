@@ -525,3 +525,5 @@ ICF_AO06=TF_accounting_object_6
 ICF_AO07=TF_accounting_object_7
 ```
 ````
+
+**Guias relacionados** · [Exportação para Infor](README.md) · [Guia de Diagnóstico de Exportação da API M3](../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

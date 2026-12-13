@@ -23,3 +23,5 @@ Este título indica que a regra está especificamente configurada para gerir fat
 * **Integration and Reporting**: A ação de exportação sugere que, assim que as faturas estiverem totalmente aprovadas, podem ser integradas noutros sistemas para processamento ou análise adicional, o que é fundamental para os relatórios financeiros e as auditorias.
 
 Este tipo de regra é vital para as organizações que lidam com vários tipos de faturas e que precisam de garantir que cada tipo é tratado de acordo com protocolos específicos. Reduz o risco de erros e assegura a conformidade com os controlos internos e as regulamentações externas.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

@@ -72,3 +72,5 @@ A tabela `public.custom_classification_document` foi projetada para armazenar in
 * **Conteúdo típico**: um valor booleano (`True` ou `False`) que mostra o status de exclusão da entrada do documento.
 
 Esta tabela oferece uma estrutura robusta para o gerenciamento de dados de documentos, garantindo que cada documento possa ser identificado de forma única, associado a uma organização e acompanhado ao longo de seu ciclo de vida de criação e modificação.
+
+**Guias relacionados** · [Tipo de documento](document-type.md) · [Acesso SQL](README.md)

@@ -42,3 +42,5 @@ Este cartão de fluxo de trabalho foi concebido para avaliar se o valor combinad
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho "Out of Tolerance Unit Prices Combined with Fields" ajuda a garantir que os valores de preços e de campos estão alinhados com as regras de negócio. Ao automatizar esta verificação, as organizações podem identificar discrepâncias no início do processo, assegurando que quaisquer preços unitários fora de tolerância são assinalados para revisão ou ação necessária.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

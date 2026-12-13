@@ -26,3 +26,5 @@ Este título sugere que a regra ou condição a configurar foi concebida para tr
 Esta configuração foi concebida para simplificar o processo de aprovação de faturas, encaminhando-as automaticamente para o aprovador adequado com base no montante e garantindo que apenas as que se encontram dentro de um determinado limiar são tratadas desta forma automatizada. Ajuda a gerir os controlos financeiros e acelera o fluxo de trabalho, reduzindo as verificações manuais para cada fatura.
 
 \
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

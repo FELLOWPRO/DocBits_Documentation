@@ -36,3 +36,5 @@ Use essa URL sempre que o Infor OS pedir a especificação da API / Swagger. Cop
 {% hint style="info" %}
 Todo o restante da integração — autenticação (chave de API / token), endpoints e payloads — permanece inalterado. Apenas o dialeto da especificação que você importa no Infor é diferente.
 {% endhint %}
+
+**Guias relacionados** · [Exportação M3](m3-export.md) · [Curso](README.md)

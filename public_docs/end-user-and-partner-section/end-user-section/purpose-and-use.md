@@ -44,3 +44,5 @@ A tela de validação no DocBits é projetada para verificar a precisão e a com
   * **Ajuda e Dicas**: Oferece textos de ajuda ou dicas para auxiliar os usuários na entrada correta dos dados.
 
 Em resumo, a tela de validação no DocBits é fundamental para garantir a qualidade dos dados extraídos, facilitando a detecção e correção precoce de erros e aprimorando a eficiência geral dos fluxos de trabalho de processamento de dados.
+
+**Guias relacionados** · [Fluxo do documento](dashboard/document-flow.md)

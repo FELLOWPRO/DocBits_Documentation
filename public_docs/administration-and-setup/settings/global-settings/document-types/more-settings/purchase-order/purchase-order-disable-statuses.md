@@ -11,11 +11,11 @@ A seleção é feita por tipo de documento. Por predefinição nenhum status est
 1. Abra **Configurações → Processamento de documentos → Tipos de documentos**.
 2. Localize o tipo de documento que deseja configurar. O exemplo abaixo utiliza **Fatura**. Abra o botão de engrenagem (**Mais configurações**).
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-invoice-card-native-en-20261102.png" alt="Cartão do tipo de documento Fatura com a engrenagem Mais configurações"><figcaption><p>O cartão Fatura e a sua engrenagem Mais configurações.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-invoice-card-native-en-20261102.png" alt="Cartão do tipo de documento Fatura com a engrenagem Mais configurações"><figcaption><p><em>Imagem · inglês</em> — O cartão Fatura e a sua engrenagem Mais configurações.</p></figcaption></figure>
 
 3. Abra o acordeão **Ordem de compra** e localize **Statuses de Desativação de PO**.
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-field-native-en-20261102.png" alt="Campo Statuses de Desativação de PO com a seta do menu suspenso e o botão Aplicar"><figcaption><p>O campo Statuses de Desativação de PO e o seu botão Aplicar. Nenhum status está selecionado por predefinição.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-field-native-en-20261102.png" alt="Campo Statuses de Desativação de PO com a seta do menu suspenso e o botão Aplicar"><figcaption><p><em>Imagem · inglês</em> — O campo Statuses de Desativação de PO e o seu botão Aplicar. Nenhum status está selecionado por predefinição.</p></figcaption></figure>
 
 ### **Como Identificar um Pedido de Compra Desativado**
 
@@ -28,7 +28,7 @@ No [ecrã de correspondência de ordens de compra](../../../../../../end-user-an
 1. Clique no campo **Statuses de Desativação de PO** para abrir os status disponíveis.
 2. Marque as caixas dos status que o seu processo exclui da correspondência. Desmarque uma caixa para remover esse status da seleção.
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Menu suspenso Statuses de Desativação de PO com as onze caixas de status e o botão Aplicar"><figcaption><p>Os status disponíveis, cada um com uma caixa, e o botão Aplicar.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Menu suspenso Statuses de Desativação de PO com as onze caixas de status e o botão Aplicar"><figcaption><p><em>Imagem · inglês</em> — Os status disponíveis, cada um com uma caixa, e o botão Aplicar.</p></figcaption></figure>
 
 3. Clique em **Aplicar** para guardar a seleção para este tipo de documento. Abrir o menu suspenso, por si só, não guarda uma alteração.
 

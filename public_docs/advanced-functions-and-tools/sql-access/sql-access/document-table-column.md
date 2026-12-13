@@ -115,3 +115,5 @@ A tabela `public.document_table_column` parece ter sido projetada para armazenar
 - **Observação**: ajuda a gerenciar exclusões lógicas sem remover os dados fisicamente.
 
 ```
+
+**Guias relacionados** · [Dados extraídos do documento](document-extracted-data.md) · [Acesso SQL](README.md)

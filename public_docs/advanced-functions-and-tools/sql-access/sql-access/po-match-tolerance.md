@@ -107,3 +107,5 @@ A tabela `public.po_match_tolerance` foi projetada para gerenciar e armazenar os
 * **Conteúdo típico**: uma string, frequentemente 'value', que indica o tipo de medida da tolerância.
 
 Esta documentação oferece uma visão geral detalhada de cada campo da tabela `public.po_match_tolerance`, com informações sobre seu possível conteúdo e sua função no contexto da gestão de pedidos de compra.
+
+**Guias relacionados** · [Linha de pedido de compra](purchase-order-line.md) · [Acesso SQL](README.md)

@@ -67,3 +67,5 @@ O cartão de fluxo de trabalho **"Definir campo como texto"** oferece uma forma 
 **Resultado esperado e contra-exemplo:** O campo contém exatamente `manual review`. Uma condição igual subsequente pode usar esse valor; é um campo de documento e não uma variável de organização.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Compreender e configurar cartões de workflow](../../card-reference-standard.md)

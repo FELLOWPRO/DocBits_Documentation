@@ -44,3 +44,5 @@ A correspondência da ordem de compra deverá ser executada antes deste cartão.
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Purchase Order Line Value" integra os dados das linhas da ordem de compra no fluxo de trabalho como uma condição simples. Permite que um fluxo de trabalho reaja à forma como os bens foram encomendados, mesmo quando essa informação não aparece no próprio documento.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

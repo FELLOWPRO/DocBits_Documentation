@@ -31,3 +31,5 @@ Para que a política **Qualquer** se aplique, todas as regras correspondentes t�
 | 3    | Total Amount <= 3000 | GROUP_B     |
 
 Se o montante total for **800**, as regras 1 e 2 correspondem. Ambas devolvem **GROUP_A**, por isso o resultado é **GROUP_A**. A regra 3 não corresponde, porque só contam as regras cujas condições são verdadeiras.
+
+**Guias relacionados** · [Árvores de Decisão](../decision-trees.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/masterclass/decision-table-routing.md)

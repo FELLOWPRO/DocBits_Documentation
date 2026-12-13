@@ -45,3 +45,5 @@ O cartão de fluxo de trabalho **Tipo de documento Operação um dos** encaminha
 **Resultado esperado e contra-exemplo:** Um `Invoice` passa; um `Order` não.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

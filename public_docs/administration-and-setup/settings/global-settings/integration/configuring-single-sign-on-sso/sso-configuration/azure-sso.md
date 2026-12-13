@@ -12,7 +12,7 @@ No DocBits, abra **Configurações → Sistema e Administração → Integraçã
 
 Os botões de cópia junto a **ID da entidade**, **URL do SSO** e **URL SLO** copiam os valores apresentados. Antes de os usar, compare cada endereço completo com o XML transferido. Se um valor diferir, use o valor correspondente dos metadados e comunique a discrepância. Mantenha o esquema, o host e o caminho completos, incluindo qualquer prefixo de caminho.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-191-sso-settings-en-20261030.png" alt="Configurações de Integração e SSO do DocBits com ID da entidade, URLs de SSO e SLO, transferência de metadados, ID do tenant, importação de arquivo e Configurar"><figcaption><p>Configurações de SSO do DocBits: consulte os valores do provedor de serviços ou baixe os seus metadados e o certificado acima; selecione o XML do fornecedor de identidade e configure-o abaixo. Os valores específicos da organização estão ocultos.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc-191-sso-settings-en-20261030.png" alt="Configurações de Integração e SSO do DocBits com ID da entidade, URLs de SSO e SLO, transferência de metadados, ID do tenant, importação de arquivo e Configurar"><figcaption><p><em>Imagem · inglês</em> — Configurações de SSO do DocBits: consulte os valores do provedor de serviços ou baixe os seus metadados e o certificado acima; selecione o XML do fornecedor de identidade e configure-o abaixo. Os valores específicos da organização estão ocultos.</p></figcaption></figure>
 
 ## 2. Criar a aplicação Microsoft Entra
 
@@ -27,3 +27,5 @@ Na configuração SAML da aplicação Entra, baixe o **Federation Metadata XML**
 ## 4. Testar o início de sessão
 
 Peça ao usuário de teste atribuído que inicie uma nova sessão do navegador e inicie sessão com a conta Microsoft configurada. Verifique se o usuário chega à organização DocBits pretendida e tem o acesso esperado. Se o início de sessão falhar, compare o ID da entidade, a URL ACS, o tenant, as atribuições, os claims e os metadados nos dois sistemas antes de alterar a configuração.
+
+**Guias relacionados** · [Configurar o início de sessão único (SSO)](../README.md) · [Conectar DocBits com Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

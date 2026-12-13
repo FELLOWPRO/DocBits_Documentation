@@ -14,3 +14,5 @@ Para os clientes que executam o Operador DocBits localmente, a sequência a segu
    * Para cada etapa - sucesso ou falha - o agente registra logs detalhados (ações, status, timestamps). Após a conclusão, ele compila o log completo e o status final.
 7. **Retorno e Exibição de Resultados**
    * O agente envia os logs e o status de volta ao DocBits. O histórico de execução do fluxo de trabalho de origem é atualizado, e os usuários podem revisar os detalhes na guia **Logs do Fluxo de Trabalho**.
+
+**Guias relacionados** · [Acionar Prompts com um Fluxo de Trabalho](README.md)

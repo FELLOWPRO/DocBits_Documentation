@@ -79,3 +79,5 @@ O cartão de fluxo de trabalho "Assign Document and Create Task/Notification Bas
 **Resultado esperado e contra-exemplo:** O responsável retornado correspondente recebe a atribuição do documento documentado e a tarefa/notificação. Verifique ambos os resultados; um retorno de tabela vazio não é uma atribuição bem-sucedida.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

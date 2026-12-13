@@ -30,6 +30,6 @@ Se você quiser que a importação de e-mails acesse uma caixa de entrada ou uma
 
 (Na janela, a opção chama-se **Mover e-mails para outra pasta**.)
 
-Se você quiser importar todos os e-mails — e não apenas os não lidos — e movê-los para outra pasta (por exemplo, a lixeira), ative esta opção. Caso contrário, serão verificados apenas os e-mails não lidos: os documentos são importados, o e-mail é marcado como lido e permanece no seu local. Essa mesma opção é descrita na página [Importar](../../../../administration-and-setup/settings/document-processing/import.md).
+Se você quiser importar todos os e-mails — e não apenas os não lidos — e movê-los para outra pasta (por exemplo, a lixeira), ative esta opção. Caso contrário, serão verificados apenas os e-mails não lidos: os documentos são importados, o e-mail é marcado como lido e permanece no seu local. Essa mesma opção é descrita na página [Importar](../../../../administration-and-setup/settings/document-processing/import/README.md).
 
 Caso você receba uma mensagem de erro indicando que não tem permissões para estabelecer essa conexão, alguém com permissões de administrador no Azure precisará autorizar essa conexão. Para mais informações, visite a seguinte página: [https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps)

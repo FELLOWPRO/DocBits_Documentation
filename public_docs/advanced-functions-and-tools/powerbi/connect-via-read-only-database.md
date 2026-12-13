@@ -85,3 +85,5 @@ A atualização agendada depende da licença ou capacidade do espaço de trabalh
 [Documentação oficial — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Documentação oficial — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Guias relacionados** · [Acesso SQL](../sql-access/sql-access/README.md)

@@ -7,3 +7,5 @@ A página **Licenças De API** apresenta todos os pacotes de software de terceir
 Pode encontrá-la em **Configurações → Sistema e Administração → Licenças do Sistema**. A entrada do menu chama-se **Licenças do Sistema**; a página que abre tem o título **Licenças De API**.
 
 Use-a, por exemplo, quando a sua equipa jurídica ou de conformidade perguntar que licenças de código aberto se aplicam ao software em que o DocBits se baseia. Apenas os administradores podem abri-la.
+
+**Guias relacionados** · [Gestão de chaves API](global-settings/integration/api-key-management.md)

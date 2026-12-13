@@ -2,7 +2,7 @@
 
 ## Do valor extraído à verificação a jusante
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Um valor extraído torna-se num valor processado especificamente. O diagrama é esquemático; as definições ativas da sua organização determinam o comportamento real.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Imagem · inglês</em> — Um valor extraído torna-se num valor processado especificamente. O diagrama é esquemático; as definições ativas da sua organização determinam o comportamento real.</p></figcaption></figure>
 
 Uma transformação altera dados existentes; não executa o OCR novamente. Lê uma entrada, verifica a sua condição, executa os passos configurados e grava o resultado de volta. Se a condição não for cumprida, a regra é ignorada.
 

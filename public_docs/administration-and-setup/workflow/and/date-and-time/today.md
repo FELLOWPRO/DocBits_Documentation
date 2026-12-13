@@ -39,3 +39,5 @@ Este cartão de fluxo de trabalho compara a data de hoje com uma data definida n
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Today" torna a data do calendário numa condição do fluxo de trabalho. Regras baseadas em datas, como uma data de início ou de fim de um processo, podem ser configuradas uma única vez e entram em vigor automaticamente.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../../workflow-execution-model.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

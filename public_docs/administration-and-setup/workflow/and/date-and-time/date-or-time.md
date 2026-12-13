@@ -39,3 +39,5 @@ Este cartão de fluxo de trabalho verifica se a data e a hora atuais se encontra
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Date or Time" torna o momento da execução numa condição do fluxo de trabalho. Os passos podem ser limitados a horas fixas ou a um único intervalo planeado sem alterar o fluxo de trabalho de cada vez.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../../workflow-execution-model.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

@@ -31,3 +31,5 @@ Este cartão é particularmente útil em cenários onde é necessária uma lógi
 * Um utilizador configura o cartão para comparar as colunas "Quantity" e "Threshold" numa tabela "Stock" com a condição **Quantidade ≥ Limite**. Esta comparação só ocorre se a coluna "Item Code" corresponder ao padrão regex para formatos de código específicos, como **^A\d{3}$** (indicando um código de item que começa por "A" seguido de três dígitos).
 
 Ao utilizar o cartão "Conditional Column Comparison", as organizações podem criar comparações avançadas e dependentes de padrões dentro de conjuntos de dados, permitindo um processamento de dados afinado e uma maior precisão em fluxos de trabalho condicionais.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

@@ -17,3 +17,5 @@ No DocBits, aceda a Configurações → Tipos de documentos. Em “Tipos de docu
 O passo “Expressão regular” mostra os modelos de regex existentes, cada um com origem e padrão, e um botão “Adicionar” para criar um novo modelo. Use o menu de ações no fim da linha para gerir a entrada. Clique em “Próximo” para continuar para “Campos e grupos”.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-pt-20261006.png" alt="Passo Expressão regular com o botão Adicionar e uma tabela com três modelos de regex, com origem, padrão e ações"><figcaption><p>Modelos de regex existentes com origem e padrão. “Adicionar” cria um novo modelo.</p></figcaption></figure>
+
+**Guias relacionados** · [Tipos de Documento](README.md)

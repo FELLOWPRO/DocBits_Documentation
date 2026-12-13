@@ -136,3 +136,5 @@ Sair do **aplicativo web** do DocBits **não desconecta o MCP** — o MCP manté
 | `401` após conectar | O token expirou e não há token de atualização (o modo com chave de API nunca atualiza) — reconecte / faça login novamente. |
 | Ferramentas ausentes | Seu usuário/chave de API pode não ter permissão para esses recursos; verifique o seu papel no DocBits. |
 | Dados / região errados | Certifique-se de ter usado o endpoint da **sua** região (UE vs. EUA). |
+
+**Guias relacionados** · [DocBits MCP](README.md)

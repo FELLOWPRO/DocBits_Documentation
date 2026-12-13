@@ -89,12 +89,12 @@ Continue aqui: [Assistente e permissões](assistant-and-permissions.md).
 
 ## Série de vídeos
 
-Continue aqui: [Vídeos](videos.md).
+Continue aqui: [Vídeos](videos.md#video-series).
 
 
 ## Vídeo para administradores: alterar uma coluna
 
-Continue aqui: [Vídeos](videos.md).
+Continue aqui: [Vídeos](videos.md#admin-column).
 
 ## Páginas relacionadas
 

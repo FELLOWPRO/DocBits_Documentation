@@ -4,6 +4,8 @@ O terceiro caráter de `06O123` é a **letra O**. Se a extração produzir `0601
 
 ## Vídeo explicativo
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.mp4" %}
 O vídeo (em inglês) demonstra a correção do prefixo, cinco casos de pré-visualização e o resultado guardado no documento.
 {% endembed %}
@@ -35,3 +37,5 @@ Este exemplo corrige um padrão de extração conhecido. Não comprova a precis�
 ## Porquê dois passos de afixo?
 
 O editor atual exige um campo de origem separado para passos dependentes da posição, como **Localizar e substituir**, mesmo com **Executar apenas uma vez por documento** ativo. Os dois passos do prefixo funcionam no mesmo campo. Após a correção, o valor já não começa por `060`, pelo que a condição impede novas alterações nos próximos guardamentos.
+
+**Guias relacionados** · [Regras de transformação](README.md)

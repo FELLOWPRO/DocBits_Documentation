@@ -62,4 +62,4 @@ Cada grupo é configurado individualmente, por isso dois grupos podem ver abas d
 **Vazio = apenas administradores da organização.** Se nenhuma aba estiver marcada para um grupo, os membros desse grupo não veem nenhuma das abas restritas; apenas os administradores da organização mantêm acesso a elas.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Detalhes do grupo com a secção Abas do menu"><figcaption><p>Selecionar um grupo abre os seus detalhes, incluindo a secção <strong>Abas do menu</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Detalhes do grupo com a secção Abas do menu"><figcaption><p><em>Imagem · inglês</em> — Selecionar um grupo abre os seus detalhes, incluindo a secção <strong>Abas do menu</strong>.</p></figcaption></figure>

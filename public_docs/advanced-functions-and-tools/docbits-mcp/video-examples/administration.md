@@ -6,6 +6,8 @@ description: Encontre definições do DocBits através do Claude e compreenda o 
 
 Comece pela tarefa que precisa de realizar, mesmo que não saiba o nome da definição. Peça ao Claude para encontrar a configuração relevante e explicar o respetivo valor atual.
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [Abrir o leitor de vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

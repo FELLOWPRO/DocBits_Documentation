@@ -67,3 +67,5 @@ Antes de carregar um documento, consulte a operação atualmente documentada. Se
 Obtenha o caminho e os campos obrigatórios na especificação atual da API e peça uma verificação funcional da alteração do utilizador antes de a executar. Este guia não utiliza dados reais de utilizadores ou organizações nem demonstra uma alteração de e-mail bem-sucedida.
 
 Foram verificadas a especificação atual da API Dev, o pedido de versão sem autenticação e as vistas reais do DocBits em português da gestão de chaves e do formulário vazio. Para verificar as vistas, foram utilizadas a conta de teste autorizada e leituras de metadados da interface. Não foram executadas criações de chaves, carregamentos, criações de utilizadores, alterações ou eliminações. Não foram testadas operações de negócio da API sobre documentos ou registos de utilizadores, nem pedidos na aplicação Postman.
+
+**Guias relacionados** · [Teste sua conexão BOD com Postman](test-your-bod-connection-with-postman.md)

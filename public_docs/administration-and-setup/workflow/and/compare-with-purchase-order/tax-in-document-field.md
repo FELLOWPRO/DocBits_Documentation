@@ -50,3 +50,5 @@ Este cartão de fluxo de trabalho foi concebido para avaliar se o valor de impos
 ## **Conclusão:**
 
 O cartão de fluxo de trabalho "Tax in Document Field Comparison" assegura que os valores de imposto nos documentos estão alinhados com os detalhes da ordem de compra, permitindo pequenas discrepâncias com base nas tolerâncias especificadas. Ao automatizar esta verificação, as organizações podem minimizar erros nos cálculos de imposto e simplificar os processos de compras, reduzindo a necessidade de intervenção ou aprovações manuais.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

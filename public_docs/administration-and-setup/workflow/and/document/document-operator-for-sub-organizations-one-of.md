@@ -58,3 +58,5 @@ Para comparar com uma única suborganização, pode ser utilizado o cartão **Do
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Document Operator for Sub-Organizations one of" permite que uma única condição abranja várias suborganizações ao mesmo tempo. Assim, os fluxos de trabalho mantêm-se curtos quando várias suborganizações partilham as mesmas regras de processamento, e os documentos são tratados no contexto organizacional correto.
+
+**Guias relacionados** · [Compreender e configurar cartões de workflow](../../card-reference-standard.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

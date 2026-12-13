@@ -2,6 +2,8 @@
 
 Antes de uma auditoria, verifica de forma direcionada valores e versões de documentos, com os documentos originais ao lado: por exemplo um certificado de fornecedor, uma especificação ou um registo de PCC, depois de estes documentos estarem na sua base de conhecimento.
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 
 _Demonstração com dados inventados · Inglês · 1:55 min · Full HD_

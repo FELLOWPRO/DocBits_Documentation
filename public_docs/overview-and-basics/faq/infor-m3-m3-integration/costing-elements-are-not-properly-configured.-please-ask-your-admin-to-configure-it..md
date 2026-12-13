@@ -8,4 +8,4 @@ Se você encontrar a mensagem de erro **"Os elementos de custo não estão confi
    * Neste caso, vá para a página de configuração e defina os elementos de custo necessários.
    * Página de configuração:
 
-[Elemento de Extração de Tabela para Custeio](https://docs.docbits.com/infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element)
+[Elemento de Extração de Tabela para Custeio](../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)

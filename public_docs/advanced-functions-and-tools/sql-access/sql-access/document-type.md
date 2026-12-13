@@ -97,3 +97,5 @@ A tabela `public.document_type` foi projetada para armazenar informações relac
 - **Função**: campo de status.
 - **Conteúdo típico**: valor booleano (`True` ou `False`) que indica o status de exclusão.
 ```
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

@@ -53,3 +53,5 @@ Este cartão de fluxo de trabalho foi concebido para comparar campos específico
 ## **Conclusão**
 
 O cartão de fluxo de trabalho "\[Unit Price/Discount/Quantity] in Order Confirmation" oferece uma solução prática para garantir a consistência dos documentos. Ao assinalar automaticamente discrepâncias e ao escrever texto relevante em campos especificados, melhora a eficiência e reduz os erros nos processos de gestão de encomendas.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

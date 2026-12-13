@@ -49,3 +49,5 @@ Este cartão de fluxo de trabalho inicia um fluxo de trabalho (acionador) segund
 ## Conclusão:
 
 O cartão "Scheduled workflow start" executa fluxos de trabalho a horas fixas, em vez de a cada evento. Como cada execução considera apenas os documentos que foram alterados desde a execução anterior, o processamento regular mantém-se centrado no trabalho novo.
+
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../workflow-execution-model.md)

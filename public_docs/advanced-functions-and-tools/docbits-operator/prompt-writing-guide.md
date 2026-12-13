@@ -44,3 +44,5 @@ Para abrir o popup de Variáveis do Prompt, clique no **ícone de engrenagem** l
 * **Ícone de Exclusão (Lixeira):** Quando existem vários pares chave-valor, todos os pares, exceto o primeiro, mostram um pequeno ícone de lixeira para excluir esse par específico.
 * **Botão Limpar:** Reseta o popup ao limpar todos os pares chave-valor e valores inseridos.
 * **Botão Salvar:** Salva todas as variáveis definidas e seus valores para o prompt atual.
+
+**Guias relacionados** · [Operador DocBits](README.md)

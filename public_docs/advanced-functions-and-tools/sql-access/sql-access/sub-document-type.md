@@ -80,3 +80,5 @@ A tabela `sub_document_type` foi projetada para armazenar informações detalhad
 - **Função**: técnica.
 - **Conteúdo típico**: `True` ou `False`, que indica o status de exclusão (por exemplo, `False`).
 ```
+
+**Guias relacionados** · [Tipo de documento](document-type.md) · [Acesso SQL](README.md)

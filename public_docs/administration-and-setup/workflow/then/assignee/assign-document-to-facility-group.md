@@ -35,3 +35,5 @@ Para uma atribuição que é acrescentada a uma sequência de aprovadores em vez
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Assign Document to Facility Group" encaminha os documentos para a equipa da instalação para a qual foram encomendados. Um único cartão abrange todas as instalações, desde que os grupos de utilizadores sigam um esquema de nomes consistente, com o código da instalação no nome.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

@@ -121,3 +121,5 @@ A tabela `public.document_report` foi projetada para armazenar informações det
 - **Função**: chave estrangeira
 - **Conteúdo típico**: um UUID que faz referência a uma suborganização.
 ```
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

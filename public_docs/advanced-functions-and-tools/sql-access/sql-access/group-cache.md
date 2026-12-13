@@ -88,3 +88,5 @@ A tabela `public.group_cache` parece gerenciar informações em cache relacionad
 * **Observação**: determina restrições de acesso ou de visibilidade sobre os documentos relacionados ao grupo, podendo ser usado para aplicar políticas de segurança ou organizacionais.
 
 Esta documentação oferece uma visão geral abrangente da tabela `public.group_cache`, com informações detalhadas sobre a função de cada coluna e seu papel no esquema do banco de dados.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

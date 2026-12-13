@@ -76,3 +76,5 @@ O cartão de fluxo de trabalho **"Calcular com dependência de Regex"** oferece 
 **Resultado esperado e contra-exemplo:** Uma linha selecionada com `2` e `10` recebe `20`. Uma linha não correspondente deve ser verificada separadamente para confirmar que não foi selecionada para cálculo.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: calcular colunas e verificar dependências regex](../../masterclass/table-calculations.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

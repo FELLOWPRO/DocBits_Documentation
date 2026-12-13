@@ -111,3 +111,5 @@ No menu seguinte, altere o verbo BOD para Sync e prima NEXT para acionar a publi
 Receberá uma notificação a confirmar o acionamento dos BODs.
 
 Se a operação for concluída com êxito, as tabelas de fornecedores e pedidos de compra estarão disponíveis em Configurações → Pesquisa de dados mestre.
+
+**Guias relacionados** · [M3](README.md) · [Mapeamentos de campos](../field-mappings.md)

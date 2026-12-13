@@ -16,6 +16,8 @@ Utilize a pesquisa `/sitemap?q=Vertretung` para encontrar as páginas disponíve
 
 ![Delegações na barra lateral recolhida com o submenu aberto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+*Imagem · alemão*
+
 ## Planear a sua substituição
 
 1. Em **Minha delegação**, selecione o botão **Configurar delegação**. O campo **Pessoa representada** tem o valor fixo **Você**.
@@ -25,6 +27,8 @@ Utilize a pesquisa `/sitemap?q=Vertretung` para encontrar as páginas disponíve
 5. Selecione **Salvar deputado**. A delegação termina automaticamente no final do último dia.
 
 ![Nova delegação com aviso por e-mail ativo](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+
+*Imagem · alemão*
 
 Só uma pessoa por dia pode assumir a sua substituição. Se os períodos se sobrepuserem e a regra existente estiver disponível, o DocBits apresenta o nome de quem assume a substituição e o respetivo período. Selecione **Abra a delegação existente** ou altere as datas.
 
@@ -48,11 +52,15 @@ Passe o cursor sobre o ícone laranja de delegação no painel para ver quem est
 
 ![Painel filtrado por duas pessoas](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
+*Imagem · alemão*
+
 1. Abra o documento com a sua própria conta. No formulário de aprovação, verifique em nome de quem está a agir e em que nível.
 2. Verifique o documento. Como substituto, só pode utilizar **Aprovar** e **Aprovar e corrigir**. As opções **Rejeitar**, **Segurar** e **Rejeitar e corrigir** estão excluídas.
 3. Consulte o histórico de aprovações. O histórico indica que foi quem tomou a decisão e indica em nome de quem aprovou o documento.
 
 ![Histórico de aprovações com o substituto e a pessoa representada](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
+
+*Imagem · alemão*
 
 ### Quando a delegação não se aplica
 
@@ -73,6 +81,8 @@ Numa vista em cache, uma nova delegação poderá só ficar visível quando a ca
 
 ![Calendário de equipa de quatro semanas com filtros de âmbito e estado](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
 
+*Imagem · alemão*
+
 {% hint style="warning" %}
 **Sem representante** não implica automaticamente **Descoberto hoje**. Só existe uma falha de cobertura se a ausência da pessoa estiver confirmada para hoje e não houver uma substituição efetiva. Atualmente, não há nenhuma fonte de dados sobre ausências ligada ao ambiente de produção. Sem estes dados, a vista de falhas de cobertura não apresenta casos. Verifique pessoalmente as ausências conhecidas no calendário.
 {% endhint %}
@@ -85,6 +95,8 @@ Só os administradores da organização podem ativar e desativar a funcionalidad
 2. Abra a secção **Delegação no fluxo de trabalho de aprovação** e ative **Habilitar delegações**.
 
 ![Interruptor das delegações nas informações da empresa](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
+
+*Imagem · alemão*
 
 Ao desativar a funcionalidade, as entradas de menu e as páginas desaparecem. As regras guardadas mantêm-se. O DocBits volta a verificar as aprovações como antes da ativação. Ninguém pode voltar a aprovar como substituto enquanto a funcionalidade estiver desativada.
 
@@ -102,6 +114,8 @@ Se a sua organização tiver ativado o assistente de definições, pode abri-lo 
 O DocBits rejeita atribuições que criem um ciclo, excedam a profundidade máxima da hierarquia ou atribuam a uma pessoa vários superiores diretos. As opções **Importar CSV** e **Sugestões de grupos** em **Criar uma organização** servem de ponto de partida. Verifique as atribuições antes de as aplicar.
 
 ![Organograma com pontos de ligação e pessoas sem superior](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+
+*Imagem · alemão*
 
 ## Páginas relacionadas
 

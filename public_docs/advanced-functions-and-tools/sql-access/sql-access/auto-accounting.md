@@ -96,3 +96,5 @@ A tabela `public.auto_accounting` parece ter sido projetada para gerenciar e arm
 * **Observação**: ajuda a associar transações a documentos ou registros específicos para fins de rastreabilidade.
 
 Esta documentação oferece uma visão geral detalhada da tabela `public.auto_accounting`, descrevendo sua estrutura e a finalidade de cada coluna para ajudar desenvolvedores e administradores de banco de dados a entender e utilizar os dados de forma eficaz.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

@@ -78,3 +78,5 @@ A tabela `public.custom_classification_document_label` foi projetada para gerenc
 * **Função**: campo técnico
 * **Conteúdo típico**: um valor booleano (`True` ou `False`).
 * **Observação**: oferece suporte a práticas de exclusão lógica, permitindo a remoção lógica dos dados sem exclusão física do banco de dados.
+
+**Guias relacionados** · [Tipo de documento](document-type.md) · [Acesso SQL](README.md)

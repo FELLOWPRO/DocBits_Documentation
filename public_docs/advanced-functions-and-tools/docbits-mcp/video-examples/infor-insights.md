@@ -18,6 +18,8 @@ O Claude utiliza as permissões da sua conta DocBits. Os registos de ERP sobre o
 
 Comece com uma ordem de compra e peça ao Claude para a comparar com as guias de entrega e as faturas. Pode acompanhar qualquer diferença na mesma conversa e perguntar quais os documentos que utilizou.
 
+*Idioma do vídeo · inglês*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Ver com legendas em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Se os seus registos incluírem datas de entrega acordadas e datas de receção e
 > Que fornecedores entregaram depois da data acordada? Mostre as entregas atrasadas num gráfico. Liste os registos em que faltam datas, para eu saber o que não conseguiu verificar.
 
 ## Infor insights e briefings matinais: explicação
+
+*Idioma do vídeo · inglês*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

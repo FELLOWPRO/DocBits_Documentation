@@ -35,3 +35,5 @@ Um mapeamento errado dá aos documentos exportados os direitos de acesso errados
 {% endhint %}
 
 <figure><img src="../../../../.gitbook/assets/IDM-ACL-UPDATER2.png" alt="" width="563"><figcaption></figcaption></figure>
+
+**Guias relacionados** · [Módulos](README.md)

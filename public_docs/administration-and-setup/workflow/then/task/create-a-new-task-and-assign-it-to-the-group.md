@@ -81,3 +81,5 @@ O cartão de fluxo de trabalho **"Criar tarefa ou notificação de grupo"** simp
 **Resultado esperado e contraexemplo:** O grupo recebe a tarefa. Confirme o título e o responsável na lista de tarefas; a entrega de e-mail é uma verificação separada quando ativada.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

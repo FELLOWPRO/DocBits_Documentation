@@ -34,3 +34,5 @@
 * Ao longo do fluxo de trabalho, existem vários pontos de decisão em que uma fatura pode ser aprovada, rejeitada ou devolvida para obtenção de informações adicionais. São enviadas notificações após atrasos, garantindo um processamento atempado.
 
 Estes fluxos de trabalho serão incluídos no Standard Workflow
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

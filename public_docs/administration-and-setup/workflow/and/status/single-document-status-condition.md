@@ -65,3 +65,4 @@ Por exemplo, as faturas só são atribuídas enquanto estão prontas para valida
 
 </details>
 
+**Guias relacionados** · [Alterar o status sem reiniciar o seu Workflow](../../masterclass/status-and-reentry.md) · [Quando é executado o meu workflow?](../../workflow-execution-model.md)

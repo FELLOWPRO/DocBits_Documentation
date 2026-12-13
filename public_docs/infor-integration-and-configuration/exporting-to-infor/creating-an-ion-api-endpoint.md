@@ -28,3 +28,5 @@ Em **Tipo de implantação**, selecione a implantação em nuvem ou local adequa
 Depois que o administrador validar a rota ION, salve a configuração e teste um documento fora de produção. Verifique seu status no DocBits e no Infor ION. Um formulário salvo ou uma entrada nos metadados da API não prova uma exportação bem-sucedida.
 
 A verificação da documentação consultou apenas a lista e o novo formulário. Nenhum arquivo foi enviado, nenhuma configuração foi salva ou ativada e nenhum teste de conexão, login em tenant Infor ou exportação real de documento foi executado.
+
+**Guias relacionados** · [Exportação para Infor](README.md)

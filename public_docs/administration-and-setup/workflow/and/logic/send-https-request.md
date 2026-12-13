@@ -27,3 +27,5 @@ Este cartão é particularmente útil em cenários onde os fluxos de trabalho pr
 * Um utilizador configura o cartão para enviar um pedido POST a um sistema externo de gestão de encomendas com um payload que contém os detalhes de uma nova encomenda. São adicionados cabeçalhos personalizados para incluir tokens de autenticação da API. O cartão está configurado para continuar apenas se o código de estado da resposta for 201 (Created). Se o código de estado for diferente, o fluxo de trabalho aciona uma notificação de erro para intervenção manual.
 
 Ao utilizar o cartão "Send HTTPS Request", as organizações podem automatizar integrações externas, melhorar a comunicação entre sistemas e simplificar fluxos de trabalho complexos.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../../workflow-execution-model.md) · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md)

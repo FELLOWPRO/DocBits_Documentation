@@ -128,3 +128,5 @@ O cartão verifica um único campo do documento em relação a um valor, uma lis
 **Resultado esperado e contra-exemplo:** Um valor de `1200` satisfaz a condição. Os valores `1000` e `900` não a satisfazem: o operador `>` exige um valor superior a `1000`.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [Escolher Field is, Docfield is ou Compare two Fields](../../masterclass/field-conditions.md) · [Compreender e configurar cartões de workflow](../../card-reference-standard.md)

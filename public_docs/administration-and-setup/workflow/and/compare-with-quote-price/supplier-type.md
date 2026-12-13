@@ -32,3 +32,5 @@ Este cartão de fluxo de trabalho verifica o tipo de fornecedor dos itens nos da
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Supplier Type" permite que um fluxo de trabalho de cotações se ramifique consoante o tipo de fornecedor dos itens, de modo que os itens de contrato, os itens geridos e os itens não geridos possam ser tratados, cada um, com as suas próprias regras.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](../compare-with-purchase-order/po-matching-complete-guide.md)

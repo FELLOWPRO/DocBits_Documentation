@@ -224,3 +224,5 @@ A tabela `public.receive_delivery_line` parece ser um registro detalhado das lin
 * **Significado**: identificador do usuário que marcou o registro como excluído.
 * **Função**: campo de auditoria.
 * **Conteúdo típico**: UUID do usuário, frequentemente nulo.
+
+**Guias relacionados** · [Linha de pedido de compra](purchase-order-line.md) · [Acesso SQL](README.md)

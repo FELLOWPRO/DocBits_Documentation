@@ -259,3 +259,5 @@ A tabela `public.purchase_order_line` foi projetada para armazenar informações
 * **Significado**: valor estendido do item de linha.
 * **Função**: campo descritivo.
 * **Conteúdo típico**: um valor numérico que representa o valor estendido, que pode ser igual a total\_amount se não houver descontos ou encargos adicionais.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

@@ -56,3 +56,5 @@ A correspondência da ordem de compra deverá ser executada antes deste cartão.
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Unit Price Tolerance per Base Price" aplica uma tolerância dependente do preço à comparação do preço unitário com a ordem de compra. Isto permite, com um único cartão, uma tolerância apertada para itens de preço baixo e uma tolerância mais ampla para itens de preço elevado.
+
+**Guias relacionados** · [Definir a referência de tolerâncias e comparação PO](../../masterclass/tolerances-and-po.md) · [Cartões correspondentes PO - Guia completo](po-matching-complete-guide.md)

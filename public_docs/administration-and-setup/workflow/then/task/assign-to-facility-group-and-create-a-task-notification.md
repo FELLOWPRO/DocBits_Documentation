@@ -57,3 +57,5 @@ Este cartão de fluxo de trabalho acrescenta o grupo responsável pela instalaç
 ## Conclusão:
 
 O cartão de fluxo de trabalho "Assign to Facility Group and Create a Task/Notification" coloca a equipa responsável pela instalação numa posição definida de uma aprovação sequencial e atribui-lhe uma tarefa clara para o seu passo. Um único cartão abrange todas as instalações, desde que os grupos de utilizadores sigam um esquema de nomes consistente, com o código da instalação no nome.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

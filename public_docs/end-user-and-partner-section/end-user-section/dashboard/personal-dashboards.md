@@ -19,3 +19,5 @@ A visibilidade define quem pode usar a vista. Cada pessoa continua a ver apenas 
 Selecione um painel guardado ou regresse à vista predefinida pelo botão de vista. Depois de alterar uma vista sua, guarde as mudanças quando a ação estiver disponível. Fica desativada se não houver alterações ou se outra pessoa tiver partilhado a vista consigo.
 
 Use a edição de uma vista sua para alterar o nome ou a partilha. Use a eliminação e confirme apenas para remover a vista guardada. Os documentos permanecem. Para adaptar uma vista partilhada por outra pessoa, crie uma sua.
+
+**Guias relacionados** · [Pesquisa rápida](quick-search.md) · [Estado dos documentos](document-status.md)

@@ -25,3 +25,5 @@ Inspecione o registro do cartão, o histórico de exportação, o status do docu
 **Resultado esperado e contra-exemplo:** A ação solicita a exportação através dessa configuração alternativa e verifica as tarefas pendentes. Verifique o resultado da exportação e o destino do teste separadamente. Desabilitar a exportação alternativa causa uma condição de falha; uma definição ou configuração de ativação ausente não é uma exportação bem-sucedida. Não execute este exemplo em um destino de contabilidade.
 
 Esta é uma configuração de teste ilustrativa e resultado esperado; não foi executado. Use dados e destinatários configurados na sua organização de teste.
+
+**Guias relacionados** · [P1: escolher exportação, tarefas abertas e estado final](../../masterclass/export-lifecycle.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

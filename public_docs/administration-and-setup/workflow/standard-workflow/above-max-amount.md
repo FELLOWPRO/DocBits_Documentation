@@ -26,3 +26,5 @@ Este título indica que a regra foi concebida para gerir os casos em que o total
 O objetivo desta regra é garantir que as faturas que excedem determinados limiares financeiros são revistas por aprovadores com os níveis de autorização adequados. Isto ajuda a manter o controlo e a supervisão financeira, garantindo que as despesas são revistas por pessoal com os limites de aprovação exigidos, protegendo assim a organização contra despesas não autorizadas ou inadequadas.
 
 Esta regra, tal como a anterior, ajuda a automatizar o fluxo de trabalho, reduzindo o esforço manual e reforçando a conformidade com as políticas financeiras da organização. É um exemplo de como a automação de fluxos de trabalho pode ser utilizada eficazmente para gerir processos financeiros complexos dentro de uma empresa.
+
+**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-troubleshooting.md)

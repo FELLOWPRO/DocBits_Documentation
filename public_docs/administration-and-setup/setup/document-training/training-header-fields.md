@@ -25,3 +25,5 @@ Uma vez que todos os campos necessários tenham sido preenchidos, **clique em "S
 Após salvar, seu documento estará pronto para ser exportado — e na próxima vez, o DocBits extrairá automaticamente os campos treinados.
 
 Após guardar o treino pretendido, teste outros documentos do mesmo fornecedor. A exportação também depende da validação e do fluxo configurado.
+
+**Guias relacionados** · [Treino de documentos](README.md)

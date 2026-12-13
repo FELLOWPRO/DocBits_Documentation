@@ -48,3 +48,5 @@ O cartão de fluxo de trabalho **"Atribuir Documento ao Disponente/Comprador"** 
 **Resultado esperado e contra-exemplo:** Um destinatário resolvível recebe a tarefa. Se o destinatário não puder ser resolvido, o substituto configurado será usado. Verifique ambos os caminhos.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

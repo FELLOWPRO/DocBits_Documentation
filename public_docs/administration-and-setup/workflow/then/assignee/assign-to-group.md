@@ -69,3 +69,5 @@ O cartão de fluxo de trabalho **"Assign to Group"** automatiza a atribuição d
 **Resultado esperado e contra-exemplo:** O documento é atribuído ao grupo selecionado. Esta é uma atribuição de documento, não uma promessa de que uma tarefa ou e-mail adicional será criado.
 
 Esta é uma configuração ilustrativa e resultado esperado. Utilize campos, usuários e grupos configurados em sua organização de teste; não é uma afirmação de que este exemplo foi executado.
+
+**Guias relacionados** · [P1: distinguir atribuição, tarefa e aprovação sequencial](../../masterclass/assignment-task-sequential.md) · [Registos do Fluxo de Trabalho](../../workflow-logs.md)

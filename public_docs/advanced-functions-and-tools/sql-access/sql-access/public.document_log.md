@@ -100,3 +100,5 @@ A tabela `public.document_log` foi projetada para registrar o histórico e as mu
 * **Conteúdo típico**: strings como `running`, `ready_for_validation` e `error`, que representam estados de documentos.
 
 Esta documentação oferece uma visão geral da tabela `public.document_log`, detalhando a finalidade e a estrutura de cada coluna, o que é essencial para os desenvolvedores que gerenciam fluxos de documentos e mantêm trilhas de auditoria.
+
+**Guias relacionados** · [Acesso SQL](README.md) · [Conectar via banco de dados somente leitura](../../powerbi/connect-via-read-only-database.md)

@@ -13,14 +13,16 @@ Utilice la búsqueda `/sitemap?q=Vertretung` para encontrar las páginas disponi
 ## Planificar quién le sustituirá
 
 1. En **Mi delegación**, seleccione el botón **Configurar la delegación**. El campo **Persona representada** tiene el valor fijo **Tú**.
-2. Seleccione un único intervalo en **Período**. Abarca días completos en la zona horaria indicada, incluido el último día. Para añadir otro período, vuelva a abrir el diálogo.
+2. Elija días completos o indique las horas de inicio y fin en la zona horaria que se muestra. Los días completos incluyen el último día. Las fechas siguen el formato de su cuenta.
 3. En **Delegar**, busque por nombre y seleccione a una persona disponible.
-4. Revise la vista previa. Solo si el período incluye el día de hoy, **Actualmente abierto: N** indica el número de aprobaciones pendientes en este momento. Si no hay ninguna, se omite la cifra. No se hacen previsiones para períodos futuros.
-5. Seleccione **Salven al diputado**. La delegación finaliza automáticamente al terminar el último día.
+4. Compruebe en la vista previa cuántas aprobaciones pendientes puede gestionar la persona elegida. DocBits vuelve a verificar los permisos al aprobar.
+5. Guarde la delegación. Finaliza automáticamente en el momento elegido.
 
 ![Nueva delegación con el correo electrónico activado](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
-Solo una persona puede sustituirle cada día. Si los períodos se solapan y la regla existente está disponible, DocBits muestra el nombre de quien le sustituye y el período correspondiente. Seleccione **Abrir la delegación existente** o cambie las fechas.
+Una delegación puede comenzar en cuanto termine otra. Si se solapan, abra la delegación existente o ajuste los horarios.
+
+Puede designar a una persona de reserva. Solo asumirá la delegación cuando usted la active. La activación elimina la nota de traspaso anterior.
 
 ### Avisos y comentarios
 
@@ -37,7 +39,7 @@ Abra la entrada del calendario. Seleccione **Editar adjunto** para ajustar el pe
 ## Aprobar en nombre de otras personas
 
 {% hint style="info" %}
-Pase el cursor sobre el icono naranja de delegación en el panel para ver a quién sustituye. Haga clic para mostrar solo las aprobaciones pendientes que puede tramitar en nombre de esas personas. Haga clic de nuevo para quitar el filtro. Si todas las delegaciones empiezan más adelante, el icono es gris. Al hacer clic, la lista del panel queda vacía hasta que comience la primera delegación. Para gestionar las delegaciones, use el menú lateral.
+Pase el cursor sobre el icono naranja de delegación en el panel para ver a quién sustituye. Haga clic para mostrar solo las aprobaciones pendientes que puede tramitar en nombre de esas personas. Haga clic de nuevo para quitar el filtro. Si todas las delegaciones empiezan más adelante, el icono es gris. Al hacer clic, la lista del panel queda vacía hasta que comience la primera delegación. Para gestionar las delegaciones, use el menú lateral. El número del icono indica cuántas aprobaciones puede gestionar. Si sustituye a varias personas, pulse el icono y elija una persona o todas.
 {% endhint %}
 
 ![Panel filtrado por dos personas](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,9 +88,9 @@ Al desactivar la función, desaparecen las entradas del menú y las páginas. La
 
 Como administrador de la organización, abra **Delegaciones > Mi equipo > Organigrama > Tarjetas**. La asignación permite al responsable gestionar las delegaciones de su equipo. No concede acceso a documentos ni permisos de aprobación.
 
-Si su organización ha activado el asistente de configuración, como administrador de la organización puede abrirlo en su vista de suplencias, en Mi equipo y en el organigrama. Pregunte cómo asignar un responsable, usar las sugerencias de grupos o importar un archivo CSV. Usted realiza los cambios en el organigrama.
+Si su organización ha activado el asistente de configuración, como administrador de la organización puede abrirlo en su vista de suplencias, en Mi equipo y en el organigrama. Pregunte cómo asignar un responsable, usar las sugerencias de grupos o importar un archivo CSV. Usted realiza los cambios en el organigrama. Para compartir datos del equipo con el asistente, seleccione las cifras resumidas o la estructura sin nombres.
 
-* **Colocar una tarjeta.** Arrastre a una persona desde **Sin gerente** a un espacio libre del organigrama. Mueva la tarjeta a la posición deseada. El navegador guarda la posición para su cuenta y organización. Para guardar la relación jerárquica del equipo, suelte la tarjeta sobre la del responsable.
+* **Colocar una tarjeta.** Arrastre a una persona desde **Sin gerente** a un espacio libre del organigrama. Mueva la tarjeta a la posición deseada. DocBits guarda la posición para su cuenta en esta organización. Para guardar la relación jerárquica del equipo, suelte la tarjeta sobre la del responsable.
 * **Crear una conexión.** Trace una línea desde el punto de conexión inferior de la tarjeta del responsable hasta el punto superior de la tarjeta del miembro del equipo. También puede empezar en la parte superior de la tarjeta del miembro del equipo y arrastrar la línea hasta el responsable.
 * **Eliminar una conexión.** Haga clic en la línea y luego en **×**. Para restablecer la conexión, seleccione **Deshacer**.
 * **Asignar personas.** Arrastre a una persona desde **Sin gerente** hasta la tarjeta del responsable. Para asignar a varias personas, marque sus nombres, seleccione **Asignar selección** y busque al responsable.

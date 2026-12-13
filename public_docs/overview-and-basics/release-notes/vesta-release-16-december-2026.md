@@ -54,6 +54,28 @@ Sélectionnez un motif d’intervention manuelle, une période et un type de doc
 * **Lignes de commande.** Le PDF et les données de commande défilent indépendamment. Sur un écran étroit, le PDF apparaît au-dessus des données. Un réglage par type de document limite la liste aux lignes rapprochables, avec une option pour tout afficher. Le parcours par défaut est testé. Le test complet avec filtrage activé reste ouvert. [Tableau de bord des bons de commande](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Origine des valeurs.** L’historique d’un champ d’en-tête peut indiquer si une valeur vient de l’extraction, d’une règle, d’un script ou du référentiel. Certaines séquences restent à vérifier. Les scripts peuvent lire le contenu électronique d’origine, y compris les données absentes du rendu de la facture. La sélection du champ dans les éditeurs de règles reste à vérifier.
 
+## Partenaires et conseil
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/fr.mp4" %}
+
+**Combien de temps pour vos clients ?** Posez une question à Company Brain pour retrouver la source dans le guide client importé. Le chat DocBits aide à vérifier les paramètres. MCP aide à comparer les champs cibles et à préparer les questions en suspens. Le client vérifie la réception dans l’ERP et valide les changements.
+
+> Estimation pour une configuration récurrente avec connexion Infor existante, profil de champs validé et modèle préparé. Aucune étude de temps à ce jour.
+
+| Manuel | Avec le chat | Avec MCP |
+| ---: | ---: | ---: |
+| 240 min | 175 min | 159 min |
+
+Dans cet exemple, le temps estimé pour comparer les champs passe de 60 à 32 minutes. Ce gain est déjà inclus dans le total.
+
+Dix configurations complètes avec MCP pourraient libérer 13,5 heures par mois avant préparation et corrections.
+
+[**Module de test**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · Relancez et analysez un test enregistré dans DocBits ou via un agent MCP connecté. Le temps gagné en réutilisant les étapes est exclu du calcul. Les juniors interrogent l’IA sans mémoriser les menus ni les champs.
+
+L’exemple Infor nécessite les fonctionnalités et les droits correspondants. Pour lancer un test via MCP, un administrateur de l’organisation autorise le démarrage externe dans **Paramètres → Testing → Entrées** et laisse l’onglet ouvert.
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [Assistant de configuration](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## Améliorations
 
 L’éditeur de mise en page permet d’annuler, de rétablir et de prévisualiser les modifications. Les exports du tableau de bord utilisent les formats numériques et de date d’Excel pour faciliter les calculs et le tri.

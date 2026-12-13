@@ -54,6 +54,28 @@ Selecteer een reden voor handmatige verwerking, een periode en een documenttype.
 * **Orderregels controleren.** De PDF en de ordergegevens kunnen onafhankelijk scrollen. Op smalle schermen staat de PDF boven de gegevens. Per documenttype kan de lijst tot afstembare regels worden beperkt, met de optie om alles te tonen. De standaardselectie is getest. De volledige test met het filter aan staat nog open. [Dashboard voor inkooporders](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **De herkomst van een waarde nagaan.** De historie van een kopveld kan laten zien wanneer extractie, een regel, een script of stamgegevens een waarde hebben geleverd. Sommige combinaties worden nog onderzocht. Scripts kunnen de oorspronkelijke elektronische factuurinhoud lezen, ook gegevens die in de weergave ontbreken. De selectie van dit veld in de regeleditors wordt nog gecontroleerd.
 
+## Partners en advies
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/nl.mp4" %}
+
+**Hoeveel tijd houd je over voor klanten?** Vraag Company Brain naar de juiste passage in de geüploade klanthandleiding. De DocBits-chat helpt instellingen controleren. Gebruik MCP om doelvelden te vergelijken en open punten voor de overdracht te verzamelen. De klant controleert de ontvangst in het ERP en keurt wijzigingen goed.
+
+> Schatting voor een terugkerende inrichting met een bestaande Infor-koppeling, gecontroleerd veldprofiel en voorbereid sjabloon. Er is nog geen tijdstudie uitgevoerd.
+
+| Handmatig | Met chat | Met MCP |
+| ---: | ---: | ---: |
+| 240 min | 175 min | 159 min |
+
+In dit voorbeeld daalt de geschatte tijd voor het vergelijken van velden van 60 naar 32 minuten. Deze besparing is al in het totaal verwerkt.
+
+Tien volledige inrichtingen met MCP kunnen per maand 13,5 uur besparen vóór aftrek van voorbereiding en herstelwerk.
+
+[**Testmodule**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · Herhaal en beoordeel een opgeslagen test in DocBits of via een gekoppelde MCP-agent. De extra tijdwinst door hergebruik van teststappen is niet meegerekend. Junioren kunnen vragen stellen zonder menu’s en veldnamen uit het hoofd te leren.
+
+Voor het Infor-voorbeeld zijn de juiste functies en rechten nodig. Voor tests via MCP schakelt een organisatiebeheerder extern starten in onder **Instellingen → Testing → Invoer** en laat het tabblad open.
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [Instellingenassistent](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## Verbeteringen
 
 Met de lay-outeditor kunt u wijzigingen ongedaan maken, opnieuw uitvoeren en vooraf bekijken. Dashboardexports gebruiken getallen en Excel-datums, zodat u meteen kunt rekenen en sorteren.

@@ -4,7 +4,7 @@
 
 This preview reflects the sandbox as of 11 December. Availability depends on the final release, enabled modules and user permissions.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v5/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v6/en.mp4" %}
 
 ## New features
 

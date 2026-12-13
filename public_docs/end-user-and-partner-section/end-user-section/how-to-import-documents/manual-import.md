@@ -1,5 +1,7 @@
 # Ręczny Import
 
+[Sprawdź fakturę w 5 minut](../../../practice/invoice-check.md) · [Diagnostyka według objawów](../../../practice/diagnosis.md) · [Status dokumentów](../dashboard/document-status.md)
+
 Jeśli chcesz ręcznie importować dokumenty do DocBits, postępuj zgodnie z tymi prostymi krokami:
 
 {% embed url="https://youtu.be/5_11Q0JbeaU" %}
@@ -13,6 +15,10 @@ DocBits Samouczek importowania: przesyłanie dokumentów, przeciąganie i upuszc
 * Po przesłaniu plików będą miały początkowy status „W toku”. W tym czasie przesyłanie jest przetwarzane i edytowanie pliku nie jest możliwe. Czas przetwarzania może się różnić w zależności od rozmiaru i złożoności pliku.
 * Po przetworzeniu pliku otrzyma on status „Gotowy do walidacji”. Możesz teraz rozpocząć proces walidacji.
 
-<figure><img src="../../../.gitbook/assets/s150-manual-import1-pl.png" alt="Okno ręcznego importu dokumentów."><figcaption><p>Okno ręcznego importu dokumentów.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-manual-import1-pl.png" alt="Okno ręcznego importu dokumentów."><figcaption><p>① Wybierz plik</p></figcaption></figure>
+
+② [Szybkie wyszukiwanie](../dashboard/quick-search.md) · `status=ready_for_validation`
+
+<figure><img src="../../../.gitbook/assets/s150-quick_search_05_status-pl.png" alt="Wprowadzanie filtra technicznego statusu ready_for_validation. Błędna etykieta Wygrać na przycisku oznacza przesyłanie dokumentów."><figcaption><p>② Wprowadzanie filtra technicznego statusu ready_for_validation. Błędna etykieta Wygrać na przycisku oznacza przesyłanie dokumentów.</p></figcaption></figure>
 
 **Jak przesłać jedną fakturę?** · [Import i wyszukiwanie](../../../practice/50-cases.md#set-1)

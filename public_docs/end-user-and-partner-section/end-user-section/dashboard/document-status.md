@@ -1,5 +1,25 @@
 # Status dokumentów
 
+Role są przykładowe. Nazwy i widoczne statusy zależą od modułów i obiegu dokumentów.
+
+| Status | Kontrola | Odpowiedzialność | Następny krok |
+| --- | --- | --- | --- |
+| `new` · `classified` · `running` · `validating` · `restarted` · `restart_in_progress` | Przetwarzanie | Administratorzy | [Przepływ Dokumentów](document-flow.md) |
+| `ready_for_review` · `in_review` · `ready_for_validation` | Do weryfikacji | Księgowość | [Ekran walidacji](../validation-screen/README.md) |
+| `workflow` · `pending_workflow_execution` · `pending_data_fetch` | Przetwarzanie | Administratorzy | [Przepływ pracy](../../../administration-and-setup/workflow/README.md) |
+| `on_hold` · `pending_confirmation` | Oczekiwanie na odpowiedź | Użytkownicy | [Przepływ Dokumentów](document-flow.md) |
+| `Pending Input` | Oczekiwanie na odpowiedź | Użytkownicy | [Pending Input](../pending-input.md) |
+| `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Zatwierdzenie | Użytkownicy | [Historia zatwierdzeń](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `rejected` | Błąd | Księgowość | [Historia zatwierdzeń](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Eksport | Administratorzy | [Eksport](../../../administration-and-setup/settings/document-processing/export.md) |
+| `exporting` · `ai_exporting` · `restart_export` | Eksport | Administratorzy | [Przepływ Dokumentów](document-flow.md) |
+| `pending_vertex_verification` · `vertex_invoice_verification` | Podatek | Księgowość | [Przepływ Dokumentów](document-flow.md) |
+| `vertex_tax_rejected` | Błąd | Księgowość | [Przepływ Dokumentów](document-flow.md) |
+| `error` · `export_error` | Błąd | Administratorzy | [Widok błędu](../error-page.md) |
+| `finished` · `exported` · `archived` | Zakończone | Księgowość | [Lista kontrolna integracji LN i CSD](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+
+Przed ponowną wysyłką porównaj cel, czas i zewnętrzne ID. [Diagnostyka według objawów](../../../practice/diagnosis.md)
+
 ## Trzy pytania o status zamiast jednego łańcucha statusu
 
 <figure><img src="../../../.gitbook/assets/process-status-pl-20261028.png" alt="Prawidłowo klasyfikuj status dokumentu: Przetwarzanie, zatwierdzanie i eksport to różne stany."><figcaption><p>Przetwarzanie, zatwierdzanie i eksport to różne stany. Schemat ma charakter schematyczny; aktywne ustawienia Twojej organizacji określają rzeczywiste zachowanie.</p></figcaption></figure>
@@ -29,7 +49,6 @@ Otwórz wiersz, aby pracować na ekranie walidacji. Menu działań zawiera dozwo
 Zaznacz kilka dokumentów i otwórz menu w nagłówku tabeli, aby wykonać dozwolone działania zbiorcze: przypisanie, scalanie, ponowne uruchomienie, ponowny eksport lub usuwanie. Sprawdź zaznaczenie i każde potwierdzenie. Te działania mogą zmieniać dokumenty; zapisanie widoku zmienia tylko wygląd listy pracy.
 
 Wyszukiwanie, działania i widoki opisuje [przewodnik po pulpicie](README.md).
-
 
 ## Instrukcja wideo: Obsługa zablokowanych faktur
 

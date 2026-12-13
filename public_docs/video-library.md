@@ -1,5 +1,7 @@
 # Biblioteka filmów
 
+[Ekran walidacji](end-user-and-partner-section/end-user-section/validation-screen/README.md) · Użytkownicy · 1:26 · [Rozdziały i napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/pl.html) · [Transkrypcja](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/pl.txt)
+
 **[Przeglądaj wszystkie filmy w odtwarzaczu →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/08d7e62168bc4fd0/index.html)**
 
 Wybierz temat i kliknij tytuł, aby otworzyć film. Odtwarzacz pokazuje wyłącznie filmy w języku polskim.

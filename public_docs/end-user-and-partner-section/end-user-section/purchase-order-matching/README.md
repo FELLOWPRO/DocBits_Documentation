@@ -1,5 +1,7 @@
 # Ekran dopasowywania zamówień zakupu
 
+[Sprawdź fakturę w 5 minut](../../../practice/invoice-check.md) · [Diagnostyka według objawów](../../../practice/diagnosis.md) · [Status dokumentów](../dashboard/document-status.md)
+
 **Rozbieżność z zamówieniem** · Sprawdź numer, dostawcę i jednostkę. Z kwoty 118 EUR po dopasowaniu 50 EUR pozostaje 68 EUR. [Starszy konsultant · różnice w zamówieniu](../../../practice/50-cases.md#chat-4)
 
 Użyj **PO Matching**, aby porównać pozycje zamówienia zakupu wczytane dla dokumentu z jego wyodrębnionymi pozycjami faktury. Dane zamówienia zakupu mogą pochodzić z integracji ERP lub innego skonfigurowanego importu. Ekran pokazuje dokument obok obu tabel, dzięki czemu przed zapisaniem lub eksportem możesz sprawdzić liczby, ilości, ceny i różnice.

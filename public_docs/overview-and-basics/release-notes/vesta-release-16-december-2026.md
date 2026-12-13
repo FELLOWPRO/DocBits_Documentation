@@ -4,7 +4,7 @@
 
 Cet aperçu reflète l’environnement de test au 11 décembre. La disponibilité dépend de la version finale, des modules activés et des droits d’accès.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v2612-fr.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v5/fr.mp4" %}
 
 ## Nouvelles fonctionnalités
 

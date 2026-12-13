@@ -13,14 +13,16 @@ Während Ihrer Abwesenheit kann eine andere Person Dokumente für Sie genehmigen
 ## Eigene Vertretung planen
 
 1. Wählen Sie unter **Meine Vertretung** die Schaltfläche **Vertretung einrichten**. Im Feld **Vertretene Person** steht fest **Sie**.
-2. Wählen Sie genau einen **Zeitraum**. Er gilt für ganze Tage in der angezeigten Zeitzone. Der letzte Tag zählt mit. Für einen weiteren Zeitraum öffnen Sie den Dialog erneut.
+2. Wählen Sie ganze Tage oder geben Sie Start- und Endzeit in der angezeigten Zeitzone an. Bei ganzen Tagen zählt der letzte Tag mit. Datumsangaben folgen Ihrer Kontoeinstellung.
 3. Suchen Sie unter **Vertretung** nach einem Namen und wählen Sie eine verfügbare Person.
-4. Prüfen Sie die Vorschau. Nur wenn der Zeitraum den heutigen Tag einschließt, zeigt **Derzeit offen: N** die Zahl der aktuell offenen Genehmigungen. Bei null entfällt die Zahl. Für künftige Zeiträume gibt es keine Prognose.
-5. Wählen Sie **Vertretung speichern**. Nach dem letzten Tag endet die Vertretung automatisch.
+4. Prüfen Sie in der Vorschau, wie viele offene Genehmigungen die Person übernehmen kann. Beim Genehmigen prüft DocBits die Berechtigungen erneut.
+5. Speichern Sie die Vertretung. Sie endet automatisch zum gewählten Zeitpunkt.
 
 ![Neue Vertretung mit aktivierter E-Mail-Option](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
-Pro Tag kann Sie nur eine Person vertreten. Bei einer Überschneidung nennt DocBits den Namen und Zeitraum der bestehenden Vertretung, sofern die Regel vorliegt. Wählen Sie **Bestehende Vertretung ansehen** oder ändern Sie die Daten.
+Zwei Vertretungen dürfen direkt aufeinanderfolgen. Bei einer Überschneidung öffnen Sie die bestehende Regel oder passen die Zeiten an.
+
+Sie können eine Ersatzperson vormerken. Erst wenn Sie den Ersatz aktivieren, übernimmt diese Person. Der bisherige Übergabetext wird dabei entfernt.
 
 ### Mitteilungen und Kommentare
 
@@ -37,7 +39,7 @@ Aktivieren Sie vor dem Speichern die E-Mail-Option, wenn Sie Ihre Vertretung ben
 ## Für andere genehmigen
 
 {% hint style="info" %}
-Zeigen Sie im Dashboard auf das orange Vertretungssymbol, um zu sehen, wen Sie vertreten. Ein Klick zeigt nur offene Genehmigungen, die Sie für diese Personen übernehmen können. Ein erneuter Klick hebt den Filter auf. Wenn alle Vertretungen erst später beginnen, ist das Symbol grau. Ein Klick filtert die Liste direkt im Dashboard. Bis zum Beginn der ersten Vertretung bleibt sie leer. Die Verwaltung öffnen Sie über das Seitenmenü.
+Zeigen Sie im Dashboard auf das orange Vertretungssymbol, um zu sehen, wen Sie vertreten. Ein Klick zeigt nur offene Genehmigungen, die Sie für diese Personen übernehmen können. Ein erneuter Klick hebt den Filter auf. Wenn alle Vertretungen erst später beginnen, ist das Symbol grau. Ein Klick filtert die Liste direkt im Dashboard. Bis zum Beginn der ersten Vertretung bleibt sie leer. Die Verwaltung öffnen Sie über das Seitenmenü. Die Zahl am Symbol zeigt die offenen Genehmigungen, die Sie übernehmen können. Vertreten Sie mehrere Personen, wählen Sie nach dem Klick eine einzelne Person oder alle aus.
 {% endhint %}
 
 ![Dashboard nach zwei vertretenen Personen gefiltert](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,9 +88,9 @@ Wenn Sie die Funktion ausschalten, verschwinden die Menüeinträge und Seiten. G
 
 Öffnen Sie als Organisationsadministrator **Vertretungen > Mein Team > Orgchart > Karten**. Die Zuordnung erlaubt einer Leitung, Vertretungen im eigenen Team zu verwalten. Sie gewährt weder Dokumentzugriff noch Genehmigungsrechte.
 
-Hat Ihre Organisation den Einstellungsassistenten aktiviert, können Sie ihn als Organisationsadministrator unter **Meine Vertretung**, **Mein Team** und im **Orgchart** über **Assistent anzeigen** öffnen. Fragen Sie zum Beispiel, wie Sie eine Führungskraft zuordnen, Gruppenvorschläge nutzen oder eine CSV-Datei importieren. Die Änderungen nehmen Sie selbst im Orgchart vor.
+Hat Ihre Organisation den Einstellungsassistenten aktiviert, können Sie ihn als Organisationsadministrator unter **Meine Vertretung**, **Mein Team** und im **Orgchart** über **Assistent anzeigen** öffnen. Fragen Sie zum Beispiel, wie Sie eine Führungskraft zuordnen, Gruppenvorschläge nutzen oder eine CSV-Datei importieren. Die Änderungen nehmen Sie selbst im Orgchart vor. Teamdaten werden dem Assistenten erst hinzugefügt, wenn Sie Kennzahlen oder die Struktur ohne Namen auswählen.
 
-* **Karte platzieren.** Ziehen Sie eine Person aus **Ohne Vorgesetzte** auf eine freie Stelle im Orgchart. Ziehen Sie die Karte an die gewünschte Position. Ihr Browser merkt sich die Position für Ihr Konto und Ihre Organisation. Um die Zuordnung für das Team zu speichern, ziehen Sie die Karte auf die Karte der Leitung.
+* **Karte platzieren.** Ziehen Sie eine Person aus **Ohne Vorgesetzte** auf eine freie Stelle im Orgchart. Ziehen Sie die Karte an die gewünschte Position. DocBits speichert die Position für Ihr Konto in dieser Organisation. Um die Zuordnung für das Team zu speichern, ziehen Sie die Karte auf die Karte der Leitung.
 * **Verbindung erstellen.** Ziehen Sie eine Linie vom unteren Andockpunkt der Leitung zum oberen Andockpunkt des Teammitglieds. Sie können auch oben beim Teammitglied beginnen und die Linie zur Leitung ziehen.
 * **Verbindung lösen.** Klicken Sie auf die Linie und dann auf **×**. Mit **Rückgängig** stellen Sie die Verbindung wieder her.
 * **Personen zuordnen.** Ziehen Sie eine Person aus **Ohne Vorgesetzte** auf die Karte der Leitung. Für mehrere Personen markieren Sie die Namen, wählen **Auswahl zuordnen** und suchen die Leitung.

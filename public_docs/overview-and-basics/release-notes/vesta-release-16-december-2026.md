@@ -56,7 +56,7 @@ Wählen Sie einen Grund für manuelle Eingriffe, grenzen Sie Zeitraum und Dokume
 
 ## Partner und Consulting
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/de.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v3/de.mp4" %}
 
 **Wie viel Zeit bleibt für die Beratung?** Eine Frage in Alltagssprache führt mit Company Brain zur passenden Stelle im hinterlegten Kundenleitfaden. Der DocBits-Chat hilft bei der Prüfung der Konfiguration. Über MCP lassen sich Feldziele vergleichen und offene Fragen für die Übergabe zusammenstellen. Der Kunde prüft den Empfang im ERP und gibt die Änderungen frei.
 

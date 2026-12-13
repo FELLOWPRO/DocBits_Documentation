@@ -139,11 +139,13 @@ LANG_URL_SLUG = {
     "zh": "chinese",
 }
 
-# The Chinese space publishes the top-level folders under their pinyin
-# titles (docs.docbits.com/chinese/zui-zhong-yong-hu-yu-he-zuo-huo-ban/
-# end-user-section/ai-table); everything below the first segment keeps the
-# folder/file names. Checked against the space's sitemap-pages.xml
-# (836 pages, same count as de/es).
+# GitBook places the reference directly under the section. The similarly
+# named course is a separate page. Both end in /ai-table, so matching
+# the last segment alone cannot recover the public URL.
+AI_TABLE_SOURCE = "end-user-and-partner-section/end-user-section/ai-table"
+AI_TABLE_PUBLIC = "end-user-and-partner-section/ai-table"
+
+# Legacy Chinese aliases for spaces that still use pinyin.
 ZH_TOP_SEGMENT = {
     "overview-and-basics": "gai-shu-yu-ji-chu",
     "administration-and-setup": "guan-li-yu-she-zhi",
@@ -213,7 +215,9 @@ def full_url(rel_path: str, lang: str) -> str:
     The language spaces publish under their folder name (see LANG_URL_SLUG);
     English (`main`) at the site root. The path-derived guess is then replaced
     by the real URL from the space's sitemap (see _canonical)."""
-    if lang == "zh" and rel_path:
+    if rel_path == AI_TABLE_SOURCE or rel_path.startswith(AI_TABLE_SOURCE + "/"):
+        rel_path = AI_TABLE_PUBLIC + rel_path[len(AI_TABLE_SOURCE):]
+    elif lang == "zh" and rel_path:
         first, _, rest = rel_path.partition("/")
         rel_path = ZH_TOP_SEGMENT.get(first, first) + (f"/{rest}" if rest else "")
     slug = LANG_URL_SLUG.get(lang, lang)
@@ -854,7 +858,7 @@ def run_full(lang: str, *, reconcile_only: bool, dry_run: bool) -> None:
 # asks the live search (hybrid kNN + BM25 + rerank through DigitalOcean
 # serverless) and fails the run when the page is missing from the top hits or
 # when the service had to fall back to BM25 only (= embedding/rerank broken).
-VERIFY_PAGE = "end-user-and-partner-section/end-user-section/ai-table"
+VERIFY_PAGE = AI_TABLE_SOURCE
 VERIFY_QUERIES = {
     "main": "How do I read the AI table and what does each button do?",
     "de": "Wie lese ich die KI-Tabelle und was macht jede Schaltfläche?",

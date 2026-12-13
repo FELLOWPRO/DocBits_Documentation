@@ -4,7 +4,7 @@
 
 Los ajustes del Panel permiten a los administradores controlar cómo se comporta el panel de DocBits para la organización: cuándo se borran los filtros, quién puede asignar o reiniciar documentos, qué filtros de estado se ofrecen y durante cuánto tiempo siguen visibles los pedidos entregados. Los cambios afectan a todos los usuarios de la organización, así que acuérdelos con las personas que trabajan a diario con el panel.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controles generales del Panel para restablecer filtros, actualización automática y exportación del panel, seguidos de los permisos de acción y los controles de documentos"><figcaption><p>Las secciones General y Acción de los ajustes del Panel.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controles generales del Panel para restablecer filtros, actualización automática y exportación del panel, seguidos de los permisos de acción y los controles de documentos"><figcaption><p><em>Imagen · inglés</em> — Las secciones General y Acción de los ajustes del Panel.</p></figcaption></figure>
 
 ## Acceso a los ajustes del Panel
 
@@ -59,7 +59,7 @@ Para exportar los datos del panel, la opción **Exportar datos del cuadro de man
 
 **Estilo de filtro de estado** controla qué filtros de estado ofrece el panel: **Todos**, **Estático** (una lista predefinida más corta) o **A medida** (los estados que usted elige y guarda con **Aplicar**). Los pasos se describen en [Filtro de estado del panel](status-filter.md).
 
-<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtros del Panel con el estilo personalizado, la selección de estados y Aplicar, seguidos de la visibilidad de los pedidos entregados"><figcaption><p>La sección Filtros y el ajuste del cuadro de mandos de envíos anticipados.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtros del Panel con el estilo personalizado, la selección de estados y Aplicar, seguidos de la visibilidad de los pedidos entregados"><figcaption><p><em>Imagen · inglés</em> — La sección Filtros y el ajuste del cuadro de mandos de envíos anticipados.</p></figcaption></figure>
 
 ## Cuadro de mandos de envíos anticipados
 

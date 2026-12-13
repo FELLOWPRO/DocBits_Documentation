@@ -49,3 +49,5 @@ Esta tarjeta de flujo de trabajo inicia un flujo de trabajo (disparador) según 
 ## Conclusión:
 
 La tarjeta «Scheduled workflow start» ejecuta flujos de trabajo a horas fijas en lugar de con cada evento. Como cada ejecución solo recoge los documentos que han cambiado desde la ejecución anterior, el procesamiento periódico se centra en el trabajo nuevo.
+
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md)

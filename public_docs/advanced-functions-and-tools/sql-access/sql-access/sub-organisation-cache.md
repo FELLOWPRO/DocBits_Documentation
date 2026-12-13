@@ -80,3 +80,5 @@ La tabla `public.sub_organisation_cache` parece almacenar información en caché
 * **Nota**: Este campo admite la eliminación lógica y permite recuperar las entradas eliminadas si es necesario.
 
 Esta documentación ofrece una visión detallada de la estructura y la finalidad de la tabla `public.sub_organisation_cache` y facilita su comprensión y su uso por parte de desarrolladores y administradores de bases de datos.
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

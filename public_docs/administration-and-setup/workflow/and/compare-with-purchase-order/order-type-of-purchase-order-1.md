@@ -27,3 +27,5 @@ Esta tarjeta es especialmente valiosa para los equipos de compras, los planifica
 * Una orden de compra está categorizada como "IGR". El sistema usa el operador "Equals" para verificar que este tipo de pedido se ajuste a la clasificación prevista para su procesamiento.
 
 Al usar la tarjeta "Compare with Purchase Order: Order Type", las organizaciones pueden automatizar la validación de los tipos de pedido, garantizando la coherencia en las prioridades de procesamiento y reduciendo los errores de clasificación manual.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

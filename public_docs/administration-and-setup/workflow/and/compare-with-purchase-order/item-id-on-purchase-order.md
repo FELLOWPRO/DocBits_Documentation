@@ -37,3 +37,5 @@ Esta tarjeta de flujo de trabajo está diseñada para comparar los ID de artícu
 ## **Conclusión:**
 
 La tarjeta de flujo de trabajo "Item ID Comparison" garantiza que los ID de artículo de los documentos se ajusten a los de las órdenes de compra. Esto ayuda a evitar discrepancias en los listados de artículos y garantiza que se procesen los artículos correctos según la orden de compra. La capacidad de comparar en función de alguna o de todas las instancias proporciona flexibilidad en diferentes casos de uso, mejorando la precisión y la eficiencia de los flujos de trabajo de compras.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

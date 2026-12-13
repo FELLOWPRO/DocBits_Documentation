@@ -47,3 +47,5 @@ Seleccione **Reconocer** cuando haya visto el vídeo. Con ello queda marcado com
 {% hint style="info" %}
 Las capturas de pantalla muestran la organización de prueba de DocBits con la aplicación configurada en español.
 {% endhint %}
+
+**Guías relacionadas** · [Sección de usuario final](README.md)

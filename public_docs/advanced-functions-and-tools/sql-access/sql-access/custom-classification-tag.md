@@ -63,3 +63,5 @@ La tabla `public.custom_classification_tag` está diseñada para gestionar las e
 * **Significado**: Un indicador que señala si la etiqueta de clasificación se ha marcado como eliminada.
 * **Función**: Campo técnico.
 * **Contenido típico**: Un valor booleano (`True` o `False`), donde `False` significa que la etiqueta está activa y `True` indica que se ha eliminado o desactivado.
+
+**Guías relacionadas** · [Tipo de documento](document-type.md) · [Acceso SQL](README.md)

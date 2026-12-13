@@ -39,3 +39,5 @@ Esta tarjeta de flujo de trabajo comprueba si la fecha y la hora actuales están
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Date or Time» convierte el momento de la ejecución en una condición del flujo de trabajo. Los pasos se pueden limitar a horas fijas o a un único intervalo previsto sin modificar el flujo de trabajo cada vez.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

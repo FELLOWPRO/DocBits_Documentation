@@ -15,7 +15,7 @@ Los subtipos de documento son versiones especializadas de un tipo de documento. 
 1. Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos**.
 2. En la tarjeta del tipo de documento, seleccione **Subtipos de documentos**.
 
-<figure><img src="../../../../.gitbook/assets/document-types-list-en.png" alt="Página de ajustes Tipos de documentos con la tarjeta Factura y su fila de acciones con Diseños, Campos, Tablas, Reglas de validación, Reglas de transformación, Scripts, Entrenamiento del modelo, E-Doc, Subtipos de documentos y Registros"><figcaption>Subtipos de documentos es una de las acciones de cada tarjeta de tipo de documento.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/document-types-list-en.png" alt="Página de ajustes Tipos de documentos con la tarjeta Factura y su fila de acciones con Diseños, Campos, Tablas, Reglas de validación, Reglas de transformación, Scripts, Entrenamiento del modelo, E-Doc, Subtipos de documentos y Registros"><figcaption><em>Imagen · inglés</em> — Subtipos de documentos es una de las acciones de cada tarjeta de tipo de documento.</figcaption></figure>
 
 La página enumera los subtipos de ese tipo de documento con su **Nombre** y las **Acciones** disponibles para cada uno.
 

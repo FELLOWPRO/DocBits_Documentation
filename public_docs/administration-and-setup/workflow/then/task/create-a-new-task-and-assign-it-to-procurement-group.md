@@ -64,3 +64,5 @@ La tarjeta de flujo de trabajo "Create Task for Procurement Group" garantiza que
 **Resultado esperado y contraejemplo:** Se crea una tarea para el grupo de adquisiciones seleccionado. Verifique el responsable de la tarea y su descripción; La creación por sí sola no confirma que la variación se haya resuelto.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

@@ -121,3 +121,5 @@ La tabla `public.document_report` está diseñada para almacenar información de
 - **Función**: Clave externa
 - **Contenido típico**: Un UUID que enlaza con una suborganización.
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

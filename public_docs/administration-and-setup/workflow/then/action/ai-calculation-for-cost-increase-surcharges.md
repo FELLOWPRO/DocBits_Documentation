@@ -29,3 +29,5 @@ En el modo de prueba de tarjeta, se omite la llamada y se simula el éxito. Esto
 **Resultado esperado y contraejemplo:** Una respuesta de servicio exitosa marca que la tarjeta fue exitosa; un tiempo de espera o una respuesta fallida produce un error de tarjeta. Inspeccione los campos del documento y el resultado del cálculo por separado. El modo de prueba de tarjeta simula el éxito y no llama al servicio, por lo que no puede demostrar un resultado real de recargo.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

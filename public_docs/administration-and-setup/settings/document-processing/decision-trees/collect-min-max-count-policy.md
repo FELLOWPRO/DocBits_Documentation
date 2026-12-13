@@ -28,3 +28,5 @@ Esta política recopila todas las reglas coincidentes y selecciona el **mínimo*
 3. Si se selecciona la opción **Recoger (Recuento)**, el resultado contará el **número de reglas coincidentes**.
    * Para la misma evaluación anterior, el resultado será:
    * **Resultado**: **3** (ya que coincidieron 3 reglas).
+
+**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

@@ -188,3 +188,5 @@ La tabla `public.fellow_kv_table_column_rule` parece estar diseñada para almace
 * **Función**: Indicador booleano.
 * **Contenido típico**: `True` o `False`.
 * **Nota**: Ayuda a identificar las reglas añadidas recientemente.
+
+**Guías relacionadas** · [Datos extraídos del documento](document-extracted-data.md) · [Acceso SQL](README.md)

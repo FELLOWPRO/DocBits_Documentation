@@ -128,3 +128,5 @@ La tabla `public.lookup_field_configuration` parece ser una tabla de configuraci
 * **Contenido típico**: Una cadena UUID o `None` si no se ha eliminado.
 
 Esta documentación ofrece una visión detallada de la estructura y la finalidad de cada columna de la tabla `public.lookup_field_configuration` y proporciona a los desarrolladores una comprensión completa de cómo se configuran y gestionan los campos de lookup dentro del sistema.
+
+**Guías relacionadas** · [Configuración de búsquedas](lookup-configuration.md) · [Acceso SQL](README.md)

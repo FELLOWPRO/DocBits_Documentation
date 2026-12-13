@@ -31,4 +31,4 @@ En **Registros** verá por cada envío el **Nombre Del Documento**, la fecha en 
 
 Si la lista muestra **No Record Found!**, cree primero una regla. Si la lista de **Tipo de Documento** o de plantillas de correo electrónico está vacía, configure un tipo de documento activo y una plantilla que corresponda antes de volver a este formulario.
 
-Para la configuración inicial, consulte [Configuración de Notificaciones](configuracion-de-notificaciones.md). Si los correos electrónicos no llegan como espera, consulte [Solución de problemas](solucion-de-problemas.md).
+Para la configuración inicial, consulte [Configuración de Notificaciones](configuring-notifications.md). Si los correos electrónicos no llegan como espera, consulte [Solución de problemas](troubleshooting.md).

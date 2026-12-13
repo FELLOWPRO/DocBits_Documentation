@@ -2,7 +2,7 @@
 
 La propia página se titula **Modelo de tren**. Solo los administradores pueden abrirla.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-page-en-20261010.png" alt="Página Train Model del tipo de documento Invoice con las métricas de muestra, Import, Train model, Test classification y la lista de documentos de entrenamiento"><figcaption><p>La página muestra las métricas de muestra, las acciones Importar, Modelo de tren y Clasificación de prueba, y la lista de documentos de entrenamiento.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-page-en-20261010.png" alt="Página Train Model del tipo de documento Invoice con las métricas de muestra, Import, Train model, Test classification y la lista de documentos de entrenamiento"><figcaption><p><em>Imagen · inglés</em> — La página muestra las métricas de muestra, las acciones Importar, Modelo de tren y Clasificación de prueba, y la lista de documentos de entrenamiento.</p></figcaption></figure>
 
 ## Descripción general
 

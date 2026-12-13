@@ -64,3 +64,5 @@ Este ejemplo muestra cómo agrupar los importes totales por la semana en que se 
 ## Recursos adicionales
 
 Para obtener más ayuda o configuraciones avanzadas, consulte a nuestro equipo de soporte o acceda a nuestra completa formación en vídeo disponible en la sección de ayuda.
+
+**Guías relacionadas** · [Conectar a través de la base de datos de solo lectura](../powerbi/connect-via-read-only-database.md)

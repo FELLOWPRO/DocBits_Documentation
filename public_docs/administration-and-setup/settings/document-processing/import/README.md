@@ -127,17 +127,17 @@ Si un archivo adjunto no se puede importar y la opción **“Reply to this email
 1. Haga clic en **Nuevo** en **Importación de correo electrónico** y seleccione **IMAP** en **Protocol**.
 2. En **Email Server Setup**, introduzca el nombre del servidor, el puerto, el cifrado (**SSL** o **TLS**), el nombre de usuario, la dirección de correo y la contraseña. Use los valores que exija su proveedor de correo; el puerto 993 es el habitual para IMAP sobre SSL, pero debe coincidir con su proveedor.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="Email Server Setup de IMAP con protocolo, servidor, puerto, cifrado, credenciales de cuenta y Next"><figcaption><p>Complete los campos necesarios de servidor y cuenta antes de Next. El área de contraseña está oculta; en este ejemplo no se han enviado credenciales de buzón.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="Email Server Setup de IMAP con protocolo, servidor, puerto, cifrado, credenciales de cuenta y Next"><figcaption><p><em>Imagen · inglés</em> — Complete los campos necesarios de servidor y cuenta antes de Next. El área de contraseña está oculta; en este ejemplo no se han enviado credenciales de buzón.</p></figcaption></figure>
 
 El icono de copia junto a **Password** copia al portapapeles la contraseña introducida. **Cancel** o el icono de cierre abandonan este asistente de conexión nueva sin guardarla.
 
 3. Haga clic en **Next** para abrir **Options**. Elija si desea **Merge attached documents** o **Block duplicate filename import**. **Email Notification** habilita un correo de confirmación tras la importación; actívelo solo cuando ese comportamiento sea el deseado.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Paso Options de IMAP con Merge attached documents, filtrado de nombres de archivo duplicados, Email Notification, Back y Next"><figcaption><p>Options separa el comportamiento de importación de la notificación por correo. En este ejemplo sin guardar, ambas casillas y el conmutador de notificación están desactivados.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Paso Options de IMAP con Merge attached documents, filtrado de nombres de archivo duplicados, Email Notification, Back y Next"><figcaption><p><em>Imagen · inglés</em> — Options separa el comportamiento de importación de la notificación por correo. En este ejemplo sin guardar, ambas casillas y el conmutador de notificación están desactivados.</p></figcaption></figure>
 
 4. Haga clic en **Next** para abrir **Config**. Seleccione las **Sub-Organizations** necesarias, revise la **API Key** existente, defina el destinatario de los errores de importación y compruebe **Document Routing**. Despliegue **Advanced Settings** solo cuando el proceso necesite opciones adicionales.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Paso Config de IMAP con organización, clave API oculta, notificaciones de error, Document Routing, Advanced Settings y Save"><figcaption><p>Config reúne la asignación de organización, la clave existente, las notificaciones de error y el enrutamiento. La clave está oculta y no se ha usado Save.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Paso Config de IMAP con organización, clave API oculta, notificaciones de error, Document Routing, Advanced Settings y Save"><figcaption><p><em>Imagen · inglés</em> — Config reúne la asignación de organización, la clave existente, las notificaciones de error y el enrutamiento. La clave está oculta y no se ha usado Save.</p></figcaption></figure>
 
 En **Config**, el icono del ojo muestra u oculta la **API Key** existente, y **Copy** la copia al portapapeles. Ninguno de los dos controles genera una clave nueva.
 
@@ -154,7 +154,7 @@ El menú **Actions** de la conexión guardada ofrece **Test Connection**, **Conn
 1. Haga clic en **Nuevo** en **Importación de correo electrónico** y seleccione **OAuth Office365** en **Protocol**. Para una aplicación de inquilino gestionada por el administrador, seleccione **OAuth Office365 - Tenant** y siga [O365 Tenant](o365-tenant.md).
 2. Revise **Document Routing** antes de la autenticación.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="Configuración de OAuth Office365 con Document Routing y el botón Authenticate antes de la autenticación de Microsoft"><figcaption><p>Seleccione la ruta antes de Authenticate. Esta vista es anterior al inicio de sesión; no se ha iniciado ninguna autenticación de Microsoft.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="Configuración de OAuth Office365 con Document Routing y el botón Authenticate antes de la autenticación de Microsoft"><figcaption><p><em>Imagen · inglés</em> — Seleccione la ruta antes de Authenticate. Esta vista es anterior al inicio de sesión; no se ha iniciado ninguna autenticación de Microsoft.</p></figcaption></figure>
 
 3. Haga clic en **Authenticate** cuando la conexión del buzón esté autorizada. Complete el inicio de sesión de Microsoft con código de dispositivo usando el código que muestra DocBits y, después, vuelva y seleccione **Finish Authentication**.
 4. Tras la autenticación, revise las opciones de organización, carpeta, buzón compartido, carpeta de destino y notificación de errores que se ofrecen para la conexión. Use **Next** para continuar a **Config** cuando esté disponible y, a continuación, guarde los ajustes deseados.

@@ -72,3 +72,5 @@ La tabla `public.custom_classification_document` está diseñada para almacenar 
 * **Contenido típico**: Un valor booleano (`True` o `False`) que muestra el estado de eliminación de la entrada del documento.
 
 Esta tabla ofrece una estructura sólida para gestionar los datos de los documentos, de modo que cada documento pueda identificarse de forma única, asociarse a una organización y seguirse a lo largo de su ciclo de vida de creación y modificación.
+
+**Guías relacionadas** · [Tipo de documento](document-type.md) · [Acceso SQL](README.md)

@@ -125,3 +125,5 @@ A continuación encontrará las asignaciones de campos necesarias para importar 
     "TaxRateFree": "number(concat('0',//DataArea/LnTaxCode/SingularRatesGroup/SingularRate[2]/RateNumeric))*100"
 }
 ```
+
+**Guías relacionadas** · [Importación de datos maestros](README.md)

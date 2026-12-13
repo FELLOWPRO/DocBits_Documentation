@@ -28,3 +28,5 @@ Para darte una mejor visibilidad sobre tus solicitudes, aquí está lo que signi
   – Esta solicitud es válida pero no está en nuestra hoja de ruta actual. La mantendremos en archivo para futuras priorizaciones.
 * **Spam**\
   – Este ticket fue identificado como no relacionado con el producto (por ejemplo, bot o consulta no relacionada) y ha sido cerrado.
+
+**Guías relacionadas** · [Soporte para usuarios](user-support.md)

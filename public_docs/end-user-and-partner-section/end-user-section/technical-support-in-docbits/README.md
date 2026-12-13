@@ -17,3 +17,5 @@ Esta función se encuentra en el menú sobre el área de vista previa del docume
 Una vez hecho clic, se te mostrará el siguiente formulario de ticket.
 
 Aquí es donde completarás tus detalles y describirás el error. También puedes, si corresponde, adjuntar una captura de pantalla del problema y adjuntar un archivo relevante.
+
+**Guías relacionadas** · [Soporte para usuarios](../ressources-and-support/user-support.md) · [Estado del Portal de Soporte](../ressources-and-support/support-portal-status.md)

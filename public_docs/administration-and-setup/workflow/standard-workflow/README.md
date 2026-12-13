@@ -19,3 +19,5 @@ La ruta de pedidos compara la factura con la recepción de mercancías y contemp
 ## Destino del ejemplo
 
 Las rutas aprobadas convergen en Infor IDM y LN antes del final. Compruebe los conectores, las condiciones y las acciones configuradas en su organización; el diagrama no acredita una aprobación o transferencia ERP ejecutada.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

@@ -39,3 +39,5 @@ Esta tarjeta de flujo de trabajo comprueba si los ID de artículo del proveedor 
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Supplier Item ID in Item Price Table» muestra si los artículos de un documento son conocidos en la tabla de precios de artículos del proveedor. Puede servir como primera comprobación en un flujo de trabajo de cotizaciones, de modo que las comparaciones posteriores de precio, número de artículo y unidad de medida solo se ejecuten para documentos cuyos artículos tienen datos de precios.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](../compare-with-purchase-order/po-matching-complete-guide.md)

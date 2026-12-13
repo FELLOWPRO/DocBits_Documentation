@@ -26,3 +26,5 @@ Este título indica que la regla está diseñada para gestionar los casos en los
 El propósito de esta regla es garantizar que las facturas que superan determinados umbrales financieros sean revisadas por aprobadores con los niveles de autorización adecuados. Esto ayuda a mantener el control y la supervisión financiera, garantizando que los gastos sean revisados por personal con los límites de aprobación necesarios, protegiendo así a la organización frente a gastos no autorizados o inapropiados.
 
 Esta regla, al igual que la anterior, ayuda a automatizar el flujo de trabajo, reduciendo el esfuerzo manual y mejorando el cumplimiento de las políticas financieras de la organización. Es un ejemplo de cómo la automatización de flujos de trabajo puede utilizarse eficazmente para gestionar procesos financieros complejos dentro de una empresa.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

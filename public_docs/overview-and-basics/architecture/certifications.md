@@ -57,3 +57,5 @@ El GDPR es un reglamento en la ley de la UE sobre la protección de datos y la p
 ---
 
 Para documentación adicional — plantillas de DPA, listas de sub-procesadores, resúmenes de pruebas de penetración o cuestionarios de seguridad — póngase en contacto con **compliance@fellowpro.com** o con su contacto de DocBits Customer Success.
+
+**Guías relacionadas** · [Almacenamiento, conservación y eliminación de datos](../../security/data-storage-and-retention.md)

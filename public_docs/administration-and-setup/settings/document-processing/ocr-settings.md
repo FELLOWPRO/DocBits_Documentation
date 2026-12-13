@@ -75,3 +75,5 @@ Para obtener los mejores resultados y un comportamiento coherente, active ambas 
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/ocr-header-20261207-es.png" alt="Configuración del OCR para los campos de cabecera: extracción por reglas y extracción con IA. Los estados mostrados son ejemplos de configuración."><figcaption><p>Configuración del OCR para los campos de cabecera: extracción por reglas y extracción con IA. Los estados mostrados son ejemplos de configuración.</p></figcaption></figure>
+
+**Guías relacionadas** · [Procesamiento de documentos](README.md)

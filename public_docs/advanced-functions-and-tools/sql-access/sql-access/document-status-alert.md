@@ -140,3 +140,5 @@ La tabla `public.document_status_alert` parece estar diseñada para gestionar la
 * **Significado**: Identificador de la plantilla de correo electrónico utilizada para la alerta.
 * **Función**: Clave externa (supuesta).
 * **Contenido típico**: Normalmente un UUID; los datos de ejemplo muestran `None`, lo que indica que este campo podría ser opcional.
+
+**Guías relacionadas** · [public.document\_log](public.document_log.md) · [Acceso SQL](README.md)

@@ -122,3 +122,5 @@ Las cifras anteriores a las dos últimas son el porcentaje de descuento; las dos
 | `510` | 0,5 % de descuento si se paga en 10 días |
 | `545` | 0,5 % de descuento si se paga en 45 días |
 | `0` | Sin descuento |
+
+**Guías relacionadas** · [Procesamiento de documentos](README.md)

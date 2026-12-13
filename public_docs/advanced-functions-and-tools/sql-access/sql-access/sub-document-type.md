@@ -80,3 +80,5 @@ La tabla `sub_document_type` está diseñada para almacenar información detalla
 - **Función**: Técnico.
 - **Contenido típico**: `True` o `False`, que indica el estado de eliminación (p. ej., `False`).
 ```
+
+**Guías relacionadas** · [Tipo de documento](document-type.md) · [Acceso SQL](README.md)

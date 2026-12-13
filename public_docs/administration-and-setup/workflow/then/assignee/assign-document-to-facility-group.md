@@ -35,3 +35,5 @@ Para una asignación que se añade a una secuencia de aprobadores en lugar de re
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Assign Document to Facility Group» dirige los documentos al equipo de la instalación para la que se pidieron. Una sola tarjeta cubre todas las instalaciones, siempre que los grupos de usuarios sigan un esquema de nombres coherente con el código de instalación en sus nombres.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

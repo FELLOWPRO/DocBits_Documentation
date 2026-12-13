@@ -53,3 +53,5 @@ Una factura indica un cargo de 500 $ en el campo "total charges". El cargo corre
 ## **Conclusión:**
 
 La tarjeta de flujo de trabajo "Compare Total Charges" garantiza que los cargos de los documentos se ajusten a los de las órdenes de compra, teniendo en cuenta los niveles de tolerancia especificados. Esto ayuda a las organizaciones a automatizar el proceso de verificación, identificar discrepancias de forma temprana y mantener un mejor control sobre los procesos relacionados con los cargos.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

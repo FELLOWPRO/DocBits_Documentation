@@ -43,3 +43,5 @@ Esta tarjeta de flujo de trabajo comprueba si una columna de los datos de la ord
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Purchase Order Column Empty» comprueba la integridad de los propios datos de la orden de compra. Ayuda a detener los documentos de forma temprana cuando a la orden de compra le falta un valor del que dependen la aprobación, la exportación u otros pasos del flujo de trabajo.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

@@ -91,3 +91,5 @@ HF_TaxCountry=tax_country_1
 * **Utilice una asignación dinámica de campo** si el país fiscal varía según el documento.
 
 Siguiendo estos pasos, podrá modificar correctamente la asignación del país fiscal para adaptarla a sus necesidades.
+
+**Guías relacionadas** · [Ejemplo de exportación a Infor ERP / SAP](README.md) · [Exportación a Infor](../../README.md)

@@ -55,3 +55,5 @@ Esta tarjeta de flujo de trabajo compara la unidad de medida de los artículos d
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Unit of Measure» garantiza que los artículos se coticen o facturen en la unidad esperada. Las líneas sin unidad de medida almacenada se omiten en lugar de contarse como diferencias, y la versión 3 amplía la comprobación de la tabla de precios de artículos del proveedor a las líneas de orden de compra.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](../compare-with-purchase-order/po-matching-complete-guide.md)

@@ -224,3 +224,5 @@ La tabla `public.sales_order` está diseñada para registrar y almacenar informa
 * **Significado**: Identificador del usuario que marcó la entrada como eliminada.
 * **Función**: Campo técnico.
 * **Contenido típico**: Puede ser `NULL`.
+
+**Guías relacionadas** · [Línea de la orden de compra](purchase-order-line.md) · [Acceso SQL](README.md)

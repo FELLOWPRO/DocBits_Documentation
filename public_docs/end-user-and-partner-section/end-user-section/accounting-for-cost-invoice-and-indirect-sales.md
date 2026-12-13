@@ -130,3 +130,5 @@ Ahora compruebo juntos los dos importes, las cuentas de mayor y los centros de c
 Guardo la contabilización y espero la confirmación. A continuación, vuelvo a cargar la factura. Ambos centros de coste, los porcentajes y los importes siguen ahí. También compruebo el total y el saldo restante después de recargar.
 
 <figure><img src="../../.gitbook/assets/customer-save-es-accounting-email-v2.png" alt="Imputación guardada y comprobada tras volver a abrir"><figcaption><p>Imputación guardada y comprobada tras volver a abrir</p></figcaption></figure>
+
+**Guías relacionadas** · [Pantalla de Validación](validation-screen/README.md) · [Revise una factura en 5 minutos](../../practice/invoice-check.md)

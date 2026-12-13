@@ -10,3 +10,5 @@ Aspectos a tener en cuenta
 
 * Introduzca toda la información necesaria en la interfaz. Otros datos, como el servidor o el puerto, dependen del proveedor (una búsqueda rápida en Internet puede ayudar).
 * Carpeta y Mover importados cumplen aquí la misma función. La carpeta no se puede desactivar, pero si se deja vacía se usa la bandeja de entrada por defecto.
+
+**Guías relacionadas** · [Importar](../../../../administration-and-setup/settings/document-processing/import/README.md)

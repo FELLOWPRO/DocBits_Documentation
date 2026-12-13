@@ -37,3 +37,5 @@ Si encuentra algún problema o tiene sugerencias durante las pruebas, póngase e
 ***
 
 **Nota**: Esta página se actualizará periódicamente para reflejar la información más reciente sobre la disponibilidad de pruebas y las próximas actualizaciones en el entorno Sandbox.
+
+**Guías relacionadas** · [Notas de la versión](README.md) · [Estrategia del ciclo de vida de versiones de DocBits](../docbits-release-lifecycle-strategy.md)

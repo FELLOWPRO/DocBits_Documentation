@@ -584,7 +584,7 @@ Para las organizaciones con varias suborganizaciones habilitadas, DocBits introd
 
 ### Visibilidad de documentos basada en permisos de grupo
 
-DocBits introduce controles de visibilidad de documentos mejorados que permiten una gestión de accesos más precisa para los usuarios no administradores mediante permisos basados en grupos. Esta función permite a los administradores definir qué documentos son visibles para usuarios o grupos específicos, garantizando flujos de trabajo más ágiles y una mayor seguridad de los datos. Los usuarios administradores pueden asignar documentos a grupos específicos, concediendo visibilidad solo a los usuarios de esos grupos. Así, los usuarios ven únicamente los documentos relevantes para su rol o equipo, lo que reduce el desorden y mejora la concentración. [Más información](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions)
+DocBits introduce controles de visibilidad de documentos mejorados que permiten una gestión de accesos más precisa para los usuarios no administradores mediante permisos basados en grupos. Esta función permite a los administradores definir qué documentos son visibles para usuarios o grupos específicos, garantizando flujos de trabajo más ágiles y una mayor seguridad de los datos. Los usuarios administradores pueden asignar documentos a grupos específicos, concediendo visibilidad solo a los usuarios de esos grupos. Así, los usuarios ven únicamente los documentos relevantes para su rol o equipo, lo que reduce el desorden y mejora la concentración. [Más información](../../administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/README.md)
 
 <figure><img src="../../.gitbook/assets/Group Based Permission.png" alt=""><figcaption></figcaption></figure>
 
@@ -608,7 +608,7 @@ DocBits introduce una potente función de Sequential Workflow y Approval History
 
 ### Mejora del archivo de documentos SFTP/FTP
 
-La mejora del archivo de documentos SFTP/FTP en DocBits se basa en la funcionalidad de importación existente e introduce un método fluido para archivar los archivos una vez procesados. Un nuevo ajuste en la configuración de importación FTP permite a los usuarios activar o desactivar el archivado de archivos. Una vez que los archivos se han ingerido y procesado correctamente en DocBits, se archivarán automáticamente en una carpeta designada del servidor SFTP/FTP si la opción está activada. Así se conservan los archivos procesados para fines de registro sin saturar los directorios de importación activos. [Más información](https://docs.docbits.com/end-user-and-partner-section/end-user-section/how-to-import-documents/ftp)
+La mejora del archivo de documentos SFTP/FTP en DocBits se basa en la funcionalidad de importación existente e introduce un método fluido para archivar los archivos una vez procesados. Un nuevo ajuste en la configuración de importación FTP permite a los usuarios activar o desactivar el archivado de archivos. Una vez que los archivos se han ingerido y procesado correctamente en DocBits, se archivarán automáticamente en una carpeta designada del servidor SFTP/FTP si la opción está activada. Así se conservan los archivos procesados para fines de registro sin saturar los directorios de importación activos. [Más información](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md)
 
 <figure><img src="../../.gitbook/assets/SFTPArchieve.png" alt=""><figcaption></figcaption></figure>
 

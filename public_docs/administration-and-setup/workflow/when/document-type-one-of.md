@@ -47,3 +47,5 @@ Esta tarjeta es ideal para gestores de documentos y administradores que necesita
 * Un usuario carga un documento que podría ser una "Factura" o una "Nota de Débito". Utilizando el operador "Es", la tarjeta confirma que el documento coincide con uno de los tipos seleccionados, permitiendo que el sistema aplique las reglas y la categorización adecuadas.
 
 Al utilizar la tarjeta "Validación de Múltiples Tipos de Documentos", las organizaciones pueden mejorar la flexibilidad del flujo de trabajo, automatizar la categorización y asegurar que los documentos sean manejados adecuadamente incluso cuando se aplican múltiples tipos.
+
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md)

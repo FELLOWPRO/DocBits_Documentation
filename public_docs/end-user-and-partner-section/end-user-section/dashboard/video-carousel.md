@@ -9,3 +9,5 @@ El Carrusel de Vídeos aparece en el Panel de Preparación mientras los document
 ## Cómo usarlo
 
 Las sugerencias se reproducen una tras otra con una breve descripción debajo. Haga clic en los puntos bajo el vídeo para saltar a una sugerencia concreta. No hay sonido — lea la descripción para saber de qué trata cada sugerencia.
+
+**Guías relacionadas** · [Búsqueda rápida](quick-search.md) · [Estado del documento](document-status.md)

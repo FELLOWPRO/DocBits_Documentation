@@ -85,3 +85,5 @@ La actualización programada depende de la licencia o capacidad del área de tra
 [Documentación oficial — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Documentación oficial — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Guías relacionadas** · [Acceso SQL](../sql-access/sql-access/README.md)

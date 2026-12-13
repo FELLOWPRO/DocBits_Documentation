@@ -61,3 +61,5 @@ Utilice el modo de corrección cuando:
 * **Ajustar manualmente los valores** en las columnas asignadas (por ejemplo, corregir ubicaciones extraviadas).
 * **Eliminar filas** que no deberían formar parte de la tabla.
 * **Agregue filas** que se omitieron por completo durante la extracción.
+
+**Guías relacionadas** · [Entrenamiento de documentos](../README.md)

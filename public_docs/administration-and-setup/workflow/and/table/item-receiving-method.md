@@ -25,3 +25,5 @@ Esta tarjeta es ideal para los responsables de almacén, los coordinadores de in
 * Un usuario configura la tarjeta para comprobar si **todos los artículos** tienen el método de recepción **igual a "Entrega Directa"**. Si todos los artículos cumplen esta condición, el flujo de trabajo continúa, confirmando que todos los artículos están destinados a la entrega directa.
 
 Al usar la tarjeta "Receiving Method Validation", las organizaciones pueden garantizar el cumplimiento de los protocolos de recepción, mejorar los flujos de trabajo logísticos y mantener la precisión en el manejo de los artículos según los métodos de recepción específicos.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

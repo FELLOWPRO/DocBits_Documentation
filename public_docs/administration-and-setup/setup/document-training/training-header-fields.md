@@ -27,3 +27,5 @@ Después de guardar, su documento estará listo para ser exportado, y la próxim
 
 
 Después de guardar un entrenamiento previsto, pruébelo con otros documentos del mismo proveedor. La posibilidad de exportar depende también de la validación y del flujo configurado.
+
+**Guías relacionadas** · [Entrenamiento de documentos](README.md)

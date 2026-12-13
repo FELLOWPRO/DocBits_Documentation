@@ -154,3 +154,5 @@ La tabla `public.additional_charge_costing_element` está diseñada para gestion
 * **Significado**: Identificador del usuario que marcó el registro como eliminado.
 * **Función**: Campo administrativo.
 * **Contenido típico**: Una cadena que representa el ID del usuario, posiblemente `None` si no se ha eliminado.
+
+**Guías relacionadas** · [Línea de la orden de compra](purchase-order-line.md) · [Acceso SQL](README.md)

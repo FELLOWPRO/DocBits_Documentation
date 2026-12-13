@@ -78,3 +78,5 @@ La tabla `public.custom_classification_document_label` está diseñada para gest
 * **Función**: Campo técnico
 * **Contenido típico**: Un valor booleano (`True` o `False`).
 * **Nota**: Admite prácticas de eliminación lógica, que permiten retirar datos de forma lógica sin eliminarlos físicamente de la base de datos.
+
+**Guías relacionadas** · [Tipo de documento](document-type.md) · [Acceso SQL](README.md)

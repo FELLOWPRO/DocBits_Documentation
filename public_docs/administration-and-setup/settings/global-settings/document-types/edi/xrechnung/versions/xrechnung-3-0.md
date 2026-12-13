@@ -126,3 +126,5 @@ El XSLT TRANSFORMATION sustituye el valor numérico de `TypeCode` por una etique
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Guías relacionadas** · [Resumen de XRechnung](../README.md)

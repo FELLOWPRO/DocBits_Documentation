@@ -22,3 +22,5 @@ Continúe con **Opciones** y **Configuración**. Revise la conexión completa an
 ## Archivo de los documentos
 
 Si la conexión ofrece archivado, configúrelo en las opciones de importación. Compruebe que la cuenta pueda escribir en el directorio de archivo y pruebe el comportamiento con un documento de ejemplo. El formulario de archivo separado de versiones anteriores ha sido sustituido por el asistente actual.
+
+**Guías relacionadas** · [Importar](../../../administration-and-setup/settings/document-processing/import/README.md)

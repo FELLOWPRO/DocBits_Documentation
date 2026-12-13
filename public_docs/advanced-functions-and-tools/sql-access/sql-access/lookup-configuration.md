@@ -126,3 +126,5 @@ La tabla `public.lookup_configuration` está diseñada para almacenar los ajuste
 * **Significado**: Detalles adicionales sobre el contexto del lookup.
 * **Función**: Campo descriptivo para información de contexto ampliada.
 * **Contenido típico**: Con frecuencia `None`; se utiliza para una descripción adicional del contexto.
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

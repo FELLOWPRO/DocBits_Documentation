@@ -64,3 +64,5 @@ Esta página explica cómo verificar el procesamiento exitoso de tu BOD (Documen
     Revisa la respuesta para confirmar que tu BOD fue procesado exitosamente.
 
     ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_9.png)
+
+**Guías relacionadas** · [Postman para DocBits](README.md)

@@ -88,3 +88,5 @@ Cuando una factura se clasifica como factura de coste, DocBits propone líneas c
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Guías relacionadas** · [Asignación de campos](../../field-mappings.md) · [Asignaciones BOD](README.md)

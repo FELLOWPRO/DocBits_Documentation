@@ -11,3 +11,5 @@ Un flujo de trabajo puede iniciarse con estas dos tarjetas. Aquí puede decidir 
 <figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-es.png" alt="Campos de la tarjeta en la versión mostrada. Los campos aún no están configurados." width="563"><figcaption><p>Campos de la tarjeta en la versión mostrada. Los campos aún no están configurados.</p></figcaption></figure>
 
 Esta tarjeta también se puede utilizar para especificar varios tipos de documento que el flujo de trabajo debe afectar.
+
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md)

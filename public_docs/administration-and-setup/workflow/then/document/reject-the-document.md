@@ -36,3 +36,5 @@ La tarjeta de flujo de trabajo **"Rechazar el documento"** es una herramienta es
 **Resultado esperado y contraejemplo:** Se rechaza el documento. Un documento válido debe seguir una rama diferente y no debe ejecutar esta acción.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

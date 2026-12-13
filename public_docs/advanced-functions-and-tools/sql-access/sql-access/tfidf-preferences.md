@@ -94,3 +94,5 @@ La tabla `public.tfidf_preferences` parece estar diseñada para almacenar prefer
 
 Esta documentación ofrece una visión detallada de la finalidad y la estructura de la tabla `public.tfidf_preferences`, y ayuda a los desarrolladores a comprender cómo interactuar con estos datos y utilizarlos de forma eficaz.
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

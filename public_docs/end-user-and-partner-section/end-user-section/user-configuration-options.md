@@ -33,3 +33,5 @@ En esta sección, puedes ajustar las siguientes preferencias:
 **Cerrar Sesión**
 
 * **Cerrar Sesión:** Haz clic aquí para cerrar sesión de forma segura en tu cuenta.
+
+**Guías relacionadas** · [Obtener acceso e iniciar sesión](getting-access-and-signing-in.md)

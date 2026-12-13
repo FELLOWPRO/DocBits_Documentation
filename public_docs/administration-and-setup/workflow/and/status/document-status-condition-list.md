@@ -65,3 +65,4 @@ Por ejemplo, el recordatorio sale mientras una factura está en Listo para la va
 
 </details>
 
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md)

@@ -36,3 +36,5 @@ Utilice esa URL siempre que Infor OS solicite la especificación de la API o de 
 {% hint style="info" %}
 Todo lo demás de la integración (autenticación con clave de API o token, endpoints y payloads) no cambia. Solo cambia el dialecto de la especificación que importa en Infor.
 {% endhint %}
+
+**Guías relacionadas** · [Exportación M3](m3-export.md) · [Curso](README.md)

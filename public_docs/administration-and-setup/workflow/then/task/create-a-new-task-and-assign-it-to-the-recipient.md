@@ -66,3 +66,5 @@ La tarjeta de flujo de trabajo **"Crear tarea con respaldo"** garantiza una dele
 **Resultado esperado y contraejemplo:** Cuando se puede resolver un comprador, la nueva tarea se asigna a ese usuario. Si el rol no se puede resolver, se utiliza el respaldo configurado. Verificar la propiedad real de la tarea; la falta de un destinatario principal no es prueba de que el usuario alternativo exista o de que se haya creado una tarea.
 
 Esta es una configuración de prueba ilustrativa y el resultado esperado; no fue ejecutado. Utilice datos y destinatarios configurados en su organización de prueba.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

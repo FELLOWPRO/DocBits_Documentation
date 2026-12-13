@@ -21,3 +21,5 @@ Un pedido de compra tiene tres líneas, pero el proveedor envía una confirmaci�
 * **incluidas en la exportación** si el ajuste está activado.
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-es-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-es-light-20261029.png" alt="Comprender el alcance de la exportación con tres líneas de pedido de compra"></picture><figcaption><p>El alcance de la exportación con tres líneas de pedido de compra, una de ellas emparejada.</p></figcaption></figure>
+
+**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../../../workflow/masterclass/tolerances-and-po.md)

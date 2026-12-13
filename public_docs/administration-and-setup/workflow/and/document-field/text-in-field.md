@@ -48,3 +48,5 @@ La tarjeta de flujo de trabajo "Text Presence in Field" es una herramienta senci
 **Resultado esperado y contraejemplo:** `Please start manual review` pasa. `Ready for export` no contiene el texto seleccionado y falla.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

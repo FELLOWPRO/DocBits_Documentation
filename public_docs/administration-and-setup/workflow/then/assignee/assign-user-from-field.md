@@ -46,3 +46,5 @@ La tarjeta de flujo de trabajo **"Asignar usuario desde el campo con respaldo"**
 **Resultado esperado y contraejemplo:** Un valor de campo válido selecciona ese usuario. Un valor vacío o irresoluble utiliza el respaldo configurado; verificar ambos casos.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

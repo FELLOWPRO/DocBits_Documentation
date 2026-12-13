@@ -65,3 +65,4 @@ Por ejemplo, las facturas solo se asignan mientras están listas para la validac
 
 </details>
 
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md)

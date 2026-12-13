@@ -96,3 +96,5 @@ La sección **Uso de suscripción** (subtítulo: Supervise el uso de sus tokens 
 Por defecto, la tabla abarca el mes natural actual. Use **Seleccionar** para abrir un calendario y elegir otro rango, y confirme con **OK** (o salga con **Cerrar**). Al seleccionar un solo día, se informa únicamente de ese día. Para ordenar, haga clic en la pequeña flecha hacia arriba o hacia abajo situada junto a la etiqueta de **Tipo**, **Desde**, **Hasta** o **Tokens restantes**; hacer clic en la propia etiqueta no ordena.
 
 <figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-es.png" alt="Tabla Uso de suscripción con el calendario de selección abierto"><figcaption><p>El calendario de selección para elegir otro período.</p></figcaption></figure>
+
+**Guías relacionadas** · [Configuración global](../README.md)

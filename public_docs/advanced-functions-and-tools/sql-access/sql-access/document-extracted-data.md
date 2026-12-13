@@ -76,3 +76,5 @@ La tabla `public.document_extracted_data` está diseñada para almacenar los dat
 
 Este modelo de datos estructurado permite almacenar y recuperar de forma eficiente los datos relacionados con los documentos, y admite una amplia gama de aplicaciones, desde el procesamiento de facturas hasta la gestión del cumplimiento normativo.
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

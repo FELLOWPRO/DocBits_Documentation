@@ -108,3 +108,5 @@ El flujo completo es: EDI original → JSON estructurado → XML intermedio → 
 Las vistas muestran una configuración y una versión existentes. Los ajustes varían según el tipo de documento y el formato. Valide los cambios en un borrador antes de activarlos.
 
 Algunas etiquetas, como Custom, Default, Version y Last Modified At, siguen apareciendo en inglés en la interfaz actual del producto. Los identificadores técnicos de atributos y el código de configuración se conservan sin cambios.
+
+**Guías relacionadas** · [Tipos de Documentos](README.md)

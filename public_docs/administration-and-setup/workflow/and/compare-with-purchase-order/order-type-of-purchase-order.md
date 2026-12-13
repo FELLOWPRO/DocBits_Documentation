@@ -40,3 +40,5 @@ Esta tarjeta de flujo de trabajo está diseñada para comparar el tipo de pedido
 ## **Conclusión:**
 
 La tarjeta de flujo de trabajo "Order Type of Purchase Order" garantiza que las órdenes de compra se clasifiquen correctamente según su tipo de pedido especificado. Al automatizar la comparación de los tipos de pedido, las organizaciones pueden garantizar que las órdenes de compra se procesen según sus clasificaciones previstas, ayudando a aplicar el cumplimiento y a agilizar los flujos de trabajo de compras.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

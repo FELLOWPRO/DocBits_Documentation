@@ -37,3 +37,5 @@ Cuando **Auto check for PO updates** está activado, debajo aparece un segundo i
 {% hint style="warning" %}
 Una actualización sustituye los datos del pedido de compra del documento por los datos actuales del ERP. Compruebe el resultado de la conciliación después de una actualización, especialmente cuando **Auto update PO data** está activado.
 {% endhint %}
+
+**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../../../workflow/masterclass/tolerances-and-po.md)

@@ -17,3 +17,5 @@ En DocBits, vaya a Ajustes → Tipos de documento. En “Tipos de documento pers
 El paso “Regular” muestra los modelos de regex existentes, cada uno con su origen y su patrón, y un botón “Agregar” para crear un nuevo modelo. Use el menú de acciones al final de la fila para gestionar esa entrada. Haga clic en “Próximo” para continuar con “Campos y grupos”.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-es-20261006.png" alt="Paso Regular con el botón Agregar y una tabla con tres modelos de regex, con origen, patrón y acciones"><figcaption><p>Modelos de regex existentes con origen y patrón. “Agregar” crea uno nuevo.</p></figcaption></figure>
+
+**Guías relacionadas** · [Tipos de Documentos](README.md)

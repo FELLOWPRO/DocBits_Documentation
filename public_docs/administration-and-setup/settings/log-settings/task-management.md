@@ -26,3 +26,5 @@ Seleccione el botón de actualizar de la columna **Start now**. DocBits confirma
 {% hint style="warning" %}
 Una tarea iniciada manualmente se ejecuta para toda su organización, además de su programación normal. Inicie una tarea solo si sabe lo que hace y no inicie la misma tarea repetidamente mientras sigue en ejecución. Si no está seguro de qué tarea ejecutar, consulte primero al soporte de DocBits.
 {% endhint %}
+
+**Guías relacionadas** · [Configuración de Registros](README.md)

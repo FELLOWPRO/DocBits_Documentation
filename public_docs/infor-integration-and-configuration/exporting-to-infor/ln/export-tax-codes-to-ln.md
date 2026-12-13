@@ -219,3 +219,5 @@ Para vincular la Línea de Impuesto con la Línea de Costo:
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt=""><figcaption></figcaption></figure>
+
+**Guías relacionadas** · [Integración con Infor LN](README.md) · [Exportación a Infor](../README.md)

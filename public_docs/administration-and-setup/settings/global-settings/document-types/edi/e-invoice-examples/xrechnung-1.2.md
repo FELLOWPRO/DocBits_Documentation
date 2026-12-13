@@ -15,3 +15,5 @@ Los atributos del documento muestran los valores que DocBits extrajo del archivo
 ## Exportación a Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Fila de la cuadrícula de Infor de una factura de proveedor con importe, nombre del proveedor e ID de correlación"><figcaption><p>La factura como fila de factura de proveedor en Infor M3.</p></figcaption></figure>
+
+**Guías relacionadas** · [Ejemplos de Factura Electrónica](README.md)

@@ -45,3 +45,5 @@ La tarjeta de flujo de trabajo "Assign the Document Sequentially to Groups" gara
 **Resultado esperado y contraejemplo:** El documento recibe las asignaciones del grupo seleccionado con esa prioridad. Pruebe una segunda prioridad por separado cuando los grupos deban ocupar diferentes etapas.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

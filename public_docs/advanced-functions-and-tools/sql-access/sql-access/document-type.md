@@ -97,3 +97,5 @@ La tabla `public.document_type` está diseñada para almacenar información rela
 - **Función**: Campo de estado.
 - **Contenido típico**: Valor booleano (`True` o `False`) que indica el estado de eliminación.
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

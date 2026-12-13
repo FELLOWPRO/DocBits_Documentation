@@ -67,3 +67,5 @@ La tarjeta de flujo de trabajo **"Establecer campo en texto"** ofrece una forma 
 **Resultado esperado y contraejemplo:** El campo contiene exactamente `manual review`. Una condición igual posterior puede utilizar ese valor; es un campo de documento en lugar de una variable de organización.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

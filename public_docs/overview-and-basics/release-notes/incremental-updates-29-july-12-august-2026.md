@@ -255,3 +255,5 @@ cambios visibles para el cliente._
 - La caché de tokens se limita al par de token y organización, de modo que
   cambiar de organización no puede servir resultados bajo el contexto
   anterior.
+
+**Guías relacionadas** · [Notas de la versión](README.md) · [Estrategia del ciclo de vida de versiones de DocBits](../docbits-release-lifecycle-strategy.md)

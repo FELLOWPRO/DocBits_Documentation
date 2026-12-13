@@ -29,3 +29,5 @@ Docbits es un sistema avanzado diseñado para automatizar la coincidencia de dat
 * **Sin Coincidencia:** Desviaciones significativas en uno o más puntos de datos que requieren corrección inmediata o una investigación adicional.
 
 La definición precisa de estas reglas y la configuración de los límites de tolerancia son cruciales para la eficiencia de la coincidencia automática y la reducción de intervenciones manuales. Docbits permite la configuración flexible de estos parámetros para satisfacer las necesidades de diversas empresas e industrias.
+
+**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

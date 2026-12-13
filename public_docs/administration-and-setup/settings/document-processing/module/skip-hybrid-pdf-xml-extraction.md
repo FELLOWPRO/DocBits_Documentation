@@ -49,3 +49,5 @@ Para las organizaciones de la UE/Alemania, deje esta opción **desactivada**. Se
 * **Clientes de EE. UU. / sin obligación de factura electrónica**: actívela para que el PDF habitual sea el documento de procesamiento principal mientras la factura electrónica incrustada permanece archivada.
 * **Flujos de trabajo mixtos/centrados en PDF**: actívela cuando los procesos posteriores, la validación o la revisión dependan del diseño del PDF en lugar del XML.
 * **Cumplimiento UE/Alemania**: déjela desactivada para que los datos estructurados de la factura electrónica impulsen el procesamiento, como se exige.
+
+**Guías relacionadas** · [Módulo](README.md)

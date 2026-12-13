@@ -10,3 +10,5 @@
 En un panel guardado propio, guarde también los cambios antes de exportar la tabla. Las columnas exportadas proceden de la vista guardada. Cierre o cancele el diálogo para salir sin aplicar cambios. Las columnas disponibles dependen del tipo de documento y de la configuración de su organización.
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-es.png" alt="Seleccione y ordene la información de la tabla en los ajustes de columnas."><figcaption><p>Seleccione y ordene la información de la tabla en los ajustes de columnas.</p></figcaption></figure>
+
+**Guías relacionadas** · [Búsqueda rápida](quick-search.md) · [Estado del documento](document-status.md)

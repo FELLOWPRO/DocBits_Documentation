@@ -2,6 +2,8 @@
 
 Antes de una auditoría compruebas de forma selectiva cifras y versiones de documentos, con los documentos originales al lado: por ejemplo un certificado de proveedor, una especificación o un registro de PCC, una vez que estos documentos están en tu base de conocimiento.
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 
 _Demostración con datos inventados · Inglés · 1:55 min · Full HD_

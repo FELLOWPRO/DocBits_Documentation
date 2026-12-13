@@ -23,3 +23,5 @@ Esta tarjeta es especialmente útil para los administradores o gestores del sist
 * Un usuario configura la tarjeta para comprobar si el módulo **"Procesamiento de documentos"** **está activo.** Si el módulo está activo, el flujo de trabajo continúa, disparando tareas automatizadas de procesamiento de documentos. Si el módulo está inactivo, el flujo de trabajo se detiene, evitando acciones innecesarias.
 
 Al usar la tarjeta "Module Active Check", las organizaciones pueden mejorar la fiabilidad del flujo de trabajo, evitar errores debidos a módulos inactivos y garantizar que los procesos se ajusten a la configuración del sistema.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

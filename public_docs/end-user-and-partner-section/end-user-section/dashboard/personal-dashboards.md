@@ -34,3 +34,5 @@ Sitúe el puntero sobre un panel propio en el botón de vista para mostrar sus i
 ## Eliminar un panel
 
 Seleccione el icono de la papelera de un panel propio y confirme con **Borrar**. Quitar una vista no elimina los documentos a los que hacía referencia. Un panel que otra persona ha compartido con usted se puede abrir y usar, pero no se puede modificar ni eliminar en su cuenta.
+
+**Guías relacionadas** · [Búsqueda rápida](quick-search.md) · [Estado del documento](document-status.md)

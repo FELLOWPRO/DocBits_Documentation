@@ -77,3 +77,5 @@ La tarjeta de flujo de trabajo **"Assign Document to User"** facilita un enrutam
 **Resultado esperado y contraejemplo:** El documento está asignado a ese usuario. Confirmar la asignación del documento resultante; Esta tarjeta por sí sola no crea una tarea de revisión separada.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

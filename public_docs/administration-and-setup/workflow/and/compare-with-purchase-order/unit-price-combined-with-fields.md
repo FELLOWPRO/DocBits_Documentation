@@ -44,3 +44,5 @@ Esta tarjeta de flujo de trabajo está diseñada para evaluar si el precio unita
 ## **Conclusión:**
 
 La tarjeta de flujo de trabajo "Unit Price Combined with Fields" garantiza que se cumplan las condiciones de precios evaluando el valor combinado del precio unitario y un campo especificado. Al automatizar esta comparación, las organizaciones pueden garantizar la coherencia y señalar discrepancias en precios o cantidades antes de continuar con la aprobación, ayudando a agilizar los procesos de compras y financieros.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

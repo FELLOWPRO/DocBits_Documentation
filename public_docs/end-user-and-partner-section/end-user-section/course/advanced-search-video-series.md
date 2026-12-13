@@ -10,17 +10,29 @@ Las películas están disponibles en inglés, con narración y subtítulos en in
 
 ### 00 · ¿Qué es Advanced Search?
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.mp4)
 
 ### 01 · Con y sin Advanced Search
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4)
 
 ### 02 · El recorrido por el panel
+
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v1/es.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v2-preview/en.mp4" %}
 
@@ -30,11 +42,19 @@ Las películas están disponibles en inglés, con narración y subtítulos en in
 
 ### 03 · Búsqueda por palabra clave
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.mp4)
 
 ### 04 · Buscar en un campo (: frente a =, comillas)
+
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v1/es.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v2-preview/en.mp4" %}
 
@@ -42,11 +62,19 @@ Las películas están disponibles en inglés, con narración y subtítulos en in
 
 ### 05 · Números y fechas (>, <, rangos)
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.mp4)
 
 ### 06 · Excluir y valores vacíos (!=)
+
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v1/es.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v2-preview/en.mp4" %}
 
@@ -56,17 +84,29 @@ Las películas están disponibles en inglés, con narración y subtítulos en in
 
 ### 07 · AND / OR
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.mp4)
 
 ### 08 · Paréntesis ( )
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.mp4)
 
 ### 09 · Búsqueda + columnas, ordenación y exportación
+
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v1/es.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v2-preview/en.mp4" %}
 
@@ -76,17 +116,29 @@ Las películas están disponibles en inglés, con narración y subtítulos en in
 
 ### 10 · Recetas cotidianas (5 búsquedas ya preparadas)
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.mp4)
 
 ### 11 · Cuando no encuentra nada (comprueba primero la licencia)
 
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v1/es.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.mp4" %}
 
 [Abrir la película con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.html) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.mp4)
 
 ### 12 · Proyecto final: convertir la pregunta de un compañero en una consulta
+
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v1/es.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v2-preview/en.mp4" %}
 

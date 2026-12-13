@@ -47,3 +47,5 @@ Esta tarjeta es ideal para flujos de trabajo que implican lógica condicional o 
 * Un usuario configura la tarjeta para comprobar la tabla de decisión **"Reglas de procesamiento de facturas"** en busca de valores de retorno. El **Booleano** se establece en **True**, lo que indica que los datos de retorno (p. ej., requisitos de aprobación) se utilizarán en tarjetas posteriores para guiar las decisiones del flujo de trabajo.
 
 Al usar la tarjeta "Decision Table Check", las organizaciones pueden mejorar la flexibilidad del flujo de trabajo, agilizar el procesamiento basado en reglas y garantizar la coherencia en la toma de decisiones en los flujos de trabajo automatizados.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

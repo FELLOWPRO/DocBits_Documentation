@@ -35,3 +35,5 @@ Esta tarjeta de flujo de trabajo está diseñada para verificar que las fechas d
 ## **Conclusión**
 
 La tarjeta de flujo de trabajo **"Fecha de entrega confirmada versus fecha de entrega aceptada"** ayuda a las organizaciones a mantener el cumplimiento de los plazos de entrega acordados automatizando la comparación de las fechas de entrega confirmadas y aceptadas. Este enfoque proactivo de la gestión de entregas mejora la eficiencia operativa, reduce los retrasos y fomenta una mejor colaboración a lo largo de la cadena de suministro.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

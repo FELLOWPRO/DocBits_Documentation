@@ -18,4 +18,4 @@ Puedes encontrarlo en: **Configuración** → **Procesamiento de Documentos** �
 
 Para obtener instrucciones detalladas sobre cómo configurar cada tipo de exportación, incluidas capturas de pantalla y descripciones de campos, visita la guía completa:
 
-[Ver Guía de Configuración de Exportación](https://docs.docbits.com/administration-and-setup/settings/document-processing/export)
+[Ver Guía de Configuración de Exportación](../../administration-and-setup/settings/document-processing/export.md)

@@ -161,3 +161,5 @@ NOVA se reutiliza para el desarrollo de la próxima versión, R1.2 en este ejemp
 ### ¿Está garantizada una versión mayor o menor cada tres o cuatro meses?
 
 No. La frecuencia aproximada de 3–4 meses para las versiones mayores y menores introducidas a través de NOVA es una estimación de planificación actual, no un calendario garantizado ni una duración máxima. La transición y la reutilización de NOVA requieren tanto que la versión esté preparada como la aceptación de todos los clientes. Si alguna de estas condiciones requiere más tiempo, el ciclo se ampliará y podrá superar los cuatro meses. FELLOWPRO comunica con antelación cada transición prevista.
+
+**Guías relacionadas** · [Notas de la versión](release-notes/README.md)

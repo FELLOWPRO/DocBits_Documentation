@@ -81,3 +81,5 @@ La tabla `public.preferences` está diseñada para almacenar los ajustes de conf
 
 La tabla `public.preferences` ofrece una forma flexible y completa de gestionar los ajustes de configuración de las distintas entidades organizativas, de modo que las preferencias puedan ajustarse dinámicamente y seguirse a lo largo del tiempo.
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

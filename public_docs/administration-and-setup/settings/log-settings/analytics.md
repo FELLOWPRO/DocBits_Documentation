@@ -57,3 +57,5 @@ Si no hay datos disponibles, pruebe un **Intervalo de tiempo** más amplio o men
 Cuando esta tarjeta está disponible, su etiqueta de entorno indica el ámbito de los errores, por ejemplo **dev solamente**. La tarjeta enumera excepciones recientes del navegador, con un límite de 24 horas. **Copiar todo el JSON** copia las entradas cargadas actualmente en esta tarjeta, en lugar del registro completo de eventos. El botón está desactivado cuando no hay entradas.
 
 Si hay una entrada, pulse su mensaje para desplegar la traza de pila. Las acciones de la fila copian esa entrada como JSON o copian su traza de pila. El enlace a una traza solo aparece si la entrada tiene un identificador de traza.
+
+**Guías relacionadas** · [Configuración de Registros](README.md)

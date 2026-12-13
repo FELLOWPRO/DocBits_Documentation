@@ -4,3 +4,5 @@ Esta sección ofrece una visión detallada de todas las facturas. Incluye una ba
 
 
 El panel de facturas requiere la función y los permisos correspondientes. Si se deniega el acceso, solicite a su administrador que compruebe la disponibilidad para su organización y su rol.
+
+**Guías relacionadas** · [Estado del documento](dashboard/document-status.md) · [Búsqueda rápida](dashboard/quick-search.md)

@@ -27,3 +27,5 @@ En la configuración SAML de la aplicación de Entra, descargue el **XML de meta
 ## 4. Pruebe el inicio de sesión
 
 Pida al usuario de prueba asignado que inicie una sesión nueva del navegador e inicie sesión con la cuenta de Microsoft configurada. Compruebe que el usuario llega a la organización de DocBits prevista y tiene el acceso esperado. Si el inicio de sesión falla, compare el ID de entidad, la URL de ACS, el inquilino, las asignaciones, las notificaciones y los metadatos en ambos sistemas antes de cambiar la configuración.
+
+**Guías relacionadas** · [Configurar el inicio de sesión único (SSO)](../README.md) · [Conectar DocBits con Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

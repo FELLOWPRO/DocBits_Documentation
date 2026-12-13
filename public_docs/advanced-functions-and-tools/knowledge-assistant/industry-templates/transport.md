@@ -2,6 +2,8 @@
 
 Cuando llega una reclamación por daños o una inspección, reúnes rápidamente los documentos de un envío, incluso a partir de un escaneo, y ves las diferencias entre los papeles antes de que se pierdan pruebas.
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
 _Demostración con datos inventados · Inglés · 1:32 min · Full HD_

@@ -32,3 +32,5 @@ Esta tarjeta de flujo de trabajo copia el contenido de un campo del documento en
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Copy Document Field into Document Field» transfiere valores entre campos sin trabajo manual. Mantiene coherentes los campos relacionados y permite que los pasos posteriores de un flujo de trabajo utilicen un valor con el nombre de campo que esperan.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

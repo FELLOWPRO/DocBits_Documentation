@@ -57,3 +57,5 @@ Esta tarjeta de flujo de trabajo añade el grupo responsable de la instalación 
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Assign to Facility Group and Create a Task/Notification» sitúa al equipo responsable de la instalación en una posición definida dentro de una aprobación secuencial y le asigna una tarea clara para su paso. Una sola tarjeta cubre todas las instalaciones, siempre que los grupos de usuarios sigan un esquema de nombres coherente con el código de instalación en sus nombres.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

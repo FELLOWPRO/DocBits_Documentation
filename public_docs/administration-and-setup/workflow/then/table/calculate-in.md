@@ -76,3 +76,5 @@ La tarjeta de flujo de trabajo **"Calcular con dependencia de expresiones regula
 **Resultado esperado y contraejemplo:** Una fila seleccionada con `2` y `10` recibe `20`. Una fila que no coincida se debe verificar por separado para confirmar que no fue seleccionada para el cálculo.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

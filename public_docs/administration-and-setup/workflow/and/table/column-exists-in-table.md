@@ -38,3 +38,5 @@ Esta tarjeta de flujo de trabajo comprueba si una tabla del documento contiene u
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Column Exists in Table» comprueba la estructura de una tabla del documento antes de utilizar sus datos. Colocada antes de otras tarjetas de tabla, ayuda a garantizar que esas tarjetas solo se ejecuten en documentos que contienen la columna esperada.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

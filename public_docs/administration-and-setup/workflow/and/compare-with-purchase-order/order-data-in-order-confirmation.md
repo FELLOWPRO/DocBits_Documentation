@@ -53,3 +53,5 @@ Esta tarjeta de flujo de trabajo está diseñada para comparar campos específic
 ## **Conclusión**
 
 La tarjeta de flujo de trabajo "\[Unit Price/Discount/Quantity] in Order Confirmation" proporciona una solución práctica para garantizar la coherencia de los documentos. Al señalar automáticamente las discrepancias y escribir el texto pertinente en los campos especificados, mejora la eficiencia y reduce los errores en los procesos de gestión de pedidos.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

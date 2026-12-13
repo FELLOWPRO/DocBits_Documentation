@@ -60,3 +60,5 @@ Esta tarjeta de flujo de trabajo comprueba si un campo de casilla de verificaci�
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Checkbox is checked» convierte una casilla de verificación del documento en una condición del flujo de trabajo. Así, un flujo de trabajo puede esperar a un paso manual, como una revisión completada, antes de que se ejecuten las acciones siguientes.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

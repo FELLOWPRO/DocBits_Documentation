@@ -24,3 +24,5 @@ El proveedor prepara las piezas, crea el albarán y la factura y expide las merc
 La factura y la comprobación de entrega y recepción convergen en el destino contable del ejemplo. Compruebe la configuración y los resultados de su propio proceso. El diagrama no acredita un registro contable o un pago ejecutado.
 
 <figure><img src="../../.gitbook/assets/workflow-material-es.png" alt="Flujo de ejemplo para pedidos de materiales, confirmaciones, recepciones de mercancías y facturas entre proveedor, compras, IDM, DocBits y contabilidad. Adapte los controles y las integraciones a su configuración."><figcaption><p>Flujo de ejemplo para pedidos de materiales, confirmaciones, recepciones de mercancías y facturas entre proveedor, compras, IDM, DocBits y contabilidad. Adapte los controles y las integraciones a su configuración.</p></figcaption></figure>
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](workflow-troubleshooting.md)

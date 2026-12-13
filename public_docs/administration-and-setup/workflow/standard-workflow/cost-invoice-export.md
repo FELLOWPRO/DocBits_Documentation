@@ -23,3 +23,5 @@ Este título indica que la regla está configurada específicamente para gestion
 * **Integración e informes**: La acción de exportación sugiere que, una vez que las facturas están totalmente aprobadas, pueden integrarse en otros sistemas para su procesamiento o análisis posterior, lo cual es fundamental para la elaboración de informes financieros y las auditorías.
 
 Este tipo de regla es vital para las organizaciones que manejan diversos tipos de facturas y necesitan garantizar que cada tipo se gestione conforme a protocolos específicos. Reduce el riesgo de errores y garantiza el cumplimiento de los controles internos y las normativas externas.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

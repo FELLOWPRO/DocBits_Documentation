@@ -120,3 +120,5 @@ Compruebe que el servicio de Windows está iniciado y que DocBits recibe sus lat
 ## Configuraciones heredadas
 
 Si mantiene una instalación V1 basada en un archivo local, revise su versión y el procedimiento de migración antes de cambiarla. Las capturas antiguas de esa interfaz ya no describen los formularios actuales. Para una instalación nueva, siga la configuración mediante API de esta página y gestione las importaciones y exportaciones desde **Configuraciones**.
+
+**Guías relacionadas** · [WatchDog](README.md)

@@ -26,3 +26,5 @@ Esta tarjeta resulta útil para garantizar que todo el proceso se gestione con e
 * Se realiza un pedido, luego llega la confirmación de pedido y, a continuación, se emite la factura. Todo el proceso de pedido se lleva a cabo con un proveedor. Si no es así, la tarjeta puede determinar de inmediato que hay discrepancias entre los proveedores y, de este modo, garantiza que no se realicen pagos incorrectos y que la factura solo se realice con el proveedor que también participó en todo el proceso.
 
 Al usar la tarjeta "Supplier on Invoice … Supplier on Purchase Order", las empresas pueden automatizar la verificación de los proveedores que emiten facturas y las confirmaciones de pedido asociadas.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

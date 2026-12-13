@@ -81,3 +81,5 @@ La tarjeta de flujo de trabajo **"Crear tarea de grupo o notificación"** simpli
 **Resultado esperado y contraejemplo:** El grupo recibe la tarea. Confirme el título y el responsable en la lista de tareas; la entrega de correo electrónico es una verificación separada cuando está habilitada.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

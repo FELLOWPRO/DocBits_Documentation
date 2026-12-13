@@ -42,3 +42,5 @@ Esta tarjeta de flujo de trabajo está diseñada para evaluar si el valor combin
 ## **Conclusión:**
 
 La tarjeta de flujo de trabajo "Out of Tolerance Unit Prices Combined with Fields" ayuda a garantizar que los valores de precios y campos estén alineados con las reglas de negocio. Al automatizar esta comprobación, las organizaciones pueden identificar discrepancias de forma temprana en el proceso, garantizando que cualquier precio unitario fuera de tolerancia se señale para su revisión o la acción necesaria.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

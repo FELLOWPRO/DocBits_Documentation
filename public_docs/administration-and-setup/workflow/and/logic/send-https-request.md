@@ -27,3 +27,5 @@ Esta tarjeta es especialmente útil en escenarios donde los flujos de trabajo ne
 * Un usuario configura la tarjeta para enviar una solicitud POST a un sistema externo de gestión de pedidos con una carga que contiene los detalles de un nuevo pedido. Se añaden cabeceras personalizadas para incluir tokens de autenticación de la API. La tarjeta se configura para continuar solo si el código de estado de la respuesta es 201 (Created). Si el código de estado difiere, el flujo de trabajo dispara una notificación de error para intervención manual.
 
 Al usar la tarjeta "Send HTTPS Request", las organizaciones pueden automatizar las integraciones externas, mejorar la comunicación entre sistemas y agilizar flujos de trabajo complejos.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

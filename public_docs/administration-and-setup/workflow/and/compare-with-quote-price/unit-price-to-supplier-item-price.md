@@ -54,3 +54,5 @@ Esta tarjeta de flujo de trabajo compara el precio unitario de cada línea de un
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Unit Price to Supplier Item Price» comprueba los precios cotizados frente al precio gestionado o al último precio pagado. Las líneas sin precio en alguno de los dos lados se omiten, de modo que una sola línea incompleta no decide el resultado, y un documento sin ninguna línea comparable se notifica como datos faltantes.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](../compare-with-purchase-order/po-matching-complete-guide.md)

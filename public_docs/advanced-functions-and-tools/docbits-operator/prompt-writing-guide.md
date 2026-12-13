@@ -44,3 +44,5 @@ Para abrir la ventana emergente de Variables de Prompt, haz clic en el icono de 
 * **Ícono de Eliminar (Papelera):** Cuando existen múltiples pares clave-valor, todos los pares excepto el primero muestran un pequeño ícono de papelera para eliminar ese par específico.
 * **Botón Limpiar:** Restablece la ventana emergente al borrar todos los pares clave-valor y valores ingresados.
 * **Botón Guardar:** Guarda todas las variables definidas y sus valores para el prompt actual.
+
+**Guías relacionadas** · [Operador de DocBits](README.md)

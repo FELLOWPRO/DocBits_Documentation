@@ -86,3 +86,5 @@ La tabla `public.document_script_activation_status` está diseñada para gestion
 * **Función**: Clave externa, que probablemente hace referencia a una tabla de scripts.
 * **Contenido típico**: UUID que identifica el script, p. ej., `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`.
 * **Nota**: Vincula el estado de activación con un script concreto.
+
+**Guías relacionadas** · [public.document\_log](public.document_log.md) · [Acceso SQL](README.md)

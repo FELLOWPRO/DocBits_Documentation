@@ -39,3 +39,5 @@ La conciliación de la orden de compra debería ejecutarse antes de esta tarjeta
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Purchase Order Full Match» resume en una sola condición la comparación de un documento con su orden de compra. Los documentos que coinciden con su orden de compra en todas las líneas pueden pasar automáticamente, mientras que cualquier diferencia fuera de las tolerancias se notifica como condición no cumplida, y los datos comparativos que faltan, como datos faltantes, nunca como coincidencia.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

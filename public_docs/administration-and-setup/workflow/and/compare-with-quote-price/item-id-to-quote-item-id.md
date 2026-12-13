@@ -40,3 +40,5 @@ Esta tarjeta de flujo de trabajo compara el número de artículo de cada línea 
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Item ID to Quote Item ID» garantiza que los artículos de un documento coincidan con los artículos a los que se refiere la tabla de precios de artículos del proveedor. Las líneas sin datos de precios se omiten en lugar de contarse como diferencias, de modo que el resultado solo refleja las líneas que realmente pueden compararse.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](../compare-with-purchase-order/po-matching-complete-guide.md)

@@ -52,3 +52,5 @@ Seleccione un campo real configurado en su organización. La opción `field_not_
 | Número presente pero incorrecto | Condición no cumplida: el campo sigue conteniendo un valor |
 
 Son ejemplos de resultados esperados. Añada una condición de contenido adecuada para validar el propio número; esta tarjeta comprueba el estado del campo. En la versión 2, los espacios iniciales y finales del texto se eliminan antes de comprobar si el campo está vacío.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

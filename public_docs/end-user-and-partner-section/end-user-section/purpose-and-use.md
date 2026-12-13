@@ -44,3 +44,5 @@ La pantalla de validación de DocBits está diseñada para verificar la exactitu
   * **Ayuda y sugerencias**: Ofrece textos de ayuda o información sobre herramientas para ayudar a los usuarios a introducir los datos correctamente.
 
 En resumen, la pantalla de validación de DocBits es fundamental para garantizar la calidad de los datos extraídos, facilitar la detección y corrección tempranas de errores y mejorar la eficiencia general de los flujos de trabajo de procesamiento de datos.
+
+**Guías relacionadas** · [Flujo de documentos](dashboard/document-flow.md)

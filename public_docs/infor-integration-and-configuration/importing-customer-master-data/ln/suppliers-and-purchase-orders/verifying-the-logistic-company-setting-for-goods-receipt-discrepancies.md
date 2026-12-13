@@ -31,3 +31,5 @@ Los puntos de integración entre los distintos módulos (Compras, Almacén, Fina
 ### 5. Consulte la documentación y el soporte:
 
 Si las comprobaciones internas no resuelven el problema, consulte la documentación de su sistema o póngase en contacto con su equipo de soporte del ERP. Pueden ayudarle a verificar si el código de la empresa logística está configurado correctamente o si se necesitan pasos de configuración adicionales.
+
+**Guías relacionadas** · [Proveedores y órdenes de compra](README.md) · [Asignación de campos](../../field-mappings.md)

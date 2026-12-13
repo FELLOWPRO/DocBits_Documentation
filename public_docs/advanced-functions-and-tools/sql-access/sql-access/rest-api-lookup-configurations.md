@@ -182,3 +182,5 @@ La tabla `public.rest_api_lookup_configurations` está diseñada para almacenar 
 * **Función**: Campo descriptivo.
 * **Contenido típico**: Valores booleanos como `False`.
 * **Nota**: Determina si la configuración se adapta a datos cambiantes.
+
+**Guías relacionadas** · [Configuración de búsquedas](lookup-configuration.md) · [Acceso SQL](README.md)

@@ -37,7 +37,7 @@ Wybierz **OAuth Office365 - Tenant** w polu **Protocol** i wybierz **Document Ro
 | Client App Value | Wartość (Value) klucza tajnego klienta z tej rejestracji. |
 | Tenant Type | Środowisko chmurowe tenanta, na przykład Commercial lub GCC High. Wybierz wartość odpowiadającą Twojej chmurze Microsoft 365; lista rozwijana w DocBits zawiera dostępne typy. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Kreator z opcjami OAuth Office365 - Tenant, routing DocBits, trzy puste pola poświadczeń, typ tenanta Commercial, Test connection i Save."><figcaption><p>Wariant Tenant ma własny formularz poświadczeń. Ten przykład używa trasy DocBits i typu tenanta Commercial; wszystkie trzy pola poświadczeń są puste.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Kreator z opcjami OAuth Office365 - Tenant, routing DocBits, trzy puste pola poświadczeń, typ tenanta Commercial, Test connection i Save."><figcaption><p><em>Ilustracja · angielski</em> — Wariant Tenant ma własny formularz poświadczeń. Ten przykład używa trasy DocBits i typu tenanta Commercial; wszystkie trzy pola poświadczeń są puste.</p></figcaption></figure>
 
 Użyj **Test connection** z autoryzowanymi poświadczeniami tenanta przed **Save**. Test kontaktuje się ze skonfigurowaną usługą; Save zapisuje konfigurację tenanta. Pomyślny test połączenia nie dowodzi, że wiadomość lub dokument został zaimportowany. Jeśli tylko przeglądasz formularz, użyj **Cancel** lub kontrolki zamykania.
 

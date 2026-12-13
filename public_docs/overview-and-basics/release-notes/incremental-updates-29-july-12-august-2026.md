@@ -248,3 +248,5 @@ FTP `1.32.4`) nie miały żadnych zmian widocznych dla klientów._
   tekstowym.
 - Bufor tokenów jest zakresowany do pary token–organizacja, więc
   przełączenie organizacji nie może podać wyników z poprzedniego kontekstu.
+
+**Powiązane instrukcje** · [Notatki do wydania](README.md) · [Strategia cyklu życia wydań DocBits](../docbits-release-lifecycle-strategy.md)

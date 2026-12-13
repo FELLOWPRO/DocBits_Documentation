@@ -40,3 +40,5 @@ Karta przepływu pracy **„Przypisz dokument do \[Użytkownik/grupa] na podstaw
 **Oczekiwany wynik i kontrprzykład:** Zwrócony użytkownik lub grupa staje się odbiorcą dokumentu. Pusty wynik tabeli decyzyjnej należy zdiagnozować osobno.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

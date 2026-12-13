@@ -1,6 +1,6 @@
 # Dzienniki przepływów pracy
 
-Objaśnienia w formie narracji do widoku zaawansowanych dzienników znajdziesz w rozdziałach [Znajdź właściwe wykonanie](advanced-workflow-videos.md#find-the-relevant-execution) i [Śledź węzły i diagnozuj](advanced-workflow-videos.md#trace-nodes-and-diagnose). Oba rozdziały są dostępne w języku angielskim i niemieckim, wraz z plikami napisów i transkrypcjami.
+Objaśnienia w formie narracji do widoku zaawansowanych dzienników znajdziesz w rozdziałach [Znajdź właściwe wykonanie](advanced-workflow-videos.md#find-the-relevant-execution) i [Śledź węzły i diagnozuj](advanced-workflow-videos.md#trace-nodes-and-diagnose).
 
 ## **Przegląd**
 
@@ -8,39 +8,39 @@ Funkcja **Dzienniki przepływów pracy** pozwala użytkownikom analizować, któ
 
 ## **Dostęp do dzienników przepływów pracy**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4" %}
 
-**Film:** Czytanie dzienników przepływów pracy · 1:34 · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.vtt)
+**Film:** Czytanie dzienników przepływów pracy · 2:03 · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.vtt)
 
 <details>
 
 <summary>Transkrypcja</summary>
 
-**Otwórz dzienniki przepływów pracy** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=0.25)
+**Otwórz dzienniki przepływów pracy** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=0.25)
 
 Każdy dokument przechowuje dzienniki przepływów pracy, które zostały na nim uruchomione. W widoku **Dashboard** otwórz akcje dokumentu i wybierz Workflow Logs.
 
-**Przebiegi i ich wyniki** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=12.15)
+**Przebiegi i ich wyniki** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=15.883)
 
 U góry widzisz, ile było przebiegów i ile zakończyło się błędem, niespełnionym warunkiem lub sukcesem. Poniżej każdy przebieg jest wymieniony wraz z jego przepływem pracy, znacznikiem czasu, czasem trwania i wynikiem.
 
-**Ścieżka jednego przebiegu** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=25.716)
+**Ścieżka jednego przebiegu** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=31.683)
 
 Przeciągnij separator w lewo, aby dać dziennikom więcej miejsca. Następnie kliknij przebieg, aby zobaczyć ścieżkę, którą przeszedł. Każda karta pokazuje swój wynik: zielony oznacza sukces, pomarańczowy niespełniony warunek, czerwony błąd. Tutaj karta And zakończyła się niespełnionym warunkiem, więc karta Then za nią się nie wykonała.
 
-**Dlaczego karta zakończyła się w ten sposób** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=45.35)
+**Dlaczego karta zakończyła się w ten sposób** · [1:02](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=62.116)
 
 Wybierz kartę, aby przeczytać jej dziennik. Mówi on, co karta porównała i dlaczego zakończyła się w ten sposób. Tutaj dokument jest gotowy do walidacji, ale karta oczekuje drugiej akceptacji w toku.
 
-**Błąd i jego przyczyna** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=58.283)
+**Błąd i jego przyczyna** · [1:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=78.083)
 
 Przebieg, który kończy się błędem, pokazuje kartę, która zawiodła, na czerwono. Tutaj karta And nie mogła odczytać adresu dostawy z dokumentu. Brakujące dane to zawsze błąd, więc karta Then za nią się nie wykonała.
 
-**Znajdź przebiegi** · [1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=73.216)
+**Znajdź przebiegi** · [1:36](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=96.68299999999999)
 
 Przy wielu przebiegach użyj wyszukiwania, aby znaleźć przepływ pracy po nazwie, oraz przycisku filtra, aby zawęzić listę według statusu lub daty.
 
-**Uwaga o limicie wykonania** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=83.116)
+**Uwaga o limicie wykonania** · [1:52](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/pl.mp4#t=112.01599999999999)
 
 Uwaga u góry pojawia się, gdy przepływ pracy osiągnął swój limit wykonania dla tego dokumentu. Wyjaśnia to film o limitach wykonania.
 

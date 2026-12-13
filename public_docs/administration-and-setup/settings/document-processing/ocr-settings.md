@@ -85,3 +85,5 @@ Aby uzyskać najlepsze wyniki i spójne działanie, włącz obie opcje. Dzięki 
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/ocr-header-20261207-pl.png" alt="Ustawienia OCR dla pól nagłówka z opcjami ekstrakcji opartej na regułach i AI."><figcaption><p>Ustawienia OCR dla pól nagłówka z opcjami ekstrakcji opartej na regułach i AI.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Przetwarzanie Dokumentów](README.md)

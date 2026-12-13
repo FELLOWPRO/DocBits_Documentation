@@ -70,3 +70,5 @@ Po potwierdzeniu, że **Zamówienie zakupu** ma **Numer dostawy** i upewnieniu s
    * Jeśli eksport zakończył się sukcesem, problem powinien być rozwiązany.
 4. **Dalsze badania (jeśli problem nadal występuje):**
    * Jeśli problem nadal występuje po ponownej próbie eksportu, skontaktuj się z pomocą techniczną w celu dalszego zbadania możliwych problemów konfiguracyjnych lub systemowych.
+
+**Powiązane instrukcje** · [Błąd eksportu: "Błąd eksportu dokumentu do LN. Kod stanu: 500"](README.md)

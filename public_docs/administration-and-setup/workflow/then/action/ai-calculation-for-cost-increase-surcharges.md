@@ -29,3 +29,5 @@ W trybie testowania kart połączenie jest pomijane i symulowany jest sukces. Je
 **Oczekiwany wynik i kontrprzykład:** Pomyślna odpowiedź serwisu oznacza pomyślność karty; przekroczenie limitu czasu lub nieudana odpowiedź powoduje błąd karty. Sprawdź oddzielnie pola dokumentu i wynik obliczeń. Tryb testowania karty symuluje sukces i nie wywołuje serwisu, więc nie może udowodnić rzeczywistego wyniku dopłaty.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

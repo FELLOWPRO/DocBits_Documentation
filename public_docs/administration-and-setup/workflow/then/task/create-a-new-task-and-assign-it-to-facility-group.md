@@ -55,3 +55,5 @@ Jeśli karta ma także przypisywać dokument do grupy obiektu w ramach sekwencyj
 ## Podsumowanie:
 
 Karta przepływu pracy „Create a New Task and assign it to Facility Group” włącza do procesu zespół właściwego obiektu, nie zmieniając tego, do kogo przypisany jest dokument. Jedna karta obejmuje wszystkie obiekty, o ile grupy użytkowników stosują spójny schemat nazewnictwa z kodem obiektu w nazwie.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

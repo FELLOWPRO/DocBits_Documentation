@@ -45,3 +45,5 @@
 6. **Przeglądaj bazę danych**:
    * Po połączeniu przejdź w kliencie bazy danych do sekcji **schema** lub **tables**.
    * Sprawdź dostępne tabele.
+
+**Powiązane instrukcje** · [Moduł](../README.md)

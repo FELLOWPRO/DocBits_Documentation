@@ -125,3 +125,5 @@ Poniżej znajdziesz niezbędne mapowania pól do importowania danych podstawowyc
     "TaxRateFree": "number(concat('0',//DataArea/LnTaxCode/SingularRatesGroup/SingularRate[2]/RateNumeric))*100"
 }
 ```
+
+**Powiązane instrukcje** · [Importowanie danych podstawowych](README.md)

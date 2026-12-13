@@ -32,3 +32,5 @@ Ta karta przepływu pracy kopiuje zawartość jednego pola dokumentu do innego p
 ## Podsumowanie:
 
 Karta przepływu pracy „Copy Document Field into Document Field” przenosi wartości między polami bez ręcznej pracy. Utrzymuje spójność powiązanych pól i pozwala dalszym krokom przepływu pracy używać wartości pod nazwą pola, której oczekują.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

@@ -128,3 +128,5 @@ Tabela `public.electronic_document_extraction_attributes` służy do zarządzani
 * **Uwaga**: Rejestruje, kto wykonał akcję usunięcia.
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd struktury tabeli i jej kolumn, ułatwiając programistom i administratorom baz danych lepsze zrozumienie i wykorzystanie danych.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

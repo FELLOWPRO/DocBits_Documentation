@@ -42,3 +42,5 @@ Ta karta przepływu pracy służy do oceny, czy łączna wartość cen jednostko
 ## **Podsumowanie:**
 
 Karta przepływu pracy "Out of Tolerance Unit Prices Combined with Fields" pomaga zapewnić, że wartości cenowe i wartości pól są zgodne z regułami biznesowymi. Automatyzując tę kontrolę, organizacje mogą wcześnie zidentyfikować rozbieżności w procesie, zapewniając, że wszelkie ceny jednostkowe poza tolerancją są oznaczane do przeglądu lub niezbędnego działania.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

@@ -98,3 +98,5 @@ Sekcja **Subscription Usage** (podtytuł: Monitor your token and workflow usage)
 Domyślnie tabela obejmuje bieżący miesiąc kalendarzowy. Użyj **Select**, aby otworzyć kalendarz i wybrać inny zakres, a następnie potwierdź przyciskiem **OK** (lub wyjdź przyciskiem **Close**). Wybranie jednego dnia raportuje tylko ten dzień. Aby posortować, kliknij małą strzałkę w górę lub w dół obok etykiety **Type**, **From**, **To** lub **Remaining tokens**; kliknięcie samej etykiety nie sortuje.
 
 <figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-pl.png" alt="Tabela Wykorzystanie subskrypcji z otwartym kalendarzem wyboru okresu"><figcaption><p>Kalendarz wyboru innego okresu.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Ustawienia globalne](../README.md)

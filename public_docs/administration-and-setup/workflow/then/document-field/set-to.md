@@ -67,3 +67,5 @@ Karta przepływu pracy **„Ustaw pole na tekst”** oferuje prosty sposób auto
 **Oczekiwany wynik i kontrprzykład:** Pole zawiera dokładnie `manual review`. Kolejny warunek równości może użyć tej wartości; jest to raczej pole dokumentu niż zmienna organizacyjna.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

@@ -9,3 +9,5 @@ Odkryj w tym wideo, jak profesjonalnie radzić sobie z niezgodnościami podczas 
 {% embed url="https://youtu.be/TUd0z7m70Y4" %}
 
 Dowiedz się, jak nasza specjalna inteligencja zbiorowa AI w **DocBits** prowadzi cię przez cały proces oraz jak możesz wykorzystać naszą dokumentację, aby szybko znaleźć rozwiązania problemów lub wątpliwości. Dołącz do wielu zadowolonych klientów, którzy zoptymalizowali swoje procesy z **DocBits**.
+
+**Powiązane instrukcje** · [Kurs](README.md)

@@ -224,3 +224,5 @@ Tabela `public.sales_order` służy do rejestrowania i przechowywania informacji
 * **Znaczenie**: Identyfikator użytkownika, który oznaczył wpis jako usunięty.
 * **Rola**: Pole techniczne.
 * **Typowa zawartość**: Może mieć wartość `NULL`.
+
+**Powiązane instrukcje** · [Pozycja zamówienia zakupu](purchase-order-line.md) · [Dostęp SQL](README.md)

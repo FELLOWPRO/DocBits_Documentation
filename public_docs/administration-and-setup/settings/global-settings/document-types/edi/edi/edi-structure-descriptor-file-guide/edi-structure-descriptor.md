@@ -84,3 +84,5 @@ Każdy klucz najwyższego poziomu to grupa segmentów. `fields` wymienia segment
     }
 }
 ```
+
+**Powiązane instrukcje** · [Przewodnik pliku opisującego strukturę EDI](README.md)

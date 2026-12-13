@@ -224,3 +224,5 @@ Tabela `public.receive_delivery_line` jest prawdopodobnie szczegółowym rejestr
 * **Znaczenie**: Identyfikator użytkownika, który oznaczył rekord jako usunięty.
 * **Rola**: Pole audytowe.
 * **Typowa zawartość**: UUID użytkownika, często null.
+
+**Powiązane instrukcje** · [Pozycja zamówienia zakupu](purchase-order-line.md) · [Dostęp SQL](README.md)

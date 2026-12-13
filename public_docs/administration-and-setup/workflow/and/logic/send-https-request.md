@@ -27,3 +27,5 @@ Ta karta jest szczególnie przydatna w scenariuszach, w których przepływy prac
 * Użytkownik konfiguruje kartę, aby wysłać żądanie POST do zewnętrznego systemu zarządzania zamówieniami z ładunkiem zawierającym szczegóły nowego zamówienia. Niestandardowe nagłówki są dodawane w celu uwzględnienia tokenów uwierzytelniania API. Karta jest ustawiona tak, aby kontynuować tylko wtedy, gdy kod statusu odpowiedzi to 201 (Created). Jeśli kod statusu jest inny, przepływ pracy wyzwala powiadomienie o błędzie do ręcznej interwencji.
 
 Korzystając z karty "Send HTTPS Request", organizacje mogą zautomatyzować integracje zewnętrzne, poprawić komunikację między systemami i usprawnić złożone przepływy pracy.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

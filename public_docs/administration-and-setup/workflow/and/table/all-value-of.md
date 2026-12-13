@@ -24,3 +24,5 @@ Ta karta jest idealna w przypadkach, gdy wymagana jest jednolitość danych, na 
 * Użytkownik ustawia kartę, aby sprawdzić kolumnę "Phone Number" w tabeli "Contacts", używając wzorca regex do walidacji formatów numerów telefonów. Jeśli każdy wpis numeru telefonu w kolumnie odpowiada wzorcowi, karta wyzwoli kolejny krok w przepływie pracy, potwierdzając jednolite formatowanie danych.
 
 Korzystając z karty "All Values Regex Pattern Matching", organizacje mogą egzekwować ścisłe standardy danych i zwiększyć dokładność przepływu pracy, zapewniając, że każdy wpis w określonej kolumnie spełnia wymagany format przed kontynuowaniem.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

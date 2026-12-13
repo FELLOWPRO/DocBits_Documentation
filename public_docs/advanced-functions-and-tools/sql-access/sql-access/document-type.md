@@ -97,3 +97,5 @@ Tabela `public.document_type` służy do przechowywania informacji o różnych t
 - **Rola**: Pole statusu.
 - **Typowa zawartość**: Wartość logiczna (`True` lub `False`) wskazująca status usunięcia.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

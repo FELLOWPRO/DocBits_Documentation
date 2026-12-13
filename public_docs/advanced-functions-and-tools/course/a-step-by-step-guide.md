@@ -6,3 +6,4 @@ Ten podstawowy krok zapewnia płynne połączenie i uwierzytelnianie między Two
 
 {% embed url="https://youtu.be/y0AwsU5-Dcg" %}
 
+**Powiązane instrukcje** · [Połącz DocBits z Infor SSO](connect-docbits-with-infor-sso.md) · [Kurs](README.md)

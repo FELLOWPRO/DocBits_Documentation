@@ -10,7 +10,7 @@ description: Skonfiguruj w DocBits własny szablon danych podstawowych lub punkt
 
 Custom Master Data jest modułem. Aby go włączyć, przejdź do **Settings → DOCUMENT PROCESSING → Module → Document Integration** i aktywuj przełącznik **Custom Master Data** w sekcji **Document type configuration**.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-module-en-20261012.png" alt="Strona Module w Settings, sekcja Document Integration, Document type configuration, z przełącznikiem Custom Master Data"><figcaption><p>Przełącznik Custom Master Data w sekcji Document type configuration w Document Integration</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-module-en-20261012.png" alt="Strona Module w Settings, sekcja Document Integration, Document type configuration, z przełącznikiem Custom Master Data"><figcaption><p><em>Ilustracja · angielski</em> — Przełącznik Custom Master Data w sekcji Document type configuration w Document Integration</p></figcaption></figure>
 
 Więcej o modułach znajdziesz na stronie [Moduł](../../administration-and-setup/settings/document-processing/module/README.md).
 
@@ -18,7 +18,7 @@ Więcej o modułach znajdziesz na stronie [Moduł](../../administration-and-setu
 
 Gdy moduł jest aktywny, przejdź do **Ustawienia → Przetwarzanie dokumentów → Wyszukaj dane główne**. Na liście grup danych podstawowych po lewej stronie kliknij ikonę **ustawień** obok **Dane API ERP**, aby otworzyć okno **Niestandardowe dane główne**. Ikona plus obok **Importowany** służy do wczytywania plików CSV, a nie do punktów końcowych API.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-lookup-en-20261012.png" alt="Strona Lookup Master Data z listą grup danych podstawowych po lewej stronie"><figcaption><p>Lookup Master Data — ikona ustawień obok ERP API Data otwiera okno Custom Master Data</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-lookup-en-20261012.png" alt="Strona Lookup Master Data z listą grup danych podstawowych po lewej stronie"><figcaption><p><em>Ilustracja · angielski</em> — Lookup Master Data — ikona ustawień obok ERP API Data otwiera okno Custom Master Data</p></figcaption></figure>
 
 Okno wyświetla Twoje tabele własnych danych podstawowych z kolumnami **Nazwa**, **Mode**, **Metoda** i **Typ Sylwetki** oraz oferuje dwa sposoby dodania nowej:
 
@@ -40,7 +40,7 @@ Kliknij **Create Template**, aby zdefiniować ustawienie wstępne, które możes
 
 Pierwszy krok to **Select Preset**: wybierz, czy ustawienie wstępne ma używać pliku **ION API** Twojej organizacji, czy **OAUTH2**. W przypadku ION API na następnym ekranie wczytujesz plik JSON ION API organizacji; w przypadku OAUTH2 podajesz dane uwierzytelniające podczas konfiguracji ustawienia wstępnego.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-template-en-20261012.png" alt="Strona Create Preset z krokiem Select Preset oferującym ION API i OAUTH2"><figcaption><p>Create Preset — Select Preset: ION API lub OAUTH2</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-template-en-20261012.png" alt="Strona Create Preset z krokiem Select Preset oferującym ION API i OAUTH2"><figcaption><p><em>Ilustracja · angielski</em> — Create Preset — Select Preset: ION API lub OAUTH2</p></figcaption></figure>
 
 W kroku **Configure Preset** nadaj ustawieniu wstępnemu nazwę bez spacji, wybierz typ treści (body type) i metodę żądania oraz wpisz bazowy adres URL i adres URL wywołania API. Pozostałe karty opisują samo wywołanie:
 
@@ -59,7 +59,7 @@ Kliknij **Create Endpoint**, aby połączyć tabelę danych podstawowych. Kreato
 
 Wybierz punkt wyjścia: **Blank**, aby skonfigurować wszystko samodzielnie, **ION API**, aby wstępnie uzupełnić uwierzytelnienie z pliku ION API Twojej organizacji, **OAUTH2**, aby wstępnie uzupełnić uwierzytelnienie OAuth2, albo jeden z zapisanych szablonów.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-create-en-20261012.png" alt="Strona tworzenia z krokiem Select Preset oferującym Blank, ION API, OAuth2 i zapisane szablony"><figcaption><p>Create Endpoint — Select Preset: Blank, ION API, OAuth2 lub zapisany szablon</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-create-en-20261012.png" alt="Strona tworzenia z krokiem Select Preset oferującym Blank, ION API, OAuth2 i zapisane szablony"><figcaption><p><em>Ilustracja · angielski</em> — Create Endpoint — Select Preset: Blank, ION API, OAuth2 lub zapisany szablon</p></figcaption></figure>
 
 ### Krok 2 — Configure API Endpoint
 
@@ -74,7 +74,7 @@ Wybierz **Body Type** i **Method** wywołania oraz wpisz **Base URL**. Karty pon
 - **Authorization** — typ uwierzytelnienia i jego dane w formacie JSON. Dostępne typy zależą od wybranego ustawienia wstępnego.
 - **Body** — treść żądania dla metod, które ją wysyłają. **Beautify** formatuje JSON dla lepszej czytelności.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-endpoint-en-20261012.png" alt="Krok Configure API Endpoint z polami Endpoint Name, Dynamic Lookup Population Based on Document Fields, Body Type, Method, Base URL oraz kartami Params, Headers, Authorization i Body"><figcaption><p>Create Endpoint — Configure API Endpoint</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-endpoint-en-20261012.png" alt="Krok Configure API Endpoint z polami Endpoint Name, Dynamic Lookup Population Based on Document Fields, Body Type, Method, Base URL oraz kartami Params, Headers, Authorization i Body"><figcaption><p><em>Ilustracja · angielski</em> — Create Endpoint — Configure API Endpoint</p></figcaption></figure>
 
 Użyj **Continue**, aby przejść dalej; **Back** wraca do poprzedniego kroku bez utraty wprowadzonych danych.
 

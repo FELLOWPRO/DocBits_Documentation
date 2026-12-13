@@ -32,3 +32,5 @@ W tej sekcji możesz dostosować następujące preferencje:
 **Wyloguj się**
 
 * **Wyloguj się:** Kliknij tutaj, aby bezpiecznie wylogować się ze swojego konta.
+
+**Powiązane instrukcje** · [Uzyskiwanie dostępu i logowanie](getting-access-and-signing-in.md)

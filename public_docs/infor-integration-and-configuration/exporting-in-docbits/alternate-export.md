@@ -29,3 +29,5 @@
 **Za pomocą karty przepływu pracy**
 
 * Do automatyzacji tego procesu można również użyć karty przepływu pracy **Alternatywny eksport**. Skonfiguruj kartę odpowiednio, aby zastosować logikę alternatywnego eksportu w Twoim przepływie pracy.
+
+**Powiązane instrukcje** · [Eksportowanie w DocBits](README.md)

@@ -48,3 +48,5 @@ Karta przepływu pracy "Text Presence in Field" jest prostym, ale potężnym nar
 **Oczekiwany wynik i kontrprzykład:** `Please start manual review` zalicza. `Ready for export` nie zawiera wybranego tekstu i kończy się niepowodzeniem.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

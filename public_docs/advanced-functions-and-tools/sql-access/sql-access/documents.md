@@ -440,3 +440,5 @@ Tabela `public.documents` służy do przechowywania metadanych i informacji o pr
 - **Rola**: Przechowywanie ostrzeżeń.
 - **Typowa zawartość**: Struktura JSONB z komunikatami ostrzeżeń.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

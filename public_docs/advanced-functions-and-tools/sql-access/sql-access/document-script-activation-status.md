@@ -86,3 +86,5 @@ Tabela `public.document_script_activation_status` służy do zarządzania status
 * **Rola**: Klucz obcy, prawdopodobnie odwołujący się do tabeli skryptów.
 * **Typowa zawartość**: UUID identyfikujący skrypt, np. `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`.
 * **Uwaga**: Łączy status aktywacji z konkretnym skryptem.
+
+**Powiązane instrukcje** · [public.document\_log](public.document_log.md) · [Dostęp SQL](README.md)

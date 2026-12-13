@@ -98,7 +98,7 @@ Raport Touchless pokazuje, ile dokumentów przeszło bez interwencji w przetwarz
 
 Cztery pola pod przełącznikiem **Inteligencja bezdotykowa** są widoczne, gdy włączony jest **Panel analityczny**. Pod przełącznikami podpowiedź przypomina, że puste pole używa wartości domyślnej (70 %, 6 min, 40 za godzinę, EUR). DocBits zapisuje pole, gdy tylko je opuścisz, i nie zapisuje wartości, której nie może użyć: czerwony komunikat pod polem oznacza, że wartość nie została zapisana. Akceptowany jest przecinek lub kropka dziesiętna.
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="Przełącznik Touchless Intelligence na karcie Dashboards ze wskazówką „Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” oraz polami Touchless target (pure rate) ze znakiem procentu, Minutes per AP intervention z przyrostkiem min, Cost per AP hour i Currency (ISO code)."><figcaption><p>Pola raportu Touchless pojawiają się pod przełącznikiem Touchless Intelligence.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="Przełącznik Touchless Intelligence na karcie Dashboards ze wskazówką „Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” oraz polami Touchless target (pure rate) ze znakiem procentu, Minutes per AP intervention z przyrostkiem min, Cost per AP hour i Currency (ISO code)."><figcaption><p><em>Ilustracja · angielski</em> — Pola raportu Touchless pojawiają się pod przełącznikiem Touchless Intelligence.</p></figcaption></figure>
 
 | Ustawienie | Domyślnie | Dozwolone wartości | Co kontroluje |
 |------------|-----------|--------------------|---------------|

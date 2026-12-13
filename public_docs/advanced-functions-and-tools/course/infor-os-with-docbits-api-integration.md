@@ -36,3 +36,5 @@ Użyj tego adresu URL wszędzie tam, gdzie Infor OS prosi o specyfikację API / 
 {% hint style="info" %}
 Wszystko inne w integracji — uwierzytelnianie (klucz API / token), endpointy i ładunki danych — pozostaje bez zmian. Różni się tylko dialekt specyfikacji importowany do Infor.
 {% endhint %}
+
+**Powiązane instrukcje** · [Eksport M3](m3-export.md) · [Kurs](README.md)

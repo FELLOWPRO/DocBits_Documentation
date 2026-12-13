@@ -49,3 +49,5 @@ Ta karta przepływu pracy uruchamia przepływ pracy (wyzwalacz) według harmonog
 ## Podsumowanie:
 
 Karta „Scheduled workflow start” uruchamia przepływy pracy o stałych porach zamiast przy każdym zdarzeniu. Ponieważ każde uruchomienie obejmuje tylko dokumenty, które zmieniły się od poprzedniego uruchomienia, regularne przetwarzanie koncentruje się na nowej pracy.
+
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md)

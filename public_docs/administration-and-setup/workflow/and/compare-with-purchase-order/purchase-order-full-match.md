@@ -39,3 +39,5 @@ Dopasowanie zamówienia zakupu powinno zostać wykonane przed tą kartą. Bez do
 ## Podsumowanie:
 
 Karta przepływu pracy „Purchase Order Full Match” podsumowuje porównanie dokumentu z zamówieniem zakupu w jednym warunku. Dokumenty zgodne ze swoim zamówieniem zakupu w każdej pozycji mogą przejść automatycznie, natomiast każda różnica wykraczająca poza tolerancje jest zgłaszana jako niespełniony warunek, a brakujące dane porównawcze jako brakujące dane, nigdy jako zgodność.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

@@ -100,3 +100,5 @@ Tabela `public.chat_log` służy do przechowywania historii wiadomości czatu w 
 * **Typowa zawartość**: Ciąg znaków wskazujący typ czatu, prawdopodobnie kategoryzujący wiadomości (np. 'text', 'image', 'system').
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd struktury tabeli `public.chat_log`, pomagając programistom zrozumieć przeznaczenie każdej kolumny i jej rolę w systemie.
+
+**Powiązane instrukcje** · [public.document\_log](public.document_log.md) · [Dostęp SQL](README.md)

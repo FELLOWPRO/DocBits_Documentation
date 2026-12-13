@@ -27,3 +27,5 @@ Ponieważ stosowana jest polityka **zbierania (suma)**, sumujemy **Return Values
 * 5 + 4 + 3 = **12**
 
 Zatem wynikiem zwróconym przez drzewo decyzyjne będzie **12**, czyli suma wszystkich dopasowanych wartości zwracanych.
+
+**Powiązane instrukcje** · [Drzewa decyzyjne](../decision-trees.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)

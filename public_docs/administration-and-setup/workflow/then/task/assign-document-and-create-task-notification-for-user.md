@@ -73,3 +73,5 @@ Karta przepływu pracy "Assign Document and Create Task/Notification for User" z
 **Oczekiwany wynik i kontrprzykład:** Sprawdź, czy dla wybranego użytkownika istnieje zarówno przypisanie dokumentu, jak i zadanie/powiadomienie, z zamierzonymi priorytetami.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

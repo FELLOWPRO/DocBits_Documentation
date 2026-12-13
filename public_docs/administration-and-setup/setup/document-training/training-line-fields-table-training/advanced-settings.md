@@ -97,3 +97,5 @@ Skorzystaj z _Ustawień zaawansowanych_, aby nauczyć DocBits dokładnego obsłu
 * Odwróconą kolejność zgrupowanych danych
 
 Włączenie tych opcji podczas trenowania sprawia, że DocBits zapamiętuje prawidłowy układ dla przyszłych dokumentów od tego samego dostawcy.
+
+**Powiązane instrukcje** · [Trenowanie pól pozycji i tabel](README.md) · [Trenowanie dokumentów](../README.md)

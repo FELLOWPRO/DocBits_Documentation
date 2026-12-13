@@ -48,3 +48,5 @@ Karta przepływu pracy **„Przypisz dokument do dysponenta/nabywcy”** zapewni
 **Oczekiwany wynik i kontrprzykład:** Rozwiązalny odbiorca otrzymuje zadanie. Jeśli nie można rozpoznać odbiorcy, używana jest skonfigurowana opcja zastępcza. Sprawdź obie ścieżki.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

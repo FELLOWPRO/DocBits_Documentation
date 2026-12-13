@@ -95,3 +95,5 @@ Przechowuj kody odzyskiwania bezpiecznie, oddzielnie od urządzenia uwierzytelni
 Skonfiguruj weryfikację e-mail w oknie uwierzytelniania dwuskładnikowego. Wprowadź kod otrzymany na własnym koncie i wykonaj przewidziane potwierdzenie.
 
 Skonfiguruj aplikację uwierzytelniającą w oknie uwierzytelniania dwuskładnikowego. Przechowuj sekret wyłącznie w zatwierdzonej aplikacji i potwierdź aktualnym kodem tymczasowym.
+
+**Powiązane instrukcje** · [Uzyskiwanie dostępu i logowanie](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Bezpieczne przechowywanie danych uwierzytelniających](secure-storage-of-credentials.md)

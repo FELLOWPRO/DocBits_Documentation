@@ -94,3 +94,5 @@ Tabela `public.tfidf_preferences` służy prawdopodobnie do przechowywania prefe
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd przeznaczenia i struktury tabeli `public.tfidf_preferences`, pomagając programistom zrozumieć, jak skutecznie korzystać z tych danych.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

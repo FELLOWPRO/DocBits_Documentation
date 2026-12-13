@@ -67,3 +67,5 @@ Dopasowanie zamówienia zakupu powinno zostać wykonane przed tą kartą. Bez do
 ## Podsumowanie:
 
 Karta przepływu pracy „Purchase Order Column and Extracted Table Column” sprawdza pojedynczą kolumnę pozycji względem dopasowanego zamówienia zakupu, wiersz po wierszu. Można jej używać dla dowolnej kolumny istniejącej po obu stronach, a wersja 3 obejmuje również przypadki, w których obie strony używają różnych kodów dla tej samej wartości.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

@@ -27,3 +27,5 @@ Po pobraniu pliku ION API z Infor możesz go przesłać, przechodząc do Ustawie
 ![](https://lh7-us.googleusercontent.com/ONyqYFVhCO3PTyBM6Y-OLrwdXGSQgYBoq4M-7Uof7XKjNhYvemhbjtjcgT4mKZ2-dVc4TWkesSgOWwXGf\_a4xLj0X27Y7ZloQSwTD0ey1yIUBNkkvcTX8rf6l24ljltClVoVCJlUWsyVxmzMhWdLDnI)
 
 \
+
+**Powiązane instrukcje** · [Eksport do Infor](README.md)

@@ -38,3 +38,5 @@ Ta karta przepływu pracy sprawdza, czy tabela dokumentu zawiera określoną kol
 ## Podsumowanie:
 
 Karta przepływu pracy „Column Exists in Table” sprawdza układ tabeli dokumentu, zanim jej dane zostaną użyte. Umieszczona przed innymi kartami tabel pomaga zapewnić, że te karty są wykonywane tylko na dokumentach zawierających oczekiwaną kolumnę.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

@@ -28,3 +28,5 @@ W polu **Typ wdrożenia** wybierz wdrożenie chmurowe lub lokalne odpowiednie dl
 Po zweryfikowaniu ścieżki ION przez administratora zapisz konfigurację i przetestuj jeden dokument poza środowiskiem produkcyjnym. Sprawdź jego status w DocBits i w Infor ION. Zapisany formularz lub wpis w metadanych API nie dowodzi pomyślnego eksportu.
 
 Podczas kontroli dokumentacji tylko odczytano listę i nowy formularz. Nie przesłano plików, nie zapisano ani nie aktywowano konfiguracji, nie testowano połączenia, nie logowano się do tenanta Infor i nie wykonano rzeczywistego eksportu dokumentu.
+
+**Powiązane instrukcje** · [Eksport do Infor](README.md)

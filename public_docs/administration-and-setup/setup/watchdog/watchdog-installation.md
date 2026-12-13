@@ -134,3 +134,5 @@ Poniższa metoda konfiguracji V1 z lokalnymi plikami konfiguracyjnymi jest **prz
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Pobierz konfigurację"><figcaption></figcaption></figure>
 
 </details>
+
+**Powiązane instrukcje** · [WatchDog](README.md)

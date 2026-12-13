@@ -100,3 +100,5 @@ Tabela `public.document_log` służy do śledzenia historii i zmian statusu doku
 * **Typowa zawartość**: Ciągi znaków takie jak `running`, `ready_for_validation`, `error`, reprezentujące stany dokumentu.
 
 Niniejsza dokumentacja zawiera przegląd tabeli `public.document_log`, opisując przeznaczenie i strukturę każdej kolumny, co ma kluczowe znaczenie dla programistów zarządzających przepływami dokumentów i utrzymujących ścieżki audytu.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

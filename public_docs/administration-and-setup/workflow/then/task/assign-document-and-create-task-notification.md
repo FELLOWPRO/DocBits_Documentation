@@ -79,3 +79,5 @@ Karta przepływu pracy "Assign Document and Create Task/Notification Based on De
 **Oczekiwany wynik i kontrprzykład:** Pasujący zwrócony cesjonariusz otrzymuje udokumentowane przypisanie dokumentu i zadanie/powiadomienie. Sprawdź oba wyniki; powrót pustej tabeli nie jest pomyślnym przypisaniem.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

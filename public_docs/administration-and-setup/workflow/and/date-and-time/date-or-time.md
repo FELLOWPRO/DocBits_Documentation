@@ -39,3 +39,5 @@ Ta karta przepływu pracy sprawdza, czy bieżąca data i godzina mieszczą się 
 ## Podsumowanie:
 
 Karta przepływu pracy „Date or Time” zamienia czas wykonania w warunek przepływu pracy. Kroki można ograniczyć do stałych godzin lub jednego zaplanowanego przedziału bez każdorazowej zmiany przepływu pracy.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

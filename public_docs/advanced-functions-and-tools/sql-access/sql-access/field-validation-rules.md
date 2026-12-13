@@ -140,3 +140,5 @@ Tabela `public.field_validation_rules` przechowuje metadane i reguły walidacji 
 - **Rola**: Pole opisowe.
 - **Typowa zawartość**: Tekst, w przykładowych danych często null.
 ```
+
+**Powiązane instrukcje** · [Dane wyodrębnione z dokumentu](document-extracted-data.md) · [Dostęp SQL](README.md)

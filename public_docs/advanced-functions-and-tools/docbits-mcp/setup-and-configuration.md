@@ -136,3 +136,5 @@ Wylogowanie z **aplikacji internetowej DocBits nie rozłącza MCP** — MCP prze
 | `401` po połączeniu | Token wygasł, a token odświeżania nie istnieje (tryb klucza API nigdy się nie odświeża) — połącz się ponownie / zaloguj ponownie. |
 | Brak narzędzi | Twój użytkownik/klucz API może nie mieć uprawnień do tych funkcji; sprawdź swoją rolę w DocBits. |
 | Błędne dane / region | Upewnij się, że użyto endpointu **Twojego** regionu (EU vs US). |
+
+**Powiązane instrukcje** · [DocBits MCP](README.md)

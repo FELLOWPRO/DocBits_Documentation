@@ -34,3 +34,5 @@ Ta karta przepływu pracy uruchamia przepływ pracy (wyzwalacz), gdy zamówienie
 ## Podsumowanie:
 
 Karta „Purchase order import” pozwala przepływom pracy reagować, gdy tylko dane zamówienia zakupu zostaną utworzone lub zaktualizowane, bez czekania na dokument. Dzięki temu procesy następcze nadążają za zamówieniami zakupu napływającymi z systemu ERP.
+
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md)

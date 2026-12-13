@@ -358,3 +358,5 @@ klientów._
 - Linie tabeli z zerową ilością są pomijane w kontrolach niezgodności,
   zamiast generować fałszywe niezgodności.
 - Gdy brakuje wymaganych kolumn dopasowania PO, wynik je wymienia.
+
+**Powiązane instrukcje** · [Notatki do wydania](README.md) · [Strategia cyklu życia wydań DocBits](../docbits-release-lifecycle-strategy.md)

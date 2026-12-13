@@ -67,3 +67,5 @@ Przed przesłaniem dokumentu sprawdź aktualnie udokumentowaną operację. Jeśl
 Ustal ścieżkę i wymagane pola na podstawie aktualnej specyfikacji API i przed wykonaniem poddaj zmianę użytkownika weryfikacji merytorycznej. Ten przewodnik nie używa rzeczywistych danych użytkowników ani organizacji i nie potwierdza pomyślnej zmiany adresu e-mail.
 
 Sprawdzono aktualną specyfikację API Dev, pobranie wersji bez uwierzytelniania oraz rzeczywiste polskie widoki DocBits zarządzania kluczami i pustego formularza. Do sprawdzenia widoków użyto autoryzowanego konta testowego i odczytów metadanych interfejsu. Nie wykonano tworzenia kluczy, przesyłania dokumentów, tworzenia użytkowników, zmian ani usunięć. Nie testowano biznesowych operacji API na dokumentach ani rekordach użytkowników. Nie przetestowano żadnego żądania w samej aplikacji Postman.
+
+**Powiązane instrukcje** · [Przetestuj swoje połączenie BOD za pomocą Postman](test-your-bod-connection-with-postman.md)

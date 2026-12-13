@@ -10,3 +10,5 @@ Warto pamiętać
 
 * Wprowadź wszystkie potrzebne informacje w interfejsie. Pozostałe dane, takie jak serwer czy port, zależą od dostawcy (pomocne może być szybkie wyszukanie w internecie).
 * Folder i Przenieś zaimportowane pełnią tu tę samą funkcję. Folderu nie można wyłączyć, ale jeśli pozostanie pusty, domyślnie używana jest skrzynka odbiorcza.
+
+**Powiązane instrukcje** · [Import](../../../../administration-and-setup/settings/document-processing/import/README.md)

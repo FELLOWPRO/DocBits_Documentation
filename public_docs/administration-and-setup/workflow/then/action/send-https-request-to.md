@@ -51,3 +51,5 @@ Karta przepływu pracy **"Send HTTPS Request"** umożliwia użytkownikom wysyła
 ## Podsumowanie:
 
 Karta przepływu pracy **"Send HTTPS Request"** upraszcza integrację API, umożliwiając użytkownikom wykonywanie niestandardowych żądań do usług zewnętrznych bezpośrednio z ich przepływów pracy. Automatyzując proces wysyłania żądań HTTPS i zarządzania odpowiedziami, karta ta zwiększa elastyczność i funkcjonalność przepływu pracy.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

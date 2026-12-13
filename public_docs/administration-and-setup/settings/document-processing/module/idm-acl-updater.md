@@ -30,3 +30,5 @@ Aby dodać informację ACL, kliknij przycisk **Dodaj**. Następnie możesz okre�
 {% hint style="warning" %}
 Błędne mapowanie nadaje wyeksportowanym dokumentom niewłaściwe prawa dostępu w Infor IDM. Najpierw przetestuj mapowanie na mało krytycznym typie dokumentu.
 {% endhint %}
+
+**Powiązane instrukcje** · [Moduł](README.md)

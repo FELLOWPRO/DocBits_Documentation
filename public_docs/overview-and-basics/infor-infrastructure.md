@@ -27,3 +27,5 @@ Połączenia z naszymi serwerami korzystają wyłącznie z HTTPS. Dane są szyfr
 Elastyczność jest kluczowa, a my oferujemy zarówno rozwiązania w chmurze, jak i lokalne. Dzięki naszej opcji lokalnej nie ma potrzeby otwierania jakichkolwiek portów, co zapewnia, że bezpieczeństwo Twojej sieci pozostaje nienaruszone. Niezależnie od tego, czy jesteś w chmurze, czy trzymasz wszystko w firmie, mamy Cię pod opieką.
 
 <figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt=""><figcaption></figcaption></figure>
+
+**Powiązane instrukcje** · [Połącz DocBits z Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastruktura](../administration-and-setup/settings/infrastructure.md)

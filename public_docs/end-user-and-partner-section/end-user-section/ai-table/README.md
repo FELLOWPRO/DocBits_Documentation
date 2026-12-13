@@ -89,12 +89,12 @@ Czytaj dalej: [Asystent i uprawnienia](assistant-and-permissions.md).
 
 ## Seria filmów
 
-Czytaj dalej: [Filmy](videos.md).
+Czytaj dalej: [Filmy](videos.md#video-series).
 
 
 ## Film dla administratorów: zmiana kolumny
 
-Czytaj dalej: [Filmy](videos.md).
+Czytaj dalej: [Filmy](videos.md#admin-column).
 
 ## Powiązane strony
 

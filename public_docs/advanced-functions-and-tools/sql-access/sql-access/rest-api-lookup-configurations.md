@@ -182,3 +182,5 @@ Tabela `public.rest_api_lookup_configurations` służy do przechowywania konfigu
 * **Rola**: Pole opisowe.
 * **Typowa zawartość**: Wartości logiczne, takie jak `False`.
 * **Uwaga**: Określa, czy konfiguracja dostosowuje się do zmieniających się danych.
+
+**Powiązane instrukcje** · [Konfiguracja wyszukiwania](lookup-configuration.md) · [Dostęp SQL](README.md)

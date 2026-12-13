@@ -2,6 +2,8 @@
 
 Przed audytem sprawdzasz liczby i wersje dokumentów w sposób ukierunkowany, mając obok oryginalne dokumenty: na przykład certyfikat dostawcy, specyfikację lub zapis CCP, gdy te dokumenty znajdą się w Twojej bazie wiedzy.
 
+*Język filmu · angielski*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 
 _Demonstracja z wymyślonymi danymi · Angielski · 1:55 min · Full HD_

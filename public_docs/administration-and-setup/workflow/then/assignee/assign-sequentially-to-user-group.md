@@ -66,3 +66,5 @@ Karta przepływu pracy "**Przypisz dokument sekwencyjnie do użytkownika/grupy n
 **Oczekiwany wynik i kontrprzykład:** Zwrócony cesjonariusz jest używany do sekwencyjnego przypisywania dokumentów. W przypadku braku pasującego zwrotu nie zakładaj domyślnego cesjonariusza; sprawdź wynik i skonfigurowane zachowanie awaryjne tej wersji.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

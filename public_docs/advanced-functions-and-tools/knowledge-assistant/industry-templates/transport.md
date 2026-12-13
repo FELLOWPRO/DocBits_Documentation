@@ -2,6 +2,8 @@
 
 Gdy wpływa roszczenie z tytułu szkody lub kontrola, szybko zbierasz dokumenty dotyczące przesyłki, nawet ze skanu, i widzisz różnice między dokumentami, zanim utracone zostaną dowody.
 
+*Język filmu · angielski*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
 _Demonstracja z wymyślonymi danymi · Angielski · 1:32 min · Full HD_

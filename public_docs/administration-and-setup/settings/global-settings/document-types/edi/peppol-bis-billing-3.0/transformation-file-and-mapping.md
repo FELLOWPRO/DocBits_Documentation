@@ -480,3 +480,5 @@ Poniższe listy pokazują dla każdego elementu źródłowego cel w ustrukturyzo
   * **Może wystąpić wielokrotnie**: Nie.
 
 </details>
+
+**Powiązane instrukcje** · [Peppol BIS Billing 3.0](README.md)

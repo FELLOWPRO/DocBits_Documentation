@@ -49,3 +49,5 @@ Karta przepływu pracy "Assigned Group Condition" jest niezbędna do zarządzani
 **Oczekiwany wynik i kontrprzykład:** Dokument przypisany do którejkolwiek z wybranych grup przechodzi pomyślnie. Dokument przypisany tylko do `Demo Support` kończy się niepowodzeniem.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

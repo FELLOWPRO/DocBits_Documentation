@@ -76,3 +76,5 @@ Tabela `public.document_extracted_data` służy do przechowywania danych wyodrę
 
 Ten ustrukturyzowany model danych umożliwia efektywne przechowywanie i pobieranie danych związanych z dokumentami, wspierając różnorodne zastosowania, od przetwarzania faktur po zarządzanie zgodnością.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

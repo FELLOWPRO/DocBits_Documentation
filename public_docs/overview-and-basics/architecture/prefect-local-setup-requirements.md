@@ -18,3 +18,5 @@ Upewnij się, że w systemie hosta zainstalowano następujące komponenty:
 * **RAM**: 1–2 GB na kontener. Dla wielu przepływów: 2–4 GB.
 * **CPU**: 1–2 rdzenie na kontener. Dla przepływów równoległych: 2–4 rdzenie.
 * **Dysk**: 2–3 GB na obraz i logi&#x20;
+
+**Powiązane instrukcje** · [Infor Infrastruktura](../infor-infrastructure.md)

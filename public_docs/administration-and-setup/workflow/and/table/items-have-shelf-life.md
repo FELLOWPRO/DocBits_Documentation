@@ -29,3 +29,5 @@ Ta karta jest odpowiednia dla zespołów kontroli jakości, menedżerów zapasó
 * Użytkownik konfiguruje kartę, aby sprawdzić, czy **wszystkie pozycje** mają okres przydatności **większy lub równy 30 dni**. Jeśli każda pozycja spełnia ten warunek, przepływ pracy jest kontynuowany, potwierdzając, że wszystkie pozycje mają wystarczający okres przydatności do sprzedaży lub dystrybucji.
 
 Korzystając z karty "Shelf Life Validation", organizacje mogą egzekwować standardy okresu przydatności, utrzymać jakość produktów i zapewnić dokładność przepływu pracy na podstawie warunków okresu przydatności pozycji.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

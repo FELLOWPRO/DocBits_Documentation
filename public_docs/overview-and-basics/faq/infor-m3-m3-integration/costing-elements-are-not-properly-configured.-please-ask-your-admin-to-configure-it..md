@@ -8,4 +8,4 @@ Jeśli napotkasz komunikat o błędzie **"Elementy kosztowania nie są poprawnie
    * W tym przypadku przejdź do strony konfiguracji i skonfiguruj wymagane elementy kosztowania.
    * Strona konfiguracji:
 
-[Ekstrakcja Tabeli dla elementu kosztowania](https://docs.docbits.com/infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element)
+[Ekstrakcja Tabeli dla elementu kosztowania](../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)

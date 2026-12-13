@@ -58,3 +58,5 @@ Poniżej wykresu znajdują się cztery karty. Są one domyślnie zwinięte; wybi
 <figure><img src="../.gitbook/assets/report-status-statistic-pl.png" alt="Rozwinięta karta Statystyka statusu z kolumnami Typ, Status i Liczyć"><figcaption><p><strong>Statystyka statusu</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-pl.png" alt="Statystyki eksportu z rozwiniętą sekcją istniejącej organizacji. Nazwy organizacji i wartości wierszy są zamaskowane; obraz przedstawia istniejące statystyki."><figcaption><p>Statystyki eksportu z rozwiniętą sekcją istniejącej organizacji. Nazwy organizacji i wartości wierszy są zamaskowane; obraz przedstawia istniejące statystyki.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

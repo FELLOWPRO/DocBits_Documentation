@@ -32,3 +32,5 @@
 
 
 Rozumiejąc przepływ pracy dokumentów i wymagania dotyczące danych oraz stosując najlepsze praktyki w konfiguracji pól, możesz upewnić się, że Twój system przetwarzania dokumentów działa wydajnie i dokładnie. Pomoże to poprawić jakość danych, zoptymalizować przepływ pracy i zwiększyć ogólną wydajność firmy.
+
+**Powiązane instrukcje** · [Pola](README.md)

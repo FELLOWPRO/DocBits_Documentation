@@ -37,3 +37,5 @@ Ta karta przepływu pracy służy do porównania identyfikatorów pozycji (item 
 ## **Podsumowanie:**
 
 Karta przepływu pracy "Item ID Comparison" zapewnia, że identyfikatory pozycji w dokumentach są zgodne z tymi w zamówieniach zakupu. Pomaga to zapobiegać rozbieżnościom w wykazach pozycji i zapewnia, że właściwe pozycje są przetwarzane zgodnie z zamówieniem zakupu. Możliwość porównywania na podstawie dowolnych lub wszystkich przypadków zapewnia elastyczność w różnych przypadkach użycia, poprawiając dokładność i efektywność przepływów pracy zakupowych.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

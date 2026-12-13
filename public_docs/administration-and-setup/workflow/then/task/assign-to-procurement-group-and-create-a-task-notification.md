@@ -72,3 +72,5 @@ Karta przepływu pracy "Assign Document to Procurement Group and Create Task/Not
 **Oczekiwany wynik i kontrprzykład:** Skonfigurowany cel zaopatrzenia otrzymuje udokumentowane przypisanie i zadanie/powiadomienie. W rezultacie sprawdź oba i ich priorytety.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

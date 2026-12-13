@@ -23,3 +23,5 @@ Ta karta jest przydatna w scenariuszach, w których potrzebne są losowe ścież
 * Użytkownik konfiguruje kartę z **szansą 30%**. Gdy przepływ pracy dociera do tej karty, istnieje 30% prawdopodobieństwo, że przepływ pracy przejdzie do następnego kroku. Taka konfiguracja jest idealna dla scenariuszy, w których pożądane jest losowe próbkowanie lub częściowe przetwarzanie.
 
 Korzystając z karty "Conditional Continuation", organizacje mogą wprowadzić kontrolowaną losowość do przepływów pracy, ułatwić eksperymenty procesowe i usprawnić podejmowanie decyzji za pomocą warunków probabilistycznych.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

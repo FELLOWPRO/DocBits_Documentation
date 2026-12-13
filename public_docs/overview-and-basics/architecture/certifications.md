@@ -57,3 +57,5 @@ RODO to rozporządzenie w prawie UE dotyczące ochrony danych i prywatności w U
 ---
 
 W sprawie dodatkowej dokumentacji — szablonów umów powierzenia (DPA), list sub-processorów, podsumowań testów penetracyjnych lub kwestionariuszy bezpieczeństwa — skontaktuj się z **compliance@fellowpro.com** lub ze swoim opiekunem DocBits Customer Success.
+
+**Powiązane instrukcje** · [Przechowywanie, retencja i usuwanie danych](../../security/data-storage-and-retention.md)

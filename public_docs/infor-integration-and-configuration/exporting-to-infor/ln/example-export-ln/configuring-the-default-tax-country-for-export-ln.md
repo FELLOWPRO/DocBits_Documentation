@@ -91,3 +91,5 @@ HF_TaxCountry=tax_country_1
 * **Użyj dynamicznego mapowania pola**, jeśli kraj podatkowy różni się w zależności od dokumentu.
 
 Wykonując te kroki, możesz skutecznie zmodyfikować mapowanie kraju podatkowego zgodnie ze swoimi potrzebami.
+
+**Powiązane instrukcje** · [Przykładowy eksport LN](README.md) · [Eksport do Infor](../../README.md)

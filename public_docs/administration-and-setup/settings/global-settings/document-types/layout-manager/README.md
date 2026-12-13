@@ -1,6 +1,6 @@
 # Menedżer układu
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules for the Invoice document type: the Layouts and Selection rules tabs, the Document Type chip, the Field Validation, Approval, Reject and Review screen tabs, the layout cards with their Custom badge and Edit, Clone and Delete actions, and the New layout button"><figcaption>Menedżer układu dla typu dokumentu Invoice.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules for the Invoice document type: the Layouts and Selection rules tabs, the Document Type chip, the Field Validation, Approval, Reject and Review screen tabs, the layout cards with their Custom badge and Edit, Clone and Delete actions, and the New layout button"><figcaption><em>Ilustracja · angielski</em> — Menedżer układu dla typu dokumentu Invoice.</figcaption></figure>
 
 **Menedżer układu** decyduje o tym, jak typ dokumentu wygląda dla osób, które walidują, zatwierdzają, odrzucają i przeglądają dokumenty: które pola i grupy pojawiają się na ekranie, w jakiej kolejności i jak zachowuje się każde pole. Każdy typ dokumentu ma własne układy.
 

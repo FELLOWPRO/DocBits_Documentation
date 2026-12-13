@@ -52,8 +52,8 @@ Korzystaj z tych przewodników równolegle z notami wydania, aby zrozumieć powi
 
 * [Wybór odpowiedniej automatyzacji — w tym miejsce Reguł dopasowywania zamówień](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/pl.mp4)
 * [Zasady transformacji](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pl.mp4)
-* [Niestandardowe reguły walidacji (Film po angielsku)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4)
-* [Układy i reguły selekcji (Film po angielsku)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4)
+* [Niestandardowe reguły walidacji (Film po polsku)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/pl.mp4)
+* [Układy i reguły selekcji (Film po angielsku)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/63c8b1887129/pl.mp4)
 * [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v1/pl.mp4)
 * [Walidacja e-faktur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/pl.mp4)
 * [Użytkownicy i dostęp administratora](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/pl.mp4)
@@ -63,11 +63,11 @@ Korzystaj z tych przewodników równolegle z notami wydania, aby zrozumieć powi
 
 Te filmy są w języku angielskim. Obejrzyj całą serię lub wybierz interesujący Cię temat.
 
-1. [Odczyt tabeli AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
+1. [Odczyt tabeli AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/034cc96cfa6f/pl.mp4)
 2. [Popraw kolumnę i naucz DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
 3. [Trzy typowe problemy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
 4. [Linie rabatowe, podatkowe i z zerową ilością](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
+5. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
 6. [Asystent i zakres możliwości zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
 
 Aby zobaczyć zrzuty ekranu i szczegółowe instrukcje, zapoznaj się z [przewodnikiem po AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
@@ -85,7 +85,7 @@ Administrator organizacji włącza Asystenta walidacji niezależnie od Asystenta
 
 ## Przekształć powtarzalne korekty w ulepszenia automatyzacji
 
-Istniejący pulpit [Touchless Intelligence](../../administration-and-setup/touchless-intelligence.md) zyskuje proces przeglądu i monitorowania:
+Istniejący pulpit [Touchless Intelligence](../../administration-and-setup/analytics-dashboard/touchless-intelligence/README.md) zyskuje proces przeglądu i monitorowania:
 
 * **Propozycje wyuczonych reguł.** Powtarzające się ręczne korekty mogą sugerować [zasadę transformacji](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/). Administratorzy widzą, co reguła zapisze, przykłady ją wspierające oraz dokumenty, w których zastąpiłaby wartość zaakceptowaną przez zespół. Propozycja jest weryfikowana przed aktywacją reguły.
 * **Zgłoszenia ulepszeń od recenzentów.** Użytkownicy mogą zgłaszać ulepszenia z poziomu asystenta dokumentu do przeglądu przez administratora w Touchless Intelligence. Zgłoszenie zachowuje swoje wyjaśnienie i decyzję w jednym miejscu.
@@ -125,7 +125,7 @@ Aby zapoznać się z krokami konfiguracji, przykładami i testowaniem, zobacz [N
 * **Odrzucanie z zapisaną przyczyną.** Autoryzowany recenzent może odrzucić kwalifikujący się dokument z raportu walidacji. Raport przygotowuje przyczynę na podstawie błędów do sprawdzenia przez recenzenta przed potwierdzeniem.
 * **Dalsze poprawki formatów.** Faktury CII z narzędzia EDNA są rozpoznawane, a poprawki mapowania VAT dla XRechnung poprawiają sposób, w jaki istotne wartości faktur trafiają do pól DocBits.
 
-Zobacz [Reguły walidacji dokumentów elektronicznych](../../administration-and-setup/settings/document-processing/e-documents/validation-rules.md).
+Zobacz [Reguły walidacji dokumentów elektronicznych](../../administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md).
 
 ## Importy FTP/SFTP i e-mail
 

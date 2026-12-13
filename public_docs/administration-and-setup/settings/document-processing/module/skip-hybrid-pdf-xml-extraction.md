@@ -49,3 +49,5 @@ W przypadku organizacji z UE/Niemiec pozostaw to ustawienie **wyłączone**. Zgo
 * **Klienci z USA / brak obowiązku e-faktury**: włącz, aby znajomy PDF był głównym dokumentem przetwarzania, a osadzona e-faktura pozostawała zarchiwizowana.
 * **Mieszane / zorientowane na PDF przepływy pracy**: włącz, gdy procesy następcze, walidacja lub przegląd opierają się na układzie PDF, a nie na XML.
 * **Zgodność UE/Niemcy**: pozostaw wyłączone, aby ustrukturyzowane dane e-faktury napędzały przetwarzanie, zgodnie z wymogami.
+
+**Powiązane instrukcje** · [Moduł](README.md)

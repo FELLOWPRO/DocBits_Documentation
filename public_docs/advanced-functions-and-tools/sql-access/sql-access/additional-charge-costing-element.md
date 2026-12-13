@@ -154,3 +154,5 @@ Tabela `public.additional_charge_costing_element` służy do zarządzania i prze
 * **Znaczenie**: Identyfikator użytkownika, który oznaczył rekord jako usunięty.
 * **Rola**: Pole administracyjne.
 * **Typowa zawartość**: Ciąg znaków reprezentujący identyfikator użytkownika, potencjalnie `None`, jeśli rekord nie został usunięty.
+
+**Powiązane instrukcje** · [Pozycja zamówienia zakupu](purchase-order-line.md) · [Dostęp SQL](README.md)

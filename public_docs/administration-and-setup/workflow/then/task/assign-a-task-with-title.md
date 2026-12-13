@@ -76,3 +76,5 @@ Karta przepływu pracy **„Przypisz zadanie / powiadomienie z tabeli decyzyjnej
 **Oczekiwany wynik i kontrprzykład:** Wynikowe zadanie jest przydzielane zgodnie ze zwróconym przydzielonym zadaniem. Przetestuj osobno niedopasowaną regułę i sprawdź dziennik karty.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

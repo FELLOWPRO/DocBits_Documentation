@@ -16,6 +16,8 @@ Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertr
 
 ![Zastępstwa na zwiniętym pasku bocznym z otwartym podmenu](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+*Ilustracja · niemiecki*
+
 ## Planowanie zastępstwa na czas swojej nieobecności
 
 1. Na stronie **Moja delegacja** wybierz przycisk **Skonfiguruj delegację**. Pole **Osoba reprezentowana** ma stałą wartość **Ty**.
@@ -25,6 +27,8 @@ Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertr
 5. Wybierz **Zastępca ratownika**. Zastępstwo kończy się automatycznie po upływie ostatniego dnia.
 
 ![Nowe zastępstwo z włączonym powiadomieniem e-mail](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+
+*Ilustracja · niemiecki*
 
 Każdego dnia może Cię zastępować tylko jedna osoba. Jeśli okresy się pokrywają i istniejąca reguła jest dostępna, DocBits wyświetla imię i nazwisko zastępcy oraz okres zastępstwa. Wybierz **Otwórz istniejącą delegację** lub zmień daty.
 
@@ -48,11 +52,15 @@ Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo z
 
 ![Pulpit z filtrem dla dwóch zastępowanych osób](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
+*Ilustracja · niemiecki*
+
 1. Otwórz dokument na własnym koncie. Sprawdź w formularzu zatwierdzania, w czyim imieniu i na którym poziomie działasz.
 2. Sprawdź dokument. W ramach zastępstwa dostępne są tylko działania **Zatwierdzić** i **Zatwierdź i popraw**. Opcje **Odrzucić**, **Trzymać** i **Odrzuć i popraw** są wykluczone.
 3. Sprawdź historię zatwierdzania. Wskazuje ona Ciebie jako osobę podejmującą decyzję i pokazuje, w czyim imieniu zatwierdzono dokument.
 
 ![Historia zatwierdzania z zastępcą i osobą zastępowaną](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
+
+*Ilustracja · niemiecki*
 
 ### Kiedy zastępstwo nie ma zastosowania
 
@@ -73,6 +81,8 @@ W widoku zapisanym w pamięci podręcznej nowe zastępstwo może się pojawić d
 
 ![Czterotygodniowy kalendarz zespołu z filtrami zakresu i statusu](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
 
+*Ilustracja · niemiecki*
+
 {% hint style="warning" %}
 **Bez zastępcy** nie oznacza automatycznie **Odkryto dzisiaj**. Brak zastępstwa jest sygnalizowany tylko wtedy, gdy potwierdzono dzisiejszą nieobecność danej osoby i nie ma ona faktycznego zastępstwa. W środowisku produkcyjnym nie podłączono obecnie żadnego źródła danych o nieobecnościach. Bez tych danych widok nieobecności bez zastępstwa nie pokazuje żadnych przypadków. Samodzielnie sprawdź w kalendarzu znane nieobecności.
 {% endhint %}
@@ -85,6 +95,8 @@ Tylko administratorzy organizacji mogą włączać i wyłączać tę funkcję. D
 2. Rozwiń sekcję **Delegacja w procesie zatwierdzania** i włącz opcję **Włącz delegacje**.
 
 ![Przełącznik zastępstw w informacjach o firmie](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
+
+*Ilustracja · niemiecki*
 
 Po wyłączeniu funkcji znikają pozycje menu i strony. Zapisane reguły pozostają zachowane. DocBits znów sprawdza zatwierdzenia tak jak przed włączeniem funkcji. Nikt nie może już zatwierdzać dokumentów w zastępstwie.
 
@@ -102,6 +114,8 @@ Jeśli organizacja włączyła asystenta ustawień, jako administrator organizac
 DocBits odrzuca przypisania, które tworzą cykl, przekraczają maksymalną głębokość hierarchii lub przydzielają jednej osobie kilku bezpośrednich przełożonych. Na początek możesz skorzystać z opcji **Importuj CSV** i **Zaproponuj z grup** w sekcji **Załóż organizację**. Sprawdź przypisania przed ich zastosowaniem.
 
 ![Schemat organizacyjny z punktami połączeń i osobami bez przełożonego](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+
+*Ilustracja · niemiecki*
 
 ## Powiązane strony
 

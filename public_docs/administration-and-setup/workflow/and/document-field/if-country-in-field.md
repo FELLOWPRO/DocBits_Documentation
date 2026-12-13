@@ -41,3 +41,5 @@ Obsługuj osobno brakujące pola i puste wartości kraju: mogą zwrócić wynik 
 Problem konwersji ISO dla danych takich jak `DE` i `DEU` jest niezależny. Zastąpienie kodów ISO pełnymi nazwami krajów nie usuwa błędu wyboru regionu.
 
 Dostępne grupy, w tym UE, Schengen i NAFTA, pochodzą z implementacji karty. Przed użyciem grupy w regule biznesowej sprawdź kraje uwzględnione w swojej wersji.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

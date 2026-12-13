@@ -44,3 +44,5 @@ Ta karta przepływu pracy służy do oceny, czy cena jednostkowa w połączeniu 
 ## **Podsumowanie:**
 
 Karta przepływu pracy "Unit Price Combined with Fields" zapewnia spełnienie warunków cenowych poprzez ocenę łącznej wartości ceny jednostkowej i określonego pola. Automatyzując to porównanie, organizacje mogą zapewnić spójność i oznaczać rozbieżności w cenach lub ilościach przed kontynuowaniem zatwierdzenia, pomagając usprawnić procesy zakupowe i finansowe.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

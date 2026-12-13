@@ -161,3 +161,5 @@ NOVA zostaje ponownie wykorzystana do rozwoju kolejnego wydania, w tym przykład
 ### Czy wydanie major lub minor jest gwarantowane co trzy do czterech miesięcy?
 
 Nie. Przybliżona częstotliwość 3–4 miesięcy dla wydań major i minor wprowadzanych przez NOVA to aktualne szacunki planistyczne, a nie gwarantowany harmonogram ani maksymalny czas trwania. Przejście oraz ponowne wykorzystanie NOVA wymagają zarówno gotowości wydania, jak i akceptacji wszystkich klientów. Jeśli którykolwiek z tych warunków będzie wymagał więcej czasu, cykl zostanie wydłużony i może przekroczyć cztery miesiące. FELLOWPRO informuje z wyprzedzeniem o każdym planowanym przejściu.
+
+**Powiązane instrukcje** · [Notatki do wydania](release-notes/README.md)

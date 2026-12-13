@@ -4,3 +4,4 @@ Nie przegap szansy na optymalizację przepływu pracy i zwiększenie produktywno
 
 {% embed url="https://youtu.be/RCbq-wA8aTQ" %}
 
+**Powiązane instrukcje** · [Utwórz własną aplikację w Infor OS](create-your-custom-app-in-infor-os.md) · [Kurs](README.md)

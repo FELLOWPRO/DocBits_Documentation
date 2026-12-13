@@ -35,3 +35,5 @@ Ta karta przepływu pracy służy do weryfikacji, czy potwierdzone daty dostawy 
 ## **Podsumowanie**
 
 Karta przepływu pracy **„Potwierdzona data dostawy a zaakceptowana data dostawy”** pomaga organizacjom utrzymać zgodność z uzgodnionymi harmonogramami dostaw, automatyzując porównanie potwierdzonych i zaakceptowanych dat dostawy. To proaktywne podejście do zarządzania dostawami zwiększa efektywność operacyjną, redukuje opóźnienia i sprzyja lepszej współpracy w całym łańcuchu dostaw.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

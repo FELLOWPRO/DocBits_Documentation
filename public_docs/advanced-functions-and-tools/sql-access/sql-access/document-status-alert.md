@@ -140,3 +140,5 @@ Tabela `public.document_status_alert` służy do zarządzania alertami związany
 * **Znaczenie**: Identyfikator szablonu e-mail używanego dla alertu.
 * **Rola**: Klucz obcy (zakładany).
 * **Typowa zawartość**: Zazwyczaj UUID; przykładowe dane pokazują `None`, co oznacza, że to pole może być opcjonalne.
+
+**Powiązane instrukcje** · [public.document\_log](public.document_log.md) · [Dostęp SQL](README.md)

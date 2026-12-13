@@ -37,3 +37,5 @@ Podobnie jak **Assign User to Supplier** karta nie działa na dokumencie: jest p
 ## Podsumowanie:
 
 Karta przepływu pracy „Assign First Decision Table User to Supplier” przypisuje dostawcy odpowiedzialną osobę kontaktową zgodnie z regułami zapisanymi w tabeli decyzyjnej. Opcjonalna wiadomość e-mail od razu informuje zwróconych użytkowników o dostawcy.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

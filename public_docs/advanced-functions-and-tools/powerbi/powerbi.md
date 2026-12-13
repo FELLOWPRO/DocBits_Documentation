@@ -87,3 +87,5 @@ Odświeżanie według harmonogramu zależy od licencji lub pojemności obszaru r
 [Oficjalna dokumentacja — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Oficjalna dokumentacja — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Powiązane instrukcje** · [Połączenie przez bazę danych tylko do odczytu](connect-via-read-only-database.md) · [Dostęp SQL](../sql-access/sql-access/README.md)

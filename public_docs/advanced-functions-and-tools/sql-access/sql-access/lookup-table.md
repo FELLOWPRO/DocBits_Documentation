@@ -112,3 +112,5 @@ Tabela `public.lookup_table` służy do przechowywania metadanych o różnych w�
 * **Znaczenie**: Identyfikator podorganizacji w ramach organizacji głównej.
 * **Rola**: Klucz obcy, potencjalnie odwołujący się do tabeli podorganizacji.
 * **Typowa zawartość**: Ciąg UUID reprezentujący podorganizację, potencjalnie null, jeśli nie dotyczy.
+
+**Powiązane instrukcje** · [Konfiguracja wyszukiwania](lookup-configuration.md) · [Dostęp SQL](README.md)

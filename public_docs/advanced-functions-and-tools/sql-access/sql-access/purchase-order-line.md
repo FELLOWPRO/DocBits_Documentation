@@ -259,3 +259,5 @@ Tabela `public.purchase_order_line` służy do przechowywania szczegółowych in
 * **Znaczenie**: Kwota rozszerzona pozycji.
 * **Rola**: Pole opisowe.
 * **Typowa zawartość**: Wartość liczbowa reprezentująca kwotę rozszerzoną, która może być równa total\_amount, jeśli nie obowiązują rabaty ani dodatkowe opłaty.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

@@ -22,3 +22,5 @@ Ten tytuł wskazuje, że reguła została skonfigurowana do zarządzania drugim 
 * **Zapewnienie dokładności i zgodności**: Ta reguła jest kluczowa dla zapewnienia, że proces fakturowania jest dokładny i zgodny z uzgodnionymi warunkami. Wyzwalając przegląd w przypadku rozbieżności w cenach jednostkowych, system pomaga zapobiegać błędom finansowym lub potencjalnym oszustwom.
 * **Usprawnienie zatwierdzeń**: Automatyzacja przypisania do przeglądu na podstawie określonych rozbieżności pomaga usprawnić proces zatwierdzania i zapewnia, że problemy są niezwłocznie rozwiązywane przez odpowiedni personel.
 * **Nadzór finansowy**: Wymaganie drugiego zatwierdzenia, szczególnie na podstawie dopasowania cen, wzmacnia kontrole finansowe i odpowiedzialność w organizacji.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

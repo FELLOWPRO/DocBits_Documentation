@@ -56,3 +56,5 @@ Dopasowanie zamówienia zakupu powinno zostać wykonane przed tą kartą. Bez do
 ## Podsumowanie:
 
 Karta przepływu pracy „Unit Price Tolerance per Base Price” stosuje tolerancję zależną od ceny przy porównaniu ceny jednostkowej z zamówieniem zakupu. Pozwala to jedną kartą stosować wąską tolerancję dla tanich pozycji i szerszą dla drogich.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

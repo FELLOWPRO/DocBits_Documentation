@@ -35,3 +35,5 @@ Do przypisania, które zamiast bezpośrednio jest dodawane do sekwencji osób za
 ## Podsumowanie:
 
 Karta przepływu pracy „Assign Document to Facility Group” kieruje dokumenty do zespołu obiektu, dla którego złożono zamówienie. Jedna karta obejmuje wszystkie obiekty, o ile grupy użytkowników stosują spójny schemat nazewnictwa z kodem obiektu w nazwie.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

@@ -17,3 +17,5 @@ W DocBits przejdź do Ustawienia → Typy dokumentów. W sekcji „Niestandardow
 Krok „Wyrażenie regularne” pokazuje istniejące modele, każdy z pochodzeniem i wzorem, oraz przycisk „Dodać” do tworzenia nowego modelu. Menu akcji na końcu wiersza służy do zarządzania danym wpisem. Kliknij „Następny”, aby przejść do kroku „Pola i grupy”.
 
 <figure><img src="../../../.gitbook/assets/regex-manager-list-pl-20261006.png" alt="Krok Wyrażenie regularne z przyciskiem Dodać i tabelą z trzema modelami wyrażeń regularnych, z pochodzeniem, wzorem i akcjami"><figcaption><p>Istniejące modele wyrażeń regularnych z pochodzeniem i wzorem. „Dodać” tworzy nowy model.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Typy Dokumentów](README.md)

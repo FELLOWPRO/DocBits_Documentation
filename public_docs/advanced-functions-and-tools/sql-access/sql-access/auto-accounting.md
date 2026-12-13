@@ -96,3 +96,5 @@ Tabela `public.auto_accounting` służy do zarządzania danymi księgowymi powi�
 * **Uwaga**: Pomaga powiązać transakcje z konkretnymi dokumentami lub rekordami, co zapewnia ich identyfikowalność.
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd struktury tabeli `public.auto_accounting` oraz przeznaczenia każdej kolumny, aby ułatwić programistom i administratorom baz danych zrozumienie danych i ich efektywne wykorzystanie.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

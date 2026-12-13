@@ -176,3 +176,5 @@ Zapisz za pomocą **Zapisz przepływ pracy** lub zapisz układ jako wielokrotneg
 - Zobacz, co robi każda karta, w sekcji **Karty**.
 - Łącz karty w sprawdzone rozwiązania dzięki **Przewodniki po wzorcach przepływów**.
 - W przypadku przepływów rozgałęzionych z równoległymi ścieżkami (Wait ALL / Wait ANY / OR) użyj kreatora **Zaawansowany przepływ pracy**.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](workflow-troubleshooting.md)

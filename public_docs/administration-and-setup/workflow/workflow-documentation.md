@@ -168,3 +168,5 @@ Po obliczeniu dopłat możesz chcieć powiadomić konkretnego użytkownika, aby 
 W zależności od ustawień użytkownikowi zostaje przypisane nowe zadanie w DocBits oraz opcjonalnie wiadomość e-mail powiadamiająca go o nowym zadaniu.
 
 Zaktualizowane obrazy pokazują niezapisane projekty warunków i działań. Dostosuj role oraz warunki do własnej organizacji.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](workflow-troubleshooting.md)

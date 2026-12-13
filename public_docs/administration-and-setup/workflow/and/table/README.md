@@ -23,3 +23,5 @@ Wybierz tabelę `lines`, kolumnę `article_number` i operator istnieje. Wypełni
 `CONDITION_COMPARE_TABLE_DATE_TO_CURRENT_DATE` · wersja 2
 
 Dla daty referencyjnej `2026-10-21` porównaj tabelę `lines`, kolumna `delivery_date`, później niż, Wszystko i tolerancja dnia zerowego. Wiersze datowane na `2026-10-22` i `2026-10-23` spełniają kryteria porównania. Wiersz z datą `2026-10-20` powoduje niepowodzenie opcji All. Przetestuj oddzielnie brakujące i nieprawidłowe daty.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

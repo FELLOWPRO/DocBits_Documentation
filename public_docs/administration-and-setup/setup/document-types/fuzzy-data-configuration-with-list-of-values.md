@@ -60,3 +60,5 @@ Aby dodać nowe pole w grupie:
 #### **Ostatni krok: dodanie pól do układu**
 
 Po skonfigurowaniu pól listy wartości **pamiętaj, aby dodać je do układu za pomocą Layout Builder**. Pola, które nie zostały dodane do układu, nie będą dostępne do użycia.
+
+**Powiązane instrukcje** · [Typy Dokumentów](README.md)

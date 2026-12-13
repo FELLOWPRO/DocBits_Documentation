@@ -66,3 +66,5 @@ Ta karta przepływu pracy sprawdza, czy pole wyboru w dokumencie jest zaznaczone
 ## Podsumowanie:
 
 Karta przepływu pracy „Checkbox is checked” zamienia pole wyboru w dokumencie w warunek przepływu pracy. Dzięki temu przepływ pracy może poczekać na krok ręczny, taki jak zakończona weryfikacja, zanim zostaną wykonane kolejne akcje.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

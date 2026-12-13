@@ -25,3 +25,5 @@ Gdy wszystkie niezbędne pola zostaną wypełnione, **kliknij "Zapisz Reguły"**
 Po zapisaniu, twój dokument jest gotowy do wyeksportowania — a następnym razem DocBits automatycznie wydobyje przeszkolone pola.
 
 Po zamierzonym zapisaniu treningu przetestuj inne dokumenty tego samego dostawcy. Eksport zależy również od walidacji i skonfigurowanego przepływu.
+
+**Powiązane instrukcje** · [Trenowanie dokumentów](README.md)

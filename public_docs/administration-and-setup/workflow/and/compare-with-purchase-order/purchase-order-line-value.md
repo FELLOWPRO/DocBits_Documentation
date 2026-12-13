@@ -44,3 +44,5 @@ Dopasowanie zamówienia zakupu powinno zostać wykonane przed tą kartą. Bez do
 ## Podsumowanie:
 
 Karta przepływu pracy „Purchase Order Line Value” wprowadza dane pozycji zamówienia zakupu do przepływu pracy jako prosty warunek. Pozwala przepływowi pracy reagować na to, jak zamówiono towary, nawet jeśli ta informacja nie pojawia się w samym dokumencie.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

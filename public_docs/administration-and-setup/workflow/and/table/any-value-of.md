@@ -24,3 +24,5 @@ Ta karta jest szczególnie przydatna w scenariuszach, w których tabela zawiera 
 * Użytkownik ustawia kartę, aby sprawdzić wpisy w kolumnie "Email Address" tabeli "Customers", używając wzorca regex dla prawidłowych formatów e-mail. Jeśli co najmniej jeden adres e-mail w kolumnie odpowiada wzorcowi, karta wyzwoli kolejny krok przepływu pracy, zapewniając, że system przetworzy prawidłowy wpis.
 
 Korzystając z karty "Regex Pattern Matching", organizacje mogą zautomatyzować przepływy pracy na podstawie dynamicznych walidacji opartych na wzorcach, usprawniając procesy i zapewniając, że tylko istotne wpisy wyzwalają dalsze akcje.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

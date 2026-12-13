@@ -132,3 +132,5 @@ Cyfry przed ostatnimi dwiema to procent rabatu, a ostatnie dwie cyfry to liczba 
 | `510` | 0,5% rabatu przy płatności w ciągu 10 dni |
 | `545` | 0,5% rabatu przy płatności w ciągu 45 dni |
 | `0` | Brak rabatu |
+
+**Powiązane instrukcje** · [Przetwarzanie Dokumentów](README.md)

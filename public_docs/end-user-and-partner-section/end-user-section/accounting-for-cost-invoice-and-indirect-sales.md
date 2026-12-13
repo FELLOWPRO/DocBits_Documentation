@@ -130,3 +130,5 @@ Teraz sprawdzam razem obie kwoty, konta księgi głównej i miejsca powstawania 
 Zapisuję dekretację i czekam na potwierdzenie. Następnie ponownie ładuję fakturę. Oba miejsca powstawania kosztów, wartości procentowe i kwoty nadal tam są. Po ponownym załadowaniu sprawdzam również sumę i pozostałe saldo.
 
 <figure><img src="../../.gitbook/assets/customer-save-pl-accounting-email-v2.png" alt="Dekretacja zapisana i sprawdzona po ponownym otwarciu"><figcaption><p>Dekretacja zapisana i sprawdzona po ponownym otwarciu</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Ekran walidacji](validation-screen/README.md) · [Sprawdź fakturę w 5 minut](../../practice/invoice-check.md)

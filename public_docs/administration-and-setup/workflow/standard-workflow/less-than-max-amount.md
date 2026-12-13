@@ -26,3 +26,5 @@ Ten tytuł sugeruje, że konfigurowana reguła lub warunek został zaprojektowan
 Ta konfiguracja została zaprojektowana w celu usprawnienia procesu zatwierdzania faktur poprzez automatyczne kierowanie faktur do odpowiedniej osoby zatwierdzającej na podstawie kwoty oraz zapewnienie, że tylko te w określonym progu są obsługiwane w ten zautomatyzowany sposób. Pomaga to w zarządzaniu kontrolami finansowymi i przyspiesza przepływ pracy poprzez redukcję ręcznych kontroli dla każdej faktury.
 
 \
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

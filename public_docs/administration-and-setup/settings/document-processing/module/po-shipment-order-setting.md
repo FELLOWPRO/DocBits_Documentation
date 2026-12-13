@@ -38,3 +38,5 @@ Po włączeniu sekcja Zamówienie wysyłki PO staje się widoczna w interfejsie 
 *   **Wskaźnik opóźnienia**
 
     Wyświetla liczbę dni opóźnienia dostawy na podstawie **Obiecanej daty dostawy**.
+
+**Powiązane instrukcje** · [Moduł](README.md)

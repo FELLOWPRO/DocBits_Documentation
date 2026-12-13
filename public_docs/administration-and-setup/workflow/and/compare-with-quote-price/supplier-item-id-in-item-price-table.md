@@ -39,3 +39,5 @@ Ta karta przepływu pracy sprawdza, czy identyfikatory pozycji dostawcy w wiersz
 ## Podsumowanie:
 
 Karta przepływu pracy „Supplier Item ID in Item Price Table” pokazuje, czy pozycje z dokumentu są znane w tabeli cen pozycji dostawcy. Może służyć jako pierwsza kontrola w przepływie pracy dla ofert, tak aby późniejsze porównania ceny, numeru pozycji i jednostki miary były wykonywane tylko dla dokumentów, których pozycje mają dane cenowe.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](../compare-with-purchase-order/po-matching-complete-guide.md)

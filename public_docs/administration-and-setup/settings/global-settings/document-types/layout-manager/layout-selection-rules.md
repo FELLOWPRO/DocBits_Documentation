@@ -30,7 +30,7 @@ Układy oparte na regułach włącza się **dla każdego typu dokumentu** osobno
 2. Kliknij ikonę **ustawień** (koło zębate) na karcie typu dokumentu.
 3. Otwórz **Manage Layouts** i włącz przełącznik.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="Sekcja Manage Layouts w dodatkowych ustawieniach typu dokumentu, z podtytułem Enable Layout Management, z włączonym przełącznikiem Manage Layouts."><figcaption><p>Przełącznik Manage Layouts w dodatkowych ustawieniach typu dokumentu</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="Sekcja Manage Layouts w dodatkowych ustawieniach typu dokumentu, z podtytułem Enable Layout Management, z włączonym przełącznikiem Manage Layouts."><figcaption><p><em>Ilustracja · angielski</em> — Przełącznik Manage Layouts w dodatkowych ustawieniach typu dokumentu</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
 Link **Layouts** na karcie typu dokumentu zawsze otwiera **Layouts & Selection Rules**. Przełącznik zmienia to, jak wybierany jest układ i jak się otwiera: przy włączonym **Manage Layouts** [reguły wyboru](#jak-wybierany-jest-uklad) wybierają układ, a układy otwierają się w kreatorze opartym na regułach; przy wyłączonym strona pokazuje tylko układy, otwierają się one w kreatorze opartym na pochodzeniu ([Układy według pochodzenia](../../../../setup/document-types/origin-layouts.md)), a układ wybiera pochodzenie dokumentu. Zakładka **Selection rules** pozostaje widoczna w obu przypadkach.
@@ -42,7 +42,7 @@ DocBits przekształca istniejące układy oparte na pochodzeniu w reguły — je
 * Układ o pochodzeniu **DEFAULT** staje się **układem domyślnym** (rozwiązaniem awaryjnym).
 * Każdy układ konkretnego pochodzenia staje się regułą **„Layout for XX”** z warunkiem *Document Origin is XX*, wskazującą na ten układ. Reguły te otrzymują priorytety w krokach po 10 (na przykład 2000, 2010, 2020 …), dzięki czemu własne reguły możesz umieścić przed nimi, między nimi lub po nich.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="Dół listy reguł wyboru: ostatnie reguły pochodzenia Layout for UY i Layout for VN, a po nich wiersz FALLBACK Default layout oznaczony is_default, używany, gdy żadna reguła powyżej nie pasuje."><figcaption><p>Reguły pochodzenia utworzone przy aktywacji, a po nich układ domyślny (FALLBACK)</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="Dół listy reguł wyboru: ostatnie reguły pochodzenia Layout for UY i Layout for VN, a po nich wiersz FALLBACK Default layout oznaczony is_default, używany, gdy żadna reguła powyżej nie pasuje."><figcaption><p><em>Ilustracja · angielski</em> — Reguły pochodzenia utworzone przy aktywacji, a po nich układ domyślny (FALLBACK)</p></figcaption></figure>
 <!-- English source image: lsr-default-layout-row-en-20261102.png -->
 
 Nic nie jest usuwane ani zmieniane w samych układach. Zaraz po aktywacji każdy dokument otrzymuje więc dokładnie ten układ, który otrzymywał wcześniej. Zachowanie zmienia się dopiero wtedy, gdy dodasz lub zmienisz reguły.
@@ -51,7 +51,7 @@ Nic nie jest usuwane ani zmieniane w samych układach. Zaraz po aktywacji każdy
 
 ## Ekran Layouts & Selection Rules
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Zakładka Layouts w Layouts & Selection Rules dla typu dokumentu INVOICE: zakładki ekranów Field Validation, Approval, Reject i Review, filtr All, My layouts i System, przycisk New layout oraz karty układów z akcjami Edit, Clone i Delete."><figcaption><p>Zakładka Layouts: każdy układ typu dokumentu jako karta</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Zakładka Layouts w Layouts & Selection Rules dla typu dokumentu INVOICE: zakładki ekranów Field Validation, Approval, Reject i Review, filtr All, My layouts i System, przycisk New layout oraz karty układów z akcjami Edit, Clone i Delete."><figcaption><p><em>Ilustracja · angielski</em> — Zakładka Layouts: każdy układ typu dokumentu jako karta</p></figcaption></figure>
 <!-- English source image: lsr-layouts-overview-en-20261102.png -->
 
 * **Layouts / Selection rules** (w nagłówku strony) przełączają między listą układów a listą reguł. Liczby pokazują, ile ich jest.
@@ -100,7 +100,7 @@ Układ jest zawsze wybierany na podstawie **bieżących** wartości dokumentu. J
 
 ## Zarządzanie regułami wyboru
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Zakładka Selection rules ekranu Field Validation: tabela z kolumnami Priority, Rule i warunki, Target layout, Source i Active, pierwszy wiersz oznaczony FIRST, uchwyty do przeciągania po lewej i menu trzech kropek w każdym wierszu."><figcaption><p>Zakładka Selection rules ekranu Field Validation</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Zakładka Selection rules ekranu Field Validation: tabela z kolumnami Priority, Rule i warunki, Target layout, Source i Active, pierwszy wiersz oznaczony FIRST, uchwyty do przeciągania po lewej i menu trzech kropek w każdym wierszu."><figcaption><p><em>Ilustracja · angielski</em> — Zakładka Selection rules ekranu Field Validation</p></figcaption></figure>
 <!-- English source image: lsr-rules-list-en-20261102.png -->
 
 Każdy wiersz pokazuje **priorytet** (pierwszy wiersz jest oznaczony **FIRST**), **nazwę i klucz reguły** wraz z jej **warunkami**, **układ docelowy**, plakietkę **źródła** oraz przełącznik **Active**.
@@ -134,7 +134,7 @@ Aby użyć innego układu awaryjnego, utwórz regułę **bez żadnego warunku** 
 
 Kliknij **New rule** na zakładce Selection rules ekranu, który chcesz zmienić.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="Edytor reguły wyboru układu dla faktury: zdanie podsumowania u góry, następnie Step 1 Scope and priority z Rule name, Rule key, Document Type, Layout Type, Priority i polem wyboru Log execution, Step 2 Applies when z warunkiem Document Origin is AR oraz przyciskami Add Condition i Add nested group, Step 3 Target layout z wybranym Field Validation Layout (AR), a po prawej panel podglądu na żywo z Sample document, matched_by, Resolved layout, Priority hit i watched_fields."><figcaption><p>Edytor reguły: zakres i priorytet, warunki, układ docelowy oraz podgląd na żywo tego, co reguła by zrobiła.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="Edytor reguły wyboru układu dla faktury: zdanie podsumowania u góry, następnie Step 1 Scope and priority z Rule name, Rule key, Document Type, Layout Type, Priority i polem wyboru Log execution, Step 2 Applies when z warunkiem Document Origin is AR oraz przyciskami Add Condition i Add nested group, Step 3 Target layout z wybranym Field Validation Layout (AR), a po prawej panel podglądu na żywo z Sample document, matched_by, Resolved layout, Priority hit i watched_fields."><figcaption><p><em>Ilustracja · angielski</em> — Edytor reguły: zakres i priorytet, warunki, układ docelowy oraz podgląd na żywo tego, co reguła by zrobiła.</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-en-20261104.png -->
 
 Zdanie u góry podsumowuje regułę w trakcie jej budowania — „When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins.”
@@ -201,7 +201,7 @@ Ekran **Approval** · priorytet **10** · *Total Amount greater than 10000* · c
 
 Ekran **Approval** · priorytet **5** · *Document Status is Pending second approval* · cel *Second Approval Layout*. Dokumenty na etapie pierwszej akceptacji nie pasują i otrzymują domyślny układ Approval.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Reguła wyboru Approval w edytorze: Rule name Layout for DE, priorytet 2000, warunki Document Status is Pending second approval i Document Origin is Deutsch, układ docelowy Second Approval Layout (DE) oraz podgląd na żywo pokazujący przykładowy dokument, matched_by rule, rozwiązany układ i Priority hit 2000."><figcaption><p>Reguła Approval dla drugiego etapu akceptacji — podgląd na żywo po prawej pokazuje już, że ta reguła wygrywa przy priorytecie 2000.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Reguła wyboru Approval w edytorze: Rule name Layout for DE, priorytet 2000, warunki Document Status is Pending second approval i Document Origin is Deutsch, układ docelowy Second Approval Layout (DE) oraz podgląd na żywo pokazujący przykładowy dokument, matched_by rule, rozwiązany układ i Priority hit 2000."><figcaption><p><em>Ilustracja · angielski</em> — Reguła Approval dla drugiego etapu akceptacji — podgląd na żywo po prawej pokazuje już, że ta reguła wygrywa przy priorytecie 2000.</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
 
 ### Specjalny ekran Reject dla wybranych dostawców

@@ -38,3 +38,5 @@ Karta przepływu pracy **"Assign to Procurement Group"** zapewnia prosty, ale sk
 **Oczekiwany wynik i kontrprzykład:** Dokument jest przypisany do tej grupy zakupowej. Nie można zakładać, że grupa zwykła o podobnej nazwie jest tym samym skonfigurowanym celem.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

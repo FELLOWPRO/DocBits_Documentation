@@ -88,3 +88,5 @@ Tabela `public.group_cache` służy prawdopodobnie do zarządzania buforowanymi 
 * **Uwaga**: Określa ograniczenia dostępu lub widoczności dokumentów związanych z grupą, potencjalnie używane do egzekwowania zasad bezpieczeństwa lub polityki organizacji.
 
 Niniejsza dokumentacja zawiera kompleksowy przegląd tabeli `public.group_cache` ze szczegółowym opisem funkcji każdej kolumny i jej roli w schemacie bazy danych.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

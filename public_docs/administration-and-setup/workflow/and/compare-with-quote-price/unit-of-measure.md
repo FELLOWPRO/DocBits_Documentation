@@ -55,3 +55,5 @@ Ta karta przepływu pracy porównuje jednostkę miary pozycji w tabeli dokumentu
 ## Podsumowanie:
 
 Karta przepływu pracy „Unit of Measure” zapewnia, że pozycje są oferowane lub fakturowane w oczekiwanej jednostce. Wiersze bez zapisanej jednostki miary są pomijane, zamiast być liczone jako różnice, a wersja 3 rozszerza kontrolę z tabeli cen pozycji dostawcy na pozycje zamówienia zakupu.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](../compare-with-purchase-order/po-matching-complete-guide.md)

@@ -188,3 +188,5 @@ Tabela `public.fellow_kv_table_column_rule` służy do przechowywania reguł i w
 * **Rola**: Flaga logiczna.
 * **Typowa zawartość**: `True` lub `False`.
 * **Uwaga**: Pomaga identyfikować niedawno dodane reguły.
+
+**Powiązane instrukcje** · [Dane wyodrębnione z dokumentu](document-extracted-data.md) · [Dostęp SQL](README.md)

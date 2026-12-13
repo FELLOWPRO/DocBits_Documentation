@@ -10,3 +10,5 @@
 We własnym zapisanym pulpicie zapisz również zmiany przed eksportem tabeli. Eksportowane kolumny pochodzą z zapisanego widoku. Zamknij lub anuluj okno, aby wyjść bez zmian. Dostępne kolumny zależą od typu dokumentu i konfiguracji organizacji.
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-pl.png" alt="W ustawieniach kolumn wybierzesz i uporządkujesz informacje widoczne w tabeli."><figcaption><p>W ustawieniach kolumn wybierzesz i uporządkujesz informacje widoczne w tabeli.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Szybkie wyszukiwanie](quick-search.md) · [Status dokumentów](document-status.md)

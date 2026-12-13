@@ -39,3 +39,5 @@ Mówiąc prościej, w miarę wzrostu liczby oczekujących dokumentów, poziom pr
 **Kiedy Licznik Jest Resetowany**
 
 Licznik oczekujących dokumentów jest resetowany do zera, jeśli minęło więcej niż interwał resetowania (**1500** sekund) od ostatniej aktualizacji. Ten mechanizm zapewnia, że żaden klient nie może gromadzić oczekujących dokumentów w nieskończoność i wykorzystywać zasobów systemu. Poprzez okresowe resetowanie licznika gwarantujemy, że każdy klient otrzymuje sprawiedliwy udział w czasie przetwarzania.
+
+**Powiązane instrukcje** · [Status dokumentów](dashboard/document-status.md)

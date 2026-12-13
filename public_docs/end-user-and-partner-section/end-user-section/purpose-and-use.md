@@ -44,3 +44,5 @@ Ekran walidacji w DocBits został zaprojektowany do weryfikacji dokładności i 
   * **Pomoc i Wskazówki**: Oferuje teksty pomocy lub podpowiedzi, aby pomóc użytkownikom w poprawnym wprowadzaniu danych.
 
 Podsumowując, ekran walidacji w DocBits jest kluczowy dla zapewnienia jakości wyodrębnionych danych, ułatwiając wczesne wykrywanie i korektę błędów oraz zwiększając ogólną efektywność przepływów pracy związanych z przetwarzaniem danych.
+
+**Powiązane instrukcje** · [Przepływ Dokumentów](dashboard/document-flow.md)

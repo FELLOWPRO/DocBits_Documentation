@@ -53,3 +53,5 @@ Faktura wymienia opłatę 500 USD w polu "total charges". Odpowiadająca opłata
 ## **Podsumowanie:**
 
 Karta przepływu pracy "Compare Total Charges" zapewnia, że opłaty w dokumentach są zgodne z tymi w zamówieniach zakupu, uwzględniając określone poziomy tolerancji. Pomaga to organizacjom zautomatyzować proces weryfikacji, wcześnie identyfikować rozbieżności i utrzymywać lepszą kontrolę nad procesami związanymi z opłatami.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

@@ -40,3 +40,5 @@ Ta karta przepływu pracy porównuje numer pozycji w każdym wierszu dokumentu z
 ## Podsumowanie:
 
 Karta przepływu pracy „Item ID to Quote Item ID” zapewnia, że pozycje w dokumencie odpowiadają pozycjom, do których odnosi się tabela cen pozycji dostawcy. Wiersze bez danych cenowych są pomijane, zamiast być liczone jako różnice, dzięki czemu wynik odzwierciedla tylko wiersze, które rzeczywiście można porównać.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](../compare-with-purchase-order/po-matching-complete-guide.md)

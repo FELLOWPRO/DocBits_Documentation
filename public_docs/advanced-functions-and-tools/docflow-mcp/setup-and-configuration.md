@@ -159,3 +159,5 @@ Po skonfigurowaniu klienta przetestuj połączenie, wywołując narzędzie `list
 {% hint style="info" %}
 Jeśli otrzymujesz błędy uwierzytelniania, sprawdź, czy Twój klucz API jest prawidłowy i czy nagłówek `Authorization` jest wysyłany. Niektórzy klienci MCP wymagają ponownego uruchomienia po zmianie konfiguracji.
 {% endhint %}
+
+**Powiązane instrukcje** · [DocFlow MCP](README.md)

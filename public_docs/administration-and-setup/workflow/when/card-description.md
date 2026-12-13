@@ -7,3 +7,5 @@ Przepływ pracy można uruchomić za pomocą tych dwóch kart. Tutaj możesz zde
 \\
 
 Tej karty można również użyć do określenia wielu typów dokumentów, na które przepływ pracy powinien wpływać.
+
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md)

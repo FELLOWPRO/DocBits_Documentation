@@ -58,3 +58,5 @@ Tabela `public.batch_instance` służy do przechowywania informacji o poszczegó
 * **Typowa zawartość**: Wartość logiczna, zazwyczaj `False`, jeśli instancja jest aktywna, np. `False`.
 
 Niniejsza dokumentacja zawiera kompleksowy przegląd tabeli `public.batch_instance` wraz ze szczegółowym opisem przeznaczenia i struktury każdej kolumny, co jest kluczowe dla programistów pracujących z tym modelem danych.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

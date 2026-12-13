@@ -33,3 +33,5 @@ Dopóki usługa jest wyłączona, filtry i tabela dziennika nie mogą pokazywać
 | **Export** | Pobiera bieżące dane dziennika audytu do pliku JSON. |
 
 Karty podsumowania pokazują łączną liczbę działań oraz liczby działań utworzonych, zaktualizowanych i usuniętych dla wybranych filtrów. W tabeli **Timestamp** wskazuje, kiedy zdarzenie miało miejsce, **User** identyfikuje wykonawcę, **Action** nazywa zmianę, a **Resource** identyfikuje element, którego dotyczy. Otwórz panel szczegółów wiersza, aby przeanalizować zarejestrowaną zmianę. Jeśli nie pojawiają się żadne zdarzenia, sprawdź, czy usługa jest włączona, i poszerz zakres czasu przed zmianą pozostałych filtrów.
+
+**Powiązane instrukcje** · [Rejestrowanie aktywności](README.md)

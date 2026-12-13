@@ -35,7 +35,7 @@ Użyj go, gdy chcesz:
 
 ## Kto może z niego korzystać
 
-Moduł jest dostępny dla **administratorów organizacji** (zobacz [Uprawnienia administratora](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/users/admin-privileges)).
+Moduł jest dostępny dla **administratorów organizacji** (zobacz [Uprawnienia administratora](../../../settings/global-settings/groups-users-and-permissions/users/admin-privileges.md)).
 Dla każdej organizacji jest wyłączony, dopóki administrator organizacji go nie włączy.
 
 1. Otwórz **Ustawienia**. W panelu bocznym, w sekcji **System i administracja**, wybierz **Testing**.

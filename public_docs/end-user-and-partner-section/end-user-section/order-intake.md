@@ -331,3 +331,5 @@ Zamówienie ma wtedy status **Eksportowano** i pokazuje numer zamówienia w ERP.
 Aby zatrzymać zamówienie (np. duplikat lub coś, co nie jest prawdziwym zamówieniem), otwórz strzałkę obok przycisku **Zatwierdź i eksportuj** i kliknij **Odrzuć**. Opcjonalnie podaj powód. Nic nie zostanie przekazane do ERP.
 
 Jeśli DocBits wykryje, że zamówienie może być **duplikatem** wcześniejszego (ten sam klient i numer zamówienia albo bardzo podobne pozycje), baner oferuje opcje **Odrzuć jako duplikat**, **Wyświetl duplikaty** i **Kontynuuj mimo wszystko**.
+
+**Powiązane instrukcje** · [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching/purchase-order-matching-tools.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

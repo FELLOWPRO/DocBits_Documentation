@@ -78,3 +78,5 @@ Tabela `public.custom_classification_document_label` służy do zarządzania pow
 * **Rola**: Pole techniczne
 * **Typowa zawartość**: Wartość logiczna (`True` lub `False`).
 * **Uwaga**: Wspiera praktykę miękkiego usuwania, umożliwiając logiczne usunięcie danych bez ich fizycznego kasowania z bazy danych.
+
+**Powiązane instrukcje** · [Typ dokumentu](document-type.md) · [Dostęp SQL](README.md)

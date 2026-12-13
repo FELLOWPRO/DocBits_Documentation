@@ -64,3 +64,5 @@ Karta przepływu pracy "Create Task for Procurement Group" zapewnia, że zadania
 **Oczekiwany wynik i kontrprzykład:** Utworzono zadanie dla wybranej grupy zakupowej. Sprawdź przydzielonego zadania i opis; samo utworzenie nie potwierdza, że ​​rozbieżność została rozwiązana.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

@@ -28,3 +28,5 @@ Ta polityka zbiera wszystkie dopasowane reguły i wybiera wartość **minimalną
 3. Jeśli wybrana zostanie opcja **Zbieraj (Licz)**, wynik zliczy **liczbę dopasowanych reguł**.
    * Dla tej samej oceny co powyżej wynikiem będzie:
    * **Wynik**: **3** (ponieważ dopasowano 3 reguły).
+
+**Powiązane instrukcje** · [Drzewa decyzyjne](../decision-trees.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)

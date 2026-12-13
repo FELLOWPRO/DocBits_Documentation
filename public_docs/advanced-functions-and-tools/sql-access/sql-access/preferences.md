@@ -81,3 +81,5 @@ Tabela `public.preferences` służy do przechowywania ustawień konfiguracyjnych
 
 Tabela `public.preferences` zapewnia elastyczny i kompleksowy sposób zarządzania ustawieniami konfiguracyjnymi w różnych jednostkach organizacyjnych, dzięki czemu preferencje mogą być dynamicznie dostosowywane i śledzone w czasie.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

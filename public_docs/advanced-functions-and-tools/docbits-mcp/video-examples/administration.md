@@ -6,6 +6,8 @@ description: Znajdź ustawienia DocBits przez Claude'a i zrozum, co dałaby zmia
 
 Zacznij od zadania, które musisz wykonać, nawet jeśli nie znasz nazwy ustawienia. Poproś Claude'a o znalezienie odpowiedniej konfiguracji i wyjaśnienie jej bieżącej wartości.
 
+*Język filmu · angielski*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [Otwórz odtwarzacz wideo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

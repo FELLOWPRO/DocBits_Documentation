@@ -23,7 +23,7 @@ Jeśli nie masz pewności, czy Twój tenant Infor używa Ming.le Portal V1, czy 
 
 Zaloguj się do DocBits jako administrator i otwórz **Settings → System & Administration → Integration & SSO**. Strona ma dwie sekcje SSO: **SSO Service Provider Settings** (wartości DocBits dla Twojego IdP) oraz **Identity Service Provider Settings** (tu przesyłasz metadane swojego IdP).
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-340-infor-v2-sso-settings-pl.png" alt="SSO Service Provider Settings z polami tylko do odczytu Entity ID, SLO Url i SSO Url oraz przyciskami Download Certificate i Download Metadata"><figcaption><p>SSO Service Provider Settings. Użyj wartości własnej organizacji.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc-340-infor-v2-sso-settings-pl.png" alt="SSO Service Provider Settings z polami tylko do odczytu Entity ID, SLO Url i SSO Url oraz przyciskami Download Certificate i Download Metadata"><figcaption><p>SSO Service Provider Settings. Użyj wartości własnej organizacji.</p></figcaption></figure>
 
 ## Ogólne kroki
 

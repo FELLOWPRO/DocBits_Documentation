@@ -47,3 +47,5 @@ Ten dokument przedstawia przepływ pracy dla zamawiania materiałów od dostawc�
 * Rozbieżności w szczegółach zamówienia lub faktury muszą zostać niezwłocznie rozwiązane, aby uniknąć opóźnień.
 
 <figure><img src="../../.gitbook/assets/workflow-material-pl.png" alt="Przykładowy obieg zamówień materiałowych, potwierdzeń, przyjęć towarów i faktur między dostawcą, zakupami, IDM, DocBits i księgowością. Dostosuj kontrole i integracje do własnej konfiguracji."><figcaption><p>Przykładowy obieg zamówień materiałowych, potwierdzeń, przyjęć towarów i faktur między dostawcą, zakupami, IDM, DocBits i księgowością. Dostosuj kontrole i integracje do własnej konfiguracji.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](workflow-troubleshooting.md)

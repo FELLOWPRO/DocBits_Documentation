@@ -80,3 +80,5 @@ Prawidłowe zdefiniowanie \{{magic\_link\}} w szablonach e-maili zapewnia, że o
 \
 
 Ta dokumentacja zawiera administratorom instrukcje krok po kroku dotyczące definiowania i używania \{{magic\_link\}} w szablonach e-maili, dzięki czemu e-maile są zarówno funkcjonalne, jak i atrakcyjne wizualnie.
+
+**Powiązane instrukcje** · [Ustawienia Dostawcy](README.md)

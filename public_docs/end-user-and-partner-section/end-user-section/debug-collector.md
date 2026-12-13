@@ -35,3 +35,5 @@ Jeśli chcesz mieć lokalną kopię migawki, użyj **Copy Debug Data**, aby skop
 <mark>Przejrzyj migawkę przed wysłaniem, jeśli pracowałeś z dokumentami zawierającymi dane klientów. Identyfikatory dokumentów widoczne w adresach URL pojawią się w raporcie.</mark>
 
 Otwórz raport diagnostyczny z opcji pomocy, opisz problem i sprawdź zebrane informacje przed udostępnieniem. Raport zbiera dowody; sam nie ustala przyczyny.
+
+**Powiązane instrukcje** · [Wsparcie Użytkownika](ressources-and-support/user-support.md)

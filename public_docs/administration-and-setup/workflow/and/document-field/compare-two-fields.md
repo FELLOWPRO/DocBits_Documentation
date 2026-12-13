@@ -54,3 +54,5 @@ Karta przepływu pracy "Compare Two Fields" jest niezbędnym narzędziem do por�
 **Oczekiwany wynik i kontrprzykład:** Wartości `PO-DEMO-001` i `PO-DEMO-001` spełniają. Druga wartość `PO-DEMO-002` kończy się niepowodzeniem.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

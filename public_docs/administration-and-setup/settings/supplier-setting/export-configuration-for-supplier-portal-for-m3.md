@@ -255,3 +255,5 @@ Wartość tłumaczona przez listę:
     }]
 }]
 ```
+
+**Powiązane instrukcje** · [Ustawienia Dostawcy](README.md)

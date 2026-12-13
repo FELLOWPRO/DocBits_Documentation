@@ -29,3 +29,5 @@ Docbits to zaawansowany system zaprojektowany do automatycznego dopasowywania da
 * **Brak Dopasowania:** Znaczące odchylenia w jednym lub więcej punktach danych, które wymagają natychmiastowej korekty lub dalszego dochodzenia.
 
 Dokładna definicja tych zasad i ustalenie granic tolerancji są kluczowe dla efektywności automatycznego dopasowywania i redukcji ręcznych interwencji. Docbits pozwala na elastyczną konfigurację tych parametrów, aby sprostać potrzebom różnych firm i branż.
+
+**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

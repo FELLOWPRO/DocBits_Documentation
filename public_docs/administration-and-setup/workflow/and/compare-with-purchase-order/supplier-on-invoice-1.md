@@ -26,3 +26,5 @@ Ta karta jest pomocna, aby zapewnić, że cały proces jest obsługiwany z tym s
 * Składane jest zamówienie, następnie przychodzi potwierdzenie zamówienia, a potem wystawiana jest faktura. Cały proces zamawiania jest realizowany z jednym dostawcą. Jeśli tak nie jest, karta może natychmiast stwierdzić, że istnieją rozbieżności między dostawcami, a tym samym zapewnia, że nie są dokonywane nieprawidłowe płatności i że faktura jest realizowana tylko z dostawcą, który był również zaangażowany w cały proces.
 
 Korzystając z karty „Supplier on Invoice … Supplier on Purchase Order”, firmy mogą zautomatyzować weryfikację dostawców, którzy wystawiają faktury, oraz powiązanych potwierdzeń zamówień.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

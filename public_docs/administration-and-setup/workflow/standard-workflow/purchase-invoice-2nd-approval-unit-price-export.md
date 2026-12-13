@@ -24,3 +24,5 @@ Ten tytuł wskazuje, że reguła została skonfigurowana do zarządzania drugim 
 * **Zwiększenie zgodności i nadzoru**: Wymaganie drugiego zatwierdzenia dla weryfikacji cen dodaje dodatkową warstwę nadzoru, co jest kluczowe dla zgodności z politykami i kontrolami finansowymi.
 
 Ta reguła jest przykładem, jak automatyzacja przepływu pracy może być skutecznie wykorzystywana do zapewnienia precyzyjnej i wydajnej obsługi dokumentów finansowych w organizacji, szczególnie w kontekście dużych wolumenów transakcji wymagających skrupulatnej walidacji.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

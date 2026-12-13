@@ -49,3 +49,5 @@ Pasek pozostaje, a jego lista podąża za stroną. Wybierz **Wybieraj teraz**, a
 W trybie **Korzystaj z aplikacji** kliknięcie jest prawdziwym kliknięciem: może zapisać, usunąć lub wysłać dane w Twojej organizacji.
 Wróć przyciskiem **Wybieraj teraz**, zanim klikniesz cokolwiek, czego nie chcesz wykonać.
 {% endhint %}
+
+**Powiązane instrukcje** · [Moduł Testing](README.md)

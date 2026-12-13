@@ -41,3 +41,5 @@ Porównaj odczytane wiersze z fakturą. Następny obraz przedstawia wiersze odcz
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-pl.png" alt="Automatycznie odczytane wiersze fikcyjnej faktury w walidacji."><figcaption><p>Automatycznie odczytane wiersze fikcyjnej faktury w walidacji.</p></figcaption></figure>
 
 Po zamierzonym zapisaniu sprawdź inne dokumenty tego samego dostawcy. Jedna faktura nie dowodzi poprawnego odczytu wszystkich układów.
+
+**Powiązane instrukcje** · [Trenowanie pól pozycji i tabel](README.md) · [Trenowanie dokumentów](../README.md)

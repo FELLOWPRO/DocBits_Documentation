@@ -32,3 +32,5 @@ Ta karta przepływu pracy sprawdza typ dostawcy pozycji w danych cen pozycji dos
 ## Podsumowanie:
 
 Karta przepływu pracy „Supplier Type” pozwala rozgałęziać przepływ pracy dla ofert według typu dostawcy pozycji, dzięki czemu pozycje kontraktowe, zarządzane i niezarządzane mogą być obsługiwane według własnych reguł.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](../compare-with-purchase-order/po-matching-complete-guide.md)

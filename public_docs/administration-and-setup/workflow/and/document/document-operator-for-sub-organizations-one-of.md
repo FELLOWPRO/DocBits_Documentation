@@ -58,3 +58,5 @@ Do porównania z jedną podorganizacją można użyć karty **Document Operator 
 ## Podsumowanie:
 
 Karta przepływu pracy „Document Operator for Sub-Organizations one of” pozwala jednym warunkiem objąć kilka podorganizacji jednocześnie. Dzięki temu przepływy pracy pozostają krótkie, gdy kilka podorganizacji ma te same reguły przetwarzania, a dokumenty są obsługiwane we właściwym kontekście organizacyjnym.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

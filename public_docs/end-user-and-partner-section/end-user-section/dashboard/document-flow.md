@@ -36,3 +36,5 @@ Sélectionnez une carte pour consulter ses détails et journaux disponibles.
 Examinez les messages d’une étape en attente ou en échec avant de relancer le traitement. Certains titres de diagnostic peuvent rester en anglais dans le produit.
 
 Les détails de chaque étape présentent le composant de traitement, le statut, la durée et les journaux techniques disponibles.
+
+**Où voir la dernière étape du traitement ?** · [Import et recherche](../../../practice/50-cases.md#set-1)

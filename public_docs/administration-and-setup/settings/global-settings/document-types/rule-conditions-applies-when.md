@@ -232,3 +232,5 @@ Les journaux peuvent être recherchés par **clé de règle**, **ID de règle** 
 | La règle s'applique à trop de documents | Les lignes ont été combinées avec **ANY** au lieu de **ALL** | Vérifiez le sélecteur de chaque groupe |
 | Les colonnes de tableau manquent dans le sélecteur | La règle s'exécute une fois par document | Utilisez le niveau **Ligne de tableau** (validation) ou la portée **Colonne de tableau** (transformation) |
 | La condition fonctionnait dans l'aperçu mais pas sur le document | L'aperçu utilisait les valeurs que vous aviez saisies | Testez avec **Tester la règle** sur un document réel, ou consultez la trace dans les journaux |
+
+**Quand la règle doit-elle s’appliquer ?** · [Champs et règles](../../../../practice/50-cases.md#set-3)

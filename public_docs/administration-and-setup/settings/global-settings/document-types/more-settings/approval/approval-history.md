@@ -29,3 +29,5 @@ Le paramètre s’applique à un type de document. Décidez qui peut voir les d�
 ## Vérifier le résultat
 
 Approuvez ou rejetez un document de test de ce type, ouvrez sa vue d’approbation et comparez l’historique avec ce que vous avez fait : réviseur, heure et note. Si aucun historique n’est visible, vérifiez le type de document, l’état du flux, l’interrupteur et les autorisations de consultation.
+
+**Qui s’est déjà prononcé ?** · [Approbation et workflow](../../../../../../practice/50-cases.md#set-5)

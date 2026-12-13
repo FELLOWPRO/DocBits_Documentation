@@ -16,3 +16,5 @@ Une fois cliqué, le formulaire de ticket suivant vous sera affiché.
 ![](https://lh7-us.googleusercontent.com/DxlkEirrpbtGXs8R6gHD9MtaUqd5mY9L1ya1PdGIwZIHnuoj0wflDML6ZjYzrHxqXos-0uwhMAJI69\_zhO92dNWrwAmYpPwAe2C8sHvo0Tf8f8PG7SktBv4JiY6QfxxDNtO55S3xmQsze48ZophpDPc)
 
 C'est ici que vous remplirez vos coordonnées ainsi que décrirez l'erreur. Vous pouvez également, si applicable, joindre une capture d'écran du problème et attacher un fichier pertinent.
+
+**Comment signaler un guide manquant ?** · [Exploitation et transmission](../../../practice/50-cases.md#set-9)

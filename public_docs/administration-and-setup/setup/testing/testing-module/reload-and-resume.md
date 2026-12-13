@@ -33,3 +33,5 @@ Les valeurs mémorisées sont conservées pendant le rechargement, sauf celles q
 * Le test se poursuit dans le même onglet du navigateur et avec le même utilisateur. Si le navigateur ne permet pas à l'onglet d'enregistrer la
   progression (par exemple parce que le stockage est bloqué), l'étape de rechargement échoue avant que la page ne soit rechargée.
 * Le test nécessite le schema 1.3 du modèle, que l'éditeur définit lorsque vous ajoutez l'étape.
+
+**Comment reprendre après rechargement ?** · [Exécution des tests](../../../../practice/50-cases.md#set-8)

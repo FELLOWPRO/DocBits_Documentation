@@ -95,3 +95,5 @@ Dans le rapport, un tel champ est marqué en rouge. La colonne **Action** montre
 * **Motif :** l'état du champ. L'icône (i) explique pourquoi la valeur est ce qu'elle est. Si elle indique *Le champ n'existait pas*, le champ n'était pas présent sur le document.
 * Les valeurs longues sont abrégées par … — survolez pour voir la valeur complète.
 * **Champs facultatifs vides :** sous le tableau, DocBits indique combien de champs facultatifs sont encore vides. **Afficher** les liste sous forme de lignes pour les comparer au document ; **Masquer** les regroupe à nouveau dans le compteur. Les champs obligatoires vides sont toujours listés.
+
+**Quels champs d’en-tête diffèrent de l’original ?** · [Vérification du document](../../../practice/50-cases.md#set-2)

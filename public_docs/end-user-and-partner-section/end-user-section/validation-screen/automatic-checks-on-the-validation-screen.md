@@ -73,3 +73,5 @@ Montant total = Montant net + Montant de la taxe
 ```
 
 <mark style="color:red;">**Remarque :**</mark> Si la valeur extraite et la valeur validée ne correspondent pas, le document ne peut pas être traité davantage. Une erreur **Incohérence des montants** apparaîtra pour le champ correspondant.
+
+**Qu’est-ce qui bloque la validation ?** · [Vérification du document](../../../practice/50-cases.md#set-2)

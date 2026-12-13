@@ -44,3 +44,5 @@ L'activation ou la désactivation du système d'autorisations est une décision 
 
 * [Contrôle d'accès](access-control.md) pour la matrice d'autorisations.
 * [Dépannage](troubleshooting.md) si des utilisateurs ne voient pas des documents ou des actions.
+
+**Comment activer les droits de groupe ?** · [Exploitation et transmission](../../../../../practice/50-cases.md#set-9)

@@ -47,3 +47,5 @@ Si les huit résultats visibles ne suffisent pas, cliquez sur le lien **Voir tou
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Naviguer entre les résultats |
 | <kbd>Entrée</kbd> | Ouvrir le résultat surligné |
 | <kbd>Échap</kbd> | Fermer la fenêtre |
+
+**Comment chercher par numéro de facture ?** · [Import et recherche](../../practice/50-cases.md#set-1)

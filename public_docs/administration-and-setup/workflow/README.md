@@ -165,3 +165,5 @@ En assemblant ces trois composants—Déclencheur, Condition et Action—le mote
 ## Parcours du débutant à l’expert
 
 [Parcours du débutant à l’expert](workflow-learning-path.md). Suivez les niveaux dans l’ordre. Lire ne suffit pas : chaque niveau se termine par votre configuration, une attente vérifiable et des preuves. P0 prévient les erreurs fondamentales d’exécution ; P1 approfondit données, décisions métier et intégrations.
+
+**Quand le workflow démarre-t-il ?** · [Approbation et workflow](../../practice/50-cases.md#set-5) · [Valider un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=short-workflow-validate)

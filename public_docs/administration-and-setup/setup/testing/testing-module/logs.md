@@ -72,3 +72,5 @@ Le fichier s'ouvre directement dans Excel (UTF-8). Les heures sont en UTC. Il co
 confidentielle, aucun contenu de page.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-fr.png" alt="Exporter en CSV dans la barre d'outils des journaux"><figcaption><p>Exporter en CSV dans la barre d'outils des journaux.</p></figcaption></figure>
+
+**Quelle étape a échoué en premier ?** · [Exécution des tests](../../../../practice/50-cases.md#set-8)

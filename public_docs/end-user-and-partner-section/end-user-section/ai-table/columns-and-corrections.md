@@ -43,3 +43,5 @@ DocBits reformate aussitôt le tableau, pour ce document uniquement. Si la colon
 | **Restaurer colonne du tableau** | Récupère toutes les colonnes que vous avez supprimées. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-fr.png" alt="Boîte de dialogue Paramètres de colonnes avec deux listes"><figcaption><p>Paramètres de colonnes : déplacez les colonnes de <em>Colonnes disponibles</em> vers <em>Colonnes dans le tableau</em> avec les boutons fléchés, puis choisissez <strong>Terminé</strong>.</p></figcaption></figure>
+
+**Comment vérifier une colonne décalée ?** · [Vérification du document](../../../practice/50-cases.md#set-2)

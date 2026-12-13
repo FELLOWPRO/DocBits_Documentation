@@ -14,3 +14,5 @@ Tutoriel d’importation DocBits : téléverser des documents, glisser-déposer 
 * Une fois le fichier traité, il recevra le statut "Prêt pour la validation". Vous pouvez maintenant commencer le processus de validation.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-fr.png" alt="Dialogue d’import manuel de documents."><figcaption><p>Dialogue d’import manuel de documents.</p></figcaption></figure>
+
+**Comment importer une seule facture ?** · [Import et recherche](../../../practice/50-cases.md#set-1)

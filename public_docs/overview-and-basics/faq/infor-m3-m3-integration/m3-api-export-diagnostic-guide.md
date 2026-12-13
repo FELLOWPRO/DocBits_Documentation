@@ -83,3 +83,5 @@ Si le problème n'est pas résolu après avoir suivi les étapes ci-dessus :
 3. **Escaladez** vers un développeur :
    * Incluez toutes les données et conclusions
    * Mettez en évidence les zones de problème suspectées
+
+**Pourquoi M3 a-t-il refusé la facture ?** · [Infor et export](../../../practice/50-cases.md#set-7)

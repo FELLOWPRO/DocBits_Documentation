@@ -64,3 +64,5 @@ Mentionnez le paramètre ou la tâche que vous voulez accomplir. Si une réponse
 
 * [Assistant de paramètres : ce que peut faire le chat](settings-assistant-chat.md)
 * [Informations sur l'entreprise](../global-settings/company-information/README.md)
+
+**Pourquoi l’ampoule est-elle absente ?** · [Connexions et accès](../../../practice/50-cases.md#set-4)

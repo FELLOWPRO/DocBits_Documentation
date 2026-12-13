@@ -177,3 +177,5 @@ Une question peut comporter jusqu'à 4000 caractères, une conversation conserve
 * [Settings Assistant](README.md)
 * [Tableau de bord analytique](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**Comment vérifier une proposition de modification ?** · [Exploitation et transmission](../../../practice/50-cases.md#set-9) · [Administrateur de l’organisation · modifier l’extraction des codes QR](../../../practice/50-cases.md#chat-5)

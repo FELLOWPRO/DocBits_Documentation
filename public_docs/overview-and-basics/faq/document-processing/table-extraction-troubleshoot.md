@@ -72,3 +72,5 @@ Exemple rencontré en pratique : l'IA écrit le total de ligne dans `CHARGES`. C
 ### Désactiver les contrôles de tableau
 
 Paramètres → Types de documents → *votre type* → Plus de paramètres → **Ignorer la validation du tableau** marque le tableau de chaque document de ce type comme valide : les écarts de total de ligne et les colonnes obligatoires vides ne sont plus signalés. Les contrôles d'en-tête (total = net + taxe) restent actifs. N'utilisez cette option que pour les types de document dont les tableaux sont informatifs et ne sont pas exportés vers l'ERP.
+
+**Pourquoi manque-t-il des lignes en page deux ?** · [Diagnostic](../../../practice/50-cases.md#set-6)

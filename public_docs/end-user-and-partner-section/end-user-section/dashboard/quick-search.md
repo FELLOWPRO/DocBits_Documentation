@@ -1,5 +1,7 @@
 # Búsqueda rápida
 
+Use Ctrl/Cmd + K para páginas y el panel para documentos. Combine filtros con AND u OR. Los campos extraídos requieren búsqueda de texto completo. [20 ejemplos de búsqueda](../../../practice/search-examples.md) · [Búsqueda Rápida Global](../global-quick-search.md)
+
 La **Búsqueda rápida** (Quick Search) es la forma más rápida de encontrar documentos en el Dashboard. Usted
 escribe lo que busca —un nombre, un estado, un importe, una fecha— y la
 lista de documentos se filtra al instante.

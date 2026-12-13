@@ -1,5 +1,25 @@
 # Estado del documento
 
+Las responsabilidades son orientativas. Los nombres y estados visibles dependen de los módulos y el flujo de trabajo.
+
+| Estado | Comprobación | Responsable | Siguiente paso |
+| --- | --- | --- | --- |
+| `new` · `classified` · `running` · `validating` · `restarted` · `restart_in_progress` | Procesamiento | Administración | [Flujo de documentos](document-flow.md) |
+| `ready_for_review` · `in_review` · `ready_for_validation` | Listo para validar | Contabilidad | [Pantalla de Validación](../validation-screen/README.md) |
+| `workflow` · `pending_workflow_execution` · `pending_data_fetch` | Procesamiento | Administración | [Flujo de trabajo](../../../administration-and-setup/workflow/README.md) |
+| `on_hold` · `pending_confirmation` | Pendiente de respuesta | Usuarios | [Flujo de documentos](document-flow.md) |
+| `Pending Input` | Pendiente de respuesta | Usuarios | [Pending Input](../pending-input.md) |
+| `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Aprobación | Usuarios | [Historial de aprobaciones](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `rejected` | Error | Contabilidad | [Historial de aprobaciones](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Exportación | Administración | [Exportar](../../../administration-and-setup/settings/document-processing/export.md) |
+| `exporting` · `ai_exporting` · `restart_export` | Exportación | Administración | [Flujo de documentos](document-flow.md) |
+| `pending_vertex_verification` · `vertex_invoice_verification` | Impuesto | Contabilidad | [Flujo de documentos](document-flow.md) |
+| `vertex_tax_rejected` | Error | Contabilidad | [Flujo de documentos](document-flow.md) |
+| `error` · `export_error` | Error | Administración | [Vista de errores](../error-page.md) |
+| `finished` · `exported` · `archived` | Finalizado | Contabilidad | [Lista de verificación de integraciones LN y CSD](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+
+Compare destino, hora e ID externo antes de reenviar. [Diagnóstico por síntoma](../../../practice/diagnosis.md)
+
 ## Tres preguntas sobre el estatus en lugar de una única cadena de estatus
 
 <figure><img src="../../../.gitbook/assets/process-status-es-20261028.png" alt="Clasificar el estado del documento correctamente: El procesamiento, la aprobación y la exportación son estados diferentes."><figcaption><p>El procesamiento, la aprobación y la exportación son estados diferentes. El diagrama es esquemático; La configuración activa de su organización determina el comportamiento real.</p></figcaption></figure>
@@ -29,7 +49,6 @@ Abra la fila para trabajar en la pantalla de validación. El menú de acciones o
 Marque varios documentos y abra el menú de la cabecera para las acciones masivas permitidas, como asignar, fusionar, reiniciar, reiniciar la exportación o eliminar. Compruebe la selección y cada confirmación. Estas acciones pueden modificar documentos; guardar una vista solo cambia la presentación de la lista.
 
 Consulte búsqueda, acciones y vistas guardadas en la [guía del panel](README.md).
-
 
 ## Videotutorial: Resolver facturas bloqueadas
 

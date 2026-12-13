@@ -1,5 +1,7 @@
 # Pantalla de Coincidencia de Órdenes de Compra
 
+[Revise una factura en 5 minutos](../../../practice/invoice-check.md) · [Diagnóstico por síntoma](../../../practice/diagnosis.md) · [Estado del documento](../dashboard/document-status.md)
+
 **El pedido no coincide** · Compruebe número, proveedor y unidad. Si se concilian 50 EUR de 118 EUR, quedan 68 EUR. [Consultoría sénior · diferencias en un pedido](../../../practice/50-cases.md#chat-4)
 
 Use **PO Matching** para comparar las líneas de orden de compra cargadas para un documento con sus líneas de factura extraídas. Los datos de la orden de compra pueden proceder de una integración con el ERP u otra importación configurada. La pantalla muestra el documento junto a las dos tablas para que pueda comprobar números, cantidades, precios y diferencias antes de guardar o exportar.

@@ -1,5 +1,7 @@
 # Búsqueda Rápida Global
 
+Use Ctrl/Cmd + K para páginas y el panel para documentos. Combine filtros con AND u OR. Los campos extraídos requieren búsqueda de texto completo. [20 ejemplos de búsqueda](../../practice/search-examples.md) · [Búsqueda rápida](dashboard/quick-search.md)
+
 La Búsqueda Rápida Global es un lanzador accesible por teclado que encuentra páginas, configuraciones, paneles y funciones dentro de páginas desde cualquier punto de DocBits. Reemplaza el navegar por la barra lateral cuando ya sabe a dónde quiere ir.
 
 ## Cómo acceder

@@ -41,3 +41,5 @@
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-zh.png" alt="验证界面中自动提取的虚构发票明细行。"><figcaption><p>验证界面中自动提取的虚构发票明细行。</p></figcaption></figure>
 
 保存预期训练后，测试同一供应商的其他文档。一张发票不能证明所有布局都能可靠提取。
+
+**相关指南** · [训练行字段/表格训练](README.md) · [文档训练](../README.md)

@@ -88,3 +88,5 @@
 * **备注**：决定群组相关文档的访问或可见性限制，可能用于执行安全或组织政策。
 
 本文档全面概述了 `public.group_cache` 表，详细说明了各列的功能及其在数据库架构中的作用。
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

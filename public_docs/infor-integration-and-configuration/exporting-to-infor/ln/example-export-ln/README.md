@@ -181,3 +181,5 @@ ICF_Quantity1=TF_quantity
 ICF_Quantity2=TF_quantity2
 ```
 ````
+
+**相关指南** · [Infor LN 集成](../README.md) · [导出至 Infor](../../README.md)

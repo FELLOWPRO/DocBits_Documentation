@@ -24,3 +24,5 @@
 * 用户将此卡片设置为检查“Customers”表格中“Email Address”列的条目，并使用用于匹配有效电子邮件格式的正则表达式模式。如果该列中至少有一个电子邮件地址与此模式匹配，卡片就会触发工作流的下一步，确保系统处理有效条目。
 
 通过使用“Regex Pattern Matching”卡片，组织可以根据动态的模式验证自动执行工作流，从而简化流程，并确保只有相关条目才能触发后续操作。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

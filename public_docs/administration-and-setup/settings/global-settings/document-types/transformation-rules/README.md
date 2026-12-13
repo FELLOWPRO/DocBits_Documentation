@@ -2,7 +2,7 @@
 
 ## 从提取值到下游校验
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>提取值会变成经过专门处理的值。该图仅为示意；您所在组织的活动设置决定实际行为。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>图示语言 · 英语</em> — 提取值会变成经过专门处理的值。该图仅为示意；您所在组织的活动设置决定实际行为。</p></figcaption></figure>
 
 变换会更改现有数据；它不会再次执行 OCR。它读取一个输入、检查其条件、运行已配置的步骤，并写回结果。如果条件不满足，则跳过该规则。
 
@@ -14,6 +14,8 @@
 4. **控制：** 比较输入、预览和已保存的结果。启用执行日志后，条件跟踪会显示规则为何被应用或被跳过。
 
 **检查重复执行：** 规则不应在每次保存时都更改其已经准备好的值。请使用合适的幂等步骤、未更改的源或预期的一次性执行。详细内容和示例见下文；[PO matching 规则](../more-settings/purchase-order/purchase-order-matching-rules.md) 说明了下游映射。
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
 

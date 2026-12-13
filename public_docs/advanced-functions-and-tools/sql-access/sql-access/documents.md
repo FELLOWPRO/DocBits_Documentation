@@ -440,3 +440,5 @@
 - **作用**：警告存储。
 - **典型内容**：包含警告消息的 JSONB 结构。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

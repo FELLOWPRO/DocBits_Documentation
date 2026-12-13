@@ -8,11 +8,15 @@
 
 ### 1. 阅读 AI 表格
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
 
 校验屏幕上您看到的内容，以及每个图标、列和按钮的作用。约 1.5 分钟。
 
 ### 2. 修一列并教会 DocBits
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
 
@@ -20,11 +24,15 @@
 
 ### 3. 三个典型问题
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
 一列填充三个字段、单价错误，以及运费和附加费的额外行。您看到什么、要写什么、如何检查。约 1.7 分钟。
 
 ### 4. 折扣、税额和数量为零的行
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
 
@@ -32,11 +40,15 @@
 
 ### 5. AI 已经能正确读取的内容
 
+[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt) · *视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
 
 五种 DocBits 无需任何帮助即可正确读取的非常规发票版式，以及首先该做什么。
 
 ### 6. 助手以及谁可以更改什么
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
 

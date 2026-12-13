@@ -166,3 +166,5 @@
 ```
 
 本文档根据给定的数据和列名，全面说明 `public.ftp_import_configurations` 表中每一列的用途、作用和典型内容。
+
+**相关指南** · [文档导入日志](document-import-log.md) · [SQL 访问](README.md)

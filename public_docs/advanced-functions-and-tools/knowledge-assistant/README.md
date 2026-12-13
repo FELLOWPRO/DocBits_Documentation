@@ -6,11 +6,15 @@ Company Brain 是 DocBits 中处理您自有文档的部分：合同、证书、
 
 接下来，知识就开始工作了。智能体接手反复出现的问题，自动化在每周一把结果送到您面前，知识图谱则展示各文档之间哪些内容相互关联。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _使用虚构数据的演示 · 英文 · 1:23 分钟 · FullHD_
 
 [带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
+
+[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/7464d773891d/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/7464d773891d/zh.vtt) · *视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
@@ -20,7 +24,7 @@ _Company Brain：从共享知识到智能体自动化 · 英文 · 2:22 分钟_
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-zh.png" alt="Company Brain 的选项卡聊天、知识库、智能体、自动化、工具箱、共享空间和设置，以及带有输入框的空聊天"><figcaption><p>DocBits 客户端中的 Company Brain：顶部是选项卡，下方是空聊天。</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="关于变更订单的聊天答案，右侧的来源预览显示扫描文档和提示“Found on page 1”"><figcaption><p>带来源的答案：文档在聊天旁边打开。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="关于变更订单的聊天答案，右侧的来源预览显示扫描文档和提示“Found on page 1”"><figcaption><p><em>图示语言 · 英语</em> — 带来源的答案：文档在聊天旁边打开。</p></figcaption></figure>
 
 {% hint style="info" %}
 本部分的所有示例均使用**虚构的演示数据**：虚构的公司、文档编号、金额和数值。它们仅用于说明助手的工作方式，并非客户数据，也不是对您的文档会得到何种结果的承诺。

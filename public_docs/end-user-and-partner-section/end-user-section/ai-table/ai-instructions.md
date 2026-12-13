@@ -6,13 +6,13 @@
 
 表格下方的 **AI instructions** 卡片用于告诉 AI 应如何调整处理方式。卡片包含两个输入框和四个常用按钮。
 
-<figure><img src="../../../.gitbook/assets/ai-table-instructions-en.png" alt="包含提示、额外列和按钮的 AI instructions 卡片"><figcaption><p>AI instructions 卡片。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-instructions-en.png" alt="包含提示、额外列和按钮的 AI instructions 卡片"><figcaption><p><em>图示语言 · 英语</em> — AI instructions 卡片。</p></figcaption></figure>
 
 * **Prompt for the AI.** 用通俗语言逐行写入指令。输入 **@** 可插入列名称，让 AI 明确你指的是哪一列。
 * **Extra columns for the AI.** 选择 AI 除常规列外还必须返回的列。
 * **训练状态。** 如果最近一次运行使用了已保存的训练，状态标签会显示 **Training applied**；否则显示 **No training applied**。
 
-<figure><img src="../../../.gitbook/assets/ai-table-prompt-mention-en.png" alt="输入 @ 时会打开表格列列表"><figcaption><p>在提示中输入 <strong>@</strong> 可选择列。只要内容发生更改，<strong>Test change</strong> 就会显示在 <strong>Apply</strong> 旁边。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-prompt-mention-en.png" alt="输入 @ 时会打开表格列列表"><figcaption><p><em>图示语言 · 英语</em> — 在提示中输入 <strong>@</strong> 可选择列。只要内容发生更改，<strong>Test change</strong> 就会显示在 <strong>Apply</strong> 旁边。</p></figcaption></figure>
 
 {% hint style="warning" %}
 更改提示会让 AI 重新读取表格，并且可能影响所有列，而不只是你想修改的那一列。之后请检查整个表格。
@@ -22,7 +22,7 @@
 
 不确定该写什么？点击 **Suggest with Nexus**。DocBits 会分析当前文档的提取结果，并提出指令或额外列建议。只有点击 **Insert**（将内容添加到提示中）或 **Add column** 后，更改才会应用。
 
-<figure><img src="../../../.gitbook/assets/ai-table-nexus-suggest-en.png" alt="带有 Insert 按钮的 Nexus 建议"><figcaption><p>Nexus 提供的建议。<strong>Insert</strong> 会将建议复制到提示中。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-nexus-suggest-en.png" alt="带有 Insert 按钮的 Nexus 建议"><figcaption><p><em>图示语言 · 英语</em> — Nexus 提供的建议。<strong>Insert</strong> 会将建议复制到提示中。</p></figcaption></figure>
 
 如果你的组织已关闭 AI 顾问功能，DocBits 会告知你，而不是提供建议。
 
@@ -42,7 +42,7 @@
 
 如果文档中的行已与采购订单匹配，点击 Apply 和 Save 时会收到警告：**你可能会丢失 PO 关联**。选择 **Done** 继续，然后重新进行匹配。
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-en.png" alt="对比当前表格和新结果的 Test change 对话框"><figcaption><p><strong>Test change</strong> 对话框会将新结果与当前显示的表格进行对比。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-en.png" alt="对比当前表格和新结果的 Test change 对话框"><figcaption><p><em>图示语言 · 英语</em> — <strong>Test change</strong> 对话框会将新结果与当前显示的表格进行对比。</p></figcaption></figure>
 
 **Test change** 对话框会统计可能发生的更改：已更改单元格、新增列、缺失列和重新分配的列。每个单元格都会标记为 **Added**、**Changed**、**Missing**、**Reassigned** 或 **Unchanged**。对话框底部会列出此次运行的依据：_Effective hints_、_Selected training_、_Column policy_ 和 _Request overrides used_。选择 **Apply result to this document** 以应用结果（然后保存文档），或选择 **Discard** 放弃结果。如果测试后更改了提示，测试结果会标记为过期，你必须重新测试。
 

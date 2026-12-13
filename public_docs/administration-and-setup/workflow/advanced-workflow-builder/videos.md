@@ -4,40 +4,40 @@ description: "观看五个带解说的章节，内容涉及 Advanced Workflows �
 
 # 高级工作流视频教程
 
-了解如何构建、测试和诊断一个 Advanced Workflow。每一章均为英语解说；时长列于下方。
+了解如何构建、测试和诊断一个 Advanced Workflow。每一章均为中文解说；时长列于下方。
 
-第一章介绍 Mike，然后展示他在真实 DocBits 设计器中的操作。接下来的两章同样使用真实的 DocBits 演示草稿。执行记录搜索预览展示了真实的文档处理和日志控件，结果为空。诊断章节仍使用带标注的教学示意图。完整的控件说明请参阅 [Advanced Workflows 指南](README.md)、[工具栏与画布](toolbar-and-canvas.md)、[节点](nodes.md)、[变量](variables.md) 和 [验证与测试](validation-and-testing.md)。
+第一章展示如何在 DocBits 设计器中检查发票金额。接下来的两章同样使用真实的 DocBits 演示草稿。执行记录搜索预览展示了真实的文档处理和日志控件，结果为空。诊断章节仍使用带标注的教学示意图。完整的控件说明请参阅 [Advanced Workflows 指南](README.md)、[工具栏与画布](toolbar-and-canvas.md)、[节点](nodes.md)、[变量](variables.md) 和 [验证与测试](validation-and-testing.md)。
 
 每个视频下方均提供 WebVTT 格式的字幕文件。展开可折叠的转录文本，无需播放视频即可阅读讲解。
 
 | 章节 | 时长 |
 | --- | --- |
-| [1. 构建器与画布](#builder-and-canvas) | 3:42 |
-| [2. 节点与路由](#nodes-and-routes) | 1:42 |
-| [3. 变量、测试与激活](#variables-tests-and-activation) | 1:53 |
-| [4. 找到相关的执行记录](#find-the-relevant-execution) | 1:50 |
-| [5. 追踪节点并诊断](#trace-nodes-and-diagnose) | 1:43 |
+| [1. 构建器与画布](#gou-jian-qi-yu-hua-bu) | 3:15 |
+| [2. 节点与路由](#jie-dian-yu-lu-you) | 1:46 |
+| [3. 变量、测试与激活](#bian-liang-ce-shi-yu-ji-huo) | 1:50 |
+| [4. 找到相关的执行记录](#zhao-dao-xiang-guan-de-zhi-xing-ji-lu) | 1:50 |
+| [5. 追踪节点并诊断](#zhui-zong-jie-dian-bing-zhen-duan) | 1:47 |
 
 ## 构建器与画布
 
-认识 Mike，然后直接在真实的英文 DocBits 界面中跟随他的讲解。在他打开未保存的设计器预览之前，先跟随 Workflow Dashboard、Workflow List 和 License。观看他为草稿命名、配置发票金额检查与两个操作、排列卡片、连接两条路由，并查看文档和 Custom Data 测试选项。该演示账户因没有 Advanced Workflow 订阅而阻止验证；Workflow 保持未保存且未激活状态。
+跟随演示检查 DocBits 的工作流权限。在打开尚未保存的设计器预览之前，先跟随 Workflow Dashboard、Workflow List 和 License。观看他为草稿命名、配置发票金额检查与两个操作、排列卡片、连接两条路由，并查看文档和 Custom Data 测试选项。该演示账户因没有 Advanced Workflow 订阅而阻止验证；Workflow 保持未保存且未激活状态。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.vtt) · [转录文本（text）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.txt) · 3:42
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.vtt) · [转录文本（text）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.txt) · 3:15
 
 | 本视频内容 | 开始 |
 | --- | --- |
-| 认识管理员 | [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=0) |
-| 检查 Workflow 访问权限 | [0:09](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=9) |
-| 为 Workflow 命名 | [0:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=37) |
-| 配置金额检查 | [0:52](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=52) |
-| 添加 Approval 操作 | [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=76) |
-| 添加 Standard 操作 | [1:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=97) |
-| 排列画布 | [2:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=120) |
-| 连接路由 | [2:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=137) |
-| 准备测试用例 | [2:44](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=164) |
-| 验证、保存并激活 | [3:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/en.mp4#t=190) |
+| 认识管理员 | [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=0.0) |
+| 检查 Workflow 访问权限 | [0:04](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=4.453) |
+| 为 Workflow 命名 | [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=31.633) |
+| 配置金额检查 | [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=42.537) |
+| 添加 Approval 操作 | [1:04](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=64.787) |
+| 添加 Standard 操作 | [1:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=85.537) |
+| 排列画布 | [1:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=105.495) |
+| 连接路由 | [1:57](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=117.995) |
+| 准备测试用例 | [2:24](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=144.578) |
+| 验证、保存并激活 | [2:48](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/zh.mp4#t=168.537) |
 
 <details>
 <summary>转录文本</summary>
@@ -88,12 +88,12 @@ description: "观看五个带解说的章节，内容涉及 Advanced Workflows �
 
 在真实的 DocBits 设计器中跟随一个已连接的演示草稿。查看成功、条件为假和错误路由，然后将两个源节点连接到 Wait ALL、Wait ANY 和 OR。示例操作会写入演示值，以便识别这些路由。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/en.vtt) · 1:42
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/zh.vtt) · 1:46
 
 <details>
-<summary>转录文本（英文）</summary>
+<summary>转录文本</summary>
 
 Start 是手动入口。When 定义一个事件触发器。两者都不接受传入连接。And 检查一个条件。Then 执行一个操作。两个构建器共用同一个卡片目录。Notes 在不执行的情况下解释设计。
 
@@ -113,12 +113,12 @@ Wait ALL 汇合分支。每个源都必须经过一条连接到该网关的路�
 
 在真实的 DocBits 设计器中跟随已连接的发票 Workflow。打开 Variables，比较各类型与文档引用表单，找到 Validate，准备文档或 Custom Data 测试，并识别 Save 与激活。测试场景展示的是示例输入配置；它们不展示执行结果。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.vtt) · 1:53
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.vtt) · 1:50
 
 <details>
-<summary>转录文本（英文）</summary>
+<summary>转录文本</summary>
 
 使用大括号图标打开 Variables。选择 Text、Number、Yes or No 或 Document。Search 会查找变量名称。Document 变量存储由专用 Workflow 操作设置的引用。此表单不接受文档值。
 
@@ -140,12 +140,12 @@ Wait ALL 汇合分支。每个源都必须经过一条连接到该网关的路�
 测试预览：真实的 DocBits 文档操作、Document Flow、步骤计时、空的 Workflow Logs 以及状态/日期筛选。该演示文档没有已保存的 Advanced Workflow 执行记录。本预览不包含执行行、分页和节点诊断。
 {% endhint %}
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/en.vtt) · 1:50
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/zh.vtt) · 1:50
 
 <details>
-<summary>转录文本（英文）</summary>
+<summary>转录文本</summary>
 
 **从文档开始**
 
@@ -177,12 +177,12 @@ Wait ALL 汇合分支。每个源都必须经过一条连接到该网关的路�
 
 展开一条高级执行记录，选择节点，区分条件为假、错误和被跳过的节点，查看汇合结果，然后修正、测试并验证该 Workflow。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v2/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/en.vtt) · 1:43
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v2/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v2/zh.vtt) · 1:47
 
 <details>
-<summary>转录文本（英文）</summary>
+<summary>转录文本</summary>
 
 展开 Workflow 行。高级执行记录在左侧显示其图，在右侧显示消息。标准 Workflow 显示卡片序列。可用的执行数据描述的是该次运行，它可能与今天的设计器不同。
 

@@ -27,3 +27,5 @@
 * 用户配置此卡片，向外部订单管理系统发送 POST 请求，并在请求载荷中包含新订单详情。用户添加自定义请求头，以包含 API 身份验证令牌。卡片设置为仅在响应状态码为 201（Created）时继续。如果状态码不同，工作流会触发错误通知，以便人工介入。
 
 使用“发送 HTTPS 请求”卡片，组织可以自动化外部集成、改善系统间通信，并简化复杂工作流。
+
+**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

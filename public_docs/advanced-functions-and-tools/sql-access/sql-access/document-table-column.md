@@ -114,3 +114,5 @@
 - **典型内容**：`True` 或 `False`。
 - **说明**：便于管理软删除，而无需从物理存储中移除数据。
 ```
+
+**相关指南** · [文档提取数据](document-extracted-data.md) · [SQL 访问](README.md)

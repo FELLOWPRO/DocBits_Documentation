@@ -10,7 +10,7 @@
 * **Static** 显示预定义的较短列表。
 * **自定义** 让您选择组织所需的状态。
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="状态过滤器样式下拉列表，显示全部、Static 和自定义选项"><figcaption><p>三种状态筛选器样式。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="状态过滤器样式下拉列表，显示全部、Static 和自定义选项"><figcaption><p><em>图示语言 · 英语</em> — 三种状态筛选器样式。</p></figcaption></figure>
 
 更改样式后，选择即会立即保存。
 

@@ -2,6 +2,8 @@
 
 当收到损失索赔或检查时，您可以快速汇集一票货物的文档，即使是扫描件也可以，并且在证据丢失之前就能看到各文件之间的差异。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
 _使用虚构数据的演示 · 英文 · 1:32 分钟 · Full HD_

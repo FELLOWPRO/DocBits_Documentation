@@ -29,3 +29,5 @@
 * 用户将卡片配置为检查**所有商品**的保质期是否**大于或等于 30 天**。如果每件商品都符合此条件，工作流就会继续，从而确认所有商品的保质期足以支持销售或配送。
 
 通过使用“保质期验证”卡片，组织可以执行保质期标准、维护产品质量，并确保工作流根据商品保质期条件准确运行。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

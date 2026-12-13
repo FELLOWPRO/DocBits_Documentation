@@ -6,18 +6,18 @@
 
 表格下方的四个按钮用于说明提取结果。
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-buttons-en.png" alt="Explain extraction、Open as page、Processing pipeline 和 AI advice 按钮"><figcaption><p>说明按钮。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-explain-buttons-en.png" alt="Explain extraction、Open as page、Processing pipeline 和 AI advice 按钮"><figcaption><p><em>图示语言 · 英语</em> — 说明按钮。</p></figcaption></figure>
 
 * **Explain extraction** 会打开 _How the AI table arrived at its values_，其中包含文档、AI 提取信息（层级、原始列数和行数）、与当前结构的映射，以及各列的结果和来源。
 * **Open as page** 会在单独的窗口中显示相同的说明。
 * **Processing pipeline** 会列出文档的处理步骤，以及处理在哪一步停止。
 * **AI advice** 会询问 Nexus 如何改进提取结果，并列出具体建议，例如 _Enable structured output_ 或 _Add an instruction tag for Net Amount_。这些只是建议，由你决定是否采纳。
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-en.png" alt="包含四个步骤的 Explain extraction 对话框"><figcaption><p>Explain extraction：从文档到结果的四个步骤。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-explain-en.png" alt="包含四个步骤的 Explain extraction 对话框"><figcaption><p><em>图示语言 · 英语</em> — Explain extraction：从文档到结果的四个步骤。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/ai-table-advice-en.png" alt="包含两条建议的 AI advice 对话框"><figcaption><p>AI advice 会提出后续步骤建议。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-advice-en.png" alt="包含两条建议的 AI advice 对话框"><figcaption><p><em>图示语言 · 英语</em> — AI advice 会提出后续步骤建议。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/ai-table-pipeline-en.png" alt="Processing pipeline 对话框"><figcaption><p>Processing pipeline 会显示文档在哪一步停止；此处显示文档停在字段验证阶段。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-pipeline-en.png" alt="Processing pipeline 对话框"><figcaption><p><em>图示语言 · 英语</em> — Processing pipeline 会显示文档在哪一步停止；此处显示文档停在字段验证阶段。</p></figcaption></figure>
 
 这些说明属于 **Analytics Dashboard** 模块。如果没有该模块的许可证，或者你的角色无权访问 Analytics 选项卡，DocBits 会告知你需要向管理员提出什么请求（在设置 → 模块中启用该模块，或在设置 → 角色中为你的角色授予该选项卡的访问权限）。
 

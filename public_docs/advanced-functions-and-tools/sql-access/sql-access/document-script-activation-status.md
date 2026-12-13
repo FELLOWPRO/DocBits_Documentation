@@ -86,3 +86,5 @@
 * **作用**：外键，可能引用脚本表。
 * **典型内容**：用于标识脚本的 UUID，例如 `4edc8cd7-e1bc-443a-9a23-dc490a09e80b`。
 * **说明**：将激活状态关联到特定脚本。
+
+**相关指南** · [public.document_log](public.document_log.md) · [SQL 访问](README.md)

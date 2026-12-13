@@ -43,3 +43,5 @@
 添加并启用后，当发票有可用的**采购订单**时，**PO 表**将在**布局构建器**和**验证屏幕**中显示。
 
 <div align="center"><figure><img src="../../../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250210133655.jpg" alt=""><figcaption></figcaption></figure></div>
+
+**相关指南** · [采购订单匹配规则](purchase-order-matching-rules.md) · [明确容差参考侧与采购订单比较方向](../../../../../workflow/masterclass/tolerances-and-po.md)

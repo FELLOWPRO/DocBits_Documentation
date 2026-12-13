@@ -10,7 +10,7 @@ Layout Builder 在画布上显示您的布局，并且可以在旁边显示该�
 
 构建器有三个区域：左侧带有 **Structure**、**Fields** 和 **Elements** 选项卡的面板、中间的画布，以及右侧的 **Properties** 面板。页眉显示布局名称，以及 **Document Type** 和 **Layout type** 选择器。
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="Invoice Field Validation 布局的 Layout Builder：左侧面板带有 Structure、Fields 和 Elements 选项卡，中间的画布带有 Main layout 和 Table 选项卡以及 Document 按钮，右侧是 Properties 面板。"><figcaption><p>Layout Builder：左侧为结构和字段，中间为布局画布，右侧为属性。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="Invoice Field Validation 布局的 Layout Builder：左侧面板带有 Structure、Fields 和 Elements 选项卡，中间的画布带有 Main layout 和 Table 选项卡以及 Document 按钮，右侧是 Properties 面板。"><figcaption><p><em>图示语言 · 英语</em> — Layout Builder：左侧为结构和字段，中间为布局画布，右侧为属性。</p></figcaption></figure>
 
 ## 画布：Main layout 和 Table
 
@@ -38,17 +38,17 @@ Layout Builder 在画布上显示您的布局，并且可以在旁边显示该�
 
 请保留一份您所配置类型的典型文档作为示例，使您所见与生产文档的外观一致。只读的 **System** 布局不提供上传按钮。
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="Layout Builder 的 Document 面板，上传区域已打开：面板页眉带有放大、缩小、上传和关闭按钮，以及标有 Drag and Drop file(s) here 并带有 Upload 按钮的拖放区。"><figcaption><p>在 Document 面板中替换示例文档。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="Layout Builder 的 Document 面板，上传区域已打开：面板页眉带有放大、缩小、上传和关闭按钮，以及标有 Drag and Drop file(s) here 并带有 Upload 按钮的拖放区。"><figcaption><p><em>图示语言 · 英语</em> — 在 Document 面板中替换示例文档。</p></figcaption></figure>
 
 ## 添加元素和调整字段
 
 - **Elements** 选项卡列出布局的 **Groups** 和 **Form Elements** 调色板，包括 Text、Label、Check Box、Horizontal Separator、Multi Check Box、Table Of Checkboxes 等。将元素拖到画布上即可添加。
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="Layout Builder 左侧面板的 Elements 选项卡，包含 Groups 部分和 Form Elements 调色板，列出 Text、Label、Check Box、Horizontal Separator、Multi Check Box 和 Table Of Checkboxes。"><figcaption><p>Elements 选项卡：布局的组和 Form Elements 调色板。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="Layout Builder 左侧面板的 Elements 选项卡，包含 Groups 部分和 Form Elements 调色板，列出 Text、Label、Check Box、Horizontal Separator、Multi Check Box 和 Table Of Checkboxes。"><figcaption><p><em>图示语言 · 英语</em> — Elements 选项卡：布局的组和 Form Elements 调色板。</p></figcaption></figure>
 
 - 右侧的 **Properties** 面板分四个部分显示所选字段的设置：**Display**、**Behaviour**、**Values &amp; lists** 和 **Automation**。技术字段名称显示在这些部分上方。可用选项请参阅[配置字段属性](configuring-field-properties.md)。
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="画布上选中了 Invoice number 字段的 Layout Builder，右侧的 Properties 面板显示字段名称 invoice_id 以及 Display、Behaviour、Values and lists 和 Automation 部分。"><figcaption><p>所选字段的 Properties 面板。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="画布上选中了 Invoice number 字段的 Layout Builder，右侧的 Properties 面板显示字段名称 invoice_id 以及 Display、Behaviour、Values and lists 和 Automation 部分。"><figcaption><p><em>图示语言 · 英语</em> — 所选字段的 Properties 面板。</p></figcaption></figure>
 
 ## 保存更改
 

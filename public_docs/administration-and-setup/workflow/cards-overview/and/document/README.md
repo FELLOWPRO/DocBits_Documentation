@@ -13,3 +13,5 @@
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST`·版本2
 
 选择是其中之一且已配置的子组织 `Demo North` 和 `Demo South`。属于任一选定单位的文件通过； `Demo Default` 失败。这会检查文档子组织；它不会改变它。
+
+**相关指南** · [理解并配置工作流卡片](../../../card-reference-standard.md) · [工作流日志](../../../workflow-logs.md)

@@ -1,6 +1,6 @@
 # 工作流日志
 
-有关高级日志视图的讲解式说明，请观看 [Find the relevant execution](advanced-workflow-builder/videos.md#find-the-relevant-execution) 和 [Trace nodes and diagnose](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose)。这两个章节均提供英语和德语版本，并附有字幕文件和文字稿。
+有关高级日志视图的讲解式说明，请观看 [找到相关的执行记录](advanced-workflow-builder/videos.md#zhao-dao-xiang-guan-de-zhi-xing-ji-lu) 和 [追踪节点并诊断](advanced-workflow-builder/videos.md#zhui-zong-jie-dian-bing-zhen-duan)。
 
 ## **概述**
 
@@ -8,39 +8,39 @@
 
 ## **访问工作流日志**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4" %}
 
-**视频：** 阅读工作流日志 · 1:34 · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.vtt)
+**视频：** 阅读工作流日志 · 1:24 · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.vtt)
 
 <details>
 
 <summary>文字稿</summary>
 
-**打开工作流日志** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=0.25)
+**打开工作流日志** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=0.25)
 
 每个文档都会保留在其上运行过的 Workflow 日志。在文档 Dashboard 中，打开某个文档的 Actions 菜单，然后选择 Workflow Logs。
 
-**运行及其结果** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=12.15)
+**运行及其结果** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=10.85)
 
 顶部显示共有多少次运行，以及其中多少次以错误、条件不满足或成功结束。下方逐条列出每次运行及其 Workflow、时间、时长和结果。
 
-**一次运行的路径** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=25.716)
+**一次运行的路径** · [0:21](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=21.616)
 
 将分隔条向左拖动，为日志留出更多空间。然后点击一次运行，查看它走过的路径。每张卡片都会显示其结果：绿色表示成功，橙色表示条件不满足，红色表示错误。这里的 And 卡片以条件不满足结束，因此其后的 Then 卡片没有运行。
 
-**卡片为何如此结束** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=45.35)
+**卡片为何如此结束** · [0:40](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=40.95)
 
 选择一张卡片即可阅读其日志。日志会说明该卡片比较了什么，以及它为何如此结束。此处文档已准备就绪，可以进行验证，但该卡片预期的是待处理的第二次批准。
 
-**错误及其原因** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=58.283)
+**错误及其原因** · [0:53](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=53.25)
 
 以错误结束的运行会把出错的卡片显示为红色。这里的 And 卡片无法从文档中读取送货地址。数据缺失始终是错误，因此其后的 Then 卡片没有运行。
 
-**查找运行** · [1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=73.216)
+**查找运行** · [1:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=66.18299999999999)
 
 运行次数很多时，可以使用搜索按名称查找 Workflow，并使用筛选按钮按状态或日期缩小列表范围。
 
-**执行限制提示** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=83.116)
+**执行限制提示** · [1:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/zh.mp4#t=75.016)
 
 当某个 Workflow 在此文档上达到其执行次数上限时，顶部会出现一条提示。关于执行限制的视频对此进行了解释。
 

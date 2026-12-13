@@ -8,7 +8,7 @@ EDI 映射页面是参考表。每一行列出一个 DocBits 字段、通常提�
 2. 在该文档类型的卡片中选择 **电子文档**。下一个视图按电子文档格式对可用的映射部分进行分组。
 3. 在格式列表中找到 **EDI** 并展开该分组。图中所示的层级包含 **结构描述**、**转换**、**预览** 和 **提取路径**。各列显示每个部分的名称、状态、类型、版本和最后修改日期。
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="发票文档类型卡片，页脚中带有电子文档链接"><figcaption>在相应的文档类型卡片上选择电子文档。此示例使用发票。</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="发票文档类型卡片，页脚中带有电子文档链接"><figcaption><em>图示语言 · 英语</em> — 在相应的文档类型卡片上选择电子文档。此示例使用发票。</figcaption></figure>
 
 <figure><img src="../../../../../../../.gitbook/assets/site-all-edi-list-zh.png" alt="展开的 EDI 映射分组，包含结构描述、转换、预览和提取路径，显示 JSON 和 XSLT 类型"><figcaption>展开的 EDI 分组。状态列显示文件是默认版本还是贵组织的自定义版本。</figcaption></figure>
 

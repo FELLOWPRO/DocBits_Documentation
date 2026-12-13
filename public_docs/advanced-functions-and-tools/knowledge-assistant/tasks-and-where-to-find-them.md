@@ -47,7 +47,7 @@
 1. 打开 **Settings** → **Module** → **Document Integration**。
 2. 找到卡片 **Company Brain** 并将其启用。卡片上写着：“Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.”以及“After you switch this on, Company Brain appears in the left menu.”
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings、Module、Document Integration：Company Brain 卡片，含说明和已开启的开关"><figcaption><p>Document Integration 下的 Company Brain 卡片。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings、Module、Document Integration：Company Brain 卡片，含说明和已开启的开关"><figcaption><p><em>图示语言 · 英语</em> — Document Integration 下的 Company Brain 卡片。</p></figcaption></figure>
 
 {% hint style="info" %}
 如果左侧菜单中缺少 **Company Brain** 条目，则说明您的组织没有启用该模块。请联系您的管理员。
@@ -86,7 +86,7 @@
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-zh.png" alt="知识库列表，每张卡片带有说明和文档数量"><figcaption><p>您组织的知识库。</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="知识库的文档列表，已打开的 Add Document 菜单显示 Upload Document、Upload Folder 和 Online Edit"><figcaption><p>Add Document 菜单。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="知识库的文档列表，已打开的 Add Document 菜单显示 Upload Document、Upload Folder 和 Online Edit"><figcaption><p><em>图示语言 · 英语</em> — Add Document 菜单。</p></figcaption></figure>
 
 1. Knowledge Base → 打开一个知识库 → **Add Document** → **Upload Document**。
 2. 选择文件。在确认页面上，您可以设置标签和选项，例如是否生成摘要。然后选择 **Upload and parse**。
@@ -109,7 +109,7 @@
 
 点击某个文档可查看其详情：**Basic info**、**Custom metadata**、**Summary** 和 **File Content**（含 **Preview** 和 **View Chunks**）。详情顶部的管线符号会打开 **Processing pipeline**。它显示持续时间、主要阶段，以及时间线中的各阶段：**Document parsing**、**Chunking**、**Vectorization**、**Multimodal recognition** 和 **Post-processing**。信息符号显示该次运行使用了哪种解析配置，例如“Using knowledge base defaults”。
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="状态为 Done 的文档处理管线，显示持续时间、主要阶段、各阶段时间线以及提示 Parse config for this run: Using knowledge base defaults"><figcaption><p>已完成文档的处理管线。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="状态为 Done 的文档处理管线，显示持续时间、主要阶段、各阶段时间线以及提示 Parse config for this run: Using knowledge base defaults"><figcaption><p><em>图示语言 · 英语</em> — 已完成文档的处理管线。</p></figcaption></figure>
 
 检测到停滞时，会出现提示：“No progress for N minutes; this may be stuck”。当停滞自动结束时，错误消息为“task stuck in processing…”。请使用 **Rebuild Document** 重试。我们在早期测试版本中见过这些消息。
 
@@ -151,7 +151,7 @@ Knowledge Base → **Create Knowledge Base**。您需要选择：
 
 使用复选框选择文档。底部的栏显示已选数量以及操作 **Download selected**、**Rebuild Document**、**Batch Tag**、**Move to folder** 和 **Delete selected**。
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="选中两个文档的文档列表，以及包含 Download selected、Rebuild Document、Batch Tag、Move to folder 和 Delete selected 的操作栏"><figcaption><p>所选文档的操作栏。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="选中两个文档的文档列表，以及包含 Download selected、Rebuild Document、Batch Tag、Move to folder 和 Delete selected 的操作栏"><figcaption><p><em>图示语言 · 英语</em> — 所选文档的操作栏。</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Delete selected** 会删除所选文档。确认前请检查所选内容。

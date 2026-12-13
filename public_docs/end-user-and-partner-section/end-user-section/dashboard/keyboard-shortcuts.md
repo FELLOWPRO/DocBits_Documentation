@@ -9,3 +9,5 @@ Windows/Linux 使用 Ctrl，macOS 使用 Cmd。浏览器或操作系统的快捷
 | Ctrl/Cmd + H | 打开文档或帮助。 |
 
 打开**高级设置**齿轮菜单并选择**键盘快捷键**，可查看应用内快捷键。搜索栏最右端的问号按钮打开字段和搜索语法帮助。
+
+**相关指南** · [快速搜索](quick-search.md) · [文档状态](document-status.md)

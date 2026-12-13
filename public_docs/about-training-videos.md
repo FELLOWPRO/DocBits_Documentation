@@ -5,3 +5,5 @@
 屏幕录制展示测试环境中的真实 DocBits 界面。演示中使用的发票、文档和业务数据均为虚构的培训示例。
 
 这些说明适用于整套文档中的这一培训视频系列。各篇教程专注于所演示的操作，并说明相关前提条件或限制。
+
+**相关指南** · [视频库](video-library.md) · [课程](end-user-and-partner-section/end-user-section/course/README.md)

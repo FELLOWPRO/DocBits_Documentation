@@ -27,3 +27,5 @@ description: 通过 SAML 单点登录，使用 Microsoft Entra ID 登录 DocBits
 ## 4. 测试登录
 
 请已分配的测试用户开始一个新的浏览器会话，并通过已配置的 Microsoft 账户登录。检查该用户是否进入了预期的 DocBits 组织并拥有预期的访问权限。如果登录失败，请在更改配置之前，先比较两个系统中的 Entity ID、ACS URL、租户、分配、声明和元数据。
+
+**相关指南** · [配置单点登录（SSO）](../README.md) · [将 DocBits 与 Infor SSO 连接](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

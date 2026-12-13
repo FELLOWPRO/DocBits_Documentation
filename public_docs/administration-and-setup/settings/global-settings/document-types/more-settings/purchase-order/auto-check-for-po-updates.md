@@ -37,3 +37,5 @@ DocBits 加载采购订单之后，ERP 中的采购订单仍可能发生变化�
 {% hint style="warning" %}
 刷新会用来自 ERP 的当前数据替换文档上的采购订单数据。刷新后请检查匹配结果，在开启 **Auto update PO data** 时尤其如此。
 {% endhint %}
+
+**相关指南** · [采购订单匹配规则](purchase-order-matching-rules.md) · [明确容差参考侧与采购订单比较方向](../../../../../workflow/masterclass/tolerances-and-po.md)

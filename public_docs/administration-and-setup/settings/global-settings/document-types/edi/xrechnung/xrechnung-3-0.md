@@ -126,3 +126,5 @@ XRechnung CII 使用 UN/CEFACT 跨行业发票格式，包含以下命名空间�
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**相关指南** · [XRechnung 概览](README.md)

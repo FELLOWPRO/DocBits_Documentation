@@ -6,6 +6,8 @@ description: 询问 Claude 一张发票为何在等待处理，并基于你的 D
 
 减少查找文档、检索其历史记录以及询问他人出了什么问题的时间。请 Claude 汇总现有的证据。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [打开视频播放器](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Claude 可以检查通过你的连接可用的文档信息，并说明已记录�
 > 将受影响的字段与原始文档进行比较。更正之前我应该检查什么？
 
 ## 快速浏览一个工作日
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

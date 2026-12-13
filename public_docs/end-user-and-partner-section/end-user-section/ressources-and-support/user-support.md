@@ -19,3 +19,5 @@
 <figure><img src="../../../.gitbook/assets/s150-user-support4-zh.png" alt="发送前的支持表单。"><figcaption><p>发送前的支持表单。</p></figcaption></figure>
 
 {% embed url="https://www.youtube.com/watch?v=zkpFu8Q1Z-A" %}
+
+**相关指南** · [支持门户状态](support-portal-status.md)

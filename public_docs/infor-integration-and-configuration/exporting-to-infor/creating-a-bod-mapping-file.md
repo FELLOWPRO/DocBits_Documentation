@@ -51,3 +51,5 @@
 将文件拖放到 DocBits 中的导出配置。该配置位于 Settings → Export。
 
 ![](https://lh7-us.googleusercontent.com/AqCo7QgC-kaAxbaIJD8MYeKGLBXbwGVJPGx9\_2yfUp3R2MYxJPowVAjnO80uxQ9qMDxNoXy1eY3WH-mEpaeWwatwi91edm\_0lS9Hg93FSAjQGtDAR5y7Ptce-ARfetSiXIBJKiGwujSggVXXHUhG77U)
+
+**相关指南** · [导出至 Infor](README.md)

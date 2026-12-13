@@ -1,5 +1,7 @@
 # 自定义验证规则
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4" %}
 
 ## 概述

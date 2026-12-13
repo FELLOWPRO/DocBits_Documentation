@@ -41,3 +41,5 @@
 `DE`、`DEU` 等输入的 ISO 转换问题与此问题相互独立。将 ISO 代码改为完整国家名称并不能修复地区选择错误。
 
 提供的分组（包括 EU、Schengen 和 NAFTA）来自此卡的实现。在将分组用于业务规则前，请检查您所用版本中包含的国家。
+
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)

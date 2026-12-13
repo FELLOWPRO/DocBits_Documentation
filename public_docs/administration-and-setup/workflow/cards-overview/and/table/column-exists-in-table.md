@@ -38,3 +38,5 @@
 ## 结论：
 
 “表格中存在列”工作流卡片会在使用文档表格的数据之前检查其布局。将它放在其他表格卡片之前，有助于确保这些卡片只在带有预期列的文档上运行。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

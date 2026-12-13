@@ -85,3 +85,5 @@
 [官方文档 — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [官方文档 — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**相关指南** · [通过 ClickHouse 连接](powerbi.md) · [SQL 访问](../sql-access/sql-access/README.md)

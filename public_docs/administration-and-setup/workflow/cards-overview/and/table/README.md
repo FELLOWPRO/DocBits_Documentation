@@ -23,3 +23,5 @@
 `CONDITION_COMPARE_TABLE_DATE_TO_CURRENT_DATE`·版本2
 
 对于参考日期 `2026-10-21`，比较表 `lines`、列 `delivery_date`、晚于、全部和零日容差。日期为 `2026-10-22` 和 `2026-10-23` 的行满足比较。日期为 `2026-10-20` 的行使全部失败。分别测试缺失日期和无效日期。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

@@ -84,3 +84,5 @@
 - **典型内容**：字符串，例如 "7.pdf"。
 - **备注**：提供指向与该文档记录关联的物理文件的引用。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

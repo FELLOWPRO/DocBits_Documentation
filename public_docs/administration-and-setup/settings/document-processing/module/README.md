@@ -98,7 +98,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 当 **分析仪表板** 开启时，会显示 **非接触式智能** 开关下方的四个字段。开关下方的提示说明，字段留空则使用默认值（70 %、6 min、每小时 40、EUR）。DocBits 会在您离开某个字段时立即保存，并且不会保存无法使用的值：字段下方出现红色信息表示该值未保存。可以使用小数逗号或小数点。
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="Dashboards 卡片的 Touchless Intelligence 开关，带有提示“Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)”，以及带百分号的 Touchless target (pure rate)、带 min 后缀的 Minutes per AP intervention、Cost per AP hour 和 Currency (ISO code) 字段。"><figcaption><p>Touchless 报告字段显示在 Touchless Intelligence 开关下方。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="Dashboards 卡片的 Touchless Intelligence 开关，带有提示“Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)”，以及带百分号的 Touchless target (pure rate)、带 min 后缀的 Minutes per AP intervention、Cost per AP hour 和 Currency (ISO code) 字段。"><figcaption><p><em>图示语言 · 英语</em> — Touchless 报告字段显示在 Touchless Intelligence 开关下方。</p></figcaption></figure>
 
 | 设置 | 默认值 | 允许的值 | 控制内容 |
 |------|--------|----------|----------|

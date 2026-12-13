@@ -27,3 +27,5 @@
 灵活性至关重要，因此我们同时提供云端和本地部署解决方案。使用本地部署选项时，无需开放任何端口，从而确保您的网络安全不受影响。无论您使用云端，还是选择在本地部署，我们都能为您提供支持。
 
 <figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt=""><figcaption></figcaption></figure>
+
+**相关指南** · [将 DocBits 与 Infor SSO 连接](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [基础设施](../administration-and-setup/settings/infrastructure.md)

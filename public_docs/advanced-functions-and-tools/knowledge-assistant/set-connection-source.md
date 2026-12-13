@@ -24,7 +24,7 @@
 
 如果四种来源都被选中，该类型就**没有限制**。保存至少需要选择一种来源。类型名称下方的一行文字（例如 **Only Tables**）表示已设置规则。保存后，一行绿色提示会指出该类型并提供 **Undo**。
 
-<figure><img src="../../.gitbook/assets/ka-source-badges-en.png" alt="一个带有 Only Tables 标注的连接类型和若干示例连接，每个示例连接都带有 Document 或 Table 标记以及文件名"><figcaption><p>每个示例连接都显示其发现位置：Document 或 Table 标记以及文件名。该类型带有 Only Tables 标注。截图显示的是英文界面。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-badges-en.png" alt="一个带有 Only Tables 标注的连接类型和若干示例连接，每个示例连接都带有 Document 或 Table 标记以及文件名"><figcaption><p><em>图示语言 · 英语</em> — 每个示例连接都显示其发现位置：Document 或 Table 标记以及文件名。该类型带有 Only Tables 标注。截图显示的是英文界面。</p></figcaption></figure>
 
 ## 规则适用于新连接
 

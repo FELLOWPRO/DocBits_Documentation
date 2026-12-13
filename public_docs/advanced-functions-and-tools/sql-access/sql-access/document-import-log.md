@@ -148,3 +148,5 @@
 
 本文档详细介绍了 `public.document_import_log` 表及其字段，这些信息对于理解和管理系统中的文档导入至关重要。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

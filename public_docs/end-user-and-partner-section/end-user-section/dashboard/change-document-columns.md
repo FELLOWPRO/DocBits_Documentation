@@ -10,3 +10,5 @@
 如果正在使用自己保存的仪表板，请在请求表格导出前保存视图更改。导出的列来自已保存视图。关闭或取消对话框可放弃更改。可用列取决于文档类型和组织配置。
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-zh.png" alt="在列设置中选择并排列文档表格显示的信息。"><figcaption><p>在列设置中选择并排列文档表格显示的信息。</p></figcaption></figure>
+
+**相关指南** · [快速搜索](quick-search.md) · [文档状态](document-status.md)

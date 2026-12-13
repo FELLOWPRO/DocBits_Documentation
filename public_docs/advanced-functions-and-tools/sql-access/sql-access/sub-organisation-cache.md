@@ -80,3 +80,5 @@
 * **备注**：此字段支持软删除，以便在需要时恢复已删除的条目。
 
 本文档详细介绍了 `public.sub_organisation_cache` 表的结构和用途，帮助开发者和数据库管理员理解并使用该表。
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

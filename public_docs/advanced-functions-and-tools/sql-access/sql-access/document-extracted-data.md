@@ -76,3 +76,5 @@
 
 此结构化数据模型能够高效地存储和检索文档相关数据，支持从发票处理到合规管理等多种应用。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

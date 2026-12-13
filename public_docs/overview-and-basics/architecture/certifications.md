@@ -57,3 +57,5 @@ GDPR 是欧盟法律中的一项法规，涉及欧盟和欧洲经济区的数据
 ---
 
 如需其他文档——例如 DPA 模板、子处理者名单、渗透测试摘要或安全问卷——请联系 **compliance@fellowpro.com** 或您的 DocBits 客户成功联系人。
+
+**相关指南** · [数据存储、保留与删除](../../security/data-storage-and-retention.md)

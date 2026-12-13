@@ -92,3 +92,5 @@
 - **作用**：技术字段。
 - **典型内容**：表示用户 ID 的字符字符串，也可能为 `None`。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

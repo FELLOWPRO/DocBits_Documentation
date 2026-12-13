@@ -1,6 +1,6 @@
 # 布局管理器
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules for the Invoice document type: the Layouts and Selection rules tabs, the Document Type chip, the Field Validation, Approval, Reject and Review screen tabs, the layout cards with their Custom badge and Edit, Clone and Delete actions, and the New layout button"><figcaption>Invoice 文档类型的布局管理器。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules for the Invoice document type: the Layouts and Selection rules tabs, the Document Type chip, the Field Validation, Approval, Reject and Review screen tabs, the layout cards with their Custom badge and Edit, Clone and Delete actions, and the New layout button"><figcaption><em>图示语言 · 英语</em> — Invoice 文档类型的布局管理器。</figcaption></figure>
 
 **Layout Manager** 决定文档类型在验证、审批、拒绝和审查文档的人员看来是什么样子：屏幕上显示哪些字段和分组、以什么顺序显示，以及每个字段的行为方式。每个文档类型都有自己的布局。
 

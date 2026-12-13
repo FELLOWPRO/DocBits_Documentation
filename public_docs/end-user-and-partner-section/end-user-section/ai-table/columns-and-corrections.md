@@ -11,13 +11,13 @@
 1. 点击标题中的**列名称**。
 2. 选择值实际所属的已配置表格列。
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-en.png" alt="在表格标题上方展开的列名称列表"><figcaption><p>点击列名称，然后选择它应该对应的列。列表会显示所有已配置的表格列。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-map-column-en.png" alt="在表格标题上方展开的列名称列表"><figcaption><p><em>图示语言 · 英语</em> — 点击列名称，然后选择它应该对应的列。列表会显示所有已配置的表格列。</p></figcaption></figure>
 
 DocBits 会立即重新排列表格，此更改仅适用于当前文档。如果所选列已被另一列使用，对话框 _Remap "…"?_ 会警告另一列将变为未映射状态。确认后即可继续；另一列随后会显示错误图标 _Select a column to map from dropdown_，你可以为其选择对应的列。
 
 ### 三点菜单
 
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-en.png" alt="包含 Delete column 和 Extract From 的三点菜单"><figcaption><p>列的三点菜单。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-column-menu-en.png" alt="包含 Delete column 和 Extract From 的三点菜单"><figcaption><p><em>图示语言 · 英语</em> — 列的三点菜单。</p></figcaption></figure>
 
 | 条目 | 功能 |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -28,7 +28,7 @@ DocBits 会立即重新排列表格，此更改仅适用于当前文档。如果
 
 ### 页脚工具栏 <a id="footer-toolbar"></a>
 
-<figure><img src="../../../.gitbook/assets/ai-table-footer-toolbar-en.png" alt="表格页脚工具栏图标"><figcaption><p>验证界面页脚中的表格图标，从左到右排列。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-footer-toolbar-en.png" alt="表格页脚工具栏图标"><figcaption><p><em>图示语言 · 英语</em> — 验证界面页脚中的表格图标，从左到右排列。</p></figcaption></figure>
 
 | 图标（工具提示） | 功能 |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -42,6 +42,6 @@ DocBits 会立即重新排列表格，此更改仅适用于当前文档。如果
 | **Ignore table validation**                               | 忽略当前文档的表格验证。 |
 | **Restore Table Column**                                  | 恢复所有已删除的列。 |
 
-<figure><img src="../../../.gitbook/assets/ai-table-columns-settings-en.png" alt="包含两个列表的 Columns settings 对话框"><figcaption><p>Columns settings：使用箭头按钮将列从 <em>Available columns</em> 移至 <em>Columns in table</em>，然后选择 <strong>Done</strong>。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-columns-settings-en.png" alt="包含两个列表的 Columns settings 对话框"><figcaption><p><em>图示语言 · 英语</em> — Columns settings：使用箭头按钮将列从 <em>Available columns</em> 移至 <em>Columns in table</em>，然后选择 <strong>Done</strong>。</p></figcaption></figure>
 
 **如何检查错位的列？** · [核对单据](../../../practice/50-cases.md#set-2)

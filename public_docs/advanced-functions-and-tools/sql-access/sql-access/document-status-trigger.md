@@ -86,3 +86,5 @@
 * **典型内容**：布尔值 `True` 或 `False`。
 
 此表为在组织的工作流系统中管理文档状态及相关触发器提供了结构化方式，确保文档在不同状态间流转时可以自动执行相应操作。
+
+**相关指南** · [public.document_log](public.document_log.md) · [SQL 访问](README.md)

@@ -188,3 +188,5 @@
 * **作用**：布尔标志。
 * **典型内容**：`True` 或 `False`。
 * **说明**：帮助识别最近添加的规则。
+
+**相关指南** · [文档提取数据](document-extracted-data.md) · [SQL 访问](README.md)

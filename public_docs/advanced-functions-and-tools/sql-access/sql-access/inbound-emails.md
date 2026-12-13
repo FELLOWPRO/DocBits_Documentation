@@ -105,3 +105,5 @@
 * **含义**：记录被标记为删除的时间戳。
 * **作用**：元数据字段。
 * **典型内容**：表示删除时间的日期时间值；如果不适用，则可能为默认日期，例如 `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`。
+
+**相关指南** · [文档导入日志](document-import-log.md) · [SQL 访问](README.md)

@@ -65,3 +65,5 @@
 [打开带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/zh-theme-v4.html)
 
 [阅读文字稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/zh.txt)
+
+**相关指南** · [更改状态而不重新启动 Workflow](../../../masterclass/status-and-reentry.md) · [我的工作流何时运行？](../../../workflow-execution-model.md)

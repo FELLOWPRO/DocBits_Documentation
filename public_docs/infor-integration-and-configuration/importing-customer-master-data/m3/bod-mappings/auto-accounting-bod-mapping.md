@@ -88,3 +88,5 @@ XPath 的 `substring()` 函数的第二个参数是从 1 开始计数的起始�
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**相关指南** · [字段映射](../../field-mappings.md) · [BOD 映射](README.md)

@@ -15,15 +15,15 @@
 
 以下是一个德国发票示例，其中“Bezeichnung”（描述）列跨越多行：
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261006.png" alt="德国发票表格，其中每个行项目的 Bezeichnung（描述）跨越多行。"><figcaption><p>描述列跨越多行。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261006.png" alt="德国发票表格，其中每个行项目的 Bezeichnung（描述）跨越多行。"><figcaption><p><em>图示语言 · 英语</em> — 描述列跨越多行。</p></figcaption></figure>
 
 最初，DocBits 会将每一行分别提取：
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-initial-extraction-en-20261006.png" alt="提取的表格中，描述的每一行文本都成为单独一行。"><figcaption><p>DocBits 首先分别提取每一行。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-initial-extraction-en-20261006.png" alt="提取的表格中，描述的每一行文本都成为单独一行。"><figcaption><p><em>图示语言 · 英语</em> — DocBits 首先分别提取每一行。</p></figcaption></figure>
 
 然后，您可以**根据某一列对行进行分组**，例如“Position”。这样会将相关行合并为一个结构化条目：
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261006.png" alt="提取的表格中，描述行已合并，每个 Position 对应一个条目。"><figcaption><p>按 Position 分组后，相关行会组成一个条目。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261006.png" alt="提取的表格中，描述行已合并，每个 Position 对应一个条目。"><figcaption><p><em>图示语言 · 英语</em> — 按 Position 分组后，相关行会组成一个条目。</p></figcaption></figure>
 
 ### 2. 手动选择行
 
@@ -31,20 +31,20 @@
 
 以下示例中，“PRAEF”行与**Bezeichnung**、**Menge**、**ME**和**Preis in EUR**列重叠：
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-row-misalignment-en-20261006.png" alt="发票表格中的 PRAEF 行，其文本跨越多个列。"><figcaption><p>PRAEF 行与列结构不对齐。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-row-misalignment-en-20261006.png" alt="发票表格中的 PRAEF 行，其文本跨越多个列。"><figcaption><p><em>图示语言 · 英语</em> — PRAEF 行与列结构不对齐。</p></figcaption></figure>
 
 #### 🔧 如何手动分配值：
 
 1.  **启用 Training Mode**
 
-    <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-training-mode-en-20261006.png" alt="已开启 Training Mode 的表格提取界面。"><figcaption><p>Training Mode 已启用。</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-training-mode-en-20261006.png" alt="已开启 Training Mode 的表格提取界面。"><figcaption><p><em>图示语言 · 英语</em> — Training Mode 已启用。</p></figcaption></figure>
 2.  **启用行编辑模式**
 
-    <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-row-edit-mode-en-20261006.png" alt="表格提取界面中已开启 Row data edit mode 开关，并显示其工具提示。"><figcaption><p>行编辑模式已启用。</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-row-edit-mode-en-20261006.png" alt="表格提取界面中已开启 Row data edit mode 开关，并显示其工具提示。"><figcaption><p><em>图示语言 · 英语</em> — 行编辑模式已启用。</p></figcaption></figure>
 3.  **选择并映射文本**\
     点击正确的文本片段，并将其分配给**蓝色**列标题。
 
-    <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-editable-columns-en-20261006.png" alt="处于行编辑模式的提取表格，其中尚未填充、可手动分配的列标题显示为蓝色。"><figcaption><p>可以手动填写蓝色列标题。</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-editable-columns-en-20261006.png" alt="处于行编辑模式的提取表格，其中尚未填充、可手动分配的列标题显示为蓝色。"><figcaption><p><em>图示语言 · 英语</em> — 可以手动填写蓝色列标题。</p></figcaption></figure>
 
 > 注意：紫色列已由系统映射，无法手动编辑。
 
@@ -57,7 +57,7 @@
 1. 在提取视图中点击列标题。
 2. 从下拉菜单中选择正确的目标列。
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-mapping-dropdown-en-20261006.png" alt="提取的表格中已打开列标题下拉菜单，列出了目标列 Description、Item Number、Net amount、Position、Quantity、Total amount、Unit 和 Unit price。"><figcaption><p>在表头下拉菜单中选择目标列。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-improving-table-extraction-with-regex-mapping-dropdown-en-20261006.png" alt="提取的表格中已打开列标题下拉菜单，列出了目标列 Description、Item Number、Net amount、Position、Quantity、Total amount、Unit 和 Unit price。"><figcaption><p><em>图示语言 · 英语</em> — 在表头下拉菜单中选择目标列。</p></figcaption></figure>
 
 您可以根据需要随时调整映射。
 
@@ -121,3 +121,5 @@
 * **手动选择行**：当行结构不规整，且部分内容落入错误列时使用。
 * **列映射**：当自动检测的列名与您的结构不匹配，或需要优化时使用。
 * **正则表达式规则**：当同一供应商的不同文档中的表头略有差异，或 OCR 识别导致不一致时使用。
+
+**相关指南** · [训练行字段/表格训练](README.md) · [文档训练](../README.md)

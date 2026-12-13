@@ -15,3 +15,5 @@
 [打开带中文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/shipment-order-search-admin/v1/zh.html)。
 
 三条记录均使用专为本演示创建的虚构数据。搜索 **DEMO-INSERT-40** 后，可以看到交货编号 **DEMO-9F2416-DL-102**、订单编号 **DEMO-9F2416-PO-202**、发货数量 **600** 和仓库 **DEMO-WH-9F2416**。状态来自导入的示例数据。发货数量本身并不能证明货物已全部收齐。本视频演示如何查找和核对已有发货数据，不会创建 ASN、打开关联的采购订单记录或执行收货入库。
+
+**相关指南** · [筛选文档](dashboard/filtering-documents.md)

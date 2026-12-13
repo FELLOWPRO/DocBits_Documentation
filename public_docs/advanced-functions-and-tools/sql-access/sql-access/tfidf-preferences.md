@@ -94,3 +94,5 @@
 
 本文档详细介绍了 `public.tfidf_preferences` 表的用途和结构，帮助开发人员了解如何有效地与此数据交互并加以利用。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

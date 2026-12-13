@@ -150,3 +150,5 @@ WatchDog.exe -api YOUR_API_KEY
 * 监控上次成功连接的时间戳
 * 直接管理配置（编辑、复制、删除）
 * 批量将配置复制到多个子组织
+
+**相关指南** · [WatchDog](README.md)

@@ -97,3 +97,5 @@
 - **作用**：状态字段。
 - **典型内容**：布尔值（`True` 或 `False`），表示删除状态。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

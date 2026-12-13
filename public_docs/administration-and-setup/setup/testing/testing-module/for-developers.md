@@ -59,7 +59,7 @@ const { log_id } = await res.json();
 // poll `${API}/testing/logs/${log_id}` until the result is PASS, FAIL or BLOCKED
 ```
 
-请使用您所在区域的 API 主机（主机列表请参阅 [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)）。
+请使用您所在区域的 API 主机（主机列表请参阅 [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)）。
 日志的 CSV：`GET /testing/logs/export.csv`（筛选条件与列表相同）和 `GET /testing/logs/<log_id>/export.csv`。
 
 ## 通过打开开始链接启动

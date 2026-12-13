@@ -125,3 +125,5 @@
     "TaxRateFree": "number(concat('0',//DataArea/LnTaxCode/SingularRatesGroup/SingularRate[2]/RateNumeric))*100"
 }
 ```
+
+**相关指南** · [导入主数据](README.md)

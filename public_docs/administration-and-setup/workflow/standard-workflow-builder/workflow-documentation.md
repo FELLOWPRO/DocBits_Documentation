@@ -4,7 +4,7 @@
 
 创建新的 Workflow：点击 + ADD WORKFLOW
 
-![My Workflows list with a search field, Add Workflow button and workflows Test 10 to Test 7](<../../../.gitbook/assets/0 (1).png>)
+在工作流列表中搜索测试名称。新建前先检查是否已有同名工作流，避免将测试规则与正在使用的规则混淆。
 
 您可以使用这些 Workflow（Test 1,2,3）将各类文档自动分配给公司中对应的员工。
 
@@ -58,7 +58,7 @@ Then: **Assign document to:** Delivery-note reviewer
 
 **Then:** **Change Status to:** Pending Approval
 
-<figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status.png" alt="Unsaved workflow draft for changing a document status."><figcaption><p>未保存的 Workflow 草稿，用于更改文档状态。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-zh.png" alt="示例草稿中的“然后”卡片把状态设置为待批准。触发条件和筛选条件尚未配置。"><figcaption><p>示例草稿中的“然后”卡片把状态设置为待批准。触发条件和筛选条件尚未配置。</p></figcaption></figure>
 
 ![Document row for a delivery note with status Pending approval, assigned to Amier Haider](<../../../.gitbook/assets/8 (2).png>)
 
@@ -102,7 +102,7 @@ Then: **Assign document to:** Approval owner
 
 **Change Status to:** Pending Approval
 
-<figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update.png" alt="Status-change action in an unsaved workflow draft."><figcaption><p>未保存的 Workflow 草稿中的状态更改操作。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-zh.png" alt="更改状态卡片的目标状态为待批准。请另外检查是否触发工作流。"><figcaption><p>更改状态卡片的目标状态为待批准。请另外检查是否触发工作流。</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/15 (1).png" alt="Document row for Banana_invoice_de (1).pdf with status Pending approval, assigned to Asad Usman Khan"><figcaption></figcaption></figure>
 
@@ -116,9 +116,9 @@ Then: **Assign document to:** Approval owner
 
 您可以为这些文档设置特定状态，或将它们分配给特定的员工。
 
-<div align="center"><figure><img src="../../../.gitbook/assets/s150-workflow_test9_match_check_overview.png" alt="Unsaved workflow draft with a purchase-order comparison condition."><figcaption><p>未保存的 Workflow 草稿，包含采购订单比较条件。</p></figcaption></figure></div>
+<div align="center"><figure><img src="../../../.gitbook/assets/s150-workflow_test9_match_check_overview-zh.png" alt="示例草稿将采购订单比较条件与更改状态操作组合在一起。"><figcaption><p>示例草稿将采购订单比较条件与更改状态操作组合在一起。</p></figcaption></figure></div>
 
-<figure><img src="../../../.gitbook/assets/prior-u035-en.png" alt="Purchase-order comparison card in the English workflow picker."><figcaption><p>英文 Workflow 选择器中的采购订单比较卡片。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/prior-u035-zh.png" alt="在“和”卡片库中选择“与采购订单比较”，再选择要检查的字段。"><figcaption><p>在“和”卡片库中选择“与采购订单比较”，再选择要检查的字段。</p></figcaption></figure>
 
 **Logic Card: Quantity or Unit Price or Discount Match**
 
@@ -164,3 +164,5 @@ Then: **Assign document to:** Approval owner
 <figure><img src="../../../.gitbook/assets/workflow-notification-card-20261207-zh.png" alt="未保存的 Workflow 草稿“然后…”部分中的“任务”卡片"><figcaption></figcaption></figure>
 
 根据设置，该用户会在 DocBits 中获得一个新任务，并可选地收到一封邮件，通知其有新任务。
+
+**相关指南** · [我的工作流何时运行？](../workflow-execution-model.md) · [系统诊断工作流问题](../workflow-troubleshooting.md)

@@ -9,7 +9,7 @@
 
 点击 **Save as training** 后，这两种标签会一并保存为该供应商的 AI 标签。
 
-<figure><img src="../../../.gitbook/assets/ai-table-prompt-filled-en.png" alt="在 AI 指令卡片中输入的一行提示"><figcaption><p>在 <strong>Prompt for the AI</strong> 中每行输入一条指令。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-prompt-filled-en.png" alt="在 AI 指令卡片中输入的一行提示"><figcaption><p><em>图示语言 · 英语</em> — 在 <strong>Prompt for the AI</strong> 中每行输入一条指令。</p></figcaption></figure>
 
 ## 逐步添加标签
 

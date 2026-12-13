@@ -56,9 +56,9 @@
 4. 在测试环境中通过处理具有代表性的文档来测试更改后的脚本（编辑器没有 **Test** 按钮）。准备好后，在 **Version History** 中选择该草稿的对勾图标，使该版本成为活动版本。启用另一个版本时，DocBits 会提示未保存的更改将丢失。
 5. 返回 Scripts 列表，并检查卡片的 **Active/Inactive** 开关。Version History 中标记为 **ACTIVE** 的版本表示被选中的版本；卡片上的开关控制脚本是否运行。
 
-<figure><img src="../../../../../.gitbook/assets/dbdc157-script-published-version-en.png" alt="以只读方式显示的已发布脚本版本，并提示将其克隆为草稿"><figcaption><p>已发布的版本不能直接编辑。请使用 Version History 中的铅笔图标创建草稿。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc157-script-published-version-en.png" alt="以只读方式显示的已发布脚本版本，并提示将其克隆为草稿"><figcaption><p><em>图示语言 · 英语</em> — 已发布的版本不能直接编辑。请使用 Version History 中的铅笔图标创建草稿。</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc157-script-editable-draft-en.png" alt="Version History 中可编辑的草稿，旁边是当前活动的脚本版本"><figcaption><p>在使其成为活动版本之前，请先保存并检查草稿。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc157-script-editable-draft-en.png" alt="Version History 中可编辑的草稿，旁边是当前活动的脚本版本"><figcaption><p><em>图示语言 · 英语</em> — 在使其成为活动版本之前，请先保存并检查草稿。</p></figcaption></figure>
 
 ### 版本历史
 

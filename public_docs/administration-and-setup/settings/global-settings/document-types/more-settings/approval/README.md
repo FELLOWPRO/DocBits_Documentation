@@ -62,7 +62,7 @@
 
 只有在相应步骤开启时才会出现对应的链接。只要 **Approve before export** 开启，就会显示 **Design In Review Form** 一行；**Design Reject Form** 一行在面板中始终可用。上面示例中的面板已开启 **Approve before export**，因此已经显示 **DESIGN APPROVAL FORM** 链接以及 **Design In Review Form** 和 **Design Reject Form** 两行：
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Approval and Rejection 面板，显示 DESIGN APPROVAL FORM 链接以及 Design In Review Form 和 Design Reject Form 两行"><figcaption>各审批步骤及其 Design 链接。每个链接都会打开该步骤的表单构建器。</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Approval and Rejection 面板，显示 DESIGN APPROVAL FORM 链接以及 Design In Review Form 和 Design Reject Form 两行"><figcaption><em>图示语言 · 英语</em> — 各审批步骤及其 Design 链接。每个链接都会打开该步骤的表单构建器。</figcaption></figure>
 
 选择链接会打开该表单的**表单构建器**。它与用于文档布局的构建器相同：顶部栏以语言-来源选择器（这里是 **DEFAULT**）开头，后面是一个彩色徽章，标明您正在编辑的表单：**Approval**、**Review** 或 **Reject**。左侧面板有三个选项卡：
 

@@ -23,7 +23,7 @@
 
 ## AI 表格一览
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="AI Extracted 表格及其列标题和四行内容"><figcaption><p>两个选项卡、AI Extracted 表格及其列标题。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="AI Extracted 表格及其列标题和四行内容"><figcaption><p><em>图示语言 · 英语</em> — 两个选项卡、AI Extracted 表格及其列标题。</p></figcaption></figure>
 
 * **选项卡。** _AI Extracted table_ 是 AI 读取的内容。_Extracted table_ 是根据已训练规则生成的传统表格。文档存在 AI 表格时，默认打开 AI 选项卡。
 * **列标题。** 每一列都显示列名、一个小的**来源**符号（将鼠标悬停其上会显示 _AI · mapping_、_AI · synonym_ 等，说明 AI 是如何匹配该列的）、一个**三点**菜单，以及（对已映射的列）一个**名称按钮**，点击即可更改该列对应到哪个列。

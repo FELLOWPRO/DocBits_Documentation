@@ -82,3 +82,5 @@
 ```
 
 本文档对 `public.document_type_attributes` 表进行了结构化概述，帮助开发人员了解每一列的用途和用法。
+
+**相关指南** · [文档类型](document-type.md) · [SQL 访问](README.md)

@@ -25,3 +25,5 @@
 当前向导可在启用移动后选择目标文件夹；不要把移动操作等同于“导入全部已读和未读邮件”，也不要假定目标始终为垃圾箱。请根据实际连接设置，使用一封获准测试邮件验证读取范围、附件处理及导入后的文件夹和已读状态。
 
 如果收到错误消息，提示您没有权限建立此类连接，则需要由拥有 Azure 管理员权限的人员授权此连接。有关更多信息，请访问以下页面：https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps
+
+**相关指南** · [手动导入](../manual-import.md) · [如何导入文档](../README.md)

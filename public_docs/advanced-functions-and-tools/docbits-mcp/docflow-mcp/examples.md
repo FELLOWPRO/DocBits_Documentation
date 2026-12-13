@@ -236,3 +236,5 @@
 ```
 
 导入后，系统会自动验证这些卡片。使用 `sdk_list_submissions` 查看卡片状态，并使用 `sdk_approve_card` 审批卡片。
+
+**相关指南** · [DocFlow MCP](README.md)

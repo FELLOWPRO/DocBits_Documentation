@@ -130,3 +130,5 @@
 我保存会计核算并等待反馈。随后，我重新加载发票。两个成本中心、百分比和金额仍然存在。重新加载后，我还会检查总额和剩余余额。
 
 <figure><img src="../../.gitbook/assets/customer-save-zh-accounting-email-v2.png" alt="保存分摊并在重新打开后核验"><figcaption><p>保存分摊并在重新打开后核验</p></figcaption></figure>
+
+**相关指南** · [验证界面](validation-screen/README.md) · [5 分钟核对发票](../../practice/invoice-check.md)

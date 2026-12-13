@@ -6,12 +6,12 @@ description: "使用 Text、Number、Yes/No 和 Document 变量，包括组织�
 
 ## 视频：变量、测试与激活
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.vtt) · 1:53
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.vtt) · 1:50
 
 <details>
-<summary>转录文本（英文）</summary>
+<summary>转录文本</summary>
 
 使用花括号图标打开 Variables。选择 Text、Number、Yes or No 或 Document。Search 可以查找变量名称。Document 变量存储由专用 Workflow 操作设置的引用。此表单不接受文档值。
 
@@ -40,7 +40,7 @@ description: "使用 Text、Number、Yes/No 和 Document 变量，包括组织�
 | **Yes/No** | 一个布尔标志。 | 设置初始的 Yes/No 开关。 |
 | **Document** | 一个文档引用。 | 由相应的 Workflow 操作分配。此表单不接受手动输入的文档默认值。 |
 
-<figure><img src="../../../.gitbook/assets/advanced_workflows_variable_form_en.png" alt="New Variable form showing Text, Number, Yes/No and Document"><figcaption><p>选择一个类型，输入唯一的名称，并在适用时设置初始值。</p></figcaption></figure>
+**示例** — 创建名为 `approval_limit` 的数字变量，将默认值设为 500。在条件节点中比较发票总金额与该变量，测试金额为 500 和 501 时分别走哪条分支。
 
 ## 创建与使用
 

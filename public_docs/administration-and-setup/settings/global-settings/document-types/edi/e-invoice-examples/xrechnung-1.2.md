@@ -15,3 +15,5 @@
 ## 导出到 Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Infor 表格行，显示供应商发票的金额、供应商名称和关联 ID"><figcaption><p>Infor M3 中以供应商发票行形式显示的发票。</p></figcaption></figure>
+
+**相关指南** · [电子发票示例](README.md)

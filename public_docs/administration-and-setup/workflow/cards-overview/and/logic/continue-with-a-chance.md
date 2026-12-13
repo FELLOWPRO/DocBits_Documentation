@@ -23,3 +23,5 @@
 * 用户将此卡片配置为**概率为 30%**。工作流到达此卡片时，有 30% 的概率继续执行下一步。当需要随机抽样或部分处理时，这种设置非常适用。
 
 通过使用“按条件继续”卡片，组织可以在工作流中引入受控随机性、开展流程实验，并利用概率条件改进决策。
+
+**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

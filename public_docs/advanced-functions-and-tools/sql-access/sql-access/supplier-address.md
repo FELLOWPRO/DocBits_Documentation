@@ -122,3 +122,5 @@
 - **作用**：该表的主键。
 - **典型内容**：表示记录的 UUID。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

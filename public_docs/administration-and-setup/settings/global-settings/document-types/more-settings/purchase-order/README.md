@@ -8,9 +8,9 @@
 2. 找到 **Invoice** 卡片并选择其齿轮图标（**More Settings**）。
 3. 打开 **Purchase Order** 部分，查看其匹配和校验选项。
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>Invoice 卡片。使用齿轮图标打开 More Settings；其他控件针对该文档类型。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>图示语言 · 英语</em> — Invoice 卡片。使用齿轮图标打开 More Settings；其他控件针对该文档类型。</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>More Settings 中的 Purchase Order 部分（已折叠）。展开其标题可查看选项。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>图示语言 · 英语</em> — More Settings 中的 Purchase Order 部分（已折叠）。展开其标题可查看选项。</p></figcaption></figure>
 
 先从匹配规则和容差入手，然后调整匹配与导出相关的行为：
 

@@ -3,3 +3,5 @@
 
 
 {% embed url="https://youtu.be/SmaKovY7Y_8" %}
+
+**相关指南** · [课程](README.md)

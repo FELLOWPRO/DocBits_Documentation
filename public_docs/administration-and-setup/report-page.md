@@ -58,3 +58,5 @@
 <figure><img src="../.gitbook/assets/report-status-statistic-zh.png" alt="展开的“状态统计”卡片，列名为“类型”、“状态”和“数数”"><figcaption><p><strong>状态统计</strong>。</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-zh.png" alt="“导出统计”中展开了一个现有组织，组织名称和行值已遮罩；图中展示的是现有统计数据。"><figcaption><p>“导出统计”中展开了一个现有组织，组织名称和行值已遮罩；图中展示的是现有统计数据。</p></figcaption></figure>
+
+**相关指南** · [无接触智能](analytics-dashboard/touchless-intelligence/README.md)

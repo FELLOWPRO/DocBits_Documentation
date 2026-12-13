@@ -121,3 +121,5 @@
 - **作用**：外键
 - **典型内容**：用于关联子组织的 UUID。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

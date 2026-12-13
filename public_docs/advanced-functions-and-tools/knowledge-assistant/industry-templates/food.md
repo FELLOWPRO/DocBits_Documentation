@@ -2,6 +2,8 @@
 
 在审核之前，您可以有针对性地核对数字和文档版本，并将原始文档放在一旁：例如供应商证书、规格或 CCP 记录，前提是这些文档已在您的知识库中。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 
 _使用虚构数据的演示 · 英文 · 1:55 分钟 · Full HD_

@@ -37,7 +37,7 @@ DocBits 租户表单需要一个客户端密码。在 **Certificates & secrets**
 | Client App Value | 该注册中的客户端密码 Value。 |
 | Tenant Type | 租户的云环境，例如 Commercial 或 GCC High。请选择与您的 Microsoft 365 云相符的值；DocBits 中的下拉列表列出了可用的类型。 |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="当前英文版向导，包含 OAuth Office365 - Tenant、DocBits 路由、三个空白的凭证字段、Commercial 租户类型、Test connection 和 Save。"><figcaption><p>Tenant 变体有自己的凭证表单。此示例使用 DocBits 路由和 Commercial 租户类型；三个凭证字段均为空白。截取此文档图片时没有使用 Test connection 和 Save。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="当前英文版向导，包含 OAuth Office365 - Tenant、DocBits 路由、三个空白的凭证字段、Commercial 租户类型、Test connection 和 Save。"><figcaption><p><em>图示语言 · 英语</em> — Tenant 变体有自己的凭证表单。此示例使用 DocBits 路由和 Commercial 租户类型；三个凭证字段均为空白。截取此文档图片时没有使用 Test connection 和 Save。</p></figcaption></figure>
 
 在 **Save** 之前，请使用获得授权的租户凭证执行 **Test connection**。测试会联系所配置的服务；Save 会提交租户配置。连接测试成功并不能证明消息或文档已被导入。如果您只是查看表单，请使用 **Cancel** 或关闭控件。
 

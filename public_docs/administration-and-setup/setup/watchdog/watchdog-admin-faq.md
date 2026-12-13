@@ -265,3 +265,5 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 **日志级别：** DEBUG、INFO、WARNING、ERROR
 
 **远程日志：** WatchDog 也会将日志发送到 DocBits（可在日志选项卡中查看），并可选择发送到 Logtail 云日志服务。
+
+**相关指南** · [WatchDog](README.md)

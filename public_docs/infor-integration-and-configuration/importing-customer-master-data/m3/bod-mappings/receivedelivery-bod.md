@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**注意**</mark>：如果 XPath 不可用，则使用备用 XPath。
+
+**相关指南** · [字段映射](../../field-mappings.md) · [BOD 映射](README.md)

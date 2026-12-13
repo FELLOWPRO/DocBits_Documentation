@@ -408,3 +408,5 @@ Workflow Continues
 **Q: 可以根据条件发送吗？** A: 可以！使用“Where”和“And”条件来控制电子邮件的发送时间
 
 **Q：我如何知道是否收到电子邮件？** A：在 DocBits 中检查电子邮件日志以了解发送状态
+
+**相关指南** · [理解并配置工作流卡片](../card-reference-standard.md) · [工作流日志](../workflow-logs.md)

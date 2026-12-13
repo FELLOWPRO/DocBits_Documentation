@@ -24,3 +24,5 @@ Infor 管理员会为**特定的 DocBits 环境和组织**配置 API Gateway 端
 <figure><img src="../../.gitbook/assets/prior-u020-zh.png" alt="Infor ION BOD 的中文导出草稿。“信息”和“离子生化需氧量”分别误译了品牌 Infor 和技术名称 ION BOD；部署方式仍为英文。本图未上传文件、保存或测试连接。"><figcaption><p>Infor ION BOD 的中文导出草稿。“信息”和“离子生化需氧量”分别误译了品牌 Infor 和技术名称 ION BOD；部署方式仍为英文。本图未上传文件、保存或测试连接。</p></figcaption></figure>
 
 管理员验证 ION 路由后，保存配置并测试一份非生产文档。在 DocBits 和 Infor ION 中检查其状态。保存表单或 API metadata 条目并不能证明导出成功。
+
+**相关指南** · [导出至 Infor](README.md)

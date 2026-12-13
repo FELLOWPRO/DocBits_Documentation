@@ -58,3 +58,5 @@
 * **典型内容**：布尔值；实例处于活动状态时通常为 `False`，例如 `False`。
 
 本文档全面介绍了 `public.batch_instance` 表，详细说明了每一列的用途和结构，这对使用此数据模型的开发人员至关重要。
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

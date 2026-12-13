@@ -47,3 +47,5 @@
 {% hint style="info" %}
 屏幕截图取自 DocBits 测试组织，应用界面语言设置为中文。
 {% endhint %}
+
+**相关指南** · [终端用户部分](README.md)

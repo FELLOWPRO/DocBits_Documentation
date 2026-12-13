@@ -23,3 +23,5 @@
 * 用户配置此卡片，检查 **《文件处理》** 模块是否**处于激活状态。** 如果模块已激活，工作流将继续并触发自动化文档处理任务。如果模块未激活，工作流将停止，以避免不必要的操作。
 
 通过使用“Module Active Check”卡片，组织可以提高工作流的可靠性，避免因模块未激活而导致的错误，并确保流程与系统配置保持一致。
+
+**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

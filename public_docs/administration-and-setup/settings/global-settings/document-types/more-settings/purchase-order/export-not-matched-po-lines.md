@@ -21,3 +21,5 @@
 * 如果启用此设置，**会包含在导出内容中**。
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-zh-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-zh-light-20261029.png" alt="通过三个采购订单行了解导出范围"></picture><figcaption><p>三个采购订单行（其中一行已匹配）的导出范围。</p></figcaption></figure>
+
+**相关指南** · [采购订单匹配规则](purchase-order-matching-rules.md) · [明确容差参考侧与采购订单比较方向](../../../../../workflow/masterclass/tolerances-and-po.md)

@@ -67,3 +67,5 @@ GET https://eu.dev.api.docbits.com/dev-api/version
 请从当前 API 规范中获取路径和必填字段，并在执行前对用户修改进行业务审核。本文不展示真实用户或组织数据，也不能证明电子邮件地址修改已成功。
 
 已核查当前 Dev API 规范、无需身份验证的版本查询，以及中文 DocBits 密钥管理和空白表单的真实界面。界面核查使用了获准的测试账户和只读界面元数据查询。未创建密钥、上传文档、创建用户、修改或删除数据。未测试针对文档或用户记录的业务 API 操作，也没有在 Postman 应用中测试请求。
+
+**相关指南** · [使用 Postman 测试 BOD 连接](test-your-bod-connection-with-postman.md)

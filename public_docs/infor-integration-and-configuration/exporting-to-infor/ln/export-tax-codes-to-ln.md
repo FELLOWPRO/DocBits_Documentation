@@ -219,3 +219,5 @@ Um die Steuerzeile mit der Kostenzeile zu verknüpfen:
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt=""><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [Infor-LN-Integration](README.md) · [Export nach Infor](../README.md)

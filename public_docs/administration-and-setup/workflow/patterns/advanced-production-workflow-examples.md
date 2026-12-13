@@ -201,3 +201,5 @@ Prüfen Sie jede Ergebnisverbindung ausdrücklich, einschließlich der Weiterlei
 Prüfen Sie Exporteinstellungen, Validierungsoptionen und den Umgang mit offenen Aufgaben anhand Ihrer eigenen Anforderungen. Eine konfigurierte Exportaktion oder ein erfolgreicher Knoteneintrag belegt keinen Empfang durch ein externes System.
 
 Validieren Sie den angepassten Workflow in einer autorisierten Testumgebung, einschließlich aller relevanten Bedingungsergebnisse und fehlender Zuweisungsdaten. Diese Produktionsbeispiele wurden gelesen, ohne sie zu verändern oder erneut auszuführen.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

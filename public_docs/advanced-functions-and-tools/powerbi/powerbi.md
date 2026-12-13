@@ -87,3 +87,5 @@ Die geplante Aktualisierung hängt von Lizenz bzw. Kapazität des Arbeitsbereich
 [Offizielle Dokumentation — psqlODBC](https://odbc.postgresql.org/docs/config-opt.html)
 
 [Offizielle Dokumentation — Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**Passende Anleitungen** · [Verbindung über schreibgeschützte Datenbank](connect-via-read-only-database.md) · [SQL-Zugriff](../sql-access/sql-access/README.md)

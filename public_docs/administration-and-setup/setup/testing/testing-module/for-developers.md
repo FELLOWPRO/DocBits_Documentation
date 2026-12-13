@@ -106,3 +106,5 @@ Vertrauliche Werte gelten nur für den Lauf und werden nie gespeichert.
 * Screenshot-Schritte werden übersprungen (der Lauf wird **Blockiert**).
 
 Für alles darüber hinaus verwenden Sie Playwright direkt.
+
+**Passende Anleitungen** · [Testing-Modul](README.md)

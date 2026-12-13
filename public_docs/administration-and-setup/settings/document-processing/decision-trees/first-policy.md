@@ -16,3 +16,5 @@ Wenn der Gesamtbetrag **1500** ist, werden die Regeln wie folgt ausgewertet:
 
 * **Regel 1**: Total Amount <= 1000 (trifft nicht zu)
 * **Regel 2**: Total Amount <= 2000 (trifft zu) → Der Entscheidungsbaum beendet die Auswertung weiterer Regeln und wendet **GROUP_2** an.
+
+**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/masterclass/decision-table-routing.md)

@@ -66,3 +66,5 @@ Diese Workflow-Karte prüft, ob ein Kontrollkästchenfeld auf dem Dokument aktiv
 ## Fazit:
 
 Die Workflow-Karte „Checkbox is checked“ macht ein Kontrollkästchen auf dem Dokument zu einer Workflow-Bedingung. So kann ein Workflow auf einen manuellen Schritt warten, etwa eine abgeschlossene Prüfung, bevor die folgenden Aktionen ausgeführt werden.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

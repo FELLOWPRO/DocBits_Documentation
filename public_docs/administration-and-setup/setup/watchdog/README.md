@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-infographic.svg" alt="WatchDog-Übersicht"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="WatchDog-Infografik"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="WatchDog-Infografik"><figcaption><em>Abbildung · Englisch</em> — </figcaption></figure>
 
 **WatchDog** ist ein Windows-basierter On-Premise-Dienst, der lokale Ordner auf eingehende Dokumente überwacht, sie zur Verarbeitung in die DocBits Cloud hochlädt und fertig verarbeitete Dokumente in lokale Ordner oder ERP-Systeme zurückexportiert.
 

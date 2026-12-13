@@ -49,3 +49,5 @@ Diese Workflow-Karte startet einen Workflow (Auslöser) nach einem Zeitplan, äh
 ## Fazit:
 
 Die Karte „Scheduled workflow start“ führt Workflows zu festen Zeiten aus statt bei jedem Ereignis. Da jede Ausführung nur die Dokumente erfasst, die sich seit der vorherigen Ausführung geändert haben, bleibt die regelmäßige Verarbeitung auf neue Arbeit konzentriert.
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../workflow-execution-model.md)

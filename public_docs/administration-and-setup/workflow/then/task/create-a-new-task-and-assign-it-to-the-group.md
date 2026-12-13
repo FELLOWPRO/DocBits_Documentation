@@ -81,3 +81,5 @@ Die Workflow-Karte **„Gruppenaufgabe oder Benachrichtigung erstellen“** vere
 **Erwartetes Ergebnis und Gegenbeispiel:** Die Gruppe erhält die Aufgabe. Bestätigen Sie den Titel und den Beauftragten in der Aufgabenliste; Die E-Mail-Zustellung ist eine separate Prüfung, wenn sie aktiviert ist.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

@@ -46,3 +46,5 @@ Diese Karte eignet sich für Dokumentenmanager und Administratoren, die sicherst
 * Ein Benutzer lädt ein Dokument hoch, das entweder eine "Rechnung" oder eine "Gutschrift" sein könnte. Mit dem "Ist"-Operator bestätigt die Karte, dass das Dokument einem der ausgewählten Typen entspricht, sodass das System die entsprechenden Regeln und Kategorisierung anwenden kann.
 
 Durch die Verwendung der Karte "Validierung mehrerer Dokumententypen" können Organisationen die Flexibilität des Workflows verbessern, die Kategorisierung automatisieren und sicherstellen, dass Dokumente ordnungsgemäß behandelt werden, auch wenn mehrere Typen zutreffen.
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../workflow-execution-model.md)

@@ -2,7 +2,7 @@
 
 ## Vom extrahierten Wert zur nachgelagerten Prüfung
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Ein extrahierter Wert wird zu einem gezielt verarbeiteten Wert. Das Diagramm ist schematisch; das tatsächliche Verhalten bestimmen die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Abbildung · Englisch</em> — Ein extrahierter Wert wird zu einem gezielt verarbeiteten Wert. Das Diagramm ist schematisch; das tatsächliche Verhalten bestimmen die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>
 
 Eine Transformation ändert vorhandene Daten; sie führt keine erneute OCR aus. Sie liest eine Eingabe, prüft ihre Bedingung, führt die konfigurierten Schritte aus und schreibt das Ergebnis zurück. Ist die Bedingung nicht erfüllt, wird die Regel übersprungen.
 
@@ -15,7 +15,7 @@ Eine Transformation ändert vorhandene Daten; sie führt keine erneute OCR aus. 
 
 **Prüfen Sie Wiederholungen:** Eine Regel sollte ihren bereits aufbereiteten Wert nicht bei jedem Speichern erneut ändern. Verwenden Sie geeignete idempotente Schritte, eine unveränderte Quelle oder die beabsichtigte einmalige Ausführung. Details und Beispiele folgen unten; [PO matching rules](../more-settings/purchase-order/purchase-order-matching-rules.md) erklären das nachgelagerte Mapping.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/de.mp4" %}
 
 ## Praxisbeispiel
 

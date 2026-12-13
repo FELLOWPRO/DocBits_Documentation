@@ -27,3 +27,5 @@ Diese Workflow-Karte legt den zugewiesenen Benutzer eines registrierten Lieferan
 ## Fazit:
 
 Die Workflow-Karte „Assign User to Supplier“ gibt jedem Lieferanten automatisch einen zuständigen Ansprechpartner, wenn sich sein Status ändert, zum Beispiel nach der Registrierung. Spätere Schritte, etwa E-Mails an den zugewiesenen Benutzer, können auf dieser Zuweisung aufbauen.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

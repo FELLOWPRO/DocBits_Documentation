@@ -18,6 +18,8 @@ Claude verwendet die Berechtigungen des eigenen DocBits-Kontos. Abfragbar sind d
 
 Mit einer Bestellung beginnen und Claude bitten, sie mit den Lieferscheinen und Rechnungen abzugleichen. Jede Abweichung lässt sich im selben Gespräch nachverfolgen, einschließlich der Frage, welche Dokumente verwendet wurden.
 
+*Videosprache · Englisch*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Videoplayer mit englischen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Wenn die Datensätze vereinbarte Liefertermine und tatsächliche Wareneingangsda
 > Welche Lieferanten haben nach dem vereinbarten Termin geliefert? Zeige die verspäteten Lieferungen in einem Diagramm. Liste alle Datensätze auf, bei denen Terminangaben fehlen, damit ich weiß, was du nicht prüfen konntest.
 
 ## Infor-Insights und Morgenbriefings: Erklärvideo
+
+*Videosprache · Englisch*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

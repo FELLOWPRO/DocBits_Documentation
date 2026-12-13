@@ -26,6 +26,8 @@ Eine Spalte füllt drei Felder, ein falscher Stückpreis und zusätzliche Zeilen
 
 ### 4. Rabatt, Steuer und Zeilen mit Menge null
 
+*Videosprache · Englisch*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
 
 Fehlender Rabatt und fehlende Steuer auf kanadischen und britischen Rechnungen und Zeilen, die nicht geliefert wurden. Etwa 1,4 Minuten.
@@ -37,6 +39,10 @@ Fehlender Rabatt und fehlende Steuer auf kanadischen und britischen Rechnungen u
 Fünf ungewöhnliche Rechnungslayouts, die DocBits ohne jede Hilfe richtig liest, und was Sie zuerst tun.
 
 ### 6. Der Assistent und wer was ändern darf
+
+*Videosprache · Englisch*
+
+[▶ Deutsch](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
 

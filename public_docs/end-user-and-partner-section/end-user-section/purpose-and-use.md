@@ -42,3 +42,5 @@ Der Validierungsbildschirm in DocBits ist darauf ausgelegt, die Genauigkeit und 
 * **Benutzerführung**:
   * **Fehlermeldungen**: Bietet spezifische und verständliche Fehlermeldungen, wenn Eingaben nicht den Anforderungen entsprechen.
   * **Hilfe und Hinweise**: Bietet Hilfetexte oder Tooltips, um Benutzern bei der korrekten Dateneingabe zu helfen.
+
+**Passende Anleitungen** · [Dokument-Flow](dashboard/document-flow.md)

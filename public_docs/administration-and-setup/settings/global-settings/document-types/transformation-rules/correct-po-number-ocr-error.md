@@ -33,3 +33,5 @@ Dieses Beispiel korrigiert ein bekanntes Extraktionsmuster. Es beweist weder die
 ## Warum zwei Affix-Schritte?
 
 Der aktuelle Editor verlangt für positionsabhängige Schritte wie **Find & replace** ein separates Quellfeld, auch wenn **Nur einmal pro Dokument ausführen** aktiviert ist. Die beiden Präfix-Schritte funktionieren auf demselben Feld. Nach der Korrektur beginnt der Wert nicht mehr mit `060`; bei weiteren Speichervorgängen greift die Bedingung daher nicht mehr.
+
+**Passende Anleitungen** · [Transformationsregeln](README.md)

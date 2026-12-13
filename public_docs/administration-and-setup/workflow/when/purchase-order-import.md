@@ -34,3 +34,5 @@ Diese Workflow-Karte startet einen Workflow (Auslöser), wenn eine Bestellung in
 ## Fazit:
 
 Mit der Karte „Purchase order import“ können Workflows reagieren, sobald Bestelldaten angelegt oder aktualisiert werden, ohne auf ein Dokument zu warten. So bleiben Folgeprozesse mit den Bestellungen aus dem ERP-System im Takt.
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../workflow-execution-model.md)

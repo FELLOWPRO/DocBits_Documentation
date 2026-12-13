@@ -60,3 +60,5 @@ Die Workflow-Karte **"Change Entries in Table"** ermöglicht automatisierte Aktu
 **Erwartetes Ergebnis und Gegenbeispiel:** Eine vorhandene Menge von `2` wird zu `3`. Das Wiederholen dieser Aktion erzeugt `4`, also verwenden Sie es nur, wenn eine wiederholte Zugabe beabsichtigt ist.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

@@ -37,3 +37,5 @@ Die oben genannten Codes sind die, die die automatische Logik verwendet. Ob sie 
 {% endhint %}
 
 Prüfer können den Steuercode im Validierungsbildschirm vor der Freigabe eines Dokuments weiterhin ändern.
+
+**Passende Anleitungen** · [Klassifizierung und Extraktion](README.md)

@@ -177,3 +177,5 @@ Um Daten zu importieren, befolgen Sie diese Schritte:
 7.  Wenn Sie überprüft haben, dass alle Informationen korrekt sind, können Sie den Importprozess starten, indem Sie auf die Schaltfläche **"Execute"** klicken.
 
     <figure><img src="../.gitbook/assets/import_csv_5.png" alt=""><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [Feldzuordnungen](../infor-integration-and-configuration/importing-customer-master-data/field-mappings.md) · [Stammdaten importieren](../infor-integration-and-configuration/importing-customer-master-data/README.md)

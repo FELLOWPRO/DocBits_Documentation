@@ -57,3 +57,5 @@ Wenn ein Diagramm keine verfügbaren Daten meldet, versuchen Sie einen größere
 Wenn diese Karte verfügbar ist, kennzeichnet ihr Umgebungshinweis den Geltungsbereich der Fehler, beispielsweise **Nur dev**. Die Karte listet aktuelle Browser-Ausnahmen auf, begrenzt auf 24 Stunden. **Alles als JSON kopieren** kopiert die aktuell in dieser Karte geladenen Einträge, nicht das vollständige Ereignisprotokoll. Ohne Einträge ist die Schaltfläche deaktiviert.
 
 Klicken Sie bei einem vorhandenen Eintrag auf die Meldung, um den Stacktrace aufzuklappen. Über die Zeilenaktionen kopieren Sie diesen Eintrag als JSON oder seinen Stacktrace. Ein Trace-Link erscheint nur, wenn der Eintrag eine Trace-ID besitzt.
+
+**Passende Anleitungen** · [Aktivitätsprotokollierung](README.md)

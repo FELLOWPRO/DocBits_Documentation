@@ -46,3 +46,5 @@ Der Bestellabgleich sollte vor dieser Karte laufen. Ohne zugeordnete Bestellung 
 ## Fazit:
 
 Die Workflow-Karte „Facility of Purchase Order“ stellt die Einrichtung der bestellten Waren als Workflow-Bedingung zur Verfügung. So kann ein Workflow Dokumente für verschiedene Einrichtungen unterschiedlich behandeln, auf Basis der Bestelldaten statt dessen, was auf dem Dokument gedruckt ist.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

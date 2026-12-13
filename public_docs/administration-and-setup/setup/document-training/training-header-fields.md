@@ -20,3 +20,5 @@ Wiederholen Sie diesen Vorgang für alle erforderlichen Felder. Sobald alle notw
 ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/header_field_training_2.png)
 
 Prüfen Sie das gespeicherte Training an weiteren Dokumenten desselben Lieferanten. Ob das Dokument exportiert werden kann, hängt zusätzlich von seinen Validierungen und dem eingerichteten Workflow ab.
+
+**Passende Anleitungen** · [Dokumententraining](README.md)

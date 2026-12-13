@@ -88,3 +88,5 @@ Die Tabelle `public.group_cache` verwaltet offenbar zwischengespeicherte Informa
 * **Hinweis**: Bestimmt Zugriffs- oder Sichtbarkeitsbeschränkungen für gruppenbezogene Dokumente und wird möglicherweise zur Durchsetzung von Sicherheits- oder Organisationsrichtlinien verwendet.
 
 Diese Dokumentation bietet einen umfassenden Überblick über die Tabelle `public.group_cache` mit detaillierten Einblicken in die Funktion jeder Spalte und ihre Rolle im Datenbankschema.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

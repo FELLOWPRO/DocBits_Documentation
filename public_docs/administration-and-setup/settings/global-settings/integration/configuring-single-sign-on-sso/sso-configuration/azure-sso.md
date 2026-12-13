@@ -27,3 +27,5 @@ Laden Sie in der SAML-Einrichtung der Entra-Anwendung die **Verbundmetadaten-XML
 ## 4. Die Anmeldung testen
 
 Bitten Sie den zugewiesenen Testbenutzer, eine neue Browsersitzung zu starten und sich über das konfigurierte Microsoft-Konto anzumelden. Prüfen Sie, ob der Benutzer in der vorgesehenen DocBits-Organisation landet und den erwarteten Zugriff hat. Schlägt die Anmeldung fehl, vergleichen Sie Entitäts-ID, ACS-URL, Mandant, Zuweisungen, Claims und Metadaten in beiden Systemen, bevor Sie die Konfiguration ändern.
+
+**Passende Anleitungen** · [Single Sign-On (SSO) konfigurieren](../README.md) · [Verbinden Sie DocBits mit Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

@@ -259,3 +259,5 @@ Die Tabelle `public.purchase_order_line` speichert detaillierte Informationen zu
 * **Bedeutung**: Erweiterter Betrag der Position.
 * **Rolle**: Beschreibendes Feld.
 * **Typischer Inhalt**: Ein numerischer Wert, der den erweiterten Betrag darstellt; er kann dem total\_amount entsprechen, wenn keine Rabatte oder Zusatzkosten anfallen.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

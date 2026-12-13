@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Hinweis**</mark>: Wenn der XPath nicht verfügbar ist, wird der Fallback-XPath verwendet.
+
+**Passende Anleitungen** · [Feldzuordnungen](../../field-mappings.md) · [BOD-Mappings](README.md)

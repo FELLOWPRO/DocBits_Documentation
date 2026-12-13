@@ -32,3 +32,5 @@ Die Tabelle lässt sich nicht direkt bearbeiten. Löschen Sie eine Zuordnung, we
 {% hint style="warning" %}
 Das Löschen eines Eintrags kann in dieser Tabelle nicht rückgängig gemacht werden. Prüfen Sie Lieferanten-ID und beide Artikelnummern, bevor Sie bestätigen.
 {% endhint %}
+
+**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../../../workflow/masterclass/tolerances-and-po.md)

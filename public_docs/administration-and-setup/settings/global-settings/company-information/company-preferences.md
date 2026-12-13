@@ -21,7 +21,7 @@ Die Änderung gilt für die gesamte Organisation. Informieren Sie daher Ihr Team
 
 Öffnen Sie **Betragsformatierung** und wählen Sie das regionale Format, das Ihre Organisation verwendet. Die Liste bietet die verfügbaren regionalen Formate an, zum Beispiel für Deutschland, die Vereinigten Staaten, Großbritannien oder Frankreich; die genauen Bezeichnungen stammen von DocBits.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Auswahl „Betragsformatierung“ mit regionalen Formatoptionen (englische Oberfläche)"><figcaption><p>Wählen Sie ein regionales Betragsformat.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Auswahl „Betragsformatierung“ mit regionalen Formatoptionen (englische Oberfläche)"><figcaption><p><em>Abbildung · Englisch</em> — Wählen Sie ein regionales Betragsformat.</p></figcaption></figure>
 
 Klicken Sie nach einer Änderung im Abschnitt **Unternehmenspräferenzen** auf **Speichern**. Diese Schaltfläche ist unabhängig von der Schaltfläche „Speichern“ im darüberliegenden Abschnitt **Unternehmensinformationen**.
 

@@ -82,3 +82,5 @@ Die Tabelle `public.document_type_attributes` dient offenbar der Verwaltung von 
 ```
 
 Diese Dokumentation bietet einen strukturierten Überblick über die Tabelle `public.document_type_attributes` und hilft Entwicklern, Zweck und Verwendung jeder Spalte zu verstehen.
+
+**Passende Anleitungen** · [Dokumenttyp](document-type.md) · [SQL-Zugriff](README.md)

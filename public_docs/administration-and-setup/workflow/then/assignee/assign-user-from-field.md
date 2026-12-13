@@ -46,3 +46,5 @@ Die Workflow-Karte **„Benutzer aus Feld mit Fallback zuweisen“** stellt sich
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein gültiger Feldwert wählt diesen Benutzer aus. Ein leerer oder nicht auflösbarer Wert verwendet den konfigurierten Fallback; Überprüfen Sie beide Fälle.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

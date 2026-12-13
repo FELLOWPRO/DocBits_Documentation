@@ -224,3 +224,5 @@ Die Tabelle `public.sales_order` erfasst und speichert Informationen zu Kundenau
 * **Bedeutung**: Kennung des Benutzers, der den Eintrag als gelöscht markiert hat.
 * **Rolle**: Technisches Feld.
 * **Typischer Inhalt**: Kann `NULL` sein.
+
+**Passende Anleitungen** · [Bestellposition](purchase-order-line.md) · [SQL-Zugriff](README.md)

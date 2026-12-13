@@ -79,3 +79,5 @@ Wann ich einen festen Text als Kennzeichnung benötige und wie ich ein vorhanden
 [Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-set-field-text-admin/v1/de-theme-v4.html)
 
 [Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-set-field-text-admin/v1/de.txt)
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

@@ -37,3 +37,5 @@ Diese Workflow-Karte ist darauf ausgelegt, Artikel-IDs zwischen einer Bestellung
 ## **Fazit:**
 
 Die Workflow-Karte "Item ID Comparison" stellt sicher, dass die Artikel-IDs in Dokumenten mit denen in Bestellungen übereinstimmen. Dies hilft, Abweichungen in den Artikelaufstellungen zu vermeiden, und stellt sicher, dass die richtigen Artikel gemäß der Bestellung verarbeitet werden. Die Möglichkeit, auf Basis von irgendeinem oder allen Fällen zu vergleichen, bietet Flexibilität für unterschiedliche Anwendungsfälle und verbessert die Genauigkeit und Effizienz von Beschaffungs-Workflows.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

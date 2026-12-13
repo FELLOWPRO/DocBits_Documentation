@@ -45,3 +45,5 @@ Die Workflow-Karte **Document Type** lässt einen Workflow nur für die von Ihne
 **Erwartetes Ergebnis und Gegenbeispiel:** Eine Rechnung wird angenommen. Eine Gutschrift erfüllt diese Bedingung nicht.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

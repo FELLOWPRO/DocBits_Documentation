@@ -48,3 +48,5 @@ Die Workflow-Karte "Assigned User Condition" ist ein wichtiges Werkzeug für die
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein Dokument, das `Demo Reviewer B` zugewiesen ist, besteht; ein einem anderen Benutzer zugewiesener Fehler schlägt fehl.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

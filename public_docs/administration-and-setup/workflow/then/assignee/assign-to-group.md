@@ -69,3 +69,5 @@ Die Workflow-Karte **"Assign to Group"** automatisiert die Dokumentzuweisung an 
 **Erwartetes Ergebnis und Gegenbeispiel:** Das Dokument wird der ausgewählten Gruppe zugeordnet. Hierbei handelt es sich um eine Dokumentenzuweisung, nicht um ein Versprechen, dass eine zusätzliche Aufgabe oder E-Mail erstellt wird.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

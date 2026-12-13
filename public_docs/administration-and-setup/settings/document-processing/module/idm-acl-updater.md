@@ -36,3 +36,4 @@ Eine falsche Zuordnung gibt exportierten Dokumenten in Infor IDM falsche Zugriff
 
 <figure><img src="../../../../.gitbook/assets/idm-acl-mapping-dialog-20261207-de.png" alt="Der Dialog IDM ACL-Zuordnung hinzufügen mit den drei Feldern und den Schaltflächen Abbrechen und Speichern" width="563"><figcaption></figcaption></figure>
 
+**Passende Anleitungen** · [Modul](README.md)

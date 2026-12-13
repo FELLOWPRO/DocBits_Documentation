@@ -140,3 +140,5 @@ Die Tabelle `public.field_validation_rules` speichert offenbar Metadaten und Val
 - **Rolle**: Beschreibendes Feld.
 - **Typischer Inhalt**: Text, in den Beispieldaten häufig null.
 ```
+
+**Passende Anleitungen** · [Extrahierte Dokumentdaten](document-extracted-data.md) · [SQL-Zugriff](README.md)

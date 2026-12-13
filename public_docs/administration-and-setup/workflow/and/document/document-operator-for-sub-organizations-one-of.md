@@ -58,3 +58,5 @@ Für den Vergleich mit genau einer Unterorganisation kann die Karte **Document O
 ## Fazit:
 
 Die Workflow-Karte „Document Operator for Sub-Organizations one of“ deckt mit einer Bedingung mehrere Unterorganisationen gleichzeitig ab. Das hält Workflows kurz, wenn mehrere Unterorganisationen dieselben Verarbeitungsregeln haben, und stellt sicher, dass Dokumente im richtigen organisatorischen Kontext bearbeitet werden.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

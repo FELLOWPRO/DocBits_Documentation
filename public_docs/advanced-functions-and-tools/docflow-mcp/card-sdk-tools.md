@@ -299,3 +299,5 @@ Sobald ein Organisations-Admin eine Partnerkarte genehmigt, steht sie jeder Orga
 
 Sind Sie nicht der ursprüngliche Autor der Karte, prüfen Sie den Quellcode (und nutzen Sie, sobald 1.1 verfügbar ist, die Quellcode-Ansicht für Partnerkarten), bevor Sie sie genehmigen.
 {% endhint %}
+
+**Passende Anleitungen** · [DocFlow MCP](README.md)

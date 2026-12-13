@@ -9,3 +9,5 @@ Das Video-Karussell erscheint auf dem Vorbereitungs-Dashboard, während Dokument
 ## Verwendung
 
 Tipps laufen nacheinander mit einer kurzen Bildunterschrift darunter. Klicken Sie auf die Punkte unter dem Video, um direkt zu einem bestimmten Tipp zu springen. Es gibt keinen Ton — lesen Sie die Bildunterschrift, um zu sehen, worum es bei jedem Tipp geht.
+
+**Passende Anleitungen** · [Schnellsuche](quick-search.md) · [Dokumentstatus](document-status.md)

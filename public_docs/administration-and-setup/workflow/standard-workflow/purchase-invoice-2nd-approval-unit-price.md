@@ -22,3 +22,5 @@ Dieser Titel weist darauf hin, dass die Regel zur Verwaltung der zweiten Genehmi
 * **Genauigkeit und Compliance sicherstellen**: Diese Regel ist entscheidend, um sicherzustellen, dass der Rechnungsprozess korrekt ist und den vereinbarten Bedingungen entspricht. Indem bei einer Abweichung der Stückpreise eine Prüfung ausgelöst wird, hilft das System, finanzielle Fehler oder potenziellen Betrug zu verhindern.
 * **Genehmigungen optimieren**: Die Automatisierung der Zuweisung zur Prüfung anhand bestimmter Abweichungen hilft, den Genehmigungsprozess zu optimieren, und stellt sicher, dass Probleme umgehend von den zuständigen Mitarbeitern behoben werden.
 * **Finanzielle Aufsicht**: Die Anforderung einer zweiten Genehmigung, insbesondere auf Grundlage des Preisabgleichs, stärkt die finanziellen Kontrollen und die Rechenschaftspflicht innerhalb der Organisation.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

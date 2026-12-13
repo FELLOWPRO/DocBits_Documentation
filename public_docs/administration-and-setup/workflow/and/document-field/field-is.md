@@ -80,3 +80,5 @@ Das Video zeigt, wo Sie die Karte im Workflow Builder finden und wie sie Dokumen
 [Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/de-theme-v4.html)
 
 [Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/de.txt)
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

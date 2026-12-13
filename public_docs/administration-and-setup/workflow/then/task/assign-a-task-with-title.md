@@ -76,3 +76,5 @@ Die Workflow-Karte **„Aufgabe/Benachrichtigung aus Entscheidungstabelle zuweis
 **Erwartetes Ergebnis und Gegenbeispiel:** Die resultierende Aufgabe wird entsprechend dem zurückgegebenen Beauftragten zugewiesen. Testen Sie eine nicht übereinstimmende Regel separat und überprüfen Sie das Kartenprotokoll.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

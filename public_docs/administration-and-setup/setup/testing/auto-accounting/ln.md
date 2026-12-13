@@ -10,3 +10,4 @@ Klicken Sie auf das folgende Symbol, um die einzelnen Positionen der Rechnung an
 
 Hier können Sie die Positionen mit dem abgleichen, was Sie mit dem Auto Accounting exportiert haben.
 
+**Passende Anleitungen** · [Automatische Kontierung](README.md)

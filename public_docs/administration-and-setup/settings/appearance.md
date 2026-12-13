@@ -31,7 +31,7 @@ Unter der Kopfleiste zeigt die Seite von oben nach unten diese Karten. Auf breit
 
 Ein **Speichern** gilt für alle Karten. Es gibt kein separates Speichern für die App-Farbe.
 
-<figure><img src="../.gitbook/assets/appearance-page-20261207-de.png" alt="Seite „Erscheinungsbild“ mit der Kopfleiste, den Karten Vorlagen, App-Farbe, Allgemein und Farben sowie dem Vorschau-Panel"><figcaption><p>Die Seite „Erscheinungsbild“: Kopfleiste mit JSON importieren, Exportieren, Theme zurücksetzen und Speichern, links die Karten, rechts die Vorschau.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-page-20261207-de.png" alt="Seite „Erscheinungsbild“ mit der Kopfleiste, den Karten Vorlagen, App-Farbe, Allgemein und Farben sowie dem Vorschau-Panel"><figcaption><p>Die Seite „Erscheinungsbild“: Kopfleiste mit JSON importieren, Exportieren, Theme zurücksetzen und Speichern, links die Karten, rechts die Vorschau.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Organisationsthemes sind für diese Organisation nicht verfügbar.** Wenn die Seite diesen Hinweis zeigt, antwortet der Theme-Dienst für Ihre Organisation nicht; das geschieht, wenn die Organisation nicht auf dem Release-Kanal Nova ist (siehe [Release-Kanal](global-settings/company-information/README.md#release-channel)). Vorlagen anwenden sowie das Speichern und Zurücksetzen des Themes sind dann deaktiviert und das DocBits-Standardtheme bleibt aktiv. Die Karte App-Farbe funktioniert weiterhin und kann gespeichert werden.
@@ -41,7 +41,7 @@ Ein **Speichern** gilt für alle Karten. Es gibt kein separates Speichern für d
 
 Jede Farbe hat ein Farbfeld (ein Klick öffnet die Farbauswahl des Browsers) und daneben ein Hex-Feld, in das Sie tippen oder einfügen können. Lassen Sie eine Farbe leer, um den DocBits-Standard für diese Farbe zu behalten: Das Feld zeigt den Standard als Platzhalter und das Farbfeld hat einen gestrichelten Rahmen, solange es leer ist. Mit dem Löschen-Button neben einem Feld leeren Sie es wieder. Wechseln Sie über die Tabs **Hell** / **Dunkel** in den anderen Modus; eine Farbe, die Sie für den dunklen Modus nicht setzen, behält ihren eigenen DocBits-Standard für dunkel und übernimmt nicht den hellen Wert.
 
-<figure><img src="../.gitbook/assets/appearance-colours-dark-20261207-de.png" alt="Karte „Farben“ auf dem Tab „Dunkel“ neben der Vorschau"><figcaption><p>Die Karte „Farben“ auf dem Tab „Dunkel“. Die Vorschau zeigt das Ergebnis im dunklen Modus.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-colours-dark-20261207-de.png" alt="Karte „Farben“ auf dem Tab „Dunkel“ neben der Vorschau"><figcaption><p>Die Karte „Farben“ auf dem Tab „Dunkel“. Die Vorschau zeigt das Ergebnis im dunklen Modus.</p></figcaption></figure>
 
 {% hint style="info" %}
 Farben werden als Hex eingegeben: `#rrggbb` oder `#rrggbbaa` (mit Alpha). Namen und `rgb()`-Werte werden nicht akzeptiert, auch wenn die Fehlermeldung des Feldes `rgb()` erwähnt.
@@ -64,7 +64,7 @@ Für ein Design-Token, das die Bedienelemente oben nicht direkt anbieten (zum Be
 
 Eine Überschreibung pro Zeile, `--token: value`, höchstens 100 Zeilen, jeder Wert bis zu 64 Zeichen. Eine ungültige Zeile (falsche Syntax, ein doppeltes Token, ein unbekanntes Token, ein Token, das sich nicht anpassen lässt, ein unzulässiger oder zu langer Wert oder ein Wert, der nicht zu dem passt, was das Token erwartet) wird unter dem Feld als Fehler aufgeführt. **Solange eine Zeile ungültig ist, lässt sich das Theme weder speichern noch exportieren**: Korrigieren oder löschen Sie die Zeile zuerst. Eine geänderte App-Farbe lässt sich währenddessen weiterhin speichern.
 
-<figure><img src="../.gitbook/assets/appearance-overrides-error-20261207-de.png" alt="Feld „Erweiterte Overrides“ mit einer ungültigen Zeile, der Fehlermeldung und deaktiviertem Speichern"><figcaption><p>Eine ungültige Override-Zeile zeigt einen Fehler und hält „Speichern“ deaktiviert.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-overrides-error-20261207-de.png" alt="Feld „Erweiterte Overrides“ mit einer ungültigen Zeile, der Fehlermeldung und deaktiviertem Speichern"><figcaption><p>Eine ungültige Override-Zeile zeigt einen Fehler und hält „Speichern“ deaktiviert.</p></figcaption></figure>
 
 ## Vorschau
 
@@ -78,7 +78,7 @@ Die einzige Ausnahme ist die **App-Farbe**: Während Sie eine Farbe eintippen od
 * **Theme zurücksetzen** fragt nach einer Bestätigung („Organisations-Theme entfernen und zum Standard-Aussehen zurückkehren?“), entfernt dann das gespeicherte Organisationstheme und bringt alle zum DocBits-Standardtheme zurück. Es ändert die App-Farbe **nicht**; verwenden Sie dafür den Button **Zurücksetzen** der Karte App-Farbe. Ein Zurücksetzen lässt sich auf der Seite nicht rückgängig machen: Die Farben müssen neu eingegeben oder neu importiert werden.
 * Ein fehlgeschlagenes Speichern oder Zurücksetzen führt das Problem über dem Editor auf und lässt die Seite unverändert.
 
-<figure><img src="../.gitbook/assets/appearance-reset-dialog-20261207-de.png" alt="Bestätigungsdialog zum Entfernen des Organisations-Themes"><figcaption><p>Der Bestätigungsdialog „Theme zurücksetzen“. „Abbrechen“ lässt das gespeicherte Theme unverändert.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-reset-dialog-20261207-de.png" alt="Bestätigungsdialog zum Entfernen des Organisations-Themes"><figcaption><p>Der Bestätigungsdialog „Theme zurücksetzen“. „Abbrechen“ lässt das gespeicherte Theme unverändert.</p></figcaption></figure>
 
 Vor dem Speichern gibt es keine Kontrastprüfung; siehe [Tipps](#tipps).
 

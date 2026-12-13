@@ -105,3 +105,5 @@ Die Tabelle `public.inbound_emails` speichert und verwaltet Informationen zu E-M
 * **Bedeutung**: Zeitstempel, wann der Datensatz als gelöscht markiert wurde.
 * **Rolle**: Metadatenfeld.
 * **Typischer Inhalt**: Ein Datum-Uhrzeit-Wert, der den Löschzeitpunkt angibt, oder ein Standarddatum, falls nicht zutreffend, z. B. `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Passende Anleitungen** · [Dokumentimportprotokoll](document-import-log.md) · [SQL-Zugriff](README.md)

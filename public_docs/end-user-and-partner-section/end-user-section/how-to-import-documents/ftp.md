@@ -22,3 +22,5 @@ Gehen Sie mit **Weiter** zu den folgenden Schritten **Optionen** und **Konfigura
 ## Dateiarchivierung
 
 Wenn Ihre Verbindung eine Dateiarchivierung anbietet, konfigurieren Sie diese in den Importoptionen. Legen Sie das gewünschte Archivverzeichnis fest und prüfen Sie, dass das Importkonto dort schreiben darf. Testen Sie mit einer Beispieldatei, ob nach erfolgreichem Import die vorgesehene Archivierung erfolgt. Die verfügbaren Optionen hängen vom Verbindungstyp und Ihrer Version ab.
+
+**Passende Anleitungen** · [Importieren](../../../administration-and-setup/settings/document-processing/import/README.md)

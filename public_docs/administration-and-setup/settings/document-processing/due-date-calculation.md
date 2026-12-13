@@ -132,3 +132,5 @@ Die Ziffern vor den letzten beiden sind der Skonto-Prozentsatz, die letzten beid
 | `510` | 0,5 % Skonto bei Zahlung innerhalb von 10 Tagen |
 | `545` | 0,5 % Skonto bei Zahlung innerhalb von 45 Tagen |
 | `0` | Kein Skonto |
+
+**Passende Anleitungen** · [Dokumentenverarbeitung](README.md)

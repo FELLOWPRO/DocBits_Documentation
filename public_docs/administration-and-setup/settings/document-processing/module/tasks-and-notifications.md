@@ -112,3 +112,5 @@ Die Optionen zum Löschen und Abschließen werden gespeichert, sobald Sie einen 
 * **Sichtbarkeit der Arbeitslast**: Aktivieren Sie zusätzlich **Aufgabenanzahl im Dashboard**, wenn das Team im Dashboard sehen soll, welche Dokumente noch offene Aufgaben haben.
 * **Aufgaben, die nur Administratoren oder eine Entscheidung abschließen sollen**: Stellen Sie **Erledigung von Aufgaben ohne Administratorrechte** auf **Nur für Administratoren** oder **Administratoren und zugewiesene Benutzer** und **Aufgabenlöschung durch Nicht-Administratoren** auf **Keine**, wenn Benutzer Aufgaben, die nicht tatsächlich erledigt wurden, nicht entfernen dürfen.
 * **Einzelnutzer- oder vollautomatische Setups**: Sie können sie ausgeschaltet lassen, wenn niemand Dokumente zuweisen oder Aufgaben verfolgen muss.
+
+**Passende Anleitungen** · [Modul](README.md)

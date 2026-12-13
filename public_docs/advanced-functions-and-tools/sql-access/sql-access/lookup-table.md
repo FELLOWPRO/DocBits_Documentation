@@ -112,3 +112,5 @@ Die Tabelle `public.lookup_table` speichert Metadaten zu verschiedenen Eigenscha
 * **Bedeutung**: Kennung einer Unterorganisation innerhalb der Hauptorganisation.
 * **Rolle**: Fremdschlüssel, der möglicherweise auf eine Tabelle für Unterorganisationen verweist.
 * **Typischer Inhalt**: Eine UUID-Zeichenfolge, die die Unterorganisation darstellt, möglicherweise null, falls nicht zutreffend.
+
+**Passende Anleitungen** · [Abfragekonfiguration](lookup-configuration.md) · [SQL-Zugriff](README.md)

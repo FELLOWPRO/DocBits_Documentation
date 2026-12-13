@@ -41,3 +41,5 @@ Behandeln Sie fehlende Felder und leere Länderwerte gesondert; sie können eine
 Der ISO-Umwandlungsfehler bei Eingaben wie `DE` und `DEU` ist davon unabhängig. Der Wechsel zu vollständigen Ländernamen behebt den Fehler der Regionsauswahl nicht.
 
 Die angebotenen Gruppen, darunter EU, Schengen und NAFTA, stammen aus der Kartenimplementierung. Prüfen Sie die Länderzuordnung Ihrer Version, bevor Sie eine Gruppe für eine Geschäftsregel verwenden.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

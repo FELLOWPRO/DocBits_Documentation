@@ -131,3 +131,5 @@ Wenn Ihr Mandant pro-Division-RemitToPartyMaster-BODs sendet und auf die konsoli
 ### Ich möchte alle Lieferanten-Bankverbindungen synchronisieren, nicht nur die letzte. Wie?
 
 Aktivieren Sie die Preference `ALLOW_MULTIPLE_SUPPLIER_ACCOUNTS_SYNC`. Mit aktiviertem Flag wird jede `FinancialParty` aus dem BOD in die `supplier_account`-Tabelle persistiert (IBAN, Finanzkonto-ID, Währungscode, Preference-Indikator). Die Legacy-Spalte `bank_id` im Header enthält weiterhin den letzten Eintrag zur Abwärtskompatibilität.
+
+**Passende Anleitungen** · [Feldzuordnungen](../../field-mappings.md) · [BOD-Mappings](README.md)

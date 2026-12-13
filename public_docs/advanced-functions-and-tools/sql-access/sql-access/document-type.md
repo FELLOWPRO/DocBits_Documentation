@@ -97,3 +97,5 @@ Die Tabelle `public.document_type` speichert Informationen zu den verschiedenen 
 - **Rolle**: Statusfeld.
 - **Typischer Inhalt**: Boolescher Wert (`True` oder `False`), der den Löschstatus anzeigt.
 ```
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

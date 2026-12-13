@@ -265,3 +265,5 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 **Protokollebene:** DEBUG, INFO, WARNING, ERROR
 
 **Remote-Protokolle:** WatchDog sendet Protokolle auch an DocBits (einsehbar auf der Registerkarte „Logs“) und optional an das Cloud-Logging Logtail.
+
+**Passende Anleitungen** · [WatchDog](README.md)

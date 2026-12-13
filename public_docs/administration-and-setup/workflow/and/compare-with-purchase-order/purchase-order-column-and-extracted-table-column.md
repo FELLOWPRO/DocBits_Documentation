@@ -67,3 +67,5 @@ Der Bestellabgleich sollte vor dieser Karte laufen. Ohne zugeordnete Bestellung 
 ## Fazit:
 
 Die Workflow-Karte „Purchase Order Column and Extracted Table Column“ prüft eine einzelne Positionsspalte Zeile für Zeile gegen die zugeordnete Bestellung. Sie kann für jede Spalte verwendet werden, die auf beiden Seiten vorhanden ist, und Version 3 deckt auch Fälle ab, in denen beide Seiten unterschiedliche Codes für denselben Wert verwenden.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

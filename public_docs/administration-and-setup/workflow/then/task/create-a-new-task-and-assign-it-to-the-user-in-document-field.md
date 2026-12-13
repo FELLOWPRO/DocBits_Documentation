@@ -77,3 +77,5 @@ Die Workflow-Karte **„Feldbasierte Aufgabe oder Benachrichtigung erstellen“*
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein auflösbarer Benutzer im Feld erhält die Aufgabe. Ein leeres oder nicht auflösbares Feld verwendet den konfigurierten Fallback; Testen Sie beide Pfade.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

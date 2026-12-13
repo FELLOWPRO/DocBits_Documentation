@@ -44,3 +44,5 @@ Um das Popup für Aufforderungsvariablen zu öffnen, klicken Sie auf das **Zahnr
 * **Löschen-Symbol (Mülleimer):** Wenn mehrere Schlüssel-Wert-Paare existieren, zeigt jedes Paar außer dem ersten ein kleines Mülleimersymbol zum Löschen dieses spezifischen Paares an.
 * **Löschen-Schaltfläche:** Setzt das Popup zurück, indem alle Schlüssel-Wert-Paare und eingegebenen Werte gelöscht werden.
 * **Speichern-Schaltfläche:** Speichert alle definierten Variablen und ihre Werte für die aktuelle Aufforderung.
+
+**Passende Anleitungen** · [DocBits Operator](README.md)

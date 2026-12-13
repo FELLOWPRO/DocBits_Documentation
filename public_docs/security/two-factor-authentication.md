@@ -89,3 +89,5 @@ Wenn Ihre Organisation MFA **verlangt**, können Sie sich erst mit einem Passwor
 ## Passwortlose Anmeldung (optional)
 
 Sobald Sie einen Passkey haben, können Sie sich **ohne Eingabe Ihres Passworts** über **Mit Passkey anmelden** auf dem Anmeldebildschirm anmelden. Ihr Passwort funktioniert weiterhin als Ausweichlösung. Für die passwortlose Anmeldung muss der Passkey Sie verifizieren (Touch ID / Windows Hello / PIN), sodass sie sowohl schneller als auch phishing-resistent ist.
+
+**Passende Anleitungen** · [Erste Schritte und Anmeldung](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Sichere Speicherung von Zugangsdaten](secure-storage-of-credentials.md)

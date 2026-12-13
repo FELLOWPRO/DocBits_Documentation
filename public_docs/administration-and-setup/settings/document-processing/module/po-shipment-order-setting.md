@@ -38,3 +38,5 @@ Nach der Aktivierung wird der Abschnitt PO-Versandauftrag im Interface für den 
 *   **Verspätungsindikator**
 
     Zeigt die Anzahl der Tage an, um die die Lieferung verspätet ist, basierend auf dem **Zugesagten Lieferdatum**.
+
+**Passende Anleitungen** · [Modul](README.md)

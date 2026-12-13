@@ -1,6 +1,6 @@
 # Workflow-Protokolle
 
-Für erzählte Erklärungen der erweiterten Protokollansicht sehen Sie [Die relevante Ausführung finden](advanced-workflow-builder/videos.md#find-the-relevant-execution) und [Knoten verfolgen und diagnostizieren](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose). Beide Kapitel sind auf Englisch und Deutsch verfügbar, mit Untertiteldateien und Transkripten.
+Für erzählte Erklärungen der erweiterten Protokollansicht sehen Sie [Die relevante Ausführung finden](advanced-workflow-videos.md#die-passende-ausfuhrung-finden) und [Knoten verfolgen und diagnostizieren](advanced-workflow-videos.md#knoten-verfolgen-und-fehler-diagnostizieren).
 
 ## **Übersicht**
 
@@ -8,39 +8,39 @@ Die **Workflow Logs** ermöglichen es Benutzern zu analysieren, welche Workflows
 
 ## **Zugriff auf die Workflow Logs**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4" %}
 
-**Video:** Die Workflow Logs lesen · 1:34 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.vtt)
+**Video:** Die Workflow Logs lesen · 1:30 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.vtt)
 
 <details>
 
 <summary>Transkript</summary>
 
-**Workflow Logs öffnen** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=0.25)
+**Workflow Logs öffnen** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=0.25)
 
 Jedes Dokument behält die Logs der Workflows, die darauf gelaufen sind. Öffnen Sie im Dashboard die Aktionen eines Dokuments und wählen Sie Workflow Logs.
 
-**Läufe und ihre Ergebnisse** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=12.15)
+**Läufe und ihre Ergebnisse** · [0:11](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=11.016)
 
 Oben sehen Sie, wie viele Läufe es gab und wie viele mit einem Fehler, einer nicht erfüllten Bedingung oder Erfolg endeten. Darunter ist jeder Lauf mit seinem Workflow, Zeit, Dauer und Ergebnis aufgeführt.
 
-**Der Pfad eines Laufs** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=25.716)
+**Der Pfad eines Laufs** · [0:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=22.516)
 
 Ziehen Sie den Trenner nach links, damit die Logs mehr Platz haben. Klicken Sie dann auf einen Lauf, um den Pfad zu sehen, den er genommen hat. Jede Karte zeigt ihr Ergebnis: grün für Erfolg, orange für eine nicht erfüllte Bedingung, rot für einen Fehler. Hier endete die And-Karte mit einer nicht erfüllten Bedingung, daher lief die Then-Karte danach nicht.
 
-**Warum eine Karte so endete** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=45.35)
+**Warum eine Karte so endete** · [0:43](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=43.05)
 
 Wählen Sie eine Karte, um ihr Log zu lesen. Es sagt, was die Karte verglichen hat und warum sie so endete. Hier ist das Dokument bereit zur Validierung, aber die Karte erwartet eine ausstehende zweite Genehmigung.
 
-**Ein Fehler und sein Grund** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=58.283)
+**Ein Fehler und sein Grund** · [0:56](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=56.45)
 
 Ein Lauf, der mit einem Fehler endet, zeigt die fehlgeschlagene Karte in Rot. Hier konnte die And-Karte die Lieferadresse nicht aus dem Dokument lesen. Fehlende Daten sind immer ein Fehler, daher lief die Then-Karte danach nicht.
 
-**Läufe finden** · [1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=73.216)
+**Läufe finden** · [1:11](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=71.216)
 
 Bei vielen Läufen finden Sie mit der Suche einen Workflow nach Namen und mit dem Filter grenzen Sie die Liste nach Status oder Datum ein.
 
-**Hinweis zum Ausführungslimit** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/en.mp4#t=83.116)
+**Hinweis zum Ausführungslimit** · [1:20](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-logs/v1/de.mp4#t=80.316)
 
 Oben erscheint ein Hinweis, wenn ein Workflow auf diesem Dokument sein Ausführungslimit erreicht hat. Das Video über Ausführungslimits erklärt ihn.
 

@@ -15,3 +15,5 @@ Die Dokumentattribute zeigen die Werte, die DocBits aus der Datei extrahiert hat
 ## Export nach Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Infor-Rasterzeile einer Lieferantenrechnung mit Betrag, Lieferantenname und Korrelations-ID"><figcaption><p>Die Rechnung als Lieferantenrechnungszeile in Infor M3.</p></figcaption></figure>
+
+**Passende Anleitungen** · [E-Rechnungs-Beispiele](README.md)

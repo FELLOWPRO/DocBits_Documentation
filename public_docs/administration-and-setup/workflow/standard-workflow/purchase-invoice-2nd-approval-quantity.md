@@ -24,3 +24,5 @@ Dieser Titel weist darauf hin, dass sich die Regel speziell auf die Behandlung v
 * **Verbesserte finanzielle Aufsicht**: Die Anforderung einer zweiten Genehmigung für Mengenüberprüfungen stärkt die finanziellen Kontrollen und die Rechenschaftspflicht innerhalb der Organisation.
 
 Diese Einrichtung veranschaulicht, wie Workflow-Automatisierung genutzt werden kann, um die betriebliche Effizienz zu steigern und die finanzielle Integrität sicherzustellen, insbesondere bei der Verwaltung komplexer Einkaufsprozesse innerhalb eines Unternehmens.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

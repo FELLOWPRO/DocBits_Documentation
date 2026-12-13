@@ -51,3 +51,5 @@ Die Benutzer stammen aus einer Entscheidungstabelle, die zuvor im selben Workflo
 ## Fazit:
 
 Die Workflow-Karte „Assign Document to First Decision Table User and Create Tasks“ verbindet eine klare Verantwortung für das Dokument mit Informationen für alle, die die Entscheidungstabelle nennt. Sie ist nützlich, wenn eine Person für das Dokument zuständig sein soll, während andere einbezogen oder auf dem Laufenden gehalten werden sollen.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

@@ -32,3 +32,5 @@ Diese Workflow-Karte kopiert den Inhalt eines Dokumentfelds in ein anderes Dokum
 ## Fazit:
 
 Die Workflow-Karte „Copy Document Field into Document Field“ überträgt Werte zwischen Feldern ohne manuellen Aufwand. Sie hält zusammengehörige Felder konsistent und ermöglicht späteren Schritten eines Workflows, einen Wert unter dem Feldnamen zu verwenden, den sie erwarten.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

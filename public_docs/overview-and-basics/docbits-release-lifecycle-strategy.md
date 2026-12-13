@@ -161,3 +161,5 @@ NOVA wird für die Entwicklung des nächsten Release neu aufgesetzt, in diesem B
 ### Ist alle drei bis vier Monate ein Major- oder Minor-Release garantiert?
 
 Nein. Der Rhythmus von etwa 3–4 Monaten für Major- und Minor-Releases, die über NOVA eingeführt werden, ist eine aktuelle Planungsschätzung, kein garantierter Zeitplan und keine maximale Dauer. Rollover und Neuaufsetzen von NOVA setzen sowohl die Release-Reife als auch die Zustimmung aller Kunden voraus. Erfordert eine dieser Bedingungen mehr Zeit, verlängert sich der Zyklus und kann vier Monate überschreiten. FELLOWPRO kündigt jeden geplanten Rollover vorab an.
+
+**Passende Anleitungen** · [Versionshinweise](release-notes/README.md)

@@ -6,6 +6,8 @@ description: DocBits-Einstellungen über Claude finden und verstehen, wie sich e
 
 Von der Aufgabe ausgehen, die erledigt werden soll, auch wenn der Name der Einstellung unbekannt ist. Claude bitten, die relevante Konfiguration zu finden und ihren aktuellen Wert zu erklären.
 
+*Videosprache · Englisch*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [Videoplayer öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

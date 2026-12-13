@@ -6,6 +6,8 @@ description: Claude fragen, warum eine Rechnung wartet, und aus den DocBits-Date
 
 Weniger Zeit mit der Suche nach dem Dokument, seiner Historie und der Frage aufwenden, was schiefgelaufen ist. Claude bitten, die verfügbaren Belege zusammenzuführen.
 
+*Videosprache · Englisch*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Videoplayer öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Anschließend nachfragen:
 > Vergleiche die betroffenen Felder mit dem Originaldokument. Was sollte vor einer Korrektur geprüft werden?
 
 ## Ein kurzer Blick auf den Arbeitsalltag
+
+*Videosprache · Englisch*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

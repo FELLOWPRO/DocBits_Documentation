@@ -53,3 +53,5 @@ Eine Rechnung weist im Feld "Gesamtkosten" Kosten von 500 $ aus. Die entsprechen
 ## **Fazit:**
 
 Die Workflow-Karte "Compare Total Charges" stellt sicher, dass die Kosten in Dokumenten unter Berücksichtigung festgelegter Toleranzgrenzen mit denen in Bestellungen übereinstimmen. Dies hilft Organisationen, den Prüfprozess zu automatisieren, Abweichungen frühzeitig zu erkennen und eine bessere Kontrolle über kostenbezogene Prozesse zu behalten.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

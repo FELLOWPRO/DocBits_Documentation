@@ -96,3 +96,5 @@ Die Tabelle `public.auto_accounting` dient offenbar der Verwaltung und Speicheru
 * **Hinweis**: Hilft dabei, Transaktionen zur Nachvollziehbarkeit bestimmten Dokumenten oder Datensätzen zuzuordnen.
 
 Diese Dokumentation bietet einen detaillierten Überblick über die Tabelle `public.auto_accounting` und beschreibt ihre Struktur sowie den Zweck jeder Spalte, damit Entwickler und Datenbankadministratoren die Daten effektiv verstehen und nutzen können.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

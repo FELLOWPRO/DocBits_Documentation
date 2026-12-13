@@ -91,3 +91,5 @@ HF_TaxCountry=tax_country_1
 * **Verwenden Sie eine dynamische Feldzuordnung**, wenn das Steuerland je Dokument variiert.
 
 Mit diesen Schritten können Sie die Zuordnung des Steuerlands erfolgreich an Ihre Anforderungen anpassen.
+
+**Passende Anleitungen** · [Beispielexport LN](README.md) · [Export nach Infor](../../README.md)

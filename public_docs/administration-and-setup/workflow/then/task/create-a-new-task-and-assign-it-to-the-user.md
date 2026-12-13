@@ -88,3 +88,5 @@ Die Workflow-Karte **„Aufgabe oder Benachrichtigung erstellen“** ist ein vie
 **Erwartetes Ergebnis und Gegenbeispiel:** Der ausgewählte Benutzer erhält die neue Aufgabe. Bestätigen Sie den Aufgabentitel und den Beauftragten. Die Aufgabe muss noch vom Gutachter erledigt werden.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

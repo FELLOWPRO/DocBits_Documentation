@@ -45,3 +45,5 @@ Die Workflow-Karte "Assign the Document Sequentially to Groups" sorgt für eine 
 **Erwartetes Ergebnis und Gegenbeispiel:** Das Dokument erhält die ausgewählten Gruppenzuweisungen mit dieser Priorität. Testen Sie eine zweite Priorität separat, wenn die Gruppen unterschiedliche Stufen belegen müssen.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

@@ -10,3 +10,5 @@ Zu beachten
 
 * Geben Sie alle benötigten Informationen in der Benutzeroberfläche ein. Angaben wie Server, Port usw. hängen vom Anbieter ab (eine kurze Websuche hilft).
 * Ordner und „Importierte verschieben“ haben hier dieselbe Funktion. Der Ordner kann nicht deaktiviert werden, verwendet aber standardmäßig den Posteingang, wenn er leer bleibt.
+
+**Passende Anleitungen** · [Importieren](../../../../administration-and-setup/settings/document-processing/import/README.md)

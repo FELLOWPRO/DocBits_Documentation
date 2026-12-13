@@ -168,3 +168,5 @@ Nach der Berechnung der Zuschläge möchten Sie möglicherweise einen bestimmten
 <figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-de.png" alt="Die Karte Aufgabe/Benachrichtigung im Bereich Dann eines ungespeicherten Workflow-Entwurfs"><figcaption></figcaption></figure>
 
 Je nach Einstellungen wird dem Benutzer eine neue Aufgabe in DocBits zugewiesen und optional eine E-Mail gesendet, um ihn über seine neue Aufgabe zu informieren.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](workflow-troubleshooting.md)

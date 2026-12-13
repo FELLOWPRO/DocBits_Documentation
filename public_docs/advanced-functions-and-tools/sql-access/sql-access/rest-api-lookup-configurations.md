@@ -182,3 +182,5 @@ Die Tabelle `public.rest_api_lookup_configurations` speichert Konfigurationen f�
 * **Rolle**: Beschreibendes Feld.
 * **Typischer Inhalt**: Boolesche Werte wie `False`.
 * **Hinweis**: Bestimmt, ob sich die Konfiguration an veränderte Daten anpasst.
+
+**Passende Anleitungen** · [Abfragekonfiguration](lookup-configuration.md) · [SQL-Zugriff](README.md)

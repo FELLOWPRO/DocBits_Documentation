@@ -48,3 +48,5 @@ Die Workflow-Karte "Single Assigned User Condition" ist unverzichtbar für ein p
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein diesem Benutzer zugewiesenes Dokument besteht; ein anderer zugewiesener Benutzer schlägt fehl.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

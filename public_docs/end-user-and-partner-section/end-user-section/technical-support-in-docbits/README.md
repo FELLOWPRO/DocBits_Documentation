@@ -17,3 +17,5 @@ Diese Funktion befindet sich im Menü oberhalb des Dokumentvorschaubereichs, wie
 Nach dem Klicken wird Ihnen das folgende Ticket-Formular angezeigt.
 
 Hier tragen Sie Ihre Angaben ein und beschreiben den Fehler. Sie können außerdem, falls zutreffend, einen Screenshot des Problems sowie eine relevante Datei anhängen.
+
+**Passende Anleitungen** · [Benutzer-Support](../ressources-and-support/user-support.md) · [Status des Support-Portals](../ressources-and-support/support-portal-status.md)

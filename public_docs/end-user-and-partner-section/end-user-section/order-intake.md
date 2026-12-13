@@ -331,3 +331,5 @@ Der Auftrag ist danach **Exportiert** und zeigt die ERP-Auftragsnummer. Schlägt
 Um einen Auftrag zu stoppen (z. B. eine Dublette oder keine echte Bestellung), öffnen Sie den Pfeil neben **Freigeben und exportieren** und klicken auf **Ablehnen**. Ein Grund ist optional. Es wird nichts ans ERP übergeben.
 
 Erkennt DocBits, dass ein Auftrag eine **Dublette** eines früheren sein könnte (gleicher Kunde und gleiche Bestellnummer oder sehr ähnliche Positionen), bietet ein Banner **Als Duplikat ablehnen**, **Duplikate anzeigen** und **Trotzdem fortfahren**.
+
+**Passende Anleitungen** · [Bestellnummer-Abgleich-Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

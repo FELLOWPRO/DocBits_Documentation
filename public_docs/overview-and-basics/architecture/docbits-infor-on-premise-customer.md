@@ -1,6 +1,6 @@
 # DocBits Infor On-Premise-Kunde
 
-Um Daten an einen Infor-On-Premise-Kunden zu senden, bieten wir zwei Wege an: Site-to-Site mit IPsec oder [WatchDog](https://docs.docbits.com/administration-and-setup/setup/watchdog)
+Um Daten an einen Infor-On-Premise-Kunden zu senden, bieten wir zwei Wege an: Site-to-Site mit IPsec oder [WatchDog](../../administration-and-setup/setup/watchdog/README.md)
 
 Daten an einen Infor-On-Premise-Kunden senden
 

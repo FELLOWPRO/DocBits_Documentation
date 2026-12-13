@@ -49,3 +49,5 @@ Liste folgt der Seite. Wählen Sie **Jetzt auswählen**, um wieder auszuwählen.
 Im Modus **App bedienen** ist ein Klick ein echter Klick: Er kann Daten Ihrer Organisation speichern, löschen oder senden.
 Wechseln Sie mit **Jetzt auswählen** zurück, bevor Sie etwas anklicken, das Sie nicht auslösen möchten.
 {% endhint %}
+
+**Passende Anleitungen** · [Testing-Modul](README.md)

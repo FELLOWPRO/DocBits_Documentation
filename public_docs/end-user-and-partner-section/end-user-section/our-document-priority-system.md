@@ -39,3 +39,5 @@ Vereinfacht ausgedrückt: Je höher die Anzahl der ausstehenden Dokumente, desto
 **Wann der Zähler zurückgesetzt wird**
 
 Der Zähler für ausstehende Dokumente wird auf null zurückgesetzt, wenn seit der letzten Aktualisierung mehr als das Reset-Intervall (**1500** Sekunden) vergangen ist. Dieser Mechanismus stellt sicher, dass kein Kunde endlos ausstehende Dokumente ansammeln und die Systemressourcen monopolisieren kann. Durch das regelmäßige Zurücksetzen des Zählers garantieren wir, dass jeder Kunde einen fairen Anteil an Verarbeitungszeit erhält.
+
+**Passende Anleitungen** · [Dokumentstatus](dashboard/document-status.md)

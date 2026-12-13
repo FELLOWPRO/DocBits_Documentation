@@ -23,3 +23,5 @@ Für die Arbeit mit Tabellen im Bereich der Feldvalidierung stehen diese zusätz
 * **Pfeil Links** – Bewegt den Cursor zur vorherigen Spalte innerhalb derselben Zeile.
 * **Pfeil Hoch** – Bewegt den Cursor zur Zeile darüber innerhalb der Tabelle.
 * **Pfeil Runter** – Bewegt den Cursor zur Zeile darunter innerhalb der Tabelle.
+
+**Passende Anleitungen** · [Validierungsbildschirm](README.md) · [Rechnung prüfen in 5 Minuten](../../../practice/invoice-check.md)

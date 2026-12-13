@@ -224,3 +224,5 @@ Die Tabelle `public.receive_delivery_line` ist offenbar ein detailliertes Verzei
 * **Bedeutung**: Kennung des Benutzers, der den Datensatz als gelöscht markiert hat.
 * **Rolle**: Audit-Feld.
 * **Typischer Inhalt**: UUID des Benutzers, häufig null.
+
+**Passende Anleitungen** · [Bestellposition](purchase-order-line.md) · [SQL-Zugriff](README.md)

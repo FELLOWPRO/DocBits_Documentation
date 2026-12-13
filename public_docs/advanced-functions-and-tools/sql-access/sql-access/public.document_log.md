@@ -100,3 +100,5 @@ Die Tabelle `public.document_log` verfolgt den Verlauf und die Statusänderungen
 * **Typischer Inhalt**: Zeichenfolgen wie `running`, `ready_for_validation`, `error`, die Dokumentzustände darstellen.
 
 Diese Dokumentation bietet einen Überblick über die Tabelle `public.document_log` und beschreibt Zweck und Struktur jeder Spalte, was für Entwickler, die Dokument-Workflows verwalten und Audit-Trails pflegen, von zentraler Bedeutung ist.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

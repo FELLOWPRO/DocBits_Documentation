@@ -29,3 +29,5 @@
 **Mit der Workflow-Karte**
 
 * Die Workflow-Karte für den **alternativen Export** kann ebenfalls verwendet werden, um diesen Vorgang zu automatisieren. Konfigurieren Sie die Karte nach Bedarf, um die Logik des alternativen Exports in Ihrem Workflow anzuwenden.
+
+**Passende Anleitungen** · [Export aus DocBits](README.md)

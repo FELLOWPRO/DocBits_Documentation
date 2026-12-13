@@ -25,3 +25,5 @@ Im Validierungsbildschirm können Sie direkt Tickets für das jeweilige Dokument
 {% embed url="https://www.youtube.com/watch?v=zkpFu8Q1Z-A" %}
 
 <figure><img src="../../../.gitbook/assets/image%20(28).png" alt=""><figcaption></figcaption></figure>
+
+**Passende Anleitungen** · [Status des Support-Portals](support-portal-status.md)

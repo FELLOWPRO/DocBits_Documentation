@@ -28,3 +28,5 @@ Um Ihnen eine bessere Übersicht über Ihre Anfragen zu geben, hier ist, was jed
   – Diese Anfrage ist gültig, befindet sich jedoch nicht auf unserer aktuellen Roadmap. Wir werden sie für zukünftige Priorisierungen aufbewahren.
 * **Spam**\
   – Dieses Ticket wurde als nicht produktbezogen identifiziert (z. B. Bot oder nicht verwandte Anfrage) und wurde geschlossen.
+
+**Passende Anleitungen** · [Benutzer-Support](user-support.md)

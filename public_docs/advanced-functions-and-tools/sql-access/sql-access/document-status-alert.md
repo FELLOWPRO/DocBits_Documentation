@@ -140,3 +140,5 @@ Die Tabelle `public.document_status_alert` dient offenbar der Verwaltung von Ben
 * **Bedeutung**: Bezeichner der E-Mail-Vorlage, die für die Benachrichtigung verwendet wird.
 * **Rolle**: Fremdschlüssel (angenommen).
 * **Typischer Inhalt**: In der Regel eine UUID; die Beispieldaten zeigen `None`, was darauf hindeutet, dass dieses Feld optional sein könnte.
+
+**Passende Anleitungen** · [public.document\_log](public.document_log.md) · [SQL-Zugriff](README.md)

@@ -58,3 +58,5 @@ Die Tabelle `public.batch_instance` dient der Speicherung von Informationen zu v
 * **Typischer Inhalt**: Ein boolescher Wert, in der Regel `False`, wenn die Instanz aktiv ist, z. B. `False`.
 
 Diese Dokumentation bietet einen umfassenden Überblick über die Tabelle `public.batch_instance` und beschreibt Zweck und Struktur jeder Spalte, was für Entwickler, die mit diesem Datenmodell arbeiten, wichtig ist.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

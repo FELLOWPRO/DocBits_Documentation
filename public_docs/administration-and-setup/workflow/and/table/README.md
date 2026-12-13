@@ -23,3 +23,5 @@ Wählen Sie Tabelle `lines`, Spalte `article_number` und den Operator „Existen
 `CONDITION_COMPARE_TABLE_DATE_TO_CURRENT_DATE` · Version 2
 
 Vergleichen Sie für das Referenzdatum `2026-10-21` Tabelle `lines`, Spalte `delivery_date`, später als, alle und Null-Tage-Toleranz. Zeilen mit Datum `2026-10-22` und `2026-10-23` erfüllen den Vergleich. Eine mit `2026-10-20` datierte Zeile führt dazu, dass „Alle“ scheitern. Testen Sie fehlende und ungültige Daten separat.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

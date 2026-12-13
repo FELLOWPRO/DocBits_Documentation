@@ -84,3 +84,5 @@ Jeder Schlüssel der obersten Ebene ist eine Segmentgruppe. `fields` listet die 
     }
 }
 ```
+
+**Passende Anleitungen** · [EDI Struktur-Deskriptor-Datei-Leitfaden](README.md)

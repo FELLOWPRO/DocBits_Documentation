@@ -46,3 +46,5 @@ Die Workflow-Karte **„Dokument basierend auf Feld einer passenden Unterorganis
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein passender Feldwert wählt `Demo North` aus. Ein unbekannter Name verwendet `Demo Default`; Testen Sie den Fallback, bevor Sie den Workflow aktivieren.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

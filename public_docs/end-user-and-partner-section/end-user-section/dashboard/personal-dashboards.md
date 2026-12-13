@@ -34,3 +34,5 @@ Bewegen Sie den Mauszeiger über ein eigenes Dashboard in der Ansichts-Schaltfl�
 ## Ein Dashboard löschen
 
 Wählen Sie das Papierkorbsymbol für ein eigenes Dashboard und bestätigen Sie mit **Löschen**. Das Entfernen einer Ansicht löscht nicht die Dokumente, auf die sie verwiesen hat. Ein Dashboard, das eine andere Person mit Ihnen geteilt hat, können Sie öffnen und verwenden, aber nicht in Ihrem Konto bearbeiten oder löschen.
+
+**Passende Anleitungen** · [Schnellsuche](quick-search.md) · [Dokumentstatus](document-status.md)

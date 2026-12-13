@@ -28,3 +28,5 @@ Wählen Sie unter **Bereitstellungsart** das passende Cloud- oder lokale Bereits
 Nachdem der Administrator die ION-Route geprüft hat, speichern Sie die Konfiguration und testen Sie ein Dokument außerhalb der Produktion. Prüfen Sie dessen Status in DocBits und in Infor ION. Ein gespeichertes Formular oder ein Eintrag in den API-Metadaten belegt keinen erfolgreichen Export.
 
 Für die Dokumentationsprüfung wurden Liste und neues Formular nur lesend geprüft. Kein Datei-Upload, Speichern, Aktivieren, Verbindungstest, Infor-Tenant-Login oder tatsächlicher Dokumentexport wurde ausgeführt.
+
+**Passende Anleitungen** · [Export nach Infor](README.md)

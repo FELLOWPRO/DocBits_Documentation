@@ -64,3 +64,5 @@ Die Workflow-Karte "Create Task for Procurement Group" stellt sicher, dass Aufga
 **Erwartetes Ergebnis und Gegenbeispiel:** Für die ausgewählte Beschaffungsgruppe wird eine Aufgabe erstellt. Überprüfen Sie den Aufgabenempfänger und die Beschreibung. Die Erstellung allein bestätigt nicht, dass die Abweichung behoben wurde.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

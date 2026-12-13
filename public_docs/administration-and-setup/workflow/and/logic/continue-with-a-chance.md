@@ -23,3 +23,5 @@ Diese Karte ist nützlich in Szenarien, in denen randomisierte Workflow-Pfade be
 * Ein Benutzer konfiguriert die Karte mit einer **Wahrscheinlichkeit von 30 %**. Wenn der Workflow diese Karte erreicht, besteht eine Wahrscheinlichkeit von 30 %, dass der Workflow mit dem nächsten Schritt fortfährt. Diese Einrichtung eignet sich ideal für Szenarien, in denen Zufallsstichproben oder eine teilweise Verarbeitung gewünscht sind.
 
 Durch die Verwendung der Karte "Conditional Continuation" können Organisationen kontrollierte Zufälligkeit in Workflows einbringen, Prozessexperimente ermöglichen und die Entscheidungsfindung mit probabilistischen Bedingungen verbessern.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../../workflow-execution-model.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

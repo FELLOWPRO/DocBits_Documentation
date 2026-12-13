@@ -40,3 +40,5 @@ Diese Workflow-Karte ist darauf ausgelegt, den Auftragstyp einer Bestellung mit 
 ## **Fazit:**
 
 Die Workflow-Karte "Order Type of Purchase Order" stellt sicher, dass Bestellungen entsprechend ihrem angegebenen Auftragstyp korrekt klassifiziert werden. Durch die Automatisierung des Vergleichs von Auftragstypen können Organisationen sicherstellen, dass Bestellungen gemäß ihren erwarteten Klassifizierungen verarbeitet werden, was die Einhaltung von Vorgaben unterstützt und Beschaffungs-Workflows optimiert.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

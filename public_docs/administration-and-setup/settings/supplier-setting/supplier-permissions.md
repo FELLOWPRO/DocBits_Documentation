@@ -34,3 +34,5 @@ Jede Gruppe wird als aufklappbarer Bereich angezeigt, der die zugewiesenen Benut
 * Über das Dreipunkt-Menü entfernen Sie eine Zuordnung.
 
 Sieht ein Benutzer die Lieferanten nicht, für die er zuständig ist, prüfen Sie, ob er der entsprechenden Lieferantengruppe zugeordnet ist.
+
+**Passende Anleitungen** · [Lieferanten Einstellungen](README.md)

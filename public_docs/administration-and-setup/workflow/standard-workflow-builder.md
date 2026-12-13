@@ -176,3 +176,5 @@ Speichern Sie über **Workflow speichern** oder sichern Sie das Layout als wiede
 - Was die einzelnen Karten tun, sehen Sie im Abschnitt **Karten**.
 - Bewährte Karten-Kombinationen finden Sie in den **Workflow-Pattern-Leitfäden**.
 - Für verzweigte Abläufe mit parallelen Pfaden (Wait ALL / Wait ANY / OR) verwenden Sie den **Erweiterter Workflow**-Builder.
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](workflow-troubleshooting.md)

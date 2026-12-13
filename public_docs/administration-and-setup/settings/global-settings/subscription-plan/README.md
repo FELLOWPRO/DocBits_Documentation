@@ -106,3 +106,5 @@ Der Abschnitt **Nutzung des Abonnements** (Untertitel: Überwachen Sie Ihre Toke
 Standardmäßig umfasst die Tabelle den aktuellen Kalendermonat. Mit **Wählen Sie** öffnen Sie einen Kalender und wählen einen anderen Bereich; bestätigen Sie mit **OK** (oder verlassen Sie ihn mit **Schließen**). Die Auswahl eines einzelnen Tages weist nur diesen Tag aus. Zum Sortieren klicken Sie auf den kleinen Pfeil nach oben oder unten neben der Beschriftung von **Typ**, **Von**, **Bis** oder **Verbleibende Token**; ein Klick auf die Beschriftung selbst sortiert nicht.
 
 <figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-de.png" alt="Tabelle „Nutzung des Abonnements“ mit geöffnetem Kalender zur Zeitraumauswahl"><figcaption><p>Der Kalender zur Auswahl eines anderen Zeitraums.</p></figcaption></figure>
+
+**Passende Anleitungen** · [Globale Einstellungen](../README.md)

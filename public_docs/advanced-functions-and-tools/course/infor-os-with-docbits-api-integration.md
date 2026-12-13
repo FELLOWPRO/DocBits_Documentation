@@ -36,3 +36,5 @@ Verwenden Sie diese URL überall dort, wo Infor OS nach der API- bzw. Swagger-Sp
 {% hint style="info" %}
 Alles Weitere an der Integration – Authentifizierung (API-Schlüssel / Token), Endpunkte und Payloads – bleibt unverändert. Nur der Dialekt der Spezifikation, den Sie in Infor importieren, unterscheidet sich.
 {% endhint %}
+
+**Passende Anleitungen** · [M3 Export](m3-export.md) · [Kurs](README.md)

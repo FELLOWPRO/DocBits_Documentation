@@ -45,3 +45,5 @@ Die Workflow-Karte "Assign the Document Sequentially to the Procurement Group" s
 **Erwartetes Ergebnis und Gegenbeispiel:** Das Dokument erhält die Beschaffungsgruppenzuordnung mit der Priorität `10`. Überprüfen Sie, ob spätere Zuweisungen die vorgesehenen höheren numerischen Prioritäten verwenden.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

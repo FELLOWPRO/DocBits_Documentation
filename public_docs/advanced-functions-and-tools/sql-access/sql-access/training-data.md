@@ -150,3 +150,5 @@ Die Tabelle `public.training_data` dient offenbar zur Speicherung verschiedener 
 * **Rolle**: Technisches Feld.
 * **Typischer Inhalt**: Boolescher Wert (`True` oder `False`).
 * **Hinweis**: Unterscheidet sich von allgemeinen Trainingsbeispielen, da der Fokus auf Tabellendaten liegt.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

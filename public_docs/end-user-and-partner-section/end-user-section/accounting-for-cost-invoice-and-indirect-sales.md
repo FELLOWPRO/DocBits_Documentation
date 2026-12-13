@@ -126,3 +126,5 @@ Jetzt prüfe ich die beiden Beträge, Sachkonten und Kostenstellen zusammen. Sec
 Ich speichere die Kontierung und warte auf die Rückmeldung. Anschließend lade ich die Rechnung erneut. Beide Kostenstellen, die Prozentwerte und die Beträge sind weiterhin vorhanden. Ich prüfe auch nach dem Neuladen die Summe und den Restbetrag.
 
 <figure><img src="../../.gitbook/assets/customer-save-de-accounting-email-v2.png" alt="Kontierung gespeichert und nach erneutem Öffnen geprüft"><figcaption><p>Kontierung gespeichert und nach erneutem Öffnen geprüft</p></figcaption></figure>
+
+**Passende Anleitungen** · [Validierungsbildschirm](validation-screen/README.md) · [Rechnung prüfen in 5 Minuten](../../practice/invoice-check.md)

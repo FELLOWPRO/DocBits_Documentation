@@ -26,3 +26,5 @@ Dieser Titel legt nahe, dass die eingerichtete Regel oder Bedingung dafür ausge
 Diese Einrichtung ist darauf ausgelegt, den Genehmigungsprozess für Rechnungen zu optimieren, indem Rechnungen anhand des Betrags automatisch an den passenden Genehmiger weitergeleitet werden und sichergestellt wird, dass nur jene innerhalb eines bestimmten Schwellenwerts auf diese automatisierte Weise bearbeitet werden. Sie hilft bei der Verwaltung finanzieller Kontrollen und beschleunigt den Workflow, indem manuelle Prüfungen für jede Rechnung reduziert werden.
 
 \\
+
+**Passende Anleitungen** · [Wann läuft mein Workflow?](../workflow-execution-model.md) · [Workflow-Fehler systematisch diagnostizieren](../workflow-troubleshooting.md)

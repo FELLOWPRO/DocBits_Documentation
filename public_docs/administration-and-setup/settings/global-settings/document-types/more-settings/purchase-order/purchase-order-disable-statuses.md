@@ -19,7 +19,7 @@ Die Auswahl erfolgt je Dokumenttyp. Standardmäßig ist kein Status ausgewählt,
 
 ### **So erkennen Sie eine deaktivierte Bestellzeile**
 
-Im [Bildschirm für den Bestellabgleich](https://docs.docbits.com/end-user-and-partner-section/end-user-section/purchase-order-matching) wird eine Zeile, deren Status deaktiviert ist, durchgestrichen markiert und kann nicht in einen Abgleich gezogen werden. Wenn sich eine Zeile nicht abgleichen lässt, vergleichen Sie ihren Status mit der Liste der deaktivierten Status des Dokumenttyps.
+Im [Bildschirm für den Bestellabgleich](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) wird eine Zeile, deren Status deaktiviert ist, durchgestrichen markiert und kann nicht in einen Abgleich gezogen werden. Wenn sich eine Zeile nicht abgleichen lässt, vergleichen Sie ihren Status mit der Liste der deaktivierten Status des Dokumenttyps.
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/po-disabled-row-historical-strike-strokes-masked-20261102.png" alt="Stornierte Bestellzeile mit Durchstreichung"><figcaption><p>Dieses Beispiel zeigt die Durchstreichung bei einer abgesagten Bestellzeile (ERP-Status Canceled). Kennungen und Zahlen sind verdeckt.</p></figcaption></figure>
 

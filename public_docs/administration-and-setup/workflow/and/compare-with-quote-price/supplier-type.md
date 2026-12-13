@@ -32,3 +32,5 @@ Diese Workflow-Karte prüft den Lieferantentyp der Artikel in den Artikelpreisda
 ## Fazit:
 
 Mit der Workflow-Karte „Supplier Type“ kann ein Angebots-Workflow nach dem Lieferantentyp der Artikel verzweigen, sodass Vertragsartikel, verwaltete und nicht verwaltete Artikel jeweils nach eigenen Regeln behandelt werden können.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](../compare-with-purchase-order/po-matching-complete-guide.md)

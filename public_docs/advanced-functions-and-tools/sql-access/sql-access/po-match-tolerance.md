@@ -107,3 +107,5 @@ Die Tabelle `public.po_match_tolerance` verwaltet und speichert Toleranzgrenzen 
 * **Typischer Inhalt**: Eine Zeichenfolge, häufig 'value', die die Art des Toleranzmaßes angibt.
 
 Diese Dokumentation bietet einen detaillierten Überblick über jedes Feld der Tabelle `public.po_match_tolerance` und gibt Einblicke in deren mögliche Inhalte und Rollen im Kontext der Bestellverwaltung.
+
+**Passende Anleitungen** · [Bestellposition](purchase-order-line.md) · [SQL-Zugriff](README.md)

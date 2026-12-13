@@ -56,3 +56,5 @@ Der Bestellabgleich sollte vor dieser Karte laufen. Ohne zugeordnete Bestellung 
 ## Fazit:
 
 Die Workflow-Karte „Unit Price Tolerance per Base Price“ wendet beim Einzelpreisvergleich mit der Bestellung eine preisabhängige Toleranz an. So sind mit einer einzigen Karte eine enge Toleranz für niedrigpreisige Artikel und eine weitere für höherpreisige Artikel möglich.
+
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)

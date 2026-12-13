@@ -28,3 +28,5 @@ Diese Policy sammelt alle zutreffenden Regeln und wählt entweder das **Minimum*
 3. Wenn die Option **Sammeln (Zählen)** ausgewählt ist, zählt das Ergebnis die **Anzahl der zutreffenden Regeln**.
    * Bei derselben Auswertung wie oben lautet das Ergebnis:
    * **Ergebnis**: **3** (da 3 Regeln zutreffen).
+
+**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/masterclass/decision-table-routing.md)

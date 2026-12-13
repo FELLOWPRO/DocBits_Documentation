@@ -128,3 +128,5 @@ Die Tabelle `public.electronic_document_extraction_attributes` verwaltet offenba
 * **Hinweis**: Verfolgt, wer die Löschung durchgeführt hat.
 
 Diese Dokumentation bietet einen detaillierten Überblick über die Tabellenstruktur und ihre Spalten und erleichtert Entwicklern und Datenbankadministratoren das Verständnis und die Nutzung.
+
+**Passende Anleitungen** · [SQL-Zugriff](README.md) · [Verbindung über schreibgeschützte Datenbank](../../powerbi/connect-via-read-only-database.md)

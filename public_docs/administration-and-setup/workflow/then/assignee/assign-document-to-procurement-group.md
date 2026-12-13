@@ -38,3 +38,5 @@ Die Workflow-Karte **"Assign to Procurement Group"** bietet eine einfache, aber 
 **Erwartetes Ergebnis und Gegenbeispiel:** Das Dokument ist dieser Beschaffungsgruppe zugeordnet. Bei einer gewöhnlichen Gruppe mit ähnlichem Namen darf nicht davon ausgegangen werden, dass es sich um dasselbe konfigurierte Ziel handelt.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)

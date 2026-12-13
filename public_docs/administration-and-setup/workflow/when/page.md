@@ -49,3 +49,5 @@ Diese Karte ist nützlich für Dokumentenmanager und Administratoren, die sicher
 * Ein Benutzer lädt ein Dokument mit der Bezeichnung "Lastschrift" hoch. Mit dem Operator "Ist" bestätigt die Karte, dass der Dokumenttyp tatsächlich "Lastschrift" ist, sodass das System relevante Verarbeitungsregeln anwenden und es entsprechend kategorisieren kann.
 
 Durch den Einsatz der Karte "Dokumenttyp" können Organisationen die Dokumentenklassifizierung automatisieren, die Konsistenz in der Dokumentenbearbeitung sicherstellen und die Effizienz von Dokumentenmanagement-Workflows verbessern.
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../workflow-execution-model.md)

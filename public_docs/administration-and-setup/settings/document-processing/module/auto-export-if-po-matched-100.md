@@ -36,3 +36,5 @@ Weniger manuelle Schritte für Rechnungen, die vollständig zu ihrer Bestellung 
 ## Einsatzbereiche
 
 Die Funktion eignet sich für hohe Mengen routinemäßiger Einkäufe mit konsistenten Mengen und Preisen, zum Beispiel wiederkehrende Lieferungen derselben Lieferanten, wenn vollständig abgeglichene Rechnungen ohne weitere Prüfung exportiert werden sollen. Der Schalter ist für einen Finanzadministrator gedacht, der den Regeln des Bestellabgleichs vertraut.
+
+**Passende Anleitungen** · [Modul](README.md)

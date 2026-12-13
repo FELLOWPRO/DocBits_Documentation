@@ -79,3 +79,5 @@ Wann ich eine Bedingung auf einen bestimmten Belegstatus beschränke und wie ich
 [Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-single-document-status-admin/v1/de-theme-v4.html)
 
 [Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-single-document-status-admin/v1/de.txt)
+
+**Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../../masterclass/status-and-reentry.md) · [Wann läuft mein Workflow?](../../workflow-execution-model.md)

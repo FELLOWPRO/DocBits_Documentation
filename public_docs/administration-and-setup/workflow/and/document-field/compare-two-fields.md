@@ -54,3 +54,5 @@ Die Workflow-Karte "Compare Two Fields" ist ein unverzichtbares Werkzeug, um Dat
 **Erwartetes Ergebnis und Gegenbeispiel:** Die Werte `PO-DEMO-001` und `PO-DEMO-001` bestehen. Ein zweiter Wert von `PO-DEMO-002` schlägt fehl.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md)

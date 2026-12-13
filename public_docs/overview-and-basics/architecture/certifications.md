@@ -57,3 +57,5 @@ Die DSGVO ist eine Verordnung im EU-Recht zum Datenschutz und zur Privatsphäre 
 ---
 
 Für zusätzliche Unterlagen – AVV-Vorlagen, Listen von Unterauftragsverarbeitern, Zusammenfassungen von Penetrationstests oder Sicherheitsfragebögen – wenden Sie sich an **compliance@fellowpro.com** oder an Ihren DocBits-Customer-Success-Ansprechpartner.
+
+**Passende Anleitungen** · [Datenspeicherung, Aufbewahrung und Löschung](../../security/data-storage-and-retention.md)

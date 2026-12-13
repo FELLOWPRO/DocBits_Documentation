@@ -64,3 +64,5 @@ Dieses Beispiel zeigt, wie Gesamtbeträge nach der Woche ihrer Erstellung gruppi
 ## Weitere Ressourcen
 
 Für weitere Unterstützung oder erweiterte Konfigurationen wenden Sie sich bitte an unser Support-Team oder nutzen Sie unsere umfassenden Videoschulungen im Hilfebereich.
+
+**Passende Anleitungen** · [Verbindung über schreibgeschützte Datenbank](../powerbi/connect-via-read-only-database.md)

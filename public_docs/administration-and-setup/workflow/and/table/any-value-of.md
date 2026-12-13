@@ -24,3 +24,5 @@ Diese Karte ist besonders nützlich für Szenarien, in denen eine Tabelle Daten 
 * Ein Benutzer stellt die Karte so ein, dass sie Einträge in der Spalte "Email Address" der Tabelle "Customers" prüft, und verwendet ein Regex-Muster für gültige E-Mail-Formate. Stimmt mindestens eine E-Mail-Adresse in der Spalte mit dem Muster überein, löst die Karte den nächsten Workflow-Schritt aus und stellt so sicher, dass das System den gültigen Eintrag verarbeitet.
 
 Durch die Verwendung der Karte "Regex Pattern Matching" können Organisationen Workflows auf Basis dynamischer, musterbasierter Validierungen automatisieren, Prozesse optimieren und sicherstellen, dass nur relevante Einträge weitere Aktionen auslösen.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

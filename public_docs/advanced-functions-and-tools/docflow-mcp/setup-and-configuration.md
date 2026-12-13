@@ -159,3 +159,5 @@ Testen Sie nach der Konfiguration Ihres Clients die Verbindung, indem Sie das To
 {% hint style="info" %}
 Wenn Authentifizierungsfehler auftreten, überprüfen Sie, ob Ihr API-Schlüssel korrekt ist und der Header `Authorization` gesendet wird. Einige MCP-Clients müssen nach einer Änderung der Konfiguration neu gestartet werden.
 {% endhint %}
+
+**Passende Anleitungen** · [DocFlow MCP](README.md)

@@ -36,3 +36,5 @@ Die Workflow-Karte **„Das Dokument ablehnen“** ist ein unverzichtbares Werkz
 **Erwartetes Ergebnis und Gegenbeispiel:** Das Dokument wird abgelehnt. Ein gültiges Dokument muss einem anderen Zweig folgen und darf diese Aktion nicht ausführen.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [Karten verstehen und zuverlässig konfigurieren](../../card-reference-standard.md) · [Workflow-Protokolle](../../workflow-logs.md)

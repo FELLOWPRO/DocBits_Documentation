@@ -76,3 +76,5 @@ Die Workflow-Karte **„Berechnen mit Regex-Abhängigkeit“** bietet eine leist
 **Erwartetes Ergebnis und Gegenbeispiel:** Eine ausgewählte Zeile mit `2` und `10` erhält `20`. Eine nicht übereinstimmende Zeile muss separat überprüft werden, um sicherzustellen, dass sie nicht für die Berechnung ausgewählt wurde.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
+
+**Passende Anleitungen** · [P1: Tabellen berechnen und Regex-Abhängigkeit prüfen](../../masterclass/table-calculations.md) · [Field is, Docfield is und zwei Felder vergleichen](../../masterclass/field-conditions.md)

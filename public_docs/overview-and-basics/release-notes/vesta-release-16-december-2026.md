@@ -56,6 +56,28 @@ Select a reason for manual intervention, narrow the period and document type, th
 * **Check purchase order lines.** View the PDF and order data side by side and scroll each independently. On narrow screens the PDF sits above the data. A document-type setting can limit the selection to matchable lines, with an option to show all. QA checked the default selection. The enabled filter still needs a complete run. [Purchase Order Dashboard](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Trace a value.** The header-field history can show when extraction, a rule, a script or master data supplied a value. Some source sequences are still under review. Scripts can read the original electronic invoice content, including information absent from the rendered document. Selecting this field in the rule editors is still under review.
 
+## Partners and consulting
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/en.mp4" %}
+
+**How much time could you free up for customers?** Ask Company Brain a question in everyday language to find the relevant passage in an uploaded customer guide. Use DocBits chat to check settings and MCP to compare target fields and prepare open questions for handover. The customer checks receipt in the ERP and approves changes.
+
+> This estimate assumes a recurring setup, an existing Infor connection, a verified field profile and a prepared template. A time study is still pending.
+
+| Manual | With chat | With MCP |
+| ---: | ---: | ---: |
+| 240 min | 175 min | 159 min |
+
+In this example, the estimated time for field mapping falls from 60 to 32 minutes. The total already includes this saving.
+
+Ten full setups with MCP could save 13.5 hours a month before preparation and rework.
+
+[**Testing module**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · Run and review a saved test repeatedly in DocBits or through a connected MCP agent. Reusing the steps can save more time than shown here. Juniors can ask in plain language without memorizing menus or field names.
+
+The Infor example requires the relevant features and permissions. To run tests via MCP, an organization admin enables external starts under **Settings → Testing → Inputs** and keeps the tab open.
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [Settings Assistant](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## Improvements
 
 The layout editor supports undo, redo and preview. Dashboard exports store amounts as numbers and dates as Excel dates so you can calculate and sort directly.

@@ -232,3 +232,5 @@ Os logs podem ser pesquisados por **Rule key**, **Rule ID** ou **Document**, e f
 | A regra se aplica a documentos demais | As linhas foram combinadas com **ANY** em vez de **All** | Verifique o seletor de cada grupo |
 | As colunas de tabela não aparecem no seletor | A regra é executada uma vez por documento | Use o nível **Table line** (validação) ou o escopo **Table column** (transformação) |
 | A condição funcionou na pré-visualização, mas não no documento | A pré-visualização usou valores que você digitou | Teste com **Test rule** em um documento real ou verifique o rastreamento no log |
+
+**Quando deve aplicar-se a regra?** · [Campos e regras](../../../../practice/50-cases.md#set-3)

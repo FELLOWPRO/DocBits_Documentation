@@ -1,5 +1,9 @@
 # Configurações
 
+Verifique diariamente as importações e exportações pendentes. Semanalmente, agrupe os erros por origem e regra. Mensalmente, reveja as permissões dos grupos e as delegações. Registe a organização, o valor anterior e o efeito esperado de cada alteração.
+
+[O que pretende fazer no DocBits?](../../practice/README.md) · [Assistente de Configurações](settings-assistant/README.md) · [50 casos práticos por tarefa](../../practice/50-cases.md)
+
 Precisa de ajuda com uma definição? Pergunte ao [Settings Assistant](settings-assistant/README.md).
 
 ## Vídeo tutorial: visão geral das Configurações e módulos

@@ -50,3 +50,5 @@ editor e confirme. Excluir uma entrada não exclui os seus registros.
 Se a sua organização mantém **casos de teste**, o link **Casos de teste** no menu de filtro da aba Entradas lista os
 casos e mostra quais têm um modelo. Um caso sem modelo pode ser confirmado manualmente por uma pessoa autorizada.
 {% endhint %}
+
+**Como adiciono outro ficheiro de exemplo?** · [Execução de testes](../../../../practice/50-cases.md#set-8)

@@ -105,3 +105,5 @@ Consulte [Assistente de Configurações](../../settings-assistant/README.md).
 * **Preferências da empresa** (padrão de data e formato de valores): [Preferências da empresa](company-preferences.md).
 * **App-Color** (a cor primária da interface) faz parte de **Configurações → Organização e Acesso → Aparência**: [Definindo a cor do app](defining-app-color-in-company-settings.md) e [Aparência](../../appearance.md).
 * **Plano de assinatura e uso** têm uma página própria em **Configurações → Plano de Assinatura** (`/settings/subscriptions`): [Plano de assinatura](../subscription-plan/README.md).
+
+**Que organização está ativa?** · [Operação e entrega](../../../../practice/50-cases.md#set-9)

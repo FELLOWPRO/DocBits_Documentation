@@ -3,6 +3,9 @@
 ## Visão geral e noções básicas <a href="#overview-and-basics" id="overview-and-basics"></a>
 
 * [DocBits](README.md)
+* [O que pretende fazer no DocBits?](practice/README.md)
+  * [A primeira fatura em 15 minutos](practice/first-invoice.md)
+  * [50 casos práticos por tarefa](practice/50-cases.md)
   * [Principais Recursos do DocBits](overview-and-basics/docbits/key-features-of-docbits.md)
 * [Videoteca](video-library.md)
 * [Vídeos de funcionalidades](feature-videos/README.md)

@@ -29,3 +29,5 @@ Criar e alterar fornecedores no portal exige testes separados de criação, alte
 Verifique ambiente, endpoint, credenciais e permissões. Se faltar um imposto, siga payload e transformações até à validação ERP. Para datas, compare origem, interpretação e exportação. Para pedidos, confira referências e importação; para custos, o processo sem pedido [CSD](csd/README.md#faturas-sem-pedido).
 
 Siga a mesma fatura pelo DocBits, ION e IDM quando usados, até ao registo ERP ou rejeição. Anote data/hora com fuso, versão do mapeamento, correlação e estado de cada sistema. HTTP correto do ION ou um documento IDM não comprova aceitação ERP. Procure um registo existente antes de repetir e confirme o retorno configurado, sem presumir callback automático.
+
+**Que ligação falta?** · [Infor e exportação](../../practice/50-cases.md#set-7)

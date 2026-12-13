@@ -55,3 +55,5 @@ Este documento descreve o plano de testes para automação de faturas usando Doc
 
 * **Reforço de Treinamento**: Oferecer uma sessão de treinamento de reforço, se necessário.
 * **Plano de Suporte**: Desenvolver um plano de suporte para a fase inicial de go-live para garantir uma transição suave.
+
+**Como documento a aceitação pelo cliente?** · [Operação e entrega](../../practice/50-cases.md#set-9)

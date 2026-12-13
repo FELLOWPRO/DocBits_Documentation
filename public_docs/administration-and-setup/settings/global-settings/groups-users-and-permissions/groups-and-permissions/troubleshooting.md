@@ -55,3 +55,5 @@ Se as permissões foram alteradas recentemente ou se usuários mudaram de grupo,
 {% hint style="warning" %}
 Não experimente com permissões amplas num grupo em produção. Crie um grupo de teste e um usuário de teste para experimentar alterações, ou use uma organização de teste, porque um grupo com permissões amplas dá aos seus membros acesso a documentos reais.
 {% endhint %}
+
+**Porque posso ler mas não aprovar?** · [Ligações e acesso](../../../../../practice/50-cases.md#set-4)

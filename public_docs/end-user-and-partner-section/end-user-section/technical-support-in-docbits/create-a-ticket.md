@@ -11,3 +11,5 @@ Depois de clicar, o seguinte formulário de ticket será exibido para você.
 <figure><img src="../../../.gitbook/assets/a-technical-support-in-docbits-create-a-ticket-form-pt-20261009.png" alt="Tela de validação com o formulário Ticket de suporte aberto: Nome, E-mail, Assunto, Prioridade, Mensagem, Captura de tela, Carregar arquivo e Enviar."><figcaption><p>O formulário "Ticket de suporte".</p></figcaption></figure>
 
 É aqui que você preencherá seus dados e descreverá o erro. Você também pode, se aplicável, anexar uma captura de tela do problema e anexar um arquivo relevante.
+
+**Como comunico que falta um guia?** · [Operação e entrega](../../../practice/50-cases.md#set-9)

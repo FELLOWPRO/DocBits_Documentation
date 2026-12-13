@@ -83,3 +83,5 @@ Se o problema não for resolvido após seguir os passos acima:
 3. **Escale** para um desenvolvedor:
    * Inclua todos os dados e descobertas
    * Destaque áreas de problema suspeitas
+
+**Porque rejeitou o M3 a fatura?** · [Infor e exportação](../../../practice/50-cases.md#set-7)

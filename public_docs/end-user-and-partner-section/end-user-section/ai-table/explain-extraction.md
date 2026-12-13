@@ -38,3 +38,5 @@ Essas explicações pertencem ao módulo **Painel de Análise**. Sem a licença 
 {% hint style="info" %}
 Nem toda linha de descrição quebrada pode ser corrigida com uma instrução. Se as linhas de um item forem divididas em várias linhas da tabela, edite as linhas ou use o treinamento clássico de tabela.
 {% endhint %}
+
+**Como foram detetadas as linhas da tabela?** · [Verificação de documentos](../../../practice/50-cases.md#set-2)

@@ -83,3 +83,5 @@ As entradas que apontavam para o modelo continuam na lista; edite-as ou exclua-a
 ID. Os modelos integrados e padrão não podem ser excluídos.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-pt.png" alt="Confirmação de Excluir modelo"><figcaption><p>Confirmação de Excluir modelo.</p></figcaption></figure>
+
+**Que modelo uso no teste?** · [Execução de testes](../../../../practice/50-cases.md#set-8)

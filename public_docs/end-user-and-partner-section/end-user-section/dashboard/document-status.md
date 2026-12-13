@@ -56,3 +56,5 @@ Nas tarefas do documento, crio uma tarefa com instruções claras para o nosso a
 Após recarregar, verifico se a tarefa está guardada e atribuída à pessoa certa. A tarefa permanece aberta até que a causa seja esclarecida. Criar uma tarefa ainda não é uma exportação bem-sucedida.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-pt-recovery-export-v1.png" alt="Tarefa de passagem guardada e atribuída ao administrador"><figcaption><p>Tarefa de passagem guardada e atribuída ao administrador</p></figcaption></figure>
+
+**O que significa o estado atual?** · [Importação e pesquisa](../../../practice/50-cases.md#set-1)

@@ -42,3 +42,5 @@ Não existe uma caixa de diálogo de edição para um campo existente. O nome qu
 **Criar novo grupo** no cabeçalho da página pede um **Nome** (sem espaços) e um **Título** e cria o grupo imediatamente. Um grupo criado por você pode ser excluído com o ícone de lixeira no seu cabeçalho; os grupos padrão não. Para mover campos entre grupos, marque-os na primeira coluna e escolha **Reatribuir Grupo de Campo**.
 
 Mais sobre a lista de campos e a pesquisa está em [Campos](README.md).
+
+**Onde adiciono um campo?** · [Campos e regras](../../../../../practice/50-cases.md#set-3) · [Consultoria júnior · configurar notas de crédito](../../../../../practice/50-cases.md#chat-2)

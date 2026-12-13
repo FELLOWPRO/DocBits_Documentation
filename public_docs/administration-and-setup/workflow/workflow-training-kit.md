@@ -49,3 +49,5 @@ Um teste Advanced bem-sucedido confirma o processamento dos dados fornecidos. A�
 Extraia v2, adapte organização com prepare_inputs.py e execute verify_results.py. decision-table-setup.json orienta a configuração e acceptance-record-template.json é modelo de registo; nenhum importa workflows. Confirme estado inativo antes de importar.
 
 [Percurso](workflow-learning-path.md)
+
+**Como testo um total em falta?** · [Aprovação e fluxo de trabalho](../../practice/50-cases.md#set-5)

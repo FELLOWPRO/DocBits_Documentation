@@ -1,5 +1,9 @@
 # FAQ
 
+Qual é o problema?
+
+[O que pretende fazer no DocBits?](../../practice/README.md) · [50 casos práticos por tarefa](../../practice/50-cases.md) · [Criar um ticket](../../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)
+
 ## FAQ - Perguntas Frequentes
 
 Bem-vindo à página de FAQ! Abaixo você encontrará links para várias categorias que podem ajudá-lo a encontrar rapidamente as informações de que precisa.

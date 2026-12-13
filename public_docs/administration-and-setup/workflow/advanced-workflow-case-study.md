@@ -60,3 +60,5 @@ Substitua os marcadores por atribuições e ações de aprovação configuradas.
 Execute os sete casos e registe saída amount, percurso, estado, complete e resultado global. Aceite teste e execução real separadamente. Um erro tratado não é uma execução sem erros só porque complete tem sucesso.
 
 [Percurso](workflow-learning-path.md)
+
+**O que acontece com exatamente 1 000 EUR?** · [Aprovação e fluxo de trabalho](../../practice/50-cases.md#set-5)

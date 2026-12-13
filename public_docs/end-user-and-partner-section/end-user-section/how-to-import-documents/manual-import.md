@@ -14,3 +14,5 @@ Tutorial de importação do DocBits: carregar documentos, arrastar e largar e cl
 * Uma vez que o arquivo tenha sido processado, ele receberá o status de “Ready For Validation”. Você pode agora iniciar o processo de validação.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-pt.png" alt="Janela de importação manual de documentos."><figcaption><p>Janela de importação manual de documentos.</p></figcaption></figure>
+
+**Como carrego uma única fatura?** · [Importação e pesquisa](../../../practice/50-cases.md#set-1)

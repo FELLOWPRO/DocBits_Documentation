@@ -1,5 +1,9 @@
 # Secção Utilizador Final
 
+Verifique a organização e o estado da fatura. Abra o documento e compare a área assinalada com o original. Se não tiver acesso às definições, indique ao administrador o ID do documento e a hora.
+
+[A primeira fatura em 15 minutos](../../practice/first-invoice.md) · [Importação Manual](how-to-import-documents/manual-import.md) · [Pesquisa Rápida Global](global-quick-search.md) · [Ecrã de validação](validation-screen/README.md) · [Tela de Correspondência de Ordem de Compra](purchase-order-matching/README.md) · [50 casos práticos por tarefa](../../practice/50-cases.md)
+
 ### Começando
 
 * **Login e Navegação:** Como acessar o Docbits e navegar pela interface.

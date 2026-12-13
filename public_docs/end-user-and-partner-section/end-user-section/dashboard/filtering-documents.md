@@ -45,3 +45,5 @@ DocBits speichert Ihre Tabs in Ihren Benutzereinstellungen, sodass sie beim näc
 <figure><img src="../../../.gitbook/assets/dbdc167_invoice_tab_de_20261010.png" alt="Ausgewählter Rechnung-Tab als Dokumenttyp im deutschen Dashboard mit sichtbarem Entfernen-Symbol"><figcaption>Wählen Sie den Tab an, um den Typfilter anzuwenden; mit × entfernen Sie den Tab.</figcaption></figure>
 
 Wenn das **+**-Menü keine Typen enthält, bitten Sie einen Administrator zu prüfen, welche Dokumenttypen für Ihre Organisation aktiv sind. Siehe [Dokumenttypen](../../../administration-and-setup/settings/global-settings/document-types/README.md). Um eine Kombination von Filtern für später zu speichern, siehe [Persönliche Dashboards](personal-dashboards.md).
+
+**Welcher Filter blendet den Beleg aus?** · [Import und Suche](../../../practice/50-cases.md#set-1)

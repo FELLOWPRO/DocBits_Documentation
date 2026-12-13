@@ -161,3 +161,5 @@ Verfolgen Sie nun ein konkretes Dokument — den Beleg **INV-4711**, den **Maria
 * **No Access** entfernt eine Aktion (Löschen) oder blendet ein Feld (`CUSTOMER_DISCOUNT`) für die gesamte Gruppe aus.
 * **Read Only** hält ein Feld sichtbar zur Referenz (`TOTAL_AMOUNT`), verhindert aber Änderungen.
 * Zwei Personen in **derselben Gruppe** können beim **selben Beleg unterschiedliche Rechte** haben — allein deshalb, wer ihn hochgeladen hat und wem er zugewiesen ist.
+
+**Welche Gruppe sieht Rechnungen?** · [Verbindungen und Rechte](../../../../../practice/50-cases.md#set-4)

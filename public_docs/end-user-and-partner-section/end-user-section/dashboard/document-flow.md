@@ -34,3 +34,5 @@ Wählen Sie eine Prozesskarte, um die zugehörigen Details und gegebenenfalls Pr
 | Protokolle | Verfügbare technische Meldungen zur Aufgabe |
 
 Prüfen Sie bei einem wartenden oder fehlgeschlagenen Schritt die zugehörigen Meldungen, bevor Sie eine Verarbeitung erneut starten.
+
+**Wo sehe ich den letzten Verarbeitungsschritt?** · [Import und Suche](../../../practice/50-cases.md#set-1)

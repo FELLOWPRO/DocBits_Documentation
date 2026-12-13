@@ -29,3 +29,5 @@ Die Einstellung gilt für einen Dokumenttyp. Klären Sie, wer die Entscheidungen
 ## Das Ergebnis prüfen
 
 Genehmigen oder lehnen Sie ein Testdokument dieses Typs ab, öffnen Sie seine Genehmigungsansicht und vergleichen Sie den Verlauf mit Ihrem Vorgehen: Prüfer, Zeit und Notiz. Ist kein Verlauf sichtbar, prüfen Sie den Dokumenttyp, den Stand des Workflows, den Schalter und die Anzeigeberechtigungen.
+
+**Wer hat bereits entschieden?** · [Freigabe und Workflow](../../../../../../practice/50-cases.md#set-5)

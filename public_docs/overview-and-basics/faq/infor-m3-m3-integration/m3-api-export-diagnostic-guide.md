@@ -83,3 +83,5 @@ Wenn das Problem nach Durchführung der oben genannten Schritte nicht behoben is
 3. **Eskalieren** Sie an einen Entwickler:
    * Fügen Sie alle Daten und Ergebnisse hinzu
    * Heben Sie vermutete Problemstellen hervor
+
+**Warum hat M3 abgelehnt?** · [Infor und Export](../../../practice/50-cases.md#set-7)

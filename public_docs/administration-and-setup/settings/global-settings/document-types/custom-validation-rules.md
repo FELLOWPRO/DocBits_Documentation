@@ -330,3 +330,5 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 * [Transformationsregeln](transformation-rules/): Werte korrigieren, bevor sie validiert werden
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md): das Layout wählen, das ein Dokument verwendet
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md): Validierungseinstellungen pro Feld
+
+**Wie mache ich die Rechnungsnummer zum Pflichtfeld?** · [Felder und Regeln](../../../../practice/50-cases.md#set-3)

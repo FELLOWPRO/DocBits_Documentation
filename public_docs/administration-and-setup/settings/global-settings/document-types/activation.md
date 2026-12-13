@@ -15,3 +15,5 @@ Ein deaktivierter Typ steht für die Verarbeitung nicht mehr zur Verfügung. Pr�
 {% endhint %}
 
 Ein **neu erstellter benutzerdefinierter Dokumenttyp ist standardmäßig inaktiv**. Schalten Sie **Aktivieren** ein, nachdem Sie den Erstellungsassistenten abgeschlossen haben, sonst verarbeitet der Typ keine Dokumente. DocBits stellt die Standard-Dokumenttypen bereit, die nicht gelöscht werden können. Sie können außerdem eigene Typen erstellen und verwalten und sie mit dem Papierkorb-Symbol auf ihrer Karte löschen (siehe [Dokumenttypen](README.md#benutzerdefinierten-dokumenttyp-löschen)). Die nächsten Einrichtungsschritte finden Sie unter [Dokumenttypen hinzufügen und bearbeiten](adding-editing-document-types.md); wie Sie extrahierte Positionen konfigurieren, erfahren Sie unter [Tabellenspalten](table-columns/README.md).
+
+**Ist der Dokumenttyp aktiv?** · [Felder und Regeln](../../../../practice/50-cases.md#set-3) · [Junior Consulting · Gutschriften einrichten](../../../../practice/50-cases.md#chat-2)

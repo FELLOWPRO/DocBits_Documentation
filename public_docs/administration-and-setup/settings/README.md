@@ -1,5 +1,9 @@
 # Einstellungen
 
+Täglich offene Importe und Exporte prüfen. Wöchentlich Fehler nach Quelle und Regel gruppieren. Monatlich Gruppenrechte und Vertretungen kontrollieren. Für jede Änderung Organisation, bisherigen Wert und erwartete Wirkung dokumentieren.
+
+[Was möchten Sie in DocBits tun?](../../practice/README.md) · [Einstellungs-Assistent](settings-assistant/README.md) · [50 Praxisfälle nach Aufgabe](../../practice/50-cases.md)
+
 Brauchen Sie Hilfe bei einer Einstellung? Fragen Sie den [Settings Assistant](settings-assistant/README.md).
 
 ## Video-Tutorial: Einstellungsübersicht und Module

@@ -43,3 +43,5 @@ DocBits formatiert die Tabelle sofort neu, nur für dieses Dokument. Wird die ge
 | **Tabellenspalte wiederherstellen** | Holt jede Spalte zurück, die Sie gelöscht haben. |
 
 <figure><img src="../../../.gitbook/assets/ai-table-columns-settings-de.png" alt="Dialog Einstellungen für Spalten mit zwei Listen"><figcaption><p>Einstellungen für Spalten: Verschieben Sie Spalten mit den Pfeiltasten von <em>Verfügbare Spalten</em> nach <em>Spalten in der Tabelle</em> und wählen Sie dann <strong>Fertig</strong>.</p></figcaption></figure>
+
+**Wie prüfe ich eine verschobene Spalte?** · [Belegprüfung](../../../practice/50-cases.md#set-2)

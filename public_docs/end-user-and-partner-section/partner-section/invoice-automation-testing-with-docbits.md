@@ -55,3 +55,5 @@ Dieses Dokument beschreibt den Testplan für die Rechnungsautomatisierung mit Do
 
 * **Auffrischungsschulung**: Bieten Sie bei Bedarf eine Auffrischungsschulung an.
 * **Support-Plan**: Entwickeln Sie einen Support-Plan für die anfängliche Go-live-Phase, um einen reibungslosen Übergang zu gewährleisten.
+
+**Wie belege ich die Abnahme beim Kunden?** · [Betrieb und Übergabe](../../practice/50-cases.md#set-9)

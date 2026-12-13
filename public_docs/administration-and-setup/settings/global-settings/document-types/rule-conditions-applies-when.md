@@ -232,3 +232,5 @@ Die Protokolle lassen sich nach **Rule key**, **Rule ID** oder **Document** durc
 | Die Regel greift bei zu vielen Dokumenten | Die Zeilen wurden mit **ANY** statt **All** verknüpft | Prüfen Sie den Selektor jeder Gruppe |
 | Tabellenspalten fehlen in der Auswahl | Die Regel läuft einmal pro Dokument | Verwenden Sie die Ebene **Table line** (Validierung) bzw. den Geltungsbereich **Table column** (Transformation) |
 | Die Bedingung funktionierte in der Vorschau, aber nicht beim Dokument | Die Vorschau nutzte von Ihnen eingegebene Werte | Testen Sie mit **Test rule** an einem echten Dokument, oder prüfen Sie die Spur im Protokoll |
+
+**Wann soll die Regel greifen?** · [Felder und Regeln](../../../../practice/50-cases.md#set-3)

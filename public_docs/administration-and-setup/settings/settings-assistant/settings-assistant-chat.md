@@ -175,3 +175,5 @@ Eine Frage kann bis zu 4000 Zeichen lang sein, eine Unterhaltung behält die let
 * [Einstellungs-Assistent](README.md)
 * [Analyse-Dashboard](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**Wie prüfe ich einen Änderungsvorschlag?** · [Betrieb und Übergabe](../../../practice/50-cases.md#set-9) · [Organisationsadmin · QR-Erkennung ändern](../../../practice/50-cases.md#chat-5)

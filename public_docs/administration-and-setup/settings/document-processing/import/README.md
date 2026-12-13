@@ -201,3 +201,5 @@ Das Video zeigt die eingehende DocBits-Adresse (getrennt von einem angebundenen 
 * Beschränken Sie den Posteingang auf freigegebene Absender, speichern Sie und öffnen Sie die Einstellung erneut, um zu prüfen, dass die Absenderliste erhalten geblieben ist.
 * Prüfen Sie im Protokoll Betreff, Absender und Anhang, öffnen Sie dann das erstellte Dokument und vergleichen Sie Dateiname, Rechnungsnummer, Lieferant und Betrag. Ein erfolgreicher Import sagt nichts über eine Freigabe oder eine ERP-Buchung aus.
 * Suchen Sie bei einer abgelehnten Nachricht im Eingangsprotokoll mit dem Fehlerfilter. Die Details nennen die Ursache (zum Beispiel einen nicht freigegebenen Absender). Prüfen Sie die Absenderliste und geben Sie bei technischen Fehlern die Trace-ID und die Fehlermeldung an den Support weiter, statt den Import mehrfach auszulösen.
+
+**Welche E-Mails werden importiert?** · [Verbindungen und Rechte](../../../../practice/50-cases.md#set-4) · Wo prüfe ich den FTP-Ordner? [Kunde · Rechnungen fehlen](../../../../practice/50-cases.md#chat-1)

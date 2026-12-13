@@ -7,3 +7,5 @@ Prüfen Sie zuerst Organisation, aktive Ansicht, Dokumenttyp, Suchtext und Filte
 Verwenden Sie unter Windows/Linux Strg und unter macOS Cmd. Tastenkürzel des Browsers oder Betriebssystems können Vorrang haben.
 
 Suche, Dokumentaktionen und gespeicherte Ansichten erklärt die [Dashboard-Anleitung](README.md).
+
+**Warum zeigt das Dashboard andere Belege?** · [Fehleranalyse](../../../practice/50-cases.md#set-6)

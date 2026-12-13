@@ -68,3 +68,5 @@ Damit ein in DocBits angezeigtes Feld LN erreicht, muss es auch im jeweiligen Ex
 Führen Sie die [Checkliste für LN- und CSD-Integrationen](../integration-checklist.md) mit autorisierten Nichtproduktionsrechnungen durch. Prüfen Sie DocBits, gegebenenfalls ION und IDM sowie den empfangenden LN-Datensatz oder die Ablehnung. Bewahren Sie Mapping-Version und Testergebnis in den Implementierungsunterlagen auf.
 
 Diese Rechnungskonfiguration legt keine Lieferanten/Geschäftspartner aus Portalregistrierungen an. Diese gesonderte Anforderung beschreibt [Supplier Portal und Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).
+
+**Wie prüfe ich die LN-Konfiguration?** · [Infor und Export](../../../practice/50-cases.md#set-7)

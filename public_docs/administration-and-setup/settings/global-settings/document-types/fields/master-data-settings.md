@@ -80,3 +80,5 @@ Wählen Sie **erstellen.**, um die Konfiguration zu speichern. Klappen Sie sie a
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-de-20261101.png" alt="Leeres LOV-Formular Stammdatenkonfiguration erstellen mit Dataset, Kontext Typ, Nachschlage-Etikettenfeld, Nachschlagewertfeld, Außerhalb des Feldes, Abbrechen und erstellen."><figcaption><p>Verbinden Sie einen Dataset-Wert mit seinem sichtbaren Etikett und einem Dokumentfeld.</p></figcaption></figure>
 
 Für voneinander abhängige Dropdowns wählen Sie **erstellen.** innerhalb einer aufgeklappten LOV-Konfiguration und wählen Sie **Nachschlagefeld** und **Feld Filtern**. Der Wert des Filterfeldes grenzt die vom Lookup zurückgegebenen Auswahlmöglichkeiten ein. Sie können außerdem einen festen **Wert Filtern** setzen und ein Feld als **Erforderlich** markieren. Über das Drei-Punkte-Menü der Zeile bearbeiten oder löschen Sie ein eigenes Filterfeld.
+
+**Welcher Stammdatensatz füllt das Feld?** · [Felder und Regeln](../../../../../practice/50-cases.md#set-3)

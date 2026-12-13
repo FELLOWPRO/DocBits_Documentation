@@ -42,3 +42,5 @@ Das Ein- oder Ausschalten des Berechtigungssystems ist eine wichtige Entscheidun
 
 * [Zugriffskontrolle](access-control.md) für die Berechtigungsmatrix.
 * [Fehlerbehebung](troubleshooting.md), wenn Benutzer Dokumente oder Aktionen nicht sehen.
+
+**Wie aktiviere ich Gruppenrechte?** · [Betrieb und Übergabe](../../../../../practice/50-cases.md#set-9)

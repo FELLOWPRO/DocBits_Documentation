@@ -75,3 +75,5 @@ Einen Rundgang durch die Panels bietet [Im Layout Builder navigieren](../../layo
 - [Gruppen, Benutzer und Berechtigungen](../../../groups-users-and-permissions/README.md)
 - [Genehmigungsverlauf](approval-history.md)
 - [Genehmigungsstempel](approval-stamp.md)
+
+**Wer muss als Zweiter freigeben?** · [Freigabe und Workflow](../../../../../../practice/50-cases.md#set-5)

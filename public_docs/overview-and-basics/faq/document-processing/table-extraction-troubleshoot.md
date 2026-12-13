@@ -72,3 +72,5 @@ Ein Beispiel aus der Praxis: Die KI schreibt die Positionssumme in `CHARGES`. Je
 ### Die Tabellenprüfungen abschalten
 
 Einstellungen → Dokumenttypen → *Ihr Typ* → Weitere Einstellungen → **Tabellenvalidierung überspringen** markiert die Tabelle jedes Dokuments dieses Typs als gültig: Positionssummenabweichungen und leere erforderliche Spalten werden nicht mehr gemeldet. Die Kopfprüfungen (Gesamt = Netto + Steuer) bleiben. Verwenden Sie die Option nur für Dokumenttypen, deren Tabellen informativ sind und nicht an das ERP exportiert werden.
+
+**Warum fehlen Zeilen auf Seite zwei?** · [Fehleranalyse](../../../practice/50-cases.md#set-6)

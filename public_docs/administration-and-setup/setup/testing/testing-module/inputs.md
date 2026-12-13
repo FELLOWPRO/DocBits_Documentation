@@ -50,3 +50,5 @@ Editor das Papierkorb-Symbol und bestätigen. Das Löschen einer Eingabe löscht
 Führt Ihre Organisation **Testfälle**, listet der Link **Testfälle** im Filtermenü des Reiters Eingaben deren Fälle und
 zeigt, welche ein Template haben. Ein Fall ohne Template kann von einer berechtigten Person manuell bestätigt werden.
 {% endhint %}
+
+**Wie ergänze ich eine zweite Musterdatei?** · [Testlauf](../../../../practice/50-cases.md#set-8)

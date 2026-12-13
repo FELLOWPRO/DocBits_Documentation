@@ -47,3 +47,5 @@ Wenn die acht sichtbaren Ergebnisse nicht ausreichen, klicken Sie unten im Fenst
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Zwischen Ergebnissen wechseln |
 | <kbd>Enter</kbd> | Markiertes Ergebnis öffnen |
 | <kbd>Esc</kbd> | Fenster schließen |
+
+**Wie suche ich nach der Rechnungsnummer?** · [Import und Suche](../../practice/50-cases.md#set-1)

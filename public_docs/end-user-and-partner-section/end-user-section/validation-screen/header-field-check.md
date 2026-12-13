@@ -94,3 +94,5 @@ Im Bericht ist ein solches Feld rot markiert. Die Spalte **Aktion** zeigt den St
 * **Grund:** der Status des Feldes. Das (i)-Symbol erklärt, warum der Wert so ist, wie er ist. Steht dort *Feld gab es nicht*, war das Feld auf dem Dokument nicht vorhanden.
 * Lange Werte werden mit … gekürzt — beim Darüberfahren erscheint der volle Wert.
 * **Leere optionale Felder:** Unter der Tabelle nennt DocBits, wie viele optionale Felder noch leer sind. Mit **Anzeigen** werden sie als Zeilen eingeblendet, sodass Sie sie mit dem Dokument abgleichen können; **Ausblenden** fasst sie wieder zur Anzahl zusammen. Leere Pflichtfelder sind immer aufgeführt.
+
+**Welche Kopfdaten weichen vom Original ab?** · [Belegprüfung](../../../practice/50-cases.md#set-2)

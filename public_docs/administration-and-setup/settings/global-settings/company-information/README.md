@@ -107,3 +107,5 @@ Siehe [Einstellungsassistent](../../settings-assistant/README.md).
 * **Unternehmenspräferenzen** (Datumsmuster und Betragsformat): [Unternehmenspräferenzen](company-preferences.md).
 * **App-Farbe** (die Primärfarbe der Oberfläche) gehört zu **Einstellungen → Organisation & Zugang → Darstellung**: [App-Farbe festlegen](defining-app-color-in-company-settings.md) und [Darstellung](../../appearance.md).
 * **Abonnement-Plan und Nutzung** haben unter **Einstellungen → Abonnement-Plan** (`/settings/subscriptions`) eine eigene Seite: [Abonnement-Plan](../subscription-plan/README.md).
+
+**Welche Organisation ist aktiv?** · [Betrieb und Übergabe](../../../../practice/50-cases.md#set-9)

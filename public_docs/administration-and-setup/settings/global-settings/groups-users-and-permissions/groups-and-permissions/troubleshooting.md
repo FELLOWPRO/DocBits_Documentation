@@ -55,3 +55,5 @@ Wurden Berechtigungen kürzlich geändert oder Benutzer zwischen Gruppen verscho
 {% hint style="warning" %}
 Experimentieren Sie nicht mit weitreichenden Berechtigungen an einer produktiven Gruppe. Legen Sie eine Testgruppe und einen Testbenutzer an, um Änderungen auszuprobieren, oder verwenden Sie eine Testorganisation, denn eine Gruppe mit weitreichenden Berechtigungen gibt ihren Mitgliedern Zugriff auf echte Dokumente.
 {% endhint %}
+
+**Warum darf ich lesen, aber nicht freigeben?** · [Verbindungen und Rechte](../../../../../practice/50-cases.md#set-4)

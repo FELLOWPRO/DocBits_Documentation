@@ -70,3 +70,5 @@ Die DocBits-MCP-Tools sind auf der Seite *DocBits MCP* der englischen Dokumentat
 * [Positionsfelder und Tabellen trainieren](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [KI-Tabelle](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Log-Einstellungen](../../../administration-and-setup/settings/log-settings/README.md)
+
+**Welches Verfahren hat den Wert erkannt?** · [Fehleranalyse](../../../practice/50-cases.md#set-6)

@@ -12,4 +12,4 @@ Sie müssen eine ION-API-Datei sowie eine IDM-Mapping-Datei hochladen.
 
 Wie Sie diese erhalten, wurde bereits weiter oben in dieser Dokumentation erläutert. ION-API-Datei und IDM-Mapping-Datei.
 
-
+**Ist das Dokument in IDM angekommen?** · [Infor und Export](../../practice/50-cases.md#set-7)

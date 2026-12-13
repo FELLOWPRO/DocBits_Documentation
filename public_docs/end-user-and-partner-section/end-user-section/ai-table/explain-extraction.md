@@ -38,3 +38,5 @@ Diese Erklärungen gehören zum Modul „Analytics Dashboard“. Ohne die Modull
 {% hint style="info" %}
 Nicht jede umbrochene Beschreibungszeile lässt sich mit einer Anweisung reparieren. Sind die Zeilen einer Position auf mehrere Zeilen verteilt, bearbeiten Sie die Zeilen oder verwenden Sie das klassische Tabellentraining.
 {% endhint %}
+
+**Wie wurden die Tabellenzeilen erkannt?** · [Belegprüfung](../../../practice/50-cases.md#set-2)

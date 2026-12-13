@@ -32,3 +32,5 @@ Gemerkte Werte bleiben über das Neuladen erhalten, außer Werte, die Sie als ge
 * Der Test läuft im selben Browser-Tab und mit demselben Benutzer weiter. Erlaubt der Browser dem Tab nicht, den Fortschritt zu sichern
   (zum Beispiel weil der Speicher blockiert ist), schlägt der Neuladen-Schritt fehl, bevor die Seite neu geladen wird.
 * Der Test braucht Template-Schema 1.3; der Editor setzt es, wenn Sie den Schritt hinzufügen.
+
+**Wie setze ich nach dem Neuladen fort?** · [Testlauf](../../../../practice/50-cases.md#set-8)

@@ -159,3 +159,5 @@ And prüft Werte und Typen, etwa invoice_id und total_amount. Unterscheiden Sie 
 Then führt die konfigurierte Aktion aus. Im Advanced-Test können Änderungen und Schnittstellen simuliert sein. Prüfen Sie gespeicherte Wirkung, Empfängereingang und Freigabe getrennt.
 
 [Lernweg vom Einstieg zum Experten](workflow-learning-path.md)
+
+**Wann startet der Workflow?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5) · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-validate)

@@ -299,3 +299,5 @@ Una volta che un amministratore dell'organizzazione approva una scheda partner, 
 
 Se non sei l'autore originale della scheda, esamina il sorgente (e, quando la 1.1 sarà rilasciata, usa il visualizzatore del sorgente delle schede partner) prima di approvarla.
 {% endhint %}
+
+**Guide correlate** · [DocFlow MCP](README.md)

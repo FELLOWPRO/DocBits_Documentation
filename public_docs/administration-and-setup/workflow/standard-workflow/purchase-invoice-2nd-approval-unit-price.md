@@ -20,3 +20,5 @@ L’assegnazione del documento non crea da sola un’attività e non esegue la s
 ## Prova consigliata
 
 In un ambiente autorizzato verifica un caso con differenza di prezzo, uno senza differenza e uno con destinatario non risolvibile. Controlla condizioni, assegnazione e percorso di ripiego separatamente. La regola può supportare la revisione, ma non garantisce precisione dei dati, assenza di frodi o conformità del processo. Questa revisione documentale non ha eseguito la regola.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

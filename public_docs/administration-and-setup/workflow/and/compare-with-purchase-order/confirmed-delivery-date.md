@@ -35,3 +35,5 @@ Questa scheda di workflow è progettata per verificare che le date di consegna c
 ## **Conclusione**
 
 La scheda di workflow **"Data di consegna confermata rispetto a data di consegna accettata"** aiuta le organizzazioni a mantenere l'aderenza ai programmi di consegna concordati automatizzando il confronto tra le date di consegna confermate e accettate. Questo approccio proattivo alla gestione delle consegne migliora l'efficienza operativa, riduce i ritardi e favorisce una migliore collaborazione lungo la supply chain.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

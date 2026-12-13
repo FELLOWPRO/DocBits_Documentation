@@ -34,3 +34,5 @@ Passa il puntatore su una tua dashboard nel pulsante della vista per mostrarne l
 ## Eliminare una dashboard
 
 Seleziona l’icona del cestino di una tua dashboard e conferma con **Cancellare**. Rimuovere una vista non elimina i documenti a cui faceva riferimento. Una dashboard condivisa con te da un’altra persona si può aprire e usare, ma non modificare né eliminare nel tuo account.
+
+**Guide correlate** · [Ricerca rapida](quick-search.md) · [Stato dei documenti](document-status.md)

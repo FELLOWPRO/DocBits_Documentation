@@ -49,3 +49,5 @@ Questa scheda del workflow avvia un workflow (trigger) in base a una pianificazi
 ## Conclusione:
 
 La scheda "Scheduled workflow start" esegue i workflow a orari fissi anziché a ogni evento. Poiché ogni esecuzione considera solo i documenti modificati dall'esecuzione precedente, l'elaborazione regolare resta concentrata sul lavoro nuovo.
+
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md)

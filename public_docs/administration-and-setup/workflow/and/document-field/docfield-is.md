@@ -128,3 +128,5 @@ La scheda confronta un singolo campo del documento con un valore, un elenco o un
 **Risultato atteso e controesempio:** Il valore `1200` soddisfa la condizione. I valori `1000` e `900` non la soddisfano: l'operatore `>` richiede un valore strettamente maggiore di `1000`.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

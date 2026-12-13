@@ -130,3 +130,5 @@ Ora controllo insieme i due importi, i conti CoGe e i centri di costo. Seicento 
 Salvo la contabilizzazione e aspetto il riscontro. Successivamente, ricarico di nuovo la fattura. Entrambi i centri di costo, le percentuali e gli importi sono ancora lì. Controllo anche il totale e il saldo rimanente dopo il ricaricamento.
 
 <figure><img src="../../.gitbook/assets/customer-save-it-accounting-email-v2.png" alt="Imputazione salvata e verificata dopo la riapertura"><figcaption><p>Imputazione salvata e verificata dopo la riapertura</p></figcaption></figure>
+
+**Guide correlate** · [Schermo di validazione](validation-screen/README.md) · [Verificare una fattura in 5 minuti](../../practice/invoice-check.md)

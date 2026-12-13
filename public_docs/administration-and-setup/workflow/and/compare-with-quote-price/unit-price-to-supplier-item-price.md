@@ -54,3 +54,5 @@ Questa scheda del workflow confronta il prezzo unitario di ogni riga di un docum
 ## Conclusione:
 
 La scheda del workflow "Unit Price to Supplier Item Price" verifica i prezzi offerti rispetto al prezzo gestito o all'ultimo prezzo pagato. Le righe senza un prezzo su uno dei due lati vengono saltate, così una singola riga incompleta non decide il risultato, e un documento senza alcuna riga confrontabile viene segnalato come dati mancanti.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](../compare-with-purchase-order/po-matching-complete-guide.md)

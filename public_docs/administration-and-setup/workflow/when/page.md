@@ -49,3 +49,5 @@ Questa scheda è utile per i gestori e gli amministratori dei documenti che devo
 * Un utente carica un documento etichettato come "Nota di Debito". Utilizzando l'operatore "Is", la scheda conferma che il tipo di documento è effettivamente "Nota di Debito", consentendo al sistema di applicare regole di elaborazione pertinenti e categorizzarlo in modo appropriato.
 
 Implementando la scheda "Tipo di Documento", le organizzazioni possono automatizzare la classificazione dei documenti, garantire coerenza nella gestione dei documenti e migliorare l'efficienza dei flussi di lavoro della gestione dei documenti.
+
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md)

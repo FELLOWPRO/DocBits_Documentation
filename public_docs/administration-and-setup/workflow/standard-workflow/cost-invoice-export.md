@@ -23,3 +23,5 @@ Questo titolo indica che la regola è configurata specificamente per la gestione
 * **Integrazione e report**: l'azione di esportazione suggerisce che, una volta completamente approvate, le fatture possono essere integrate in altri sistemi per ulteriore elaborazione o analisi, aspetto fondamentale per la reportistica finanziaria e gli audit.
 
 Questo tipo di regola è essenziale per le organizzazioni che trattano vari tipi di fatture e devono garantire che ciascun tipo sia gestito secondo protocolli specifici. Riduce il rischio di errori e garantisce la conformità ai controlli interni e alle normative esterne.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

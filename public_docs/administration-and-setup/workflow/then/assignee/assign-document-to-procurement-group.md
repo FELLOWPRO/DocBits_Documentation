@@ -38,3 +38,5 @@ La scheda di workflow **"Assign to Procurement Group"** offre un modo semplice m
 **Risultato atteso e controesempio:** Il documento è assegnato a quel gruppo di approvvigionamento. Non si deve presumere che un gruppo ordinario con nome simile sia la stessa destinazione configurata.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

@@ -29,3 +29,5 @@ Nella modalità di test della carta, la chiamata viene saltata e viene simulato 
 **Risultato atteso e controesempio:** Una risposta di servizio riuscita contrassegna la carta con successo; un timeout o una risposta non riuscita producono un errore della scheda. Esaminare separatamente i campi del documento e il risultato del calcolo. La modalità di test della carta simula il successo e non chiama il servizio, quindi non può dimostrare un reale risultato di sovrapprezzo.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

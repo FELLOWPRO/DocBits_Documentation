@@ -67,3 +67,5 @@ La scheda di workflow **"Set Checkbox"** è uno strumento di automazione semplic
 **Risultato atteso e controesempio:** Il campo viene selezionato. Esegui l'azione con `false` in un test separato quando devi eliminare la bandiera.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

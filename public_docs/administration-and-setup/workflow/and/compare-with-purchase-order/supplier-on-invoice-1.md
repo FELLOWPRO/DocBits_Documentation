@@ -26,3 +26,5 @@ Questa scheda è utile per garantire che l'intero processo venga gestito con lo 
 * Viene effettuato un ordine, poi arriva la conferma d'ordine e quindi viene emessa la fattura. L'intero processo di ordinazione viene eseguito con un unico fornitore. Se così non fosse, la scheda può determinare immediatamente che esistono discrepanze tra i fornitori e garantisce così che non vengano effettuati pagamenti errati e che la fattura sia gestita solo con il fornitore che è stato anche coinvolto nell'intero processo.
 
 Utilizzando la scheda "Supplier on Invoice … Supplier on Purchase Order", le aziende possono automatizzare la verifica dei fornitori che emettono le fatture e delle conferme d'ordine associate.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

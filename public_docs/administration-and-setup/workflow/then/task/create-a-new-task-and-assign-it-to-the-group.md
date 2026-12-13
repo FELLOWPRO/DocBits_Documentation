@@ -81,3 +81,5 @@ La scheda di workflow **"Crea attività o notifica di gruppo"** semplifica la ge
 **Risultato atteso e controesempio:** Il gruppo riceve il compito. Confermare il titolo e l'assegnatario nell'elenco delle attività; la consegna della posta elettronica è un controllo separato quando abilitata.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

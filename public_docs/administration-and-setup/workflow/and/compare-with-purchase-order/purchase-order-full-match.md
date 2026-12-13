@@ -39,3 +39,5 @@ L'abbinamento dell'ordine di acquisto dovrebbe essere eseguito prima di questa s
 ## Conclusione:
 
 La scheda del workflow "Purchase Order Full Match" riassume in un'unica condizione il confronto di un documento con l'ordine di acquisto. I documenti che concordano con il loro ordine di acquisto su ogni riga possono passare automaticamente, mentre qualsiasi differenza al di fuori delle tolleranze viene segnalata come condizione non soddisfatta e i dati di confronto mancanti come dati mancanti, mai come una corrispondenza.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

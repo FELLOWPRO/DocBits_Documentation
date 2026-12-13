@@ -9,3 +9,5 @@ Vai su **Settings → Document Processing → Module → Document Integration** 
 L'attivazione di **BOD Connection Stream** apre una finestra di conferma; confermala per creare la connessione. DocBits mostra poi uno **Stream Name**. Il campo è di sola lettura; usa l'icona di copia accanto ad esso per copiare il nome. Ora devi passare a Infor _→ OS → ION → Data Flows._ Qui devi configurare un nuovo data flow che usa lo Stream Name. Dovrebbe avere un aspetto simile al seguente:
 
 <figure><img src="../../.gitbook/assets/image (225).png" alt=""><figcaption></figcaption></figure>
+
+**Guide correlate** · [Esportazione verso Infor](README.md)

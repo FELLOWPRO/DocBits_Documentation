@@ -36,3 +36,5 @@ La scheda di workflow **"Rifiutare il documento"** è uno strumento essenziale p
 **Risultato atteso e controesempio:** Il documento viene rifiutato. Un documento valido deve seguire un ramo diverso e non deve eseguire questa azione.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

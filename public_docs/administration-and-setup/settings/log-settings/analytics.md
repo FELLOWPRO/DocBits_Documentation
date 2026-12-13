@@ -57,3 +57,5 @@ Se non sono disponibili dati, provate un **Intervallo di tempo** più ampio o me
 Quando questo riquadro è disponibile, l’etichetta dell’ambiente indica l’ambito degli errori, ad esempio **dev solo**. Il riquadro elenca le eccezioni recenti del browser, limitate a 24 ore. **Copia tutto JSON** copia le voci attualmente caricate in questo riquadro, non l’intero registro degli eventi. Il pulsante è disattivato quando non ci sono voci.
 
 Per una voce disponibile, fate clic sul messaggio per espandere la traccia dello stack. Le azioni della riga copiano quella voce come JSON o ne copiano la traccia dello stack. Il collegamento a una traccia compare solo se la voce ha un ID di traccia.
+
+**Guide correlate** · [Registro attività](README.md)

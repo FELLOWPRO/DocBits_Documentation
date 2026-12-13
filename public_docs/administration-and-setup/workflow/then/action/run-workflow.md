@@ -42,3 +42,5 @@ La scheda **"Esegui flusso di lavoro"** offre un modo comodo ed efficiente per c
 **Risultato previsto e controesempio:** Il flusso di lavoro selezionato viene richiamato nel contesto di esecuzione supportato. Verificare il proprio registro e il risultato del campo; non ricollegarlo al genitore in un ciclo.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

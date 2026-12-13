@@ -88,3 +88,5 @@ Nella sessione _BOD Implementation Registration (bobod1100m000)_, controlla la c
 **Esistono scenari in cui potrei non vedere gli aggiornamenti del PurchaseOrderBOD come previsto?**
 
 Sì. Se il BOD non è configurato correttamente (impostazioni errate in Public, Staging o Synchronous Processing) o se è un'implementazione BOD personalizzata non allineata ai requisiti del tuo processo, gli aggiornamenti potrebbero non essere attivati come previsto. Rivedi la configurazione nella sessione _bobod1100m000_ e assicurati che tutti i parametri corrispondano al flusso di processo desiderato.
+
+**Guide correlate** · [Fornitori e ordini di acquisto](README.md) · [Mappature dei campi](../../field-mappings.md)

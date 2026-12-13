@@ -49,3 +49,5 @@ Per le organizzazioni UE/Germania, lasciare questa impostazione **disattivata**.
 * **Clienti statunitensi / senza obbligo di fattura elettronica**: attivala affinché il consueto PDF sia il documento di elaborazione principale mentre la fattura elettronica incorporata rimane archiviata.
 * **Flussi misti/incentrati sul PDF**: attivala quando i processi a valle, la validazione o la revisione si basano sul layout del PDF anziché sull'XML.
 * **Conformità UE/Germania**: lasciala disattivata affinché i dati strutturati della fattura elettronica guidino l'elaborazione, come richiesto.
+
+**Guide correlate** · [Modulo](README.md)

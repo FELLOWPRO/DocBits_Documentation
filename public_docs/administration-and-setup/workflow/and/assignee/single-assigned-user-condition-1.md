@@ -49,3 +49,5 @@ La scheda di workflow "Assigned Group Condition" è essenziale per gestire i wor
 **Risultato atteso e controesempio:** Un documento assegnato a `Demo Finance` passa. L'assegnazione a un singolo utente da sola non stabilisce l'appartenenza a questo gruppo di assegnazione dei documenti selezionato.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

@@ -25,3 +25,5 @@ La fattura viene inviata a DocBits e il processo collega l’elaborazione ai dat
 ## Verifica dell’integrazione
 
 Controlla ruoli, associazioni tra documenti, risultati dei confronti e gestione degli errori nell’ambiente reale. Questo diagramma tradotto conserva forme e collegamenti della sorgente; non è una prova di esecuzione e non attribuisce a DocBits l’archiviazione mostrata nella corsia IDM.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](workflow-troubleshooting.md)

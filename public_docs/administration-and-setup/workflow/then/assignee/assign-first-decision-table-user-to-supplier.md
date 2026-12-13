@@ -37,3 +37,5 @@ Come **Assign User to Supplier**, la scheda non opera su un documento: è pensat
 ## Conclusione:
 
 La scheda del workflow "Assign First Decision Table User to Supplier" assegna a un fornitore un referente responsabile secondo le regole definite in una tabella delle decisioni. L'e-mail facoltativa informa subito gli utenti restituiti del fornitore.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

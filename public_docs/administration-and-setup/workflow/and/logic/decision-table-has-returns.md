@@ -47,3 +47,5 @@ Questa scheda è ideale per i workflow che coinvolgono logica condizionale o pro
 * Un utente configura la scheda per verificare i valori di ritorno della decision table **"Regole per il trattamento delle fatture"**. Il valore **Booleano** è impostato su **True**, a indicare che i dati di ritorno (es. i requisiti di approvazione) verranno utilizzati nelle schede successive per guidare le decisioni del workflow.
 
 Utilizzando la scheda "Decision Table Check", le organizzazioni possono migliorare la flessibilità dei workflow, semplificare l'elaborazione basata su regole e garantire coerenza nel processo decisionale tra i workflow automatizzati.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

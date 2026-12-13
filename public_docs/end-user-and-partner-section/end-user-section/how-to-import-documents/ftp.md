@@ -22,3 +22,5 @@ Passare alle opzioni e alla configurazione. Verificare tutta la connessione prim
 ## Archiviazione dei file
 
 Se la connessione offre l’archiviazione, configurarla nelle opzioni di importazione. Verificare che l’account possa scrivere nella cartella di archivio e provare il comportamento con un file di esempio. Il vecchio modulo di archiviazione separato è sostituito dalla procedura attuale.
+
+**Guide correlate** · [Importazione](../../../administration-and-setup/settings/document-processing/import/README.md)

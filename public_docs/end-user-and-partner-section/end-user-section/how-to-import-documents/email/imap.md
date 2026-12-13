@@ -10,3 +10,5 @@ Da tenere presente
 
 * Inserisci tutte le informazioni necessarie nell’interfaccia. Altri dati, come server e porta, dipendono dal provider (una rapida ricerca online può aiutare).
 * Cartella e Sposta importati hanno qui la stessa funzione. La cartella non può essere disattivata; se resta vuota viene usata la posta in arrivo per impostazione predefinita.
+
+**Guide correlate** · [Importazione](../../../../administration-and-setup/settings/document-processing/import/README.md)

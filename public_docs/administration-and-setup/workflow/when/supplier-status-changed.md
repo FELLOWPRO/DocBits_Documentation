@@ -42,3 +42,5 @@ Questa scheda del workflow avvia un workflow (trigger) quando lo stato di un for
 ## Conclusione:
 
 La scheda "Supplier status changed" collega la gestione dei fornitori ai workflow. Approvazioni, rifiuti e altre modifiche di stato possono attivare direttamente notifiche e passaggi successivi, così l'onboarding dei fornitori non dipende da controlli manuali.
+
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md)

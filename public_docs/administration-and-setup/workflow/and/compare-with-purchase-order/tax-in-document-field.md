@@ -50,3 +50,5 @@ Questa scheda di workflow è progettata per valutare se il valore dell'imposta i
 ## **Conclusione:**
 
 La scheda di workflow "Tax in Document Field Comparison" garantisce che i valori delle imposte nei documenti siano allineati ai dettagli dell'ordine d'acquisto, consentendo piccole discrepanze in base alle tolleranze specificate. Automatizzando questo controllo, le organizzazioni possono ridurre al minimo gli errori nei calcoli delle imposte e semplificare i processi di approvvigionamento, riducendo la necessità di interventi o approvazioni manuali.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

@@ -17,3 +17,5 @@ Lo svuotamento della cache non elimina documenti né impostazioni. I dati che er
 {% hint style="info" %}
 **Cancella la cache** è l'unica azione di questa pagina. Non ci sono interruttori né limiti di tempo per le singole cache.
 {% endhint %}
+
+**Guide correlate** · [Infrastruttura](infrastructure.md)

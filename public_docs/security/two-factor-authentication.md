@@ -95,3 +95,5 @@ Conservare i codici di recupero in un luogo sicuro, separato dal dispositivo di 
 Configurare la verifica via e-mail nella finestra di autenticazione a due fattori. Inserire il codice ricevuto nel proprio account ed effettuare la conferma prevista.
 
 Configurare un’app di autenticazione nella finestra dei due fattori. Memorizzare il segreto solo nell’app approvata e confermare con il codice temporaneo attuale.
+
+**Guide correlate** · [Ottenere l'accesso e accedere](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Archiviazione sicura delle credenziali](secure-storage-of-credentials.md)

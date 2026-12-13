@@ -65,3 +65,4 @@ Per esempio, il promemoria parte finché una fattura è Pronto per la convalida 
 
 </details>
 
+**Guide correlate** · [Cambiare lo stato senza riavviare il Workflow](../../masterclass/status-and-reentry.md) · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md)

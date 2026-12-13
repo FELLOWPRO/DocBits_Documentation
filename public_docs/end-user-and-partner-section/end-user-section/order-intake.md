@@ -332,3 +332,5 @@ L'ordine è quindi **Esportato** e mostra il numero d'ordine ERP. Se la trasmiss
 Per fermare un ordine (ad es. un duplicato o un messaggio che non è un vero ordine), apri la freccia accanto ad **Approva ed esporta** e fai clic su **Rifiuta**. Aggiungi un motivo se vuoi. Nulla viene trasmesso all'ERP.
 
 Se DocBits rileva che un ordine potrebbe essere un **duplicato** di uno precedente (stesso cliente e stesso numero d'ordine, oppure posizioni molto simili), un banner offre **Rifiuta in quanto duplicato**, **Visualizza i duplicati** e **Procedere comunque**.
+
+**Guide correlate** · [Strumenti di Abbinamento Ordine di Acquisto](purchase-order-matching/purchase-order-matching-tools.md) · [definire riferimento delle tolleranze e confronto PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

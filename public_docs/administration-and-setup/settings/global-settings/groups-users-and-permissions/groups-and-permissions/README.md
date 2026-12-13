@@ -62,4 +62,4 @@ Ogni gruppo è configurato in modo indipendente, perciò due gruppi possono vede
 **Vuoto = solo amministratori dell'organizzazione.** Se per un gruppo non è spuntata alcuna scheda, i membri di quel gruppo non vedono nessuna delle schede protette; solo gli amministratori dell'organizzazione mantengono l'accesso.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Dettagli del gruppo con la sezione Menu tabs"><figcaption><p>Selezionando un gruppo si aprono i suoi dettagli, compresa la sezione <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Dettagli del gruppo con la sezione Menu tabs"><figcaption><p><em>Immagine · inglese</em> — Selezionando un gruppo si aprono i suoi dettagli, compresa la sezione <strong>Menu tabs</strong>.</p></figcaption></figure>

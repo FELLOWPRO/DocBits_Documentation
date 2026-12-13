@@ -27,3 +27,5 @@ Poiché viene applicato il criterio **Raccogliere (somma)**, sommiamo i **Return
 * 5 + 4 + 3 = **12**
 
 Pertanto, il risultato restituito dall'albero decisionale sarebbe **12**, ovvero la somma di tutti i valori restituiti corrispondenti.
+
+**Guide correlate** · [Alberi decisionali](../decision-trees.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/masterclass/decision-table-routing.md)

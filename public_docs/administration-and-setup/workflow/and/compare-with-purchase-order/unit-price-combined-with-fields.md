@@ -44,3 +44,5 @@ Questa scheda di workflow è progettata per valutare se il prezzo unitario, comb
 ## **Conclusione:**
 
 La scheda di workflow "Unit Price Combined with Fields" garantisce che le condizioni di prezzo siano soddisfatte valutando il valore combinato del prezzo unitario e di un campo specificato. Automatizzando questo confronto, le organizzazioni possono garantire coerenza e segnalare discrepanze nei prezzi o nelle quantità prima di procedere con l'approvazione, contribuendo a semplificare i processi di approvvigionamento e finanziari.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

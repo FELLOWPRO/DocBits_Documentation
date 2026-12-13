@@ -10,7 +10,7 @@ Apri **Impostazioni → Sistema e amministrazione → Cruscotto**, espandi **Fil
 * **Static** mostra un elenco predefinito più breve.
 * **Custom** consente di scegliere gli stati necessari alla tua organizzazione.
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Elenco a discesa Stile del filtro di stato con le opzioni All, Static e Custom"><figcaption><p>I tre stili del filtro di stato.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Elenco a discesa Stile del filtro di stato con le opzioni All, Static e Custom"><figcaption><p><em>Immagine · inglese</em> — I tre stili del filtro di stato.</p></figcaption></figure>
 
 La modifica dello stile viene salvata non appena lo selezioni.
 

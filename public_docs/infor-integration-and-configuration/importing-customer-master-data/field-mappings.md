@@ -125,3 +125,5 @@ Di seguito troverai le mappature dei campi necessarie per importare i dati anagr
     "TaxRateFree": "number(concat('0',//DataArea/LnTaxCode/SingularRatesGroup/SingularRate[2]/RateNumeric))*100"
 }
 ```
+
+**Guide correlate** · [Importazione dei dati anagrafici](README.md)

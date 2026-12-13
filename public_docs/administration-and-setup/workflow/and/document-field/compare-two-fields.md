@@ -54,3 +54,5 @@ La scheda di workflow "Compare Two Fields" è uno strumento essenziale per confr
 **Risultato atteso e controesempio:** I valori `PO-DEMO-001` e `PO-DEMO-001` passano. Un secondo valore di `PO-DEMO-002` fallisce.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Nota**</mark>: Se l'XPath non è disponibile, verrà utilizzato l'XPath alternativo.
+
+**Guide correlate** · [Mappature dei campi](../../field-mappings.md) · [Mappature BOD](README.md)

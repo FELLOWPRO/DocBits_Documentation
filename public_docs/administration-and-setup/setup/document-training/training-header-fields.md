@@ -25,3 +25,5 @@ Una volta che tutti i campi necessari sono stati popolati, **clicca su "Salva Re
 Dopo aver salvato, il tuo documento è pronto per essere esportato — e la prossima volta, DocBits estrarrà automaticamente i campi addestrati.
 
 Dopo il salvataggio dell’addestramento previsto, provare altri documenti dello stesso fornitore. L’esportazione dipende anche dalla convalida e dal workflow configurato.
+
+**Guide correlate** · [Addestramento dei documenti](README.md)

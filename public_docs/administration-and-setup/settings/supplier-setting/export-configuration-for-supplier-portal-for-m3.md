@@ -255,3 +255,5 @@ Un valore tradotto tramite un elenco:
     }]
 }]
 ```
+
+**Guide correlate** · [Impostazione del Fornitore](README.md)

@@ -53,3 +53,5 @@ Le versioni 1 e 2 della scheda hanno le stesse impostazioni e funzionano allo st
 ## Conclusione:
 
 La scheda del workflow "Calculate Columns with" aggiunge automaticamente valori calcolati alle righe della tabella. I totali di riga e valori simili sono disponibili per le schede successive e per l'esportazione senza calcolo manuale.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

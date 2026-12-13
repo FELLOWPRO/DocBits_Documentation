@@ -126,3 +126,5 @@ La tabella `public.lookup_configuration` è progettata per memorizzare le impost
 * **Significato**: dettagli aggiuntivi sul contesto della ricerca.
 * **Ruolo**: campo descrittivo per informazioni di contesto estese.
 * **Contenuto tipico**: spesso `None`, utilizzato per una descrizione supplementare del contesto.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

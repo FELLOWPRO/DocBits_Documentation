@@ -32,3 +32,5 @@ In questa sezione, puoi regolare le seguenti preferenze:
 **Disconnetti**
 
 * **Disconnetti:** Fai clic qui per disconnetterti in modo sicuro dal tuo account.
+
+**Guide correlate** · [Ottenere l'accesso e accedere](getting-access-and-signing-in.md)

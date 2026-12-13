@@ -107,3 +107,5 @@ La tabella `public.po_match_tolerance` è progettata per gestire e memorizzare i
 * **Contenuto tipico**: una stringa, spesso 'value', che indica il tipo di misura della tolleranza.
 
 Questa documentazione offre una panoramica dettagliata di ciascun campo della tabella `public.po_match_tolerance`, fornendo indicazioni sui loro possibili contenuti e ruoli nel contesto della gestione degli ordini di acquisto.
+
+**Guide correlate** · [Riga dell’ordine di acquisto](purchase-order-line.md) · [Accesso SQL](README.md)

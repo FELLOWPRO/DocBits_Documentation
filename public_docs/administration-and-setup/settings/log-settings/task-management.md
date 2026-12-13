@@ -26,3 +26,5 @@ Seleziona il pulsante di aggiornamento nella colonna **Avvia ora**. DocBits conf
 {% hint style="warning" %}
 Un'attività avviata a mano viene eseguita per l'intera organizzazione, in aggiunta alla sua pianificazione normale. Avvia un'attività solo se sai cosa fa e non avviare ripetutamente la stessa attività mentre è ancora in esecuzione. Se non sei sicuro di quale attività eseguire, chiedi prima al supporto DocBits.
 {% endhint %}
+
+**Guide correlate** · [Registro attività](README.md)

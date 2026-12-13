@@ -150,3 +150,5 @@ La tabella `public.training_data` sembra essere progettata per memorizzare vari 
 * **Ruolo**: campo tecnico.
 * **Contenuto tipico**: valore booleano (`True` o `False`).
 * **Nota**: si distingue dai campioni di addestramento generali, concentrandosi sui dati tabellari.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

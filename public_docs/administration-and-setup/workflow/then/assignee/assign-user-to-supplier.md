@@ -27,3 +27,5 @@ Questa scheda del workflow imposta l'utente assegnato di un fornitore registrato
 ## Conclusione:
 
 La scheda del workflow "Assign User to Supplier" assegna automaticamente a ogni fornitore un referente responsabile quando il suo stato cambia, ad esempio dopo la registrazione. I passaggi successivi, come le e-mail all'utente assegnato, possono basarsi su questa assegnazione.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

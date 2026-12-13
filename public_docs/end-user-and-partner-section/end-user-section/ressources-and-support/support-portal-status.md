@@ -28,3 +28,5 @@ Per darti una migliore visibilità sulle tue richieste, ecco cosa significa cias
   – Questa richiesta è valida ma non è nella nostra roadmap attuale. La terremo in archivio per una futura priorità.
 * **Spam**\
   – Questo ticket è stato identificato come non correlato al prodotto (ad es. bot o richiesta non pertinente) ed è stato chiuso.
+
+**Guide correlate** · [Supporto Utente](user-support.md)

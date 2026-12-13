@@ -39,3 +39,5 @@ In termini più semplici, man mano che il numero di documenti in attesa aumenta,
 **Quando il Contatore Viene Azzerato**
 
 Il contatore dei documenti in attesa viene azzerato a zero se è trascorso più dell'intervallo di reset (**1500** secondi) dall'ultimo aggiornamento. Questo meccanismo garantisce che nessun cliente possa accumulare documenti in attesa all'infinito e monopolizzare le risorse del sistema. Azzerando periodicamente il contatore, garantiamo che ogni cliente ottenga una giusta quota di tempo di elaborazione.
+
+**Guide correlate** · [Stato dei documenti](dashboard/document-status.md)

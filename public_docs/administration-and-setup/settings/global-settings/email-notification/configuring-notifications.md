@@ -6,7 +6,7 @@ Le notifiche e-mail possono avvisare i destinatari quando un documento raggiunge
 
 In **Impostazioni** scegli **Comunicazione e notifiche → Notifica e-mail**. L'elenco mostra le regole esistenti con tipo di documento, stato, priorità, ritardo, destinatario e ultima modifica. Seleziona **Nuovo** per creare una regola.
 
-<figure><img src="../../../../.gitbook/assets/dbdc181-notification-list-en.png" alt="Elenco delle impostazioni Notifica e-mail con il pulsante Nuovo sopra la tabella delle regole"><figcaption><p>Seleziona Nuovo per configurare una notifica e-mail.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc181-notification-list-en.png" alt="Elenco delle impostazioni Notifica e-mail con il pulsante Nuovo sopra la tabella delle regole"><figcaption><p><em>Immagine · inglese</em> — Seleziona Nuovo per configurare una notifica e-mail.</p></figcaption></figure>
 
 ## Impostare una regola
 
@@ -25,11 +25,11 @@ La finestra **Nuovo** contiene i seguenti comandi:
 | **Indirizzo e-mail** | Inserisci un indirizzo valido quando l'opzione del destinatario assegnato è disattivata. |
 | **Inviare di nuovo la notifica in caso di riassegnazione** | Invia di nuovo se il documento viene assegnato a un'altra persona, così che venga informato anche il nuovo assegnatario. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc181-notification-create-en.png" alt="Modulo di nuova notifica e-mail con nome, tipo di documento, modello, stato, priorità, tempistica, destinatario e Salva"><figcaption><p>Scegli un tipo di documento e il relativo modello di e-mail, poi definisci l'attivazione e il destinatario.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc181-notification-create-en.png" alt="Modulo di nuova notifica e-mail con nome, tipo di documento, modello, stato, priorità, tempistica, destinatario e Salva"><figcaption><p><em>Immagine · inglese</em> — Scegli un tipo di documento e il relativo modello di e-mail, poi definisci l'attivazione e il destinatario.</p></figcaption></figure>
 
 Quando è selezionato **Inviare l'e-mail all'utente/gruppo assegnato**, il campo fisso **Indirizzo e-mail** scompare. L'interruttore di ripetizione cambia etichetta da **Non ripetere** a **Ripetere**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc181-notification-recipient-repeat-en.png" alt="Modulo di notifica con Ripetere attivato e Inviare l'e-mail all'utente/gruppo assegnato selezionato"><figcaption><p>Usa l'opzione del destinatario assegnato quando l'e-mail deve essere ricevuta dal responsabile del documento.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc181-notification-recipient-repeat-en.png" alt="Modulo di notifica con Ripetere attivato e Inviare l'e-mail all'utente/gruppo assegnato selezionato"><figcaption><p><em>Immagine · inglese</em> — Usa l'opzione del destinatario assegnato quando l'e-mail deve essere ricevuta dal responsabile del documento.</p></figcaption></figure>
 
 Seleziona **Salva** per aggiungere la regola all'elenco, oppure **Annulla** per scartare la bozza. Se **Seleziona modello di e-mail** non offre alcuna scelta, crea prima un modello per il tipo di documento selezionato e poi torna a questa finestra.
 

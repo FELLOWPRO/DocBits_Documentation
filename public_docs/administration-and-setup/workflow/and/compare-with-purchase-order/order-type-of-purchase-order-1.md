@@ -27,3 +27,5 @@ Questa scheda è particolarmente utile per i team di approvvigionamento, i piani
 * Un ordine d'acquisto è categorizzato come "IGR". Il sistema utilizza l'operatore "Equals" per verificare che questo tipo di ordine sia allineato alla classificazione prevista per l'elaborazione.
 
 Utilizzando la scheda "Compare with Purchase Order: Order Type", le organizzazioni possono automatizzare la validazione dei tipi di ordine, garantendo coerenza nelle priorità di elaborazione e riducendo gli errori di classificazione manuale.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

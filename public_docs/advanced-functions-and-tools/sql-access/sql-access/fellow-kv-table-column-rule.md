@@ -188,3 +188,5 @@ La tabella `public.fellow_kv_table_column_rule` è progettata per memorizzare re
 * **Ruolo**: flag booleano.
 * **Contenuto tipico**: `True` o `False`.
 * **Nota**: aiuta a identificare le regole aggiunte di recente.
+
+**Guide correlate** · [Dati estratti dal documento](document-extracted-data.md) · [Accesso SQL](README.md)

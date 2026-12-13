@@ -103,3 +103,5 @@ Fatto questo, premi il pulsante PROCESS e i BOD verranno attivati. Sullo schermo
 Se l'operazione è riuscita, le tabelle Fornitori e Ordini di acquisto dovrebbero ora essere disponibili in Impostazioni → Master Data Lookup.
 
 \\
+
+**Guide correlate** · [LN](../README.md) · [Mappature dei campi](../../field-mappings.md)

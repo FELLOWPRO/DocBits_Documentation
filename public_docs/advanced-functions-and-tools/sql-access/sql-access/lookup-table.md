@@ -112,3 +112,5 @@ La tabella `public.lookup_table` è progettata per memorizzare i metadati di var
 * **Significato**: identificatore di una sottorganizzazione all'interno dell'organizzazione principale.
 * **Ruolo**: chiave esterna, potenzialmente collegata a una tabella delle sottorganizzazioni.
 * **Contenuto tipico**: una stringa UUID che rappresenta la sottorganizzazione, potenzialmente null se non applicabile.
+
+**Guide correlate** · [Configurazione delle ricerche](lookup-configuration.md) · [Accesso SQL](README.md)

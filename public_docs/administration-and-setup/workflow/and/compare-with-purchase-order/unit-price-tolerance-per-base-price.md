@@ -56,3 +56,5 @@ L'abbinamento dell'ordine di acquisto dovrebbe essere eseguito prima di questa s
 ## Conclusione:
 
 La scheda del workflow "Unit Price Tolerance per Base Price" applica una tolleranza dipendente dal prezzo al confronto del prezzo unitario con l'ordine di acquisto. In questo modo, con una sola scheda, è possibile applicare una tolleranza ristretta agli articoli a basso prezzo e una più ampia a quelli ad alto prezzo.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

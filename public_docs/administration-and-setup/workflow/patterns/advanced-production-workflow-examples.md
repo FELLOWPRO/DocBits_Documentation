@@ -201,3 +201,5 @@ Verificare esplicitamente ogni connessione di esito, compreso l’instradamento 
 Esaminare le impostazioni di esportazione, le opzioni di validazione e la gestione delle attività in sospeso rispetto ai propri requisiti. Un’azione di esportazione configurata o un nodo registrato con esito success non dimostrano la ricezione da parte di un sistema esterno.
 
 Validare il workflow adattato in un ambiente di test autorizzato, includendo ogni esito pertinente delle condizioni e i dati di assegnazione mancanti. Questi esempi di produzione sono stati letti senza modificarli né eseguirli nuovamente.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

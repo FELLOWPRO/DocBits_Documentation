@@ -44,3 +44,5 @@ L'abbinamento dell'ordine di acquisto dovrebbe essere eseguito prima di questa s
 ## Conclusione:
 
 La scheda del workflow "Purchase Order Line Value" porta i dati delle righe dell'ordine di acquisto nel workflow sotto forma di semplice condizione. Consente a un workflow di reagire al modo in cui la merce è stata ordinata, anche quando questa informazione non compare sul documento stesso.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

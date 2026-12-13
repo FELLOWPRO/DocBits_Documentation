@@ -35,3 +35,5 @@ Per un'assegnazione che viene aggiunta a una sequenza di approvatori anziché es
 ## Conclusione:
 
 La scheda del workflow "Assign Document to Facility Group" instrada i documenti al team della struttura per cui sono stati ordinati. Una sola scheda copre tutte le strutture, a condizione che i gruppi di utenti seguano uno schema di denominazione coerente con il codice della struttura nel nome.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

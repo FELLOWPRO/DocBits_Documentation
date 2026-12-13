@@ -37,3 +37,5 @@ Se riscontri problemi o hai suggerimenti durante i test, contatta il team di sup
 ***
 
 **Nota**: questa pagina verrà aggiornata regolarmente per riflettere le informazioni più recenti sulla disponibilità dei test e sui prossimi aggiornamenti nell'ambiente Sandbox.
+
+**Guide correlate** · [Note di rilascio](README.md) · [Strategia del ciclo di vita delle release di DocBits](../docbits-release-lifecycle-strategy.md)

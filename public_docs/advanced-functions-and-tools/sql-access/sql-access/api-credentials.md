@@ -92,3 +92,5 @@ La tabella `public.api_credentials` è progettata per memorizzare e gestire le i
 - **Ruolo**: campo tecnico.
 - **Contenuto tipico**: una stringa di caratteri che rappresenta l'ID dell'utente, oppure `None`.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

@@ -23,3 +23,5 @@ Seleziona la tabella `lines`, la colonna `article_number` e l'operatore esiste. 
 `CONDITION_COMPARE_TABLE_DATE_TO_CURRENT_DATE` · versione 2
 
 Per la data di riferimento `2026-10-21`, confronta la tabella `lines`, la colonna `delivery_date`, successivo a, Tutti e tolleranza zero giorni. Le righe datate `2026-10-22` e `2026-10-23` soddisfano il confronto. Una riga datata `2026-10-20` fa fallire tutto. Testare separatamente le date mancanti e quelle non valide.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

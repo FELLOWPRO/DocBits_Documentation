@@ -36,3 +36,5 @@ Utilizza quell'URL ovunque Infor OS richieda la specifica API / Swagger. Copiarl
 {% hint style="info" %}
 Tutto il resto dell'integrazione (autenticazione con chiave API / token, endpoint e payload) rimane invariato. Cambia solo il dialetto della specifica che importi in Infor.
 {% endhint %}
+
+**Guide correlate** · [Esportazione M3](m3-export.md) · [Corso](README.md)

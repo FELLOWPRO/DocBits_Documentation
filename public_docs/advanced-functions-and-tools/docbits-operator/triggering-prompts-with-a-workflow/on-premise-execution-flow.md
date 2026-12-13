@@ -14,3 +14,5 @@ Per i clienti che eseguono l'operatore DocBits in locale, la seguente sequenza d
    * Per ogni passaggio - successo o fallimento - l'agente registra log dettagliati (azioni, stati, timestamp). Al termine, compila il log completo e lo stato finale.
 7. **Ritorno e Visualizzazione dei Risultati**
    * L'agente invia i log e lo stato a DocBits. La cronologia di esecuzione del flusso di lavoro di origine viene aggiornata e gli utenti possono esaminare i dettagli nella scheda **Log del Flusso di Lavoro**.
+
+**Guide correlate** · [Attivazione dei Prompts con un Workflow](README.md)

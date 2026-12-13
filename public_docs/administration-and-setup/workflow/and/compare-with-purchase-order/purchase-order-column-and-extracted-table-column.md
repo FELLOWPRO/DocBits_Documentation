@@ -67,3 +67,5 @@ L'abbinamento dell'ordine di acquisto dovrebbe essere eseguito prima di questa s
 ## Conclusione:
 
 La scheda del workflow "Purchase Order Column and Extracted Table Column" verifica una singola colonna delle righe rispetto all'ordine di acquisto abbinato, riga per riga. Può essere utilizzata per qualsiasi colonna presente su entrambi i lati, e la versione 3 copre anche i casi in cui i due lati utilizzano codici diversi per lo stesso valore.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

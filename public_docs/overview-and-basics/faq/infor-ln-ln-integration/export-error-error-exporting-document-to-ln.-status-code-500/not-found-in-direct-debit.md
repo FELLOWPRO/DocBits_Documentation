@@ -39,3 +39,5 @@ Dovrebbe apparire come segue:
 2. Carica il file di **Mappatura LN** modificato con le nuove aggiunte.
 
 ## Se incontri ancora l'**Errore durante l'esportazione del documento su LN** con codice di stato **500**, ti preghiamo di contattarci
+
+**Guide correlate** · [Errore di esportazione: "Errore durante l'esportazione del documento su LN. Codice di stato: 500"](README.md)

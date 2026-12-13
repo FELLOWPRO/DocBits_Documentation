@@ -48,3 +48,5 @@ La scheda di workflow "Text Presence in Field" è uno strumento semplice ma pote
 **Risultato atteso e controesempio:** `Please start manual review` passa. `Ready for export` non contiene il testo selezionato e fallisce.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

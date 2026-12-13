@@ -25,3 +25,5 @@ Ispeziona il registro della carta, la cronologia delle esportazioni, lo stato de
 **Risultato previsto e controesempio:** L'azione richiede l'esportazione attraverso quella configurazione alternativa e controlla le attività in sospeso. Verificare separatamente il risultato dell'esportazione e la destinazione del test. La disabilitazione dell'esportazione alternativa provoca una condizione non riuscita; un'impostazione o una configurazione di attivazione assente non indica un'esportazione riuscita. Non eseguire questo esempio su una destinazione contabile.
 
 Questa è una configurazione di test illustrativa e il risultato atteso; non è stato eseguito. Utilizza dati e destinatari configurati nella tua organizzazione di test.
+
+**Guide correlate** · [P1: scegliere export, attività aperte e stato finale](../../masterclass/export-lifecycle.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

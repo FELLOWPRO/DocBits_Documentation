@@ -82,3 +82,5 @@ La tabella `public.document_type_attributes` è progettata per gestire gli attri
 ```
 
 Questa documentazione offre una panoramica strutturata della tabella `public.document_type_attributes`, consentendo agli sviluppatori di comprendere lo scopo e l'utilizzo di ciascuna colonna.
+
+**Guide correlate** · [Tipo di documento](document-type.md) · [Accesso SQL](README.md)

@@ -76,3 +76,5 @@ La tabella `public.document_extracted_data` è progettata per memorizzare i dati
 
 Questo modello di dati strutturato consente un'archiviazione e un recupero efficienti dei dati relativi ai documenti, supportando una gamma di applicazioni che va dall'elaborazione delle fatture alla gestione della conformità.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

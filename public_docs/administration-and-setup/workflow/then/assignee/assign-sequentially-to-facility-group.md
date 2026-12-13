@@ -34,3 +34,5 @@ Questa scheda del workflow aggiunge all'assegnazione sequenziale del documento i
 ## Conclusione:
 
 La scheda del workflow "Assign Sequentially to Facility Group" colloca il team della struttura responsabile in una posizione definita all'interno di un'approvazione sequenziale. Insieme ad altre schede sequenziali consente catene di approvazione in cui il team della struttura è uno dei vari passaggi.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

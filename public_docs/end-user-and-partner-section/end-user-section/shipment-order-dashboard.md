@@ -14,3 +14,5 @@ Questo video in italiano mostra come un amministratore cerca una spedizione per 
 [Apri il video con sottotitoli e trascrizione in italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/shipment-order-search-admin/v1/it.html).
 
 Le tre righe contengono dati fittizi creati per questa dimostrazione. Cercando **DEMO-INSERT-40** si trovano la consegna **DEMO-9F2416-DL-102**, l’ordine **DEMO-9F2416-PO-202**, la quantità spedita **600** e il magazzino **DEMO-WH-9F2416**. Gli stati provengono dai dati di esempio importati. La quantità spedita, da sola, non dimostra che la merce sia stata ricevuta completamente. Il video mostra la ricerca e la verifica di dati esistenti; non crea un ASN, non apre l’ordine di acquisto collegato e non registra un ricevimento merci.
+
+**Guide correlate** · [Filtrare i documenti](dashboard/filtering-documents.md)

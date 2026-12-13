@@ -148,3 +148,5 @@ La tabella `public.document_import_log` è progettata per registrare i dettagli 
 
 Questa documentazione offre una panoramica dettagliata della tabella `public.document_import_log` e delle sue colonne, essenziale per comprendere e gestire le importazioni di documenti nel sistema.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

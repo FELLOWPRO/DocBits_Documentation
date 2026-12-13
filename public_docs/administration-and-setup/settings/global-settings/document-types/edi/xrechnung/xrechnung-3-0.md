@@ -126,3 +126,5 @@ L'XSLT di TRANSFORMATION sostituisce il valore numerico di `TypeCode` con un'eti
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Guide correlate** · [Panoramica di XRechnung](README.md)

@@ -100,3 +100,5 @@ La tabella `public.document_log` è progettata per tracciare la cronologia e i c
 * **Contenuto tipico**: stringhe come `running`, `ready_for_validation`, `error`, che rappresentano gli stati del documento.
 
 Questa documentazione offre una panoramica della tabella `public.document_log`, illustrando lo scopo e la struttura di ciascuna colonna, aspetti fondamentali per gli sviluppatori che gestiscono i flussi di lavoro dei documenti e mantengono le tracce di audit.
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

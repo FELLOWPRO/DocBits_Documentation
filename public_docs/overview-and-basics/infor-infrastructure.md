@@ -27,3 +27,5 @@ Le connessioni ai nostri server utilizzano esclusivamente HTTPS. I dati vengono 
 La flessibilità è fondamentale e offriamo sia soluzioni cloud che on-premise. Con la nostra opzione on-premise, non è necessario aprire alcuna porta, garantendo che la sicurezza della tua rete rimanga intatta. Che tu sia nel cloud o stia mantenendo tutto in casa, abbiamo tutto ciò di cui hai bisogno.
 
 <figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt=""><figcaption></figcaption></figure>
+
+**Guide correlate** · [Collegare DocBits a Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastruttura](../administration-and-setup/settings/infrastructure.md)

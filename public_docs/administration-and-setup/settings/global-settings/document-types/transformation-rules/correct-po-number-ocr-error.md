@@ -25,3 +25,5 @@ L'esempio corregge uno schema di estrazione noto. Non dimostra la precisione OCR
 ## Perché due passaggi di affisso?
 
 L'editor attuale richiede un campo di origine separato per passaggi dipendenti dalla posizione, come **Trova e sostituisci**, anche con **Esegui una sola volta per documento** attivo. I due passaggi del prefisso funzionano sullo stesso campo. Dopo la correzione, il valore non inizia più con `060`, quindi la condizione evita altre modifiche ai salvataggi successivi.
+
+**Guide correlate** · [Regole di Trasformazione](README.md)

@@ -37,3 +37,5 @@ Questa scheda di workflow è progettata per confrontare gli ID articolo tra un o
 ## **Conclusione:**
 
 La scheda di workflow "Item ID Comparison" garantisce che gli ID articolo nei documenti siano allineati a quelli negli ordini d'acquisto. Ciò aiuta a prevenire discrepanze negli elenchi degli articoli e garantisce che gli articoli corretti vengano elaborati secondo l'ordine d'acquisto. La possibilità di effettuare il confronto su alcune o su tutte le istanze offre flessibilità in diversi casi d'uso, migliorando l'accuratezza e l'efficienza dei workflow di approvvigionamento.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

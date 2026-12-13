@@ -67,3 +67,5 @@ La scheda di workflow **Operatore documentale per le sotto-organizzazioni** eseg
 **Risultato atteso e controesempio:** Un documento in `Demo North` passa. Un documento in `Demo South` fallisce.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

@@ -31,3 +31,5 @@ I punti di integrazione tra i diversi moduli (Acquisti, Magazzino, Finanza) si b
 ### 5. Consulta la documentazione e il supporto:
 
 Se i controlli interni non risolvono il problema, consulta la documentazione del sistema o contatta il supporto del tuo ERP. Potranno aiutarti a verificare se il codice della logistic company è configurato correttamente o se sono necessari ulteriori passaggi di configurazione.
+
+**Guide correlate** · [Fornitori e ordini di acquisto](README.md) · [Mappature dei campi](../../field-mappings.md)

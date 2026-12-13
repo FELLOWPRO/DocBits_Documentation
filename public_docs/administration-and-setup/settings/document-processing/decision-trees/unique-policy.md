@@ -21,3 +21,5 @@ Se l'importo totale è **1500**, le regole valutate saranno:
 * **Regola 5**: Total Amount <= 3000 (corrisponde)
 
 Poiché vengono soddisfatte più regole (**Regola 2**, **Regola 3**, **Regola 4**, **Regola 5**), l'albero decisionale restituirà **false** perché il criterio **Unico** garantisce che possa corrispondere una sola regola.
+
+**Guide correlate** · [Alberi decisionali](../decision-trees.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/masterclass/decision-table-routing.md)

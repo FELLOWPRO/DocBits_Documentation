@@ -85,3 +85,5 @@ La tabella `public.auto_test_document` è progettata per memorizzare i metadati 
 - **Nota**: fornisce un riferimento al file fisico associato alla voce del documento.
 
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

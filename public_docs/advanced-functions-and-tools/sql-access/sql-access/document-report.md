@@ -121,3 +121,5 @@ La tabella `public.document_report` è progettata per memorizzare informazioni d
 - **Ruolo**: chiave esterna
 - **Contenuto tipico**: un UUID che rimanda a una sotto-organizzazione.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

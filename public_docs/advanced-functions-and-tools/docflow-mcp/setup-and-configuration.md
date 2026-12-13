@@ -159,3 +159,5 @@ Dopo aver configurato il client, testa la connessione chiamando lo strumento `li
 {% hint style="info" %}
 Se ricevi errori di autenticazione, verifica che la tua API key sia corretta e che l'header `Authorization` venga inviato. Alcuni client MCP richiedono un riavvio dopo la modifica della configurazione.
 {% endhint %}
+
+**Guide correlate** · [DocFlow MCP](README.md)

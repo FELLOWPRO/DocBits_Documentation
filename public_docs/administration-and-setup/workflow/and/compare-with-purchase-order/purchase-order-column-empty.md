@@ -43,3 +43,5 @@ Questa scheda del workflow verifica se una colonna dei dati dell'ordine di acqui
 ## Conclusione:
 
 La scheda del workflow "Purchase Order Column Empty" verifica la completezza dei dati dell'ordine di acquisto stesso. Aiuta a fermare tempestivamente i documenti quando all'ordine di acquisto manca un valore da cui dipendono l'approvazione, l'esportazione o altri passaggi del workflow.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

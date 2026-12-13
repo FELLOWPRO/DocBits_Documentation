@@ -69,3 +69,5 @@ La scheda di workflow **"Assign to Group"** automatizza l'assegnazione dei docum
 **Risultato atteso e controesempio:** Il documento viene assegnato al gruppo selezionato. Si tratta di un'assegnazione di documenti, non di una promessa di creazione di un'attività o di un'e-mail aggiuntiva.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

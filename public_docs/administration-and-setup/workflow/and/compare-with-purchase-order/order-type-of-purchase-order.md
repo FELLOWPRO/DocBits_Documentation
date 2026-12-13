@@ -40,3 +40,5 @@ Questa scheda di workflow è progettata per confrontare il tipo di ordine di un 
 ## **Conclusione:**
 
 La scheda di workflow "Order Type of Purchase Order" garantisce che gli ordini d'acquisto siano classificati correttamente in base al loro tipo di ordine specificato. Automatizzando il confronto dei tipi di ordine, le organizzazioni possono garantire che gli ordini d'acquisto vengano elaborati secondo le classificazioni previste, contribuendo ad applicare la conformità e a semplificare i workflow di approvvigionamento.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](po-matching-complete-guide.md)

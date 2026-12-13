@@ -18,3 +18,5 @@ Assicurati che sul sistema host siano installati i seguenti componenti:
 * **RAM**: 1–2 GB per container. Per più flussi: 2–4 GB.
 * **CPU**: 1–2 core per container. Per flussi concorrenti: 2–4 core.
 * **Disco**: 2–3 GB per immagine e log&#x20;
+
+**Guide correlate** · [Infor Infrastruttura](../infor-infrastructure.md)

@@ -9,7 +9,7 @@ La scelta del modello influisce su qualità di estrazione, tempo di elaborazione
 
 1.  Vai a **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="La sezione Extraction delle impostazioni Classification and Extraction con il menu AI Model aperto"><figcaption><p>Il menu <strong>AI Model</strong> nelle impostazioni di estrazione.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="La sezione Extraction delle impostazioni Classification and Extraction con il menu AI Model aperto"><figcaption><p><em>Immagine · inglese</em> — Il menu <strong>AI Model</strong> nelle impostazioni di estrazione.</p></figcaption></figure>
 2.  Espandi **Extraction** e individua l'impostazione **AI Model**.
 
 

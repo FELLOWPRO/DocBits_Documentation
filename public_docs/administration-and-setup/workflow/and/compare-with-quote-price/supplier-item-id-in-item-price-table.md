@@ -39,3 +39,5 @@ Questa scheda del workflow verifica se gli ID articolo fornitore presenti sulle 
 ## Conclusione:
 
 La scheda del workflow "Supplier Item ID in Item Price Table" mostra se gli articoli di un documento sono noti nella tabella dei prezzi degli articoli del fornitore. Può fungere da primo controllo in un workflow per le offerte, così che i successivi confronti di prezzo, codice articolo e unità di misura vengano eseguiti solo per i documenti i cui articoli dispongono di dati di prezzo.
+
+**Guide correlate** · [definire riferimento delle tolleranze e confronto PO](../../masterclass/tolerances-and-po.md) · [Carte corrispondenti PO - Guida completa](../compare-with-purchase-order/po-matching-complete-guide.md)

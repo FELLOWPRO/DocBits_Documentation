@@ -94,3 +94,5 @@ La tabella `public.tfidf_preferences` sembra essere progettata per memorizzare l
 
 Questa documentazione offre una panoramica dettagliata dello scopo e della struttura della tabella `public.tfidf_preferences`, aiutando gli sviluppatori a comprendere come interagire con questi dati e utilizzarli in modo efficace.
 ```
+
+**Guide correlate** · [Accesso SQL](README.md) · [Collegamento tramite database in sola lettura](../../powerbi/connect-via-read-only-database.md)

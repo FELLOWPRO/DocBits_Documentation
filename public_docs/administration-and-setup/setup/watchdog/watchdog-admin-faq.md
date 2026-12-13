@@ -247,3 +247,5 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 **Log remoti:** WatchDog invia i log anche a DocBits (visualizzabili nella scheda Registri) e, facoltativamente, al servizio di logging cloud Logtail.
 
 I codici, i comandi e i percorsi sono riferimenti tecnici da confrontare con il pacchetto effettivo. Le immagini mostrano uno stato FUORI LINEA esistente: questa verifica non ha risolto o riprodotto un guasto del servizio, né eseguito comandi o modifiche.
+
+**Guide correlate** · [WatchDog](README.md)

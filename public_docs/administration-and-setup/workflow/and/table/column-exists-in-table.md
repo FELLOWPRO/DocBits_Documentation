@@ -38,3 +38,5 @@ Questa scheda del workflow verifica se una tabella del documento contiene una co
 ## Conclusione:
 
 La scheda del workflow "Column Exists in Table" verifica il layout di una tabella del documento prima che i suoi dati vengano utilizzati. Collocata prima di altre schede di tabella, aiuta a garantire che tali schede vengano eseguite solo sui documenti che contengono la colonna prevista.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

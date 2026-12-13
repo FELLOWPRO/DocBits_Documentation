@@ -58,3 +58,5 @@ Per il confronto con una sola sotto-organizzazione è possibile utilizzare la sc
 ## Conclusione:
 
 La scheda del workflow "Document Operator for Sub-Organizations one of" permette a una sola condizione di coprire più sotto-organizzazioni contemporaneamente. In questo modo i workflow restano brevi quando più sotto-organizzazioni condividono le stesse regole di elaborazione, e i documenti vengono gestiti nel contesto organizzativo corretto.
+
+**Guide correlate** · [Comprendere e configurare le schede workflow](../../card-reference-standard.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

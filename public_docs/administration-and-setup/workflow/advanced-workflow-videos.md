@@ -227,3 +227,5 @@ Per Wait ALL, controlla ogni sorgente e risultato collegato. Per ANY o OR, cerca
 Annota workflow, riferimento documento, orario, nodo e messaggio esatto. Correggi configurazione o dati e prova uno scenario ripetibile. Salva e verifica l’attivazione. Confronta una nuova esecuzione con la precedente; i vecchi log conservano il comportamento precedente.
 
 </details>
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](workflow-troubleshooting.md)

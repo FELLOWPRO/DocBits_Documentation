@@ -8,9 +8,9 @@ Per trovare la gerarchia delle mappature nell'applicazione attuale:
 2. Seleziona **E-Doc** nella scheda di quel tipo di documento. La vista successiva raggruppa le parti di mappatura disponibili per formato di documento elettronico.
 3. Trova **EDI** nell'elenco dei formati ed espandi il gruppo. La gerarchia illustrata contiene **Structure Descriptor**, **Transformation**, **Preview** ed **Extraction Paths**. Le colonne mostrano nome, stato, tipo, versione e data dell'ultima modifica di ogni parte.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Scheda del tipo di documento Invoice (interfaccia in inglese) con il collegamento E-Doc nel piè di pagina"><figcaption>Seleziona E-Doc nella scheda del tipo di documento interessato. Questo esempio usa Invoice.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Scheda del tipo di documento Invoice (interfaccia in inglese) con il collegamento E-Doc nel piè di pagina"><figcaption><em>Immagine · inglese</em> — Seleziona E-Doc nella scheda del tipo di documento interessato. Questo esempio usa Invoice.</figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Gruppo di mappatura EDI espanso con Structure Descriptor, Transformation, Preview ed Extraction Paths, con i tipi JSON e XSLT"><figcaption>Il gruppo EDI espanso. La colonna Status indica se un file è la versione Default o una versione Custom per la tua organizzazione.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Gruppo di mappatura EDI espanso con Structure Descriptor, Transformation, Preview ed Extraction Paths, con i tipi JSON e XSLT"><figcaption><em>Immagine · inglese</em> — Il gruppo EDI espanso. La colonna Status indica se un file è la versione Default o una versione Custom per la tua organizzazione.</figcaption></figure>
 
 Apri la pagina del tipo di messaggio con cui lavori:
 

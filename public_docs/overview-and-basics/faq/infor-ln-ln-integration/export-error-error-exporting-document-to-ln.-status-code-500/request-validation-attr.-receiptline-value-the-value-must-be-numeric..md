@@ -70,3 +70,5 @@ Dopo aver confermato che l'**Ordine di Acquisto** ha un **Numero di Consegna** e
    * Se l'esportazione ha successo, il problema dovrebbe essere risolto.
 4. **Ulteriore Indagine (se il problema persiste):**
    * Se il problema persiste dopo aver riprovato l'esportazione, contatta il supporto per ulteriori indagini su possibili problemi di configurazione o di sistema.
+
+**Guide correlate** · [Errore di esportazione: "Errore durante l'esportazione del documento su LN. Codice di stato: 500"](README.md)

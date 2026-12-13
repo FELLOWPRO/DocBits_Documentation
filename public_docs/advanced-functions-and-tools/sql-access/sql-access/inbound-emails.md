@@ -105,3 +105,5 @@ La tabella `public.inbound_emails` è progettata per memorizzare e gestire le in
 * **Significato**: timestamp del momento in cui il record è stato contrassegnato come eliminato.
 * **Ruolo**: campo di metadati.
 * **Contenuto tipico**: un valore data/ora che indica il momento dell'eliminazione, oppure una data predefinita se non applicabile, ad es. `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Guide correlate** · [Registro di importazione dei documenti](document-import-log.md) · [Accesso SQL](README.md)

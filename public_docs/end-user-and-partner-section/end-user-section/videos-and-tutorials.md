@@ -47,3 +47,5 @@ Selezionate **Riconoscere** dopo aver guardato il video. In questo modo risulta 
 {% hint style="info" %}
 Le schermate mostrano l'organizzazione di test di DocBits con l'applicazione impostata in italiano.
 {% endhint %}
+
+**Guide correlate** · [Sezione utente finale](README.md)

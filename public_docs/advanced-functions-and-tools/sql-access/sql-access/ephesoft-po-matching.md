@@ -84,3 +84,5 @@ La tabella `public.ephesoft_po_matching` è progettata per memorizzare e gestire
 * **Significato**: flag che indica se il record è contrassegnato come eliminato.
 * **Ruolo**: campo tecnico per l'eliminazione logica.
 * **Contenuto tipico**: booleano, `true` se il record è eliminato, `false` in caso contrario.
+
+**Guide correlate** · [Riga dell’ordine di acquisto](purchase-order-line.md) · [Accesso SQL](README.md)

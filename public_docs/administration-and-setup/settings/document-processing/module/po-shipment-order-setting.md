@@ -38,3 +38,5 @@ Una volta abilitata, la sezione PO Ordine di spedizione diventa visibile nell'in
 *   **Indicatore di Ritardo**
 
     Mostra il numero di giorni di ritardo della consegna in base alla **Data di Consegna Promessa**.
+
+**Guide correlate** · [Modulo](README.md)

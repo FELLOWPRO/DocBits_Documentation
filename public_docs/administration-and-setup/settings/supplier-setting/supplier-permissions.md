@@ -34,3 +34,5 @@ Ogni gruppo è mostrato come una sezione espandibile che elenca gli utenti asseg
 * Usa il menu a tre puntini per rimuovere una mappatura.
 
 Se un utente non vede i fornitori di cui è responsabile, verifica che sia associato al gruppo di fornitori corrispondente.
+
+**Guide correlate** · [Impostazione del Fornitore](README.md)

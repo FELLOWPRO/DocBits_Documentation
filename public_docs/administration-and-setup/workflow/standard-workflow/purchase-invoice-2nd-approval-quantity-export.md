@@ -24,3 +24,5 @@ Questo titolo indica che la regola è configurata per gestire la seconda fase di
 * **Migliorare conformità e supervisione**: richiedere una seconda approvazione per la verifica delle quantità aggiunge un ulteriore livello di supervisione, fondamentale per la conformità alle politiche e ai controlli finanziari.
 
 Questa regola è un chiaro esempio di come l'automazione dei workflow possa essere utilizzata efficacemente per garantire una gestione precisa ed efficiente dei documenti finanziari all'interno di un'organizzazione, in particolare nel contesto di processi di acquisto che coinvolgono grandi volumi di transazioni che richiedono una convalida meticolosa.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

@@ -2,7 +2,7 @@
 
 ## Dal valore estratto alla verifica a valle
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Un valore estratto diventa un valore elaborato in modo specifico. Il diagramma è schematico; il comportamento effettivo dipende dalle impostazioni attive della propria organizzazione.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Immagine · inglese</em> — Un valore estratto diventa un valore elaborato in modo specifico. Il diagramma è schematico; il comportamento effettivo dipende dalle impostazioni attive della propria organizzazione.</p></figcaption></figure>
 
 Una trasformazione modifica dati esistenti; non esegue di nuovo l'OCR. Legge un input, verifica la sua condizione, esegue i passi configurati e riscrive il risultato. Se la condizione non è soddisfatta, la regola viene saltata.
 
@@ -15,7 +15,7 @@ Una trasformazione modifica dati esistenti; non esegue di nuovo l'OCR. Legge un 
 
 **Verificare le ripetizioni:** Una regola non dovrebbe modificare il proprio valore già preparato a ogni salvataggio. Usare passi idempotenti adeguati, una sorgente invariata o l'esecuzione una tantum prevista. I dettagli e gli esempi seguono qui sotto; [le regole di PO matching](../more-settings/purchase-order/purchase-order-matching-rules.md) spiegano la mappatura a valle.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/it.mp4" %}
 
 ## Esempio pratico
 

@@ -132,3 +132,5 @@ Le cifre prima delle ultime due sono la percentuale di sconto, le ultime due cif
 | `510` | 0,5% di sconto se pagato entro 10 giorni |
 | `545` | 0,5% di sconto se pagato entro 45 giorni |
 | `0` | Nessuno sconto |
+
+**Guide correlate** · [Elaborazione Documenti](README.md)

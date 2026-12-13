@@ -15,7 +15,7 @@ _Per un esempio completo con i dettagli dei segmenti, vedi_ [_Esempio di Structu
 
 1. Vai su **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e apri **E-Doc** per il tipo di documento che vuoi configurare (ad esempio _Purchase Order_). Questi file vengono normalmente gestiti dagli amministratori.
 
-    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Vista precedente della pagina E-Doc con il formato EDI espanso e la riga STRUCTURE DESCRIPTOR JSON elencata sopra TRANSFORMATION, PREVIEW ed EXTRACTION PATHS"><figcaption>Apri E-Doc per il tuo tipo di documento; il formato EDI elenca i suoi file di configurazione.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Vista precedente della pagina E-Doc con il formato EDI espanso e la riga STRUCTURE DESCRIPTOR JSON elencata sopra TRANSFORMATION, PREVIEW ed EXTRACTION PATHS"><figcaption><em>Immagine · inglese</em> — Apri E-Doc per il tuo tipo di documento; il formato EDI elenca i suoi file di configurazione.</figcaption></figure>
 
 2. Espandi il formato **EDI**. I suoi passaggi sono mostrati come schede della pipeline e lo Structure Descriptor è elencato con gli altri attributi del formato.
 3. Seleziona lo **Structure Descriptor** (tipo JSON) per aprirlo.
@@ -30,7 +30,7 @@ Il menu a tendina **Version** nell'intestazione elenca le versioni del file. La 
 * **Save** è disattivato finché il JSON non è valido.
   * <mark style="color:red;">**Nota**</mark>: l'attivazione di una nuova versione **disattiva automaticamente** quella precedente.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Vista precedente dell'editor JSON dello Structure Descriptor con l'elenco delle versioni a sinistra, con la versione 1 contrassegnata come Active e un'icona a matita per creare una bozza"><figcaption>Il file Structure Descriptor con il suo elenco di versioni; la matita crea una bozza che puoi modificare.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Vista precedente dell'editor JSON dello Structure Descriptor con l'elenco delle versioni a sinistra, con la versione 1 contrassegnata come Active e un'icona a matita per creare una bozza"><figcaption><em>Immagine · inglese</em> — Il file Structure Descriptor con il suo elenco di versioni; la matita crea una bozza che puoi modificare.</figcaption></figure>
 
 ## 3. Testare con un documento di esempio (output analizzato)
 
@@ -42,7 +42,7 @@ Il selettore **Sample document** e **Run all steps** consentono di testare come 
 * Apri il file **Structure Descriptor** come descritto sopra.
 * In **Sample document**, scegli il file caricato dall'elenco degli ultimi documenti oppure incolla il suo ID o URL.
 
-    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Vista precedente della pagina dello Structure Descriptor con il pannello di test aperto, che mostra il campo Document Id e il pulsante Test" width="560"><figcaption>Il pannello di test nella vista precedente; oggi si sceglie un Sample document e si fa clic su Run all steps.</figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Vista precedente della pagina dello Structure Descriptor con il pannello di test aperto, che mostra il campo Document Id e il pulsante Test" width="560"><figcaption><em>Immagine · inglese</em> — Il pannello di test nella vista precedente; oggi si sceglie un Sample document e si fa clic su Run all steps.</figcaption></figure></div>
 
 * Fai clic su **Run all steps**.
 * L'**output strutturato** risultante viene mostrato accanto all'editor.

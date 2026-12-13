@@ -4,7 +4,7 @@
 
 Le impostazioni della Dashboard consentono agli amministratori di controllare il comportamento della dashboard di DocBits per l'organizzazione: quando i filtri vengono azzerati, chi può assegnare o riavviare i documenti, quali filtri di stato vengono offerti e per quanto tempo gli ordini consegnati restano visibili. Le modifiche riguardano tutti gli utenti dell'organizzazione, quindi concordale con le persone che lavorano ogni giorno sulla dashboard.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controlli generali della dashboard per il ripristino dei filtri, l'aggiornamento automatico e l'esportazione dei dati, seguiti dalle autorizzazioni delle azioni e dai controlli dei documenti"><figcaption><p>Le sezioni Generale e Azione delle impostazioni della Dashboard.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controlli generali della dashboard per il ripristino dei filtri, l'aggiornamento automatico e l'esportazione dei dati, seguiti dalle autorizzazioni delle azioni e dai controlli dei documenti"><figcaption><p><em>Immagine · inglese</em> — Le sezioni Generale e Azione delle impostazioni della Dashboard.</p></figcaption></figure>
 
 ## Accedere alle Impostazioni della Dashboard
 
@@ -59,7 +59,7 @@ Per esportare i dati della dashboard, l'opzione **Esporta Dati Dashboard** nella
 
 **Stile del filtro di stato** controlla quali filtri di stato offre la dashboard: **All**, **Static** (un elenco predefinito più breve) o **Custom** (gli stati che scegli e salvi con **Applica**). I passaggi sono descritti nella pagina [Filtro di stato della dashboard](status-filter.md).
 
-<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtri della dashboard con stile Custom, selezione degli stati e Applica, seguiti da Visibilità Ordini Consegnati"><figcaption><p>La sezione Filtri e l'impostazione Dashboard Spedizioni Anticipate.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtri della dashboard con stile Custom, selezione degli stati e Applica, seguiti da Visibilità Ordini Consegnati"><figcaption><p><em>Immagine · inglese</em> — La sezione Filtri e l'impostazione Dashboard Spedizioni Anticipate.</p></figcaption></figure>
 
 ## Dashboard Spedizioni Anticipate
 

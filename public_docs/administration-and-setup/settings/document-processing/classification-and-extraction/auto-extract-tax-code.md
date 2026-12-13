@@ -37,3 +37,5 @@ I codici sopra sono quelli usati dalla logica automatica. Se possano essere modi
 {% endhint %}
 
 Chi controlla può comunque modificare il codice d’imposta nella schermata di convalida prima di approvare un documento.
+
+**Guide correlate** · [Classificazione ed estrazione](README.md)

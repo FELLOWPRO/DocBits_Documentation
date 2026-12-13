@@ -55,3 +55,5 @@ Per una scheda che assegna anche il documento al gruppo di struttura nell'ambito
 ## Conclusione:
 
 La scheda del workflow "Create a New Task and assign it to Facility Group" coinvolge nel processo il team della struttura giusta senza modificare l'assegnatario del documento. Una sola scheda copre tutte le strutture, a condizione che i gruppi di utenti seguano uno schema di denominazione coerente con il codice della struttura nel nome.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

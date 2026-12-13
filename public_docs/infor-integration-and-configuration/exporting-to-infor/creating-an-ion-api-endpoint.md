@@ -28,3 +28,5 @@ In **Tipo di implementazione**, scegliere la distribuzione cloud o locale adatta
 Dopo che l'amministratore ha convalidato il percorso ION, salvare la configurazione e testare un documento fuori produzione. Verificarne lo stato in DocBits e in Infor ION. Un modulo salvato o una voce nei metadati dell'API non dimostrano un'esportazione riuscita.
 
 La verifica della documentazione ha consultato solo l'elenco e il nuovo modulo. Non sono stati eseguiti caricamenti, salvataggi, attivazioni, test di connessione, accessi a tenant Infor o esportazioni effettive di documenti.
+
+**Guide correlate** · [Esportazione verso Infor](README.md)

@@ -24,3 +24,5 @@ Questo titolo indica che la regola riguarda specificamente la gestione delle fat
 * **Maggiore supervisione finanziaria**: richiedere un'approvazione secondaria per le verifiche delle quantità rafforza i controlli finanziari e la responsabilità all'interno dell'organizzazione.
 
 Questa configurazione esemplifica come l'automazione dei workflow possa essere utilizzata per migliorare l'efficienza operativa e garantire l'integrità finanziaria, in particolare nella gestione di processi di acquisto complessi all'interno di un'azienda.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

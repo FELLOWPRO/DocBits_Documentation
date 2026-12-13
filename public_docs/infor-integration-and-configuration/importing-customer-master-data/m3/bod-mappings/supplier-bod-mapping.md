@@ -131,3 +131,5 @@ Se il tuo tenant invia BOD RemitToPartyMaster per divisione e dipende dalla list
 ### Voglio sincronizzare tutti i conti bancari del fornitore, non solo l'ultimo. Come?
 
 Attiva la preference `ALLOW_MULTIPLE_SUPPLIER_ACCOUNTS_SYNC`. Con il flag attivo, ogni `FinancialParty` del BOD viene persistita nella tabella `supplier_account` (IBAN, ID conto finanziario, codice valuta, indicatore di preferenza). La colonna legacy `bank_id` nell'intestazione continua a contenere l'ultima voce per retrocompatibilità.
+
+**Guide correlate** · [Mappature dei campi](../../field-mappings.md) · [Mappature BOD](README.md)

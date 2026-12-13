@@ -29,3 +29,5 @@ Questa scheda è adatta ai team di controllo qualità, ai responsabili dell'inve
 * Un utente configura la scheda per verificare se **tutti gli articoli** hanno una durata di conservazione **maggiore o uguale a 30 giorni**. Se ogni articolo soddisfa questa condizione, il workflow procede, confermando che tutti gli articoli hanno una durata di conservazione sufficiente per la vendita o la distribuzione.
 
 Utilizzando la scheda "Shelf Life Validation", le organizzazioni possono applicare standard di durata di conservazione, mantenere la qualità del prodotto e garantire l'accuratezza del workflow in base alle condizioni di durata di conservazione degli articoli.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

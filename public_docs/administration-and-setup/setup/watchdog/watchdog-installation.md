@@ -146,3 +146,5 @@ Il seguente metodo di configurazione V1 con file di configurazione locali è **o
 </details>
 
 I passaggi V1 restano soltanto un riferimento storico. Verifica i requisiti del pacchetto attuale, comprese le dipendenze runtime, invece di presumere che una dipendenza sia sempre inclusa. Durante questa verifica non sono stati eseguiti comandi, installazioni, riavvii o modifiche.
+
+**Guide correlate** · [WatchDog](README.md)

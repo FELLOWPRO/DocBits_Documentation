@@ -26,3 +26,5 @@ Questo titolo suggerisce che la regola o condizione in fase di configurazione è
 Questa configurazione è progettata per semplificare il processo di approvazione delle fatture indirizzandole automaticamente all'approvatore appropriato in base all'importo e garantendo che solo quelle entro una determinata soglia vengano gestite in questo modo automatizzato. Aiuta nella gestione dei controlli finanziari e accelera il workflow riducendo i controlli manuali per ciascuna fattura.
 
 \
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../workflow-execution-model.md) · [Diagnosticare sistematicamente i problemi di workflow](../workflow-troubleshooting.md)

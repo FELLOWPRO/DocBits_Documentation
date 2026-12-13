@@ -64,3 +64,5 @@ La scheda di workflow "Create Task for Procurement Group" garantisce che le atti
 **Risultato atteso e controesempio:** Viene creata un'attività per il gruppo di approvvigionamento selezionato. Controllare l'assegnatario e la descrizione dell'attività; la sola creazione non conferma che la varianza sia stata risolta.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../masterclass/assignment-task-sequential.md) · [Registri dei flussi di lavoro](../../workflow-logs.md)

@@ -10,3 +10,5 @@
 In una tua dashboard salvata, salva anche le modifiche prima dell’esportazione. Le colonne esportate provengono dalla vista salvata. Chiudi o annulla la finestra per uscire senza applicare modifiche. Le colonne disponibili dipendono dal tipo di documento e dalla configurazione dell’organizzazione.
 
 <figure><img src="../../../.gitbook/assets/dashboard-columns-it.png" alt="Scegli e ordina le informazioni della tabella nelle impostazioni delle colonne."><figcaption><p>Scegli e ordina le informazioni della tabella nelle impostazioni delle colonne.</p></figcaption></figure>
+
+**Guide correlate** · [Ricerca rapida](quick-search.md) · [Stato dei documenti](document-status.md)

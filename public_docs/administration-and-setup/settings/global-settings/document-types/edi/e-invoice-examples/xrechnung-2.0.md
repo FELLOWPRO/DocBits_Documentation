@@ -13,3 +13,5 @@ Questi esempi storici mostrano la fattura nei sistemi di destinazione esterni. C
 ## Esportazione a Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Esempio storico di una fattura fornitore ricevuta in Infor M3. L’interfaccia ERP esterna usa l’inglese."><figcaption><p>Esempio storico di una fattura fornitore ricevuta in Infor M3. L’interfaccia ERP esterna usa l’inglese.</p></figcaption></figure>
+
+**Guide correlate** · [Esempi di Fatture Elettroniche](README.md)

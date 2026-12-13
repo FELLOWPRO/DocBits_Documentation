@@ -98,3 +98,5 @@ La sezione **Utilizzo dell'abbonamento** (sottotitolo: Monitora l'utilizzo di to
 Per impostazione predefinita la tabella copre il mese solare corrente. Usa **Selezionare** per aprire un calendario e scegliere un altro intervallo, quindi conferma con **OK** (oppure esci con **Chiudere**). Selezionando un solo giorno viene riportato solo quel giorno. Per ordinare, fai clic sulla piccola freccia verso l'alto o verso il basso accanto all'etichetta di **Tipo**, **Da**, **A** o **Token rimanenti**; fare clic sull'etichetta stessa non ordina.
 
 <figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-it.png" alt="Tabella Utilizzo dell'abbonamento con il calendario Seleziona aperto"><figcaption><p>Il calendario Seleziona per scegliere un altro periodo.</p></figcaption></figure>
+
+**Guide correlate** · [Impostazioni globali](../README.md)

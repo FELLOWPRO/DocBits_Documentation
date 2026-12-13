@@ -136,3 +136,5 @@ Disconnettersi dall'**app web DocBits non disconnette l'MCP**: l'MCP possiede i 
 | `401` dopo la connessione | Il token è scaduto e non c'è un token di refresh (la modalità con chiave API non effettua mai il refresh): ricollegati / ripeti il login. |
 | Strumenti mancanti | Il tuo utente/la tua chiave API potrebbe non avere l'autorizzazione per quelle funzioni; controlla il tuo ruolo DocBits. |
 | Dati / regione errati | Assicurati di aver usato l'endpoint della **tua** regione (UE o USA). |
+
+**Guide correlate** · [DocBits MCP](README.md)

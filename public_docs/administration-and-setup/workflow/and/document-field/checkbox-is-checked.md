@@ -60,3 +60,5 @@ Questa scheda del workflow verifica se un campo casella di controllo del documen
 ## Conclusione:
 
 La scheda del workflow "Checkbox is checked" trasforma una casella di controllo del documento in una condizione del workflow. In questo modo un workflow può attendere un passaggio manuale, come una revisione completata, prima che vengano eseguite le azioni successive.
+
+**Guide correlate** · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprendere e configurare le schede workflow](../../card-reference-standard.md)

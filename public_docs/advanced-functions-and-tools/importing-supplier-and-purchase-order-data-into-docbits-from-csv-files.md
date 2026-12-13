@@ -177,3 +177,5 @@ Per importare i dati, seguire questi passaggi:
 7.  Se hai verificato che tutte le informazioni sono corrette, puoi avviare il processo di importazione cliccando sul pulsante **"Execute"**.
 
     <figure><img src="../.gitbook/assets/import_csv_5.png" alt=""><figcaption></figcaption></figure>
+
+**Guide correlate** · [Mappature dei campi](../infor-integration-and-configuration/importing-customer-master-data/field-mappings.md) · [Importazione dei dati anagrafici](../infor-integration-and-configuration/importing-customer-master-data/README.md)

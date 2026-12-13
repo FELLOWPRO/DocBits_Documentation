@@ -28,3 +28,5 @@ Questo criterio raccoglie tutte le regole corrispondenti e seleziona il **minimo
 3. Se è selezionata l'opzione **Raccogliere (conteggio)**, il risultato conterà il **numero di regole corrispondenti**.
    * Per la stessa valutazione di cui sopra, il risultato sarà:
    * **Risultato**: **3** (poiché hanno corrisposto 3 regole).
+
+**Guide correlate** · [Alberi decisionali](../decision-trees.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/masterclass/decision-table-routing.md)

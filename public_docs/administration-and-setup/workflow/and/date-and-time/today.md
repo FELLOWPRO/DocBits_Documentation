@@ -39,3 +39,5 @@ Questa scheda del workflow confronta la data di oggi con una data impostata sull
 ## Conclusione:
 
 La scheda del workflow "Today" rende la data del calendario una condizione del workflow. Le regole basate sulla data, come una data di inizio o di fine di un processo, possono essere configurate una sola volta e si applicano automaticamente.
+
+**Guide correlate** · [Quando viene eseguito il mio workflow?](../../workflow-execution-model.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

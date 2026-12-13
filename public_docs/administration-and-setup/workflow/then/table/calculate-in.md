@@ -76,3 +76,5 @@ La scheda di workflow **"Calcola con dipendenza Regex"** offre un modo potente p
 **Risultato atteso e controesempio:** Una riga selezionata con `2` e `10` riceve `20`. Una riga non corrispondente deve essere controllata separatamente per confermare che non è stata selezionata per il calcolo.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
+
+**Guide correlate** · [P1: calcolare colonne e verificare dipendenze regex](../../masterclass/table-calculations.md) · [scegliere Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

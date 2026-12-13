@@ -13,14 +13,16 @@ Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles
 ## Prévoir votre remplacement
 
 1. Dans **Ma délégation**, sélectionnez le bouton **Mettre en place une délégation**. La valeur du champ **Personne représentée** est fixée à **Toi**.
-2. Dans **Période**, choisissez une seule période. Elle couvre des journées entières dans le fuseau horaire indiqué, dernier jour compris. Pour ajouter une autre période, rouvrez la boîte de dialogue.
+2. Choisissez des journées entières ou indiquez les heures de début et de fin dans le fuseau horaire affiché. Pour les journées entières, le dernier jour est inclus. Les dates suivent le format de votre compte.
 3. Dans **Déléguer**, recherchez une personne par son nom et sélectionnez une personne disponible.
-4. Vérifiez l’aperçu. Le libellé **Actuellement en cours : N** indique le nombre d’approbations en attente uniquement si la période inclut la journée en cours. Si ce nombre est nul, il ne s’affiche pas. Aucune prévision n’est fournie pour les périodes à venir.
-5. Sélectionnez **Sauver le député**. La délégation prend fin automatiquement à l’issue du dernier jour.
+4. Dans l’aperçu, vérifiez combien d’approbations en attente la personne peut traiter. DocBits vérifie à nouveau les droits au moment de l’approbation.
+5. Enregistrez la délégation. Elle se termine automatiquement au moment choisi.
 
 ![Nouvelle délégation avec envoi par e-mail activé](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
-Une seule personne peut vous remplacer par jour. Si les périodes se chevauchent et que la règle existante est disponible, DocBits affiche le nom de la personne qui vous remplace et la période correspondante. Sélectionnez **Ouvrir la délégation existante** ou modifiez les dates.
+Deux délégations peuvent se suivre sans interruption. En cas de chevauchement, ouvrez la délégation existante ou modifiez les horaires.
+
+Vous pouvez désigner une personne de secours. Elle prend le relais uniquement lorsque vous activez ce remplacement. Cette action efface la note de transmission précédente.
 
 ### Avis et commentaires
 
@@ -37,7 +39,7 @@ Ouvrez l’entrée du calendrier. Sélectionnez **Adjoint de modification** pour
 ## Approuver au nom d’autres personnes
 
 {% hint style="info" %}
-Survolez l’icône orange de délégation du tableau de bord pour voir qui vous remplacez. Cliquez pour afficher uniquement les approbations en attente que vous pouvez traiter pour ces personnes. Cliquez à nouveau pour retirer le filtre. Si toutes vos délégations commencent plus tard, l’icône est grise. Un clic filtre la liste dans le tableau de bord. Elle reste vide jusqu’au début de la première délégation. Utilisez le menu latéral pour gérer vos délégations.
+Survolez l’icône orange de délégation du tableau de bord pour voir qui vous remplacez. Cliquez pour afficher uniquement les approbations en attente que vous pouvez traiter pour ces personnes. Cliquez à nouveau pour retirer le filtre. Si toutes vos délégations commencent plus tard, l’icône est grise. Un clic filtre la liste dans le tableau de bord. Elle reste vide jusqu’au début de la première délégation. Utilisez le menu latéral pour gérer vos délégations. Le nombre sur l’icône indique les approbations que vous pouvez traiter. Si vous remplacez plusieurs personnes, cliquez sur l’icône et choisissez une personne ou toutes les personnes.
 {% endhint %}
 
 ![Tableau de bord filtré sur deux personnes](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,9 +88,9 @@ La désactivation masque les entrées de menu et les pages. Les règles enregist
 
 En tant qu’administrateur de l’organisation, ouvrez **Délégations > Mon équipe > Organigramme > Cartes**. Le rattachement permet au responsable de gérer les délégations de son équipe. Il n’accorde aucun accès aux documents ni aucun droit d’approbation.
 
-Si votre organisation a activé l’assistant de configuration, vous pouvez l’ouvrir en tant qu’administrateur de l’organisation dans votre vue des délégations, dans Mon équipe et dans l’organigramme. Demandez comment affecter un responsable, utiliser les suggestions de groupes ou importer un fichier CSV. Vous effectuez vous-même les modifications dans l’organigramme.
+Si votre organisation a activé l’assistant de configuration, vous pouvez l’ouvrir en tant qu’administrateur de l’organisation dans votre vue des délégations, dans Mon équipe et dans l’organigramme. Demandez comment affecter un responsable, utiliser les suggestions de groupes ou importer un fichier CSV. Vous effectuez vous-même les modifications dans l’organigramme. Pour partager des données d’équipe avec l’assistant, sélectionnez les chiffres clés ou la structure sans les noms.
 
-* **Placer une carte.** Faites glisser une personne depuis **Sans gestionnaire** vers un espace libre de l’organigramme. Déplacez la carte à l’endroit souhaité. Votre navigateur mémorise sa position pour votre compte et votre organisation. Pour enregistrer le lien hiérarchique de l’équipe, déposez la carte sur celle du responsable.
+* **Placer une carte.** Faites glisser une personne depuis **Sans gestionnaire** vers un espace libre de l’organigramme. Déplacez la carte à l’endroit souhaité. DocBits enregistre cette position pour votre compte dans cette organisation. Pour enregistrer le lien hiérarchique de l’équipe, déposez la carte sur celle du responsable.
 * **Créer un lien.** Tracez une ligne du point de connexion inférieur de la carte du responsable au point supérieur de celle du membre de l’équipe. Vous pouvez aussi partir du haut de la carte du membre de l’équipe et tirer la ligne vers le responsable.
 * **Supprimer un lien.** Cliquez sur la ligne, puis sur **×**. Sélectionnez **Défaire** pour rétablir le lien.
 * **Rattacher des personnes.** Faites glisser une personne depuis **Sans gestionnaire** sur la carte du responsable. Pour rattacher plusieurs personnes, cochez leurs noms, sélectionnez **Attribuer la sélection** et recherchez le responsable.

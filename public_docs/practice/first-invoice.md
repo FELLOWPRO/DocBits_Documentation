@@ -8,15 +8,13 @@ Download the training kit and open the sample invoice. Check its number and curr
 
 **WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow training kit](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md)
 
-[Customer · invoices are missing](50-cases.md#chat-1)
-
 ## 3–6 min · Manual Import
 
 Import the PDF once into the test organisation. Record the document ID. If processing takes longer than expected, review the history and search by number before considering a second upload.
 
 [Manual Import](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) · [Document Status](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) · [Document Flow](../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)
 
-[Junior consultant · set up credit notes](50-cases.md#chat-2)
+[Customer · invoices are missing](50-cases.md#chat-1)
 
 ## 6–10 min · Validation Screen
 
@@ -33,8 +31,6 @@ Compare both lines with the original. For a discrepancy, check the OCR text, fie
 ## 10–15 min · Advanced case study: invoice routing
 
 Read the saved test responses. The kit routes amounts over EUR 1,000 for review, including the sample invoice. Simulated actions do not establish that approval or posting in the ERP occurred.
-
-[Organisation admin · change QR code extraction](50-cases.md#chat-5)
 
 [Advanced case study: invoice routing](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) · [Configure and test invoice approvals](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Approval History](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 

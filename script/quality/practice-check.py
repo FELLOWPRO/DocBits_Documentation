@@ -56,6 +56,13 @@ def check(language, ref=None, tools=None):
     for href in images:
         file = posixpath.normpath(posixpath.join(posixpath.dirname(po), href))
         require(file in files and file.endswith('-' + language + '.png'), 'image ' + href)
+    lesson = pages[guide + 'first-invoice.md']
+    sections = re.split(r'^## ', lesson, flags=re.MULTILINE)
+    for period, wanted in [('0–3', []), ('3–6', ['1']), ('6–10', ['3']), ('10–15', [])]:
+        matches = [part for part in sections if part.startswith(period + ' min')]
+        require(len(matches) == 1, 'missing or duplicated invoice step ' + period)
+        actual = re.findall(r'50-cases[.]md#chat-(\d+)', matches[0])
+        require(actual == wanted, 'incorrect chat references at ' + period)
     examples = pages[guide + '50-cases.md']
     require(re.findall(r'^\| (\d+) \|', examples, re.M) == list(map(str, range(6, 51))), 'exercise IDs')
     require(examples.count('> ') >= 5 and examples.count('mcp-assistant-') == 6, 'chat coverage')

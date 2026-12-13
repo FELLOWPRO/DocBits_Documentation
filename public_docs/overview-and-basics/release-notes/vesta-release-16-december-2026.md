@@ -4,7 +4,7 @@
 
 Esta antevisão reflete o ambiente de testes em 11 de dezembro. A disponibilidade depende da versão final, dos módulos ativos e das permissões.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v2612-pt.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v6/pt.mp4" %}
 
 ## Novas funcionalidades
 

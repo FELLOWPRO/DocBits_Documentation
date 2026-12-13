@@ -60,3 +60,5 @@ Zastąp znaczniki skonfigurowanymi przypisaniami i działaniami akceptacji. Pod�
 Wykonaj siedem przypadków i zapisz wyjście amount, ścieżkę, status, complete oraz wynik całości. Odbierz test i rzeczywiste wykonanie osobno. Obsłużony błąd nie oznacza bezbłędnego wykonania mimo powodzenia complete.
 
 [Ścieżka nauki](workflow-learning-path.md)
+
+**Co się stanie przy kwocie dokładnie 1 000 EUR?** · [Zatwierdzanie i przepływ pracy](../../practice/50-cases.md#set-5)

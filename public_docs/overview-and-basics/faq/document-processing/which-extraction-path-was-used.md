@@ -70,3 +70,5 @@ Narzędzia DocBits MCP są opisane na stronie DocBits MCP w angielskiej wersji d
 * [Szkolenie pól linii / Szkolenie tabeli](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [Tabela AI](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Ustawienia logów](../../../administration-and-setup/settings/log-settings/README.md)
+
+**Jaką metodą odczytano wartość?** · [Diagnostyka](../../../practice/50-cases.md#set-6)

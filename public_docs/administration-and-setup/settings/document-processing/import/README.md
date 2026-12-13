@@ -201,3 +201,5 @@ Film pokazuje przychodzący adres DocBits (oddzielny od podłączonej skrzynki p
 * Ogranicz skrzynkę odbiorczą do zatwierdzonych nadawców, zapisz i otwórz ustawienie ponownie, aby potwierdzić, że lista nadawców została zachowana.
 * W dzienniku sprawdź temat, nadawcę i załącznik, a następnie otwórz utworzony dokument i porównaj nazwę pliku, numer faktury, dostawcę i kwotę. Pomyślny import nic nie mówi o zatwierdzeniu ani księgowaniu w ERP.
 * Dla odrzuconej wiadomości przeszukaj dziennik wiadomości przychodzących za pomocą filtra błędów. Szczegóły wskazują przyczynę (na przykład niezatwierdzonego nadawcę). Sprawdź listę nadawców, a w przypadku błędów technicznych przekaż pomocy technicznej identyfikator śledzenia i komunikat o błędzie, zamiast wielokrotnie uruchamiać import.
+
+**Które wiadomości są importowane?** · [Połączenia i dostęp](../../../../practice/50-cases.md#set-4) · Gdzie sprawdzić folder FTP? [Klient · brakuje faktur](../../../../practice/50-cases.md#chat-1)

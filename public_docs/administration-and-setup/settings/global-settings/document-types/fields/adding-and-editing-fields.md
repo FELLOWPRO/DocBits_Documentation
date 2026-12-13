@@ -42,3 +42,5 @@ Dla istniejącego pola nie ma okna edycji. Nazwa widoczna dla użytkowników jes
 **Utwórz nową grupę** w nagłówku strony prosi o **Nazwę** (bez spacji) i **Tytuł** i od razu tworzy grupę. Grupę utworzoną przez Ciebie można usunąć ikoną kosza w jej nagłówku; grup domyślnych nie można. Aby przenieść pola między grupami, zaznacz je w pierwszej kolumnie i wybierz **Przypisz ponownie grupę pól**.
 
 Więcej o liście pól i wyszukiwaniu znajdziesz w [Pola](README.md).
+
+**Gdzie dodać pole?** · [Pola i reguły](../../../../../practice/50-cases.md#set-3) · [Młodszy konsultant · konfiguracja faktur korygujących](../../../../../practice/50-cases.md#chat-2)

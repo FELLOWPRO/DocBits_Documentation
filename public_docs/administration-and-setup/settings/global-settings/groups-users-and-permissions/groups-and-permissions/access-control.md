@@ -161,3 +161,5 @@ Prześledź teraz jeden konkretny dokument — fakturę **INV-4711**, którą **
 * **No Access** usuwa akcję (Usuwanie) lub ukrywa pole (`CUSTOMER_DISCOUNT`) dla całej grupy.
 * **Read Only** utrzymuje pole widoczne jako odniesienie (`TOTAL_AMOUNT`), ale uniemożliwia zmiany.
 * Dwie osoby w **tej samej grupie** mogą mieć **różne prawa do tej samej faktury**, wyłącznie ze względu na to, kto ją przesłał i do kogo jest przypisana.
+
+**Która grupa widzi faktury?** · [Połączenia i dostęp](../../../../../practice/50-cases.md#set-4)

@@ -1,5 +1,9 @@
 # Ustawienia
 
+Codziennie sprawdzaj oczekujące importy i eksporty. Co tydzień grupuj błędy według źródła i reguły. Co miesiąc sprawdzaj uprawnienia grup i zastępstwa. Zapisuj organizację, poprzednią wartość i oczekiwany efekt każdej zmiany.
+
+[Co chcesz zrobić w DocBits?](../../practice/README.md) · [Asystent ustawień](settings-assistant/README.md) · [50 przykładów według zadania](../../practice/50-cases.md)
+
 Potrzebujesz pomocy z ustawieniem? Zapytaj [Settings Assistant](settings-assistant/README.md).
 
 ## Samouczek wideo: przegląd Ustawień i modułów

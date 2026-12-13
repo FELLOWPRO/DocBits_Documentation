@@ -29,3 +29,5 @@ Ustawienie dotyczy jednego typu dokumentu. Zanim je włączysz, zdecyduj, kto mo
 ## Sprawdź wynik
 
 Zatwierdź lub odrzuć dokument testowy tego typu, otwórz jego widok zatwierdzania i porównaj historię z tym, co zrobiłeś: recenzent, czas i notatka. Jeśli historia nie jest widoczna, sprawdź typ dokumentu, stan procesu, przełącznik i uprawnienia do wyświetlania.
+
+**Kto już podjął decyzję?** · [Zatwierdzanie i przepływ pracy](../../../../../../practice/50-cases.md#set-5)

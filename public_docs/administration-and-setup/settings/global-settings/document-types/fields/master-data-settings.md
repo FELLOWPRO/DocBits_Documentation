@@ -80,3 +80,5 @@ Wybierz **Tworzyć**, aby zapisać konfigurację. Rozwiń ją, aby sprawdzić je
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-pl-20261101.png" alt="Pusty formularz LOV Utwórz konfigurację danych głównych z zestawem danych, typem kontekstu, polem etykiety, polem wartości, Poza polem, Anulować i Tworzyć"><figcaption><p>Połącz wartość zestawu danych i jej widoczną etykietę z polem dokumentu.</p></figcaption></figure>
 
 Aby utworzyć zależne listy rozwijane, wybierz **Tworzyć** wewnątrz rozwiniętej konfiguracji LOV i wybierz **Pole wyszukiwania** oraz **Pole filtra**. Wartość pola filtra zawęża opcje zwracane przez wyszukiwanie. Możesz także ustawić statyczną **Wartość filtra** i oznaczyć pole jako **Wymagany**. Użyj menu z trzema kropkami w wierszu, aby edytować lub usunąć własne pole filtra.
+
+**Z jakiej kartoteki pochodzi wartość?** · [Pola i reguły](../../../../../practice/50-cases.md#set-3)

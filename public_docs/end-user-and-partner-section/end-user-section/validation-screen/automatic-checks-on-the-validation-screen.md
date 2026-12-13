@@ -73,3 +73,5 @@ Całkowita kwota = Kwota netto + Kwota podatku
 ```
 
 <mark style="color:red;">**Uwaga:**</mark> Jeśli wyodrębniona wartość i zweryfikowana wartość się nie zgadzają, dokument nie może być przetwarzany dalej. Pojawi się błąd **Niezgodność kwot** dla odpowiadającego pola.
+
+**Co blokuje walidację?** · [Weryfikacja dokumentu](../../../practice/50-cases.md#set-2)

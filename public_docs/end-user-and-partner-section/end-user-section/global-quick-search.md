@@ -47,3 +47,5 @@ Jeśli osiem widocznych wyników nie wystarcza, kliknij łącze **Zobacz wszystk
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Przejdź między wynikami |
 | <kbd>Enter</kbd> | Otwórz zaznaczony wynik |
 | <kbd>Esc</kbd> | Zamknij okno |
+
+**Jak wyszukać fakturę po numerze?** · [Import i wyszukiwanie](../../practice/50-cases.md#set-1)

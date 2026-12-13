@@ -50,3 +50,5 @@ edytorze i potwierdź. Usunięcie danych wejściowych nie usuwa ich dzienników.
 Jeśli Twoja organizacja prowadzi **przypadki testowe**, łącze **Przypadki testowe** w menu filtrów zakładki Dane wejściowe wyświetla ich
 przypadki i pokazuje, które mają szablon. Przypadek bez szablonu może zostać potwierdzony ręcznie przez uprawnioną osobę.
 {% endhint %}
+
+**Jak dodać drugi plik próbny?** · [Przebieg testu](../../../../practice/50-cases.md#set-8)

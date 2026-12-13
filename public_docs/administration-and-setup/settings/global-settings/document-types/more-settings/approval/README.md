@@ -75,3 +75,5 @@ Przegląd paneli znajdziesz w [Nawigacja w Menedżerze Układów](../../layout-m
 - [Grupy, użytkownicy i uprawnienia](../../../groups-users-and-permissions/README.md)
 - [Historia zatwierdzeń](approval-history.md)
 - [Pieczęć zatwierdzenia](approval-stamp.md)
+
+**Kto zatwierdza w drugim etapie?** · [Zatwierdzanie i przepływ pracy](../../../../../../practice/50-cases.md#set-5)

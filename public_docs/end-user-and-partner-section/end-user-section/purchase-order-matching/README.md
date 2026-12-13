@@ -1,20 +1,22 @@
 # Ekran dopasowywania zamówień zakupu
 
+**Rozbieżność z zamówieniem** · Sprawdź numer, dostawcę i jednostkę. Z kwoty 118 EUR po dopasowaniu 50 EUR pozostaje 68 EUR. [Starszy konsultant · różnice w zamówieniu](../../../practice/50-cases.md#chat-4)
+
 Użyj **PO Matching**, aby porównać pozycje zamówienia zakupu wczytane dla dokumentu z jego wyodrębnionymi pozycjami faktury. Dane zamówienia zakupu mogą pochodzić z integracji ERP lub innego skonfigurowanego importu. Ekran pokazuje dokument obok obu tabel, dzięki czemu przed zapisaniem lub eksportem możesz sprawdzić liczby, ilości, ceny i różnice.
 
 ## Dopasuj pozycje faktury do zamówienia zakupu
 
 Przewodnik zaczyna się od rozpoznanego numeru zamówienia zakupu i trzech dopasowanych pozycji faktury. Następnie pokazuje wyszukiwanie ręczne jako wyjątek, celowo błędne połączenie, dopasowanie częściowe, dopasowanie automatyczne i zapis. Sprawdź wynik po ponownym wczytaniu; zapisanie dopasowania samo nie zatwierdza ani nie eksportuje faktury.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/pl.mp4" %}
 
-[Obejrzyj film z napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
+[Obejrzyj film z napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/pl.html)
 
 {% hint style="info" %}
 Nagranie wykorzystuje syntetyczne dane testowe z trzema wyodrębnionymi pozycjami faktury i odpowiadającym im zamówieniem zakupu. Papier, pudła archiwizacyjne i dostawa dają łącznie 118 EUR netto. Pełne dopasowanie pokazuje 118 EUR dopasowanych i brak otwartej kwoty.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Pełne dopasowanie: wszystkie trzy pozycje faktury są połączone, dopasowano 118 EUR i otwarte pozostaje 0 EUR.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-full-pl.png" alt="Pełne dopasowanie: wszystkie trzy pozycje faktury są połączone, dopasowano 118 EUR i otwarte pozostaje 0 EUR."><figcaption><p>Pełne dopasowanie: wszystkie trzy pozycje faktury są połączone, dopasowano 118 EUR i otwarte pozostaje 0 EUR.</p></figcaption></figure>
 
 ## Znajdź i sprawdź zamówienie zakupu
 
@@ -23,9 +25,9 @@ Nagranie wykorzystuje syntetyczne dane testowe z trzema wyodrębnionymi pozycjam
 3. Wybierz numer zamówienia zakupu nad tabelą, aby sprawdzić jego pozycje. Ikona odświeżania obok numeru ponownie wczytuje dane tego zamówienia. Ponowne wczytanie może zależeć od skonfigurowanej integracji.
 4. Porównaj każdą pozycję zamówienia zakupu z fakturą i jej wyodrębnioną tabelą. Znak **+** otwiera istniejące szczegóły dopasowania; sam nie łączy pozycji z fakturą.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>Wyszukiwanie ręczne pokazuje trzy pozycje testowego zamówienia zakupu. Używaj filtrów w razie potrzeby; rozpoznany numer zamówienia nie wymaga drugiego wyszukiwania.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-search-pl.png" alt="Wyszukiwanie ręczne pokazuje trzy pozycje testowego zamówienia zakupu. Używaj filtrów w razie potrzeby; rozpoznany numer zamówienia nie wymaga drugiego wyszukiwania."><figcaption><p>Wyszukiwanie ręczne pokazuje trzy pozycje testowego zamówienia zakupu. Używaj filtrów w razie potrzeby; rozpoznany numer zamówienia nie wymaga drugiego wyszukiwania.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Dopasowanie częściowe: papier odpowiada 50 EUR dopasowanym; 68 EUR pozostaje otwarte. Dopasowanie częściowe nie oznacza stałego progu pięćdziesięciu procent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-practice-v4-partial-pl.png" alt="Dopasowanie częściowe: papier odpowiada 50 EUR dopasowanym; 68 EUR pozostaje otwarte. Dopasowanie częściowe nie oznacza stałego progu pięćdziesięciu procent."><figcaption><p>Dopasowanie częściowe: papier odpowiada 50 EUR dopasowanym; 68 EUR pozostaje otwarte. Dopasowanie częściowe nie oznacza stałego progu pięćdziesięciu procent.</p></figcaption></figure>
 
 ## Dopasuj pozycje i sprawdź wynik
 

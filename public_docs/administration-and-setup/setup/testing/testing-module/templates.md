@@ -82,3 +82,5 @@ Dane wejściowe, które wskazywały na ten szablon, pozostają na liście; edytu
 identyfikatorem. Szablonów wbudowanych i domyślnych nie można usunąć.
 
 <figure><img src="../../../../.gitbook/assets/testing-08-delete-dialog-pl.png" alt="Potwierdzenie usunięcia szablonu"><figcaption><p>Potwierdzenie usunięcia szablonu.</p></figcaption></figure>
+
+**Który szablon pasuje do testu?** · [Przebieg testu](../../../../practice/50-cases.md#set-8)

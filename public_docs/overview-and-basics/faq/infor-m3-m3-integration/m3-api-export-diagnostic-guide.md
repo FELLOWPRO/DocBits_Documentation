@@ -83,3 +83,5 @@ Jeśli problem nie został rozwiązany po wykonaniu powyższych kroków:
 3. **Eskaluj** do programisty:
    * Dołącz wszystkie dane i wyniki
    * Zwróć uwagę na obszary podejrzane o problemy
+
+**Dlaczego M3 odrzucił fakturę?** · [Infor i eksport](../../../practice/50-cases.md#set-7)

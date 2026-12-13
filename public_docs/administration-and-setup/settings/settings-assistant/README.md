@@ -64,3 +64,5 @@ Wspomnij o ustawieniu lub zadaniu, które chcesz wykonać. Jeśli odpowiedź nie
 
 * [Settings Assistant: co potrafi czat](settings-assistant-chat.md)
 * [Informacje o firmie](../global-settings/company-information/README.md)
+
+**Dlaczego nie widzę żarówki?** · [Połączenia i dostęp](../../../practice/50-cases.md#set-4)

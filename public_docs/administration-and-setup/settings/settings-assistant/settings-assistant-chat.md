@@ -175,3 +175,5 @@ Pytanie może mieć do 4000 znaków, rozmowa zachowuje w przeglądarce ostatnie 
 * [Settings Assistant](README.md)
 * [Panel Analityczny](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**Jak sprawdzić proponowaną zmianę?** · [Obsługa i przekazanie](../../../practice/50-cases.md#set-9) · [Administrator organizacji · zmiana odczytu kodów QR](../../../practice/50-cases.md#chat-5)

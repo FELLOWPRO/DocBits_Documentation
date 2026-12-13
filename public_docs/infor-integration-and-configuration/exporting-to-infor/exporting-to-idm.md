@@ -11,3 +11,5 @@ Konieczne będzie przesłanie pliku ION API oraz pliku mapowania IDM.
 ![](https://lh7-us.googleusercontent.com/AVoWKz3ocf-1KTrXCGmUmxQzY8brTeR0aIaBAvaB6rV5Otb\_BjYOCm0rzoAXV-ZNxcs\_95yZARY\_MiKPm8-FXDU9oOSQslpc\_JmtiF6dLaaPTQ8TwslL8xySiz2FefX1op73oOQHOfEs\_Yq-RKcmdv4)
 
 Sposób ich uzyskania został omówiony wcześniej w tej dokumentacji. Plik ION API i plik mapowania IDM.
+
+**Czy dokument trafił do IDM?** · [Infor i eksport](../../practice/50-cases.md#set-7)

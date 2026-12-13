@@ -29,3 +29,5 @@ Tworzenie i aktualizacja z portalu wymagają osobnych testów utworzenia, zmian,
 Sprawdź środowisko, endpoint, dane uwierzytelniające i prawa. Przy braku podatku prześledź payload i transformacje do walidacji ERP. Dla dat porównaj źródło, interpretację i eksport. Dla zamówień sprawdź referencje i import; dla kosztów proces bez zamówienia w [CSD](csd/README.md#faktury-bez-zamówienia).
 
 Śledź tę samą fakturę przez DocBits, używane ION/IDM i rekord lub odrzucenie ERP. Zapisz czas ze strefą, wersję mapowania, korelację i status każdego systemu. HTTP ION lub dokument IDM nie potwierdzają przyjęcia ERP. Przed ponowieniem poszukaj istniejącego rekordu i potwierdź skonfigurowany powrót, bez zakładania automatycznego callbacku.
+
+**Którego połączenia brakuje?** · [Infor i eksport](../../practice/50-cases.md#set-7)

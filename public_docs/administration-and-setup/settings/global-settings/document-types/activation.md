@@ -15,3 +15,5 @@ Dezaktywowany typ nie jest już dostępny do przetwarzania. Zanim wyłączysz ty
 {% endhint %}
 
 **Nowo utworzony niestandardowy typ dokumentu jest domyślnie nieaktywny**. Włącz **Aktywować** po zakończeniu kreatora tworzenia, w przeciwnym razie typ nie przetwarza żadnych dokumentów. DocBits udostępnia domyślne typy dokumentów, których nie można usunąć. Możesz też tworzyć własne typy i nimi zarządzać, a także usuwać je ikoną kosza na ich karcie (zobacz [Typy dokumentów](README.md)). Kolejne kroki konfiguracji znajdziesz w [Dodawanie i edytowanie typów dokumentów](adding-editing-document-types.md), a konfigurację wyodrębnianych pozycji — w [Kolumny tabeli](table-columns/README.md).
+
+**Czy typ dokumentu jest aktywny?** · [Pola i reguły](../../../../practice/50-cases.md#set-3) · [Młodszy konsultant · konfiguracja faktur korygujących](../../../../practice/50-cases.md#chat-2)

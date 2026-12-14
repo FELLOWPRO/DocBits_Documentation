@@ -40,7 +40,7 @@ Lorsque DocBits les possède, la réponse contient aussi :
 ## Comment poser la question
 
 1. Ouvrez **Company Brain** → **Chat**.
-2. Choisissez l'agent **Smart Reasoning** sous le champ de saisie. Voir [Choisir le bon agent](choose-the-right-agent.md).
+2. Choisissez l'agent **Thorough** sous le champ de saisie. Voir [Choisir le bon agent](choose-the-right-agent.md).
 3. Posez une question sur une facture et indiquez le **numéro de facture**, le **nom de fichier** ou l'**ID du document**.
 
 Exemples de questions :

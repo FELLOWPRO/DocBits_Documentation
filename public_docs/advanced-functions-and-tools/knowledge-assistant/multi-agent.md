@@ -28,7 +28,7 @@ Im zweiten deutschen Testlauf enthielt der Auftrag nur den Stichtag und die Name
 
 <figure><img src="../../.gitbook/assets/cb-team-done-de.png" alt="Der deutsche Testlauf zeigt beide Befunde und die zugehörigen PDFs."><figcaption><p>Der deutsche Testlauf zeigt beide Befunde und die zugehörigen PDFs.</p></figcaption></figure>
 
-Prüfen Sie die Fundstellen selbst. Die Daten standen auch im Auftrag. Für einen zweiten Versuch lassen Sie Datum und Befund im Auftrag weg. Liefert der Agent dieselben Ergebnisse aus den PDFs? Entfernen Sie anschließend Z18 aus einer separaten Übungskopie. Jetzt muss die Antwort zwischen fehlendem Dokument und fehlendem Datum unterscheiden.
+Prüfen Sie die Fundstellen selbst. Im ersten Auftrag waren die Befunde bereits vorgegeben. Wiederholen Sie die Prüfung mit dem Stichtag, aber ohne Ablaufdatum und Befund. Liefert der Agent dieselben Ergebnisse aus den PDFs? Entfernen Sie anschließend Z18 aus einer separaten Übungskopie. Jetzt muss die Antwort zwischen fehlendem Dokument und fehlendem Datum unterscheiden.
 
 ## Wann lohnt sich die Aufteilung?
 
@@ -46,7 +46,7 @@ Die Instandhaltung sucht im Störungsprotokoll nach der Seriennummer. Das Ersatz
 
 ### Kanzlei
 
-Eine Aufgabe erfasst Forderungen und Vorbehalte aus dem Schreiben der Gegenseite, die zweite vergleicht den internen Vermerk. Nutzen Sie Ordner 04. Trennen Sie Angebot und interne Verhandlungsgrenze. Nur die zuständige Person entscheidet, was die Kanzlei nach außen gibt.
+Der erste Agent erfasst die Forderungen und Vorbehalte aus dem Schreiben der Gegenseite. Der zweite vergleicht sie mit dem internen Vermerk. Nutzen Sie Ordner 04. Halten Sie das Angebot der Gegenseite und die interne Verhandlungsgrenze getrennt. Nur die zuständige Person entscheidet, was die Kanzlei nach außen gibt.
 
 ### Filialnetz
 
@@ -74,7 +74,7 @@ Die Administration legt fest, ob nur ausdrückliche Angaben gespeichert oder Ges
 
 ### Einmalige Prüfung
 
-Hängen Sie die aktuelle Datei im Chat an. Öffnen Sie bei einem Scan die Originalseite und vergleichen Sie Zahlen und Einheiten. Bei einem Bild ohne lesbaren Text prüfen Sie, ob die Bildverarbeitung verfügbar ist.
+Hängen Sie die aktuelle Datei im Chat an. Öffnen Sie bei einem Scan die Originalseite und vergleichen Sie Zahlen und Einheiten. Bei einem Bild ohne lesbaren Text prüfen Sie, ob die Bildverarbeitung verfügbar ist. Im Chat konnten wir unter anderem PDF, DOCX, XLSX, PPTX, CSV, TXT, Markdown, HTML, JSON, XML, JPG, PNG und XMind auswählen. Prüfen Sie vor einem größeren Import ein Beispiel. Fragen Sie bei einer Mindmap nach dem Text eines Unterpunkts und seinem übergeordneten Thema. Vergleichen Sie beides mit dem Original.
 
 ### Gemeinsames Wissen
 

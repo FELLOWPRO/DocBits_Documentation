@@ -57,7 +57,7 @@ Sie können auf Deutsch, Englisch oder Französisch fragen. In unseren Tests fol
 * **Prüfung:** Jede Antwort nennt ihre Quelle. Öffnen Sie sie und lesen Sie die Stelle, bevor Sie handeln. Steht etwas nicht in Ihren Dokumenten, sagt der Assistent „nicht in den Unterlagen“.
 * **Kontrolle:** Die Vorlage ist aus, bis Ihr Administrator sie einschaltet. Beim Ausschalten verschwinden die Assistenten; Ihre Dokumente bleiben.
 * **Trennung:** Dokumente und Antworten sind je Organisation getrennt.
-* **Entscheidung:** Der Assistent schlägt nach und vergleicht. Freigeben, Zahlen und Bewerten bleiben bei Ihren Fachleuten. Er gibt keine Rechtsberatung.
+* **Entscheidung:** Der Assistent schlägt nach und vergleicht. Ihre Fachleute bewerten die Ergebnisse und entscheiden über Freigaben und Zahlungen. Er gibt keine Rechtsberatung.
 
 ## Am Demo-Satz nicht getestet
 

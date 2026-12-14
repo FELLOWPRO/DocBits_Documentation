@@ -43,11 +43,13 @@ Die integrierten Agenten sind so eingerichtet, dass sie alle Wissensdatenbanken 
 ## Wiki und Wissensgraph: was Sie erwarten können
 
 Die beiden Spezialagenten helfen nur bei Wissensdatenbanken, die den passenden Index haben. Acht der neun Branchenvorlagen nutzen die normale Dokumentensuche („RAG-Suche“) und haben weder ein Wiki noch einen Wissensgraphen. Die Vorlage **Recht und Verträge** baut in ihrer Wissensdatenbank **Verträge und Nachträge** einen Wissensgraphen auf (siehe [Recht und Verträge](industry-templates/legal-and-contracts.md)). Die Wiki-Option und die Einstellung für den Wissensgraphen werden in den Einstellungen der Wissensdatenbank angeboten, und beide Agenten erscheinen in der Agentenliste. Wiki und Wissensgraph haben wir an eigenen Demo-Wissensdatenbanken getestet, nicht durchgängig an den Branchenvorlagen. <!-- docbitsEmbed.ts 187-243: Wiki nicht ausgeblendet; Graph nur sichtbar, wenn das Backend die Graph-Fähigkeit meldet -->
+## Was ist in Ihrer Umgebung freigeschaltet?
 
-## Was nicht verfügbar ist
+Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können.
 
-* Ein **eigener Suchanbieter mit eigenem Schlüssel** für die Websuche ist geplant und noch nicht verfügbar. Die Websuche selbst ist optional und standardmäßig aus: siehe [Websuche aktivieren und steuern](web-search-admin.md) und [Websuche im Assistenten nutzen](web-search-use.md). <!-- Websuche: Admin-Schalter unter Funktionen, Standard aus; DocOperator-Weg ohne Schlüssel, Best Effort -->
-* Die Agenten führen keinen Code in einer Sandbox aus, nutzen keine Chat-Kanäle und keine eigenen Sprachmodelle. Siehe [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).
+In unserer Testumgebung waren eigene Modelle und MCP-Dienste aktiviert. Websuche, externe Datenquellen, Code-Umgebung und Kanäle waren noch nicht verfügbar. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
+
+[Administration](administration.md) · [Multi-Agenten im Einsatz](multi-agent.md)
 
 ## Woran Sie einen Agenten in der Liste erkennen
 

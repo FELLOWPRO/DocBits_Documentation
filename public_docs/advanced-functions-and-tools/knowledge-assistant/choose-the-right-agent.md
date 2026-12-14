@@ -41,11 +41,13 @@ The built-in agents are set up to search all knowledge bases you may read. <!-- 
 ## Wiki and knowledge graph: what to expect
 
 The two specialist agents only help on knowledge bases that have the matching index. Eight of the nine industry templates use the standard document search ("RAG Search") and have neither a Wiki nor a knowledge graph. The template **Legal and contracts** builds a knowledge graph in its knowledge base **Contracts and amendments** (see [Legal and contracts](industry-templates/legal-and-contracts.md)). The Wiki option and the knowledge graph setting are offered in the knowledge base settings, and both agents appear in the agent list. We tested Wiki and knowledge graph on separate demo knowledge bases, not end to end on the industry templates. <!-- docbitsEmbed.ts 187-243: wiki not hidden; graph shown only when the backend reports the graph capability -->
+## What is enabled in your environment?
 
-## What is not available
+Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time.
 
-* An **own search provider with your own key** for web search is planned and not yet available. Web search itself is optional and off by default: see [Switch on and control web search](web-search-admin.md) and [Use web search in the assistant](web-search-use.md). <!-- web search: admin switch under Functions, default off; DocOperator route without key, best effort -->
-* The agents do not run code in a sandbox, do not use chat channels and do not use your own language models. See [What it can and cannot do](what-it-can-and-cannot-do.md).
+In our test environment, custom models and MCP services were enabled. Web search, external data sources, code environment and channels were not yet available. A visible toggle alone does not prove a usable connection.
+
+[Administration](administration.md) · [How to work with multiple agents](multi-agent.md)
 
 ## How to recognize an agent in the list
 

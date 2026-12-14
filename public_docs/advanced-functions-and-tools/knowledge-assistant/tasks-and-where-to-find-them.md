@@ -14,12 +14,12 @@
 | --- | --- | --- | --- |
 | 启用 Company Brain | Settings → Module → Document Integration → 卡片 **Company Brain**（管理员） | 左侧菜单中出现 **Company Brain** 条目。 | 可用 |
 | 启用网络搜索（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Web search**（管理员） | 助手可以搜索公共互联网；默认情况下每个搜索文本都需要您确认。请参阅[启用并控制网络搜索](web-search-admin.md)。 | 有限：尽力而为 |
-| 在提问时使用网络搜索 | Company Brain → Chat → 智能体 **Smart Reasoning** → 提出需要公开信息的问题 | 助手提出一个搜索文本；您用 **Send** 确认，除非管理员关闭了确认。请参阅[在助手中使用网络搜索](web-search-use.md)。 | 有限：尽力而为 |
+| 在提问时使用网络搜索 | Company Brain → Chat → 智能体 **Thorough** → 提出需要公开信息的问题 | 助手提出一个搜索文本；您用 **Send** 确认，除非管理员关闭了确认。请参阅[在助手中使用网络搜索](web-search-use.md)。 | 有限：尽力而为 |
 | 启用行业模板 | Company Brain → Settings → **Organisation** → **Industry templates**（管理员） | 创建三个知识库和三个助手。 | 可用 |
 | 启用计量单位核对（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile**（管理员） | 助手可以将单张发票的单位、包装规格、数量和价格差异与订单、收货单和提单进行对照并加以解释。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 | 有限：每个问题一张发票，只读 |
 | 启用发票处理时间（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times**（管理员） | 助手可以逐步解释单张发票的处理时间。请参阅[设置发票处理时间](invoice-processing-times-setup.md)。 | 有限：每个问题一张发票 |
-| 询问发票为何延迟付款 | Company Brain → Chat → 智能体 **Smart Reasoning** → 附上发票号码或文档 ID 提问 | 您会得到每个步骤的天数。请参阅[在聊天中解释发票处理时间](invoice-processing-times.md)。 | 有限：不含金额，不对多张发票进行评估 |
-| 询问发票的数量或单位为何不一致 | Company Brain → Chat → 智能体 **Smart Reasoning** → 附上发票号码、文件名或文档 ID 提问 | 您会得到每个行项目对应的文档、带来源的换算系数以及容差。请参阅[在聊天中解释计量单位差异](uom-reconcile.md)。 | 有限：每个问题一张发票，不会更改系数 |
+| 询问发票为何延迟付款 | Company Brain → Chat → 智能体 **Thorough** → 附上发票号码或文档 ID 提问 | 您会得到每个步骤的天数。请参阅[在聊天中解释发票处理时间](invoice-processing-times.md)。 | 有限：不含金额，不对多张发票进行评估 |
+| 询问发票的数量或单位为何不一致 | Company Brain → Chat → 智能体 **Thorough** → 附上发票号码、文件名或文档 ID 提问 | 您会得到每个行项目对应的文档、带来源的换算系数以及容差。请参阅[在聊天中解释计量单位差异](uom-reconcile.md)。 | 有限：每个问题一张发票，不会更改系数 |
 | 提问 | Company Brain → Chat → 在输入框下方选择一个智能体 → 输入问题 | 您会得到带来源引用的答案。 | 可用 |
 | 打开来源 | Chat → 点击答案下方的来源引用 | 文档在右侧打开，并显示找到答案的页面。 | 可用；Excel 和图像有限 |
 | 开始新对话 | **New chat**（聊天列表旁的 **+** 按钮） | 一个没有此前历史记录的空对话。 | 可用 |
@@ -67,7 +67,7 @@
 
 ## 提问并打开来源
 
-打开 **Chat**。输入框下方的按钮显示所选的智能体；默认是 **Quick Answer**。在 **Custom Agents** 下选择一个智能体，即可使用行业模板的助手。该助手的知识库随后会显示为输入框上方的标签。输入问题并发送。[选择合适的智能体](choose-the-right-agent.md)说明了内置智能体之间的区别。
+打开 **Chat**。输入框下方的按钮显示所选的智能体；默认是 **Standard**。在 **Custom Agents** 下选择一个智能体，即可使用行业模板的助手。该助手的知识库随后会显示为输入框上方的标签。输入问题并发送。[选择合适的智能体](choose-the-right-agent.md)说明了内置智能体之间的区别。
 
 <figure><img src="../../.gitbook/assets/cb-agent-picker-zh.png" alt="聊天输入框下方的智能体选择，标题为“选择智能体”，下方是内置智能体和自定义智能体列表"><figcaption><p>选择智能体：先是内置智能体，然后是您的模板的自定义智能体。</p></figcaption></figure>
 
@@ -174,7 +174,7 @@ Knowledge Base → **Create Knowledge Base**。您需要选择：
 ## Wiki、知识图谱和图库
 
 * **Gallery**（**Documents** 旁边的选项卡）：显示**文档中嵌入**的图像（例如在 PDF 或 Word 中），前提是已启用图像处理。单独上传的照片不会出现在那里；它们通过文字识别读取，可用于提问。在我们的测试中，图像的描述为空（“No caption”）。
-* **Wiki 和知识图谱：**智能体 **Knowledge Graph Expert** 会列出相关文档及来源，例如哪些报告引用了某张运单。行业模板“法务与合同”为其知识库 **Contracts and amendments** 构建图谱。请参阅[知识图谱](knowledge-graph.md)。
+* **Wiki 和知识图谱：**智能体 **知识图谱专家** 会列出相关文档及来源，例如哪些报告引用了某张运单。行业模板“法务与合同”为其知识库 **Contracts and amendments** 构建图谱。请参阅[知识图谱](knowledge-graph.md)。
 
 ## 每周概览（Automations）
 

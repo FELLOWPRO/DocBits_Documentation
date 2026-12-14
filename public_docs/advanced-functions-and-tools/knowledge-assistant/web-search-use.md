@@ -18,7 +18,7 @@
 2. 助手提出一个搜索文本。除非管理员启用了 **Web search without confirmation**，否则您会看到该文本及问题“This search text will be sent to the web search:”，并选择 **Send** 或 **Don't send**。在您确认之前，任何内容都不会离开 DocBits。
 3. 助手收到结果，并连同它所使用的来源一起作答。网络结果是指向公共页面的链接。
 
-界面上提示，网络搜索在 Smart Reasoning 模式下运行，在 Quick Answer 中关闭。请参阅[选择合适的智能体](choose-the-right-agent.md)。
+界面上提示，网络搜索在 Thorough 模式下运行，在 Standard 中关闭。请参阅[选择合适的智能体](choose-the-right-agent.md)。
 
 如果管理员启用了 **Web search without confirmation**，则来自您问题的搜索文本会不经询问直接发送。根据界面上的提示，助手自己拟定的搜索文本仍然总是需要确认。
 

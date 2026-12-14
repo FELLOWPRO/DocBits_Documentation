@@ -1,5 +1,7 @@
 # 多智能体协作实战
 
+[哪个智能体适合我的问题？](choose-the-right-agent.md)
+
 [12 个多智能体协作案例](multi-agent-use-cases.md)
 
 ## 五月还缺哪些证明？

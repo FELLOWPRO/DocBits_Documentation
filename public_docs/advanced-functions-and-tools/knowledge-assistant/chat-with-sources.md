@@ -1,5 +1,7 @@
 # 带来源的聊天
 
+[哪个智能体适合我的问题？](choose-the-right-agent.md)
+
 在**聊天**中，您用自己的话提问，Company Brain 根据您知识库中的文档作答。每个来自文档的答案都带有来源引用，点击一下即可在答案旁边打开该文档。
 
 {% hint style="info" %}
@@ -12,7 +14,7 @@
 2. 通过输入框下方的按钮选择一个智能体。默认是 **Standard**。
 3. 在**输入问题或描述任务...**中输入问题并发送。
 
-<figure><img src="../../.gitbook/assets/cb-agent-picker-zh.png" alt="聊天输入框下方打开的智能体选择：内置智能体 Standard、Thorough、Wiki Questioner 和 DocBits Data Analyst，其后是自定义智能体"><figcaption><p>输入框下方的智能体选择。内置智能体在前，随后是您的自定义智能体。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-zh.png" alt="聊天输入框下方打开的智能体选择：内置智能体 Standard、Thorough、维基问答 和 数据分析师，其后是自定义智能体"><figcaption><p>输入框下方的智能体选择。内置智能体在前，随后是您的自定义智能体。</p></figcaption></figure>
 
 输入框下方还有：
 

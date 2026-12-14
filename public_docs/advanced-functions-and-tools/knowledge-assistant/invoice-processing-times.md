@@ -27,7 +27,7 @@
 ## 如何提问
 
 1. 打开 **Company Brain** → **Chat**。
-2. 在输入框下方选择智能体 **Smart Reasoning**。请参阅[选择合适的智能体](choose-the-right-agent.md)。
+2. 在输入框下方选择智能体 **Thorough**。请参阅[选择合适的智能体](choose-the-right-agent.md)。
 3. 询问某一张发票，并提供**发票号码**或**文档 ID**。
 
 问题示例：

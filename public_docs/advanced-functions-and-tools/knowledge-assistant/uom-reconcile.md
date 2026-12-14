@@ -40,7 +40,7 @@ Dove DocBits li possiede, la risposta contiene anche:
 ## Come fare la domanda
 
 1. Apri **Company Brain** → **Chat**.
-2. Scegli l'agente **Smart Reasoning** sotto il campo di input. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
+2. Scegli l'agente **Thorough** sotto il campo di input. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
 3. Fai una domanda su una fattura e indica il **numero di fattura**, il **nome del file** o l'**ID del documento**.
 
 Esempi di domande:

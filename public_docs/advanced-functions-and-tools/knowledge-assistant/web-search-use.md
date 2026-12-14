@@ -18,7 +18,7 @@ Gli esempi in questa pagina sono generici. Abbiamo misurato il comportamento qui
 2. L'assistente propone un testo di ricerca. A meno che il tuo amministratore non abbia attivato **Web search without confirmation**, vedi il testo con la domanda «This search text will be sent to the web search:» e scegli **Send** o **Don't send**. Nulla lascia DocBits finché non confermi.
 3. L'assistente riceve i risultati e risponde con le fonti che ha usato. I risultati web sono link a pagine pubbliche.
 
-Lo schermo indica che la ricerca web funziona nella modalità Smart Reasoning ed è disattivata in Quick Answer. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
+Lo schermo indica che la ricerca web funziona nella modalità Thorough ed è disattivata in Standard. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
 
 Se il tuo amministratore ha attivato **Web search without confirmation**, un testo di ricerca che deriva dalla tua domanda viene inviato senza chiedere. Secondo l'avviso sullo schermo, i testi di ricerca formulati dall'assistente stesso vengono comunque sempre confermati.
 

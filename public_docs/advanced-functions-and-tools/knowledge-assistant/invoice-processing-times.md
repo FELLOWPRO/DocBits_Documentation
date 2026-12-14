@@ -27,7 +27,7 @@ Se un contratto contiene un termine di pagamento (per esempio in un accordo quad
 ## Come fare la domanda
 
 1. Apri **Company Brain** → **Chat**.
-2. Scegli l'agente **Smart Reasoning** sotto il campo di input. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
+2. Scegli l'agente **Thorough** sotto il campo di input. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
 3. Fai una domanda su una fattura e indica il **numero di fattura** o l'**ID del documento**.
 
 Esempi di domande:

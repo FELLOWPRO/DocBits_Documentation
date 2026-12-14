@@ -8,7 +8,7 @@ Use **Import** to set up how documents reach DocBits automatically, without manu
 | --- | --- |
 | are placed as files on an FTP, FTPS or SFTP server | [FTP Import](#ftp-import) |
 | arrive in a mailbox you own (IMAP or Microsoft 365) | [Email Import](#email-import) |
-| can simply be sent to a DocBits address by approved senders | [Inbound Emails](#inbound-emails) |
+| can simply be sent to a DocBits address | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-overview-20261207.png" alt="Import settings page with the View import flow button, the FTP Import card and the Email Import card, each with New and an import log button"><figcaption><p>The Import page: the <strong>FTP Import</strong> and <strong>Email Import</strong> cards, each with <strong>New</strong> and a log button, and <strong>View import flow</strong> at the top right. Server and mailbox names are replaced by example values.</p></figcaption></figure>
 
@@ -170,20 +170,48 @@ Use the log icon at the top right of **Email Import** to review imports across t
 
 ## Inbound Emails
 
-Inbound Emails is the simplest way to receive documents: every organization has its own DocBits receiving address, and anyone you approve can send documents to it. No mailbox login is needed. This is separate from the mailbox connections above.
+Inbound Emails is the simplest way to receive documents: every organization has its own DocBits receiving address, and senders can send documents to it. No mailbox login is needed. This is separate from the mailbox connections above.
 
 The **Inbound Emails** section is only shown when the Inbound Emails option is switched on for your organization. An administrator can enable it in the organization's module settings (**Document Integration**); if you do not see the section, ask your administrator or DocBits support.
 
-* **Info / E-Mail**: the receiving address of the current organization and environment. The copy icon copies it. Use exactly the address shown here.
-* **Senders**: switch on to restrict the address to approved senders. Mails from an unapproved sender are rejected and appear as errors in the log. Use **Add new** to list another approved sender and optionally assign a sub-organization. Remove a row with its delete button.
+<figure><img src="../../../../.gitbook/assets/import-inbound-emails-20261207.png" alt="Inbound Emails card with the receiving address and the sender list"><figcaption><p>The <strong>Inbound Emails</strong> card. The address and sender values are examples; nothing was saved.</p></figcaption></figure>
+
+**Main address**: one read-only card shows the inbound address of the current organization and environment, a copy button and the time of the last email. Mail sent to the main address follows the selected routing mode. Use exactly the address shown here.
+
+### Routing to Sub-Orgs based on Sender address
+
+Email sent to the main address follows one of two modes:
+
+* **Accept all senders** (default): DocBits imports the email into the main organization. This is the behavior before this change.
+* **Route by sender**: DocBits sends email from a listed sender to the sub-organization that lists it, and rejects email from all other senders.
+
+The sender list is in the sub-organization table. A sender address can be assigned to only one sub-organization. If the sender is already assigned to another sub-organization, DocBits does not save the configuration and shows **Sender address is already assigned to another sub-organization.**
+
+When **Accept all senders** is selected, DocBits keeps the sender mappings. The sender cell is inactive and shows **Sender routing off**. The mappings are active again when **Route by sender** is selected.
+
+### Routing to Sub-Orgs based on Recipient address
+
+The table lists all sub-organizations of the organization. Each row shows the sub-organization, its inbound address, the senders routed to it from the main address and the time of the last email. A row without email shows **No e-mails yet**.
+
+* Use the search field to find a sub-organization or an email address.
+* **Copy all addresses** copies the address of every sub-organization. The copy button in a row copies one address.
+* DocBits makes the sub-organization address from the sub-organization id and the same inbound domain as the main address. No manual registration is necessary.
+* Email sent to a sub-organization address is imported into that sub-organization from any sender. DocBits does not consult the sender list for this email.
+* Routing uses the address that the email was delivered to (the envelope recipient), not the visible **To** or **Cc** header.
+* When the inbound import switch of the organization is off, DocBits does not import email sent to a sub-organization address.
+
+### Other settings
+
 * **Receiver**: switch on to enter a receiver address for this organization. The address field must not be empty when the switch is on.
 * **Notify sender** and **Notify sender on receipt**: switches for automatic messages to the sender (the second one on receipt of the mail). Both are off by default in a new setup; turn them on only when senders should receive automatic mails.
 * **Notify error recipients**: when switched on, enter the addresses that are informed about failed imports.
 * **Save** stores the configuration. Adding a row or changing a switch alone does not save it. **Logs** opens the inbound email log.
 
+### Inbound email log
+
 In the log, **Errors** shows only failed messages, **Inbound** and **Outbound** select the message direction, and the search field narrows the list. Expand a row with its chevron to see each attachment with its status, the created document and the reason for a failure. The copy icon beside the trace ID copies that ID for troubleshooting. **Original email**, when available for an inbound row, downloads the selected original message as an `.eml` file; it does not retry the import.
 
-<figure><img src="../../../../.gitbook/assets/import-inbound-emails-20261207.png" alt="Inbound Emails card with the receiving address, the switch for approved senders turned on with a sender row, Add and the notification switches"><figcaption><p>The <strong>Inbound Emails</strong> card with the sender restriction switched on and an approved sender entered. The address and sender are example values; nothing was saved.</p></figcaption></figure>
+The **Routing method** column shows how DocBits routed the email. It shows **Recipient address** when the sub-organization came from the recipient address, **Sender address** when the sub-organization came from a sender mapping, or **Main organization** when DocBits imported the email into the main organization. The column also shows the method on failed and rejected rows. A dash shows when DocBits has no value for the row, for example for rows that are older than the column.
 
 <figure><img src="../../../../.gitbook/assets/import-inbound-log-errors-20261207.png" alt="Inbound email Import Log filtered with Errors, showing failed rows with their reason and failed file names"><figcaption><p>The inbound <strong>Import Log</strong> with the <strong>Errors</strong> filter: each failed row shows the reason and the failed file names.</p></figcaption></figure>
 

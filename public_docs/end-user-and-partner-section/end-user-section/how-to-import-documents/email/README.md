@@ -24,11 +24,34 @@ Forward — or send — emails directly to your organisation's unique inbound ad
 
 <figure><img src="../../../../.gitbook/assets/inbound_emails_section.png" alt="Inbound Emails section"><figcaption>Inbound Emails — forward documents to your DocBits address</figcaption></figure>
 
-* **Info / E-Mail** — your organisation's unique inbound address (format `<org-id>@inbound.docbits.com`). Forward your documents to this address; use the copy icon to copy it.
-* **Import Document only from predefined E-Mail(s)** — when enabled, only emails from the senders you add to the whitelist are imported; emails from any other sender are ignored.
+**Main address** — one read-only card shows your organisation's unique inbound address, a copy button and the time of the last email. Forward your documents to this address. Mail sent to the main address follows the selected routing mode.
+
+### Routing to Sub-Orgs based on Sender address
+
+Select one of two modes for email sent to the main address:
+
+* **Accept all senders** (default) — DocBits imports the email into the main organisation. This is the behaviour before this change.
+* **Route by sender** — DocBits imports email from a listed sender into the sub-organisation that lists it. DocBits rejects email from all other senders.
+
+A sender address can be assigned to only one sub-organisation. If the sender is already assigned to another sub-organisation, DocBits does not save the change and shows **Sender address is already assigned to another sub-organisation.**
+
+When **Accept all senders** is selected, DocBits keeps the sender mappings. The sender cell of each sub-organisation is inactive and shows **Sender routing off**. The mappings become active again when you select **Route by sender**.
+
+### Routing to Sub-Orgs based on Recipient address
+
+The table lists all sub-organisations. Each row shows the sub-organisation, its own inbound address, the senders that route to it from the main address and the time of the last email. A row without email shows **No e-mails yet**.
+
+* Use the search field to find a sub-organisation or an email address.
+* **Copy all addresses** copies all sub-organisation addresses. The copy button in a row copies one address.
+* DocBits makes each sub-organisation address from the sub-organisation id and the same inbound domain as the main address. No manual registration is necessary.
+* Email sent to a sub-organisation address is imported into that sub-organisation from any sender. DocBits does not use the sender list for this email.
+* Routing uses the address that the email was delivered to (the envelope recipient), not the visible **To** or **Cc** header.
+
+### Other settings
+
 * **Reply to this email if import can not be done** — sends an automatic reply to the sender when the import fails.
 * **Notify sender when import fails** — notifies the sender if their email could not be imported.
-* **Logs** — open the inbound email processing log. Click **Save** to apply your changes.
+* **Logs** — open the inbound email processing log. The **Routing method** column shows **Recipient address**, **Sender address** or **Main organization**. A dash shows when DocBits has no value for the row. Click **Save** to apply your changes.
 
 ## Supported document attachments
 

@@ -60,15 +60,58 @@ This method needs the **Inbound Emails** switch to be turned on first. Go to **S
 
 <figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207.png" alt="The Inbound Emails switch in the Document Type card of Settings → Module → Document Integration, switched on."><figcaption><p>Enable <strong>Inbound Emails</strong> under Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
-Once enabled, an **Inbound Emails** section appears under **Settings → Document Processing → Import**. It gives you everything needed to receive forwarded documents:
+Once enabled, an **Inbound Emails** section appears under **Settings → Document Processing → Import**. It gives you everything needed to receive forwarded documents.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_forward.png" alt="Inbound Emails section: import address, predefined senders and failure-reply address"><figcaption><p>The Inbound Emails section: your import address, the predefined‑senders list, and the failure‑notification address.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/inbound_emails_forward.png" alt="Inbound Emails section with the import address and the sender list"><figcaption><p>The Inbound Emails section. The address and sender values are examples.</p></figcaption></figure>
 
-* **Import address** — a unique, system‑generated address in the form `org_id@environment.inbound.docbits.com`. Forward or send documents to this address and DocBits imports them automatically. Use the copy icon to grab it.
-* **Import Document only from predefined E‑Mail(s)** — when enabled, only the sender addresses you list here are accepted; emails from anyone else are ignored. For each sender you may pick a **Sub‑Organization** (leave it empty to assign to the main organisation). Use **Add** to list more senders and **Delete** to remove one.
+**Main address**: one read-only card shows the inbound address of the organization and environment. Use the copy button to copy the address. The card also shows the time of the last email.
+
+Mail sent to the main address follows the selected routing mode. The default mode is **Accept all senders**. This mode is the behavior before this change.
+
+#### Routing to Sub-Orgs based on Sender address
+
+The **E-mails sent to the main address** control has two modes:
+
+* **Accept all senders**: DocBits imports mail sent to the main address into the main organization.
+* **Route by sender**: DocBits sends mail from a listed sender to the sub-organization that lists it. DocBits rejects mail from all other senders.
+
+Use the sender cell of a row in the sub-organization table to add a sender to that sub-organization. A sender address can belong to only one sub-organization. If you add a sender that is already assigned to another sub-organization, DocBits does not save the change and shows this message: **Sender address is already assigned to another sub-organization.**
+
+When you select **Accept all senders**, DocBits keeps the sender mappings. The sender cell is inactive and shows **Sender routing off**. The mappings become active again when you select **Route by sender**.
+
+#### Routing to Sub-Orgs based on Recipient address
+
+The sub-organization table lists all sub-organizations. Each row shows:
+
+* the sub-organization.
+* the inbound address of the sub-organization.
+* the senders routed to it from the main address.
+* the time of the last email. A row with no mail shows **No e-mails yet**.
+
+Use the search field to find a sub-organization or an email address. **Copy all addresses** copies the addresses of all sub-organizations. The copy button in a row copies one address.
+
+DocBits makes the sub-organization address from the sub-organization id and the inbound domain of the main address. You do not register the address manually.
+
+Mail sent to a sub-organization address is imported into that sub-organization from any sender. DocBits does not use the sender list for this mail.
+
+Routing uses the address that the email was delivered to. It does not use the visible **To** or **Cc** header.
+
+#### Other settings
+
 * **Reply to this email if import can not be done** — when enabled, enter an address that should be notified whenever an import attempt fails, so problems don’t go unnoticed.
 
 Click **Save** to apply your changes.
+
+#### Import Log
+
+The Import Log has a **Routing method** column. It shows how DocBits routed the mail:
+
+* **Recipient address**: DocBits used the recipient address to select a sub-organization.
+* **Sender address**: DocBits used a sender mapping to select a sub-organization.
+* **Main organization**: DocBits imported the mail into the main organization without a sub-organization.
+* **–**: DocBits has no value for the row, for example for rows that are older than the column.
+
+The column also shows the method on failed and rejected rows. Use it to find out why a mail arrived in a sub-organization.
 
 {% hint style="info" %}
 **Which attachments are imported?** DocBits imports the supported document attachments — see [Import → Email Import](../import/README.md#email-import) for the full list of file types — and unpacks forwarded `.eml` messages and Outlook `winmail.dat` (TNEF) attachments to import the documents inside. Detection is also based on the **actual file content**, so attachments that a forwarding mail server re‑labels with a generic type (`application/octet-stream`) are still imported correctly. Inline images (signature logos / embedded graphics) are ignored.
@@ -81,7 +124,7 @@ Click **Save** to apply your changes.
 * **Combine both** if some documents arrive in a fixed mailbox while others are forwarded ad‑hoc.
 
 {% hint style="info" %}
-Restricting senders (Method 2) and choosing the right **Document Routing** target (Method 1) are the two most common ways to keep an inbound pipeline clean — only the documents you expect, sent where you want them.
+The routing mode for the main address (Method 2) and the **Document Routing** target (Method 1) are the two most common ways to keep an inbound pipeline clean — only the documents you expect, sent where you want them.
 
-Without the sender restriction, the import address accepts documents from any sender who knows it. Enable **Import Document only from predefined E‑Mail(s)** if the address could be shared outside your organization. Also enable the failure reply so that failed imports are noticed.
+With **Accept all senders**, the main address accepts documents from any sender who knows it. Select **Route by sender** if the main address could be shared outside your organization. A sub-organization address always accepts documents from any sender who knows it. Also enable the failure reply so that failed imports are noticed.
 {% endhint %}

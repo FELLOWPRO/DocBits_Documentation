@@ -96,6 +96,20 @@ Cliquez sur **+ Add** pour ouvrir le menu des nœuds. En plus des cartes habitue
 
 Exécutez le flux avec la commande de lecture, validez-le, puis enregistrez avec le bouton d'enregistrement de la barre d'outils.
 
+## Quel chemin suit une facture ?
+
+Dans le [workflow d’exercice](advanced-workflow-case-study.md), le système vérifie si le total **dépasse 1 000 €**. Suivez une ligne vers la droite.
+
+<figure><img src="../../.gitbook/assets/workflow-routing-fr.png" alt="Le contrôle du montant mène à une approbation, à une validation ou à une erreur. Les trois chemins rejoignent la dernière carte."><figcaption><p>Cet extrait montre les trois chemins après le contrôle. Chaque facture en suit un seul.</p></figcaption></figure>
+
+| Chemin | Exemple | Résultat |
+| --- | --- | --- |
+| En haut · Bleu | 1 250 € | La facture attend une approbation. |
+| Au milieu · Jaune | 1 000 € | La facture est prête pour la validation. |
+| En bas · Rouge | Montant absent ou non numérique | La facture passe au statut **Erreur**. |
+
+La dernière carte attribue la valeur `YES` à `wf_training_complete`. L’exercice est terminé. Une approbation en attente reste ouverte.
+
 ## Étapes suivantes
 
 - Découvrez ce que fait chaque carte dans la section **Cartes**.

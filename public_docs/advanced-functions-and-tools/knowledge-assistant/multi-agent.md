@@ -98,11 +98,11 @@ Commencez avec un dossier de test partagé et des droits en lecture. Modifiez un
 
 Dans Paramètres, Organisation, Fonctions, vous voyez l'état de chaque fonction. Il vaut pour votre organisation et peut différer de notre environnement de test.
 
-* **Activé :** l'organisation autorise la fonction. Par exemple, les modèles que vous avez ajoutés ne sont utilisables que tant que la fonction des modèles propres (**Own models**) est sur **Activé**.
+* **Activé :** l'organisation autorise la fonction. Par exemple, les modèles que vous avez ajoutés ne sont utilisables que tant que **Modèles personnalisés** (Own models) est sur **Activé**.
 * **Désactivé :** la fonction est proposée, mais désactivée. Vérifiez les préconditions ; un administrateur peut ensuite l'activer.
 * **Pas encore disponible :** la fonction n'est pas proposée dans votre environnement pour le moment et vous ne pouvez pas l'activer.
 
-Dans notre environnement de test (vérifié le 14 décembre 2026), les modèles propres et les services MCP étaient activés. La recherche web, les sources de données externes, l'environnement de code et les canaux affichaient Pas encore disponible. C'est un exemple, pas une promesse : nous ne nous engageons ni sur ces fonctions ni sur un canal ou un connecteur précis pour votre environnement. Ce qui s'affiche sous Paramètres, Organisation, Fonctions fait foi. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable.
+Dans notre environnement de test, les modèles personnalisés et les services MCP étaient activés lors du dernier contrôle. La recherche Web, les sources de données, le bac à sable de code et les canaux affichaient Pas encore disponible. C'est un instantané, pas une promesse. Ce qui compte, c'est ce qu'affiche votre environnement sous Paramètres, Organisation, Fonctions. Nous ne nous engageons ni sur ces fonctions ni sur un canal ou un connecteur précis pour votre environnement. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable.
 
 Un canal définit où quelqu'un pose une question. Une source de données fournit le matériel pour la réponse. Via un service MCP, un agent peut appeler un outil externe. Cela ne signifie pas automatiquement que des programmes externes peuvent accéder à Company Brain.
 

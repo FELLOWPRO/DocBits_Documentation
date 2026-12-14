@@ -43,6 +43,7 @@ Certaines fonctions envoient des données hors de DocBits ou s'exécutent en deh
 | **Skills** | Installer et exécuter des capacités supplémentaires pour l'assistant. Elles proviennent de sources externes. Nécessite le bac à sable de code. |
 | **Local browser** | L'assistant peut piloter un navigateur sur un ordinateur connecté et y ouvrir des pages web. |
 | **Memory** | L'assistant retient des détails sur les personnes d'une conversation à l'autre et les enregistre. |
+| **Saisie vocale** (Voice input) | La saisie vocale est envoyée à un service vocal et convertie en texte. |
 | **Own models** | Utiliser vos propres modèles d'IA avec votre propre clé. |
 | **Channels** | Rendre l'assistant accessible de l'extérieur, par exemple via des services de messagerie. |
 | **MCP services** | Services d'outils externes que l'assistant peut appeler. Les questions et les données sont envoyées à ces services. |
@@ -53,9 +54,9 @@ Certaines fonctions envoient des données hors de DocBits ou s'exécutent en deh
 | **Unit of measure reconciliation** | L'assistant compare ligne par ligne la facture, la commande, la réception de marchandises et le connaissement. Lecture seule. Voir [Configurer le rapprochement des unités de mesure](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinq outils d'investigation pour les modifications de commande, la réception de marchandises, les échéances, le rapprochement et la qualité des fournisseurs. Investigation uniquement, aucune comptabilisation. |
 
-Certains commutateurs affichent **Not available yet.** dans votre environnement. Cette fonction n'y est alors pas proposée. Les modèles que vous avez ajoutés ne sont utilisables que tant que **Own models** est sur **On**. Nous ne promettons ni la recherche web, ni les canaux, ni le code sandbox, ni les sources de données, ni un canal ou connecteur précis pour votre environnement ; l'écran Fonctions montre ce que votre organisation peut utiliser. Par exemple, dans notre environnement de développement, le 14 décembre 2026, **Own models** était sur **On**, tandis que **Web search**, **Channels**, **Code sandbox** et **Data sources** affichaient **Not available yet.**
+Certains commutateurs affichent **Pas encore disponible.** dans votre environnement. Cette fonction n'y est alors pas proposée. Les modèles que vous avez ajoutés ne sont utilisables que tant que **Modèles personnalisés** (Own models) est sur **Activé**. Nous ne promettons ni la recherche Web, ni les canaux, ni le bac à sable de code, ni les sources de données, ni un canal ou connecteur précis pour votre environnement ; l'écran Fonctions montre ce que votre organisation peut utiliser. Dans notre environnement de développement, **Modèles personnalisés** affichait lors du dernier contrôle **Activé**, tandis que **Recherche Web**, **Canaux**, **Bac à sable de code** et **Sources de données** affichaient **Pas encore disponible.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sous-organisations
 

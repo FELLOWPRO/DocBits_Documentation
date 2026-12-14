@@ -1,6 +1,6 @@
 # Utiliser la recherche web dans l'assistant
 
-> Dans Paramètres, Organisation, Fonctions, vous voyez l'état de chaque fonction (**Activé**, **Désactivé** ou **Pas encore disponible**). Cette page ne s'applique que si le commutateur **Web search** n'affiche pas **Not available yet.** dans votre environnement. Nous ne promettons pas la recherche web pour tous les environnements. [Administration](administration.md)
+> Dans Paramètres, Organisation, Fonctions, vous voyez l'état de chaque fonction (**Activé**, **Désactivé** ou **Pas encore disponible**). Cette page ne s'applique que si le commutateur **Recherche Web** n'affiche pas **Pas encore disponible.** dans votre environnement. Nous ne promettons pas la recherche Web pour tous les environnements. [Administration](administration.md)
 
 Avec la recherche web, Company Brain peut chercher des **informations publiques sur Internet** en complément de vos propres documents, par exemple l'adresse actuelle d'une entreprise ou le taux d'intérêt de base actuel. Un administrateur l'active par organisation. Elle est **désactivée par défaut**. Cette page s'adresse aux **utilisateurs** ; les administrateurs trouvent les paramètres sous [Activer et contrôler la recherche web](web-search-admin.md).
 

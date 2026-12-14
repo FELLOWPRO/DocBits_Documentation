@@ -1,5 +1,27 @@
 # Company Brain pour le juridique et les contrats
 
+## Exercice destiné aux avocats
+
+[Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-12-fr.zip)
+
+Préparez le rappel auprès du client. Ouvrez le dossier 04 contenant trois fichiers fictifs. A est la lettre de réclamation, B l'offre de Studio Westbogen et C une note interne d'appel téléphonique.
+
+Démarrez une nouvelle conversation dans Company Brain. Cliquez sur le trombone et sélectionnez les trois PDF. Comparez les noms de fichiers avec l'image et posez cette question.
+
+> Quel montant provient de la partie adverse dans FL-2026-017 ? Séparez la créance, l'offre sous réserve et la position interne. Indiquez, par ligne, le montant et le fichier. N'utilisez que les trois PDF. Répondez brièvement.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-fr.png" alt="Ouvrez la question avec les fichiers d&#x27;exemple correspondants et vérifiez les emplacements trouvés."><figcaption><p>Ouvrez la question avec les fichiers d&#x27;exemple correspondants et vérifiez les emplacements trouvés.</p></figcaption></figure>
+
+Vérifiez chaque original. A indique 12 000 euros. Studio Westbogen propose dans B 8 500 euros, sous réserve de l'accord écrit de la direction. Cet accord est encore manquant. Les 9 500 euros de C n'ont été discutés qu'en interne.
+
+Indiquez dans la note de rappel quel accord manque. Séparez-le de l'approbation encore attendue du client. Le montant de négociation interne reste dans le dossier.
+
+Pour un contrôle croisé, ouvrez une nouvelle conversation avec uniquement A et C. Demandez l'offre de la partie adverse. Sans B, le montant interne ne doit pas apparaître comme une offre étayée.
+
+Pour des contrôles récurrents, séparez les bases de connaissances par mandat et par droits de lecture. L'agent doit indiquer pour chaque affirmation la partie, la date, le montant, la réserve et la source. Testez d'abord la mission manuellement. Faites ensuite établir la liste des accords en attente. Le contrôle des délais, l'appréciation juridique et l'envoi relèvent du cabinet.
+
+[Retour au pack d'exercices et à la séquence des étapes](../knowledge-transfer.md)
+
 Quels contrats une partie détient-elle, quand se terminent-ils, et que dit la clause 7 ? La réponse est accompagnée de l'endroit où figure l'information dans le contrat, et le service des contrats la vérifie à cet endroit.
 
 {% hint style="info" %}

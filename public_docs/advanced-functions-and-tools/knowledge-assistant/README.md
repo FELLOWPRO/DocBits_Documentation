@@ -1,5 +1,13 @@
 # Company Brain
 
+**Quand la collègue la plus expérimentée part**
+
+Vendredi, la responsable du service part à la retraite. Lundi, un client demande quand il peut attendre une réponse concernant la « Bleue Sept ». La nouvelle collègue ne connaît ni le surnom ni la dérogation prévue au contrat de service.
+
+[Parcours d'apprentissage · Transmettre le savoir](knowledge-transfer.md) · [Cabinet et examen des contrats](industry-templates/legal-and-contracts.md)
+
+[Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-12-fr.zip)
+
 **Trouver la réponse. Mettre le savoir au travail.**
 
 Company Brain est la partie de DocBits qui travaille avec vos propres documents : contrats, certificats, rapports, manuels, protocoles et numérisations. Vous posez vos questions en phrases complètes et obtenez la réponse avec le passage de l'original. Chaque réponse indique le document dont elle est issue, et un clic ouvre ce document à côté de la réponse. Vous n'avez pas à faire confiance aveuglément à la réponse : vous ouvrez la source et vous vérifiez.

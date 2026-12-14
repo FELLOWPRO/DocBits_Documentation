@@ -1,5 +1,7 @@
 # Ativar e controlar a pesquisa web
 
+> Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento. No nosso ambiente de teste, modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais ainda não estavam disponíveis. A exibição de um interruptor não prova uma ligação utilizável. [Administração](administration.md)
+
 Com a pesquisa web, o Company Brain pode consultar **informação pública na internet**. Como administrador, ativa-a **por organização**. Está **desativada por predefinição**. Os seus utilizadores encontram como perguntar e ler resultados em [Utilizar a pesquisa web no assistente](web-search-use.md).
 
 {% hint style="warning" %}

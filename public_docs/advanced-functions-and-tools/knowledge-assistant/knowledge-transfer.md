@@ -1,10 +1,12 @@
 # Percurso de aprendizagem · Transmitir conhecimento
 
+[Como trabalhar com vários agentes](multi-agent.md)
+
 ## Quando a colega mais experiente se vai
 
 Na sexta-feira a chefe de serviço reforma-se. Na segunda-feira, um cliente pergunta quando pode esperar uma resposta sobre a «Sete Azul». A nova colega não conhece nem o apelido nem a cláusula de exceção no contrato de serviço.
 
-O registo de comprovativos pode, por exemplo, transferir o número da fatura, o preço e o número de artigo de uma fatura. Para responder ao cliente precisa de mais três informações de outros três documentos. Como se chama oficialmente a máquina? Que aditamento a afeta? Que dado falta na comunicação? É exatamente isso que treina aqui.
+O DocBits consegue ler a referência e o preço numa fatura. Este cliente quer saber quando vai receber uma resposta. É preciso identificar a máquina pela alcunha, encontrar a adenda certa e verificar que dado falta na comunicação.
 
 A experiência que existe apenas na cabeça de uma pessoa não é pesquisável. Registe antes da transição um caso de exceção real. Pergunte: Como detetou o problema? Que regra não se aplica aqui? A quem perguntou? Onde está a prova? Peça ao especialista para verificar o registo antes do arquivamento.
 

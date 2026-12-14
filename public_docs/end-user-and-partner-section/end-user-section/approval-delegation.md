@@ -16,6 +16,8 @@ Utilice la búsqueda `/sitemap?q=Vertretung` para encontrar las páginas disponi
 
 ![Delegaciones en la barra lateral contraída con el submenú abierto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-es.png" alt="Mi delegación en diciembre. Las columnas van de lunes a domingo. Seleccione una barra para ver los detalles de la sustitución."><figcaption><p>Mi delegación en diciembre. Las columnas van de lunes a domingo. Seleccione una barra para ver los detalles de la sustitución.</p></figcaption></figure>
+
 *Imagen · alemán*
 
 ## Planificar quién le sustituirá
@@ -113,7 +115,7 @@ Si su organización ha activado el asistente de configuración, como administrad
 
 DocBits rechaza las asignaciones que crean un ciclo, superan la profundidad máxima de la jerarquía o dan a una persona varios superiores directos. Las opciones **Importar CSV** y **Sugerir desde grupos** de **Establecer organización** sirven como punto de partida. Revise las asignaciones antes de aplicarlas.
 
-![Organigrama con puntos de conexión y personas sin superior](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-es.png" alt="El organigrama de mi equipo muestra quién depende de quién. A la izquierda aparecen las personas sin responsable asignado."><figcaption><p>El organigrama de mi equipo muestra quién depende de quién. A la izquierda aparecen las personas sin responsable asignado.</p></figcaption></figure>
 
 *Imagen · alemán*
 

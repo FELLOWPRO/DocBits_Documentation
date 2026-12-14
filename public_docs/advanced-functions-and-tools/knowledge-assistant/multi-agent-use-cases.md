@@ -2,6 +2,27 @@
 
 Które zadanie pochłania czas zespołu w każdym tygodniu? Wybierz przypadek i wypróbuj go najpierw z danymi fikcyjnymi w zleceniu. Nie potrzebujesz do tego własnych plików.
 
+## Jakie zadanie chcesz rozwiązać?
+
+Wybierz poniżej swój obszar. Krótkie przypadki działają bezpośrednio na czacie. Na linkowanych stronach ćwiczeniowych znajdziesz pliki, role i pytania kontrolne do pracy z własnymi bazami wiedzy.
+
+| Warsztat praktyczny | Pytanie | Miarę |
+| --- | --- | --- |
+| [Zakupy](multi-agent-use-cases/supplier-change.md) | Które komponenty musielibyśmy ponownie sprawdzić przy zmianie? | Artykuły bez odpowiedniego dowodu |
+| [Utrzymanie ruchu](multi-agent-use-cases/maintenance-handover.md) | Która z dwóch wyglądających identycznie pomp została przebudowana? | Pytania zastępcy do czasu prawidłowego wyboru części |
+| [Handel](multi-agent-use-cases/tender-check.md) | Którą pozycję nie możemy jeszcze zaoferować wiążąco? | Otwarte wymagania przed złożeniem oferty |
+| [Serwis](multi-agent-use-cases/service-diagnosis.md) | Czy nowy błąd ma tę samą przyczynę co poprzedni? | Sprawy z udokumentowanym rozwiązaniem przy pierwszym kontakcie |
+| [Kancelaria prawna](multi-agent-use-cases/legal-offers.md) | Jakie kwoty rzeczywiście zaoferowano? | Szkice błędnie zaklasyfikowane jako oferta |
+| [Nieruchomości](multi-agent-use-cases/property-charges.md) | Jaka usługa została ujęta dwukrotnie? | Pozycje ujęte podwójnie do ponownej weryfikacji |
+| [Kadry](multi-agent-use-cases/onboarding.md) | Jak nowa pracownica może rozpoznać, że standardowa procedura nie wystarczy? | Prawidłowo rozpoznane wyjątki w teście ślepym |
+| [Budownictwo](multi-agent-use-cases/construction-changes.md) | Jaka usługa zmieniła się względem zamawionego stanu? | Zmiany bez przypisanego zamówienia |
+| [Logistyka](multi-agent-use-cases/freight-handover.md) | Na którym punkcie przekazania udokumentowano pierwsze odchylenie? | Czas do pełnej teczki dokumentowej |
+| [IT](multi-agent-use-cases/it-instructions.md) | Którą instrukcję stanowiskową musimy przerobić po aktualizacji? | Przestarzałe kroki po aktualizacji |
+| [Jakość](multi-agent-use-cases/quality-check.md) | Czy działanie zapobiegające zostało sprawdzone przy następnym partii? | Działania bez udokumentowanej ponownej weryfikacji |
+| [Obsługa klienta](multi-agent-use-cases/customer-promises.md) | Które zobowiązania z ostatniej rozmowy są wciąż otwarte? | Zobowiązania z niejasnym statusem |
+
+[Wszystkie dwanaście pakietów ćwiczeniowych (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-pl-144.zip) · [Czasochłonność i projekt pilotażowy](multi-agent-use-cases/pilot.md)
+
 ## Start z dwoma agentami
 
 1. Otwórz nowy czat w Company Brain. Wybierz pod polem wprowadzania agenta do gruntownej analizy. Skopiuj całe zlecenie z przykładu do pola wprowadzania i wyślij je.

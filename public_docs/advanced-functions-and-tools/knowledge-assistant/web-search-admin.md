@@ -1,6 +1,6 @@
 # Activar y controlar la búsqueda web
 
-> En Ajustes, Organización, Funciones ves el estado de cada función (**Activado**, **Desactivado** o **Aún no disponible**). Esta página solo se aplica si el interruptor **Búsqueda web** no muestra **Aún no disponible.** en tu entorno. No prometemos la búsqueda web para todos los entornos. [Administración](administration.md)
+> En Ajustes, Organización, Funciones ves el estado de cada función (**Activado**, **Desactivado** o **Aún no disponible**). Esta página solo se aplica si el interruptor **Búsqueda web** (Web search) no muestra **Aún no disponible.** en tu entorno. No prometemos la búsqueda web para todos los entornos. [Administración](administration.md)
 
 Con la búsqueda web, Company Brain puede consultar **información pública en internet**. Un administrador la activa **por organización**. Está **desactivada de forma predeterminada**. Tus usuarios encontrarán cómo preguntar y leer los resultados en [Usar la búsqueda web en el asistente](web-search-use.md).
 

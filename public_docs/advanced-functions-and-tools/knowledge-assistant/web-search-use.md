@@ -1,5 +1,7 @@
 # Korzystanie z wyszukiwania internetowego w asystencie
 
+> W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji. W naszym środowisku testowym były włączone własne modele i usługi MCP. Wyszukiwanie webowe, zewnętrzne źródła danych, środowisko kodu i kanały nie były jeszcze dostępne. Sam przełącznik na ekranie nie dowodzi działającego połączenia. [Administracja](administration.md)
+
 Dzięki wyszukiwaniu internetowemu Company Brain może oprócz Twoich dokumentów sprawdzać **informacje publiczne w internecie**, na przykład aktualny adres firmy lub aktualną stopę bazową. Administrator włącza je dla organizacji. Jest **domyślnie wyłączone**. Ta strona jest przeznaczona dla **użytkowników**; administratorzy znajdą ustawienia w [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md).
 
 {% hint style="warning" %}

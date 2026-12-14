@@ -96,6 +96,20 @@ Clicca su **+ Add** per aprire il menu dei nodi. Oltre alle familiari schede **Q
 
 Esegui il flusso con il controllo di riproduzione, validalo e salvalo con il pulsante di salvataggio nella barra degli strumenti.
 
+## Quale percorso segue la fattura?
+
+Nel [flusso di esercitazione](advanced-workflow-case-study.md), il sistema verifica se il totale **supera 1.000 €**. Segui una delle tre linee verso destra.
+
+<figure><img src="../../.gitbook/assets/workflow-routing-it.png" alt="Il controllo porta all’approvazione, alla convalida o a un errore. I tre percorsi convergono nell’ultima scheda."><figcaption><p>Ogni fattura segue un solo percorso.</p></figcaption></figure>
+
+| Percorso | Esempio | Risultato |
+| --- | --- | --- |
+| In alto · Blu | 1.250 € | La fattura è in attesa di approvazione. |
+| Al centro · Giallo | 1.000 € | La fattura è pronta per la convalida. |
+| In basso · Rosso | Importo assente o non numerico | La fattura passa allo stato **Errore**. |
+
+L’ultima scheda imposta `wf_training_complete` su `YES`. L’esercitazione è conclusa. L’eventuale approvazione in sospeso resta aperta.
+
 ## Prossimi passi
 
 - Scopri cosa fa ogni scheda nella sezione **Schede**.

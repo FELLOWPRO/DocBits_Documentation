@@ -98,11 +98,11 @@ Zacznij od zatwierdzonego folderu testowego z prawami do odczytu. Zmień jedno z
 
 W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. Dotyczy Twojej organizacji i może się różnić od naszego środowiska testowego.
 
-* **Tak** (włączona): organizacja pozwala na funkcję. Na przykład dodane przez Ciebie modele można stosować tylko wtedy, gdy funkcja własnych modeli (**Own models**) jest ustawiona na **Tak**.
-* **Nie** (wyłączona): funkcja jest oferowana, ale wyłączona. Sprawdź warunki; potem administrator może ją włączyć.
+* **Włączone:** organizacja pozwala na funkcję. Na przykład dodane przez Ciebie modele można stosować tylko wtedy, gdy **Własne modele** (Own models) mają stan **Włączone**.
+* **Wyłączone:** funkcja jest oferowana, ale wyłączona. Sprawdź warunki; potem administrator może ją włączyć.
 * **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie możesz jej włączyć.
 
-W naszym środowisku testowym (sprawdzonym 14 grudnia 2026) były włączone własne modele i usługi MCP. Wyszukiwanie internetowe, zewnętrzne źródła danych, środowisko kodu i kanały miały status Jeszcze niedostępne. To przykład, nie obietnica: nie zobowiązujemy się do tych funkcji ani do konkretnego kanału lub połączenia w Twoim środowisku. Rozstrzyga to, co widać w Ustawienia, Organizacja, Funkcje. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
+W naszym środowisku testowym podczas ostatniej kontroli były włączone własne modele i usługi MCP. Wyszukiwanie w sieci, źródła danych, piaskownica kodu i kanały miały status Jeszcze niedostępne. To migawka, nie obietnica. Liczy się to, co pokazuje Twoje środowisko w Ustawienia, Organizacja, Funkcje. Nie zobowiązujemy się do tych funkcji ani do konkretnego kanału lub połączenia w Twoim środowisku. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
 
 Kanał określa, gdzie ktoś zadaje pytanie. Źródło danych dostarcza materiał na odpowiedź. Przez usługę MCP agent może wywołać zewnętrzne narzędzie. Nie oznacza to automatycznie, że programy zewnętrzne mogą uzyskać dostęp do Company Brain.
 

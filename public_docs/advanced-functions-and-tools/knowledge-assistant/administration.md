@@ -1,6 +1,6 @@
 # Administracja
 
-W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. **Tak:** organizacja pozwala na funkcję. **Nie:** funkcja jest oferowana, ale wyłączona; sprawdź warunki, potem administrator może ją włączyć. **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie można jej włączyć. [Jak zlecić zadanie kilku agentom](multi-agent.md)
+W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. **Włączone:** organizacja pozwala na funkcję. **Wyłączone:** funkcja jest oferowana, ale wyłączona; sprawdź warunki, potem administrator może ją włączyć. **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie można jej włączyć. [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 Ta strona jest przeznaczona dla administratorów. Wymienia wszystko, co ustawiasz dla Company Brain, oraz miejsce, w którym to znajdziesz. Członkowie bez uprawnień administratora korzystają z Czatu, baz wiedzy i agentów, które im udostępnisz.
 
@@ -43,6 +43,7 @@ Niektóre funkcje wysyłają dane poza DocBits albo działają poza Twoją organ
 | **Skills** | Instalowanie i uruchamianie dodatkowych umiejętności asystenta. Pochodzą ze źródeł zewnętrznych. Wymaga piaskownicy kodu. |
 | **Local browser** | Asystent może sterować przeglądarką na podłączonym komputerze i otwierać tam strony internetowe. |
 | **Memory** | Asystent zapamiętuje szczegóły dotyczące osób między rozmowami i je przechowuje. |
+| **Wprowadzanie głosowe** (Voice input) | Wypowiedzi głosowe są wysyłane do usługi mowy i zamieniane na tekst. |
 | **Own models** | Używanie własnych modeli AI z własnym kluczem. |
 | **Channels** | Udostępnienie asystenta na zewnątrz, na przykład przez komunikatory. |
 | **MCP services** | Zewnętrzne usługi narzędziowe, które asystent może wywoływać. Pytania i dane są wysyłane do tych usług. |
@@ -53,9 +54,9 @@ Niektóre funkcje wysyłają dane poza DocBits albo działają poza Twoją organ
 | **Unit of measure reconciliation** | Asystent porównuje fakturę, zamówienie, przyjęcie towaru i konosament pozycja po pozycji. Tylko odczyt. Zobacz [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Pięć narzędzi do badania zmian zamówień, przyjęcia towaru, terminów płatności, uzgadniania i jakości dostawców. Tylko analiza, bez księgowania. |
 
-Przy niektórych przełącznikach widać **Not available yet.** W Twoim środowisku ta funkcja nie jest oferowana. Dodane przez Ciebie modele można stosować tylko wtedy, gdy **Own models** jest ustawione na **On**. Nie obiecujemy wyszukiwania internetowego, kanałów, code sandbox, źródeł danych ani konkretnego kanału czy połączenia w Twoim środowisku; to, z czego może korzystać Twoja organizacja, pokazuje ekran Funkcje. Na przykład w naszym środowisku deweloperskim 14 grudnia 2026 **Own models** miało wartość **On**, a **Web search**, **Channels**, **Code sandbox** i **Data sources** pokazywały **Not available yet.**
+Przy niektórych przełącznikach widać **Jeszcze niedostępne.** W Twoim środowisku ta funkcja nie jest oferowana. Dodane przez Ciebie modele można stosować tylko wtedy, gdy **Własne modele** (Own models) mają stan **Włączone**. Nie obiecujemy wyszukiwania w sieci, kanałów, piaskownicy kodu, źródeł danych ani konkretnego kanału czy połączenia w Twoim środowisku; to, z czego może korzystać Twoja organizacja, pokazuje ekran Funkcje. W naszym środowisku deweloperskim **Własne modele** pokazywały podczas ostatniej kontroli **Włączone**, a **Wyszukiwanie w sieci**, **Kanały**, **Piaskownica kodu** i **Źródła danych** pokazywały **Jeszcze niedostępne.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sub-organizacje
 

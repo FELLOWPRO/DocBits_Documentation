@@ -1,6 +1,6 @@
 # Włączanie i kontrolowanie wyszukiwania internetowego
 
-> W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji (**Tak**, **Nie** lub **Jeszcze niedostępne**). Ta strona obowiązuje tylko wtedy, gdy przełącznik **Web search** w Twoim środowisku nie pokazuje **Not available yet.** Nie obiecujemy wyszukiwania internetowego w każdym środowisku. [Administracja](administration.md)
+> W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji (**Włączone**, **Wyłączone** lub **Jeszcze niedostępne**). Ta strona obowiązuje tylko wtedy, gdy przełącznik **Wyszukiwanie w sieci** w Twoim środowisku nie pokazuje **Jeszcze niedostępne.** Nie obiecujemy wyszukiwania w sieci w każdym środowisku. [Administracja](administration.md)
 
 Dzięki wyszukiwaniu internetowemu Company Brain może sprawdzać **informacje publiczne w internecie**. Jako administrator włączasz je **dla organizacji**. Jest **domyślnie wyłączone**. Jak zadawać pytania i czytać wyniki, użytkownicy znajdą w [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md).
 

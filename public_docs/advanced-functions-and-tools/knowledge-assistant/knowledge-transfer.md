@@ -1,5 +1,7 @@
 # Ruta de aprendizaje · Transmitir el conocimiento
 
+[12 casos prácticos con varios agentes](multi-agent-use-cases.md)
+
 [Cómo trabajar con varios agentes](multi-agent.md)
 
 ## Cuando se va la compañera con más experiencia

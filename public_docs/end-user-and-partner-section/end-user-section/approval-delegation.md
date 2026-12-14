@@ -16,6 +16,8 @@ Utilize a pesquisa `/sitemap?q=Vertretung` para encontrar as páginas disponíve
 
 ![Delegações na barra lateral recolhida com o submenu aberto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-pt.png" alt="As minhas delegações em dezembro. Cada barra indica um período de substituição. Selecione uma barra para ver os detalhes."><figcaption><p>As minhas delegações em dezembro. Cada barra indica um período de substituição. Selecione uma barra para ver os detalhes.</p></figcaption></figure>
+
 *Imagem · alemão*
 
 ## Planear a sua substituição
@@ -113,7 +115,7 @@ Se a sua organização tiver ativado o assistente de definições, pode abri-lo 
 
 O DocBits rejeita atribuições que criem um ciclo, excedam a profundidade máxima da hierarquia ou atribuam a uma pessoa vários superiores diretos. As opções **Importar CSV** e **Sugestões de grupos** em **Criar uma organização** servem de ponto de partida. Verifique as atribuições antes de as aplicar.
 
-![Organograma com pontos de ligação e pessoas sem superior](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-pt.png" alt="As linhas no organograma da equipa mostram quem responde a quem. À esquerda aparecem as pessoas sem chefia atribuída."><figcaption><p>As linhas no organograma da equipa mostram quem responde a quem. À esquerda aparecem as pessoas sem chefia atribuída.</p></figcaption></figure>
 
 *Imagem · alemão*
 

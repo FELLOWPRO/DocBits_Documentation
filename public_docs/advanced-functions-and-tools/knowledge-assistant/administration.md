@@ -1,6 +1,6 @@
 # Administração
 
-Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento. [Como trabalhar com vários agentes](multi-agent.md)
+Em Definições, Organização, Funções, vê o estado de cada função. **Ativo:** a organização permite a função. **Desativado:** a função é oferecida, mas está desativada; verifique os pré-requisitos, depois um administrador pode ativá-la. **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não pode ser ativada. [Como trabalhar com vários agentes](multi-agent.md)
 
 Esta página destina-se a administradores. Lista tudo o que configura para o Company Brain e onde o encontrar. Os membros sem direitos de administrador utilizam o Chat, as bases de conhecimento e os agentes que lhes disponibilizar.
 
@@ -53,7 +53,7 @@ Algumas funções enviam dados para fora do DocBits ou são executadas fora da s
 | **Unit of measure reconciliation** | O assistente compara fatura, encomenda, receção de mercadorias e conhecimento de embarque linha a linha. Só leitura. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinco ferramentas de investigação para alterações de encomendas, receção de mercadorias, prazos, reconciliação e qualidade de fornecedores. Apenas investigação, sem lançamentos. |
 
-Alguns interruptores mostram **Not available yet.** no seu ambiente. Essa função não é oferecida aí.
+Alguns interruptores mostram **Not available yet.** no seu ambiente. Essa função não é oferecida aí. Os modelos que adicionou só podem ser usados enquanto **Own models** estiver em **On**. Não prometemos a pesquisa web, os canais, o code sandbox, as fontes de dados nem um canal ou ligação concretos para o seu ambiente; o ecrã Funções mostra o que a sua organização pode usar. Por exemplo, no nosso ambiente de desenvolvimento, a 14 de dezembro de 2026, **Own models** estava em **On**, e **Web search**, **Channels**, **Code sandbox** e **Data sources** mostravam **Not available yet.**
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
 

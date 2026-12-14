@@ -135,9 +135,13 @@ Os agentes integrados estão configurados para pesquisar todas as bases de conhe
 Os dois agentes especializados só ajudam em bases de conhecimento que tenham o índice correspondente. Oito dos nove modelos setoriais utilizam a pesquisa de documentos padrão («RAG Search») e não têm Wiki nem grafo de conhecimento. O modelo **Legal and contracts** constrói um grafo de conhecimento na sua base de conhecimento **Contracts and amendments** (consulte [Legal and Contracts](industry-templates/legal-and-contracts.md)). A opção Wiki e a definição do grafo de conhecimento são oferecidas nas definições da base de conhecimento, e ambos os agentes aparecem na lista de agentes. Testámos o Wiki e o grafo de conhecimento em bases de conhecimento de demonstração separadas, não de ponta a ponta nos modelos setoriais.
 ## O que está ativado no seu ambiente?
 
-Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento.
+Em Definições, Organização, Funções, vê o estado de cada função. Aplica-se à sua organização e pode diferir do nosso ambiente de teste.
 
-No nosso ambiente de teste, modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais ainda não estavam disponíveis. A exibição de um interruptor não prova uma ligação utilizável.
+* **Ativo:** a organização permite a função. Por exemplo, os modelos que adicionou só podem ser usados enquanto a função de modelos próprios (**Own models**) estiver em **Ativo**.
+* **Desativado:** a função é oferecida, mas está desativada. Verifique os pré-requisitos; depois um administrador pode ativá-la.
+* **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não a pode ativar.
+
+No nosso ambiente de teste (verificado a 14 de dezembro de 2026), modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais apresentavam Ainda não disponível. É um exemplo, não uma promessa: não nos comprometemos com estas funções, nem com um canal ou uma ligação concretos, para o seu ambiente. Decide o que é apresentado em Definições, Organização, Funções. A exibição de um interruptor não prova uma ligação utilizável.
 
 [Administração](administration.md) · [Como trabalhar com vários agentes](multi-agent.md)
 

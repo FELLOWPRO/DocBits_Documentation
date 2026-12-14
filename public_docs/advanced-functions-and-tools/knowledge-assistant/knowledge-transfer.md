@@ -1,5 +1,7 @@
 # Learning Path · Passing On Knowledge
 
+[12 business cases for multiple agents](multi-agent-use-cases.md)
+
 [How to work with multiple agents](multi-agent.md)
 
 ## When the Most Experienced Colleague Leaves

@@ -1,5 +1,7 @@
 # How to work with multiple agents
 
+[12 business cases for multiple agents](multi-agent-use-cases.md)
+
 ## Which documents do we still need for May?
 
 Purchasing holds a certificate with an expiry date. Quality assurance holds a material certificate without a date. Anyone who only looks for expired documents misses the second follow-up question. Review both certificates separately and give the team a single shared list for the supplier conversation.

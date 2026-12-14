@@ -1,5 +1,13 @@
 # Company Brain
 
+**Wanneer de meest ervaren collega vertrekt**
+
+Op vrijdag gaat het hoofd van de servicedienst met pensioen. Maandag vraagt een klant wanneer hij een antwoord over de ‘Blauwe Zeven’ kan verwachten. De nieuwe collega kent de bijnaam en de uitzondering in het servicecontract nog niet.
+
+[Leerpad · Kennis overdragen](knowledge-transfer.md) · [Kantoor en contractcontrole](industry-templates/legal-and-contracts.md)
+
+[Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-12-nl.zip)
+
 **Vind het antwoord en laat kennis voor u werken.**
 
 Company Brain is het deel van DocBits dat met uw eigen documenten werkt: contracten, certificaten, rapporten, handleidingen, protocollen en scans. U stelt vragen in gewone zinnen en krijgt het antwoord samen met de passage in het origineel. Elk antwoord noemt het document waaruit het komt, en met één klik opent dat document naast het antwoord. U hoeft het antwoord niet blind te vertrouwen. U opent de bron en controleert het.

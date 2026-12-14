@@ -1,5 +1,27 @@
 # Company Brain voor Juridisch en contracten
 
+## Oefening voor advocaten
+
+[Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-12-nl.zip)
+
+Bereid de terugbel bij de cliënten voor. Open map 04 met drie fictieve bestanden. A is de vordering, B het aanbod van Studio Westbogen en C een interne telephoneerinnering.
+
+Start in Company Brain een nieuwe chat. Klik op de paperclip en kies de drie pdf's. Vergelijk de bestandsnamen met de afbeelding en stel deze vraag.
+
+> Welk bedrag biedt de wederpartij in FL-2026-017? Onderscheid vordering, aanbod met voorbehoud en intern standpunt. Vermeld het bedrag en het bestand per regel. Gebruik alleen de drie pdf’s.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-nl.png" alt="Open de vraag met de bijbehorende voorbeeldbestanden en controleer de vindplaatsen."><figcaption><p>Open de vraag met de bijbehorende voorbeeldbestanden en controleer de vindplaatsen.</p></figcaption></figure>
+
+Controleer elk origineel. A noemt 12.000 euro. Studio Westbogen biedt in B 8.500 euro aan onder voorbehoud van de schriftelijke instemming van de directie. Deze ontbreekt nog. De 9.500 euro uit C zijn alleen intern besproken.
+
+Schrijf in de terugbelvermelding welke instemming ontbreekt. Scheid dit van de nog uitstaande goedkeuring van de cliënt. Het interne onderhandelingsbedrag blijft in het dossier.
+
+Open ter controle een nieuwe chat alleen met A en C. Vraag naar het aanbod van de wederpartij. Zonder B mag het interne bedrag niet als onderbouwd aanbod verschijnen.
+
+Voor terugkerende controles scheidt u kennisbanken naar opdracht en leesrechten. De agent moet per bewering partij, datum, bedrag, voorbehoud en bron noemen. Test de opdracht eerst handmatig. Laat daarna open instemmingen samenstellen. Termijncontrole, juridische beoordeling en verzending blijven bij het kantoor.
+
+[Terug naar het oefenpakket en de stappenvolgorde](../knowledge-transfer.md)
+
 Welke contracten heeft een partij, wanneer eindigen ze en wat zegt clausule 7? Het antwoord komt met de plaats in het contract, en de contractafdeling controleert het daar.
 
 {% hint style="info" %}

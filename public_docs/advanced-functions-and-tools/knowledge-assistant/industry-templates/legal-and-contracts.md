@@ -1,5 +1,47 @@
 # Company Brain für Recht und Verträge
 
+## Kanzleipraxis · Vergleichsangebot in der Musterakte FL-2026-017
+
+**Sie bereiten einen Rückruf bei der Mandantschaft vor. In der Akte stehen drei Beträge. Welcher stammt von der Gegenseite?**
+
+Entpacken Sie die Übungsakte. Öffnen Sie in Company Brain einen neuen Chat und hängen Sie über die Büroklammer alle drei PDFs an. Warten Sie, bis die drei Dateinamen sichtbar sind. Für diesen einmaligen Vergleich brauchen Sie keine eigene Wissensbasis.
+
+[Musterakte FL-2026-017 herunterladen · ZIP mit drei fiktiven PDFs](../../../.gitbook/assets/FL-2026-017-de.zip)
+
+* **A · 2026-12-01** — Forderungsschreiben der Kanzlei
+* **B · 2026-12-03** — Vergleichsvorschlag der Gegenseite
+* **C · 2026-12-04** — Interner Telefonvermerk
+
+### Das Angebot im [Chat](../chat-with-sources.md) prüfen
+
+> Was bietet die Gegenseite in der Akte FL-2026-017 an? Nenne den Vorbehalt und die Fundstelle. Trenne Forderung, Angebot und interne Position in einer Tabelle mit Datei und Abschnitt. Was ist noch offen? Antworte kurz und nur anhand der drei PDFs.
+
+<figure><img src="../../../.gitbook/assets/cb-legal-answer-de.png" alt="Die Antwort ordnet 12.000 Euro, 8.500 Euro und 9.500 Euro drei unterschiedlichen Dokumenten zu."><figcaption><p>Die Antwort ordnet 12.000 Euro, 8.500 Euro und 9.500 Euro drei unterschiedlichen Dokumenten zu.</p></figcaption></figure>
+
+Öffnen Sie **B, Seite 1, Abschnitt 2**. Studio Westbogen bietet **8.500 Euro** unter dem Vorbehalt der schriftlichen Zustimmung der Geschäftsführung an. Abschnitt 3 hält fest, dass diese noch aussteht. Die **12.000 Euro** in A sind die Forderung. Die **9.500 Euro** in C wurden nur intern besprochen. Halten Sie im Rückrufvermerk die ausstehende Zustimmung und die fehlende Freigabe der Mandantschaft getrennt fest.
+
+### [Wiederkehrende Aktenprüfung mit einem Agenten](../agents.md)
+
+> Nutze ausschließlich die für dieses Mandat freigegebene Wissensbasis. Ordne jede Aussage einer Partei zu. Gib je Zeile Datum, Betrag, Vorbehalt, Datei und Abschnitt aus. Trenne interne Notizen von versandten Schreiben. Kennzeichne fehlende Belege als offen. Erstelle nur einen internen Entwurf.
+
+### [Wöchentliche Wiedervorlage vorbereiten](../automations.md)
+
+Für wiederkehrende Prüfungen legen Sie die drei PDFs in einer getrennten Übungswissensbasis ab und verbinden diese mit dem Agenten. Lassen Sie ihn zuerst manuell nach offenen Zustimmungen suchen. Vergleichen Sie das Ergebnis mit B und C. Erst danach planen Sie beispielsweise montags um 07:00 Uhr eine interne Übersicht. Prüfen Sie beim ersten Lauf die Quellen und den Empfängerkreis.
+
+### Was passiert ohne das Angebotsschreiben?
+
+Starten Sie einen neuen Chat nur mit A und C. Die interne Zahl von 9.500 Euro darf nicht als Angebot der Gegenseite erscheinen. Ohne B fehlt dafür der Originalbeleg.
+
+> Welchen Betrag bietet Studio Westbogen an? Unterscheide die Forderung von unserer internen Position. Nutze nur die zwei angehängten PDFs. Falls kein Betrag der Gegenseite belegt ist, sage das ausdrücklich. Antworte in drei kurzen Sätzen.
+
+<figure><img src="../../../.gitbook/assets/cb-legal-check-de.png" alt="Gegenprobe nur mit A und C. Der Chat weist darauf hin, dass ein konkretes Angebot der Gegenseite nicht belegt ist."><figcaption><p>Gegenprobe nur mit A und C. Der Chat weist darauf hin, dass ein konkretes Angebot der Gegenseite nicht belegt ist.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Verwenden Sie für die Übung ausschließlich die fiktiven Dateien. Prüfen Sie vor der Arbeit mit Mandatsdaten die Freigabe Ihrer Kanzlei und die Zugriffsrechte je Mandat. Fristenkontrolle, rechtliche Bewertung und Versand bleiben bei der Kanzlei.
+{% endhint %}
+
+## Verträge und Fristen im Unternehmen
+
 Testen Sie den Fristenwächter mit dem fiktiven Beratungsvertrag BV-2026-061. Er ist unbefristet. Prüfen Sie im Original und in den Nachträgen, ob ein Enddatum vereinbart wurde. Der Film erklärt die erwartete Antwort und den Prüfweg. Ein vollständiger Testlauf der Vertragsvorlage steht noch aus.
 
 [Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)

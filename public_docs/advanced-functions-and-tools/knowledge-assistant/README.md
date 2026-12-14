@@ -1,5 +1,48 @@
 # Company Brain
 
+**Welche Rechnung braucht eine Rückfrage? Was hat die Gegenseite tatsächlich angeboten? Wählen Sie eine Aufgabe und vergleichen Sie die Antwort mit dem Original.**
+
+**Drei Übungen zum Mitmachen** · [Rechnung abgleichen](#rechnung-abgleichen) · [Nachweise für P7 prüfen](#p7-im-mai) · [Musterakte für Kanzleien](industry-templates/legal-and-contracts.md)
+
+**Welche Funktion brauche ich?** Für eine einzelne Frage hängen Sie die Belege im Chat an. Soll das Team dieselben Unterlagen wiederholt befragen, legen Sie eine Wissensbasis an. RAG sucht Textstellen, das Wiki bündelt Themen und der Graph zeigt Verbindungen. Ein Agent hält die Prüfschritte fest. Eine Automatisierung führt sie nach Zeitplan aus.
+
+Die folgenden Beispiele verwenden fiktive Daten. Die Screenshots zeigen echte Testläufe. Laden Sie jeweils nur die Dateien eines Falls in einen neuen Chat. Antworten können anders formuliert sein. Vergleichen Sie deshalb die Beträge, Daten und Fundstellen mit den PDFs.
+
+## Was möchten Sie heute prüfen?
+
+| Aufgabe | Frage an Company Brain | Nächster Schritt |
+| --- | --- | --- |
+| [Buchhaltung](invoice-processing-times.md) | Wo blieb eine Rechnung liegen? | Die längste Wartezeit mit der zuständigen Stelle klären. |
+| [Handel](industry-templates/trade.md) | Welche Verpackungseinheit gilt, wenn zwei Datenblätter 123 und 84 Stück nennen? | Beide Stellen öffnen und vor der Bestellung nachfragen. |
+| [Service](industry-templates/mechanical-engineering.md) | Wie schnell kommt das Ersatzteil laut Original und Kopie? | Die Abweichung von 18 und drei Tagen vor einer Zusage klären. |
+| [Qualitätsmanagement](industry-templates/food.md) | Welche Version des IFS-Zertifikats nennt 78,6 %? | Version und Prüfergebnis zusammen für das Audit festhalten. |
+| [Logistik](industry-templates/transport.md) | Was ist im Frachtbrief zum Schaden vermerkt? | Den Wortlaut sichern und die Ursache getrennt prüfen. |
+| [Bauleitung](industry-templates/construction.md) | Wie unterscheiden sich die Vertragsfassungen bei der Vertragsstrafe? | Die maßgebliche Fassung vor der Berechnung klären. |
+| [Pharma](industry-templates/life-sciences.md) | Welches Datum steht im Bericht mit dem Status „gültig“? | Für die Prüfung einen aktuellen Nachweis anfordern. |
+| [Einkauf](knowledge-graph.md) | Welche Lieferanten und Nachweise gehören zum selben Produkt? | Die Verbindungen im Graphen verfolgen und am Beleg prüfen. |
+| [Teamleitung](agents.md) | Wie kann das Team eine gute Prüfung wiederholen? | Quellen, Prüfschritte und Ausgabeformat in einem Agenten hinterlegen. |
+| [Rechtsanwältinnen und Rechtsanwälte](industry-templates/legal-and-contracts.md) | Was bietet die Gegenseite an und unter welchem Vorbehalt? | Die drei PDFs der Musterakte öffnen und einen Aktenvermerk vorbereiten. |
+
+## Rechnung abgleichen
+
+Die Rechnung für 20 Dichtungen liegt zur Freigabe vor. Der Einkauf hat einen Stückpreis vereinbart. Muss die Buchhaltung wegen der Menge oder wegen des Preises nachfragen?
+
+[Übung RE-2026-042 herunterladen · Rahmenvertrag, Bestellung und Rechnung als ZIP](../../.gitbook/assets/RE-2026-042-de.zip)
+
+Entpacken Sie das ZIP. Öffnen Sie **Company Brain → Chat → Neuer Chat**. Hängen Sie über die Büroklammer die drei PDFs A, B und C an. Kopieren Sie die Frage in den Chat.
+
+> Vergleiche die drei PDFs zu RE-2026-042. Zeige Menge, Einzelpreis und Nettosumme je Beleg in einer Tabelle mit Fundstelle. Wie hoch ist die Abweichung zur Bestellung und was muss die Buchhaltung klären? Antworte kurz.
+
+<figure><img src="../../.gitbook/assets/cb-finance-question-de.png" alt="Die drei angehängten PDFs und die Frage nach der Preisabweichung vor dem Absenden."><figcaption><p>Die drei angehängten PDFs und die Frage nach der Preisabweichung vor dem Absenden.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/cb-finance-answer-de.png" alt="Die Menge stimmt. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung."><figcaption><p>Die Menge stimmt. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung.</p></figcaption></figure>
+
+**So prüfen Sie die Antwort.** Vergleichen Sie Abschnitt 2 in A mit der Bestellposition in B und Position 1 in C. Die Rechnung liegt um **20 × (52 € − 48 €) = 80 € netto** über der Bestellung. Klären Sie vor der Freigabe, ob eine Preisänderung genehmigt wurde. Die drei Dateien enthalten dafür keinen Beleg.
+
+**Für die nächste Rechnung** können Sie einem [Agenten](agents.md) dieselben Prüfschritte vorgeben. Lassen Sie ihn Mengen- und Preisabweichungen getrennt ausweisen und bei fehlender Bestellung den Vergleich offenlassen. [Wo die Bearbeitung einer Rechnung Zeit kostet](invoice-processing-times.md), ist eine eigene Frage.
+
+## P7 im Mai
+
 **Reichen die Nachweise für Pumpe 7 im Mai?**
 
 Der Einkauf findet ein Prüfzertifikat, das am 30. April endet. Ein zweiter Nachweis steht nur im Datenblatt der Pumpe. Wer allein nach Ablaufdaten sucht, übersieht ihn leicht, denn sein Zertifikat nennt gar kein Datum. Der Einkauf muss also **eine Erneuerung anfragen und eine Gültigkeit klären**.
@@ -8,7 +51,7 @@ Der Einkauf findet ein Prüfzertifikat, das am 30. April endet. Ein zweiter Nach
 
 [Film mit deutschen Untertiteln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de.html) · [Neun weitere Beispiele aus Ihrer Branche](industry-templates/README.md)
 
-## Mit drei Dokumenten selbst ausprobieren
+### Übungsdateien herunterladen
 
 Verwenden Sie für den Test den **1. April 2027** als Stichtag. Laden Sie die drei fiktiven Dateien herunter und legen Sie sie gemeinsam in einer eigenen Wissensdatenbank ab.
 
@@ -16,9 +59,25 @@ Verwenden Sie für den Test den **1. April 2027** als Stichtag. Laden Sie die dr
 * [Prüfzertifikat Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de/Z17.pdf) nennt ein Ablaufdatum.
 * [Materialzertifikat Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de/Z18.pdf) nennt den Werkstoff und enthält kein Ablaufdatum.
 
+### Einmalige Prüfung im Chat
+
+Hängen Sie P7.pdf, Z17.pdf und Z18.pdf an einen neuen Chat an. Vergleichen Sie die Antwort mit dem Datenblatt und **beiden** Zertifikaten.
+
+> Reichen die Nachweise für Pumpe P7 im Mai 2027? Stichtag ist der 1. April 2027. Nutze nur die drei PDFs. Zeige je Nachweis Quelle, Gültigkeit und nächsten Schritt in einer kurzen Tabelle. Trenne abgelaufen von unbekannt.
+
+<figure><img src="../../.gitbook/assets/cb-pump-question-de.png" alt="Das Datenblatt und beide Zertifikate liegen im selben Chat. Die Frage trennt den Stichtag vom geplanten Einsatz im Mai."><figcaption><p>Das Datenblatt und beide Zertifikate liegen im selben Chat. Die Frage trennt den Stichtag vom geplanten Einsatz im Mai.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/cb-pump-answer-de.png" alt="Z17 gilt am 1. April noch und reicht für Mai nicht aus. Bei Z18 bleibt die Gültigkeit offen."><figcaption><p>Z17 gilt am 1. April noch und reicht für Mai nicht aus. Bei Z18 bleibt die Gültigkeit offen.</p></figcaption></figure>
+
+**Zwei verschiedene Rückfragen an den Lieferanten.** Fordern Sie für Z17 einen Nachweis für Mai an. Lassen Sie sich für Z18 den Gültigkeitszeitraum bestätigen. Ein fehlendes Datum ist kein Beleg für einen Ablauf.
+
 ### Was die Wissensdatenbank zur Antwort beiträgt
 
 Legen Sie unter **Wissensdatenbank** eine [dokumentenbasierte Wissensdatenbank](set-up-a-knowledge-base.md) namens „Lieferanten“ an. Unter **Erweitert** können Sie **RAG-Suche** und **Wiki** gemeinsam wählen. Legen Sie die Indexierung fest, solange die Wissensdatenbank leer ist. Für das Beispiel schalten Sie zusätzlich den [Wissensgraphen](knowledge-graph.md) in der Organisation und die Beziehungsextraktion in der Wissensdatenbank ein. Laden Sie dann die Dateien hoch und warten Sie die Verarbeitung ab.
+
+<figure><img src="../../.gitbook/assets/cb-wiki-settings-de.png" alt="RAG-Suche und Wiki sind gemeinsam ausgewählt. Die automatische Erstellung von Wiki-Seiten ist eingeschaltet."><figcaption><p>RAG-Suche und Wiki sind gemeinsam ausgewählt. Die automatische Erstellung von Wiki-Seiten ist eingeschaltet.</p></figcaption></figure>
+
+
 
 | Frage im Team | Wie Company Brain hilft | Was Sie prüfen |
 | --- | --- | --- |

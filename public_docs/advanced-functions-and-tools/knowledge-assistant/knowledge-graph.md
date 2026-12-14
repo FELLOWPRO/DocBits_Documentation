@@ -1,5 +1,7 @@
 # Knowledge graph: what it does and when to switch it on
 
+[Enable the knowledge graph](choose-the-right-agent/knowledge-graph-expert.md)
+
 A **knowledge graph** is a map of the things in your documents and how they are connected. While Company Brain reads a document, it can pick out **entities** (companies, people, contracts, orders, products) and the **connections** between them, for example "supplier issues invoice" or "company is surety for contract". When you ask a question, the assistant can follow these connections to find related passages in other documents that a plain text search would not reach.
 
 The switch is called **Enable Entity-Relationship Extraction** in the settings of a knowledge base. This page explains what it does, what it costs, and how to use the result.

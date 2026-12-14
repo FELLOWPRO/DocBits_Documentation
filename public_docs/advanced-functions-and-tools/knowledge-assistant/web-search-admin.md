@@ -46,7 +46,7 @@ By default, web search runs **through DocBits**. You do not need a key or an acc
 ## Limits
 
 * **At most 3 searches per question.** Rejected searches (**Don't send**) do not count toward the 3, up to 10 rejections.
-* Web search runs in the mode Smart Reasoning and is off in Quick Answer. See [Choose the right agent](choose-the-right-agent.md).
+* Web search runs in the mode Thorough and is off in Standard. See [Choose the right agent](choose-the-right-agent.md).
 * Web search is **not a register lookup** and gives **no legal advice**.
 
 ## Messages your users may see

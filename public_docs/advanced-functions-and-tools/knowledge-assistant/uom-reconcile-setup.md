@@ -30,7 +30,7 @@ The assistant can only compare what exists in DocBits.
 
 1. **Master data quality.** A missing factor leads to **"factor not determinable"**, and a factor that is derived only from the goods receipt leads to **"not verifiable"**. Check the base unit and the factor for the items your users ask about. A factor that contradicts the standard table (for example 1 gal = 4.54609 l) is reported as a **factor conflict**, and nothing is compared with it.
 2. **Tolerances.** Check which tolerances apply in your organization. The assistant reads them like the purchase order match: tolerance of the item, then the setting of the document type INVOICE (only if the tolerance is activated there), and for the total the total tolerance of the document type or the rounding settings. If none of these is configured, the **standard** of 0.1 percent for quantity and unit price and 2.00 for the total applies. The answer marks it as **"Standard"**.
-3. **Test with one known invoice.** Ask in **Chat** with the agent **Smart Reasoning** about an invoice whose purchase order, goods receipt and bill of lading you know. Compare quantity, unit, factor and its source with the documents in DocBits.
+3. **Test with one known invoice.** Ask in **Chat** with the agent **Thorough** about an invoice whose purchase order, goods receipt and bill of lading you know. Compare quantity, unit, factor and its source with the documents in DocBits.
 4. **Test a matching invoice.** An invoice without differences must show no deviation.
 5. **Test as a user of another sub-organization.** The invoice must not be found.
 

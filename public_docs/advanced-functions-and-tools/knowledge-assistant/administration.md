@@ -1,6 +1,6 @@
 # Administracja
 
-W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji. [Jak zlecić zadanie kilku agentom](multi-agent.md)
+W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. **Włączone:** organizacja pozwala na funkcję. **Wyłączone:** funkcja jest oferowana, ale wyłączona; sprawdź warunki, potem administrator może ją włączyć. **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie można jej włączyć. [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 Ta strona jest przeznaczona dla administratorów. Wymienia wszystko, co ustawiasz dla Company Brain, oraz miejsce, w którym to znajdziesz. Członkowie bez uprawnień administratora korzystają z Czatu, baz wiedzy i agentów, które im udostępnisz.
 
@@ -35,27 +35,28 @@ Niektóre funkcje wysyłają dane poza DocBits albo działają poza Twoją organ
 
 | Funkcja | Co robi |
 | --- | --- |
-| **Web search** | Asystent może przeszukiwać internet. Zapytania wyszukiwania opuszczają DocBits. Zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md). |
-| **Web search without confirmation** | Tekst wyszukiwania pochodzący z samego pytania jest wysyłany bez pytania o zgodę. Wymaga włączonego wyszukiwania internetowego. |
-| **Import from web addresses** | Strony z adresów internetowych można dodawać do baz wiedzy. DocBits pobiera te adresy z internetu. |
-| **Data sources** | Podłącz usługi zewnętrzne jako źródło dokumentów. Dane są wymieniane z tymi usługami. |
-| **Code sandbox** | Asystent uruchamia kod programu w odizolowanym środowisku i może za jego pomocą tworzyć pliki. |
-| **Skills** | Instalowanie i uruchamianie dodatkowych umiejętności asystenta. Pochodzą ze źródeł zewnętrznych. Wymaga piaskownicy kodu. |
-| **Local browser** | Asystent może sterować przeglądarką na podłączonym komputerze i otwierać tam strony internetowe. |
-| **Memory** | Asystent zapamiętuje szczegóły dotyczące osób między rozmowami i je przechowuje. |
-| **Own models** | Używanie własnych modeli AI z własnym kluczem. |
-| **Channels** | Udostępnienie asystenta na zewnątrz, na przykład przez komunikatory. |
-| **MCP services** | Zewnętrzne usługi narzędziowe, które asystent może wywoływać. Pytania i dane są wysyłane do tych usług. |
-| **Images and documents with pictures** | Obrazy z pytań i dokumenty są wysyłane do usługi AI platformy w celu opisania. Zdjęcia mogą przedstawiać osoby. |
-| **Knowledge graph** | Encje i relacje są wyodrębniane z dokumentów przez model AI i zapisywane razem z bazą wiedzy. Potrzebne do stron umów i pytań o graf. Zobacz [Graf wiedzy](knowledge-graph.md). |
-| **Automatic import of DocBits documents** | Dokumenty wybranych typów są kopiowane do bazy wiedzy, gdy osiągną wybrany status. Usunięcie dokumentu w DocBits usuwa kopię. |
+| **Wyszukiwanie w sieci** (Web search) | Asystent może przeszukiwać internet. Zapytania wyszukiwania opuszczają DocBits. Zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md). |
+| **Wyszukiwanie w sieci bez potwierdzenia** (Web search without confirmation) | Tekst wyszukiwania pochodzący z samego pytania jest wysyłany bez pytania o zgodę. Wymaga włączonego wyszukiwania internetowego. |
+| **Import z adresów internetowych** (Import from web addresses) | Strony z adresów internetowych można dodawać do baz wiedzy. DocBits pobiera te adresy z internetu. |
+| **Źródła danych** (Data sources) | Podłącz usługi zewnętrzne jako źródło dokumentów. Dane są wymieniane z tymi usługami. |
+| **Piaskownica kodu** (Code sandbox) | Asystent uruchamia kod programu w odizolowanym środowisku i może za jego pomocą tworzyć pliki. |
+| **Umiejętności** (Skills) | Instalowanie i uruchamianie dodatkowych umiejętności asystenta. Pochodzą ze źródeł zewnętrznych. Wymaga piaskownicy kodu. |
+| **Przeglądarka lokalna** (Local browser) | Asystent może sterować przeglądarką na podłączonym komputerze i otwierać tam strony internetowe. |
+| **Pamięć** (Memory) | Asystent zapamiętuje szczegóły dotyczące osób między rozmowami i je przechowuje. |
+| **Wprowadzanie głosowe** (Voice input) | Wypowiedzi głosowe są wysyłane do usługi mowy i zamieniane na tekst. |
+| **Własne modele** (Own models) | Używanie własnych modeli AI z własnym kluczem. |
+| **Kanały** (Channels) | Udostępnienie asystenta na zewnątrz, na przykład przez komunikatory. |
+| **Usługi MCP** (MCP services) | Zewnętrzne usługi narzędziowe, które asystent może wywoływać. Pytania i dane są wysyłane do tych usług. |
+| **Obrazy i dokumenty ze zdjęciami** (Images and documents with pictures) | Obrazy z pytań i dokumenty są wysyłane do usługi AI platformy w celu opisania. Zdjęcia mogą przedstawiać osoby. |
+| **Graf wiedzy** (Knowledge graph) | Encje i relacje są wyodrębniane z dokumentów przez model AI i zapisywane razem z bazą wiedzy. Potrzebne do stron umów i pytań o graf. Zobacz [Graf wiedzy](knowledge-graph.md). |
+| **Automatyczny import dokumentów DocBits** (Automatic import of DocBits documents) | Dokumenty wybranych typów są kopiowane do bazy wiedzy, gdy osiągną wybrany status. Usunięcie dokumentu w DocBits usuwa kopię. |
 | **Invoice processing times** | Asystent może sprawdzić, gdzie podziały się dni jednej faktury. Zobacz [Konfiguracja czasu przetwarzania faktur](invoice-processing-times-setup.md). |
 | **Unit of measure reconciliation** | Asystent porównuje fakturę, zamówienie, przyjęcie towaru i konosament pozycja po pozycji. Tylko odczyt. Zobacz [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Pięć narzędzi do badania zmian zamówień, przyjęcia towaru, terminów płatności, uzgadniania i jakości dostawców. Tylko analiza, bez księgowania. |
 
-Przy niektórych przełącznikach widać **Not available yet.** W Twoim środowisku ta funkcja nie jest oferowana.
+Przy niektórych przełącznikach widać **Jeszcze niedostępne.** W Twoim środowisku ta funkcja nie jest oferowana. Dodane przez Ciebie modele można stosować tylko wtedy, gdy **Własne modele** (Own models) mają stan **Włączone**. Nie obiecujemy wyszukiwania w sieci, kanałów, piaskownicy kodu, źródeł danych ani konkretnego kanału czy połączenia w Twoim środowisku; to, z czego może korzystać Twoja organizacja, pokazuje ekran Funkcje. W naszym środowisku deweloperskim **Własne modele** pokazywały podczas ostatniej kontroli **Włączone**, a **Wyszukiwanie w sieci** (Web search), **Kanały** (Channels), **Piaskownica kodu** (Code sandbox) i **Źródła danych** (Data sources) pokazywały **Jeszcze niedostępne.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sub-organizacje
 

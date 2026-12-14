@@ -135,9 +135,13 @@ Wbudowani agenci są skonfigurowani tak, aby przeszukiwać wszystkie bazy wiedzy
 Dwaj wyspecjalizowani agenci pomagają tylko w bazach wiedzy z odpowiednim indeksem. Osiem z dziewięciu szablonów branżowych korzysta ze standardowego wyszukiwania dokumentów („RAG Search”) i nie ma ani Wiki, ani grafu wiedzy. Szablon **Legal and contracts** buduje graf wiedzy w swojej bazie wiedzy **Contracts and amendments** (zobacz [Legal and contracts](industry-templates/legal-and-contracts.md)). Opcja Wiki i ustawienie grafu wiedzy są dostępne w ustawieniach bazy wiedzy, a obaj agenci pojawiają się na liście agentów. Wiki i graf wiedzy przetestowaliśmy na osobnych demonstracyjnych bazach wiedzy, nie od początku do końca na szablonach branżowych.
 ## Co jest włączone w Twoim środowisku?
 
-W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji.
+W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. Dotyczy Twojej organizacji i może się różnić od naszego środowiska testowego.
 
-W naszym środowisku testowym były włączone własne modele i usługi MCP. Wyszukiwanie webowe, zewnętrzne źródła danych, środowisko kodu i kanały nie były jeszcze dostępne. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
+* **Włączone:** organizacja pozwala na funkcję. Na przykład dodane przez Ciebie modele można stosować tylko wtedy, gdy **Własne modele** (Own models) mają stan **Włączone**.
+* **Wyłączone:** funkcja jest oferowana, ale wyłączona. Sprawdź warunki; potem administrator może ją włączyć.
+* **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie możesz jej włączyć.
+
+W naszym środowisku testowym podczas ostatniej kontroli były włączone własne modele i usługi MCP. Wyszukiwanie w sieci, źródła danych, piaskownica kodu i kanały miały status Jeszcze niedostępne. To migawka, nie obietnica. Liczy się to, co pokazuje Twoje środowisko w Ustawienia, Organizacja, Funkcje. Nie zobowiązujemy się do tych funkcji ani do konkretnego kanału lub połączenia w Twoim środowisku. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
 
 [Administracja](administration.md) · [Jak zlecić zadanie kilku agentom](multi-agent.md)
 

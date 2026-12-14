@@ -110,7 +110,7 @@ Under Settings, Organization, Functions you see the status of every function. It
 * **Off:** the function is offered but switched off. Check the prerequisites; an administrator can then switch it on.
 * **Not available yet:** the function is not offered in your environment at this time, and you cannot switch it on.
 
-In our test environment (checked on 14 December 2026), custom models and MCP services were on. Web search, external data sources, code environment and channels showed Not available yet. This is an example, not a promise: we do not commit to these functions, or to a specific channel or connector, for your environment. What is shown under Settings, Organization, Functions decides. A visible toggle alone does not prove a usable connection.
+In our test environment, Own models and MCP services were most recently on. Web search, Data sources, Code sandbox and Channels showed Not available yet. This is a snapshot, not a promise. What counts is what your environment shows under Settings, Organization, Functions. We do not commit to these functions, or to a specific channel or connector, for your environment. A visible toggle alone does not prove a usable connection.
 
 [Administration](administration.md) · [How to work with multiple agents](multi-agent.md)
 

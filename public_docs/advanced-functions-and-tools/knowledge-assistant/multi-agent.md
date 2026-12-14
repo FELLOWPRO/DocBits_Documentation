@@ -88,7 +88,7 @@ For Excel or CSV, describe rows, keys, units and empty cells. Example for the ma
 
 ### External sources
 
-Check the status of data sources under Settings, Organization, Functions. An enabled URL import takes over individual web pages. It does not imply continuous synchronization.
+Check the status of data sources under Settings, Organization, Features. An enabled URL import takes over individual web pages. It does not imply continuous synchronization.
 
 If your environment offers the respective connection, Confluence suits shared work instructions, GitLab technical documentation, Notion project notes and RSS change notifications. In our test environment, external data sources were not yet available.
 
@@ -102,7 +102,7 @@ Under Settings, Organization, Functions you see the status of every function. It
 * **Off:** the function is offered but switched off. Check the prerequisites; an administrator can then switch it on.
 * **Not available yet:** the function is not offered in your environment at this time, and you cannot switch it on.
 
-In our test environment (checked on 14 December 2026), custom models and MCP services were on. Web search, external data sources, code environment and channels showed Not available yet. This is an example, not a promise: we do not commit to these functions, or to a specific channel or connector, for your environment. What is shown under Settings, Organization, Functions decides. A visible toggle alone does not prove a usable connection.
+In our test environment, Own models and MCP services were most recently on. Web search, Data sources, Code sandbox and Channels showed Not available yet. This is a snapshot, not a promise. What counts is what your environment shows under Settings, Organization, Functions. We do not commit to these functions, or to a specific channel or connector, for your environment. A visible toggle alone does not prove a usable connection.
 
 A channel determines where someone asks a question. A data source provides the material for the answer. Via an MCP service, an agent can call an external tool. That does not automatically mean external programs can access Company Brain.
 

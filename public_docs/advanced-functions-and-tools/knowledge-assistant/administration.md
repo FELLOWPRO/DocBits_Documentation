@@ -43,6 +43,7 @@ Some functions send data out of DocBits or run outside your organization. Each o
 | **Skills** | Install and run extra abilities for the assistant. They come from outside sources. Needs the code sandbox. |
 | **Local browser** | The assistant may control a browser on a connected computer and open web pages there. |
 | **Memory** | The assistant remembers details about people across conversations and stores them. |
+| **Voice input** | Spoken input is sent to a speech service and turned into text. |
 | **Own models** | Use your own AI models with your own key. |
 | **Channels** | Make the assistant reachable from outside, for example through chat services. |
 | **MCP services** | Outside tool services that the assistant may call. Questions and data are sent to these services. |
@@ -53,9 +54,9 @@ Some functions send data out of DocBits or run outside your organization. Each o
 | **Unit of measure reconciliation** | The assistant compares invoice, purchase order, goods receipt and bill of lading line by line. Read only. See [Set up unit of measure reconcile](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Five investigation tools for purchase order changes, goods receipt, due dates, reconciliation and supplier quality. Investigation only, no postings. |
 
-Some switches show **Not available yet.** in your environment. That function is not offered there. Models you added yourself can be used only while **Own models** is **On**. We do not promise web search, channels, code sandbox, data sources or a specific channel or connector for your environment; the Functions screen shows what your organization can use. For example, on our development environment on 14 December 2026, **Own models** was **On**, and **Web search**, **Channels**, **Code sandbox** and **Data sources** showed **Not available yet.**
+Some switches show **Not available yet.** in your environment. That function is not offered there. Models you added yourself can be used only while **Own models** is **On**. We do not promise Web search, Channels, Code sandbox, Data sources or a specific channel or connector for your environment; the Functions screen shows what your organization can use. In our development environment, **Own models** most recently showed **On**, while **Web search**, **Channels**, **Code sandbox** and **Data sources** showed **Not available yet.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sub-organizations
 

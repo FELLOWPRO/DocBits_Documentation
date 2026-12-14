@@ -19,7 +19,7 @@ Entry missing in chat? Check the organisation first and then the individual know
 
 ### 1. Enable at organisation level
 
-Open the settings in Company Brain and switch to Organisation. Look for the knowledge graph under Features. Check that you are in the desired organisation. The toggle applies to the entire organisation.
+Open the settings in Company Brain and switch to Organisation. Look for the knowledge graph under Functions. Check that you are in the desired organisation. The toggle applies to the entire organisation.
 
 <figure><img src="../../../.gitbook/assets/cb-select-en-setting.png" alt="Enable at organisation level"><figcaption><p>Enable at organisation level</p></figcaption></figure>
 

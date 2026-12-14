@@ -1,45 +1,63 @@
 # Company Brain
 
-**Welche Rechnung braucht eine Rückfrage? Was hat die Gegenseite tatsächlich angeboten? Wählen Sie eine Aufgabe und vergleichen Sie die Antwort mit dem Original.**
+**Ihre erste Aufgabe in Company Brain**
 
-**Drei Übungen zum Mitmachen** · [Rechnung abgleichen](#rechnung-abgleichen) · [Nachweise für P7 prüfen](#p7-im-mai) · [Musterakte für Kanzleien](industry-templates/legal-and-contracts.md)
-
-**Welche Funktion brauche ich?** Für eine einzelne Frage hängen Sie die Belege im Chat an. Soll das Team dieselben Unterlagen wiederholt befragen, legen Sie eine Wissensbasis an. RAG sucht Textstellen, das Wiki bündelt Themen und der Graph zeigt Verbindungen. Ein Agent hält die Prüfschritte fest. Eine Automatisierung führt sie nach Zeitplan aus.
-
-Die folgenden Beispiele verwenden fiktive Daten. Die Screenshots zeigen echte Testläufe. Laden Sie jeweils nur die Dateien eines Falls in einen neuen Chat. Antworten können anders formuliert sein. Vergleichen Sie deshalb die Beträge, Daten und Fundstellen mit den PDFs.
-
-## Was möchten Sie heute prüfen?
-
-| Aufgabe | Frage an Company Brain | Nächster Schritt |
-| --- | --- | --- |
-| [Buchhaltung](invoice-processing-times.md) | Wo blieb eine Rechnung liegen? | Die längste Wartezeit mit der zuständigen Stelle klären. |
-| [Handel](industry-templates/trade.md) | Welche Verpackungseinheit gilt, wenn zwei Datenblätter 123 und 84 Stück nennen? | Beide Stellen öffnen und vor der Bestellung nachfragen. |
-| [Service](industry-templates/mechanical-engineering.md) | Wie schnell kommt das Ersatzteil laut Original und Kopie? | Die Abweichung von 18 und drei Tagen vor einer Zusage klären. |
-| [Qualitätsmanagement](industry-templates/food.md) | Welche Version des IFS-Zertifikats nennt 78,6 %? | Version und Prüfergebnis zusammen für das Audit festhalten. |
-| [Logistik](industry-templates/transport.md) | Was ist im Frachtbrief zum Schaden vermerkt? | Den Wortlaut sichern und die Ursache getrennt prüfen. |
-| [Bauleitung](industry-templates/construction.md) | Wie unterscheiden sich die Vertragsfassungen bei der Vertragsstrafe? | Die maßgebliche Fassung vor der Berechnung klären. |
-| [Pharma](industry-templates/life-sciences.md) | Welches Datum steht im Bericht mit dem Status „gültig“? | Für die Prüfung einen aktuellen Nachweis anfordern. |
-| [Einkauf](knowledge-graph.md) | Welche Lieferanten und Nachweise gehören zum selben Produkt? | Die Verbindungen im Graphen verfolgen und am Beleg prüfen. |
-| [Teamleitung](agents.md) | Wie kann das Team eine gute Prüfung wiederholen? | Quellen, Prüfschritte und Ausgabeformat in einem Agenten hinterlegen. |
-| [Rechtsanwältinnen und Rechtsanwälte](industry-templates/legal-and-contracts.md) | Was bietet die Gegenseite an und unter welchem Vorbehalt? | Die drei PDFs der Musterakte öffnen und einen Aktenvermerk vorbereiten. |
+Eine Rechnung ist **80 Euro höher als die Bestellung**. Hat der Lieferant mehr geliefert oder den Preis geändert? Finden Sie es mit drei Beispieldokumenten heraus. Sie brauchen dafür nur den Chat. Alle Daten sind erfunden.
 
 ## Rechnung abgleichen
 
-Die Rechnung für 20 Dichtungen liegt zur Freigabe vor. Der Einkauf hat einen Stückpreis vereinbart. Muss die Buchhaltung wegen der Menge oder wegen des Preises nachfragen?
+### 1. Die drei Dateien vorbereiten
 
-[Übung RE-2026-042 herunterladen · Rahmenvertrag, Bestellung und Rechnung als ZIP](../../.gitbook/assets/RE-2026-042-de.zip)
+[Übung RE-2026-042 herunterladen · ZIP mit drei PDFs](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/1f71f28a7e4071b81c063ed5d39ac6ee6f3c6bbe/public_docs/.gitbook/assets/RE-2026-042-de.zip)
 
-Entpacken Sie das ZIP. Öffnen Sie **Company Brain → Chat → Neuer Chat**. Hängen Sie über die Büroklammer die drei PDFs A, B und C an. Kopieren Sie die Frage in den Chat.
+Öffnen Sie die ZIP-Datei und entpacken Sie sie in einen Ordner. Dort sollten Sie drei Dateien sehen.
+
+| Datei | Was finden Sie darin? |
+| --- | --- |
+| RE-2026-042-A.pdf | Im Rahmenvertrag steht der vereinbarte Stückpreis. |
+| RE-2026-042-B.pdf | In der Bestellung stehen Menge und Bestellwert. |
+| RE-2026-042-C.pdf | Die Rechnung zeigt, was der Lieferant berechnet. |
+
+### 2. Die Dateien in den Chat legen
+
+1. Öffnen Sie in DocBits **Company Brain** und wählen Sie **Chat**.
+2. Klicken Sie auf **Neuer Chat**. So beginnen Sie mit einer leeren Unterhaltung.
+3. Klicken Sie neben dem Eingabefeld auf die **Büroklammer** und wählen Sie die drei entpackten PDFs aus.
+4. Prüfen Sie, ob über dem Eingabefeld alle drei Dateinamen erscheinen. Fehlt einer, fügen Sie die Datei über die Büroklammer hinzu.
+
+### 3. Die erste Frage stellen
+
+Kopieren Sie diese Frage in das Eingabefeld. Klicken Sie anschließend rechts auf den blauen Pfeil.
 
 > Vergleiche die drei PDFs zu RE-2026-042. Zeige Menge, Einzelpreis und Nettosumme je Beleg in einer Tabelle mit Fundstelle. Wie hoch ist die Abweichung zur Bestellung und was muss die Buchhaltung klären? Antworte kurz.
 
 <figure><img src="../../.gitbook/assets/cb-finance-question-de.png" alt="Die drei angehängten PDFs und die Frage nach der Preisabweichung vor dem Absenden."><figcaption><p>Die drei angehängten PDFs und die Frage nach der Preisabweichung vor dem Absenden.</p></figcaption></figure>
+
+### 4. Die Antwort prüfen
+
+Lesen Sie zuerst die Spalte **Menge**, danach die Spalte **Einzelpreis**. Ihre Antwort kann anders formuliert sein. Entscheidend sind die Zahlen.
 
 <figure><img src="../../.gitbook/assets/cb-finance-answer-de.png" alt="Die Menge stimmt. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung."><figcaption><p>Die Menge stimmt. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung.</p></figcaption></figure>
 
 **So prüfen Sie die Antwort.** Vergleichen Sie Abschnitt 2 in A mit der Bestellposition in B und Position 1 in C. Die Rechnung liegt um **20 × (52 € − 48 €) = 80 € netto** über der Bestellung. Klären Sie vor der Freigabe, ob eine Preisänderung genehmigt wurde. Die drei Dateien enthalten dafür keinen Beleg.
 
 **Für die nächste Rechnung** können Sie einem [Agenten](agents.md) dieselben Prüfschritte vorgeben. Lassen Sie ihn Mengen- und Preisabweichungen getrennt ausweisen und bei fehlender Bestellung den Vergleich offenlassen. [Wo die Bearbeitung einer Rechnung Zeit kostet](invoice-processing-times.md), ist eine eigene Frage.
+
+### 5. Wann lohnt sich der nächste Schritt?
+
+Für diese Rechnung sind Sie fertig. Überlegen Sie jetzt, welche Arbeit sich in Ihrem Team wiederholt.
+
+| Was möchten Sie tun? | Womit fangen Sie an? | Woran erkennen Sie den Nutzen? |
+| --- | --- | --- |
+| Heute drei Dateien vergleichen | [Chat](chat-with-sources.md) | Sie erkennen, ob Menge oder Preis abweicht. |
+| Dieselben Verträge regelmäßig nutzen | [Wissensbasis](set-up-a-knowledge-base.md) | Das Team legt die freigegebenen Unterlagen einmal ab und wählt sie für weitere Fragen aus. |
+| Eine Zahl belegen | Suche in den Textstellen (RAG) | Sie können den Stückpreis im Original nachlesen. |
+| Eine Kollegin einarbeiten | Wiki | Sie kann sich über verknüpfte Themenseiten einen Überblick verschaffen. |
+| Zusammenhänge entdecken | [Wissensgraph](knowledge-graph.md) | Sie sehen, welche Produkte und Lieferanten laut den ausgewerteten Unterlagen zusammengehören. |
+| Immer nach demselben Schema prüfen | [Agent](agents.md) | Das Team hinterlegt die Anweisung einmal und erhält vergleichbar aufgebaute Ergebnisse. |
+| Jeden Montag eine Übersicht erhalten | [Automatisierung](automations.md) | Nach einem geprüften Testlauf startet die Aufgabe zum gewählten Zeitpunkt. |
+
+**Probieren Sie als Nächstes einen zweiten Fall aus.** Der [Einkauf](#p7-im-mai) prüft zwei Zertifikate. In der [Kanzlei](industry-templates/legal-and-contracts.md) trennen Sie ein Angebot von einer internen Gesprächsnotiz. Oder [wählen Sie einen anderen Anwendungsfall](#aufgaben-im-team).
 
 ## P7 im Mai
 
@@ -103,6 +121,21 @@ Wählen Sie **Nachweisprüfer** im Chat und fragen Sie „Prüfe P7 zum 1. April
 Öffnen Sie **Automatisierungen → Neue Automatisierung**. Tragen Sie als Aufgabe ein „Lasse den Nachweisprüfer jeden Montag um 07:00 Uhr P7 prüfen. Verwende den Tag des Laufs als Stichtag und zeige die offenen Punkte mit Quellen.“ Wählen Sie die Zeitzone des Teams und **Nur lesen**. Testen Sie den Auftrag zuerst mit **Jetzt ausführen** und prüfen Sie das Ergebnis im Verlauf, bevor Sie die [Automatisierung](automations.md) aktivieren.
 
 Der Einkauf kann jetzt jede Woche mit den offenen Punkten beginnen. Bei einem neuen Zertifikat aktualisiert das Team die Wissensdatenbank. Die Prüfregeln bleiben beim Agenten. Wer einen Nachweis anfordert oder die Pumpe freigibt, entscheidet weiterhin das Team.
+
+## Aufgaben im Team
+
+| Aufgabe | Frage an Company Brain | Nächster Schritt |
+| --- | --- | --- |
+| [Buchhaltung](invoice-processing-times.md) | Wo blieb eine Rechnung liegen? | Die längste Wartezeit mit der zuständigen Stelle klären. |
+| [Handel](industry-templates/trade.md) | Welche Verpackungseinheit gilt, wenn zwei Datenblätter 123 und 84 Stück nennen? | Beide Stellen öffnen und vor der Bestellung nachfragen. |
+| [Service](industry-templates/mechanical-engineering.md) | Wie schnell kommt das Ersatzteil laut Original und Kopie? | Die Abweichung von 18 und drei Tagen vor einer Zusage klären. |
+| [Qualitätsmanagement](industry-templates/food.md) | Welche Version des IFS-Zertifikats nennt 78,6 %? | Version und Prüfergebnis zusammen für das Audit festhalten. |
+| [Logistik](industry-templates/transport.md) | Was ist im Frachtbrief zum Schaden vermerkt? | Den Wortlaut sichern und die Ursache getrennt prüfen. |
+| [Bauleitung](industry-templates/construction.md) | Wie unterscheiden sich die Vertragsfassungen bei der Vertragsstrafe? | Die maßgebliche Fassung vor der Berechnung klären. |
+| [Pharma](industry-templates/life-sciences.md) | Welches Datum steht im Bericht mit dem Status „gültig“? | Für die Prüfung einen aktuellen Nachweis anfordern. |
+| [Einkauf](knowledge-graph.md) | Welche Lieferanten und Nachweise gehören zum selben Produkt? | Die Verbindungen im Graphen verfolgen und am Beleg prüfen. |
+| [Teamleitung](agents.md) | Wie kann das Team eine gute Prüfung wiederholen? | Quellen, Prüfschritte und Ausgabeformat in einem Agenten hinterlegen. |
+| [Rechtsanwältinnen und Rechtsanwälte](industry-templates/legal-and-contracts.md) | Was bietet die Gegenseite an und unter welchem Vorbehalt? | Die drei PDFs der Musterakte öffnen und einen Aktenvermerk vorbereiten. |
 
 ## Weitere Einführungen
 

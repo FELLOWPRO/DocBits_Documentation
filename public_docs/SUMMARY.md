@@ -831,6 +831,7 @@
   * [Importar e exportar dados com a API do DocBits](advanced-functions-and-tools/api-integration/import-and-export.md)
 * [Explorador de Gráficos de Conhecimento](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Percurso de aprendizagem · Transmitir conhecimento](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [O que é a base de conhecimento do DocBits?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Configurar uma base de conhecimento](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Chat com fontes](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

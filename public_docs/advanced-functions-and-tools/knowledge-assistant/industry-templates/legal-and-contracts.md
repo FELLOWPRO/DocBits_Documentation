@@ -1,5 +1,27 @@
 # Company Brain para jurídico e contratos
 
+## Exercício para advogadas e advogados
+
+[Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-12-pt.zip)
+
+Prepare o contacto de retorno com o cliente. Abra a pasta 04 com três ficheiros fictícios. A é a carta de cobrança, B é a proposta da Studio Westbogen e C é uma nota interna de telefonema.
+
+Inicie no Company Brain uma nova conversa. Clique no clipe e selecione os três PDFs. Compare os nomes dos ficheiros com a imagem e faça esta pergunta.
+
+> Que valor provém da contraparte no FL-2026-017? Separe a cobrança, a proposta com reserva e a posição interna. Indique por linha o valor e o ficheiro. Use apenas os três PDF. Responda de forma curta.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-pt.png" alt="Abra a pergunta com os respetivos ficheiros de exemplo e verifique as localizações dos resultados."><figcaption><p>Abra a pergunta com os respetivos ficheiros de exemplo e verifique as localizações dos resultados.</p></figcaption></figure>
+
+Verifique cada original. A indica 12 000 euros. A Studio Westbogen oferece em B 8 500 euros sob reserva da aprovação por escrito da direção. Esta ainda falta. Os 9 500 euros de C foram apenas discutidos internamente.
+
+Escreva na nota de contacto de retorno que aprovação falta. Separe-a da aprovação ainda pendente do cliente. O valor de negociação interno permanece no processo.
+
+Como contraprova, abra uma nova conversa apenas com A e C. Pergunte pela proposta da contraparte. Sem B, o valor interno não pode aparecer como proposta comprovada.
+
+Para verificações recorrentes, separe as bases de conhecimento por mandato e direitos de leitura. O agente deve indicar em cada afirmação a parte, a data, o montante, a reserva e a fonte. Teste a tarefa primeiro manualmente. Depois peça que sejam reunidas as aprovações em aberto. O controlo de prazos, a avaliação jurídica e o envio ficam no escritório.
+
+[Voltar ao pacote de exercícios e à sequência de passos](../knowledge-transfer.md)
+
 Que contratos tem uma parte, quando terminam e o que diz a cláusula 7? A resposta vem com o local no contrato, e o departamento de contratos verifica-o aí.
 
 {% hint style="info" %}

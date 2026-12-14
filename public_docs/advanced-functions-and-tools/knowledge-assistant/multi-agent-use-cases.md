@@ -2,6 +2,27 @@
 
 Quelle tâche fait perdre du temps à votre équipe chaque semaine ? Choisissez un cas et testez-le d'abord avec les données fictives de la consigne. Vous n'avez besoin d'aucun fichier personnel.
 
+## Quel tâche souhaitez-vous résoudre ?
+
+Choisissez votre domaine ci-dessous. Les cas courts fonctionnent directement dans le chat. Sur les pages d'exercice liées, vous trouverez des fichiers, des rôles et des questions de contrôle pour travailler avec vos propres bases de connaissances.
+
+| Atelier pratique | Question | Indicateur |
+| --- | --- | --- |
+| [Achats](multi-agent-use-cases/supplier-change.md) | Quels composants devons-nous repasser en revue lors d'un changement ? | Articles sans preuve correspondante |
+| [Maintenance](multi-agent-use-cases/maintenance-handover.md) | Laquelle des deux pompes identiques a été modifiée ? | Questions de l'intérimaire avant le bon choix de la pièce |
+| [Ventes](multi-agent-use-cases/tender-check.md) | Quelle position ne pouvons-nous pas encore proposer de manière ferme ? | Exigences ouvertes avant remise de l'offre |
+| [Service](multi-agent-use-cases/service-diagnosis.md) | Le nouveau défaut a-t-il la même cause que le dernier ? | Cas avec solution prouvée dès le premier échange |
+| [Cabinet d'avocats](multi-agent-use-cases/legal-offers.md) | Quels montants ont réellement été proposés ? | Projets classés à tort comme offres |
+| [Immobilier](multi-agent-use-cases/property-charges.md) | Quelle prestation a été facturée deux fois ? | Positions saisies en double à revérifier |
+| [Ressources humaines](multi-agent-use-cases/onboarding.md) | Comment une nouvelle collègue repère-t-elle que le processus standard ne suffit pas ici ? | Exceptions correctement reconnues lors d'un test à l'aveugle |
+| [BTP](multi-agent-use-cases/construction-changes.md) | Quelle prestation a changé par rapport à l'état commandé ? | Modifications sans commande associée |
+| [Logistique](multi-agent-use-cases/freight-handover.md) | À quel point de transfert la première divergence est-elle documentée ? | Délai jusqu'au dossier de preuves complet |
+| [IT](multi-agent-use-cases/it-instructions.md) | Quelle consigne de travail devons-nous réviser après la mise à jour ? | Étapes obsolètes après la mise à jour |
+| [Qualité](multi-agent-use-cases/quality-check.md) | L'action corrective a-t-elle été vérifiée sur le lot suivant ? | Actions sans revérification documentée |
+| [Service client](multi-agent-use-cases/customer-promises.md) | Quelles engagements du dernier échange sont encore ouverts ? | Engagements au statut non résolu |
+
+[Les douze paquets d'exercice (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-fr-144.zip) · [Temps nécessaire et projet pilote](multi-agent-use-cases/pilot.md)
+
 ## Démarrage avec deux agents
 
 1. Ouvrez un nouveau chat dans Company Brain. Sous le champ de saisie, sélectionnez l'agent de recherche approfondie. Copiez toute la consigne d'un exemple dans le champ de saisie et envoyez-la.

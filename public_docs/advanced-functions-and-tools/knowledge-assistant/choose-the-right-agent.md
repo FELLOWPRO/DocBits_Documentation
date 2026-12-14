@@ -135,9 +135,13 @@ Les agents intégrés sont configurés pour chercher dans toutes les bases de co
 Les deux agents spécialisés ne sont utiles que sur des bases de connaissances disposant de l'index correspondant. Huit des neuf modèles sectoriels utilisent la recherche documentaire standard (« RAG Search ») et n'ont ni Wiki ni graphe de connaissances. Le modèle **Juridique et contrats** construit un graphe de connaissances dans sa base de connaissances **Contracts and amendments** (voir [Juridique et contrats](industry-templates/legal-and-contracts.md)). L'option Wiki et le paramètre du graphe de connaissances sont proposés dans les paramètres de la base de connaissances, et les deux agents apparaissent dans la liste des agents. Nous avons testé le Wiki et le graphe de connaissances sur des bases de connaissances de démonstration distinctes, pas de bout en bout sur les modèles sectoriels.
 ## Qu'est-ce qui est activé dans votre environnement ?
 
-Dans Paramètres, Organisation, Fonctions, vous voyez l'état. Activé signifie que l'organisation autorise la fonction. Pour Désactivé, vérifiez les préconditions. Pas encore disponible signifie que vous ne pouvez pas activer cette fonction ici pour le moment.
+Dans Paramètres, Organisation, Fonctions, vous voyez l'état de chaque fonction. Il vaut pour votre organisation et peut différer de notre environnement de test.
 
-Dans notre environnement de test, les modèles propres et les services MCP étaient activés. La recherche web, les sources de données externes, l'environnement de code et les canaux n'étaient pas encore disponibles. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable.
+* **Activé :** l'organisation autorise la fonction. Par exemple, les modèles que vous avez ajoutés ne sont utilisables que tant que **Modèles personnalisés** (Own models) est sur **Activé**.
+* **Désactivé :** la fonction est proposée, mais désactivée. Vérifiez les préconditions ; un administrateur peut ensuite l'activer.
+* **Pas encore disponible :** la fonction n'est pas proposée dans votre environnement pour le moment et vous ne pouvez pas l'activer.
+
+Dans notre environnement de test, les modèles personnalisés et les services MCP étaient activés lors du dernier contrôle. La recherche Web, les sources de données, le bac à sable de code et les canaux affichaient Pas encore disponible. C'est un instantané, pas une promesse. Ce qui compte, c'est ce qu'affiche votre environnement sous Paramètres, Organisation, Fonctions. Nous ne nous engageons ni sur ces fonctions ni sur un canal ou un connecteur précis pour votre environnement. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable.
 
 [Administration](administration.md) · [Faire travailler plusieurs agents ensemble](multi-agent.md)
 

@@ -23,7 +23,7 @@ Der Eintrag fehlt im Chat? Prüfen Sie zuerst die Organisation und danach die ei
 
 <figure><img src="../../../.gitbook/assets/cb-select-de-setting.png" alt="Organisation freischalten"><figcaption><p>Organisation freischalten</p></figcaption></figure>
 
-Aktivieren Sie den Schalter und warten Sie auf die Bestätigung. Der Hinweis am Schalter nennt eine Wartezeit von bis zu 30 Sekunden. Öffnen Sie Company Brain danach neu und prüfen Sie die Agentenauswahl. Ein schon geöffneter Dialog kann noch den alten Stand zeigen.
+Aktivieren Sie den Schalter und warten Sie auf die Bestätigung. Der Hinweis am Schalter nennt eine Wartezeit von bis zu 30 Sekunden. Öffnen Sie Company Brain danach neu und prüfen Sie die Agentenauswahl. Fehlt der Eintrag trotz aktivem Schalter? Öffnen Sie **Wissensbasen**, warten Sie, bis die Liste geladen ist, und klicken Sie dort auf **Neuer Chat**. Prüfen Sie die Auswahl unter dem Eingabefeld erneut.
 
 ### 2. Extraktion in der Wissensbasis aktivieren
 

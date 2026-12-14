@@ -19,7 +19,7 @@ Speichern Sie die Wissensbasis. Fügen Sie die sieben entpackten Dateien als Dok
 
 1. Öffnen Sie einen neuen Chat. Klicken Sie unter dem Eingabefeld auf den aktuellen Agenten und wählen Sie den Namen aus der Tabelle. Tippen Sie @V57 und wählen Sie die Wissensbasis in der Trefferliste. Ein einzelner Dateitreffer begrenzt die Frage auf diese Datei.
 2. Prüfen Sie vor dem Senden den Namen über dem Eingabefeld. Entfernen Sie fremde Quellen mit dem Kreuz. Beschränken Sie den Zugriff zusätzlich über die Berechtigungen.
-3. Wählen Sie die Wissensbasis mit B57.csv. Lesen Sie die Rechenregel in B57.pdf. Fragen Sie nach Produkt, Status, Menge und Einzelpreis. Lassen Sie sich die verwendeten Zeilen nennen und vergleichen Sie die Summe mit der Originaltabelle.
+3. Wählen Sie die Wissensbasis mit B57.csv. Lesen Sie die Rechenregel in B57.pdf. Dort steht auch die Währung. Aus der CSV-Datei allein lässt sich nicht erkennen, ob die Beträge in Euro angegeben sind. Fragen Sie nach Produkt, Status, Menge und Einzelpreis. Lassen Sie sich die verwendeten Zeilen nennen und vergleichen Sie die Summe mit der Originaltabelle.
 
 Wenn Sie nur einzelne Dateien sehen, prüfen Sie, ob Sie in der richtigen Organisation sind und Leserechte für die Wissensbasis besitzen. Wählen Sie unter den Treffern die Sammlung mit dem Ordnersymbol.
 

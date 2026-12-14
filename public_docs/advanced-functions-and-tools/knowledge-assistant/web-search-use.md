@@ -1,5 +1,7 @@
 # Usar la búsqueda web en el asistente
 
+> En Ajustes, Organización, Funciones ve el estado. Activo significa que la organización permite la función. Con Desactivado, revise los requisitos previos. Aún no disponible significa que no puede activar la función aquí por ahora. En nuestro entorno de prueba, los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales aún no estaban disponibles. La visualización de un interruptor por sí sola no prueba una conexión utilizable. [Administración](administration.md)
+
 Con la búsqueda web, Company Brain puede consultar **información pública en internet** además de tus propios documentos, por ejemplo la dirección actual de una empresa o el tipo de interés base vigente. Un administrador la activa por organización. Está **desactivada de forma predeterminada**. Esta página es para **usuarios**; los administradores encontrarán los ajustes en [Activar y controlar la búsqueda web](web-search-admin.md).
 
 {% hint style="warning" %}

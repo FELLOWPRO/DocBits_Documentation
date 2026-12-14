@@ -835,6 +835,7 @@
   * [使用 DocBits API 导入和导出数据](advanced-functions-and-tools/api-integration/import-and-export.md)
 * [知识图谱探索器](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [学习路径 · 知识传递](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [什么是 DocBits 知识库？](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [设置知识库](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [带来源的聊天](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

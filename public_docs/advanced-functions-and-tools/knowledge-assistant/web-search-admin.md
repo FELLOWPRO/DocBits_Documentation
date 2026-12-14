@@ -46,7 +46,7 @@ Per impostazione predefinita la ricerca web passa **attraverso DocBits**. Non ti
 ## Limiti
 
 * **Al massimo 3 ricerche per domanda.** Le ricerche rifiutate (**Don't send**) non contano ai fini delle 3, fino a 10 rifiuti.
-* La ricerca web funziona nella modalità Smart Reasoning ed è disattivata in Quick Answer. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
+* La ricerca web funziona nella modalità Thorough ed è disattivata in Standard. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
 * La ricerca web **non è una consultazione di registro** e non fornisce **consulenza legale**.
 
 ## Messaggi che i tuoi utenti possono vedere

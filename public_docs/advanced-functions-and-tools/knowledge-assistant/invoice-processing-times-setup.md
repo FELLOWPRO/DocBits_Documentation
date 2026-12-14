@@ -27,7 +27,7 @@ La funzione segue la **vista della sotto-organizzazione dell'utente che fa la do
 
 ## Cosa verificare dopo l'attivazione
 
-1. Fai una domanda su **una fattura nota** tramite numero di fattura o ID del documento in **Chat** con l'agente **Smart Reasoning**.
+1. Fai una domanda su **una fattura nota** tramite numero di fattura o ID del documento in **Chat** con l'agente **Thorough**.
 2. Confronta ogni fase e i suoi giorni con la cronologia della fattura in DocBits.
 3. Verifica una fattura senza contratto: dovresti vedere «no structured contract».
 4. Verifica una fattura con contratto: se la condizione contrattuale e la scadenza dell'ERP differiscono, l'assistente indica la contraddizione.

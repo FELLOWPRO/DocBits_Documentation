@@ -30,7 +30,7 @@ L'assistente può confrontare solo ciò che esiste in DocBits.
 
 1. **Qualità dei dati anagrafici.** Un fattore mancante porta a **«factor not determinable»**, e un fattore ricavato solo dall'entrata merci porta a **«not verifiable»**. Controlla l'unità di base e il fattore degli articoli su cui i tuoi utenti fanno domande. Un fattore che contraddice la tabella standard (per esempio 1 gal = 4,54609 l) viene segnalato come **conflitto di fattore** e non viene confrontato nulla con esso.
 2. **Tolleranze.** Verifica quali tolleranze si applicano nella tua organizzazione. L'assistente le legge come il confronto con l'ordine di acquisto: tolleranza dell'articolo, poi l'impostazione del tipo di documento INVOICE (solo se la tolleranza vi è attivata) e, per il totale, la tolleranza sul totale del tipo di documento o le impostazioni di arrotondamento. Se nessuna di queste è configurata, si applica lo **standard** dello 0,1 percento per quantità e prezzo unitario e di 2,00 per il totale. La risposta lo indica come **«Standard»**.
-3. **Prova con una fattura nota.** Fai una domanda in **Chat** con l'agente **Smart Reasoning** su una fattura di cui conosci ordine di acquisto, entrata merci e polizza di carico. Confronta quantità, unità, fattore e la sua fonte con i documenti in DocBits.
+3. **Prova con una fattura nota.** Fai una domanda in **Chat** con l'agente **Thorough** su una fattura di cui conosci ordine di acquisto, entrata merci e polizza di carico. Confronta quantità, unità, fattore e la sua fonte con i documenti in DocBits.
 4. **Prova con una fattura coerente.** Una fattura senza differenze non deve mostrare alcuno scostamento.
 5. **Prova come utente di un'altra sotto-organizzazione.** La fattura non deve essere trovata.
 

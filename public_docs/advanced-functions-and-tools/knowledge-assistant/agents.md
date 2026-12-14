@@ -10,7 +10,7 @@ Un agente è uno specialista con istruzioni fisse e basi di conoscenza fisse. Lo
 
 Apri **Company Brain** → **Agents**. Le schede **All**, **Starred**, **Recent** e **Workspace** filtrano l'elenco. Le schede degli agenti sono raggruppate così:
 
-* **Built-in:** gli agenti forniti con Company Brain: **Standard**, **Thorough**, **Wiki Questioner** e **DocBits Data Analyst**. [Scegliere l'agente giusto](choose-the-right-agent.md) spiega come si differenziano.
+* Agente nella chat · **Standard**, **Thorough**, **Domande al wiki**, **Analista dati DocBits**, **Esperto del grafo di conoscenza**. [Scegliere l'agente giusto](choose-the-right-agent.md)
 * **Created by me:** i tuoi agenti.
 * **Workspace · Other members:** gli agenti dei tuoi colleghi e dei modelli settoriali.
 

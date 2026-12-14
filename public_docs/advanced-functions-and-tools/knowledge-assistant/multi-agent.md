@@ -1,5 +1,7 @@
 # Come far collaborare più agenti
 
+[Quale agente è adatto alla mia domanda?](choose-the-right-agent.md)
+
 [12 casi pratici con più agenti](multi-agent-use-cases.md)
 
 ## Quali documenti mancano per maggio?

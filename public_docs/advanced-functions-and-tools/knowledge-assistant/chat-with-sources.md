@@ -1,5 +1,7 @@
 # Chat con le fonti
 
+[Quale agente è adatto alla mia domanda?](choose-the-right-agent.md)
+
 In **Chat** fai una domanda con parole tue e Company Brain risponde dai documenti delle tue basi di conoscenza. Ogni risposta che proviene da un documento mostra un riferimento alla fonte. Un clic apre il documento accanto alla risposta.
 
 {% hint style="info" %}
@@ -12,7 +14,7 @@ Tutti gli esempi di questa pagina utilizzano **dati demo inventati**: aziende fi
 2. Scegli un agente con il pulsante sotto il campo di input. **Standard** è l'agente predefinito.
 3. Scrivi la domanda in **Poni una domanda o descrivi un'attività...** e inviala.
 
-<figure><img src="../../.gitbook/assets/cb-agent-picker-it.png" alt="Campo di input della chat con la selezione degli agenti aperta: gli agenti integrati Standard, Thorough, Wiki Questioner e DocBits Data Analyst, poi gli agenti personalizzati"><figcaption><p>La selezione dell'agente sotto il campo di input. Prima gli agenti integrati, poi i tuoi agenti personalizzati.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-it.png" alt="Campo di input della chat con la selezione degli agenti aperta: gli agenti integrati Standard, Thorough, Domande al wiki e Analista dati DocBits, poi gli agenti personalizzati"><figcaption><p>La selezione dell'agente sotto il campo di input. Prima gli agenti integrati, poi i tuoi agenti personalizzati.</p></figcaption></figure>
 
 Sotto il campo di input trovi anche:
 

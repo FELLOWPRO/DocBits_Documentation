@@ -1,5 +1,7 @@
 # Company Brain für Recht und Verträge
 
+[Zurück zum Übungspaket und zur Schrittfolge](../knowledge-transfer.md)
+
 ## Kanzleipraxis · Vergleichsangebot in der Musterakte FL-2026-017
 
 **Sie bereiten einen Rückruf bei der Mandantschaft vor. In der Akte stehen drei Beträge. Welcher stammt von der Gegenseite?**

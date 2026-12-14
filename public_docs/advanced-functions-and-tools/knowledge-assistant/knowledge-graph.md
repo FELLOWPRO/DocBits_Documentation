@@ -1,5 +1,7 @@
 # Wissensgraph: was er leistet und wann Sie ihn einschalten
 
+[Eigene Informationen und Verbindungen herausarbeiten · Übung mit PDFs und Screenshots](knowledge-transfer.md)
+
 Ein **Wissensgraph** ist eine Karte der Dinge in Ihren Dokumenten und ihrer Verbindungen. Beim Lesen eines Dokuments kann Company Brain **Entitäten** (Firmen, Personen, Verträge, Bestellungen, Produkte) und die **Verbindungen** dazwischen herausgreifen, zum Beispiel „Lieferant stellt Rechnung aus“ oder „Firma bürgt für Vertrag“. Stellen Sie eine Frage, kann der Assistent diesen Verbindungen folgen und so zugehörige Stellen in anderen Dokumenten finden, die eine einfache Textsuche nicht erreicht.
 
 Der Schalter heißt in den Einstellungen einer Wissensbasis **Entitäten-Beziehungs-Extraktion aktivieren**. Diese Seite erklärt, was er tut, was er kostet und wie Sie das Ergebnis nutzen.

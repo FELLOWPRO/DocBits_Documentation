@@ -1,5 +1,7 @@
 # Eine Wissensdatenbank einrichten
 
+[Die erste Wissensbasis einrichten · Übung mit PDFs und Screenshots](knowledge-transfer.md)
+
 Wenn Sie eine Wissensdatenbank anlegen, legen Sie fest, wie DocBits Ihre Dokumente liest. Diese Seite erklärt jede Auswahl mit einem Beispiel, damit Sie gleich beim ersten Mal die richtige treffen. Einiges lässt sich nicht mehr ändern, sobald die Wissensdatenbank Dokumente enthält.
 
 {% hint style="info" %}

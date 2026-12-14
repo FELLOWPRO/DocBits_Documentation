@@ -135,9 +135,13 @@ De ingebouwde agents zijn ingesteld om alle kennisbanken te doorzoeken die u mag
 De twee gespecialiseerde agents helpen alleen bij kennisbanken met de bijbehorende index. Acht van de negen brancheprofielen gebruiken de standaard documentzoekopdracht ("RAG Search") en hebben noch een Wiki noch een kennisgrafiek. Het profiel **Legal and contracts** bouwt een kennisgrafiek in zijn kennisbank **Contracts and amendments** (zie [Juridisch en contracten](industry-templates/legal-and-contracts.md)). De optie Wiki en de instelling voor de kennisgrafiek worden aangeboden in de instellingen van de kennisbank, en beide agents verschijnen in de agentlijst. Wij hebben Wiki en kennisgrafiek getest op aparte demokennisbanken, niet end-to-end op de brancheprofielen.
 ## Wat is in uw omgeving ingeschakeld?
 
-Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen.
+Onder Instellingen, Organisatie, Functies ziet u de status van elke functie. Die geldt voor uw organisatie en kan afwijken van onze testomgeving.
 
-In onze testomgeving waren eigen modellen en MCP-diensten geactiveerd. Websuche, externe gegevensbronnen, code-omgeving en kanalen waren nog niet beschikbaar. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
+* **Aan:** de organisatie staat de functie toe. Zelf toegevoegde modellen zijn bijvoorbeeld alleen bruikbaar zolang **Eigen modellen** (Own models) op **Aan** staat.
+* **Uit:** de functie wordt aangeboden, maar is uitgeschakeld. Controleer de vereisten; daarna kan een beheerder de functie inschakelen.
+* **Nog niet beschikbaar:** de functie wordt momenteel niet aangeboden in uw omgeving en u kunt ze niet inschakelen.
+
+In onze testomgeving stonden eigen modellen en MCP-diensten bij de laatste controle aan. Webzoekopdracht, gegevensbronnen, codesandbox en kanalen toonden Nog niet beschikbaar. Dit is een momentopname, geen belofte. Bepalend is wat uw omgeving toont onder Instellingen, Organisatie, Functies. Wij beloven deze functies, of een bepaald kanaal of een bepaalde koppeling, niet voor uw omgeving. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
 
 [Administratie](administration.md) · [Samenwerken met meerdere agenten](multi-agent.md)
 

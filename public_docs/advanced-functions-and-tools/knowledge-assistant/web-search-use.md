@@ -1,6 +1,6 @@
 # Webzoekopdrachten in de assistent gebruiken
 
-> Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen. In onze testomgeving waren eigen modellen en MCP-diensten geactiveerd. Websuche, externe gegevensbronnen, code-omgeving en kanalen waren nog niet beschikbaar. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding. [Administratie](administration.md)
+> Onder Instellingen, Organisatie, Functies ziet u de status van elke functie (**Aan**, **Uit** of **Nog niet beschikbaar**). Deze pagina geldt alleen als de schakelaar **Webzoekopdracht** (Web search) in uw omgeving niet **Nog niet beschikbaar.** toont. Wij beloven webzoekopdrachten niet voor elke omgeving. [Administratie](administration.md)
 
 Met webzoekopdrachten kan Company Brain naast uw eigen documenten ook **openbare informatie op internet** opzoeken, bijvoorbeeld het actuele adres van een bedrijf of de actuele basisrente. Een beheerder schakelt de functie per organisatie in. Ze staat **standaard uit**. Deze pagina is bedoeld voor **gebruikers**; beheerders vinden de instellingen onder [Webzoekopdrachten inschakelen en beheren](web-search-admin.md).
 

@@ -1,5 +1,7 @@
 # Multi-Agenten im Einsatz
 
+[Welcher Agent passt zu meiner Frage?](choose-the-right-agent.md)
+
 [12 Praxisfälle mit mehreren Agenten](multi-agent-use-cases.md)
 
 ## Welche Nachweise fehlen für den Einsatz im Mai?

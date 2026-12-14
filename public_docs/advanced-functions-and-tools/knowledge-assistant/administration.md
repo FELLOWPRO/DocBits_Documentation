@@ -43,6 +43,7 @@
 | **Skills** | 为助手安装并运行额外的能力。它们来自外部来源。需要代码沙盒。 |
 | **Local browser** | 助手可以控制已连接计算机上的浏览器，并在其中打开网页。 |
 | **Memory** | 助手跨对话记住关于人员的细节并将其存储。 |
+| **Voice input** | 语音输入会被发送到语音服务并转换为文字。 |
 | **Own models** | 使用您自己的 AI 模型和自己的密钥。 |
 | **Channels** | 让助手可以从外部访问，例如通过聊天服务。 |
 | **MCP services** | 助手可以调用的外部工具服务。问题和数据会发送给这些服务。 |
@@ -53,9 +54,9 @@
 | **Unit of measure reconciliation** | 助手逐行比对发票、采购订单、收货单和提单。只读。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 |
 | **Supply chain investigations** | 五个调查工具，涉及采购订单变更、收货、到期日、核对和供应商质量。仅用于调查，不做过账。 |
 
-有些开关在您的环境中显示 **Not available yet.**。这表示该环境不提供此功能。您添加的模型只有在 **Own models** 为 **On** 时才能使用。我们不承诺您的环境提供网页搜索、渠道、代码沙箱、数据源，也不承诺提供具体的渠道或连接；您的组织能使用什么，以“功能”页面显示为准。例如，在我们的开发环境中，2026 年 12 月 14 日 **Own models** 为 **On**，**Web search**、**Channels**、**Code sandbox** 和 **Data sources** 显示 **Not available yet.**。
+有些开关在您的环境中显示**尚不可用**。这表示该环境不提供此功能。您添加的模型只有在**自定义模型**（Own models）为**开启**时才能使用。我们不承诺您的环境提供网页搜索、渠道、代码沙箱、数据源，也不承诺提供具体的渠道或连接；您的组织能使用什么，以“功能”页面显示为准。在我们的开发环境中，最近一次检查时**自定义模型**为**开启**，**网页搜索**、**渠道**、**代码沙箱**和**数据源**显示**尚不可用**。
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## 子组织
 

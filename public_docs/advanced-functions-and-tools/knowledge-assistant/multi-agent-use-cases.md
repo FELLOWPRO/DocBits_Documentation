@@ -2,6 +2,27 @@
 
 Que tarefa consome tempo da sua equipa todas as semanas? Escolha um caso e experimente-o primeiro com os dados fictícios do pedido. Não precisa de ficheiros próprios.
 
+## Que tarefa pretende resolver?
+
+Selecione abaixo o seu domínio. Os casos breves funcionam diretamente no chat. Nas páginas de exercícios ligadas encontra ficheiros, funções e perguntas de controlo para o trabalho com bases de conhecimento próprias.
+
+| Oficina prática | Pergunta | Grandeza medida |
+| --- | --- | --- |
+| [Compras](multi-agent-use-cases/supplier-change.md) | Que componentes teríamos de reavaliar numa mudança? | Artigos sem comprovação correspondente |
+| [Manutenção](multi-agent-use-cases/maintenance-handover.md) | Qual das duas bombas de aspeto igual foi convertida? | Perguntas do substituto até à escolha correta da peça |
+| [Vendas](multi-agent-use-cases/tender-check.md) | Que posição ainda não podemos oferecer de forma vinculativa? | Requisitos em aberto antes da entrega da proposta |
+| [Serviço](multi-agent-use-cases/service-diagnosis.md) | O novo defeito tem a mesma causa do último? | Casos com solução comprovada na primeira conversa |
+| [Escritório de advogados](multi-agent-use-cases/legal-offers.md) | Que valores foram efetivamente oferecidos? | Minutas classificadas incorretamente como oferta |
+| [Imobiliário](multi-agent-use-cases/property-charges.md) | Que prestação foi contabilizada duas vezes? | Posições registadas em duplicado para reverificação |
+| [Recursos humanos](multi-agent-use-cases/onboarding.md) | Como reconhece uma nova colega que o processo padrão aqui não chega? | Exceções corretamente reconhecidas num teste às cegas |
+| [Construção](multi-agent-use-cases/construction-changes.md) | Que prestação mudou em relação ao estado encomendado? | Alterações sem encomenda associada |
+| [Logística](multi-agent-use-cases/freight-handover.md) | Em que ponto de transmissão está documentada a primeira divergência? | Tempo até ao processo de comprovativos completo |
+| [TI](multi-agent-use-cases/it-instructions.md) | Que instrução de trabalho temos de rever após a atualização? | Passos desatualizados após a atualização |
+| [Qualidade](multi-agent-use-cases/quality-check.md) | A medida corretiva foi verificada no lote seguinte? | Medidas sem reverificação documentada |
+| [Atendimento ao cliente](multi-agent-use-cases/customer-promises.md) | Que compromissos da última conversa estão ainda em aberto? | Compromissos com estado não esclarecido |
+
+[Todos os doze pacotes de exercícios (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-pt-144.zip) · [Tempo necessário e projeto-piloto](multi-agent-use-cases/pilot.md)
+
 ## Início com dois agentes
 
 1. Abra um novo chat no Company Brain. Selecione abaixo do campo de entrada o agente para pesquisa aprofundada. Copie todo o pedido de um exemplo para o campo de entrada e envie-o.

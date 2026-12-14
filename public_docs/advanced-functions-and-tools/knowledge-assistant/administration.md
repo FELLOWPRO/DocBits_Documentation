@@ -56,7 +56,7 @@
 
 有些开关在您的环境中显示**尚不可用**。这表示该环境不提供此功能。您添加的模型只有在**自定义模型** (Own models)（Own models）为**开启**时才能使用。我们不承诺您的环境提供网页搜索、渠道、代码沙箱、数据源，也不承诺提供具体的渠道或连接；您的组织能使用什么，以“功能”页面显示为准。在我们的开发环境中，最近一次检查时**自定义模型**为**开启**，**网页搜索** (Web search)、**渠道** (Channels)、**代码沙箱** (Code sandbox)和**数据源** (Data sources)显示**尚不可用**。
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## 子组织
 

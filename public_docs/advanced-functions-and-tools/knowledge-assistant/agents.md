@@ -1,5 +1,7 @@
 # Agents
 
+[12 business cases for multiple agents](multi-agent-use-cases.md)
+
 [How to work with multiple agents](multi-agent.md)
 
 An agent is a specialist with fixed instructions and fixed knowledge bases. You choose it in **Chat**, and the same agent can run in an automation. Company Brain brings built-in agents, the industry templates add three more each, and you can create your own.

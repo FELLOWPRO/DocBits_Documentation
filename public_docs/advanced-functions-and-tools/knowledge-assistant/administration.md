@@ -1,5 +1,7 @@
 # Administration
 
+Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können. [Multi-Agenten im Einsatz](multi-agent.md)
+
 Diese Seite richtet sich an Administratoren. Sie listet alles auf, was Sie für Company Brain einrichten, und wo Sie es finden. Mitglieder ohne Administratorrechte nutzen den Chat, die Wissensbasen und die Agenten, die Sie bereitstellen.
 
 ## Company Brain einschalten

@@ -1,10 +1,12 @@
 # Lernpfad · Wissen weitergeben
 
+[Multi-Agenten im Einsatz](multi-agent.md)
+
 ## Wenn die erfahrenste Kollegin geht
 
 Am Freitag verabschiedet sich die Serviceleiterin in den Ruhestand. Am Montag fragt ein Kunde, wann er mit einer Antwort zur „Blauen Sieben“ rechnen kann. Die neue Kollegin kennt weder den Spitznamen noch die Ausnahme im Servicevertrag.
 
-Die Belegerfassung kann zum Beispiel die Rechnungsnummer, den Preis und die Artikelnummer aus einer Rechnung übernehmen. Für die Antwort an den Kunden brauchen Sie drei weitere Informationen aus drei anderen Unterlagen. Wie heißt die Maschine offiziell? Welcher Nachtrag betrifft sie? Welche Angabe fehlt in der Meldung? Genau das üben Sie hier.
+Aus einer Rechnung liest DocBits Artikelnummer und Preis. Der Kunde fragt aber nach einer Antwortfrist. Dafür müssen Sie den alten Namen der Maschine kennen, den richtigen Nachtrag finden und prüfen, ob der Kunde alle nötigen Angaben mitgeschickt hat.
 
 Erfahrung, die nur im Kopf einer Person steckt, lässt sich nicht durchsuchen. Halten Sie vor dem Wechsel einen echten Ausnahmefall fest. Fragen Sie: Woran haben Sie das Problem erkannt? Welche Regel greift hier nicht? Wen haben Sie gefragt? Wo liegt der Nachweis? Lassen Sie die Fachkraft das Protokoll vor der Ablage prüfen.
 

@@ -102,16 +102,16 @@ Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung b
 | Aussage | Kennzeichnung |
 | --- | --- |
 | Die Antwortzeit lag im Mittel bei 6 bis 9 Sekunden, einzelne Antworten bei bis zu 25 Sekunden (mehrere Tests liefen gleichzeitig). Fragen zu Widersprüchen dauerten am längsten (11 bis 15 Sekunden). Keine Antwort dauerte länger als 60 Sekunden. | Im Test belegt |
+## Was ist in Ihrer Umgebung freigeschaltet?
 
-## Nicht verfügbar
+Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können.
 
-Die Websuche ist optional und standardmäßig aus; ein Administrator schaltet sie ein (siehe [Websuche aktivieren und steuern](web-search-admin.md) und [Websuche im Assistenten nutzen](web-search-use.md)). Sie ist als Best Effort gekennzeichnet und ersetzt keine Registerabfrage. Ein eigener Suchanbieter mit eigenem Schlüssel ist geplant und noch nicht verfügbar.
+In unserer Testumgebung waren eigene Modelle und MCP-Dienste aktiviert. Websuche, externe Datenquellen, Code-Umgebung und Kanäle waren noch nicht verfügbar. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
 
-Folgendes gehört heute nicht zu Company Brain und wird nicht angeboten: Ausführen von Code in einer Sandbox, Chat-Kanäle wie E-Mail oder Messenger, eigene Sprachmodelle und eine Desktop-App. Einen Termin nennen wir für nichts davon.
+[Administration](administration.md) · [Multi-Agenten im Einsatz](multi-agent.md)
 
 ## Nicht getestet (keine Aussage möglich)
 
-* Chat-Anhänge, das Gedächtnis des Assistenten und die automatische Übernahme aus externen Datenquellen.
 * Last aus mehreren Organisationen gleichzeitig, sehr große Importe, parallele Uploads von Dateien über 20 MB.
 * Download von mehr als 200 Dokumenten oder sehr großen Mengen.
 * Verhalten bei Ausfall des Zusammenfassungs- oder Embedding-Dienstes während einer Textänderung.

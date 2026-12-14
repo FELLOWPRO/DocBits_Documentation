@@ -1,5 +1,7 @@
 # Multi-Agenten im Einsatz
 
+[12 Praxisfälle mit mehreren Agenten](multi-agent-use-cases.md)
+
 ## Welche Nachweise fehlen für den Einsatz im Mai?
 
 Der Einkauf hat ein Zertifikat mit Ablaufdatum. Die Qualitätssicherung hat einen Materialnachweis ohne Datum. Wer nur nach abgelaufenen Dokumenten sucht, übersieht die zweite Rückfrage. Lassen Sie beide Nachweise getrennt prüfen und geben Sie dem Team eine gemeinsame Liste für das Lieferantengespräch.

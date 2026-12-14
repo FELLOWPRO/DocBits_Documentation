@@ -56,7 +56,7 @@ Some functions send data out of DocBits or run outside your organization. Each o
 
 Some switches show **Not available yet.** in your environment. That function is not offered there. Models you added yourself can be used only while **Own models** is **On**. We do not promise Web search, Channels, Code sandbox, Data sources or a specific channel or connector for your environment; the Functions screen shows what your organization can use. In our development environment, **Own models** most recently showed **On**, while **Web search**, **Channels**, **Code sandbox** and **Data sources** showed **Not available yet.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sub-organizations
 

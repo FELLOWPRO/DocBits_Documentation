@@ -1,5 +1,7 @@
 # Agenci
 
+[12 przykładów współpracy kilku agentów](multi-agent-use-cases.md)
+
 [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 Agent to specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Wybierasz go w **Czacie**, a ten sam agent może działać w automatyzacji. Company Brain ma wbudowanych agentów, szablony branżowe dodają po trzech kolejnych, a własnych możesz tworzyć samodzielnie.

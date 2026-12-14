@@ -1,5 +1,7 @@
 # Jak zlecić zadanie kilku agentom
 
+[12 przykładów współpracy kilku agentów](multi-agent-use-cases.md)
+
 ## Jakich dokumentów brakuje na maj?
 
 Dział zakupów ma certyfikat z datą ważności. Dział kontroli jakości ma atest materiału bez daty. Kto szuka tylko przeterminowanych dokumentów, przeocza drugie pytanie. Zleć osobne sprawdzenie obu dokumentów i przekaż zespołowi wspólną listę do rozmowy z dostawcą.

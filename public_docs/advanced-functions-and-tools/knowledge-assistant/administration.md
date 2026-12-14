@@ -56,7 +56,7 @@ Alcune funzioni inviano dati fuori da DocBits o vengono eseguite fuori dalla tua
 
 Alcuni interruttori mostrano **Non ancora disponibile.** nel tuo ambiente. Quella funzione lì non è offerta. I modelli che hai aggiunto sono utilizzabili solo finché **Modelli personali** (Own models) è su **Attivato**. Non promettiamo la ricerca sul web, i canali, la sandbox di codice, le fonti di dati né un canale o connettore specifico per il tuo ambiente; la schermata Funzioni mostra ciò che la tua organizzazione può usare. Nel nostro ambiente di sviluppo, nell'ultima verifica, **Modelli personali** mostrava **Attivato**, mentre **Ricerca sul web** (Web search), **Canali** (Channels), **Sandbox di codice** (Code sandbox) e **Fonti di dati** (Data sources) mostravano **Non ancora disponibile.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sotto-organizzazioni
 

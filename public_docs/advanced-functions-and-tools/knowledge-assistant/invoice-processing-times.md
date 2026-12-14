@@ -27,7 +27,7 @@ Bevat een contract een betalingstermijn (bijvoorbeeld in een raamovereenkomst), 
 ## Hoe u het vraagt
 
 1. Open **Company Brain** → **Chat**.
-2. Kies onder het invoerveld de agent **Smart Reasoning**. Zie [De juiste agent kiezen](choose-the-right-agent.md).
+2. Kies onder het invoerveld de agent **Thorough**. Zie [De juiste agent kiezen](choose-the-right-agent.md).
 3. Vraag naar één factuur en geef het **factuurnummer** of de **document-ID**.
 
 Voorbeelden van vragen:

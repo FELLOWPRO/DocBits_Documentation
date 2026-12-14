@@ -10,7 +10,7 @@ Een agent is een specialist met vaste instructies en vaste kennisbanken. U kiest
 
 Open **Company Brain** → **Agenten**. De tabbladen **Alle**, **Met ster**, **Recent** en **Werkruimte** filteren de lijst. De kaarten zijn gegroepeerd:
 
-* **Ingebouwd:** de agents die bij Company Brain horen: **Standard**, **Thorough**, **Wiki Questioner** en **DocBits Data Analyst**. [De juiste agent kiezen](choose-the-right-agent.md) legt uit hoe ze verschillen.
+* Agent in de chat · **Standard**, **Thorough**, **Wiki-vragen**, **DocBits-data-analist**, **Kennisgrafiek-expert**. [De juiste agent kiezen](choose-the-right-agent.md)
 * **Gemaakt door mij:** uw eigen agents.
 * **Werkruimte · Andere leden:** agents van uw collega's en van brancheprofielen.
 

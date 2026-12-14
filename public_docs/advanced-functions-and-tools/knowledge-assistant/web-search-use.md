@@ -18,7 +18,7 @@ De voorbeelden op deze pagina zijn algemeen. Het hier beschreven gedrag hebben w
 2. De assistent stelt een zoektekst voor. Tenzij uw beheerder **Web search without confirmation** heeft ingeschakeld, ziet u de tekst met de vraag "This search text will be sent to the web search:" en kiest u **Send** of **Don't send**. Er verlaat niets DocBits totdat u bevestigt.
 3. De assistent ontvangt de resultaten en antwoordt met de bronnen die hij heeft gebruikt. Webresultaten zijn koppelingen naar openbare pagina's.
 
-Het scherm vermeldt dat webzoekopdrachten in de modus Smart Reasoning werken en in Quick Answer uit staan. Zie [De juiste agent kiezen](choose-the-right-agent.md).
+Het scherm vermeldt dat webzoekopdrachten in de modus Thorough werken en in Standard uit staan. Zie [De juiste agent kiezen](choose-the-right-agent.md).
 
 Heeft uw beheerder **Web search without confirmation** ingeschakeld, dan wordt een zoektekst die uit uw vraag komt zonder te vragen verzonden. Volgens de melding op het scherm worden zoektermen die de assistent zelf heeft geformuleerd nog steeds altijd bevestigd.
 

@@ -1,5 +1,7 @@
 # Agenten
 
+[12 Praxisfälle mit mehreren Agenten](multi-agent-use-cases.md)
+
 [Multi-Agenten im Einsatz](multi-agent.md)
 
 [Die Prüfung an einen Agenten übergeben · Übung mit PDFs und Screenshots](knowledge-transfer.md)

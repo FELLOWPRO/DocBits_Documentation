@@ -1,5 +1,7 @@
 # Company Brain
 
+[12 Praxisfälle mit mehreren Agenten](multi-agent-use-cases.md)
+
 [Multi-Agenten im Einsatz](multi-agent.md)
 
 **Wenn die erfahrenste Kollegin geht**

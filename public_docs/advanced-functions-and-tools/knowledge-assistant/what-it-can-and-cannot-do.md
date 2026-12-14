@@ -102,16 +102,16 @@ Le domande sul luogo di elaborazione, sul modello linguistico utilizzato e sui c
 | Affermazione | Etichetta |
 | --- | --- |
 | Il tempo di risposta è stato in media da 6 a 9 secondi, per singole risposte fino a 25 secondi (più test sono stati eseguiti contemporaneamente). Le domande sulle contraddizioni hanno richiesto più tempo (da 11 a 15 secondi). Nessuna risposta ha richiesto più di 60 secondi. | Provato nel test |
+## Che cosa è abilitato nel suo ambiente?
 
-## Non disponibile
+In Impostazioni, Organizzazione, Funzioni vede lo stato. Attivo significa che l'organizzazione consente la funzione. Con Disattivo verifichi i prerequisiti. Non ancora disponibile significa che qui al momento non può attivare la funzione.
 
-La ricerca web è facoltativa e disattivata per impostazione predefinita; la attiva un amministratore (vedi [Attivare e controllare la ricerca web](web-search-admin.md) e [Usare la ricerca web nell'assistente](web-search-use.md)). È contrassegnata come best effort e non sostituisce una consultazione di registro. Un provider di ricerca proprio con una chiave propria è pianificato e non ancora disponibile.
+Nel nostro ambiente di prova erano attivati modelli propri e servizi MCP. Ricerca web, fonti di dati esterne, ambiente di codice e canali non erano ancora disponibili. La presenza di un interruttore non prova da sola una connessione utilizzabile.
 
-Queste funzioni oggi non fanno parte di Company Brain e non sono offerte: esecuzione di codice in una sandbox, canali di chat come e-mail o messenger, modelli linguistici propri e un'app desktop. Non indichiamo alcuna data per nessuna di esse.
+[Amministrazione](administration.md) · [Come far collaborare più agenti](multi-agent.md)
 
 ## Non testato (nessuna affermazione possibile)
 
-* Allegati della chat, memoria dell'assistente e acquisizione automatica da fonti di dati esterne.
 * Carico da più organizzazioni contemporaneamente, importazioni molto grandi, caricamenti paralleli di file superiori a 20 MB.
 * Download di più di 200 documenti o di volumi molto grandi.
 * Comportamento in caso di guasto del servizio di riepilogo o di embedding durante una modifica del testo.

@@ -1,5 +1,7 @@
 # Company Brain
 
+[Come far collaborare più agenti](multi-agent.md)
+
 **Quando se licenzia la collega più esperta**
 
 Venerdì la responsabile del servizio va in pensione. Lunedì un cliente chiede quando può aspettarsi una risposta riguardo alla «Sette Blu». La nuova collega non conosce né il soprannome né la clausola di eccezione nel contratto di servizio.

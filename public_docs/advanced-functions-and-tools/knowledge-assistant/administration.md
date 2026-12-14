@@ -1,5 +1,7 @@
 # Amministrazione
 
+In Impostazioni, Organizzazione, Funzioni vede lo stato. Attivo significa che l'organizzazione consente la funzione. Con Disattivo verifichi i prerequisiti. Non ancora disponibile significa che qui al momento non può attivare la funzione. [Come far collaborare più agenti](multi-agent.md)
+
 Questa pagina è per gli amministratori. Elenca tutto ciò che configuri per Company Brain e dove trovarlo. I membri senza diritti di amministratore usano la Chat, le basi di conoscenza e gli agenti che metti a disposizione.
 
 ## Attivare Company Brain

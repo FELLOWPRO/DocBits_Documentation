@@ -163,6 +163,12 @@ _Company Brain: von gemeinsamem Wissen zur Agenten-Automatisierung · Deutsch ·
 
 [Company-Brain-Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/de.mp4)
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/de.mp4" %}
+
+_DocBits Company Brain in 78 Sekunden: von verstreuten Dokumenten zu Antworten mit Quellen · Demo mit erfundenen Daten · Deutsch · 1:18 Min. · FullHD_
+
+[Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/de.mp4)
+
 <figure><img src="../../.gitbook/assets/cb-chat-start-de.png" alt="Company Brain mit den Reitern Chat, Wissensdatenbank, Agenten, Automatisierungen, Werkzeuge, Gemeinsamer Bereich und Einstellungen und einem leeren Chat mit dem Eingabefeld"><figcaption><p>Company Brain im DocBits-Client: oben die Reiter, darunter ein leerer Chat.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-source-preview-de.png" alt="Chat-Antwort zu einem Nachtrag mit der Quellenvorschau rechts, die das gescannte Dokument und den Hinweis Auf Seite 1 gefunden zeigt"><figcaption><p>Eine Antwort mit ihrer Quelle: Das Dokument öffnet sich neben dem Chat.</p></figcaption></figure>

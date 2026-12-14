@@ -35,26 +35,26 @@
 
 | 功能 | 作用 |
 | --- | --- |
-| **Web search** | 助手可以搜索互联网。搜索查询会离开 DocBits。请参阅[启用并控制网络搜索](web-search-admin.md)。 |
-| **Web search without confirmation** | 来自问题本身的搜索文本会在不询问的情况下发送。需要先开启网络搜索。 |
-| **Import from web addresses** | 可以把网址对应的页面添加到知识库。DocBits 会从互联网获取这些网址。 |
-| **Data sources** | 连接外部服务作为文档来源。会与这些服务交换数据。 |
-| **Code sandbox** | 助手在隔离的环境中运行程序代码，并可借此创建文件。 |
-| **Skills** | 为助手安装并运行额外的能力。它们来自外部来源。需要代码沙盒。 |
-| **Local browser** | 助手可以控制已连接计算机上的浏览器，并在其中打开网页。 |
-| **Memory** | 助手跨对话记住关于人员的细节并将其存储。 |
-| **Voice input** | 语音输入会被发送到语音服务并转换为文字。 |
-| **Own models** | 使用您自己的 AI 模型和自己的密钥。 |
-| **Channels** | 让助手可以从外部访问，例如通过聊天服务。 |
-| **MCP services** | 助手可以调用的外部工具服务。问题和数据会发送给这些服务。 |
-| **Images and documents with pictures** | 问题中的图片和文档会发送到平台的 AI 服务进行描述。照片中可能出现人物。 |
-| **Knowledge graph** | 使用 AI 模型从文档中提取实体和关系，并与知识库一起存储。合同当事方和图谱相关问题需要它。请参阅[知识图谱](knowledge-graph.md)。 |
-| **Automatic import of DocBits documents** | 所选类型的文档在达到所选状态时会被复制到知识库中。在 DocBits 中删除文档会同时删除副本。 |
+| **网页搜索** (Web search) | 助手可以搜索互联网。搜索查询会离开 DocBits。请参阅[启用并控制网络搜索](web-search-admin.md)。 |
+| **无需确认的网页搜索** (Web search without confirmation) | 来自问题本身的搜索文本会在不询问的情况下发送。需要先开启网络搜索。 |
+| **从网址导入** (Import from web addresses) | 可以把网址对应的页面添加到知识库。DocBits 会从互联网获取这些网址。 |
+| **数据源** (Data sources) | 连接外部服务作为文档来源。会与这些服务交换数据。 |
+| **代码沙箱** (Code sandbox) | 助手在隔离的环境中运行程序代码，并可借此创建文件。 |
+| **技能** (Skills) | 为助手安装并运行额外的能力。它们来自外部来源。需要代码沙盒。 |
+| **本地浏览器** (Local browser) | 助手可以控制已连接计算机上的浏览器，并在其中打开网页。 |
+| **记忆** (Memory) | 助手跨对话记住关于人员的细节并将其存储。 |
+| **语音输入** (Voice input) | 语音输入会被发送到语音服务并转换为文字。 |
+| **自定义模型** (Own models) | 使用您自己的 AI 模型和自己的密钥。 |
+| **渠道** (Channels) | 让助手可以从外部访问，例如通过聊天服务。 |
+| **MCP 服务** (MCP services) | 助手可以调用的外部工具服务。问题和数据会发送给这些服务。 |
+| **图片和文档** (Images and documents with pictures) | 问题中的图片和文档会发送到平台的 AI 服务进行描述。照片中可能出现人物。 |
+| **知识图谱** (Knowledge graph) | 使用 AI 模型从文档中提取实体和关系，并与知识库一起存储。合同当事方和图谱相关问题需要它。请参阅[知识图谱](knowledge-graph.md)。 |
+| **DocBits 文档自动导入** (Automatic import of DocBits documents) | 所选类型的文档在达到所选状态时会被复制到知识库中。在 DocBits 中删除文档会同时删除副本。 |
 | **Invoice processing times** | 助手可以查询一张发票的天数花在了哪里。请参阅[设置发票处理时间](invoice-processing-times-setup.md)。 |
 | **Unit of measure reconciliation** | 助手逐行比对发票、采购订单、收货单和提单。只读。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 |
 | **Supply chain investigations** | 五个调查工具，涉及采购订单变更、收货、到期日、核对和供应商质量。仅用于调查，不做过账。 |
 
-有些开关在您的环境中显示**尚不可用**。这表示该环境不提供此功能。您添加的模型只有在**自定义模型**（Own models）为**开启**时才能使用。我们不承诺您的环境提供网页搜索、渠道、代码沙箱、数据源，也不承诺提供具体的渠道或连接；您的组织能使用什么，以“功能”页面显示为准。在我们的开发环境中，最近一次检查时**自定义模型**为**开启**，**网页搜索**、**渠道**、**代码沙箱**和**数据源**显示**尚不可用**。
+有些开关在您的环境中显示**尚不可用**。这表示该环境不提供此功能。您添加的模型只有在**自定义模型** (Own models)（Own models）为**开启**时才能使用。我们不承诺您的环境提供网页搜索、渠道、代码沙箱、数据源，也不承诺提供具体的渠道或连接；您的组织能使用什么，以“功能”页面显示为准。在我们的开发环境中，最近一次检查时**自定义模型**为**开启**，**网页搜索** (Web search)、**渠道** (Channels)、**代码沙箱** (Code sandbox)和**数据源** (Data sources)显示**尚不可用**。
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 

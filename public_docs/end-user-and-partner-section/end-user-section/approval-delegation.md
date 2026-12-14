@@ -16,6 +16,8 @@ Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles
 
 ![Délégations dans la barre latérale réduite avec le sous-menu ouvert](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-fr.png" alt="Ma délégation en décembre. Les colonnes vont du lundi au dimanche. Sélectionnez une barre pour en voir les détails."><figcaption><p>Ma délégation en décembre. Les colonnes vont du lundi au dimanche. Sélectionnez une barre pour en voir les détails.</p></figcaption></figure>
+
 *Illustration · allemand*
 
 ## Prévoir votre remplacement
@@ -113,7 +115,7 @@ Si votre organisation a activé l’assistant de configuration, vous pouvez l’
 
 DocBits refuse les rattachements qui créent une boucle, dépassent la profondeur maximale de la hiérarchie ou attribuent plusieurs responsables directs à une personne. Pour commencer, utilisez **Importer un fichier CSV** et **Suggestions de groupes** dans **Créer une organisation**. Vérifiez les rattachements avant de les appliquer.
 
-![Organigramme avec points de connexion et personnes sans responsable](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-fr.png" alt="Les lignes de l’organigramme de mon équipe indiquent les liens hiérarchiques. Les personnes sans responsable figurent à gauche."><figcaption><p>Les lignes de l’organigramme de mon équipe indiquent les liens hiérarchiques. Les personnes sans responsable figurent à gauche.</p></figcaption></figure>
 
 *Illustration · allemand*
 

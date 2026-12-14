@@ -1,10 +1,12 @@
 # Leerpad · Kennis overdragen
 
+[Samenwerken met meerdere agenten](multi-agent.md)
+
 ## Wanneer de meest ervaren collega vertrekt
 
 Op vrijdag gaat het hoofd van de servicedienst met pensioen. Maandag vraagt een klant wanneer hij een antwoord over de ‘Blauwe Zeven’ kan verwachten. De nieuwe collega kent de bijnaam en de uitzondering in het servicecontract nog niet.
 
-Boninvoer kan bijvoorbeeld factuurnummer, prijs en artikelnummer uit een factuur overnemen. Voor het antwoord aan de klant heeft u drie extra informatiepunten uit drie andere documenten nodig. Hoe heet de machine officieel? Welke wijzigingsovereenkomst is hierop van toepassing? Welke gegevens ontbreken in de melding? Precies dat oefent u hier.
+DocBits kan het artikelnummer en de prijs van een factuur lezen. Deze klant wil weten wanneer hij antwoord krijgt. Zoek uit om welke machine het gaat, welk addendum geldt en welk gegeven in de melding ontbreekt.
 
 Ervaring die alleen in iemands hoofd zit, is niet doorzoekbaar. Leg vóór de overdracht een echte uitzonderingsgeval vast. Stel de vragen: Waaraan hebt u het probleem herkend? Welke regel geldt hier niet? Wie hebt u geraadpleegd? Waar ligt het bewijs? Laat de vakbekwame medewerker het protocol vóór de opslag controleren.
 

@@ -835,6 +835,7 @@
 * [Kennisgrafiekverkenner](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [Leerpad · Kennis overdragen](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
+  * [Samenwerken met meerdere agenten](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
   * [Wat is de DocBits-kennisbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Een kennisbank inrichten](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Chatten met bronnen](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

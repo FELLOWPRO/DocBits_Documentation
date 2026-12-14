@@ -104,9 +104,13 @@ Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung b
 | Die Antwortzeit lag im Mittel bei 6 bis 9 Sekunden, einzelne Antworten bei bis zu 25 Sekunden (mehrere Tests liefen gleichzeitig). Fragen zu Widersprüchen dauerten am längsten (11 bis 15 Sekunden). Keine Antwort dauerte länger als 60 Sekunden. | Im Test belegt |
 ## Was ist in Ihrer Umgebung freigeschaltet?
 
-Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können.
+Unter Einstellungen, Organisation, Funktionen sehen Sie den Status jeder Funktion. Er gilt für Ihre Organisation und kann von unserer Testumgebung abweichen.
 
-In unserer Testumgebung waren eigene Modelle und MCP-Dienste aktiviert. Websuche, externe Datenquellen, Code-Umgebung und Kanäle waren noch nicht verfügbar. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
+* **An:** Die Organisation erlaubt die Funktion. Selbst angelegte Modelle sind zum Beispiel nur nutzbar, solange **Eigene Modelle** auf **An** steht.
+* **Aus:** Die Funktion wird angeboten, ist aber ausgeschaltet. Prüfen Sie die Voraussetzungen; danach kann ein Administrator sie einschalten.
+* **Noch nicht verfügbar:** Die Funktion wird in Ihrer Umgebung derzeit nicht angeboten, Sie können sie nicht einschalten.
+
+In unserer Testumgebung (geprüft am 14. Dezember 2026) waren eigene Modelle und MCP-Dienste an. Websuche, externe Datenquellen, Code-Umgebung und Kanäle zeigten Noch nicht verfügbar. Das ist ein Beispiel und keine Zusage: Wir sagen diese Funktionen oder einen bestimmten Kanal oder Anschluss für Ihre Umgebung nicht zu. Maßgeblich ist, was unter Einstellungen, Organisation, Funktionen angezeigt wird. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
 
 [Administration](administration.md) · [Multi-Agenten im Einsatz](multi-agent.md)
 

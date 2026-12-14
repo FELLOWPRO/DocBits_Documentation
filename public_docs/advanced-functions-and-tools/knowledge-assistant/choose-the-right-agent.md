@@ -122,22 +122,26 @@ Per il primo tentativo scelga un caso con risultato noto. Sostituisca poi i file
 
 ## Assistenti dei modelli settoriali
 
-I **Custom Agents** nell'elenco sono gli assistenti dei tuoi modelli settoriali (vedi [Modelli settoriali](industry-templates/README.md)). Sono pronti per i documenti di un settore: ognuno ha istruzioni fisse e lavora con le basi di conoscenza del proprio modello. Tutti lavorano in più passaggi e usano la ricerca, la lettura e l'elenco dei documenti; alcuni possono anche farti una domanda.
+I **Custom Agents** nell'elenco sono gli assistenti dei suoi modelli settoriali (veda [Modelli settoriali](industry-templates/README.md)). Sono pronti per i documenti di un settore: ognuno ha istruzioni fisse e lavora con le basi di conoscenza del proprio modello. Tutti lavorano in più passaggi e usano la ricerca, la lettura e l'elenco dei documenti; alcuni possono anche farle una domanda.
 
-Quando ne scegli uno, le sue basi di conoscenza compaiono come chip sopra il campo di input. Per domande sui documenti del tuo settore, scegli l'assistente corrispondente invece di un agente integrato.
+Quando ne sceglie uno, le sue basi di conoscenza compaiono come chip sopra il campo di input. Per domande sui documenti del suo settore, scelga l'assistente corrispondente invece di un agente integrato.
 
 ## Scegliere le basi di conoscenza
 
-Gli agenti integrati sono impostati per cercare in tutte le basi di conoscenza che puoi leggere. I chip sopra il campo di input mostrano quali basi di conoscenza vengono usate; puoi rimuoverne una con la sua **×** per restringere la ricerca. Poche basi di conoscenza pertinenti danno risposte più precise.
+Gli agenti integrati sono impostati per cercare in tutte le basi di conoscenza che può leggere. I chip sopra il campo di input mostrano quali basi di conoscenza vengono usate; può rimuoverne una con la sua **×** per restringere la ricerca. Poche basi di conoscenza pertinenti danno risposte più precise.
 
 ## Wiki e grafo della conoscenza: cosa aspettarsi
 
-I due agenti specializzati sono utili solo su basi di conoscenza che hanno il relativo indice. Otto dei nove modelli settoriali usano la ricerca documentale standard («RAG Search») e non hanno né un Wiki né un grafo della conoscenza. Il modello **Diritto e contratti** costruisce un grafo della conoscenza nella sua base di conoscenza **Contracts and amendments** (vedi [Diritto e contratti](industry-templates/legal-and-contracts.md)). L'opzione Wiki e l'impostazione del grafo della conoscenza sono disponibili nelle impostazioni della base di conoscenza ed entrambi gli agenti compaiono nell'elenco degli agenti. Abbiamo testato Wiki e grafo della conoscenza su basi di conoscenza demo separate, non end-to-end sui modelli settoriali.
+I due agenti specializzati sono utili solo su basi di conoscenza che hanno il relativo indice. Otto dei nove modelli settoriali usano la ricerca documentale standard («RAG Search») e non hanno né un Wiki né un grafo della conoscenza. Il modello **Diritto e contratti** costruisce un grafo della conoscenza nella sua base di conoscenza **Contracts and amendments** (veda [Diritto e contratti](industry-templates/legal-and-contracts.md)). L'opzione Wiki e l'impostazione del grafo della conoscenza sono disponibili nelle impostazioni della base di conoscenza ed entrambi gli agenti compaiono nell'elenco degli agenti. Abbiamo testato Wiki e grafo della conoscenza su basi di conoscenza demo separate, non end-to-end sui modelli settoriali.
 ## Che cosa è abilitato nel suo ambiente?
 
-In Impostazioni, Organizzazione, Funzioni vede lo stato. Attivo significa che l'organizzazione consente la funzione. Con Disattivo verifichi i prerequisiti. Non ancora disponibile significa che qui al momento non può attivare la funzione.
+In Impostazioni, Organizzazione, Funzioni vede lo stato di ogni funzione. Vale per la sua organizzazione e può differire dal nostro ambiente di prova.
 
-Nel nostro ambiente di prova erano attivati modelli propri e servizi MCP. Ricerca web, fonti di dati esterne, ambiente di codice e canali non erano ancora disponibili. La presenza di un interruttore non prova da sola una connessione utilizzabile.
+* **Attivato:** l'organizzazione consente la funzione. Ad esempio, i modelli che ha aggiunto sono utilizzabili solo finché **Modelli personali** (Own models) è su **Attivato**.
+* **Disattivato:** la funzione è offerta, ma disattivata. Verifichi i prerequisiti; poi un amministratore può attivarla.
+* **Non ancora disponibile:** la funzione al momento non è offerta nel suo ambiente e non può attivarla.
+
+Nel nostro ambiente di prova, nell'ultima verifica erano attivati modelli personali e servizi MCP. Ricerca sul web, fonti di dati, sandbox di codice e canali mostravano Non ancora disponibile. È un'istantanea, non una promessa. Conta ciò che mostra il suo ambiente in Impostazioni, Organizzazione, Funzioni. Non ci impegniamo su queste funzioni né su un canale o connettore specifico per il suo ambiente. La presenza di un interruttore non prova da sola una connessione utilizzabile.
 
 [Amministrazione](administration.md) · [Come far collaborare più agenti](multi-agent.md)
 

@@ -102,11 +102,15 @@ Le domande sul luogo di elaborazione, sul modello linguistico utilizzato e sui c
 | Affermazione | Etichetta |
 | --- | --- |
 | Il tempo di risposta è stato in media da 6 a 9 secondi, per singole risposte fino a 25 secondi (più test sono stati eseguiti contemporaneamente). Le domande sulle contraddizioni hanno richiesto più tempo (da 11 a 15 secondi). Nessuna risposta ha richiesto più di 60 secondi. | Provato nel test |
-## Che cosa è abilitato nel suo ambiente?
+## Che cosa è abilitato nel tuo ambiente?
 
-In Impostazioni, Organizzazione, Funzioni vede lo stato. Attivo significa che l'organizzazione consente la funzione. Con Disattivo verifichi i prerequisiti. Non ancora disponibile significa che qui al momento non può attivare la funzione.
+In Impostazioni, Organizzazione, Funzioni vedi lo stato di ogni funzione. Vale per la tua organizzazione e può differire dal nostro ambiente di prova.
 
-Nel nostro ambiente di prova erano attivati modelli propri e servizi MCP. Ricerca web, fonti di dati esterne, ambiente di codice e canali non erano ancora disponibili. La presenza di un interruttore non prova da sola una connessione utilizzabile.
+* **Attivato:** l'organizzazione consente la funzione. Ad esempio, i modelli che hai aggiunto sono utilizzabili solo finché **Modelli personali** (Own models) è su **Attivato**.
+* **Disattivato:** la funzione è offerta, ma disattivata. Verifica i prerequisiti; poi un amministratore può attivarla.
+* **Non ancora disponibile:** la funzione al momento non è offerta nel tuo ambiente e non puoi attivarla.
+
+Nel nostro ambiente di prova, nell'ultima verifica erano attivati modelli personali e servizi MCP. Ricerca sul web, fonti di dati, sandbox di codice e canali mostravano Non ancora disponibile. È un'istantanea, non una promessa. Conta ciò che mostra il tuo ambiente in Impostazioni, Organizzazione, Funzioni. Non ci impegniamo su queste funzioni né su un canale o connettore specifico per il tuo ambiente. La presenza di un interruttore non prova da sola una connessione utilizzabile.
 
 [Amministrazione](administration.md) · [Come far collaborare più agenti](multi-agent.md)
 

@@ -16,6 +16,8 @@
 
 ![侧边栏收起时展开的委托子菜单](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-zh.png" alt="十二月的代理日历按周一至周日排列。每个横条代表一段代理时间，点击横条即可查看详情。"><figcaption><p>十二月的代理日历按周一至周日排列。每个横条代表一段代理时间，点击横条即可查看详情。</p></figcaption></figure>
+
 *图示语言 · 德语*
 
 ## 安排他人代您审批
@@ -113,7 +115,7 @@
 
 如果分配会形成循环、超出允许的最大层级深度或使某人拥有多位直属上级，DocBits 会拒绝该分配。初次设置时，可以使用 **建立组织** 下的 **导入CSV** 和 **小组建议**。应用前请核对分配关系。
 
-![组织结构图中的连接点和没有直属上级的人员](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-zh.png" alt="团队组织架构图中的连线表示上下级关系。左侧列出尚未分配主管的人员。"><figcaption><p>团队组织架构图中的连线表示上下级关系。左侧列出尚未分配主管的人员。</p></figcaption></figure>
 
 *图示语言 · 德语*
 

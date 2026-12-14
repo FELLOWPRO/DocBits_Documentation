@@ -104,7 +104,7 @@ Unter Einstellungen, Organisation, Funktionen sehen Sie den Status jeder Funktio
 * **Aus:** Die Funktion wird angeboten, ist aber ausgeschaltet. Prüfen Sie die Voraussetzungen; danach kann ein Administrator sie einschalten.
 * **Noch nicht verfügbar:** Die Funktion wird in Ihrer Umgebung derzeit nicht angeboten, Sie können sie nicht einschalten.
 
-In unserer Testumgebung (geprüft am 14. Dezember 2026) waren eigene Modelle und MCP-Dienste an. Websuche, externe Datenquellen, Code-Umgebung und Kanäle zeigten Noch nicht verfügbar. Das ist ein Beispiel und keine Zusage: Wir sagen diese Funktionen oder einen bestimmten Kanal oder Anschluss für Ihre Umgebung nicht zu. Maßgeblich ist, was unter Einstellungen, Organisation, Funktionen angezeigt wird. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
+In unserer Testumgebung waren zuletzt Eigene Modelle und MCP-Dienste an. Websuche, Datenquellen, Code-Umgebung und Kanäle zeigten Noch nicht verfügbar. Das ist eine Momentaufnahme, kein Versprechen. Maßgeblich ist, was in Ihrer Umgebung unter Einstellungen, Organisation, Funktionen angezeigt wird. Wir sagen diese Funktionen oder einen bestimmten Kanal oder Anschluss für Ihre Umgebung nicht zu. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
 
 Ein Kanal legt fest, wo jemand eine Frage stellt. Eine Datenquelle liefert das Material für die Antwort. Über einen MCP-Dienst kann ein Agent ein externes Werkzeug aufrufen. Das bedeutet nicht automatisch, dass externe Programme auf Company Brain zugreifen können.
 

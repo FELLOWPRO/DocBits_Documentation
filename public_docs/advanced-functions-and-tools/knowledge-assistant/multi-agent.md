@@ -1,5 +1,7 @@
 # Come far collaborare più agenti
 
+[12 casi pratici con più agenti](multi-agent-use-cases.md)
+
 ## Quali documenti mancano per maggio?
 
 Gli acquisti hanno un certificato con data di scadenza. L'assicurazione qualità ha una certificazione del materiale senza data. Se cerca solo i documenti scaduti, rischia di trascurare il certificato senza data. Faccia verificare le due certificazioni separatamente e dia al team un elenco comune per il colloquio con il fornitore.

@@ -1,5 +1,7 @@
 # Agenti
 
+[12 casi pratici con più agenti](multi-agent-use-cases.md)
+
 [Come far collaborare più agenti](multi-agent.md)
 
 Un agente è uno specialista con istruzioni fisse e basi di conoscenza fisse. Lo scegli in **Chat** e lo stesso agente può essere eseguito in un'automazione. Company Brain include agenti integrati, i modelli settoriali ne aggiungono tre ciascuno e puoi crearne di tuoi.

@@ -1,5 +1,7 @@
 # Faire travailler plusieurs agents ensemble
 
+[Quel agent correspond à ma question ?](choose-the-right-agent.md)
+
 [12 cas pratiques multi-agents](multi-agent-use-cases.md)
 
 ## Quelles pièces manque-t-il pour le mois de mai ?

@@ -1,5 +1,7 @@
 # Graphe de connaissances : ce qu'il fait et quand l'activer
 
+[Activer le graphe de connaissances](choose-the-right-agent/knowledge-graph-expert.md)
+
 Un **graphe de connaissances** est une carte des éléments présents dans vos documents et de la manière dont ils sont reliés. Pendant qu'il lit un document, Company Brain peut en extraire des **entités** (entreprises, personnes, contrats, commandes, produits) et les **liens** qui les unissent, par exemple « le fournisseur émet une facture » ou « l'entreprise se porte caution du contrat ». Lorsque vous posez une question, l'assistant peut suivre ces liens pour trouver, dans d'autres documents, des passages associés qu'une simple recherche de texte n'atteindrait pas.
 
 Le commutateur s'appelle **Enable Entity-Relationship Extraction** dans les paramètres d'une base de connaissances. Cette page explique ce qu'il fait, ce qu'il coûte et comment exploiter le résultat.
@@ -64,7 +66,7 @@ La **Stratégie d'indexation** avec ses options **Recherche RAG** et **Base de c
 ## Exploiter le résultat
 
 * **Onglet Graph.** Ouvrez l'onglet **Graph** de la base de connaissances pour voir les entités et leurs liens sous forme d'image.
-* **Chat.** La recherche suit automatiquement les liens. Pour les questions sur des relations, choisissez l'agent **Knowledge Graph Expert**. Il recherche l'entité dans le graphe, puis vérifie chaque nom, numéro et date dans les passages d'origine. Voir [Choisir le bon agent](choose-the-right-agent.md).
+* **Chat.** La recherche suit automatiquement les liens. Pour les questions sur des relations, choisissez l'agent **Expert du graphe de connaissances**. Il recherche l'entité dans le graphe, puis vérifie chaque nom, numéro et date dans les passages d'origine. Voir [Choisir le bon agent](choose-the-right-agent.md).
 * **Vérification.** Contrôlez les types de lien proposés et les sources des liens comme décrit dans [Vérifier les types de connexion](review-connection-types.md) et [Choisir d'où provient une connexion](set-connection-source.md).
 
 ## À ne pas confondre avec le graphe du Wiki
@@ -74,7 +76,7 @@ Le **Wiki** d'une base de connaissances a sa propre image, qui montre quelles pa
 ## Limites
 
 * Le graphe vaut ce que vaut l'extraction. L'assistant peut manquer un lien ou nommer une entité différemment dans deux documents. Vérifiez toujours le passage source avant de vous fier à un lien.
-* Sans graphe, **Knowledge Graph Expert** se rabat sur une recherche textuelle et l'indique.
+* Sans graphe, **Expert du graphe de connaissances** se rabat sur une recherche textuelle et l'indique.
 * Le graphe ne donne aucun conseil juridique et ne prend aucune décision d'approbation, de paiement ou de conformité.
 
 ## Questions typiques

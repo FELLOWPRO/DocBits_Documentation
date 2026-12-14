@@ -27,7 +27,7 @@ La fonction suit la **vue de sous-organisation de l'utilisateur qui pose la ques
 
 ## Que vérifier après l'activation
 
-1. Posez une question sur **une facture connue** par numéro de facture ou ID de document dans **Chat** avec l'agent **Smart Reasoning**.
+1. Posez une question sur **une facture connue** par numéro de facture ou ID de document dans **Chat** avec l'agent **Thorough**.
 2. Comparez chaque étape et ses jours avec l'historique de la facture dans DocBits.
 3. Contrôlez une facture sans contrat : vous devriez voir « no structured contract ».
 4. Contrôlez une facture avec contrat : si la condition contractuelle et l'échéance de l'ERP diffèrent, l'assistant signale la contradiction.

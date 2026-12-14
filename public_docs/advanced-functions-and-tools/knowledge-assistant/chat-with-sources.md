@@ -1,5 +1,7 @@
 # Chat avec sources
 
+[Quel agent correspond à ma question ?](choose-the-right-agent.md)
+
 Dans **Chat**, vous posez une question avec vos propres mots et Company Brain répond à partir des documents de vos bases de connaissances. Chaque réponse issue d'un document affiche une référence de source. Un clic ouvre le document à côté de la réponse.
 
 {% hint style="info" %}
@@ -12,7 +14,7 @@ Tous les exemples de cette page utilisent des **données de démonstration inven
 2. Choisissez un agent avec le bouton sous le champ de saisie. **Standard** est l'agent par défaut.
 3. Saisissez la question dans **Posez une question ou décrivez une tâche...** et envoyez-la.
 
-<figure><img src="../../.gitbook/assets/cb-agent-picker-fr.png" alt="Champ de saisie du chat avec la sélection d'agent ouverte : agents intégrés Standard, Thorough, Wiki Questioner et DocBits Data Analyst, puis les agents personnalisés"><figcaption><p>La sélection d'agent sous le champ de saisie. Les agents intégrés viennent en premier, puis vos agents personnalisés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-fr.png" alt="Champ de saisie du chat avec la sélection d'agent ouverte : agents intégrés Standard, Thorough, Questions au wiki et Analyste de données DocBits, puis les agents personnalisés"><figcaption><p>La sélection d'agent sous le champ de saisie. Les agents intégrés viennent en premier, puis vos agents personnalisés.</p></figcaption></figure>
 
 Sous le champ de saisie, vous trouvez aussi :
 

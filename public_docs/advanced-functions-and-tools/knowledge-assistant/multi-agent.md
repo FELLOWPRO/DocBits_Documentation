@@ -1,5 +1,7 @@
 # Samenwerken met meerdere agenten
 
+[12 praktijkgevallen met meerdere agenten](multi-agent-use-cases.md)
+
 ## Welke documenten ontbreken nog voor mei?
 
 Inkoop heeft een certificaat met vervaldatum. De kwaliteitsafdeling heeft een materiaalcertificaat zonder datum. Wie alleen naar verlopen documenten zoekt, mist de tweede vraag. Laat beide bewijzen apart controleren en geef het team een gezamenlijke lijst voor het leveranciersgesprek.

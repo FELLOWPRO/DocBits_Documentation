@@ -1,5 +1,7 @@
 # Company Brain
 
+[12 praktijkgevallen met meerdere agenten](multi-agent-use-cases.md)
+
 [Samenwerken met meerdere agenten](multi-agent.md)
 
 **Wanneer de meest ervaren collega vertrekt**

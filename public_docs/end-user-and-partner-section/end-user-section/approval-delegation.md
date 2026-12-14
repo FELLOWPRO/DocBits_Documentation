@@ -16,6 +16,8 @@ Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il 
 
 ![Deleghe nella barra laterale compressa con il sottomenu aperto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-it.png" alt="Le mie deleghe di dicembre. Ogni barra indica un periodo di sostituzione. Seleziona una barra per vedere i dettagli."><figcaption><p>Le mie deleghe di dicembre. Ogni barra indica un periodo di sostituzione. Seleziona una barra per vedere i dettagli.</p></figcaption></figure>
+
 *Immagine · tedesco*
 
 ## Pianificare la propria sostituzione
@@ -113,7 +115,7 @@ Se la tua organizzazione ha attivato l’assistente per le impostazioni, come am
 
 DocBits rifiuta le assegnazioni che creano un ciclo, superano la profondità massima della gerarchia o attribuiscono a una persona più responsabili diretti. Le opzioni **Importa CSV** e **Suggerimenti dai gruppi** in **Creare organizzazione** offrono un punto di partenza. Controlla le assegnazioni prima di applicarle.
 
-![Organigramma con punti di connessione e persone senza responsabile](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-it.png" alt="Le linee dell’organigramma del team indicano a chi risponde ogni persona. A sinistra trovi le persone senza responsabile."><figcaption><p>Le linee dell’organigramma del team indicano a chi risponde ogni persona. A sinistra trovi le persone senza responsabile.</p></figcaption></figure>
 
 *Immagine · tedesco*
 

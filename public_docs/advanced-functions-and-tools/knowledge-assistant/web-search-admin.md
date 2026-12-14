@@ -1,6 +1,6 @@
 # Attivare e controllare la ricerca web
 
-> In Impostazioni, Organizzazione, Funzioni vede lo stato. Attivo significa che l'organizzazione consente la funzione. Con Disattivo verifichi i prerequisiti. Non ancora disponibile significa che qui al momento non può attivare la funzione. Nel nostro ambiente di prova erano attivati modelli propri e servizi MCP. Ricerca web, fonti di dati esterne, ambiente di codice e canali non erano ancora disponibili. La presenza di un interruttore non prova da sola una connessione utilizzabile. [Amministrazione](administration.md)
+> In Impostazioni, Organizzazione, Funzioni vede lo stato di ogni funzione (**Attivo**, **Disattivo** o **Non ancora disponibile**). Questa pagina vale solo se l'interruttore **Web search** nel suo ambiente non mostra **Not available yet.** Non promettiamo la ricerca web per ogni ambiente. [Amministrazione](administration.md)
 
 Con la ricerca web Company Brain può cercare **informazioni pubbliche su internet**. Un amministratore la attiva **per organizzazione**. È **disattivata per impostazione predefinita**. I tuoi utenti trovano come fare domande e leggere i risultati in [Usare la ricerca web nell'assistente](web-search-use.md).
 

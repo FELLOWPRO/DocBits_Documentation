@@ -829,6 +829,7 @@
 
 * [Eksplorator grafów wiedzy](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Ścieżka nauki · Przekazywanie wiedzy](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Czym jest baza wiedzy DocBits?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Konfiguracja bazy wiedzy](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Czat ze źródłami](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

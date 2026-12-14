@@ -1,5 +1,27 @@
 # Company Brain dla prawa i umów
 
+## Ćwiczenie dla prawników
+
+[Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-12-pl.zip)
+
+Przygotuj się do rozmowy zwrotnej z klientem. Otwórz folder 04 z trzema fikcyjnymi plikami. A to wezwanie do zapłaty, B oferta Studio Westbogen, a C wewnętrzna notatka telefoniczna.
+
+Rozpocznij w Company Brain nowy czat. Kliknij spinacz i wybierz trzy pliki PDF. Porównaj nazwy plików z obrazem i zadaj to pytanie.
+
+> Jaka kwota pochodzi od strony drugiej w FL-2026-017? Rozdziel roszczenie, ofertę z zastrzeżeniem i stanowisko wewnętrzne. Podaj w każdej linii kwotę i plik. Użyj tylko trzech plików PDF. Odpowiedz krótko.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-pl.png" alt="Otwórz pytanie z odpowiednimi plikami przykładowymi i sprawdź miejsca trafień."><figcaption><p>Otwórz pytanie z odpowiednimi plikami przykładowymi i sprawdź miejsca trafień.</p></figcaption></figure>
+
+Sprawdź każdy oryginał. A podaje 12 000 euro. Studio Westbogen oferuje w B 8 500 euro z zastrzeżeniem pisemnej zgody zarządu. Zgoda ta jest wciąż brakująca. Kwota 9 500 euro z C była omawiana wyłącznie wewnętrznie.
+
+W notatce z rozmowy zwrotnej wpisz, jaka zgoda jest brakująca. Oddziel ją od wciąż oczekującej zgody klienta. Wewnętrzna kwota negocjacyjna pozostaje w aktach.
+
+Na potrzeby kontroli otwórz nowy czat tylko z A i C. Zapytaj o ofertę strony przeciwnej. Bez B kwota wewnętrzna nie może zostać przedstawiona jako potwierdzona oferta.
+
+W przypadku powtarzających się weryfikacji rozdzielaj bazy wiedzy według spraw i uprawnień do odczytu. Agent ma przy każdym twierdzeniu podawać stronę, datę, kwotę, zastrzeżenie i źródło. Najpierw przetestuj polecenie ręcznie. Następnie pozwól zebrać otwarte zgody. Kontrolę terminów, ocenę prawną i wysyłkę pozostawiają w kancelarii.
+
+[Powrót do pakietu ćwiczeniowego i kolejności kroków](../knowledge-transfer.md)
+
 Jakie umowy ma dana strona, kiedy się kończą i co mówi klauzula 7? Odpowiedź pochodzi z miejscem w umowie, a dział umów sprawdza ją w tym miejscu.
 
 {% hint style="info" %}

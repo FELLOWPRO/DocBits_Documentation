@@ -1,5 +1,13 @@
 # Company Brain
 
+**Kiedy odchodzi najbardziej doświadczona koleżanka**
+
+W piątek kierownik serwisu przechodzi na emeryturę. W poniedziałek klient pyta, kiedy może liczyć na odpowiedź w sprawie „Niebieskej Siódemki”. Nowa koleżanka nie zna ani tego przezwiska, ani wyjątku w umowie serwisowej.
+
+[Ścieżka nauki · Przekazywanie wiedzy](knowledge-transfer.md) · [Kancelaria i weryfikacja umów](industry-templates/legal-and-contracts.md)
+
+[Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-12-pl.zip)
+
 **Znajdź odpowiedź i wykorzystaj wiedzę w działaniu.**
 
 Company Brain to ta część DocBits, która pracuje z Twoimi własnymi dokumentami: umowami, certyfikatami, raportami, instrukcjami, protokołami i skanami. Pytasz pełnymi zdaniami i dostajesz odpowiedź razem z fragmentem oryginału. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi. Nie musisz ufać odpowiedzi bez sprawdzenia: otwierasz źródło i weryfikujesz ją.

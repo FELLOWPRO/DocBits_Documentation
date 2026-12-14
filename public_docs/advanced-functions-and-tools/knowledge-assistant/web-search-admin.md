@@ -1,6 +1,6 @@
 # Activer et contrôler la recherche web
 
-> Dans Paramètres, Organisation, Fonctions, vous voyez l'état. Activé signifie que l'organisation autorise la fonction. Pour Désactivé, vérifiez les préconditions. Pas encore disponible signifie que vous ne pouvez pas activer cette fonction ici pour le moment. Dans notre environnement de test, les modèles propres et les services MCP étaient activés. La recherche web, les sources de données externes, l'environnement de code et les canaux n'étaient pas encore disponibles. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable. [Administration](administration.md)
+> Dans Paramètres, Organisation, Fonctions, vous voyez l'état de chaque fonction (**Activé**, **Désactivé** ou **Pas encore disponible**). Cette page ne s'applique que si le commutateur **Web search** n'affiche pas **Not available yet.** dans votre environnement. Nous ne promettons pas la recherche web pour tous les environnements. [Administration](administration.md)
 
 Avec la recherche web, Company Brain peut chercher des **informations publiques sur Internet**. En tant qu'administrateur, vous l'activez **par organisation**. Elle est **désactivée par défaut**. Vos utilisateurs trouvent comment poser leurs questions et lire les résultats sous [Utiliser la recherche web dans l'assistant](web-search-use.md).
 

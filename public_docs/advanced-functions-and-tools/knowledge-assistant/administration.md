@@ -1,6 +1,6 @@
 # Administration
 
-Dans Paramètres, Organisation, Fonctions, vous voyez l'état. Activé signifie que l'organisation autorise la fonction. Pour Désactivé, vérifiez les préconditions. Pas encore disponible signifie que vous ne pouvez pas activer cette fonction ici pour le moment. [Faire travailler plusieurs agents ensemble](multi-agent.md)
+Dans Paramètres, Organisation, Fonctions, vous voyez l'état de chaque fonction. **Activé :** l'organisation autorise la fonction. **Désactivé :** la fonction est proposée, mais désactivée ; vérifiez les préconditions, puis un administrateur peut l'activer. **Pas encore disponible :** la fonction n'est pas proposée dans votre environnement pour le moment et ne peut pas être activée. [Faire travailler plusieurs agents ensemble](multi-agent.md)
 
 Cette page s'adresse aux administrateurs. Elle liste tout ce que vous configurez pour Company Brain et où le trouver. Les membres sans droits d'administrateur utilisent Chat, les bases de connaissances et les agents que vous mettez à leur disposition.
 
@@ -53,7 +53,7 @@ Certaines fonctions envoient des données hors de DocBits ou s'exécutent en deh
 | **Unit of measure reconciliation** | L'assistant compare ligne par ligne la facture, la commande, la réception de marchandises et le connaissement. Lecture seule. Voir [Configurer le rapprochement des unités de mesure](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinq outils d'investigation pour les modifications de commande, la réception de marchandises, les échéances, le rapprochement et la qualité des fournisseurs. Investigation uniquement, aucune comptabilisation. |
 
-Certains commutateurs affichent **Not available yet.** dans votre environnement. Cette fonction n'y est alors pas proposée.
+Certains commutateurs affichent **Not available yet.** dans votre environnement. Cette fonction n'y est alors pas proposée. Les modèles que vous avez ajoutés ne sont utilisables que tant que **Own models** est sur **On**. Nous ne promettons ni la recherche web, ni les canaux, ni le code sandbox, ni les sources de données, ni un canal ou connecteur précis pour votre environnement ; l'écran Fonctions montre ce que votre organisation peut utiliser. Par exemple, dans notre environnement de développement, le 14 décembre 2026, **Own models** était sur **On**, tandis que **Web search**, **Channels**, **Code sandbox** et **Data sources** affichaient **Not available yet.**
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
 

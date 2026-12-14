@@ -39,11 +39,13 @@ Wbudowani agenci są skonfigurowani tak, aby przeszukiwać wszystkie bazy wiedzy
 ## Wiki i graf wiedzy: czego się spodziewać
 
 Dwaj wyspecjalizowani agenci pomagają tylko w bazach wiedzy z odpowiednim indeksem. Osiem z dziewięciu szablonów branżowych korzysta ze standardowego wyszukiwania dokumentów („RAG Search”) i nie ma ani Wiki, ani grafu wiedzy. Szablon **Legal and contracts** buduje graf wiedzy w swojej bazie wiedzy **Contracts and amendments** (zobacz [Legal and contracts](industry-templates/legal-and-contracts.md)). Opcja Wiki i ustawienie grafu wiedzy są dostępne w ustawieniach bazy wiedzy, a obaj agenci pojawiają się na liście agentów. Wiki i graf wiedzy przetestowaliśmy na osobnych demonstracyjnych bazach wiedzy, nie od początku do końca na szablonach branżowych.
+## Co jest włączone w Twoim środowisku?
 
-## Co jest niedostępne
+W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji.
 
-* **Własny dostawca wyszukiwania z własnym kluczem** dla wyszukiwania internetowego jest planowany i jeszcze niedostępny. Samo wyszukiwanie internetowe jest opcjonalne i domyślnie wyłączone: zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md) oraz [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md).
-* Agenci nie uruchamiają kodu w piaskownicy, nie korzystają z kanałów czatu i nie używają własnych modeli językowych. Zobacz [Co potrafi, a czego nie](what-it-can-and-cannot-do.md).
+W naszym środowisku testowym były włączone własne modele i usługi MCP. Wyszukiwanie webowe, zewnętrzne źródła danych, środowisko kodu i kanały nie były jeszcze dostępne. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
+
+[Administracja](administration.md) · [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 ## Jak rozpoznać agenta na liście
 

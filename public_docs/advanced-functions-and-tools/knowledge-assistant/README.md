@@ -1,5 +1,7 @@
 # Company Brain
 
+[Jak zlecić zadanie kilku agentom](multi-agent.md)
+
 **Kiedy odchodzi najbardziej doświadczona koleżanka**
 
 W piątek kierownik serwisu przechodzi na emeryturę. W poniedziałek klient pyta, kiedy może liczyć na odpowiedź w sprawie „Niebieskej Siódemki”. Nowa koleżanka nie zna ani tego przezwiska, ani wyjątku w umowie serwisowej.

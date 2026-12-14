@@ -102,16 +102,16 @@ Pytania o miejsce przetwarzania, używany model językowy i umowy o powierzenie 
 | Stwierdzenie | Oznaczenie |
 | --- | --- |
 | Czas odpowiedzi wynosił średnio od 6 do 9 sekund, pojedyncze odpowiedzi do 25 sekund (kilka testów działało jednocześnie). Najdłużej trwały pytania o sprzeczności (od 11 do 15 sekund). Żadna odpowiedź nie trwała dłużej niż 60 sekund. | Proven in test |
+## Co jest włączone w Twoim środowisku?
 
-## Niedostępne
+W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji.
 
-Wyszukiwanie internetowe jest opcjonalne i domyślnie wyłączone; włącza je administrator (zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md) oraz [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md)). Jest oznaczone jako best effort i nie zastępuje sprawdzenia w rejestrze. Własny dostawca wyszukiwania z własnym kluczem jest planowany i jeszcze niedostępny.
+W naszym środowisku testowym były włączone własne modele i usługi MCP. Wyszukiwanie webowe, zewnętrzne źródła danych, środowisko kodu i kanały nie były jeszcze dostępne. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
 
-Poniższe elementy nie są dziś częścią Company Brain i nie są oferowane: uruchamianie kodu w piaskownicy, kanały czatu, takie jak e-mail lub komunikatory, własne modele językowe oraz aplikacja desktopowa. Nie podajemy daty dla żadnego z nich.
+[Administracja](administration.md) · [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 ## Nie testowano (brak możliwości wypowiedzi)
 
-* Załączniki czatu, pamięć asystenta i automatyczne przejmowanie danych z zewnętrznych źródeł.
 * Obciążenie z kilku organizacji jednocześnie, bardzo duże importy, równoległe przesyłanie plików powyżej 20 MB.
 * Pobieranie więcej niż 200 dokumentów lub bardzo dużych wolumenów.
 * Zachowanie, gdy usługa podsumowania lub osadzania zawiedzie podczas zmiany tekstu.

@@ -1,5 +1,7 @@
 # Administracja
 
+W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji. [Jak zlecić zadanie kilku agentom](multi-agent.md)
+
 Ta strona jest przeznaczona dla administratorów. Wymienia wszystko, co ustawiasz dla Company Brain, oraz miejsce, w którym to znajdziesz. Członkowie bez uprawnień administratora korzystają z Czatu, baz wiedzy i agentów, które im udostępnisz.
 
 ## Włączanie Company Brain

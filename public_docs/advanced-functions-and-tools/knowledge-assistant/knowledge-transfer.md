@@ -1,10 +1,12 @@
 # Ścieżka nauki · Przekazywanie wiedzy
 
+[Jak zlecić zadanie kilku agentom](multi-agent.md)
+
 ## Kiedy odchodzi najbardziej doświadczona koleżanka
 
 W piątek kierownik serwisu przechodzi na emeryturę. W poniedziałek klient pyta, kiedy może liczyć na odpowiedź w sprawie „Niebieskej Siódemki”. Nowa koleżanka nie zna ani tego przezwiska, ani wyjątku w umowie serwisowej.
 
-Rejestracja dokumentów kosztowych może na przykład przejąć z faktury numer faktury, cenę i numer artykułu. Do odpowiedzi klientowi potrzebne są trzy kolejne informacje z trzech innych dokumentów. Jak oficjalnie nazywa się maszyna? Który aneks jej dotyczy? Których danych brakuje w zgłoszeniu? Właśnie to ćwiczymy w tym materiale.
+DocBits odczytuje z faktury numer artykułu i cenę. Ten klient pyta, kiedy otrzyma odpowiedź. Trzeba ustalić, o którą maszynę chodzi, znaleźć właściwy aneks i sprawdzić, czego brakuje w zgłoszeniu.
 
 Doświadczenia, które są wyłącznie w głowie jednej osoby, nie podlegają wyszukiwaniu. Zanim nastąpi zmiana, utrwal jeden prawdziwy przypadek wyjątkowy. Zadaj pytania: Jak rozpozniono ten problem? Która reguła tu nie obowiązuje? Kogo zapytano? Gdzie znajduje się dowód? Niech specjalista sprawdzi protokół przed jego zapisaniem.
 

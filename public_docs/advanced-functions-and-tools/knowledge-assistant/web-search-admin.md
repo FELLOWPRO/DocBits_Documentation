@@ -46,7 +46,7 @@ Standaard lopen webzoekopdrachten **via DocBits**. U hebt geen sleutel of accoun
 ## Beperkingen
 
 * **Maximaal 3 zoekopdrachten per vraag.** Geweigerde zoekopdrachten (**Don't send**) tellen niet mee voor de 3, tot 10 weigeringen.
-* Webzoekopdrachten werken in de modus Smart Reasoning en staan uit in Quick Answer. Zie [De juiste agent kiezen](choose-the-right-agent.md).
+* Webzoekopdrachten werken in de modus Thorough en staan uit in Standard. Zie [De juiste agent kiezen](choose-the-right-agent.md).
 * Webzoekopdrachten zijn **geen registeropzoeking** en geven **geen juridisch advies**.
 
 ## Meldingen die uw gebruikers kunnen zien

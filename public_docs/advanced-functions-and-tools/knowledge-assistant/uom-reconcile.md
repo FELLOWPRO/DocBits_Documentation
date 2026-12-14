@@ -40,7 +40,7 @@ Waar DocBits ze heeft, bevat het antwoord ook:
 ## Hoe u het vraagt
 
 1. Open **Company Brain** → **Chat**.
-2. Kies onder het invoerveld de agent **Smart Reasoning**. Zie [De juiste agent kiezen](choose-the-right-agent.md).
+2. Kies onder het invoerveld de agent **Thorough**. Zie [De juiste agent kiezen](choose-the-right-agent.md).
 3. Vraag naar één factuur en geef het **factuurnummer**, de **bestandsnaam** of de **document-ID**.
 
 Voorbeelden van vragen:

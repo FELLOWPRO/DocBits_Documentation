@@ -1,5 +1,7 @@
 # Kennisgrafiek: wat ze doet en wanneer u haar inschakelt
 
+[De kennisgraaf inschakelen](choose-the-right-agent/knowledge-graph-expert.md)
+
 Een **kennisgrafiek** is een kaart van de dingen in uw documenten en hoe ze samenhangen. Terwijl Company Brain een document leest, kan het **entiteiten** (bedrijven, personen, contracten, orders, producten) en de **verbindingen** daartussen herkennen, bijvoorbeeld "leverancier stuurt factuur" of "bedrijf staat borg voor contract". Stelt u een vraag, dan kan de assistent deze verbindingen volgen om verwante passages in andere documenten te vinden die een gewone tekstzoekopdracht niet bereikt.
 
 De schakelaar heet **Enable Entity-Relationship Extraction** in de instellingen van een kennisbank. Deze pagina legt uit wat hij doet, wat hij kost en hoe u het resultaat gebruikt.
@@ -64,7 +66,7 @@ De **Indexing Strategy** met de opties **RAG-zoekopdracht** en **Wiki-kennisbank
 ## Het resultaat gebruiken
 
 * **Tabblad Graph.** Open het tabblad **Graph** van de kennisbank om de entiteiten en hun verbindingen als afbeelding te zien.
-* **Chat.** De zoekopdracht volgt verbindingen automatisch. Kies voor vragen over relaties de agent **Knowledge Graph Expert**. Hij zoekt de entiteit op in de grafiek en controleert daarna elke naam, elk nummer en elke datum aan de hand van de oorspronkelijke passages. Zie [De juiste agent kiezen](choose-the-right-agent.md).
+* **Chat.** De zoekopdracht volgt verbindingen automatisch. Kies voor vragen over relaties de agent **Kennisgrafiek-expert**. Hij zoekt de entiteit op in de grafiek en controleert daarna elke naam, elk nummer en elke datum aan de hand van de oorspronkelijke passages. Zie [De juiste agent kiezen](choose-the-right-agent.md).
 * **Beoordelen.** Controleer voorgestelde verbindingstypen en de bronnen van verbindingen zoals beschreven in [Verbindingstypen beoordelen](review-connection-types.md) en [Kiezen waar een verbinding vandaan komt](set-connection-source.md).
 
 ## Verwar haar niet met de Wiki-grafiek
@@ -74,7 +76,7 @@ De **Wiki** van een kennisbank heeft een eigen afbeelding die toont welke Wiki-p
 ## Beperkingen
 
 * De grafiek is zo goed als de extractie. De assistent kan een verbinding missen of een entiteit in twee documenten anders noemen. Controleer altijd de bronpassage voordat u op een verbinding vertrouwt.
-* Zonder grafiek valt **Knowledge Graph Expert** terug op een tekstzoekopdracht en zegt hij dat.
+* Zonder grafiek valt **Kennisgrafiek-expert** terug op een tekstzoekopdracht en zegt hij dat.
 * De grafiek geeft geen juridisch advies en neemt geen goedkeurings-, betalings- of compliancebeslissing.
 
 ## Typische vragen

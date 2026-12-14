@@ -27,7 +27,7 @@ De functie volgt de **weergave van suborganisaties van de gebruiker die de vraag
 
 ## Wat u na het inschakelen controleert
 
-1. Vraag in **Chat** met de agent **Smart Reasoning** naar **één bekende factuur** op factuurnummer of document-ID.
+1. Vraag in **Chat** met de agent **Thorough** naar **één bekende factuur** op factuurnummer of document-ID.
 2. Vergelijk elke stap en zijn dagen met de geschiedenis van de factuur in DocBits.
 3. Controleer een factuur zonder contract: u moet "no structured contract" zien.
 4. Controleer een factuur met een contract: verschilt de contractvoorwaarde van de ERP-vervaldatum, dan noemt de assistent de tegenstrijdigheid.

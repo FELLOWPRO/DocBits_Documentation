@@ -1,5 +1,7 @@
 # Samenwerken met meerdere agenten
 
+[Welke agent past bij mijn vraag?](choose-the-right-agent.md)
+
 [12 praktijkgevallen met meerdere agenten](multi-agent-use-cases.md)
 
 ## Welke documenten ontbreken nog voor mei?

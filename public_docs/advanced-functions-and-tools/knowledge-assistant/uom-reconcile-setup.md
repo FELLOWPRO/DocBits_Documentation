@@ -30,7 +30,7 @@ De assistent kan alleen vergelijken wat in DocBits bestaat.
 
 1. **Kwaliteit van de stamgegevens.** Een ontbrekende factor leidt tot **"factor not determinable"** en een factor die alleen uit de goederenontvangst is afgeleid tot **"not verifiable"**. Controleer de basiseenheid en de factor voor de artikelen waarnaar uw gebruikers vragen. Een factor die in strijd is met de standaardtabel (bijvoorbeeld 1 gal = 4,54609 l) wordt gemeld als **factorconflict** en er wordt niets mee vergeleken.
 2. **Toleranties.** Controleer welke toleranties in uw organisatie gelden. De assistent leest ze zoals de matching met de inkooporder: tolerantie van het artikel, daarna de instelling van het documenttype INVOICE (alleen als de tolerantie daar is geactiveerd), en voor het totaal de totaaltolerantie van het documenttype of de afrondingsinstellingen. Is niets hiervan geconfigureerd, dan geldt de **standaard** van 0,1 procent voor hoeveelheid en eenheidsprijs en 2,00 voor het totaal. Het antwoord markeert dit als **"Standard"**.
-3. **Test met één bekende factuur.** Vraag in **Chat** met de agent **Smart Reasoning** naar een factuur waarvan u de inkooporder, de goederenontvangst en de vrachtbrief kent. Vergelijk hoeveelheid, eenheid, factor en de bron daarvan met de documenten in DocBits.
+3. **Test met één bekende factuur.** Vraag in **Chat** met de agent **Thorough** naar een factuur waarvan u de inkooporder, de goederenontvangst en de vrachtbrief kent. Vergelijk hoeveelheid, eenheid, factor en de bron daarvan met de documenten in DocBits.
 4. **Test een kloppende factuur.** Een factuur zonder verschillen moet geen afwijking tonen.
 5. **Test als gebruiker van een andere suborganisatie.** De factuur mag niet worden gevonden.
 

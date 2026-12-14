@@ -1,5 +1,7 @@
 # Chatten met bronnen
 
+[Welke agent past bij mijn vraag?](choose-the-right-agent.md)
+
 In **Chat** stelt u een vraag in uw eigen woorden en Company Brain antwoordt uit de documenten van uw kennisbanken. Elk antwoord dat uit een document komt, toont een bronverwijzing. Eén klik opent het document naast het antwoord.
 
 {% hint style="info" %}
@@ -12,7 +14,7 @@ Alle voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: fictieve b
 2. Kies met de knop onder het invoerveld een agent. **Standard** is de standaard.
 3. Typ de vraag in **Stel een vraag of beschrijf een taak...** en verstuur haar.
 
-<figure><img src="../../.gitbook/assets/cb-agent-picker-nl.png" alt="Chatinvoer met de geopende agentkeuze Selecteer agent: de ingebouwde agenten Standard, Thorough, Wiki Questioner en DocBits Data Analyst, daarna de eigen agents"><figcaption><p>De agentkeuze onder het invoerveld. Eerst de ingebouwde agents, daarna uw eigen agents.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-nl.png" alt="Chatinvoer met de geopende agentkeuze Selecteer agent: de ingebouwde agenten Standard, Thorough, Wiki-vragen en DocBits-data-analist, daarna de eigen agents"><figcaption><p>De agentkeuze onder het invoerveld. Eerst de ingebouwde agents, daarna uw eigen agents.</p></figcaption></figure>
 
 Onder het invoerveld vindt u ook:
 

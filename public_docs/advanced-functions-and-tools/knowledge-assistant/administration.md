@@ -1,6 +1,6 @@
 # Administracja
 
-W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji. [Jak zlecić zadanie kilku agentom](multi-agent.md)
+W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. **Tak:** organizacja pozwala na funkcję. **Nie:** funkcja jest oferowana, ale wyłączona; sprawdź warunki, potem administrator może ją włączyć. **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie można jej włączyć. [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 Ta strona jest przeznaczona dla administratorów. Wymienia wszystko, co ustawiasz dla Company Brain, oraz miejsce, w którym to znajdziesz. Członkowie bez uprawnień administratora korzystają z Czatu, baz wiedzy i agentów, które im udostępnisz.
 
@@ -53,7 +53,7 @@ Niektóre funkcje wysyłają dane poza DocBits albo działają poza Twoją organ
 | **Unit of measure reconciliation** | Asystent porównuje fakturę, zamówienie, przyjęcie towaru i konosament pozycja po pozycji. Tylko odczyt. Zobacz [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Pięć narzędzi do badania zmian zamówień, przyjęcia towaru, terminów płatności, uzgadniania i jakości dostawców. Tylko analiza, bez księgowania. |
 
-Przy niektórych przełącznikach widać **Not available yet.** W Twoim środowisku ta funkcja nie jest oferowana.
+Przy niektórych przełącznikach widać **Not available yet.** W Twoim środowisku ta funkcja nie jest oferowana. Dodane przez Ciebie modele można stosować tylko wtedy, gdy **Own models** jest ustawione na **On**. Nie obiecujemy wyszukiwania internetowego, kanałów, code sandbox, źródeł danych ani konkretnego kanału czy połączenia w Twoim środowisku; to, z czego może korzystać Twoja organizacja, pokazuje ekran Funkcje. Na przykład w naszym środowisku deweloperskim 14 grudnia 2026 **Own models** miało wartość **On**, a **Web search**, **Channels**, **Code sandbox** i **Data sources** pokazywały **Not available yet.**
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
 

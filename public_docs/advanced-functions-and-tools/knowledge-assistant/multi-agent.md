@@ -96,9 +96,13 @@ Zacznij od zatwierdzonego folderu testowego z prawami do odczytu. Zmień jedno z
 
 ## Co jest włączone w Twoim środowisku?
 
-W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacja pozwala na tę funkcję. Przy Nie sprawdź warunki. Jeszcze niedostępne oznacza, że nie możesz teraz włączyć tej funkcji.
+W Ustawienia, Organizacja, Funkcje zobaczysz status każdej funkcji. Dotyczy Twojej organizacji i może się różnić od naszego środowiska testowego.
 
-W naszym środowisku testowym były włączone własne modele i usługi MCP. Wyszukiwanie webowe, zewnętrzne źródła danych, środowisko kodu i kanały nie były jeszcze dostępne. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
+* **Tak** (włączona): organizacja pozwala na funkcję. Na przykład dodane przez Ciebie modele można stosować tylko wtedy, gdy funkcja własnych modeli (**Own models**) jest ustawiona na **Tak**.
+* **Nie** (wyłączona): funkcja jest oferowana, ale wyłączona. Sprawdź warunki; potem administrator może ją włączyć.
+* **Jeszcze niedostępne:** funkcja nie jest obecnie oferowana w Twoim środowisku i nie możesz jej włączyć.
+
+W naszym środowisku testowym (sprawdzonym 14 grudnia 2026) były włączone własne modele i usługi MCP. Wyszukiwanie internetowe, zewnętrzne źródła danych, środowisko kodu i kanały miały status Jeszcze niedostępne. To przykład, nie obietnica: nie zobowiązujemy się do tych funkcji ani do konkretnego kanału lub połączenia w Twoim środowisku. Rozstrzyga to, co widać w Ustawienia, Organizacja, Funkcje. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
 
 Kanał określa, gdzie ktoś zadaje pytanie. Źródło danych dostarcza materiał na odpowiedź. Przez usługę MCP agent może wywołać zewnętrzne narzędzie. Nie oznacza to automatycznie, że programy zewnętrzne mogą uzyskać dostęp do Company Brain.
 

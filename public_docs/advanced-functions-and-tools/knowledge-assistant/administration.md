@@ -1,5 +1,7 @@
 # Beheer
 
+Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen. [Samenwerken met meerdere agenten](multi-agent.md)
+
 Deze pagina is bedoeld voor beheerders. Ze noemt alles wat u voor Company Brain instelt en waar u het vindt. Leden zonder beheerdersrechten gebruiken Chat, de kennisbanken en de agents die u beschikbaar stelt.
 
 ## Company Brain inschakelen

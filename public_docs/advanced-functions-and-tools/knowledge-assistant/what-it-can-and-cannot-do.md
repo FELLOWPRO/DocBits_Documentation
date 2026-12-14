@@ -102,16 +102,16 @@ Vragen over de verwerkingslocatie, het gebruikte taalmodel en verwerkersovereenk
 | Uitspraak | Label |
 | --- | --- |
 | De responstijd was gemiddeld 6 tot 9 seconden, enkele antwoorden tot 25 seconden (meerdere tests liepen tegelijk). Vragen over tegenstrijdigheden duurden het langst (11 tot 15 seconden). Geen enkel antwoord duurde langer dan 60 seconden. | Proven in test |
+## Wat is in uw omgeving ingeschakeld?
 
-## Niet beschikbaar
+Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen.
 
-Webzoekopdrachten zijn optioneel en standaard uitgeschakeld; een beheerder schakelt ze in (zie [Webzoekopdrachten inschakelen en beheren](web-search-admin.md) en [Webzoekopdrachten in de assistent gebruiken](web-search-use.md)). Ze zijn gemarkeerd als best effort en vervangen geen registeropzoeking. Een eigen zoekprovider met uw eigen sleutel is gepland en nog niet beschikbaar.
+In onze testomgeving waren eigen modellen en MCP-diensten geactiveerd. Websuche, externe gegevensbronnen, code-omgeving en kanalen waren nog niet beschikbaar. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
 
-Deze zaken maken vandaag geen deel uit van Company Brain en worden niet aangeboden: code uitvoeren in een sandbox, chatkanalen zoals e-mail of berichtendiensten, uw eigen taalmodellen en een desktop-app. Voor geen van deze noemen wij een datum.
+[Administratie](administration.md) · [Samenwerken met meerdere agenten](multi-agent.md)
 
 ## Niet getest (geen uitspraak mogelijk)
 
-* Chatbijlagen, het geheugen van de assistent en het automatisch overnemen uit externe gegevensbronnen.
 * Belasting door meerdere organisaties tegelijk, zeer grote imports, parallelle uploads van bestanden van meer dan 20 MB.
 * Het downloaden van meer dan 200 documenten of zeer grote volumes.
 * Gedrag wanneer de samenvattings- of embeddingdienst uitvalt tijdens een tekstwijziging.

@@ -39,11 +39,13 @@ De ingebouwde agents zijn ingesteld om alle kennisbanken te doorzoeken die u mag
 ## Wiki en kennisgrafiek: wat u kunt verwachten
 
 De twee gespecialiseerde agents helpen alleen bij kennisbanken met de bijbehorende index. Acht van de negen brancheprofielen gebruiken de standaard documentzoekopdracht ("RAG Search") en hebben noch een Wiki noch een kennisgrafiek. Het profiel **Legal and contracts** bouwt een kennisgrafiek in zijn kennisbank **Contracts and amendments** (zie [Juridisch en contracten](industry-templates/legal-and-contracts.md)). De optie Wiki en de instelling voor de kennisgrafiek worden aangeboden in de instellingen van de kennisbank, en beide agents verschijnen in de agentlijst. Wij hebben Wiki en kennisgrafiek getest op aparte demokennisbanken, niet end-to-end op de brancheprofielen.
+## Wat is in uw omgeving ingeschakeld?
 
-## Wat niet beschikbaar is
+Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen.
 
-* Een **eigen zoekprovider met uw eigen sleutel** voor webzoekopdrachten is gepland en nog niet beschikbaar. Webzoekopdrachten zelf zijn optioneel en standaard uitgeschakeld: zie [Webzoekopdrachten inschakelen en beheren](web-search-admin.md) en [Webzoekopdrachten in de assistent gebruiken](web-search-use.md).
-* De agents voeren geen code uit in een sandbox, gebruiken geen chatkanalen en gebruiken uw eigen taalmodellen niet. Zie [Wat het wel en niet kan](what-it-can-and-cannot-do.md).
+In onze testomgeving waren eigen modellen en MCP-diensten geactiveerd. Websuche, externe gegevensbronnen, code-omgeving en kanalen waren nog niet beschikbaar. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
+
+[Administratie](administration.md) · [Samenwerken met meerdere agenten](multi-agent.md)
 
 ## Een agent in de lijst herkennen
 

@@ -1,5 +1,7 @@
 # Agents
 
+[Samenwerken met meerdere agenten](multi-agent.md)
+
 Een agent is een specialist met vaste instructies en vaste kennisbanken. U kiest hem in **Chat**, en dezelfde agent kan in een automatisering draaien. Company Brain levert ingebouwde agents, de brancheprofielen voegen er elk drie toe, en u kunt er zelf aanmaken.
 
 ## De agentlijst

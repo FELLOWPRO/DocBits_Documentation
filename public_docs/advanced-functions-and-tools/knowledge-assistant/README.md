@@ -1,5 +1,7 @@
 # Company Brain
 
+[Samenwerken met meerdere agenten](multi-agent.md)
+
 **Wanneer de meest ervaren collega vertrekt**
 
 Op vrijdag gaat het hoofd van de servicedienst met pensioen. Maandag vraagt een klant wanneer hij een antwoord over de ‘Blauwe Zeven’ kan verwachten. De nieuwe collega kent de bijnaam en de uitzondering in het servicecontract nog niet.

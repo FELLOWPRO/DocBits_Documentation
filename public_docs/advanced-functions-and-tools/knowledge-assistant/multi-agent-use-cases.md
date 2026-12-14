@@ -2,6 +2,27 @@
 
 Which task costs your team time every week? Pick a case and try it first with the made-up details in the brief. You do not need your own files for this.
 
+## Which task would you like to solve?
+
+Select your area below. The short cases work directly in the chat. On the linked exercise pages you will find files, roles and control questions for working with your own knowledge bases.
+
+| Practice Workshop | Question | Metric |
+| --- | --- | --- |
+| [Purchasing](multi-agent-use-cases/supplier-change.md) | Which components would we have to re-check for a changeover? | Parts without matching evidence |
+| [Maintenance](multi-agent-use-cases/maintenance-handover.md) | Which of the two identical-looking pumps was rebuilt? | Follow-up questions from the deputy until the right part is selected |
+| [Sales](multi-agent-use-cases/tender-check.md) | Which item may we not yet offer as a binding commitment? | Open requirements before bid submission |
+| [Service](multi-agent-use-cases/service-diagnosis.md) | Does the new fault have the same cause as the last one? | Cases with a proven solution in the first conversation |
+| [Law firm](multi-agent-use-cases/legal-offers.md) | Which amounts were actually offered? | Drafts wrongly classified as an offer |
+| [Real estate](multi-agent-use-cases/property-charges.md) | Which service was charged twice? | Items recorded twice for follow-up review |
+| [Human resources](multi-agent-use-cases/onboarding.md) | How does a new colleague recognize that the standard process is not enough here? | Exceptions correctly recognized in a blind test |
+| [Construction](multi-agent-use-cases/construction-changes.md) | Which service changed compared to the ordered scope? | Changes without an assigned order |
+| [Logistics](multi-agent-use-cases/freight-handover.md) | At which handover point is the first deviation documented? | Time until the complete evidence file |
+| [IT](multi-agent-use-cases/it-instructions.md) | Which work instruction must we revise after the update? | Outdated steps after the update |
+| [Quality](multi-agent-use-cases/quality-check.md) | Was the corrective action checked on the next batch? | Actions without documented follow-up check |
+| [Customer care](multi-agent-use-cases/customer-promises.md) | Which promises from the last conversation are still open? | Promises with unclear status |
+
+[All twelve exercise packages (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-en-144.zip) · [Time required and pilot project](multi-agent-use-cases/pilot.md)
+
 ## Start with two agents
 
 1. Open a new chat in Company Brain. Under the input field, select the agent for thorough research. Copy the entire brief of one example into the input field and send it.

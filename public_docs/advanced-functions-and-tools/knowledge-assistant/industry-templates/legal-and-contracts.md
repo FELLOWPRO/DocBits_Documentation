@@ -1,5 +1,27 @@
 # Company Brain for Legal and Contracts
 
+## Exercise for lawyers
+
+[Download exercise package · twelve fictitious PDFs in four folders](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-12-en.zip)
+
+Prepare the call back with the client. Open folder 04 with three fictitious files. A is the demand letter, B is the offer from Studio Westbogen and C is an internal telephone memo.
+
+Start a new chat in Company Brain. Click on the paper clip and select the three PDFs. Compare the file names with the image and ask this question.
+
+> Which amount comes from the opposing party in FL-2026-017? Separate the demand, the offer with reservation, and the internal position. State the amount and file for each line. Use only the three PDFs. Answer briefly.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-en.png" alt="Open the question with the corresponding sample files and check the locations found."><figcaption><p>Open the question with the corresponding sample files and check the locations found.</p></figcaption></figure>
+
+Check each original. A states 12,000 euros. Studio Westbogen offers 8,500 euros in B, subject to the written approval of management. This is still missing. The 9,500 euros in C were only discussed internally.
+
+In the call memo, write down which approval is missing. Separate this from the client's still-outstanding approval. The internal negotiation figure stays in the file.
+
+As a counter-check, open a new chat with only A and C. Ask about the opposing party's offer. Without B, the internal figure must not appear as a substantiated offer.
+
+For recurring reviews, separate knowledge bases by mandate and read permissions. For each statement, the agent should name the party, date, amount, reservation and source. Test the task manually first. Then have open approvals compiled. Deadline monitoring, legal assessment and dispatch remain with the firm.
+
+[Back to the exercise package and the step sequence](../knowledge-transfer.md)
+
 Test the deadline agent with the fictional consulting agreement BV-2026-061. The term is open-ended, so the expected answer contains no end date. Check the original clause and any amendments. The film walks through the expected result. A full test of the template is still outstanding.
 
 [From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)

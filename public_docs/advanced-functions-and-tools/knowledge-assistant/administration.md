@@ -35,26 +35,26 @@ Sommige functies sturen gegevens buiten DocBits of draaien buiten uw organisatie
 
 | Functie | Wat ze doet |
 | --- | --- |
-| **Web search** | De assistent mag het internet doorzoeken. Zoekopdrachten verlaten DocBits. Zie [Webzoekopdrachten inschakelen en beheren](web-search-admin.md). |
-| **Web search without confirmation** | Een zoektekst die uit de vraag zelf komt, wordt verstuurd zonder te vragen. Vereist dat webzoekopdrachten aan staan. |
-| **Import from web addresses** | Pagina's van webadressen kunnen aan kennisbanken worden toegevoegd. DocBits haalt deze adressen van internet op. |
-| **Data sources** | Koppel externe diensten als bron van documenten. Met deze diensten worden gegevens uitgewisseld. |
-| **Code sandbox** | De assistent voert programmacode uit in een afgeschermde omgeving en kan daarmee bestanden maken. |
-| **Skills** | Installeer en gebruik extra vaardigheden voor de assistent. Ze komen uit externe bronnen. Vereist de code sandbox. |
-| **Local browser** | De assistent mag een browser op een gekoppelde computer bedienen en daar webpagina's openen. |
-| **Memory** | De assistent onthoudt details over personen over gesprekken heen en slaat ze op. |
+| **Webzoekopdracht** (Web search) | De assistent mag het internet doorzoeken. Zoekopdrachten verlaten DocBits. Zie [Webzoekopdrachten inschakelen en beheren](web-search-admin.md). |
+| **Webzoekopdracht zonder bevestiging** (Web search without confirmation) | Een zoektekst die uit de vraag zelf komt, wordt verstuurd zonder te vragen. Vereist dat webzoekopdrachten aan staan. |
+| **Importeren vanaf webadressen** (Import from web addresses) | Pagina's van webadressen kunnen aan kennisbanken worden toegevoegd. DocBits haalt deze adressen van internet op. |
+| **Gegevensbronnen** (Data sources) | Koppel externe diensten als bron van documenten. Met deze diensten worden gegevens uitgewisseld. |
+| **Codesandbox** (Code sandbox) | De assistent voert programmacode uit in een afgeschermde omgeving en kan daarmee bestanden maken. |
+| **Vaardigheden** (Skills) | Installeer en gebruik extra vaardigheden voor de assistent. Ze komen uit externe bronnen. Vereist de code sandbox. |
+| **Lokale browser** (Local browser) | De assistent mag een browser op een gekoppelde computer bedienen en daar webpagina's openen. |
+| **Geheugen** (Memory) | De assistent onthoudt details over personen over gesprekken heen en slaat ze op. |
 | **Spraakinvoer** (Voice input) | Gesproken invoer wordt naar een spraakdienst gestuurd en in tekst omgezet. |
-| **Own models** | Gebruik uw eigen AI-modellen met uw eigen sleutel. |
-| **Channels** | Maak de assistent van buitenaf bereikbaar, bijvoorbeeld via chatdiensten. |
-| **MCP services** | Externe toolservices die de assistent mag aanroepen. Vragen en gegevens worden naar deze diensten gestuurd. |
-| **Images and documents with pictures** | Afbeeldingen uit vragen en documenten worden naar de AI-dienst van het platform gestuurd om te worden beschreven. Foto's kunnen personen tonen. |
-| **Knowledge graph** | Entiteiten en relaties worden met het AI-model uit documenten gehaald en bij de kennisbank opgeslagen. Nodig voor contractpartijen en grafiekvragen. Zie [Kennisgrafiek](knowledge-graph.md). |
-| **Automatic import of DocBits documents** | Documenten van de gekozen typen worden naar een kennisbank gekopieerd zodra ze de gekozen status bereiken. Een document in DocBits verwijderen verwijdert de kopie. |
+| **Eigen modellen** (Own models) | Gebruik uw eigen AI-modellen met uw eigen sleutel. |
+| **Kanalen** (Channels) | Maak de assistent van buitenaf bereikbaar, bijvoorbeeld via chatdiensten. |
+| **MCP-diensten** (MCP services) | Externe toolservices die de assistent mag aanroepen. Vragen en gegevens worden naar deze diensten gestuurd. |
+| **Afbeeldingen en documenten met foto's** (Images and documents with pictures) | Afbeeldingen uit vragen en documenten worden naar de AI-dienst van het platform gestuurd om te worden beschreven. Foto's kunnen personen tonen. |
+| **Kennisgrafiek** (Knowledge graph) | Entiteiten en relaties worden met het AI-model uit documenten gehaald en bij de kennisbank opgeslagen. Nodig voor contractpartijen en grafiekvragen. Zie [Kennisgrafiek](knowledge-graph.md). |
+| **Automatisch importeren van DocBits-documenten** (Automatic import of DocBits documents) | Documenten van de gekozen typen worden naar een kennisbank gekopieerd zodra ze de gekozen status bereiken. Een document in DocBits verwijderen verwijdert de kopie. |
 | **Invoice processing times** | De assistent kan opzoeken waar de dagen van één factuur zijn gebleven. Zie [Verwerkingstijden van facturen instellen](invoice-processing-times-setup.md). |
 | **Unit of measure reconciliation** | De assistent vergelijkt factuur, inkooporder, goederenontvangst en vrachtbrief regel voor regel. Alleen lezen. Zie [Afstemming van maateenheden instellen](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Vijf onderzoekstools voor orderwijzigingen, goederenontvangst, vervaldata, afstemming en leverancierskwaliteit. Alleen onderzoek, geen boekingen. |
 
-Sommige schakelaars tonen **Nog niet beschikbaar.** in uw omgeving. Die functie wordt daar niet aangeboden. Zelf toegevoegde modellen zijn alleen bruikbaar zolang **Eigen modellen** (Own models) op **Aan** staat. Wij beloven webzoekopdrachten, kanalen, codesandbox, gegevensbronnen of een bepaald kanaal of een bepaalde koppeling niet voor uw omgeving; het scherm Functies toont wat uw organisatie kan gebruiken. In onze ontwikkelomgeving toonde **Eigen modellen** bij de laatste controle **Aan**, terwijl **Webzoekopdracht**, **Kanalen**, **Codesandbox** en **Gegevensbronnen** **Nog niet beschikbaar.** toonden.
+Sommige schakelaars tonen **Nog niet beschikbaar.** in uw omgeving. Die functie wordt daar niet aangeboden. Zelf toegevoegde modellen zijn alleen bruikbaar zolang **Eigen modellen** (Own models) op **Aan** staat. Wij beloven webzoekopdrachten, kanalen, codesandbox, gegevensbronnen of een bepaald kanaal of een bepaalde koppeling niet voor uw omgeving; het scherm Functies toont wat uw organisatie kan gebruiken. In onze ontwikkelomgeving toonde **Eigen modellen** bij de laatste controle **Aan**, terwijl **Webzoekopdracht** (Web search), **Kanalen** (Channels), **Codesandbox** (Code sandbox) en **Gegevensbronnen** (Data sources) **Nog niet beschikbaar.** toonden.
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 

@@ -1,6 +1,6 @@
 # Webzoekopdrachten inschakelen en beheren
 
-> Onder Instellingen, Organisatie, Functies ziet u de status van elke functie (**Aan**, **Uit** of **Nog niet beschikbaar**). Deze pagina geldt alleen als de schakelaar **Webzoekopdracht** in uw omgeving niet **Nog niet beschikbaar.** toont. Wij beloven webzoekopdrachten niet voor elke omgeving. [Administratie](administration.md)
+> Onder Instellingen, Organisatie, Functies ziet u de status van elke functie (**Aan**, **Uit** of **Nog niet beschikbaar**). Deze pagina geldt alleen als de schakelaar **Webzoekopdracht** (Web search) in uw omgeving niet **Nog niet beschikbaar.** toont. Wij beloven webzoekopdrachten niet voor elke omgeving. [Administratie](administration.md)
 
 Met webzoekopdrachten kan Company Brain **openbare informatie op internet** opzoeken. U schakelt de functie als beheerder **per organisatie** in. Ze staat **standaard uit**. Uw gebruikers lezen onder [Webzoekopdrachten in de assistent gebruiken](web-search-use.md) hoe ze vragen stellen en resultaten lezen.
 

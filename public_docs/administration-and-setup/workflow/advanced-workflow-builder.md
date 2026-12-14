@@ -96,6 +96,20 @@ Kliknij **+ Add**, aby otworzyć menu węzłów. Oprócz znanych kart **Gdy**, *
 
 Uruchom przepływ za pomocą elementu sterującego odtwarzaniem, zweryfikuj go i zapisz przyciskiem zapisu na pasku narzędzi.
 
+## Którą ścieżką przechodzi faktura?
+
+W [przykładowym przepływie](advanced-workflow-case-study.md) system sprawdza, czy suma **przekracza 1 000 €**. Prześledź jedną z trzech linii od lewej do prawej.
+
+<figure><img src="../../.gitbook/assets/workflow-routing-pl.png" alt="Po sprawdzeniu kwoty faktura trafia do zatwierdzenia, do walidacji lub otrzymuje status błędu. Ścieżki łączą się na ostatniej karcie."><figcaption><p>Każda faktura przechodzi tylko jedną ścieżką.</p></figcaption></figure>
+
+| Ścieżka | Przykład | Wynik |
+| --- | --- | --- |
+| Góra · Niebieska | 1 250 € | Faktura oczekuje na zatwierdzenie. |
+| Środek · Żółta | 1 000 € | Faktura jest gotowa do walidacji. |
+| Dół · Czerwona | Brak kwoty lub wartość nieliczbowa | Faktura otrzymuje status **Błąd**. |
+
+Ostatnia karta ustawia wartość `wf_training_complete` na `YES`. Ćwiczenie dobiega końca. Faktura oczekująca na zatwierdzenie nadal go wymaga.
+
 ## Następne kroki
 
 - Zobacz, co robi każda karta, w sekcji **Karty**.

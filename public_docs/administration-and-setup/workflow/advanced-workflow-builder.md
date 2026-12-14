@@ -97,6 +97,20 @@ Mit Validieren prüft man Verbindungen und Karteneinstellungen. Hier blockiert d
 
 <figure><img src="../../.gitbook/assets/workflow_advanced_canvas.png" alt="Advanced-Workflow-Node-Graph-Canvas mit Toolbar"><figcaption><p>Die Advanced-Workflow-Canvas — ein Node-Graph mit Zoom, Ausführen, Raster und Speichern. Vergeben Sie in der Toolbar einen Namen für den Workflow.</p></figcaption></figure>
 
+## Wie verzweigt sich eine Rechnung?
+
+Im [Übungsworkflow zur Rechnungsprüfung](advanced-workflow-case-study.md) entscheidet die Karte links, ob der Gesamtbetrag **größer als 1.000 €** ist. Folgen Sie von dort einer der drei Linien nach rechts.
+
+<figure><img src="../../.gitbook/assets/workflow-betragspruefung-de.png" alt="Die Betragsprüfung führt oben zur Genehmigung, in der Mitte zur Validierung und unten zum Fehlerstatus. Rechts treffen die drei Wege wieder zusammen."><figcaption><p>Ausschnitt aus dem deutschen Trainingsworkflow. Pro Rechnung durchläuft der Workflow genau einen der drei Wege.</p></figcaption></figure>
+
+| Weg im Bild | Beispiel | Ergebnis |
+| --- | --- | --- |
+| Oben · Blau | 1.250 € | Die Bedingung trifft zu. Die Rechnung wartet auf Genehmigung. |
+| Mitte · Gelb | 1.000 € | Die Bedingung trifft nicht zu. Die Rechnung ist bereit zur Validierung. |
+| Unten · Rot | Betrag fehlt oder lässt sich nicht als Zahl lesen | Die Prüfung schlägt fehl. Die Rechnung erhält den Status **Fehler**. |
+
+Die Karte ganz rechts setzt `wf_training_complete` auf `YES`. Damit ist die Übung abgeschlossen. Eine ausstehende Genehmigung bleibt offen.
+
 ## Knoten hinzufügen
 
 Klicken Sie auf **+ Hinzufügen**, um das Knoten-Menü zu öffnen. Zusätzlich zu den bekannten **Wenn**-, **Und**- und **Dann**-Karten bietet der Advanced-Builder Knoten zur Ablaufsteuerung:

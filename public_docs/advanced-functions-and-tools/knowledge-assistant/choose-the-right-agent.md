@@ -133,9 +133,13 @@ Die integrierten Agenten sind so eingerichtet, dass sie alle Wissensdatenbanken 
 Die beiden Spezialagenten helfen nur bei Wissensdatenbanken, die den passenden Index haben. Acht der neun Branchenvorlagen nutzen die normale Dokumentensuche („RAG-Suche“) und haben weder ein Wiki noch einen Wissensgraphen. Die Vorlage **Recht und Verträge** baut in ihrer Wissensdatenbank **Verträge und Nachträge** einen Wissensgraphen auf (siehe [Recht und Verträge](industry-templates/legal-and-contracts.md)). Die Wiki-Option und die Einstellung für den Wissensgraphen werden in den Einstellungen der Wissensdatenbank angeboten, und beide Agenten erscheinen in der Agentenliste. Wiki und Wissensgraph haben wir an eigenen Demo-Wissensdatenbanken getestet, nicht durchgängig an den Branchenvorlagen. <!-- docbitsEmbed.ts 187-243: Wiki nicht ausgeblendet; Graph nur sichtbar, wenn das Backend die Graph-Fähigkeit meldet -->
 ## Was ist in Ihrer Umgebung freigeschaltet?
 
-Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können.
+Unter Einstellungen, Organisation, Funktionen sehen Sie den Status jeder Funktion. Er gilt für Ihre Organisation und kann von unserer Testumgebung abweichen.
 
-In unserer Testumgebung waren eigene Modelle und MCP-Dienste aktiviert. Websuche, externe Datenquellen, Code-Umgebung und Kanäle waren noch nicht verfügbar. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
+* **An:** Die Organisation erlaubt die Funktion. Selbst angelegte Modelle sind zum Beispiel nur nutzbar, solange **Eigene Modelle** auf **An** steht.
+* **Aus:** Die Funktion wird angeboten, ist aber ausgeschaltet. Prüfen Sie die Voraussetzungen; danach kann ein Administrator sie einschalten.
+* **Noch nicht verfügbar:** Die Funktion wird in Ihrer Umgebung derzeit nicht angeboten, Sie können sie nicht einschalten.
+
+In unserer Testumgebung waren zuletzt Eigene Modelle und MCP-Dienste an. Websuche, Datenquellen, Code-Umgebung und Kanäle zeigten Noch nicht verfügbar. Das ist eine Momentaufnahme, kein Versprechen. Maßgeblich ist, was in Ihrer Umgebung unter Einstellungen, Organisation, Funktionen angezeigt wird. Wir sagen diese Funktionen oder einen bestimmten Kanal oder Anschluss für Ihre Umgebung nicht zu. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung.
 
 [Administration](administration.md) · [Multi-Agenten im Einsatz](multi-agent.md)
 

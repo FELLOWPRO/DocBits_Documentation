@@ -1,6 +1,6 @@
 # Administration
 
-Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können. [Multi-Agenten im Einsatz](multi-agent.md)
+Unter Einstellungen, Organisation, Funktionen sehen Sie den Status jeder Funktion. **An:** Die Organisation erlaubt die Funktion. **Aus:** Die Funktion wird angeboten, ist aber ausgeschaltet; prüfen Sie die Voraussetzungen, danach kann ein Administrator sie einschalten. **Noch nicht verfügbar:** Die Funktion wird in Ihrer Umgebung derzeit nicht angeboten und lässt sich nicht einschalten. [Multi-Agenten im Einsatz](multi-agent.md)
 
 Diese Seite richtet sich an Administratoren. Sie listet alles auf, was Sie für Company Brain einrichten, und wo Sie es finden. Mitglieder ohne Administratorrechte nutzen den Chat, die Wissensbasen und die Agenten, die Sie bereitstellen.
 
@@ -41,21 +41,22 @@ Manche Funktionen senden Daten aus DocBits heraus oder laufen außerhalb Ihrer O
 | **Datenquellen** | Externe Dienste als Quelle für Dokumente anbinden. Dabei werden Daten mit diesen Diensten ausgetauscht. |
 | **Code-Umgebung** | Der Assistent führt Programmcode in einer abgeschotteten Umgebung aus und kann damit Dateien erstellen. |
 | **Skills** | Zusätzliche Fähigkeiten für den Assistenten installieren und ausführen. Sie stammen aus externen Quellen. Setzt die Code-Umgebung voraus. |
-| Lokaler Browser | Der Assistent darf einen Browser auf einem verbundenen Computer steuern und dort Webseiten öffnen. |
-| Gedächtnis | Der Assistent merkt sich Angaben zu Personen über Gespräche hinweg und speichert sie. |
-| Eigene Modelle | Eigene KI-Modelle mit eigenem Schlüssel nutzen. |
-| Kanäle | Den Assistenten von außen erreichbar machen, zum Beispiel über Chat-Dienste. |
-| MCP-Dienste | Externe Werkzeugdienste, die der Assistent aufrufen darf. Fragen und Daten werden an diese Dienste gesendet. |
-| Bilder und Dokumente mit Bildern | Bilder aus Fragen und Dokumenten werden zur Beschreibung an den KI-Dienst der Plattform gesendet. Fotos können Personen zeigen. |
+| **Lokaler Browser** | Der Assistent darf einen Browser auf einem verbundenen Computer steuern und dort Webseiten öffnen. |
+| **Gedächtnis** | Der Assistent merkt sich Angaben zu Personen über Gespräche hinweg und speichert sie. |
+| **Spracheingabe** | Gesprochene Eingaben werden an einen Sprachdienst gesendet und in Text umgewandelt. |
+| **Eigene Modelle** | Eigene KI-Modelle mit eigenem Schlüssel nutzen. |
+| **Kanäle** | Den Assistenten von außen erreichbar machen, zum Beispiel über Chat-Dienste. |
+| **MCP-Dienste** | Externe Werkzeugdienste, die der Assistent aufrufen darf. Fragen und Daten werden an diese Dienste gesendet. |
+| **Bilder und Dokumente mit Bildern** | Bilder aus Fragen und Dokumenten werden zur Beschreibung an den KI-Dienst der Plattform gesendet. Fotos können Personen zeigen. |
 | **Wissensgraph** | Entitäten und Beziehungen werden mit dem KI-Modell aus Dokumenten gewonnen und mit der Wissensbasis gespeichert. Nötig für Vertragsparteien und Graph-Fragen. Siehe [Wissensgraph](knowledge-graph.md). |
-| Automatischer Import von DocBits-Dokumenten | Dokumente der gewählten Arten werden in eine Wissensbasis kopiert, wenn sie den gewählten Status erreichen. Wird ein Dokument in DocBits gelöscht, entfällt die Kopie. |
+| **Automatischer Import von DocBits-Dokumenten** | Dokumente der gewählten Arten werden in eine Wissensbasis kopiert, wenn sie den gewählten Status erreichen. Wird ein Dokument in DocBits gelöscht, entfällt die Kopie. |
 | **Rechnungs-Durchlaufzeiten** | Der Assistent kann nachschlagen, wohin die Tage einer Rechnung gingen. Siehe [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md). |
 | **Mengeneinheiten-Abgleich** | Der Assistent vergleicht Rechnung, Bestellung, Wareneingang und Frachtbrief Zeile für Zeile. Nur lesend. Siehe [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md). |
-| Lieferketten-Untersuchungen | Fünf Untersuchungswerkzeuge für Bestelländerungen, Wareneingang, Fälligkeiten, Abgleich und Lieferantenqualität. Nur Untersuchung, keine Buchungen. |
+| **Lieferketten-Untersuchungen** | Fünf Untersuchungswerkzeuge für Bestelländerungen, Wareneingang, Fälligkeiten, Abgleich und Lieferantenqualität. Nur Untersuchung, keine Buchungen. |
 
-Bei manchen Schaltern steht **Noch nicht verfügbar.** Diese Funktion wird in Ihrer Umgebung nicht angeboten.
+Bei manchen Schaltern steht **Noch nicht verfügbar.** Diese Funktion wird in Ihrer Umgebung nicht angeboten. Selbst angelegte Modelle sind nur nutzbar, solange **Eigene Modelle** auf **An** steht. Wir sagen Websuche, Kanäle, Code-Umgebung, Datenquellen oder einen bestimmten Kanal oder Anschluss für Ihre Umgebung nicht zu; maßgeblich ist, was unter Funktionen angezeigt wird. In unserer Entwicklungsumgebung zeigte **Eigene Modelle** zuletzt **An**, während **Websuche**, **Kanäle**, **Code-Umgebung** und **Datenquellen** **Noch nicht verfügbar.** zeigten.
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Unterorganisationen
 

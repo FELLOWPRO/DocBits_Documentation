@@ -1,5 +1,13 @@
 # Company Brain
 
+**Quando a colega mais experiente se vai**
+
+Na sexta-feira a chefe de serviço reforma-se. Na segunda-feira, um cliente pergunta quando pode esperar uma resposta sobre a «Sete Azul». A nova colega não conhece nem o apelido nem a cláusula de exceção no contrato de serviço.
+
+[Percurso de aprendizagem · Transmitir conhecimento](knowledge-transfer.md) · [Escritório de advogados e verificação de contratos](industry-templates/legal-and-contracts.md)
+
+[Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-12-pt.zip)
+
 **Encontrar a resposta. Pôr o conhecimento a trabalhar.**
 
 O Company Brain é a parte do DocBits que trabalha com os seus próprios documentos: contratos, certificados, relatórios, manuais, protocolos e digitalizações. Pergunta em frases simples e recebe a resposta juntamente com a passagem do original. Cada resposta indica o documento de origem e um clique abre esse documento ao lado da resposta. Não tem de confiar cegamente na resposta. Abra a fonte e verifique-a.

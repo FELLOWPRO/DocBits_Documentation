@@ -1,5 +1,7 @@
 # Como trabalhar com vários agentes
 
+[12 casos práticos com vários agentes](multi-agent-use-cases.md)
+
 ## Que documentos faltam para maio?
 
 O aprovisionamento tem um certificado com data de validade. O controlo de qualidade tem um comprovativo de material sem data. Quem procura apenas documentos expirados perde o segundo pedido de esclarecimento. Verifique ambos os comprovativos separadamente e forneca ao equipa uma lista comum para a conversa com o fornecedor.

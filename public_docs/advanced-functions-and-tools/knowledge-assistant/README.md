@@ -1,5 +1,7 @@
 # Company Brain
 
+[12 casos práticos com vários agentes](multi-agent-use-cases.md)
+
 [Como trabalhar com vários agentes](multi-agent.md)
 
 **Quando a colega mais experiente se vai**

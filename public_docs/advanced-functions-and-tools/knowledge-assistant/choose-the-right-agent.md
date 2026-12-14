@@ -137,11 +137,11 @@ I due agenti specializzati sono utili solo su basi di conoscenza che hanno il re
 
 In Impostazioni, Organizzazione, Funzioni vede lo stato di ogni funzione. Vale per la sua organizzazione e può differire dal nostro ambiente di prova.
 
-* **Attivo:** l'organizzazione consente la funzione. Ad esempio, i modelli che ha aggiunto lei stesso sono utilizzabili solo finché la funzione dei modelli propri (**Own models**) è su **Attivo**.
-* **Disattivo:** la funzione è offerta, ma disattivata. Verifichi i prerequisiti; poi un amministratore può attivarla.
+* **Attivato:** l'organizzazione consente la funzione. Ad esempio, i modelli che ha aggiunto sono utilizzabili solo finché **Modelli personali** (Own models) è su **Attivato**.
+* **Disattivato:** la funzione è offerta, ma disattivata. Verifichi i prerequisiti; poi un amministratore può attivarla.
 * **Non ancora disponibile:** la funzione al momento non è offerta nel suo ambiente e non può attivarla.
 
-Nel nostro ambiente di prova (verificato il 14 dicembre 2026) erano attivati modelli propri e servizi MCP. Ricerca web, fonti di dati esterne, ambiente di codice e canali mostravano Non ancora disponibile. È un esempio, non una promessa: non ci impegniamo su queste funzioni né su un canale o connettore specifico per il suo ambiente. Fa fede ciò che viene mostrato in Impostazioni, Organizzazione, Funzioni. La presenza di un interruttore non prova da sola una connessione utilizzabile.
+Nel nostro ambiente di prova, nell'ultima verifica erano attivati modelli personali e servizi MCP. Ricerca sul web, fonti di dati, sandbox di codice e canali mostravano Non ancora disponibile. È un'istantanea, non una promessa. Conta ciò che mostra il suo ambiente in Impostazioni, Organizzazione, Funzioni. Non ci impegniamo su queste funzioni né su un canale o connettore specifico per il suo ambiente. La presenza di un interruttore non prova da sola una connessione utilizzabile.
 
 [Amministrazione](administration.md) · [Come far collaborare più agenti](multi-agent.md)
 

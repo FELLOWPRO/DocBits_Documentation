@@ -1,5 +1,7 @@
 # Administración
 
+En Ajustes, Organización, Funciones ve el estado. Activo significa que la organización permite la función. Con Desactivado, revise los requisitos previos. Aún no disponible significa que no puede activar la función aquí por ahora. [Cómo trabajar con varios agentes](multi-agent.md)
+
 Esta página es para administradores. Enumera todo lo que configuras para Company Brain y dónde encontrarlo. Los miembros sin derechos de administrador usan el Chat, las bases de conocimiento y los agentes que tú proporcionas.
 
 ## Activar Company Brain

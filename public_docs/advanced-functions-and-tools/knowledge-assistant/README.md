@@ -1,5 +1,7 @@
 # Company Brain
 
+[Cómo trabajar con varios agentes](multi-agent.md)
+
 **Cuando se va la compañera con más experiencia**
 
 El viernes la jefa de servicio se jubila. El lunes un cliente pregunta cuándo puede esperar una respuesta sobre la «Siete Azul». La nueva compañera no conoce ni el apodo ni la excepción del contrato de servicio.

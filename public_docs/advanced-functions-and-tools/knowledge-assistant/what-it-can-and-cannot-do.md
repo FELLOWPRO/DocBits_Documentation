@@ -104,16 +104,16 @@ Las preguntas sobre el lugar de procesamiento, el modelo de lenguaje utilizado y
 | Afirmación | Etiqueta |
 | --- | --- |
 | El tiempo de respuesta fue de 6 a 9 segundos de media, con respuestas individuales de hasta 25 segundos (varias pruebas se ejecutaron al mismo tiempo). Las preguntas sobre contradicciones tardaron más (de 11 a 15 segundos). Ninguna respuesta tardó más de 60 segundos. | Proven in test |
+## ¿Qué está habilitado en su entorno?
 
-## No disponible
+En Ajustes, Organización, Funciones ve el estado. Activo significa que la organización permite la función. Con Desactivado, revise los requisitos previos. Aún no disponible significa que no puede activar la función aquí por ahora.
 
-La búsqueda web es opcional y está desactivada de forma predeterminada; la activa un administrador (consulta [Activar y controlar la búsqueda web](web-search-admin.md) y [Usar la búsqueda web en el asistente](web-search-use.md)). Está marcada como mejor esfuerzo y no sustituye una consulta de registro. Un proveedor de búsqueda propio con tu propia clave está previsto y todavía no está disponible.
+En nuestro entorno de prueba, los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales aún no estaban disponibles. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
 
-Hoy no forman parte de Company Brain ni se ofrecen: ejecutar código en un entorno aislado (sandbox), canales de chat como el correo electrónico o los servicios de mensajería, tus propios modelos de lenguaje y una aplicación de escritorio. No indicamos ninguna fecha para ninguno de ellos.
+[Administración](administration.md) · [Cómo trabajar con varios agentes](multi-agent.md)
 
 ## No probado (no es posible hacer ninguna afirmación)
 
-* Archivos adjuntos del chat, la memoria del asistente y la incorporación automática desde fuentes de datos externas.
 * Carga desde varias organizaciones a la vez, importaciones muy grandes, cargas en paralelo de archivos de más de 20 MB.
 * Descarga de más de 200 documentos o de volúmenes muy grandes.
 * Comportamiento cuando falla el servicio de resumen o de embeddings durante un cambio de texto.

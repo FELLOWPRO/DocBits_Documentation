@@ -1,10 +1,12 @@
 # Ruta de aprendizaje · Transmitir el conocimiento
 
+[Cómo trabajar con varios agentes](multi-agent.md)
+
 ## Cuando se va la compañera con más experiencia
 
 El viernes la jefa de servicio se jubila. El lunes un cliente pregunta cuándo puede esperar una respuesta sobre la «Siete Azul». La nueva compañera no conoce ni el apodo ni la excepción del contrato de servicio.
 
-El registro de comprobantes puede, por ejemplo, tomar el número de factura, el precio y el número de artículo de una factura. Para responder al cliente necesita tres informaciones más procedentes de otros tres documentos. ¿Cómo se llama oficialmente la máquina? ¿Qué adenda la afecta? ¿Qué dato falta en el aviso? Justo eso es lo que aquí practica.
+DocBits puede leer la referencia y el precio de una factura. Este cliente quiere saber cuándo recibirá una respuesta. Hay que identificar la máquina por su apodo, encontrar el anexo correcto y comprobar qué dato falta en el aviso.
 
 La experiencia que solo está en la cabeza de una persona no se puede buscar. Antes del cambio, documente un caso real de excepción. Pregunte: ¿Cómo detectó usted el problema? ¿Qué regla no se aplica aquí? ¿A quién consultó? ¿Dónde está la prueba? Pida al especialista que revise el protocolo antes de archivarlo.
 

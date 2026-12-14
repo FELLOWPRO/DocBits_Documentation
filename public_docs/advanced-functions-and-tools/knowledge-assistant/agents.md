@@ -1,5 +1,7 @@
 # Agentes
 
+[Cómo trabajar con varios agentes](multi-agent.md)
+
 Un agente es un especialista con instrucciones fijas y bases de conocimiento fijas. Lo eliges en **Chat** y el mismo agente puede ejecutarse en una automatización. Company Brain trae agentes integrados, las plantillas sectoriales añaden tres más cada una y puedes crear los tuyos.
 
 ## La lista de agentes

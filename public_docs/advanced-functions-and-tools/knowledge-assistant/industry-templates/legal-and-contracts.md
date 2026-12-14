@@ -14,6 +14,14 @@ Laden Sie das ZIP herunter und entpacken Sie es. Für diese Übung brauchen Sie 
 * **B · 2026-12-03** — Vergleichsvorschlag der Gegenseite
 * **C · 2026-12-04** — Interner Telefonvermerk
 
+### 2. Die Dateien anhängen
+
+1. Öffnen Sie **Company Brain → Chat** und klicken Sie auf **Neuer Chat**.
+2. Klicken Sie auf die **Büroklammer** neben dem Eingabefeld. Wählen Sie die drei entpackten PDFs aus.
+3. Vergleichen Sie die Dateinamen mit dem Bild. Die Frage im Bild geben Sie im nächsten Schritt ein.
+
+<figure><img src="../../../.gitbook/assets/cb-legal-question-de.png" alt="Drei PDF-Anhänge A, B und C über der Frage nach dem Vergleichsangebot."><figcaption><p>Vor dem Absenden sind alle drei Teile der Musterakte über der Frage sichtbar.</p></figcaption></figure>
+
 ### 3. Die Frage stellen
 
 Kopieren Sie die Frage in den [Chat](../chat-with-sources.md) und klicken Sie rechts auf den blauen Pfeil.

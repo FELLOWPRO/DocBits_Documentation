@@ -1,6 +1,6 @@
 # Ativar e controlar a pesquisa web
 
-> Em Definições, Organização, Funções, vê o estado de cada função (**Ativado**, **Desativado** ou **Ainda não disponível**). Esta página aplica-se apenas se o interruptor **Pesquisa na Web** não mostrar **Ainda não disponível.** no seu ambiente. Não prometemos a pesquisa na Web para todos os ambientes. [Administração](administration.md)
+> Em Definições, Organização, Funções, vê o estado de cada função (**Ativado**, **Desativado** ou **Ainda não disponível**). Esta página aplica-se apenas se o interruptor **Pesquisa na Web** (Web search) não mostrar **Ainda não disponível.** no seu ambiente. Não prometemos a pesquisa na Web para todos os ambientes. [Administração](administration.md)
 
 Com a pesquisa web, o Company Brain pode consultar **informação pública na internet**. Como administrador, ativa-a **por organização**. Está **desativada por predefinição**. Os seus utilizadores encontram como perguntar e ler resultados em [Utilizar a pesquisa web no assistente](web-search-use.md).
 

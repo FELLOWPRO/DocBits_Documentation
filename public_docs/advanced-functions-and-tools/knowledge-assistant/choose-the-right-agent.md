@@ -39,11 +39,13 @@ Les agents intégrés sont configurés pour chercher dans toutes les bases de co
 ## Wiki et graphe de connaissances : à quoi s'attendre
 
 Les deux agents spécialisés ne sont utiles que sur des bases de connaissances disposant de l'index correspondant. Huit des neuf modèles sectoriels utilisent la recherche documentaire standard (« RAG Search ») et n'ont ni Wiki ni graphe de connaissances. Le modèle **Juridique et contrats** construit un graphe de connaissances dans sa base de connaissances **Contracts and amendments** (voir [Juridique et contrats](industry-templates/legal-and-contracts.md)). L'option Wiki et le paramètre du graphe de connaissances sont proposés dans les paramètres de la base de connaissances, et les deux agents apparaissent dans la liste des agents. Nous avons testé le Wiki et le graphe de connaissances sur des bases de connaissances de démonstration distinctes, pas de bout en bout sur les modèles sectoriels.
+## Qu'est-ce qui est activé dans votre environnement ?
 
-## Ce qui n'est pas disponible
+Dans Paramètres, Organisation, Fonctions, vous voyez l'état. Activé signifie que l'organisation autorise la fonction. Pour Désactivé, vérifiez les préconditions. Pas encore disponible signifie que vous ne pouvez pas activer cette fonction ici pour le moment.
 
-* Un **fournisseur de recherche propre avec votre propre clé** pour la recherche web est prévu et n'est pas encore disponible. La recherche web elle-même est facultative et désactivée par défaut : voir [Activer et contrôler la recherche web](web-search-admin.md) et [Utiliser la recherche web dans l'assistant](web-search-use.md).
-* Les agents n'exécutent pas de code dans un bac à sable, n'utilisent pas de canaux de discussion et n'utilisent pas vos propres modèles de langage. Voir [Ce qu'il peut et ne peut pas faire](what-it-can-and-cannot-do.md).
+Dans notre environnement de test, les modèles propres et les services MCP étaient activés. La recherche web, les sources de données externes, l'environnement de code et les canaux n'étaient pas encore disponibles. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable.
+
+[Administration](administration.md) · [Faire travailler plusieurs agents ensemble](multi-agent.md)
 
 ## Reconnaître un agent dans la liste
 

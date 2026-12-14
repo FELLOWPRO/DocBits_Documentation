@@ -1,5 +1,7 @@
 # Company Brain
 
+[Faire travailler plusieurs agents ensemble](multi-agent.md)
+
 **Quand la collègue la plus expérimentée part**
 
 Vendredi, la responsable du service part à la retraite. Lundi, un client demande quand il peut attendre une réponse concernant la « Bleue Sept ». La nouvelle collègue ne connaît ni le surnom ni la dérogation prévue au contrat de service.

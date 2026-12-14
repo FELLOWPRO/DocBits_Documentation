@@ -1,5 +1,7 @@
 # Agents
 
+[Faire travailler plusieurs agents ensemble](multi-agent.md)
+
 Un agent est un spécialiste doté d'instructions fixes et de bases de connaissances fixes. Vous le choisissez dans **Chat**, et le même agent peut s'exécuter dans une automatisation. Company Brain fournit des agents intégrés, les modèles sectoriels en ajoutent trois chacun, et vous pouvez créer les vôtres.
 
 ## La liste des agents

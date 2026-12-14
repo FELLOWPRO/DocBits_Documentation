@@ -102,16 +102,16 @@ Les questions sur le lieu de traitement, le modèle de langage utilisé et les c
 | Affirmation | Libellé |
 | --- | --- |
 | Le temps de réponse était en moyenne de 6 à 9 secondes, des réponses isolées allant jusqu'à 25 secondes (plusieurs tests s'exécutaient en même temps). Les questions sur des contradictions ont pris le plus de temps (11 à 15 secondes). Aucune réponse n'a pris plus de 60 secondes. | Prouvé en test |
+## Qu'est-ce qui est activé dans votre environnement ?
 
-## Non disponible
+Dans Paramètres, Organisation, Fonctions, vous voyez l'état. Activé signifie que l'organisation autorise la fonction. Pour Désactivé, vérifiez les préconditions. Pas encore disponible signifie que vous ne pouvez pas activer cette fonction ici pour le moment.
 
-La recherche web est facultative et désactivée par défaut ; un administrateur l'active (voir [Activer et contrôler la recherche web](web-search-admin.md) et [Utiliser la recherche web dans l'assistant](web-search-use.md)). Elle est marquée comme fonctionnant au mieux et ne remplace pas une consultation de registre. Un fournisseur de recherche propre avec votre propre clé est prévu et n'est pas encore disponible.
+Dans notre environnement de test, les modèles propres et les services MCP étaient activés. La recherche web, les sources de données externes, l'environnement de code et les canaux n'étaient pas encore disponibles. L'affichage d'un interrupteur ne prouve pas à lui seul une connexion utilisable.
 
-Les éléments suivants ne font pas partie de Company Brain aujourd'hui et ne sont pas proposés : l'exécution de code dans un bac à sable, les canaux de discussion tels que l'e-mail ou les messageries, vos propres modèles de langage et une application de bureau. Nous n'indiquons aucune date pour aucun d'entre eux.
+[Administration](administration.md) · [Faire travailler plusieurs agents ensemble](multi-agent.md)
 
 ## Non testé (aucune déclaration possible)
 
-* Les pièces jointes du chat, la mémoire de l'assistant et la reprise automatique à partir de sources de données externes.
 * La charge provenant de plusieurs organisations en même temps, les très gros imports, les téléversements parallèles de fichiers de plus de 20 Mo.
 * Le téléchargement de plus de 200 documents ou de très gros volumes.
 * Le comportement en cas de défaillance du service de synthèse ou d'embedding lors d'une modification de texte.

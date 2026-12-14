@@ -16,6 +16,8 @@ Use the sitemap search `/sitemap?q=Vertretung` to find the pages available to yo
 
 ![Delegations flyout in the collapsed sidebar](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-en.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-en.png" alt="My delegation in December. Each bar shows a period of cover. Select a bar to see the details."><figcaption><p>My delegation in December. Each bar shows a period of cover. Select a bar to see the details.</p></figcaption></figure>
+
 ## Plan your own deputy
 
 1. On **My delegation**, select **Set up delegation**. The **Represented person** field is fixed to **You**.
@@ -101,7 +103,7 @@ If your organisation has enabled the settings assistant, you can open it as an o
 
 DocBits rejects assignments that create a cycle, exceed the maximum hierarchy depth or give someone more than one direct manager. Use **Import CSV** or **Suggest from groups** under **Set up organisation** as a starting point. Review the assignments before applying them.
 
-![Org chart with connection points and people without a manager](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-en.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-en.png" alt="My team in the org chart. Lines show who reports to whom. People without a manager are listed on the left."><figcaption><p>My team in the org chart. Lines show who reports to whom. People without a manager are listed on the left.</p></figcaption></figure>
 
 ## Related pages
 

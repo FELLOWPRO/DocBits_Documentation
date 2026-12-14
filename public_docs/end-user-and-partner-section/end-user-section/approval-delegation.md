@@ -16,6 +16,8 @@ Sie wählen Montag bis Freitag. Ihre Vertretung kann auch am Freitag noch für S
 
 ![Vertretungen in der schmalen Seitenleiste mit geöffnetem Untermenü](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-de.png" alt="Meine Vertretung im Dezember. Die Balken zeigen die Zeiträume. Klicken Sie auf einen Balken, um die Details zu öffnen."><figcaption><p>Meine Vertretung im Dezember. Die Balken zeigen die Zeiträume. Klicken Sie auf einen Balken, um die Details zu öffnen.</p></figcaption></figure>
+
 ## Eigene Vertretung planen
 
 1. Wählen Sie unter **Meine Vertretung** die Schaltfläche **Vertretung einrichten**. Im Feld **Vertretene Person** steht fest **Sie**.
@@ -101,7 +103,7 @@ Hat Ihre Organisation den Einstellungsassistenten aktiviert, können Sie ihn als
 
 DocBits lehnt Zuordnungen ab, die einen Kreis bilden, die zulässige Hierarchietiefe überschreiten oder einer Person mehrere direkte Vorgesetzte geben. **CSV importieren** und **Aus Gruppen vorschlagen** sind Einstiegshilfen unter **Organisation einrichten**. Prüfen Sie die Zuordnungen vor der Übernahme.
 
-![Orgchart mit Andockpunkten und Personen ohne Vorgesetzte](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-de.png" alt="Mein Team im Orgchart. Die Linien zeigen, wer wem unterstellt ist. Links stehen Personen ohne Vorgesetzte."><figcaption><p>Mein Team im Orgchart. Die Linien zeigen, wer wem unterstellt ist. Links stehen Personen ohne Vorgesetzte.</p></figcaption></figure>
 
 ## Verwandte Seiten
 

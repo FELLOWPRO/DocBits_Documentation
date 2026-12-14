@@ -1,6 +1,6 @@
 # Beheer
 
-Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen. [Samenwerken met meerdere agenten](multi-agent.md)
+Onder Instellingen, Organisatie, Functies ziet u de status van elke functie. **Aan:** de organisatie staat de functie toe. **Uit:** de functie wordt aangeboden, maar is uitgeschakeld; controleer de vereisten, daarna kan een beheerder de functie inschakelen. **Nog niet beschikbaar:** de functie wordt momenteel niet aangeboden in uw omgeving en kan niet worden ingeschakeld. [Samenwerken met meerdere agenten](multi-agent.md)
 
 Deze pagina is bedoeld voor beheerders. Ze noemt alles wat u voor Company Brain instelt en waar u het vindt. Leden zonder beheerdersrechten gebruiken Chat, de kennisbanken en de agents die u beschikbaar stelt.
 
@@ -53,7 +53,7 @@ Sommige functies sturen gegevens buiten DocBits of draaien buiten uw organisatie
 | **Unit of measure reconciliation** | De assistent vergelijkt factuur, inkooporder, goederenontvangst en vrachtbrief regel voor regel. Alleen lezen. Zie [Afstemming van maateenheden instellen](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Vijf onderzoekstools voor orderwijzigingen, goederenontvangst, vervaldata, afstemming en leverancierskwaliteit. Alleen onderzoek, geen boekingen. |
 
-Sommige schakelaars tonen **Not available yet.** in uw omgeving. Die functie wordt daar niet aangeboden.
+Sommige schakelaars tonen **Not available yet.** in uw omgeving. Die functie wordt daar niet aangeboden. Zelf toegevoegde modellen zijn alleen bruikbaar zolang **Own models** op **On** staat. Wij beloven webzoekopdrachten, kanalen, code-sandbox, gegevensbronnen of een bepaald kanaal of een bepaalde koppeling niet voor uw omgeving; het scherm Functies toont wat uw organisatie kan gebruiken. In onze ontwikkelomgeving stond op 14 december 2026 bijvoorbeeld **Own models** op **On**, terwijl **Web search**, **Channels**, **Code sandbox** en **Data sources** **Not available yet.** toonden.
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
 

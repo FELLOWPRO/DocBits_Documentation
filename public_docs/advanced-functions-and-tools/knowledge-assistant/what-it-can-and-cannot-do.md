@@ -104,9 +104,13 @@ Vragen over de verwerkingslocatie, het gebruikte taalmodel en verwerkersovereenk
 | De responstijd was gemiddeld 6 tot 9 seconden, enkele antwoorden tot 25 seconden (meerdere tests liepen tegelijk). Vragen over tegenstrijdigheden duurden het langst (11 tot 15 seconden). Geen enkel antwoord duurde langer dan 60 seconden. | Proven in test |
 ## Wat is in uw omgeving ingeschakeld?
 
-Onder Instellingen, Organisatie, Functies ziet u de status. Aan betekent dat de organisatie de functie toestaat. Bij Uit controleert u de vereisten. Nog niet beschikbaar betekent dat u de functie hier momenteel niet kunt inschakelen.
+Onder Instellingen, Organisatie, Functies ziet u de status van elke functie. Die geldt voor uw organisatie en kan afwijken van onze testomgeving.
 
-In onze testomgeving waren eigen modellen en MCP-diensten geactiveerd. Websuche, externe gegevensbronnen, code-omgeving en kanalen waren nog niet beschikbaar. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
+* **Aan:** de organisatie staat de functie toe. Zelf toegevoegde modellen zijn bijvoorbeeld alleen bruikbaar zolang de functie voor eigen modellen (**Own models**) op **Aan** staat.
+* **Uit:** de functie wordt aangeboden, maar is uitgeschakeld. Controleer de vereisten; daarna kan een beheerder de functie inschakelen.
+* **Nog niet beschikbaar:** de functie wordt momenteel niet aangeboden in uw omgeving en u kunt ze niet inschakelen.
+
+In onze testomgeving (gecontroleerd op 14 december 2026) waren eigen modellen en MCP-diensten geactiveerd. Webzoekopdrachten, externe gegevensbronnen, code-omgeving en kanalen toonden Nog niet beschikbaar. Dit is een voorbeeld, geen belofte: wij beloven deze functies, of een bepaald kanaal of een bepaalde koppeling, niet voor uw omgeving. Wat onder Instellingen, Organisatie, Functies wordt getoond, is bepalend. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
 
 [Administratie](administration.md) · [Samenwerken met meerdere agenten](multi-agent.md)
 

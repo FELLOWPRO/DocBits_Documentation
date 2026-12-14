@@ -16,6 +16,8 @@ Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertr
 
 ![Zastępstwa na zwiniętym pasku bocznym z otwartym podmenu](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-pl.png" alt="Moje zastępstwa w grudniu. Kolumny pokazują dni od poniedziałku do niedzieli. Kliknij pasek, aby zobaczyć szczegóły."><figcaption><p>Moje zastępstwa w grudniu. Kolumny pokazują dni od poniedziałku do niedzieli. Kliknij pasek, aby zobaczyć szczegóły.</p></figcaption></figure>
+
 *Ilustracja · niemiecki*
 
 ## Planowanie zastępstwa na czas swojej nieobecności
@@ -113,7 +115,7 @@ Jeśli organizacja włączyła asystenta ustawień, jako administrator organizac
 
 DocBits odrzuca przypisania, które tworzą cykl, przekraczają maksymalną głębokość hierarchii lub przydzielają jednej osobie kilku bezpośrednich przełożonych. Na początek możesz skorzystać z opcji **Importuj CSV** i **Zaproponuj z grup** w sekcji **Załóż organizację**. Sprawdź przypisania przed ich zastosowaniem.
 
-![Schemat organizacyjny z punktami połączeń i osobami bez przełożonego](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-pl.png" alt="Linie na schemacie mojego zespołu pokazują, kto komu podlega. Po lewej stronie widać osoby bez przypisanego przełożonego."><figcaption><p>Linie na schemacie mojego zespołu pokazują, kto komu podlega. Po lewej stronie widać osoby bez przypisanego przełożonego.</p></figcaption></figure>
 
 *Ilustracja · niemiecki*
 

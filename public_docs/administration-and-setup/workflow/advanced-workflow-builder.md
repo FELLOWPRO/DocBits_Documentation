@@ -96,6 +96,20 @@ Haga clic en **+ Add** para abrir el menú de nodos. Además de las conocidas ta
 
 Ejecute el flujo con el control de reproducción, valídelo y guárdelo con el botón de guardar de la barra de herramientas.
 
+## ¿Qué camino sigue una factura?
+
+En el [flujo de práctica](advanced-workflow-case-study.md), la tarjeta de la izquierda comprueba si el total **supera los 1.000 €**. Siga una línea hacia la derecha.
+
+<figure><img src="../../.gitbook/assets/workflow-routing-es.png" alt="La comprobación del importe conduce a la aprobación, la validación o un error. Las tres rutas se unen en la última tarjeta."><figcaption><p>Cada factura sigue una sola ruta.</p></figcaption></figure>
+
+| Ruta | Ejemplo | Resultado |
+| --- | --- | --- |
+| Arriba · Azul | 1.250 € | La factura queda pendiente de aprobación. |
+| Centro · Amarillo | 1.000 € | La factura está lista para la validación. |
+| Abajo · Rojo | Importe ausente o no numérico | La factura pasa al estado **Error**. |
+
+La última tarjeta asigna `YES` a `wf_training_complete`. El ejercicio termina y cualquier aprobación pendiente sigue abierta.
+
 ## Próximos pasos
 
 - Vea qué hace cada tarjeta en la sección **Tarjetas**.

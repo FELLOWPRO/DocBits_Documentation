@@ -2,6 +2,27 @@
 
 哪类任务每周占用您团队大量时间?选一个案例,先用任务中虚构的数据试跑。不需要您自己的文件。
 
+## 您想解决哪个任务？
+
+在下方选择您的领域。简短案例可直接在聊天中使用。在链接的练习页面上，您可以找到用于自有知识库工作的文件、角色和核查问题。
+
+| 实操工坊 | 问题 | 衡量指标 |
+| --- | --- | --- |
+| [采购](multi-agent-use-cases/supplier-change.md) | 转换时我们需要重新核查哪些零部件? | 缺少对应证据的物料 |
+| [设备维护](multi-agent-use-cases/maintenance-handover.md) | 两台外观相同的泵,哪一台经过改装? | 选对备件前代理人员的疑问 |
+| [销售](multi-agent-use-cases/tender-check.md) | 哪些项目我们还不能正式承诺? | 投标前仍未明确的要求 |
+| [售后服务](multi-agent-use-cases/service-diagnosis.md) | 新故障和上次是同一个原因吗? | 首次沟通就能给出有依据解决方案的案例 |
+| [律师事务所](multi-agent-use-cases/legal-offers.md) | 对方实际提出的金额是多少? | 被误归为要约的草稿 |
+| [房地产](multi-agent-use-cases/property-charges.md) | 哪项服务被重复计费? | 需复核的重复计费项目 |
+| [人力资源](multi-agent-use-cases/onboarding.md) | 新同事如何判断标准流程在这里不够用? | 盲测中正确识别的例外 |
+| [建筑](multi-agent-use-cases/construction-changes.md) | 哪项服务相比原委托内容发生了变化? | 未关联委托的变更 |
+| [物流](multi-agent-use-cases/freight-handover.md) | 第一个异常在哪个交接环节被记录? | 备齐完整凭证所需时间 |
+| [IT](multi-agent-use-cases/it-instructions.md) | 更新后我们需要修订哪些作业指导书? | 更新后过时的步骤 |
+| [质量](multi-agent-use-cases/quality-check.md) | 下一批次是否核查了纠正措施? | 未做复核记录的纠正措施 |
+| [客户关怀](multi-agent-use-cases/customer-promises.md) | 上次沟通中哪些承诺尚未落实? | 状态未明确的承诺 |
+
+[全部十二个练习包 (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-zh-144.zip) · [时间投入与试点项目](multi-agent-use-cases/pilot.md)
+
 ## 用两个智能体开始
 
 1. 在 Company Brain 中新建一个对话。在输入框下方选择负责深入调研的智能体。把某个示例的完整任务复制到输入框并发送。

@@ -1,6 +1,6 @@
 # Administración
 
-En Ajustes, Organización, Funciones ve el estado de cada función. **Activo:** la organización permite la función. **Desactivado:** la función se ofrece, pero está desactivada; revise los requisitos previos y después un administrador puede activarla. **Aún no disponible:** la función no se ofrece en su entorno por ahora y no se puede activar. [Cómo trabajar con varios agentes](multi-agent.md)
+En Ajustes, Organización, Funciones ves el estado de cada función. **Activado:** la organización permite la función. **Desactivado:** la función se ofrece, pero está desactivada; revisa los requisitos previos y después un administrador puede activarla. **Aún no disponible:** la función no se ofrece por ahora en tu entorno y no se puede activar. [Cómo trabajar con varios agentes](multi-agent.md)
 
 Esta página es para administradores. Enumera todo lo que configuras para Company Brain y dónde encontrarlo. Los miembros sin derechos de administrador usan el Chat, las bases de conocimiento y los agentes que tú proporcionas.
 
@@ -43,6 +43,7 @@ Algunas funciones envían datos fuera de DocBits o se ejecutan fuera de tu organ
 | **Skills** | Instala y ejecuta capacidades adicionales para el asistente. Proceden de fuentes externas. Requiere el code sandbox. |
 | **Local browser** | El asistente puede controlar un navegador de un ordenador conectado y abrir páginas web en él. |
 | **Memory** | El asistente recuerda detalles sobre las personas entre conversaciones y los almacena. |
+| **Entrada de voz** (Voice input) | La entrada hablada se envía a un servicio de voz y se convierte en texto. |
 | **Own models** | Usa tus propios modelos de IA con tu propia clave. |
 | **Channels** | Hace que el asistente sea accesible desde fuera, por ejemplo mediante servicios de chat. |
 | **MCP services** | Servicios de herramientas externos a los que el asistente puede llamar. Las preguntas y los datos se envían a esos servicios. |
@@ -53,9 +54,9 @@ Algunas funciones envían datos fuera de DocBits o se ejecutan fuera de tu organ
 | **Unit of measure reconciliation** | El asistente compara factura, pedido, recepción de mercancías y conocimiento de embarque línea por línea. Solo lectura. Consulta [Configurar la conciliación de unidades de medida](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinco herramientas de investigación sobre cambios de pedido, recepción de mercancías, vencimientos, conciliación y calidad de proveedores. Solo investigación, sin contabilizaciones. |
 
-Algunos interruptores muestran **Not available yet.** en tu entorno. Esa función no se ofrece allí. Los modelos que hayas añadido solo se pueden usar mientras **Own models** esté en **On**. No prometemos la búsqueda web, los canales, el sandbox de código, las fuentes de datos ni un canal o conector concreto para tu entorno; lo que tu organización puede usar lo muestra la pantalla Funciones. Por ejemplo, en nuestro entorno de desarrollo, el 14 de diciembre de 2026, **Own models** estaba en **On**, y **Web search**, **Channels**, **Code sandbox** y **Data sources** mostraban **Not available yet.**
+Algunos interruptores muestran **Aún no disponible.** en tu entorno. Esa función no se ofrece allí. Los modelos que hayas añadido solo se pueden usar mientras **Modelos propios** (Own models) esté en **Activado**. No prometemos la búsqueda web, los canales, el entorno aislado de código, las fuentes de datos ni un canal o conector concreto para tu entorno; la pantalla Funciones muestra lo que tu organización puede usar. En nuestro entorno de desarrollo, **Modelos propios** mostraba en la última comprobación **Activado**, mientras que **Búsqueda web**, **Canales**, **Entorno aislado de código** y **Fuentes de datos** mostraban **Aún no disponible.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Suborganizaciones
 

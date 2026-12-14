@@ -106,13 +106,13 @@ Las preguntas sobre el lugar de procesamiento, el modelo de lenguaje utilizado y
 | El tiempo de respuesta fue de 6 a 9 segundos de media, con respuestas individuales de hasta 25 segundos (varias pruebas se ejecutaron al mismo tiempo). Las preguntas sobre contradicciones tardaron más (de 11 a 15 segundos). Ninguna respuesta tardó más de 60 segundos. | Proven in test |
 ## ¿Qué está habilitado en su entorno?
 
-En Ajustes, Organización, Funciones ve el estado de cada función. Se aplica a su organización y puede diferir de nuestro entorno de prueba.
+En Ajustes, Organización, Funciones ves el estado de cada función. Se aplica a tu organización y puede diferir de nuestro entorno de prueba.
 
-* **Activo:** la organización permite la función. Por ejemplo, los modelos que haya añadido usted mismo solo se pueden usar mientras la función de modelos propios (**Own models**) esté en **Activo**.
-* **Desactivado:** la función se ofrece, pero está desactivada. Revise los requisitos previos; después un administrador puede activarla.
-* **Aún no disponible:** la función no se ofrece en su entorno por ahora y no puede activarla.
+* **Activado:** la organización permite la función. Por ejemplo, los modelos que hayas añadido solo se pueden usar mientras **Modelos propios** (Own models) esté en **Activado**.
+* **Desactivado:** la función se ofrece, pero está desactivada. Revisa los requisitos previos; después un administrador puede activarla.
+* **Aún no disponible:** la función no se ofrece por ahora en tu entorno y no puedes activarla.
 
-En nuestro entorno de prueba (comprobado el 14 de diciembre de 2026), los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales mostraban Aún no disponible. Es un ejemplo, no una promesa: no nos comprometemos con estas funciones ni con un canal o conector concreto para su entorno. Decide lo que se muestra en Ajustes, Organización, Funciones. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
+En nuestro entorno de prueba, los modelos propios y los servicios MCP estaban activados en la última comprobación. La búsqueda web, las fuentes de datos, el entorno aislado de código y los canales mostraban Aún no disponible. Es una instantánea, no una promesa. Lo que cuenta es lo que muestra tu entorno en Ajustes, Organización, Funciones. No nos comprometemos con estas funciones ni con un canal o conector concreto para tu entorno. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
 
 [Administración](administration.md) · [Cómo trabajar con varios agentes](multi-agent.md)
 

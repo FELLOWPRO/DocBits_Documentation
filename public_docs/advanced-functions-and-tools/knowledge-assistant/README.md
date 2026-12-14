@@ -1,5 +1,7 @@
 # Company Brain
 
+[12 个多智能体协作案例](multi-agent-use-cases.md)
+
 [多智能体协作实战](multi-agent.md)
 
 **当经验最丰富的同事离职时**

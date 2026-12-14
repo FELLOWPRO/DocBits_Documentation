@@ -35,26 +35,26 @@ Certaines fonctions envoient des données hors de DocBits ou s'exécutent en deh
 
 | Fonction | Ce qu'elle fait |
 | --- | --- |
-| **Web search** | L'assistant peut chercher sur Internet. Les requêtes de recherche quittent DocBits. Voir [Activer et contrôler la recherche web](web-search-admin.md). |
-| **Web search without confirmation** | Un texte de recherche qui provient de la question elle-même est envoyé sans demander. Nécessite que la recherche web soit activée. |
-| **Import from web addresses** | Des pages issues d'adresses web peuvent être ajoutées aux bases de connaissances. DocBits récupère ces adresses sur Internet. |
-| **Data sources** | Connecter des services externes comme source de documents. Des données sont échangées avec ces services. |
-| **Code sandbox** | L'assistant exécute du code de programme dans un environnement isolé et peut créer des fichiers avec. |
-| **Skills** | Installer et exécuter des capacités supplémentaires pour l'assistant. Elles proviennent de sources externes. Nécessite le bac à sable de code. |
-| **Local browser** | L'assistant peut piloter un navigateur sur un ordinateur connecté et y ouvrir des pages web. |
-| **Memory** | L'assistant retient des détails sur les personnes d'une conversation à l'autre et les enregistre. |
+| **Recherche Web** (Web search) | L'assistant peut chercher sur Internet. Les requêtes de recherche quittent DocBits. Voir [Activer et contrôler la recherche web](web-search-admin.md). |
+| **Recherche Web sans confirmation** (Web search without confirmation) | Un texte de recherche qui provient de la question elle-même est envoyé sans demander. Nécessite que la recherche web soit activée. |
+| **Import depuis des adresses web** (Import from web addresses) | Des pages issues d'adresses web peuvent être ajoutées aux bases de connaissances. DocBits récupère ces adresses sur Internet. |
+| **Sources de données** (Data sources) | Connecter des services externes comme source de documents. Des données sont échangées avec ces services. |
+| **Bac à sable de code** (Code sandbox) | L'assistant exécute du code de programme dans un environnement isolé et peut créer des fichiers avec. |
+| **Compétences** (Skills) | Installer et exécuter des capacités supplémentaires pour l'assistant. Elles proviennent de sources externes. Nécessite le bac à sable de code. |
+| **Navigateur local** (Local browser) | L'assistant peut piloter un navigateur sur un ordinateur connecté et y ouvrir des pages web. |
+| **Mémoire** (Memory) | L'assistant retient des détails sur les personnes d'une conversation à l'autre et les enregistre. |
 | **Saisie vocale** (Voice input) | La saisie vocale est envoyée à un service vocal et convertie en texte. |
-| **Own models** | Utiliser vos propres modèles d'IA avec votre propre clé. |
-| **Channels** | Rendre l'assistant accessible de l'extérieur, par exemple via des services de messagerie. |
-| **MCP services** | Services d'outils externes que l'assistant peut appeler. Les questions et les données sont envoyées à ces services. |
-| **Images and documents with pictures** | Les images des questions et des documents sont envoyées au service d'IA de la plateforme pour être décrites. Les photos peuvent montrer des personnes. |
-| **Knowledge graph** | Les entités et les relations sont extraites des documents avec le modèle d'IA et enregistrées avec la base de connaissances. Nécessaire pour les parties au contrat et les questions sur le graphe. Voir [Graphe de connaissances](knowledge-graph.md). |
-| **Automatic import of DocBits documents** | Les documents des types choisis sont copiés dans une base de connaissances lorsqu'ils atteignent l'état choisi. Supprimer un document dans DocBits supprime la copie. |
+| **Modèles personnalisés** (Own models) | Utiliser vos propres modèles d'IA avec votre propre clé. |
+| **Canaux** (Channels) | Rendre l'assistant accessible de l'extérieur, par exemple via des services de messagerie. |
+| **Services MCP** (MCP services) | Services d'outils externes que l'assistant peut appeler. Les questions et les données sont envoyées à ces services. |
+| **Images et documents avec des images** (Images and documents with pictures) | Les images des questions et des documents sont envoyées au service d'IA de la plateforme pour être décrites. Les photos peuvent montrer des personnes. |
+| **Graphe de connaissances** (Knowledge graph) | Les entités et les relations sont extraites des documents avec le modèle d'IA et enregistrées avec la base de connaissances. Nécessaire pour les parties au contrat et les questions sur le graphe. Voir [Graphe de connaissances](knowledge-graph.md). |
+| **Import automatique des documents DocBits** (Automatic import of DocBits documents) | Les documents des types choisis sont copiés dans une base de connaissances lorsqu'ils atteignent l'état choisi. Supprimer un document dans DocBits supprime la copie. |
 | **Invoice processing times** | L'assistant peut rechercher où sont passés les jours d'une facture. Voir [Configurer les délais de traitement des factures](invoice-processing-times-setup.md). |
 | **Unit of measure reconciliation** | L'assistant compare ligne par ligne la facture, la commande, la réception de marchandises et le connaissement. Lecture seule. Voir [Configurer le rapprochement des unités de mesure](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinq outils d'investigation pour les modifications de commande, la réception de marchandises, les échéances, le rapprochement et la qualité des fournisseurs. Investigation uniquement, aucune comptabilisation. |
 
-Certains commutateurs affichent **Pas encore disponible.** dans votre environnement. Cette fonction n'y est alors pas proposée. Les modèles que vous avez ajoutés ne sont utilisables que tant que **Modèles personnalisés** (Own models) est sur **Activé**. Nous ne promettons ni la recherche Web, ni les canaux, ni le bac à sable de code, ni les sources de données, ni un canal ou connecteur précis pour votre environnement ; l'écran Fonctions montre ce que votre organisation peut utiliser. Dans notre environnement de développement, **Modèles personnalisés** affichait lors du dernier contrôle **Activé**, tandis que **Recherche Web**, **Canaux**, **Bac à sable de code** et **Sources de données** affichaient **Pas encore disponible.**
+Certains commutateurs affichent **Pas encore disponible.** dans votre environnement. Cette fonction n'y est alors pas proposée. Les modèles que vous avez ajoutés ne sont utilisables que tant que **Modèles personnalisés** (Own models) est sur **Activé**. Nous ne promettons ni la recherche Web, ni les canaux, ni le bac à sable de code, ni les sources de données, ni un canal ou connecteur précis pour votre environnement ; l'écran Fonctions montre ce que votre organisation peut utiliser. Dans notre environnement de développement, **Modèles personnalisés** affichait lors du dernier contrôle **Activé**, tandis que **Recherche Web** (Web search), **Canaux** (Channels), **Bac à sable de code** (Code sandbox) et **Sources de données** (Data sources) affichaient **Pas encore disponible.**
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 

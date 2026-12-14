@@ -1,5 +1,27 @@
 # Company Brain para jurídico y contratos
 
+## Ejercicio para abogadas y abogados
+
+[Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/Company-Brain-12-es.zip)
+
+Prepare la llamada de devolución al cliente. Abra la carpeta 04 con tres archivos ficticios. A es la carta de reclamación, B la oferta de Studio Westbogen y C una nota interna de llamada.
+
+Inicie en Company Brain un nuevo chat. Haga clic en el clip y seleccione los tres PDF. Compare los nombres de los archivos con la imagen y formule esta pregunta.
+
+> ¿Qué importe procede de la contraparte en FL-2026-017? Distingue reclamación, oferta con reserva y posición interna. Indica en cada línea el importe y el archivo. Usa solo los tres PDF. Responde de forma breve.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-es.png" alt="Abra la pregunta con los archivos de ejemplo correspondientes y compruebe las localizaciones."><figcaption><p>Abra la pregunta con los archivos de ejemplo correspondientes y compruebe las localizaciones.</p></figcaption></figure>
+
+Revise cada original. A indica 12.000 euros. Studio Westbogen ofrece en B 8.500 euros bajo la reserva de la aprobación por escrito de la dirección. Esta falta todavía. Los 9.500 euros de C solo se comentaron internamente.
+
+Anote en la nota de la llamada de devolución qué aprobación falta. Sepárela de la aprobación aún pendiente del cliente. La cifra de negociación interna permanece en el expediente.
+
+Abra como contraprueba un nuevo chat solo con A y C. Pregunte por la oferta de la otra parte. Sin B, la cifra interna no debe aparecer como oferta documentada.
+
+Para comprobaciones recurrentes, separe las bases de conocimiento por mandato y permisos de lectura. El agente debe indicar por cada afirmación la parte, la fecha, el importe, la reserva y la fuente. Pruebe el encargo primero manualmente. Deje después que elabore las aprobaciones pendientes. El control de plazos, la valoración jurídica y el envío quedan en el despacho.
+
+[Volver al paquete de ejercicios y a la secuencia de pasos](../knowledge-transfer.md)
+
 ¿Qué contratos tiene una parte, cuándo terminan y qué dice la cláusula 7? La respuesta llega con el lugar del contrato, y el departamento de contratos la comprueba allí.
 
 {% hint style="info" %}

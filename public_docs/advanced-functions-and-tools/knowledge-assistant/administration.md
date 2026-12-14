@@ -56,7 +56,7 @@ Certaines fonctions envoient des données hors de DocBits ou s'exécutent en deh
 
 Certains commutateurs affichent **Pas encore disponible.** dans votre environnement. Cette fonction n'y est alors pas proposée. Les modèles que vous avez ajoutés ne sont utilisables que tant que **Modèles personnalisés** (Own models) est sur **Activé**. Nous ne promettons ni la recherche Web, ni les canaux, ni le bac à sable de code, ni les sources de données, ni un canal ou connecteur précis pour votre environnement ; l'écran Fonctions montre ce que votre organisation peut utiliser. Dans notre environnement de développement, **Modèles personnalisés** affichait lors du dernier contrôle **Activé**, tandis que **Recherche Web** (Web search), **Canaux** (Channels), **Bac à sable de code** (Code sandbox) et **Sources de données** (Data sources) affichaient **Pas encore disponible.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sous-organisations
 

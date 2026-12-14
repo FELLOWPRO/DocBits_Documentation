@@ -2,7 +2,7 @@
 
 ## Quali documenti mancano per maggio?
 
-Gli acquisti hanno un certificato con data di scadenza. L'assicurazione qualità ha una certificazione del materiale senza data. Chi cerca solo documenti scaduti perde di vista il secondo chiarimento. Faccia verificare le due certificazioni separatamente e dia al team un elenco comune per il colloquio con il fornitore.
+Gli acquisti hanno un certificato con data di scadenza. L'assicurazione qualità ha una certificazione del materiale senza data. Se cerca solo i documenti scaduti, rischia di trascurare il certificato senza data. Faccia verificare le due certificazioni separatamente e dia al team un elenco comune per il colloquio con il fornitore.
 
 [Percorso formativo e documenti di esempio](knowledge-transfer.md)
 
@@ -52,7 +52,7 @@ Un agente legge i contratti di manutenzione delle sedi, l'altro i report di inte
 
 ### Subentro nell'assistenza clienti
 
-Chieda a una collega esperta di raccontare un caso difficile. Un agente raccoglie i vecchi nomi di prodotto dal verbale di consegna verificato. Un secondo cerca le eccezioni nel contratto. Consegni i documenti della cartella 01 a un sostituto. Riesce a capire senza aiuto perché deve prima chiedere il numero di serie?
+Chieda a una collega esperta di raccontare un caso difficile. Un agente raccoglie i vecchi nomi di prodotto dal verbale di consegna verificato. Un secondo cerca le eccezioni nel contratto. Consegni i documenti della cartella 01 a un sostituto. Chi la sostituisce sa spiegare senza aiuto perché deve prima chiedere il numero di serie?
 
 ## Che cosa deve ricordare Company Brain?
 
@@ -72,7 +72,7 @@ L'amministrazione stabilisce se vengono salvate solo le indicazioni esplicite o 
 
 ### Verifica singola
 
-Alleghi il file aggiornato nella chat. Con una scansione apra la pagina originale e confronti numeri e unità. Con un'immagine senza testo leggibile verifichi se l'elaborazione delle immagini è disponibile.
+Alleghi il file aggiornato nella chat. Con una scansione apra la pagina originale e confronti numeri e unità. Con un'immagine senza testo leggibile verifichi se l'elaborazione delle immagini è disponibile. Nella chat abbiamo potuto selezionare PDF, DOCX, XLSX, PPTX, CSV, TXT, Markdown, HTML, JSON, XML, JPG, PNG e XMind. Prima di importare molti file, ne provi uno. Per una mappa mentale, chieda il testo di un ramo e il tema da cui dipende. Confronti entrambi con l’originale.
 
 ### Conoscenza condivisa
 

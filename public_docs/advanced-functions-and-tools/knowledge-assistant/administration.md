@@ -9,7 +9,7 @@ Diese Seite richtet sich an Administratoren. Sie listet alles auf, was Sie für 
 1. Öffnen Sie **Einstellungen** → **Module** → **Dokumentenintegration**.
 2. Suchen Sie die Karte **Company Brain** und schalten Sie sie ein.
 
-Danach erscheint der Eintrag **Company Brain** im linken Menü. Die Karte sagt auch, wo die Funktionen liegen: Die Funktionen von Company Brain (Websuche, Skills, Gedächtnis, Wissensgraph und mehr) stellen Sie in den Einstellungen von Company Brain unter „Funktionen“ ein. Eine Schaltfläche öffnet diese Einstellungen.
+Danach erscheint der Eintrag **Company Brain** im linken Menü. Öffnen Sie über die Schaltfläche auf der Karte die Einstellungen. Unter „Organisation“ finden Sie die Funktionen für Ihre Organisation, etwa Gedächtnis und Wissensgraph.
 
 ## Der Reiter Organisation
 

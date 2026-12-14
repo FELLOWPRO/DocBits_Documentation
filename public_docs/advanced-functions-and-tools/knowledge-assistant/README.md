@@ -47,7 +47,7 @@ Kopieren Sie diese Frage in das Eingabefeld. Klicken Sie anschließend rechts au
 
 Lesen Sie zuerst die Spalte **Menge**, danach die Spalte **Einzelpreis**. Ihre Antwort kann anders formuliert sein. Entscheidend sind die Zahlen.
 
-<figure><img src="../../.gitbook/assets/cb-finance-answer-de.png" alt="Die Menge stimmt. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung."><figcaption><p>Die Menge stimmt. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-finance-answer-de.png" alt="Beide Belege nennen 20 Stück. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung."><figcaption><p>Beide Belege nennen 20 Stück. Die Tabelle zeigt 48 Euro je Stück in der Bestellung und 52 Euro auf der Rechnung.</p></figcaption></figure>
 
 **So prüfen Sie die Antwort.** Vergleichen Sie Abschnitt 2 in A mit der Bestellposition in B und Position 1 in C. Die Rechnung liegt um **20 × (52 € − 48 €) = 80 € netto** über der Bestellung. Klären Sie vor der Freigabe, ob eine Preisänderung genehmigt wurde. Die drei Dateien enthalten dafür keinen Beleg.
 

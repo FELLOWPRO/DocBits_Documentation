@@ -44,7 +44,7 @@ Eine Wissensbasis ist eine ausgewählte Sammlung von Unterlagen. Bilden Sie die 
 
 1. Legen Sie unter Wissensbasen eine dokumentenbasierte Sammlung „Service P7“ für H1 an. Geben Sie die Begriffe P7 und SV-41 in der Beschreibung an. Verantwortlich ist die Serviceleitung.
 2. Legen Sie eine zweite Sammlung „SV-41“ für H2 und H3 an. Halten Sie Original und Nachtrag getrennt. Ergänzen Sie pro Datei Vertragsnummer, Stand und Freigabe. Der Einkauf prüft neue Fassungen.
-3. Laden Sie erst nach der Wahl der Indexierung die Dateien in die jeweilige Sammlung. Warten Sie auf die abgeschlossene Verarbeitung. Öffnen Sie einen neuen Chat. Wählen Sie über @ zunächst nur Service P7 und stellen Sie die Frage erneut. Eine belegte Vertragsfrist fehlt noch.
+3. Wählen Sie zuerst die Indexierung. Laden Sie dann die Dateien in die jeweilige Sammlung und warten Sie, bis die Verarbeitung abgeschlossen ist. Öffnen Sie einen neuen Chat. Wählen Sie über @ zunächst nur Service P7 und stellen Sie die Frage erneut. Eine belegte Vertragsfrist fehlt noch.
 4. Öffnen Sie einen weiteren Chat und wählen Sie über @ beide Sammlungen. Vergleichen Sie die Fundstellen aus H1, H2 und H3. Fehlt eine Quelle, prüfen Sie Auswahl, Leserechte, Verarbeitung und die Schreibweise von P7. Ein gemeinsamer Suchumfang verschmilzt die Sammlungen nicht automatisch zu einem einzigen Graphen.
 5. Nach dem Personalwechsel übernimmt die neue Serviceleitung die Pflege. Bei jedem Nachtrag prüft der Einkauf dieselbe Musterfrage erneut. Kennzeichnen Sie abgelöste Fassungen und halten Sie fest, ab welchem Datum die neue Regel gilt.
 
@@ -102,7 +102,7 @@ Automatisch wählt je Dokument eine Aufteilung. Bei nummerierten Vertragskapitel
 
 <figure><img src="../../.gitbook/assets/cb-course-chunks-de.png" alt="Dokumentart, Aufteilung und Überlappung im Editor"><figcaption><p>Dokumentart, Aufteilung und Überlappung im Editor</p></figcaption></figure>
 
-Fehlt das Satzende, erhöhen Sie versuchsweise die Überlappung oder testen Sie übergeordnete und untergeordnete Abschnitte. Kleine Abschnitte helfen beim Finden, der größere umgebende Abschnitt liefert den Kontext. Ändern Sie immer nur einen Wert und vergleichen Sie dieselbe Frage vor und nach der Verarbeitung.
+Fehlt das Satzende, erhöhen Sie versuchsweise die Überlappung oder testen Sie übergeordnete und untergeordnete Abschnitte. Die Suche findet den passenden Satz im kurzen Abschnitt. Im längeren Abschnitt können Sie die Bedingungen nachlesen. Ändern Sie immer nur einen Wert und vergleichen Sie dieselbe Frage vor und nach der Verarbeitung.
 
 ## Wann lohnen sich die erweiterten Einstellungen?
 

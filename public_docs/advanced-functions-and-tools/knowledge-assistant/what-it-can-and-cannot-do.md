@@ -102,7 +102,7 @@ Le domande sul luogo di elaborazione, sul modello linguistico utilizzato e sui c
 | Affermazione | Etichetta |
 | --- | --- |
 | Il tempo di risposta è stato in media da 6 a 9 secondi, per singole risposte fino a 25 secondi (più test sono stati eseguiti contemporaneamente). Le domande sulle contraddizioni hanno richiesto più tempo (da 11 a 15 secondi). Nessuna risposta ha richiesto più di 60 secondi. | Provato nel test |
-## Che cosa è abilitato nel suo ambiente?
+## Che cosa è abilitato nel tuo ambiente?
 
 In Impostazioni, Organizzazione, Funzioni vedi lo stato di ogni funzione. Vale per la tua organizzazione e può differire dal nostro ambiente di prova.
 

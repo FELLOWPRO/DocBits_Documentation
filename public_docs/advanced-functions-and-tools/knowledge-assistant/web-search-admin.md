@@ -1,5 +1,7 @@
 # Websuche aktivieren und steuern
 
+> Unter Einstellungen, Organisation, Funktionen sehen Sie den Status. An bedeutet, dass die Organisation die Funktion erlaubt. Bei Aus prüfen Sie die Voraussetzungen. Noch nicht verfügbar bedeutet, dass Sie die Funktion hier derzeit nicht einschalten können. In unserer Testumgebung waren eigene Modelle und MCP-Dienste aktiviert. Websuche, externe Datenquellen, Code-Umgebung und Kanäle waren noch nicht verfügbar. Die Anzeige eines Schalters allein belegt keine nutzbare Verbindung. [Administration](administration.md)
+
 Mit der Websuche kann Company Brain **öffentliche Informationen im Internet** nachschlagen. Sie schalten sie als Administrator **pro Organisation** ein. Sie ist **standardmäßig aus**. Ihre Benutzer finden, wie sie fragen und Treffer lesen, unter [Websuche im Assistenten nutzen](web-search-use.md).
 
 {% hint style="warning" %}

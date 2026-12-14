@@ -1,5 +1,7 @@
 # Company Brain
 
+[Multi-Agenten im Einsatz](multi-agent.md)
+
 **Wenn die erfahrenste Kollegin geht**
 
 Am Freitag verabschiedet sich die Serviceleiterin in den Ruhestand. Am Montag fragt ein Kunde, wann er mit einer Antwort zur „Blauen Sieben“ rechnen kann. Die neue Kollegin kennt weder den Spitznamen noch die Ausnahme im Servicevertrag.

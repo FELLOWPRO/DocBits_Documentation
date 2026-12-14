@@ -49,7 +49,7 @@ Die Liste links bewahrt Ihre Gespräche auf. Mit **Neuer Chat** beginnen Sie ein
 
 ## Den Assistenten etwas ändern lassen
 
-Der Assistent kann nicht nur antworten, sondern auch etwas tun: einen Agenten anlegen, eine Automatisierung einrichten, ein Formular ausfüllen. Bevor er etwas ändert, fragt er Sie, sofern Sie keine andere Zugriffsstufe gewählt haben. Siehe [Freigaben und Zugriffsstufen](approvals.md).
+Der Assistent kann für Sie einen Agenten anlegen, eine Automatisierung einrichten oder ein Formular ausfüllen. Bevor er etwas ändert, fragt er Sie, sofern Sie keine andere Zugriffsstufe gewählt haben. Siehe [Freigaben und Zugriffsstufen](approvals.md).
 
 ## Grenzen
 

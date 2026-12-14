@@ -837,6 +837,7 @@
 
 * [Wissensgraph-Explorer](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Lernpfad · Wissen weitergeben](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Was ist die DocBits Wissensdatenbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Eine Wissensdatenbank einrichten](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Chat mit Quellen](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

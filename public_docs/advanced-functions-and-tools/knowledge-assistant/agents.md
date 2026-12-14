@@ -1,5 +1,7 @@
 # Agenten
 
+[Die Prüfung an einen Agenten übergeben · Übung mit PDFs und Screenshots](knowledge-transfer.md)
+
 Ein Agent ist ein Spezialist mit festen Anweisungen und festen Wissensbasen. Sie wählen ihn im **Chat**, und derselbe Agent kann in einer Automatisierung laufen. Company Brain bringt integrierte Agenten mit, die Branchenvorlagen ergänzen je drei weitere, und Sie können eigene anlegen.
 
 ## Die Agentenliste

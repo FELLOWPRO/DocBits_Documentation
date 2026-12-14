@@ -1,5 +1,13 @@
 # Company Brain
 
+**Wenn die erfahrenste Kollegin geht**
+
+Am Freitag verabschiedet sich die Serviceleiterin in den Ruhestand. Am Montag fragt ein Kunde, wann er mit einer Antwort zur „Blauen Sieben“ rechnen kann. Die neue Kollegin kennt weder den Spitznamen noch die Ausnahme im Servicevertrag.
+
+[Lernpfad · Wissen weitergeben](knowledge-transfer.md) · [Kanzlei und Vertragsprüfung](industry-templates/legal-and-contracts.md)
+
+[Übungspaket herunterladen · zwölf fiktive PDFs in vier Ordnern](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/Company-Brain-12-de.zip)
+
 **Ihre erste Aufgabe in Company Brain**
 
 Eine Rechnung ist **80 Euro höher als die Bestellung**. Hat der Lieferant mehr geliefert oder den Preis geändert? Finden Sie es mit drei Beispieldokumenten heraus. Sie brauchen dafür nur den Chat. Alle Daten sind erfunden.

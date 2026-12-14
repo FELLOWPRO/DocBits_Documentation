@@ -1,5 +1,7 @@
 # Automatisierungen
 
+[Eine wiederkehrende Aufgabe testen · Übung mit PDFs und Screenshots](knowledge-transfer.md)
+
 Eine Automatisierung führt eine Aufgabe nach Zeitplan in Ihrem Namen aus. Sie beschreiben, was zu tun ist und wann, und der DocBits-Assistent führt es aus. Das Ergebnis und jede ausstehende Freigabe erreichen Sie als Benachrichtigung oben rechts.
 
 Typische Einsätze: ein Wochenbericht über ablaufende Zertifikate, eine Montagsliste der Verträge, die in den nächsten 90 Tagen enden, eine Übersicht über neue Dokumente einer Wissensbasis.

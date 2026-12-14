@@ -1,10 +1,12 @@
 # Parcours d'apprentissage · Transmettre le savoir
 
+[Faire travailler plusieurs agents ensemble](multi-agent.md)
+
 ## Quand la collègue la plus expérimentée part
 
 Vendredi, la responsable du service part à la retraite. Lundi, un client demande quand il peut attendre une réponse concernant la « Bleue Sept ». La nouvelle collègue ne connaît ni le surnom ni la dérogation prévue au contrat de service.
 
-La saisie de justificatif peut par exemple reprendre le numéro de facture, le prix et la référence article d'une facture. Pour répondre au client, il vous faut trois informations supplémentaires issues de trois autres documents. Quel est le nom officiel de la machine ? Quel avenant la concerne ? Quelle information manque dans le signalement ? C'est précisément ce que vous exercez ici.
+DocBits peut lire la référence et le prix sur une facture. Ici, le client veut savoir quand il recevra une réponse. Il faut identifier la machine à partir de son surnom, retrouver le bon avenant et vérifier quelle information manque dans le signalement.
 
 Une expérience qui ne se trouve que dans la tête d'une personne n'est pas consultable. Consignez un cas dérogatoire réel avant le départ. Posez ces questions : Comment avez-vous détecté le problème ? Quelle règle ne s'applique pas ici ? À qui avez-vous demandé ? Où se trouve la preuve ? Demandez au spécialiste de vérifier le protocole avant son classement.
 

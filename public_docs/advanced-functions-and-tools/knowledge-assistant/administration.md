@@ -1,5 +1,7 @@
 # Administration
 
+Dans Paramètres, Organisation, Fonctions, vous voyez l'état. Activé signifie que l'organisation autorise la fonction. Pour Désactivé, vérifiez les préconditions. Pas encore disponible signifie que vous ne pouvez pas activer cette fonction ici pour le moment. [Faire travailler plusieurs agents ensemble](multi-agent.md)
+
 Cette page s'adresse aux administrateurs. Elle liste tout ce que vous configurez pour Company Brain et où le trouver. Les membres sans droits d'administrateur utilisent Chat, les bases de connaissances et les agents que vous mettez à leur disposition.
 
 ## Activer Company Brain

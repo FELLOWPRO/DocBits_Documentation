@@ -6,7 +6,7 @@
 
 ### 1. Die Akte vorbereiten
 
-Laden Sie das ZIP herunter und entpacken Sie es. Für diese Übung brauchen Sie weder echte Mandatsdaten noch eine eigene Wissensbasis.
+Laden Sie die Übungsakte über den folgenden Link herunter. Öffnen Sie Ihren Download-Ordner. Unter Windows wählen Sie per Rechtsklick auf die ZIP-Datei **Alle extrahieren**, auf dem Mac genügt ein Doppelklick. Öffnen Sie den entpackten Ordner und prüfen Sie, ob diese drei PDFs enthalten sind. Für diese Übung brauchen Sie weder echte Mandatsdaten noch eine eigene Wissensbasis.
 
 [Musterakte FL-2026-017 herunterladen · ZIP mit drei fiktiven PDFs](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/1f71f28a7e4071b81c063ed5d39ac6ee6f3c6bbe/public_docs/.gitbook/assets/FL-2026-017-de.zip)
 
@@ -33,6 +33,13 @@ Kopieren Sie die Frage in den [Chat](../chat-with-sources.md) und klicken Sie re
 <figure><img src="../../../.gitbook/assets/cb-legal-answer-de.png" alt="Die Antwort ordnet 12.000 Euro, 8.500 Euro und 9.500 Euro drei unterschiedlichen Dokumenten zu."><figcaption><p>Die Antwort ordnet 12.000 Euro, 8.500 Euro und 9.500 Euro drei unterschiedlichen Dokumenten zu.</p></figcaption></figure>
 
 Öffnen Sie **B, Seite 1, Abschnitt 2**. Studio Westbogen bietet **8.500 Euro** unter dem Vorbehalt der schriftlichen Zustimmung der Geschäftsführung an. Abschnitt 3 hält fest, dass diese noch aussteht. Die **12.000 Euro** in A sind die Forderung. Die **9.500 Euro** in C wurden nur intern besprochen. Halten Sie im Rückrufvermerk die ausstehende Zustimmung und die fehlende Freigabe der Mandantschaft getrennt fest.
+
+**So könnte Ihr interner Rückrufvermerk aussehen**
+
+> FL-2026-017 · Stand 4. Dezember 2026  
+> Studio Westbogen bietet 8.500 Euro an. Die schriftliche Zustimmung der Geschäftsführung steht noch aus (B, Abschnitte 2 und 3). Die Mandantschaft hat weder die Annahme noch ein Gegenangebot freigegeben (C, Abschnitt 3). Beim Rückruf das weitere Vorgehen klären.
+
+Vergleichen Sie den Vermerk mit den Originalen. Die interne Verhandlungszahl bleibt in der Akte. Die Übung endet hier, wenn Sie nur den Rückruf vorbereiten möchten. Der nächste Schritt zeigt, wie Sie eine unvollständige Akte erkennen.
 
 ### 5. Was passiert ohne das Angebotsschreiben?
 

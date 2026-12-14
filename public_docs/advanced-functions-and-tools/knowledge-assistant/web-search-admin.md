@@ -46,7 +46,7 @@ Por predefinição, a pesquisa web funciona **através do DocBits**. Não precis
 ## Limites
 
 * **No máximo 3 pesquisas por pergunta.** As pesquisas rejeitadas (**Don't send**) não contam para as 3, até 10 rejeições.
-* A pesquisa web funciona no modo Smart Reasoning e está desativada no Quick Answer. Consulte [Escolher o agente certo](choose-the-right-agent.md).
+* A pesquisa web funciona no modo Thorough e está desativada no Standard. Consulte [Escolher o agente certo](choose-the-right-agent.md).
 * A pesquisa web **não é uma consulta a um registo** e **não presta aconselhamento jurídico**.
 
 ## Mensagens que os seus utilizadores podem ver

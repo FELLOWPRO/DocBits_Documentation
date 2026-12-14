@@ -164,6 +164,20 @@ The automatic-save indicator refers to a **local browser draft**, normally store
 
 Organization variables persist independently. Discarding a canvas draft does not undo a variable change.
 
+## How does an invoice branch into three paths?
+
+In the [training workflow](../workflow-learning-path/advanced-workflow-case-study.md), the card on the left checks whether the total **exceeds €1,000**. Follow one line to the right.
+
+<figure><img src="../../../.gitbook/assets/workflow-routing-en.png" alt="The amount check leads to approval, validation or an error. All three paths meet at the final card."><figcaption><p>Each invoice follows exactly one path.</p></figcaption></figure>
+
+| Path | Example | Result |
+| --- | --- | --- |
+| Top · Blue | €1,250 | The invoice awaits approval. |
+| Middle · Yellow | €1,000 | The invoice is ready for validation. |
+| Bottom · Red | Missing or non-numeric amount | The invoice receives the **Error** status. |
+
+The last card sets `wf_training_complete` to `YES`. This ends the exercise. Any pending approval remains open.
+
 ## Complete guide
 
 - [Video guide](videos.md): five narrated chapters in English, with captions and transcripts.

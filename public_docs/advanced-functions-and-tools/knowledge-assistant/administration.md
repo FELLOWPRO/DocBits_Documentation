@@ -35,26 +35,26 @@ Alcune funzioni inviano dati fuori da DocBits o vengono eseguite fuori dalla tua
 
 | Funzione | Cosa fa |
 | --- | --- |
-| **Web search** | L'assistente può cercare su internet. I testi di ricerca escono da DocBits. Vedi [Attivare e controllare la ricerca web](web-search-admin.md). |
-| **Web search without confirmation** | Un testo di ricerca che deriva dalla domanda stessa viene inviato senza chiedere. Richiede che la ricerca web sia attiva. |
-| **Import from web addresses** | Le pagine di indirizzi web possono essere aggiunte alle basi di conoscenza. DocBits preleva questi indirizzi da internet. |
-| **Data sources** | Collega servizi esterni come fonte di documenti. I dati vengono scambiati con questi servizi. |
-| **Code sandbox** | L'assistente esegue codice in un ambiente isolato e può crearvi dei file. |
-| **Skills** | Installa ed esegui abilità aggiuntive per l'assistente. Provengono da fonti esterne. Richiede la code sandbox. |
-| **Local browser** | L'assistente può controllare un browser su un computer collegato e aprirvi pagine web. |
-| **Memory** | L'assistente ricorda dettagli sulle persone da una conversazione all'altra e li memorizza. |
+| **Ricerca sul web** (Web search) | L'assistente può cercare su internet. I testi di ricerca escono da DocBits. Vedi [Attivare e controllare la ricerca web](web-search-admin.md). |
+| **Ricerca sul web senza conferma** (Web search without confirmation) | Un testo di ricerca che deriva dalla domanda stessa viene inviato senza chiedere. Richiede che la ricerca web sia attiva. |
+| **Importazione da indirizzi web** (Import from web addresses) | Le pagine di indirizzi web possono essere aggiunte alle basi di conoscenza. DocBits preleva questi indirizzi da internet. |
+| **Fonti di dati** (Data sources) | Collega servizi esterni come fonte di documenti. I dati vengono scambiati con questi servizi. |
+| **Sandbox di codice** (Code sandbox) | L'assistente esegue codice in un ambiente isolato e può crearvi dei file. |
+| **Competenze** (Skills) | Installa ed esegui abilità aggiuntive per l'assistente. Provengono da fonti esterne. Richiede la code sandbox. |
+| **Browser locale** (Local browser) | L'assistente può controllare un browser su un computer collegato e aprirvi pagine web. |
+| **Memoria** (Memory) | L'assistente ricorda dettagli sulle persone da una conversazione all'altra e li memorizza. |
 | **Input vocale** (Voice input) | L'input vocale viene inviato a un servizio vocale e trasformato in testo. |
-| **Own models** | Usa i tuoi modelli di IA con la tua chiave. |
-| **Channels** | Rende l'assistente raggiungibile dall'esterno, per esempio tramite servizi di chat. |
-| **MCP services** | Servizi di strumenti esterni che l'assistente può chiamare. Domande e dati vengono inviati a questi servizi. |
-| **Images and documents with pictures** | Le immagini delle domande e dei documenti vengono inviate al servizio di IA della piattaforma per essere descritte. Le foto possono mostrare persone. |
-| **Knowledge graph** | Entità e relazioni vengono estratte dai documenti con il modello di IA e memorizzate con la base di conoscenza. Necessario per le parti dei contratti e le domande sul grafo. Vedi [Grafo della conoscenza](knowledge-graph.md). |
-| **Automatic import of DocBits documents** | I documenti dei tipi scelti vengono copiati in una base di conoscenza quando raggiungono lo stato scelto. Eliminare un documento in DocBits rimuove la copia. |
+| **Modelli personali** (Own models) | Usa i tuoi modelli di IA con la tua chiave. |
+| **Canali** (Channels) | Rende l'assistente raggiungibile dall'esterno, per esempio tramite servizi di chat. |
+| **Servizi MCP** (MCP services) | Servizi di strumenti esterni che l'assistente può chiamare. Domande e dati vengono inviati a questi servizi. |
+| **Immagini e documenti con foto** (Images and documents with pictures) | Le immagini delle domande e dei documenti vengono inviate al servizio di IA della piattaforma per essere descritte. Le foto possono mostrare persone. |
+| **Grafo della conoscenza** (Knowledge graph) | Entità e relazioni vengono estratte dai documenti con il modello di IA e memorizzate con la base di conoscenza. Necessario per le parti dei contratti e le domande sul grafo. Vedi [Grafo della conoscenza](knowledge-graph.md). |
+| **Importazione automatica dei documenti DocBits** (Automatic import of DocBits documents) | I documenti dei tipi scelti vengono copiati in una base di conoscenza quando raggiungono lo stato scelto. Eliminare un documento in DocBits rimuove la copia. |
 | **Invoice processing times** | L'assistente può ricostruire dove sono andati i giorni di una fattura. Vedi [Configurare i tempi di elaborazione delle fatture](invoice-processing-times-setup.md). |
 | **Unit of measure reconciliation** | L'assistente confronta riga per riga fattura, ordine d'acquisto, ricevimento merci e polizza di carico. Sola lettura. Vedi [Configurare la riconciliazione delle unità di misura](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinque strumenti di indagine su modifiche agli ordini d'acquisto, ricevimento merci, scadenze, riconciliazione e qualità dei fornitori. Solo indagine, nessuna registrazione. |
 
-Alcuni interruttori mostrano **Non ancora disponibile.** nel tuo ambiente. Quella funzione lì non è offerta. I modelli che hai aggiunto sono utilizzabili solo finché **Modelli personali** (Own models) è su **Attivato**. Non promettiamo la ricerca sul web, i canali, la sandbox di codice, le fonti di dati né un canale o connettore specifico per il tuo ambiente; la schermata Funzioni mostra ciò che la tua organizzazione può usare. Nel nostro ambiente di sviluppo, nell'ultima verifica, **Modelli personali** mostrava **Attivato**, mentre **Ricerca sul web**, **Canali**, **Sandbox di codice** e **Fonti di dati** mostravano **Non ancora disponibile.**
+Alcuni interruttori mostrano **Non ancora disponibile.** nel tuo ambiente. Quella funzione lì non è offerta. I modelli che hai aggiunto sono utilizzabili solo finché **Modelli personali** (Own models) è su **Attivato**. Non promettiamo la ricerca sul web, i canali, la sandbox di codice, le fonti di dati né un canale o connettore specifico per il tuo ambiente; la schermata Funzioni mostra ciò che la tua organizzazione può usare. Nel nostro ambiente di sviluppo, nell'ultima verifica, **Modelli personali** mostrava **Attivato**, mentre **Ricerca sul web** (Web search), **Canali** (Channels), **Sandbox di codice** (Code sandbox) e **Fonti di dati** (Data sources) mostravano **Non ancora disponibile.**
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 

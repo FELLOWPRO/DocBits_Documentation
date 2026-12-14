@@ -1,6 +1,6 @@
 # Attivare e controllare la ricerca web
 
-> In Impostazioni, Organizzazione, Funzioni vedi lo stato di ogni funzione (**Attivato**, **Disattivato** o **Non ancora disponibile**). Questa pagina vale solo se l'interruttore **Ricerca sul web** nel tuo ambiente non mostra **Non ancora disponibile.** Non promettiamo la ricerca sul web per ogni ambiente. [Amministrazione](administration.md)
+> In Impostazioni, Organizzazione, Funzioni vedi lo stato di ogni funzione (**Attivato**, **Disattivato** o **Non ancora disponibile**). Questa pagina vale solo se l'interruttore **Ricerca sul web** (Web search) nel tuo ambiente non mostra **Non ancora disponibile.** Non promettiamo la ricerca sul web per ogni ambiente. [Amministrazione](administration.md)
 
 Con la ricerca web Company Brain può cercare **informazioni pubbliche su internet**. Un amministratore la attiva **per organizzazione**. È **disattivata per impostazione predefinita**. I tuoi utenti trovano come fare domande e leggere i risultati in [Usare la ricerca web nell'assistente](web-search-use.md).
 

@@ -56,7 +56,7 @@ Manche Funktionen senden Daten aus DocBits heraus oder laufen außerhalb Ihrer O
 
 Bei manchen Schaltern steht **Noch nicht verfügbar.** Diese Funktion wird in Ihrer Umgebung nicht angeboten. Selbst angelegte Modelle sind nur nutzbar, solange **Eigene Modelle** auf **An** steht. Wir sagen Websuche, Kanäle, Code-Umgebung, Datenquellen oder einen bestimmten Kanal oder Anschluss für Ihre Umgebung nicht zu; maßgeblich ist, was unter Funktionen angezeigt wird. In unserer Entwicklungsumgebung zeigte **Eigene Modelle** zuletzt **An**, während **Websuche**, **Kanäle**, **Code-Umgebung** und **Datenquellen** **Noch nicht verfügbar.** zeigten.
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Unterorganisationen
 

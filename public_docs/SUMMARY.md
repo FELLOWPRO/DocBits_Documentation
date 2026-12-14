@@ -839,6 +839,7 @@
 
 * [Knowledge Graph Explorer](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Learning Path · Passing On Knowledge](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [What is the DocBits Knowledge Base?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Set up a knowledge base](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Chat with sources](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

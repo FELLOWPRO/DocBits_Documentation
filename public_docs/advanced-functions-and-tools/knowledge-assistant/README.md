@@ -1,5 +1,13 @@
 # Company Brain
 
+**When the Most Experienced Colleague Leaves**
+
+On Friday, the service manager retires. On Monday, a customer asks when they can expect a reply about the "Blue Seven". The new colleague knows neither the nickname nor the exception in the service contract.
+
+[Learning Path · Passing On Knowledge](knowledge-transfer.md) · [Law firm and contract review](industry-templates/legal-and-contracts.md)
+
+[Download exercise package · twelve fictitious PDFs in four folders](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-12-en.zip)
+
 **Will we have both certificates for Pump 7 in May?**
 
 Purchasing finds a certificate that expires on April 30. Searching only for expiry dates would miss a second requirement. The product sheet also lists a material certificate, and that certificate has no end date. The buyer needs to **request one renewal and clarify one missing date**.

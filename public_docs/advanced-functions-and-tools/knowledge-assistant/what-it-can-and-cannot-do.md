@@ -102,16 +102,16 @@ Questions about processing location, the language model used and data processing
 | Statement | Label |
 | --- | --- |
 | Response time was 6 to 9 seconds on average, single answers up to 25 seconds (several tests ran at the same time). Questions about contradictions took the longest (11 to 15 seconds). No answer took longer than 60 seconds. | Proven in test |
+## What is enabled in your environment?
 
-## Not available
+Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time.
 
-Web search is optional and off by default; an administrator switches it on (see [Switch on and control web search](web-search-admin.md) and [Use web search in the assistant](web-search-use.md)). It is marked best effort and does not replace a register lookup. An own search provider with your own key is planned and not yet available.
+In our test environment, custom models and MCP services were enabled. Web search, external data sources, code environment and channels were not yet available. A visible toggle alone does not prove a usable connection.
 
-These are not part of Company Brain today and are not offered: running code in a sandbox, chat channels such as e-mail or messengers, your own language models and a desktop app. We state no date for any of them.
+[Administration](administration.md) · [How to work with multiple agents](multi-agent.md)
 
 ## Not tested (no statement possible)
 
-* Chat attachments, the assistant's memory and automatic takeover from external data sources.
 * Load from several organizations at once, very large imports, parallel uploads of files over 20 MB.
 * Download of more than 200 documents or very large volumes.
 * Behavior when the summary or embedding service fails during a text change.

@@ -1,5 +1,7 @@
 # Administration
 
+Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time. [How to work with multiple agents](multi-agent.md)
+
 This page is for administrators. It lists everything you set up for Company Brain and where to find it. Members without administrator rights use Chat, the knowledge bases and the agents that you provide.
 
 ## Switch on Company Brain

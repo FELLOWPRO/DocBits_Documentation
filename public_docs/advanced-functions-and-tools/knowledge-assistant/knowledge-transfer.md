@@ -1,10 +1,12 @@
 # Learning Path · Passing On Knowledge
 
+[How to work with multiple agents](multi-agent.md)
+
 ## When the Most Experienced Colleague Leaves
 
 On Friday, the service manager retires. On Monday, a customer asks when they can expect a reply about the "Blue Seven". The new colleague knows neither the nickname nor the exception in the service contract.
 
-Receipt capture, for example, can take the invoice number, the price, and the article number from an invoice. For the reply to the customer, you need three more pieces of information from three other documents. What is the machine officially called? Which addendum affects it? What detail is missing from the report? That is exactly what you practise here.
+DocBits can read a part number and a price from an invoice. This customer wants to know when to expect a reply. To answer, you need to match the nickname to the machine, find the right amendment and check what the customer left out.
 
 Experience that exists only in one person's head cannot be searched. Before the handover, document a real exception case. Ask: How did you recognise the problem? Which rule does not apply here? Who did you ask? Where is the evidence? Have the specialist review the protocol before filing it.
 
@@ -86,7 +88,7 @@ Describe here the structure of the generated page. Rules for facts and sources r
 
 **Document kind**
 
-The document type is a preset for text splitting. It does not create a new DocBits evidence type or export fields. Start with Standard for mixed documents. For scanned letters, check the recognised text first. For manuals, test long reports; for price lists, tables; and for clauses, contracts. Individual values can be adjusted.
+The document type is a preset for text splitting. It does not create a new DocBits document type or export fields. Start with Standard for mixed documents. For scanned letters, check the recognised text first. For manuals, test long reports; for price lists, tables; and for clauses, contracts. Individual values can be adjusted.
 
 **Chunking Strategy**
 
@@ -110,7 +112,7 @@ First create tags such as contract, addendum, and service. After processing, the
 
 **Auto-generate knowledge base description**
 
-For frequently changing holdings, the description can be updated from document profiles when files are added, removed, or re-summarised. Merging does not require a model. A small model call is only made when the overall result changes.
+For collections that change often, the description can be updated from document profiles when files are added, removed, or re-summarised. Merging does not require a model. A small model call is only made when the overall result changes.
 
 **Table Metadata Instructions**
 

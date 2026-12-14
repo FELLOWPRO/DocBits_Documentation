@@ -18,7 +18,7 @@ The examples on this page are generic. We measured the behavior described here o
 2. The assistant proposes a search text. Unless your administrator has switched on **Web search without confirmation**, you see the text with the question "This search text will be sent to the web search:" and choose **Send** or **Don't send**. Nothing leaves DocBits until you confirm.
 3. The assistant receives the results and answers with the sources it used. Web results are links to public pages.
 
-The screen notes that web search runs in the mode Smart Reasoning and is off in Quick Answer. See [Choose the right agent](choose-the-right-agent.md).
+The screen notes that web search runs in the mode Thorough and is off in Standard. See [Choose the right agent](choose-the-right-agent.md).
 
 If your administrator has switched on **Web search without confirmation**, a search text that comes from your question is sent without asking. According to the notice on the screen, search texts that the assistant formulated itself are still always confirmed.
 

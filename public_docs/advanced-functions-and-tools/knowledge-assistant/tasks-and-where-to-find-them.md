@@ -4,7 +4,7 @@ Everything starts in the DocBits client under **Company Brain**. The tabs at the
 
 The screens follow the language of your DocBits user. We checked English and German; the names below are the English ones, exactly as they appear on screen. The names of the knowledge bases and agents of an industry template are created in the language of the person who switches the template on (German or English) and stay in that language afterwards.
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-en.png" alt="Company Brain menu with Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and the empty chat with the input field and the agent selection Quick Answer"><figcaption><p>The Company Brain menu and an empty chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-en.png" alt="Company Brain menu with Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and the empty chat with the input field and the agent selection Standard"><figcaption><p>The Company Brain menu and an empty chat.</p></figcaption></figure>
 
 Status column: **Available** works in our tests. **Limited** works with the stated limitation. **Not available** is deliberately switched off or not offered.
 
@@ -14,12 +14,12 @@ Status column: **Available** works in our tests. **Limited** works with the stat
 | --- | --- | --- | --- |
 | Switch on Company Brain | Settings → Module → Document Integration → card **Company Brain** (administrator) | The **Company Brain** entry appears in the left menu. | Available |
 | Switch on web search (optional) | Company Brain → Settings → **Organisation** → **Functions** → **Web search** (administrator) | The assistant may search the public internet; every search text needs your confirmation by default. See [Switch on and control web search](web-search-admin.md). | Limited: best effort |
-| Use web search in a question | Company Brain → Chat → agent **Smart Reasoning** → ask a question that needs public information | The assistant proposes a search text; you confirm it with **Send**, unless your administrator switched confirmation off. See [Use web search in the assistant](web-search-use.md). | Limited: best effort |
+| Use web search in a question | Company Brain → Chat → agent **Thorough** → ask a question that needs public information | The assistant proposes a search text; you confirm it with **Send**, unless your administrator switched confirmation off. See [Use web search in the assistant](web-search-use.md). | Limited: best effort |
 | Switch on an industry template | Company Brain → Settings → **Organisation** → **Industry templates** (administrator) | Three knowledge bases and three assistants are created. | Available |
 | Switch on unit of measure reconcile (optional) | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile** (administrator) | The assistant can explain unit, pack size, quantity and price differences of a single invoice against order, goods receipt and bill of lading. See [Set up unit of measure reconcile](uom-reconcile-setup.md). | Limited: one invoice per question, read only |
 | Switch on invoice processing times (optional) | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times** (administrator) | The assistant can explain the processing time of a single invoice step by step. See [Set up invoice processing times](invoice-processing-times-setup.md). | Limited: one invoice per question |
-| Ask why an invoice was paid late | Company Brain → Chat → agent **Smart Reasoning** → ask with the invoice number or document ID | You get the days per step. See [Have invoice processing times explained in the chat](invoice-processing-times.md). | Limited: no amounts, no evaluation across many invoices |
-| Ask why quantities or units of an invoice do not agree | Company Brain → Chat → agent **Smart Reasoning** → ask with the invoice number, file name or document ID | You get the documents per line, the conversion factor with its source and the tolerance. See [Have unit of measure differences explained in the chat](uom-reconcile.md). | Limited: one invoice per question, no changes to factors |
+| Ask why an invoice was paid late | Company Brain → Chat → agent **Thorough** → ask with the invoice number or document ID | You get the days per step. See [Have invoice processing times explained in the chat](invoice-processing-times.md). | Limited: no amounts, no evaluation across many invoices |
+| Ask why quantities or units of an invoice do not agree | Company Brain → Chat → agent **Thorough** → ask with the invoice number, file name or document ID | You get the documents per line, the conversion factor with its source and the tolerance. See [Have unit of measure differences explained in the chat](uom-reconcile.md). | Limited: one invoice per question, no changes to factors |
 | Ask a question | Company Brain → Chat → choose an agent below the input field → type the question | You get an answer with a source reference. | Available |
 | Open a source | Chat → click the source reference below the answer | The document opens on the right, with the page where the answer was found. | Available; limited for Excel and images |
 | Start a new conversation | **New chat** (the **+** button next to the chat list) | An empty conversation without the earlier history. | Available |
@@ -67,7 +67,7 @@ Only administrators see the **Organisation** tab with **Industry templates**. Me
 
 ## Ask a question and open the source
 
-Open **Chat**. Below the input field the button shows the selected agent; **Quick Answer** is the default. Choose an agent under **Custom Agents** to use an assistant of an industry template. The knowledge bases of that assistant then appear as chips above the input field. Type your question and send it. [Choose the right agent](choose-the-right-agent.md) explains how the built-in agents differ.
+Open **Chat**. Below the input field the button shows the selected agent; **Standard** is the default. Choose an agent under **Custom Agents** to use an assistant of an industry template. The knowledge bases of that assistant then appear as chips above the input field. Type your question and send it. [Choose the right agent](choose-the-right-agent.md) explains how the built-in agents differ.
 
 <figure><img src="../../.gitbook/assets/cb-agent-picker-en.png" alt="The agent selection below the chat input with the heading Select Agent and the list of Custom Agents"><figcaption><p>Choose an agent: built-in agents first, then the custom agents of your templates.</p></figcaption></figure>
 

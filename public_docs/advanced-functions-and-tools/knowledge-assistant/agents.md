@@ -10,7 +10,7 @@ An agent is a specialist with fixed instructions and fixed knowledge bases. You 
 
 Open **Company Brain** → **Agents**. The tabs **All**, **Starred**, **Recent** and **Workspace** filter the list. The cards are grouped:
 
-* **Built-in:** the agents that come with Company Brain: **Standard**, **Thorough**, **Wiki Questioner** and **DocBits Data Analyst**. [Choose the right agent](choose-the-right-agent.md) explains how they differ.
+* Agent in chat · **Standard**, **Thorough**, **Wiki Questioner**, **DocBits Data Analyst**, **Knowledge Graph Expert**. [Choose the right agent](choose-the-right-agent.md)
 * **Created by me:** your own agents.
 * **Workspace · Other members:** agents of your colleagues and of industry templates.
 

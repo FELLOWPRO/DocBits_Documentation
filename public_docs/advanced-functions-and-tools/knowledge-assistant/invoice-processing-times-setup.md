@@ -27,7 +27,7 @@ The function follows the **sub-organization view of the user who asks**. Invoice
 
 ## What to check after switching it on
 
-1. Ask about **one known invoice** by invoice number or document ID in **Chat** with the agent **Smart Reasoning**.
+1. Ask about **one known invoice** by invoice number or document ID in **Chat** with the agent **Thorough**.
 2. Compare each step and its days with the history of the invoice in DocBits.
 3. Check an invoice without a contract: you should see "no structured contract".
 4. Check an invoice with a contract: if the contract term and the ERP due date differ, the assistant names the contradiction.

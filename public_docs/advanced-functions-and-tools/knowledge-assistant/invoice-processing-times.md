@@ -27,7 +27,7 @@ If a contract contains a payment term (for example in a framework agreement), th
 ## How to ask
 
 1. Open **Company Brain** → **Chat**.
-2. Choose the agent **Smart Reasoning** below the input field. See [Choose the right agent](choose-the-right-agent.md).
+2. Choose the agent **Thorough** below the input field. See [Choose the right agent](choose-the-right-agent.md).
 3. Ask about one invoice and give the **invoice number** or the **document ID**.
 
 Examples of questions:

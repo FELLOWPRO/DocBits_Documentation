@@ -1,5 +1,7 @@
 # How to work with multiple agents
 
+[Which agent suits my question?](choose-the-right-agent.md)
+
 [12 business cases for multiple agents](multi-agent-use-cases.md)
 
 ## Which documents do we still need for May?

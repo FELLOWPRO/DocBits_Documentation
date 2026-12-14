@@ -1,5 +1,7 @@
 # Chat with sources
 
+[Which agent suits my question?](choose-the-right-agent.md)
+
 In **Chat** you ask a question in your own words and Company Brain answers from the documents of your knowledge bases. Every answer that comes from a document shows a source reference. One click opens the document next to the answer.
 
 {% hint style="info" %}

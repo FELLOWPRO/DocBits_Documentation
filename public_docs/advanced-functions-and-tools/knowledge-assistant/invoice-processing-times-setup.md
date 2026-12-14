@@ -27,7 +27,7 @@ La función sigue la **vista de suborganización del usuario que pregunta**. Las
 
 ## Qué comprobar tras activarla
 
-1. Pregunta por **una factura conocida** mediante el número de factura o el ID de documento en **Chat** con el agente **Smart Reasoning**.
+1. Pregunta por **una factura conocida** mediante el número de factura o el ID de documento en **Chat** con el agente **Thorough**.
 2. Compara cada paso y sus días con el historial de la factura en DocBits.
 3. Comprueba una factura sin contrato: debes ver «no structured contract».
 4. Comprueba una factura con contrato: si la condición contractual y el vencimiento del ERP difieren, el asistente señala la contradicción.

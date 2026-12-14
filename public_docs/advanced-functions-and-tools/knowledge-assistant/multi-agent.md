@@ -44,7 +44,7 @@ La maintenance cherche le numéro de série dans le journal de dysfonctionnement
 
 ### Cabinet d'avocats
 
-Une tâche recense les créances et les réserves de la lettre de la partie adverse, la seconde compare la note interne. Utilisez le dossier 04. Séparez l'offre et la limite interne de négociation. Seule la personne compétente décide de ce que le cabinet communique à l'extérieur.
+Un agent relève les demandes et les réserves dans la lettre de la partie adverse. Le second les compare à la note interne. Utilisez le dossier 04. Séparez l'offre et la limite interne de négociation. Seule la personne compétente décide de ce que le cabinet communique à l'extérieur.
 
 ### Réseau de succursales
 
@@ -72,7 +72,7 @@ L'administration détermine si seules les informations explicites sont enregistr
 
 ### Vérification ponctuelle
 
-Joignez le fichier à jour au chat. Pour un scan, ouvrez la page originale et comparez les chiffres et les unités. Pour une image sans texte lisible, vérifiez si le traitement d'image est disponible.
+Joignez le fichier à jour au chat. Pour un scan, ouvrez la page originale et comparez les chiffres et les unités. Pour une image sans texte lisible, vérifiez si le traitement d'image est disponible. Le sélecteur de fichiers du chat proposait notamment PDF, DOCX, XLSX, PPTX, CSV, TXT, Markdown, HTML, JSON, XML, JPG, PNG et XMind. Testez un fichier avant tout import en masse. Pour une carte mentale, demandez le texte d’une branche et le sujet dont elle dépend. Comparez les deux avec l’original.
 
 ### Connaissance partagée
 

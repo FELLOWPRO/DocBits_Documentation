@@ -96,6 +96,20 @@ Klik op **+ Add** om het node-menu te openen. Naast de bekende **Wanneer**-, **E
 
 Voer de flow uit met de afspeelknop, valideer hem en sla op met de opslagknop in de werkbalk.
 
+## Welke route volgt een factuur?
+
+In de [oefenworkflow](advanced-workflow-case-study.md) controleert het systeem of het totaal **hoger is dan € 1.000**. Volg een van de drie lijnen naar rechts.
+
+<figure><img src="../../.gitbook/assets/workflow-routing-nl.png" alt="De controle leidt naar goedkeuring, validatie of een fout. De drie routes komen bij de laatste kaart samen."><figcaption><p>Elke factuur volgt één route.</p></figcaption></figure>
+
+| Route | Voorbeeld | Resultaat |
+| --- | --- | --- |
+| Boven · Blauw | € 1.250 | De factuur wacht op goedkeuring. |
+| Midden · Geel | € 1.000 | De factuur is klaar voor validatie. |
+| Onder · Rood | Bedrag ontbreekt of is geen getal | De factuur krijgt de status **Fout**. |
+
+De laatste kaart stelt `wf_training_complete` in op `YES`. Daarmee eindigt de oefening. Een openstaande goedkeuring blijft open.
+
 ## Volgende stappen
 
 - Bekijk in het **Kaarten**-gedeelte wat elke kaart doet.

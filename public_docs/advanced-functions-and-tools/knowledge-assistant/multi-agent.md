@@ -26,7 +26,7 @@ Z17 era válido hasta el 30 de abril. El 1 de mayo ya había caducado. Compras s
 
 En la segunda prueba en alemán solo indicamos la fecha de consulta y los nombres de los documentos. P7 Check encontró la fecha de vencimiento en Z17.pdf y dejó pendiente la validez de Z18.
 
-Compruebe usted mismo las referencias. Los datos también estaban en el encargo. Para un segundo intento, omita la fecha y el hallazgo en el encargo. ¿El agente da los mismos resultados a partir de los PDF? A continuación, elimine Z18 de una copia de ejercicio separada. Ahora la respuesta debe distinguir entre documento faltante y fecha faltante.
+Abra los PDF y compruebe los pasajes citados. Los datos también estaban en el encargo. Para un segundo intento, omita la fecha y el hallazgo en el encargo. ¿El agente da los mismos resultados a partir de los PDF? A continuación, elimine Z18 de una copia de ejercicio separada. Ahora la respuesta debe distinguir entre documento faltante y fecha faltante.
 
 ## ¿Cuándo vale la pena dividir?
 
@@ -58,7 +58,7 @@ Pida a una compañera con experiencia que describa un caso difícil. Un agente r
 
 Para cada revisión desea una tabla breve. Este deseo pertenece a su memoria personal. La validez de Z17 pertenece a la base de conocimiento aprobada. Así un sustituto puede verificar el certificado sin depender de su perfil.
 
-1. Abra Ajustes, luego Mis ajustes y Mi memoria. Compruebe si la memoria está activa para la organización, el espacio de trabajo y usted personalmente. Un agente puede excluirla además.
+1. Abra Ajustes, luego Mis ajustes y Mi memoria. Compruebe si la memoria está activa para la organización, el espacio de trabajo y usted personalmente. Compruebe también si el agente tiene la memoria desactivada.
 2. Pruebe una preferencia inofensiva. Escriba en el chat: «Recuerda que en las revisiones quiero ver primero las preguntas abiertas como tabla.» Compruebe la entrada guardada. Confirme las sugerencias solo cuando sean correctas.
 3. Abra un chat nuevo con la misma cuenta. Pregunte por los puntos abiertos de P7. Controle la presentación. Edite o elimine después la entrada de prueba en Mi memoria. Una respuesta adecuada por sí sola no prueba el almacenamiento.
 
@@ -72,7 +72,7 @@ La administración decide si se guardan solo datos explícitos o si las conversa
 
 ### Revisión puntual
 
-Adjunte el archivo actual en el chat. En un escaneo, abra la página original y compare cifras y unidades. Con una imagen sin texto legible, compruebe si el procesamiento de imágenes está disponible.
+Adjunte el archivo actual en el chat. En un escaneo, abra la página original y compare cifras y unidades. Con una imagen sin texto legible, compruebe si el procesamiento de imágenes está disponible. En el chat pudimos seleccionar PDF, DOCX, XLSX, PPTX, CSV, TXT, Markdown, HTML, JSON, XML, JPG, PNG y XMind, entre otros. Antes de importar muchos archivos, pruebe uno. Para un mapa mental, pregunte por una rama y el tema del que depende. Compare ambos con el original.
 
 ### Conocimiento compartido
 

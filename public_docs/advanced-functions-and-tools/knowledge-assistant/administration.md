@@ -56,7 +56,7 @@ Sommige functies sturen gegevens buiten DocBits of draaien buiten uw organisatie
 
 Sommige schakelaars tonen **Nog niet beschikbaar.** in uw omgeving. Die functie wordt daar niet aangeboden. Zelf toegevoegde modellen zijn alleen bruikbaar zolang **Eigen modellen** (Own models) op **Aan** staat. Wij beloven webzoekopdrachten, kanalen, codesandbox, gegevensbronnen of een bepaald kanaal of een bepaalde koppeling niet voor uw omgeving; het scherm Functies toont wat uw organisatie kan gebruiken. In onze ontwikkelomgeving toonde **Eigen modellen** bij de laatste controle **Aan**, terwijl **Webzoekopdracht** (Web search), **Kanalen** (Channels), **Codesandbox** (Code sandbox) en **Gegevensbronnen** (Data sources) **Nog niet beschikbaar.** toonden.
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Suborganisaties
 

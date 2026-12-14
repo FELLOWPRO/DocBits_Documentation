@@ -1,5 +1,13 @@
 # Company Brain
 
+**当经验最丰富的同事离职时**
+
+周五，服务主管退休。周一，一位客户询问何时能收到关于
+
+[学习路径 · 知识传递](knowledge-transfer.md) · [律所与合同审查](industry-templates/legal-and-contracts.md)
+
+[下载练习包 · 四个文件夹中的十二份虚构 PDF](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-12-zh.zip)
+
 **找到答案，让知识发挥作用。**
 
 Company Brain 是 DocBits 中处理您自有文档的部分：合同、证书、报告、手册、记录和扫描件。您用日常语句提问，得到答案，并附上原文中的相应段落。每个答案都会注明所依据的文档，点击一下即可在答案旁边打开该文档。您无需盲目相信答案：打开来源，自行核对即可。

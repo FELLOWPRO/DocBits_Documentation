@@ -1,5 +1,7 @@
 # Company Brain
 
+[12 casi pratici con più agenti](multi-agent-use-cases.md)
+
 [Come far collaborare più agenti](multi-agent.md)
 
 **Quando se licenzia la collega più esperta**

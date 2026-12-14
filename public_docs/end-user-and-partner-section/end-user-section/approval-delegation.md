@@ -16,6 +16,8 @@ Gebruik de zoekopdracht `/sitemap?q=Vertretung` om de pagina’s te vinden die v
 
 ![Delegaties in de ingeklapte zijbalk met het submenu geopend](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-nl.png" alt="Mijn vervangingen in december. Elke balk geeft een vervangingsperiode aan. Klik op een balk voor de details."><figcaption><p>Mijn vervangingen in december. Elke balk geeft een vervangingsperiode aan. Klik op een balk voor de details.</p></figcaption></figure>
+
 *Afbeelding · Duits*
 
 ## Uw eigen vervanging plannen
@@ -113,7 +115,7 @@ Als uw organisatie de instellingenassistent heeft ingeschakeld, kunt u als organ
 
 DocBits weigert toewijzingen die een kring vormen, de maximale diepte van de hiërarchie overschrijden of iemand meerdere directe leidinggevenden geven. Gebruik **CSV importeren** en **Suggesties van groepen** onder **Organisatie opzetten** als uitgangspunt. Controleer de toewijzingen voordat u ze toepast.
 
-![Organigram met verbindingspunten en personen zonder leidinggevende](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-nl.png" alt="De lijnen in het organigram van mijn team laten zien wie aan wie rapporteert. Links staan de mensen zonder leidinggevende."><figcaption><p>De lijnen in het organigram van mijn team laten zien wie aan wie rapporteert. Links staan de mensen zonder leidinggevende.</p></figcaption></figure>
 
 *Afbeelding · Duits*
 

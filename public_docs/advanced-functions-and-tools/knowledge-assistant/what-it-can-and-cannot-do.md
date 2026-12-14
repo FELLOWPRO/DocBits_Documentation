@@ -104,7 +104,7 @@ Las preguntas sobre el lugar de procesamiento, el modelo de lenguaje utilizado y
 | Afirmación | Etiqueta |
 | --- | --- |
 | El tiempo de respuesta fue de 6 a 9 segundos de media, con respuestas individuales de hasta 25 segundos (varias pruebas se ejecutaron al mismo tiempo). Las preguntas sobre contradicciones tardaron más (de 11 a 15 segundos). Ninguna respuesta tardó más de 60 segundos. | Proven in test |
-## ¿Qué está habilitado en su entorno?
+## ¿Qué está habilitado en tu entorno?
 
 En Ajustes, Organización, Funciones ves el estado de cada función. Se aplica a tu organización y puede diferir de nuestro entorno de prueba.
 

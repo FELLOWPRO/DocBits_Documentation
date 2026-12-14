@@ -56,7 +56,7 @@ Niektóre funkcje wysyłają dane poza DocBits albo działają poza Twoją organ
 
 Przy niektórych przełącznikach widać **Jeszcze niedostępne.** W Twoim środowisku ta funkcja nie jest oferowana. Dodane przez Ciebie modele można stosować tylko wtedy, gdy **Własne modele** (Own models) mają stan **Włączone**. Nie obiecujemy wyszukiwania w sieci, kanałów, piaskownicy kodu, źródeł danych ani konkretnego kanału czy połączenia w Twoim środowisku; to, z czego może korzystać Twoja organizacja, pokazuje ekran Funkcje. W naszym środowisku deweloperskim **Własne modele** pokazywały podczas ostatniej kontroli **Włączone**, a **Wyszukiwanie w sieci** (Web search), **Kanały** (Channels), **Piaskownica kodu** (Code sandbox) i **Źródła danych** (Data sources) pokazywały **Jeszcze niedostępne.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Sub-organizacje
 

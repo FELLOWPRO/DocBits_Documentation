@@ -1,5 +1,7 @@
 # Company Brain
 
+[12 przykładów współpracy kilku agentów](multi-agent-use-cases.md)
+
 [Jak zlecić zadanie kilku agentom](multi-agent.md)
 
 **Kiedy odchodzi najbardziej doświadczona koleżanka**

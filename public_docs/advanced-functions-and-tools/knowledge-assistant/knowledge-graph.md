@@ -1,5 +1,7 @@
 # Grafo de conocimiento: qué hace y cuándo activarlo
 
+[Activar el grafo de conocimiento](choose-the-right-agent/knowledge-graph-expert.md)
+
 Un **grafo de conocimiento** es un mapa de las cosas que aparecen en tus documentos y de cómo se conectan. Mientras lee un documento, Company Brain puede identificar **entidades** (empresas, personas, contratos, pedidos, productos) y las **conexiones** entre ellas, por ejemplo «el proveedor emite una factura» o «la empresa es avalista del contrato». Cuando haces una pregunta, el asistente puede seguir estas conexiones para encontrar pasajes relacionados en otros documentos a los que una simple búsqueda de texto no llegaría.
 
 El interruptor se llama **Enable Entity-Relationship Extraction** en los ajustes de una base de conocimiento. Esta página explica qué hace, qué cuesta y cómo usar el resultado.
@@ -64,7 +66,7 @@ La **Estrategia de indexación** con sus opciones **Búsqueda RAG** y **Base de 
 ## Usar el resultado
 
 * **Pestaña Graph.** Abre la pestaña **Graph** de la base de conocimiento para ver las entidades y sus conexiones como una imagen.
-* **Chat.** La búsqueda sigue las conexiones automáticamente. Para preguntas sobre relaciones, elige el agente **Knowledge Graph Expert**. Busca la entidad en el grafo y después comprueba cada nombre, número y fecha con los pasajes originales. Consulta [Elegir el agente adecuado](choose-the-right-agent.md).
+* **Chat.** La búsqueda sigue las conexiones automáticamente. Para preguntas sobre relaciones, elige el agente **Experto en grafo de conocimiento**. Busca la entidad en el grafo y después comprueba cada nombre, número y fecha con los pasajes originales. Consulta [Elegir el agente adecuado](choose-the-right-agent.md).
 * **Revisión.** Comprueba los tipos de conexión propuestos y las fuentes de las conexiones como se describe en [Revisar los tipos de conexión](review-connection-types.md) y [Elegir de dónde procede una conexión](set-connection-source.md).
 
 ## No lo confundas con el grafo del Wiki
@@ -74,7 +76,7 @@ El **Wiki** de una base de conocimiento tiene su propia imagen que muestra qué 
 ## Límites
 
 * El grafo solo es tan bueno como la extracción. El asistente puede pasar por alto una conexión o nombrar una entidad de forma distinta en dos documentos. Comprueba siempre el pasaje de origen antes de fiarte de una conexión.
-* Sin grafo, **Knowledge Graph Expert** recurre a una búsqueda de texto y lo indica.
+* Sin grafo, **Experto en grafo de conocimiento** recurre a una búsqueda de texto y lo indica.
 * El grafo no ofrece asesoramiento jurídico ni toma decisiones de aprobación, pago o cumplimiento.
 
 ## Preguntas típicas

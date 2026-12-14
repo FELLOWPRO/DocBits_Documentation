@@ -30,7 +30,7 @@ El asistente solo puede comparar lo que existe en DocBits.
 
 1. **Calidad de los datos maestros.** Un factor ausente da lugar a **«factor not determinable»**, y un factor que se deduce solo de la recepción de mercancías da lugar a **«not verifiable»**. Comprueba la unidad base y el factor de los artículos por los que preguntan tus usuarios. Un factor que contradice la tabla estándar (por ejemplo 1 gal = 4,54609 l) se notifica como **conflicto de factor** y no se compara nada con él.
 2. **Tolerancias.** Comprueba qué tolerancias se aplican en tu organización. El asistente las lee igual que el PO match: la tolerancia del artículo y después el ajuste del tipo de documento INVOICE (solo si la tolerancia está activada allí) y, para el total, la tolerancia total del tipo de documento o los ajustes de redondeo. Si no se ha configurado ninguna de ellas, se aplica el **valor estándar** del 0,1 por ciento para la cantidad y el precio unitario y de 2,00 para el total. La respuesta lo marca como **«Standard»**.
-3. **Probar con una factura conocida.** Pregunta en **Chat** con el agente **Smart Reasoning** por una factura cuyo pedido, recepción de mercancías y conocimiento de embarque conozcas. Compara la cantidad, la unidad, el factor y su fuente con los documentos de DocBits.
+3. **Probar con una factura conocida.** Pregunta en **Chat** con el agente **Thorough** por una factura cuyo pedido, recepción de mercancías y conocimiento de embarque conozcas. Compara la cantidad, la unidad, el factor y su fuente con los documentos de DocBits.
 4. **Probar una factura que coincide.** Una factura sin diferencias no debe mostrar ninguna desviación.
 5. **Probar como usuario de otra suborganización.** La factura no debe encontrarse.
 

@@ -46,7 +46,7 @@ De forma predeterminada, la búsqueda web se ejecuta **a través de DocBits**. N
 ## Límites
 
 * **Como máximo 3 búsquedas por pregunta.** Las búsquedas rechazadas (**Don't send**) no cuentan para las 3, hasta 10 rechazos.
-* La búsqueda web se ejecuta en el modo Smart Reasoning y está desactivada en Quick Answer. Consulta [Elegir el agente adecuado](choose-the-right-agent.md).
+* La búsqueda web se ejecuta en el modo Thorough y está desactivada en Standard. Consulta [Elegir el agente adecuado](choose-the-right-agent.md).
 * La búsqueda web **no es una consulta de registro** y **no ofrece asesoramiento jurídico**.
 
 ## Mensajes que pueden ver tus usuarios

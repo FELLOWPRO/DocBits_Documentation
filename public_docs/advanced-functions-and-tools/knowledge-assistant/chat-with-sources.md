@@ -1,5 +1,7 @@
 # Czat ze źródłami
 
+[Który agent odpowiada na moje pytanie?](choose-the-right-agent.md)
+
 W **Czacie** zadajesz pytanie własnymi słowami, a Company Brain odpowiada na podstawie dokumentów z Twoich baz wiedzy. Każda odpowiedź pochodząca z dokumentu pokazuje odwołanie do źródła. Jedno kliknięcie otwiera dokument obok odpowiedzi.
 
 {% hint style="info" %}
@@ -12,7 +14,7 @@ Wszystkie przykłady na tej stronie wykorzystują **wymyślone dane demonstracyj
 2. Wybierz agenta przyciskiem pod polem wprowadzania. Domyślnie jest to **Standard**.
 3. Wpisz pytanie w pole **Zadaj pytanie lub opisz zadanie...** i wyślij je.
 
-<figure><img src="../../.gitbook/assets/cb-agent-picker-pl.png" alt="Pole wprowadzania czatu z otwartym wyborem agenta: wbudowani agenci Standard, Thorough, Wiki Questioner i DocBits Data Analyst, a pod nimi agenci niestandardowi"><figcaption><p>Wybór agenta pod polem wprowadzania. Najpierw wbudowani agenci, potem Twoi agenci niestandardowi.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-pl.png" alt="Pole wprowadzania czatu z otwartym wyborem agenta: wbudowani agenci Standard, Thorough, Pytania do wiki i Analityk danych DocBits, a pod nimi agenci niestandardowi"><figcaption><p>Wybór agenta pod polem wprowadzania. Najpierw wbudowani agenci, potem Twoi agenci niestandardowi.</p></figcaption></figure>
 
 Pod polem wprowadzania znajdziesz też:
 

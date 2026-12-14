@@ -46,7 +46,7 @@ Domyślnie wyszukiwanie internetowe działa **przez DocBits**. Nie potrzebujesz 
 ## Ograniczenia
 
 * **Najwyżej 3 wyszukiwania na pytanie.** Odrzucone wyszukiwania (**Don't send**) nie wliczają się do tych 3, do 10 odrzuceń.
-* Wyszukiwanie internetowe działa w trybie Smart Reasoning i jest wyłączone w Quick Answer. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
+* Wyszukiwanie internetowe działa w trybie Thorough i jest wyłączone w Standard. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
 * Wyszukiwanie internetowe **nie jest sprawdzeniem w rejestrze** i **nie udziela porad prawnych**.
 
 ## Komunikaty, które mogą zobaczyć użytkownicy

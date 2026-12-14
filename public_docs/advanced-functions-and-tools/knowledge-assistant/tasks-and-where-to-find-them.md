@@ -4,7 +4,7 @@ Wszystko zaczyna się w kliencie DocBits w sekcji **Company Brain**. Karty u gó
 
 Ekrany zależą od języka użytkownika DocBits. Sprawdziliśmy język angielski i niemiecki; poniższe nazwy są angielskie, dokładnie takie, jak na ekranie. Tam, gdzie interfejs polski ma własną nazwę (na przykład **Ustawienia** i **Szablony branżowe**), podajemy ją w treści. Nazwy baz wiedzy i agentów szablonu branżowego są tworzone w języku osoby, która włącza szablon (niemiecki lub angielski), i pozostają w tym języku.
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Menu Company Brain z pozycjami Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space i Settings oraz pusty czat z polem wprowadzania i wyborem agenta Quick Answer"><figcaption><p>Menu Company Brain i pusty czat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Menu Company Brain z pozycjami Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space i Settings oraz pusty czat z polem wprowadzania i wyborem agenta Standard"><figcaption><p>Menu Company Brain i pusty czat.</p></figcaption></figure>
 
 Kolumna Status: **Available** (dostępne) działa w naszych testach. **Limited** (ograniczone) działa z podanym ograniczeniem. **Not available** (niedostępne) jest celowo wyłączone lub nieoferowane.
 
@@ -14,12 +14,12 @@ Kolumna Status: **Available** (dostępne) działa w naszych testach. **Limited**
 | --- | --- | --- | --- |
 | Włączenie Company Brain | Settings → Module → Document Integration → karta **Company Brain** (administrator) | W lewym menu pojawia się pozycja **Company Brain**. | Available |
 | Włączenie wyszukiwania internetowego (opcjonalnie) | Company Brain → Ustawienia → **Organisation** → **Functions** → **Web search** (administrator) | Asystent może przeszukiwać publiczny internet; domyślnie każdy tekst wyszukiwania wymaga Twojego potwierdzenia. Zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md). | Limited: best effort |
-| Użycie wyszukiwania internetowego w pytaniu | Company Brain → Chat → agent **Smart Reasoning** → zadaj pytanie wymagające informacji publicznych | Asystent proponuje tekst wyszukiwania; potwierdzasz go przyciskiem **Send**, chyba że administrator wyłączył potwierdzanie. Zobacz [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md). | Limited: best effort |
+| Użycie wyszukiwania internetowego w pytaniu | Company Brain → Chat → agent **Thorough** → zadaj pytanie wymagające informacji publicznych | Asystent proponuje tekst wyszukiwania; potwierdzasz go przyciskiem **Send**, chyba że administrator wyłączył potwierdzanie. Zobacz [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md). | Limited: best effort |
 | Włączenie szablonu branżowego | Company Brain → Ustawienia → **Organisation** → **Szablony branżowe** (administrator) | Tworzone są trzy bazy wiedzy i trzech agentów. | Available |
 | Włączenie uzgadniania jednostek miary (opcjonalnie) | Company Brain → Ustawienia → **Organisation** → **Functions** → **Unit of measure reconcile** (administrator) | Asystent może wyjaśnić różnice w jednostce, wielkości opakowania, ilości i cenie pojedynczej faktury względem zamówienia, przyjęcia towaru i konosamentu. Zobacz [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md). | Limited: jedna faktura na pytanie, tylko odczyt |
 | Włączenie czasu przetwarzania faktur (opcjonalnie) | Company Brain → Ustawienia → **Organisation** → **Functions** → **Invoice processing times** (administrator) | Asystent może wyjaśnić krok po kroku czas przetwarzania pojedynczej faktury. Zobacz [Konfiguracja czasu przetwarzania faktur](invoice-processing-times-setup.md). | Limited: jedna faktura na pytanie |
-| Zapytanie, dlaczego faktura została opłacona z opóźnieniem | Company Brain → Chat → agent **Smart Reasoning** → zadaj pytanie z numerem faktury lub identyfikatorem dokumentu | Otrzymujesz liczbę dni dla każdego etapu. Zobacz [Wyjaśnienie czasu przetwarzania faktur na czacie](invoice-processing-times.md). | Limited: bez kwot, bez analizy wielu faktur |
-| Zapytanie, dlaczego ilości lub jednostki na fakturze się nie zgadzają | Company Brain → Chat → agent **Smart Reasoning** → zadaj pytanie z numerem faktury, nazwą pliku lub identyfikatorem dokumentu | Otrzymujesz dokumenty dla każdej pozycji, przelicznik wraz ze źródłem oraz tolerancję. Zobacz [Wyjaśnienie różnic jednostek miary na czacie](uom-reconcile.md). | Limited: jedna faktura na pytanie, bez zmian przeliczników |
+| Zapytanie, dlaczego faktura została opłacona z opóźnieniem | Company Brain → Chat → agent **Thorough** → zadaj pytanie z numerem faktury lub identyfikatorem dokumentu | Otrzymujesz liczbę dni dla każdego etapu. Zobacz [Wyjaśnienie czasu przetwarzania faktur na czacie](invoice-processing-times.md). | Limited: bez kwot, bez analizy wielu faktur |
+| Zapytanie, dlaczego ilości lub jednostki na fakturze się nie zgadzają | Company Brain → Chat → agent **Thorough** → zadaj pytanie z numerem faktury, nazwą pliku lub identyfikatorem dokumentu | Otrzymujesz dokumenty dla każdej pozycji, przelicznik wraz ze źródłem oraz tolerancję. Zobacz [Wyjaśnienie różnic jednostek miary na czacie](uom-reconcile.md). | Limited: jedna faktura na pytanie, bez zmian przeliczników |
 | Zadanie pytania | Company Brain → Chat → wybierz agenta pod polem wprowadzania → wpisz pytanie | Otrzymujesz odpowiedź z odwołaniem do źródła. | Available |
 | Otwarcie źródła | Chat → kliknij odwołanie do źródła pod odpowiedzią | Dokument otwiera się po prawej stronie, ze stroną, na której znaleziono odpowiedź. | Available; ograniczone dla Excela i obrazów |
 | Rozpoczęcie nowej rozmowy | **New chat** (przycisk **+** obok listy czatów) | Pusta rozmowa bez wcześniejszej historii. | Available |
@@ -67,7 +67,7 @@ Kartę **Organisation** z sekcją **Szablony branżowe** widzą tylko administra
 
 ## Zadawanie pytania i otwieranie źródła
 
-Otwórz **Chat**. Pod polem wprowadzania przycisk pokazuje wybranego agenta; domyślnie jest to **Quick Answer**. Wybierz agenta w sekcji **Custom Agents**, aby użyć asystenta z szablonu branżowego. Bazy wiedzy tego asystenta pojawią się wtedy jako znaczniki nad polem wprowadzania. Wpisz pytanie i wyślij je. [Wybór odpowiedniego agenta](choose-the-right-agent.md) wyjaśnia, czym różnią się wbudowani agenci.
+Otwórz **Chat**. Pod polem wprowadzania przycisk pokazuje wybranego agenta; domyślnie jest to **Standard**. Wybierz agenta w sekcji **Custom Agents**, aby użyć asystenta z szablonu branżowego. Bazy wiedzy tego asystenta pojawią się wtedy jako znaczniki nad polem wprowadzania. Wpisz pytanie i wyślij je. [Wybór odpowiedniego agenta](choose-the-right-agent.md) wyjaśnia, czym różnią się wbudowani agenci.
 
 <figure><img src="../../.gitbook/assets/cb-agent-picker-pl.png" alt="Wybór agenta pod polem wprowadzania czatu z nagłówkiem Select Agent i listą Custom Agents"><figcaption><p>Wybierz agenta: najpierw wbudowani, potem custom agents z Twoich szablonów.</p></figcaption></figure>
 
@@ -174,7 +174,7 @@ Każdy dokument może mieć do 20 własnych pól (widoczne jako „20/20”). 21
 ## Wiki, graf wiedzy i galeria
 
 * **Gallery** (karta obok **Documents**): pokazuje obrazy **osadzone w dokumentach** (na przykład w PDF lub Word), pod warunkiem że przetwarzanie obrazów jest włączone. Zdjęcia przesłane osobno się tam nie pojawiają; są odczytywane przez rozpoznawanie tekstu i dostępne w pytaniach. Opisy obrazów były puste w naszych testach („No caption”).
-* **Wiki i graf wiedzy:** agent **Knowledge Graph Expert** wskazuje powiązane dokumenty ze źródłami, na przykład które raporty odwołują się do listu przewozowego. Szablon branżowy Legal and contracts buduje graf dla swojej bazy wiedzy **Contracts and amendments**. Zobacz [Graf wiedzy](knowledge-graph.md).
+* **Wiki i graf wiedzy:** agent **Ekspert grafu wiedzy** wskazuje powiązane dokumenty ze źródłami, na przykład które raporty odwołują się do listu przewozowego. Szablon branżowy Legal and contracts buduje graf dla swojej bazy wiedzy **Contracts and amendments**. Zobacz [Graf wiedzy](knowledge-graph.md).
 
 ## Przegląd tygodniowy (Automations)
 

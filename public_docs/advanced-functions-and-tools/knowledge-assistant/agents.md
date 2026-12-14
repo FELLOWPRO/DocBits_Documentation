@@ -10,7 +10,7 @@ Agent to specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Wybieras
 
 Otwórz **Company Brain** → **Agenty**. Karty **Wszystko**, **Oznaczone gwiazdką**, **Ostatni** i **Przestrzeń robocza** filtrują listę. Karty są pogrupowane:
 
-* **Wbudowany:** agenci dostarczani z Company Brain: **Standard**, **Thorough**, **Wiki Questioner** i **DocBits Data Analyst**. [Wybór odpowiedniego agenta](choose-the-right-agent.md) wyjaśnia, czym się różnią.
+* Agent w czacie · **Standard**, **Thorough**, **Pytania do wiki**, **Analityk danych DocBits**, **Ekspert grafu wiedzy**. [Wybór odpowiedniego agenta](choose-the-right-agent.md)
 * **Stworzone przeze mnie:** Twoi własni agenci.
 * **Przestrzeń robocza · Inni członkowie:** agenci Twoich współpracowników i szablonów branżowych.
 

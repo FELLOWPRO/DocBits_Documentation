@@ -30,7 +30,7 @@ Asystent może porównać tylko to, co istnieje w DocBits.
 
 1. **Jakość danych podstawowych.** Brakujący przelicznik prowadzi do komunikatu **„factor not determinable”**, a przelicznik wyprowadzony wyłącznie z przyjęcia towaru do **„not verifiable”**. Sprawdź jednostkę bazową i przelicznik dla artykułów, o które pytają Twoi użytkownicy. Przelicznik sprzeczny ze standardową tabelą (na przykład 1 gal = 4,54609 l) jest zgłaszany jako **konflikt przelicznika** (factor conflict) i nic nie jest z nim porównywane.
 2. **Tolerancje.** Sprawdź, jakie tolerancje obowiązują w Twojej organizacji. Asystent odczytuje je tak jak dopasowanie zamówienia zakupu: tolerancja artykułu, następnie ustawienie typu dokumentu INVOICE (tylko jeśli tolerancja jest tam aktywowana), a dla sumy tolerancja sumy typu dokumentu lub ustawienia zaokrąglania. Jeśli żadne z nich nie jest skonfigurowane, obowiązuje **standard** 0,1 procent dla ilości i ceny jednostkowej oraz 2,00 dla sumy. Odpowiedź oznacza to jako **„Standard”**.
-3. **Test na jednej znanej fakturze.** Zapytaj w **Chat** z agentem **Smart Reasoning** o fakturę, której zamówienie zakupu, przyjęcie towaru i konosament znasz. Porównaj ilość, jednostkę, przelicznik i jego źródło z dokumentami w DocBits.
+3. **Test na jednej znanej fakturze.** Zapytaj w **Chat** z agentem **Thorough** o fakturę, której zamówienie zakupu, przyjęcie towaru i konosament znasz. Porównaj ilość, jednostkę, przelicznik i jego źródło z dokumentami w DocBits.
 4. **Test zgodnej faktury.** Faktura bez różnic nie może pokazywać odchylenia.
 5. **Test jako użytkownik innej sub-organizacji.** Faktura nie może zostać znaleziona.
 

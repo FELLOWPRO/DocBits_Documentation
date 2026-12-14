@@ -27,7 +27,7 @@ Funkcja podlega **widokowi sub-organizacji użytkownika, który zadaje pytanie**
 
 ## Co sprawdzić po włączeniu
 
-1. Zapytaj o **jedną znaną fakturę** po numerze faktury lub identyfikatorze dokumentu w **Chat** z agentem **Smart Reasoning**.
+1. Zapytaj o **jedną znaną fakturę** po numerze faktury lub identyfikatorze dokumentu w **Chat** z agentem **Thorough**.
 2. Porównaj każdy etap i jego dni z historią faktury w DocBits.
 3. Sprawdź fakturę bez umowy: powinieneś zobaczyć „no structured contract”.
 4. Sprawdź fakturę z umową: jeśli warunek umowny i termin płatności z ERP się różnią, asystent wskazuje sprzeczność.

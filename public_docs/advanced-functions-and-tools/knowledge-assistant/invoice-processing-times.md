@@ -27,7 +27,7 @@ Jeśli umowa zawiera termin płatności (na przykład w umowie ramowej), asysten
 ## Jak zadać pytanie
 
 1. Otwórz **Company Brain** → **Chat**.
-2. Wybierz agenta **Smart Reasoning** pod polem wprowadzania. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
+2. Wybierz agenta **Thorough** pod polem wprowadzania. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
 3. Zapytaj o jedną fakturę i podaj **numer faktury** lub **identyfikator dokumentu**.
 
 Przykłady pytań:

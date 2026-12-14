@@ -96,6 +96,20 @@ Clique em **+ Add** para abrir o menu de nós. Para além dos já conhecidos car
 
 Execute o fluxo com o controlo de reprodução, valide-o e guarde com o botão de gravação na barra de ferramentas.
 
+## Qual é o caminho da fatura?
+
+No [fluxo de treino](advanced-workflow-case-study.md), o sistema verifica se o total **ultrapassa 1.000 €**. Siga uma das três linhas para a direita.
+
+<figure><img src="../../.gitbook/assets/workflow-routing-pt.png" alt="A verificação do valor leva à aprovação, à validação ou a um erro. Os três caminhos convergem no último cartão."><figcaption><p>Cada fatura segue um único caminho.</p></figcaption></figure>
+
+| Caminho | Exemplo | Resultado |
+| --- | --- | --- |
+| Em cima · Azul | 1.250 € | A fatura aguarda aprovação. |
+| Ao centro · Amarelo | 1.000 € | A fatura está pronta para validação. |
+| Em baixo · Vermelho | Valor em falta ou não numérico | A fatura passa ao estado **Erro**. |
+
+O último cartão define `wf_training_complete` como `YES`. O exercício termina. Uma aprovação pendente continua em aberto.
+
 ## Próximos passos
 
 - Veja o que cada cartão faz na secção **Cartas**.

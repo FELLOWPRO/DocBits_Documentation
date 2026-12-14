@@ -2,6 +2,27 @@
 
 Welche Aufgabe kostet Ihr Team jede Woche Zeit? Wählen Sie einen Fall und probieren Sie ihn zuerst mit den erfundenen Angaben im Auftrag aus. Sie brauchen dafür keine eigenen Dateien.
 
+## Welche Aufgabe möchten Sie lösen?
+
+Wählen Sie unten Ihren Bereich. Die Kurzfälle funktionieren direkt im Chat. Auf den verlinkten Übungsseiten finden Sie Dateien, Rollen und Kontrollfragen für die Arbeit mit eigenen Wissensbasen.
+
+| Praxiswerkstatt | Frage | Messgröße |
+| --- | --- | --- |
+| [Einkauf](multi-agent-use-cases/supplier-change.md) | Welche Bauteile müssten wir bei einer Umstellung neu prüfen? | Artikel ohne passenden Nachweis |
+| [Instandhaltung](multi-agent-use-cases/maintenance-handover.md) | Welche der zwei gleich aussehenden Pumpen wurde umgebaut? | Rückfragen der Vertretung bis zur richtigen Teileauswahl |
+| [Vertrieb](multi-agent-use-cases/tender-check.md) | Welche Position dürfen wir noch nicht verbindlich anbieten? | Offene Anforderungen vor Angebotsabgabe |
+| [Service](multi-agent-use-cases/service-diagnosis.md) | Hat der neue Fehler dieselbe Ursache wie der letzte? | Fälle mit belegter Lösung beim ersten Gespräch |
+| [Rechtsanwaltskanzlei](multi-agent-use-cases/legal-offers.md) | Welche Beträge wurden tatsächlich angeboten? | Fälschlich als Angebot eingeordnete Entwürfe |
+| [Immobilien](multi-agent-use-cases/property-charges.md) | Welche Leistung wurde zweimal angesetzt? | Doppelt erfasste Positionen zur Nachprüfung |
+| [Personal](multi-agent-use-cases/onboarding.md) | Woran erkennt eine neue Kollegin, dass der Standardprozess hier nicht reicht? | Korrekt erkannte Ausnahmen in einem Blindtest |
+| [Bau](multi-agent-use-cases/construction-changes.md) | Welche Leistung hat sich gegenüber dem beauftragten Stand geändert? | Änderungen ohne zugeordneten Auftrag |
+| [Logistik](multi-agent-use-cases/freight-handover.md) | An welcher Übergabestelle ist die erste Abweichung dokumentiert? | Zeit bis zur vollständigen Belegmappe |
+| [IT](multi-agent-use-cases/it-instructions.md) | Welche Arbeitsanweisung müssen wir nach dem Update überarbeiten? | Veraltete Schritte nach dem Update |
+| [Qualität](multi-agent-use-cases/quality-check.md) | Wurde die Abstellmaßnahme beim nächsten Los überprüft? | Maßnahmen ohne dokumentierte Nachprüfung |
+| [Kundenbetreuung](multi-agent-use-cases/customer-promises.md) | Welche Zusagen aus dem letzten Gespräch sind noch offen? | Zusagen mit ungeklärtem Status |
+
+[Alle zwölf Übungspakete (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/Company-Brain-de-144.zip) · [Zeitaufwand und Pilotprojekt](multi-agent-use-cases/pilot.md)
+
 ## Start mit zwei Agenten
 
 1. Öffnen Sie in Company Brain einen neuen Chat. Wählen Sie unter dem Eingabefeld den Agenten für gründliche Recherche. Kopieren Sie den gesamten Auftrag eines Beispiels in das Eingabefeld und senden Sie ihn ab.

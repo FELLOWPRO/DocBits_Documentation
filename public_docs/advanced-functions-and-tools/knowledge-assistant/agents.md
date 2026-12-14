@@ -10,7 +10,7 @@
 
 打开 **Company Brain** → **智能体**。**全部**、**收藏**、**最近**和**本空间**选项卡用于筛选列表。卡片按以下方式分组：
 
-* **内置：**随 Company Brain 提供的智能体：**Standard**、**Thorough**、**Wiki Questioner** 和 **DocBits Data Analyst**。它们的区别见[选择合适的智能体](choose-the-right-agent.md)。
+* 聊天中的智能体 · **Standard**, **Thorough**, **维基问答**, **数据分析师**, **知识图谱专家**. [选择合适的智能体](choose-the-right-agent.md)
 * **我创建的：**您自己的智能体。
 * **本空间 · 其他成员：**同事的智能体以及行业模板的智能体。
 

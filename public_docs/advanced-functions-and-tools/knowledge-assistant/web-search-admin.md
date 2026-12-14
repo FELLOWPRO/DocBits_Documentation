@@ -46,7 +46,7 @@
 ## 限制
 
 * **每个问题最多 3 次搜索。**被拒绝的搜索（**Don't send**）不计入这 3 次，最多 10 次拒绝。
-* 网络搜索在 Smart Reasoning 模式下运行，在 Quick Answer 中关闭。请参阅[选择合适的智能体](choose-the-right-agent.md)。
+* 网络搜索在 Thorough 模式下运行，在 Standard 中关闭。请参阅[选择合适的智能体](choose-the-right-agent.md)。
 * 网络搜索**不是登记册查询**，也**不提供法律意见**。
 
 ## 您的用户可能看到的消息

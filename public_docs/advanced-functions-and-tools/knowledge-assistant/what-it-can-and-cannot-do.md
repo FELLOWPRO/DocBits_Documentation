@@ -102,16 +102,16 @@ As perguntas sobre o local de processamento, o modelo de linguagem utilizado e o
 | Afirmação | Etiqueta |
 | --- | --- |
 | O tempo de resposta foi em média de 6 a 9 segundos, com algumas respostas até 25 segundos (vários testes decorreram em simultâneo). As perguntas sobre contradições demoraram mais (11 a 15 segundos). Nenhuma resposta demorou mais de 60 segundos. | Comprovado em teste |
+## O que está ativado no seu ambiente?
 
-## Não disponível
+Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento.
 
-A pesquisa web é opcional e está desativada por predefinição; um administrador ativa-a (consulte [Ativar e controlar a pesquisa web](web-search-admin.md) e [Utilizar a pesquisa web no assistente](web-search-use.md)). Está identificada como melhor esforço e não substitui uma consulta a um registo. Um fornecedor de pesquisa próprio com a sua própria chave está planeado e ainda não está disponível.
+No nosso ambiente de teste, modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais ainda não estavam disponíveis. A exibição de um interruptor não prova uma ligação utilizável.
 
-Os seguintes elementos não fazem hoje parte do Company Brain e não são oferecidos: execução de código numa sandbox, canais de chat como e-mail ou mensageiros, modelos de linguagem próprios e uma aplicação de ambiente de trabalho. Não indicamos data para nenhum deles.
+[Administração](administration.md) · [Como trabalhar com vários agentes](multi-agent.md)
 
 ## Não testado (sem afirmação possível)
 
-* Anexos de chat, a memória do assistente e a importação automática a partir de fontes de dados externas.
 * Carga de várias organizações em simultâneo, importações muito grandes, carregamentos paralelos de ficheiros com mais de 20 MB.
 * Descarga de mais de 200 documentos ou de volumes muito grandes.
 * Comportamento quando o serviço de resumo ou de embedding falha durante uma alteração de texto.

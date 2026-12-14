@@ -39,11 +39,13 @@ Os agentes integrados estão configurados para pesquisar todas as bases de conhe
 ## Wiki e grafo de conhecimento: o que esperar
 
 Os dois agentes especializados só ajudam em bases de conhecimento que tenham o índice correspondente. Oito dos nove modelos setoriais utilizam a pesquisa de documentos padrão («RAG Search») e não têm Wiki nem grafo de conhecimento. O modelo **Legal and contracts** constrói um grafo de conhecimento na sua base de conhecimento **Contracts and amendments** (consulte [Legal and Contracts](industry-templates/legal-and-contracts.md)). A opção Wiki e a definição do grafo de conhecimento são oferecidas nas definições da base de conhecimento, e ambos os agentes aparecem na lista de agentes. Testámos o Wiki e o grafo de conhecimento em bases de conhecimento de demonstração separadas, não de ponta a ponta nos modelos setoriais.
+## O que está ativado no seu ambiente?
 
-## O que não está disponível
+Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento.
 
-* Um **fornecedor de pesquisa próprio com a sua própria chave** para a pesquisa web está planeado e ainda não está disponível. A própria pesquisa web é opcional e está desativada por predefinição: consulte [Ativar e controlar a pesquisa web](web-search-admin.md) e [Utilizar a pesquisa web no assistente](web-search-use.md).
-* Os agentes não executam código numa sandbox, não utilizam canais de chat e não utilizam modelos de linguagem próprios. Consulte [O que pode e não pode fazer](what-it-can-and-cannot-do.md).
+No nosso ambiente de teste, modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais ainda não estavam disponíveis. A exibição de um interruptor não prova uma ligação utilizável.
+
+[Administração](administration.md) · [Como trabalhar com vários agentes](multi-agent.md)
 
 ## Como reconhecer um agente na lista
 

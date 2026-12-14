@@ -106,11 +106,11 @@ Vragen over de verwerkingslocatie, het gebruikte taalmodel en verwerkersovereenk
 
 Onder Instellingen, Organisatie, Functies ziet u de status van elke functie. Die geldt voor uw organisatie en kan afwijken van onze testomgeving.
 
-* **Aan:** de organisatie staat de functie toe. Zelf toegevoegde modellen zijn bijvoorbeeld alleen bruikbaar zolang de functie voor eigen modellen (**Own models**) op **Aan** staat.
+* **Aan:** de organisatie staat de functie toe. Zelf toegevoegde modellen zijn bijvoorbeeld alleen bruikbaar zolang **Eigen modellen** (Own models) op **Aan** staat.
 * **Uit:** de functie wordt aangeboden, maar is uitgeschakeld. Controleer de vereisten; daarna kan een beheerder de functie inschakelen.
 * **Nog niet beschikbaar:** de functie wordt momenteel niet aangeboden in uw omgeving en u kunt ze niet inschakelen.
 
-In onze testomgeving (gecontroleerd op 14 december 2026) waren eigen modellen en MCP-diensten geactiveerd. Webzoekopdrachten, externe gegevensbronnen, code-omgeving en kanalen toonden Nog niet beschikbaar. Dit is een voorbeeld, geen belofte: wij beloven deze functies, of een bepaald kanaal of een bepaalde koppeling, niet voor uw omgeving. Wat onder Instellingen, Organisatie, Functies wordt getoond, is bepalend. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
+In onze testomgeving stonden eigen modellen en MCP-diensten bij de laatste controle aan. Webzoekopdracht, gegevensbronnen, codesandbox en kanalen toonden Nog niet beschikbaar. Dit is een momentopname, geen belofte. Bepalend is wat uw omgeving toont onder Instellingen, Organisatie, Functies. Wij beloven deze functies, of een bepaald kanaal of een bepaalde koppeling, niet voor uw omgeving. De weergave van een schakelaar alleen bewijst geen bruikbare verbinding.
 
 [Administratie](administration.md) · [Samenwerken met meerdere agenten](multi-agent.md)
 

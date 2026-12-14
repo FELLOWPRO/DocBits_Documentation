@@ -1,5 +1,7 @@
 # Company Brain
 
+[How to work with multiple agents](multi-agent.md)
+
 **When the Most Experienced Colleague Leaves**
 
 On Friday, the service manager retires. On Monday, a customer asks when they can expect a reply about the "Blue Seven". The new colleague knows neither the nickname nor the exception in the service contract.

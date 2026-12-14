@@ -1,5 +1,7 @@
 # Chat mit Quellen
 
+[Welcher Agent passt zu meiner Frage?](choose-the-right-agent.md)
+
 Im **Chat** stellen Sie eine Frage in Ihren eigenen Worten, und Company Brain antwortet aus den Dokumenten Ihrer Wissensbasen. Jede Antwort, die aus einem Dokument stammt, zeigt einen Quellenhinweis. Ein Klick öffnet das Dokument neben der Antwort.
 
 {% hint style="info" %}
@@ -12,7 +14,7 @@ Alle Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: fiktive Firm
 2. Wählen Sie mit der Schaltfläche unter dem Eingabefeld einen Agenten. **Standard** ist voreingestellt.
 3. Tippen Sie die Frage in das Feld **Stellen Sie eine Frage oder beschreiben Sie eine Aufgabe...** und senden Sie sie ab.
 
-<figure><img src="../../.gitbook/assets/cb-agent-picker-de.png" alt="Chat-Eingabe mit geöffneter Agentenauswahl: integrierte Agenten Standard, Gründlich, Wiki Questioner und DocBits Data Analyst, darunter die eigenen Agenten"><figcaption><p>Die Agentenauswahl unter dem Eingabefeld. Zuerst kommen die integrierten Agenten, dann Ihre eigenen.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-de.png" alt="Chat-Eingabe mit geöffneter Agentenauswahl: integrierte Agenten Standard, Gründlich, Wiki-Fragen und DocBits Datenanalyst, darunter die eigenen Agenten"><figcaption><p>Die Agentenauswahl unter dem Eingabefeld. Zuerst kommen die integrierten Agenten, dann Ihre eigenen.</p></figcaption></figure>
 
 Unter dem Eingabefeld finden Sie außerdem:
 

@@ -27,7 +27,7 @@ Enthält ein Vertrag eine Zahlungsfrist (zum Beispiel in einem Rahmenvertrag), v
 ## So fragen Sie
 
 1. Öffnen Sie **Company Brain** → **Chat**.
-2. Wählen Sie unter dem Eingabefeld den Agenten **Smart Reasoning**. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
+2. Wählen Sie unter dem Eingabefeld den Agenten **Gründlich**. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 3. Fragen Sie zu **einer** Rechnung und nennen Sie die **Rechnungsnummer** oder die **Dokument-ID**.
 
 Beispiele für Fragen:

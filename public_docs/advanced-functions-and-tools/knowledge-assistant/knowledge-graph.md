@@ -1,5 +1,7 @@
 # Wissensgraph: was er leistet und wann Sie ihn einschalten
 
+[Den Wissensgraphen einschalten](choose-the-right-agent/knowledge-graph-expert.md)
+
 [Eigene Informationen und Verbindungen herausarbeiten · Übung mit PDFs und Screenshots](knowledge-transfer.md)
 
 Ein **Wissensgraph** ist eine Karte der Dinge in Ihren Dokumenten und ihrer Verbindungen. Beim Lesen eines Dokuments kann Company Brain **Entitäten** (Firmen, Personen, Verträge, Bestellungen, Produkte) und die **Verbindungen** dazwischen herausgreifen, zum Beispiel „Lieferant stellt Rechnung aus“ oder „Firma bürgt für Vertrag“. Stellen Sie eine Frage, kann der Assistent diesen Verbindungen folgen und so zugehörige Stellen in anderen Dokumenten finden, die eine einfache Textsuche nicht erreicht.
@@ -66,7 +68,7 @@ Die **Indexierungsstrategie** mit den Optionen **RAG-Suche** und **Wiki-Wissensd
 ## Das Ergebnis nutzen
 
 * **Reiter Graph.** Öffnen Sie den Reiter **Graph** der Wissensbasis, um die Entitäten und ihre Verbindungen als Bild zu sehen.
-* **Chat.** Die Suche folgt Verbindungen automatisch. Für Fragen zu Beziehungen wählen Sie den Agenten **Knowledge Graph Expert**. Er sucht die Entität im Graphen und prüft dann jeden Namen, jede Nummer und jedes Datum an den Originalstellen. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
+* **Chat.** Die Suche folgt Verbindungen automatisch. Für Fragen zu Beziehungen wählen Sie den Agenten **Wissensgraph-Experte**. Er sucht die Entität im Graphen und prüft dann jeden Namen, jede Nummer und jedes Datum an den Originalstellen. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 * **Prüfung.** Prüfen Sie vorgeschlagene Verbindungsarten und die Quellen von Verbindungen wie in [Verbindungsarten prüfen](review-connection-types.md) und [Festlegen, woher eine Verbindung kommt](set-connection-source.md) beschrieben.
 
 ## Nicht mit dem Wiki-Graphen verwechseln
@@ -76,7 +78,7 @@ Das **Wiki** einer Wissensbasis hat ein eigenes Bild, das zeigt, welche Wiki-Sei
 ## Grenzen
 
 * Der Graph ist nur so gut wie die Extraktion. Der Assistent kann eine Verbindung übersehen oder eine Entität in zwei Dokumenten verschieden benennen. Prüfen Sie immer die Quellenstelle, bevor Sie sich auf eine Verbindung verlassen.
-* Ohne Graph fällt **Knowledge Graph Expert** auf eine Textsuche zurück und sagt das.
+* Ohne Graph fällt **Wissensgraph-Experte** auf eine Textsuche zurück und sagt das.
 * Der Graph gibt keine Rechtsberatung und trifft keine Freigabe-, Zahlungs- oder Compliance-Entscheidung.
 
 ## Typische Fragen

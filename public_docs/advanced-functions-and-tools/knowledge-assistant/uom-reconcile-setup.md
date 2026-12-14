@@ -30,7 +30,7 @@ Der Assistent kann nur vergleichen, was in DocBits vorhanden ist.
 
 1. **Qualität der Stammdaten.** Ein fehlender Faktor führt zu **„Faktor nicht ermittelbar“**, und ein Faktor, der nur aus dem Wareneingang abgeleitet ist, führt zu **„nicht prüfbar“**. Prüfen Sie Basiseinheit und Faktor der Artikel, nach denen Ihre Benutzer fragen. Ein Faktor, der der Standardtabelle widerspricht (zum Beispiel 1 gal = 4,54609 l), wird als **Faktorkonflikt** gemeldet, und mit ihm wird nichts verglichen.
 2. **Toleranzen.** Prüfen Sie, welche Toleranzen in Ihrer Organisation gelten. Der Assistent liest sie wie der Bestellabgleich: Toleranz des Artikels, dann die Einstellung des Dokumenttyps INVOICE (nur wenn die Toleranz dort aktiviert ist), und für die Summe die Gesamtbetrag-Toleranz des Dokumenttyps oder die Rundungseinstellungen. Ist nichts davon konfiguriert, gilt der **Standard** von 0,1 Prozent für Menge und Einzelpreis und 2,00 für die Summe. Die Antwort kennzeichnet ihn als **„Standard“**.
-3. **Mit einer bekannten Rechnung testen.** Fragen Sie im **Chat** mit dem Agenten **Smart Reasoning** zu einer Rechnung, deren Bestellung, Wareneingang und Frachtbrief Sie kennen. Vergleichen Sie Menge, Einheit, Faktor und dessen Quelle mit den Belegen in DocBits.
+3. **Mit einer bekannten Rechnung testen.** Fragen Sie im **Chat** mit dem Agenten **Gründlich** zu einer Rechnung, deren Bestellung, Wareneingang und Frachtbrief Sie kennen. Vergleichen Sie Menge, Einheit, Faktor und dessen Quelle mit den Belegen in DocBits.
 4. **Eine passende Rechnung testen.** Eine Rechnung ohne Unterschiede muss keine Abweichung zeigen.
 5. **Als Benutzer einer anderen Sub-Organisation testen.** Die Rechnung darf nicht gefunden werden.
 

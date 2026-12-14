@@ -27,7 +27,7 @@ Die Funktion folgt der **Sub-Organisations-Sicht des fragenden Benutzers**. Rech
 
 ## Was Sie nach dem Einschalten prüfen sollten
 
-1. Fragen Sie im **Chat** mit dem Agenten **Smart Reasoning** zu **einer bekannten Rechnung** mit Rechnungsnummer oder Dokument-ID.
+1. Fragen Sie im **Chat** mit dem Agenten **Gründlich** zu **einer bekannten Rechnung** mit Rechnungsnummer oder Dokument-ID.
 2. Vergleichen Sie jeden Schritt und seine Tage mit dem Verlauf der Rechnung in DocBits.
 3. Prüfen Sie eine Rechnung ohne Vertrag: Sie sollten „kein strukturierter Vertrag“ sehen.
 4. Prüfen Sie eine Rechnung mit Vertrag: Weichen Vertragsfrist und ERP-Fälligkeit ab, benennt der Assistent den Widerspruch.

@@ -46,7 +46,7 @@ Standardmäßig läuft die Websuche **über DocBits**. Sie brauchen weder einen 
 ## Limits
 
 * **Höchstens 3 Suchen pro Frage.** Abgelehnte Suchen (**Nicht senden**) zählen nicht mit, bis zu 10 Ablehnungen.
-* Die Websuche läuft im Modus Smart Reasoning und ist im Modus Quick Answer aus. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
+* Die Websuche läuft im Modus Gründlich und ist im Modus Standard aus. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 * Die Websuche ist **keine Registerabfrage** und gibt **keine Rechtsberatung**.
 
 ## Meldungen, die Ihre Benutzer sehen können

@@ -18,7 +18,7 @@ Die Beispiele auf dieser Seite sind allgemein gehalten. Das hier beschriebene Ve
 2. Der Assistent schlägt einen Suchtext vor. Hat Ihr Administrator **Websuche ohne Rückfrage** nicht eingeschaltet, sehen Sie den Text mit der Frage „Diese Suchanfrage wird an die Websuche gesendet:“ und wählen **Senden** oder **Nicht senden**. Ohne Ihre Bestätigung verlässt nichts DocBits.
 3. Der Assistent erhält die Treffer und antwortet mit den Quellen, die er genutzt hat. Treffer aus dem Web sind Links auf öffentliche Seiten.
 
-Laut Hinweis auf dem Bildschirm läuft die Websuche im Modus Smart Reasoning und ist im Modus Quick Answer aus. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
+Laut Hinweis auf dem Bildschirm läuft die Websuche im Modus Gründlich und ist im Modus Standard aus. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 
 Hat Ihr Administrator **Websuche ohne Rückfrage** eingeschaltet, wird ein Suchtext, der aus Ihrer Frage stammt, ohne Rückfrage gesendet. Suchtexte, die der Assistent selbst formuliert hat, werden laut Hinweis auf dem Bildschirm weiterhin immer bestätigt.
 

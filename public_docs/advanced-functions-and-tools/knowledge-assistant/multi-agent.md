@@ -96,9 +96,13 @@ Start with a shared test folder and read permissions. Change one sentence in the
 
 ## What is enabled in your environment?
 
-Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time.
+Under Settings, Organization, Functions you see the status of every function. It applies to your organization and can differ from our test environment.
 
-In our test environment, custom models and MCP services were enabled. Web search, external data sources, code environment and channels were not yet available. A visible toggle alone does not prove a usable connection.
+* **On:** the organization allows the function. For example, models you added yourself can be used only while **Own models** is **On**.
+* **Off:** the function is offered but switched off. Check the prerequisites; an administrator can then switch it on.
+* **Not available yet:** the function is not offered in your environment at this time, and you cannot switch it on.
+
+In our test environment (checked on 14 December 2026), custom models and MCP services were on. Web search, external data sources, code environment and channels showed Not available yet. This is an example, not a promise: we do not commit to these functions, or to a specific channel or connector, for your environment. What is shown under Settings, Organization, Functions decides. A visible toggle alone does not prove a usable connection.
 
 A channel determines where someone asks a question. A data source provides the material for the answer. Via an MCP service, an agent can call an external tool. That does not automatically mean external programs can access Company Brain.
 

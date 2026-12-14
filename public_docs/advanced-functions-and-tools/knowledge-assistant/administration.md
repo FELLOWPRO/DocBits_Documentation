@@ -1,6 +1,6 @@
 # Administration
 
-Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time. [How to work with multiple agents](multi-agent.md)
+Under Settings, Organization, Functions you see the status of each function. **On:** the organization allows the function. **Off:** the function is offered but switched off; check the prerequisites, then an administrator can switch it on. **Not available yet:** the function is not offered in your environment at this time and cannot be switched on. [How to work with multiple agents](multi-agent.md)
 
 This page is for administrators. It lists everything you set up for Company Brain and where to find it. Members without administrator rights use Chat, the knowledge bases and the agents that you provide.
 
@@ -53,7 +53,7 @@ Some functions send data out of DocBits or run outside your organization. Each o
 | **Unit of measure reconciliation** | The assistant compares invoice, purchase order, goods receipt and bill of lading line by line. Read only. See [Set up unit of measure reconcile](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Five investigation tools for purchase order changes, goods receipt, due dates, reconciliation and supplier quality. Investigation only, no postings. |
 
-Some switches show **Not available yet.** in your environment. That function is not offered there.
+Some switches show **Not available yet.** in your environment. That function is not offered there. Models you added yourself can be used only while **Own models** is **On**. We do not promise web search, channels, code sandbox, data sources or a specific channel or connector for your environment; the Functions screen shows what your organization can use. For example, on our development environment on 14 December 2026, **Own models** was **On**, and **Web search**, **Channels**, **Code sandbox** and **Data sources** showed **Not available yet.**
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
 

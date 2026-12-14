@@ -150,5 +150,5 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | [Switch on and control web search](web-search-admin.md) | Administrators: switch on the optional web search and understand data protection and limits |
 
 {% hint style="warning" %}
-The demo documents we tested with are short and clean. How well the assistant works with your documents, for example long contracts, handwriting or poor copies, only a pilot with your own documents can show.
+The demo documents we tested with are short and clean. Try a pilot with a few of your own documents, especially long contracts, handwritten notes or poor copies. Check the answers against the originals.
 {% endhint %}

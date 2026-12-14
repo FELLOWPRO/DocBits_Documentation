@@ -72,7 +72,7 @@ Administration determines whether only explicit details are stored or conversati
 
 ### One-off review
 
-Attach the current file in the chat. For a scan, open the original page and compare figures and units. For an image without readable text, check whether image processing is available.
+Attach the current file in the chat. For a scan, open the original page and compare figures and units. For an image without readable text, check whether image processing is available. The chat file picker offered PDF, DOCX, XLSX, PPTX, CSV, TXT, Markdown, HTML, JSON, XML, JPG, PNG and XMind, among others. Try one file before a bulk import. For a mind map, ask for a branch and its parent topic. Compare both with the original.
 
 ### Shared knowledge
 

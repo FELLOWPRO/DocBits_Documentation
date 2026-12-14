@@ -1,5 +1,7 @@
 # Graf wiedzy: co robi i kiedy go włączyć
 
+[Włącz graf wiedzy](choose-the-right-agent/knowledge-graph-expert.md)
+
 **Graf wiedzy** to mapa rzeczy w Twoich dokumentach i tego, jak są ze sobą powiązane. Podczas czytania dokumentu Company Brain może wyodrębnić **encje** (firmy, osoby, umowy, zamówienia, produkty) oraz **powiązania** między nimi, na przykład „dostawca wystawia fakturę” albo „spółka jest poręczycielem umowy”. Gdy zadajesz pytanie, asystent może podążać za tymi powiązaniami i znajdować fragmenty w innych dokumentach, do których zwykłe wyszukiwanie tekstu nie dociera.
 
 Przełącznik nazywa się **Enable Entity-Relationship Extraction** i znajduje się w ustawieniach bazy wiedzy. Ta strona wyjaśnia, co robi, ile kosztuje i jak korzystać z wyniku.
@@ -64,7 +66,7 @@ Przebudowa odczytuje każdy dokument ponownie. Przy wielu dokumentach trwa to ja
 ## Korzystanie z wyniku
 
 * **Karta Graph.** Otwórz kartę **Graph** bazy wiedzy, aby zobaczyć encje i ich powiązania na obrazie.
-* **Czat.** Wyszukiwanie podąża za powiązaniami automatycznie. Przy pytaniach o relacje wybierz agenta **Knowledge Graph Expert**. Wyszukuje encję w grafie, a następnie sprawdza każdą nazwę, numer i datę we fragmentach oryginału. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
+* **Czat.** Wyszukiwanie podąża za powiązaniami automatycznie. Przy pytaniach o relacje wybierz agenta **Ekspert grafu wiedzy**. Wyszukuje encję w grafie, a następnie sprawdza każdą nazwę, numer i datę we fragmentach oryginału. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
 * **Przegląd.** Sprawdzaj proponowane typy powiązań i źródła powiązań zgodnie z opisem w [Sprawdzanie typów połączeń](review-connection-types.md) i [Wybór, skąd pochodzi połączenie](set-connection-source.md).
 
 ## Nie myl z grafem Wiki
@@ -74,7 +76,7 @@ Przebudowa odczytuje każdy dokument ponownie. Przy wielu dokumentach trwa to ja
 ## Ograniczenia
 
 * Graf jest tak dobry, jak wyodrębnianie. Asystent może pominąć powiązanie albo nazwać encję inaczej w dwóch dokumentach. Zawsze sprawdź fragment źródłowy, zanim zaufasz powiązaniu.
-* Bez grafu **Knowledge Graph Expert** przechodzi do wyszukiwania tekstowego i mówi o tym.
+* Bez grafu **Ekspert grafu wiedzy** przechodzi do wyszukiwania tekstowego i mówi o tym.
 * Graf nie udziela porad prawnych i nie podejmuje decyzji dotyczących zatwierdzeń, płatności ani zgodności.
 
 ## Typowe pytania

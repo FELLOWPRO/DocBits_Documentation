@@ -1,5 +1,7 @@
 # Jak zlecić zadanie kilku agentom
 
+[Który agent odpowiada na moje pytanie?](choose-the-right-agent.md)
+
 [12 przykładów współpracy kilku agentów](multi-agent-use-cases.md)
 
 ## Jakich dokumentów brakuje na maj?

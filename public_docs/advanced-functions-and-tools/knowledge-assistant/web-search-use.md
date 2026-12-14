@@ -18,7 +18,7 @@ Przykłady na tej stronie są ogólne. Opisane tu zachowanie zmierzyliśmy na na
 2. Asystent proponuje tekst wyszukiwania. Jeśli administrator nie włączył **Web search without confirmation**, widzisz tekst z pytaniem „This search text will be sent to the web search:” i wybierasz **Send** lub **Don't send**. Nic nie opuszcza DocBits, dopóki nie potwierdzisz.
 3. Asystent otrzymuje wyniki i odpowiada, podając użyte źródła. Wyniki z internetu to odnośniki do stron publicznych.
 
-Ekran informuje, że wyszukiwanie internetowe działa w trybie Smart Reasoning i jest wyłączone w Quick Answer. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
+Ekran informuje, że wyszukiwanie internetowe działa w trybie Thorough i jest wyłączone w Standard. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
 
 Jeśli administrator włączył **Web search without confirmation**, tekst wyszukiwania pochodzący z Twojego pytania jest wysyłany bez pytania. Według komunikatu na ekranie teksty wyszukiwania, które asystent sformułował sam, są nadal zawsze potwierdzane.
 

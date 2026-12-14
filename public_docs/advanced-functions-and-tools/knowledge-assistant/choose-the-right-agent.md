@@ -1,30 +1,124 @@
 # Wybór odpowiedniego agenta
 
-W **Czacie** pod polem wprowadzania wybierasz **agenta**. Agent decyduje, jak zostanie udzielona odpowiedź na Twoje pytanie: po jednym szybkim zajrzeniu do dokumentów albo w kilku krokach z użyciem narzędzi. Ta strona wyjaśnia pięciu wbudowanych agentów i to, kiedy którego użyć. Na końcu opisano agentów szablonów branżowych.
+## Który agent odpowiada na moje pytanie?
 
-{% hint style="info" %}
-Asystentów szablonów branżowych przetestowaliśmy szczegółowo. Pięciu wbudowanych agentów nie testowaliśmy systematycznie. Poniższe opisy wynikają z tego, jak są skonfigurowani. Niezależnie od używanego agenta sprawdzaj odpowiedź ze źródłem.
-{% endhint %}
+Dostawca Demo Nord przerywa dostawy P7. Dział zakupów musi dziś wyjaśnić trzy rzeczy. Kiedy kończy się dostawa? Jaka jest wartość zamówienia? Które zakłady potrzebują zamiennika? Wybierz agenta według pytania, na które chcesz teraz odpowiedzieć.
 
-## Pięciu wbudowanych agentów
+Te pięć wpisów to agenci zintegrowani. Wybór modelu językowego jest osobnym ustawieniem. Własnych agentów możesz skonfigurować oddzielnie dla stałych zadań i źródeł danych.
 
-| Agent | Do czego | Jak działa | Szybkość i koszt (orientacyjnie) | Wymaga | Ograniczenia |
-| --- | --- | --- | --- | --- | --- |
-| **Quick Answer** (domyślny) | Pytanie o jeden lub kilka dokumentów: wartość, klauzula, data. | Wyszukuje najlepsze fragmenty w Twoich bazach wiedzy i odpowiada na ich podstawie w jednym przebiegu. Najpierw przeformułowuje pytanie, aby znaleźć więcej. | Zwykle najszybszy agent. | Dokumenty w bazie wiedzy. | Jeden przebieg: nie planuje i nie porównuje krok po kroku. Otwórz źródło, aby sprawdzić wartość. |
-| **Smart Reasoning** | Pytanie wymagające kilku kroków: porównanie dokumentów, rozwinięcie pierwszego wyniku, przeczytanie dokumentu w całości. | Pracuje w pętli: myśli, szuka, czyta dokumenty i powtarza, aż będzie mógł odpowiedzieć. Potrafi też zajrzeć do grafu wiedzy i zadać Ci pytanie. | Zazwyczaj wolniejszy niż Quick Answer, ponieważ pracuje w kilku krokach i wywołuje model więcej niż raz. | Dokumenty w bazie wiedzy. | Może trwać dłużej i wykonać więcej kroków, niż wymaga pytanie. Do prostego wyszukania użyj Quick Answer. |
-| **Wiki Questioner** | Pytania do bazy wiedzy z **Wiki**: wygenerowanymi, powiązanymi stronami podsumowań Twoich dokumentów. | Przeszukuje i czyta strony Wiki oraz podąża za odnośnikami. Dla dokładnych cytatów otwiera oryginalny dokument. | Wieloetapowy, jak Smart Reasoning. | Baza wiedzy z indeksowaniem „Wiki”. | W bazie wiedzy bez Wiki nie ma czego przeszukiwać, tak jak w szablonach branżowych. |
-| **DocBits Data Analyst** | Liczby z arkusza: sumy, średnie, udziały, liczność w dokumencie **CSV lub Excel**. | Odczytuje strukturę tabeli, a następnie liczy za pomocą zapytań SQL tylko do odczytu zamiast szacować. Podaje założenia i sprawdza, czy sumy się zgadzają. | Wieloetapowy; obliczenie wykonuje zapytanie, a nie model. | Dokument CSV lub Excel w bazie wiedzy. | Działa tylko na plikach CSV i Excel. Nie zastępuje pulpitu DocBits. |
-| **Knowledge Graph Expert** | Pytania o **powiązania między dokumentami**: jakie umowy ma dana strona, kto jest poręczycielem, które spółki zależne są zaangażowane. | Wyszukuje podmiot w grafie wiedzy, a następnie sprawdza każdą nazwę, numer i datę we fragmentach źródłowych. Jeśli graf nic nie zwróci, przechodzi do wyszukiwania tekstowego. | Wieloetapowy. | Baza wiedzy z **grafem wiedzy**. | Jest tak dobry, jak graf. Bez grafu to wyszukiwanie tekstowe. Nie udziela porad prawnych. |
+<figure><img src="../../.gitbook/assets/cb-select-pl-choice.png" alt="Który agent odpowiada na moje pytanie?"><figcaption><p>Który agent odpowiada na moje pytanie?</p></figcaption></figure>
 
-## Którego agenta wybrać?
+| Twoje pytanie | Agent w czacie | Co sprawdzasz |
+| --- | --- | --- |
+| Znalezienie daty | [Standard](choose-the-right-agent/standard.md) | Data wpływu i zakończenie dostaw |
+| Porównanie kilku dokumentów | [Thorough](choose-the-right-agent/thorough.md) | Zasada i wyjątek |
+| Zrozumienie przebiegu procesu | [Pytania do wiki](choose-the-right-agent/wiki-questioner.md) | Odpowiedzialności i kroki weryfikacji |
+| Obliczenia na tabelach | [Analityk danych DocBits](choose-the-right-agent/docbits-data-analyst.md) | Kwota i wykluczone wiersze |
+| Śledzenie zależności | [Ekspert grafu wiedzy](choose-the-right-agent/knowledge-graph-expert.md) | Powiązanie i oryginalny dowód |
 
-1. **Czy pytasz o wartość, klauzulę lub datę w swoich dokumentach?** Użyj **Quick Answer**.
-2. **Czy odpowiedź wymaga kilku kroków, na przykład porównania dwóch wersji lub podążenia za odwołaniem?** Użyj **Smart Reasoning** albo asystenta z szablonu branżowego.
-3. **Czy dane to tabela CSV lub Excel i potrzebujesz wyliczonych liczb?** Użyj **DocBits Data Analyst**.
-4. **Czy Twoja baza wiedzy ma Wiki i chcesz uzyskać przegląd lub powiązane tło?** Użyj **Wiki Questioner**.
-5. **Czy pytasz, jak osoby, firmy i umowy są powiązane w różnych dokumentach, a baza wiedzy ma graf wiedzy?** Użyj **Knowledge Graph Expert**.
+<figure><img src="../../.gitbook/assets/cb-select-pl-menu.png" alt="Wpis na liście wyboru"><figcaption><p>Wpis na liście wyboru</p></figcaption></figure>
 
-Jeśli nie masz pewności, zacznij od **Quick Answer** lub asystenta ze swojego szablonu i otwórz źródło.
+W starszych wersjach pierwsze dwa wpisy mogą nadal nazywać się Quick Answer i Smart Reasoning. Kolejność i widoczni agenci zależą od włączonych funkcji.
+
+Na zrzutach ekranu niektóre nazwy są po niemiecku. Poniżej znajdziesz ich odpowiedniki. **Pytania do wiki** ↔ Wiki-Fragen · **Analityk danych DocBits** ↔ DocBits Datenanalyst · **Ekspert grafu wiedzy** ↔ Wissensgraph-Experte
+
+## Jak przygotować ćwiczenie
+
+[Pobierz pakiet ćwiczeniowy (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/P7-V57-pl.zip)
+
+Plik ZIP zawiera sześć fikcyjnych plików PDF i jeden plik CSV. Rozpakuj go. Na pierwszą próbę wystarczy K57.pdf. Do porównania wszystkich pięciu agentów potrzebna jest własna baza wiedzy ćwiczebnej.
+
+### Szybki start z jednym plikiem
+
+Do szybkiego pytania możesz przesłać K57.pdf bezpośrednio na nowy czat. Do ćwiczeń wiki i graficznego sam załącznik nie wystarczy.
+
+### Pliki
+
+1. Otwórz w Company Brain bazy wiedzy. Utwórz bazę wiedzy opartą na dokumentach i nazwij ją P7 Demo · V57. Użyj obszaru testowego z ograniczonym dostępem.
+2. Przed przesłaniem otwórz ustawienia zaawansowane. Włącz wyszukiwanie RAG dla fragmentów tekstu, a do ćwiczenia wiki dodatkowo automatyczne tworzenie stron wiki. Dla relacji najpierw postępuj zgodnie z instrukcją grafu wiedzy.
+3. Zapisz bazę wiedzy. Dodaj siedem rozpakowanych plików jako dokumenty i uruchom przetwarzanie. Sprawdź listę plików. Przeszukiwalny tekst nie oznacza jeszcze, że wiki i graf są gotowe.
+
+[Włącz graf wiedzy](choose-the-right-agent/knowledge-graph-expert.md)
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-index.png" alt="Baza wiedzy i wyszukiwanie"><figcaption><p>Baza wiedzy i wyszukiwanie</p></figcaption></figure>
+
+Otwórz nowy czat. Kliknij pod polem wprowadzania bieżącego agenta i wybierz nazwę z tabeli. Wpisz @V57 i wybierz bazę wiedzy na liście wyników. Pojedyncze dopasowanie pliku ogranicza pytanie do tego pliku.
+
+Przed wysłaniem sprawdź nazwę nad polem wprowadzania. Usuń obce źródła za pomocą krzyżyka. Dodatkowo ogranicz dostęp przez uprawnienia.
+
+Jeśli widzisz tylko pojedyncze pliki, sprawdź, czy jesteś we właściwej organizacji i czy posiadasz uprawnienia do odczytu bazy wiedzy. Wybierz spośród wyników kolekcję z ikoną folderu.
+
+## Jeden przypadek, pięć perspektyw
+
+Zrzut ekranu pokazuje test z niemieckimi oryginałami plików ćwiczeniowych. W pakiecie do pobrania znajdziesz polskie wersje. Identyfikatory plików i liczby są takie same. Sformułowania i położenie cytowanych fragmentów mogą się różnić.
+
+### 1 · [Standard](choose-the-right-agent/standard.md)
+
+Na jaką datę kończy się dostawa P7 zgodnie z K57? Podaj źródło.
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-out1.png" alt="Standard · K57.pdf"><figcaption><p>Standard · K57.pdf</p></figcaption></figure>
+
+K57 potwierdza zakończenie dostaw dla P7 na 30.09.2027. 15.06.2027 to data wpływu pisma. To źródło nie mówi nic o P8.
+
+### 2 · [Thorough](choose-the-right-agent/thorough.md)
+
+Porównaj V57, N57 i K57. Kiedy kończy się dostawa P7 i P8? Udokumentuj obie daty.
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-out2.png" alt="Thorough · V57.pdf · N57.pdf · K57.pdf"><figcaption><p>Thorough · V57.pdf · N57.pdf · K57.pdf</p></figcaption></figure>
+
+V57 podaje 31.12.2027. N57 przesuwa zakończenie tylko dla P7 na 30.09.2027. K57 potwierdza ten termin. P8 pozostaje na 31.12.2027. Dział zakupów potrzebuje dla P7 wcześniej zastępczego dostawcy.
+
+### 3 · [Pytania do wiki](choose-the-right-agent/wiki-questioner.md)
+
+Jak wygląda zmiana dostawcy dla P7? Wskaż odpowiedzialne osoby i podaj odnośniki do stron wiki.
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-out3.png" alt="Pytania do wiki · W57.pdf"><figcaption><p>Pytania do wiki · W57.pdf</p></figcaption></figure>
+
+Dział zakupów rejestruje wypowiedzenie i ustala zakłady. Dział kontroli jakości weryfikuje Z17 i Z18. Brakuje-li daty, występuje o nią na piśmie. Dopiero po weryfikacji kierownik zakładu potwierdza zmianę.
+
+### 4 · [Analityk danych DocBits](choose-the-right-agent/docbits-data-analyst.md)
+
+W B57.csv wybierz tylko potwierdzone zamówienia na P7. Pomiń pozostałe produkty i anulowane zamówienia. Podaj numery wybranych zamówień i oblicz dla nich wartość netto według zakładów oraz łącznie (ilość × cena jednostkowa).
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-out4.png" alt="Analityk danych DocBits · B57.csv · B57.pdf"><figcaption><p>Analityk danych DocBits · B57.csv · B57.pdf</p></figcaption></figure>
+
+Dla P7 B01 i B02 w zakładzie Północ dają razem 1900 EUR. B03 w zakładzie Południe daje 1200 EUR. Potwierdzona wartość netto wynosi 3100 EUR. B04 jest anulowane, a B05 należy do P8. Kwota jest wartością zamówienia, nie prognozą dodatkowych kosztów.
+
+### 5 · [Ekspert grafu wiedzy](choose-the-right-agent/knowledge-graph-expert.md)
+
+Które zakłady i linie są powiązane z Demo Nord za pośrednictwem P7? Pokaż relacje ze źródłami.
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-out5.png" alt="Ekspert grafu wiedzy · R57.pdf"><figcaption><p>Ekspert grafu wiedzy · R57.pdf</p></figcaption></figure>
+
+Demo Nord dostarcza P7. Zakład Północ używa P7 w L1, a zakład Południe w L2. Zakład Zachód używa P8 w L3. Sam fakt, że dostawca jest ten sam, nie oznacza, że zmiana dotyczy linii L3.
+
+## Pięć wyników do przekazania
+
+Zbierz pięć sprawdzonych wyników w tabeli ze źródłem, ustaleniem, otwartym pytaniem i osobą odpowiedzialną. Zmiana na liście wyboru nie przekazuje zadania automatycznie. Przy delegowaniu sprawdź wywołania narzędzi i zakończenie każdego zadania. Brak funkcji? Przenieś wyniki ręcznie.
+
+```text
+Podsumuj wyłącznie sprawdzone ustalenia dotyczące zmiany dostawcy. Oddziel terminy końcowe, potwierdzoną wartość zamówienia, dotknięte linie, brakujące dowody i odpowiedzialności. Przy każdym stwierdzeniu podaj źródło. Oznacz luki. Nie inicjuj zamówienia, zatwierdzenia ani wiadomości.
+```
+
+### Test dwóch zadań cząstkowych na tym samym czacie
+
+Wybierz dla tego ćwiczenia drugiego agenta na liście. Uruchom nowy czat. Zlecenie zawiera już zweryfikowane dane. W ten sposób testujesz delegowanie. Do wyszukiwania w dokumentach źródłowych użyj pojedynczych ćwiczeń.
+
+```text
+Uruchom dwa subagenty równolegle za pomocą spawn_agent. Używaj wyłącznie tych zweryfikowanych danych ćwiczebnych. A sprawdza terminy z V57 i N57. B sprawdza zakres z R57 i B57. V57 kończy się 31.12.2027, N57 przesuwa P7 na 30.09.2027. R57 wymienia P7 w L1 i L2, P8 w L3. Potwierdzona wartość P7 zgodnie z B57 to 3100 EUR. Poczekaj na oba i podsumuj wyniki dla działu zakupów w maksymalnie trzech zdaniach. Bez wysyłki, bez zatwierdzenia. Jeśli nie uda się przekazać zadań, wyraźnie to zaznacz. Odpowiedz po polsku w maksymalnie trzech krótkich zdaniach ze źródłami.
+```
+
+Otwórz wywołania narzędzi i wyszukaj dwa zakończone zadania. Dwa akapity w odpowiedzi nie wystarczą jako dowód. Role A i B obowiązują dla tego zlecenia. Pięć wpisów w menu nie zostanie przez to automatycznie wykonanych łącznie.
+
+<figure><img src="../../.gitbook/assets/cb-select-pl-joint.png" alt="Sprawdzenie wywołań narzędzi"><figcaption><p>Sprawdzenie wywołań narzędzi</p></figcaption></figure>
+
+[Współpraca wielu agentów](multi-agent.md) · [Konfigurowanie własnych agentów](agents.md) · [Automatyzacje](automations.md) · [Baza wiedzy i wyszukiwanie](knowledge-bases-and-search.md)
+
+## Wypróbuj samodzielnie
+
+Na pierwszą próbę wybierz przypadek ze znanym wynikiem. Następnie zastąp pliki ćwiczebne zatwierdzonymi własnymi dokumentami. Najpierw sprawdź przypadek z kompletnymi dokumentami, a następnie przypadek z luką.
+
+[Współpraca wielu agentów · 12](multi-agent-use-cases.md)
 
 ## Asystenci szablonów branżowych
 
@@ -46,9 +140,5 @@ W Ustawienia, Organizacja, Funkcje zobaczysz status. Tak oznacza, że organizacj
 W naszym środowisku testowym były włączone własne modele i usługi MCP. Wyszukiwanie webowe, zewnętrzne źródła danych, środowisko kodu i kanały nie były jeszcze dostępne. Sam przełącznik na ekranie nie dowodzi działającego połączenia.
 
 [Administracja](administration.md) · [Jak zlecić zadanie kilku agentom](multi-agent.md)
-
-## Jak rozpoznać agenta na liście
-
-Kieruj się **nazwą**; jest taka sama na liście i pod polem wprowadzania. Ikony pomagają tylko trochę: Wiki Questioner, DocBits Data Analyst i Knowledge Graph Expert mają małą ilustrację (książki, wykres słupkowy, sieć). Quick Answer i Smart Reasoning mają zwykły symbol. Custom agents z szablonów branżowych pokazują kolorowy kafelek z pierwszą literą nazwy.
 
 Zobacz też: [Zadania i gdzie je znaleźć](tasks-and-where-to-find-them.md#zadawanie-pytania-i-otwieranie-zrodla) oraz [Co potrafi, a czego nie](what-it-can-and-cannot-do.md).

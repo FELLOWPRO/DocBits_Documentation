@@ -1,6 +1,6 @@
 # Administração
 
-Em Definições, Organização, Funções, vê o estado de cada função. **Ativo:** a organização permite a função. **Desativado:** a função é oferecida, mas está desativada; verifique os pré-requisitos, depois um administrador pode ativá-la. **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não pode ser ativada. [Como trabalhar com vários agentes](multi-agent.md)
+Em Definições, Organização, Funções, vê o estado de cada função. **Ativado:** a organização permite a função. **Desativado:** a função é oferecida, mas está desativada; verifique os pré-requisitos, depois um administrador pode ativá-la. **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não pode ser ativada. [Como trabalhar com vários agentes](multi-agent.md)
 
 Esta página destina-se a administradores. Lista tudo o que configura para o Company Brain e onde o encontrar. Os membros sem direitos de administrador utilizam o Chat, as bases de conhecimento e os agentes que lhes disponibilizar.
 
@@ -43,6 +43,7 @@ Algumas funções enviam dados para fora do DocBits ou são executadas fora da s
 | **Skills** | Instalar e executar capacidades adicionais para o assistente. Provêm de fontes externas. Exige o code sandbox. |
 | **Local browser** | O assistente pode controlar um navegador num computador ligado e abrir páginas web nele. |
 | **Memory** | O assistente recorda pormenores sobre pessoas entre conversas e guarda-os. |
+| **Entrada de voz** (Voice input) | A entrada falada é enviada a um serviço de voz e convertida em texto. |
 | **Own models** | Utilizar os seus próprios modelos de IA com a sua própria chave. |
 | **Channels** | Tornar o assistente acessível a partir do exterior, por exemplo através de serviços de chat. |
 | **MCP services** | Serviços de ferramentas externos que o assistente pode chamar. As perguntas e os dados são enviados a esses serviços. |
@@ -53,9 +54,9 @@ Algumas funções enviam dados para fora do DocBits ou são executadas fora da s
 | **Unit of measure reconciliation** | O assistente compara fatura, encomenda, receção de mercadorias e conhecimento de embarque linha a linha. Só leitura. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinco ferramentas de investigação para alterações de encomendas, receção de mercadorias, prazos, reconciliação e qualidade de fornecedores. Apenas investigação, sem lançamentos. |
 
-Alguns interruptores mostram **Not available yet.** no seu ambiente. Essa função não é oferecida aí. Os modelos que adicionou só podem ser usados enquanto **Own models** estiver em **On**. Não prometemos a pesquisa web, os canais, o code sandbox, as fontes de dados nem um canal ou ligação concretos para o seu ambiente; o ecrã Funções mostra o que a sua organização pode usar. Por exemplo, no nosso ambiente de desenvolvimento, a 14 de dezembro de 2026, **Own models** estava em **On**, e **Web search**, **Channels**, **Code sandbox** e **Data sources** mostravam **Not available yet.**
+Alguns interruptores mostram **Ainda não disponível.** no seu ambiente. Essa função não é oferecida aí. Os modelos que adicionou só podem ser usados enquanto **Modelos próprios** (Own models) estiver em **Ativado**. Não prometemos a pesquisa na Web, os canais, o sandbox de código, as fontes de dados nem um canal ou uma ligação concretos para o seu ambiente; o ecrã Funções mostra o que a sua organização pode usar. No nosso ambiente de desenvolvimento, **Modelos próprios** mostrava, na última verificação, **Ativado**, e **Pesquisa na Web**, **Canais**, **Sandbox de código** e **Fontes de dados** mostravam **Ainda não disponível.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 14.12.2026 (Ticket CORE-7990). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Suborganizações
 

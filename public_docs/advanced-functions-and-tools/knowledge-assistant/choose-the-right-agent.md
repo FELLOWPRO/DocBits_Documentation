@@ -137,11 +137,11 @@ Os dois agentes especializados só ajudam em bases de conhecimento que tenham o 
 
 Em Definições, Organização, Funções, vê o estado de cada função. Aplica-se à sua organização e pode diferir do nosso ambiente de teste.
 
-* **Ativo:** a organização permite a função. Por exemplo, os modelos que adicionou só podem ser usados enquanto a função de modelos próprios (**Own models**) estiver em **Ativo**.
+* **Ativado:** a organização permite a função. Por exemplo, os modelos que adicionou só podem ser usados enquanto **Modelos próprios** (Own models) estiver em **Ativado**.
 * **Desativado:** a função é oferecida, mas está desativada. Verifique os pré-requisitos; depois um administrador pode ativá-la.
 * **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não a pode ativar.
 
-No nosso ambiente de teste (verificado a 14 de dezembro de 2026), modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais apresentavam Ainda não disponível. É um exemplo, não uma promessa: não nos comprometemos com estas funções, nem com um canal ou uma ligação concretos, para o seu ambiente. Decide o que é apresentado em Definições, Organização, Funções. A exibição de um interruptor não prova uma ligação utilizável.
+No nosso ambiente de teste, na última verificação, modelos próprios e serviços MCP estavam ativados. Pesquisa na Web, fontes de dados, sandbox de código e canais mostravam Ainda não disponível. É um retrato do momento, não uma promessa. O que conta é o que o seu ambiente apresenta em Definições, Organização, Funções. Não nos comprometemos com estas funções, nem com um canal ou uma ligação concretos, para o seu ambiente. A exibição de um interruptor não prova uma ligação utilizável.
 
 [Administração](administration.md) · [Como trabalhar com vários agentes](multi-agent.md)
 

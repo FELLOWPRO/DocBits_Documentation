@@ -1,6 +1,6 @@
 # 管理
 
-在设置、组织、功能中查看状态。"开启"表示组织已允许该功能。"关闭"时请检查前提条件。"尚不可用"表示您目前无法在此启用该功能。 [多智能体协作实战](multi-agent.md)
+在设置、组织、功能中可查看每项功能的状态。**开启：** 组织允许该功能。**关闭：** 该功能可提供，但已关闭；请检查前提条件，之后管理员可以将其开启。**尚不可用：** 该功能目前在您的环境中不提供，无法开启。 [多智能体协作实战](multi-agent.md)
 
 本页面向管理员。它列出您为 Company Brain 所做的全部设置及其位置。没有管理员权限的成员使用聊天，以及您提供的知识库和智能体。
 
@@ -53,7 +53,7 @@
 | **Unit of measure reconciliation** | 助手逐行比对发票、采购订单、收货单和提单。只读。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 |
 | **Supply chain investigations** | 五个调查工具，涉及采购订单变更、收货、到期日、核对和供应商质量。仅用于调查，不做过账。 |
 
-有些开关在您的环境中显示 **Not available yet.**。这表示该环境不提供此功能。
+有些开关在您的环境中显示 **Not available yet.**。这表示该环境不提供此功能。您添加的模型只有在 **Own models** 为 **On** 时才能使用。我们不承诺您的环境提供网页搜索、渠道、代码沙箱、数据源，也不承诺提供具体的渠道或连接；您的组织能使用什么，以“功能”页面显示为准。例如，在我们的开发环境中，2026 年 12 月 14 日 **Own models** 为 **On**，**Web search**、**Channels**、**Code sandbox** 和 **Data sources** 显示 **Not available yet.**。
 
 <!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
 

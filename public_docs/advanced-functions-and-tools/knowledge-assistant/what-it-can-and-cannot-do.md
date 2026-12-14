@@ -106,9 +106,13 @@ Las preguntas sobre el lugar de procesamiento, el modelo de lenguaje utilizado y
 | El tiempo de respuesta fue de 6 a 9 segundos de media, con respuestas individuales de hasta 25 segundos (varias pruebas se ejecutaron al mismo tiempo). Las preguntas sobre contradicciones tardaron más (de 11 a 15 segundos). Ninguna respuesta tardó más de 60 segundos. | Proven in test |
 ## ¿Qué está habilitado en su entorno?
 
-En Ajustes, Organización, Funciones ve el estado. Activo significa que la organización permite la función. Con Desactivado, revise los requisitos previos. Aún no disponible significa que no puede activar la función aquí por ahora.
+En Ajustes, Organización, Funciones ve el estado de cada función. Se aplica a su organización y puede diferir de nuestro entorno de prueba.
 
-En nuestro entorno de prueba, los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales aún no estaban disponibles. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
+* **Activo:** la organización permite la función. Por ejemplo, los modelos que haya añadido usted mismo solo se pueden usar mientras la función de modelos propios (**Own models**) esté en **Activo**.
+* **Desactivado:** la función se ofrece, pero está desactivada. Revise los requisitos previos; después un administrador puede activarla.
+* **Aún no disponible:** la función no se ofrece en su entorno por ahora y no puede activarla.
+
+En nuestro entorno de prueba (comprobado el 14 de diciembre de 2026), los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales mostraban Aún no disponible. Es un ejemplo, no una promesa: no nos comprometemos con estas funciones ni con un canal o conector concreto para su entorno. Decide lo que se muestra en Ajustes, Organización, Funciones. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
 
 [Administración](administration.md) · [Cómo trabajar con varios agentes](multi-agent.md)
 

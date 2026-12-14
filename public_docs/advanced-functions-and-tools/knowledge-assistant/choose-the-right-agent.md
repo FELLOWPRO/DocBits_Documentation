@@ -135,9 +135,13 @@ Los agentes integrados están configurados para buscar en todas las bases de con
 Los dos agentes especializados solo ayudan en bases de conocimiento que tienen el índice correspondiente. Ocho de las nueve plantillas sectoriales usan la búsqueda de documentos estándar («RAG Search») y no tienen ni Wiki ni grafo de conocimiento. La plantilla **Jurídico y contratos** construye un grafo de conocimiento en su base de conocimiento **Contratos y adendas** (consulta [Jurídico y contratos](industry-templates/legal-and-contracts.md)). La opción Wiki y el ajuste del grafo de conocimiento se ofrecen en los ajustes de la base de conocimiento, y ambos agentes aparecen en la lista de agentes. Hemos probado el Wiki y el grafo de conocimiento en bases de conocimiento de demostración aparte, no de extremo a extremo en las plantillas sectoriales. <!-- docbitsEmbed.ts 187-243: wiki not hidden; graph shown only when the backend reports the graph capability -->
 ## ¿Qué está habilitado en su entorno?
 
-En Ajustes, Organización, Funciones ve el estado. Activo significa que la organización permite la función. Con Desactivado, revise los requisitos previos. Aún no disponible significa que no puede activar la función aquí por ahora.
+En Ajustes, Organización, Funciones ve el estado de cada función. Se aplica a su organización y puede diferir de nuestro entorno de prueba.
 
-En nuestro entorno de prueba, los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales aún no estaban disponibles. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
+* **Activo:** la organización permite la función. Por ejemplo, los modelos que haya añadido usted mismo solo se pueden usar mientras la función de modelos propios (**Own models**) esté en **Activo**.
+* **Desactivado:** la función se ofrece, pero está desactivada. Revise los requisitos previos; después un administrador puede activarla.
+* **Aún no disponible:** la función no se ofrece en su entorno por ahora y no puede activarla.
+
+En nuestro entorno de prueba (comprobado el 14 de diciembre de 2026), los modelos propios y los servicios MCP estaban activados. La búsqueda web, las fuentes de datos externas, el entorno de código y los canales mostraban Aún no disponible. Es un ejemplo, no una promesa: no nos comprometemos con estas funciones ni con un canal o conector concreto para su entorno. Decide lo que se muestra en Ajustes, Organización, Funciones. La visualización de un interruptor por sí sola no prueba una conexión utilizable.
 
 [Administración](administration.md) · [Cómo trabajar con varios agentes](multi-agent.md)
 

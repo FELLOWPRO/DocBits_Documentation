@@ -96,9 +96,13 @@ Comece com uma pasta de teste partilhada e direitos de leitura. Altere uma frase
 
 ## O que está ativado no seu ambiente?
 
-Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento.
+Em Definições, Organização, Funções, vê o estado de cada função. Aplica-se à sua organização e pode diferir do nosso ambiente de teste.
 
-No nosso ambiente de teste, modelos próprios e serviços MCP estavam ativados. Pesquisa web, fontes de dados externas, ambiente de código e canais ainda não estavam disponíveis. A exibição de um interruptor não prova uma ligação utilizável.
+* **Ativado:** a organização permite a função. Por exemplo, os modelos que adicionou só podem ser usados enquanto **Modelos próprios** (Own models) estiver em **Ativado**.
+* **Desativado:** a função é oferecida, mas está desativada. Verifique os pré-requisitos; depois um administrador pode ativá-la.
+* **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não a pode ativar.
+
+No nosso ambiente de teste, na última verificação, modelos próprios e serviços MCP estavam ativados. Pesquisa na Web, fontes de dados, sandbox de código e canais mostravam Ainda não disponível. É um retrato do momento, não uma promessa. O que conta é o que o seu ambiente apresenta em Definições, Organização, Funções. Não nos comprometemos com estas funções, nem com um canal ou uma ligação concretos, para o seu ambiente. A exibição de um interruptor não prova uma ligação utilizável.
 
 Um canal define onde alguém faz uma pergunta. Uma fonte de dados fornece o material para a resposta. Através de um serviço MCP, um agente pode chamar uma ferramenta externa. Isso não significa automaticamente que programas externos possam aceder ao Company Brain.
 

@@ -1,6 +1,6 @@
 # Administração
 
-Em Definições, Organização, Funções, vê o estado. Ativo significa que a organização permite a função. Em Desativado, verifique os pré-requisitos. Ainda não disponível significa que não pode ativar a função aqui neste momento. [Como trabalhar com vários agentes](multi-agent.md)
+Em Definições, Organização, Funções, vê o estado de cada função. **Ativado:** a organização permite a função. **Desativado:** a função é oferecida, mas está desativada; verifique os pré-requisitos, depois um administrador pode ativá-la. **Ainda não disponível:** a função não é oferecida de momento no seu ambiente e não pode ser ativada. [Como trabalhar com vários agentes](multi-agent.md)
 
 Esta página destina-se a administradores. Lista tudo o que configura para o Company Brain e onde o encontrar. Os membros sem direitos de administrador utilizam o Chat, as bases de conhecimento e os agentes que lhes disponibilizar.
 
@@ -35,27 +35,28 @@ Algumas funções enviam dados para fora do DocBits ou são executadas fora da s
 
 | Função | O que faz |
 | --- | --- |
-| **Web search** | O assistente pode pesquisar na internet. Os textos de pesquisa saem do DocBits. Consulte [Ativar e controlar a pesquisa web](web-search-admin.md). |
-| **Web search without confirmation** | Um texto de pesquisa que provém da própria pergunta é enviado sem pedir confirmação. Exige que a pesquisa web esteja ativada. |
-| **Import from web addresses** | Podem ser adicionadas páginas de endereços web às bases de conhecimento. O DocBits obtém esses endereços na internet. |
-| **Data sources** | Ligue serviços externos como fonte de documentos. Há troca de dados com esses serviços. |
-| **Code sandbox** | O assistente executa código de programa num ambiente isolado e pode criar ficheiros com ele. |
-| **Skills** | Instalar e executar capacidades adicionais para o assistente. Provêm de fontes externas. Exige o code sandbox. |
-| **Local browser** | O assistente pode controlar um navegador num computador ligado e abrir páginas web nele. |
-| **Memory** | O assistente recorda pormenores sobre pessoas entre conversas e guarda-os. |
-| **Own models** | Utilizar os seus próprios modelos de IA com a sua própria chave. |
-| **Channels** | Tornar o assistente acessível a partir do exterior, por exemplo através de serviços de chat. |
-| **MCP services** | Serviços de ferramentas externos que o assistente pode chamar. As perguntas e os dados são enviados a esses serviços. |
-| **Images and documents with pictures** | As imagens das perguntas e dos documentos são enviadas ao serviço de IA da plataforma para serem descritas. As fotografias podem mostrar pessoas. |
-| **Knowledge graph** | Entidades e relações são extraídas dos documentos com o modelo de IA e guardadas com a base de conhecimento. Necessário para as partes de contratos e para perguntas sobre o grafo. Consulte [Grafo de conhecimento](knowledge-graph.md). |
-| **Automatic import of DocBits documents** | Os documentos dos tipos escolhidos são copiados para uma base de conhecimento quando atingem o estado escolhido. Eliminar um documento no DocBits remove a cópia. |
+| **Pesquisa na Web** (Web search) | O assistente pode pesquisar na internet. Os textos de pesquisa saem do DocBits. Consulte [Ativar e controlar a pesquisa web](web-search-admin.md). |
+| **Pesquisa na Web sem confirmação** (Web search without confirmation) | Um texto de pesquisa que provém da própria pergunta é enviado sem pedir confirmação. Exige que a pesquisa web esteja ativada. |
+| **Importação de endereços da web** (Import from web addresses) | Podem ser adicionadas páginas de endereços web às bases de conhecimento. O DocBits obtém esses endereços na internet. |
+| **Fontes de dados** (Data sources) | Ligue serviços externos como fonte de documentos. Há troca de dados com esses serviços. |
+| **Sandbox de código** (Code sandbox) | O assistente executa código de programa num ambiente isolado e pode criar ficheiros com ele. |
+| **Habilidades** (Skills) | Instalar e executar capacidades adicionais para o assistente. Provêm de fontes externas. Exige o code sandbox. |
+| **Navegador local** (Local browser) | O assistente pode controlar um navegador num computador ligado e abrir páginas web nele. |
+| **Memória** (Memory) | O assistente recorda pormenores sobre pessoas entre conversas e guarda-os. |
+| **Entrada de voz** (Voice input) | A entrada falada é enviada a um serviço de voz e convertida em texto. |
+| **Modelos próprios** (Own models) | Utilizar os seus próprios modelos de IA com a sua própria chave. |
+| **Canais** (Channels) | Tornar o assistente acessível a partir do exterior, por exemplo através de serviços de chat. |
+| **Serviços MCP** (MCP services) | Serviços de ferramentas externos que o assistente pode chamar. As perguntas e os dados são enviados a esses serviços. |
+| **Imagens e documentos com figuras** (Images and documents with pictures) | As imagens das perguntas e dos documentos são enviadas ao serviço de IA da plataforma para serem descritas. As fotografias podem mostrar pessoas. |
+| **Grafo de conhecimento** (Knowledge graph) | Entidades e relações são extraídas dos documentos com o modelo de IA e guardadas com a base de conhecimento. Necessário para as partes de contratos e para perguntas sobre o grafo. Consulte [Grafo de conhecimento](knowledge-graph.md). |
+| **Importação automática de documentos do DocBits** (Automatic import of DocBits documents) | Os documentos dos tipos escolhidos são copiados para uma base de conhecimento quando atingem o estado escolhido. Eliminar um documento no DocBits remove a cópia. |
 | **Invoice processing times** | O assistente pode consultar para onde foram os dias de uma fatura. Consulte [Configurar os tempos de processamento de faturas](invoice-processing-times-setup.md). |
 | **Unit of measure reconciliation** | O assistente compara fatura, encomenda, receção de mercadorias e conhecimento de embarque linha a linha. Só leitura. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). |
 | **Supply chain investigations** | Cinco ferramentas de investigação para alterações de encomendas, receção de mercadorias, prazos, reconciliação e qualidade de fornecedores. Apenas investigação, sem lançamentos. |
 
-Alguns interruptores mostram **Not available yet.** no seu ambiente. Essa função não é oferecida aí.
+Alguns interruptores mostram **Ainda não disponível.** no seu ambiente. Essa função não é oferecida aí. Os modelos que adicionou só podem ser usados enquanto **Modelos próprios** (Own models) estiver em **Ativado**. Não prometemos a pesquisa na Web, os canais, o sandbox de código, as fontes de dados nem um canal ou uma ligação concretos para o seu ambiente; o ecrã Funções mostra o que a sua organização pode usar. No nosso ambiente de desenvolvimento, **Modelos próprios** mostrava, na última verificação, **Ativado**, e **Pesquisa na Web** (Web search), **Canais** (Channels), **Sandbox de código** (Code sandbox) e **Fontes de dados** (Data sources) mostravam **Ainda não disponível.**
 
-<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions), Stand 11.12.2026. Standardwerte auf dev: Import from web addresses, Memory, Own models, MCP services an; Rest aus. Nicht als Zusage für andere Umgebungen formuliert. -->
+<!-- Beleg: Oberfläche dev (Company Brain, Settings, Organisation, Functions). Eigene Modelle An; Websuche, Kanäle, Code-Umgebung und Datenquellen Noch nicht verfügbar. Nicht als Zusage für andere Umgebungen formuliert. -->
 
 ## Suborganizações
 

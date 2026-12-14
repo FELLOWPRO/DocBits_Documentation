@@ -1,5 +1,7 @@
 # Parcours d'apprentissage · Transmettre le savoir
 
+[12 cas pratiques multi-agents](multi-agent-use-cases.md)
+
 [Faire travailler plusieurs agents ensemble](multi-agent.md)
 
 ## Quand la collègue la plus expérimentée part

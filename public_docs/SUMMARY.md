@@ -832,6 +832,7 @@
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [Parcours d'apprentissage · Transmettre le savoir](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Faire travailler plusieurs agents ensemble](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
+  * [12 cas pratiques multi-agents](advanced-functions-and-tools/knowledge-assistant/multi-agent-use-cases.md)
   * [Qu'est-ce que la base de connaissances DocBits ?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Configurer une base de connaissances](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Chat avec sources](advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)

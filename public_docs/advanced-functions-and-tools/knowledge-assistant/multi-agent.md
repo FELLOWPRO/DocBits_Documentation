@@ -1,5 +1,7 @@
 # Faire travailler plusieurs agents ensemble
 
+[12 cas pratiques multi-agents](multi-agent-use-cases.md)
+
 ## Quelles pièces manque-t-il pour le mois de mai ?
 
 Les achats disposent d'un certificat avec date d'expiration. Le contrôle qualité a un justificatif matière sans date. Si vous ne cherchez que les documents expirés, vous risquez de passer à côté du justificatif sans date. Faites vérifier les deux justificatifs séparément et donnez à l'équipe une liste commune pour l'entretien avec le fournisseur.

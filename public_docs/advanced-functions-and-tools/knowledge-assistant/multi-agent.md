@@ -88,7 +88,7 @@ For Excel or CSV, describe rows, keys, units and empty cells. Example for the ma
 
 ### External sources
 
-Check the status of data sources under Settings, Organization, Features. An enabled URL import takes over individual web pages. It does not imply continuous synchronization.
+Check the status of data sources under Settings, Organization, Functions. An enabled URL import takes over individual web pages. It does not imply continuous synchronization.
 
 If your environment offers the respective connection, Confluence suits shared work instructions, GitLab technical documentation, Notion project notes and RSS change notifications. In our test environment, external data sources were not yet available.
 

@@ -1,6 +1,6 @@
 # Switch on and control web search
 
-> Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time. In our test environment, custom models and MCP services were enabled. Web search, external data sources, code environment and channels were not yet available. A visible toggle alone does not prove a usable connection. [Administration](administration.md)
+> Under Settings, Organization, Functions you see the status of each function (**On**, **Off** or **Not available yet**). This page applies only if the **Web search** switch does not show **Not available yet.** in your environment. We do not promise web search for every environment. [Administration](administration.md)
 
 With web search Company Brain can look up **public information on the internet**. You switch it on **per organization** as an administrator. It is **off by default**. Your users find how to ask and read results under [Use web search in the assistant](web-search-use.md).
 

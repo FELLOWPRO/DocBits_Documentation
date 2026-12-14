@@ -104,9 +104,13 @@ Questions about processing location, the language model used and data processing
 | Response time was 6 to 9 seconds on average, single answers up to 25 seconds (several tests ran at the same time). Questions about contradictions took the longest (11 to 15 seconds). No answer took longer than 60 seconds. | Proven in test |
 ## What is enabled in your environment?
 
-Under Settings, Organization, Features you see the status. On means the organization allows the feature. For Off, check the prerequisites. Not yet available means you cannot turn on the feature here at this time.
+Under Settings, Organization, Functions you see the status of every function. It applies to your organization and can differ from our test environment.
 
-In our test environment, custom models and MCP services were enabled. Web search, external data sources, code environment and channels were not yet available. A visible toggle alone does not prove a usable connection.
+* **On:** the organization allows the function. For example, models you added yourself can be used only while **Own models** is **On**.
+* **Off:** the function is offered but switched off. Check the prerequisites; an administrator can then switch it on.
+* **Not available yet:** the function is not offered in your environment at this time, and you cannot switch it on.
+
+In our test environment, Own models and MCP services were most recently on. Web search, Data sources, Code sandbox and Channels showed Not available yet. This is a snapshot, not a promise. What counts is what your environment shows under Settings, Organization, Functions. We do not commit to these functions, or to a specific channel or connector, for your environment. A visible toggle alone does not prove a usable connection.
 
 [Administration](administration.md) · [How to work with multiple agents](multi-agent.md)
 

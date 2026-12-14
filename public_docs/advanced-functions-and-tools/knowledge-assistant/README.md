@@ -71,6 +71,12 @@ _Company Brain: from shared knowledge to agent automation · English · 2:22 min
 
 [Download Company Brain video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
+
+_DocBits Company Brain in 78 seconds: from scattered documents to answers with sources · Demo with invented data · English · 1:18 min · FullHD_
+
+[Download video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
+
 <figure><img src="../../.gitbook/assets/cb-chat-start-en.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain in the DocBits client: the tabs at the top, an empty chat below.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>An answer with its source: the document opens next to the chat.</p></figcaption></figure>

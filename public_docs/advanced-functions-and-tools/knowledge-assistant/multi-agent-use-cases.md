@@ -2,6 +2,27 @@
 
 Welke taak kost uw team elke week tijd? Kies een geval en probeer het eerst uit met de verzonnen gegevens in de opdracht. U hebt daarvoor geen eigen bestanden nodig.
 
+## Welke opdracht wilt u oplossen?
+
+Kies hieronder uw vakgebied. De korte gevallen werken direct in de chat. Op de gekoppelde oefenpagina's vindt u bestanden, rollen en controlevragen voor het werken met eigen kennisbases.
+
+| Praktijkwerkplaats | Vraag | Messpecificatie |
+| --- | --- | --- |
+| [Inkoop](multi-agent-use-cases/supplier-change.md) | Welke onderdelen moeten we bij een omschakeling opnieuw controleren? | Artikelen zonder passend bewijs |
+| [Onderhoud](multi-agent-use-cases/maintenance-handover.md) | Welke van de twee ogenschijnlijk gelijk uitziende pompen is omgebouwd? | Vraaggesprekken van de vervanger tot de juiste onderdeelkeuze |
+| [Verkoop](multi-agent-use-cases/tender-check.md) | Welke post mogen we nog niet bindend aanbieden? | Open eisen vóór het indienen van de offerte |
+| [Service](multi-agent-use-cases/service-diagnosis.md) | Heeft de nieuwe fout dezelfde oorzaak als de laatste? | gevallen met aangetoonde oplossing bij het eerste gesprek |
+| [Advocatenkantoor](multi-agent-use-cases/legal-offers.md) | Welke bedragen zijn daadwerkelijk aangeboden? | Onterecht als aanbod ingedeelde concepten |
+| [Vastgoed](multi-agent-use-cases/property-charges.md) | Welke prestatie is tweemaal in rekening gebracht? | Dubbel aangetekende posten voor navraag |
+| [Personeel](multi-agent-use-cases/onboarding.md) | Waaraan ziet een nieuwe collega dat het standaardproces hier niet toereikend is? | Correct herkende uitzonderingen in een blindtest |
+| [Bouw](multi-agent-use-cases/construction-changes.md) | Welke prestatie is ten opzichte van de bestede stand gewijzigd? | Wijzigingen zonder toegewezen opdracht |
+| [Logistiek](multi-agent-use-cases/freight-handover.md) | Bij welke overdrachtslocatie is de eerste afwijking gedocumenteerd? | Tijd tot het volledige bewijzenpakket |
+| [IT](multi-agent-use-cases/it-instructions.md) | Welk werkvoorschrift moeten we na de update herzien? | Verouderde stappen na de update |
+| [Kwaliteit](multi-agent-use-cases/quality-check.md) | Is de corrigerende actie bij de volgende lot gecontroleerd? | Maatregelen zonder gedocumenteerde navraag |
+| [Klantendienst](multi-agent-use-cases/customer-promises.md) | Welke toezeggingen uit het laatste gesprek zijn nog open? | Toezeggingen met onduidelijke status |
+
+[Alle twaalf oefenpakketten (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-nl-144.zip) · [Tijdsbesteding en pilotproject](multi-agent-use-cases/pilot.md)
+
 ## Start met twee agenten
 
 1. Open in Company Brain een nieuwe chat. Kies onder het invoerveld de agent voor grondig onderzoek. Kopieer de volledige opdracht van een voorbeeld naar het invoerveld en verstuur het.

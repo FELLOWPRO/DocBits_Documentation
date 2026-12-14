@@ -1,5 +1,13 @@
 # Company Brain
 
+**Quando se licenzia la collega più esperta**
+
+Venerdì la responsabile del servizio va in pensione. Lunedì un cliente chiede quando può aspettarsi una risposta riguardo alla «Sette Blu». La nuova collega non conosce né il soprannome né la clausola di eccezione nel contratto di servizio.
+
+[Percorso formativo · Trasferire le competenze](knowledge-transfer.md) · [Studio legale e verifica dei contratti](industry-templates/legal-and-contracts.md)
+
+[Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-12-it.zip)
+
 **Trova la risposta e metti la conoscenza al lavoro.**
 
 Company Brain è la parte di DocBits che lavora con i tuoi documenti: contratti, certificati, rapporti, manuali, verbali e scansioni. Fai domande con frasi normali e ottieni la risposta insieme al passaggio dell'originale. Ogni risposta indica il documento da cui proviene e un clic apre il documento accanto alla risposta. Non devi fidarti alla cieca: apri la fonte e verificala.

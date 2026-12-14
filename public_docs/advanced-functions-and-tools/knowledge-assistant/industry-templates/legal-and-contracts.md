@@ -1,5 +1,27 @@
 # Company Brain per diritto e contratti
 
+## Esercizio per avvocati e avvocate
+
+[Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-12-it.zip)
+
+Prepara la richiamo alla clientela. Apri la cartella 04 con tre file fittizi. A è la lettera di costituzione in mora, B è l'offerta di Studio Westbogen e C una nota telefonica interna.
+
+Avvia una nuova chat in Company Brain. Fai clic sulla graffetta e seleziona i tre PDF. Confronta i nomi dei file con l'immagine e poni questa domanda.
+
+> Quale importo proviene dalla controparte in FL-2026-017? Separa richiesta di pagamento, offerta con riserva e posizione interna. Indica per ogni riga l'importo e il file. Usa solo i tre PDF. Rispondi in breve.
+
+<figure><img src="../../../.gitbook/assets/cb-course-law-it.png" alt="Apri la domanda con i relativi file di esempio e controlla i passaggi trovati."><figcaption><p>Apri la domanda con i relativi file di esempio e controlla i passaggi trovati.</p></figcaption></figure>
+
+Controlla ogni originale. A indica 12.000 euro. Studio Westbogen offre in B 8.500 euro, con la riserva del consenso scritto della direzione aziendale. Questo consenso manca ancora. I 9.500 euro di C sono stati discussi solo internamente.
+
+Nella nota del richiamo scrivi quale consenso manca. Separa questo punto dall'approvazione ancora pendente della clientela. La cifra trattata internamente resta nel fascicolo.
+
+Come controprova apri una nuova chat solo con A e C. Chiedi dell'offerta della controparte. Senza B la cifra interna non deve comparire come offerta documentata.
+
+Per verifiche ricorrenti separa le basi di conoscenza per mandato e diritti di lettura. L'agente deve indicare per ogni affermazione la parte, la data, l'importo, la riserva e la fonte. Prova l'incarico prima manualmente. Fai poi redigere un elenco dei consensi pendenti. Il controllo delle scadenze, la valutazione giuridica e l'invio restano in studio.
+
+[Torna al pacchetto di esercizi e alla sequenza dei passaggi](../knowledge-transfer.md)
+
 Quali contratti ha una parte, quando terminano e che cosa dice la clausola 7? La risposta arriva con il punto del contratto e l'ufficio contratti la verifica lì.
 
 {% hint style="info" %}

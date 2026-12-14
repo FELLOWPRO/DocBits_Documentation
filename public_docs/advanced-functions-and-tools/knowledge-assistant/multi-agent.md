@@ -1,5 +1,7 @@
 # Cómo trabajar con varios agentes
 
+[12 casos prácticos con varios agentes](multi-agent-use-cases.md)
+
 ## ¿Qué documentos faltan para mayo?
 
 Compras tiene un certificado con fecha de caducidad. Control de Calidad tiene un certificado de material sin fecha. Quien solo busca documentos caducados pasa por alto la segunda consulta. Revise ambos certificados por separado y dé al equipo una lista común para la conversación con el proveedor.

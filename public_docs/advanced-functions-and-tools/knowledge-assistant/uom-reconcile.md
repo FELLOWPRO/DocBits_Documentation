@@ -40,7 +40,7 @@ Quando o DocBits os tem, a resposta contém também:
 ## Como perguntar
 
 1. Abra **Company Brain** → **Chat**.
-2. Escolha o agente **Smart Reasoning** por baixo do campo de introdução. Consulte [Escolher o agente certo](choose-the-right-agent.md).
+2. Escolha o agente **Thorough** por baixo do campo de introdução. Consulte [Escolher o agente certo](choose-the-right-agent.md).
 3. Pergunte por uma fatura e indique o **número da fatura**, o **nome do ficheiro** ou o **ID do documento**.
 
 Exemplos de perguntas (as faturas de demonstração têm números em inglês):

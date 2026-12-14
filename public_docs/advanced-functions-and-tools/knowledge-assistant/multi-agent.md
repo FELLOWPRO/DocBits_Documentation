@@ -1,5 +1,7 @@
 # Como trabalhar com vários agentes
 
+[Que agente corresponde à minha pergunta?](choose-the-right-agent.md)
+
 [12 casos práticos com vários agentes](multi-agent-use-cases.md)
 
 ## Que documentos faltam para maio?

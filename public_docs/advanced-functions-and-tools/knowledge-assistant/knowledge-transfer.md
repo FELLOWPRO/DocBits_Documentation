@@ -1,10 +1,12 @@
 # Percorso formativo · Trasferire le competenze
 
+[Come far collaborare più agenti](multi-agent.md)
+
 ## Quando se licenzia la collega più esperta
 
 Venerdì la responsabile del servizio va in pensione. Lunedì un cliente chiede quando può aspettarsi una risposta riguardo alla «Sette Blu». La nuova collega non conosce né il soprannome né la clausola di eccezione nel contratto di servizio.
 
-L'acquisizione di documenti può ad esempio rilevare il numero di fattura, il prezzo e il numero articolo da una fattura. Per rispondere al cliente servono altre tre informazioni da altri tre documenti. Come si chiama ufficialmente la macchina? Quale supplemento la riguarda? Quale dato manca nella segnalazione? È proprio questo che esercitate qui.
+DocBits può leggere il codice articolo e il prezzo su una fattura. Qui il cliente chiede quando riceverà una risposta. Occorre risalire dal soprannome alla macchina, trovare la modifica al contratto e verificare quale dato manca nella segnalazione.
 
 L'esperienza che risiede solo nella testa di una persona non è ricercabile. Prima del passaggio documentate un caso di eccezione reale. Chiedete: Come avete riconosciuto il problema? Quale regola non si applica in questo caso? A chi vi siete rivolti? Dove si trova la prova? Fate verificare il protocollo al specialista prima dell'archiviazione.
 

@@ -39,11 +39,13 @@ Gli agenti integrati sono impostati per cercare in tutte le basi di conoscenza c
 ## Wiki e grafo della conoscenza: cosa aspettarsi
 
 I due agenti specializzati sono utili solo su basi di conoscenza che hanno il relativo indice. Otto dei nove modelli settoriali usano la ricerca documentale standard («RAG Search») e non hanno né un Wiki né un grafo della conoscenza. Il modello **Diritto e contratti** costruisce un grafo della conoscenza nella sua base di conoscenza **Contracts and amendments** (vedi [Diritto e contratti](industry-templates/legal-and-contracts.md)). L'opzione Wiki e l'impostazione del grafo della conoscenza sono disponibili nelle impostazioni della base di conoscenza ed entrambi gli agenti compaiono nell'elenco degli agenti. Abbiamo testato Wiki e grafo della conoscenza su basi di conoscenza demo separate, non end-to-end sui modelli settoriali.
+## Che cosa è abilitato nel suo ambiente?
 
-## Cosa non è disponibile
+In Impostazioni, Organizzazione, Funzioni vede lo stato. Attivo significa che l'organizzazione consente la funzione. Con Disattivo verifichi i prerequisiti. Non ancora disponibile significa che qui al momento non può attivare la funzione.
 
-* Un **provider di ricerca proprio con la tua chiave** per la ricerca web è pianificato e non ancora disponibile. La ricerca web in sé è opzionale e disattivata per impostazione predefinita: vedi [Attivare e controllare la ricerca web](web-search-admin.md) e [Usare la ricerca web nell'assistente](web-search-use.md).
-* Gli agenti non eseguono codice in una sandbox, non usano canali di chat e non usano modelli linguistici propri. Vedi [Cosa può e cosa non può fare](what-it-can-and-cannot-do.md).
+Nel nostro ambiente di prova erano attivati modelli propri e servizi MCP. Ricerca web, fonti di dati esterne, ambiente di codice e canali non erano ancora disponibili. La presenza di un interruttore non prova da sola una connessione utilizzabile.
+
+[Amministrazione](administration.md) · [Come far collaborare più agenti](multi-agent.md)
 
 ## Come riconoscere un agente nell'elenco
 

@@ -27,7 +27,7 @@ Click **New** to create a rule set. A new rule set starts from the default templ
 <figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207.png" alt="Rule Management list with the row menu open, showing Edit, Duplicate and Delete"><figcaption><p>The row menu of a rule set: Edit, Duplicate and Delete.</p></figcaption></figure>
 
 {% hint style="info" %}
-**Default** templates are read-only: they open as "View Template", their rule checkboxes, **Save** and **Test Export Json** are disabled, and they cannot be deleted. To adapt one, duplicate it. The copy is named with the suffix "(Copy)" and can be edited freely.
+**Default** templates are read-only: they open as "View Template", their rule checkboxes and **Save** are disabled, and they cannot be deleted. To adapt one, duplicate it. The copy is named with the suffix "(Copy)" and can be edited freely.
 {% endhint %}
 
 ## The editor
@@ -40,7 +40,7 @@ Click **New** to create a rule set. A new rule set starts from the default templ
 * Click a rule to select it. The **Add Rule** button then changes to **Update Rule** (with **Cancel**), and the **Criteria** and **Actions** panels for that rule open (see below).
 * The **TOML-File** panel shows the complete configuration of the rule set as text. Rules you add are written into it; advanced users can edit it directly.
 * **Save** stores the rule set.
-* **Test Export Json** opens a test panel: enter a **Document id** and click **Test**. It shows the export JSON that the document currently produces with the export configuration saved for its document type. Rule changes only show up there after the TOML is saved and assigned in the export settings (**Select TOML**); unsaved edits in the editor are not used. The button is disabled for **Default** templates.
+* **Test Export Json** opens a test panel: enter a **Document id** and click **Test**. It shows the export JSON that the document currently produces with the export configuration saved for its document type. Rule changes only show up there after the TOML is saved and assigned in the export settings (**Select TOML**); unsaved edits in the editor are not used. The button also works for **Default** templates, so you can inspect their export JSON before duplicating one.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207.png" alt="The test panel next to the TOML file with the Document id field and the Test button"><figcaption><p>The test panel opens next to the TOML file: enter a document id and click Test.</p></figcaption></figure>
 

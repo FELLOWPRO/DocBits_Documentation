@@ -27,7 +27,7 @@ Cliquez sur **Nouveau** pour créer un jeu de règles. Un nouveau jeu de règles
 <figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207-fr.png" alt="La liste Gestion des Règles avec le menu de la ligne ouvert : Éditer, Duplicata et Supprimer"><figcaption><p>Le menu de la ligne d'un jeu de règles : Éditer, Duplicata et Supprimer.</p></figcaption></figure>
 
 {% hint style="info" %}
-Les modèles **Par défaut** sont en lecture seule : ils s'ouvrent comme « Voir le modèle », leurs cases de règles, **Enregistrer** et **Test d'exportation Json** sont désactivés, et ils ne peuvent pas être supprimés. Pour en adapter un, dupliquez-le. La copie reçoit le suffixe « (Copy) » et peut être modifiée librement.
+Les modèles **Par défaut** sont en lecture seule : ils s'ouvrent comme « Voir le modèle », leurs cases de règles et **Enregistrer** sont désactivés, et ils ne peuvent pas être supprimés. Pour en adapter un, dupliquez-le. La copie reçoit le suffixe « (Copy) » et peut être modifiée librement.
 {% endhint %}
 
 ## L'éditeur
@@ -40,7 +40,7 @@ Les modèles **Par défaut** sont en lecture seule : ils s'ouvrent comme « Voir
 * Cliquez sur une règle pour la sélectionner. Le bouton **Ajouter une règle** devient alors **Règle de mise à jour** (avec **Annuler**), et les panneaux **Critères** et **Actions** de cette règle s'ouvrent (voir ci-dessous).
 * Le panneau **Fichier TOML** affiche la configuration complète du jeu de règles sous forme de texte. Les règles que vous ajoutez y sont écrites ; les utilisateurs avancés peuvent le modifier directement.
 * **Enregistrer** enregistre le jeu de règles.
-* **Test d'exportation Json** ouvre un panneau de test : saisissez un **Document id** et cliquez sur **Test**. Il affiche le JSON d'export que le document produit actuellement avec la configuration d'export enregistrée pour son type de document. Les modifications de règles n'y apparaissent qu'une fois le TOML enregistré et affecté dans les paramètres d'export (**Select TOML**) ; les modifications non enregistrées de l'éditeur ne sont pas utilisées. Le bouton est désactivé pour les modèles **Par défaut**.
+* **Test d'exportation Json** ouvre un panneau de test : saisissez un **Document id** et cliquez sur **Test**. Il affiche le JSON d'export que le document produit actuellement avec la configuration d'export enregistrée pour son type de document. Les modifications de règles n'y apparaissent qu'une fois le TOML enregistré et affecté dans les paramètres d'export (**Select TOML**) ; les modifications non enregistrées de l'éditeur ne sont pas utilisées. Le bouton fonctionne aussi pour les modèles **Par défaut**, ce qui vous permet de consulter leur JSON d'export avant d'en créer un duplicata.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207-fr.png" alt="Le panneau de test à côté du fichier TOML avec le champ Document id et le bouton Test"><figcaption><p>Le panneau de test s'ouvre à côté du fichier TOML : saisissez un identifiant de document et cliquez sur Test.</p></figcaption></figure>
 

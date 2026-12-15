@@ -27,7 +27,7 @@ Wählen Sie **Neu**, um einen Regelsatz zu erstellen. Ein neuer Regelsatz beginn
 <figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207-de.png" alt="Liste der Regelverwaltung mit geöffnetem Zeilenmenü: Bearbeiten, Duplizieren und Löschen"><figcaption><p>Das Zeilenmenü eines Regelsatzes: Bearbeiten, Duplizieren und Löschen.</p></figcaption></figure>
 
 {% hint style="info" %}
-**Standard**-Vorlagen sind schreibgeschützt: Sie öffnen sich als „Vorlage Ansehen“, ihre Regel-Kontrollkästchen sowie **Speichern** und **Test Json exportieren** sind deaktiviert, und sie können nicht gelöscht werden. Um eine Vorlage anzupassen, duplizieren Sie sie. Die Kopie erhält den Zusatz „(Copy)“ im Namen und kann frei bearbeitet werden.
+**Standard**-Vorlagen sind schreibgeschützt: Sie öffnen sich als „Vorlage Ansehen“, ihre Regel-Kontrollkästchen sowie **Speichern** sind deaktiviert, und sie können nicht gelöscht werden. Um eine Vorlage anzupassen, duplizieren Sie sie. Die Kopie erhält den Zusatz „(Copy)“ im Namen und kann frei bearbeitet werden.
 {% endhint %}
 
 ## Der Editor
@@ -40,7 +40,7 @@ Wählen Sie **Neu**, um einen Regelsatz zu erstellen. Ein neuer Regelsatz beginn
 * Klicken Sie auf eine Regel, um sie auszuwählen. Die Schaltfläche **Regel hinzufügen** wechselt dann zu **Update-Regel** (mit **Abbrechen**), und die Bereiche **Kriterien** und **Aktionen** für diese Regel öffnen sich (siehe unten).
 * Das Feld **TOML-Datei** zeigt die vollständige Konfiguration des Regelsatzes als Text. Hinzugefügte Regeln werden darin festgehalten; fortgeschrittene Benutzer können die Datei direkt bearbeiten.
 * **Speichern** speichert den Regelsatz.
-* **Test Json exportieren** öffnet einen Testbereich: Geben Sie eine **Document id** ein und klicken Sie auf **Test**. Er zeigt das Export-JSON, das das Dokument aktuell mit der für seinen Dokumenttyp gespeicherten Exportkonfiguration erzeugt. Regeländerungen erscheinen dort erst, nachdem die TOML-Datei gespeichert und in den Exporteinstellungen zugewiesen wurde (**Select TOML**); ungespeicherte Änderungen im Editor werden nicht verwendet. Die Schaltfläche ist für **Standard**-Vorlagen deaktiviert.
+* **Test Json exportieren** öffnet einen Testbereich: Geben Sie eine **Document id** ein und klicken Sie auf **Test**. Er zeigt das Export-JSON, das das Dokument aktuell mit der für seinen Dokumenttyp gespeicherten Exportkonfiguration erzeugt. Regeländerungen erscheinen dort erst, nachdem die TOML-Datei gespeichert und in den Exporteinstellungen zugewiesen wurde (**Select TOML**); ungespeicherte Änderungen im Editor werden nicht verwendet. Die Schaltfläche funktioniert auch für **Standard**-Vorlagen, sodass Sie deren Export-JSON prüfen können, bevor Sie eine duplizieren.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207-de.png" alt="Der Testbereich neben der TOML-Datei mit dem Feld Document id und der Schaltfläche Test"><figcaption><p>Der Testbereich öffnet sich neben der TOML-Datei: Geben Sie eine Dokument-ID ein und klicken Sie auf „Test“.</p></figcaption></figure>
 

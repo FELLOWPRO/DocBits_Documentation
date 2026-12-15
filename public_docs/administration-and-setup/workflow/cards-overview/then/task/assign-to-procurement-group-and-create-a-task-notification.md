@@ -13,7 +13,7 @@ The "**Assign Document to Procurement Group and Create Task/Notification**" work
    * **Detail:** A field where the user can manually enter the name of the procurement group.
 2. **Task/Notification**
    * **Description:** Defines whether a task or notification is created for the group.
-   * **Detail:** A field where the user can choose between creating a task or a notificatio
+   * **Detail:** A field where the user can choose between creating a task or a notification.
 3. **Title**
    * **Description:** The title of the task or notification created for the group.
    * **Detail:** A field to provide a concise and identifiable title for the task or notification.

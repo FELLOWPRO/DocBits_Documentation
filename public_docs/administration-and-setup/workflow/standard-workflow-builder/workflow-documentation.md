@@ -96,7 +96,7 @@ It is also possible to enter the status into the workflow, so the assigned perso
 
 **When:** **Assignee is:** Intake reviewer
 
-**And:** Docfield **total\_amount** is **Greater then 500**
+**And:** Docfield **total\_amount** is **Greater than 500**
 
 **Then:** **Assign document to:** Approval owner
 

@@ -39,7 +39,6 @@ The **"Calculate with Regex Dependency"** workflow card allows users to perform 
 ## **Functionality:**
 
 * **Condition Evaluation:**
-  * The card only executes its action if both the **"When"** and **"And"** evaluate as true.
   * The card only executes its action if the value in the dependency column matches the provided **regex pattern**.
 * **Column Calculation:**\
   If the regex pattern matches, the card performs the selected mathematical operation between the two chosen columns.

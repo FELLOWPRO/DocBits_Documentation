@@ -27,7 +27,7 @@ Use-a quando exporta para um ERP e o seu processo exige um tratamento definido d
 Clique em **Novo** para criar um conjunto de regras. Um novo conjunto de regras parte do modelo predefinido, quando existe um; o **Nome** é obrigatório antes de poder guardar. Clique numa linha (ou escolha **Editar**) para abrir o editor.
 
 {% hint style="info" %}
-Os modelos **Padrão** são só de leitura: abrem-se como "Ver Modelo", as caixas de seleção das regras, **Salvar** e **Teste Exportar Json** estão desativados e não podem ser excluídos. Para adaptar um, duplique-o. A cópia recebe o sufixo "(Copy)" e pode ser editada livremente.
+Os modelos **Padrão** são só de leitura: abrem-se como "Ver Modelo", as caixas de seleção das regras e **Salvar** estão desativados e não podem ser excluídos. Para adaptar um, duplique-o. A cópia recebe o sufixo "(Copy)" e pode ser editada livremente.
 {% endhint %}
 
 ## O editor
@@ -40,7 +40,7 @@ Os modelos **Padrão** são só de leitura: abrem-se como "Ver Modelo", as caixa
 * Clique numa regra para a selecionar. O botão **Adicionar regra** passa então a **Update Rule** (com **Cancel**) e abrem-se os painéis **Critérios** e **Ações** dessa regra (veja abaixo).
 * O painel **Arquivo TOML** mostra a configuração completa do conjunto de regras em texto. As regras que adiciona são escritas nele; os usuários avançados podem editá-lo diretamente.
 * **Salvar** guarda o conjunto de regras.
-* **Teste Exportar Json** abre um painel de teste: introduza um **Document id** e clique em **Teste**. Mostra o JSON de exportação que o documento produz atualmente com a configuração de exportação guardada para o seu tipo de documento. As alterações às regras só aparecem aí depois de o TOML ser guardado e atribuído nas definições de exportação (**Select TOML**); as edições não guardadas no editor não são utilizadas. O botão está desativado nos modelos **Padrão**.
+* **Teste Exportar Json** abre um painel de teste: introduza um **Document id** e clique em **Teste**. Mostra o JSON de exportação que o documento produz atualmente com a configuração de exportação guardada para o seu tipo de documento. As alterações às regras só aparecem aí depois de o TOML ser guardado e atribuído nas definições de exportação (**Select TOML**); as edições não guardadas no editor não são utilizadas. O botão também funciona nos modelos **Padrão**, por isso pode consultar o JSON de exportação deles antes de duplicar um.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207-pt.png" alt="O painel de teste ao lado do ficheiro TOML com o campo Document id e o botão Teste"><figcaption><p>O painel de teste abre-se ao lado do ficheiro TOML: introduza um id de documento e clique em Teste.</p></figcaption></figure>
 

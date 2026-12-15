@@ -27,7 +27,7 @@ Kliknij **Nowy**, aby utworzyć zestaw reguł. Nowy zestaw zaczyna od szablonu d
 <figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207-pl.png" alt="Lista Zarządzanie regułami z otwartym menu wiersza z pozycjami Redagować, Duplikat i Usuwać"><figcaption><p>Menu wiersza zestawu reguł: Redagować, Duplikat i Usuwać.</p></figcaption></figure>
 
 {% hint style="info" %}
-Szablony **Domyślny** są tylko do odczytu: otwierają się jako „Wyświetl Szablon”, ich pola wyboru reguł, **Zapisz** i **Test eksportu Json** są wyłączone i nie można ich usunąć. Aby dostosować szablon, zduplikuj go. Kopia otrzymuje nazwę z sufiksem „(Copy)” i można ją swobodnie edytować.
+Szablony **Domyślny** są tylko do odczytu: otwierają się jako „Wyświetl Szablon”, ich pola wyboru reguł oraz **Zapisz** są wyłączone i nie można ich usunąć. Aby dostosować szablon, zduplikuj go. Kopia otrzymuje nazwę z sufiksem „(Copy)” i można ją swobodnie edytować.
 {% endhint %}
 
 ## Edytor
@@ -40,7 +40,7 @@ Szablony **Domyślny** są tylko do odczytu: otwierają się jako „Wyświetl S
 * Kliknij regułę, aby ją zaznaczyć. Przycisk **Dodaj regułę** zmienia się wtedy na **Update Rule** (z **Cancel**) i otwierają się panele **Kryteria** i **Akcje** dla tej reguły (zobacz poniżej).
 * Panel **Plik TOML** pokazuje pełną konfigurację zestawu reguł jako tekst. Dodawane reguły są do niego zapisywane; zaawansowani użytkownicy mogą edytować go bezpośrednio.
 * **Zapisz** zapisuje zestaw reguł.
-* **Test eksportu Json** otwiera panel testowy: wpisz **Document id** i kliknij **Test**. Pokazuje JSON eksportu, który dokument aktualnie generuje przy konfiguracji eksportu zapisanej dla jego typu dokumentu. Zmiany reguł pojawiają się tam dopiero po zapisaniu TOML i przypisaniu go w ustawieniach eksportu (**Select TOML**); niezapisane zmiany w edytorze nie są używane. Przycisk jest wyłączony dla szablonów **Domyślny**.
+* **Test eksportu Json** otwiera panel testowy: wpisz **Document id** i kliknij **Test**. Pokazuje JSON eksportu, który dokument aktualnie generuje przy konfiguracji eksportu zapisanej dla jego typu dokumentu. Zmiany reguł pojawiają się tam dopiero po zapisaniu TOML i przypisaniu go w ustawieniach eksportu (**Select TOML**); niezapisane zmiany w edytorze nie są używane. Przycisk działa także dla szablonów **Domyślny**, dzięki czemu możesz sprawdzić ich JSON eksportu, zanim duplikujesz jeden z nich.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207-pl.png" alt="Panel testowy obok pliku TOML z polem Document id i przyciskiem Test"><figcaption><p>Panel testowy otwiera się obok pliku TOML: wpisz identyfikator dokumentu i kliknij Test.</p></figcaption></figure>
 

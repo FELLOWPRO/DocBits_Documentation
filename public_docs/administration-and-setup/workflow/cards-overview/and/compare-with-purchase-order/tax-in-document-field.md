@@ -4,7 +4,7 @@
 
 ## **Purpose:**
 
-This workflow card is designed to evaluate whether the tax value in a document field matches the tax value in a purchase order, considering tolerances based on charge ID. The card compares these two tax values (one from the document field and one from the purchase order) and checks if they meet a specified condition (e.g., equals, greater than, lesser than, etc.). This helps ensure tax values are consistent and flag discrepancies for further review or approval in procurement workflows.
+This workflow card is designed to evaluate whether the tax value in a document field matches the tax value in a purchase order, considering tolerances based on charge ID. The card compares these two tax values (one from the document field and one from the purchase order) and checks if they meet a specified condition (e.g., equals, greater than, lesser than, etc.). This helps ensure tax values are consistent and lets the workflow react to discrepancies in procurement workflows.
 
 ## **Components of the Card:**
 
@@ -27,7 +27,7 @@ This workflow card is designed to evaluate whether the tax value in a document f
    * **Description**: The threshold amount within which the tax values can vary. This is used to account for minor discrepancies in tax calculations.
    * **Detail**: The tolerance amount should be a numeric value, defining the maximum allowed difference between the tax values.
 5. **Tolerance Type**
-   * **Description**: Specifies the type of tolerance being applied, either absolute or percentage-based.
+   * **Description**: Specifies the type of tolerance being applied, either a fixed **Value** or a **Percentage**.
    * **Options**:
      * **Value**: The tolerance is a fixed numeric value.
      * **Percentage**: The tolerance is calculated as a percentage of the tax value.
@@ -45,7 +45,7 @@ This workflow card is designed to evaluate whether the tax value in a document f
 
 ## **Example Scenario:**
 
-* An invoice lists a tax amount of $100. The corresponding purchase order, found in the master data table, specifies a tax value of $95. Using the "Greater Than" operator, the system compares the document’s tax value ($100) to the purchase order tax value ($95) with a tolerance of $10 (absolute tolerance type). Since the difference of $5 is within the tolerance range, the workflow proceeds without triggering any alerts.
+* An invoice lists a tax amount of $100. The corresponding purchase order, found in the master data table, specifies a tax value of $95. Using the "Greater Than" operator, the system compares the document’s tax value ($100) to the purchase order tax value ($95) with a tolerance of $10 (tolerance type **Value**). Since the difference of $5 is within the tolerance range, the workflow proceeds without triggering any alerts.
 
 ## **Conclusion:**
 

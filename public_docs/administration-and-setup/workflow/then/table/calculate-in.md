@@ -39,7 +39,6 @@ Met de workflow-kaart **"Bereken met Regex-afhankelijkheid"** kunnen gebruikers 
 ## **Functionaliteit:**
 
 * **Voorwaarde-evaluatie:**
-  * De kaart voert de actie alleen uit als zowel de **"Wanneer"**- als de **"En"**-secties als true worden geëvalueerd.
   * De kaart voert de actie alleen uit als de waarde in de afhankelijkheidskolom overeenkomt met het opgegeven **regex-patroon**.
 * **Kolomberekening:**\
   Als het regex-patroon overeenkomt, voert de kaart de geselecteerde wiskundige bewerking uit tussen de twee gekozen kolommen.

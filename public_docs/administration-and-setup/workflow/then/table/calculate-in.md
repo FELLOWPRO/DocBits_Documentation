@@ -39,7 +39,6 @@ O cartão de fluxo de trabalho **"Calcular com dependência de Regex"** permite 
 ## **Funcionalidade:**
 
 * **Avaliação da condição:**
-  * O cartão só executa a sua ação se tanto a secção **"Quando"** como as **"E Seções"** forem avaliadas como verdadeiras.
   * O cartão só executa a sua ação se o valor na coluna de dependência corresponder ao **padrão regex** fornecido.
 * **Cálculo de colunas:**\
   Se o padrão regex corresponder, o cartão realiza a operação matemática selecionada entre as duas colunas escolhidas.

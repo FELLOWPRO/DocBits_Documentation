@@ -96,7 +96,7 @@ Também é possível inserir o status no workflow, para que a pessoa atribuída 
 
 **When:** **Assignee is:** Responsável pela receção
 
-**And:** Docfield **total\_amount** is **Greater then 500**
+**And:** Docfield **total\_amount** is **Greater than 500**
 
 **Then:** **Assign document to:** Responsável pela aprovação
 

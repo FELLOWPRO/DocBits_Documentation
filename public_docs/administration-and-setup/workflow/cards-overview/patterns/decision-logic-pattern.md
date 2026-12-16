@@ -4,7 +4,7 @@
 
 ***
 
-In the Standard designer, open **Add Card** in the **And....** group, then select **Logic**. The partial view below shows a condition card based on a decision table, displayed in the library before selection and configuration. Configure the table to use and where to store its results for subsequent cards. The other conditions, actions and connections in this pattern still need to be defined and verified. The condition uses the table’s results for the document or the supplier organisation.
+In the Standard designer, open **Add Card** in the **And** group, then select **Logic**. The partial view below shows a condition card based on a decision table, displayed in the library before selection and configuration. Configure the table to use and where to store its results for subsequent cards. The other conditions, actions and connections in this pattern still need to be defined and verified. The condition uses the table’s results for the document or the supplier organisation.
 
 <figure><img src="../../../../.gitbook/assets/workflow-decision-condition-library-current-en.png" alt="Condition card in the Logic category of the library, before selection and configuration. The decision table and storage of results still need to be configured."><figcaption><p>Condition card in the Logic category of the library, before selection and configuration. The decision table and storage of results still need to be configured.</p></figcaption></figure>
 

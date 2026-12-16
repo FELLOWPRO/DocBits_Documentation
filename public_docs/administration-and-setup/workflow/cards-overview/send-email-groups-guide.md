@@ -377,7 +377,7 @@ If you need additional data in emails:
 * **ACTION\_SEND\_EMAIL** - Send to individual person
 * **ACTION\_ASSIGN\_TASK\_TO\_PROCUREMENT\_GROUP** - Assign task instead of just notifying
 * **ACTION\_CREATE\_TASK\_FOR\_GROUP\_SEQUENTIAL** - Create task and notify
-* **STAUS\_CHANGE** - Change status and notify
+* **STATUS\_CHANGE** - Change status and notify
 
 ***
 

@@ -67,7 +67,7 @@
 
 <figure><img src="../../../../.gitbook/assets/testing-23-ready-made-blocks-zh.png" alt="Ready-made blocks in the Add step menu"><figcaption><p>Add step 菜单中的现成步骤块</p></figcaption></figure>
 
-### 上传文档并等待处理完成
+### Upload document and wait until processed
 
 当后续步骤需要测试刚刚上传的文档时，使用此块。它会自行识别新文档，
 而不是依靠列表的第一行，因此绝不会误选较旧的文档。然后它从
@@ -86,7 +86,7 @@
 子组织的视图启动测试。
 {% endhint %}
 
-### 在表中查找行
+### Find row in table
 
 该块检查 Dashboard 列表是否存在具有指定发票编号（输入值 **row_value**）的行，
 并打开它。要按其他列搜索，请在步骤中更改列和值。这两个步骤都属于

@@ -4,7 +4,7 @@
 
 创建新的 Workflow：点击 + ADD WORKFLOW
 
-在工作流列表中搜索测试名称。新建前先检查是否已有同名工作流，避免将测试规则与正在使用的规则混淆。
+![My Workflows list with a search field, Add Workflow button and workflows Test 10 to Test 7](<../../../.gitbook/assets/0 (1).png>)
 
 您可以使用这些 Workflow（Test 1,2,3）将各类文档自动分配给公司中对应的员工。
 
@@ -96,7 +96,7 @@ Then: **Assign document to:** Approval owner
 
 **When:** **Assignee is:** Intake reviewer
 
-**And:** Docfield **total\_amount** is **Greater then 500**
+**And:** Docfield **total\_amount** is **Greater than 500**
 
 **Then:** **Assign document to:** Approval owner
 

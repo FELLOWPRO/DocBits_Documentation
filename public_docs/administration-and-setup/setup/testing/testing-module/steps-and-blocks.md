@@ -67,7 +67,7 @@ parâmetros de que precisa. Você pode alterar cada etapa depois.
 
 <figure><img src="../../../../.gitbook/assets/testing-23-ready-made-blocks.png" alt="Ready-made blocks in the Add step menu"><figcaption><p>Blocos prontos no menu de adicionar etapa</p></figcaption></figure>
 
-### Enviar documento e aguardar até que seja processado
+### Upload document and wait until processed
 
 Use este bloco quando uma etapa posterior precisar do documento que o teste acabou de enviar. Ele reconhece o novo documento
 por conta própria, não pela primeira linha da lista, então um documento mais antigo nunca é escolhido por engano. Em seguida, lê
@@ -86,7 +86,7 @@ Fora de um teste nada muda. Para enviar para uma sub-organização específica, 
 sub-organização.
 {% endhint %}
 
-### Localizar linha em uma tabela
+### Find row in table
 
 O bloco verifica se a lista do Dashboard tem uma linha com o número de fatura informado (o valor de entrada **row_value**)
 e a abre. Para pesquisar por outra coluna, altere a coluna e o valor na etapa. Ambas as etapas pertencem ao

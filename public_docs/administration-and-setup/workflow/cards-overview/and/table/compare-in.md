@@ -6,11 +6,11 @@
 
 ## **Purpose:**
 
-This DocBits card performs a comparison between two columns in a specified table, allowing users to set conditions based on values in each column. Additionally, this card includes a dependency feature, where the comparison will only take place if the value in a third column matches a specified Python regex pattern. This setup is useful for conditional checks that depend on multiple data points within a dataset.
+This DocBits card performs a comparison between two columns in a specified table, allowing users to set conditions based on values in each column. Additionally, this card includes a dependency feature, where the comparison takes place only if at least one value in a third column matches a specified Python regex pattern. This setup is useful for conditional checks that depend on multiple data points within a dataset.
 
 ## **Functionality:**
 
-* **Column Comparison with Dependency:** This card compares values in two specified columns based on a set condition, which is only applied if the value in a third "dependency" column matches a defined Python regex pattern.
+* **Column Comparison with Dependency:** The card compares values in two specified columns based on a set condition, which is only applied if at least one value in a third "dependency" column matches a defined Python regex pattern.
 * **Operators:** Users can choose the following operators for the column comparison:
   * **Equals (=):** Checks if values in the two columns are exactly equal.
   * **Not Equals (≠):** Ensures values in the two columns are not equal.

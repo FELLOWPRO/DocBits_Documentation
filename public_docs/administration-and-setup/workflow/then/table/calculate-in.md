@@ -39,7 +39,6 @@ La tarjeta de flujo de trabajo **"Calcular con dependencia de expresiones regula
 ## **Funcionalidad:**
 
 * **Evaluación de la condición:**
-  * La tarjeta solo ejecuta su acción si las secciones **"Cuando"** y **"Y"** se evalúan como verdaderas.
   * La tarjeta solo ejecuta su acción si el valor de la columna de dependencia coincide con el **patrón regex** proporcionado.
 * **Cálculo de columnas:**\
   Si el patrón regex coincide, la tarjeta realiza la operación matemática seleccionada entre las dos columnas elegidas.

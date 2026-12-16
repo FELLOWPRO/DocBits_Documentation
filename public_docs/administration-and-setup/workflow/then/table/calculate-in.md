@@ -6,33 +6,33 @@
 
 ## **Cel:**
 
-Karta przepływu pracy **„Oblicz za pomocą zależności wyrażeń regularnych”** umożliwia użytkownikom wykonywanie obliczeń między kolumnami w wybranej tabeli, z dodatkowym warunkiem opartym na wzorcu wyrażenia regularnego (regex) zastosowanym do kolumny zależności. Jeśli wzorzec pasuje, obliczenie jest wykonywane, a wynik jest przechowywany w określonej kolumnie wynikowej.
+Karta przepływu pracy **"Calculate with Regex Dependency"** umożliwia użytkownikom wykonywanie obliczeń między kolumnami w wybranej tabeli, z dodatkowym warunkiem opartym na wzorcu wyrażenia regularnego (regex) zastosowanym do kolumny zależności. Jeśli wzorzec pasuje, obliczenie jest wykonywane, a wynik jest przechowywany w określonej kolumnie wynikowej.
 
 ## **Komponenty karty:**
 
-1. **Nazwa tabeli**
+1. **Table Name**
    * **Opis:** Określa **tabelę**, w której kolumny będą obliczane.
    * **Szczegóły:** Do wyboru udostępniana jest lista rozwijana wszystkich dostępnych **tabel**.
-2. **Nazwa kolumny (pierwsza kolumna)**
+2. **Column Name (1st Column)**
    * **Opis:** Określa **pierwszą kolumnę** uwzględnioną w obliczeniach.
    * **Szczegóły:** Do wyboru udostępniana jest lista wszystkich dostępnych **kolumna**.
-3. **Działanie**
+3. **Operation**
    * **Opis:** Definiuje operację matematyczną, która ma być zastosowana między wybranymi kolumnami.
    * **Opcje:**
      * **Add (+):** Dodaje wartość drugiej kolumny do wartości pierwszej kolumny.
-     * **Odejmij (-):** Odejmuje wartość drugiej kolumny od pierwszej kolumny.
+     * **Subtract (-):** Odejmuje wartość drugiej kolumny od pierwszej kolumny.
      * **Multiply (\*):** Mnoży wartość pierwszej kolumny przez wartość w drugiej kolumnie.
-     * **Podziel (/):** Dzieli wartość pierwszej kolumny przez drugą kolumnę.
-4. **Nazwa kolumny (druga kolumna)**
+     * **Divide (/):** Dzieli wartość pierwszej kolumny przez drugą kolumnę.
+4. **Column Name (2nd Column)**
    * **Opis:** Określa **drugą kolumnę** uwzględnioną w obliczeniach.
    * **Szczegóły:** Do wyboru udostępniana jest lista wszystkich dostępnych **kolumna**.
-5. **Nazwa kolumny (zależność)**
+5. **Column Name (Dependency)**
    * **Opis:** Określa **kolumnę zależności**, do której zostanie zastosowany wzorzec regex.
    * **Szczegóły:** Do dopasowania wzorca udostępniana jest lista wszystkich dostępnych **kolumna**.
-6. **Wzorzec regularny**
+6. **Regex Pattern**
    * **Opis:** Definiuje **wzorzec regex**, który zostanie użyty do dopasowania względem kolumny zależności.
    * **Szczegóły:** Jeśli wartość w kolumnie zależności odpowiada wzorcowi regex, obliczenie zostanie wykonane.
-7. **Kolumna wyników**
+7. **Result Column**
    * **Opis:** Określa **kolumnę wynikową**, w której zostanie zapisany wynik obliczeń.
    * **Szczegóły:** Może to być nowa lub istniejąca kolumna, w której zostanie zapisana obliczona wartość.
 
@@ -52,7 +52,7 @@ Karta przepływu pracy **„Oblicz za pomocą zależności wyrażeń regularnych
 * **Wybierz kolumny:**\
   Wybierz **pierwszą kolumnę** i **drugą kolumnę**, które zostaną użyte w obliczeniach.
 * **Wybierz operację:**\
-  Wybierz operację matematyczną (**Add (+)**, **Odejmij (-)**, **Multiply (\*)**, **Divide (/)**), która ma być zastosowana między kolumnami.
+  Wybierz operację matematyczną (**Add (+)**, **Subtract (-)**, **Multiply (\*)**, **Divide (/)**), która ma być zastosowana między kolumnami.
 * **Wybierz kolumnę zależności:**\
   Wybierz **kolumnę zależności**, do której zostanie zastosowany wzorzec regex.
 * **Zdefiniuj wzór wyrażenia regularnego:**\
@@ -62,7 +62,7 @@ Karta przepływu pracy **„Oblicz za pomocą zależności wyrażeń regularnych
 
 ## **Podsumowanie:**
 
-Karta przepływu pracy **„Oblicz za pomocą zależności wyrażeń regularnych”** zapewnia potężny sposób wykonywania obliczeń z logiką warunkową opartą na wzorcu regex. Zapewnia to, że tylko wiersze, w których kolumna zależności odpowiada określonemu wzorcowi, zostaną poddane określonemu obliczeniu, a wynik jest przechowywany w wybranej kolumnie wynikowej.
+Karta przepływu pracy **"Calculate with Regex Dependency"** zapewnia potężny sposób wykonywania obliczeń z logiką warunkową opartą na wzorcu regex. Zapewnia to, że tylko wiersze, w których kolumna zależności odpowiada określonemu wzorcowi, zostaną poddane określonemu obliczeniu, a wynik jest przechowywany w wybranej kolumnie wynikowej.
 
 <!-- workflow-card-practical-example-20261021 -->
 

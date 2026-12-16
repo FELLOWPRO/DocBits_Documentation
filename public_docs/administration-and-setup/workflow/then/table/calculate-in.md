@@ -39,7 +39,6 @@ La carte de workflow **« Calculer avec la dépendance Regex »** permet aux uti
 ## **Fonctionnalité :**
 
 * **Évaluation de la condition :**
-  * La carte n'exécute son action que si les sections **« Quand »** et **« Et »** sont toutes deux évaluées comme vraies.
   * La carte n'exécute son action que si la valeur de la colonne de dépendance correspond au **motif regex** fourni.
 * **Calcul de colonnes :**\
   Si le motif regex correspond, la carte effectue l'opération mathématique sélectionnée entre les deux colonnes choisies.

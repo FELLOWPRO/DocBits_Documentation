@@ -39,7 +39,6 @@ Karta przepływu pracy **„Oblicz za pomocą zależności wyrażeń regularnych
 ## **Funkcjonalność:**
 
 * **Ocena warunku:**
-  * Karta wykonuje swoją akcję tylko wtedy, gdy zarówno **„Kiedy”**, jak i **„I sekcje”** są prawdziwe.
   * Karta wykonuje swoją akcję tylko wtedy, gdy wartość w kolumnie zależności odpowiada podanemu **wzorcowi regex**.
 * **Obliczanie kolumn:**\
   Jeśli wzorzec regex pasuje, karta wykonuje wybraną operację matematyczną między dwiema wybranymi kolumnami.

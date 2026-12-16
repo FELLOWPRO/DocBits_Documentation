@@ -39,7 +39,6 @@ La scheda di workflow **"Calcola con dipendenza Regex"** consente agli utenti di
 ## **Funzionalità:**
 
 * **Valutazione della condizione:**
-  * La scheda esegue la sua azione solo se sia la sezione **"Quando"** che la sezione **"E"** risultano vere.
   * La scheda esegue la sua azione solo se il valore nella colonna di dipendenza corrisponde al **pattern regex** fornito.
 * **Calcolo delle colonne:**\
   Se il pattern regex corrisponde, la scheda esegue l'operazione matematica selezionata tra le due colonne scelte.

@@ -39,7 +39,6 @@ Die Workflow-Karte **„Berechnen mit Regex-Abhängigkeit“** ermöglicht es Be
 ## **Funktionalität:**
 
 * **Bedingungsauswertung:**
-  * Die Karte führt ihre Aktion nur aus, wenn sowohl der **„Wenn“**- als auch der **„Und“**-Abschnitt als erfüllt ausgewertet werden.
   * Die Karte führt ihre Aktion nur aus, wenn der Wert in der Abhängigkeitsspalte mit dem angegebenen **Regex-Muster** übereinstimmt.
 * **Spaltenberechnung:**\
   Stimmt das Regex-Muster überein, führt die Karte die ausgewählte mathematische Operation zwischen den beiden gewählten Spalten durch.

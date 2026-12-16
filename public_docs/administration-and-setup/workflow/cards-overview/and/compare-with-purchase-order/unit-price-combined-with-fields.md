@@ -35,7 +35,7 @@ This workflow card is designed to evaluate whether the unit price, when combined
 
 ## **Setup and Configuration:**
 
-* Users begin by selecting the document field(s) that contains the value(s) to be combined with the unit price. After selecting the field, they then choose the appropriate operator to define how the combined value will be compared to the specified value. Then they can set the value.
+* Users begin by selecting the document field(s) that contain the value(s) to be combined with the unit price. After selecting the field, they then choose the appropriate operator to define how the combined value will be compared to the specified value. Then they can set the value.
 
 ## **Example Scenario:**
 

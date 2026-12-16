@@ -40,7 +40,7 @@ The **Document Type** workflow card lets a workflow proceed only for the documen
 
 **When to use:** Run an invoice-specific check.
 
-**Configuration:** Select document type `Invoice` and the equals operator.
+**Configuration:** Select document type `Invoice` and the **Is** operator.
 
 **Expected result and counterexample:** An invoice passes. A credit note does not pass this condition.
 

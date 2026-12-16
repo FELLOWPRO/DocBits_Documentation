@@ -4,7 +4,7 @@
 
 ## **Purpose:**
 
-This workflow card compares the total charges in a document field with the corresponding charges in a purchase order. The card helps ensure that the charges in the document align with those in the purchase order, considering specified tolerance levels. The comparison can trigger actions if discrepancies are found, such as flagging discrepancies for review or adjusting charges accordingly.
+This workflow card compares the total charges in a document field with the corresponding charges in a purchase order. The card helps ensure that the charges in the document align with those in the purchase order, considering specified tolerance levels. The result decides whether the workflow continues with its next steps.
 
 ## **Components of the Card:**
 
@@ -41,7 +41,7 @@ This workflow card compares the total charges in a document field with the corre
 
 ## **Setup and Configuration:**
 
-* Users begin by selecting the document field that contains the total charge value. Next, they select the operator to define how the charge will be compared to the purchase order charge. Then, users set the tolerance amount and tolerance type (percentage or absolute). Finally, they specify the separator and Charge ID that will be used for comparison.
+* Users begin by selecting the document field that contains the total charge value. Next, they select the operator to define how the charge will be compared to the purchase order charge. Then, users set the tolerance amount and tolerance type (**Percentage** or **Value**). Finally, they specify the separator and Charge ID that will be used for comparison.
 
 ## **Example Scenario:**
 

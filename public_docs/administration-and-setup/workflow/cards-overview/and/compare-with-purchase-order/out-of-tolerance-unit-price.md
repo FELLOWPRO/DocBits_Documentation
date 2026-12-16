@@ -26,7 +26,7 @@ This workflow card is designed to evaluate whether the combined value of unit pr
 
 ## **Functionality:**
 
-* **Condition Evaluation:** The system calculates the combined value by multiplying or adding the unit price with the field value, depending on the configuration. The result is then compared to the specified value using the selected operator. If the condition is met (i.e., the combined value is out of tolerance), the workflow proceeds with the next step, whether that’s approval, rejection, or further review.
+* **Condition Evaluation:** The system calculates the combined value by multiplying the unit price by the field value or adding the field value to the unit price, depending on the configuration. The result is then compared to the specified value using the selected operator. If the condition is met (i.e., the combined value is out of tolerance), the workflow proceeds with the next step, whether that’s approval, rejection, or further review.
 * **Action Execution:**
   * **True Condition**: If the comparison results in true (i.e., the combined value meets the condition), the workflow triggers the action associated with the true condition (e.g., approval or notification).
   * **False Condition**: If the comparison results in false (i.e., the combined value does not meet the condition), the workflow will not proceed.

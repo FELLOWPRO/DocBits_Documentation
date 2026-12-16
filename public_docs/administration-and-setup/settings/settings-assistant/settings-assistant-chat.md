@@ -31,6 +31,22 @@ When you open the panel on a settings page, it greets you for **that page** and 
 | Users | "How do I invite a new user?", "How do I make a user an administrator?", "How do I deactivate a user?" |
 | Settings overview | "How do I enable barcode detection?", "Why isn't PO matching active?", "Where do I find the email import settings?" |
 
+### Choose an expert
+
+The button beside the question field shows **Automatic** until you pick an expert. Click it to open **Choose an expert**:
+
+| Expert | Covers |
+|---|---|
+| Automatic | Based on your question |
+| DocBits Table Expert | Rows, columns and training |
+| PO-Matching | Purchase orders and receipts |
+| Export | Errors, mapping and Infor IDM |
+| Touchless & readiness | Reduce manual steps |
+| Rules & scripts | Design and test validation |
+| Document types & fields | Recognition, layout and required fields |
+
+Pick an expert when you already know the area you are asking about; with **Automatic** the assistant decides from your question. While an expert is selected and the conversation is empty, the panel offers one suggested question for that expert. The expert stays selected for the questions you send until you switch back to **Automatic** or start a new conversation. While an answer is running, the selector is unavailable.
+
 ### Example: find a setting
 
 You ask **"How do I change our company address?"**

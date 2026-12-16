@@ -8,11 +8,13 @@ How the tolerance window is calculated, with examples such as "today or tomorrow
 
 The tolerance window defines a range of acceptable dates around the purchase order promised delivery date.
 
-**Example:**
+**Example (all weekdays allowed, so every calendar day counts):**
 
 * Purchase Order Date: **9 January**
 * Tolerance Days: **3**
 * Tolerance Window: **6 January → 12 January**
+
+When you select only some weekdays under **Allowed Tolerance Days**, those skipped days do not count and the window grows. The example at the end of this page shows the same configuration with Monday to Friday selected.
 
 > <mark style="color:red;">Only the selected</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">(weekdays) are counted when calculating this window.</mark>
 

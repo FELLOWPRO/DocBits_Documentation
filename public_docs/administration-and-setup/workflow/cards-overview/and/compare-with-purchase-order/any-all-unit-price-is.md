@@ -57,7 +57,7 @@ This workflow card is used to compare the unit price in a document against the u
 
     An invoice shows a unit price of $50. The related purchase order has a unit price of $45. The card compares the two unit prices using the "Greater Than" operator. Since the unit price in the document ($50) is greater than the unit price in the purchase order ($45), the workflow will trigger the true condition (e.g., send the document for review).
 * **Version 4 Example:**\
-  An invoice shows a unit price of $50, and the related purchase order authorized a unit price of $45. Additionally, the received quantity is 60 units. The card compares the received quantity to the document's unit price using the "Greater Than" operator. Since the received quantity (60) is greater than the unit price ($50), the workflow triggers the true condition, and the document is flagged for further review.
+  An invoice shows a unit price of $50, and the related purchase order authorized a unit price of $45. Additionally, the received quantity is 60 units. With the **Comparison Type** *Purchase Order to Document* and the "Greater Than" operator, the card compares the document unit price ($50) with the purchase order unit price ($45). Since $50 is greater than $45, the workflow triggers the true condition, and the document is flagged for further review.
 
 ## **Conclusion:**
 

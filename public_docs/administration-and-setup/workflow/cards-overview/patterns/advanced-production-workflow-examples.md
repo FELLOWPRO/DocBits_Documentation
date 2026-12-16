@@ -142,7 +142,7 @@ Saved run: 27 October 2026, 11:56:25 UTC. N01, N02, the finished status check N1
 | N18 | condition_checkbox_is · v2 | field_name = Field C; boolean = false |
 | N19 | condition_checkbox_is · v2 | field_name = Field B; boolean = true |
 | N20 | condition_checkbox_is · v2 | field_name = Field C; boolean = true |
-| N21 | staus_change · v3 | status = validated_pending_approval; trigger_docflow = true |
+| N21 | status_change · v3 | status = validated_pending_approval; trigger_docflow = true |
 | N22 | condition_checkbox_is · v2 | field_name = Field D; boolean = false |
 | N23 | condition_checkbox_is · v2 | field_name = Field E; boolean = false |
 | N24 | export · v3 | boolean = false |

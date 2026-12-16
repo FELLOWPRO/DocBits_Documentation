@@ -2,7 +2,7 @@
 
 Para manter uma visão geral, você pode atribuir títulos diferentes aos workflows, de modo a saber imediatamente sobre qual tarefa cada workflow trata.
 
-Criar um novo fluxo de trabalho: clique em **Novo fluxo de trabalho**.
+Criar um novo fluxo de trabalho: clique em + ADD WORKFLOW
 
 <figure><img src="../../.gitbook/assets/workflow-create-action-current-pt.png" alt="Pormenor do botão Novo fluxo de trabalho na lista de fluxos." width="394"><figcaption><p>Pormenor do botão Novo fluxo de trabalho na lista de fluxos.</p></figcaption></figure>
 

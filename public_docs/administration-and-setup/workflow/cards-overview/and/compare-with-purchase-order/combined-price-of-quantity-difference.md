@@ -22,7 +22,7 @@ This workflow card evaluates the combined price of a quantity difference, compar
      * **Less Than (<)**: Verifies if the combined price is less than the specified value.
      * **Less or Equals (≤)**: Checks if the combined price is less than or equal to the specified value
 2. **Value**:
-   * **Description:** Specifies the value against which the combined price of quantity value will be compared.
+   * **Description:** Specifies the value against which the combined price of the quantity difference will be compared.
    * **Detail:** The value has to be a numeric value.
 
 ## **Additional Components in Version 4**:

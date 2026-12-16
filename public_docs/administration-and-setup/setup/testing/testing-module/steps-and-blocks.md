@@ -1,109 +1,117 @@
 # Gotowe kroki i bloki
 
-Ta strona wyjaśnia, jak zbudować szablon w edytorze ([Szablony](templates.md)): grupy kroków, ustawienia
-**Zaawansowane** kroku, gotowe bloki oraz to, jak test przekazuje wartości z jednego kroku do następnego.
+Ta strona opisuje, jak zbudować szablon w edytorze ([Szablony](templates.md)): grupy kroków, ustawienia
+**Advanced** kroku, gotowe bloki oraz to, jak test przekazuje wartości z jednego kroku do następnego.
 
 ## Dodawanie kroku
 
-W edytorze szablonu wybierz **+ Dodaj krok**. Menu **Co powinno się wydarzyć dalej?** wyświetla listę kroków. Pięć
-podstawowych kroków to **Otwórz stronę**, **Kliknij**, **Wpisz coś**, **Poczekaj, aż coś będzie widoczne** i **Sprawdź**.
-Bardziej wyspecjalizowane kroki znajdują się w czterech **grupach**. Wybierz grupę, aby zobaczyć jej kroki:
+W edytorze szablonu wybierz **+ Add step**. Menu **What should happen next?** zawiera listę kroków. Pięć
+podstawowych kroków to **Open page**, **Click**, **Enter something**, **Wait until something is visible** i **Check**.
+Cztery **grupy** zawierają bardziej wyspecjalizowane kroki. Wybierz grupę, aby zobaczyć jej kroki:
 
 | Grupa | Kroki |
 |---|---|
-| **Tabela** | **Sprawdź wiersz tabeli**, **Kliknij wiersz tabeli**, **Sprawdź liczbę**. Dla list, takich jak lista dokumentów na panelu. |
-| **Strona** | **Sprawdź adres strony**, **Załaduj stronę ponownie** (zobacz [Ponowne załadowanie i wznowienie](reload-and-resume.md)), **Najedź na element**. |
-| **Dokument** | **Czekaj na status dokumentu**: czeka, aż dokument osiągnie status, na przykład *Gotowy do walidacji*. |
-| **Wartości** | **Zapamiętaj wartość**: przechowuje tekst ze strony na potrzeby kolejnych kroków. |
+| **Table** | **Check table row**, **Click table row**, **Check count**. Dla list, takich jak lista dokumentów na dashboardzie. |
+| **Page** | **Check page address**, **Reload page** (zobacz [Przeładowanie i wznowienie](reload-and-resume.md)), **Hover over element**. |
+| **Document** | **Wait for document status**: czeka, aż dokument osiągnie status, na przykład *Ready for validation*. |
+| **Values** | **Remember value**: zachowuje tekst ze strony dla późniejszych kroków. |
 
-**Gotowe bloki** dodają kilka kroków naraz (zobacz poniżej). **Więcej …** oferuje dalsze kroki: wybór opcji, przesłanie pliku, naciśnięcie klawisza,
-przełączenie przełącznika i zrzut ekranu (kroki ze zrzutem ekranu są pomijane przez program uruchamiający w przeglądarce).
+**Ready-made blocks** dodają kilka kroków naraz (zobacz poniżej). **More …** oferuje dalsze kroki: wybierz opcję, prześlij plik, naciśnij klawisz,
+przełącz przełącznik i zrób zrzut ekranu (kroki zrzutu ekranu są pomijane przez runner w przeglądarce).
 
-<figure><img src="../../../../.gitbook/assets/testing-22-step-groups-pl.png" alt="Menu dodawania kroku z grupami Tabela, Strona, Dokument i Wartości; grupa Strona jest otwarta"><figcaption><p>Menu dodawania kroku z grupami Tabela, Strona, Dokument i Wartości; grupa Strona jest otwarta</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-22-step-groups.png" alt="Add step menu with the groups Table, Page, Document and Values; the group Page is open"><figcaption><p>Add step menu with the groups Table, Page, Document and Values; the group Page is open</p></figcaption></figure>
 
-Aby skierować krok na element strony, wybierz go z listy lub użyj **Wybierz w aplikacji**
-([Wybieranie elementu w aplikacji](pick-in-app.md)).
+Aby wskazać krok na element strony, wybierz go z listy lub użyj **Pick in app**
+([Wskazywanie elementu w aplikacji](pick-in-app.md)).
 
 ## Ustawienia zaawansowane kroku
 
-Każdy krok ma wiersz **Zaawansowane**. Wybierz go, aby otworzyć ustawienia tego kroku. Zwinięty wiersz pokazuje, co
-zostało zmienione, na przykład *Zaawansowane · 120 s* lub *Zaawansowane · Czyszczenie*.
+Każdy krok ma wiersz **Advanced**. Wybierz go, aby otworzyć ustawienia tego kroku. Zwinięty wiersz pokazuje to, co
+zmieniono, na przykład *Advanced · 120 s* lub *Advanced · Cleanup*.
 
 | Ustawienie | Znaczenie |
 |---|---|
-| **Limit czasu (sekundy)** | Jak długo krok może trwać, maksymalnie 120 sekund. Zostaw puste, aby zastosować wartość domyślną 30 sekund. Kroki oczekujące na dokument mają własny, dłuższy limit. |
-| **Ponowienia** | Ile razy DocBits powtarza krok, jeśli się nie powiedzie (od 0 do 3). |
-| **Krok opcjonalny (niepowodzenie nie powoduje niezaliczenia testu)** | Jeśli krok się nie powiedzie, dziennik pokazuje go jako pominięty wraz z błędem, a test jest kontynuowany. |
-| **Sekcja** | **Przygotowanie**, **Sprawdzenie** lub **Czyszczenie**. Domyślnie ustawione jest **Sprawdzenie**. |
+| **Time limit (seconds)** | Jak długo krok może trwać, maksymalnie 120 sekund. Pozostaw puste, aby użyć domyślnych 30 sekund. Kroki, które czekają na dokument, mają własny, dłuższy limit. |
+| **Retries** | Jak często DocBits powtarza krok, jeśli się nie powiedzie (0 do 3). |
+| **Optional step (failure does not fail the test)** | Jeśli krok się nie powiedzie, log pokazuje go jako pominięty wraz z jego błędem, a test jest kontynuowany. |
+| **Continue on failure** | Tylko w krokach **Check**: test jest kontynuowany po nieudanym sprawdzeniu i nie przechodzi na końcu. W przeciwieństwie do kroku opcjonalnego błąd pozostaje widoczny jako odchylenie przebiegu. |
+| **Section** | **Prepare**, **Check** lub **Cleanup**. Domyślnie **Check**. |
 
-Kroki **Przygotowania** przygotowują test. Kroki **Sprawdzenia** są samym testem. Kroki **Czyszczenia** usuwają to, co test
-po sobie zostawił, na przykład przesłany przez niego dokument. **Kroki czyszczenia są wykonywane nawet wtedy, gdy test się nie powiódł** lub przekroczył limit czasu, a
-niepowodzenie kroku czyszczenia nigdy nie zmienia wyniku testu. Muszą być ostatnimi krokami szablonu; edytor zgłasza błąd, jeśli po kroku
-czyszczenia występuje zwykły krok. Nie są wykonywane, jeśli zatrzymasz test lub zamkniesz kartę.
-Szablon z krokami czyszczenia jest zapisywany jako schemat 1.3 (zobacz [Dla programistów](for-developers.md)).
+Kroki **Prepare** przygotowują test. Kroki **Check** to sam test. Kroki **Cleanup** usuwają to, co test pozostawił
+po sobie, na przykład dokument, który przesłał. **Kroki czyszczące uruchamiają się nawet wtedy, gdy test się nie powiódł** lub przekroczył limit czasu, a
+nieudany krok czyszczący nigdy nie zmienia wyniku testu. Muszą być ostatnimi krokami szablonu; edytor zgłasza błąd, jeśli po kroku czyszczącym następuje
+zwykły krok. Nie są uruchamiane, jeśli zatrzymasz test lub zamkniesz kartę.
+Szablon z krokami czyszczącymi jest zapisywany jako schema 1.3 (zobacz [Dla developerów](for-developers.md)).
 
-<figure><img src="../../../../.gitbook/assets/testing-27-advanced-step-pl.png" alt="Ustawienia zaawansowane kroku: limit czasu, ponowienia, krok opcjonalny i sekcja, z wybranym Czyszczeniem"><figcaption><p>Ustawienia zaawansowane kroku: limit czasu, ponowienia, krok opcjonalny i sekcja, z wybranym Czyszczeniem</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-27-advanced-step.png" alt="Advanced settings of a step: time limit, retries, optional step and section, with Cleanup selected"><figcaption><p>Advanced settings of a step: time limit, retries, optional step and section, with Cleanup selected</p></figcaption></figure>
+
+**Continue on failure** jest oferowane tylko w krokach **Check**, na przykład **Check field**. Dzięki niemu nieudane
+sprawdzenie nie zatrzymuje ani testu, ani następnego pliku szablonu regresyjnego: log rejestruje nieprawidłową wartość, a
+test kończy się jako nieudany. Pozostaw tę opcję wyłączoną, gdy nieudane sprawdzenie musi zatrzymać test na tym kroku.
+
+<figure><img src="../../../../.gitbook/assets/testing-37-advanced-continue.png" alt="Advanced settings of a Wait for document status step: time limit 600 seconds, Optional step and Continue on failure, Section Check"><figcaption><p>Ustawienia zaawansowane kroku <strong>Wait for document status</strong> z <strong>Continue on failure</strong>.</p></figcaption></figure>
 
 ## Gotowe bloki
 
-Wybierz **+ Dodaj krok**, a następnie **Gotowe bloki**. Blok dodaje kroki typowej sekwencji wraz z
-potrzebnymi parametrami. Każdy krok możesz potem zmienić.
+Wybierz **+ Add step**, a następnie **Ready-made blocks**. Blok dodaje kroki typowej sekwencji wraz z
+potrzebnymi parametrami. Każdy krok możesz później zmienić.
 
 | Blok | Co dodaje |
 |---|---|
-| **Prześlij dokument** | Otwiera panel, otwiera okno dialogowe przesyłania, wybiera plik testowy i potwierdza. |
-| **Sprawdź pole dokumentu** | Otwiera dokument i porównuje pole z oczekiwaną wartością. |
-| **Sprawdź status eksportu** | Otwiera dokument i porównuje jego status. |
-| **Prześlij dokument i poczekaj na przetworzenie** | Przesyła plik testowy, zapamiętuje nowy dokument i czeka na jego status. |
-| **Znajdź wiersz w tabeli** | Sprawdza, czy na liście panelu istnieje wiersz z podanym numerem faktury, i otwiera go. |
-| **Zapamiętaj wartość** | Zapamiętuje tekst ze strony na potrzeby kolejnych kroków. |
+| **Upload a document** | Otwiera dashboard, otwiera okno przesyłania, wybiera plik testowy i potwierdza. |
+| **Check a document field** | Otwiera dokument i porównuje pole z oczekiwaną wartością. |
+| **Check export status** | Otwiera dokument i porównuje jego status. |
+| **Upload document and wait until processed** | Przesyła plik testowy, zapamiętuje nowy dokument i czeka na jego status. |
+| **Find row in table** | Sprawdza, czy wiersz listy dashboardu o podanym numerze faktury istnieje, i otwiera go. |
+| **Remember value** | Zachowuje tekst ze strony dla późniejszych kroków. |
 
-<figure><img src="../../../../.gitbook/assets/testing-23-ready-made-blocks-pl.png" alt="Gotowe bloki w menu dodawania kroku"><figcaption><p>Gotowe bloki w menu dodawania kroku</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-23-ready-made-blocks.png" alt="Ready-made blocks in the Add step menu"><figcaption><p>Ready-made blocks in the Add step menu</p></figcaption></figure>
 
-### Prześlij dokument i poczekaj na przetworzenie
+### Upload document and wait until processed
 
-Użyj tego bloku, gdy kolejny krok potrzebuje dokumentu, który test właśnie przesłał. Blok rozpoznaje nowy dokument
-samodzielnie, a nie po górnym wierszu listy, więc starszy dokument nigdy nie zostanie wybrany przez pomyłkę. Następnie odczytuje
-identyfikator dokumentu z adresu strony i czeka, aż dokument osiągnie oczekiwany status
-(domyślnie *Gotowy do walidacji*, maksymalnie 10 minut; kończy się od razu, jeśli dokument otrzyma status *Błąd*).
-Dodaje wartości danych wejściowych **fixture** (plik testowy) i **expected_status** oraz zwiększa czas całego testu do co najmniej 15 minut.
+Użyj tego bloku, gdy późniejszy krok potrzebuje dokumentu, który test właśnie przesłał. Rozpoznaje nowy dokument
+samodzielnie, a nie po pierwszym wierszu listy, więc starszy dokument nigdy nie zostanie wybrany przez pomyłkę. Następnie odczytuje
+`document_id` z **Field value → Validation header**, zapamiętuje go do sprawdzenia statusu i czeka, aż
+dokument osiągnie oczekiwany status (domyślnie *Ready for validation*, maksymalnie 10 minut; zatrzymuje się natychmiast, jeśli
+dokument otrzyma status *Error*).
+Dodaje wartości wejściowe **fixture** (plik testowy) i **expected_status** oraz podnosi czas całego testu do co najmniej 15 minut.
 
-<figure><img src="../../../../.gitbook/assets/testing-24-upload-and-wait-pl.png" alt="Kroki bloku Prześlij dokument i poczekaj na przetworzenie"><figcaption><p>Kroki bloku Prześlij dokument i poczekaj na przetworzenie</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-upload-and-wait-validation-header-20261106.png" alt="Steps of the block Upload document and wait until processed, with document_id read from the validation header"><figcaption><p>Steps of the block Upload document and wait until processed</p></figcaption></figure>
 
 {% hint style="info" %}
-**Dokąd trafiają przesłane pliki:** jeśli Twoja organizacja ma podorganizacje, a panel pokazuje je wszystkie, okno dialogowe
-przesyłania zwykle pyta, do której podorganizacji należy dokument. Test nie może odpowiedzieć na to pytanie. Gdy
-test działa w karcie, przesyłany plik trafia do **pierwszej podorganizacji, którą oferuje okno dialogowe**, bez pytania.
-Poza testem nic się nie zmienia. Aby przesłać dokument do konkretnej podorganizacji, uruchom test z widoku
-tej podorganizacji.
+**Gdzie trafiają przesyłane pliki:** jeśli Twoja organizacja ma podorganizacje i dashboard pokazuje je wszystkie, okno przesyłania
+zwykle pyta, do której podorganizacji należy dokument. Test nie może odpowiedzieć na to pytanie. Gdy
+test działa w karcie, plik trafia do **pierwszej podorganizacji oferowanej przez okno**, bez pytania.
+Poza testem nic się nie zmienia. Aby przesłać plik do konkretnej podorganizacji, uruchom test z widoku tej
+podorganizacji.
 {% endhint %}
 
-### Znajdź wiersz w tabeli
+### Find row in table
 
-Blok sprawdza, czy lista panelu zawiera wiersz z podanym numerem faktury (wartość danych wejściowych **row_value**)
-i otwiera go. Aby wyszukiwać według innej kolumny, zmień kolumnę i wartość w kroku. Oba kroki należą do grupy
-**Tabela**; **Sprawdź liczbę** zlicza wiersze lub dowolne inne elementy.
+Blok sprawdza, czy lista dashboardu ma wiersz o podanym numerze faktury (wartość wejściowa **row_value**)
+i otwiera go. Aby wyszukać po innej kolumnie, zmień kolumnę i wartość w kroku. Oba kroki należą do
+grupy **Table**; **Check count** liczy wiersze lub dowolny inny element.
 
-## Zapamiętywanie wartości i używanie jej później
+## Zapamiętaj wartość i użyj jej później
 
-Test często potrzebuje wartości, która istnieje tylko w trakcie jego działania, na przykład identyfikatora dokumentu, który właśnie przesłał.
+Test często potrzebuje wartości, która istnieje tylko podczas jego działania, na przykład ID dokumentu, który właśnie przesłał.
 
-1. Dodaj **Zapamiętaj wartość** (grupa **Wartości**). Wybierz, skąd pochodzi wartość: z tekstu strony, z adresu strony
-   (część ścieżki lub parametr zapytania) albo z komórki wiersza tabeli. Wpisz nazwę w polu **Zapamiętaj jako**,
-   na przykład `document_id`. Włącz **Traktuj jako tajne (nigdy nie wyświetlane)** dla wartości, które nie mogą pojawiać się nigdzie.
-2. W kolejnym kroku wybierz zapamiętaną wartość zamiast wpisywać ją ręcznie. Krok pokazuje etykietę taką jak
-   *document_id · zapamiętane*. W JSON szablonu zapisuje się ją jako `{{vars.document_id}}`.
+1. Dodaj **Remember value** (grupa **Values**). Wybierz, skąd pochodzi wartość: tekst ze strony, adres
+   strony (część ścieżki lub parametr zapytania) albo komórka wiersza tabeli. Wpisz nazwę w **Remember as**,
+   na przykład `document_id`. Włącz **Treat as secret (never shown)** dla wartości, które nie mogą pojawić się nigdzie.
+2. W późniejszym kroku wybierz zapamiętaną wartość zamiast ją wpisywać. Krok pokazuje chip taki jak
+   *document_id · remembered*. W JSON szablonu jest zapisana jako `{{vars.document_id}}`.
 
-W kroku można używać dwóch rodzajów wartości:
+W kroku można użyć dwóch rodzajów wartości:
 
-| Rodzaj | Zapis | Skąd pochodzi | Przykład |
+| Rodzaj | Zapis | Pochodzenie | Przykład |
 |---|---|---|---|
-| **Dane wejściowe** | `{{params.name}}` | Zapisane [dane wejściowe](inputs.md): są takie same przy każdym przebiegu tych danych. Utworzysz je przyciskiem parametru obok wartości. | *fixture · zmienia się w każdym przebiegu* |
-| **Zapamiętana wartość** | `{{vars.name}}` | Wcześniejszy krok **Zapamiętaj wartość** w tym samym przebiegu. | *document_id · zapamiętane* |
+| **Input** | `{{params.name}}` | Zapisane [wejście](inputs.md): jest takie samo dla każdego uruchomienia tego wejścia. Utwórz je przyciskiem parametru obok wartości. | *fixture · changes per run* |
+| **Remembered value** | `{{vars.name}}` | Wcześniejszy krok **Remember value** w tym samym przebiegu. | *document_id · remembered* |
 
-<figure><img src="../../../../.gitbook/assets/testing-25-remember-and-wait-pl.png" alt="Zapamiętaj wartość zapisuje identyfikator dokumentu; następny krok czeka na ten dokument"><figcaption><p>Zapamiętaj wartość zapisuje identyfikator dokumentu; następny krok czeka na ten dokument</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-25-remember-and-wait.png" alt="Remember value stores the document ID; the next step waits for that document"><figcaption><p>Remember value stores the document ID; the next step waits for that document</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/testing-26-input-value-pl.png" alt="Krok, który używa wartości danych wejściowych fixture"><figcaption><p>Krok, który używa wartości danych wejściowych fixture</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-26-input-value.png" alt="A step that uses the input value fixture"><figcaption><p>A step that uses the input value fixture</p></figcaption></figure>
 
-Zapamiętana wartość istnieje tylko w bieżącym przebiegu i nigdy nie jest zapisywana w szablonie ani w dzienniku. Zapamiętane
-wartości zachowują się po [ponownym załadowaniu strony](reload-and-resume.md) w trakcie testu, chyba że zostały oznaczone jako tajne.
+Zapamiętana wartość istnieje tylko dla bieżącego przebiegu i nigdy nie jest zapisywana w szablonie ani w logu. Zapamiętane
+wartości przetrwają [przeładowanie strony](reload-and-resume.md) w teście, o ile nie są oznaczone jako tajne.

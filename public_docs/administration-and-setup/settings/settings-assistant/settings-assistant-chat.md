@@ -69,7 +69,7 @@ U vraagt **"Hoe schakel ik barcodedetectie in?"**
 
 ### Voorbeeld: uitzoeken waarom iets niet gebeurt
 
-U vraagt **"Why isn't PO matching active?"**
+U vraagt **"Waarom is PO matching niet actief?"**
 
 <figure><img src="../../../.gitbook/assets/settings-assistant-answer-po-matching-nl.png" alt="De assistent toont de huidige waarde van elke PO-matching-instelling"><figcaption><p>Bij een "waarom"-vraag leest de assistent uw configuratie en toont elke instelling met haar <strong>Current</strong>-waarde.</p></figcaption></figure>
 

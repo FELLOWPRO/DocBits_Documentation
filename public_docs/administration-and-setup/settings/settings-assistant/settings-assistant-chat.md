@@ -31,6 +31,22 @@ Quando apri il pannello in una pagina delle impostazioni, ti saluta per **quella
 | Users | "Come invito un nuovo utente?", "Come assegno a un utente il ruolo di amministratore?", "Come disattivo un utente?" |
 | Settings overview | "Come attivo il rilevamento dei codici a barre?", "Perché l'abbinamento degli ordini non è attivo?", "Dove trovo le impostazioni di importazione tramite e-mail?" |
 
+### Scegliere un esperto
+
+Il pulsante accanto al campo della domanda mostra **Automatic** finché non scegli un esperto. Fai clic per aprire **Choose an expert**:
+
+| Esperto | Copre |
+|---|---|
+| Automatic | In base alla tua domanda |
+| DocBits Table Expert | Righe, colonne e addestramento |
+| PO-Matching | Ordini di acquisto e ricevimenti |
+| Export | Errori, mappatura e Infor IDM |
+| Touchless & readiness | Ridurre i passaggi manuali |
+| Rules & scripts | Progettare e testare la validazione |
+| Document types & fields | Riconoscimento, layout e campi obbligatori |
+
+Scegli un esperto quando conosci già l'area della tua domanda; con **Automatic** l'assistente decide in base alla tua domanda. Finché un esperto è selezionato e la conversazione è vuota, il pannello propone una domanda suggerita per quell'esperto. L'esperto resta selezionato per le domande che invii finché non torni a **Automatic** o inizi una nuova conversazione. Mentre una risposta è in corso, il selettore non è disponibile.
+
 ### Esempio: trovare un'impostazione
 
 Chiedi **"Come modifico l'indirizzo della nostra azienda?"**

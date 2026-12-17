@@ -31,6 +31,22 @@ Cuando abre el panel en una página de ajustes, le saluda **para esa página** y
 | Users | "How do I invite a new user?", "How do I make a user an administrator?", "How do I deactivate a user?" |
 | Settings overview | "How do I enable barcode detection?", "Why isn't PO matching active?", "Where do I find the email import settings?" |
 
+### Elegir un experto
+
+El botón junto al campo de pregunta muestra **Automatic** hasta que elige un experto. Haga clic en él para abrir **Choose an expert**:
+
+| Experto | Cubre |
+|---|---|
+| Automatic | Según su pregunta |
+| DocBits Table Expert | Filas, columnas y entrenamiento |
+| PO-Matching | Pedidos de compra y recepciones |
+| Export | Errores, mapeo e Infor IDM |
+| Touchless & readiness | Reducir los pasos manuales |
+| Rules & scripts | Diseñar y probar la validación |
+| Document types & fields | Reconocimiento, diseño y campos obligatorios |
+
+Elija un experto cuando ya conozca el área sobre la que pregunta; con **Automatic** el asistente decide a partir de su pregunta. Mientras hay un experto seleccionado y la conversación está vacía, el panel ofrece una pregunta sugerida para ese experto. El experto permanece seleccionado para las preguntas que envíe hasta que vuelva a **Automatic** o inicie una nueva conversación. Mientras se está generando una respuesta, el selector no está disponible.
+
 ### Ejemplo: encontrar un ajuste
 
 Usted pregunta **"How do I change our company address?"**

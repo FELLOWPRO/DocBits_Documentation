@@ -31,6 +31,22 @@ Lorsque vous ouvrez le panneau sur une page de paramètres, il vous accueille po
 | Utilisateurs | « Comment inviter un nouvel utilisateur ? », « Comment faire d'un utilisateur un administrateur ? », « Comment désactiver un utilisateur ? » |
 | Vue d'ensemble des paramètres | « Comment activer la détection des codes-barres ? », « Pourquoi le rapprochement avec le BC n'est-il pas actif ? », « Où trouver les paramètres d'importation par e-mail ? » |
 
+### Choisir un expert
+
+Le bouton à côté du champ de question affiche **Automatic** tant que vous n'avez pas choisi d'expert. Cliquez dessus pour ouvrir **Choose an expert** :
+
+| Expert | Couvre |
+|---|---|
+| Automatic | En fonction de votre question |
+| DocBits Table Expert | Lignes, colonnes et entraînement |
+| PO-Matching | Bons de commande et réceptions |
+| Export | Erreurs, mappage et Infor IDM |
+| Touchless & readiness | Réduire les étapes manuelles |
+| Rules & scripts | Concevoir et tester la validation |
+| Document types & fields | Reconnaissance, mise en page et champs obligatoires |
+
+Choisissez un expert lorsque vous connaissez déjà le domaine de votre question ; avec **Automatic**, l'assistant décide à partir de votre question. Tant qu'un expert est sélectionné et que la conversation est vide, le panneau propose une question suggérée pour cet expert. L'expert reste sélectionné pour les questions que vous envoyez jusqu'à ce que vous reveniez à **Automatic** ou commenciez une nouvelle conversation. Pendant qu'une réponse est en cours, le sélecteur n'est pas disponible.
+
 ### Exemple : trouver un paramètre
 
 Vous demandez **« Comment modifier l'adresse de notre entreprise ? »**

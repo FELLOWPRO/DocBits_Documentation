@@ -68,7 +68,7 @@ Ce guide vous accompagnera dans le processus de configuration pour garantir que 
 2.  Ouvrez le menu **Layouts** pour le Document Type que vous souhaitez modifier.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
-3.  Sélectionnez l'**Document Origin** approprié pour lequel vous souhaitez appliquer les codes de taxe
+3.  Sélectionnez le **Document Origin** approprié pour lequel vous souhaitez appliquer les codes de taxe
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>
 4.  Faites défiler jusqu'à la section **Tax Details**.
@@ -158,7 +158,7 @@ Après avoir téléversé un nouveau document dans DocBits avec les paramètres 
 2.  Ouvrez le menu **Layouts** pour le Document Type que vous souhaitez modifier.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
-3.  Sélectionnez l'**Document Origin** approprié pour lequel vous souhaitez appliquer les codes de taxe
+3.  Sélectionnez le **Document Origin** approprié pour lequel vous souhaitez appliquer les codes de taxe
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>
 4.  Faites défiler jusqu'à la section **Tax Details**.

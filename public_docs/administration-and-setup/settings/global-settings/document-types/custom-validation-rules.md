@@ -1,24 +1,22 @@
 # 自定义验证规则
 
-*视频语言 · 英语*
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4" %}
 
 ## 概述
 
-自定义校验规则允许管理员针对 DocBits 从文档中提取的数据定义**自己的检查**——无需编写脚本，也无需等待产品变更。
+自定义验证规则允许管理员针对 DocBits 从文档中提取的数据定义**自己的检查**——无需编写脚本，也无需等待产品变更。
 
 一条规则回答三个问题：
 
 1. **在哪里**显示问题？在表头字段上，还是在表格行的某个单元格上。
-2. **何时**应用该规则？始终应用，还是仅对满足某个条件的文档（或行）应用——参见 [Rule Conditions (Applies when)](rule-conditions-applies-when.md)。
-3. **必须满足什么**？字段必须已填写、符合某种格式、处于某个范围、匹配某个列表、与另一字段比较结果正确，或能够加总相符。
+2. **何时**应用该规则？始终应用，还是仅对满足条件的文档（或行）应用——参见 [规则条件（Applies when）](rule-conditions-applies-when.md)。
+3. **必须满足什么**？字段必须已填写、符合某种格式、处于某个范围、匹配某个列表、与另一字段比较结果正确，或加总相符。
 
-当检查失败时，DocBits 会在 **validation screen** 上标记该字段或单元格，并显示您的消息——与内置检查完全一样。严重级别为 **Error** 时，在问题修复之前文档无法校验；为 **Warning** 时，文档同样会被拦截，但用户可以通过在字段上确认该消息来消除警告，而无需更改值——参见 [Acknowledge a warning on the validation screen](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen)。
+当检查失败时，DocBits 会在**验证界面**上标记该字段或单元格，并显示您的消息——与内置检查完全一致。严重级别为 **Error** 时，在问题修复之前文档无法通过验证。为 **Warning** 时，文档同样会被拦截，但用户可以通过在字段上确认该消息来消除警告，而无需更改值——参见[在验证界面上确认警告](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen)。
 
-规则按**文档类型**定义，并作用于该类型的每个文档：在处理过程中以及每次保存文档时运行。
+规则按**文档类型**定义，并对该类型的每个文档运行：在处理过程中以及每次保存文档时。
 
-所有能打开设置的人都可以查看并测试这些规则。创建、编辑、激活、导入和删除规则需要**组织管理员**权限；其他用户会收到“需要组织管理员”的错误。
+所有能打开设置的人都可以查看并测试规则。创建、编辑、激活、导入和删除规则需要**组织管理员**权限；其他用户会收到“需要组织管理员”的错误。
 
 ### 它们解决的问题
 
@@ -27,37 +25,37 @@
 | 金额超过 250 EUR 的德国发票必须显示供应商的税号              | 需要写脚本，或者靠用户自己记住         | 在 Supplier Tax ID 上设置 **Required**，_applies when_ origin 为 DE 且总金额大于 250              |
 | 某供应商的发票号码始终形如 `INV-123456`                      | 输入错误会进入 ERP                     | 针对该供应商，在 Invoice Number 上设置 **Pattern** `^INV-\d{6}$`                                   |
 | 每个物料行都需要大于零的数量                                 | 数量为 0 的行也会被导出                | 在 Quantity 列上设置 **Range**（最小值 0.01）                                                      |
-| 到期日不得早于发票日期                                       | 付款运行出错                           | **Compare fields**：Due Date 晚于或等于 Invoice Date                                               |
+| 到期日不得早于发票日期                                       | 付款批处理出错                         | **Compare fields**：Due Date 晚于或等于 Invoice Date                                               |
 | 各行金额加总必须等于净额                                     | 只有固定的内置检查                     | **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`，并使用您自己的容差                    |
 | 只允许使用您的 ERP 已知的货币                                | ERP 中出现导出错误                     | 在 Currency 上设置 **List of Values**                                                             |
 | 标记异常值但不强制更正                                       | 需要写脚本，或者靠用户自己记住         | 任何严重级别为 **Warning** 的规则——用户通过 **Acknowledge** 确认该值                               |
 
-## 启用自定义校验规则
+## 启用自定义验证规则
 
-自定义校验规则按**文档类型**开启，没有组织级别的总开关。
+自定义验证规则按**文档类型**开启，没有组织级别的总开关。
 
 1. 依次进入 **Settings → Document Processing → Document Types**。
 2. 在文档类型的卡片上，点击 **settings**（齿轮）图标。
 3. 打开 **Custom Validation Rules** 区域并打开开关。
 4. 点击 **Manage validation rules** 打开规则列表。
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-zh.png" alt="文档类型附加设置中的规则开关：Manage Layouts、Custom Validation Rules 和 Transformation Rules"><figcaption><p>Manage Layouts、Custom Validation Rules 与 Transformation Rules 的开关</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-zh.png" alt="文档类型附加设置中的规则开关：Manage Layouts、Custom Validation Rules 以及 Transformation Rules"><figcaption><p>Manage Layouts、Custom Validation Rules 与 Transformation Rules 的开关</p></figcaption></figure>
 
 从现在起，文档类型的卡片上还会显示 **Validation Rules** 链接，以及用于执行日志的 **Logs** 链接。
 
-<figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>文档类型卡片上的链接</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="带有 Validation Rules 链接的文档类型卡片"><figcaption><p>文档类型卡片上的链接</p></figcaption></figure>
 
 {% hint style="warning" %}
-**该开关会改变金额检查的运行方式。** 当某个文档类型启用了自定义校验规则时，金额检查由规则来执行：合计检查（“总金额 = 净额 + 税额”）会以**已激活的系统默认规则**（`totals_sum_check_us` / `totals_sum_check_eu`）的形式恢复，因此您无需重新创建。行金额 / 折扣检查（`line_total_math*`）是系统默认规则，默认**未激活**；如果您依赖它，请激活适合您文档的那一条。参见[系统默认规则目录](custom-validation-rules.md#系统默认规则目录)。所有其他字段校验（必填字段、格式、主数据）仍会继续运行。
+**该开关会改变金额检查的运行方式。** 当某个文档类型启用了自定义验证规则时，金额检查由规则来执行：合计检查（“总金额 = 净额 + 税额”）会以**已激活的系统默认规则**（`totals_sum_check_us` / `totals_sum_check_eu`）的形式恢复，因此您无需重新创建。行金额 / 折扣检查（`line_total_math*`）是系统默认规则，默认**未激活**；如果您依赖它，请激活适合您文档的那一条。参见[系统默认规则目录](custom-validation-rules.md#system-default-rules-catalog)。所有其他字段验证（必填字段、格式、主数据）仍会继续运行。
 {% endhint %}
 
 ## 规则列表
 
 **Document Types →（文档类型）→ Validation Rules** 会列出该文档类型的所有规则。
 
-<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-zh.png" alt="自定义校验规则列表，带有级别筛选、工具栏中的导入和导出按钮，以及已打开的规则行菜单"><figcaption><p>规则列表：按级别和状态筛选，工具栏中有导入和导出，以及规则的行菜单（⋮）。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-zh.png" alt="自定义验证规则列表，带有 Field group 级别筛选、工具栏中的 Import 和 Export 按钮，以及已打开的规则行菜单"><figcaption><p>规则列表：按级别和状态筛选，工具栏中有 Import 和 Export，以及带有 Edit、Duplicate、Export 和 Delete 的规则行菜单。</p></figcaption></figure>
 
-每张卡片显示规则的名称和描述，以及**level**（Header / Line / Table / Field group）、**severity**（Error / Warning）、错误所附加的 **field** 及其 **source** 的标记。使用右侧的开关启用或停用规则，使用 **⋮** 菜单编辑、复制、导出或删除规则。可以按 level（**All / Header / Line / Table / Field group**）和 state（**All / Active / Inactive**）筛选列表，或对列表进行搜索。每张卡片还会显示最后更改该规则的人及时间。开关会立即保存。
+每张卡片显示规则的名称和描述，以及其**level**（Header / Line / Table / Field group）、**severity**（Error / Warning）、错误所附加的 **field** 及其 **source** 的标记。使用右侧的开关启用或停用规则，使用 **⋮** 菜单编辑、复制、导出或删除规则。可以按 level（**All / Header / Line / Table / Field group**）和 state（**All / Active / Inactive**）筛选列表，或对列表进行搜索。每张卡片还会显示最后更改该规则的人及时间。开关会立即保存。
 
 工具栏上有 **Import** 和 **Export** 按钮。Export 会将该文档类型的规则写入文件；Import 会将此类文件读入相同或其他文档类型或组织。规则的 **⋮** 菜单还提供针对该单条规则的 **Export**。依赖导入的规则之前，请先用 **Test rule** 检查它们。
 
@@ -90,18 +88,18 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 ### 步骤 1 — 名称与范围
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-zh.png" alt="校验规则构建器的第 1 步，带有四个规则级别：标题字段、表格行、整个表格和野外小组"><figcaption><p>表头字段规则的第 1 步。四个级别按钮（标题字段、表格行、整个表格、野外小组）决定规则能看到什么，以及错误显示在哪里。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-zh.png" alt="验证规则构建器的第 1 步，带有四个规则级别：Header field、Table line、Whole table 和 Field group"><figcaption><p>表头字段规则的第 1 步。四个级别按钮（Header field、Table line、Whole table、Field group）决定规则能看到什么，以及错误显示在哪里。</p></figcaption></figure>
 
 | 设置                               | 作用                                                                                                                                                                             |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level**                     | 规则检查的对象以及错误的显示位置——参见 [Rule levels](custom-validation-rules.md#rule-levels)。                                                                                    |
-| **Severity**                       | **Error** 会将字段标记为无效，并在值更正之前阻止校验。**Warning** 同样会拦截文档，但用户可以在 validation screen 上通过 **Acknowledge** 消除该警告而无需更改值。                  |
+| **Rule level**                     | 规则检查的对象以及错误的显示位置——参见[规则级别](custom-validation-rules.md#rule-levels)。                                                                                        |
+| **Severity**                       | **Error** 会将字段标记为无效，并在值更正之前阻止验证。**Warning** 同样会拦截文档，但用户可以在验证界面上通过 **Acknowledge** 消除该警告而无需更改值。                             |
 | **Rule Name**                      | 显示在列表中、日志中，以及呈现给管理员。请让名称描述规则本身（“Supplier tax ID required for German invoices”）。                                                                  |
 | **Rule key**                       | 根据名称生成的技术键。之后重命名规则时该键保持不变。首次保存前点击铅笔图标可自行选择键；保存之后即固定。                                                                          |
 | **Description**                    | 供其他管理员参考的可选说明。                                                                                                                                                      |
 | **Table name**                     | _仅用于表格行。_ 被检查行的表格，例如 `INVOICE_TABLE`。                                                                                                                           |
-| **Attach error to field / column** | 在 validation screen 上显示错误的字段（对于表格行则是列）。                                                                                                                       |
-| **Log execution**                  | 每次评估写入一条日志记录，包括规则应用或未应用的原因。参见[规则执行日志](rule-execution-logs.md)。                                                                              |
+| **Attach error to field / column** | 在验证界面上显示错误的字段（对于表格行则是列）。                                                                                                                                  |
+| **Log execution**                  | 每次评估写入一条日志记录，包括规则应用或未应用的原因。参见[规则执行日志](rule-execution-logs.md)。                                                                                |
 
 #### 规则级别
 
@@ -114,7 +112,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 **Whole table** 规则只提供 **Formula** 检查；该级别不提供其他检查。对于 **Field group** 规则，步骤 1 会显示 **Field group** 选择器（该规则在列表中带有标记 *Field group · name*）。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-zh.png" alt="野外小组规则的第 1 步，规则名称和规则键旁边是字段组选择器"><figcaption><p>野外小组规则的第 1 步：字段组选择器取代了目标字段。如果没有布局包含可重复的分组，该选择器为空。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-zh.png" alt="字段组规则的第 1 步，规则名称和规则键旁边是 Field group 选择器"><figcaption><p>字段组规则的第 1 步：Field group 选择器取代了目标字段。如果没有布局包含可重复的分组，该选择器为空。</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-zh.png" alt="表格行规则的第 1 步，带有表格名称和显示错误的列"><figcaption><p>表格行规则：被检查的表格以及显示错误的列</p></figcaption></figure>
 
@@ -122,19 +120,19 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 决定规则是对每个文档运行，还是仅对部分文档运行。留空则检查每个文档。否则添加条件行——例如“Document Origin is Deutsch”和“Total Amount greater than 250”——并用 **All** / **ANY** 以及嵌套分组将它们组合起来。
 
-<figure><img src="../../../../.gitbook/assets/applies-when-nested-example.png" alt="An Applies when condition"><figcaption><p>该检查仅对金额高于 250 且货币为 EUR 或无货币的德国文档运行</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/applies-when-nested-example.png" alt="一个 Applies when 条件"><figcaption><p>该检查仅对金额高于 250 且货币为 EUR 或无货币的德国文档运行</p></figcaption></figure>
 
 对于表格行规则，条件还可以使用当前行的列，并且会**逐行**评估：不匹配的行不会被检查。
 
-<figure><img src="../../../../.gitbook/assets/applies-when-row-condition.png" alt="A row condition"><figcaption><p>仅检查物料行（带物料编号的行）</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/applies-when-row-condition.png" alt="一个行条件"><figcaption><p>仅检查物料行（带物料编号的行）</p></figcaption></figure>
 
-条件的详细说明——每个字段、运算符和比较规则，以及大量示例——见 [Rule Conditions (Applies when)](rule-conditions-applies-when.md)。
+条件的详细说明——每个字段、运算符和比较规则，以及大量示例——见 [规则条件（Applies when）](rule-conditions-applies-when.md)。针对表头或整个表格的条件还可以查看文档本身的文本（**Document text** 字段，例如 _Document Content_ 和 _First Page Content_，标记为 **Slower**）——参见[文档文本](rule-conditions-applies-when.md#document-text-doc)。
 
 ### 步骤 3 — 检查：必须满足什么
 
 选择一项检查。卡片下方的设置会随您所选的检查而变化。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-zh.png" alt="规则构建器的第 3 步，带有七种检查：必需的、公式、图案、范围、比较字段、允许值和值列表"><figcaption><p>七种检查。“必需的”（Required）无需进一步设置。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-zh.png" alt="规则构建器的第 3 步，带有七种检查：Required、Formula、Pattern、Range、Compare fields、Allowed values 和 List of Values"><figcaption><p>七种检查。Required 无需进一步设置。</p></figcaption></figure>
 
 #### Required — 字段必须有值
 
@@ -148,7 +146,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 一种算术比较。表达式包含**一个**比较运算符（`==`、`!=`、`>`、`>=`、`<`、`<=`）；两侧都可以使用 `+ - * /`、数字、括号和字段引用。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-zh.png" alt="整个表格规则的公式检查，带有容差和错误消息中的占位符"><figcaption><p>带容差和消息占位符的整表公式。整个表格规则只提供“公式”检查。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-zh.png" alt="Whole table 规则的 Formula 检查，带有容差和错误消息中的占位符"><figcaption><p>带容差和消息占位符的整表公式。Whole table 规则只提供 Formula 检查。</p></figcaption></figure>
 
 * 点击表达式下方的标签可插入函数和字段前缀：`sum()`、`count()`、`min()`、`max()`、`default()`、`coalesce()`、`header.`、`doc.`。输入字段名时，会打开匹配字段的列表。
 * `sum(row.NET_AMOUNT)`、`count(row.ITEM_NUMBER)`、`min(...)`、`max(...)` 作用于所有行，仅在 **Whole table** 级别可用。`count()` 统计该列已填写的行数。
@@ -169,7 +167,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 #### Pattern — 匹配格式 / 正则表达式
 
-值必须匹配**正则表达式**。该表达式是在值中进行搜索，因此当整个值都必须匹配时，请用 `^`（开头）和 `$`（结尾）将其锚定。如果大小写无关紧要，请勾选 **Case-insensitive match**。
+值必须匹配**正则表达式**。该表达式会在值中进行搜索，因此当整个值都必须匹配时，请用 `^`（开头）和 `$`（结尾）将其锚定。如果大小写无关紧要，请勾选 **Case-insensitive match**。
 
 | 格式                                               | 正则表达式                       |
 | -------------------------------------------------- | -------------------------------- |
@@ -185,11 +183,11 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 边界值本身以普通数字输入：可选的正负号和数字，允许使用逗号作为小数分隔符（`0,5`）。千位分隔符、指数和文字在保存时会被拒绝，并提示该边界不是数字。请至少填写一个边界，因为既没有最小值也没有最大值的范围不会被保存，并且请保持最小值小于或等于最大值。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-zh.png" alt="表格行规则的范围检查，最小值为 0.01"><figcaption><p>仅设置最小值的范围：数量必须至少为 0.01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-zh.png" alt="表格行规则的 Range 检查，最小值为 0.01"><figcaption><p>仅设置最小值的 Range：数量必须至少为 0.01</p></figcaption></figure>
 
 #### Compare fields — 例如到期日 ≥ 发票日期
 
-使用_等于_、_不等于_、_大于_、_小于_、_等于或晚于（≥）_或_等于或早于（≤）_将一个字段的值与另一字段、**today** 或固定值进行比较。数字按数字比较，日期按日期比较。
+使用_等于_、_不等于_、_大于_、_小于_、_晚于或等于（≥）_或_早于或等于（≤）_将一个字段的值与另一字段、**today** 或固定值进行比较。数字按数字比较，日期按日期比较。
 
 * Due Date **on or after (≥)** Invoice Date
 * Invoice Date **on or before (≤)** today——不允许日期在未来的发票
@@ -209,12 +207,12 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 #### 错误消息与错误代码
 
-* **Error message shown to the processing user** — validation screen 上的文本。请说明**问题所在**以及**该怎么做**：“Supplier tax ID is missing. German invoices over 250 EUR must show it.”
+* **Error message shown to the processing user** — 验证界面上的文本。请说明哪里有问题**以及**该怎么做：“Supplier tax ID is missing. German invoices over 250 EUR must show it.”
 * **Error code** — 简短的技术代码，例如 `REQUIRED_CONDITIONAL`、`FORMAT_MISMATCH`、`OUT_OF_RANGE`、`DATE_ORDER`、`LINES_HEADER_MISMATCH`、`VALUE_NOT_ALLOWED`。它会出现在导出和日志中，便于您对错误进行分组。
 
 #### 保存时跳过字段的情况
 
-校验规则需要文档页面上的位置。如果字段带有值但在页面上没有位置，就无法为其附加任何规则——此时保存不会只报告成功：DocBits 会列出每个被跳过的字段，并说明该规则未能为其保存。
+验证规则需要文档页面上的位置。如果字段带有值但在页面上没有位置，就无法为其附加任何规则——此时保存不会只报告成功：DocBits 会列出每个被跳过的字段，并说明该规则未能为其保存。
 
 请在模板或映射中为该字段指定位置，然后再次保存规则。
 
@@ -230,28 +228,28 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 | **Rule passed**                      | 条件匹配且检查通过。表格行规则会显示每一行的结果（“4 of 4 checked rows passed”）。                                    |
 | **Rule skipped — scope not matched** | 该文档的 _Applies when_ 条件为假，因此未进行任何检查，也未引发任何错误。                                              |
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-zh.png" alt="测试规则对话框显示规则失败，并带有所配置的错误消息"><figcaption><p>测试文档缺少采购订单号：规则失败，并显示所配置的消息。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-zh.png" alt="测试规则对话框显示 Rule failed，并带有所配置的错误消息"><figcaption><p>测试文档缺少采购订单号：规则失败，并显示所配置的消息。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-zh.png" alt="测试规则对话框显示规则已跳过，范围不匹配"><figcaption><p>Applies when 条件与测试文档不匹配，因此规则被跳过，不会产生错误。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-zh.png" alt="测试规则对话框显示 Rule skipped，scope not matched"><figcaption><p>Applies when 条件与测试文档不匹配，因此规则被跳过，不会产生错误。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: per-row results"><figcaption><p>表格行规则会报告每一个被检查的行</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="测试规则：每行的结果"><figcaption><p>表格行规则会报告每一个被检查的行</p></figcaption></figure>
 
 请至少在一个应当失败的文档、一个应当通过的文档和一个应当被跳过的文档上测试每条新规则。
 
 ## 规则的运行时机
 
-* **在处理过程中**，与其他校验一起，在提取和转换规则之后运行。
-* 在 validation screen 上**每次保存**文档时运行。
+* **在处理过程中**，与其他验证一起，在提取和转换规则之后运行。
+* 在验证界面上**每次保存**文档时运行。
 * **规则更改之后**，现有文档**不会**一次性全部重新检查。每个文档会在下次保存或重新处理时用新规则重新检查。已经导出的文档不受影响。
 * 严重级别为 Error 的规则先于严重级别为 Warning 的规则运行；在每组内，顺序由规则键固定。没有优先级设置。一个字段只显示**一条**错误：如果两条规则在同一字段上失败，则以第一条为准；后续规则不会覆盖它。
 * 警告会被单独收集，绝不会遮盖错误：同时违反硬性规则的字段只显示该错误，此时也没有需要确认的内容。
 * 如果规则无法评估——例如公式中出现除以零——则会被跳过。有缺陷的规则绝不会错误地将文档标记为无效。
 
-## 在 validation screen 上确认警告
+## 在验证界面上确认警告
 
-严重级别为 **Warning** 的失败规则会像错误一样拦截文档：在字段被确认之前，文档无法校验。区别在于用户需要做什么。
+严重级别为 **Warning** 的失败规则会像错误一样拦截文档：在字段被确认之前，文档无法通过验证。区别在于用户需要做什么。
 
-在 validation screen 上，规则的消息会显示在字段下方，并带有一个 **Acknowledge** 按钮。单击一次即可确认该字段上的所有警告，而不更改其值。随后消息会被替换为提示 **Acknowledged. Changing the value asks again.**。
+在验证界面上，规则的消息会显示在字段下方，并带有一个 **Acknowledge** 按钮。单击一次即可确认该字段上的所有警告，而不更改其值。随后消息会被替换为提示 **Acknowledged. Changing the value asks again.**。
 
 该确认只对确认时所依据的值有效。如果用户修改了该值、重新提取了该值，或该字段以不同结果被重新检查，警告会再次出现，必须重新确认。显示硬性错误的字段无法确认——请在那里更正该值。
 
@@ -285,7 +283,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 **8. 不允许日期在未来的发票** Header field · Error · _Invoice Date_ · 始终 · **Compare fields** Invoice Date _on or before (≤)_ today。
 
-**9. 仅允许已批准的货币（确认而非更正）** Header field · **Warning** · _Currency_ · 始终 · **List of Values** _approved\_currencies_ · 代码 `VALUE_NOT_ALLOWED`。用户必须先确认该警告，文档才能被校验。
+**9. 仅允许已批准的货币（确认而非更正）** Header field · **Warning** · _Currency_ · 始终 · **List of Values** _approved\_currencies_ · 代码 `VALUE_NOT_ALLOWED`。用户必须先确认该警告，文档才能通过验证。
 
 **10. 金额超过 5,000 时必须填写采购订单** Header field · Error · _Purchase Order_ · Applies when _Total Amount_ 大于 _5000_ · **Required**。
 
@@ -306,16 +304,16 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 | 空字段未被报告                             | 只有 **Required** 会报告空值。请添加一条 Required 规则。                                                                                            |
 | 行金额检查没有运行                         | 系统默认规则 `line_total_math*` 默认未激活。请激活适合的那一条，或创建 Formula 规则（配方 5）。合计检查是已激活的系统默认规则。                         |
 | 更改后的规则对文档没有影响                 | 文档会在下次保存时重新检查。请保存或重新处理该文档。                                                                                                |
-| Pattern 匹配了不应匹配的值                 | 模式会在值内部搜索。请用 `^` 和 `$` 锚定。                                                                                                          |
-| 字段上只显示两条错误中的一条               | 一个字段只显示第一条失败的规则（Error 先于 Warning）。请将其中一条规则附加到另一字段，或将它们合并为一条规则。                                                                       |
+| Pattern 匹配了不应匹配的值                 | Pattern 会在值内部搜索。请用 `^` 和 `$` 锚定。                                                                                                      |
+| 字段上只显示两条错误中的一条               | 一个字段只显示第一条失败的规则（Error 先于 Warning）。请将其中一条规则附加到另一字段，或将它们合并为一条规则。                                          |
 | _Applies when_ 中缺少表格列                | 它们仅在 **Table line** 级别可用。                                                                                                                  |
 | 无法更改系统默认规则                       | 点击 **Customize** 创建您自己的副本。                                                                                                               |
 
 ## 相关内容
 
-* [Rule Conditions (Applies when)](rule-conditions-applies-when.md) — 深入了解条件
-* [Transformation Rules](transformation-rules/) — 在校验之前更正这些值
-* [Layout Selection Rules](layout-manager/layout-selection-rules.md) — 选择文档所使用的布局
-* [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — 每个字段的校验设置
+* [规则条件（Applies when）](rule-conditions-applies-when.md) — 深入了解条件
+* [转换规则](transformation-rules/) — 在验证之前更正值
+* [布局选择规则](layout-manager/layout-selection-rules.md) — 选择文档所使用的布局
+* [设置验证和匹配分数](fields/setting-validation-and-match-score.md) — 每个字段的验证设置
 
 **如何把发票号设为必填项？** · [字段和规则](../../../../practice/50-cases.md#set-3)

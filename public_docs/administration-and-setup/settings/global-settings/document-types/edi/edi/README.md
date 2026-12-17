@@ -6,7 +6,7 @@ Electronic Data Interchange (EDI) is the automated exchange of business document
 
 **Settings → Document Processing → Document Types**, then open **E-Doc** on the document type you want to configure (for example Invoice or Purchase Order) and expand the **EDI** format. Administrators normally maintain these files. Change these files only if you maintain electronic document formats for your organization.
 
-## The four configuration files
+## The configuration files
 
 An EDI template consists of up to four files per document type. DocBits applies them in this order:
 

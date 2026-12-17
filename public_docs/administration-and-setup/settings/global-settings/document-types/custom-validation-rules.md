@@ -23,7 +23,7 @@ Chiunque possa aprire le impostazioni può leggere le regole e testarle. Creare,
 | Requisito aziendale | Senza regole personalizzate | Con una regola personalizzata |
 | --- | --- | --- |
 | Le fatture tedesche superiori a 250 EUR devono riportare la partita IVA del fornitore | uno script, oppure gli utenti devono ricordarselo | **Required** su Supplier Tax ID, _applica quando_ l'origine è DE e l'importo totale è maggiore di 250 |
-| I numeri di fattura di un fornitore hanno sempre un aspetto come `INV-123456` | i refusi arrivano all'ERP | **Pattern** `^INV-\\d{6}$` su Invoice Number per quel fornitore |
+| I numeri di fattura di un fornitore hanno sempre un aspetto come `INV-123456` | i refusi arrivano all'ERP | **Pattern** `^INV-\d{6}$` su Invoice Number per quel fornitore |
 | Ogni riga articolo deve avere una quantità maggiore di zero | le righe con quantità 0 vengono esportate | **Range** (minimo 0.01) sulla colonna Quantity |
 | La data di scadenza non deve precedere la data della fattura | pagamenti errati | **Compare fields**: Due Date uguale o successiva a Invoice Date |
 | Le righe devono tornare con l'importo netto | solo il controllo integrato fisso | **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount` con una tolleranza a tua scelta |
@@ -171,11 +171,11 @@ Il valore deve corrispondere a una **espressione regolare**. L'espressione cerca
 
 | Formato | Espressione regolare |
 | --- | --- |
-| `INV-` seguito da sei cifre | `^INV-\\d{6}$` |
-| Partita IVA tedesca | `^DE\\d{9}$` |
-| Ordine di acquisto che inizia con 45 e lungo 10 cifre | `^45\\d{8}$` |
-| Solo cifre | `^\\d+$` |
-| IBAN (controllo approssimativo) | `^[A-Z]{2}\\d{2}[A-Z0-9]{11,30}$` |
+| `INV-` seguito da sei cifre | `^INV-\d{6}$` |
+| Partita IVA tedesca | `^DE\d{9}$` |
+| Ordine di acquisto che inizia con 45 e lungo 10 cifre | `^45\d{8}$` |
+| Solo cifre | `^\d+$` |
+| IBAN (controllo approssimativo) | `^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$` |
 
 #### Range — tra minimo e massimo
 
@@ -277,7 +277,7 @@ Copia queste regole come punto di partenza. Le chiavi di campi e colonne sono qu
 
 **5. Importo di riga = quantità × prezzo unitario** Table line · Warning · colonna `NET_AMOUNT` · sempre · **Formula** `row.NET_AMOUNT == row.QUANTITY * row.UNIT_PRICE`, tolleranza `0.01`.
 
-**6. Formato del numero di fattura di un fornitore** Header field · Error · _Invoice Number_ · Applies when _Supplier ID_ is _20723_ · **Pattern** `^INV-\\d{6}$`.
+**6. Formato del numero di fattura di un fornitore** Header field · Error · _Invoice Number_ · Applies when _Supplier ID_ is _20723_ · **Pattern** `^INV-\d{6}$`.
 
 **7. Data di scadenza non precedente alla data della fattura** Header field · Error · _Due Date_ · sempre · **Compare fields** Due Date _on or after (≥)_ Invoice Date · Codice `DATE_ORDER`.
 

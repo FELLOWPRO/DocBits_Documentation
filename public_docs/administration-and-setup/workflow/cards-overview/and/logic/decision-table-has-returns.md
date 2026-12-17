@@ -46,6 +46,6 @@
 
 * 用户配置此卡片，以检查 **《发票处理规则》** 决策表是否有返回值。**布尔值** 设置为 **True**，表示返回数据（例如审批要求）将在后续卡片中用于指导工作流决策。
 
-使用“Decision Table has Returns”卡片，组织可以提高工作流的灵活性，简化基于规则的处理，并确保自动化工作流中的决策保持一致。
+使用“Decision Table Check”卡片，组织可以提高工作流的灵活性，简化基于规则的处理，并确保自动化工作流中的决策保持一致。
 
 **相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

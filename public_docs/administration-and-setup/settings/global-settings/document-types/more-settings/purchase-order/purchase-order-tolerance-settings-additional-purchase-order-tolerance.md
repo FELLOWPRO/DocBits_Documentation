@@ -41,7 +41,7 @@ Les tolérances fonctionnent dans les deux sens : la valeur de la facture peut �
 * Sur la facture :
   * **Line 1 :** Le prix unitaire est ajusté à **4.80** (**dans** la tolérance de 5%).
   * **Line 2 :** Le prix unitaire est ajusté à **2.20** (**hors de** la tolérance de 5%).
-* **Outcome :**
+* **Résultat :**
   * La ligne 1 **n'est pas signalée** comme un désaccord, car 4.80 se situe dans la plage de 5% de 5.00.
   * La ligne 2 **est signalée** comme un désaccord, car 2.20 dépasse la déviation autorisée de 5% par rapport à 2.00. L'utilisateur doit maintenant prendre des mesures pour résoudre le désaccord avant que la facture puisse être traitée davantage.
 

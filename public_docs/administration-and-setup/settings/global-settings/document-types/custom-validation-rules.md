@@ -12,7 +12,7 @@ A rule answers three questions:
 2. **When** does the rule apply? Always, or only for documents (or rows) that meet a condition — see [Rule Conditions (Applies when)](rule-conditions-applies-when.md).
 3. **What** must be true? A field must be filled, match a format, lie in a range, match a list, compare correctly with another field, or add up.
 
-When the check fails, DocBits marks the field or cell on the **validation screen** and shows your message — exactly like a built-in check. With the severity **Error** the document cannot be validated until the problem is fixed. With **Warning** the document is held as well, but the user can clear it by acknowledging the message on the field, without changing the value — see [Acknowledge a warning on the validation screen](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+When the check fails, DocBits marks the field or cell on the **validation screen** and shows your message — exactly like a built-in check. With the severity **Error** the document cannot be validated until the problem is fixed. With **Warning** the document is held too, but the user can clear it by acknowledging the message on the field, without changing the value — see [Acknowledge a warning on the validation screen](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
 
 Rules are defined per **document type** and run on every document of that type: during processing and every time the document is saved.
 

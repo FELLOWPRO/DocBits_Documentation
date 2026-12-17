@@ -12,7 +12,7 @@ Open **Settings → Organization & Access → Appearance** (organisation adminis
 
 ## Set the App-Color
 
-1. Click the eyedropper icon at the right of the **Color** field. A colour picker opens. Alternatively, type a hex value into the field: three or six digits, with or without the leading `#` (for example `#2388AE` or `2388ae`); upper and lower case both work.
+1. Click the eyedropper icon at the right of the **Color** field. A colour picker opens. Alternatively, type a hex value into the field: three or six hexadecimal digits, with or without the leading `#` (for example `#2388AE` or `2388ae`); upper and lower case both work.
 2. Pick the colour. The **Color** field shows the hex value of the selected colour. While you type or pick, DocBits applies the colour live to the application in your own browser session, so you can judge it straight away. Other users see nothing yet. If you leave the page without saving, the previous colour is restored.
 3. Click the **Save** button in the header bar of the Appearance page. There is no separate save for the App-Color: the same button also saves any theme changes you made. After saving, the interface uses the new colour.
 

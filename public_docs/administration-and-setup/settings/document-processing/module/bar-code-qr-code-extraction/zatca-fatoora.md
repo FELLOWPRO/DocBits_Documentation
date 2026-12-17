@@ -6,7 +6,7 @@ This page is a reference for the extracted field names, which are returned in th
 
 ## Overview
 
-**ZATCA Fatoora** is the e-invoicing QR code mandated by the Zakat, Tax and Customs Authority of Saudi Arabia. Since **December 2021 (Phase 1)** every B2C invoice issued in the Kingdom must carry a Fatoora QR with the five core invoice fields, and since **January 2023 (Phase 2)** the QR additionally carries a cryptographic signature envelope. DocBits decodes both phases and returns every Phase 1 payment field as a named property in the document API response.
+**ZATCA Fatoora** is the e-invoicing QR code mandated by the Zakat, Tax and Customs Authority of Saudi Arabia. Since **December 2021 (Phase 1)** every B2C invoice issued in the Kingdom must carry a Fatoora QR with the five core invoice fields, and since **January 2023 (Phase 2)** the QR additionally carries a cryptographic signature envelope. DocBits decodes both phases and returns every Phase 1 invoice field as a named property in the document API response.
 
 ### Feature Overview
 

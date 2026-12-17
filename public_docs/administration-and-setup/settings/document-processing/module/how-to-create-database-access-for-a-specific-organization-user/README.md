@@ -4,7 +4,7 @@ DB Access gives your organization read access to its DocBits data through a data
 
 ## Prerequisites
 
-* The **AI Document Warehouse** module requires a Clickhouse subscription (see [Module](../README.md)). Ask your DocBits contact if it is not available in your organization.
+* The **AI Document Warehouse** module requires a ClickHouse subscription (see [Module](../README.md)). Ask your DocBits contact if it is not available in your organization.
 * You need access to **Settings → Document Processing → Module** (sidebar group **Document Processing**).
 
 ## Enable DB Access and get the credentials

@@ -35,7 +35,7 @@ The card **Accepted XRechnung versions** lists the XRechnung versions. Each vers
 * **Purpose:** keep out versions that your process or your ERP cannot handle, or that are outdated.
 * An excluded version triggers `VAL-VERSION-NOT-ALLOWED`. Validation ends before the schema check.
 * DocBits matches major and minor numbers. Selecting `3.0.2` also covers the `3.0` family.
-* **Accept all:** accepts every version and also versions that are added later. It is saved immediately, without **Save**. This is the default if you never configured a policy.
+* **Accept all:** accepts every version and also versions that are added later. It is saved immediately, without **Save**. This is the default if you have never configured a policy.
 * **At least one entry:** you cannot save an empty selection. If you want to accept everything, use **Accept all**.
 * Use **4.0 Preview** only for testing. If you see `VAL-VERSION-NO-BUNDLE`, the schema and business rule checks did not run for that version. See [finding codes](validation-findings.md).
 

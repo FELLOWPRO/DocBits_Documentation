@@ -10,7 +10,7 @@ This setting lives in **Settings → Organization & Access → Company Informati
 
 ## Before you switch it on
 
-* Open the **MFA adoption** panel (below) and see how many members already have a second factor. The fewer members have one, the more people have to enrol at their next login.
+* Open the **MFA adoption** panel (below) and see how many members already have a second factor. The fewer members who have one, the more people have to enrol at their next login.
 * Tell your team in advance which methods they can choose (authenticator app, email code or passkey) and when the change takes effect.
 * Make sure that the administrators who manage the requirement know how to enrol their own second factor.
 

@@ -31,7 +31,7 @@ Use this card to decide how far purchase order matching may act on its own and w
 |---------|---------|--------------|----------------------|
 | **Auto Export if PO matched 100%** | Off | Lets DocBits export an invoice by itself right after **Auto Match** on the Purchase Order matching screen. When a user opens the matching screen (from the **PO** button in the validation screen or from the dashboard), DocBits matches the invoice with the purchase order and, if the match is complete and nothing is pending, exports it without another click. It does not change how documents are exported during import or in DocFlow workflows. Invoices are then exported without a human look at the match, so enable it only when your matching rules are reliable. See [Auto Export if PO matched 100%](auto-export-if-po-matched-100.md). | A finance administrator who trusts the PO matching rules |
 | **PO dashboard** | Off | Adds the **Purchase Order** dashboard to the left menu. It changes no data. | Administrators |
-| **PO Date Limit** | Empty | Appears next to the **PO dashboard** switch while that switch is on. Suppliers who open their purchase orders in the supplier portal see only purchase orders created after this date. Click the calendar, pick the date and click **Save**; click **Close** to leave without saving. Empty means that all purchase orders are shown. It does not filter your own dashboard. | Administrators who work with the supplier portal |
+| **PO Date Limit** | Empty | Appears next to the **PO dashboard** switch while that switch is on. Suppliers who open their purchase orders in the supplier portal see only purchase orders created after this date. Click the calendar, pick the date and click **Save** in the date picker; click **Close** to leave without saving. Empty means that all purchase orders are shown. It does not filter your own dashboard. | Administrators who work with the supplier portal |
 | **PO Shipment Order** | Off | Shows the **PO Shipment Order** panel (shipped, invoiced and open quantity per item) on the Purchase Order matching screen. It needs delivery data from your ERP and has no effect on export. See [PO Shipment Order](po-shipment-order-setting.md). | Administrators whose ERP delivers goods-receipt data |
 | **Shipment Order Dashboard** | Off | Adds the **Shipment Order** dashboard to the left menu. It works independently of **PO Shipment Order**. | Administrators |
 
@@ -137,7 +137,7 @@ This card is on the **Document Integration** page. It is closed by default; open
 
 | Setting | Description |
 |---------|-------------|
-| **Supplier Portal** | Switches on the supplier portal for supplier collaboration. **Effect:** the switch only makes the portal available to your organisation; it does not invite or register any supplier. **Dependencies:** switching on opens a subscription dialog, and the setting is saved only after you confirm; switching off saves directly. **Default:** off. See the [Supplier Portal guide](../../../setup/supplier-portal/README.md) for the setup of the portal and the invitations. |
+| **Supplier Portal** | Switches on the supplier portal for supplier collaboration. **Effect:** the switch only makes the portal available to your organization; it does not invite or register any supplier. **Dependencies:** switching on opens a subscription dialog, and the setting is saved only after you confirm; switching off saves directly. **Default:** off. See the [Supplier Portal guide](../../../setup/supplier-portal/README.md) for the setup of the portal and the invitations. |
 
 ## Document Type
 

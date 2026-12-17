@@ -10,4 +10,4 @@ How it works:
 
 Because the policy depends on the **requisitioner** and cost-center fields, use it only for approver-chain trees of this kind. For all other decisions, use [First](first-policy.md), [Rule Order](rule-order-policy.md) or another policy.
 
-To get the first match and simply the rule directly below it, use the **First & Next** policy instead.
+To get the first match and then the rule directly below it, use the **First & Next** policy instead.

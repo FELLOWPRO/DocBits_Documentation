@@ -4,7 +4,7 @@
 
 The **Set Negative Sign for Credit Notes** setting makes sure that **credit notes** are stored with **negative amounts**. A credit note reverses or refunds part of an invoice, so in accounting its values should reduce the totals — that is, they should be negative. When this setting is on, DocBits applies that negative sign for you automatically.
 
-If the setting was never saved for your organisation, DocBits processing treats it as **on**. The switch on the page can still be shown as off until you set it yourself. If the sign handling matters for your accounting, set the switch explicitly.
+If the setting was never saved for your organization, DocBits processing treats it as **on**. The switch on the page can still be shown as off until you set it yourself. If the sign handling matters for your accounting, set the switch explicitly.
 
 ### What Does It Do?
 

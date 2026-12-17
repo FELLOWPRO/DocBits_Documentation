@@ -29,7 +29,7 @@ An XRechnung has no buyer reference. In this example, `BR-DE-15` counts as an er
 | On | Off | The error appears in the report. Processing continues. |
 | On | On | Validation stops processing. Open the [error screen](validation-error-screen.md). |
 
-If a subtype behaves differently than expected, check its own settings first. Review the [wizard answers](validation-questions.md) too. In **Log only** mode, validation never blocks an invoice.
+If a subtype behaves differently from expected, check its own settings first. Review the [wizard answers](validation-questions.md) too. In **Log only** mode, validation never blocks an invoice.
 
 ## Change a setting
 

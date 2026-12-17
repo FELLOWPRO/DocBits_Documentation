@@ -31,6 +31,22 @@ Wenn Sie das Panel auf einer Einstellungsseite öffnen, begrüßt es Sie **für 
 | Users | „Wie lade ich einen neuen Benutzer ein?“, „Wie mache ich einen Benutzer zum Administrator?“, „Wie deaktiviere ich einen Benutzer?“ |
 | Settings overview | „Wie aktiviere ich die Barcode-Erkennung?“, „Warum ist der Bestellabgleich nicht aktiv?“, „Wo finde ich die Einstellungen für den E-Mail-Import?“ |
 
+### Einen Experten wählen
+
+Die Schaltfläche neben dem Fragefeld zeigt **Automatic**, bis Sie einen Experten wählen. Klicken Sie darauf, um **Choose an expert** zu öffnen:
+
+| Experte | Deckt ab |
+|---|---|
+| Automatic | Basierend auf Ihrer Frage |
+| DocBits Table Expert | Zeilen, Spalten und Training |
+| PO-Matching | Bestellungen und Wareneingänge |
+| Export | Fehler, Mapping und Infor IDM |
+| Touchless & readiness | Manuelle Schritte reduzieren |
+| Rules & scripts | Validierung entwerfen und testen |
+| Document types & fields | Erkennung, Layout und Pflichtfelder |
+
+Wählen Sie einen Experten, wenn Sie den Bereich Ihrer Frage bereits kennen; mit **Automatic** entscheidet der Assistent anhand Ihrer Frage. Solange ein Experte ausgewählt ist und die Unterhaltung leer ist, bietet das Panel eine passende Frage für diesen Experten an. Der Experte bleibt für die von Ihnen gesendeten Fragen ausgewählt, bis Sie zurück zu **Automatic** wechseln oder eine neue Unterhaltung starten. Während eine Antwort läuft, ist die Auswahl nicht verfügbar.
+
 ### Beispiel: Eine Einstellung finden
 
 Sie fragen **„Wie ändere ich unsere Firmenadresse?“**

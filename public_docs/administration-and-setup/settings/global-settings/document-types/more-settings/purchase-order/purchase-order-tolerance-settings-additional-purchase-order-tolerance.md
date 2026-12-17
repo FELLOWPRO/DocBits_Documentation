@@ -27,8 +27,8 @@ Les tolérances fonctionnent dans les deux sens : la valeur de la facture peut �
      * Un champ pour le **Quantity Tolerance Amount**.
      * Un champ pour l'**Unit Price Tolerance Amount**.
    * Derrière chaque champ, il y a un menu déroulant où vous pouvez sélectionner le type de tolérance :
-     * **Percent :** un pourcentage de la valeur de la commande d'achat. La page accepte un pourcentage de 1 à 100 et affiche une erreur en dehors de cette plage.
-     * **Value :** un montant fixe dont la valeur peut différer. Pour la quantité, il s'agit d'un nombre d'unités ; pour le prix unitaire, d'un montant dans la devise de la commande d'achat.
+     * **Percent:** un pourcentage de la valeur de la commande d'achat. La page accepte un pourcentage de 1 à 100 et affiche une erreur en dehors de cette plage.
+     * **Value:** un montant fixe dont la valeur peut différer. Pour la quantité, il s'agit d'un nombre d'unités ; pour le prix unitaire, d'un montant dans la devise de la commande d'achat.
 
 <figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Tolérance de quantité et de prix unitaire, chacune avec un montant et un type (Percent ou Value).</p></figcaption></figure>
 
@@ -67,7 +67,7 @@ Tout comme les paramètres de tolérance standard, ces tolérances s'appliquent 
    * Trois champs deviendront visibles :
      * Un champ pour chacun des montants de tolérance pour le **Freight**, les **Charges** et la **Tax**.
    * Chaque champ dispose d'un menu déroulant associé où vous pouvez choisir le type de tolérance :
-     * **Percent :** La tolérance est définie comme un pourcentage.
-     * **Value :** La tolérance est définie comme un montant fixe.
+     * **Percent:** La tolérance est définie comme un pourcentage.
+     * **Value:** La tolérance est définie comme un montant fixe.
 
 <figure><img src="../../../../../../.gitbook/assets/image (409).png" alt="Additional PO Tolerance Setting enabled with Freight, Charges and Tax Tolerance each set to 5 percent"><figcaption><p>Tolérance de fret, de frais et de taxe, chacune réglée à 5 pour cent.</p></figcaption></figure>

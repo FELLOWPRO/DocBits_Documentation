@@ -31,6 +31,22 @@ Gdy otwierasz panel na stronie ustawień, wita Cię w kontekście **tej strony**
 | Users | „Jak zaprosić nowego użytkownika?", „Jak nadać użytkownikowi prawa administratora?", „Jak dezaktywować użytkownika?" |
 | Przegląd Settings | „Jak włączyć wykrywanie kodów kreskowych?", „Dlaczego PO matching nie jest aktywny?", „Gdzie znajdę ustawienia importu e-mail?" |
 
+### Wybór eksperta
+
+Przycisk obok pola pytania pokazuje **Automatic**, dopóki nie wybierzesz eksperta. Kliknij go, aby otworzyć **Choose an expert**:
+
+| Ekspert | Obejmuje |
+|---|---|
+| Automatic | Na podstawie pytania |
+| DocBits Table Expert | Wiersze, kolumny i trenowanie |
+| PO-Matching | Zamówienia zakupu i przyjęcia |
+| Export | Błędy, mapowanie i Infor IDM |
+| Touchless & readiness | Ograniczanie kroków ręcznych |
+| Rules & scripts | Projektowanie i testowanie walidacji |
+| Document types & fields | Rozpoznawanie, układ i pola wymagane |
+
+Wybierz eksperta, gdy znasz już obszar swojego pytania; z **Automatic** asystent decyduje na podstawie pytania. Gdy ekspert jest wybrany, a rozmowa jest pusta, panel oferuje jedno sugerowane pytanie dla tego eksperta. Ekspert pozostaje wybrany dla wysyłanych pytań, dopóki nie przełączysz z powrotem na **Automatic** lub nie rozpoczniesz nowej rozmowy. Gdy trwa generowanie odpowiedzi, selektor jest niedostępny.
+
 ### Przykład: znajdowanie ustawienia
 
 Pytasz **„Jak zmienić adres naszej firmy?"**

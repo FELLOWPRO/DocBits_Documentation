@@ -983,6 +983,7 @@
 
 * [Security & Compliance FAQ](security/security-and-compliance-faq.md)
 * [Data Storage, Retention and Deletion](security/data-storage-and-retention.md)
+* [Privacy policy for DocBits Company Brain for Chrome](security/company-brain-chrome-privacy.md)
 * [Secure Storage of Credentials](security/secure-storage-of-credentials.md)
 * [Encryption at Rest](security/encryption-at-rest.md)
 * [Cookies and Browser Storage](security/cookies-and-browser-storage.md)

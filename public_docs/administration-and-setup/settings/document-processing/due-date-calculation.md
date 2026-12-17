@@ -53,7 +53,7 @@ If you change the field, make sure the supplier master data holds the routing va
 
 ## Discount Term Overwrites
 
-Use **Discount Term Overwrites** to define your own meaning for a discount code. Enter the complete discount code as it appears on the invoice (for example `143`). The mapping sets the percentage and the number of days for exactly this code. Leave **Percentage** or **Days** empty to keep the standard reading for that part (see Supported formats).
+Use **Discount Term Overwrites** to define your own meaning for a discount code. Enter the complete discount code as it appears on the invoice (for example `143`). The mapping sets the percentage and the number of days for exactly this code; an entry for the full code wins over an entry for a shorter prefix. Leave **Percentage** or **Days** empty to keep the standard reading for that part (see Supported formats).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207.png" alt="Discount Term Overwrites card with a table of prefixes, percentages and days"><figcaption><p>The Discount Term Overwrites card</p></figcaption></figure>
 
@@ -123,7 +123,7 @@ Placeholder values such as `-`, `XXX`, `ZZZ`, `TBD` and `PND` are ignored.
 
 **Discount Term Format**
 
-The digits before the last two are the discount percentage, the last two digits are the days within which to pay. The built-in special prefixes are `5` = 0.5%, `8` = 10% and `9` = no discount.
+The digits before the last two are the discount percentage, the last two digits are the days within which to pay. The built-in special prefixes are `5` = 0.5%, `8` = 10% and `9` = no discount. The complete code `0` also means no discount.
 
 | Code  | Meaning                              |
 | ----- | ------------------------------------ |

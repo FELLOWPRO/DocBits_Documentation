@@ -1,4 +1,4 @@
-# EMVCo MPM (Merchant-Presented QR)
+# EMVCo MPM (Merchant-Presented Mode)
 
 {% hint style="info" %}
 This page is a reference for the extracted field names, which are returned in the document API response. It is mainly useful for integration partners and for mapping fields in exports and validation.

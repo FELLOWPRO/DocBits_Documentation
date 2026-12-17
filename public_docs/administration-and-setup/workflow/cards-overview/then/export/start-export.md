@@ -25,7 +25,7 @@ The **"Start Export"** workflow card is designed to initiate the export process 
 
 ## **Setup and Configuration:**
 
-Earlier versions use the export settings already defined in the system. On version 4, configure validation and select Status after export. Also check that:
+Earlier versions have no card-specific settings and use the export settings already defined in the system. On version 4, configure validation and select Status after export. Also check that:
 
 1. The **"When"** and **"And"** conditions are correctly configured, as the card only executes if these conditions evaluate to true.
 2. A valid export configuration is associated with the document in the system.
@@ -36,7 +36,7 @@ The **"Start Export"** workflow card provides a streamlined and automated way to
 
 ## Card versions and result status
 
-The statement above about no card-specific configuration applies to the earlier Start Export card. Start Export with Validation v4 includes validation and **Status after export**. Choose `finished` to close a successfully exported document, or `exported` to keep it open for further processing. Earlier versions retain `finished`. See [Export cards and result status](../../export-cards-guide.md) for defaults, errors and tests.
+The notes above about card-specific settings apply to the earlier Start Export card: it always finishes the document. Start Export with Validation v4 includes validation and **Status after export**. Choose `finished` to close a successfully exported document, or `exported` to keep it open for further processing. See [Export cards and result status](../../export-cards-guide.md) for defaults, errors and tests.
 
 <!-- workflow-card-practical-example-20261021 -->
 

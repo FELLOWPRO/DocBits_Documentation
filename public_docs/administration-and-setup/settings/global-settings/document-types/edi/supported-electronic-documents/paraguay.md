@@ -1,5 +1,5 @@
 ---
-description: Paraguay DTE, SIFEN and SIFEN 150 are configured labels.
+description: PARAGUAY DTE, PARAGUAY SIFEN and PARAGUAY SIFEN 150 are configured labels.
 ---
 
 # Paraguay
@@ -16,7 +16,7 @@ This page lists the Paraguay e-document formats that DocBits has configured, the
 
 ## Variants and version limits
 
-Paraguay DTE, SIFEN and SIFEN 150 are configured labels.
+PARAGUAY DTE, PARAGUAY SIFEN and PARAGUAY SIFEN 150 are configured labels.
 
 **Syntax:** XML
 

@@ -11,7 +11,7 @@ Check the country guide for version limits, effective configuration and the coun
 | Property             | Value                                                                      |
 | -------------------- | -------------------------------------------------------------------------- |
 | **Country / Region** | Argentina                                                                  |
-| **Document Types**   | Invoice                                                                    |
+| **Document Types**   | Invoice, Credit Note                                                       |
 | **Format**           | XML                                                                        |
 | **Standard**         | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Locale**           | `es_AR`                                                                    |

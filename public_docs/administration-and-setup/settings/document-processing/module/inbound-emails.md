@@ -98,7 +98,7 @@ Routing uses the address that the email was delivered to. It does not use the vi
 
 #### Other settings
 
-* **Reply to this email if import can not be done** — when enabled, enter an address that should be notified whenever an import attempt fails, so problems don’t go unnoticed.
+* **Reply to this email if import can not be done** — when enabled, enter an address that receives a notification whenever an import attempt fails, so problems don’t go unnoticed.
 
 Click **Save** to apply your changes.
 

@@ -156,7 +156,7 @@ So supplier A with saved rules shows a deterministic table in the *Extracted tab
 
 #### Preference keys
 
-Every toggle in this section is stored as an organization preference. Use the key when you set the value through the API (`/preferences/set_preference`), a script, or the DocBits MCP (`get_preference` / `set_preference`).
+Every toggle in this section is stored as an organization preference. Use the key when you set the value through the API (`/preferences/set_preference`), a script, or the DocBits MCP (`set_preference`).
 
 | Setting (UI label) | Preference key | Values |
 |---|---|---|

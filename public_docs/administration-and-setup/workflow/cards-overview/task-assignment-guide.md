@@ -667,5 +667,5 @@ Task created for correct person
 
 * **ACTION\_ASSIGN\_DOCUMENT\_TO\_USER** - Assign document without creating task
 * **ACTION\_SEND\_EMAIL** - Notify people directly
-* **STAUS\_CHANGE** - Change status instead of creating task
+* **STATUS\_CHANGE** - Change status instead of creating task
 * **RUN\_WORKFLOW** - Trigger different workflow instead

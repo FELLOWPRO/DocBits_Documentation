@@ -1,6 +1,6 @@
 ---
 description: >-
-  XRechnung has thirteen version labels from 1.0 to 3.0.2, each in CII and UBL.
+  XRechnung has thirteen versions from 1.0 to 3.0.2, each in CII and UBL (26 labels).
   ZUGFeRD includes legacy profiles and 2.5 CII and UBL entries.
 ---
 
@@ -12,7 +12,7 @@ Use this guide to see which e-invoice formats DocBits has configured for Germany
 
 ## Variants and version limits
 
-XRechnung has thirteen version labels from 1.0 to 3.0.2, each in CII and UBL. ZUGFeRD includes legacy profiles and 2.5 CII and UBL entries.
+XRechnung has thirteen versions from 1.0 to 3.0.2, each in CII and UBL (26 labels). ZUGFeRD includes legacy profiles and 2.5 CII and UBL entries.
 
 **Syntax:** CII / UBL / PDF + XML
 
@@ -20,7 +20,7 @@ Syntax, publication version and profile are different choices. Do not infer a Fa
 
 ## Formats and components
 
-Every format in the table has all four components (recognition, Transformation, Preview and Extraction Paths) configured. The document type is the type under which the configuration is looked up. A Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored document type.
+Every format in the table has all four components (Recognition, Transformation, Preview and Extraction Paths) configured. The document type is the type under which the configuration is looked up. A Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored document type.
 
 ### XRechnung
 

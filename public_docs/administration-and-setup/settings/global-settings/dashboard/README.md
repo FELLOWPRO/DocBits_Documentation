@@ -42,7 +42,7 @@ To export dashboard data, the option **Export Dashboard Data** in the [General](
 ## **Action**
 
 * **Assign to**: Defines who may assign documents. The default is **Only for Admin**.
-  * **Only for Admin**: Only admin-users can assign documents, regardless of permissions granted to non-admin users.
+  * **Only for Admin**: Only admin users can assign documents, regardless of permissions granted to non-admin users.
   * **All Users**: All users who have been granted the necessary [permissions](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) can assign documents.
 * **Restart**: Defines who may restart documents. The default is **Only Admin and Assignee**.
   * **Only for Admin**: Only users with Admin privileges can restart documents, regardless of permissions granted to non-admin users.

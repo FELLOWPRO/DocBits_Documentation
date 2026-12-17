@@ -18,7 +18,7 @@ Check the namespace and schema version. Extracting a signed XML file does not by
 
 ## Formats and components
 
-Every format in the table has all four components (recognition, Transformation, Preview and Extraction Paths) configured. The document type is the type under which the configuration is looked up. A Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored document type.
+Every format in the table has all four components (Recognition, Transformation, Preview and Extraction Paths) configured. The document type is the type under which the configuration is looked up. A Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored document type.
 
 | Format | Document type |
 | --- | --- |

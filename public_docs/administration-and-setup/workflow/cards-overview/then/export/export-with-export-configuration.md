@@ -21,7 +21,7 @@ The **"Export Document with Export Configuration"** workflow card is designed to
    * **Description**: Determines whether pending tasks linked to the document should be disregarded during the export process.
    * **Options**:
      * **True**: Exports the document regardless of pending tasks.
-     * **False**: Ensures pending tasks are completed before the export.
+     * **False**: Pending tasks block the export. The card reports the refusal; resolve the tasks and retry.
 
 ## **Functionality:**
 
@@ -43,7 +43,7 @@ The **"Export Document with Export Configuration"** workflow card ensures docume
 
 ## Current versions and pending tasks
 
-On v3, also choose **Status after export**: `finished` closes the document after a successful export; `exported` leaves it open for further processing. Earlier versions retain `finished`. A missing selection defaults to `finished`; an invalid selection is rejected.
+On v3, also choose **Status after export**: `finished` closes the document after a successful export; `exported` leaves it open for further processing. Earlier versions always finish the document. A missing selection defaults to `finished`; an invalid selection is rejected.
 
 If open tasks prevent export, the card reports the refusal. Resolve the tasks and arrange the intended trigger or retry; automatic waiting and resumption are not guaranteed by this card. The separate queued-export card collects a configuration for final export at the end of the run. See [Export cards and result status](../../export-cards-guide.md).
 

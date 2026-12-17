@@ -27,7 +27,7 @@ Below the header the page shows these cards, from top to bottom. On wide screens
 | **App-Color** | The primary colour of the interface, used for example to tell test, sandbox and production environments apart. See [Defining the App-Color](global-settings/company-information/defining-app-color-in-company-settings.md). |
 | **General** | Theme name (up to 64 characters), **Font**, **Corner radius**, **Density** and **Shadow**. |
 | **Colours** | **Light** and **Dark** tabs with one colour field per colour, grouped into Surfaces, Brand, Neutrals, Status, Charts and, where present, Other. A collapsed, read-only **Derived colours** list shows colours DocBits computes from the ones above (hover states, focus rings and similar). |
-| **Advanced overrides** | One `--token: value` line per entry, for the rare case the controls above do not cover. |
+| **Advanced overrides** | One `--token: value` line per entry, for the rare case that the controls above do not cover. |
 
 One **Save** covers all cards. There is no separate save for the App-Color.
 

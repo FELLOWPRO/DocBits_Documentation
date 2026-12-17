@@ -78,7 +78,7 @@ This decision tree evaluates the **Total Amount** field and assigns it to differ
 | 2 | Total Amount <= 5000 | GROUP_2 |
 | 3 | Total Amount <= 20000 | GROUP_3 |
 
-This decision tree evaluates two key conditions to determine which group should be assigned: **Total Amount** and **Warehouse Status**. The tree uses thresholds based on the total amount to define which group is returned, with the additional distinction of whether the warehouse is designated as "Warehouse Main," "Warehouse Sub," or "Not Warehouse Main."
+The example above evaluates the **Total Amount** field. The figure below shows a tree that evaluates two conditions, **Total Amount** and **Warehouse Status**. It uses thresholds on the total amount to define which group is returned, with the additional distinction of whether the warehouse is designated as "Warehouse Main," "Warehouse Sub," or "Not Warehouse Main."
 
 <figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Decision Tree Example Warehouse Status"><figcaption></figcaption></figure>
 

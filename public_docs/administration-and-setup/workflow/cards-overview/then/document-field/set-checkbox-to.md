@@ -41,7 +41,7 @@ This workflow card is designed to set a checkbox field to a specified value (tru
 
 ## **Functionality:**
 
-* **Condition Evaluation**: The system evaluates the conditions in both the **"When"** and **"And"**
+* **Condition Evaluation**: The system evaluates the conditions in both the **"When"** and **"And"** sections.
 * **Action Execution**: If both the **"When"** and **"And"** evaluate to true, the checkbox field will be updated to the specified value (true or false). If either condition is false, no actions are taken, and the checkbox remains as it was.
 
 ## **Setup and Configuration:**

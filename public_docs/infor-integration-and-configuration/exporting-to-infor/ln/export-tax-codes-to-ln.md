@@ -204,7 +204,7 @@ Po przesłaniu nowego dokumentu do DocBits z wybranymi poprawnymi ustawieniami d
 
 ### Uwaga dla LN:
 
-W **LN** pozycja USt zostanie wypełniona na podstawie numeru pozycji z listy rozwijanej Kod podatkowy/Kraj podatkowy. Tylko numer pozycji zostanie wysłany do eksportu.
+W **LN** pozycja USt zostanie wypełniona na podstawie numeru pozycji z listy rozwijanej Tax Code/Tax Country. Tylko numer pozycji zostanie wysłany do eksportu.
 
 <figure><img src="../../../.gitbook/assets/TaxCodesLN_2.png" alt="LN Cost Lines by External Invoice table showing one cost line with ledger account and amount"><figcaption></figcaption></figure>
 

@@ -31,6 +31,22 @@ Wanneer u het paneel op een instellingenpagina opent, begroet het u voor **die p
 | Users | "Hoe nodig ik een nieuwe gebruiker uit?", "Hoe maak ik een gebruiker beheerder?", "Hoe deactiveer ik een gebruiker?" |
 | Overzicht van Settings | "Hoe schakel ik barcodedetectie in?", "Why isn't PO matching active?", "Waar vind ik de instellingen voor e-mailimport?" |
 
+### Een expert kiezen
+
+De knop naast het vraagveld toont **Automatic** totdat u een expert kiest. Klik erop om **Choose an expert** te openen:
+
+| Expert | Dekt |
+|---|---|
+| Automatic | Op basis van uw vraag |
+| DocBits Table Expert | Rijen, kolommen en training |
+| PO-Matching | Inkooporders en goederenontvangsten |
+| Export | Fouten, mapping en Infor IDM |
+| Touchless & readiness | Handmatige stappen verminderen |
+| Rules & scripts | Validatie ontwerpen en testen |
+| Document types & fields | Herkenning, lay-out en verplichte velden |
+
+Kies een expert wanneer u het onderwerp van uw vraag al kent; met **Automatic** beslist de assistent op basis van uw vraag. Zolang een expert is geselecteerd en het gesprek leeg is, biedt het paneel een voorgestelde vraag voor die expert. De expert blijft geselecteerd voor de vragen die u verstuurt totdat u terugschakelt naar **Automatic** of een nieuw gesprek start. Terwijl een antwoord loopt, is de selector niet beschikbaar.
+
 ### Voorbeeld: een instelling vinden
 
 U vraagt **"Hoe wijzig ik ons bedrijfsadres?"**
@@ -53,7 +69,7 @@ U vraagt **"Hoe schakel ik barcodedetectie in?"**
 
 ### Voorbeeld: uitzoeken waarom iets niet gebeurt
 
-U vraagt **"Why isn't PO matching active?"**
+U vraagt **"Waarom is PO matching niet actief?"**
 
 <figure><img src="../../../.gitbook/assets/settings-assistant-answer-po-matching-nl.png" alt="De assistent toont de huidige waarde van elke PO-matching-instelling"><figcaption><p>Bij een "waarom"-vraag leest de assistent uw configuratie en toont elke instelling met haar <strong>Current</strong>-waarde.</p></figcaption></figure>
 

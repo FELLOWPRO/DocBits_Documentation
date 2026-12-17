@@ -31,6 +31,22 @@ Quando você abre o painel numa página de configurações, ele cumprimenta-o pa
 | Usuários | «Como convido um novo usuário?», «Como torno um usuário administrador?», «Como desativo um usuário?» |
 | Visão geral das configurações | «Como faço para ativar a detecção de código de barras?», «Por que a correspondência de pedidos de compra não está ativa?», «Onde encontro as configurações de importação de e-mail?» |
 
+### Escolher um especialista
+
+O botão ao lado do campo da pergunta mostra **Automatic** até escolher um especialista. Clique nele para abrir **Choose an expert**:
+
+| Especialista | Cobre |
+|---|---|
+| Automatic | Com base na sua pergunta |
+| DocBits Table Expert | Linhas, colunas e treino |
+| PO-Matching | Pedidos de compra e receções |
+| Export | Erros, mapeamento e Infor IDM |
+| Touchless & readiness | Reduzir os passos manuais |
+| Rules & scripts | Conceber e testar a validação |
+| Document types & fields | Reconhecimento, layout e campos obrigatórios |
+
+Escolha um especialista quando já sabe qual é a área da sua pergunta; com **Automatic** o assistente decide a partir da sua pergunta. Enquanto um especialista está selecionado e a conversa está vazia, o painel apresenta uma pergunta sugerida para esse especialista. O especialista permanece selecionado para as perguntas que envia até voltar a **Automatic** ou iniciar uma nova conversa. Enquanto uma resposta está a ser gerada, o seletor não está disponível.
+
 ### Exemplo: encontrar uma configuração
 
 Você pergunta **«Como faço para alterar o endereço da nossa empresa?»**

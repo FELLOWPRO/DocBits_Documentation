@@ -62,7 +62,7 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 ### **Schritt 3: Layout bearbeiten**
 
-1.  Go to **Settings** -> **Document Processing** -> **Document Types**.
+1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
 2.  Öffnen Sie das Menü **Layouts** für den Document Type, den Sie bearbeiten möchten.
@@ -152,7 +152,7 @@ Nachdem Sie ein neues Dokument mit den korrekt ausgewählten Dokumenteinstellung
 
 ### **Schritt 3: Layout bearbeiten**
 
-1.  Go to **Settings** -> **Document Processing** -> **Document Types**.
+1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
 2.  Öffnen Sie das Menü **Layouts** für den Document Type, den Sie bearbeiten möchten.

@@ -34,7 +34,7 @@ The **"Assign Document to Sub-Organization"** workflow card ensures that documen
 
 **When to use:** Route a document to a known business unit.
 
-**Configuration:** Select configured suborganization `Demo North`.
+**Configuration:** Select configured sub-organization `Demo North`.
 
 **Expected result and counterexample:** The document belongs to the selected suborganization after the action. Confirm the target before enabling the workflow because suborganization access rules may differ.
 

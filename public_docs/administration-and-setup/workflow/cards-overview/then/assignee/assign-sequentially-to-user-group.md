@@ -32,6 +32,8 @@ The "**Assign the Document Sequentially to User/Group Based on Decision Table**"
 
 ## **Components of the Card**
 
+The card comes in two variants. **Assign the document sequentially to User / Group based on decision table.** has no settings; the order comes from the table alone, as the video transcript above describes. **Assign the document sequentially to <Assignee Type> based on decision table, with priority of <Value>.** adds the field below.
+
 1. **Priority (Value)**
    * **Description**: Specifies the priority level for assignments, where lower numbers represent higher priority.
    * **Detail**: A numeric input field where the priority value can be set to control the sequence of assignment.

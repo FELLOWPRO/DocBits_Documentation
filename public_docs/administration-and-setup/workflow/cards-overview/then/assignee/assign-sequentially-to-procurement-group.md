@@ -32,7 +32,7 @@ The "**Assign the Document Sequentially to the Procurement Group**" workflow car
 
 ## **Conclusion**
 
-The "Assign the Document Sequentially to the Procurement Group " workflow card ensures effective document allocation to procurement groups based on priority. This enhances organizational efficiency and task management.
+The "Assign the Document Sequentially to the Procurement Group" workflow card ensures effective document allocation to procurement groups based on priority. This enhances organizational efficiency and task management.
 
 <!-- workflow-card-practical-example-20261021 -->
 

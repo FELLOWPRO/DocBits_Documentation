@@ -12,7 +12,7 @@ The **"Reject the Document"** workflow card is used to mark a document as reject
 
 1. **Rejection Status**
    * **Description**: This component marks the document as rejected, signaling that it did not meet the required conditions for approval.
-   * **Detail**: When triggered, this card updates the document’s status to "rejected." This decision is made based on the conditions set in the **"When"** and **"And."**
+   * **Detail**: When triggered, this card updates the document’s status to "rejected." This decision is made based on the conditions set in the **"When"** and **"And"**.
 
 ## **Functionality:**
 

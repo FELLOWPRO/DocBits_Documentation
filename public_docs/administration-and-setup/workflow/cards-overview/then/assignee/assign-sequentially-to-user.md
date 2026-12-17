@@ -23,7 +23,7 @@ The "**Assign Sequentially to User**" workflow card automates the assignment of 
 
 ## **Setup and Configuration**
 
-1. Add the **Assign the Document Sequentially** card to your workflow.
+1. Add the **Assign Sequentially to User** card to your workflow.
 2. Configure the **User** field:
    * Select a user from the dropdown menu.
 3. Configure the **Priority (Value)** field:
@@ -32,7 +32,7 @@ The "**Assign Sequentially to User**" workflow card automates the assignment of 
 
 ## **Conclusion**
 
-The "Assign the Document Sequentially to User" workflow card ensures organized document distribution by assigning documents in a prioritized sequence. This enhances task management and reduces delays in processing.
+The "Assign Sequentially to User" workflow card ensures organized document distribution by assigning documents in a prioritized sequence. This enhances task management and reduces delays in processing.
 
 <!-- workflow-card-practical-example-20261021 -->
 

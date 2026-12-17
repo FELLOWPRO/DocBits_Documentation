@@ -91,7 +91,7 @@ Ce guide vous accompagnera dans le processus de configuration pour garantir que 
 
 ### Étape 4 : Vérifiez que tout a fonctionné
 
-Après avoir importé un nouveau document dans DocBits avec les paramètres de document corrects sélectionnés, vous devriez maintenant pouvoir sélectionner les codes de taxe que vous avez ajoutés aux listes à l'étape 1.
+Après avoir téléversé un nouveau document dans DocBits avec les paramètres de document corrects sélectionnés, vous devriez maintenant pouvoir sélectionner les codes de taxe que vous avez ajoutés aux listes à l'étape 1.
 
 <figure><img src="../../../.gitbook/assets/TaxCodes_31.png" alt="Field Validation screen with the Tax Code dropdown open, showing the values 510 and 800"><figcaption></figcaption></figure>
 
@@ -187,7 +187,7 @@ Après avoir importé un nouveau document dans DocBits avec les paramètres de d
 
 ### Étape 4 : Vérifiez que tout a fonctionné et les changements résultants
 
-Après avoir importé un nouveau document dans DocBits avec les paramètres de document corrects sélectionnés, vous serez en mesure de sélectionner les codes de taxe que vous avez ajoutés à l'étape 1 et d'ajouter plusieurs codes de taxe configurés à l'étape 3.
+Après avoir téléversé un nouveau document dans DocBits avec les paramètres de document corrects sélectionnés, vous serez en mesure de sélectionner les codes de taxe que vous avez ajoutés à l'étape 1 et d'ajouter plusieurs codes de taxe configurés à l'étape 3.
 
 * Le document commencera par trois sections distinctes : une pour les montants au taux normal, une pour les montants au taux réduit et une pour les montants sans taxe.
 * Cliquer sur le bouton plus dans une section créera un duplicata, permettant plusieurs soumissions au taux de taxe sélectionné.

@@ -204,7 +204,7 @@ Après avoir téléversé un nouveau document dans DocBits avec les paramètres 
 
 ### Remarque pour LN :
 
-Dans **LN**, la position USt sera remplie en fonction du numéro de position du menu déroulant Tax Code/Tax Country. Seul le numéro de position sera envoyé à l'exportation.
+Dans **LN**, la position USt sera remplie en fonction du numéro de position de la liste déroulante Tax Code/Tax Country. Seul le numéro de position sera envoyé à l'exportation.
 
 <figure><img src="../../../.gitbook/assets/TaxCodesLN_2.png" alt="LN Cost Lines by External Invoice table showing one cost line with ledger account and amount"><figcaption></figcaption></figure>
 

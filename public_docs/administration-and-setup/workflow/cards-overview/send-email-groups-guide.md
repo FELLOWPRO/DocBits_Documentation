@@ -375,7 +375,7 @@ Next steps: {next_steps}
 * **ACTION\_SEND\_EMAIL** - 发送给个人
 * **ACTION\_ASSIGN\_TASK\_TO\_PROCUREMENT\_GROUP** - 分配任务而不仅仅是通知
 * **ACTION\_CREATE\_TASK\_FOR\_GROUP\_SEQUENTIAL** - 创建任务并通知
-* **STAUS\_CHANGE** - 更改状态并通知
+* **STATUS\_CHANGE** - 更改状态并通知
 
 ***
 

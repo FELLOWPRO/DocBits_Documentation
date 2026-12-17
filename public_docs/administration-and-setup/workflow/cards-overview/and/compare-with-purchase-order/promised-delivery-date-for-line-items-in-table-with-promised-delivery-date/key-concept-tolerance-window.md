@@ -8,11 +8,13 @@
 
 容差窗口定义了采购订单承诺交货日期前后可接受的日期范围。
 
-**示例：**
+**示例（允许所有工作日，因此每个日历日都计入）：**
 
 * 采购订单日期：**1 月 9 日**
 * 容差天数：**3**
 * 容差窗口：**1 月 6 日 → 1 月 12 日**
+
+当您在 **Allowed Tolerance Days** 下只选择部分工作日时，被跳过的日期不计入，容差窗口会变大。本页末尾的示例显示了选择周一至周五的相同配置。
 
 > <mark style="color:red;">计算此窗口时，只统计所选的</mark> <mark style="color:red;"></mark><mark style="color:red;">**允许的容差日**</mark> <mark style="color:red;"></mark><mark style="color:red;">（工作日）。</mark>
 

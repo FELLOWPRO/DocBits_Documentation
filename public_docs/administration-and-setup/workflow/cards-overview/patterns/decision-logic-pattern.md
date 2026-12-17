@@ -4,9 +4,9 @@
 
 ***
 
-在 Standard 模式的设计器中，在“和....”组内选择“添加卡”，然后打开“逻辑”类别。画面显示一个基于决策表的条件，尚未选择决策表，也尚未配置结果存储。请选择决策表，并配置针对文档或供应商组织的返回结果存储。随后配置工作流中的其他条件、操作和连接，并测试其行为。
+在 Standard 模式的设计器中，在 **And** 组内选择 **Add Card**，然后打开 **Logic** 类别。画面显示一个基于决策表的条件，尚未选择决策表，也尚未配置结果存储。请选择决策表，并配置针对文档或供应商组织的返回结果存储。随后配置工作流中的其他条件、操作和连接，并测试其行为。
 
-<figure><img src="../../../../.gitbook/assets/workflow-decision-condition-library-current-zh.png" alt="Standard 模式的设计器：通过“和....”组内的“添加卡”打开“逻辑”类别；条件尚未选择决策表，也尚未配置结果存储。"><figcaption><p>Standard 模式的设计器：通过“和....”组内的“添加卡”打开“逻辑”类别；条件尚未选择决策表，也尚未配置结果存储。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/workflow-decision-condition-library-current-zh.png" alt="库中 Logic 类别的条件卡，尚未选择决策表，也尚未配置结果存储。"><figcaption><p>库中 Logic 类别的条件卡，尚未选择决策表，也尚未配置结果存储。</p></figcaption></figure>
 
 ***
 

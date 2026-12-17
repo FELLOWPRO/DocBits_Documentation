@@ -31,6 +31,22 @@
 | Users | “如何邀请新用户？”“如何将用户设为管理员？”“如何停用用户？” |
 | Settings overview | “如何启用条形码检测？”“为什么 PO 匹配没有启用？”“电子邮件导入设置在哪里？” |
 
+### 选择专家
+
+问题字段旁的按钮在选择专家之前显示 **Automatic**。点击它会打开 **Choose an expert**：
+
+| 专家 | 覆盖内容 |
+|---|---|
+| Automatic | 根据您的问题 |
+| DocBits Table Expert | 行、列和训练 |
+| PO-Matching | 采购订单和收货 |
+| Export | 错误、映射和 Infor IDM |
+| Touchless & readiness | 减少手动步骤 |
+| Rules & scripts | 设计和测试验证 |
+| Document types & fields | 识别、布局和必填字段 |
+
+如果您已经知道所问的领域，请选择专家；使用 **Automatic** 时，助手会根据您的问题自行决定。选定专家且对话为空时，面板会为该专家提供一个建议问题。在您切回 **Automatic** 或开始新对话之前，该专家会一直用于您发送的问题。答案生成期间，选择器不可用。
+
 ### 示例：查找设置
 
 您问 **“如何更改公司地址？”**

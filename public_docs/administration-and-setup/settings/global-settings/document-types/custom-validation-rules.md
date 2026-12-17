@@ -51,7 +51,7 @@
 
 ## 规则列表
 
-**Document Types →（文档类型）→ Validation Rules** 会列出该文档类型的所有规则。
+**Document Types → (document type) → Validation Rules** 会列出该文档类型的所有规则。
 
 <figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-zh.png" alt="自定义验证规则列表，带有 Field group 级别筛选、工具栏中的 Import 和 Export 按钮，以及已打开的规则行菜单"><figcaption><p>规则列表：按级别和状态筛选，工具栏中有 Import 和 Export，以及带有 Edit、Duplicate、Export 和 Delete 的规则行菜单。</p></figcaption></figure>
 
@@ -259,7 +259,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 ## Logs
 
-在规则中开启 **Log execution** 可记录其评估。该选项默认关闭。之后每次评估都会显示在 **Document Types →（文档类型）→ Logs** 下，包含结果（**passed**、**failed** 或 **skipped**）、文档以及说明原因的条件跟踪。同一页面也会显示转换规则和布局选择规则的日志。
+在规则中开启 **Log execution** 可记录其评估。该选项默认关闭。之后每次评估都会显示在 **Document Types → (document type) → Logs** 下，包含结果（**passed**、**failed** 或 **skipped**）、文档以及说明原因的条件跟踪。同一页面也会显示转换规则和布局选择规则的日志。
 
 可按规则键、规则 ID 或文档搜索，并按规则类型、结果、规则是否已执行以及日期范围缩小列表。有关筛选条件、列、条目详情以及表增长的说明，请参阅[规则执行日志](rule-execution-logs.md)。分析完规则后，请再次关闭 **Log execution**。
 

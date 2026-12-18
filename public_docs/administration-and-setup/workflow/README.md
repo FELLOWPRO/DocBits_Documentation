@@ -4,81 +4,20 @@ description: DocBits Workflow Engine
 
 # Workflow
 
-[Lernweg vom Einstieg zum Experten](workflow-learning-path.md)
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4" %}
-
-**Video:** Workflow-Begriffe: was ist was · 1:36 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.vtt)
-
-<details>
-
-<summary>Transkript</summary>
-
-**Die Begriffe in den Videos** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=0.25)
-
-In den Videos kommen einige Begriffe immer wieder vor. Hier erfahren Sie, was sie bedeuten.
-
-**Standard und Advanced** · [0:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=6.616)
-
-Ein Workflow ist eine Reihe von Regeln für Dokumente. Es gibt zwei Arten.
-
-**Standard: eine feste Liste** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=12.816)
-
-Ein Standard-Workflow ist eine feste Liste: Wenn-, Und- und Dann-Karten, von oben nach unten.
-
-**Advanced: eine Arbeitsfläche** · [0:20](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=20.616)
-
-Ein Advanced Workflow ist eine Arbeitsfläche, auf der Sie Karten frei platzieren und verbinden.
-
-**Wenn, Und, Dann** · [0:28](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=28.483)
-
-Karten erledigen die Arbeit. Eine Wenn-Karte entscheidet, für welche Dokumente der Workflow gilt. Und-Karten prüfen Bedingungen. Dann-Karten handeln, zum Beispiel zuweisen oder exportieren.
-
-**Jede Karte ist ein Knoten, nicht jeder Knoten eine Karte** · [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=42.516)
-
-Alles auf der Arbeitsfläche ist ein Knoten. Jede Karte ist ein Knoten, aber nicht jeder Knoten ist eine Karte: ODER, Auf EINEN warten und Auf ALLE warten führen Pfade zusammen, Notizen enthalten nur Text.
-
-**Ein Eingang, drei Ausgänge** · [0:57](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=57.35)
-
-Eine Karte hat einen Eingang und bis zu drei Ausgänge: Erfolg, gescheiterte Bedingung in Orange und Fehler in Rot.
-
-**Verbindungen bilden den Pfad** · [1:05](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=65.95)
-
-Eine Verbindung führt von einem Ausgang zum Eingang des nächsten Knotens. Die Verbindungen, denen ein Dokument folgt, sind sein Pfad.
-
-**Variablen** · [1:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=74.55)
-
-Variablen sind die Werte in den Feldern einer Karte. Workflow-Variablen speichern Werte, die spätere Karten lesen können.
-
-**Lauf und Test** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=83.95)
-
-Ein Lauf ist der Workflow bei der Arbeit an einem echten Dokument; sein Protokoll zeigt den Pfad. Ein Test führt die Arbeitsfläche an einem Dokument Ihrer Wahl aus, und Aktionen werden nur simuliert.
-
-</details>
-
-## Lernweg vom Einstieg zum sicheren Betrieb
-
-1. [Wann läuft mein Workflow?](workflow-execution-model.md)
-2. [Advanced-Geschäftsfall: Rechnungsrouting](advanced-workflow-case-study.md)
-3. [Workflow-Übungspaket](workflow-training-kit.md)
-4. [Workflow-Fehler systematisch diagnostizieren](workflow-troubleshooting.md)
-5. [Karten verstehen und zuverlässig konfigurieren](card-reference-standard.md)
-
-Beginnen Sie mit dem Standard-Workflow-Tutorial und den vorhandenen Regressionstests. Die fünf Ergänzungen verbinden Ausführungsmodell, geprüfte Advanced-Routen, Übungsdaten, Diagnose und Kartenreferenz.
-
-<figure><img src="../../.gitbook/assets/docbits_workflow_3.png" alt="Workflow Übersicht"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Bildschirmfoto 2024-03-12 um 19.42.57.png" alt="Empty workflow builder with a Workflow name field, Add Card slots under When, And and Then, and a Save button"><figcaption></figcaption></figure>
 
 ## DocBits Workflow Engine: Vereinfachung der Prozessautomatisierung
 
-### Workflows verstehen und vorbereiten <a id="workflow-orientation"></a>
+### Workflows verstehen und vorbereiten <a href="#workflow-orientation" id="workflow-orientation"></a>
 
-Die Anleitung zeigt das echte DocBits-Testkonto: acht Workflow-Ausführungen im Dashboard, zwei gespeicherte Workflows mit Reihenfolge 100/200 und drei bestandene Testszenarien. Außerdem erklärt sie Standard und Advanced Workflows, Lizenzen, Vorlagen und das Card SDK.
+Die Anleitung zeigt das echte DocBits-Testkonto: acht Workflow-Ausführungen im Dashboard, zwei gespeicherte Workflows mit Ausführungsreihenfolge 100/200 und drei bestandene Testszenarien. Außerdem erklärt sie Standard- und Advanced-Workflows, Lizenzen, Vorlagen und das Card SDK.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/de.mp4" %}
 
 [Mit Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/de.html) · [Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/de.vtt) · [Transkript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/de.txt) · 3:11
 
 <details>
+
 <summary>Kapitel und Transkript</summary>
 
 | Kapitel | Start |
@@ -118,7 +57,7 @@ Die Ausführungsreihenfolge ist wichtig, wenn mehrere Workflows dasselbe Dokumen
 
 **Standard Workflow**
 
-Für eine lineare Regel verwende ich Standard Workflow. **Wenn** legt den Auslöser fest, **Und** ergänzt Bedingungen, **Dann** führt Aktionen aus. Die Kartenbibliothek enthält die verfügbaren Bausteine.
+Für eine lineare Regel verwende ich Standard Workflow. **When** legt den Auslöser fest, **And** ergänzt Bedingungen, **Then** führt Aktionen aus. Die Kartenbibliothek enthält die verfügbaren Bausteine.
 
 **Advanced Workflow**
 
@@ -126,7 +65,7 @@ Für alternative Wege verwende ich Advanced Workflow. Diese Designer-Vorschau ze
 
 **Lizenzen**
 
-Unter Lizenz prüfe ich das grundlegende Workflow-Modul und Advanced Workflow getrennt. Hier sind beide inaktiv. Der Plandialog zeigt die verfügbaren Abonnements. Ich schließe diese Ansicht ohne Änderung. Eine Designer-Vorschau aktiviert die Workflow-Engine nicht.
+Unter License prüfe ich das grundlegende Workflow-Modul und Advanced Workflow getrennt. Hier sind beide inaktiv. Der Plandialog zeigt die verfügbaren Abonnements. Ich schließe diese Ansicht ohne Änderung. Eine Designer-Vorschau aktiviert die Workflow-Engine nicht.
 
 **Vorlagen**
 
@@ -134,7 +73,7 @@ Vorlagen helfen mir, einen Ausgangspunkt wiederzuverwenden. Ich öffne die Vorla
 
 **Test Manager**
 
-Der Test Manager enthält gespeicherte Testszenarien für Standard und Advanced Workflows. Nach der Konfiguration ergänze ich passende Eingaben und erwartete Ergebnisse. Mit Alle Tests ausführen prüfe ich Änderungen gegen diese Szenarien.
+Der Test Manager enthält gespeicherte Testszenarien für Standard und Advanced Workflows. Nach der Konfiguration ergänze ich passende Eingaben und erwartete Ergebnisse. Mit Run All Tests prüfe ich Änderungen gegen diese Szenarien.
 
 **Card SDK**
 
@@ -142,22 +81,89 @@ Das Card SDK ist für eigene Erweiterungen gedacht. Entwickler können eine Vorl
 
 **Vorbereitung prüfen**
 
-Vor dem Aufbau prüfe ich Organisation, Zugriff, benötigte Lizenz, Dokumentfelder und gewünschtes Ergebnis. Ich entscheide, ob eine lineare Regel genügt. Im nächsten Video erstellen wir einen Standard Workflow Schritt für Schritt.
+Vor dem Aufbau prüfe ich Organisation, Zugriff, benötigte Lizenz, Dokumentfelder und gewünschtes Ergebnis. Ich entscheide, ob eine lineare Regel genügt. Im nächsten Video zeigen wir, wie Sie einen Standard Workflow Schritt für Schritt aufbauen.
 
 </details>
 
-### When <a id="when-trigger"></a>
+### Einführung
 
-When filtert den Dokumenttyp. Der tatsächliche Ausführungsanlass wird getrennt durch die Dokumentverarbeitung beziehungsweise einen ausdrücklichen Workflow-Aufruf bestimmt. Speichern allein startet keinen Dokumentlauf.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4" %}
 
-### And <a id="and-condition"></a>
+**Video:** Workflow-Begriffe: was ist was · 1:36 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.vtt)
 
-And prüft Werte und Typen, etwa invoice_id und total_amount. Unterscheiden Sie nicht erfüllte Bedingung, fehlerhafte Eingabe und erfolgreiche Prüfung.
+<details>
 
-### Then <a id="then-action"></a>
+<summary>Transkript</summary>
 
-Then führt die konfigurierte Aktion aus. Im Advanced-Test können Änderungen und Schnittstellen simuliert sein. Prüfen Sie gespeicherte Wirkung, Empfängereingang und Freigabe getrennt.
+**Die Begriffe in den Videos** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=0.25)
 
-[Lernweg vom Einstieg zum Experten](workflow-learning-path.md)
+In den Videos kommen einige Begriffe immer wieder vor. Hier erfahren Sie, was sie bedeuten.
+
+**Standard und Advanced** · [0:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=6.616)
+
+Ein Workflow ist eine Reihe von Regeln für Dokumente. Es gibt zwei Arten.
+
+**Standard: eine feste Liste** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=12.816)
+
+Ein Standard-Workflow ist eine feste Liste: When-, And- und Then-Karten, von oben nach unten.
+
+**Advanced: eine Arbeitsfläche** · [0:20](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=20.616)
+
+Ein Advanced Workflow ist eine Arbeitsfläche, auf der Sie Karten frei platzieren und verbinden.
+
+**When, And, Then** · [0:28](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=28.483)
+
+Karten erledigen die Arbeit. Eine When-Karte entscheidet, für welche Dokumente der Workflow gilt. And-Karten prüfen Bedingungen. Then-Karten handeln, zum Beispiel zuweisen oder exportieren.
+
+**Jede Karte ist ein Knoten, nicht jeder Knoten eine Karte** · [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=42.516)
+
+Alles auf der Arbeitsfläche ist ein Knoten. Jede Karte ist ein Knoten, aber nicht jeder Knoten ist eine Karte: OR, Wait ANY und Wait ALL führen Pfade zusammen, Notizen enthalten nur Text.
+
+**Ein Eingang, drei Ausgänge** · [0:57](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=57.35)
+
+Eine Karte hat einen Eingang und bis zu drei Ausgänge: Erfolg, gescheiterte Bedingung in Orange und Fehler in Rot.
+
+**Verbindungen bilden den Pfad** · [1:05](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=65.95)
+
+Eine Verbindung führt von einem Ausgang zum Eingang des nächsten Knotens. Die Verbindungen, denen ein Dokument folgt, sind sein Pfad.
+
+**Variablen** · [1:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=74.55)
+
+Variablen sind die Werte in den Feldern einer Karte. Workflow-Variablen speichern Werte, die spätere Karten lesen können.
+
+**Lauf und Test** · [1:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/de.mp4#t=83.95)
+
+Ein Lauf ist der Workflow bei der Arbeit an einem echten Dokument; sein Protokoll zeigt den Pfad. Ein Test führt die Arbeitsfläche an einem Dokument Ihrer Wahl aus, und Aktionen werden nur simuliert.
+
+</details>
+
+Im Bereich der Prozessautomatisierung zeichnet sich die DocBits Workflow Engine durch ihren geradlinigen und intuitiven Ansatz aus. Die Engine rationalisiert das Erstellen und Verwalten von Workflows mit einer klaren, einfachen regelbasierten Struktur. Kernprinzip des Designs ist die Regel „Easy When-And-Then“, die den Automatisierungsprozess in drei grundlegende Komponenten zerlegt: Auslöser, Bedingung und Aktion. Dieser Leitfaden erklärt, wie jede Komponente im System funktioniert und wie sie zusammenwirken, um nahtlose Automatisierung zu ermöglichen.
+
+### Die Regel „Easy When-And-Then“ erklärt
+
+Die DocBits Workflow Engine arbeitet nach einem einfachen, aber leistungsstarken Prinzip, das Workflow-Automatisierung für Anwender aller Stufen zugänglich macht. Dieses Prinzip steckt in der Regel „Easy When-And-Then“, die sich wie folgt aufschlüsseln lässt:
+
+#### [When](./#when-trigger) (Auslöser)
+
+* **Definition**: Die Komponente „When“ steht für den _Auslöser_ des Workflows. Das ist das Ereignis oder die Bedingung, die die Ausführung des Workflows startet. Auslöser können verschiedene Vorgänge sein, etwa der Eingang einer neuen E-Mail, ein bestimmtes Datum und eine bestimmte Uhrzeit oder das Anlegen eines neuen Dokuments.
+* **Beispiel**: „Wenn ein neues Kundenformular übermittelt wird...“
+
+#### [And](./#and-condition) (Bedingung)
+
+* **Definition**: Die Komponente „And“ führt die _Bedingung_ ein, die erfüllt sein muss, damit die Aktion ausgeführt wird. Bedingungen dienen als Filter oder Kriterien, die den Auslöser verfeinern, damit der Workflow nur unter bestimmten Umständen ausgeführt wird.
+* **Beispiel**: „...und der Kunde gehört zum Segment 'Enterprise'...“
+
+#### [Then](./#then-action) (Aktion)
+
+* **Definition**: Schließlich legt der Teil „Then“ die _Aktion_ fest, die ausgeführt wird, sobald der Auslöser eingetreten und die Bedingung erfüllt ist. Aktionen sind die Aufgaben oder Vorgänge, die der Workflow ausführt, etwa eine E-Mail senden, eine Datenbank aktualisieren oder eine Aufgabe in einem Projektmanagementwerkzeug erstellen.
+* **Beispiel**: „...dann weisen Sie den Lead dem Enterprise-Vertriebsteam zu und senden Sie eine Willkommens-E-Mail.“
+
+### Komponenten kombinieren für leistungsstarke Automatisierungen
+
+Indem Anwender diese drei Komponenten – Auslöser, Bedingung und Aktion – zusammenstellen, erlaubt die DocBits Workflow Engine hoch angepasste und effiziente Workflows. Der modulare Ansatz vereinfacht nicht nur das Einrichten von Automatisierungen, sondern bietet auch die Flexibilität, komplexe Workflows zu erstellen, die eine breite Bandbreite an Aufgaben und Prozessen abdecken.
+
+## Lernweg vom Anfänger zum Experten
+
+[Lernweg vom Anfänger zum Experten](workflow-learning-path/). Arbeiten Sie die Stufen der Reihe nach durch. Lesen allein genügt nicht: Schließen Sie jede Stufe mit einer eigenen Konfiguration, einer prüfbaren Erwartung und einem Nachweis ab. P0 verhindert grundlegende Ausführungsfehler; P1 entwickelt Datenhandling, Geschäftsentscheidungen und Integrationen.
 
 **Wann startet der Workflow?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5) · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-validate)

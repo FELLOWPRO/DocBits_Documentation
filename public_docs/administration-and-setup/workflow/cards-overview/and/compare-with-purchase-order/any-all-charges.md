@@ -1,10 +1,10 @@
 # Beliebige oder alle Gebühren
 
-<figure><img src="../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v2-de-de.png" alt="Beliebige oder alle Gebühren, Version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v2-de-de.png" alt="Beliebige oder alle Gebühren, Version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v3-de-de.png" alt="Beliebige oder alle Gebühren, Version 3" width="634"><figcaption><p>Version 3</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v3-de-de.png" alt="Beliebige oder alle Gebühren, Version 3" width="634"><figcaption><p>Version 3</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v4-de-de.png" alt="Workflow-Karte Mit Bestellung vergleichen: Beliebig/Alle Gebühren müssen Operator der Toleranz von Toleranzbetrag Toleranz Typ liegen, verglichen mit der zugeordneten Bestellung; eine Gebühr von 0,00 wird ebenfalls verglichen. Falls eine Gebühr nur auf einer Seite (Dokument oder Bestellung) vorhanden ist, Verhalten bei fehlenden Daten, Version 4" width="634"><figcaption><p>Version 4</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v4-de-de.png" alt="Workflow-Karte Mit Bestellung vergleichen: Beliebig/Alle Gebühren müssen Operator der Toleranz von Toleranzbetrag Toleranz Typ liegen, verglichen mit der zugeordneten Bestellung; eine Gebühr von 0,00 wird ebenfalls verglichen. Falls eine Gebühr nur auf einer Seite (Dokument oder Bestellung) vorhanden ist, Verhalten bei fehlenden Daten, Version 4" width="634"><figcaption><p>Version 4</p></figcaption></figure>
 
 ## **Zweck:**
 
@@ -101,4 +101,4 @@ Auch Version 2 vergleicht je Gebühr und fasst die Ergebnisse dokumentweit mit d
 
 Die Karte "Any / All Charges" automatisiert die Prüfung, dass die in Rechnung gestellten oder bestätigten Zusatzkosten den bestellten Zusatzkosten entsprechen. Da das Fehlen von Gebühren auf beiden Seiten in den Versionen 3 und 4 als Übereinstimmung gilt, laufen Dokumente ohne Zusatzkosten ohne manuellen Eingriff durch, während Gebühren, die nur auf einer Seite auftreten, zur Prüfung zurückgehalten werden, sofern das nicht ausdrücklich erlaubt wird.
 
-**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](po-matching-complete-guide.md)
+**Passende Anleitungen** · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../masterclass/tolerances-and-po.md) · [PO-Matching-Karten – Vollständiger Leitfaden](../../po-matching-complete-guide.md)

@@ -8,7 +8,7 @@ Auf dem PO-Abgleich-Bildschirm befinden sich die Bestellnummer-Suche und die Wer
 
 Geben Sie eine Bestellnummer in **Search purchase order number** ein und wählen Sie ein Ergebnis. Das Filter-Symbol neben dem Feld öffnet die Suchoptionen über den Bereich der Bestellpositionen hinweg: Schlüsselwort, Lieferant, Status, Status der Bestellung, Nach Datum, Vor Datum, Mindestbestellwert, Maximaler Bestellwert, Sortieren nach, Richtung sortieren und Anzahl der anzuzeigenden Datensätze. Wählen Sie **Apply**, um die Filter zu nutzen, oder **Clear**, um sie zurückzusetzen. Das Filtern der Liste gleicht die Rechnung nicht ab und exportiert sie nicht.
 
-<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-de-20261107.png" alt="Suchfilter für Bestellnummern über den Bereich der Bestellpositionen, mit Feldern für Schlüsselwort, Lieferant, Status, Datum, Bestellwert und Sortierung"><figcaption><p>Öffnen Sie das Filter-Symbol neben dem Suchfeld, um weitere Suchoptionen zu erhalten.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-de-20261106.png" alt="Suchfilter für Bestellnummern über den Bereich der Bestellpositionen, mit Feldern für Schlüsselwort, Lieferant, Status, Datum, Bestellwert und Sortierung"><figcaption><p>Öffnen Sie das Filter-Symbol neben dem Suchfeld, um weitere Suchoptionen zu erhalten.</p></figcaption></figure>
 
 ## Aktionen der Werkzeugleiste
 

@@ -46,6 +46,14 @@ Utilize a aprovação para registar a sua decisão após verificar o conteúdo d
 
 <figure><img src="../../.gitbook/assets/customer-rejected-pt-42f2143a0b39.png" alt="Rejeição guardada com o respetivo motivo."><figcaption><p>Rejeição guardada com o respetivo motivo.</p></figcaption></figure>
 
+### Descarregar o ficheiro original
+
+A ligação **DOWNLOAD** em maiúsculas à direita do cabeçalho do painel do documento guarda o ficheiro importado no computador. Em ecrãs pequenos a ligação fica oculta e o download é feito através da barra de estado. Na barra de estado na parte inferior, o ícone de download junto ao nome do ficheiro faz o mesmo.
+
+O ficheiro guardado mantém o nome e o formato que tinha à chegada. Uma fatura XML continua a ser um ficheiro XML, um PDF continua a ser um PDF. Descarregue o ficheiro quando a pré-visualização não for suficiente, por exemplo para ler a estrutura original da fatura eletrónica, as linhas de imposto em bruto ou um valor que a pré-visualização mostra de forma diferente.
+
+Descarregar o ficheiro não altera nem o documento nem a sua fase de aprovação.
+
 ## Verificar a próxima fase
 
 Quando uma segunda aprovação está configurada, a sua primeira aprovação deixa a fatura a aguardar por outro revisor autorizado. Ainda não está totalmente aprovada. Uma rejeição necessita de esclarecimento sobre o conteúdo; a correção e a nova submissão seguem o seu processo configurado.

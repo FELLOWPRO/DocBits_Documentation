@@ -1,6 +1,6 @@
 # Zugewiesene Benutzerbedingung
 
-<figure><img src="../../../../.gitbook/assets/workflow_card_condition_user_is_isnot_in_list_v2-de-de.png" alt="Zugewiesene Benutzerbedingung, Version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_user_is_isnot_in_list_v2-de-de.png" alt="Zugewiesene Benutzerbedingung, Version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
 
 **Zweck**
 
@@ -45,8 +45,8 @@ Die Workflow-Karte "Assigned User Condition" ist ein wichtiges Werkzeug für die
 
 **Konfiguration:** Wählen Sie den Operator **IS** und die konfigurierten Demo-Benutzer `Demo Reviewer A` und `Demo Reviewer B`.
 
-**Erwartetes Ergebnis und Gegenbeispiel:** Ein Dokument, das `Demo Reviewer B` zugewiesen ist, besteht; ein einem anderen Benutzer zugewiesener Fehler schlägt fehl.
+**Erwartetes Ergebnis und Gegenbeispiel:** Ein Dokument, das `Demo Reviewer B` zugewiesen ist, besteht; ein einem anderen Benutzer zugewiesenes Dokument schlägt fehl.
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen. Es wird nicht behauptet, dass dieses Beispiel ausgeführt wurde.
 
-**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../workflow-logs.md)
+**Passende Anleitungen** · [P1: Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](../../../masterclass/assignment-task-sequential.md) · [Workflow-Protokolle](../../../workflow-logs.md)

@@ -56,7 +56,7 @@ Ce qui se passe :
 
 Une colonne supprimée ne peut pas être restaurée depuis la liste. Vous pouvez l'ajouter à nouveau avec le même titre : le nom technique est dérivé du titre, la nouvelle colonne reçoit donc le même *Column name*. Vérifiez ensuite que les mappings et les scripts fonctionnent comme prévu.
 
-## Use AI: Default, Yes or No
+## Use AI : Par défaut, Oui ou Non
 
 Ouvrez les [colonnes de tableau](README.md) du bon type de document et du bon tableau. **Utiliser l'IA (Use AI)** est une liste à trois états, pas une case à cocher. Le choix est enregistré immédiatement.
 

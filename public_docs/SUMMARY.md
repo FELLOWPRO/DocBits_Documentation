@@ -388,7 +388,7 @@
       * [Benutzerdefinierte Validierungsregeln](administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)
       * [Regelausführungsprotokolle](administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
       * [Transformationsregeln](administration-and-setup/settings/global-settings/document-types/transformation-rules/README.md)
-        * [Praxisüberblick: alle Transformationen](administration-and-setup/settings/global-settings/document-types/transformation-rules/praxisueberblick.md)
+        * [Transformationsregeln: Praxisbeispiele](administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md)
         * [OCR-Fehler in einer Bestellnummer korrigieren](administration-and-setup/settings/global-settings/document-types/transformation-rules/correct-po-number-ocr-error.md)
       * [Weitere Einstellungen](administration-and-setup/settings/global-settings/document-types/more-settings/README.md)
         * [Erkennung von Duplikaten](administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md)

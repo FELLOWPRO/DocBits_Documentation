@@ -8,7 +8,7 @@ Na ekranie dopasowywania zamówień zakupu wyszukiwanie zamówień i narzędzia 
 
 Wpisz numer zamówienia zakupu w polu **Search purchase order number** i wybierz wynik. Ikona filtra obok pola otwiera opcje wyszukiwania na całym obszarze wierszy zamówienia zakupu: Słowo kluczowe, Dostawca, Status, Status zamówienia, Po dacie, Przed datą, Minimalna kwota zamówienia, Maksymalna kwota zamówienia, Sortuj według, Sortuj kierunek i Liczba rekordów do wyświetlenia. Wybierz **Apply**, aby użyć filtrów, albo **Clear**, aby je zresetować. Filtrowanie listy nie dopasowuje i nie eksportuje faktury.
 
-<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-pl-20261107.png" alt="Filtr wyszukiwania zamówień zakupu na całym obszarze wierszy zamówienia, z polami słowa kluczowego, dostawcy, statusu, dat, kwoty i sortowania"><figcaption><p>Kliknij ikonę filtra obok pola wyszukiwania zamówienia, aby otworzyć więcej opcji wyszukiwania.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-pl-20261106.png" alt="Filtr wyszukiwania zamówień zakupu na całym obszarze wierszy zamówienia, z polami słowa kluczowego, dostawcy, statusu, dat, kwoty i sortowania"><figcaption><p>Kliknij ikonę filtra obok pola wyszukiwania zamówienia, aby otworzyć więcej opcji wyszukiwania.</p></figcaption></figure>
 
 ## Akcje na pasku narzędzi
 

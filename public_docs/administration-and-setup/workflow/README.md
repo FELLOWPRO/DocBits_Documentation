@@ -10,7 +10,7 @@ description: DocBits Workflow Engine
 
 ### Workflows verstehen und vorbereiten <a href="#workflow-orientation" id="workflow-orientation"></a>
 
-Die Anleitung zeigt das echte DocBits-Testkonto: acht Workflow-Ausführungen im Dashboard, zwei gespeicherte Workflows mit Ausführungsreihenfolge 100/200 und drei bestandene Testszenarien. Außerdem erklärt sie Standard- und Advanced-Workflows, Lizenzen, Vorlagen und das Card SDK.
+Die Anleitung zeigt das echte DocBits-Testkonto: acht Workflow-Ausführungen im Dashboard, zwei gespeicherte Workflows mit Ausführungsreihenfolge 100/200 und 3 bestandene Testszenarien. Außerdem erklärt sie Standard- und Advanced-Workflows, Lizenzen, Vorlagen und das Card SDK.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/de.mp4" %}
 
@@ -49,7 +49,7 @@ Das Workflow-Dashboard gibt mir den Überblick. Für diese Übersicht habe ich z
 
 **Workflow-Liste**
 
-In der Workflow-Liste verwalte ich einzelne Workflows. Ich prüfe Name, Typ, Ausführungsreihenfolge, Auslöser und verfügbare Aktionen. Über die Suche finde ich bestehende Workflows, bevor ich einen weiteren anlege.
+In der Workflow-Liste verwalte ich einzelne Workflows. Ich prüfe Name, Typ (Standard oder Advanced), Ausführungsreihenfolge, Auslöser und verfügbare Aktionen. Über die Suche finde ich bestehende Workflows, bevor ich einen weiteren anlege.
 
 **Ausführungsreihenfolge**
 
@@ -65,7 +65,7 @@ Für alternative Wege verwende ich Advanced Workflow. Diese Designer-Vorschau ze
 
 **Lizenzen**
 
-Unter License prüfe ich das grundlegende Workflow-Modul und Advanced Workflow getrennt. Hier sind beide inaktiv. Der Plandialog zeigt die verfügbaren Abonnements. Ich schließe diese Ansicht ohne Änderung. Eine Designer-Vorschau aktiviert die Workflow-Engine nicht.
+Unter License prüfe ich das grundlegende Workflow-Modul und Advanced Workflow getrennt. Hier sind beide inaktiv. Der Plandialog zeigt die verfügbaren Abonnements. Ich schließe diese Ansicht ohne Änderung. Eine Designer-Vorschau ist keine aktive Workflow-Engine.
 
 **Vorlagen**
 

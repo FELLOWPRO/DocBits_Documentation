@@ -46,6 +46,14 @@ Verwenden Sie die Genehmigung, um Ihre fachliche Entscheidung zu einer bereits v
 
 <figure><img src="../../.gitbook/assets/customer-rejected-de-0b398b27e1f2.png" alt="Gespeicherte Ablehnung mit nachvollziehbarer Begründung."><figcaption><p>Gespeicherte Ablehnung mit nachvollziehbarer Begründung.</p></figcaption></figure>
 
+### Originaldatei herunterladen
+
+Der Link **DOWNLOAD** in Großbuchstaben rechts im Kopf des Dokumentbereichs speichert die importierte Datei auf Ihrem Computer. Auf kleinen Bildschirmen ist der Link ausgeblendet; dann erfolgt der Download über die Statusleiste. In der Statusleiste unten hat das Downloadsymbol neben dem Dateinamen dieselbe Funktion.
+
+Die gespeicherte Datei behält den Namen und das Format, das sie beim Eingang hatte. Eine XML-Rechnung bleibt eine XML-Datei, ein PDF bleibt ein PDF. Laden Sie die Datei herunter, wenn die Vorschau nicht ausreicht, zum Beispiel um die ursprüngliche Struktur einer elektronischen Rechnung, rohe Steuerzeilen oder einen Wert zu lesen, den die Vorschau anders anzeigt.
+
+Ein Download ändert weder das Dokument noch seine Genehmigungsstufe.
+
 ## Nächste Stufe prüfen
 
 Wenn eine zweite Genehmigung konfiguriert ist, wartet die Rechnung nach Ihrer ersten Genehmigung auf einen weiteren autorisierten Prüfer. Sie ist noch nicht vollständig genehmigt. Eine Ablehnung erfordert eine fachliche Klärung; Korrektur und erneute Einreichung folgen Ihrem konfigurierten Prozess.

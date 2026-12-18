@@ -4,7 +4,7 @@ Les Table columns définissent les colonnes du tableau des lignes d'un type de d
 
 **Where:** Settings → Document Processing → Document Types → carte du type de document → lien **Tables** (la page s'intitule *Table columns*). Seuls les administrateurs peuvent l'ouvrir. Cette page configure les colonnes du tableau des lignes, pas les colonnes du tableau de bord.
 
-<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-fr.png" alt="La liste Table columns du type de document Facture avec la liste déroulante Use AI d'une colonne ouverte, qui propose Default · demandé, Yes · demandé et No · non demandé"><figcaption><p>La liste Table columns. La liste déroulante <strong>Use AI</strong> d'une colonne propose <strong>Default</strong>, <strong>Yes</strong> et <strong>No</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-fr.png" alt="La liste Table columns du type de document Facture avec la liste déroulante Use AI d'une colonne ouverte, qui propose Default, Yes et No"><figcaption><p>La liste Table columns. La liste déroulante <strong>Use AI</strong> d'une colonne propose <strong>Default</strong>, <strong>Yes</strong> et <strong>No</strong>.</p></figcaption></figure>
 
 ## Ce que vous voyez
 
@@ -19,7 +19,7 @@ Chaque ligne correspond à une colonne d'une table. La liste affiche :
 | **Is Required** | Le document ne peut pas être approuvé tant que cette colonne est vide dans une ligne quelconque. |
 | **Read Only** | Les utilisateurs voient la valeur mais ne peuvent pas la modifier. |
 | **Hidden** | La colonne n'est ni affichée ni exportée. Sert à désactiver les colonnes par défaut dont vous n'avez pas besoin. |
-| **Use AI** | Sélection à trois états : Default reprend la sélection IA du type de document, Yes demande explicitement la colonne et No l'exclut du schéma de base. Ce choix est distinct de Required, Read Only et Hidden. Voir [Use AI: Default, Yes or No](editing-and-deleting-columns.md#use-ai-par-defaut-oui-ou-non). |
+| **Use AI** | Sélection à trois états : Default reprend la sélection IA du type de document, Yes demande explicitement la colonne et No l'exclut du schéma de base. Ce choix est distinct de Required, Read Only et Hidden. Voir [Use AI: Default, Yes or No](editing-and-deleting-columns.md#use-ai-default-yes-or-no). |
 | **Actions** | Icône de traduction : ouvre la boîte de dialogue *Update translation key*. Icône d'information : origine du libellé affiché (votre traduction, la valeur par défaut, la clé). Menu à trois points : *Delete*, uniquement pour les colonnes créées par votre organisation ; les colonnes par défaut peuvent seulement être masquées. |
 
 Au-dessus de la liste, un **search field** filtre les lignes (il recherche dans toutes les cellules). Les colonnes de la liste peuvent être réordonnées par glisser-déposer ; cet ordre n'est enregistré que dans votre navigateur. Deux boutons :

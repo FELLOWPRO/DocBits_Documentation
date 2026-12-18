@@ -8,7 +8,7 @@ A tela de Correspondência de PO coloca a pesquisa e as ferramentas de pedidos d
 
 Digite um número de pedido de compra em **Search purchase order number** e selecione um resultado. O ícone de filtro ao lado do campo abre as opções de pesquisa em toda a área das linhas do pedido: palavra-chave, fornecedor, status, status do pedido, intervalo de datas, valor do pedido, ordenação e número de registros. Escolha **Apply** para usar os filtros ou **Clear** para redefini-los. Filtrar a lista não realiza a correspondência nem exporta a fatura.
 
-<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-pt-20261107.png" alt="Filtro de pesquisa de pedidos de compra em toda a área das linhas do pedido, com campos de palavra-chave, fornecedor, status, datas, valor e ordenação"><figcaption><p>Abra o ícone de filtro ao lado do campo de pesquisa de pedidos de compra para mais opções de pesquisa.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-pt-20261106.png" alt="Filtro de pesquisa de pedidos de compra em toda a área das linhas do pedido, com campos de palavra-chave, fornecedor, status, datas, valor e ordenação"><figcaption><p>Abra o ícone de filtro ao lado do campo de pesquisa de pedidos de compra para mais opções de pesquisa.</p></figcaption></figure>
 
 ## Ações da barra de ferramentas
 

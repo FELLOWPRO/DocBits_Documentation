@@ -122,7 +122,7 @@ Sjablonen bieden een herbruikbaar beginpunt. Ik open de bibliotheek en de optie 
 
 **Test Manager**
 
-Test Manager bewaart testscenario’s voor Standard en Advanced workflows. Na de configuratie voeg ik representatieve invoer en verwachte resultaten toe. Alle tests uitvoeren helpt mij wijzigingen te controleren.
+Test Manager bewaart testscenario’s voor Standard en Advanced workflows. Na de configuratie voeg ik representatieve invoer en verwachte resultaten toe. Run All Tests helpt mij wijzigingen te controleren.
 
 **Card SDK**
 

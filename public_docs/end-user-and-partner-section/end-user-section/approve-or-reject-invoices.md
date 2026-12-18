@@ -46,6 +46,14 @@ Usa l’approvazione per registrare la tua decisione dopo aver verificato il con
 
 <figure><img src="../../.gitbook/assets/customer-rejected-it-1c5362ed2b6b.png" alt="Rifiuto salvato con la relativa motivazione."><figcaption><p>Rifiuto salvato con la relativa motivazione.</p></figcaption></figure>
 
+### Scaricare il file originale
+
+Il link **DOWNLOAD** in maiuscolo a destra nell'intestazione del pannello del documento salva il file importato sul computer. Sugli schermi piccoli il link è nascosto e la barra di stato è il modo per scaricare. Nella barra di stato in basso, l'icona di download accanto al nome del file fa lo stesso.
+
+Il file salvato mantiene il nome e il formato che aveva all'arrivo. Una fattura XML resta un file XML, un PDF resta un PDF. Scarica il file quando l'anteprima non basta, per esempio per leggere la struttura originale della fattura elettronica, le righe delle imposte non elaborate o un valore che l'anteprima mostra in modo diverso.
+
+Un download non modifica né il documento né la sua fase di approvazione.
+
 ## Controlla la fase successiva
 
 Quando è configurata una seconda approvazione, la tua prima approvazione lascia la fattura in attesa di un altro verificatore autorizzato. Non è ancora completamente approvata. Un rifiuto necessita di chiarimenti sul contenuto; la correzione e la nuova presentazione seguono il processo configurato.

@@ -31,7 +31,7 @@ Der Bestellnummer-Tab hat außerdem ein Aktualisierungs-Symbol zum Neuladen der 
 
 ## Tastenkombinationen
 
-Wählen Sie das Tastatur-Symbol, um die aktuelle Liste der Tastenkombinationen zu sehen. Häufige Beispiele sind **Strg+F** für die Bestellnummer-Suche, **Strg+K** zum erneuten Öffnen des Dialogs, **Strg+S** zum Speichern und **Strg+E** zum Exportieren. Maßgeblich für die vollständige Liste auf Ihrem Bildschirm ist der Dialog.
+Wählen Sie das Tastatur-Symbol, um die aktuelle Liste der Tastenkombinationen zu sehen. Häufige Beispiele sind **Ctrl+F** für die Bestellnummer-Suche, **Ctrl+K** zum erneuten Öffnen des Dialogs, **Ctrl+S** zum Speichern und **Ctrl+E** zum Exportieren. Maßgeblich für die vollständige Liste auf Ihrem Bildschirm ist der Dialog.
 
 <figure><img src="../../../.gitbook/assets/dbdc-190-po-tools-shortcuts-de.png" alt="Dialog für Tastenkombinationen auf dem deutschen PO-Abgleich-Bildschirm"><figcaption><p>Öffnen Sie das Tastatur-Symbol, um die von diesem Bildschirm unterstützten Tastenkombinationen zu sehen.</p></figcaption></figure>
 

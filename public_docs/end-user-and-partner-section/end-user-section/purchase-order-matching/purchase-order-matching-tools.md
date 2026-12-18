@@ -8,7 +8,7 @@ Nella schermata di abbinamento PO la ricerca degli ordini di acquisto e gli stru
 
 Inserisci un numero d'ordine di acquisto in **Search purchase order number** e seleziona un risultato. L'icona del filtro accanto al campo apre le opzioni di ricerca su tutta l'area delle righe dell'ordine di acquisto: Parola chiave, Fornitore, Stato, Stato dell'ordine, Dopo la data, Prima della data, Importo minimo dell'ordine, Importo massimo dell'ordine, Ordina per, Direzione di ordinamento e Numero di record da visualizzare. Scegli **Apply** per usare i filtri oppure **Clear** per reimpostarli. Filtrare l'elenco non abbina e non esporta la fattura.
 
-<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-it-20261107.png" alt="Filtro di ricerca degli ordini di acquisto su tutta l'area delle righe dell'ordine, con i campi parola chiave, fornitore, stato, date, importo e ordinamento"><figcaption><p>Apri l'icona del filtro accanto al campo di ricerca per altre opzioni di ricerca.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-it-20261106.png" alt="Filtro di ricerca degli ordini di acquisto su tutta l'area delle righe dell'ordine, con i campi parola chiave, fornitore, stato, date, importo e ordinamento"><figcaption><p>Apri l'icona del filtro accanto al campo di ricerca per altre opzioni di ricerca.</p></figcaption></figure>
 
 ## Azioni della barra degli strumenti
 

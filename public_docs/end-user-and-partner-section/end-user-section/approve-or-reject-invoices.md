@@ -46,6 +46,14 @@ Użyj zatwierdzenia, aby zapisać swoją decyzję merytoryczną dotyczącą fakt
 
 <figure><img src="../../.gitbook/assets/customer-rejected-pl-062fd82b90f4.png" alt="Zapisane odrzucenie z powodem."><figcaption><p>Zapisane odrzucenie z powodem.</p></figcaption></figure>
 
+### Pobierz oryginalny plik
+
+Link **DOWNLOAD** pisany wielkimi literami po prawej stronie nagłówka panelu dokumentu zapisuje zaimportowany plik na Twoim komputerze. Na małych ekranach link jest ukryty i pobieranie odbywa się przez pasek stanu. Na pasku stanu u dołu ikona pobierania obok nazwy pliku działa tak samo.
+
+Zapisany plik zachowuje nazwę i format, jaki miał przy imporcie. Faktura XML pozostaje plikiem XML, a PDF pozostaje PDF-em. Pobierz plik, gdy podgląd nie wystarcza, na przykład aby odczytać oryginalną strukturę faktury elektronicznej, surowe wiersze podatku lub wartość, którą podgląd pokazuje inaczej.
+
+Pobranie nie zmienia ani dokumentu, ani jego etapu zatwierdzania.
+
 ## Sprawdź następny etap
 
 Gdy skonfigurowane jest drugie zatwierdzenie, Twoje pierwsze zatwierdzenie pozostawia fakturę w oczekiwaniu na inną uprawnioną osobę sprawdzającą. Nie jest jeszcze w pełni zatwierdzona. Odrzucenie wymaga wyjaśnienia merytorycznego; korekta i ponowne przesłanie następują zgodnie ze skonfigurowanym procesem.

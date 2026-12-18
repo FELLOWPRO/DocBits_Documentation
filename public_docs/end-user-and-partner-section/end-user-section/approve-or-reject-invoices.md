@@ -46,6 +46,14 @@ Utilisez l’approbation pour enregistrer votre décision après avoir vérifié
 
 <figure><img src="../../.gitbook/assets/customer-rejected-fr-1c20c9341710.png" alt="Refus enregistré et motif conservé."><figcaption><p>Refus enregistré et motif conservé.</p></figcaption></figure>
 
+### Télécharger le fichier original
+
+Le lien **DOWNLOAD** en majuscules, à droite de l'en-tête du panneau du document, enregistre le fichier importé sur votre ordinateur. Sur les petits écrans, le lien est masqué et la barre d'état permet le téléchargement. Dans la barre d'état en bas, l'icône de téléchargement à côté du nom du fichier fait la même chose.
+
+Le fichier enregistré conserve le nom et le format qu'il avait à son arrivée. Une facture XML reste un fichier XML, un PDF reste un PDF. Téléchargez le fichier lorsque l'aperçu ne suffit pas, par exemple pour lire la structure d'origine de la facture électronique, les lignes de taxe brutes ou une valeur que l'aperçu affiche différemment.
+
+Un téléchargement ne modifie ni le document ni son étape d'approbation.
+
 ## Vérifier l'étape suivante
 
 Lorsqu'une deuxième approbation est configurée, votre première approbation laisse la facture en attente d'un autre vérificateur autorisé. Elle n'est pas encore totalement approuvée. Un rejet nécessite des clarifications métier ; la correction et la nouvelle soumission suivent votre processus configuré.

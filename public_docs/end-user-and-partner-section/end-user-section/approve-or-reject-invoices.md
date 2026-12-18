@@ -46,6 +46,14 @@ Gebruik goedkeuring om uw inhoudelijke beslissing vast te leggen over een factuu
 
 <figure><img src="../../.gitbook/assets/customer-rejected-nl-49417d7ce1df.png" alt="Bewaarde afwijzing met reden."><figcaption><p>Bewaarde afwijzing met reden.</p></figcaption></figure>
 
+### Het oorspronkelijke bestand downloaden
+
+De link **DOWNLOAD** in hoofdletters rechts in de kop van het documentpaneel slaat het geïmporteerde bestand op uw computer op. Op kleine schermen is de link verborgen en gaat het downloaden via de statusbalk. In de statusbalk onderaan doet het downloadpictogram naast de bestandsnaam hetzelfde.
+
+Het opgeslagen bestand behoudt de naam en het formaat dat het bij binnenkomst had. Een XML-factuur blijft een XML-bestand, een PDF blijft een PDF. Download het bestand wanneer de voorvertoning niet volstaat, bijvoorbeeld om de oorspronkelijke structuur van een elektronische factuur, ruwe belastingregels of een waarde te lezen die de voorvertoning anders weergeeft.
+
+Een download wijzigt noch het document noch de goedkeuringsfase.
+
 ## Controleer de volgende fase
 
 Wanneer een tweede goedkeuring is geconfigureerd, laat uw eerste goedkeuring de factuur wachten op een andere geautoriseerde beoordelaar. De factuur is nog niet volledig goedgekeurd. Een afwijzing vereist inhoudelijke opheldering; correctie en herindiening volgen uw geconfigureerde proces.

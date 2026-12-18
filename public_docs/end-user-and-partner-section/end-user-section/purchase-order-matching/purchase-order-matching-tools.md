@@ -8,7 +8,7 @@ L'écran de correspondance de bon de commande place la recherche et les outils d
 
 Saisissez un numéro de bon de commande dans **Search purchase order number** et sélectionnez un résultat. L'icône de filtre à côté de la zone de recherche ouvre les options de recherche sur toute la zone des lignes de commande : mot-clé, fournisseur, statut, statut de la commande, plage de dates, montant de la commande, tri et nombre d'enregistrements. Sélectionnez **Apply** pour utiliser les filtres ou **Clear** pour les réinitialiser. Le filtrage de la liste n'apparie et n'exporte pas la facture.
 
-<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-fr-20261107.png" alt="Filtre de recherche de bons de commande sur toute la zone des lignes de commande, avec les champs mot-clé, fournisseur, statut, dates, montant et tri"><figcaption><p>Sélectionnez l'icône de filtre à côté de la zone de recherche pour plus d'options.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-fr-20261106.png" alt="Filtre de recherche de bons de commande sur toute la zone des lignes de commande, avec les champs mot-clé, fournisseur, statut, dates, montant et tri"><figcaption><p>Sélectionnez l'icône de filtre à côté de la zone de recherche pour plus d'options.</p></figcaption></figure>
 
 ## Actions de la barre d'outils
 

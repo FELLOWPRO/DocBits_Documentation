@@ -1,6 +1,6 @@
 # Eén toegewezen gebruikersvoorwaarde
 
-<figure><img src="../../../../.gitbook/assets/workflow_card_condition_user_is_isnot_v2-nl-nl.png" alt="Eén toegewezen gebruikersvoorwaarde, Versie 2" width="634"><figcaption><p>Versie 2</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_user_is_isnot_v2-nl-nl.png" alt="Eén toegewezen gebruikersvoorwaarde, Versie 2" width="634"><figcaption><p>Versie 2</p></figcaption></figure>
 
 **Doel**
 
@@ -49,4 +49,4 @@ De workflow-kaart "Single Assigned User Condition" is essentieel voor nauwkeurig
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
 
-**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../workflow-logs.md)
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../../workflow-logs.md)

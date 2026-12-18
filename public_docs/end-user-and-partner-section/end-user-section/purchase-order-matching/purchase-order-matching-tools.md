@@ -8,7 +8,7 @@ Het PO-matching scherm plaatst het zoeken naar inkooporders en de hulpmiddelen b
 
 Voer een inkoopordernummer in bij **Search purchase order number** en selecteer een resultaat. Het filterpictogram naast het veld opent de zoekopties over het hele gebied van de inkooporderregels: trefwoord, leverancier, status, bestelstatus, datumbereik, bestelbedrag, sorteervolgorde en aantal records. Kies **Apply** om de filters te gebruiken of **Clear** om ze te wissen. Het filteren van de lijst matcht of exporteert de factuur niet.
 
-<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-nl-20261107.png" alt="Zoekfilter voor inkooporders over het gebied van de inkooporderregels, met velden voor trefwoord, leverancier, status, datums, bedrag en sortering"><figcaption><p>Open het filterpictogram naast het zoekveld voor meer zoekopties.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-matching-tools-filter-nl-20261106.png" alt="Zoekfilter voor inkooporders over het gebied van de inkooporderregels, met velden voor trefwoord, leverancier, status, datums, bedrag en sortering"><figcaption><p>Open het filterpictogram naast het zoekveld voor meer zoekopties.</p></figcaption></figure>
 
 ## Acties in de werkbalk
 

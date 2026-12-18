@@ -46,6 +46,14 @@ Utilice la aprobación para dejar constancia de su decisión tras revisar una fa
 
 <figure><img src="../../.gitbook/assets/customer-rejected-es-ff5f8b65f333.png" alt="Rechazo guardado con su motivo."><figcaption><p>Rechazo guardado con su motivo.</p></figcaption></figure>
 
+### Descargar el archivo original
+
+El enlace **DOWNLOAD** en mayúsculas a la derecha del encabezado del panel del documento guarda el archivo importado en su ordenador. En pantallas pequeñas el enlace está oculto y la barra de estado es la forma de descargar. En la barra de estado de la parte inferior, el icono de descarga junto al nombre del archivo hace lo mismo.
+
+El archivo guardado conserva el nombre y el formato que tenía al llegar. Una factura XML sigue siendo un archivo XML y un PDF sigue siendo un PDF. Descargue el archivo cuando la vista previa no sea suficiente, por ejemplo para leer la estructura original de la factura electrónica, las líneas de impuestos sin procesar o un valor que la vista previa muestra de forma distinta.
+
+Una descarga no modifica ni el documento ni su etapa de aprobación.
+
 ## Comprobar la siguiente etapa
 
 Cuando se configura una segunda aprobación, su primera aprobación deja la factura esperando a otro revisor autorizado. Aún no está completamente aprobada. Un rechazo necesita aclaración del contenido; la corrección y la nueva presentación siguen su proceso configurado.

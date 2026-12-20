@@ -45,7 +45,7 @@ Each group entry has a **⋮** (more actions) menu. The details pane on the righ
 
 <figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207.png" alt="Create new group dialog with a group name that contains a space and an exclamation mark and the message Spaces and special characters are not allowed"><figcaption><p>The group name accepts only letters, digits and underscores. Anything else is rejected with a message.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207.png" alt="Add User dialog for a group with the field Select User and the option Remove From Other Groups"><figcaption><p>Adding a user to a group. The option **Remove From Other Groups** is set to **No** by default.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207.png" alt="Add User dialog for a group with the field Select User and the option Remove From Other Groups"><figcaption><p>Adding a user to a group. The option <strong>Remove From Other Groups</strong> is set to <strong>No</strong> by default.</p></figcaption></figure>
 
 If a user cannot see a document or action they should, see [Troubleshooting](troubleshooting.md).
 

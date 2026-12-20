@@ -45,4 +45,4 @@ Deleting is permanent and removes the user from your organization and from all i
 2. Choose **Delete** in the user's row menu (or **Delete User** on the detail page).
 3. Confirm with **Delete User**.
 
-<figure><img src="../../../../../.gitbook/assets/users-delete-dialog-20261207.png" alt="Confirmation dialog Delete User with the warning that the user and all assigned permissions are removed permanently, and the buttons Cancel and Delete User"><figcaption><p>The confirmation dialog. Use **Cancel** if you are not sure.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-delete-dialog-20261207.png" alt="Confirmation dialog Delete User with the warning that the user and all assigned permissions are removed permanently, and the buttons Cancel and Delete User"><figcaption><p>The confirmation dialog. Use <strong>Cancel</strong> if you are not sure.</p></figcaption></figure>

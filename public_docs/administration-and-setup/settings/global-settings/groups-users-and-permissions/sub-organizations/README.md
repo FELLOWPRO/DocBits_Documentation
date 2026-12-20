@@ -28,7 +28,7 @@ The two can be combined. Do not create a sub-organization only to restrict what 
 | **Description** | A brief description of the sub-organization's purpose; shown as "-" if empty. |
 | **Actions** | Row menu with **Manage users**, **Edit** and **Delete**. |
 
-<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207.png" alt="Sub-organization list with the row Actions menu open, showing Manage users, Edit and Delete"><figcaption><p>The row's **Actions** menu with **Manage users**, **Edit** and **Delete**. Some names and descriptions are placeholders.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207.png" alt="Sub-organization list with the row Actions menu open, showing Manage users, Edit and Delete"><figcaption><p>The row's <strong>Actions</strong> menu with <strong>Manage users</strong>, <strong>Edit</strong> and <strong>Delete</strong>. Some names and descriptions are placeholders.</p></figcaption></figure>
 
 Use the **Search Sub-Organization** bar to find sub-organizations by name; the list filters while you type. The columns can be sorted and reordered by dragging; DocBits remembers your sort order.
 

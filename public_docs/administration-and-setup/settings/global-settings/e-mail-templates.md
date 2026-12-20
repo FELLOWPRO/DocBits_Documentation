@@ -31,6 +31,8 @@ Dynamic fields are replaced with document data when the email is sent. Insert th
 * `{{supplier_name}}` — the supplier name
 * `{{total_amount}}` — the total amount
 * `{{status}}` — the current document status
+* `{{doc_id}}` — the document's ID
+* `{{document_url}}` — a link that opens the document in the view that matches its status
 
 ## **Sending a Test Email**
 

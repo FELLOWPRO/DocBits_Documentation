@@ -26,7 +26,7 @@ Access Control is part of the Groups & Permissions system. Switch it on with the
 2. In the group navigator, open the **⋮** menu of the group you want to configure, such as PROCUREMENT\_DIRECTOR.
 3. Select **Manage Access Control**.
 
-<figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Open a group&#39;s row menu and choose Manage Access Control"><figcaption><p>On the Groups and Permissions page, open a group's <strong>⋮</strong> menu and choose <strong>Manage Access Control</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Open a group's row menu and choose Manage Access Control"><figcaption><p>On the Groups and Permissions page, open a group's <strong>⋮</strong> menu and choose <strong>Manage Access Control</strong>.</p></figcaption></figure>
 
 ## The Access Control page
 
@@ -61,7 +61,7 @@ The **Access** column shows a badge, **ENABLED** or **Disabled**, which you clic
 
 The last row, **Unclassified**, covers documents that have no document type yet. It is always enabled, offers only **Everyone** and **Owner** (default **Owner**) and has no approval columns.
 
-<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207.png" alt="Bottom of the Access Control matrix with the row Unclassified, which is enabled and offers only the scope Owner in five columns"><figcaption><p>The **Unclassified** row at the end of the matrix.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207.png" alt="Bottom of the Access Control matrix with the row Unclassified, which is enabled and offers only the scope Owner in five columns"><figcaption><p>The <strong>Unclassified</strong> row at the end of the matrix.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/access_control_matrix.png" alt="Access Control permission matrix"><figcaption><p>The document-type permission matrix. Here the <strong>Invoice</strong> type is enabled and its actions are set to different access scopes; the other types are disabled.</p></figcaption></figure>
 

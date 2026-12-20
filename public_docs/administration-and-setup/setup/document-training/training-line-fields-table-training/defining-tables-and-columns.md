@@ -22,7 +22,7 @@ The toolbar includes automatic table detection. Check its result against the doc
 
 For a manual selection, choose the pencil tool and drag a rectangle around the column headings and line items. Exclude totals below the table.
 
-<figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_4.png" alt="Unsaved table area around the fictional invoice&#x27;s line items."><figcaption><p>Unsaved table area around the fictional invoice's line items.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_4.png" alt="Unsaved table area around the fictional invoice's line items."><figcaption><p>Unsaved table area around the fictional invoice's line items.</p></figcaption></figure>
 
 ## Position the column separators
 

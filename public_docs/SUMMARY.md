@@ -983,6 +983,7 @@
 * [Datenspeicherung, Aufbewahrung und Löschung](security/data-storage-and-retention.md)
 * [Datenschutzerklärung zur Chrome-Erweiterung DocBits Company Brain](security/company-brain-chrome-privacy.md)
 * [Datenschutzerklärung zur Mac-App DocBits Company Brain](security/company-brain-mac-privacy.md)
+* [Datenschutzerklärung zur Windows-App DocBits Company Brain](security/company-brain-windows-privacy.md)
 * [Sichere Speicherung von Zugangsdaten](security/secure-storage-of-credentials.md)
 * [Verschlüsselung gespeicherter Daten](security/encryption-at-rest.md)
 * [Cookies und Browserspeicher](security/cookies-and-browser-storage.md)

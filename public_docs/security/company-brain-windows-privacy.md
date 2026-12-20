@@ -25,3 +25,5 @@ Die App hält die Anmeldung im Arbeitsspeicher. Beim Abmelden verwirft sie die S
 ## Kontakt und Rechte
 
 Für Fragen zu deinen Arbeitsdaten ist deine Organisation zuständig. Für Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragung, Widerspruch oder den Widerruf einer Einwilligung erreichst du FELLOWPRO unter compliance@fellowpro.com und den Datenschutzbeauftragten unter info@datenbeschuetzerin.de. Du kannst dich an eine Datenschutzaufsichtsbehörde wenden.
+
+Verwendest du einen Mac? Lies die [Datenschutzerklärung zur Mac-App](company-brain-mac-privacy.md).

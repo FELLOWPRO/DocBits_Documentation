@@ -43,6 +43,6 @@ Wählen Sie eine absolute Toleranz für einen festen Betrag und eine prozentuale
 4. Überprüfen Sie bei mehreren Zeilen „Any vs. All“ anhand einer bestandenen und einer fehlerhaften Zeile.
 5. Überprüfen Sie die verglichenen Werte des Protokolls, die ausgewählten Seiten, den Operator und die Toleranz und überprüfen Sie dann den resultierenden Workflow-Zweig.
 
-Eine nicht übereinstimmende Bestellung, ein nicht numerischer Wert und eine falsche Geschäftsbedingung sind unterschiedliche Ergebnisse. Behandeln Sie fehlende Daten nicht als erfolgreichen Abgleich. Für Gebühren verwenden Sie [Any / All Charges](../and/compare-with-purchase-order/any-all-charges.md), was das Verhalten bei fehlenden Ladungen und v2/v3 separat erklärt.
+Eine nicht übereinstimmende Bestellung, ein nicht numerischer Wert und eine falsche Geschäftsbedingung sind unterschiedliche Ergebnisse. Behandeln Sie fehlende Daten nicht als erfolgreichen Abgleich. Für Gebühren verwenden Sie [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md), was das Verhalten bei fehlenden Ladungen und v2/v3 separat erklärt.
 
 Fahren Sie mit dem [PO Matching Guide](../and/compare-with-purchase-order/po-matching-complete-guide.md)] und der individuellen Kartenreferenz für die übrigen Felder fort.

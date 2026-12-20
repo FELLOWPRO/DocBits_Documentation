@@ -2,9 +2,9 @@
 
 <figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v2.png" alt="Workflow card Compare with Purchase Order: Any/All charges are Operator tolerances compared with purchase order and tolerances of Tolerance Amount Tolerance Type, version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v3.png" alt="Workflow card Compare with Purchase Order: Any/All charges must be Operator tolerances of Tolerance Amount Tolerance Type compared to the matched purchase order&#x27;s charge, with a setting for charges that exist on only one side, version 3" width="634"><figcaption><p>Version 3</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v3.png" alt="Workflow card Compare with Purchase Order: Any/All charges must be Operator tolerances of Tolerance Amount Tolerance Type compared to the matched purchase order's charge, with a setting for charges that exist on only one side, version 3" width="634"><figcaption><p>Version 3</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v4.png" alt="Workflow card Compare with Purchase Order: Any/All charges must be Operator tolerances of Tolerance Amount Tolerance Type compared to the matched Purchase Order&#x27;s charge; a charge of 0.00 is compared as well. If a charge exists on only one side (document or PO), Missing Data Behaviour, version 4" width="634"><figcaption><p>Version 4</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_compare_charges_to_po_v4.png" alt="Workflow card Compare with Purchase Order: Any/All charges must be Operator tolerances of Tolerance Amount Tolerance Type compared to the matched Purchase Order's charge; a charge of 0.00 is compared as well. If a charge exists on only one side (document or PO), Missing Data Behaviour, version 4" width="634"><figcaption><p>Version 4</p></figcaption></figure>
 
 ## **Purpose:**
 

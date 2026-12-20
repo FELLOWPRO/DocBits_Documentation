@@ -382,7 +382,7 @@ invoice_number=INV
 assigned_to=""
 ```
 
-<figure><img src="../../../.gitbook/assets/s150-quick_search_shortcut_13_assignee_prefix.png" alt="Filter by an empty assignee: assigned_to=&#x22;&#x22;."><figcaption><p>Filter by an empty assignee: assigned_to="".</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-quick_search_shortcut_13_assignee_prefix.png" alt="Filter by an empty assignee: assigned_to=&quot;&quot;."><figcaption><p>Filter by an empty assignee: assigned_to="".</p></figcaption></figure>
 
 #### Currency query
 

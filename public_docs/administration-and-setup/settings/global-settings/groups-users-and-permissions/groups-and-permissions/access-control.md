@@ -26,7 +26,7 @@ Access Control is part of the Groups & Permissions system. Switch it on with the
 2. In the group navigator, open the **⋮** menu of the group you want to configure, such as PROCUREMENT\_DIRECTOR.
 3. Select **Manage Access Control**.
 
-<figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Open a group&#39;s row menu and choose Manage Access Control"><figcaption><p>On the Groups and Permissions page, open a group's <strong>⋮</strong> menu and choose <strong>Manage Access Control</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Open a group's row menu and choose Manage Access Control"><figcaption><p>On the Groups and Permissions page, open a group's <strong>⋮</strong> menu and choose <strong>Manage Access Control</strong>.</p></figcaption></figure>
 
 ## The Access Control page
 

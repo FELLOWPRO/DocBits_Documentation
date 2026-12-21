@@ -43,6 +43,6 @@ Choisissez une tolérance absolue pour un montant fixe et une tolérance en pour
 4. Avec plusieurs lignes, vérifiez Any versus All en utilisant une ligne de réussite et une ligne d'échec.
 5. Inspectez les valeurs comparées du journal, les côtés sélectionnés, l'opérateur et la tolérance, puis vérifiez la branche de flux de travail résultante.
 
-Un bon de commande sans correspondance, une valeur non numérique et une fausse condition commerciale sont des résultats différents. Ne considérez pas les données manquantes comme une correspondance réussie. Pour les frais, utilisez [Any / All Charges](../and/compare-with-purchase-order/any-all-charges.md), qui explique séparément le comportement des frais manquants et v2/v3.
+Un bon de commande sans correspondance, une valeur non numérique et une fausse condition commerciale sont des résultats différents. Ne considérez pas les données manquantes comme une correspondance réussie. Pour les frais, utilisez [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md), qui explique séparément le comportement des frais manquants et v2/v3.
 
 Continuez avec le [PO Matching Guide](../and/compare-with-purchase-order/po-matching-complete-guide.md) et la référence de carte individuelle pour ses champs restants.

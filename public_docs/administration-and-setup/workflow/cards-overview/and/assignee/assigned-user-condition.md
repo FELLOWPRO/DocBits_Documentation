@@ -49,4 +49,4 @@ La carte de Workflow « Assigned User Condition » est un outil essentiel pour g
 
 Il s’agit d’une configuration illustrative et du résultat attendu. Utilisez les champs, utilisateurs et groupes configurés dans votre organisation de test ; cela ne veut pas dire que cet exemple a été exécuté.
 
-**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../../workflow-learning-path/assignment-task-sequential.md) · [Journaux de Workflow](../../../workflow-logs.md)
+**Guides associés** · [P1 : distinguer affectation, tâche et approbation séquentielle](../../../masterclass/assignment-task-sequential.md) · [Journaux de Workflow](../../../workflow-logs.md)

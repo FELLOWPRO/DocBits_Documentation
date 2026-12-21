@@ -101,4 +101,4 @@
 
 “Any / All Charges”卡片可自动检查已开票或已确认的附加费用是否与订购的附加费用一致。由于版本 3 和 4 会将两侧都没有费用视为一致，没有附加费用的文档无需人工干预即可通过；只出现在一侧的费用则会被拦截以供审核，除非明确允许这种情况。
 
-**相关指南** · [明确容差与采购订单比较方向](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching 卡 - 完整指南](../../po-matching-complete-guide.md)
+**相关指南** · [明确容差与采购订单比较方向](../../../masterclass/tolerances-and-po.md) · [PO Matching 卡 - 完整指南](../../po-matching-complete-guide.md)

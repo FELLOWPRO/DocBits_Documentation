@@ -49,4 +49,4 @@
 
 这是说明性配置和预期结果。使用测试组织中配置的字段、用户和组；这并不是说这个例子已经被执行了。
 
-**相关指南** · [P1：区分分配、任务与顺序审批](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)
+**相关指南** · [P1：区分分配、任务与顺序审批](../../../masterclass/assignment-task-sequential.md) · [Workflow Logs](../../../workflow-logs.md)

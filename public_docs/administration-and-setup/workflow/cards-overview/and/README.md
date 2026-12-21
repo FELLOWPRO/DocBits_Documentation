@@ -6,7 +6,7 @@
 
 ## 与采购订单比较
 
-使用这些卡将订单或发票数据与采购订单进行比较，例如单价、承诺的交货日期、费用或数量。选择字段、Operator 以及所选卡要求的任何容差。各卡参见[与采购订单比较](compare-with-purchase-order/)。
+使用这些卡将订单或发票数据与采购订单进行比较，例如单价、承诺的交货日期、费用或数量。选择字段、运算符以及所选卡要求的任何容差。各卡参见[与采购订单比较](compare-with-purchase-order/)。
 
 <figure><img src="../../../../.gitbook/assets/prior-u035-zh.png" alt="采购订单比较条件。"><figcaption><p>采购订单比较条件。</p></figcaption></figure>
 
@@ -42,7 +42,7 @@
 
 ## 表格
 
-这些卡检查文档表格行。可见选项包括日期检查、文本模式、保质期和列之间的比较。在选择 Operator 或模式之前，请选择表格名称和列名称。请参阅[表格](table/)。
+这些卡检查文档表格行。可见选项包括日期检查、文本模式、保质期和列之间的比较。在选择运算符或模式之前，请选择表格名称和列名称。请参阅[表格](table/)。
 
 <figure><img src="../../../../.gitbook/assets/prior-u041-zh.png" alt="数据表格条件。"><figcaption><p>数据表格条件。</p></figcaption></figure>
 

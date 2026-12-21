@@ -40,7 +40,7 @@ Poproś Claude'a o wyjaśnienie wyniku testu, gdy ścieżka zachowuje się inacz
 
 ## Czytaj dalej w dokumentacji
 
-- [Workflows & Cards z DocFlow MCP](../../docflow-mcp/README.md)
-- [Narzędzia Workflow](../../docflow-mcp/workflow-tools.md)
-- [Narzędzia Card SDK dla programistów](../../docflow-mcp/card-sdk-tools.md)
+- [Workflows & Cards z DocFlow MCP](../docflow-mcp/README.md)
+- [Narzędzia Workflow](../docflow-mcp/workflow-tools.md)
+- [Narzędzia Card SDK dla programistów](../docflow-mcp/card-sdk-tools.md)
 - [Zobacz wszystkie przykłady wideo](README.md)

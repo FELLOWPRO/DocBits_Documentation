@@ -101,4 +101,4 @@ La versión 2 también compara cargo por cargo y combina los resultados a nivel 
 
 La tarjeta "Any / All Charges" automatiza la comprobación de que los cargos adicionales facturados o confirmados se corresponden con los cargos adicionales pedidos. Como la ausencia de cargos en ambos lados cuenta como coincidencia en las versiones 3 y 4, los documentos sin cargos adicionales pasan sin intervención manual, mientras que los cargos que aparecen en un solo lado se retienen para su revisión, salvo que ello se permita deliberadamente.
 
-**Guías relacionadas** · [Definir explícitamente la dirección de referencia de tolerancias y PO](../../../workflow-learning-path/tolerances-and-po.md) · [Tarjetas de PO Matching - Guía completa](../../po-matching-complete-guide.md)
+**Guías relacionadas** · [Definir explícitamente la dirección de referencia de tolerancias y PO](../../../masterclass/tolerances-and-po.md) · [Tarjetas de PO Matching - Guía completa](../../../and/compare-with-purchase-order/po-matching-complete-guide.md)

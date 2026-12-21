@@ -40,7 +40,7 @@ Claude um die Erklärung eines Testergebnisses bitten, wenn sich eine Route ande
 
 ## Weiter in der Dokumentation
 
-- [Workflows & Cards mit DocFlow MCP](../../docflow-mcp/README.md)
-- [Workflow-Tools](../../docflow-mcp/workflow-tools.md)
-- [Card-SDK-Tools für Entwickler](../../docflow-mcp/card-sdk-tools.md)
+- [Workflows & Cards mit DocFlow MCP](../docflow-mcp/README.md)
+- [Workflow-Tools](../docflow-mcp/workflow-tools.md)
+- [Card-SDK-Tools für Entwickler](../docflow-mcp/card-sdk-tools.md)
 - [Alle Video-Beispiele ansehen](README.md)

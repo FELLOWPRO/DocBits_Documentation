@@ -43,6 +43,6 @@ Wybierz tolerancję bezwzględną dla stałej kwoty i tolerancję procentową dl
 4. W przypadku kilku linii zweryfikuj Dowolny kontra Wszystkie, używając jednej linii spełniającej i jednej zakończonej niepowodzeniem.
 5. Sprawdź porównane wartości dziennika, wybrane strony, operatora i tolerancję, a następnie zweryfikuj wynikową gałąź przepływu pracy.
 
-Niedopasowane zamówienie zakupu, wartość nieliczbowa i fałszywy warunek biznesowy to różne wyniki. Nie traktuj brakujących danych jako udanego dopasowania. W przypadku opłat użyj opcji [Wszystkie/Wszystkie opłaty](../and/compare-with-purchase-order/any-all-charges.md), która osobno wyjaśnia zachowanie braku ładunku oraz wersję 2/v3.
+Niedopasowane zamówienie zakupu, wartość nieliczbowa i fałszywy warunek biznesowy to różne wyniki. Nie traktuj brakujących danych jako udanego dopasowania. W przypadku opłat użyj opcji [Wszystkie/Wszystkie opłaty](and/compare-with-purchase-order/any-all-charges.md), która osobno wyjaśnia zachowanie braku ładunku oraz wersję 2/v3.
 
 Kontynuuj, korzystając z [Przewodnika dopasowywania PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) i indywidualnego odniesienia do karty w pozostałych polach.

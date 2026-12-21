@@ -49,4 +49,4 @@ Karta workflow "Single Assigned User Condition" jest niezbędna do precyzyjnego,
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
 
-**Powiązane instrukcje** · [P1: przypisanie, zadania i zatwierdzanie sekwencyjne](../../../workflow-learning-path/assignment-task-sequential.md) · [Logi workflow](../../../workflow-logs.md)
+**Powiązane instrukcje** · [P1: przypisanie, zadania i zatwierdzanie sekwencyjne](../../../masterclass/assignment-task-sequential.md) · [Logi workflow](../../../workflow-logs.md)

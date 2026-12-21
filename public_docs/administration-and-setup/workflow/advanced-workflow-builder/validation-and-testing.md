@@ -153,6 +153,16 @@ A false condition can lead to an expected alternative and a successful workflow.
 
 Overall test duration can include setup and document loading. Per-node durations describe the individual operations; the measurements need not add up exactly.
 
+## Field references in cards and test results
+
+A card that uses a document field stores a field reference. The builder resolves this reference to the field's current name:
+
+- **Field Name** on the card and the badge of the collapsed card show the name from the document type. Renaming the field there updates the displayed name; the stored reference stays until you choose another field.
+- [Workflow Logs](../workflow-logs.md) and test snapshots in [Test Manager](../test-manager.md) show the field name for stored references.
+- If the field no longer exists, the card shows the first eight characters of the stored reference.
+- Copying a card into another organisation carries the field names. When you paste and save the card there, that organisation resolves the names to its own fields.
+- Test runs compare a field reference by its current field name. Holding the same field once by its name and once by its stored reference does not mark the card as changed since this run.
+
 ## Repeatable tests
 
 Use [Test Manager](../test-manager.md) for saved regression scenarios. Cover:

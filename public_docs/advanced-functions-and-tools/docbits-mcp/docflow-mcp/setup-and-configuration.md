@@ -12,7 +12,7 @@ De afsluitende schuine streep is belangrijk — `https://docflow.docbits.com/v3/
 
 ## Authenticatie
 
-Alle MCP-verzoeken vereisen een geldige DocBits API-sleutel. U vindt uw API-sleutel onder **Instellingen > Integratie** in de DocBits-gebruikersinterface.
+Alle MCP-verzoeken vereisen een geldige DocBits API-sleutel. U vindt uw API-sleutel onder **Settings > Integration** in de DocBits-gebruikersinterface.
 
 De server accepteert de sleutel via een van deze headers:
 

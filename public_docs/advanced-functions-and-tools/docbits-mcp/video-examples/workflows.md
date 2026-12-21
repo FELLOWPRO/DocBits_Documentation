@@ -40,7 +40,7 @@ Vraag Claude een testresultaat uit te leggen wanneer een route zich anders gedra
 
 ## Verder in de documentatie
 
-- [Workflows en kaarten met DocFlow MCP](../../docflow-mcp/README.md)
-- [Workflow-tools](../../docflow-mcp/workflow-tools.md)
-- [Card SDK-tools voor ontwikkelaars](../../docflow-mcp/card-sdk-tools.md)
+- [Workflows en kaarten met DocFlow MCP](../docflow-mcp/README.md)
+- [Workflow-tools](../docflow-mcp/workflow-tools.md)
+- [Card SDK-tools voor ontwikkelaars](../docflow-mcp/card-sdk-tools.md)
 - [Bekijk alle video-voorbeelden](README.md)

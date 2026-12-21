@@ -2,81 +2,30 @@
 description: DocBits Workflow Engine
 ---
 
-# Flujo de trabajo
+# Workflow
 
-<figure><img src="../../.gitbook/assets/workflow-list-search-detail-es.png" alt="Vista parcial de la búsqueda y de las columnas Nombre y Tipo de la lista de flujos de trabajo. Los valores privados están ocultos."><figcaption><p>Vista parcial de la búsqueda y de las columnas Nombre y Tipo de la lista de flujos de trabajo. Los valores privados están ocultos.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-list-search-detail-es.png" alt="Vista parcial de la búsqueda y de las columnas Nombre y Tipo de la lista de Workflows. Los valores privados están ocultos."><figcaption><p>Vista parcial de la búsqueda y de las columnas Nombre y Tipo de la lista de Workflows. Los valores privados están ocultos.</p></figcaption></figure>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4" %}
+## DocBits Workflow Engine: Simplificación de la automatización de procesos
 
-**Vídeo:** Términos de Workflow: qué es qué · 1:19 · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.vtt)
+### Entender y preparar los Workflows <a href="#workflow-orientation" id="workflow-orientation"></a>
 
-<details>
-
-<summary>Transcripción</summary>
-
-**Las palabras de los vídeos** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=0.25)
-
-Los vídeos repiten algunas palabras. Esto es lo que significa cada una.
-
-**Estándar y Advanced** · [0:04](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=4.783)
-
-Un Workflow es un conjunto de reglas para documentos. Hay dos tipos.
-
-**Estándar: una lista fija** · [0:09](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=9.783)
-
-Un Workflow Estándar es una lista fija: tarjetas Cuando, Y y Entonces, de arriba abajo.
-
-**Advanced: un lienzo** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=16.483)
-
-Un Advanced Workflow es un lienzo donde coloca tarjetas libremente y las conecta.
-
-**Cuando, Y, Entonces** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=23.716)
-
-Las tarjetas hacen el trabajo. Una tarjeta Cuando decide a qué documentos se aplica el Workflow. Las tarjetas Y comprueban condiciones. Las tarjetas Entonces actúan: asignan o exportan.
-
-**Toda tarjeta es un nodo, no todo nodo es una tarjeta** · [0:36](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=36.316)
-
-Todo en el lienzo es un nodo. Cada tarjeta es un nodo, pero no todo nodo es una tarjeta: O, Esperar a CUALQUIERA y Esperar a TODOS unen caminos, y las notas solo tienen texto.
-
-**Una entrada, tres salidas** · [0:47](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=47.416)
-
-Una tarjeta tiene una entrada y hasta tres salidas: éxito, condición fallida en naranja y error en rojo.
-
-**Las conexiones forman el camino** · [0:55](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=55.116)
-
-Una conexión va de una salida a la entrada del nodo siguiente. Las conexiones que sigue un documento son su camino.
-
-**Variables** · [1:01](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=61.883)
-
-Variables: los valores de los campos de una tarjeta. Las variables de Workflow guardan valores para después.
-
-**Ejecución y prueba** · [1:08](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=68.583)
-
-Una ejecución es el Workflow trabajando con un documento real; su registro muestra el camino. Una prueba ejecuta el lienzo con un documento que usted elige, y las acciones solo se simulan.
-
-</details>
-
-## Motor de Flujo de Trabajo DocBits: Simplificación de la Automatización de Procesos
-
-### Introducción
-
-### Entender y preparar los workflows <a id="workflow-orientation"></a>
-
-Recorra la cuenta de prueba real de DocBits: ocho ejecuciones en el panel, dos workflows guardados con un orden de ejecución de 100/200 y tres escenarios de prueba superados. El tutorial también explica los workflows Standard y Advanced, las licencias, las plantillas y el Card SDK.
+Recorra la cuenta de prueba real de DocBits: ocho ejecuciones en el Dashboard, dos Workflows guardados con un orden de ejecución de 100/200 y tres escenarios de prueba superados. El tutorial también explica los Workflows Standard y Advanced, las licencias, las plantillas y el Card SDK.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4" %}
 
 [Ver con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.html) · [Abrir vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.vtt) · [Transcripción](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.txt) · 2:59
 
 <details>
+
 <summary>Capítulos y transcripción</summary>
 
 | Capítulo | Inicio |
 | --- | --- |
 | Conocer al administrador | [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=0.000) |
 | Organización y acceso | [0:01](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=1.750) |
-| Panel y filtros | [0:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=14.333) |
-| Lista de workflows | [0:51](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=51.542) |
+| Dashboard y filtros | [0:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=14.333) |
+| Lista de Workflows | [0:51](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=51.542) |
 | Orden de ejecución | [1:05](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=65.458) |
 | Standard Workflow | [1:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=82.208) |
 | Advanced Workflow | [1:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-orientation-admin/v1/es.mp4#t=94.458) |
@@ -92,78 +41,129 @@ Administro DocBits.
 
 **Organización y acceso**
 
-Bueno, primero compruebo la organización que aparece arriba. Estos ajustes de workflow pertenecen a la organización seleccionada. En esta demostración uso nuestra cuenta de pruebas de documentación.
+Bueno, primero compruebo la organización que aparece arriba. Estos ajustes de Workflow pertenecen a la organización seleccionada. En esta demostración uso nuestra cuenta de pruebas de documentación.
 
-**Panel y filtros**
+**Dashboard y filtros**
 
-El panel de workflows ofrece una visión general. Para esta vista, he ejecutado manualmente dos workflows de formación ocho veces con una factura de ejemplo. Aquí veo ocho ejecuciones en total y seis ejecuciones correctas. En dos ejecuciones no se cumplió la condición del importe. La tasa de éxito también incluye estas comprobaciones finalizadas correctamente. Filtro por nombre de workflow y compruebo el intervalo de fechas. Los contadores y el gráfico cambian con la selección. A la derecha alterno entre workflows guardados y escenarios de prueba. Las ejecuciones del Test Manager se cuentan por separado.
+El Dashboard de Workflows me da la visión general. Para esta vista, he ejecutado manualmente dos Workflows de formación ocho veces con una factura de ejemplo. Aquí veo ocho ejecuciones en total y seis ejecuciones correctas. En dos ejecuciones no se cumplió la condición del importe. La tasa de éxito también incluye estas comprobaciones finalizadas correctamente. Filtro por nombre de Workflow y compruebo el intervalo de fechas. Los contadores y el gráfico cambian con la selección. A la derecha alterno entre Workflows guardados y escenarios de prueba. Las ejecuciones del Test Manager se cuentan por separado.
 
-**Lista de workflows**
+**Lista de Workflows**
 
-En la lista administro cada workflow. Reviso el nombre, el tipo Standard o Advanced, el orden de ejecución, el desencadenante y las acciones disponibles. Busco un workflow existente antes de crear otro.
+En la Workflow List administro cada Workflow individual. Reviso el nombre, el tipo Standard o Advanced, el orden de ejecución, el desencadenante y las acciones disponibles. La búsqueda me ayuda a encontrar un Workflow existente antes de crear otro.
 
 **Orden de ejecución**
 
-El orden de ejecución importa cuando varios workflows modifican el mismo documento. Compruebo cuál debe ejecutarse primero y qué datos necesita el siguiente. Aquí la revisión de factura tiene el orden cien y la siguiente comprobación doscientos. Los valores menores se ejecutan primero.
+El orden de ejecución importa cuando varios Workflows modifican el mismo documento. Compruebo cuál debe ejecutarse primero y qué datos necesita el siguiente. Aquí la revisión de factura tiene el orden cien y la siguiente comprobación doscientos. Los valores menores se ejecutan primero.
 
 **Standard Workflow**
 
-Para una regla lineal elijo Standard Workflow. **Cuando** define el desencadenante, **Y** añade condiciones y **Entonces** ejecuta las acciones. La biblioteca ofrece las tarjetas disponibles.
+Para una regla lineal elijo Standard Workflow. **When** define el desencadenante, **And** añade condiciones y **Then** ejecuta las acciones. La biblioteca de tarjetas contiene los componentes disponibles.
 
 **Advanced Workflow**
 
-Para rutas alternativas uso Advanced Workflow. Esta vista previa muestra Start y conexiones explícitas. El éxito, una condición no cumplida y un error pueden seguir rutas diferentes. La posición de las tarjetas no define el orden.
+Para rutas alternativas uso Advanced Workflow. Esta vista previa del diseñador muestra Start y conexiones explícitas. El éxito, una condición no cumplida y un error pueden seguir rutas diferentes. La posición de las tarjetas no define el orden de ejecución.
 
 **Licencias**
 
-En Licencia reviso por separado Workflow y Advanced Workflow. Aquí ambos están inactivos. El diálogo muestra las suscripciones disponibles. Cierro esta consulta sin cambiar la suscripción. Abrir el diseñador no activa el motor.
+En License reviso por separado el módulo básico Workflow y Advanced Workflow. Aquí ambos están inactivos. El diálogo del plan muestra las suscripciones disponibles. Cierro esta consulta sin cambiar la suscripción. Una vista previa del diseñador no es un motor de Workflow activo.
 
 **Plantillas**
 
-Las plantillas permiten reutilizar un punto de partida. Abro su biblioteca y la opción de plantillas predeterminadas. Siempre reviso los campos, destinatarios y acciones para mi propio proceso.
+Las plantillas me ayudan a reutilizar un punto de partida. Inspecciono la biblioteca de plantillas y su opción de plantilla predeterminada. Aun así, reviso cada campo, destinatario y acción antes de usar una plantilla para mi propio proceso.
 
 **Test Manager**
 
-Test Manager guarda escenarios de prueba para workflows Standard y Advanced. Tras configurar el workflow, añado entradas representativas y resultados esperados. Ejecutar todas las pruebas permite comprobar los cambios.
+Test Manager guarda escenarios de prueba para Workflows Standard y Advanced. Tras configurar un Workflow, añado entradas representativas y resultados esperados. Run All Tests me ayuda a comprobar los cambios frente a esos escenarios.
 
 **Card SDK**
 
-Card SDK sirve para extensiones propias. Los desarrolladores pueden usar una plantilla, subir un paquete o importar desde GitHub. Para la administración habitual empiezo con la biblioteca de tarjetas existente.
+Card SDK sirve para extensiones personalizadas. Aquí los desarrolladores pueden usar una plantilla, subir un paquete o importar desde GitHub. La administración habitual de Workflows comienza con la biblioteca de tarjetas existente.
 
 **Comprobar la preparación**
 
-Antes de empezar confirmo la organización, el acceso, la licencia necesaria, los campos del documento y el resultado deseado. Decido si basta una regla lineal. En el siguiente vídeo creamos un Standard Workflow paso a paso.
+Antes de crear, confirmo la organización, el acceso, la licencia necesaria, los campos del documento y el resultado previsto. Decido si basta una regla lineal. La siguiente lección muestra cómo crear un Standard Workflow paso a paso.
 
 </details>
 
+### Introducción
 
-En el ámbito de la automatización de procesos, el Motor de Flujo de Trabajo DocBits destaca por su enfoque sencillo e intuitivo. Este motor optimiza la creación y gestión de flujos de trabajo a través de una estructura basada en reglas clara y simple. El principio fundamental detrás de su diseño es la regla "Easy When-And-Then" (Fácil Cuando-Y-Entonces), que descompone el proceso de automatización en tres componentes fundamentales: Disparador, Condición y Acción. Esta guía explica cómo funciona cada componente dentro del sistema y cómo trabajan juntos para facilitar una automatización fluida.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4" %}
 
-### La Regla "Easy When-And-Then" Explicada
+**Vídeo:** Términos de Workflow: qué es qué · 1:19 · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.vtt)
 
-El Motor de Flujo de Trabajo DocBits opera sobre un principio básico pero potente que hace que la automatización de flujos de trabajo sea accesible para usuarios de todos los niveles de habilidad. Este principio está encapsulado en la regla "Easy When-And-Then", que puede desglosarse de la siguiente manera:
+<details>
+
+<summary>Transcripción</summary>
+
+**Las palabras de los vídeos** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=0.25)
+
+Los vídeos usan algunas palabras una y otra vez. Esto es lo que significa cada una.
+
+**Standard y Advanced** · [0:04](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=4.783)
+
+Un Workflow es un conjunto de reglas para documentos. Hay dos tipos.
+
+**Standard: una lista fija** · [0:09](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=9.783)
+
+Un Workflow Standard es una lista fija: tarjetas When, And y Then, de arriba abajo.
+
+**Advanced: un lienzo** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=16.483)
+
+Un Advanced Workflow es un lienzo donde coloca tarjetas libremente y las conecta.
+
+**When, And, Then** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=23.716)
+
+Las tarjetas hacen el trabajo. Una tarjeta When decide para qué documentos existe el Workflow. Las tarjetas And comprueban condiciones. Las tarjetas Then actúan: asignan o exportan.
+
+**Toda tarjeta es un nodo, no todo nodo es una tarjeta** · [0:36](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=36.316)
+
+Todo en el lienzo es un nodo. Cada tarjeta es un nodo, pero no todo nodo es una tarjeta: OR, Wait ANY y Wait ALL unen caminos, y las notas solo contienen texto.
+
+**Una entrada, tres salidas** · [0:47](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=47.416)
+
+Una tarjeta tiene una entrada y hasta tres salidas: éxito, condición no cumplida en naranja y error en rojo.
+
+**Las conexiones forman el camino** · [0:55](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=55.116)
+
+Una conexión va de una salida a la entrada del nodo siguiente. Las conexiones que sigue un documento son su camino.
+
+**Variables** · [1:01](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=61.883)
+
+Variables: los valores de los campos de una tarjeta. Las variables de Workflow guardan valores que las tarjetas posteriores pueden leer.
+
+**Ejecución y prueba** · [1:08](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-terms/v1/es.mp4#t=68.583)
+
+Una ejecución es el Workflow trabajando con un documento real; su registro muestra el camino. Una prueba ejecuta el lienzo sobre un documento que usted elige, y las acciones solo se simulan.
+
+</details>
+
+En el ámbito de la automatización de procesos, DocBits Workflow Engine destaca por su enfoque sencillo e intuitivo. Este motor simplifica la creación y gestión de Workflows mediante una estructura clara y sencilla basada en reglas. El principio fundamental de su diseño es la regla "Easy When-And-Then", que descompone el proceso de automatización en tres componentes fundamentales: Disparador, Condición y Acción. Esta guía explica cómo funciona cada componente dentro del sistema y cómo se combinan para facilitar una automatización fluida.
+
+### La regla "Easy When-And-Then" explicada
+
+DocBits Workflow Engine funciona según un principio básico pero potente que hace accesible la automatización de Workflows a usuarios de todos los niveles. Este principio se resume en la regla "Easy When-And-Then", que se desglosa así:
 
 #### [When](./#when-trigger) (Disparador)
 
-* **Definición**: El componente "When" (Cuando) representa el _Disparador_ del flujo de trabajo. Este es el evento o condición que inicia la ejecución del flujo de trabajo. Los disparadores pueden ser una variedad de ocurrencias tales como la llegada de un nuevo correo electrónico, una fecha y hora específicas, o la creación de un nuevo documento.
+* **Definición**: El componente "When" representa el _Disparador_ del Workflow. Es el evento o la condición que inicia la ejecución del Workflow. Los disparadores pueden ser sucesos muy diversos, como la llegada de un nuevo correo electrónico, una fecha y hora concretas o la creación de un nuevo documento.
 * **Ejemplo**: "Cuando se envía un nuevo formulario de cliente..."
 
 #### [And](./#and-condition) (Condición)
 
-* **Definición**: El componente "And" (Y) introduce la _Condición_ que debe cumplirse para que la acción proceda. Las condiciones sirven como filtros o criterios que refinan el disparador, asegurando que el flujo de trabajo se ejecute solo bajo ciertas circunstancias.
-* **Ejemplo**: "...y el cliente es del segmento 'Enterprise'..."
+* **Definición**: El componente "And" introduce la _Condición_ que debe cumplirse para que la acción continúe. Las condiciones actúan como filtros o criterios que refinan el disparador y garantizan que el Workflow se ejecute solo en determinadas circunstancias.
+* **Ejemplo**: "...y el cliente pertenece al segmento 'Enterprise'..."
 
 #### [Then](./#then-action) (Acción)
 
-* **Definición**: Finalmente, la parte "Then" (Entonces) especifica la _Acción_ a realizar una vez que ocurre el disparador y se satisface la condición. Las acciones son las tareas u operaciones ejecutadas por el flujo de trabajo, como enviar un correo electrónico, actualizar una base de datos o crear una tarea en una herramienta de gestión de proyectos.
-* **Ejemplo**: "...entonces asignar el lead al equipo de ventas empresariales y enviar un correo electrónico de bienvenida."
+* **Definición**: Por último, la parte "Then" especifica la _Acción_ que debe ejecutarse una vez producido el disparador y cumplida la condición. Las acciones son las tareas u operaciones que ejecuta el Workflow, como enviar un correo electrónico, actualizar una base de datos o crear una tarea en una herramienta de gestión de proyectos.
+* **Ejemplo**: "...y entonces asigne el lead al equipo de ventas empresariales y envíe un correo electrónico de bienvenida."
 
-### Combinación de Componentes para Automatizaciones Potentes
+### Combinar componentes para automatizaciones potentes
 
-Al ensamblar estos tres componentes—Disparador, Condición y Acción—el Motor de Flujo de Trabajo DocBits permite a los usuarios crear flujos de trabajo altamente personalizados y eficientes. Este enfoque modular no solo simplifica el proceso de configuración de automatizaciones, sino que también ofrece la flexibilidad para crear flujos de trabajo complejos capaces de manejar una amplia gama de tareas y procesos.
+Al ensamblar estos tres componentes —Disparador, Condición y Acción—, DocBits Workflow Engine permite a los usuarios crear Workflows muy personalizados y eficientes. Este enfoque modular no solo simplifica el proceso de configuración de automatizaciones, sino que también ofrece la flexibilidad necesaria para crear Workflows complejos capaces de gestionar una amplia variedad de tareas y procesos.
 
-## Aprendizaje desde principiante hasta experto
+## Ruta de aprendizaje de principiante a experto
 
-[Aprendizaje desde principiante hasta experto](workflow-learning-path.md). Recorra los niveles en orden. Leer no basta: cada nivel termina con una configuración propia, una expectativa verificable y pruebas. P0 evita errores básicos de ejecución; P1 profundiza en datos, decisiones de negocio e integraciones.
+[Ruta de aprendizaje de principiante a experto](workflow-learning-path.md). Recorra los niveles en orden. Leer solo no basta: complete cada nivel con una configuración propia, una expectativa verificable y evidencia. P0 evita errores básicos de ejecución; P1 desarrolla el manejo de datos, las decisiones de negocio y las integraciones.
 
-**¿Cuándo se inicia el flujo?** · [Aprobación y flujo](../../practice/50-cases.md#set-5) · [Validar un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=short-workflow-validate)
+**¿Cuándo se inicia el Workflow?** · [Aprobación y Workflow](../../practice/50-cases.md#set-5) · [Validar un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=short-workflow-validate)

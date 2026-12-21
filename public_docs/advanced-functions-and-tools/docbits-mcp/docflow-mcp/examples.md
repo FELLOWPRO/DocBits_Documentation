@@ -89,7 +89,7 @@ La carte est maintenant active et disponible pour une utilisation dans les workf
 
 ### Étape 5 : Construire un workflow avec la carte
 
-Ouvrez le **concepteur DocFlow** dans l'application web, créez un workflow avancé et ajoutez la carte approuvée comme nœud, par exemple un déclencheur *Document reçu*, la carte *High Value Check* et un nœud *Approbation* pour la branche `true`. Les graphes de workflow sont créés et modifiés dans le concepteur ; le MCP ne les crée pas.
+Ouvrez le **DocFlow designer** dans l'application web, créez un workflow avancé et ajoutez la carte approuvée comme nœud, par exemple un déclencheur *Document Received*, la carte *High Value Check* et un nœud *Approval* pour la branche `true`. Les graphes de workflow sont créés et modifiés dans le concepteur ; le MCP ne les crée pas.
 
 De retour dans l'assistant, confirmez que le workflow existe et lisez sa structure :
 

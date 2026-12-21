@@ -162,7 +162,7 @@ Warum Dokumente menschliches Eingreifen benötigen und was zu ändern ist, damit
 - [**Einrichtung & Konfiguration**](setup-and-configuration.md) — Claude Code, Gemini CLI oder Codex verbinden (mit Anmeldung oder API-Schlüssel)
 - [**Beispiele**](examples.md) — reale Aufgaben, die Kunden ihrem Assistenten stellen
 - [**Elektronische Dokumente (eDocs)**](../edocs-mcp/README.md) — Vertiefung zu den eDoc-Tools: Verarbeitung von E-Rechnungen einsehen/testen und benutzerdefinierte Extraktions-/Vorschauregeln verwalten (gleicher Endpunkt, gleiche Anmeldung)
-- [**Workflows & Karten (DocFlow)**](../docflow-mcp/README.md) — erweiterte Workflows und Partner-Karten verwalten
+- [**Workflows & Karten (DocFlow)**](docflow-mcp/README.md) — erweiterte Workflows und Partner-Karten verwalten
 
 {% hint style="info" %}
 **Ein MCP für alles.** Die eDoc-Tools und die Tools für **Workflows & Karten (DocFlow)** laufen auf **demselben** Endpunkt `api.docbits.com/v3/mcp` mit derselben DocBits-Anmeldung. DocFlow-Tools erscheinen dort mit dem Präfix `docflow_` (zum Beispiel `docflow_list_workflows`); die DocFlow-Seite dokumentiert sie unter ihren einfachen Namen. Die direkte Verbindung zum DocFlow-Host ist weiterhin möglich, aber nicht mehr nötig.

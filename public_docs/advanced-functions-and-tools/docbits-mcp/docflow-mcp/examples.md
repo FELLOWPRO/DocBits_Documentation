@@ -89,7 +89,7 @@ La card e' ora attiva e disponibile per l'utilizzo nei workflow.
 
 ### Passo 5: Costruire un Workflow con la Card
 
-Apri il **designer DocFlow** nell'app web, crea un workflow avanzato e aggiungi la card approvata come nodo, ad esempio un trigger *Documento ricevuto*, la card *High Value Check* e un nodo *Approvazione* per il ramo `true`. I grafi dei workflow vengono creati e modificati nel designer; l'MCP non li crea.
+Apri il **DocFlow designer** nell'app web, crea un workflow avanzato e aggiungi la card approvata come nodo, ad esempio un trigger *Document Received*, la card *High Value Check* e un nodo *Approval* per il ramo `true`. I grafi dei workflow vengono creati e modificati nel designer; l'MCP non li crea.
 
 Di nuovo nell'assistente, verifica che il workflow esista e leggine la struttura:
 

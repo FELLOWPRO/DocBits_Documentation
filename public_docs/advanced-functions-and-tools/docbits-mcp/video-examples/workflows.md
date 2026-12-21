@@ -40,7 +40,7 @@ Chiedi a Claude di spiegare un risultato del test quando un percorso si comporta
 
 ## Continua nella documentazione
 
-- [Workflow e card con DocFlow MCP](../../docflow-mcp/README.md)
-- [Strumenti per i Workflow](../../docflow-mcp/workflow-tools.md)
-- [Strumenti Card SDK per gli sviluppatori](../../docflow-mcp/card-sdk-tools.md)
+- [Workflow e card con DocFlow MCP](../docflow-mcp/README.md)
+- [Strumenti per i Workflow](../docflow-mcp/workflow-tools.md)
+- [Strumenti Card SDK per gli sviluppatori](../docflow-mcp/card-sdk-tools.md)
 - [Vedi tutti gli esempi video](README.md)

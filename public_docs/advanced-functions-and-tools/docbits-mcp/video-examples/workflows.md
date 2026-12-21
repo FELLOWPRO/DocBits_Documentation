@@ -40,7 +40,7 @@ Pida a Claude que explique el resultado de una prueba cuando una ruta se comport
 
 ## Continúe en la documentación
 
-- [Workflows y tarjetas con DocFlow MCP](../../docflow-mcp/README.md)
-- [Herramientas de Workflow](../../docflow-mcp/workflow-tools.md)
-- [Herramientas del SDK de tarjetas para desarrolladores](../../docflow-mcp/card-sdk-tools.md)
+- [Workflows y tarjetas con DocFlow MCP](../docflow-mcp/README.md)
+- [Herramientas de Workflow](../docflow-mcp/workflow-tools.md)
+- [Herramientas del SDK de tarjetas para desarrolladores](../docflow-mcp/card-sdk-tools.md)
 - [Ver todos los ejemplos en vídeo](README.md)

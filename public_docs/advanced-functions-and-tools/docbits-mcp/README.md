@@ -162,7 +162,7 @@ Dlaczego dokumenty wymagają udziału człowieka i co zmienić, aby wymagało go
 - [**Konfiguracja**](setup-and-configuration.md) — połącz Claude Code, Gemini CLI lub Codex (przez logowanie lub klucz API)
 - [**Przykłady**](examples.md) — rzeczywiste zadania, o które klienci proszą asystenta
 - [**Dokumenty elektroniczne (eDocs)**](../edocs-mcp/README.md) — szczegółowe omówienie narzędzi eDoc: sprawdzanie i testowanie przetwarzania e-faktur oraz zarządzanie niestandardowymi regułami ekstrakcji i podglądu (ten sam endpoint, to samo logowanie)
-- [**Przepływy pracy i karty (DocFlow)**](../docflow-mcp/README.md) — zarządzanie zaawansowanymi przepływami pracy i kartami partnerskimi
+- [**Przepływy pracy i karty (DocFlow)**](docflow-mcp/README.md) — zarządzanie zaawansowanymi przepływami pracy i kartami partnerskimi
 
 {% hint style="info" %}
 **Jeden MCP do wszystkiego.** Narzędzia eDoc oraz **Przepływy pracy i karty (DocFlow)** działają na **tym samym** endpoincie `api.docbits.com/v3/mcp` z tym samym logowaniem DocBits. Narzędzia DocFlow pojawiają się tam z prefiksem `docflow_` (na przykład `docflow_list_workflows`); strona DocFlow opisuje je pod ich nazwami bez prefiksu. Bezpośrednie połączenie z hostem DocFlow nadal jest możliwe, ale nie jest już konieczne.

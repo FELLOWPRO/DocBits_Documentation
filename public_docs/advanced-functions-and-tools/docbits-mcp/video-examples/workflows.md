@@ -40,7 +40,7 @@ Demandez à Claude d’expliquer un résultat de test lorsqu’un circuit se com
 
 ## Continuer dans la documentation
 
-- [Workflows et cartes avec DocFlow MCP](../../docflow-mcp/README.md)
-- [Outils Workflow](../../docflow-mcp/workflow-tools.md)
-- [Outils Card SDK pour les développeurs](../../docflow-mcp/card-sdk-tools.md)
+- [Workflows et cartes avec DocFlow MCP](../docflow-mcp/README.md)
+- [Outils Workflow](../docflow-mcp/workflow-tools.md)
+- [Outils Card SDK pour les développeurs](../docflow-mcp/card-sdk-tools.md)
 - [Voir tous les exemples vidéo](README.md)

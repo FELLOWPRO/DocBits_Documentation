@@ -43,6 +43,6 @@ Elija una tolerancia absoluta para un importe fijo y una tolerancia porcentual p
 4. Con varias líneas, verifique Cualquiera versus Todos usando una línea de aprobación y otra de falla.
 5. Inspeccione los valores comparados del registro, los lados seleccionados, el operador y la tolerancia, luego verifique la rama del flujo de trabajo resultante.
 
-Una orden de compra inigualable, un valor no numérico y una condición comercial falsa son resultados diferentes. No trate los datos faltantes como una coincidencia exitosa. Para los cargos, utilice [Cualquier/Todos los cargos](../and/compare-with-purchase-order/any-all-charges.md), que explica por separado el comportamiento de los cargos faltantes y v2/v3.
+Una orden de compra inigualable, un valor no numérico y una condición comercial falsa son resultados diferentes. No trate los datos faltantes como una coincidencia exitosa. Para los cargos, utilice [Cualquier/Todos los cargos](and/compare-with-purchase-order/any-all-charges.md), que explica por separado el comportamiento de los cargos faltantes y v2/v3.
 
 Continúe con la [Guía de coincidencia de PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) y la referencia de tarjeta individual para los campos restantes.

@@ -40,7 +40,7 @@ Peça ao Claude para explicar um resultado de teste quando um percurso se compor
 
 ## Continue na documentação
 
-- [Workflows e cartões com o DocFlow MCP](../../docflow-mcp/README.md)
-- [Ferramentas de workflows](../../docflow-mcp/workflow-tools.md)
-- [Ferramentas do Card SDK para programadores](../../docflow-mcp/card-sdk-tools.md)
+- [Workflows e cartões com o DocFlow MCP](../docflow-mcp/README.md)
+- [Ferramentas de workflows](../docflow-mcp/workflow-tools.md)
+- [Ferramentas do Card SDK para programadores](../docflow-mcp/card-sdk-tools.md)
 - [Ver todos os exemplos em vídeo](README.md)

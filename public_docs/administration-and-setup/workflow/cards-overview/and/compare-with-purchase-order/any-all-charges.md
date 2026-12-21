@@ -101,4 +101,4 @@ A versão 2 também compara encargo por encargo e combina os resultados à escal
 
 O cartão "Any / All Charges" automatiza a verificação de que os custos adicionais faturados ou confirmados correspondem aos custos adicionais encomendados. Como a ausência de encargos em ambos os lados conta como concordância nas versões 3 e 4, os documentos sem custos adicionais passam sem intervenção manual, enquanto os encargos que surgem apenas de um lado são retidos para revisão, salvo se isso for deliberadamente permitido.
 
-**Guias relacionados** · [Tornar explícita a direção da tolerância e da referência PO](../../../workflow-learning-path/tolerances-and-po.md) · [Cartões de correspondência PO - Guia completo](../../po-matching-complete-guide.md)
+**Guias relacionados** · [Tornar explícita a direção da tolerância e da referência PO](../../../masterclass/tolerances-and-po.md) · [Cartões de correspondência PO - Guia completo](../../../and/compare-with-purchase-order/po-matching-complete-guide.md)

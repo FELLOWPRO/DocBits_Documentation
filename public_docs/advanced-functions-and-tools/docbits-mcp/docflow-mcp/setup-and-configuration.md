@@ -12,7 +12,7 @@ Le slash final est important : `https://docflow.docbits.com/v3/mcp` (sans slash)
 
 ## Authentification
 
-Toutes les requêtes MCP nécessitent une clé API DocBits valide. Vous pouvez trouver votre clé API dans **Paramètres > Intégration** dans l'interface DocBits.
+Toutes les requêtes MCP nécessitent une clé API DocBits valide. Vous pouvez trouver votre clé API dans **Settings > Integration** dans l'interface DocBits.
 
 Le serveur accepte la clé via l'un de ces deux en-têtes :
 

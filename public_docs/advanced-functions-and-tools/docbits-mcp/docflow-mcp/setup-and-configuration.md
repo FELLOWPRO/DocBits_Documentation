@@ -12,7 +12,7 @@ A barra final é importante — `https://docflow.docbits.com/v3/mcp` (sem ela) n
 
 ## Autenticação
 
-Todas as requisições MCP exigem uma chave de API válida do DocBits. Você encontra sua chave de API em **Configurações > Integração** na interface do DocBits.
+Todas as requisições MCP exigem uma chave de API válida do DocBits. Você encontra sua chave de API em **Settings > Integration** na interface do DocBits.
 
 O servidor aceita a chave em qualquer um destes cabeçalhos:
 

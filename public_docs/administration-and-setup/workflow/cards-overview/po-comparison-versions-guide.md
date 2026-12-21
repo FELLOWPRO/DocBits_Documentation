@@ -43,6 +43,6 @@ Escolha uma tolerância absoluta para um valor fixo e uma tolerância percentual
 4. Com várias linhas, verifique Qualquer versus Todos usando uma linha de aprovação e uma de falha.
 5. Inspecione os valores comparados do log, os lados selecionados, o operador e a tolerância e, em seguida, verifique a ramificação do fluxo de trabalho resultante.
 
-Um pedido de compra sem correspondência, um valor não numérico e uma condição comercial falsa são resultados diferentes. Não trate os dados ausentes como uma correspondência bem-sucedida. Para cobranças, use [Any / All Charges](../and/compare-with-purchase-order/any-all-charges.md), que explica separadamente o comportamento de cobrança ausente e v2/v3.
+Um pedido de compra sem correspondência, um valor não numérico e uma condição comercial falsa são resultados diferentes. Não trate os dados ausentes como uma correspondência bem-sucedida. Para cobranças, use [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md), que explica separadamente o comportamento de cobrança ausente e v2/v3.
 
 Continue com o [Guia de correspondência de PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) e a referência do cartão individual para os campos restantes.

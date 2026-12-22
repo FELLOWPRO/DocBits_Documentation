@@ -22,7 +22,7 @@ Uma linha de fatura no ERP é ou uma **linha de receção**, que liquida uma rec
 Assim, nas exportações Infor, a tabela de itens de linha é a *entrada* da correspondência de PO e da contabilidade; o que o ERP recebe é o resultado desses dois passos. Uma linha que não tem correspondência de PO nem foi contabilizada não chega ao ERP.
 
 {% hint style="warning" %}
-Para que a correspondência de PO funcione, a tabela tem de ter as colunas predefinidas **número do artigo, preço unitário, quantidade e valor total**. Se uma delas estiver oculta, o ecrã de validação mostra *Line Item Table is missing Mandatory column for PO* e não é possível construir linhas de receção.
+Para que a correspondência de PO funcione, a tabela tem de ter as colunas predefinidas **item number, unit price, quantity and total amount**. Se uma delas estiver oculta, o ecrã de validação mostra *Line Item Table is missing Mandatory column for PO* e não é possível construir linhas de receção.
 {% endhint %}
 
 ## Colunas obrigatórias e a caixa de diálogo de aprovação

@@ -53,9 +53,9 @@ Met de Beslissingsboom-ontwerper kunt u regels configureren die bepalen hoe besl
 
 * **Select Decision Tree Policy**: Kiest hoe meerdere overeenkomende regels tot één resultaat worden gecombineerd. Dit is verplicht; een boom kan niet worden opgeslagen zonder beleid. Zie [Beslissingsboombeleid](#beslissingsboombeleid).
 * **Regels**: Elke regel is één rij. Ze bestaat uit voorwaarden en een resultaat.
-* **Bron selecteren**: Met deze vervolgkeuzelijst kunt u het bronveld opgeven dat moet worden geëvalueerd.
-* **Operator selecteren**: Definieert de logische operator (bijv. `<=`, `>=`, `=`, `!=`) die op het bronveld moet worden toegepast.
-* **Resultaat**: Definieert de uitkomst die wordt teruggegeven wanneer aan alle voorwaarden van de rij is voldaan. Voor elke resultaatkolom kiest u een **Return Type**:
+* **Select Source**: Met deze vervolgkeuzelijst kunt u het bronveld opgeven dat moet worden geëvalueerd.
+* **Select Operator**: Definieert de logische operator (bijv. `<=`, `>=`, `=`, `!=`) die op het bronveld moet worden toegepast.
+* **Result**: Definieert de uitkomst die wordt teruggegeven wanneer aan alle voorwaarden van de rij is voldaan. Voor elke resultaatkolom kiest u een **Return Type**:
 
 | Return Type | Wat de regel teruggeeft |
 | --- | --- |
@@ -66,7 +66,7 @@ Met de Beslissingsboom-ontwerper kunt u regels configureren die bepalen hoe besl
 | **Return Document Field** | De waarde van een geselecteerd documentveld. |
 | **Set Document Field** | Schrijft een waarde in een geselecteerd documentveld. |
 
-* **Nieuwe rij toevoegen**: Hiermee kunt u extra regels aan de beslissingsboom toevoegen.
+* **Add New Row**: Hiermee kunt u extra regels aan de beslissingsboom toevoegen.
 
 ### Voorbeeld van een beslissingsboomconfiguratie
 

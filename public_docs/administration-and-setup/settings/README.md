@@ -32,7 +32,7 @@ El vídeo muestra los cinco grupos de la vista general de Configuración, la bú
 | Dar a la aplicación los colores de mi empresa | Organization & Access → Appearance | [Appearance](appearance.md) |
 | Configurar un nuevo tipo de documento (campos, tablas, scripts) | Document Processing → Document Types | [Document Types](global-settings/document-types/README.md) |
 | Recibir documentos por correo, FTP o carga de archivos | Document Processing → Import | [Import](document-processing/import/README.md) |
-| Enviar los documentos procesados al ERP | Document Processing → Export | [Export](document-processing/export.md) |
+| Enviar los documentos procesados al ERP | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Obtener una clave de API o configurar el inicio de sesión único | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
 | Cambiar quién recibe las alertas por correo | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
@@ -67,10 +67,10 @@ Configure cómo se importan, procesan y exportan los documentos.
   * **List of Values**: listas de valores predefinidas para menús desplegables y la validación de datos. Consulte [List of Values](document-processing/list-of-values.md).
   * **Rule Management**: reglas de resolución de conflictos para la conciliación de facturas con pedidos, incluidas tolerancias y flujos de aprobación. Consulte [Rule Manager](document-processing/rule-manager/README.md).
 * **E-Documents**: reglas de validación, enrutamiento de notificaciones y asignación de códigos de impuesto para facturas electrónicas. Consulte [E-Documents](document-processing/e-documents/README.md).
-* **Export**: cómo y adónde se envían los documentos procesados, mediante Webhook, SFTP, SMB o las integraciones con Infor (IDM, ION, M3). Aquí se configuran los destinos Infor ERP / SAP. Consulte [Export](document-processing/export.md).
+* **Export**: cómo y adónde se envían los documentos procesados, mediante Webhook, SFTP, SMB o las integraciones con Infor (IDM, ION, M3). Aquí se configuran los destinos Infor ERP / SAP. Consulte [Export](document-processing/export/README.md).
 * **Due Date Calculation**: cómo se calculan los vencimientos de las facturas y de los descuentos. Consulte [Due Date Calculation](document-processing/due-date-calculation.md).
 * **Module**: active o desactive funciones opcionales como PO Dashboard, Auto Accounting, Supplier Portal, Workflow Builder y QR-Code Extraction. Consulte [Module](document-processing/module/README.md).
-* **Decision Trees**: lógica de decisión basada en reglas creada con un diseñador visual, con varias políticas (Unique, First, Priority, Collect y otras). Consulte [Decision Trees](document-processing/decision-trees.md).
+* **Decision Trees**: lógica de decisión basada en reglas creada con un diseñador visual, con varias políticas (Unique, First, Priority, Collect y otras). Consulte [Decision Trees](document-processing/decision-trees/README.md).
 
 ## 3. Comunicación y notificaciones
 

@@ -4,7 +4,7 @@ Use una organización de prueba sin aprobación automática, envíos ni exportac
 
 {% file src="../.gitbook/assets/transformation-training-invoice-es-20261028.pdf" %}
 
-[Entrada](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Procesamiento](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Comprobación](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Pedido](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Aprobación](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Exportación](../administration-and-setup/settings/document-processing/export.md)
+[Entrada](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Procesamiento](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Comprobación](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Pedido](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Aprobación](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Exportación](../administration-and-setup/settings/document-processing/export/README.md)
 
 ## 0–1 min · [Importación Manual](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md)
 

@@ -24,7 +24,7 @@ Una vez activado el ajuste, puede elegir un estado de documento y asignar una co
 * **Estado** — el estado del documento en el que se ofrece la opción de exportación adicional.
 * **Configuración de exportación** — la configuración de exportación que utiliza esta opción.
 
-Para crear o modificar configuraciones de exportación, consulte [Exportación](../../../../document-processing/export.md).
+Para crear o modificar configuraciones de exportación, consulte [Exportación](../../../../document-processing/export/README.md).
 
 Elija uno de los estados siguientes. Estados como **Validated, pending export** o **Approved pending export** son opciones habituales, porque en ellos el documento está listo para salir de DocBits:
 

@@ -22,4 +22,4 @@ Si el importe total es **1500**, las reglas evaluadas serán:
 
 Dado que coinciden varias reglas (**Regla 2**, **Regla 3**, **Regla 4**, **Regla 5**), el árbol de decisión devolverá **false** porque la política **Única** garantiza que solo pueda coincidir una regla.
 
-**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)
+**Guías relacionadas** · [Árboles de Decisión](README.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

@@ -4,12 +4,12 @@ Lo que ocurre con la tabla de líneas de detalle cuando un documento se aprueba 
 
 ## Dos tipos de exportación
 
-Los nombres de los métodos de exportación de la tabla son los identificadores técnicos de los tipos de exportación que configura en [Exportar](export.md). Los métodos JSON/XML (webhook, SFTP) envían la tabla tal cual. Los métodos de Infor envían lo que DocBits deriva de ella para el ERP.
+Los nombres de los métodos de exportación de la tabla son los identificadores técnicos de los tipos de exportación que configura en [Exportar](./). Los métodos JSON/XML (webhook, SFTP) envían la tabla tal cual. Los métodos de Infor envían lo que DocBits deriva de ella para el ERP.
 
 | Método de exportación | Qué se envía de la tabla |
 |---|---|
-| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | La tabla tal como está en la pantalla de validación: todas las [columnas de tabla](../global-settings/document-types/table-columns/README.md) no ocultas de todas las filas, con valor, valor formateado y confianza. |
-| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BOD de Infor ERP / SAP) | No la tabla en bruto. DocBits construye a partir de ella **líneas de recepción** y **líneas de coste** (ver más abajo) y las asigna a los campos del BOD con el mapeo configurado en [Exportación a INFOR](../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
+| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | La tabla tal como está en la pantalla de validación: todas las [columnas de tabla](../../global-settings/document-types/table-columns/README.md) no ocultas de todas las filas, con valor, valor formateado y confianza. |
+| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BOD de Infor ERP / SAP) | No la tabla en bruto. DocBits construye a partir de ella **líneas de recepción** y **líneas de coste** (ver más abajo) y las asigna a los campos del BOD con el mapeo configurado en [Exportación a INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
 
 ## Líneas de recepción y líneas de coste (exportaciones a Infor)
 
@@ -30,12 +30,12 @@ Para que la coincidencia de PO funcione, la tabla debe tener las columnas predet
 Antes de que un documento pueda aprobarse, DocBits comprueba la tabla:
 
 1. Toda columna marcada como **Obligatoria** (*Is Required*; **Configuración → Tipos de documentos → Columnas de tabla**) debe tener un valor en todas las filas.
-2. Toda fila debe superar la **comprobación del total de línea**: `total = cantidad × precio unitario + cargos − descuento` con una tolerancia de 0,02. Las filas que fallan se marcan; el mensaje indica el valor esperado y el real.
+2. Toda fila debe superar la **comprobación del total de línea**: `total = quantity × unit price + charges − discount` con una tolerancia de 0,02. Las filas que fallan se marcan; el mensaje indica el valor esperado y el real.
 3. La **suma de los totales de línea** se compara con el importe neto de la cabecera. Una diferencia es una advertencia y no bloquea la aprobación.
 
 El cuadro de diálogo de aprobación lista lo que todavía falta. Un administrador puede desactivar todas las comprobaciones de tabla por tipo de documento con **Omitir validación de tabla** (*Skip table validation*, en Tipos de documentos → Más ajustes); los totales de línea y las columnas obligatorias dejan entonces de comprobarse, mientras que las comprobaciones de cabecera se mantienen.
 
-Detalles de los mensajes: [Solución de problemas de extracción de tablas](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensajes-en-la-tabla).
+Detalles de los mensajes: [Solución de problemas de extracción de tablas](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensajes-en-la-tabla).
 
 ## Tabla vacía
 
@@ -51,6 +51,6 @@ _Para partners con acceso a la API o al MCP: la herramienta MCP `get_export_prev
 
 ## Páginas relacionadas
 
-* [Exportar](export.md): configuraciones y métodos de exportación
-* [Columnas de tabla](../global-settings/document-types/table-columns/README.md)
-* [Exportación a INFOR](../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapeos de campos del BOD para líneas de recepción, de coste y de impuestos
+* [Exportar](./): configuraciones y métodos de exportación
+* [Columnas de tabla](../../global-settings/document-types/table-columns/README.md)
+* [Exportación a INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapeos de campos del BOD para líneas de recepción, de coste y de impuestos

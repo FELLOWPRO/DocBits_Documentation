@@ -28,4 +28,4 @@ Dado que se aplica la política **Recaudar (Suma)**, sumamos los **Return Values
 
 Por lo tanto, el resultado devuelto por el árbol de decisión sería **12**, que es la suma de todos los valores de retorno coincidentes.
 
-**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)
+**Guías relacionadas** · [Árboles de Decisión](README.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

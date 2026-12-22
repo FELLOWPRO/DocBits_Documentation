@@ -18,7 +18,7 @@ Ouvrez les détails de l'erreur avant d'exporter à nouveau. Des envois répét�
 ### Instructions supplémentaires
 
 - [Module d'exportation](export-module.md) : Premiers pas avec l'administration.
-- [Exporter la configuration](../../administration-and-setup/settings/document-processing/export.md) : Connexions et portées.
+- [Exporter la configuration](../../administration-and-setup/settings/document-processing/export/README.md) : Connexions et portées.
 - [Exportation alternative](alternate-export.md) : chemin d’exportation distinct par type et statut de document.
 - [Exporter vers Infor](../exporting-to-infor/README.md) : traitement Infor en aval.
 

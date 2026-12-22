@@ -22,7 +22,7 @@ Une fois le réglage activé, vous pouvez choisir un statut de document et attri
 * **Statut** — le statut du document pour lequel l'option d'exportation supplémentaire est proposée.
 * **Configuration d'exportation** — la configuration d'exportation utilisée par cette option.
 
-Pour créer ou modifier des configurations d'exportation, consultez [Export](../../../../document-processing/export.md).
+Pour créer ou modifier des configurations d'exportation, consultez [Export](../../../../document-processing/export/README.md).
 
 Choisissez l'un des statuts suivants. Des statuts comme **Validé, en attente d'exportation** ou **Approuvé, en attente d'exportation** sont des choix typiques, car le document est alors prêt à quitter DocBits :
 

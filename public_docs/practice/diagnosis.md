@@ -1,6 +1,6 @@
 # Diagnostic par symptôme
 
-[Réception](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Traitement](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Contrôle](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Commande](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Approbation](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Export](../administration-and-setup/settings/document-processing/export.md)
+[Réception](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Traitement](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Contrôle](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Commande](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Approbation](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Export](../administration-and-setup/settings/document-processing/export/README.md)
 
 ## Pourquoi la commande ne correspond-elle pas ?
 

@@ -14,28 +14,31 @@ Avec DocFlow MCP, vous pouvez :
 
 ## Aperçu des outils
 
-DocFlow MCP fournit **18 outils** répartis en quatre catégories :
+DocFlow MCP regroupe ses outils dans les catégories suivantes. Les workflows eux-mêmes sont créés et modifiés dans le concepteur DocFlow ; le MCP les lit, les teste, les exécute et les supprime. La plupart des outils de workflow et du SDK de cartes reprennent des points de terminaison REST existants — consultez la référence API pour ceux-ci. Les catégories ci-dessous couvrent la surface propre au MCP et les concepts de workflow nécessaires pour l'utiliser.
 
 ### Gestion des workflows
 
 | Outil | Description |
-|-------|-------------|
+|------|-------------|
 | `list_workflows` | Lister tous les workflows de l'organisation actuelle |
 | `get_workflow` | Obtenir les détails d'un workflow spécifique par ID |
 | `delete_workflow` | Supprimer un workflow par ID |
+| `list_workflow_variables` / `set_workflow_variable` | Lire et définir les variables d'un workflow |
 
 ### Test des workflows
 
 | Outil | Description |
-|-------|-------------|
+|------|-------------|
 | `test_advanced_workflow` | Tester l'exécution d'un workflow avancé avec un document optionnel |
+| `run_workflow_with_assertions` | Alimenter des variables, exécuter un workflow avec l'exécuteur réel et vérifier le résultat |
 | `list_test_scenarios` | Lister tous les scénarios de test de workflow |
 | `list_cards` | Lister les cartes/actions de workflow disponibles |
+| `search_workflow_logs` / `get_workflow_log_detail` | Rechercher et inspecter les exécutions de workflow |
 
 ### Gestion du SDK de cartes
 
 | Outil | Description |
-|-------|-------------|
+|------|-------------|
 | `sdk_list_submissions` | Lister toutes les soumissions de cartes partenaires |
 | `sdk_get_submission_status` | Obtenir le statut de validation d'une soumission |
 | `sdk_approve_card` | Approuver une carte partenaire validée (admin) |
@@ -46,9 +49,9 @@ DocFlow MCP fournit **18 outils** répartis en quatre catégories :
 ### Développement avec le SDK de cartes
 
 | Outil | Description |
-|-------|-------------|
+|------|-------------|
 | `sdk_create_card` | Créer une nouvelle carte partenaire à partir du code source |
-| `sdk_validate_card` | Exécuter une validation en 5 étapes sans enregistrer |
+| `sdk_validate_card` | Exécuter le pipeline de validation sans enregistrer |
 | `sdk_test_card` | Exécuter une carte dans un environnement sandboxé |
 | `sdk_import_github` | Importer une application partenaire depuis GitHub |
 
@@ -60,5 +63,5 @@ DocFlow MCP fournit **18 outils** répartis en quatre catégories :
 4. Suivez les [Exemples](examples.md) de bout en bout
 
 {% hint style="info" %}
-DocFlow MCP utilise le transport **Streamable HTTP**. Le point de terminaison du serveur est `/api/mcp/` sur votre hôte API DocBits.
+DocFlow MCP utilise le transport **Streamable HTTP**. Le point de terminaison du serveur est `/v3/mcp/` sur l'hôte DocFlow (par exemple `https://docflow.docbits.com/v3/mcp/`). Voir [Configuration et paramétrage](setup-and-configuration.md) pour la liste complète des URL.
 {% endhint %}

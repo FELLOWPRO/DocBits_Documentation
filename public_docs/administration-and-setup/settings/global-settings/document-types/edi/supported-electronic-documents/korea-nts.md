@@ -33,6 +33,6 @@ DocBits dispone di una voce di formato dedicata a questo standard (etichetta esa
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Corea del Sud](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

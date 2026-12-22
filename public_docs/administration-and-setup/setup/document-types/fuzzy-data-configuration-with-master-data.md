@@ -33,7 +33,7 @@ Ogni gruppo contiene campi specifici. Clicca su un gruppo per **espanderlo** e v
 Per far funzionare correttamente i Dati Fuzzy, è necessario importare i **dati principali** pertinenti. Senza questo, il sistema non ha dati di riferimento da utilizzare. Ecco come importare i dati principali:
 
 {% content-ref url="../../../infor-integration-and-configuration/importing-customer-master-data/" %}
-[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data/)
+[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data)
 {% endcontent-ref %}
 
 ## **Gestione dei Gruppi di Ricerca**
@@ -112,7 +112,7 @@ Per aggiungere un nuovo campo all'interno di un gruppo:
 Dopo aver configurato i campi dei Dati Fuzzy, **assicurati di aggiungerli al layout utilizzando il Generatore di Layout**. Se i campi non vengono aggiunti al layout, non saranno disponibili per l'uso.
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Come DocBits sceglie un fornitore**

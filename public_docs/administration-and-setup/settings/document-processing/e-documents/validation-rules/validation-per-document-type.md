@@ -43,8 +43,8 @@ Se non hai l'autorizzazione, DocBits mostra un messaggio che indica che serve un
 
 ## Pagine correlate
 
-* [Validazione delle fatture elettroniche](./)
+* [Validazione delle fatture elettroniche](.)
 * [Registro delle modifiche](validation-change-log.md)
 * [Configurazione della validazione e versioni accettate](validation-setup.md)
 * [Rapporto di convalida](validation-report.md)
-* [Attivare o disattivare la convalida delle fatture elettroniche](../#attivare-o-disattivare-la-convalida-delle-fatture-elettroniche)
+* [Attivare o disattivare la convalida delle fatture elettroniche](..#attivare-o-disattivare-la-convalida-delle-fatture-elettroniche)

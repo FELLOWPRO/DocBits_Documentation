@@ -36,7 +36,7 @@ Sono inclusi i seguenti dettagli:
 * **Filtri Usati**: fino a tre filtri attivi compaiono come chip su una sola riga. Se sono stati applicati altri filtri, un chip **+N** indica quanti altri ce ne sono. Passa il puntatore sulla cella dei filtri per vedere l'elenco completo in un suggerimento. I filtri con valore **None** non vengono mostrati.
 
 {% hint style="info" %}
-Per esportare i dati della dashboard, l'opzione **Esporta Dati Dashboard** nella sezione [Generale](./#generale) deve essere attiva.
+Per esportare i dati della dashboard, l'opzione **Esporta Dati Dashboard** nella sezione [Generale](.#generale) deve essere attiva.
 {% endhint %}
 
 ## **Azione**

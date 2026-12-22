@@ -32,7 +32,7 @@ Ad esempio, due linee comparabili producono risultati vero e falso per l'uguagli
 
 Utilizza gli ID articolo e fornitore esatti, la fonte di prezzo prevista e le unità corrispondenti. Testare la corrispondenza di tutte le righe, risultato misto, prezzi non comparabili, dati di preventivo mancanti e ID fornitore errato. Verificare sia il risultato del confronto sia quali righe sono state saltate. Mantenere l'approvazione o l'esportazione dietro i controlli aziendali effettivamente richiesti; un controllo dell'identificatore riuscito non costituisce una convalida completa dell'appalto.
 
-Consulta [Corrispondenza ordine d'acquisto](../and/compare-with-purchase-order/po-matching-complete-guide.md) per confronti tra ordini di acquisto e [Registri del flusso di lavoro](../workflow-logs.md) per la risoluzione dei problemi.
+Consulta [Corrispondenza ordine d'acquisto](po-matching-complete-guide.md) per confronti tra ordini di acquisto e [Registri del flusso di lavoro](../workflow-logs.md) per la risoluzione dei problemi.
 
 
 

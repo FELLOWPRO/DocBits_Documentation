@@ -34,5 +34,5 @@ DocBits dispone di una voce di formato dedicata a questo standard (etichetta esa
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Filippine](philippines.md)

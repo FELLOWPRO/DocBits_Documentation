@@ -4,7 +4,7 @@ Cosa succede alla tabella delle voci di riga quando un documento viene approvato
 
 ## Due tipi di esportazione
 
-I nomi dei metodi di esportazione nella tabella sono gli identificatori tecnici dei tipi di esportazione che configuri in [Esportazione](./). I metodi JSON/XML (webhook, SFTP) inviano la tabella così com'è. I metodi Infor inviano ciò che DocBits ne ricava per l'ERP.
+I nomi dei metodi di esportazione nella tabella sono gli identificatori tecnici dei tipi di esportazione che configuri in [Esportazione](.). I metodi JSON/XML (webhook, SFTP) inviano la tabella così com'è. I metodi Infor inviano ciò che DocBits ne ricava per l'ERP.
 
 | Metodo di esportazione | Cosa viene inviato per la tabella |
 |---|---|
@@ -51,6 +51,6 @@ _Per i partner con accesso all'API o all'MCP: lo strumento MCP `get_export_previ
 
 ## Pagine correlate
 
-* [Esportazione](./): configurazioni e metodi di esportazione
+* [Esportazione](.): configurazioni e metodi di esportazione
 * [Colonne della Tabella](../../global-settings/document-types/table-columns/README.md)
 * [Esportazione verso INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): mappature dei campi BOD per righe di ricevimento, di costo e imposta

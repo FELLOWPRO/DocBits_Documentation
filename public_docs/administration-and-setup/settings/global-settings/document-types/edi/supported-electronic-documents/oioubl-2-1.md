@@ -34,6 +34,6 @@ DocBits dispone di una voce di formato dedicata a questo standard (etichetta esa
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Danimarca](denmark.md)
 * [Denmark OIOUBL](denmark-oioubl.md)

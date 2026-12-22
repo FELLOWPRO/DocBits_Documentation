@@ -98,5 +98,5 @@ Solo i tipi di documento personalizzati possono essere eliminati. I tipi predefi
 L'eliminazione rimuove il tipo insieme ai suoi gruppi di campi, campi, regole di convalida dei campi, tabelle e colonne di tabella. Non verifica se esistono documenti di questo tipo e i documenti esistenti non vengono modificati né rimossi. Se vuoi solo interrompere l'elaborazione, disattiva il tipo invece di eliminarlo: la disattivazione mantiene tutta la configurazione (vedi [Attivare o disattivare un tipo di documento](activation.md)).
 
 {% hint style="info" %}
-Vedi [Configurare un tipo di documento](../../../setup/document-types/) per la procedura di configurazione dettagliata.
+Vedi [Configurare un tipo di documento](../../../setup/document-types) per la procedura di configurazione dettagliata.
 {% endhint %}

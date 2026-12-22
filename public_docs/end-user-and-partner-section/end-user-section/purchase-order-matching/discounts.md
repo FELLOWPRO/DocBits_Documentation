@@ -2,11 +2,11 @@
 
 ## **Panoramica**
 
-Se la tua tabella estratta contiene la colonna **Sconto** o **Percentuale di sconto**, **DocBits** applicherà automaticamente lo sconto corrispondente al Prezzo unitario durante l'elaborazione nella [**schermata di abbinamento degli ordini di acquisto**](./).
+Se la tua tabella estratta contiene la colonna **Sconto** o **Percentuale di sconto**, **DocBits** applicherà automaticamente lo sconto corrispondente al Prezzo unitario durante l'elaborazione nella [**schermata di abbinamento degli ordini di acquisto**](.).
 
 ## Eccezioni
 
-Gli sconti non verranno applicati automaticamente quando viene utilizzata la funzione di abbinamenti multipli. Maggiori informazioni sulla funzione di abbinamenti multipli possono essere trovate [qui](./#piu-di-una-riga-per-abbinamento).
+Gli sconti non verranno applicati automaticamente quando viene utilizzata la funzione di abbinamenti multipli. Maggiori informazioni sulla funzione di abbinamenti multipli possono essere trovate [qui](.#piu-di-una-riga-per-abbinamento).
 
 ## Calcolo dello Sconto
 

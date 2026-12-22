@@ -1,6 +1,6 @@
 # Registro delle modifiche
 
-Il **Registro delle modifiche** registra ogni modifica delle impostazioni di validazione. Appartiene a [Validazione delle fatture elettroniche](./). Solo gli amministratori dell'organizzazione possono vederlo.
+Il **Registro delle modifiche** registra ogni modifica delle impostazioni di validazione. Appartiene a [Validazione delle fatture elettroniche](.). Solo gli amministratori dell'organizzazione possono vederlo.
 
 Apri la scheda **Registro delle modifiche** accanto a **Regole e politiche**. Usala per scoprire chi ha cambiato un'impostazione e quando, ad esempio se le fatture vengono improvvisamente bloccate.
 

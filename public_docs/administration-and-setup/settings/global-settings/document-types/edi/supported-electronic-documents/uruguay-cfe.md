@@ -42,6 +42,6 @@ Per le fatture, ogni voce dispone di classificazione, transformation, preview ed
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Uruguay](uruguay.md)
 * [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)

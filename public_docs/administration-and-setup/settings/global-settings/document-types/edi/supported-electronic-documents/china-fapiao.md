@@ -96,4 +96,4 @@ L'elemento radice è `<fapiao>` con il namespace `urn:china:tax:fapiao:1.0`. La 
 ## Correlati
 
 * [Formati eDocs, versioni e guide per paese](README.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

@@ -104,4 +104,4 @@ La mappatura dei campi sopra si applica a ebInterface 6.0 e 6.1, che differiscon
 
 ## Correlati
 
-- [Documenti elettronici supportati](./)
+- [Documenti elettronici supportati](.)

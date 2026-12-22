@@ -41,4 +41,4 @@ flowchart LR
 
 Risultati selezionati di schede e nodi sono stati verificati con dati sintetici in Advanced Test. Le risposte sono nel kit. Le azioni documentali sono simulate e non provano esecuzione persistente o consegna esterna.
 
-[Continuare il percorso](../workflow-learning-path.md) · [Kit di esercitazione](../workflow-training-kit.md)
+[Continuare il percorso](../workflow-learning-path/README.md) · [Kit di esercitazione](../workflow-learning-path/workflow-training-kit.md)

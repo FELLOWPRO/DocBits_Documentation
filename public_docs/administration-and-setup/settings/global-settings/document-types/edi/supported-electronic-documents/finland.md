@@ -6,7 +6,7 @@ description: "Finvoice 1.3, 2.0, 2.01 e 3.0 hanno voci separate. TEAPPSXML è un
 
 Questa guida mostra quali formati di fattura elettronica DocBits ha configurato per questo paese (Finlandia), quali versioni e sintassi coprono le voci e dove trovarle nelle impostazioni. Indica che cosa verificare prima di provare una fattura elettronica in arrivo da questo paese.
 
-[Tutti i paesi e ambito del supporto](./)
+[Tutti i paesi e ambito del supporto](.)
 
 ## Varianti e limiti delle versioni
 

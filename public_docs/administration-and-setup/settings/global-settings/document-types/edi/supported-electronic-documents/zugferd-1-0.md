@@ -37,4 +37,4 @@ DocBits fornisce voci di Preview, Field Extraction e Transformation per ZUGFeRD 
 
 * [Mappatura dei campi ZUGFeRD 1.0](../zugferd/README.md)
 * [Configurazione di ZUGFeRD](../zugferd/configuration.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

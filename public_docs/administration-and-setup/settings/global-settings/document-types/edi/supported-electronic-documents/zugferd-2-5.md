@@ -43,4 +43,4 @@ Queste voci confermano una configurazione disponibile, non l’elaborazione rius
 - [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
 - [Configurazione ZUGFeRD](../zugferd/configuration.md)
 - [Mappatura dei campi ZUGFeRD](../zugferd/README.md)
-- [Documenti elettronici supportati](./)
+- [Documenti elettronici supportati](.)

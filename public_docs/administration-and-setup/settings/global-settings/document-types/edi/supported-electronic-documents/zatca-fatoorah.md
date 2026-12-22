@@ -35,4 +35,4 @@ Usa `ZATCA FATOORAH` per le fatture UBL 2.1 di fornitori sauditi che DocBits ric
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Guida paese Arabia Saudita](saudi-arabia.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

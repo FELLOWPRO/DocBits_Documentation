@@ -102,4 +102,4 @@ Identità: `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Parametri e comportamento sono stati verificati contro il catalogo Dev e la revisione del codice esaminata. I casi di prova aziendali sono una procedura di collaudo. Per questo capitolo non sono state eseguite approvazioni personali, modifiche a dati reali né consegne.
 
-[Continuare il percorso](../workflow-learning-path.md) · [Kit di esercitazione](../workflow-training-kit.md)
+[Continuare il percorso](../workflow-learning-path/README.md) · [Kit di esercitazione](../workflow-learning-path/workflow-training-kit.md)

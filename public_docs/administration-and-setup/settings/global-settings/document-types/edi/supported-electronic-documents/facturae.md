@@ -48,4 +48,4 @@ Questi sono i passaggi che DocBits offre per questo formato. Non certificano una
 ## Correlati
 
 * [Spagna](spain.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

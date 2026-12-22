@@ -115,7 +115,7 @@ Mostra in anteprima una modifica con `touchless_list_change_proposals` e `touchl
 
 ## Pagine correlate
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Metriche e calcolo](touchless-metrics.md)
 * [Usare il pannello](touchless-dashboard.md)
 * [Esempi pratici: prezzo e quantità](touchless-examples.md)

@@ -6,7 +6,7 @@ description: "SI-UBL 2.0 ha una voce dedicata."
 
 Questa guida mostra quali formati di fattura elettronica DocBits ha configurato per questo paese (Paesi Bassi), quali versioni e sintassi coprono le voci e dove trovarle nelle impostazioni. Indica che cosa verificare prima di provare una fattura elettronica in arrivo da questo paese.
 
-[Tutti i paesi e ambito del supporto](./)
+[Tutti i paesi e ambito del supporto](.)
 
 ## Varianti e limiti delle versioni
 

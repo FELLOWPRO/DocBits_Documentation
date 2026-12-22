@@ -312,7 +312,7 @@ Copia queste regole come punto di partenza. Le chiavi di campi e colonne sono qu
 ## Vedi anche
 
 * [Condizioni delle regole (Applies when)](rule-conditions-applies-when.md) — le condizioni in dettaglio
-* [Regole di trasformazione](transformation-rules/) — correggi i valori prima che vengano convalidati
+* [Regole di trasformazione](transformation-rules) — correggi i valori prima che vengano convalidati
 * [Regole di selezione del layout](layout-manager/layout-selection-rules.md) — scegli il layout usato da un documento
 * [Impostazione di convalida e match score](fields/setting-validation-and-match-score.md) — impostazioni di convalida per campo
 

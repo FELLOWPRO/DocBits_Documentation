@@ -49,4 +49,4 @@ Questi sono i passaggi che DocBits offre per questo formato. Non certificano una
 ## Correlati
 
 * [Finlandia](finland.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

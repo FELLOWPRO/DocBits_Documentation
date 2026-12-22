@@ -17,4 +17,4 @@ Se l'importo totale è **1500**, le regole valutate saranno:
 * **Regola 1**: Total Amount <= 1000 (non corrisponde)
 * **Regola 2**: Total Amount <= 2000 (corrisponde) → L'albero decisionale interrompe la valutazione delle ulteriori regole e applica **GROUP_2**.
 
-**Guide correlate** · [Alberi decisionali](README.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/masterclass/decision-table-routing.md)
+**Guide correlate** · [Alberi decisionali](README.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/workflow-learning-path/decision-table-routing.md)

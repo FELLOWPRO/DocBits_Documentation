@@ -100,4 +100,4 @@ Entrambi i pattern sono classificati sotto il tipo di documento elettronico `PIN
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Documenti elettronici supportati](./)
+- [Documenti elettronici supportati](.)

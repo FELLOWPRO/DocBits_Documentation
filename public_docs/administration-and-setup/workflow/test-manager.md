@@ -25,4 +25,4 @@ La vista dei dettagli mostra il nome dello scenario e lo **stato**, il **nome de
 Sono due cose diverse:
 
 - **Gestione dei test** (questa pagina) — scenari *salvati e ripetibili* con risultati attesi, eseguiti insieme con **Esegui tutti i test**. Usalo per i test di regressione dopo le modifiche.
-- **Testing nel builder** — i controlli inline **Convalidare** e **Test** all'interno del builder dei Workflow Avanzati, per verifiche rapide mentre stai costruendo. Vedi [Validazione e Testing](advanced-workflow/validation-and-testing.md).
+- **Testing nel builder** — i controlli inline **Convalidare** e **Test** all'interno del builder dei Workflow Avanzati, per verifiche rapide mentre stai costruendo. Vedi [Validazione e Testing](advanced-workflow-builder/validation-and-testing.md).

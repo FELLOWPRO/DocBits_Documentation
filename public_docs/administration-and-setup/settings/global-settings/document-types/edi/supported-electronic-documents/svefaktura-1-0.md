@@ -29,6 +29,6 @@ DocBits dispone di una voce di formato dedicata per questo standard (etichetta e
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Svezia](sweden.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

@@ -54,4 +54,4 @@ Sia l'autofatturazione che la fatturazione regolare sono classificate sotto il t
 ## Vedi anche
 
 - [AUNZ PINT](aunz-pint.md)
-- [Documenti elettronici supportati](./)
+- [Documenti elettronici supportati](.)

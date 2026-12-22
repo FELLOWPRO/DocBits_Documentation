@@ -22,4 +22,4 @@ Un ordine di acquisto ha tre righe, ma il fornitore invia una conferma d'ordine 
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-it-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-it-light-20261029.png" alt="Comprendere l'ambito dell'esportazione con tre righe di ordine di acquisto"></picture><figcaption><p>L'ambito dell'esportazione con tre righe di ordine di acquisto, di cui una abbinata.</p></figcaption></figure>
 
-**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

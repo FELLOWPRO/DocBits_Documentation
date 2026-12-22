@@ -84,4 +84,4 @@ DocBits riconosce i documenti BRAZIL NFC-E tramite il pattern `<mod>65</mod>` al
 * [BRAZIL NF-E](brazil-nfe.md)
 * [BRAZIL CT-E](brazil-cte.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

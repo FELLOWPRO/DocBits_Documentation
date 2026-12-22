@@ -84,4 +84,4 @@ Identità: `699912a7-2369-47e0-9092-8d027e13752a`
 
 Parametri e comportamento sono stati confrontati con catalogo Dev e codice esaminato. I casi aziendali sono una procedura di collaudo. Per questo capitolo non sono state eseguite approvazioni personali, modifiche reali o consegne.
 
-[Continuare il percorso](../workflow-learning-path.md) · [Kit di esercitazione](../workflow-training-kit.md)
+[Continuare il percorso](../workflow-learning-path/README.md) · [Kit di esercitazione](../workflow-learning-path/workflow-training-kit.md)

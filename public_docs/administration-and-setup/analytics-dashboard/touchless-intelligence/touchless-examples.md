@@ -19,7 +19,7 @@ Questo è un caso illustrativo, separato dalle schermate. La fattura mostra **10
 Non modificare un €10,00 estratto correttamente in €9,00 solo per corrispondere a un ordine errato, e non allargare una tolleranza al solo scopo di nascondere la discrepanza. Conferma il valore concordato e correggi il dato o la configurazione responsabile. Un bloccante di abbinamento indica dove il processo si è fermato, non chi lo ha causato.
 {% endhint %}
 
-Vedi [Touchless Intelligence](./) per l'esempio separato sulla qualità dell'estrazione e per il calcolo AP touchless, e [Tracciamento del documento](touchless-document-trace.md) per le prove da confrontare.
+Vedi [Touchless Intelligence](.) per l'esempio separato sulla qualità dell'estrazione e per il calcolo AP touchless, e [Tracciamento del documento](touchless-document-trace.md) per le prove da confrontare.
 
 ## Tre ordini dimostrativi propri: valori corrispondenti, prezzo e quantità
 
@@ -39,7 +39,7 @@ Questi ordini sono stati creati appositamente in **Dev**. Fornitore, articolo e 
 
 ## Pagine correlate
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Metriche e calcolo](touchless-metrics.md)
 * [Usare il pannello](touchless-dashboard.md)
 * [Diagnosi del fornitore e cluster di problemi](touchless-supplier-diagnosis.md)

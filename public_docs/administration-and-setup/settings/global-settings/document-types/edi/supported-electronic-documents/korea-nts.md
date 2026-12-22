@@ -33,6 +33,6 @@ DocBits tiene una entrada de formato propia para este estándar (etiqueta exacta
 
 ## Relacionado
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)
 * [Guía de Corea del Sur](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

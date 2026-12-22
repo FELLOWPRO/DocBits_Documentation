@@ -74,4 +74,4 @@ en el namespace XML (elemento raíz `<cteProc>`).
 - [BRAZIL NF-E](brazil-nfe.md)
 - [BRAZIL NFC-E](brazil-nfce.md)
 - [BRAZIL NFS-E](brazil-nfse.md)
-- [Documentos electrónicos compatibles](./)
+- [Documentos electrónicos compatibles](.)

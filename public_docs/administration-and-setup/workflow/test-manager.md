@@ -25,4 +25,4 @@ La vista de detalles muestra el nombre del escenario y su **estado**, el **nombr
 Son dos cosas diferentes:
 
 - **Gestión de pruebas** (esta página) — escenarios *guardados y repetibles* con resultados esperados, ejecutados en conjunto con **Ejecutar todas las pruebas**. Úsalo para pruebas de regresión tras realizar cambios.
-- **Pruebas en el editor** — los controles integrados **Validar** y **Prueba** dentro del editor de flujos de trabajo Avanzados, para comprobaciones rápidas mientras construyes. Consulta [Validación y pruebas](advanced-workflow/validation-and-testing.md).
+- **Pruebas en el editor** — los controles integrados **Validar** y **Prueba** dentro del editor de flujos de trabajo Avanzados, para comprobaciones rápidas mientras construyes. Consulta [Validación y pruebas](advanced-workflow-builder/validation-and-testing.md).

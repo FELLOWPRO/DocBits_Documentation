@@ -10,12 +10,12 @@ DocBits ofrece varias formas de modificar, comprobar y enrutar documentos: **Tra
 
 | Quiero … | Usar | Por qué |
 | --- | --- | --- |
-| Limpiar o reescribir un valor (recortar, prefijo, formato de fecha, mapeo de unidades, valor por defecto) | [Reglas de transformación](settings/global-settings/document-types/transformation-rules/) | Sin código, vista previa en directo, se ejecutan en cada pasada y al guardar |
+| Limpiar o reescribir un valor (recortar, prefijo, formato de fecha, mapeo de unidades, valor por defecto) | [Reglas de transformación](settings/global-settings/document-types/transformation-rules) | Sin código, vista previa en directo, se ejecutan en cada pasada y al guardar |
 | Asegurarme de que los datos estén completos y sean plausibles, y detener los documentos que no lo sean | [Reglas de validación personalizadas](settings/global-settings/document-types/custom-validation-rules.md) | Comprobaciones declarativas, error o advertencia, bloquean la exportación automática |
 | Conciliar las líneas de factura con las líneas de la orden de compra | [Reglas de coincidencia de órdenes de compra](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Conjuntos de reglas con tolerancias, alternativas y un diagrama visual |
 | Hacer algo que una regla no puede expresar: una búsqueda, un cálculo entre campos y tablas, una tarea, un cambio de estado en un momento exacto | [Script](settings/global-settings/document-types/script/README.md) | Python en 13 puntos de activación del flujo |
-| Decidir **qué ocurre a continuación** con un documento: asignar, aprobar, crear una tarea, enviar un correo, exportar, llamar a una API | [Standard Workflow](workflow/standard-workflow-builder.md) | Tarjetas When / And / Then sobre eventos de estado |
-| Hacer lo mismo con ramas, varias condiciones y rutas de error | [Advanced Workflow](workflow/advanced-workflow-builder.md) | Grafo visual de nodos |
+| Decidir **qué ocurre a continuación** con un documento: asignar, aprobar, crear una tarea, enviar un correo, exportar, llamar a una API | [Standard Workflow](workflow/standard-workflow-builder/README.md) | Tarjetas When / And / Then sobre eventos de estado |
+| Hacer lo mismo con ramas, varias condiciones y rutas de error | [Advanced Workflow](workflow/advanced-workflow-builder/README.md) | Grafo visual de nodos |
 | Necesito una acción que ninguna tarjeta integrada ofrece | [Workflow SDK (Card SDK)](workflow/card-sdk.md) | Su propia tarjeta, revisada por DocBits |
 
 **Regla general: use la herramienta menos potente que resuelva el trabajo.** Primero reglas, después Script, y Workflow o tarjeta SDK en último lugar. Las reglas son más fáciles de leer, más fáciles de probar y no pueden dañar un documento; el código puede hacer más y por ello requiere más cuidado.
@@ -74,7 +74,7 @@ Un workflow que escribe un campo se comporta como una persona que guarda el docu
 * **Se ejecutan** en la primera pasada de transformación, en una pasada opcional tras la búsqueda en datos maestros, de nuevo tras el PO matching y en cada guardado. La pantalla de validación muestra una vista previa.
 * **Pueden** modificar campos de encabezado, columnas y filas de tabla, y la suborganización. Cada regla puede limitarse a ciertos proveedores o condiciones.
 * **No pueden** detener un documento, llamar a otros sistemas, usar búsquedas en datos maestros ni crear tareas. Una regla que no se puede aplicar deja el valor como está.
-* **Más información:** [Reglas de transformación](settings/global-settings/document-types/transformation-rules/)
+* **Más información:** [Reglas de transformación](settings/global-settings/document-types/transformation-rules)
 
 ### Reglas de validación personalizadas
 
@@ -106,7 +106,7 @@ Un workflow que escribe un campo se comporta como una persona que guarda el docu
 * **Se ejecuta** cuando un documento alcanza un estado que usted elija, es decir, después de la validación. También puede iniciarse desde un web hook, una programación o manualmente.
 * **Puede** ejecutar una cadena de tarjetas: **When** (inicio), **And** (condiciones, todas deben cumplirse), **Then** (acciones en orden).
 * **No puede** ramificarse, esperar varias condiciones ni reaccionar al error de una tarjeta en una ruta separada. Para eso use un Advanced Workflow.
-* **Más información:** [Standard Workflow](workflow/standard-workflow-builder.md)
+* **Más información:** [Standard Workflow](workflow/standard-workflow-builder/README.md)
 
 ### Flujo de trabajo avanzado
 
@@ -114,7 +114,7 @@ Un workflow que escribe un campo se comporta como una persona que guarda el docu
 * **Se ejecuta** en los mismos eventos que un Standard Workflow. Requiere la suscripción DocFlow Advanced.
 * **Puede** usar las mismas tarjetas que un Standard Workflow, más tarjetas de lógica y de variables, dibujadas como un grafo.
 * **No puede** actuar antes de la validación: se inicia tras un cambio de estado. La lógica previa a la validación pertenece a un Script o a una regla.
-* **Más información:** [Advanced Workflow](workflow/advanced-workflow-builder.md)
+* **Más información:** [Advanced Workflow](workflow/advanced-workflow-builder/README.md)
 
 ### SDK de flujos de trabajo (Card SDK)
 
@@ -149,7 +149,7 @@ Un workflow que escribe un campo se comporta como una persona que guarda el docu
 
 ## Páginas relacionadas
 
-* [Reglas de transformación](settings/global-settings/document-types/transformation-rules/)
+* [Reglas de transformación](settings/global-settings/document-types/transformation-rules)
 * [Reglas de validación personalizadas](settings/global-settings/document-types/custom-validation-rules.md)
 * [Reglas de coincidencia de órdenes de compra](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

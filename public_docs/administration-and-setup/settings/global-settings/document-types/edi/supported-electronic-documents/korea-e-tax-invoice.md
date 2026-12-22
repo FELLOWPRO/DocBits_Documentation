@@ -38,4 +38,4 @@ Estos son los pasos que DocBits ofrece para este formato. No certifican una firm
 ## Relacionado
 
 * [Korea NTS](korea-nts.md) (familia más amplia de documentos NTS, incluidos los recibos de efectivo)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

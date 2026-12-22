@@ -75,7 +75,7 @@ Tres tarjetas se encuentran directamente debajo de la tarjeta Orden de compra:
 
 * **Gestionar diseños** activa la vista general de Gestionar diseños para este tipo de documento. Consulta el [Gestor de Diseño](../layout-manager/README.md).
 * **Reglas de validación personalizadas** activa tus propias reglas de validación. **Gestionar reglas de validación** las abre. Consulta [Reglas de validación personalizadas](../custom-validation-rules.md).
-* **Reglas de transformación** activa las reglas de transformación. **Gestionar las reglas de transformación** las abre. Consulta [Reglas de transformación](../transformation-rules/).
+* **Reglas de transformación** activa las reglas de transformación. **Gestionar las reglas de transformación** las abre. Consulta [Reglas de transformación](../transformation-rules).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-es.png" alt="Las tarjetas Gestionar diseños, Reglas de validación personalizadas y Reglas de transformación"><figcaption><p>Las tres tarjetas con sus interruptores.</p></figcaption></figure>
 
@@ -105,7 +105,7 @@ El interruptor **Vertex Tax Integration** está en **Settings → Third-party in
 
 ## Validación de facturas electrónicas
 
-La tarjeta **Validación de facturas electrónicas** activa la validación de las facturas electrónicas entrantes y te permite decidir si se notifica al proveedor cuando se rechaza una factura. Úsala cuando recibas facturas electrónicas y quieras detectar las no válidas al llegar; notificar al proveedor es opcional, así que comprueba que tus proveedores deban recibir esos mensajes antes de activarla. Consulta [Validación de facturas electrónicas](../../../document-processing/e-documents/validation-rules/).
+La tarjeta **Validación de facturas electrónicas** activa la validación de las facturas electrónicas entrantes y te permite decidir si se notifica al proveedor cuando se rechaza una factura. Úsala cuando recibas facturas electrónicas y quieras detectar las no válidas al llegar; notificar al proveedor es opcional, así que comprueba que tus proveedores deban recibir esos mensajes antes de activarla. Consulta [Validación de facturas electrónicas](../../../document-processing/e-documents/validation-rules).
 
 ## Extracción de tabla
 

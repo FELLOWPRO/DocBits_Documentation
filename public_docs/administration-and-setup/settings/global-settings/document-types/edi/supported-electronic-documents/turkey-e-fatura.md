@@ -36,6 +36,6 @@ DocBits tiene una entrada de formato propia para este estándar (etiqueta exacta
 
 ## Relacionados
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)
 * [Guía de Turquía](turkey.md)
 * [TURKEY E-ARSIV](turkey-e-arsiv.md)

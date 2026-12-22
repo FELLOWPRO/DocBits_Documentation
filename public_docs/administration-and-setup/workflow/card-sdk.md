@@ -13,4 +13,4 @@ El **SDK de tarjeta** permite a partners y desarrolladores crear tarjetas de flu
 
 Una vez validadas y aceptadas, sus tarjetas personalizadas aparecen en la biblioteca **Añadir tarjeta** junto a las tarjetas integradas.
 
-**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](workflow-troubleshooting.md)
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](workflow-learning-path/workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](workflow-learning-path/workflow-troubleshooting.md)

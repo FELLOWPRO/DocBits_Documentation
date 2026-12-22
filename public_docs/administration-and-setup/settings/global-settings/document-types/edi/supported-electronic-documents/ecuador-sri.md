@@ -100,4 +100,4 @@ El elemento raíz es `<factura>` con `id="comprobante"`. El atributo `version` d
 ## Relacionado
 
 - [Estándares de Factura Electrónica Actualmente Compatibles](README.md)
-- [Documentos Electrónicos Compatibles](./)
+- [Documentos Electrónicos Compatibles](.)

@@ -86,4 +86,4 @@ DocBits detecta documentos BRAZIL NFC-E mediante el patrón `<mod>65</mod>` dent
 - [BRAZIL NF-E](brazil-nfe.md)
 - [BRAZIL CT-E](brazil-cte.md)
 - [BRAZIL NFS-E](brazil-nfse.md)
-- [Documentos electrónicos compatibles](./)
+- [Documentos electrónicos compatibles](.)

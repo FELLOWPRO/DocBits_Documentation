@@ -23,11 +23,11 @@ flowchart LR
 
 ## Requisitos y diseño
 
-Utilice una organización de prueba con Advanced habilitado y el [paquete de formación](workflow-training-kit.md). Importe `advanced-workflow.json` mediante **Import Workflow**, manténgalo desactivado y abra el gráfico. When comprueba Factura; la primera tarjeta And limita el ejercicio a `invoice_id = WF-TRAINING-001`. No contiene destinatarios ni exportación.
+Utilice una organización de prueba con Advanced habilitado y el [paquete de formación](workflow-learning-path/workflow-training-kit.md). Importe `advanced-workflow.json` mediante **Import Workflow**, manténgalo desactivado y abra el gráfico. When comprueba Factura; la primera tarjeta And limita el ejercicio a `invoice_id = WF-TRAINING-001`. No contiene destinatarios ni exportación.
 
 La comprobación inicial utiliza `invoice_id`, `eq` y `WF-TRAINING-001`; otro número omite todas las acciones posteriores. El importe se comprueba con **Docfield is**, versión 2, y `total_amount`, `gt`, `1000`. Las acciones de texto escriben `wf_training_route`. Las tarjetas de estado utilizan la versión 3 y **Trigger Workflows = false**.
 
-**v2:** La tarjeta de estado de la ruta elegida conecta directamente con Then `complete`, que escribe `wf_training_complete = YES`. No hay un OR en espera. V1 solo demostraba el modo de prueba: con predecesores no alcanzados, el planificador puede omitir una unión que el test evalúa. La [guía P0](masterclass/control-nodes.md) explica la diferencia. Una Then común directa no sustituye una barrera para varias acciones obligatorias simultáneas.
+**v2:** La tarjeta de estado de la ruta elegida conecta directamente con Then `complete`, que escribe `wf_training_complete = YES`. No hay un OR en espera. V1 solo demostraba el modo de prueba: con predecesores no alcanzados, el planificador puede omitir una unión que el test evalúa. La [guía P0](workflow-learning-path/control-nodes.md) explica la diferencia. Una Then común directa no sustituye una barrera para varias acciones obligatorias simultáneas.
 
 ## Construir y verificar
 
@@ -53,12 +53,12 @@ En un caso de error, `data_error` y `complete` pueden completarse mientras el re
 
 Las pruebas se realizaron el 21 de octubre de 2026 contra el servicio Dev desplegado DocFlow **2.10.38**. El paquete contiene respuestas reales de prueba; los cambios de campos y estados fueron simulados. No contiene Workflow Logs documentales persistidos ni demuestra aprobación personal o entrega real de una exportación.
 
-Sustituya los marcadores por asignaciones y acciones de aprobación configuradas. Conecte la exportación únicamente a una condición explícita de aprobación. Confirme una ejecución real en el documento y la entrega en el receptor, usando un documento propio de formación y un destino de prueba previsto. Consulte la [guía de diagnóstico](workflow-troubleshooting.md).
+Sustituya los marcadores por asignaciones y acciones de aprobación configuradas. Conecte la exportación únicamente a una condición explícita de aprobación. Confirme una ejecución real en el documento y la entrega en el receptor, usando un documento propio de formación y un destino de prueba previsto. Consulte la [guía de diagnóstico](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-02: Ejercicio y aceptación
 
 Ejecute los siete casos y registre salida de amount, ruta, estado, complete y resultado global. Acepte test y ejecución real por separado. Un error tratado no equivale a ejecución sin errores aunque complete tenga éxito.
 
-[Ruta de aprendizaje](workflow-learning-path.md)
+[Ruta de aprendizaje](workflow-learning-path/README.md)
 
 **¿Qué ocurre con exactamente 1.000 EUR?** · [Aprobación y flujo](../../practice/50-cases.md#set-5)

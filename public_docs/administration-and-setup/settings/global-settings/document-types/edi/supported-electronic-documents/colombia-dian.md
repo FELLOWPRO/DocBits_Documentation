@@ -92,4 +92,4 @@ El elemento raíz es `<Invoice>` (UBL 2.1) para facturas, `<CreditNote>` para no
 ## Relacionado
 
 - [Estándares de factura electrónica compatibles actualmente](README.md)
-- [Documentos electrónicos compatibles](./)
+- [Documentos electrónicos compatibles](.)

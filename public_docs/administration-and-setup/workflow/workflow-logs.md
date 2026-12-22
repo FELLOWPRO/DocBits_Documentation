@@ -1,6 +1,6 @@
 # Registros de flujos de trabajo
 
-Para ver explicaciones narradas de la vista avanzada de registros, consulta [Encontrar la ejecución relevante](advanced-workflow-videos.md#find-the-relevant-execution) y [Seguir nodos y diagnosticar](advanced-workflow-videos.md#trace-nodes-and-diagnose).
+Para ver explicaciones narradas de la vista avanzada de registros, consulta [Encontrar la ejecución relevante](advanced-workflow-builder/videos.md#find-the-relevant-execution) y [Seguir nodos y diagnosticar](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose).
 
 ## **Resumen**
 

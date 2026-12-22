@@ -8,7 +8,7 @@ Utilice estas tarjetas en el Generador de flujo de trabajo avanzado donde esté 
 
 Una variable de flujo de trabajo de la organización seleccionada en el panel Variables se comparte entre flujos de trabajo y se guarda independientemente del lienzo. Una etiqueta con nombre utilizada por las tarjetas de conversión, JSON y de comparación de etiquetas pertenece al contexto de ejecución actual. La creación de una etiqueta no crea una variable de organización. Ingrese el nombre de la etiqueta sin un prefijo de almacenamiento interno. Un campo de documento es una tercera fuente de datos independiente.
 
-Una variable de organización y una etiqueta de ejecución permanecen separadas incluso cuando sus nombres coinciden. Seleccione un campo variable compatible o proporcione explícitamente el valor que espera la tarjeta receptora. Consulte [Variables](../advanced-workflow/variables.md) para conocer el alcance de la organización y la persistencia inmediata.
+Una variable de organización y una etiqueta de ejecución permanecen separadas incluso cuando sus nombres coinciden. Seleccione un campo variable compatible o proporcione explícitamente el valor que espera la tarjeta receptora. Consulte [Variables](../advanced-workflow-builder/variables.md) para conocer el alcance de la organización y la persistencia inmediata.
 
 ## Acciones de variables organizativas
 

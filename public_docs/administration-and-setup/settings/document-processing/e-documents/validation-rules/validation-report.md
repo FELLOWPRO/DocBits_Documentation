@@ -2,7 +2,7 @@
 
 Cuando DocBits rechaza una factura electrónica, puede ver exactamente el motivo. El **informe de validación** enumera cada hallazgo en lenguaje claro, indica qué corregir y muestra el siguiente paso. Se abre desde el documento, no desde los ajustes. La pantalla donde lo encuentra se describe en [La pantalla de error de una factura electrónica rechazada](validation-error-screen.md).
 
-Esta página es para las personas que procesan facturas. Los administradores configuran las reglas en la página [Validación de facturas electrónicas](./) y eligen por tipo de documento si una comprobación fallida bloquea la factura; consulte [Validación para cada tipo de documento](validation-per-document-type.md).
+Esta página es para las personas que procesan facturas. Los administradores configuran las reglas en la página [Validación de facturas electrónicas](.) y eligen por tipo de documento si una comprobación fallida bloquea la factura; consulte [Validación para cada tipo de documento](validation-per-document-type.md).
 
 ## Cuando un documento recibe un error
 
@@ -82,6 +82,6 @@ En una pantalla estrecha, por ejemplo en un teléfono, cada hallazgo se conviert
 
 ## Páginas relacionadas
 
-* [Validación de facturas electrónicas](./): versiones aceptadas, perfiles y la gravedad de cada regla.
+* [Validación de facturas electrónicas](.): versiones aceptadas, perfiles y la gravedad de cada regla.
 * [Validación para cada tipo de documento](validation-per-document-type.md): active la validación y defina el bloqueo.
 * [Enrutamiento de notificaciones](../notification-routing.md): quién gestiona cada hallazgo.

@@ -100,4 +100,4 @@ Ambos patrones se clasifican bajo el tipo de documento electrónico `PINT A-NZ`.
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Documentos electrónicos soportados](./)
+- [Documentos electrónicos soportados](.)

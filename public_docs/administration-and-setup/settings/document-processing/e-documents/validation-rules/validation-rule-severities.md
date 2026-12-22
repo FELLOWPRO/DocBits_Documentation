@@ -1,6 +1,6 @@
 # Gravedad de las reglas
 
-Cada regla de validación tiene una gravedad. Puede cambiar la gravedad de cada regla para su organización, por ejemplo para tolerar un fallo de formato menor de un buen proveedor. Esta página pertenece a [Validación de facturas electrónicas](./). Solo los administradores de la organización pueden cambiar las gravedades.
+Cada regla de validación tiene una gravedad. Puede cambiar la gravedad de cada regla para su organización, por ejemplo para tolerar un fallo de formato menor de un buen proveedor. Esta página pertenece a [Validación de facturas electrónicas](.). Solo los administradores de la organización pueden cambiar las gravedades.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207-es.png" alt="La tarjeta ¿Qué significan estos niveles de gravedad? seguida de la tabla de reglas con filtros, el enlace de restablecer y el menú desplegable Gravedad por regla"><figcaption><p>La explicación de los niveles de gravedad y la tabla de reglas con un menú desplegable Gravedad por regla.</p></figcaption></figure>
 

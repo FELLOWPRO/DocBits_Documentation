@@ -37,5 +37,5 @@ Estos son los pasos que DocBits ofrece para este formato. No certifican una firm
 
 ## Relacionado
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

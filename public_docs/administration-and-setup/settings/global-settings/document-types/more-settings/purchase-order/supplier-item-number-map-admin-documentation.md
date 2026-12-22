@@ -33,4 +33,4 @@ La tabla no se puede editar directamente. Elimine una asignación cuando sea inc
 La eliminación de una entrada no se puede deshacer desde esta tabla. Compruebe el ID del proveedor y ambos números de artículo antes de confirmar.
 {% endhint %}
 
-**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

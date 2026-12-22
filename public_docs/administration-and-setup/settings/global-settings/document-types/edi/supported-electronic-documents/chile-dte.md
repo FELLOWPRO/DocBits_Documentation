@@ -101,4 +101,4 @@ El elemento envolvente es `<EnvioDTE>` y cada DTE está envuelto en `<DTE><Docum
 ## Véase también
 
 - [Formatos, versiones y guías por país de eDocs](README.md)
-- [Documentos electrónicos soportados](./)
+- [Documentos electrónicos soportados](.)

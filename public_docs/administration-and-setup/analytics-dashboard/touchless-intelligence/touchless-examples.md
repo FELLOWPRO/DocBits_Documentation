@@ -19,7 +19,7 @@ Este es un caso ilustrativo, independiente de las capturas. La factura muestra *
 No cambie un valor de 10,00 € extraído correctamente a 9,00 € solo para que coincida con un pedido incorrecto, ni amplíe una tolerancia únicamente para ocultar la discrepancia. Confirme el valor acordado y corrija los datos o la configuración responsables. Un bloqueo de coincidencia identifica dónde se detuvo el proceso, no quién lo causó.
 {% endhint %}
 
-Véase [Touchless Intelligence](./) para el ejemplo separado de calidad de extracción y el cálculo de AP touchless, y [Seguimiento del documento](touchless-document-trace.md) para las pruebas que comparar.
+Véase [Touchless Intelligence](.) para el ejemplo separado de calidad de extracción y el cálculo de AP touchless, y [Seguimiento del documento](touchless-document-trace.md) para las pruebas que comparar.
 
 ## Tres pedidos de demostración propios: valores coincidentes, precio y cantidad
 
@@ -39,7 +39,7 @@ Estos pedidos se crearon específicamente en **Dev**. El proveedor, el artículo
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Métricas y cálculo](touchless-metrics.md)
 * [Usar el panel](touchless-dashboard.md)
 * [Touchless Intelligence: Diagnóstico de proveedores y clústeres de problemas](touchless-supplier-diagnosis.md)

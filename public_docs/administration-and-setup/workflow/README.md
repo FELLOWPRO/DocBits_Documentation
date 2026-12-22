@@ -143,17 +143,17 @@ En el ámbito de la automatización de procesos, DocBits Workflow Engine destaca
 
 DocBits Workflow Engine funciona según un principio básico pero potente que hace accesible la automatización de Workflows a usuarios de todos los niveles. Este principio se resume en la regla "Easy When-And-Then", que se desglosa así:
 
-#### [When](./#when-trigger) (Disparador)
+#### [When](.#when-trigger) (Disparador)
 
 * **Definición**: El componente "When" representa el _Disparador_ del Workflow. Es el evento o la condición que inicia la ejecución del Workflow. Los disparadores pueden ser sucesos muy diversos, como la llegada de un nuevo correo electrónico, una fecha y hora concretas o la creación de un nuevo documento.
 * **Ejemplo**: "Cuando se envía un nuevo formulario de cliente..."
 
-#### [And](./#and-condition) (Condición)
+#### [And](.#and-condition) (Condición)
 
 * **Definición**: El componente "And" introduce la _Condición_ que debe cumplirse para que la acción continúe. Las condiciones actúan como filtros o criterios que refinan el disparador y garantizan que el Workflow se ejecute solo en determinadas circunstancias.
 * **Ejemplo**: "...y el cliente pertenece al segmento 'Enterprise'..."
 
-#### [Then](./#then-action) (Acción)
+#### [Then](.#then-action) (Acción)
 
 * **Definición**: Por último, la parte "Then" especifica la _Acción_ que debe ejecutarse una vez producido el disparador y cumplida la condición. Las acciones son las tareas u operaciones que ejecuta el Workflow, como enviar un correo electrónico, actualizar una base de datos o crear una tarea en una herramienta de gestión de proyectos.
 * **Ejemplo**: "...y entonces asigne el lead al equipo de ventas empresariales y envíe un correo electrónico de bienvenida."
@@ -164,6 +164,6 @@ Al ensamblar estos tres componentes —Disparador, Condición y Acción—, DocB
 
 ## Ruta de aprendizaje de principiante a experto
 
-[Ruta de aprendizaje de principiante a experto](workflow-learning-path.md). Recorra los niveles en orden. Leer solo no basta: complete cada nivel con una configuración propia, una expectativa verificable y evidencia. P0 evita errores básicos de ejecución; P1 desarrolla el manejo de datos, las decisiones de negocio y las integraciones.
+[Ruta de aprendizaje de principiante a experto](workflow-learning-path/README.md). Recorra los niveles en orden. Leer solo no basta: complete cada nivel con una configuración propia, una expectativa verificable y evidencia. P0 evita errores básicos de ejecución; P1 desarrolla el manejo de datos, las decisiones de negocio y las integraciones.
 
 **¿Cuándo se inicia el Workflow?** · [Aprobación y Workflow](../../practice/50-cases.md#set-5) · [Validar un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=short-workflow-validate)

@@ -2,7 +2,7 @@
 
 ## Descripción general
 
-Un **layout** decide qué campos y grupos ve un usuario —y en qué orden— en las pantallas de **validation**, **approval**, **reject** y **review** de un documento. Los layouts se diseñan en el [Layout Manager](./).
+Un **layout** decide qué campos y grupos ve un usuario —y en qué orden— en las pantallas de **validation**, **approval**, **reject** y **review** de un documento. Los layouts se diseñan en el [Layout Manager](.).
 
 Clásicamente, DocBits elegía el layout según el **origen** del documento: el país o la región tomados de los ajustes de idioma del documento, como `DE` o `US`. Cada origen tenía su propia copia del layout y nada más podía influir en la elección.
 
@@ -227,5 +227,5 @@ Pantalla **Reject** · prioridad **10** · _Supplier ID is one of_ `10040, 10041
 
 * [Rule Conditions (Applies when)](../rule-conditions-applies-when.md)
 * [Custom Validation Rules](../custom-validation-rules.md)
-* [Transformation Rules](../transformation-rules/)
+* [Transformation Rules](../transformation-rules)
 * [Navigating the Layout Manager](navigating-the-layout-manager.md)

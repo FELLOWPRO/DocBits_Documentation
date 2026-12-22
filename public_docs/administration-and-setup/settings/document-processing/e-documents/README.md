@@ -2,7 +2,7 @@
 
 DocBits valida las facturas electrónicas entrantes (e-invoices) según los estándares oficiales —**XRechnung**, **ZUGFeRD** y **Factur-X**— y enruta cualquier problema que detecte al responsable adecuado. Estos estándares describen los datos estructurados que contiene un archivo de factura, de modo que la factura pueda procesarse sin volver a introducir los datos manualmente. El grupo de ajustes **Documentos electrónicos** (**Ajustes → Procesamiento de documentos → Documentos electrónicos**) tiene estas páginas:
 
-* **[Validación de facturas electrónicas](validation-rules/)**: elija qué versiones y perfiles de factura electrónica acepta y establezca la gravedad de cada regla de validación para su organización.
+* **[Validación de facturas electrónicas](validation-rules)**: elija qué versiones y perfiles de factura electrónica acepta y establezca la gravedad de cada regla de validación para su organización.
 * **[Informe de validación](validation-rules/validation-report.md)**: lo que ve un usuario cuando una factura no supera la validación: los hallazgos en lenguaje claro, el siguiente paso y la opción de rechazar el documento.
 * **[Validación para cada tipo de documento](validation-rules/validation-per-document-type.md)**: para administradores: active la validación y defina si bloquea, por tipo de documento, con un registro de cambios.
 * **[Enrutamiento de notificaciones](notification-routing.md)**: aparece como **Acciones** en la barra lateral; decida qué hallazgos se pasan a qué responsable (un agente automatizado) para su seguimiento.
@@ -20,7 +20,7 @@ Vaya a **Ajustes → Procesamiento de documentos → Tipos de documento**, selec
 
 * **Validar facturas electrónicas entrantes**
 
-  Si el informe muestra un error pero la factura avanza, revise la opción **Bloqueo** del tipo de documento. Cuando está desactivada, DocBits guarda el resultado y sigue procesando la factura. [Validación de facturas electrónicas con las reglas de KoSIT](validation-rules/)
+  Si el informe muestra un error pero la factura avanza, revise la opción **Bloqueo** del tipo de documento. Cuando está desactivada, DocBits guarda el resultado y sigue procesando la factura. [Validación de facturas electrónicas con las reglas de KoSIT](validation-rules)
 * **Notificar al proveedor en caso de rechazo**
 
   Revise esta opción incluso sin bloqueo. En **Acciones** elija el agente que gestionará cada incidencia. El rechazo manual guarda el motivo sin enviar un correo. Antes de escribir al proveedor, compruebe si la validación automática ya generó un aviso. [Enrutamiento de notificaciones](notification-routing.md)

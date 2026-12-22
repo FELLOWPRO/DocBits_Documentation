@@ -31,4 +31,4 @@ DocBits reconoce el documento como nota de crédito (clasificación propia). La 
 
 * [Guía de Uruguay](uruguay.md)
 * [URUGUAY CFE](uruguay-cfe.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

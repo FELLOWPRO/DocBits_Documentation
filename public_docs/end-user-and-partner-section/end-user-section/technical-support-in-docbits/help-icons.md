@@ -9,5 +9,5 @@ Estos iconos de ayuda se ven de la siguiente manera
 Al hacer clic en un icono de ayuda se abre en una pestaña nueva la página correspondiente de esta documentación, sin tener que buscar el artículo adecuado. El icono sigue el idioma en el que usas DocBits y recurre al inglés cuando una traducción aún no está publicada.
 
 {% hint style="info" %}
-No todas las pantallas muestran un icono de ayuda. Si la tuya no lo tiene, abre el [Mapa del sitio](../../end-user-section/sitemap.md) o usa la [Búsqueda Rápida Global](../../end-user-section/global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) para encontrar el artículo.
+No todas las pantallas muestran un icono de ayuda. Si la tuya no lo tiene, abre el [Mapa del sitio](../sitemap.md) o usa la [Búsqueda Rápida Global](../global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) para encontrar el artículo.
 {% endhint %}

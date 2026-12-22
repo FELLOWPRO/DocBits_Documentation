@@ -44,6 +44,6 @@ Para facturas, cada entrada tiene clasificación, transformación, vista previa 
 
 ## Relacionados
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)
 * [Guía de Uruguay](uruguay.md)
 * [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)

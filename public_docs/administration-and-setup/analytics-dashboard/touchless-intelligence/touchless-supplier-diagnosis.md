@@ -83,7 +83,7 @@ Las herramientas y la clasificación de las acciones humanas se explican en [Tou
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Diagnóstico de la coincidencia con la OC](touchless-po-matching-diagnosis.md)
 * [Seguimiento del documento](touchless-document-trace.md)
 * [Propuestas de cambio e informes](touchless-change-proposals.md)

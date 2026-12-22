@@ -46,7 +46,7 @@ El Motor de Flujo de Trabajo DocBits implementa un control de versiones robusto 
 #### 1. CALL_API
 **Versiones:** v1, v2 (Actual: v2)
 
-📖 **Guía:** [Call External API Guide](then/action/call-api-guide.md)
+📖 **Guía:** [Call External API Guide](cards-overview/call-api-guide.md)
 
 | Versión | Traducción | Estado | Cambios clave |
 |---------|-------------|--------|-------------|
@@ -106,7 +106,7 @@ trnsl_%call_api trnsl_be_% Call Api: [endpoint] with method: [method], params: [
 #### 4. ACTION_TASK_FOR_GROUP
 **Versiones:** v2, v3 (Obsoleta), v4 (Actual)
 
-📖 **Guía:** [Task Assignment Guide](then/task/task-assignment-guide.md)
+📖 **Guía:** [Task Assignment Guide](cards-overview/task-assignment-guide.md)
 
 | Versión | Cambios | Estado | Parámetro de tipo |
 |---------|---------|--------|-----------------|
@@ -167,7 +167,7 @@ After (v4):  "Create a new [param] with the title: [param] ... "
 #### 1. CONDITION_DOC_TO_PO_UNIT_PRICE ⭐ (La más evolucionada - 5 versiones)
 **Versiones:** v2, v3, v4, v5 (Actual)
 
-📖 **Guía:** [PO Guía completa de combinaciones](and/compare-with-purchase-order/po-matching-complete-guide.md)
+📖 **Guía:** [PO Guía completa de combinaciones](cards-overview/po-matching-complete-guide.md)
 
 | Versión | Cambios | Estado | Tolerancia | Comparación |
 |---------|---------|--------|-----------|------------|
@@ -351,7 +351,7 @@ After:  "[document] unit price is [operator] to purchase order, with tolerance o
 #### 1. tasks_create ⭐ (Tarjeta de tarea más evolucionada - 4 versiones)
 **Versiones:** v1 (Obsoleta), v2 (Obsoleta), v3 (Obsoleta), v4 (Actual)
 
-📖 **Guía:** [Task Assignment Guide](then/task/task-assignment-guide.md)
+📖 **Guía:** [Task Assignment Guide](cards-overview/task-assignment-guide.md)
 
 | Versión | Traducción | Árbol de decisión | Tipo de elemento de trabajo | Estado |
 |---------|-------------|---------------|-----------------|--------|

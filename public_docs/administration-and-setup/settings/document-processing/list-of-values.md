@@ -2,7 +2,7 @@
 
 ## Descripción general
 
-Una lista de valores ofrece opciones predefinidas para un campo, por ejemplo tipos de factura o monedas. Cada entrada tiene un **Valor** almacenado y puede tener **Sinónimos** y **Etiquetas** traducidas. Use las listas al configurar los desplegables en [Campos](../global-settings/document-types/fields/) y la validación de campos.
+Una lista de valores ofrece opciones predefinidas para un campo, por ejemplo tipos de factura o monedas. Cada entrada tiene un **Valor** almacenado y puede tener **Sinónimos** y **Etiquetas** traducidas. Use las listas al configurar los desplegables en [Campos](../global-settings/document-types/fields) y la validación de campos.
 
 Las listas y las entradas pueden limitarse a una suborganización. Las traducciones controlan la etiqueta que se muestra para un idioma; el valor subyacente permanece igual.
 

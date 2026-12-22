@@ -54,4 +54,4 @@ Tanto los patrones de autofacturación como los de facturación regular se clasi
 ## Relacionado
 
 - [AUNZ PINT](aunz-pint.md)
-- [Documentos electrónicos soportados](./)
+- [Documentos electrónicos soportados](.)

@@ -68,7 +68,7 @@ Compruebe el entorno, la organización y los módulos habilitados. Use documento
 
 ## Tres pruebas de aprobación
 
-Pruebe el límite exacto y el primer importe superior. [Caso Advanced: enrutamiento de facturas](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Pruebe el límite exacto y el primer importe superior. [Caso Advanced: enrutamiento de facturas](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Si se admite la delegación, pruebe antes, durante y después de la ausencia. [Delegación de aprobaciones](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

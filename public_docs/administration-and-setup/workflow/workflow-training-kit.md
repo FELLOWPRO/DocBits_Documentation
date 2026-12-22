@@ -4,7 +4,7 @@ description: "Descargar factura sintética, workflow JSON, entradas, expectativa
 
 # Paquete de formación de workflows
 
-Utilice este paquete con el [caso Advanced](advanced-workflow-case-study.md). Incluye una factura sintética, un workflow importable, siete entradas documentales completas, expectativas independientes y respuestas reales guardadas. Las claves técnicas y los nombres de ruta son idénticos en todos los idiomas.
+Utilice este paquete con el [caso Advanced](workflow-learning-path/advanced-workflow-case-study.md). Incluye una factura sintética, un workflow importable, siete entradas documentales completas, expectativas independientes y respuestas reales guardadas. Las claves técnicas y los nombres de ruta son idénticos en todos los idiomas.
 
 {% file src="../../.gitbook/assets/workflow-training-kit-v2.zip" %}
 Paquete de formación con ejemplos y resultados
@@ -34,7 +34,7 @@ python3 verify_results.py
 ```
 
 4. Utilice los archivos de `prepared/` en el diálogo Advanced. No sustituya una ID sintética de documento por la de una factura real de cliente.
-5. Compruebe los siete casos con la [tabla de resultados](advanced-workflow-case-study.md). Las variaciones de importe son deliberadas; no modifican la factura adjunta.
+5. Compruebe los siete casos con la [tabla de resultados](workflow-learning-path/advanced-workflow-case-study.md). Las variaciones de importe son deliberadas; no modifican la factura adjunta.
 
 Los datos incluyen `id`, `org_id`, `doc_type`, `status` y `extracted_data` con `layout.groups`, `fields` y `tables`. La organización superior y la de `extracted_data` deben coincidir con la cuenta conectada. Un valor sin definición de campo en el layout puede no leerse como campo documental existente.
 
@@ -42,12 +42,12 @@ Los datos incluyen `id`, `org_id`, `doc_type`, `status` y `extracted_data` con `
 
 Las expectativas comprueban rutas, texto, mensajes de estado y nodos finales, además del estado documental. No equivalen a la comparación de estado de un escenario de Test Manager.
 
-Una prueba Advanced correcta confirma el procesamiento de los datos suministrados. Una acción simulada no es una asignación, correo o entrega real. La activación necesita la entrada de evento adecuada y una ejecución real verificada aparte. Consulte [Cuándo se ejecuta mi workflow](workflow-execution-model.md).
+Una prueba Advanced correcta confirma el procesamiento de los datos suministrados. Una acción simulada no es una asignación, correo o entrega real. La activación necesita la entrada de evento adecuada y una ejecución real verificada aparte. Consulte [Cuándo se ejecuta mi workflow](workflow-learning-path/workflow-execution-model.md).
 
 ## WF-03: Ejercicio y aceptación
 
 Extraiga v2, adapte organización con prepare_inputs.py y ejecute verify_results.py. decision-table-setup.json es una guía y acceptance-record-template.json una plantilla de registro; ninguno importa workflows. Confirme el estado inactivo antes de importar.
 
-[Ruta de aprendizaje](workflow-learning-path.md)
+[Ruta de aprendizaje](workflow-learning-path/README.md)
 
 **¿Cómo pruebo la ausencia de importe total?** · [Aprobación y flujo](../../practice/50-cases.md#set-5)

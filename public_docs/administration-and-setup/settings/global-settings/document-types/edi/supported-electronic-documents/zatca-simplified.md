@@ -36,4 +36,4 @@ La factura fiscal simplificada de ZATCA se utiliza en las transacciones B2C en A
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [ZATCA REPORTING](zatca-reporting.md)
 * [Guía de Arabia Saudí](saudi-arabia.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

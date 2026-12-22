@@ -116,9 +116,9 @@ Compruebe la organización y el cambio de **Activado a Apagado**. Al cancelar, e
 
 | № | Pregunta de práctica | Guía |
 | --- | --- | --- |
-| 26 | ¿Qué ocurre con exactamente 1.000 EUR? | [Caso Advanced: enrutamiento de facturas](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | ¿Qué ocurre con exactamente 1.000 EUR? | [Caso Advanced: enrutamiento de facturas](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | ¿Quién da la segunda aprobación? | [Configurar y probar aprobaciones de facturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | ¿Cómo pruebo la ausencia de importe total? | [Paquete de formación de workflows](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | ¿Cómo pruebo la ausencia de importe total? | [Paquete de formación de workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | ¿Quién ha decidido ya? | [Historial de aprobaciones](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | ¿Cuándo se inicia el flujo? | [Flujo de trabajo](../administration-and-setup/workflow/README.md) |
 

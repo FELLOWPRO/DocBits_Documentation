@@ -92,4 +92,4 @@ La asignación de campos anterior se aplica a ebInterface 6.0 y 6.1, que solo se
 | ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Reglas de validación actualizadas, mejor soporte de notas de crédito y mayor compatibilidad con la red Peppol para la facturación transfronteriza. |
 
 ## Relacionados
-- [Documentos electrónicos compatibles](./)
+- [Documentos electrónicos compatibles](.)

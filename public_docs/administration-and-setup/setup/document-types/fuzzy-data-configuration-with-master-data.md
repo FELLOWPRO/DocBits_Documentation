@@ -33,7 +33,7 @@ Cada grupo contiene campos específicos. Haz clic en un grupo para **expandirlo*
 Para que los Datos Difusos funcionen correctamente, los **datos maestros** relevantes deben ser importados. Sin esto, el sistema no tiene datos de referencia para usar. Aquí tienes cómo importar datos maestros:
 
 {% content-ref url="../../../infor-integration-and-configuration/importing-customer-master-data/" %}
-[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data/)
+[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data)
 {% endcontent-ref %}
 
 ## **Gestionar Grupos de Búsqueda**
@@ -112,7 +112,7 @@ Para añadir un nuevo campo dentro de un grupo:
 Después de configurar los campos de Datos Difusos, **asegúrate de añadirlos al diseño usando el Constructor de Diseño**. Si los campos no se añaden al diseño, no estarán disponibles para su uso.
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Cómo DocBits elige un proveedor**

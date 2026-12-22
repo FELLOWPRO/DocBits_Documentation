@@ -1,6 +1,6 @@
 # Configuración de validación y versiones aceptadas
 
-Esta página explica el asistente de configuración, las versiones de XRechnung aceptadas y los perfiles de ZUGFeRD / Factur-X aceptados de la página [Validación de facturas electrónicas](./) (**Ajustes → Procesamiento de documentos → Documentos electrónicos → Validación de facturas electrónicas**, pestaña **Normas y políticas**). Solo los administradores de la organización pueden cambiar estos ajustes.
+Esta página explica el asistente de configuración, las versiones de XRechnung aceptadas y los perfiles de ZUGFeRD / Factur-X aceptados de la página [Validación de facturas electrónicas](.) (**Ajustes → Procesamiento de documentos → Documentos electrónicos → Validación de facturas electrónicas**, pestaña **Normas y políticas**). Solo los administradores de la organización pueden cambiar estos ajustes.
 
 [Las doce preguntas del asistente de validación](validation-questions.md)
 

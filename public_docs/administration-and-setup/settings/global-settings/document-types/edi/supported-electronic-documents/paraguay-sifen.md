@@ -39,5 +39,5 @@ Para facturas, cada entrada tiene clasificación, transformación, vista previa 
 
 ## Relacionado
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)
 * [Guía de Paraguay](paraguay.md)

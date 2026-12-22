@@ -4,4 +4,4 @@ Esta sección ofrece una visión detallada de todas las órdenes de compra. Incl
 
 <figure><img src="../../.gitbook/assets/s150-purchase-order-es.png" alt="Resumen de pedidos con los valores de los pedidos ocultos."><figcaption><p>Resumen de pedidos con los valores de los pedidos ocultos.</p></figcaption></figure>
 
-**Guías relacionadas** · [Herramientas de coincidencia de órdenes de compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir la referencia de tolerancias y comparación PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guías relacionadas** · [Herramientas de coincidencia de órdenes de compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir la referencia de tolerancias y comparación PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

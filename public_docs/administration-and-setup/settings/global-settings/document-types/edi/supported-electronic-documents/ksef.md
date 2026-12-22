@@ -41,5 +41,5 @@ Cada entrada de la tabla tiene su propia regla con clasificación, transformaci�
 
 ## Relacionado
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)
 * [Guía de Polonia](poland.md)

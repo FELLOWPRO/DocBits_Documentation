@@ -518,7 +518,7 @@
   * [Infraestrutura](administration-and-setup/settings/infrastructure.md)
   * [Aparência](administration-and-setup/settings/appearance.md)
 * [Fluxos de trabalho](administration-and-setup/workflow/README.md)
-  * [Percurso de principiante a especialista](administration-and-setup/workflow/workflow-learning-path.md "Percurso – de iniciante a especialista")
+  * [Percurso de principiante a especialista](administration-and-setup/workflow/workflow-learning-path/README.md "Percurso – de iniciante a especialista")
     * [Quando é executado o meu workflow?](administration-and-setup/workflow/workflow-learning-path/workflow-execution-model.md)
     * [Alterar o status sem reiniciar o seu Workflow](administration-and-setup/workflow/workflow-learning-path/status-and-reentry.md)
     * [Caso Advanced: encaminhamento de faturas](administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)

@@ -33,4 +33,4 @@ A tabela não pode ser editada diretamente. Elimine uma atribuição quando esti
 Eliminar uma entrada não pode ser desfeito a partir desta tabela. Verifique o ID do fornecedor e os dois números de item antes de confirmar.
 {% endhint %}
 
-**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

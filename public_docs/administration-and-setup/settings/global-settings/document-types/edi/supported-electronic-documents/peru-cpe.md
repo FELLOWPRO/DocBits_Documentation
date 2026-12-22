@@ -42,5 +42,5 @@ Para faturas, cada entrada tem classificação, transformação, pré-visualiza�
 
 ## Veja também
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia do Peru](peru.md)

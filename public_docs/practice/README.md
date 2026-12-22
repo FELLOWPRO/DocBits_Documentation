@@ -68,7 +68,7 @@ Confirme o ambiente, a organização e os módulos ativos. Use documentos fictí
 
 ## Três cenários de aprovação a testar
 
-Teste o limite exato e o menor montante acima do limite. [Caso Advanced: encaminhamento de faturas](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Teste o limite exato e o menor montante acima do limite. [Caso Advanced: encaminhamento de faturas](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Se houver delegação, teste antes, durante e depois da ausência. [Delegação de aprovações](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

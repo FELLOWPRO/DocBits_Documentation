@@ -118,7 +118,7 @@ Cartões que indicam usuários, grupos, suborganizações ou tabelas de decisão
 - **Licença** — informações de licenciamento dos workflows.
 - **Card SDK** — crie e envie cartões de workflow personalizados (consulte [Card SDK](card-sdk.md)).
 
-A barra de ferramentas também oferece **Modelos**, que abre a biblioteca de [Modelos de workflow](standard-workflow-builder.md#workflow-templates), e **Fluxo de trabalho de importação**, que importa um workflow a partir de um arquivo JSON.
+A barra de ferramentas também oferece **Modelos**, que abre a biblioteca de [Modelos de workflow](standard-workflow-builder/README.md#workflow-templates), e **Fluxo de trabalho de importação**, que importa um workflow a partir de um arquivo JSON.
 
 A **gestão de testes** permite salvar cenários de teste por workflow e executá-los em conjunto, para confirmar que seus workflows continuam se comportando corretamente após alterações:
 

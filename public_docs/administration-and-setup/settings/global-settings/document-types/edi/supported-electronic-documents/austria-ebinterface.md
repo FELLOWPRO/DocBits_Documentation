@@ -104,4 +104,4 @@ O mapeamento de campos acima aplica-se ao ebInterface 6.0 e 6.1, que diferem ape
 
 ## Relacionados
 
-- [Documentos eletrônicos suportados](./)
+- [Documentos eletrônicos suportados](.)

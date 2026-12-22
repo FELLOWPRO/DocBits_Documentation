@@ -20,7 +20,7 @@ Vá a **Settings → Document Processing → Document Types**, selecione o ícon
 
 * **Validar faturas eletrónicas recebidas**
 
-  Se o relatório indicar um erro mas a fatura continuar a ser processada, verifique a opção **Bloqueio** do tipo de documento. Quando está desativada, o DocBits regista o erro e prossegue com o processamento. [Validar faturas eletrónicas com as regras da KoSIT](validation-rules/)
+  Se o relatório indicar um erro mas a fatura continuar a ser processada, verifique a opção **Bloqueio** do tipo de documento. Quando está desativada, o DocBits regista o erro e prossegue com o processamento. [Validar faturas eletrónicas com as regras da KoSIT](validation-rules)
 * **Notificar o fornecedor em caso de rejeição**
 
   Reveja esta opção mesmo com o bloqueio desativado. Em **Ações**, escolha o agente para cada ocorrência. A rejeição manual guarda o motivo sem enviar uma mensagem. Antes de contactar o fornecedor, verifique se a validação automática já gerou uma notificação. [Encaminhamento de notificações](notification-routing.md)

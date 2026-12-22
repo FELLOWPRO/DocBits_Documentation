@@ -44,4 +44,4 @@ Para faturas, cada entrada tem classificação, transformação, visualização 
 
 * [Guia do Uruguai](uruguay.md)
 * [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

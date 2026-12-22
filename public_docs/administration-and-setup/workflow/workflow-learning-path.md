@@ -36,7 +36,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** Consegue dizer quando uma regra é sequer considerada e que prova separa uma simulação de uma execução sobre um documento real.
 
-**Aprofundamento:** [Quando é que o meu workflow é executado?](workflow-execution-model.md) · [Alterar o estado sem reiniciar o workflow](masterclass/status-and-reentry.md)
+**Aprofundamento:** [Quando é que o meu workflow é executado?](workflow-learning-path/workflow-execution-model.md) · [Alterar o estado sem reiniciar o workflow](workflow-learning-path/status-and-reentry.md)
 
 ## 2. Primeira regra própria <a href="#level-2" id="level-2"></a>
 
@@ -52,7 +52,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** REVIEW só é alcançado com 1000.01, um montante em falta aparece como erro e não como resultado normal abaixo do limite, e no fim a regra volta a estar desativada.
 
-**Aprofundamento:** [Caso de negócio Advanced: encaminhamento de faturas](advanced-workflow-case-study.md) · [Kit de exercícios de workflow](workflow-training-kit.md)
+**Aprofundamento:** [Caso de negócio Advanced: encaminhamento de faturas](workflow-learning-path/advanced-workflow-case-study.md) · [Kit de exercícios de workflow](workflow-learning-path/workflow-training-kit.md)
 
 ## 3. Campos, tipos e limites <a href="#level-3" id="level-3"></a>
 
@@ -68,7 +68,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** Explica verdadeiro, falso e erro a partir do valor, do tipo, da referência e dos dados existentes. Na versão 5 do cartão da encomenda, um documento sem linha comparável é um erro de dados e não uma aprovação bem-sucedida.
 
-**Aprofundamento:** [Field is, Docfield is e comparar dois campos](masterclass/field-conditions.md) · [Tornar tolerâncias e referência da encomenda inequívocas](masterclass/tolerances-and-po.md)
+**Aprofundamento:** [Field is, Docfield is e comparar dois campos](workflow-learning-path/field-conditions.md) · [Tornar tolerâncias e referência da encomenda inequívocas](workflow-learning-path/tolerances-and-po.md)
 
 ## 4. Regras de negócio e aprovações <a href="#level-4" id="level-4"></a>
 
@@ -92,7 +92,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** Distingue responsabilidade, tarefa, notificação e aprovação efetiva; A → aprovação → B → aprovação aconteceu nessa ordem; uma rejeição de A impediu a exportação; e um destinatário em falta não contou como aprovação concluída.
 
-**Aprofundamento:** [Seguir a tabela de decisão até à atribuição](masterclass/decision-table-routing.md) · [Distinguir atribuição, tarefa e aprovação sequencial](masterclass/assignment-task-sequential.md)
+**Aprofundamento:** [Seguir a tabela de decisão até à atribuição](workflow-learning-path/decision-table-routing.md) · [Distinguir atribuição, tarefa e aprovação sequencial](workflow-learning-path/assignment-task-sequential.md)
 
 ## 5. Controlo Advanced e subworkflows <a href="#level-5" id="level-5"></a>
 
@@ -108,7 +108,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** Explica a diferença do caso MERGE-04 entre teste e execução do passo 2, como as origens são contadas e para onde vai um erro. Uma chamada Run Workflow verde continua a exigir verificação no destino. V2 designa aqui a segunda versão do grafo do estudo de caso: o cartão de estado de cada caminho leva diretamente ao cartão de fecho comum, sem nó OR em espera.
 
-**Aprofundamento:** [Ligar corretamente Wait ALL, Wait ANY e OR](masterclass/control-nodes.md) · [Compreender Run Workflow, condições de destino e erros](masterclass/run-workflow.md) · [Caso de negócio Advanced: encaminhamento de faturas](advanced-workflow-case-study.md)
+**Aprofundamento:** [Ligar corretamente Wait ALL, Wait ANY e OR](workflow-learning-path/control-nodes.md) · [Compreender Run Workflow, condições de destino e erros](workflow-learning-path/run-workflow.md) · [Caso de negócio Advanced: encaminhamento de faturas](workflow-learning-path/advanced-workflow-case-study.md)
 
 ## 6. Cálculo, integração e exportação <a href="#level-6" id="level-6"></a>
 
@@ -124,7 +124,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** Valores seguintes no campo, receção no destinatário e processamento no ERP têm cada um a sua prova. Uma simulação ou uma exportação em fila não é uma entrega.
 
-**Aprofundamento:** [Calcular tabelas e verificar a dependência de regex](masterclass/table-calculations.md) · [Verificar a chamada à API e o reaproveitamento da resposta](masterclass/api-response-contract.md) · [Variantes de exportação, tarefas abertas e estado de fecho](masterclass/export-lifecycle.md)
+**Aprofundamento:** [Calcular tabelas e verificar a dependência de regex](workflow-learning-path/table-calculations.md) · [Verificar a chamada à API e o reaproveitamento da resposta](workflow-learning-path/api-response-contract.md) · [Variantes de exportação, tarefas abertas e estado de fecho](workflow-learning-path/export-lifecycle.md)
 
 ## 7. Alterações e operação especializada <a href="#level-7" id="level-7"></a>
 
@@ -140,7 +140,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 **Critério de conclusão:** Consegue aceitar a alteração, restaurar a configuração guardada e comparar uma nova execução documental com provas. Anote a causa, a correção e os limites que permanecem.
 
-**Aprofundamento:** [Diagnosticar erros de workflow de forma sistemática](workflow-troubleshooting.md) · [Compreender os cartões e configurá-los com fiabilidade](card-reference-standard.md)
+**Aprofundamento:** [Diagnosticar erros de workflow de forma sistemática](workflow-learning-path/workflow-troubleshooting.md) · [Compreender os cartões e configurá-los com fiabilidade](workflow-learning-path/card-reference-standard.md)
 
 ## Verificar conhecimentos
 
@@ -154,6 +154,6 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 ## Registar o que aceitou
 
-Descarregue `workflow-training-kit-v2.zip` do [kit de exercícios de workflow](workflow-training-kit.md), extraia-o e abra `acceptance-record-template.json`. É um registo em branco e não algo que se importe; o mesmo ZIP contém também os dados, as expectativas e as respostas de teste guardadas a que os níveis se referem.
+Descarregue `workflow-training-kit-v2.zip` do [kit de exercícios de workflow](workflow-learning-path/workflow-training-kit.md), extraia-o e abra `acceptance-record-template.json`. É um registo em branco e não algo que se importe; o mesmo ZIP contém também os dados, as expectativas e as respostas de teste guardadas a que os níveis se referem.
 
 Anote o que testou e como o sabe: o cenário, a configuração (hash da exportação do workflow, versões dos cartões), o que esperava, o que observou e que tipo de prova tem. Mantenha separados um teste no Advanced Test, uma verificação isolada da origem, uma execução sobre documento real, a receção no destinatário e o processamento no ERP, e deixe como abertos os passos que não testou.

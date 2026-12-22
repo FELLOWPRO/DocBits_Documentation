@@ -16,7 +16,7 @@ Faça os exercícios no Advanced Test, na sua própria organização de testes, 
 | um campo face a um valor que introduz | **Docfield is** | `condition_docfield_operator_value` v2 |
 | dois campos do mesmo documento entre si | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Os três são condições: devolvem um resultado e não alteram nada no documento. Uma verificação de estado vazio não prova que um campo exista no layout nem que o seu conteúdo seja válido para o negócio. As páginas de cada cartão detalham todas as definições: [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) e [Compare two Fields](../and/document-field/compare-two-fields.md).
+Os três são condições: devolvem um resultado e não alteram nada no documento. Uma verificação de estado vazio não prova que um campo exista no layout nem que o seu conteúdo seja válido para o negócio. As páginas de cada cartão detalham todas as definições: [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) e [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Exercício 1: descobrir o que significa «vazio»
 
@@ -107,4 +107,4 @@ Identidade: `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Alguns resultados de cartão e de nó foram verificados com dados sintéticos no Advanced Test. As respostas estão no pacote de exercícios. As ações de documento são simuladas; estes testes não provam uma execução de documento guardada nem uma entrega externa.
 
-[Continuar a aprender](../workflow-learning-path.md) · [Pacote de formação](../workflow-training-kit.md)
+[Continuar a aprender](../workflow-learning-path/README.md) · [Pacote de formação](../workflow-learning-path/workflow-training-kit.md)

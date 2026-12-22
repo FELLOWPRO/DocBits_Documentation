@@ -54,4 +54,4 @@ Tanto a auto-faturação como a faturação regular são classificadas sob o tip
 ## Veja também
 
 - [AUNZ PINT](aunz-pint.md)
-- [Documentos eletrônicos suportados](./)
+- [Documentos eletrônicos suportados](.)

@@ -43,8 +43,8 @@ Se não tiver a permissão, o DocBits mostra uma mensagem a dizer que é necess�
 
 ## Páginas relacionadas
 
-* [Validação de faturas eletrónicas](./)
+* [Validação de faturas eletrónicas](.)
 * [Registo de alterações](validation-change-log.md)
 * [Configuração da validação e versões aceites](validation-setup.md)
 * [Relatório de validação](validation-report.md)
-* [Ativar ou desativar a validação de faturas eletrónicas](../#ativar-ou-desativar-a-validacao-de-faturas-eletronicas)
+* [Ativar ou desativar a validação de faturas eletrónicas](..#ativar-ou-desativar-a-validacao-de-faturas-eletronicas)

@@ -48,4 +48,4 @@ Estes são os passos que o DocBits disponibiliza para este formato. Não certifi
 ## Relacionado
 
 * [Espanha](spain.md)
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)

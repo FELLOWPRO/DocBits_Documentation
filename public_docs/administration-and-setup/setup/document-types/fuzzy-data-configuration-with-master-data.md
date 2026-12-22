@@ -33,7 +33,7 @@ Cada grupo contém campos específicos. Clique em um grupo para **expandir** e v
 Para que os Dados Fuzzy funcionem corretamente, os **dados mestres** relevantes devem ser importados. Sem isso, o sistema não tem dados de referência para usar. Aqui está como importar dados mestres:
 
 {% content-ref url="../../../infor-integration-and-configuration/importing-customer-master-data/" %}
-[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data/)
+[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data)
 {% endcontent-ref %}
 
 ## **Gerenciando Grupos de Consulta**
@@ -112,7 +112,7 @@ Para adicionar um novo campo dentro de um grupo:
 Após configurar os campos de Dados Fuzzy, **certifique-se de adicioná-los ao layout usando o Construtor de Layout**. Se os campos não forem adicionados ao layout, eles não estarão disponíveis para uso.
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Como o DocBits escolhe um fornecedor**

@@ -82,4 +82,4 @@ no namespace XML (`mod=55` para NF-e e `mod=65` para NFC-e são distinguidos sep
 * [BRAZIL NFC-E](brazil-nfce.md)
 * [BRAZIL CT-E](brazil-cte.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Documentos Eletrônicos Suportados](./)
+* [Documentos Eletrônicos Suportados](.)

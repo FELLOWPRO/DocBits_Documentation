@@ -45,4 +45,4 @@ Escolha uma tolerância absoluta para um valor fixo e uma tolerância percentual
 
 Um pedido de compra sem correspondência, um valor não numérico e uma condição comercial falsa são resultados diferentes. Não trate os dados ausentes como uma correspondência bem-sucedida. Para cobranças, use [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md), que explica separadamente o comportamento de cobrança ausente e v2/v3.
 
-Continue com o [Guia de correspondência de PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) e a referência do cartão individual para os campos restantes.
+Continue com o [Guia de correspondência de PO](po-matching-complete-guide.md) e a referência do cartão individual para os campos restantes.

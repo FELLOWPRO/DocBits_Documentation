@@ -98,5 +98,5 @@ Somente os tipos de documentos personalizados podem ser excluídos. Os tipos pad
 A exclusão remove o tipo junto com seus grupos de campos, campos, regras de validação de campos, tabelas e colunas de tabela. Ela não verifica se existem documentos desse tipo, e os documentos existentes não são alterados nem removidos. Desative o tipo em vez de excluí-lo se você só quer interromper o processamento, pois desativar mantém toda a configuração (consulte [Ativar ou desativar um tipo de documento](activation.md)).
 
 {% hint style="info" %}
-Consulte [Configurar um tipo de documento](../../../setup/document-types/) para ver as instruções detalhadas de configuração.
+Consulte [Configurar um tipo de documento](../../../setup/document-types) para ver as instruções detalhadas de configuração.
 {% endhint %}

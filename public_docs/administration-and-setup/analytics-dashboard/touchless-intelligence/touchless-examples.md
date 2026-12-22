@@ -19,7 +19,7 @@ Este é um caso ilustrativo, separado das capturas de tela. A fatura mostra **10
 Não altere um €10.00 extraído corretamente para €9.00 apenas para corresponder a um pedido incorreto, nem amplie uma tolerância somente para esconder a divergência. Confirme o valor acordado e corrija os dados ou a configuração responsáveis. Um bloqueio de correspondência identifica onde o processo parou, não quem o causou.
 {% endhint %}
 
-Consulte o [Touchless Intelligence](./) para o exemplo separado de qualidade de extração e para o cálculo do AP touchless, e o [Document Trace](touchless-document-trace.md) para as evidências a comparar.
+Consulte o [Touchless Intelligence](.) para o exemplo separado de qualidade de extração e para o cálculo do AP touchless, e o [Document Trace](touchless-document-trace.md) para as evidências a comparar.
 
 ## Três PO de demonstração próprios: valores correspondentes, preço e quantidade
 
@@ -39,7 +39,7 @@ Estes PO foram criados especificamente no **Dev**. O fornecedor, o item e as fat
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Métricas e cálculo](touchless-metrics.md)
 * [Usar o painel](touchless-dashboard.md)
 * [Supplier Diagnosis e clusters de problemas](touchless-supplier-diagnosis.md)

@@ -1,6 +1,6 @@
 # Registo de alterações
 
-O **Registro de alterações** (**Registro de alterações**) regista cada alteração das definições de validação. Pertence à [Validação de faturas eletrónicas](./). Apenas os administradores da organização o podem ver.
+O **Registro de alterações** (**Registro de alterações**) regista cada alteração das definições de validação. Pertence à [Validação de faturas eletrónicas](.). Apenas os administradores da organização o podem ver.
 
 Abra o separador **Registro de alterações**, ao lado de **Regras e políticas**. Use-o para saber quem alterou uma definição e quando, por exemplo se as faturas passarem de repente a ser bloqueadas.
 

@@ -43,4 +43,4 @@ Estes são os passos que o DocBits disponibiliza para este formato. Não certifi
 
 * [Singapura](singapore.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)

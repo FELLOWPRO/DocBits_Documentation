@@ -26,4 +26,4 @@ O DocBits fornece entradas de Preview, Field Extraction e Transformation para o 
 
 * [Mapeamento de campos do ZUGFeRD 2.3](../zugferd/README.md)
 * [Configuração do ZUGFeRD](../zugferd/configuration.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

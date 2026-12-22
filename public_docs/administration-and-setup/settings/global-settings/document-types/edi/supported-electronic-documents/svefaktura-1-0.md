@@ -29,6 +29,6 @@ O DocBits tem uma entrada de formato própria para este padrão (designação ex
 
 ## Veja também
 
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)
 * [Guia da Suécia](sweden.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

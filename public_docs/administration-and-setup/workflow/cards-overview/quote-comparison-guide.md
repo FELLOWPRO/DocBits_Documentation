@@ -32,7 +32,7 @@ Por exemplo, duas linhas comparáveis produzem resultados verdadeiros e falsos p
 
 Use IDs exatos de item e fornecedor, a fonte de preço pretendida e unidades correspondentes. Teste todas as linhas correspondentes, um resultado misto, sem preços comparáveis, dados de cotação ausentes e um ID de fornecedor errado. Verifique o resultado da comparação e quais linhas foram ignoradas. Mantenha a aprovação ou exportação atrás das verificações comerciais que são realmente necessárias; uma verificação de identificador bem-sucedida não é uma validação completa da aquisição.
 
-Consulte [Correspondência de PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) para comparações de pedidos de compra e [Registros de fluxo de trabalho](../workflow-logs.md) para solução de problemas.
+Consulte [Correspondência de PO](po-matching-complete-guide.md) para comparações de pedidos de compra e [Registros de fluxo de trabalho](../workflow-logs.md) para solução de problemas.
 
 
 

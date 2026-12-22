@@ -100,4 +100,4 @@ Ambos os padrões são classificados sob o tipo de documento eletrônico `PINT A
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Documentos eletrônicos suportados](./)
+- [Documentos eletrônicos suportados](.)

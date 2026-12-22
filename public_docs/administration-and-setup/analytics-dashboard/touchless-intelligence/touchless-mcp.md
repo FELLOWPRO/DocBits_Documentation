@@ -115,7 +115,7 @@ Pré-visualize uma alteração com `touchless_list_change_proposals` e `touchles
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Métricas e cálculo](touchless-metrics.md)
 * [Usar o painel](touchless-dashboard.md)
 * [Exemplos práticos: preço e quantidade](touchless-examples.md)

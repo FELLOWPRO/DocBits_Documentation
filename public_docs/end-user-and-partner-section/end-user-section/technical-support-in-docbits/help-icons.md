@@ -9,5 +9,5 @@ Esses ícones de ajuda se parecem com o seguinte
 Ao clicar num ícone de ajuda, a página correspondente desta documentação abre num novo separador, sem precisar de procurar o artigo certo. O ícone segue o idioma em que usa o DocBits e recorre ao inglês quando uma tradução ainda não está publicada.
 
 {% hint style="info" %}
-Nem todos os ecrãs têm um ícone de ajuda. Se o seu não tiver, abra o [Mapa do Site](../../end-user-section/sitemap.md) ou use a [Pesquisa Rápida Global](../../end-user-section/global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) para encontrar o artigo.
+Nem todos os ecrãs têm um ícone de ajuda. Se o seu não tiver, abra o [Mapa do Site](../sitemap.md) ou use a [Pesquisa Rápida Global](../global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) para encontrar o artigo.
 {% endhint %}

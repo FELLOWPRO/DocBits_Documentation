@@ -12,7 +12,7 @@ Pense nele como uma equipe que você gerencia, e não como uma ferramenta que vo
 * O plano é dividido em **Problemas** (tarefas individuais), cada um tratado por um **agente Especialista** ou por um **humano**.
 * Os Especialistas relatam seus resultados de volta e o Orquestrador sintetiza o resultado.
 
-Os _agentes_ que preenchem esses papéis não são fixos: a DocBits já vem com um **DocBits Orchestrator** pronto para uso e dois especialistas padrão, e você pode criar os seus próprios (consulte [Agentes](./#agents)).
+Os _agentes_ que preenchem esses papéis não são fixos: a DocBits já vem com um **DocBits Orchestrator** pronto para uso e dois especialistas padrão, e você pode criar os seus próprios (consulte [Agentes](.#agents)).
 
 Uma execução típica, de ponta a ponta: uma fatura chega por e-mail → uma Missão é criada → o Orquestrador a planeja e distribui Problemas aos especialistas (classificar, extrair, validar, comparar com a ordem de compra) → uma etapa sensível é pausada na **Caixa de entrada** para que um humano aprove → após a aprovação, o documento é exportado e a Missão é concluída. Você acompanha todo o processo pelo **Painel**, mantém execuções relacionadas juntas em **Projetos** e intervém pela **Caixa de entrada** e pelos **Problemas** sempre que for necessária uma decisão humana.
 
@@ -41,7 +41,7 @@ Os widgets disponíveis incluem:
 
 ## Caixa de entrada
 
-A **Caixa de entrada** é onde o trabalho aguarda **atenção humana**. Quando um agente está prestes a executar uma ferramenta que precisa de autorização, ele pausa a tarefa e levanta uma **solicitação de aprovação** aqui. Isso é Human-in-the-Loop (HITL): a ação não é executada até que uma pessoa decida. Se uma determinada ferramenta precisa de autorização é definido pelo **modo de aprovação** do agente e pelos marcadores de **crítico** de suas ferramentas (consulte [Configurações do agente](./#agent-settings)).
+A **Caixa de entrada** é onde o trabalho aguarda **atenção humana**. Quando um agente está prestes a executar uma ferramenta que precisa de autorização, ele pausa a tarefa e levanta uma **solicitação de aprovação** aqui. Isso é Human-in-the-Loop (HITL): a ação não é executada até que uma pessoa decida. Se uma determinada ferramenta precisa de autorização é definido pelo **modo de aprovação** do agente e pelos marcadores de **crítico** de suas ferramentas (consulte [Configurações do agente](.#agent-settings)).
 
 Cada item da Caixa de entrada mostra o título da solicitação, o agente que a levantou e uma breve descrição do que precisa de uma decisão. A partir do item, você pode:
 
@@ -125,7 +125,7 @@ Cada agente — de sistema ou personalizado — tem um menu de configurações c
   * **Médio** _(padrão)_ — equilíbrio entre qualidade e custo.
   * **Alto** — raciocínio profundo para tarefas mais difíceis; custo mais elevado.
   * **X-Alto** — raciocínio máximo; custo mais alto.
-* **Modo de aprovação** — quanto do trabalho do agente precisa de autorização humana na [Caixa de entrada](./#inbox):
+* **Modo de aprovação** — quanto do trabalho do agente precisa de autorização humana na [Caixa de entrada](.#inbox):
   * **Nenhum** — o agente executa todas as ferramentas automaticamente; nada é enviado para aprovação.
   * **Crítico** _(padrão)_ — apenas as ferramentas marcadas como **críticas** exigem aprovação; todo o resto é executado automaticamente. As ferramentas críticas são as ações sensíveis, de escrita/externas (por exemplo, _enviar/importar documento_, _atualizar campos do documento_, _responder a e-mail_, _enviar notificação_). Nesse modo, uma ferramenta crítica **sempre** levanta uma solicitação de aprovação na Caixa de entrada. Você pode ajustar ferramentas individuais (marcar uma ferramenta normalmente segura como necessitando de aprovação ou desmarcar uma crítica) — essas substituições por ferramenta se aplicam apenas no modo Crítico.
   * **Todos** — cada ferramenta que o agente executa exige aprovação.

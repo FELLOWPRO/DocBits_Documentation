@@ -33,5 +33,5 @@ O DocBits tem uma entrada de formato dedicada para esta norma (designação exat
 
 ## Veja também
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia dos Países Baixos](netherlands.md)

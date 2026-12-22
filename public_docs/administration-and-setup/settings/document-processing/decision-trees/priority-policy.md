@@ -16,4 +16,4 @@ Se o montante total for **1500**, as regras avaliadas serão:
 
 Uma vez que a prioridade é aplicada pela ordem **5, 4, 3, 2, 1**, a regra correspondente de prioridade mais alta será a **Regra 5** (**GROUP_5**). A árvore de decisão devolverá **GROUP_5** porque a **Regra 5** tem a prioridade mais alta (prioridade 1).
 
-**Guias relacionados** · [Árvores de Decisão](README.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/masterclass/decision-table-routing.md)
+**Guias relacionados** · [Árvores de Decisão](README.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/workflow-learning-path/decision-table-routing.md)

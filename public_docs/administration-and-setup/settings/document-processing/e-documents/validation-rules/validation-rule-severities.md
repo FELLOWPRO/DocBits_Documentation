@@ -1,6 +1,6 @@
 # Gravidade das regras
 
-Cada regra de validação tem uma gravidade. Pode alterar a gravidade de cada regra para a sua organização, por exemplo para tolerar um problema menor de formatação de um bom fornecedor. Esta página faz parte de [Validação de faturas eletrónicas](./). Só os administradores da organização podem alterar as gravidades.
+Cada regra de validação tem uma gravidade. Pode alterar a gravidade de cada regra para a sua organização, por exemplo para tolerar um problema menor de formatação de um bom fornecedor. Esta página faz parte de [Validação de faturas eletrónicas](.). Só os administradores da organização podem alterar as gravidades.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207-pt.png" alt="O cartão O que significam esses níveis de gravidade seguido da tabela de regras com filtros, a ligação de reposição e o menu Gravidade de cada regra"><figcaption><p>A explicação das gravidades e a tabela de regras com um menu Gravidade por regra.</p></figcaption></figure>
 

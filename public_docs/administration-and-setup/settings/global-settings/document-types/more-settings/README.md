@@ -74,7 +74,7 @@ Três cartões ficam logo abaixo do cartão Ordem de compra:
 
 * **Gerenciar layouts** ativa a visão geral do Gerenciar layouts para este tipo de documento. Veja o [Layout Manager](../layout-manager/README.md).
 * **Regras de Validação Personalizadas** ativa suas próprias regras de validação. **Gerenciar regras de validação** as abre. Veja [Regras de Validação Personalizadas](../custom-validation-rules.md).
-* **Regras de Transformação** ativa as regras de transformação. **Gerenciar regras de transformação** as abre. Veja [Regras de Transformação](../transformation-rules/).
+* **Regras de Transformação** ativa as regras de transformação. **Gerenciar regras de transformação** as abre. Veja [Regras de Transformação](../transformation-rules).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-pt.png" alt="Os cartões Gerenciar layouts, Regras de Validação Personalizadas e Regras de Transformação"><figcaption><p>Os três cartões com seus interruptores.</p></figcaption></figure>
 
@@ -100,7 +100,7 @@ O cartão **Verificação de impostos Vertex** contém **Verificação de impost
 
 ## Validação de faturas eletrônicas
 
-O cartão **Validação de faturas eletrônicas** ativa a validação das faturas eletrônicas recebidas e permite decidir se o fornecedor é notificado quando uma fatura é rejeitada. Use-o quando receber faturas eletrônicas e quiser que as inválidas sejam detectadas na chegada; notificar o fornecedor é opcional, por isso verifique se os seus fornecedores devem receber essas mensagens antes de ativá-lo. Veja [Validação de faturas eletrônicas](../../../document-processing/e-documents/validation-rules/).
+O cartão **Validação de faturas eletrônicas** ativa a validação das faturas eletrônicas recebidas e permite decidir se o fornecedor é notificado quando uma fatura é rejeitada. Use-o quando receber faturas eletrônicas e quiser que as inválidas sejam detectadas na chegada; notificar o fornecedor é opcional, por isso verifique se os seus fornecedores devem receber essas mensagens antes de ativá-lo. Veja [Validação de faturas eletrônicas](../../../document-processing/e-documents/validation-rules).
 
 ## Extração de tabela
 

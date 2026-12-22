@@ -9,7 +9,7 @@ Antes de vincular um prompt a um fluxo de trabalho:
 * Certifique-se de que seu prompt já foi criado
 * Inclua todas as **variáveis** necessárias no corpo do prompt.
 
-Se precisar de ajuda para escrever ou salvar prompts, consulte o [Guia de Escrita de Prompts](../prompt-writing-guide.md) e [Visão Geral da Interface do Operador](../).
+Se precisar de ajuda para escrever ou salvar prompts, consulte o [Guia de Escrita de Prompts](../prompt-writing-guide.md) e [Visão Geral da Interface do Operador](..).
 
 ## Passo 2: Configurar o Fluxo de Trabalho
 

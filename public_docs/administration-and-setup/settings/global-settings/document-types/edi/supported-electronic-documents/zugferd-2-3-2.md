@@ -27,4 +27,4 @@ O DocBits fornece entradas de Preview, Field Extraction e Transformation para o 
 * [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
 * [Mapeamento de campos do ZUGFeRD 2.3.2](../zugferd/README.md)
 * [Configuração do ZUGFeRD](../zugferd/configuration.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

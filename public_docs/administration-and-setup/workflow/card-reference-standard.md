@@ -37,10 +37,10 @@ Distinga este cartão dos cartões explícitos de tolerância. Não deduza igual
 
 ## Passos seguintes
 
-Ligue sucesso a revisão, falso ao percurso padrão e erro à correção de dados. O [caso completo](advanced-workflow-case-study.md) inclui configuração, cartões seguintes e resultados reais. O [modelo de execução](workflow-execution-model.md) explica guardar e ativar; o [diagnóstico](workflow-troubleshooting.md) ajuda a investigar resultados diferentes.
+Ligue sucesso a revisão, falso ao percurso padrão e erro à correção de dados. O [caso completo](workflow-learning-path/advanced-workflow-case-study.md) inclui configuração, cartões seguintes e resultados reais. O [modelo de execução](workflow-learning-path/workflow-execution-model.md) explica guardar e ativar; o [diagnóstico](workflow-learning-path/workflow-troubleshooting.md) ajuda a investigar resultados diferentes.
 
 ## WF-05: Exercício e aceitação
 
 Descreva Run Workflow e um cartão PO com a mesma estrutura: parâmetros, predefinições analisadas, percursos, efeitos e versões. Verifique destino inativo, dados ausentes e base percentual.
 
-[Percurso](workflow-learning-path.md)
+[Percurso](workflow-learning-path/README.md)

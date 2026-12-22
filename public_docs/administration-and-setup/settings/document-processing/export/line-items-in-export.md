@@ -4,7 +4,7 @@ O que acontece à tabela de itens de linha quando um documento é aprovado e exp
 
 ## Dois tipos de exportação
 
-Os nomes dos métodos de exportação na tabela são os identificadores técnicos dos tipos de exportação que configura em [Exportação](./). Os métodos JSON/XML (webhook, SFTP) enviam a tabela tal como está. Os métodos Infor enviam o que o DocBits deriva dela para o ERP.
+Os nomes dos métodos de exportação na tabela são os identificadores técnicos dos tipos de exportação que configura em [Exportação](.). Os métodos JSON/XML (webhook, SFTP) enviam a tabela tal como está. Os métodos Infor enviam o que o DocBits deriva dela para o ERP.
 
 | Método de exportação | O que é enviado para a tabela |
 |---|---|
@@ -51,6 +51,6 @@ _Para parceiros com acesso à API ou ao MCP: a ferramenta MCP `get_export_previe
 
 ## Páginas relacionadas
 
-* [Exportação](./): configurações e métodos de exportação
+* [Exportação](.): configurações e métodos de exportação
 * [Colunas da Tabela](../../global-settings/document-types/table-columns/README.md)
 * [Exportação para Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapeamentos de campos BOD para linhas de receção, de custo e de imposto

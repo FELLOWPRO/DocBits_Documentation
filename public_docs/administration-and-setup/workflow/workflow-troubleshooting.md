@@ -22,7 +22,7 @@ Comece por uma execução afetada. Registe organização e ambiente, nome e revi
 
 ## Interpretar mensagens
 
-No [exemplo Advanced](advanced-workflow-case-study.md), um montante ausente segue vermelho para correção. Tratamento e OR podem ter sucesso enquanto o conjunto mantém o erro original. Uma condição normalmente falsa segue laranja e pode terminar corretamente no percurso padrão.
+No [exemplo Advanced](workflow-learning-path/advanced-workflow-case-study.md), um montante ausente segue vermelho para correção. Tratamento e OR podem ter sucesso enquanto o conjunto mantém o erro original. Uma condição normalmente falsa segue laranja e pode terminar corretamente no percurso padrão.
 
 Duas ligações da mesma origem não são duas aprovações independentes. As uniões avaliam resultados ligados das origens. Verifique o fluxo completo: um teste parcial a partir de um nó intermédio pode omitir predecessores necessários.
 
@@ -30,7 +30,7 @@ Duas ligações da mesma origem não são duas aprovações independentes. As un
 
 1. Conservar o problema original e a expectativa funcional.
 2. Alterar dados ou configuração de forma específica. Mudar expectativas só quando o requisito mudar.
-3. Repetir falha, caso positivo e limites afetados com o [pacote](workflow-training-kit.md).
+3. Repetir falha, caso positivo e limites afetados com o [pacote](workflow-learning-path/workflow-training-kit.md).
 4. Guardar a regra e verificar a ativação separadamente.
 5. Comparar uma execução real nova com a anterior. Os registos antigos continuam a descrever a revisão original.
 
@@ -40,7 +40,7 @@ Registe causa, correção, resultado demonstrado e limitações restantes. Separ
 
 Comece com invalid-number. Guarde primeiro erro amount e resultado error. Repita com above e compare novas provas. Conserve o registo antigo; tratar bem o erro não basta.
 
-[Percurso](workflow-learning-path.md)
+[Percurso](workflow-learning-path/README.md)
 
 ## Repetir testes de cartão com âmbito explícito
 

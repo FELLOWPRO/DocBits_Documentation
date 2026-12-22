@@ -28,4 +28,4 @@ Uma vez que a política **Coletar (Soma)** é aplicada, somamos os **Return Valu
 
 Assim, o resultado devolvido pela árvore de decisão seria **12**, que é a soma de todos os valores devolvidos correspondentes.
 
-**Guias relacionados** · [Árvores de Decisão](README.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/masterclass/decision-table-routing.md)
+**Guias relacionados** · [Árvores de Decisão](README.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/workflow-learning-path/decision-table-routing.md)

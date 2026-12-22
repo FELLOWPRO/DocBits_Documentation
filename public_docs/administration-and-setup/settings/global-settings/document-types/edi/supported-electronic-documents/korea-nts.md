@@ -33,6 +33,6 @@ O DocBits tem uma entrada de formato dedicada para esta norma (designação exat
 
 ## Relacionados
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia da Coreia do Sul](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

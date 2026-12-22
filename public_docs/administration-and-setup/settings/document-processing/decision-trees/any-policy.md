@@ -32,4 +32,4 @@ Para que a política **Qualquer** se aplique, todas as regras correspondentes t�
 
 Se o montante total for **800**, as regras 1 e 2 correspondem. Ambas devolvem **GROUP_A**, por isso o resultado é **GROUP_A**. A regra 3 não corresponde, porque só contam as regras cujas condições são verdadeiras.
 
-**Guias relacionados** · [Árvores de Decisão](README.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/masterclass/decision-table-routing.md)
+**Guias relacionados** · [Árvores de Decisão](README.md) · [P1: seguir a tabela de decisão até à atribuição](../../../workflow/workflow-learning-path/decision-table-routing.md)

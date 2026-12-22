@@ -29,11 +29,11 @@ Para que la coincidencia de PO funcione, la tabla debe tener las columnas predet
 
 Antes de que un documento pueda aprobarse, DocBits comprueba la tabla:
 
-1. Toda columna marcada como **Obligatoria** (*Is Required*; **Configuración → Tipos de documentos → Columnas de tabla**) debe tener un valor en todas las filas.
+1. Toda columna marcada como **Is Required** (**Settings → Document Types → Table Columns**) debe tener un valor en todas las filas.
 2. Toda fila debe superar la **comprobación del total de línea**: `total = quantity × unit price + charges − discount` con una tolerancia de 0,02. Las filas que fallan se marcan; el mensaje indica el valor esperado y el real.
 3. La **suma de los totales de línea** se compara con el importe neto de la cabecera. Una diferencia es una advertencia y no bloquea la aprobación.
 
-El cuadro de diálogo de aprobación lista lo que todavía falta. Un administrador puede desactivar todas las comprobaciones de tabla por tipo de documento con **Omitir validación de tabla** (*Skip table validation*, en Tipos de documentos → Más ajustes); los totales de línea y las columnas obligatorias dejan entonces de comprobarse, mientras que las comprobaciones de cabecera se mantienen.
+El cuadro de diálogo de aprobación lista lo que todavía falta. Un administrador puede desactivar todas las comprobaciones de tabla por tipo de documento con **Skip table validation** (Document Types → More Settings); los totales de línea y las columnas obligatorias dejan entonces de comprobarse, mientras que las comprobaciones de cabecera se mantienen.
 
 Detalles de los mensajes: [Solución de problemas de extracción de tablas](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensajes-en-la-tabla).
 

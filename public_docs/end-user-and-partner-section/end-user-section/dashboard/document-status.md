@@ -11,7 +11,7 @@ De rollen zijn voorbeelden. De zichtbare namen en statussen hangen af van de mod
 | `Pending Input` | Wacht op antwoord | Gebruikers | [Pending Input](../pending-input.md) |
 | `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Goedkeuring | Gebruikers | [Goedkeuringsgeschiedenis](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | `rejected` | Fout | Boekhouding | [Goedkeuringsgeschiedenis](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
-| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Export | Beheerders | [Exporteren](../../../administration-and-setup/settings/document-processing/export.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Export | Beheerders | [Exporteren](../../../administration-and-setup/settings/document-processing/export/README.md) |
 | `exporting` · `ai_exporting` · `restart_export` | Export | Beheerders | [Documentstroom](document-flow.md) |
 | `pending_vertex_verification` · `vertex_invoice_verification` | Belasting | Boekhouding | [Documentstroom](document-flow.md) |
 | `vertex_tax_rejected` | Fout | Boekhouding | [Documentstroom](document-flow.md) |

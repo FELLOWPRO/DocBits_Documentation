@@ -18,7 +18,7 @@ Open de foutdetails voordat u opnieuw exporteert. Herhaaldelijke verzending zal 
 ### Verdere instructies
 
 - [Exportmodule](export-module.md): Aan de slag met beheer.
-- [Configuratie exporteren](../../administration-and-setup/settings/document-processing/export.md): Aansluitingen en scopes.
+- [Configuratie exporteren](../../administration-and-setup/settings/document-processing/export/README.md): Aansluitingen en scopes.
 - [Alternatieve export](alternate-export.md): apart exportpad per documenttype en status.
 - [Exporteren naar Infor](../exporting-to-infor/README.md): stroomafwaartse Infor-verwerking.
 

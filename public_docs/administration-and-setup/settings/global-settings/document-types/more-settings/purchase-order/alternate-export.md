@@ -21,7 +21,7 @@ Zodra de instelling is ingeschakeld, kunt u een documentstatus kiezen en een voo
 * **Status** - de documentstatus waarin de extra exportoptie wordt aangeboden.
 * **Exportconfiguratie** - de exportconfiguratie die deze optie gebruikt.
 
-Om exportconfiguraties aan te maken of te wijzigen, zie [Export](../../../../document-processing/export.md).
+Om exportconfiguraties aan te maken of te wijzigen, zie [Export](../../../../document-processing/export/README.md).
 
 Kies een van de volgende statussen. Statussen zoals **Gevalideerd, in afwachting van export** of **Goedgekeurd in afwachting van export** zijn typische keuzes, omdat het document er klaar is om DocBits te verlaten:
 

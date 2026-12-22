@@ -1,6 +1,6 @@
 # Eindgebruikerssectie
 
-[Ontvangst](how-to-import-documents/manual-import.md) → [Verwerking](dashboard/document-status.md) → [Controle](validation-screen/README.md) → [Inkooporder](purchase-order-matching/README.md) → [Goedkeuring](approve-or-reject-invoices.md) → [Export](../../administration-and-setup/settings/document-processing/export.md)
+[Ontvangst](how-to-import-documents/manual-import.md) → [Verwerking](dashboard/document-status.md) → [Controle](validation-screen/README.md) → [Inkooporder](purchase-order-matching/README.md) → [Goedkeuring](approve-or-reject-invoices.md) → [Export](../../administration-and-setup/settings/document-processing/export/README.md)
 
 [Een factuur in 5 minuten controleren](../../practice/invoice-check.md) · [20 zoekvoorbeelden](../../practice/search-examples.md) · [Hulp per probleem](../../practice/diagnosis.md) · [Pending Input](pending-input.md) · [Maak een ticket aan](technical-support-in-docbits/create-a-ticket.md)
 

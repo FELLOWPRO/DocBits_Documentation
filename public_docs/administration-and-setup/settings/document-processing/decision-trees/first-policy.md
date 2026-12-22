@@ -17,4 +17,4 @@ Als het totaalbedrag **1500** is, worden de volgende regels geëvalueerd:
 * **Regel 1**: Total Amount <= 1000 (komt niet overeen)
 * **Regel 2**: Total Amount <= 2000 (komt overeen) → De beslissingsboom stopt met het evalueren van verdere regels en past **GROUP_2** toe.
 
-**Gerelateerde handleidingen** · [Beslissingsbomen](../decision-trees.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)
+**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)

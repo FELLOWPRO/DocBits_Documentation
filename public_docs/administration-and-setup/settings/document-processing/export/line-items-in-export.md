@@ -4,12 +4,12 @@ Wat er met de regelitemtabel gebeurt wanneer een document wordt goedgekeurd en g
 
 ## Twee soorten export
 
-De exportmethoden in de tabel zijn de technische identificaties van de exporttypen die u onder [Exporteren](export.md) configureert. JSON/XML-methoden (webhook, SFTP) sturen de tabel zoals die is. De Infor-methoden sturen wat DocBits daaruit voor het ERP afleidt.
+De exportmethoden in de tabel zijn de technische identificaties van de exporttypen die u onder [Exporteren](./) configureert. JSON/XML-methoden (webhook, SFTP) sturen de tabel zoals die is. De Infor-methoden sturen wat DocBits daaruit voor het ERP afleidt.
 
 | Exportmethode | Wat er voor de tabel wordt verzonden |
 |---|---|
-| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | De tabel zoals die op het validatiescherm staat: elke niet-verborgen [tabelkolom](../global-settings/document-types/table-columns/README.md) van elke rij, met waarde, opgemaakte waarde en betrouwbaarheid. |
-| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (Infor ERP / SAP BODs) | Niet de ruwe tabel. DocBits bouwt hieruit **ontvangstregels** (receipt lines) en **kostenregels** (cost lines) (zie hieronder) en beeldt ze af op de BOD-velden met de mapping die is geconfigureerd onder [Exporteren naar Infor](../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
+| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | De tabel zoals die op het validatiescherm staat: elke niet-verborgen [tabelkolom](../../global-settings/document-types/table-columns/README.md) van elke rij, met waarde, opgemaakte waarde en betrouwbaarheid. |
+| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (Infor ERP / SAP BODs) | Niet de ruwe tabel. DocBits bouwt hieruit **ontvangstregels** (receipt lines) en **kostenregels** (cost lines) (zie hieronder) en beeldt ze af op de BOD-velden met de mapping die is geconfigureerd onder [Exporteren naar Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
 
 ## Ontvangstregels en kostenregels (Infor-exports)
 
@@ -22,20 +22,20 @@ Een ERP-factuurregel is ofwel een **ontvangstregel** (receipt line), die een ink
 Voor Infor-exports is de regelitemtabel dus de *invoer* voor PO-matching en boekhouding; wat het ERP ontvangt, is het resultaat van die twee stappen. Een regel die noch PO-gematcht noch geboekt is, bereikt het ERP niet.
 
 {% hint style="warning" %}
-Om PO-matching te laten werken, moet de tabel de standaardkolommen **artikelnummer, eenheidsprijs, hoeveelheid en totaalbedrag** hebben. Als een daarvan verborgen is, toont het validatiescherm *Line Item Table is missing Mandatory column for PO* en kunnen er geen ontvangstregels worden opgebouwd.
+Om PO-matching te laten werken, moet de tabel de standaardkolommen **item number, unit price, quantity and total amount** hebben. Als een daarvan verborgen is, toont het validatiescherm *Line Item Table is missing Mandatory column for PO* en kunnen er geen ontvangstregels worden opgebouwd.
 {% endhint %}
 
 ## Verplichte kolommen en het goedkeuringsdialoogvenster
 
 Voordat een document kan worden goedgekeurd, controleert DocBits de tabel:
 
-1. Elke kolom met de markering **Verplicht** (**Settings → Document Types → Table Columns**) moet in elke rij een waarde hebben.
-2. Elke rij moet de **regeltotaalcontrole** doorstaan: `totaal = hoeveelheid × eenheidsprijs + kosten − korting` binnen 0,02. Rijen die niet slagen, worden gemarkeerd; de melding noemt de verwachte en de werkelijke waarde.
+1. Elke kolom met de markering **Is Required** (**Settings → Document Types → Table Columns**) moet in elke rij een waarde hebben.
+2. Elke rij moet de **regeltotaalcontrole** doorstaan: `total = quantity × unit price + charges − discount` binnen 0,02. Rijen die niet slagen, worden gemarkeerd; de melding noemt de verwachte en de werkelijke waarde.
 3. De **som van de regeltotalen** wordt vergeleken met het nettobedrag in de koptekst. Een verschil is een waarschuwing en blokkeert de goedkeuring niet.
 
-Het goedkeuringsdialoogvenster toont wat er nog ontbreekt. Een beheerder kan alle tabelcontroles per documenttype uitschakelen met **Tabelvalidatie overslaan** (Documenttypen → Meer instellingen); regeltotalen en verplichte kolommen worden dan niet meer gecontroleerd, de koptekstcontroles blijven.
+Het goedkeuringsdialoogvenster toont wat er nog ontbreekt. Een beheerder kan alle tabelcontroles per documenttype uitschakelen met **Skip table validation** (Document Types → More Settings); regeltotalen en verplichte kolommen worden dan niet meer gecontroleerd, de koptekstcontroles blijven.
 
-Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#meldingen-op-de-tabel).
+Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#meldingen-op-de-tabel).
 
 ## Lege tabel
 
@@ -51,6 +51,6 @@ _Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)`
 
 ## Gerelateerde pagina's
 
-* [Exporteren](export.md): exportconfiguraties en -methoden
-* [Tabelkolommen](../global-settings/document-types/table-columns/README.md)
-* [Exporteren naar Infor](../../../infor-integration-and-configuration/exporting-to-infor/README.md): BOD-veldmappings voor ontvangst-, kosten- en belastingregels
+* [Exporteren](./): exportconfiguraties en -methoden
+* [Tabelkolommen](../../global-settings/document-types/table-columns/README.md)
+* [Exporteren naar Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): BOD-veldmappings voor ontvangst-, kosten- en belastingregels

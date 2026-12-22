@@ -32,7 +32,7 @@ De video toont de vijf groepen van het Instellingenoverzicht, de zoekfunctie en 
 | De app de kleuren van mijn bedrijf geven | Organization & Access → Appearance | [Appearance](appearance.md) |
 | Een nieuw type document instellen (velden, tabellen, scripts) | Document Processing → Document Types | [Document Types](global-settings/document-types/README.md) |
 | Documenten ontvangen via e-mail, FTP of upload | Document Processing → Import | [Import](document-processing/import/README.md) |
-| Verwerkte documenten naar het ERP sturen | Document Processing → Export | [Export](document-processing/export.md) |
+| Verwerkte documenten naar het ERP sturen | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Een API-sleutel krijgen of single sign-on instellen | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
 | Wijzigen wie e-mailmeldingen ontvangt | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
@@ -67,10 +67,10 @@ Stel in hoe documenten worden geïmporteerd, verwerkt en geëxporteerd.
   * **List of Values**: vooraf gedefinieerde waardelijsten voor dropdowns en gegevensvalidatie. Zie [List of Values](document-processing/list-of-values.md).
   * **Rule Management**: regels voor conflictoplossing bij het afstemmen van facturen op bestelorders, inclusief tolerantie-instellingen en goedkeuringsworkflows. Zie [Rule Manager](document-processing/rule-manager/README.md).
 * **E-Documents**: validatieregels, meldingsroutering en btw-codetoewijzing voor elektronische facturen. Zie [E-Documents](document-processing/e-documents/README.md).
-* **Export**: hoe en waarheen verwerkte documenten worden gestuurd, via Webhook, SFTP, SMB of de Infor-integraties (IDM, ION, M3). Infor ERP / SAP-doelen worden hier geconfigureerd. Zie [Export](document-processing/export.md).
+* **Export**: hoe en waarheen verwerkte documenten worden gestuurd, via Webhook, SFTP, SMB of de Infor-integraties (IDM, ION, M3). Infor ERP / SAP-doelen worden hier geconfigureerd. Zie [Export](document-processing/export/README.md).
 * **Due Date Calculation**: hoe vervaldatums van facturen en kortingen worden berekend. Zie [Due Date Calculation](document-processing/due-date-calculation.md).
 * **Module**: optionele functies in- of uitschakelen, zoals PO Dashboard, Auto Accounting, Supplier Portal, Workflow Builder en QR-Code Extraction. Zie [Module](document-processing/module/README.md).
-* **Decision Trees**: regelgebaseerde beslissingslogica die in een visuele designer wordt opgebouwd, met meerdere policies (Unique, First, Priority, Collect en andere). Zie [Decision Trees](document-processing/decision-trees.md).
+* **Decision Trees**: regelgebaseerde beslissingslogica die in een visuele designer wordt opgebouwd, met meerdere policies (Unique, First, Priority, Collect en andere). Zie [Decision Trees](document-processing/decision-trees/README.md).
 
 ## 3. Communicatie & Meldingen
 

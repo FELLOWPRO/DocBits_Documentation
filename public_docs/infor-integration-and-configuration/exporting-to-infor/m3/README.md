@@ -102,7 +102,7 @@ Controleer in ION Desk of het geactiveerde pad van de DocBits-bron naar de juist
 1. Open **DocBits**.
 2.  Navigeer naar **Instellingen > Documentverwerking > Exporteren**.
 
-    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export.md)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Maak een nieuwe export aan:
    * **Selecteren**: **Infor IDM + ION BOD**.
    * **Titel**: Kies een betekenisvolle titel.
@@ -118,7 +118,7 @@ Controleer in ION Desk of het geactiveerde pad van de DocBits-bron naar de juist
 1. Open **DocBits**.
 2.  Navigeer naar **Instellingen > Documentverwerking > Exporteren**.
 
-    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export.md)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Maak een nieuwe export aan:
    * **Selecteren**: **Infor IDM + M3 (API)**.
    * **Titel**: Kies een betekenisvolle titel.
@@ -134,7 +134,7 @@ Controleer in ION Desk of het geactiveerde pad van de DocBits-bron naar de juist
 1. Open **DocBits**.
 2.  Navigeer naar **Instellingen > Documentverwerking > Exporteren**.
 
-    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export.md)
+    Vergelijk de exportinstellingen met de handleiding · [Exporteren](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Maak een nieuwe export aan:
    * **Selecteren**: **Infor IDM + M3 (API)**.
    * **Titel**: Kies een betekenisvolle titel.

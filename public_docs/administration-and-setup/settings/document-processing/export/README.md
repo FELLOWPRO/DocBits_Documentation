@@ -1,18 +1,20 @@
 # Exporteren
 
+Voor ERP-specifieke instellingen en acceptatiecontroles, zie [Infor LN Integration](../../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md) en [Infor CSD Integration](../../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md). Deze documentexports staan los van [Supplier Portal export](../../supplier-setting/README.md).
+
 Exports sturen goedgekeurde documenten en de bijbehorende geëxtraheerde gegevens naar een doelsysteem: uw ERP, een archief zoals Infor IDM, een bestandsserver of elk systeem dat een webhook accepteert. Hier definieert u per documenttype een of meer exportconfiguraties. Welke configuratie voor een document wordt uitgevoerd, hangt af van het documenttype en eventueel van de suborganisatie.
 
 ## Waar te vinden
 
-**Settings → Document Processing → Export** (zijbalkgroep **Documentverwerking**).
+**Settings → Document Processing → Export** (zijbalkgroep **Document Processing**).
 
-<figure><img src="../../../.gitbook/assets/s150-export_settings_menu_access-nl.png" alt="Toegang tot exportconfiguraties vanuit de instellingen."><figcaption><p>Open de exportconfiguraties via de groep Documentverwerking in Instellingen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-export_settings_menu_access-nl.png" alt="The Export entry in the Document Processing group of the settings sidebar"><figcaption><p>Open de exportconfiguraties via de groep Document Processing in Settings.</p></figcaption></figure>
 
 ## De exportlijst
 
 De pagina Export toont alle geconfigureerde exports en of ze actief zijn. Elke rij toont:
 
-* **Statusindicator**: groen betekent dat de export actief is, rood dat hij is gedeactiveerd.
+* **Status indicator**: groen betekent dat de export actief is, rood dat deze is gedeactiveerd.
 * **Name**: de naam van de exportconfiguratie.
 * **Document Type**: het documenttype waarvoor de export is geconfigureerd.
 * **Sub-Organization**: ingevuld als de export tot een suborganisatie is beperkt.
@@ -35,7 +37,7 @@ U kunt voor hetzelfde documenttype tegelijk één actieve Infor-export en één 
 3. Vul de gemeenschappelijke velden en de velden voor het exporttype in.
 4. Sla de configuratie op.
 
-<figure><img src="../../../.gitbook/assets/s150-export_create_new_button-nl.png" alt="Het formulier voor een nieuwe exportconfiguratie met de basisgegevens."><figcaption><p>Het formulier voor een nieuwe exportconfiguratie.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-export_create_new_button-nl.png" alt="The New export configuration form with its basic information"><figcaption><p>Het formulier voor een nieuwe exportconfiguratie.</p></figcaption></figure>
 
 ## Welk exporttype heb ik nodig?
 
@@ -66,7 +68,7 @@ Deze velden bestaan in elk exporttype:
 
 ### Webhook
 
-<figure><img src="../../../.gitbook/assets/prior-t006-nl.png" alt="Exportconfiguratie via Webhook"><figcaption><p>Exportconfiguratie via Webhook</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t006-nl.png" alt="Webhook export configuration"><figcaption><p>Exportconfiguratie via Webhook</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
@@ -74,7 +76,7 @@ Deze velden bestaan in elk exporttype:
 
 ### SFTP
 
-<figure><img src="../../../.gitbook/assets/prior-t007-nl.png" alt="Exportconfiguratie via SFTP"><figcaption><p>Exportconfiguratie via SFTP</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t007-nl.png" alt="SFTP export configuration"><figcaption><p>Exportconfiguratie via SFTP</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
@@ -92,21 +94,21 @@ Deze velden bestaan in elk exporttype:
 | **Filename Export Mode** | Of het geëxporteerde bestand zijn oorspronkelijke bestandsnaam behoudt of wordt hernoemd met de DocBits-document-ID. |
 | **Include Document History** | Indien ingeschakeld, bevat het geëxporteerde bestand de documentgeschiedenis, gebaseerd op de logboeken die op het dashboard beschikbaar zijn. |
 
-<figure><img src="../../../.gitbook/assets/prior-u016-nl.png" alt="Geavanceerde SFTP-exportopties"><figcaption><p>Geavanceerde SFTP-exportopties.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u016-nl.png" alt="Advanced SFTP export options"><figcaption><p>Geavanceerde SFTP-exportopties.</p></figcaption></figure>
 
 ### Infor Export to SFTP
 
-<figure><img src="../../../.gitbook/assets/prior-u017-nl.png" alt="Configuratie van Infor Export to SFTP"><figcaption><p>Configuratie van Infor Export to SFTP</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u017-nl.png" alt="Infor Export to SFTP configuration"><figcaption><p>Configuratie van Infor Export to SFTP</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
-| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **BOD Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [BOD-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **BOD Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [BOD-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
 | **Folder** | Pad op de server waar documenten worden geüpload (bijvoorbeeld `/incoming/invoices/`). De map moet bestaan en beschrijfbaar zijn. |
 
 ### SMB
 
-<figure><img src="../../../.gitbook/assets/prior-u018-nl.png" alt="Exportconfiguratie via SMB"><figcaption><p>Exportconfiguratie via SMB</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u018-nl.png" alt="SMB export configuration"><figcaption><p>Exportconfiguratie via SMB</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
@@ -119,74 +121,74 @@ Deze velden bestaan in elk exporttype:
 
 ### Infor IDM
 
-<figure><img src="../../../.gitbook/assets/prior-u019-nl.png" alt="Exportconfiguratie naar Infor IDM"><figcaption><p>Exportconfiguratie naar Infor IDM</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u019-nl.png" alt="Infor IDM export configuration"><figcaption><p>Exportconfiguratie naar Infor IDM</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
-| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
 | **Cloud / On-Prem toggle** | Cloud: kies dit voor Infor CloudSuite. On-Prem: kies dit als Infor zelf wordt gehost. |
 
 ### Infor ION
 
-<figure><img src="../../../.gitbook/assets/prior-u020-nl.png" alt="Exportconfiguratie naar Infor ION"><figcaption><p>Exportconfiguratie naar Infor ION</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u020-nl.png" alt="Infor ION export configuration"><figcaption><p>Exportconfiguratie naar Infor ION</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
-| **BOD Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [BOD-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **BOD Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [BOD-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
 | **Cloud / On-Prem toggle** | Cloud: kies dit voor Infor CloudSuite. On-Prem: kies dit als Infor zelf wordt gehost. |
 
 ### Infor IDM + ION BOD
 
-<figure><img src="../../../.gitbook/assets/prior-u021-nl.png" alt="Exportconfiguratie naar Infor IDM + ION BOD"><figcaption><p>Exportconfiguratie naar Infor IDM + ION BOD</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u021-nl.png" alt="Infor IDM + ION BOD export configuration"><figcaption><p>Exportconfiguratie naar Infor IDM + ION BOD</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
-| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **BOD Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [BOD-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **BOD Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [BOD-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
 | **Cloud / On-Prem toggle** | Cloud: kies dit voor Infor CloudSuite. On-Prem: kies dit als Infor zelf wordt gehost. |
 
 ### Infor IDM + LN (CloudSuite)
 
-<figure><img src="../../../.gitbook/assets/prior-u022-nl.png" alt="Exportconfiguratie naar Infor IDM + LN"><figcaption><p>Exportconfiguratie naar Infor IDM + LN</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u022-nl.png" alt="Infor IDM + LN export configuration"><figcaption><p>Exportconfiguratie naar Infor IDM + LN</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
-| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **LN Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie het [LN-mappingvoorbeeld](../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
+| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **LN Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie het [LN-mappingvoorbeeld](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
 
 ### Infor IDM + M3 (CloudSuite)
 
-<figure><img src="../../../.gitbook/assets/prior-u023-nl.png" alt="Exportconfiguratie naar Infor IDM + M3"><figcaption><p>Exportconfiguratie naar Infor IDM + M3</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u023-nl.png" alt="Infor IDM + M3 export configuration"><figcaption><p>Exportconfiguratie naar Infor IDM + M3</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
-| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie het [M3-mappingvoorbeeld](../../../infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md). |
+| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **M3 Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie het [M3-mappingvoorbeeld](../../../../infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md). |
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
-[M3-export met een TOML-toewijzing](../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+Voor de mappingstructuur, instellingen en verificatie, zie [M3-export met een TOML-mapping](../../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md).
 
-<figure><img src="../../../.gitbook/assets/prior-u024-nl.png" alt="Exportconfiguratie naar Infor IDM + M3 met TOML"><figcaption><p>Exportconfiguratie naar Infor IDM + M3 met TOML</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u024-nl.png" alt="Infor IDM + M3 export configuration with TOML"><figcaption><p>Exportconfiguratie naar Infor IDM + M3 met TOML</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
-| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 toml Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder, of gebruik de optie **Select TOML** om een TOML-bestand te gebruiken dat met de Rule Manager is gemaakt. Zie de [Rule Manager-handleiding](rule-manager/). |
+| **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **M3 toml Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder, of gebruik de optie **Select TOML** om een TOML-bestand te gebruiken dat met de Rule Manager is gemaakt. Zie de [Rule Manager-handleiding](../rule-manager/). |
 
 ## Videohandleiding: ERP-export instellen en testen
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/nl.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
 ERP-export instellen en testen
 {% endembed %}
 
-[Bekijken met ondertiteling en hoofdstukken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/nl.html)
+[Bekijken met ondertiteling en hoofdstukken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
 
 De video gebruikt een eigen testconfiguratie met fictieve facturen en een testontvanger die niets boekt in een ERP-productieomgeving. Sommige oorspronkelijke productlabels kunnen in een andere taal staan; technische veld-ID's blijven behouden.
 
@@ -197,14 +199,10 @@ De video gebruikt een eigen testconfiguratie met fictieve facturen en een teston
 3. Ga terug naar de factuur met de mislukte export en start de export één keer opnieuw. Wacht tot de verwerking klaar is; een geaccepteerd verzoek alleen bewijst geen geslaagde overdracht.
 4. Controleer of DocBits de factuur als voltooid toont en of de ontvangstbevestiging van de ontvanger overeenkomt met de factuur (factuurnummer, leverancier, bedrag, valuta).
 
-<figure><img src="../../../.gitbook/assets/admin-configuration-nl-recovery-export-v1.png" alt="Exportconfiguratie voor het trainingsdocumenttype"><figcaption><p>Exportconfiguratie voor het trainingsdocumenttype.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-configuration-nl-recovery-export-v1.png" alt="Export configuration scoped to the training document type"><figcaption><p>Exportconfiguratie voor het trainingsdocumenttype.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/admin-receipt-nl-recovery-export-v1.png" alt="Ontvangst bij de testontvanger; geen ERP-boeking"><figcaption><p>Ontvangst bij de testontvanger. Een ontvangstbevestiging bevestigt de overdracht, geen ERP-boeking.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-receipt-nl-recovery-export-v1.png" alt="Receipt at the test receiver; no ERP posting"><figcaption><p>Ontvangst bij de testontvanger. Een ontvangstbevestiging bevestigt de overdracht, geen ERP-boeking.</p></figcaption></figure>
 
 {% hint style="info" %}
 In de video komt het factuurnummer dat naar de ontvanger wordt gestuurd uit het DocBits-veld `invoice_id`. De test dekt alleen kopgegevens. Factuurregels en ERP-boekingen vragen per project eigen bedrijfscontroles. In echte projecten moeten het doelsysteem, de rechten en de suborganisatie passen bij het beoogde proces.
 {% endhint %}
-
-## Facturen voor Infor LN en CSD
-
-Zie [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) en de [checklist](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Gebruik de afgesproken interface en mapping voor het ontvangende ERP.

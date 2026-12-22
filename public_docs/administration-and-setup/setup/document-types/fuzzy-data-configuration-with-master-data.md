@@ -33,7 +33,7 @@ Chaque groupe contient des champs spécifiques. Cliquez sur un groupe pour le **
 Pour que les données floues fonctionnent correctement, les **données maîtres** pertinentes doivent être importées. Sans cela, le système n'a pas de données de référence à utiliser. Voici comment importer les données maîtres :
 
 {% content-ref url="../../../infor-integration-and-configuration/importing-customer-master-data/" %}
-[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data/)
+[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data)
 {% endcontent-ref %}
 
 ## **Gestion des groupes de recherche**
@@ -112,7 +112,7 @@ Pour ajouter un nouveau champ dans un groupe :
 Après avoir configuré les champs de données floues, **assurez-vous de les ajouter à la mise en page en utilisant le générateur de mise en page**. Si les champs ne sont pas ajoutés à la mise en page, ils ne seront pas disponibles pour une utilisation.
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Comment DocBits choisit un fournisseur**

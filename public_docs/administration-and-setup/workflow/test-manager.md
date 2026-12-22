@@ -25,4 +25,4 @@ La vue des détails affiche le nom du scénario et son **statut**, le **nom du w
 Ce sont deux choses différentes :
 
 - **Gestion des tests** (cette page) — des scénarios *enregistrés et reproductibles* avec des résultats attendus, exécutés ensemble grâce à **Exécuter tous les tests**. Utilisez-le pour les tests de régression après des modifications.
-- **Les tests dans le générateur** — les contrôles intégrés **Valider** et **Test** à l'intérieur du générateur Advanced Workflow, pour des vérifications rapides pendant que vous construisez. Voir [Validation et tests](advanced-workflow/validation-and-testing.md).
+- **Les tests dans le générateur** — les contrôles intégrés **Valider** et **Test** à l'intérieur du générateur Advanced Workflow, pour des vérifications rapides pendant que vous construisez. Voir [Validation et tests](advanced-workflow-builder/validation-and-testing.md).

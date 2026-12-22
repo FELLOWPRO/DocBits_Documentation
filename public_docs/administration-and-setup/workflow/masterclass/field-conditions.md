@@ -16,7 +16,7 @@ Faites les exercices dans Advanced Test, dans votre propre organisation de test,
 | un champ par rapport à une valeur que vous saisissez | **Docfield is** | `condition_docfield_operator_value` v2 |
 | deux champs du même document l’un par rapport à l’autre | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Les trois sont des conditions : elles renvoient un résultat et ne modifient rien sur le document. Un contrôle d’état vide ne prouve pas qu’un champ existe dans la mise en page ni que son contenu est valide pour l’entreprise. Les pages de chaque carte détaillent tous les réglages : [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) et [Compare two Fields](../and/document-field/compare-two-fields.md).
+Les trois sont des conditions : elles renvoient un résultat et ne modifient rien sur le document. Un contrôle d’état vide ne prouve pas qu’un champ existe dans la mise en page ni que son contenu est valide pour l’entreprise. Les pages de chaque carte détaillent tous les réglages : [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) et [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Exercice 1 : découvrir ce que signifie « vide »
 
@@ -107,4 +107,4 @@ Identité : `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Certains résultats de carte et de nœud ont été vérifiés avec des données synthétiques dans Advanced Test. Les réponses figurent dans le kit d’exercices. Les actions sur document sont simulées ; ces tests n’établissent ni une exécution de document enregistrée ni une remise externe.
 
-[Poursuivre l’apprentissage](../workflow-learning-path.md) · [Kit de formation](../workflow-training-kit.md)
+[Poursuivre l’apprentissage](../workflow-learning-path/README.md) · [Kit de formation](../workflow-learning-path/workflow-training-kit.md)

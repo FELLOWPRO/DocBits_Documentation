@@ -22,4 +22,4 @@ Une commande d'achat comporte trois lignes, mais le fournisseur envoie une confi
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-fr-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-fr-light-20261029.png" alt="Comprendre la portée des exportations avec trois lignes de bon de commande"></picture><figcaption><p>La portée de l'exportation avec trois lignes de bon de commande, dont une est appariée.</p></figcaption></figure>
 
-**Guides associés** · [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guides associés** · [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

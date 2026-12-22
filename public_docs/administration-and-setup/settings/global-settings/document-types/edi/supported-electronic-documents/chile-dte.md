@@ -101,4 +101,4 @@ L'élément enveloppe est `<EnvioDTE>` et chaque DTE est enveloppé dans `<DTE><
 ## Voir aussi
 
 - [Formats eDocs, versions et guides par pays](README.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

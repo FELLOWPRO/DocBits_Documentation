@@ -32,4 +32,4 @@ Vietnam E-Invoice est la norme de facturation électronique imposée par la dire
 ## Voir aussi
 
 * [Guide du pays Viêt Nam](vietnam.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

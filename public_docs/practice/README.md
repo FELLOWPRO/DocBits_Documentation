@@ -68,7 +68,7 @@ Vérifiez l’environnement, l’organisation et les modules activés. Utilisez 
 
 ## Trois scénarios d’approbation à tester
 
-Testez le seuil exact et le plus petit montant supérieur. [Cas Advanced : acheminement des factures](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Testez le seuil exact et le plus petit montant supérieur. [Cas Advanced : acheminement des factures](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Si la délégation est disponible, testez avant, pendant et après l’absence. [Délégation des approbations](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

@@ -34,4 +34,4 @@ ZATCA Simplified Tax Invoice est utilisée pour les transactions B2C en Arabie s
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [ZATCA REPORTING](zatca-reporting.md)
 * [Guide du pays Arabie saoudite](saudi-arabia.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

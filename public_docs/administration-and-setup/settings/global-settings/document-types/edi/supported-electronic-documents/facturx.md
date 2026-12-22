@@ -49,5 +49,5 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 
 * [France](france.md)
 * [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
-* [Configuration de ZUGFeRD](../zugferd/)
-* [Documents électroniques pris en charge](./)
+* [Configuration de ZUGFeRD](../zugferd)
+* [Documents électroniques pris en charge](.)

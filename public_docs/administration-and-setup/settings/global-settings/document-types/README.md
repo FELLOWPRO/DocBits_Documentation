@@ -98,5 +98,5 @@ Seuls les types de documents personnalisés peuvent être supprimés. Les types 
 La suppression retire le type ainsi que ses groupes de champs, champs, règles de validation de champ, tableaux et colonnes de tableau. Elle ne vérifie pas s’il existe des documents de ce type, et les documents existants ne sont ni modifiés ni supprimés. Désactivez le type au lieu de le supprimer si vous souhaitez seulement arrêter le traitement, car la désactivation conserve toute la configuration (voir [Activer ou désactiver un type de document](activation.md)).
 
 {% hint style="info" %}
-Voir [Configurer un type de document](../../../setup/document-types/) pour la procédure de configuration détaillée.
+Voir [Configurer un type de document](../../../setup/document-types) pour la procédure de configuration détaillée.
 {% endhint %}

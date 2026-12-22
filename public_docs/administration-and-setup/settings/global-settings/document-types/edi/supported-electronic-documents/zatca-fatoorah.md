@@ -35,4 +35,4 @@ Utilisez `ZATCA FATOORAH` pour les factures UBL 2.1 de fournisseurs saoudiens qu
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Guide du pays Arabie saoudite](saudi-arabia.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

@@ -2,11 +2,11 @@
 
 ## **Aperçu**
 
-Si votre tableau extrait contient la colonne **Remise** ou **Pourcentage de remise**, **DocBits** appliquera automatiquement la remise correspondante au Prix unitaire lors du traitement dans l'écran de [**correspondance de bon de commande**](./).
+Si votre tableau extrait contient la colonne **Remise** ou **Pourcentage de remise**, **DocBits** appliquera automatiquement la remise correspondante au Prix unitaire lors du traitement dans l'écran de [**correspondance de bon de commande**](.).
 
 ## Exceptions
 
-Les remises ne seront pas appliquées automatiquement lorsque la fonctionnalité de correspondances multiples est utilisée. Plus d'informations sur la fonctionnalité de correspondances multiples peuvent être trouvées [ici](./#correspondances-multiples).
+Les remises ne seront pas appliquées automatiquement lorsque la fonctionnalité de correspondances multiples est utilisée. Plus d'informations sur la fonctionnalité de correspondances multiples peuvent être trouvées [ici](.#correspondances-multiples).
 
 ## Calcul de la remise
 

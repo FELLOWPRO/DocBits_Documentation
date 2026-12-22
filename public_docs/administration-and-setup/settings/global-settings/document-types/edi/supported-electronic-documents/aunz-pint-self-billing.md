@@ -54,4 +54,4 @@ Les motifs d'autofacturation et de facturation régulière sont tous deux class�
 ## Voir aussi
 
 - [AUNZ PINT](aunz-pint.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

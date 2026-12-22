@@ -116,9 +116,9 @@ Vérifiez l’organisation et le passage de l’état **activé à désactivé**
 
 | № | Question pratique | Guide |
 | --- | --- | --- |
-| 26 | Que se passe-t-il à exactement 1 000 EUR ? | [Cas Advanced : acheminement des factures](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | Que se passe-t-il à exactement 1 000 EUR ? | [Cas Advanced : acheminement des factures](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | Qui donne la deuxième approbation ? | [Configurer et tester les approbations de factures](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | Comment tester un total absent ? | [Kit de formation aux workflows](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | Comment tester un total absent ? | [Kit de formation aux workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | Qui s’est déjà prononcé ? | [Historique de l'approbation](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | Quand le workflow démarre-t-il ? | [Workflow](../administration-and-setup/workflow/README.md) |
 

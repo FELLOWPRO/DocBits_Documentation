@@ -312,7 +312,7 @@ Copiez ces règles comme point de départ. Les clés de champs et de colonnes so
 ## Voir aussi
 
 * [Conditions de règle (Applies when)](rule-conditions-applies-when.md) — les conditions en détail
-* [Transformation Rules](transformation-rules/) — corriger les valeurs avant leur validation
+* [Transformation Rules](transformation-rules) — corriger les valeurs avant leur validation
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — choisir la mise en page utilisée par un document
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — paramètres de validation par champ
 

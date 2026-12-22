@@ -45,4 +45,4 @@ Choisissez une tolérance absolue pour un montant fixe et une tolérance en pour
 
 Un bon de commande sans correspondance, une valeur non numérique et une fausse condition commerciale sont des résultats différents. Ne considérez pas les données manquantes comme une correspondance réussie. Pour les frais, utilisez [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md), qui explique séparément le comportement des frais manquants et v2/v3.
 
-Continuez avec le [PO Matching Guide](../and/compare-with-purchase-order/po-matching-complete-guide.md) et la référence de carte individuelle pour ses champs restants.
+Continuez avec le [PO Matching Guide](po-matching-complete-guide.md) et la référence de carte individuelle pour ses champs restants.

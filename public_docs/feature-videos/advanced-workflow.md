@@ -24,6 +24,6 @@ Une facture entrante lance l’exemple. Un montant total supérieur à 1 000 sui
 
 ## Créez votre propre workflow
 
-<a href="../administration-and-setup/workflow/advanced-workflow-builder.md" class="button primary">Ouvrir le guide Advanced Workflow</a>
+<a href="../administration-and-setup/workflow/advanced-workflow-builder/README.md" class="button primary">Ouvrir le guide Advanced Workflow</a>
 
 [Parlez de votre processus avec DocBits](https://docbits.com/en/book-demo/)

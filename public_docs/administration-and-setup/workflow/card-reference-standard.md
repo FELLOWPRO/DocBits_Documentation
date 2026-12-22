@@ -37,10 +37,10 @@ Distinguez cette carte des cartes de tolérance explicites. Ne déduisez pas l�
 
 ## Étapes suivantes
 
-Reliez succès à vérification, faux au traitement standard et erreur à correction des données. Le [cas complet](advanced-workflow-case-study.md) présente configuration, cartes suivantes et résultats réels. Le [modèle d’exécution](workflow-execution-model.md) explique enregistrement et activation ; le [diagnostic](workflow-troubleshooting.md) aide à analyser les écarts.
+Reliez succès à vérification, faux au traitement standard et erreur à correction des données. Le [cas complet](workflow-learning-path/advanced-workflow-case-study.md) présente configuration, cartes suivantes et résultats réels. Le [modèle d’exécution](workflow-learning-path/workflow-execution-model.md) explique enregistrement et activation ; le [diagnostic](workflow-learning-path/workflow-troubleshooting.md) aide à analyser les écarts.
 
 ## WF-05: Exercice et recette
 
 Décrivez Run Workflow et une carte PO selon le même plan : paramètres, valeurs par défaut examinées, chemins, effets et versions. Vérifiez cible inactive, données absentes et base du pourcentage.
 
-[Parcours](workflow-learning-path.md)
+[Parcours](workflow-learning-path/README.md)

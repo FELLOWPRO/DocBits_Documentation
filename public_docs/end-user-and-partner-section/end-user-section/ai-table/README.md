@@ -15,7 +15,7 @@ Utilisez AI Table pour vérifier les lignes extraites, corriger les colonnes et 
 
 ## Quand obtenez-vous le tableau AI
 
-* Un administrateur a activé **AI Table extraction** (Settings → Document Processing → Classification and Extraction, voir [Paramètres pour les administrateurs](./#settings-for-admins)). Si l'option est désactivée, la zone du tableau affiche _AI Table will display here. Enable in …_.
+* Un administrateur a activé **AI Table extraction** (Settings → Document Processing → Classification and Extraction, voir [Paramètres pour les administrateurs](.#settings-for-admins)). Si l'option est désactivée, la zone du tableau affiche _AI Table will display here. Enable in …_.
 * Vérifiez le texte lisible ou l'entrée Vision sélectionnée. Des règles de tableau classiques enregistrées peuvent encore déterminer le chemin de tableau effectif ; vérifiez [quel chemin d'extraction a réellement été utilisé](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Chaque colonne dispose de sa propre sélection Use AI à trois états. Vérifiez la source effective et les règles fournisseur ainsi que cette sélection ; activer Structured Output ne remplace pas tous les tableaux issus de règles.
 
@@ -28,8 +28,8 @@ Le niveau d'IA qui lit le tableau (Fast, Full, Nexus) est défini par organisati
 * **Onglets.** _AI Extracted table_ est ce que l'IA a lu. _Extracted table_ est le tableau classique issu des règles entraînées. L'onglet IA s'ouvre par défaut lorsque le document possède un tableau AI.
 * **En-tête de colonne.** Chaque colonne affiche son nom, un petit symbole d'**origine** (survolez-le : _AI · mapping_, _AI · synonym_, etc. indiquent comment l'IA a associé la colonne), un menu **trois points** et, pour une colonne associée, un **bouton de nom** sur lequel vous pouvez cliquer pour changer la colonne concernée.
 * **Boutons de ligne.** Le **x** au début d'une ligne supprime cette ligne. Un clic droit sur une ligne ouvre _Select as additional cost_ / _Remove as additional cost_.
-* **Barre d'outils du bas.** Les icônes en bas de l'écran ajoutent ou masquent des colonnes et des lignes, voir [Footer toolbar](./#footer-toolbar).
-* **Carte d'instructions IA** sous le tableau : prompt, colonnes supplémentaires, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, voir [Donner des instructions à l'IA](./#give-the-ai-instructions).
+* **Barre d'outils du bas.** Les icônes en bas de l'écran ajoutent ou masquent des colonnes et des lignes, voir [Footer toolbar](.#footer-toolbar).
+* **Carte d'instructions IA** sous le tableau : prompt, colonnes supplémentaires, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, voir [Donner des instructions à l'IA](.#give-the-ai-instructions).
 
 {% hint style="info" %}
 Les commandes de colonne ne fonctionnent que si vous pouvez modifier le document. Si elles sont grisées, le document est en lecture seule ou verrouillé dans une autre session. Lorsque le bandeau rouge indique que le document est verrouillé par votre propre utilisateur dans une autre session, **Unlock** reprend le verrou.
@@ -99,7 +99,7 @@ Continuez ici : [Vidéos](videos.md#admin-column).
 ## Pages associées
 
 * [Étiquettes et instructions de tableau AI](ai-table-tags.md)
-* [Formation des champs de ligne / formation des tableaux](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/)
+* [Formation des champs de ligne / formation des tableaux](../../../administration-and-setup/setup/document-training/training-line-fields-table-training)
 * [Modèle d'IA spécifique au fournisseur](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)
 * [Quel chemin d'extraction a été utilisé ?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md)
-* [Touchless Intelligence](../../../administration-and-setup/analytics-dashboard/touchless-intelligence/)
+* [Touchless Intelligence](../../../administration-and-setup/analytics-dashboard/touchless-intelligence)

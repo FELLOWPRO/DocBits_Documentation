@@ -37,4 +37,4 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

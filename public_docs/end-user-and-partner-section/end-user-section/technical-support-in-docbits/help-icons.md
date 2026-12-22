@@ -9,5 +9,5 @@ Ces icônes d'aide ressemblent à ceci
 Cliquez sur une icône d'aide : la page correspondante de cette documentation s'ouvre dans un nouvel onglet, sans que vous ayez à chercher le bon article. L'icône suit la langue dans laquelle vous utilisez DocBits et revient à l'anglais lorsqu'une traduction n'est pas encore publiée.
 
 {% hint style="info" %}
-Tous les écrans n'affichent pas d'icône d'aide. Si le vôtre n'en a pas, ouvrez le [Plan du Site](../../end-user-section/sitemap.md) ou utilisez la [Recherche Rapide Globale](../../end-user-section/global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) pour trouver l'article.
+Tous les écrans n'affichent pas d'icône d'aide. Si le vôtre n'en a pas, ouvrez le [Plan du Site](../sitemap.md) ou utilisez la [Recherche Rapide Globale](../global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) pour trouver l'article.
 {% endhint %}

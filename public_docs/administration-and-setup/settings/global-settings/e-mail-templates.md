@@ -40,4 +40,4 @@ Cliquez sur **Send Test** dans l'éditeur, saisissez une adresse dans **Receiver
 
 ## **Utilisation des modèles dans les notifications**
 
-Les modèles enregistrés peuvent être liés aux flux de travail de [**Email Notification**](email-notification/) — par exemple les rappels d'approbation ou les mises à jour de changement de statut.
+Les modèles enregistrés peuvent être liés aux flux de travail de [**Email Notification**](email-notification) — par exemple les rappels d'approbation ou les mises à jour de changement de statut.

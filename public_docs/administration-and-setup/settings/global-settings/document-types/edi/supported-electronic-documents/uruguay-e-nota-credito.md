@@ -29,4 +29,4 @@ DocBits reconnaît le document comme un avoir (classification dédiée). L’ext
 
 * [Guide du pays Uruguay](uruguay.md)
 * [URUGUAY CFE](uruguay-cfe.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

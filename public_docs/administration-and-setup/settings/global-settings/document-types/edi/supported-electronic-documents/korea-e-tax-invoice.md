@@ -38,4 +38,4 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 ## Voir aussi
 
 * [Korea NTS](korea-nts.md) (famille plus large de documents NTS, y compris les reçus de caisse)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

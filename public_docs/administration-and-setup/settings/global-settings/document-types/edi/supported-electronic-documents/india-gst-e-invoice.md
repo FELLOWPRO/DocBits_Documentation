@@ -109,4 +109,4 @@ DocBits détecte les documents India GST E-Invoice en faisant correspondre l'él
 ## Voir aussi
 
 - [Formats eDocs, versions et guides par pays](README.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

@@ -59,4 +59,4 @@ Identité: `060ef4c8-625f-447c-83c9-2ca3f680d88d`
 
 Paramètres et comportement ont été confrontés au catalogue Dev et au code examiné. Les cas métier constituent une procédure de recette. Aucune approbation personnelle, modification réelle ou livraison n’a été réalisée pour ce chapitre.
 
-[Poursuivre l’apprentissage](../workflow-learning-path.md) · [Kit de formation](../workflow-training-kit.md)
+[Poursuivre l’apprentissage](../workflow-learning-path/README.md) · [Kit de formation](../workflow-learning-path/workflow-training-kit.md)

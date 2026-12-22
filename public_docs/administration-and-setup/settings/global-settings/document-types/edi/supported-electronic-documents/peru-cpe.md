@@ -40,5 +40,5 @@ Pour les factures, chaque entrée dispose de la classification, de la transforma
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * [Guide Pérou](peru.md)

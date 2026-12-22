@@ -8,7 +8,7 @@ Utilisez ces cartes dans Advanced Workflow Builder où la carte sélectionnée e
 
 Une variable de workflow d'organisation sélectionnée dans le panneau Variables est partagée entre les workflows et est enregistrée indépendamment du canevas. Une balise nommée utilisée par les cartes de conversion, JSON et de comparaison de balises appartient au contexte d'exécution actuel. La création d'une balise ne crée pas de variable d'organisation. Entrez le nom de la balise sans préfixe de stockage interne. Un champ de document est une troisième source de données distincte.
 
-Une variable d'organisation et une balise d'exécution restent distinctes même lorsque leurs noms correspondent. Sélectionnez un champ de variable compatible ou fournissez explicitement la valeur attendue par la carte réceptrice. Voir [Variables](../advanced-workflow/variables.md) pour la portée de l'organisation et la persistance immédiate.
+Une variable d'organisation et une balise d'exécution restent distinctes même lorsque leurs noms correspondent. Sélectionnez un champ de variable compatible ou fournissez explicitement la valeur attendue par la carte réceptrice. Voir [Variables](../advanced-workflow-builder/variables.md) pour la portée de l'organisation et la persistance immédiate.
 
 ## Actions variables de l'organisation
 

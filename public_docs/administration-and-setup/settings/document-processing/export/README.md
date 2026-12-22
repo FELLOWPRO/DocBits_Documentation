@@ -158,7 +158,7 @@ Ces champs existent dans tous les types d'exportation :
 | --- | --- |
 | **ION Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers. |
 | **IDM Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers. Voir le [guide de mappage IDM](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **LN Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers. Voir l'[exemple de mappage LN](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
+| **LN Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers. Voir l'[exemple de mappage LN](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln). |
 
 ### Infor IDM + M3 (CloudSuite)
 
@@ -180,7 +180,7 @@ Pour la structure du mappage, la configuration et la vérification, voir [Export
 | --- | --- |
 | **ION Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers. |
 | **IDM Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers. Voir le [guide de mappage IDM](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 toml Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers, ou utilisez l'option **Select TOML** pour employer un fichier TOML créé avec le gestionnaire de règles. Voir le [guide du gestionnaire de règles](../rule-manager/). |
+| **M3 toml Mapping File** | Sélectionnez un fichier de mappage dans le gestionnaire de fichiers, ou utilisez l'option **Select TOML** pour employer un fichier TOML créé avec le gestionnaire de règles. Voir le [guide du gestionnaire de règles](../rule-manager). |
 
 ## Tutoriel vidéo : configurer et tester un export ERP
 

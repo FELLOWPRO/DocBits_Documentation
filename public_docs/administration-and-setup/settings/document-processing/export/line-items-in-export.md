@@ -4,7 +4,7 @@ Ce qu'il advient du tableau des éléments de ligne lorsqu'un document est appro
 
 ## Deux types d'exportation
 
-Les noms de méthodes d'exportation du tableau sont les identifiants techniques des types d'exportation que vous configurez sous [Exportation](./). Les méthodes JSON/XML (webhook, SFTP) envoient le tableau tel quel. Les méthodes Infor envoient ce que DocBits en déduit pour l'ERP.
+Les noms de méthodes d'exportation du tableau sont les identifiants techniques des types d'exportation que vous configurez sous [Exportation](.). Les méthodes JSON/XML (webhook, SFTP) envoient le tableau tel quel. Les méthodes Infor envoient ce que DocBits en déduit pour l'ERP.
 
 | Méthode d'exportation | Ce qui est envoyé pour le tableau |
 |---|---|
@@ -51,6 +51,6 @@ _Pour les partenaires disposant d'un accès API ou MCP : l'outil MCP `get_export
 
 ## Pages associées
 
-* [Exportation](./) : configurations et méthodes d'exportation
+* [Exportation](.) : configurations et méthodes d'exportation
 * [Colonnes de Tableau](../../global-settings/document-types/table-columns/README.md)
 * [Exportation vers INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md) : mappages des champs BOD pour les lignes de réception, de coût et de taxe

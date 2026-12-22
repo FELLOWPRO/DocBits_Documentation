@@ -102,4 +102,4 @@ Identité : `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Les paramètres et le comportement ont été vérifiés contre le catalogue Dev et la révision de code examinée. Les cas de test métier sont une procédure de recette. Aucune approbation personnelle, aucune modification de données réelles et aucune remise n’ont été effectuées pour ce chapitre.
 
-[Poursuivre l’apprentissage](../workflow-learning-path.md) · [Kit de formation](../workflow-training-kit.md)
+[Poursuivre l’apprentissage](../workflow-learning-path/README.md) · [Kit de formation](../workflow-learning-path/workflow-training-kit.md)

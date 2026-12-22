@@ -189,7 +189,7 @@ Si vous n'y êtes pas autorisé, la page affiche _Action not allowed, please con
 
 ## Pages associées
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Indicateurs et calcul](touchless-metrics.md)
 * [Exemples pratiques : prix et quantité](touchless-examples.md)
 * [Diagnostic fournisseur et clusters de problèmes](touchless-supplier-diagnosis.md)

@@ -143,17 +143,17 @@ Dans le domaine de l'automatisation des processus, le moteur de Workflow DocBits
 
 Le moteur de Workflow DocBits fonctionne sur un principe simple mais puissant qui rend l'automatisation des Workflows accessible aux utilisateurs de tous niveaux. Ce principe est résumé dans la règle "Easy When-And-Then", qui peut être décomposée comme suit :
 
-#### [When](./#when-trigger) (Déclencheur)
+#### [When](.#when-trigger) (Déclencheur)
 
 * **Définition** : Le composant "When" représente le _Déclencheur_ du Workflow. Il s'agit de l'événement ou de la condition qui initie l'exécution du Workflow. Les déclencheurs peuvent être une variété d'occurrences telles que l'arrivée d'un nouvel e-mail, une date et une heure spécifiques, ou la création d'un nouveau document.
 * **Exemple** : "When un nouveau formulaire client est soumis..."
 
-#### [And](./#and-condition) (Condition)
+#### [And](.#and-condition) (Condition)
 
 * **Définition** : Le composant "And" introduit la _Condition_ qui doit être remplie pour que l'action puisse se poursuivre. Les conditions servent de filtres ou de critères qui affinent le déclencheur, garantissant que le Workflow n'est exécuté que dans certaines circonstances.
 * **Exemple** : "...And le client appartient au segment 'Enterprise'..."
 
-#### [Then](./#then-action) (Action)
+#### [Then](.#then-action) (Action)
 
 * **Définition** : Enfin, la partie "Then" spécifie l'_Action_ à entreprendre une fois que le déclencheur se produit et que la condition est satisfaite. Les actions sont les tâches ou opérations exécutées par le Workflow, telles que l'envoi d'un e-mail, la mise à jour d'une base de données ou la création d'une tâche dans un outil de gestion de projet.
 * **Exemple** : "...Then attribuer le prospect à l'équipe commerciale enterprise et envoyer un e-mail de bienvenue."
@@ -164,6 +164,6 @@ En assemblant ces trois composants—Déclencheur, Condition et Action—le mote
 
 ## Parcours du débutant à l’expert
 
-[Parcours du débutant à l’expert](workflow-learning-path.md). Suivez les niveaux dans l’ordre. Lire ne suffit pas : chaque niveau se termine par votre configuration, une attente vérifiable et des preuves. P0 prévient les erreurs fondamentales d’exécution ; P1 approfondit données, décisions métier et intégrations.
+[Parcours du débutant à l’expert](workflow-learning-path/README.md). Suivez les niveaux dans l’ordre. Lire ne suffit pas : chaque niveau se termine par votre configuration, une attente vérifiable et des preuves. P0 prévient les erreurs fondamentales d’exécution ; P1 approfondit données, décisions métier et intégrations.
 
 **Quand le Workflow démarre-t-il ?** · [Approbation et Workflow](../../practice/50-cases.md#set-5) · [Valider un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=short-workflow-validate)

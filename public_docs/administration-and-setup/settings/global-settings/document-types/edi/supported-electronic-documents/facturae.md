@@ -48,7 +48,7 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 ## Voir aussi
 
 * [Espagne](spain.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * Facturae 3.2
 * Facturae 3.2.1
 * Facturae 3.2.2

@@ -100,4 +100,4 @@ L'élément racine est `<factura>` avec `id="comprobante"`. L'attribut `version`
 ## Liens connexes
 
 - [Formats eDocs, versions et guides par pays](README.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

@@ -49,4 +49,4 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 ## Voir aussi
 
 * [Finlande](finland.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

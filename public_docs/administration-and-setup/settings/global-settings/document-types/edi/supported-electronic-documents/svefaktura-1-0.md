@@ -29,6 +29,6 @@ DocBits dispose d’une entrée de format dédiée pour cette norme (libellé ex
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * [Guide Suède](sweden.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

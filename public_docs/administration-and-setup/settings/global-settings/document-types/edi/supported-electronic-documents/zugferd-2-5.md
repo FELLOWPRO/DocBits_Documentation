@@ -43,4 +43,4 @@ Ces entrées confirment une configuration disponible, pas le traitement réussi 
 - [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
 - [Configuration ZUGFeRD](../zugferd/configuration.md)
 - [Correspondance des champs ZUGFeRD](../zugferd/README.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

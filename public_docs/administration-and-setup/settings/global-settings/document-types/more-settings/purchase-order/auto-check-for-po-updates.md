@@ -38,4 +38,4 @@ Lorsque **Vérification automatique des mises à jour de CA** est activée, un s
 Une actualisation remplace les données de commande d'achat du document par les données actuelles de l'ERP. Vérifiez le résultat du rapprochement après une actualisation, en particulier lorsque **Mise à jour automatique des données de CA** est activée.
 {% endhint %}
 
-**Guides associés** · [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guides associés** · [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md) · [préciser la référence des tolérances et comparaisons PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

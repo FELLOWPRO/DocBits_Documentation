@@ -43,8 +43,8 @@ Si vous n'avez pas l'autorisation, DocBits affiche un message indiquant qu'un ad
 
 ## Pages associées
 
-* [Validation des factures électroniques](./)
+* [Validation des factures électroniques](.)
 * [Journal des modifications](validation-change-log.md)
 * [Configuration de la validation et versions acceptées](validation-setup.md)
 * [Rapport de validation](validation-report.md)
-* [Activer ou désactiver la validation des factures électroniques](../#activer-ou-desactiver-la-validation-des-factures-electroniques)
+* [Activer ou désactiver la validation des factures électroniques](..#activer-ou-desactiver-la-validation-des-factures-electroniques)

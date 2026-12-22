@@ -42,5 +42,5 @@ Ces entrées confirment une configuration disponible, pas le traitement réussi 
 
 - [ZUGFeRD 2.5](zugferd-2-5.md)
 - [Configuration de ZUGFeRD](../zugferd/configuration.md)
-- [Mappage des champs ZUGFeRD](../zugferd/)
-- [Documents électroniques pris en charge](./)
+- [Mappage des champs ZUGFeRD](../zugferd)
+- [Documents électroniques pris en charge](.)

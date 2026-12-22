@@ -2,7 +2,7 @@
 
 ## Aperçu
 
-Le paramètre **Purchase Order** active la section [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/), qui devient accessible après la validation du document.
+Le paramètre **Purchase Order** active la section [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching), qui devient accessible après la validation du document.
 
 {% hint style="warning" %}
 Pour le type de document **Invoice**, toutes les conditions suivantes doivent être remplies avant que la section de rapprochement soit disponible :
@@ -22,7 +22,7 @@ Pour le type de document **Invoice**, toutes les conditions suivantes doivent ê
 
 ## **Fonctionnalité**
 
-Une fois le paramètre activé, la section [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/) est disponible après la validation du document.
+Une fois le paramètre activé, la section [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching) est disponible après la validation du document.
 
 ### Quelle quantité est comparée
 
@@ -45,6 +45,6 @@ L'interrupteur n'apparaît que si les trois conditions suivantes sont réunies :
 * **Purchase Order** est activé,
 * et la quantité appariée est **Received Quantity**.
 
-Si vous remplacez la quantité appariée par une autre valeur, l'interrupteur disparaît des paramètres. Sur l'[PO matching screen](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/), **Match as pre-payment** apparaît alors sous **Use Lines Net Amount for Matched Total**, avec l'indication *Match on ordered quantity instead of received quantity*. L'interrupteur est grisé et accompagné d'une note lorsque le fournisseur ne peut pas être facturé avant la réception des marchandises dans l'ERP.
+Si vous remplacez la quantité appariée par une autre valeur, l'interrupteur disparaît des paramètres. Sur l'[PO matching screen](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching), **Match as pre-payment** apparaît alors sous **Use Lines Net Amount for Matched Total**, avec l'indication *Match on ordered quantity instead of received quantity*. L'interrupteur est grisé et accompagné d'une note lorsque le fournisseur ne peut pas être facturé avant la réception des marchandises dans l'ERP.
 
 Tant que l'interrupteur est activé, l'écran lit la quantité commandée, et non la quantité reçue, pour les liaisons manuelles et pour le total apparié. Le choix est enregistré sur le document et **Auto Match** s'exécute à nouveau ; si cet appariement échoue, le choix revient à sa valeur précédente.

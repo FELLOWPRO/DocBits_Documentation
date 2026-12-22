@@ -90,4 +90,4 @@ Le type `001` correspond à **Factura A** (facture destinée aux acheteurs assuj
 ## Voir aussi
 
 * [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md)
-* [Supported Electronic Documents](./)
+* [Supported Electronic Documents](.)

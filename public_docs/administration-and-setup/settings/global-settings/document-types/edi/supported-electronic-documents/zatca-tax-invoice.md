@@ -37,4 +37,4 @@ As faturas simplificadas de empresa a consumidor usam [ZATCA SIMPLIFIED](zatca-s
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Guia da Arábia Saudita](saudi-arabia.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

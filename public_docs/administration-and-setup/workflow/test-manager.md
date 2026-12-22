@@ -25,4 +25,4 @@ A vista de detalhes mostra o nome do cenário e o **estado**, o **nome do fluxo 
 São duas coisas diferentes:
 
 - **Gestão de testes** (esta página) — cenários *guardados e repetíveis* com resultados esperados, executados em conjunto com **Executar todos os testes**. Use-o para testes de regressão após alterações.
-- **Testar no construtor** — os controlos inline **Validar** e **Teste** dentro do construtor de Advanced Workflow, para verificações rápidas enquanto está a construir. Consulte [Validação e Testes](advanced-workflow/validation-and-testing.md).
+- **Testar no construtor** — os controlos inline **Validar** e **Teste** dentro do construtor de Advanced Workflow, para verificações rápidas enquanto está a construir. Consulte [Validação e Testes](advanced-workflow-builder/validation-and-testing.md).

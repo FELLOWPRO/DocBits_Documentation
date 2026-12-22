@@ -37,4 +37,4 @@ Estes são os passos que o DocBits disponibiliza para este formato. Não certifi
 
 ## Relacionados
 
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

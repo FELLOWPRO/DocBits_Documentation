@@ -43,4 +43,4 @@ Estas entradas confirmam a configuração disponível, não o processamento bem-
 * [ZUGFeRD 2.5](zugferd-2-5.md)
 * [Configuração do ZUGFeRD](../zugferd/configuration.md)
 * [Mapeamento de campos do ZUGFeRD](../zugferd/README.md)
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)

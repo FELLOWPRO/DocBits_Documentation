@@ -40,4 +40,4 @@ Clique em **Send Test** no editor, informe um endereço em **Receiver Email** e 
 
 ## **Usando modelos em notificações**
 
-Os modelos salvos podem ser vinculados a fluxos de [**Email Notification**](email-notification/) — por exemplo, lembretes de aprovação ou atualizações de mudança de status.
+Os modelos salvos podem ser vinculados a fluxos de [**Email Notification**](email-notification) — por exemplo, lembretes de aprovação ou atualizações de mudança de status.

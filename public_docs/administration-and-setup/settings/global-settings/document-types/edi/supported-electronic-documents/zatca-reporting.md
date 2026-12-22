@@ -42,4 +42,4 @@ O DocBits lê o XML de uma fatura comunicada e extrai os seus campos. O DocBits 
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Guia da Arábia Saudita](saudi-arabia.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

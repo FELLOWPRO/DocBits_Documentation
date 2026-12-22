@@ -13,4 +13,4 @@ O **Card SDK** permite que parceiros e programadores criem cartões de fluxo de 
 
 Depois de validados e aceites, os seus cartões personalizados aparecem na biblioteca **Adicionar cartão** juntamente com os cartões integrados.
 
-**Guias relacionados** · [Quando é executado o meu workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](workflow-troubleshooting.md)
+**Guias relacionados** · [Quando é executado o meu workflow?](workflow-learning-path/workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](workflow-learning-path/workflow-troubleshooting.md)

@@ -43,4 +43,4 @@ Estas entradas confirmam uma configuração disponível, não o processamento be
 - [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
 - [Configuração do ZUGFeRD](../zugferd/configuration.md)
 - [Mapeamento de campos do ZUGFeRD](../zugferd/README.md)
-- [Documentos eletrônicos suportados](./)
+- [Documentos eletrônicos suportados](.)

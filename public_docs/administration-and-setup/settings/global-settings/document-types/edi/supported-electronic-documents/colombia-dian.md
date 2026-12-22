@@ -92,4 +92,4 @@ O elemento raiz é `<Invoice>` (UBL 2.1) para faturas, `<CreditNote>` para notas
 ## Relacionado
 
 - [Padrões de fatura eletrônica atualmente suportados](README.md)
-- [Documentos eletrônicos suportados](./)
+- [Documentos eletrônicos suportados](.)

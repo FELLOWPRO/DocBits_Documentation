@@ -24,6 +24,6 @@ Uma fatura recebida inicia o exemplo. Um valor total superior a 1.000 segue o pe
 
 ## Crie o seu próprio fluxo
 
-<a href="../administration-and-setup/workflow/advanced-workflow-builder.md" class="button primary">Abrir o guia de Advanced Workflow</a>
+<a href="../administration-and-setup/workflow/advanced-workflow-builder/README.md" class="button primary">Abrir o guia de Advanced Workflow</a>
 
 [Converse sobre o seu processo com a DocBits](https://docbits.com/en/book-demo/)

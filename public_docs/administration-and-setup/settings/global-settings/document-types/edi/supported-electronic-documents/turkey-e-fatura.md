@@ -36,4 +36,4 @@ O DocBits tem uma entrada de formato própria para este padrão (designação ex
 
 * [Guia da Turquia](turkey.md)
 * [TURKEY E-ARSIV](turkey-e-arsiv.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

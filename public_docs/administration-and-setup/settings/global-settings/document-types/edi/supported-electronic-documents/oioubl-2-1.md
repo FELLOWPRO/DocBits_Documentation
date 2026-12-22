@@ -34,6 +34,6 @@ O DocBits tem uma entrada de formato dedicada para esta norma (designação exat
 
 ## Relacionados
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia da Dinamarca](denmark.md)
 * [Denmark OIOUBL](denmark-oioubl.md)

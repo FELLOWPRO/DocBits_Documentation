@@ -33,5 +33,5 @@ O DocBits tem uma entrada de formato dedicada para esta norma (designação exat
 
 ## Relacionados
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia do México](mexico.md)

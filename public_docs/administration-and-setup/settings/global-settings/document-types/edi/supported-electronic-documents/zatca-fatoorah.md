@@ -35,7 +35,7 @@ Use `ZATCA FATOORAH` para faturas UBL 2.1 de fornecedores sauditas que o DocBits
 
 ## Relacionados
 
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)

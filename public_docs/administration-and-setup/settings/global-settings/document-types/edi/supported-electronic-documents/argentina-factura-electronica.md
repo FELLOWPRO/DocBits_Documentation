@@ -75,4 +75,4 @@ O DocBits detecta documentos ARGENTINA FACTURA ELECTRONICA pela ausência do mar
 ## Relacionados
 
 * [ARGENTINA AFIP](argentina-afip.md)
-* [Documentos eletrônicos compatíveis](./)
+* [Documentos eletrônicos compatíveis](.)

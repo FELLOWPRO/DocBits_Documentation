@@ -29,4 +29,4 @@ O DocBits reconhece o documento como nota de crédito (classificação dedicada)
 
 * [Guia do Uruguai](uruguay.md)
 * [URUGUAY CFE](uruguay-cfe.md)
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)

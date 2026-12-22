@@ -312,7 +312,7 @@ Copie estas regras como ponto de partida. As chaves de campos e colunas são as 
 ## Relacionado
 
 * [Condições da Regra (Applies when)](rule-conditions-applies-when.md) — condições em detalhes
-* [Regras de Transformação](transformation-rules/) — corrija valores antes que sejam validados
+* [Regras de Transformação](transformation-rules) — corrija valores antes que sejam validados
 * [Regras de Seleção de Layout](layout-manager/layout-selection-rules.md) — escolha o layout que um documento usa
 * [Definir Validação e Pontuação de Correspondência](fields/setting-validation-and-match-score.md) — configurações de validação por campo
 

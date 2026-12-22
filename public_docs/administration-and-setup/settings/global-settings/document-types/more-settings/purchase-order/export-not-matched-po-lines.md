@@ -22,4 +22,4 @@ Uma ordem de compra tem três linhas, mas o fornecedor envia uma confirmação d
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-pt-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-pt-light-20261029.png" alt="Entenda o escopo da exportação com três linhas de ordem de compra"></picture><figcaption><p>O âmbito da exportação com três linhas de ordem de compra, uma delas correspondida.</p></figcaption></figure>
 
-**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

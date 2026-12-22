@@ -8,7 +8,7 @@ Use esses cartões no Advanced Workflow Builder, onde o cartão selecionado est�
 
 Uma variável de fluxo de trabalho da organização selecionada no painel Variáveis é compartilhada entre fluxos de trabalho e salva independentemente da tela. Uma tag nomeada usada por cartões de conversão, JSON e comparação de tags pertence ao contexto de execução atual. Criar uma tag não cria uma variável de organização. Insira o nome da tag sem um prefixo de armazenamento interno. Um campo de documento é uma terceira fonte de dados separada.
 
-Uma variável de organização e uma tag de execução permanecem separadas mesmo quando seus nomes correspondem. Selecione um campo variável compatível ou forneça explicitamente o valor que o cartão receptor espera. Consulte [Variáveis](../advanced-workflow/variables.md) para escopo da organização e persistência imediata.
+Uma variável de organização e uma tag de execução permanecem separadas mesmo quando seus nomes correspondem. Selecione um campo variável compatível ou forneça explicitamente o valor que o cartão receptor espera. Consulte [Variáveis](../advanced-workflow-builder/variables.md) para escopo da organização e persistência imediata.
 
 ## Ações variáveis da organização
 

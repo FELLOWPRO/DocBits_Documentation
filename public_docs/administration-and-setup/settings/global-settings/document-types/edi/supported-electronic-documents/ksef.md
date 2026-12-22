@@ -41,5 +41,5 @@ Cada entrada da tabela tem uma regra própria, com classificação, transformaç
 
 ## Relacionados
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia da Polónia](poland.md)

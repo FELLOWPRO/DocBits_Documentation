@@ -116,9 +116,9 @@ Confira a organização e a mudança de **Ativado para Desligado**. Ao cancelar,
 
 | № | Pergunta prática | Guia |
 | --- | --- | --- |
-| 26 | O que acontece com exatamente 1 000 EUR? | [Caso Advanced: encaminhamento de faturas](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | O que acontece com exatamente 1 000 EUR? | [Caso Advanced: encaminhamento de faturas](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | Quem dá a segunda aprovação? | [Configurar e testar aprovações de faturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | Como testo um total em falta? | [Pacote de formação de workflows](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | Como testo um total em falta? | [Pacote de formação de workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | Quem já decidiu? | [Histórico de Aprovação](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | Quando começa o fluxo? | [Fluxos de trabalho](../administration-and-setup/workflow/README.md) |
 

@@ -6,7 +6,7 @@ Use um ambiente de teste sem aprovações automáticas, envios ou exportações 
 
 Transfira o pacote de formação e abra a fatura de exemplo. Verifique o número e a moeda. A fatura é fictícia e não deve ser paga.
 
-**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Pacote de formação de workflows](../administration-and-setup/workflow/workflow-training-kit.md)
+**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Pacote de formação de workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md)
 
 ## 3–6 min · Importação Manual
 
@@ -32,7 +32,7 @@ Compare as duas linhas com o original. Se houver divergências, verifique por or
 
 Consulte as respostas guardadas. No exercício, os montantes superiores a 1 000 EUR seguem para revisão, incluindo esta fatura. As ações simuladas não comprovam a aprovação nem o lançamento no ERP.
 
-[Caso Advanced: encaminhamento de faturas](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Configurar e testar aprovações de faturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Histórico de Aprovação](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
+[Caso Advanced: encaminhamento de faturas](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) · [Configurar e testar aprovações de faturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Histórico de Aprovação](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 
 ## Testes de aceitação
 
@@ -47,7 +47,7 @@ Valide a estrutura antes de testar a lógica. Cada caso JSON varia os dados de e
 | `missing` · `invalid-number` | — | `DATA_ERROR` |
 | `other-invoice` | — | `failed_condition` |
 
-[Pacote de formação de workflows](../administration-and-setup/workflow/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
+[Pacote de formação de workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
 Vídeo curto · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/4a66f115ff05dbc3/index.html?v=short-workflow-validate) · [Legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/pt.vtt)
 

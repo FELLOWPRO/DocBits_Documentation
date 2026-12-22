@@ -138,7 +138,7 @@ Os resultados são **recalculados a cada 15 minutos**. O resultado de um documen
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Utilizar o dashboard](touchless-dashboard.md)
 * [Exemplos resolvidos: preço e quantidade](touchless-examples.md)
 * [Supplier Diagnosis e clusters de problemas](touchless-supplier-diagnosis.md)

@@ -102,4 +102,4 @@ Identidade: `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Os parâmetros e o comportamento foram verificados contra o catálogo de Dev e a revisão de código analisada. Os casos de teste de negócio são um procedimento de aceitação. Neste capítulo não foram efetuadas aprovações pessoais, alterações a dados reais nem entregas.
 
-[Continuar a aprender](../workflow-learning-path.md) · [Pacote de formação](../workflow-training-kit.md)
+[Continuar a aprender](../workflow-learning-path/README.md) · [Pacote de formação](../workflow-learning-path/workflow-training-kit.md)

@@ -41,5 +41,5 @@ Para faturas, cada entrada tem classificação, transformação, pré-visualiza�
 
 ## Relacionados
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia do Paraguai](paraguay.md)

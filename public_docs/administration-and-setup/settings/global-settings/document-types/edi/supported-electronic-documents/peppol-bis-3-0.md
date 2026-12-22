@@ -7,7 +7,7 @@ description: Suporte para o documento eletrônico PEPPOL BIS 3.0 no DocBits
 Utilize esta página quando fornecedores enviarem faturas como Peppol BIS Billing 3.0, o perfil europeu comum de e-fatura. O DocBits lê o XML UBL e utiliza-o para a pré-visualização e para os campos da fatura.
 
 {% hint style="info" %}
-Ler um ficheiro Peppol no DocBits não o liga à rede Peppol. A receção de ficheiros através de um ponto de acesso é uma ligação separada. Para a Alemanha, consulte também [XRechnung](../xrechnung/). As faturas, encomendas, respostas a encomendas e avisos de expedição Peppol têm entradas separadas.
+Ler um ficheiro Peppol no DocBits não o liga à rede Peppol. A receção de ficheiros através de um ponto de acesso é uma ligação separada. Para a Alemanha, consulte também [XRechnung](../xrechnung). As faturas, encomendas, respostas a encomendas e avisos de expedição Peppol têm entradas separadas.
 {% endhint %}
 
 | Propriedade          | Valor                                          |
@@ -43,6 +43,6 @@ O DocBits tem uma entrada de formato dedicada para esta norma (designação exat
 
 ## Relacionados
 
-* [Documentos eletrónicos suportados](./)
+* [Documentos eletrónicos suportados](.)
 * [Guia internacional](international.md)
-* [Peppol BIS Billing 3.0](../peppol-bis-billing-3.0/)
+* [Peppol BIS Billing 3.0](../peppol-bis-billing-3.0)

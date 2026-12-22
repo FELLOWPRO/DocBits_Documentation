@@ -96,4 +96,4 @@ O elemento raiz é `<fapiao>` com o namespace `urn:china:tax:fapiao:1.0`. A clas
 ## Relacionado
 
 - [Padrões de e-fatura atualmente suportados](README.md)
-- [Documentos eletrônicos suportados](./)
+- [Documentos eletrônicos suportados](.)

@@ -44,7 +44,7 @@ Consulte [Touchless com MCP](touchless-mcp.md) para as chamadas de ferramenta co
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Supplier Diagnosis e clusters de problemas](touchless-supplier-diagnosis.md)
 * [PO Matching Diagnosis](touchless-po-matching-diagnosis.md)
 

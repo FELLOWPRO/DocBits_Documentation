@@ -34,5 +34,5 @@ O DocBits tem uma entrada de formato própria para este padrão (designação ex
 
 ## Veja também
 
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)
 * [Guia dos Emirados Árabes Unidos](united-arab-emirates.md)

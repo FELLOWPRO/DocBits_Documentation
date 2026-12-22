@@ -333,4 +333,4 @@ Para interromper um pedido (por exemplo, um duplicado ou algo que não é um ped
 
 Se o DocBits detectar que um pedido pode ser um **duplicado** de um pedido anterior (mesmo cliente e mesmo número de pedido de compra, ou posições muito semelhantes), um banner oferece **Rejeitar como duplicado**, **Ver duplicatas** e **Prossiga de qualquer maneira**.
 
-**Guias relacionados** · [Ferramentas de Correspondência de Pedidos de Compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir a referência de tolerâncias e comparação PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guias relacionados** · [Ferramentas de Correspondência de Pedidos de Compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir a referência de tolerâncias e comparação PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

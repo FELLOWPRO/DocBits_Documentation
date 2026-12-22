@@ -1,6 +1,6 @@
 # Registos do Fluxo de Trabalho
 
-Para explicações narradas da vista avançada de registos, veja [Encontrar a execução relevante](advanced-workflow-videos.md#find-the-relevant-execution) e [Seguir nós e diagnosticar](advanced-workflow-videos.md#trace-nodes-and-diagnose).
+Para explicações narradas da vista avançada de registos, veja [Encontrar a execução relevante](advanced-workflow-builder/videos.md#find-the-relevant-execution) e [Seguir nós e diagnosticar](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose).
 
 ## **Visão Geral**
 

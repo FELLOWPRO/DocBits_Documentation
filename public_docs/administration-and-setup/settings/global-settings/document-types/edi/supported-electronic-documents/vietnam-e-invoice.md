@@ -31,5 +31,5 @@ O Vietnam E-Invoice é o padrão de faturamento eletrônico exigido pelo General
 
 ## Veja também
 
-* [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](.)
 * [Guia do país Vietnã](vietnam.md)

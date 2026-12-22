@@ -30,4 +30,4 @@ Docbits é um sistema avançado projetado para automatizar a correspondência de
 
 A definição precisa dessas regras e a definição dos limites de tolerância são cruciais para a eficiência da correspondência automática e a redução de intervenções manuais. O Docbits permite a configuração flexível desses parâmetros para atender às necessidades de várias empresas e indústrias.
 
-**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

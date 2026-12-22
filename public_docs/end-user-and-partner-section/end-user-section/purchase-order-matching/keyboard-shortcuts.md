@@ -20,4 +20,4 @@ A tela de correspondência de PO tem atalhos dedicados para agilizar o processo 
 * **Control + V** – Mapeia as linhas de pedidos de compra selecionadas para as linhas de fatura, vinculando dados de forma eficiente.
 * **Option + Shift + Left Click** – Seleciona todas as linhas de pedidos de compra entre a primeira selecionada e a última selecionada, simplificando o processo de seleção em massa.
 
-**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guias relacionados** · [Regras de Correspondência de Pedido de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir a referência de tolerâncias e comparação PO](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

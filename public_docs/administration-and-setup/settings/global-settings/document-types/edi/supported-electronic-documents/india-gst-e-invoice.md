@@ -109,4 +109,4 @@ O DocBits deteta documentos India GST E-Invoice correspondendo ao elemento raiz:
 ## Relacionados
 
 - [Padrões de fatura eletrónica atualmente suportados](README.md)
-- [Documentos eletrónicos suportados](./)
+- [Documentos eletrónicos suportados](.)

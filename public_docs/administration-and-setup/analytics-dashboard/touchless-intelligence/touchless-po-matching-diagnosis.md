@@ -129,12 +129,12 @@ Depois de entrar em produção uma regra de transformação para a tabela de um 
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Supplier Diagnosis e clusters de problemas](touchless-supplier-diagnosis.md)
 * [Document Trace](touchless-document-trace.md)
 * [Change Proposals e relatórios](touchless-change-proposals.md)
 * [Regras de matching de pedidos de compra](../../settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
-* [Cartões de PO Matching: guia completo](../../workflow/and/compare-with-purchase-order/po-matching-complete-guide.md)
+* [Cartões de PO Matching: guia completo](../../workflow/cards-overview/po-matching-complete-guide.md)
 
 <!-- Documentation review 2026-11-04: extraction quality vs process outcomes; KPI and terminal-outcome definitions checked against DocBits_API c51f350c728acb8ac964098d15f7b006bce273f4, module/automation_intelligence/kpi.py and bucket.py. Existing native screenshots retained and checked separately from illustrative examples. -->
 

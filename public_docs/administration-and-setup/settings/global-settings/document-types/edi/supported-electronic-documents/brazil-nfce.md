@@ -85,4 +85,4 @@ O DocBits detecta documentos BRAZIL NFC-E pelo padrão `<mod>65</mod>` dentro do
 * [BRAZIL NF-E](brazil-nfe.md)
 * [BRAZIL CT-E](brazil-cte.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Documentos Eletrônicos Suportados](./)
+* [Documentos Eletrônicos Suportados](.)

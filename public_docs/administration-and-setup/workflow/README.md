@@ -143,17 +143,17 @@ No campo da automação de processos, o Motor de Workflow DocBits destaca-se pel
 
 O Motor de Workflow DocBits opera segundo um princípio básico, mas poderoso, que torna a automação de workflows acessível a utilizadores de todos os níveis de competência. Este princípio está resumido na regra "Easy When-And-Then", que pode ser analisada da seguinte forma:
 
-#### [When](./#when-trigger) (Gatilho)
+#### [When](.#when-trigger) (Gatilho)
 
 * **Definição**: O componente "When" representa o _Gatilho_ do workflow. É o evento ou condição que inicia a execução do workflow. Os gatilhos podem ser uma variedade de ocorrências, como a chegada de um novo e-mail, uma data e hora específicas ou a criação de um novo documento.
 * **Exemplo**: "Quando um novo formulário de cliente é enviado..."
 
-#### [And](./#and-condition) (Condição)
+#### [And](.#and-condition) (Condição)
 
 * **Definição**: O componente "And" introduz a _Condição_ que tem de ser cumprida para que a ação prossiga. As condições funcionam como filtros ou critérios que refinam o gatilho, garantindo que o workflow só é executado em determinadas circunstâncias.
 * **Exemplo**: "...e o cliente é do segmento 'Enterprise'..."
 
-#### [Then](./#then-action) (Ação)
+#### [Then](.#then-action) (Ação)
 
 * **Definição**: Finalmente, a parte "Then" especifica a _Ação_ a executar quando o gatilho ocorre e a condição é satisfeita. As ações são as tarefas ou operações executadas pelo workflow, como enviar um e-mail, atualizar uma base de dados ou criar uma tarefa numa ferramenta de gestão de projetos.
 * **Exemplo**: "...então atribuir o lead à equipa de vendas empresariais e enviar um e-mail de boas-vindas."
@@ -164,6 +164,6 @@ Ao reunir estes três componentes — Gatilho, Condição e Ação —, o Motor 
 
 ## Percurso de principiante a especialista
 
-[Percurso de principiante a especialista](workflow-learning-path.md). Percorra os níveis por ordem. Ler não basta: cada nível termina com configuração própria, expectativa verificável e provas. P0 evita erros fundamentais de execução; P1 aprofunda dados, decisões de negócio e integrações.
+[Percurso de principiante a especialista](workflow-learning-path/README.md). Percorra os níveis por ordem. Ler não basta: cada nível termina com configuração própria, expectativa verificável e provas. P0 evita erros fundamentais de execução; P1 aprofunda dados, decisões de negócio e integrações.
 
 **Quando começa o workflow?** · [Aprovação e workflow](../../practice/50-cases.md#set-5) · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/4a66f115ff05dbc3/index.html?v=short-workflow-validate)

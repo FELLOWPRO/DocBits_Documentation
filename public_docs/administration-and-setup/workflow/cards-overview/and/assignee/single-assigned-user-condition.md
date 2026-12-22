@@ -49,4 +49,4 @@ O cartão de Workflow "Single Assigned User Condition" é essencial para uma ges
 
 Esta é uma configuração ilustrativa e um resultado esperado. Utilize campos, utilizadores e grupos configurados na sua organização de teste; não é uma afirmação de que este exemplo foi executado.
 
-**Guias relacionados** · [P1: Distinguir atribuição, tarefas e aprovação sequencial](../../../masterclass/assignment-task-sequential.md) · [Registos de Workflow](../../../workflow-logs.md)
+**Guias relacionados** · [P1: Distinguir atribuição, tarefas e aprovação sequencial](../../../workflow-learning-path/assignment-task-sequential.md) · [Registos de Workflow](../../../workflow-logs.md)

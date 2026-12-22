@@ -2,11 +2,11 @@
 
 ## **Visão Geral**
 
-Se sua tabela extraída contiver a coluna **Desconto** ou **Porcentagem de desconto**, **DocBits** aplicará automaticamente o desconto correspondente ao Preço unitário durante o processamento na [**tela de correspondência de ordem de compra**](./).
+Se sua tabela extraída contiver a coluna **Desconto** ou **Porcentagem de desconto**, **DocBits** aplicará automaticamente o desconto correspondente ao Preço unitário durante o processamento na [**tela de correspondência de ordem de compra**](.).
 
 ## Exceções
 
-Os descontos não serão aplicados automaticamente quando o recurso de correspondências múltiplas for utilizado. Mais informações sobre o recurso de correspondências múltiplas podem ser encontradas [aqui](./#correspondencias-multiplas).
+Os descontos não serão aplicados automaticamente quando o recurso de correspondências múltiplas for utilizado. Mais informações sobre o recurso de correspondências múltiplas podem ser encontradas [aqui](.#correspondencias-multiplas).
 
 ## Cálculo de Desconto
 

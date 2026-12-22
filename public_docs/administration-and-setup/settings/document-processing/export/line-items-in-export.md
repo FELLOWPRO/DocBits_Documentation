@@ -22,7 +22,7 @@ Una línea de factura en el ERP es o bien una **línea de recepción**, que liqu
 Por tanto, en las exportaciones a Infor, la tabla de líneas de detalle es la *entrada* para la coincidencia de PO y la contabilidad; lo que recibe el ERP es el resultado de esos dos pasos. Una línea que no está ni emparejada con una PO ni contabilizada no llega al ERP.
 
 {% hint style="warning" %}
-Para que la coincidencia de PO funcione, la tabla debe tener las columnas predeterminadas **número de artículo, precio unitario, cantidad e importe total**. Si una de ellas está oculta, la pantalla de validación muestra *Line Item Table is missing Mandatory column for PO* y no se pueden construir líneas de recepción.
+Para que la coincidencia de PO funcione, la tabla debe tener las columnas predeterminadas **item number, unit price, quantity and total amount**. Si una de ellas está oculta, la pantalla de validación muestra *Line Item Table is missing Mandatory column for PO* y no se pueden construir líneas de recepción.
 {% endhint %}
 
 ## Columnas obligatorias y el cuadro de diálogo de aprobación

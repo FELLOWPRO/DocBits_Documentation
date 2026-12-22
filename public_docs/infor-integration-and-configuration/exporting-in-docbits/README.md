@@ -18,7 +18,7 @@ Aprire i dettagli dell'errore prima di esportare nuovamente. L'invio ripetuto no
 ### Ulteriori istruzioni
 
 - [Modulo di esportazione](export-module.md): Iniziare con l'amministrazione.
-- [Esporta configurazione](../../administration-and-setup/settings/document-processing/export.md): Connessioni e ambiti.
+- [Esporta configurazione](../../administration-and-setup/settings/document-processing/export/README.md): Connessioni e ambiti.
 - [Esportazione alternativa](alternate-export.md): percorso di esportazione separato per tipo e stato del documento.
 - [Esporta in Infor](../exporting-to-infor/README.md): elaborazione Infor a valle.
 

@@ -102,7 +102,7 @@
 1. Aprire **DocBits**.
 2.  Navigare in **Impostazioni > Elaborazione documenti > Esporta**.
 
-    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export.md)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Creare una nuova esportazione:
    * **Seleziona**: **Infor IDM + ION BOD**.
    * **Titolo**: Scegliere un titolo significativo.
@@ -118,7 +118,7 @@
 1. Aprire **DocBits**.
 2.  Navigare in **Impostazioni > Elaborazione documenti > Esporta**.
 
-    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export.md)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Creare una nuova esportazione:
    * **Seleziona**: **Infor IDM + M3 (API)**.
    * **Titolo**: Scegliere un titolo significativo.
@@ -134,7 +134,7 @@
 1. Aprire **DocBits**.
 2.  Navigare in **Impostazioni > Elaborazione documenti > Esporta**.
 
-    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export.md)
+    Confronta le impostazioni di esportazione con la guida · [Esportazione](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Creare una nuova esportazione:
    * **Seleziona**: **Infor IDM + M3 (API)**.
    * **Titolo**: Scegliere un titolo significativo.

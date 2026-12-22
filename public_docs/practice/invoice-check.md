@@ -4,7 +4,7 @@ Usare un’organizzazione di prova senza approvazione automatica, invii o esport
 
 {% file src="../.gitbook/assets/transformation-training-invoice-it-20261028.pdf" %}
 
-[Ingresso](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Elaborazione](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Verifica](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Ordine](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Approvazione](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Esportazione](../administration-and-setup/settings/document-processing/export.md)
+[Ingresso](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Elaborazione](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Verifica](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Ordine](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Approvazione](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Esportazione](../administration-and-setup/settings/document-processing/export/README.md)
 
 ## 0–1 min · [Importazione Manuale](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md)
 

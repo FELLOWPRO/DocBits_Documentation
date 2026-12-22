@@ -8,7 +8,7 @@ Come creare un albero decisionale in DocBits (condizioni, criteri, test ed espor
 
 Un albero decisionale è una tabella di regole: descrivi condizioni sui campi del documento (ad esempio *Total Amount <= 1000*) e cosa deve essere restituito quando le condizioni sono vere (ad esempio un utente o un gruppo). DocBits valuta le regole per un documento e restituisce il risultato, così puoi automatizzare decisioni di instradamento e assegnazione senza scripting. Un uso frequente è la scelta del gruppo di approvazione per una fattura in base al suo importo.
 
-Gli alberi decisionali vengono usati dai workflow: una scheda del workflow può chiedere a un albero decisionale un utente o un gruppo, ad esempio per assegnare un'attività. Vedi [Workflow](../../workflow/README.md).
+Gli alberi decisionali vengono usati dai workflow: una scheda del workflow può chiedere a un albero decisionale un utente o un gruppo, ad esempio per assegnare un'attività. Vedi [Workflow](../../../workflow/README.md).
 
 Apri la pagina da **Settings → Document Processing → Decision Trees**. Solo gli amministratori possono vederla.
 
@@ -23,7 +23,7 @@ Apri la pagina da **Settings → Document Processing → Decision Trees**. Solo 
 
 L'elenco degli alberi decisionali mostra tutti gli alberi decisionali configurati.
 
-<figure><img src="../../../.gitbook/assets/site-extra-decision-trees-it.png" alt="Elenco degli alberi decisionali con nomi e dati dell’organizzazione nascosti. Le righe mascherate non indicano un elenco vuoto."><figcaption><p>Elenco degli alberi decisionali con nomi e dati dell’organizzazione nascosti. Le righe mascherate non indicano un elenco vuoto.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-extra-decision-trees-it.png" alt="Elenco degli alberi decisionali con nomi e dati dell’organizzazione nascosti. Le righe mascherate non indicano un elenco vuoto."><figcaption><p>Elenco degli alberi decisionali con nomi e dati dell’organizzazione nascosti. Le righe mascherate non indicano un elenco vuoto.</p></figcaption></figure>
 
 Ogni voce mostra:
 
@@ -80,7 +80,7 @@ Questo albero decisionale valuta il campo **Total Amount** e lo assegna a gruppi
 
 Questo albero decisionale valuta due condizioni chiave per determinare quale gruppo deve essere assegnato: **Total Amount** e **Warehouse Status**. L'albero utilizza soglie basate sull'importo totale per definire quale gruppo viene restituito, con l'ulteriore distinzione del fatto che il magazzino sia designato come "Warehouse Main", "Warehouse Sub" o "Not Warehouse Main".
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Esempio di albero decisionale Warehouse Status"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Esempio di albero decisionale Warehouse Status"><figcaption></figcaption></figure>
 
 Il modo in cui più regole corrispondenti vengono combinate dipende dal criterio scelto (vedi sotto). Nota che con l'esempio precedente un importo di 800 corrisponde a tutte e tre le regole, quindi è il criterio a decidere quale gruppo viene restituito.
 
@@ -90,25 +90,25 @@ Il criterio dell'albero decisionale definisce come vengono elaborate più regole
 
 | Se vuoi... | Usa |
 | --- | --- |
-| Garantire che possa corrispondere esattamente una regola e trattare qualsiasi altro caso come errore | [Unico](decision-trees/unique-policy.md) |
-| Prendere la prima regola corrispondente dall'alto | [Primo](decision-trees/first-policy.md) |
-| Far portare a ogni regola una priorità e prendere la migliore | [Priorità](decision-trees/priority-policy.md) |
-| Sommare i valori di tutte le regole corrispondenti | [Raccogliere (somma)](decision-trees/collect-sum-policy.md) |
-| Ottenere il valore minimo o massimo, oppure il numero di regole corrispondenti | [Raccogliere (Min/max/conteggio)](decision-trees/collect-min-max-count-policy.md) |
-| Ottenere i risultati di tutte le regole corrispondenti come elenco, nell'ordine delle regole | [Ordine della regola](decision-trees/rule-order-policy.md) |
-| Accettare più regole corrispondenti solo se restituiscono tutte lo stesso risultato | [Qualsiasi](decision-trees/any-policy.md) |
-| Trovare una catena di due approvatori tramite il richiedente | [Primo e adiacente](decision-trees/first-and-adjacent-policy.md) |
+| Garantire che possa corrispondere esattamente una regola e trattare qualsiasi altro caso come errore | [Unico](unique-policy.md) |
+| Prendere la prima regola corrispondente dall'alto | [Primo](first-policy.md) |
+| Far portare a ogni regola una priorità e prendere la migliore | [Priorità](priority-policy.md) |
+| Sommare i valori di tutte le regole corrispondenti | [Raccogliere (somma)](collect-sum-policy.md) |
+| Ottenere il valore minimo o massimo, oppure il numero di regole corrispondenti | [Raccogliere (Min/max/conteggio)](collect-min-max-count-policy.md) |
+| Ottenere i risultati di tutte le regole corrispondenti come elenco, nell'ordine delle regole | [Ordine della regola](rule-order-policy.md) |
+| Accettare più regole corrispondenti solo se restituiscono tutte lo stesso risultato | [Qualsiasi](any-policy.md) |
+| Trovare una catena di due approvatori tramite il richiedente | [Primo e adiacente](first-and-adjacent-policy.md) |
 
 Puoi scegliere tra questi criteri:
 
-* [Unico](decision-trees/unique-policy.md)
-* [Primo](decision-trees/first-policy.md)
-* [Priorità](decision-trees/priority-policy.md)
-* [Raccogliere (somma)](decision-trees/collect-sum-policy.md)
-* [Raccogliere (Min/max/conteggio)](decision-trees/collect-min-max-count-policy.md)
-* [Ordine della regola](decision-trees/rule-order-policy.md)
-* [Qualsiasi](decision-trees/any-policy.md)
-* [Primo e adiacente](decision-trees/first-and-adjacent-policy.md)
+* [Unico](unique-policy.md)
+* [Primo](first-policy.md)
+* [Priorità](priority-policy.md)
+* [Raccogliere (somma)](collect-sum-policy.md)
+* [Raccogliere (Min/max/conteggio)](collect-min-max-count-policy.md)
+* [Ordine della regola](rule-order-policy.md)
+* [Qualsiasi](any-policy.md)
+* [Primo e adiacente](first-and-adjacent-policy.md)
 * **First & Next**: restituisce il risultato della prima regola corrispondente e il risultato della regola direttamente sotto di essa.
 
 ## **Test dell'albero decisionale**
@@ -122,23 +122,23 @@ Il designer dell'albero decisionale include una funzionalità di test per conval
 
     * Nel designer dell'albero decisionale, trova il pulsante **Test**.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_button.png" alt="Pulsante Test dell'albero decisionale" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_button.png" alt="Pulsante Test dell'albero decisionale" width="563"><figcaption></figcaption></figure>
 2.  **Aprire la finestra popup di test:**
 
     * Fai clic sul pulsante **Test**.
     * Apparirà una finestra popup che fornisce campi di input corrispondenti ai criteri utilizzati nell'albero decisionale.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_popup.png" alt="Popup di test dell'albero decisionale" width="421"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_popup.png" alt="Popup di test dell'albero decisionale" width="421"><figcaption></figcaption></figure>
 3. **Fornire i valori di input:**
    *   Inserisci i valori nei campi di input per simulare uno scenario reale.
 
-       <figure><img src="../../../.gitbook/assets/decision_tree_test_input.png" alt="Input di test dell'albero decisionale" width="428"><figcaption></figcaption></figure>
+       <figure><img src="../../../../.gitbook/assets/decision_tree_test_input.png" alt="Input di test dell'albero decisionale" width="428"><figcaption></figcaption></figure>
 4.  **Valutare i risultati:**
 
     * Dopo aver inserito gli input, l'albero li elabora in base al criterio scelto.
     * Il sistema evidenzia la regola o le regole che corrispondono agli input forniti.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_result.png" alt="Risultato di test dell'albero decisionale" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_result.png" alt="Risultato di test dell'albero decisionale" width="563"><figcaption></figcaption></figure>
 5. **Esaminare il feedback in caso di nessuna corrispondenza:**
    * Se nessuna regola viene evidenziata, il sistema mostrerà un feedback che spiega perché nessuna regola ha corrisposto.
    * Usa questo feedback per modificare gli input o rivedere la configurazione dell'albero per individuare potenziali problemi.

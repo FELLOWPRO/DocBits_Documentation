@@ -21,7 +21,7 @@ Dopo aver attivato l'impostazione, puoi scegliere uno stato del documento e asse
 * **Stato** — lo stato del documento in cui viene offerta l'opzione di esportazione aggiuntiva.
 * **Configurazione dell'esportazione** — la configurazione di esportazione usata da questa opzione.
 
-Per creare o modificare le configurazioni di esportazione, consulta [Esportazione](../../../../document-processing/export.md).
+Per creare o modificare le configurazioni di esportazione, consulta [Esportazione](../../../../document-processing/export/README.md).
 
 Scegli uno dei seguenti stati. Stati come **Validato, in attesa di esportazione** o **Approvato in attesa di esportazione** sono scelte tipiche, perché in questi stati il documento è pronto a lasciare DocBits:
 

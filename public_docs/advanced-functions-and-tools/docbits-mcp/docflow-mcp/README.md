@@ -1,64 +1,67 @@
 # DocFlow MCP
 
-DocFlow udostepnia serwer **Model Context Protocol (MCP)**, ktory pozwala asystentom AI programistycznie zarzadzac przepływami pracy i kartami partnerskimi. Kazdy klient kompatybilny z MCP — Claude Code, Claude Desktop, OpenAI Codex lub niestandardowe integracje — moze sie podlaczyc i korzystac z tych narzedzi.
+DocFlow udostępnia serwer **Model Context Protocol (MCP)**, który pozwala asystentom AI programowo zarządzać przepływami pracy i kartami partnerskimi. Każdy klient zgodny z MCP — Claude Code, Claude Desktop, OpenAI Codex lub niestandardowe integracje — może się połączyć i korzystać z tych narzędzi.
 
-## Co mozesz zrobic?
+## Co możesz zrobić?
 
-Dzieki DocFlow MCP mozesz:
+Dzięki DocFlow MCP możesz:
 
-- **Wyswietlac, tworzyc, aktualizowac i usuwac** zaawansowane przeplywy pracy
-- **Testowac przeplywy pracy** z prawdziwymi lub symulowanymi dokumentami
-- **Budowac niestandardowe karty** przy uzyciu Partner Card SDK
-- **Walidowac, testowac, zatwierdzac i zarzadzac** zgloszeniami kart partnerskich
-- **Importowac karty** bezposrednio z repozytoriow GitHub
+- **Wyświetlać, tworzyć, aktualizować i usuwać** zaawansowane przepływy pracy
+- **Testować przepływy pracy** przy użyciu prawdziwych lub symulowanych dokumentów
+- **Budować niestandardowe karty** przy użyciu Partner Card SDK
+- **Walidować, testować, zatwierdzać i zarządzać** zgłoszeniami kart partnerskich
+- **Importować karty** bezpośrednio z repozytoriów GitHub
 
-## Przeglad narzedzi
+## Przegląd narzędzi
 
-DocFlow MCP udostepnia **18 narzedzi** w czterech kategoriach:
+DocFlow MCP dzieli swoje narzędzia na następujące kategorie. Same przepływy pracy są tworzone i edytowane w projektancie DocFlow; MCP odczytuje, testuje, uruchamia i usuwa je. Większość narzędzi przepływów pracy i Card SDK odwzorowuje istniejące punkty końcowe REST — ich opis znajdziesz w dokumentacji API. Poniższe kategorie obejmują funkcje specyficzne dla MCP oraz koncepcje przepływów pracy potrzebne do korzystania z nich.
 
-### Zarzadzanie przepływami pracy
+### Zarządzanie przepływami pracy
 
-| Narzedzie | Opis |
-|-----------|------|
-| `list_workflows` | Wyswietla wszystkie przepływy pracy dla biezacej organizacji |
-| `get_workflow` | Pobiera szczegoly konkretnego przepływu pracy po ID |
-| `delete_workflow` | Usuwa przepływ pracy po ID |
+| Narzędzie | Opis |
+|------|-------------|
+| `list_workflows` | Wyświetla wszystkie przepływy pracy dla bieżącej organizacji |
+| `get_workflow` | Pobiera szczegóły określonego przepływu pracy według ID |
+| `delete_workflow` | Usuwa przepływ pracy według ID |
+| `list_workflow_variables` / `set_workflow_variable` | Odczytuje i ustawia zmienne przepływu pracy |
 
-### Testowanie przepływow pracy
+### Testowanie przepływów pracy
 
-| Narzedzie | Opis |
-|-----------|------|
+| Narzędzie | Opis |
+|------|-------------|
 | `test_advanced_workflow` | Testuje wykonanie zaawansowanego przepływu pracy z opcjonalnym dokumentem |
-| `list_test_scenarios` | Wyswietla wszystkie scenariusze testowe przepływow pracy |
-| `list_cards` | Wyswietla dostepne karty/akcje przepływow pracy |
+| `run_workflow_with_assertions` | Inicjalizuje zmienne, uruchamia przepływ pracy za pomocą rzeczywistego egzekutora i sprawdza wynik |
+| `list_test_scenarios` | Wyświetla wszystkie scenariusze testowe przepływu pracy |
+| `list_cards` | Wyświetla dostępne karty/akcje przepływu pracy |
+| `search_workflow_logs` / `get_workflow_log_detail` | Wyszukuje i sprawdza uruchomienia przepływu pracy |
 
-### Zarzadzanie Card SDK
+### Zarządzanie Card SDK
 
-| Narzedzie | Opis |
-|-----------|------|
-| `sdk_list_submissions` | Wyswietla wszystkie zgloszenia kart partnerskich |
-| `sdk_get_submission_status` | Pobiera status walidacji zgloszenia |
-| `sdk_approve_card` | Zatwierdza zwalidowana karte partnerska (administrator) |
-| `sdk_reject_card` | Odrzuca zgloszenie karty partnerskiej (administrator) |
-| `sdk_delete_submission` | Dezaktywuje lub usuwa zgloszenie (administrator) |
-| `sdk_list_cards_picker` | Wyswietla wszystkie wlaczone karty z flagami rol |
+| Narzędzie | Opis |
+|------|-------------|
+| `sdk_list_submissions` | Wyświetla wszystkie zgłoszenia kart partnerskich |
+| `sdk_get_submission_status` | Pobiera status walidacji zgłoszenia |
+| `sdk_approve_card` | Zatwierdza zwalidowaną kartę partnerską (administrator) |
+| `sdk_reject_card` | Odrzuca zgłoszenie karty partnerskiej (administrator) |
+| `sdk_delete_submission` | Dezaktywuje lub usuwa zgłoszenie (administrator) |
+| `sdk_list_cards_picker` | Wyświetla wszystkie włączone karty z flagami ról |
 
-### Rozwoj Card SDK
+### Rozwój Card SDK
 
-| Narzedzie | Opis |
-|-----------|------|
-| `sdk_create_card` | Tworzy nowa karte partnerska z kodu zrodlowego |
-| `sdk_validate_card` | Uruchamia 5-etapowa walidacje bez zapisywania |
-| `sdk_test_card` | Wykonuje karte w srodowisku sandbox |
-| `sdk_import_github` | Importuje aplikacje partnerska z GitHub |
+| Narzędzie | Opis |
+|------|-------------|
+| `sdk_create_card` | Tworzy nową kartę partnerską na podstawie kodu źródłowego |
+| `sdk_validate_card` | Uruchamia potok walidacji bez zapisywania |
+| `sdk_test_card` | Wykonuje kartę w środowisku sandbox |
+| `sdk_import_github` | Importuje aplikację partnerską z GitHub |
 
 ## Pierwsze kroki
 
 1. [Skonfiguruj swojego klienta MCP](setup-and-configuration.md)
-2. Poznaj [Narzedzia przepływow pracy](workflow-tools.md)
-3. Odkryj [Narzedzia Card SDK](card-sdk-tools.md)
-4. Postepuj wedlug kompleksowych [Przykładow](examples.md)
+2. Zapoznaj się z [Narzędziami przepływów pracy](workflow-tools.md)
+3. Odkryj [Narzędzia Card SDK](card-sdk-tools.md)
+4. Poznaj kompleksowe [Przykłady](examples.md) od początku do końca
 
 {% hint style="info" %}
-DocFlow MCP uzywa transportu **Streamable HTTP**. Punkt koncowy serwera to `/api/mcp/` na Twoim hoscie DocBits API.
+DocFlow MCP korzysta z transportu **Streamable HTTP**. Punkt końcowy serwera to `/v3/mcp/` na hoście DocFlow (na przykład `https://docflow.docbits.com/v3/mcp/`). Pełną listę adresów URL znajdziesz w [Konfiguracji i instalacji](setup-and-configuration.md).
 {% endhint %}

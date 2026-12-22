@@ -18,7 +18,7 @@ Otwórz szczegóły błędu przed ponownym eksportowaniem. Powtarzające się wy
 ### Dalsze instrukcje
 
 - [Moduł eksportu](export-module.md): Pierwsze kroki z administracją.
-- [Eksportuj konfigurację](../../administration-and-setup/settings/document-processing/export.md): Połączenia i zakresy.
+- [Eksportuj konfigurację](../../administration-and-setup/settings/document-processing/export/README.md): Połączenia i zakresy.
 - [Alternatywny eksport](alternate-export.md): osobna ścieżka eksportu dla każdego typu i statusu dokumentu.
 - [Eksportuj do Infor](../exporting-to-infor/README.md): dalsze przetwarzanie Infor.
 

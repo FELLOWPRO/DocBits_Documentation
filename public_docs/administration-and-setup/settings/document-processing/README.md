@@ -13,10 +13,10 @@ Większość obszarów zmienia zachowanie dla **każdego nowego dokumentu** orga
 | [Lookup Master Data](master-data-lookup.md) | Porównuje wyodrębnione wartości z danymi podstawowymi. | Gdy wartości mają być uzupełniane lub sprawdzane względem danych referencyjnych. |
 | [List Of Values](list-of-values.md) | Listy dozwolonych wartości pól. | Gdy pole ma przyjmować tylko zdefiniowane wartości. |
 | [Rule Manager](rule-manager/README.md) | Reguły rozwiązywania różnic między danymi faktury i zamówienia. | Gdy dopasowanie PO lub eksport wymaga własnych reguł rozwiązywania. |
-| [Decision Trees](decision-trees.md) | Routing i decyzje oparte na regułach. | Gdy dokumenty mają być kierowane lub wyceniane według warunków. |
+| [Decision Trees](decision-trees/README.md) | Routing i decyzje oparte na regułach. | Gdy dokumenty mają być kierowane lub wyceniane według warunków. |
 | [E-Documents](e-documents/README.md) | Walidacja faktur elektronicznych (na przykład XRechnung, ZUGFeRD). | Gdy przychodzące faktury elektroniczne mają być sprawdzane względem standardów. |
 | [Due Date Calculation](due-date-calculation.md) | Jak terminy płatności i terminy rabatów wynikają z warunków płatności. | Gdy terminy płatności odbiegają od Twoich warunków płatności. |
-| [Export](export.md) | Gdzie i jak eksportowane są przetworzone dokumenty. | Gdy dokumenty mają opuszczać DocBits w inny sposób. |
+| [Export](export/README.md) | Gdzie i jak eksportowane są przetworzone dokumenty. | Gdy dokumenty mają opuszczać DocBits w inny sposób. |
 | [Module](module/README.md) | Przełączniki modułów opcjonalnych, na przykład zamówień i finansów. | Gdy moduł ma zostać włączony lub wyłączony. |
 | [Documents Expiry](documents-expiry.md) | Jak długo dokumenty są przechowywane, zanim zostaną usunięte. | Gdy zmieniają się zasady retencji. |
 
@@ -27,5 +27,5 @@ Większość obszarów zmienia zachowanie dla **każdego nowego dokumentu** orga
 | Brakuje tekstu lub jest odczytany błędnie | [OCR Settings](ocr-settings.md) |
 | Wartość ma być porównana z danymi referencyjnymi | [Lookup Master Data](master-data-lookup.md) lub [List Of Values](list-of-values.md) |
 | Termin płatności jest nieoczekiwany | [Due Date Calculation](due-date-calculation.md) |
-| Dokument ma opuścić DocBits | [Export](export.md) |
-| Reguła ma kierować lub zmieniać dokument | [Decision Trees](decision-trees.md) |
+| Dokument ma opuścić DocBits | [Export](export/README.md) |
+| Reguła ma kierować lub zmieniać dokument | [Decision Trees](decision-trees/README.md) |

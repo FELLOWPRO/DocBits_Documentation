@@ -22,4 +22,4 @@ Jeśli kwota całkowita wynosi **1500**, ocenione reguły będą następujące:
 
 Ponieważ dopasowano wiele reguł (**Reguła 2**, **Reguła 3**, **Reguła 4**, **Reguła 5**), drzewo decyzyjne zwróci wartość **false**, ponieważ polityka **unikalności** zapewnia, że dopasowana może być tylko jedna reguła.
 
-**Powiązane instrukcje** · [Drzewa decyzyjne](../decision-trees.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)
+**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)

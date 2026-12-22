@@ -16,4 +16,4 @@ Jeśli kwota całkowita wynosi **1500**, ocenione reguły będą następujące:
 
 Ponieważ priorytet jest stosowany w kolejności **5, 4, 3, 2, 1**, dopasowaną regułą o najwyższym priorytecie będzie **Reguła 5** (**GROUP_5**). Drzewo decyzyjne zwróci **GROUP_5**, ponieważ **Reguła 5** ma najwyższy priorytet (priorytet 1).
 
-**Powiązane instrukcje** · [Drzewa decyzyjne](../decision-trees.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)
+**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)

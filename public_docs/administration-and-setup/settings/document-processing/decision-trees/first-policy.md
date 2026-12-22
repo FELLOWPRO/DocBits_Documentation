@@ -17,4 +17,4 @@ Jeśli kwota całkowita wynosi **1500**, ocenione reguły będą następujące:
 * **Reguła 1**: Total Amount <= 1000 (brak dopasowania)
 * **Reguła 2**: Total Amount <= 2000 (dopasowanie) → Drzewo decyzyjne przerywa ocenę kolejnych reguł i stosuje **GROUP_2**.
 
-**Powiązane instrukcje** · [Drzewa decyzyjne](../decision-trees.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)
+**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)

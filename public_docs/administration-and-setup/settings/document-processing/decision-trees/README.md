@@ -8,7 +8,7 @@ Como criar uma Árvore de Decisão no DocBits (Condições, Políticas, Testes e
 
 Uma Árvore de Decisão é uma tabela de regras: descreve condições sobre campos do documento (por exemplo, *Total Amount <= 1000*) e o que deve ser devolvido quando as condições se verificam (por exemplo, um utilizador ou um grupo). O DocBits avalia as regras para um documento e devolve o resultado, pelo que pode automatizar decisões de encaminhamento e atribuição sem programar scripts. Uma utilização comum é escolher o grupo de aprovação de uma fatura com base no seu montante.
 
-As Árvores de Decisão são usadas a partir de workflows: um cartão de workflow pode pedir a uma árvore de decisão um utilizador ou um grupo, por exemplo para atribuir uma tarefa. Consulte [Workflow](../../workflow/README.md).
+As Árvores de Decisão são usadas a partir de workflows: um cartão de workflow pode pedir a uma árvore de decisão um utilizador ou um grupo, por exemplo para atribuir uma tarefa. Consulte [Workflow](../../../workflow/README.md).
 
 Abra a página em **Settings → Document Processing → Decision Trees**. Apenas os administradores a podem ver.
 
@@ -23,7 +23,7 @@ Abra a página em **Settings → Document Processing → Decision Trees**. Apena
 
 A lista de Árvores de Decisão apresenta todas as árvores de decisão configuradas.
 
-<figure><img src="../../../.gitbook/assets/site-extra-decision-trees-pt.png" alt="Lista de árvores de decisão com nomes e dados da organização ocultos. As linhas ocultas não representam uma lista vazia."><figcaption><p>Lista de árvores de decisão com nomes e dados da organização ocultos. As linhas ocultas não representam uma lista vazia.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-extra-decision-trees-pt.png" alt="Lista de árvores de decisão com nomes e dados da organização ocultos. As linhas ocultas não representam uma lista vazia."><figcaption><p>Lista de árvores de decisão com nomes e dados da organização ocultos. As linhas ocultas não representam uma lista vazia.</p></figcaption></figure>
 
 Cada entrada apresenta:
 
@@ -80,7 +80,7 @@ Esta árvore de decisão avalia o campo **Total Amount** e atribui-o a diferente
 
 Esta árvore de decisão avalia duas condições principais para determinar qual o grupo a atribuir: **Total Amount** e **Warehouse Status**. A árvore utiliza limiares baseados no montante total para definir qual o grupo devolvido, com a distinção adicional de saber se o armazém é designado como "Warehouse Main", "Warehouse Sub" ou "Not Warehouse Main".
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Exemplo de Árvore de Decisão Warehouse Status"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Exemplo de Árvore de Decisão Warehouse Status"><figcaption></figcaption></figure>
 
 A forma como várias regras que correspondem são combinadas depende da política que escolher (ver abaixo). Note que, com o exemplo acima, um montante de 800 corresponde às três regras, por isso é a política que decide que grupo é devolvido.
 
@@ -90,25 +90,25 @@ A Política da Árvore de Decisão define como as várias regras de uma árvore 
 
 | Se quiser... | Use |
 | --- | --- |
-| Garantir que no máximo uma regra pode corresponder e tratar qualquer outro caso como erro | [Exclusivo](decision-trees/unique-policy.md) |
-| Usar a primeira regra que corresponde, a partir do topo | [Primeiro](decision-trees/first-policy.md) |
-| Atribuir uma prioridade a cada regra e usar a melhor | [Prioridade](decision-trees/priority-policy.md) |
-| Somar os valores de todas as regras que correspondem | [Coletar (Soma)](decision-trees/collect-sum-policy.md) |
-| Obter o menor ou o maior valor, ou o número de regras que correspondem | [Coletar (Min/máx./Contar)](decision-trees/collect-min-max-count-policy.md) |
-| Obter os resultados de todas as regras que correspondem, como lista, pela ordem das regras | [Ordem das Regras](decision-trees/rule-order-policy.md) |
-| Aceitar várias regras que correspondem só se todas devolverem o mesmo resultado | [Qualquer](decision-trees/any-policy.md) |
-| Encontrar uma cadeia de dois aprovadores através do requisitante | [Primeiro e Adjacente](decision-trees/first-and-adjacent-policy.md) |
+| Garantir que no máximo uma regra pode corresponder e tratar qualquer outro caso como erro | [Exclusivo](unique-policy.md) |
+| Usar a primeira regra que corresponde, a partir do topo | [Primeiro](first-policy.md) |
+| Atribuir uma prioridade a cada regra e usar a melhor | [Prioridade](priority-policy.md) |
+| Somar os valores de todas as regras que correspondem | [Coletar (Soma)](collect-sum-policy.md) |
+| Obter o menor ou o maior valor, ou o número de regras que correspondem | [Coletar (Min/máx./Contar)](collect-min-max-count-policy.md) |
+| Obter os resultados de todas as regras que correspondem, como lista, pela ordem das regras | [Ordem das Regras](rule-order-policy.md) |
+| Aceitar várias regras que correspondem só se todas devolverem o mesmo resultado | [Qualquer](any-policy.md) |
+| Encontrar uma cadeia de dois aprovadores através do requisitante | [Primeiro e Adjacente](first-and-adjacent-policy.md) |
 
 Pode escolher entre estas políticas:
 
-* [Exclusivo](decision-trees/unique-policy.md)
-* [Primeiro](decision-trees/first-policy.md)
-* [Prioridade](decision-trees/priority-policy.md)
-* [Coletar (Soma)](decision-trees/collect-sum-policy.md)
-* [Coletar (Min/máx./Contar)](decision-trees/collect-min-max-count-policy.md)
-* [Ordem das Regras](decision-trees/rule-order-policy.md)
-* [Qualquer](decision-trees/any-policy.md)
-* [Primeiro e Adjacente](decision-trees/first-and-adjacent-policy.md)
+* [Exclusivo](unique-policy.md)
+* [Primeiro](first-policy.md)
+* [Prioridade](priority-policy.md)
+* [Coletar (Soma)](collect-sum-policy.md)
+* [Coletar (Min/máx./Contar)](collect-min-max-count-policy.md)
+* [Ordem das Regras](rule-order-policy.md)
+* [Qualquer](any-policy.md)
+* [Primeiro e Adjacente](first-and-adjacent-policy.md)
 * **First & Next**: devolve o resultado da primeira regra que corresponde e o resultado da regra imediatamente abaixo.
 
 ## **Testar a Árvore de Decisão**
@@ -122,23 +122,23 @@ O editor de árvores de decisão inclui uma funcionalidade de teste para validar
 
     * No editor de árvores de decisão, encontre o botão **Test**.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_button.png" alt="Botão Test da Árvore de Decisão" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_button.png" alt="Botão Test da Árvore de Decisão" width="563"><figcaption></figcaption></figure>
 2.  **Abrir o pop-up de teste:**
 
     * Clique no botão **Test**.
     * Será apresentada uma janela de pop-up, com campos de entrada correspondentes aos critérios utilizados na árvore de decisão.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_popup.png" alt="Pop-up de Teste da Árvore de Decisão" width="421"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_popup.png" alt="Pop-up de Teste da Árvore de Decisão" width="421"><figcaption></figcaption></figure>
 3. **Fornecer valores de entrada:**
    *   Introduza valores nos campos de entrada para simular um cenário real.
 
-       <figure><img src="../../../.gitbook/assets/decision_tree_test_input.png" alt="Entrada de Teste da Árvore de Decisão" width="428"><figcaption></figcaption></figure>
+       <figure><img src="../../../../.gitbook/assets/decision_tree_test_input.png" alt="Entrada de Teste da Árvore de Decisão" width="428"><figcaption></figcaption></figure>
 4.  **Avaliar os resultados:**
 
     * Após introduzir os dados, a árvore processa-os com base na política escolhida.
     * O sistema destaca a(s) regra(s) que corresponde(m) aos dados fornecidos.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_result.png" alt="Resultado de Teste da Árvore de Decisão" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_result.png" alt="Resultado de Teste da Árvore de Decisão" width="563"><figcaption></figcaption></figure>
 5. **Rever o feedback quando não há correspondência:**
    * Se nenhuma regra for destacada, o sistema apresentará feedback a explicar por que motivo nenhuma regra correspondeu.
    * Utilize este feedback para ajustar os dados de entrada ou rever a configuração da árvore quanto a potenciais problemas.

@@ -9,7 +9,7 @@ Defina organização de teste, funções e critérios mensuráveis. Verifique ta
 | 3 | [Importar](../administration-and-setup/settings/document-processing/import/README.md) | [Importação Manual](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) |
 | 4 | [Qual foi o caminho de extração utilizado?](../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) | [Ecrã de validação](../end-user-and-partner-section/end-user-section/validation-screen/README.md) |
 | 5 | [Fluxos de trabalho](../administration-and-setup/workflow/README.md) | [Histórico de Aprovação](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
-| 6 | [Exportação](../administration-and-setup/settings/document-processing/export.md) | [Infor LN](erp-ln.md) · [Infor M3](erp-m3.md) · [Infor CSD](erp-csd.md) · [SAP](erp-sap.md) |
+| 6 | [Exportação](../administration-and-setup/settings/document-processing/export/README.md) | [Infor LN](erp-ln.md) · [Infor M3](erp-m3.md) · [Infor CSD](erp-csd.md) · [SAP](erp-sap.md) |
 | 7 | [Teste de Automação de Faturas com DocBits](../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) | [Diagnóstico por sintoma](diagnosis.md) |
 
 ## Entrada em produção

@@ -4,12 +4,12 @@ O que acontece à tabela de itens de linha quando um documento é aprovado e exp
 
 ## Dois tipos de exportação
 
-Os nomes dos métodos de exportação na tabela são os identificadores técnicos dos tipos de exportação que configura em [Exportação](export.md). Os métodos JSON/XML (webhook, SFTP) enviam a tabela tal como está. Os métodos Infor enviam o que o DocBits deriva dela para o ERP.
+Os nomes dos métodos de exportação na tabela são os identificadores técnicos dos tipos de exportação que configura em [Exportação](./). Os métodos JSON/XML (webhook, SFTP) enviam a tabela tal como está. Os métodos Infor enviam o que o DocBits deriva dela para o ERP.
 
 | Método de exportação | O que é enviado para a tabela |
 |---|---|
-| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | A tabela tal como está no ecrã de validação: todas as [colunas de tabela](../global-settings/document-types/table-columns/README.md) não ocultas de todas as linhas, com valor, valor formatado e confiança. |
-| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BODs Infor ERP / SAP) | Não a tabela em bruto. O DocBits constrói a partir dela **linhas de receção** e **linhas de custo** (ver abaixo) e mapeia-as para os campos do BOD com o mapeamento configurado em [Exportação para Infor](../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
+| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | A tabela tal como está no ecrã de validação: todas as [colunas de tabela](../../global-settings/document-types/table-columns/README.md) não ocultas de todas as linhas, com valor, valor formatado e confiança. |
+| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BODs Infor ERP / SAP) | Não a tabela em bruto. O DocBits constrói a partir dela **linhas de receção** e **linhas de custo** (ver abaixo) e mapeia-as para os campos do BOD com o mapeamento configurado em [Exportação para Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
 
 ## Linhas de receção e linhas de custo (exportações Infor)
 
@@ -22,20 +22,20 @@ Uma linha de fatura no ERP é ou uma **linha de receção**, que liquida uma rec
 Assim, nas exportações Infor, a tabela de itens de linha é a *entrada* da correspondência de PO e da contabilidade; o que o ERP recebe é o resultado desses dois passos. Uma linha que não tem correspondência de PO nem foi contabilizada não chega ao ERP.
 
 {% hint style="warning" %}
-Para que a correspondência de PO funcione, a tabela tem de ter as colunas predefinidas **número do artigo, preço unitário, quantidade e valor total**. Se uma delas estiver oculta, o ecrã de validação mostra *Line Item Table is missing Mandatory column for PO* e não é possível construir linhas de receção.
+Para que a correspondência de PO funcione, a tabela tem de ter as colunas predefinidas **item number, unit price, quantity and total amount**. Se uma delas estiver oculta, o ecrã de validação mostra *Line Item Table is missing Mandatory column for PO* e não é possível construir linhas de receção.
 {% endhint %}
 
 ## Colunas obrigatórias e a caixa de diálogo de aprovação
 
 Antes de um documento poder ser aprovado, o DocBits verifica a tabela:
 
-1. Todas as colunas marcadas como **Obrigatória** (**Definições → Tipos de Documento → Colunas da Tabela**) têm de ter um valor em todas as linhas.
-2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantidade × preço unitário + encargos − desconto`, com uma tolerância de 0,02. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
+1. Todas as colunas marcadas como **Is Required** (**Settings → Document Types → Table Columns**) têm de ter um valor em todas as linhas.
+2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantity × unit price + charges − discount`, com uma tolerância de 0,02. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
 3. A **soma dos totais das linhas** é comparada com o valor líquido no cabeçalho. Uma diferença é um aviso e não bloqueia a aprovação.
 
-A caixa de diálogo de aprovação lista o que ainda falta. Um administrador pode desativar todas as verificações de tabela por tipo de documento com **Ignorar validação da tabela** (Tipos de Documento → Mais definições); os totais das linhas e as colunas obrigatórias deixam então de ser verificados, mas as verificações do cabeçalho mantêm-se.
+A caixa de diálogo de aprovação lista o que ainda falta. Um administrador pode desativar todas as verificações de tabela por tipo de documento com **Skip table validation** (Document Types → More Settings); os totais das linhas e as colunas obrigatórias deixam então de ser verificados, mas as verificações do cabeçalho mantêm-se.
 
-Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensagens-na-tabela).
+Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensagens-na-tabela).
 
 ## Tabela vazia
 
@@ -51,6 +51,6 @@ _Para parceiros com acesso à API ou ao MCP: a ferramenta MCP `get_export_previe
 
 ## Páginas relacionadas
 
-* [Exportação](export.md): configurações e métodos de exportação
-* [Colunas da Tabela](../global-settings/document-types/table-columns/README.md)
-* [Exportação para Infor](../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapeamentos de campos BOD para linhas de receção, de custo e de imposto
+* [Exportação](./): configurações e métodos de exportação
+* [Colunas da Tabela](../../global-settings/document-types/table-columns/README.md)
+* [Exportação para Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapeamentos de campos BOD para linhas de receção, de custo e de imposto

@@ -102,7 +102,7 @@ Confirme no ION Desk que o fluxo ativado vai da origem DocBits ao destino M3 pre
 1. Abra **DocBits**.
 2.  Navegue para **Configurações > Processamento de documentos > Exportar**.
 
-    Compare a configuração de exportação com o guia · [Exportação](../../../administration-and-setup/settings/document-processing/export.md)
+    Compare a configuração de exportação com o guia · [Exportação](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Crie uma nova exportação:
    * **Selecionar**: **Infor IDM + ION BOD**.
    * **Título**: Escolha um título significativo.
@@ -118,7 +118,7 @@ Confirme no ION Desk que o fluxo ativado vai da origem DocBits ao destino M3 pre
 1. Abra **DocBits**.
 2.  Navegue para **Configurações > Processamento de documentos > Exportar**.
 
-    Compare a configuração de exportação com o guia · [Exportação](../../../administration-and-setup/settings/document-processing/export.md)
+    Compare a configuração de exportação com o guia · [Exportação](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Crie uma nova exportação:
    * **Selecionar**: **Infor IDM + M3 (API)**.
    * **Título**: Escolha um título significativo.
@@ -134,7 +134,7 @@ Confirme no ION Desk que o fluxo ativado vai da origem DocBits ao destino M3 pre
 1. Abra **DocBits**.
 2.  Navegue para **Configurações > Processamento de documentos > Exportar**.
 
-    Compare a configuração de exportação com o guia · [Exportação](../../../administration-and-setup/settings/document-processing/export.md)
+    Compare a configuração de exportação com o guia · [Exportação](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Crie uma nova exportação:
    * **Selecionar**: **Infor IDM + M3 (API)**.
    * **Título**: Escolha um título significativo.

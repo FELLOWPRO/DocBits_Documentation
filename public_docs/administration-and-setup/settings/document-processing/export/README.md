@@ -1,16 +1,18 @@
 # Exportação
 
+Para a configuração específica do ERP e as verificações de aceitação, consulte [Infor LN Integration](../../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md) e [Infor CSD Integration](../../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md). Estas exportações de documentos são independentes da [exportação do Supplier Portal](../../supplier-setting/README.md).
+
 As exportações enviam os documentos aprovados e os respetivos dados extraídos para um sistema de destino: o seu ERP, um arquivo como o Infor IDM, um servidor de ficheiros ou qualquer sistema que aceite um webhook. Aqui define uma ou mais configurações de exportação por tipo de documento. A configuração que é executada para um documento depende do seu tipo de documento e, opcionalmente, da sua suborganização.
 
 ## Onde encontrar
 
-**Configurações → Processamento de Documentos → Exportação** (grupo **Processamento de Documentos** da barra lateral).
+**Settings → Document Processing → Export** (grupo **Document Processing** da barra lateral).
 
-<figure><img src="../../../.gitbook/assets/s150-export_settings_menu_access-pt.png" alt="A entrada Exportação no grupo Processamento de Documentos da barra lateral das configurações"><figcaption><p>Abra as configurações de exportação a partir do grupo Processamento de Documentos nas Configurações.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-export_settings_menu_access-pt.png" alt="The Export entry in the Document Processing group of the settings sidebar"><figcaption><p>Abra as configurações de exportação a partir do grupo Document Processing nas Configurações.</p></figcaption></figure>
 
 ## A lista de exportações
 
-A página Exportação mostra todas as exportações configuradas e se estão ativas. Cada linha mostra:
+A página Export mostra todas as exportações configuradas e se estão ativas. Cada linha mostra:
 
 * **Indicador de estado**: verde significa que a exportação está ativa, vermelho que está desativada.
 * **Nome**: o nome da configuração de exportação.
@@ -30,12 +32,12 @@ Pode ter uma exportação Infor ativa e uma exportação não Infor ativa ao mes
 
 ## Criar uma nova exportação
 
-1. Selecione **Nova**.
+1. Selecione **New**.
 2. Selecione o **Export Type** (ver a tabela abaixo).
 3. Preencha os campos comuns e os campos específicos do tipo de exportação.
 4. Guarde a configuração.
 
-<figure><img src="../../../.gitbook/assets/s150-export_create_new_button-pt.png" alt="O formulário de nova configuração de exportação com as suas informações básicas"><figcaption><p>O formulário de uma nova configuração de exportação.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-export_create_new_button-pt.png" alt="The New export configuration form with its basic information"><figcaption><p>O formulário de uma nova configuração de exportação.</p></figcaption></figure>
 
 ## Que tipo de exportação preciso?
 
@@ -66,7 +68,7 @@ Estes campos existem em todos os tipos de exportação:
 
 ### Webhook
 
-<figure><img src="../../../.gitbook/assets/prior-t006-pt.png" alt="Configuração de exportação Webhook"><figcaption><p>Configuração de exportação Webhook</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t006-pt.png" alt="Webhook export configuration"><figcaption><p>Configuração de exportação Webhook</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
@@ -74,7 +76,7 @@ Estes campos existem em todos os tipos de exportação:
 
 ### SFTP
 
-<figure><img src="../../../.gitbook/assets/prior-t007-pt.png" alt="Configuração de exportação SFTP"><figcaption><p>Configuração de exportação SFTP</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t007-pt.png" alt="SFTP export configuration"><figcaption><p>Configuração de exportação SFTP</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
@@ -90,23 +92,23 @@ Estes campos existem em todos os tipos de exportação:
 | Definição | Descrição |
 | --- | --- |
 | **Filename Export Mode** | Se o ficheiro exportado mantém o nome de ficheiro original ou é renomeado com o ID do documento no DocBits. |
-| **Include Document History** | Se estiver ativada, o ficheiro exportado inclui o histórico do documento, com base nos registos disponíveis no painel. |
+| **Include Document History** | Se estiver ativada, o ficheiro exportado inclui o histórico do documento, com base nos registos disponíveis no dashboard. |
 
-<figure><img src="../../../.gitbook/assets/prior-u016-pt.png" alt="Opções avançadas da exportação SFTP"><figcaption><p>Opções avançadas da exportação SFTP</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u016-pt.png" alt="Advanced SFTP export options"><figcaption><p>Opções avançadas da exportação SFTP.</p></figcaption></figure>
 
 ### Infor Export to SFTP
 
-<figure><img src="../../../.gitbook/assets/prior-u017-pt.png" alt="Configuração de exportação Infor Export to SFTP"><figcaption><p>Configuração de exportação Infor Export to SFTP</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u017-pt.png" alt="Infor Export to SFTP configuration"><figcaption><p>Configuração de exportação Infor Export to SFTP</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
-| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **BOD Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [IDM Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **BOD Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [BOD Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
 | **Folder** | Caminho no servidor para onde os documentos são carregados (por exemplo, `/incoming/invoices/`). A pasta tem de existir e permitir escrita. |
 
 ### SMB
 
-<figure><img src="../../../.gitbook/assets/prior-u018-pt.png" alt="Configuração de exportação SMB"><figcaption><p>Configuração de exportação SMB</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u018-pt.png" alt="SMB export configuration"><figcaption><p>Configuração de exportação SMB</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
@@ -119,74 +121,74 @@ Estes campos existem em todos os tipos de exportação:
 
 ### Infor IDM
 
-<figure><img src="../../../.gitbook/assets/prior-u019-pt.png" alt="Configuração de exportação Infor IDM"><figcaption><p>Configuração de exportação Infor IDM</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u019-pt.png" alt="Infor IDM export configuration"><figcaption><p>Configuração de exportação Infor IDM</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
 | **ION Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. |
-| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [IDM Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
 | **Cloud / On-Prem toggle** | Cloud: selecione esta opção para Infor CloudSuite. On-Prem: selecione-a se o Infor for alojado por si. |
 
 ### Infor ION
 
-<figure><img src="../../../.gitbook/assets/prior-u020-pt.png" alt="Configuração de exportação Infor ION"><figcaption><p>Configuração de exportação Infor ION</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u020-pt.png" alt="Infor ION export configuration"><figcaption><p>Configuração de exportação Infor ION</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
 | **ION Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. |
-| **BOD Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **BOD Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [BOD Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
 | **Cloud / On-Prem toggle** | Cloud: selecione esta opção para Infor CloudSuite. On-Prem: selecione-a se o Infor for alojado por si. |
 
 ### Infor IDM + ION BOD
 
-<figure><img src="../../../.gitbook/assets/prior-u021-pt.png" alt="Configuração de exportação Infor IDM + ION BOD"><figcaption><p>Configuração de exportação Infor IDM + ION BOD</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u021-pt.png" alt="Infor IDM + ION BOD export configuration"><figcaption><p>Configuração de exportação Infor IDM + ION BOD</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
 | **ION Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. |
-| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **BOD Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [IDM Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **BOD Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [BOD Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
 | **Cloud / On-Prem toggle** | Cloud: selecione esta opção para Infor CloudSuite. On-Prem: selecione-a se o Infor for alojado por si. |
 
 ### Infor IDM + LN (CloudSuite)
 
-<figure><img src="../../../.gitbook/assets/prior-u022-pt.png" alt="Configuração de exportação Infor IDM + LN"><figcaption><p>Configuração de exportação Infor IDM + LN</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u022-pt.png" alt="Infor IDM + LN export configuration"><figcaption><p>Configuração de exportação Infor IDM + LN</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
 | **ION Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. |
-| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **LN Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Exemplo de mapeamento LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
+| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [IDM Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **LN Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [LN Mapping Example](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
 
 ### Infor IDM + M3 (CloudSuite)
 
-<figure><img src="../../../.gitbook/assets/prior-u023-pt.png" alt="Configuração de exportação Infor IDM + M3"><figcaption><p>Configuração de exportação Infor IDM + M3</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u023-pt.png" alt="Infor IDM + M3 export configuration"><figcaption><p>Configuração de exportação Infor IDM + M3</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
 | **ION Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. |
-| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Exemplo de mapeamento M3](../../../infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md). |
+| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [IDM Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **M3 Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [M3 Mapping Example](../../../../infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md). |
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
-[Exportar para o M3 com um mapeamento TOML](../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+Para a estrutura de mapeamento, configuração e verificação, consulte [M3 export with a TOML mapping](../../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md).
 
-<figure><img src="../../../.gitbook/assets/prior-u024-pt.png" alt="Configuração de exportação Infor IDM + M3 com TOML"><figcaption><p>Configuração de exportação Infor IDM + M3 com TOML</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u024-pt.png" alt="Infor IDM + M3 export configuration with TOML"><figcaption><p>Configuração de exportação Infor IDM + M3 com TOML</p></figcaption></figure>
 
 | Campo | Descrição |
 | --- | --- |
 | **ION Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. |
-| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [Guia de mapeamento IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 toml Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros, ou use a opção **Select TOML** para usar um ficheiro TOML criado com o rule manager. Consulte o [Guia do Rule Manager](rule-manager/README.md). |
+| **IDM Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros. Consulte o [IDM Mapping Guide](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **M3 toml Mapping File** | Selecione um ficheiro de mapeamento no gestor de ficheiros, ou use a opção **Select TOML** para usar um ficheiro TOML criado com o rule manager. Consulte o [Rule Manager Guide](../rule-manager/). |
 
 ## Tutorial em vídeo: Configurar e testar a exportação para o ERP
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/pt.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
 Configurar e testar a exportação para o ERP
 {% endembed %}
 
-[Ver com legendas e capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/pt.html)
+[Ver com legendas e capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
 
 O vídeo usa uma configuração de teste dedicada com faturas sintéticas e um recetor de teste que não efetua lançamentos num ERP de produção. Alguns rótulos nativos do produto podem permanecer noutro idioma; os identificadores técnicos dos campos são preservados.
 
@@ -197,14 +199,10 @@ O vídeo usa uma configuração de teste dedicada com faturas sintéticas e um r
 3. Regresse à fatura cuja exportação falhou e reinicie a exportação uma vez. Aguarde que o processamento termine; a simples aceitação do pedido não comprova que a transmissão foi bem-sucedida.
 4. Verifique que o DocBits mostra a fatura como concluída e que o comprovativo de receção do recetor coincide com a fatura (número da fatura, fornecedor, montante, moeda).
 
-<figure><img src="../../../.gitbook/assets/admin-configuration-pt-recovery-export-v1.png" alt="Configuração de exportação limitada ao tipo de documento de formação"><figcaption><p>Configuração de exportação limitada ao tipo de documento de formação.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-configuration-pt-recovery-export-v1.png" alt="Export configuration scoped to the training document type"><figcaption><p>Configuração de exportação limitada ao tipo de documento de formação.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/admin-receipt-pt-recovery-export-v1.png" alt="Comprovativo de receção no recetor de teste; sem lançamento no ERP"><figcaption><p>Comprovativo de receção no recetor de teste. Um comprovativo confirma a transmissão, não um lançamento no ERP.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-receipt-pt-recovery-export-v1.png" alt="Receipt at the test receiver; no ERP posting"><figcaption><p>Comprovativo de receção no recetor de teste. Um comprovativo confirma a transmissão, não um lançamento no ERP.</p></figcaption></figure>
 
 {% hint style="info" %}
 No vídeo, o número da fatura enviado ao recetor provém do campo `invoice_id` do DocBits. O teste cobre apenas os dados de cabeçalho. As linhas da fatura e os lançamentos no ERP exigem verificações de negócio próprias em cada projeto. Em projetos reais, o sistema de destino, as permissões e a suborganização têm de corresponder ao processo pretendido.
 {% endhint %}
-
-## Faturas para Infor LN e CSD
-
-Consulte [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) e a [lista de verificação](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Use a interface e o mapeamento acordados para o ERP de destino.

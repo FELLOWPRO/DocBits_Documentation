@@ -18,7 +18,7 @@ Abra os detalhes do erro antes de exportar novamente. O envio repetido não reso
 ### Instruções adicionais
 
 - [Módulo de exportação](export-module.md): Introdução à administração.
-- [Exportar configuração](../../administration-and-setup/settings/document-processing/export.md): Conexões e escopos.
+- [Exportar configuração](../../administration-and-setup/settings/document-processing/export/README.md): Conexões e escopos.
 - [Exportação alternativa](alternate-export.md): caminho de exportação separado por tipo de documento e status.
 - [Exportar para Infor](../exporting-to-infor/README.md): processamento Infor downstream.
 

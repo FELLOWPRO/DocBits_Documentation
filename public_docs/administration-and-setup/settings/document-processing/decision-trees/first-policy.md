@@ -17,4 +17,4 @@ Si el importe total es **1500**, las reglas evaluadas serán:
 * **Regla 1**: Total Amount <= 1000 (no coincide)
 * **Regla 2**: Total Amount <= 2000 (coincide) → El árbol de decisión deja de evaluar más reglas y aplica **GROUP_2**.
 
-**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)
+**Guías relacionadas** · [Árboles de Decisión](README.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

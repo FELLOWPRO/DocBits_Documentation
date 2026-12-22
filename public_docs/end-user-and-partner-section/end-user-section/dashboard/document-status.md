@@ -11,7 +11,7 @@ Las responsabilidades son orientativas. Los nombres y estados visibles dependen 
 | `Pending Input` | Pendiente de respuesta | Usuarios | [Pending Input](../pending-input.md) |
 | `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Aprobación | Usuarios | [Historial de aprobaciones](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | `rejected` | Error | Contabilidad | [Historial de aprobaciones](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
-| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Exportación | Administración | [Exportar](../../../administration-and-setup/settings/document-processing/export.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Exportación | Administración | [Exportar](../../../administration-and-setup/settings/document-processing/export/README.md) |
 | `exporting` · `ai_exporting` · `restart_export` | Exportación | Administración | [Flujo de documentos](document-flow.md) |
 | `pending_vertex_verification` · `vertex_invoice_verification` | Impuesto | Contabilidad | [Flujo de documentos](document-flow.md) |
 | `vertex_tax_rejected` | Error | Contabilidad | [Flujo de documentos](document-flow.md) |

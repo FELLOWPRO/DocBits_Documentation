@@ -8,7 +8,7 @@ Cómo crear un árbol de decisión en DocBits (condiciones, políticas, pruebas 
 
 Un árbol de decisión es una tabla de reglas: describes condiciones sobre los campos del documento (por ejemplo, *Total Amount <= 1000*) y qué debe devolverse cuando se cumplen las condiciones (por ejemplo, un usuario o un grupo). DocBits evalúa las reglas para un documento y devuelve el resultado, de modo que puedes automatizar decisiones de enrutamiento y asignación sin programar scripts. Un uso habitual es elegir el grupo de aprobación de una factura según su importe.
 
-Los árboles de decisión se utilizan desde los flujos de trabajo: una tarjeta de flujo de trabajo puede pedir a un árbol de decisión un usuario o un grupo, por ejemplo para asignar una tarea. Consulta [Workflow](../../workflow/README.md).
+Los árboles de decisión se utilizan desde los flujos de trabajo: una tarjeta de flujo de trabajo puede pedir a un árbol de decisión un usuario o un grupo, por ejemplo para asignar una tarea. Consulta [Workflow](../../../workflow/README.md).
 
 Abre la página desde **Settings → Document Processing → Decision Trees**. Solo los administradores pueden verla.
 
@@ -23,7 +23,7 @@ Abre la página desde **Settings → Document Processing → Decision Trees**. S
 
 La lista de árboles de decisión muestra todos los árboles de decisión configurados.
 
-<figure><img src="../../../.gitbook/assets/site-extra-decision-trees-es.png" alt="Lista de árboles de decisión con los registros ocultos. La columna «Last Modified At» sigue en inglés y significa fecha de última modificación; las filas enmascaradas no indican una lista vacía."><figcaption><p>Lista de árboles de decisión con los registros ocultos. La columna «Last Modified At» sigue en inglés y significa fecha de última modificación; las filas enmascaradas no indican una lista vacía.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-extra-decision-trees-es.png" alt="Lista de árboles de decisión con los registros ocultos. La columna «Last Modified At» sigue en inglés y significa fecha de última modificación; las filas enmascaradas no indican una lista vacía."><figcaption><p>Lista de árboles de decisión con los registros ocultos. La columna «Last Modified At» sigue en inglés y significa fecha de última modificación; las filas enmascaradas no indican una lista vacía.</p></figcaption></figure>
 
 Cada entrada muestra:
 
@@ -80,7 +80,7 @@ Este árbol de decisión evalúa el campo **Total Amount** y lo asigna a distint
 
 Este árbol de decisión evalúa dos condiciones clave para determinar qué grupo debe asignarse: **Total Amount** y **Warehouse Status**. El árbol utiliza umbrales basados en el importe total para definir qué grupo se devuelve, con la distinción adicional de si el almacén está designado como "Warehouse Main", "Warehouse Sub" o "Not Warehouse Main".
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Ejemplo de árbol de decisión con estado de almacén"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Ejemplo de árbol de decisión con estado de almacén"><figcaption></figcaption></figure>
 
 Cómo se combinan varias reglas coincidentes depende de la política que elijas (véase más abajo). Ten en cuenta que, con el ejemplo anterior, un importe de 800 coincide con las tres reglas, por lo que la política decide qué grupo se devuelve.
 
@@ -90,25 +90,25 @@ La política del árbol de decisión define cómo se procesan varias reglas dent
 
 | Si quieres... | Usa |
 | --- | --- |
-| Asegurarte de que solo pueda coincidir una regla y tratar cualquier otro caso como un error | [Único](decision-trees/unique-policy.md) |
-| Tomar la primera regla coincidente empezando por arriba | [En primer lugar](decision-trees/first-policy.md) |
-| Dar a cada regla una prioridad y tomar la mejor | [Prioridad](decision-trees/priority-policy.md) |
-| Sumar los valores de todas las reglas coincidentes | [Recaudar (Suma)](decision-trees/collect-sum-policy.md) |
-| Obtener el valor más pequeño o más grande, o el número de reglas coincidentes | [Recoger (Min/Max/Recuento)](decision-trees/collect-min-max-count-policy.md) |
-| Obtener los resultados de todas las reglas coincidentes como lista, en el orden de las reglas | [Regla Orden](decision-trees/rule-order-policy.md) |
-| Aceptar varias reglas coincidentes solo si todas devuelven el mismo resultado | [Cualquier](decision-trees/any-policy.md) |
-| Encontrar una cadena de dos aprobadores a través del solicitante | [Primero y adyacentes](decision-trees/first-and-adjacent-policy.md) |
+| Asegurarte de que solo pueda coincidir una regla y tratar cualquier otro caso como un error | [Único](unique-policy.md) |
+| Tomar la primera regla coincidente empezando por arriba | [En primer lugar](first-policy.md) |
+| Dar a cada regla una prioridad y tomar la mejor | [Prioridad](priority-policy.md) |
+| Sumar los valores de todas las reglas coincidentes | [Recaudar (Suma)](collect-sum-policy.md) |
+| Obtener el valor más pequeño o más grande, o el número de reglas coincidentes | [Recoger (Min/Max/Recuento)](collect-min-max-count-policy.md) |
+| Obtener los resultados de todas las reglas coincidentes como lista, en el orden de las reglas | [Regla Orden](rule-order-policy.md) |
+| Aceptar varias reglas coincidentes solo si todas devuelven el mismo resultado | [Cualquier](any-policy.md) |
+| Encontrar una cadena de dos aprobadores a través del solicitante | [Primero y adyacentes](first-and-adjacent-policy.md) |
 
 Puedes elegir entre estas políticas:
 
-* [Único](decision-trees/unique-policy.md)
-* [En primer lugar](decision-trees/first-policy.md)
-* [Prioridad](decision-trees/priority-policy.md)
-* [Recaudar (Suma)](decision-trees/collect-sum-policy.md)
-* [Recoger (Min/Max/Recuento)](decision-trees/collect-min-max-count-policy.md)
-* [Regla Orden](decision-trees/rule-order-policy.md)
-* [Cualquier](decision-trees/any-policy.md)
-* [Primero y adyacentes](decision-trees/first-and-adjacent-policy.md)
+* [Único](unique-policy.md)
+* [En primer lugar](first-policy.md)
+* [Prioridad](priority-policy.md)
+* [Recaudar (Suma)](collect-sum-policy.md)
+* [Recoger (Min/Max/Recuento)](collect-min-max-count-policy.md)
+* [Regla Orden](rule-order-policy.md)
+* [Cualquier](any-policy.md)
+* [Primero y adyacentes](first-and-adjacent-policy.md)
 * **First & Next**: devuelve el resultado de la primera regla coincidente y el resultado de la regla situada directamente debajo.
 
 ## **Probar el árbol de decisión**
@@ -122,23 +122,23 @@ El diseñador de árboles de decisión incluye una función de prueba para valid
 
     * En el diseñador de árboles de decisión, busca el botón **Test**.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_button.png" alt="Botón de prueba del árbol de decisión" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_button.png" alt="Botón de prueba del árbol de decisión" width="563"><figcaption></figcaption></figure>
 2.  **Abre la ventana emergente de prueba:**
 
     * Haz clic en el botón **Test**.
     * Aparecerá una ventana emergente con campos de entrada que se corresponden con los criterios utilizados en el árbol de decisión.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_popup.png" alt="Ventana emergente de prueba del árbol de decisión" width="421"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_popup.png" alt="Ventana emergente de prueba del árbol de decisión" width="421"><figcaption></figcaption></figure>
 3. **Proporciona valores de entrada:**
    *   Introduce valores en los campos de entrada para simular un escenario real.
 
-       <figure><img src="../../../.gitbook/assets/decision_tree_test_input.png" alt="Entrada de prueba del árbol de decisión" width="428"><figcaption></figcaption></figure>
+       <figure><img src="../../../../.gitbook/assets/decision_tree_test_input.png" alt="Entrada de prueba del árbol de decisión" width="428"><figcaption></figcaption></figure>
 4.  **Evalúa los resultados:**
 
     * Tras introducir los datos de entrada, el árbol los procesa según la política elegida.
     * El sistema resalta la regla o reglas que coinciden con los datos de entrada proporcionados.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_result.png" alt="Resultado de prueba del árbol de decisión" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_result.png" alt="Resultado de prueba del árbol de decisión" width="563"><figcaption></figcaption></figure>
 5. **Revisa los comentarios cuando no haya coincidencia:**
    * Si no se resalta ninguna regla, el sistema mostrará comentarios que explican por qué no coincidió ninguna regla.
    * Usa estos comentarios para ajustar los datos de entrada o revisar la configuración del árbol en busca de posibles problemas.

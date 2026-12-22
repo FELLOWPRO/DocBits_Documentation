@@ -29,4 +29,4 @@ Esta política recopila todas las reglas coincidentes y selecciona el **mínimo*
    * Para la misma evaluación anterior, el resultado será:
    * **Resultado**: **3** (ya que coincidieron 3 reglas).
 
-**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)
+**Guías relacionadas** · [Árboles de Decisión](README.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

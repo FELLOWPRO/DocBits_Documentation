@@ -102,7 +102,7 @@
 1. Abra **DocBits**.
 2.  Navegue a **Configuración > Procesamiento de documentos > Exportar**.
 
-    Compare la configuración de exportación con la guía · [Exportar](../../../administration-and-setup/settings/document-processing/export.md)
+    Compare la configuración de exportación con la guía · [Exportar](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Cree una nueva exportación:
    * **Seleccionar**: **Infor IDM + ION BOD**.
    * **Título**: Elija un título significativo.
@@ -118,7 +118,7 @@
 1. Abra **DocBits**.
 2.  Navegue a **Configuración > Procesamiento de documentos > Exportar**.
 
-    Compare la configuración de exportación con la guía · [Exportar](../../../administration-and-setup/settings/document-processing/export.md)
+    Compare la configuración de exportación con la guía · [Exportar](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Cree una nueva exportación:
    * **Seleccionar**: **Infor IDM + M3 (API)**.
    * **Título**: Elija un título significativo.
@@ -134,7 +134,7 @@
 1. Abra **DocBits**.
 2.  Navegue a **Configuración > Procesamiento de documentos > Exportar**.
 
-    Compare la configuración de exportación con la guía · [Exportar](../../../administration-and-setup/settings/document-processing/export.md)
+    Compare la configuración de exportación con la guía · [Exportar](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Cree una nueva exportación:
    * **Seleccionar**: **Infor IDM + M3 (API)**.
    * **Título**: Elija un título significativo.

@@ -35,7 +35,7 @@ Añada una columna cuando deba capturarse por línea un valor que las columnas p
 * La columna está **vacía en los documentos existentes**. Se rellena en los documentos cargados o reiniciados después del cambio.
 * En el caso de proveedores con **reglas entrenadas**, abra uno de sus documentos en el entrenamiento de tablas y asigne la nueva columna; de lo contrario, la columna permanece vacía para ese proveedor. Consulte [Defining tables and columns](../../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 * Para la extracción estructurada por IA, seleccione Sí en Use AI de la columna propia y compruebe la vista previa. Crear la columna no basta para solicitarla. Revise asignaciones e instrucciones del proveedor, reprocese un documento de prueba y compruebe el resultado.
-* Añada la columna al **mapeo de exportación** si el ERP debe recibirla; consulte [Export](../../../document-processing/export.md).
+* Añada la columna al **mapeo de exportación** si el ERP debe recibirla; consulte [Export](../../../document-processing/export/README.md).
 
 ## Mensajes
 

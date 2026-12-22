@@ -100,4 +100,4 @@ Das Wurzelelement ist `<factura>` mit `id="comprobante"`. Das `version`-Attribut
 ## Verwandte Themen
 
 * [eDocs-Formate, Versionen und Länderanleitungen](README.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

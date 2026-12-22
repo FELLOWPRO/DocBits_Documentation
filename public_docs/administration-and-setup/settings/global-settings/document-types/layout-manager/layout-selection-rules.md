@@ -2,7 +2,7 @@
 
 ## Überblick
 
-Ein **Layout** legt fest, welche Felder und Gruppen ein Benutzer auf den Bildschirmen **Validierung**, **Genehmigung**, **Ablehnung** und **Prüfung** eines Dokuments sieht – und in welcher Reihenfolge. Layouts gestalten Sie im [Layout-Manager](./).
+Ein **Layout** legt fest, welche Felder und Gruppen ein Benutzer auf den Bildschirmen **Validierung**, **Genehmigung**, **Ablehnung** und **Prüfung** eines Dokuments sieht – und in welcher Reihenfolge. Layouts gestalten Sie im [Layout-Manager](.).
 
 Klassisch wählte DocBits das Layout anhand der **Herkunft** des Dokuments: dem Land bzw. der Region aus den Spracheinstellungen des Dokuments, etwa `DE` oder `US`. Jede Herkunft hatte ihre eigene Kopie des Layouts, und nichts anderes konnte die Auswahl beeinflussen.
 
@@ -232,5 +232,5 @@ Bildschirm **Reject** · Priorität **10** · *Supplier ID is one of* `10040, 10
 
 * [Regelbedingungen (Applies when)](../rule-conditions-applies-when.md)
 * [Benutzerdefinierte Validierungsregeln](../custom-validation-rules.md)
-* [Transformationsregeln](../transformation-rules/)
+* [Transformationsregeln](../transformation-rules)
 * [Navigieren im Layout-Manager](navigating-the-layout-manager.md)

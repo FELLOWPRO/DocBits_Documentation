@@ -94,7 +94,7 @@ Die zugehörigen Werkzeugaufrufe und die Einordnung menschlicher Aktionen sind u
 
 ## Weiterführende Seiten
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Lieferantendiagnose und Fehlermuster](touchless-supplier-diagnosis.md)
 * [Bestellabgleich-Diagnose](touchless-po-matching-diagnosis.md)
 

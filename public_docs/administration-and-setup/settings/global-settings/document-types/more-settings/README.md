@@ -15,17 +15,17 @@ Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstel
 
 | Karte | Was Sie dort einstellen |
 | ----- | ----------------------- |
-| [Bestellung](./#bestellung) | PO-Abgleich, Toleranzen, Export von PO-Positionen, Lieferantenartikelnummern |
-| [Layouts verwalten](./#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Schalter für die Übersicht Layouts verwalten |
-| [Benutzerdefinierte Validierungsregeln](./#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Ihre eigenen Validierungsregeln für diesen Dokumenttyp |
-| [Transformationsregeln](./#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Regeln, die einen Wert lesen, schrittweise ändern und zurückschreiben |
-| [Genehmigung & Ablehnung](./#genehmigung-und-ablehnung) | Genehmigungsworkflow sowie die Formulare "In Prüfung" und "Ablehnen" |
+| [Bestellung](.#bestellung) | PO-Abgleich, Toleranzen, Export von PO-Positionen, Lieferantenartikelnummern |
+| [Layouts verwalten](.#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Schalter für die Übersicht Layouts verwalten |
+| [Benutzerdefinierte Validierungsregeln](.#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Ihre eigenen Validierungsregeln für diesen Dokumenttyp |
+| [Transformationsregeln](.#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Regeln, die einen Wert lesen, schrittweise ändern und zurückschreiben |
+| [Genehmigung & Ablehnung](.#genehmigung-und-ablehnung) | Genehmigungsworkflow sowie die Formulare "In Prüfung" und "Ablehnen" |
 | [Vertex Tax Verifizierung](vertex-tax-verification.md) | Das Formular für die Vertex-Steuerprüfung gestalten |
-| [E-Rechnung Validierung](./#e-rechnung-validierung) | Validierung von XRechnung-, ZUGFeRD- und Factur-X-Rechnungen |
-| [Tabelle Extraktion](./#tabelle-extraktion) | Validierung extrahierter Tabellen überspringen |
+| [E-Rechnung Validierung](.#e-rechnung-validierung) | Validierung von XRechnung-, ZUGFeRD- und Factur-X-Rechnungen |
+| [Tabelle Extraktion](.#tabelle-extraktion) | Validierung extrahierter Tabellen überspringen |
 | [Bestätigung des Gesamtbetrags](total-amount-validation.md) | Toleranz für die Prüfung des Gesamtbetrags |
-| [Einstellungen exportieren](./#einstellungen-exportieren) | Mehrere Exportkonfigurationen, PDF-Format, alternativer Export |
-| [Duplikaterkennung](./#duplikaterkennung) | Doppelte Dokumente erkennen und blockieren |
+| [Einstellungen exportieren](.#einstellungen-exportieren) | Mehrere Exportkonfigurationen, PDF-Format, alternativer Export |
+| [Duplikaterkennung](.#duplikaterkennung) | Doppelte Dokumente erkennen und blockieren |
 
 ## Bestellung
 
@@ -74,7 +74,7 @@ Drei Karten befinden sich direkt unter der Karte Bestellung:
 
 * **Layouts verwalten** schaltet die Übersicht Layouts verwalten für diesen Dokumenttyp ein. Siehe den [Layout Manager](../layout-manager/README.md).
 * **Benutzerdefinierte Validierungsregeln** schaltet Ihre eigenen Validierungsregeln ein. **Validierungsregeln verwalten** öffnet sie. Siehe [Benutzerdefinierte Validierungsregeln](../custom-validation-rules.md).
-* **Transformationsregeln** schaltet die Transformationsregeln ein. **Transformationsregeln verwalten** öffnet sie. Siehe [Transformationsregeln](../transformation-rules/).
+* **Transformationsregeln** schaltet die Transformationsregeln ein. **Transformationsregeln verwalten** öffnet sie. Siehe [Transformationsregeln](../transformation-rules).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-de.png" alt="Die Karten Layouts verwalten, Benutzerdefinierte Validierungsregeln und Transformationsregeln"><figcaption><p>Die drei Karten mit ihren Schaltern.</p></figcaption></figure>
 

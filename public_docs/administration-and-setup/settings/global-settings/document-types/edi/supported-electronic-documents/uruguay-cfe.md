@@ -42,6 +42,6 @@ Für Rechnungen hat jeder Eintrag Klassifizierung, Transformation, Vorschau und 
 
 ## Verwandte Themen
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Uruguay](uruguay.md)
 * [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)

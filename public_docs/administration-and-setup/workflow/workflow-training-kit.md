@@ -4,7 +4,7 @@ description: "Synthetischer Rechnungsbeleg, Workflow-JSON, Testeingaben, Erwartu
 
 # Workflow-Übungspaket
 
-Das Paket gehört zum [Advanced-Geschäftsfall](advanced-workflow-case-study.md). Es enthält einen synthetischen Rechnungsbeleg, den importierbaren Workflow, sieben vollständige Dokumenteingaben, unabhängige Erwartungen und die tatsächlich gespeicherten Testantworten. Die technischen Schlüssel und Routennamen bleiben in allen Sprachfassungen gleich.
+Das Paket gehört zum [Advanced-Geschäftsfall](workflow-learning-path/advanced-workflow-case-study.md). Es enthält einen synthetischen Rechnungsbeleg, den importierbaren Workflow, sieben vollständige Dokumenteingaben, unabhängige Erwartungen und die tatsächlich gespeicherten Testantworten. Die technischen Schlüssel und Routennamen bleiben in allen Sprachfassungen gleich.
 
 {% file src="../../.gitbook/assets/workflow-training-kit-v2.zip" %}
 Workflow-Übungspaket mit Beispielen und Ergebnissen
@@ -34,7 +34,7 @@ python3 verify_results.py
 ```
 
 4. Verwenden Sie die Dateien aus `prepared/` im Advanced-Testdialog. Ersetzen Sie keine Dokument-ID durch eine laufende Kundenrechnung.
-5. Prüfen Sie alle sieben Fälle anhand der [Ergebnistabelle](advanced-workflow-case-study.md). Die abweichenden Beträge sind gezielte Testvarianten; sie ändern den beigefügten Beleg nicht.
+5. Prüfen Sie alle sieben Fälle anhand der [Ergebnistabelle](workflow-learning-path/advanced-workflow-case-study.md). Die abweichenden Beträge sind gezielte Testvarianten; sie ändern den beigefügten Beleg nicht.
 
 Die Daten enthalten `id`, `org_id`, `doc_type`, `status` und `extracted_data` einschließlich `layout.groups`, `fields` und `tables`. Die Organisationsreferenz muss oben und in `extracted_data` zum angemeldeten Konto passen. Feldwerte ohne die zugehörige Layoutdefinition können von einer Karte nicht als vorhandenes Dokumentfeld gelesen werden.
 
@@ -52,18 +52,18 @@ Laden Sie für den separaten Grenzfall 1000,01 dessen eigene Eingabedatei. Prüf
 
 <figure><img src="../../.gitbook/assets/wf-companion-20261022-positive-test-result-de.png" alt="Tatsächliche deutsche Testantwort zum getrennten Grenzfall 1000,01: sechs erfolgreiche Knoten und REVIEW sowie die simulierte Statusaktion"><figcaption><p>Separat ausgeführter Grenzfall 1000,01: sechs erfolgreiche Knoten, REVIEW und simulierte Statusaktion. Die Eingabeabbildung mit 1785.00 gehört zu einem anderen Übungsfall. Für die Abnahme immer Eingabe und Antwort desselben Falls gemeinsam prüfen. Bild aus dem bestehenden deutschen Lernvideo, Stufe 2.</p></figcaption></figure>
 
-Der [bestehende Film Stufe 2 mit deutschen Untertiteln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-02-admin/v1/de.html) zeigt die Eingabe ab etwa 0:48 und die Grenzfälle danach. Der [breite vollständige Graph](advanced-workflow-case-study.md) ist zusätzlich auf zwei überlappenden Bildern dokumentiert.
+Der [bestehende Film Stufe 2 mit deutschen Untertiteln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-02-admin/v1/de.html) zeigt die Eingabe ab etwa 0:48 und die Grenzfälle danach. Der [breite vollständige Graph](workflow-learning-path/advanced-workflow-case-study.md) ist zusätzlich auf zwei überlappenden Bildern dokumentiert.
 
 ## Grenzen der Übung
 
 Die Erwartungsdatei prüft mehr als einen Dokumentstatus: gewählte Wege, Routentext, Statusmeldung und erreichte Abschlussknoten. Sie ist deshalb nicht mit dem Statusvergleich eines gespeicherten Test-Manager-Szenarios gleichzusetzen.
 
-Ein erfolgreicher Advanced-Test bestätigt die Verarbeitung der Testdaten. Simulierte Dokumentaktionen sind keine erfolgte Benutzerzuweisung, E-Mail oder Zustellung. Für die spätere Aktivierung benötigen Sie einen passenden Ereigniseinstieg und einen gesondert nachgewiesenen echten Lauf. Nutzen Sie dazu [Wann läuft mein Workflow?](workflow-execution-model.md).
+Ein erfolgreicher Advanced-Test bestätigt die Verarbeitung der Testdaten. Simulierte Dokumentaktionen sind keine erfolgte Benutzerzuweisung, E-Mail oder Zustellung. Für die spätere Aktivierung benötigen Sie einen passenden Ereigniseinstieg und einen gesondert nachgewiesenen echten Lauf. Nutzen Sie dazu [Wann läuft mein Workflow?](workflow-learning-path/workflow-execution-model.md).
 
 ## WF-03: Übung und Abnahme
 
 Entpacken Sie v2, passen Sie die Organisation mit prepare_inputs.py an und führen Sie verify_results.py aus. Verwenden Sie decision-table-setup.json als Aufbauhilfe und acceptance-record-template.json als Protokollvorlage; beide sind keine Workflow-Importdateien. Prüfen Sie vor dem Import den inaktiven Zustand.
 
-[Lernweg](workflow-learning-path.md)
+[Lernweg](workflow-learning-path/README.md)
 
 **Wie teste ich eine fehlende Summe?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5)

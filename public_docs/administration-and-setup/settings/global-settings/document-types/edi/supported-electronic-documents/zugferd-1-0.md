@@ -37,4 +37,4 @@ DocBits stellt für ZUGFeRD 1.0 Einträge für Vorschau, Feldextraktion und Tran
 
 * [ZUGFeRD-1.0-Feldzuordnung](../zugferd/README.md)
 * [ZUGFeRD-Konfiguration](../zugferd/configuration.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

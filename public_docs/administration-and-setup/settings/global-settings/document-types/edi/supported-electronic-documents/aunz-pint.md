@@ -100,4 +100,4 @@ Beide Muster werden unter dem elektronischen Dokumenttyp `PINT A-NZ` klassifizie
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Unterstützte elektronische Dokumente](./)
+- [Unterstützte elektronische Dokumente](.)

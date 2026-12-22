@@ -75,4 +75,4 @@ DocBits erkennt ARGENTINA-FACTURA-ELECTRONICA-Dokumente über das Fehlen der Fac
 ## Verwandte Seiten
 
 * [ARGENTINA AFIP](argentina-afip.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

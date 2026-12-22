@@ -312,7 +312,7 @@ Kopieren Sie diese Regeln als Ausgangspunkt. Feld- und Spaltenschlüssel entspre
 ## Verwandte Themen
 
 * [Rule Conditions (Applies when)](rule-conditions-applies-when.md) — Bedingungen im Detail
-* [Transformation Rules](transformation-rules/) — Werte korrigieren, bevor sie validiert werden
+* [Transformation Rules](transformation-rules) — Werte korrigieren, bevor sie validiert werden
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — das Layout wählen, das ein Dokument verwendet
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — Validierungseinstellungen pro Feld
 

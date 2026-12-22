@@ -150,4 +150,4 @@ Identität: `699912a7-2369-47e0-9092-8d027e13752a`
 
 Die vier oben dokumentierten Zuweisungen wurden am 22. Oktober 2026 auf Dev tatsächlich ausgeführt und anschließend am Dokument geprüft. Die Screenshots stammen aus der deutschen Oberfläche 10.77.5 und 10.77.6. Mehrfachtreffer, ungültige Benutzerreferenzen, falsche Rückgabetypen und ausgeschaltetes Speichern bleiben zusätzliche Abnahmefälle; die vier Betragsprüfungen belegen diese Varianten nicht. Persönliche Freigaben, Aufgaben, E-Mails und Exporte waren nicht Teil dieser Routingläufe.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

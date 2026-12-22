@@ -54,4 +54,4 @@ Sowohl Self-Billing- als auch reguläre Abrechnungsmuster werden unter dem elekt
 ## Verwandt
 
 - [AUNZ PINT](aunz-pint.md)
-- [Unterstützte elektronische Dokumente](./)
+- [Unterstützte elektronische Dokumente](.)

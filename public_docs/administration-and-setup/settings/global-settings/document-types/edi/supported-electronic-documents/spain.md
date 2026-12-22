@@ -6,7 +6,7 @@ description: "Für Facturae gibt es generische Einträge sowie Einträge für 3.
 
 Diese Anleitung zeigt, welche E-Rechnungsformate DocBits für Spanien konfiguriert hat, welche Versionen und Syntaxen die Einträge abdecken und wo Sie sie in den Einstellungen finden. Sie sagt Ihnen, was Sie prüfen sollten, bevor Sie eine eingehende spanische E-Rechnung testen.
 
-[Alle Länder und Umfang der Unterstützung](./)
+[Alle Länder und Umfang der Unterstützung](.)
 
 ## Varianten und Versionsgrenzen
 

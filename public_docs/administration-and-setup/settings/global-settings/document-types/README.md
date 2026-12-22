@@ -98,5 +98,5 @@ Nur benutzerdefinierte Dokumenttypen können gelöscht werden. Standardtypen hab
 Das Löschen entfernt den Typ zusammen mit seinen Feldgruppen, Feldern, Feldvalidierungsregeln, Tabellen und Tabellenspalten. Es wird nicht geprüft, ob Dokumente dieses Typs existieren, und vorhandene Dokumente werden weder geändert noch entfernt. Deaktivieren Sie den Typ, statt ihn zu löschen, wenn Sie nur die Verarbeitung beenden möchten, denn beim Deaktivieren bleibt die gesamte Konfiguration erhalten (siehe [Dokumenttyp aktivieren oder deaktivieren](activation.md)).
 
 {% hint style="info" %}
-Detaillierte Einrichtungsanweisungen finden Sie unter [Dokumenttyp einrichten](../../../setup/document-types/).
+Detaillierte Einrichtungsanweisungen finden Sie unter [Dokumenttyp einrichten](../../../setup/document-types).
 {% endhint %}

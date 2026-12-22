@@ -16,7 +16,7 @@ Notieren Sie Organisation, Rolle, Workflow-Name, Kartenversionen, Aktivzustand u
 
 Begrenzen Sie das Beispiel durch **Dokumenttyp = Rechnung** und **Rechnungsnummer = WF-TRAINING-001**. Der Dokumenttyp grenzt passende Dokumente ein; die Trainingsnummer schützt andere Rechnungen vor der Übungsaktion. Verwenden Sie diesen Beleg nur in Ihrer eigenen Testorganisation.
 
-Wählen Sie als erste Wirkung eine nachvollziehbare Trainingsmarkierung statt Versand oder Export. Prüfen Sie anschließend die Wirkung am tatsächlichen Beleg. Die Routenmarkierungen des [Advanced-Geschäftsfalls](advanced-workflow-case-study.md) lassen sich zunächst mit vollständigen Custom Data untersuchen; diese Simulation verändert den Beleg nicht.
+Wählen Sie als erste Wirkung eine nachvollziehbare Trainingsmarkierung statt Versand oder Export. Prüfen Sie anschließend die Wirkung am tatsächlichen Beleg. Die Routenmarkierungen des [Advanced-Geschäftsfalls](workflow-learning-path/advanced-workflow-case-study.md) lassen sich zunächst mit vollständigen Custom Data untersuchen; diese Simulation verändert den Beleg nicht.
 
 <figure><img src="../../.gitbook/assets/wf-practice-20261022-preflight-license-de.png" alt="Lizenzverwaltung: Workflow und Advanced Workflow sind aktiv."><figcaption><p>Die vorhandenen Funktionen vor der Übung lesen. Die Aufnahme verändert keinen Lizenzschalter.</p></figcaption></figure>
 
@@ -48,7 +48,7 @@ Aktivieren Sie nur die eigene, begrenzte Trainingsregel. Lösen Sie danach genau
 
 Vergleichen Sie Zeitpunkt, Workflow-Name und Dokumentreferenz mit einem **neuen** Eintrag unter [Workflow-Protokolle](workflow-logs.md). Öffnen Sie den relevanten Lauf und verfolgen Sie Bedingung, Ausgang und Aktion. Prüfen Sie die Trainingsmarkierung am Beleg. Ein alter grüner Eintrag gehört weiterhin zu seinem damaligen Stand.
 
-Der [Status-Praxisnachweis](masterclass/status-and-reentry.md#zwei-echte-dokumentereignisse-am-selben-trainingsbeleg) zeigt diesen Unterschied am echten Ereignis: Vorübergehend wurde ausschließlich die begrenzte eigene Regel aktiviert, danach ein normaler Dokumentstatuswechsel angefordert. Die erste unmittelbare Antwort war noch ausstehend. Erst der gespeicherte Lauf und die gelesene Trainingsmarkierung bestätigten die Ausführung. Beim zweiten Anlass stoppte die nicht mehr leere Markierung beide Aktionen. Die Regel wurde anschließend wieder inaktiv geprüft.
+Der [Status-Praxisnachweis](workflow-learning-path/status-and-reentry.md#zwei-echte-dokumentereignisse-am-selben-trainingsbeleg) zeigt diesen Unterschied am echten Ereignis: Vorübergehend wurde ausschließlich die begrenzte eigene Regel aktiviert, danach ein normaler Dokumentstatuswechsel angefordert. Die erste unmittelbare Antwort war noch ausstehend. Erst der gespeicherte Lauf und die gelesene Trainingsmarkierung bestätigten die Ausführung. Beim zweiten Anlass stoppte die nicht mehr leere Markierung beide Aktionen. Die Regel wurde anschließend wieder inaktiv geprüft.
 
 Bei mehreren Regeln mit Reihenfolge 100 und 200 müssen Sie zusätzlich zeigen, welchen vorbereiteten Wert die zweite Regel tatsächlich gelesen hat. Die Position einer Karte auf dem Advanced-Canvas bestimmt keine Ausführungsreihenfolge.
 
@@ -62,6 +62,6 @@ Setzen Sie die Trainingsregel nach der Übung wieder inaktiv und kontrollieren S
 
 Die Regel hat ihre positiven, negativen und fehlerhaften Fälle bestanden. Der vorgesehene Anlass erzeugt einen zugeordneten neuen Lauf, und die fachliche Wirkung ist am richtigen Ziel belegt. Ein erneuter Lauf verhält sich wie festgelegt. Nicht geprüfte Zustellung oder ERP-Verarbeitung bleibt ausdrücklich offen.
 
-[Lernweg](workflow-learning-path.md) · [Ausführungsmodell](workflow-execution-model.md) · [Status und erneute Ausführung](masterclass/status-and-reentry.md) · [Änderung und Wiederherstellung](workflow-change-and-recovery.md)
+[Lernweg](workflow-learning-path/README.md) · [Ausführungsmodell](workflow-learning-path/workflow-execution-model.md) · [Status und erneute Ausführung](workflow-learning-path/status-and-reentry.md) · [Änderung und Wiederherstellung](workflow-change-and-recovery.md)
 
 <figure><img src="../../.gitbook/assets/wf-practice-20261022-manual-test-success-de.png" alt="Manueller Advanced-Test des eigenen Trainingsworkflows: alle sechs Knoten erfolgreich."><figcaption><p>Synthetischer Betrag 1785: sechs erfolgreiche Knoten. Dieser Nachweis bestätigt den manuellen Test; die Prüfung des echten Dokumentlaufs folgt separat.</p></figcaption></figure>

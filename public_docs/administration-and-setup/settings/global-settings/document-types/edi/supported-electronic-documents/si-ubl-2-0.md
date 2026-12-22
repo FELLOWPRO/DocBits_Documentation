@@ -33,5 +33,5 @@ DocBits hat einen eigenen Formateintrag für diesen Standard (genaue Bezeichnung
 
 ## Verwandte Themen
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Niederlande](netherlands.md)

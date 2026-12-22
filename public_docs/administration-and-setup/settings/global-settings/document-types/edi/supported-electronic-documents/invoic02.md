@@ -37,4 +37,4 @@ Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestät
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

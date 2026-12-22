@@ -16,7 +16,7 @@ Führen Sie die Übungen im Advanced Test in Ihrer eigenen Testorganisation mit 
 | ein Feld gegen einen Wert, den Sie eingeben | **Docfield is** | `condition_docfield_operator_value` v2 |
 | zwei Felder desselben Dokuments gegeneinander | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Alle drei sind Bedingungen: Sie liefern ein Ergebnis und ändern nichts am Dokument. Eine Leerprüfung beweist nicht, dass ein Feld im Layout existiert oder dass sein Inhalt fachlich gültig ist. Die einzelnen Kartenseiten führen jede Einstellung auf: [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) und [Compare two Fields](../and/document-field/compare-two-fields.md).
+Alle drei sind Bedingungen: Sie liefern ein Ergebnis und ändern nichts am Dokument. Eine Leerprüfung beweist nicht, dass ein Feld im Layout existiert oder dass sein Inhalt fachlich gültig ist. Die einzelnen Kartenseiten führen jede Einstellung auf: [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) und [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Übung 1: herausfinden, was „leer“ bedeutet
 
@@ -107,4 +107,4 @@ Identität: `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Ausgewählte Karten- und Knotenergebnisse wurden mit synthetischen Daten im Advanced Test geprüft. Die Antworten liegen im Übungspaket. Dokumentaktionen sind simuliert; diese Tests belegen keinen gespeicherten Dokumentlauf und keine externe Zustellung.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

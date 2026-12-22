@@ -32,4 +32,4 @@ Vietnam E-Invoice ist der Standard für elektronische Rechnungen, der von der Ge
 ## Verwandte Themen
 
 * [Länderanleitung Vietnam](vietnam.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

@@ -36,7 +36,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** Sie können sagen, wann eine Regel überhaupt betrachtet wird, und welcher Nachweis eine Simulation von einem Lauf auf einem echten Beleg trennt.
 
-**Vertiefung:** [Wann läuft mein Workflow?](workflow-execution-model.md) · [Status ändern, ohne den Workflow neu zu starten](masterclass/status-and-reentry.md)
+**Vertiefung:** [Wann läuft mein Workflow?](workflow-learning-path/workflow-execution-model.md) · [Status ändern, ohne den Workflow neu zu starten](workflow-learning-path/status-and-reentry.md)
 
 ## 2. Erste eigene Regel <a href="#level-2" id="level-2"></a>
 
@@ -52,7 +52,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** REVIEW wird nur bei 1000.01 erreicht, ein fehlender Betrag erscheint als Fehler und nicht als gewöhnliches Ergebnis unterhalb der Grenze, und die Regel ist am Ende wieder abgeschaltet.
 
-**Vertiefung:** [Advanced-Geschäftsfall: Rechnungsrouting](advanced-workflow-case-study.md) · [Workflow-Übungspaket](workflow-training-kit.md)
+**Vertiefung:** [Advanced-Geschäftsfall: Rechnungsrouting](workflow-learning-path/advanced-workflow-case-study.md) · [Workflow-Übungspaket](workflow-learning-path/workflow-training-kit.md)
 
 ## 3. Felder, Datentypen und Grenzen <a href="#level-3" id="level-3"></a>
 
@@ -68,7 +68,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** Sie erklären wahr, falsch und Fehler aus Wert, Typ, Referenz und vorhandenen Daten. In Version 5 der Bestellkarte ist ein Beleg ohne vergleichbare Position ein Datenfehler und keine erfolgreiche Freigabe.
 
-**Vertiefung:** [Field is, Docfield is und zwei Felder vergleichen](masterclass/field-conditions.md) · [Toleranzen und Bestellreferenz eindeutig machen](masterclass/tolerances-and-po.md)
+**Vertiefung:** [Field is, Docfield is und zwei Felder vergleichen](workflow-learning-path/field-conditions.md) · [Toleranzen und Bestellreferenz eindeutig machen](workflow-learning-path/tolerances-and-po.md)
 
 ## 4. Geschäftsregeln und Freigaben <a href="#level-4" id="level-4"></a>
 
@@ -92,7 +92,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** Sie unterscheiden Zuständigkeit, Aufgabe, Benachrichtigung und tatsächliche Freigabe; A → Freigabe → B → Freigabe ist in dieser Reihenfolge passiert; eine Ablehnung von A hat den Export verhindert; und ein fehlender Empfänger galt nicht als abgeschlossene Freigabe.
 
-**Vertiefung:** [Entscheidungstabelle bis zur Zuweisung nachvollziehen](masterclass/decision-table-routing.md) · [Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](masterclass/assignment-task-sequential.md)
+**Vertiefung:** [Entscheidungstabelle bis zur Zuweisung nachvollziehen](workflow-learning-path/decision-table-routing.md) · [Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](workflow-learning-path/assignment-task-sequential.md)
 
 ## 5. Advanced-Kontrollfluss und Unterworkflows <a href="#level-5" id="level-5"></a>
 
@@ -108,7 +108,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** Sie erklären den Unterschied aus MERGE-04 zwischen Test und Lauf aus Schritt 2, wie Quellen gezählt werden und wohin ein Fehler wandert. Ein grüner Run-Workflow-Aufruf braucht trotzdem eine Prüfung im Ziel. V2 meint hier die zweite Version des Fallstudien-Graphen: Die Statuskarte jeder Route führt direkt zur gemeinsamen Abschlusskarte, ohne wartenden OR-Knoten.
 
-**Vertiefung:** [Wait ALL, Wait ANY und OR richtig verbinden](masterclass/control-nodes.md) · [Run Workflow, Zielbedingungen und Fehler verstehen](masterclass/run-workflow.md) · [Advanced-Geschäftsfall: Rechnungsrouting](advanced-workflow-case-study.md)
+**Vertiefung:** [Wait ALL, Wait ANY und OR richtig verbinden](workflow-learning-path/control-nodes.md) · [Run Workflow, Zielbedingungen und Fehler verstehen](workflow-learning-path/run-workflow.md) · [Advanced-Geschäftsfall: Rechnungsrouting](workflow-learning-path/advanced-workflow-case-study.md)
 
 ## 6. Berechnung, Schnittstelle und Export <a href="#level-6" id="level-6"></a>
 
@@ -124,7 +124,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** Folgewerte im Feld, Eingang beim Empfänger und Verarbeitung im ERP haben jeweils einen eigenen Nachweis. Eine Simulation oder ein eingereihter Export ist keine Zustellung.
 
-**Vertiefung:** [Tabellen berechnen und Regex-Abhängigkeit prüfen](masterclass/table-calculations.md) · [API-Aufruf und Weiterverwendung der Antwort prüfen](masterclass/api-response-contract.md) · [Exportvarianten, offene Aufgaben und Abschlussstatus](masterclass/export-lifecycle.md)
+**Vertiefung:** [Tabellen berechnen und Regex-Abhängigkeit prüfen](workflow-learning-path/table-calculations.md) · [API-Aufruf und Weiterverwendung der Antwort prüfen](workflow-learning-path/api-response-contract.md) · [Exportvarianten, offene Aufgaben und Abschlussstatus](workflow-learning-path/export-lifecycle.md)
 
 ## 7. Änderungen und Expertenbetrieb <a href="#level-7" id="level-7"></a>
 
@@ -140,7 +140,7 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 **Abschlusskriterium:** Sie können die Änderung abnehmen, die gesicherte Konfiguration wiederherstellen und einen neuen Beleglauf mit Nachweisen vergleichen. Notieren Sie Ursache, Korrektur und die Grenzen, die bleiben.
 
-**Vertiefung:** [Workflow-Fehler systematisch diagnostizieren](workflow-troubleshooting.md) · [Karten verstehen und zuverlässig konfigurieren](card-reference-standard.md)
+**Vertiefung:** [Workflow-Fehler systematisch diagnostizieren](workflow-learning-path/workflow-troubleshooting.md) · [Karten verstehen und zuverlässig konfigurieren](workflow-learning-path/card-reference-standard.md)
 
 ## Wissen selbst prüfen
 
@@ -154,6 +154,6 @@ Sieben Stufen führen vom ersten Blick in den Workflow-Designer bis zur eigenen 
 
 ## Festhalten, was Sie abgenommen haben
 
-Laden Sie `workflow-training-kit-v2.zip` aus dem [Workflow-Übungspaket](workflow-training-kit.md) herunter, entpacken Sie es und öffnen Sie `acceptance-record-template.json`. Das ist ein leeres Protokoll und nichts, was Sie importieren; dieselbe ZIP enthält auch die Daten, die Erwartungen und die gespeicherten Testantworten, auf die sich die Stufen beziehen.
+Laden Sie `workflow-training-kit-v2.zip` aus dem [Workflow-Übungspaket](workflow-learning-path/workflow-training-kit.md) herunter, entpacken Sie es und öffnen Sie `acceptance-record-template.json`. Das ist ein leeres Protokoll und nichts, was Sie importieren; dieselbe ZIP enthält auch die Daten, die Erwartungen und die gespeicherten Testantworten, auf die sich die Stufen beziehen.
 
 Tragen Sie ein, was Sie getestet haben und woran Sie das erkennen: das Szenario, die Konfiguration (Hash des Workflow-Exports, Kartenversionen), Ihre Erwartung, Ihre Beobachtung und welche Art von Nachweis Sie haben. Halten Sie einen Test in Advanced Test, eine isolierte Quellprüfung, einen echten Beleglauf, einen Eingang beim Empfänger und die ERP-Verarbeitung auseinander, und lassen Sie Schritte, die Sie nicht getestet haben, als offen stehen.

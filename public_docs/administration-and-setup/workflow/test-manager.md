@@ -25,4 +25,4 @@ Die Detailansicht zeigt den Szenarionamen und **Status**, den **Workflow-Namen**
 Das sind zwei verschiedene Dinge:
 
 - **Testverwaltung** (diese Seite) — *gespeicherte, wiederholbare* Szenarien mit erwarteten Ergebnissen, die gemeinsam mit **Alle Tests ausführen** ausgeführt werden. Verwenden Sie ihn für Regressionstests nach Änderungen.
-- **Testen im Builder** — die direkten Steuerelemente **Validiere** und **prüfen** innerhalb des Advanced Workflow-Builders, für schnelle Prüfungen während des Erstellens. Siehe [Validierung & Testen](advanced-workflow/validation-and-testing.md).
+- **Testen im Builder** — die direkten Steuerelemente **Validiere** und **prüfen** innerhalb des Advanced Workflow-Builders, für schnelle Prüfungen während des Erstellens. Siehe [Validierung & Testen](advanced-workflow-builder/validation-and-testing.md).

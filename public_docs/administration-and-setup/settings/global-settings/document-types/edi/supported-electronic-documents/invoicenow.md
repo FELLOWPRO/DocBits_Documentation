@@ -43,4 +43,4 @@ Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestät
 
 * [Singapur](singapore.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

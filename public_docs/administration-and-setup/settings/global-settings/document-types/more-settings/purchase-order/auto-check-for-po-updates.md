@@ -36,4 +36,4 @@ Ist **Automatische Prüfung auf PO-Aktualisierungen** eingeschaltet, erscheint d
 Eine Aktualisierung ersetzt die Bestelldaten im Dokument durch die aktuellen Daten aus dem ERP. Prüfen Sie das Abgleichergebnis nach einer Aktualisierung, besonders wenn **PO-Daten automatisch aktualisieren** eingeschaltet ist.
 {% endhint %}
 
-**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

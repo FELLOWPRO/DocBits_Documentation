@@ -32,4 +32,4 @@ Damit **Irgendeine** angewendet wird, müssen alle zutreffenden Regeln dieselbe 
 
 Wenn der Gesamtbetrag **800** ist, treffen die Regeln 1 und 2 zu. Beide geben **GROUP_A** zurück, das Ergebnis ist also **GROUP_A**. Regel 3 trifft nicht zu, denn es zählen nur die Regeln, deren Bedingungen wahr sind.
 
-**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/masterclass/decision-table-routing.md)
+**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/workflow-learning-path/decision-table-routing.md)

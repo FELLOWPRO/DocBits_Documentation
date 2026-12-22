@@ -6,7 +6,7 @@ Im Testsystem arbeiten. Automatische Freigaben, Versand und produktive Exporte m
 
 Laden Sie das Übungspaket herunter und öffnen Sie die Musterrechnung. Prüfen Sie Nummer und Währung. Die Rechnung ist fiktiv und darf nicht bezahlt werden.
 
-**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow-Übungspaket](../administration-and-setup/workflow/workflow-training-kit.md)
+**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow-Übungspaket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md)
 
 ## 3–6 min · Manueller Import
 
@@ -32,7 +32,7 @@ Vergleichen Sie beide Positionen mit dem Original. Bei einer Abweichung zuerst O
 
 Lesen Sie die gespeicherten Testantworten. Die Grenze im Übungspaket liegt bei mehr als 1.000 EUR. Für die Musterrechnung ist eine Prüfung vorgesehen. Simulierte Aktionen belegen keine Freigabe und keine ERP-Buchung.
 
-[Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Rechnungsfreigaben konfigurieren und testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Genehmigungsverlauf](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
+[Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) · [Rechnungsfreigaben konfigurieren und testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Genehmigungsverlauf](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 
 ## Abnahmetests
 
@@ -47,7 +47,7 @@ Testen Sie den Aufbau vor dem fachlichen Ablauf. Die JSON-Fälle ändern die Wer
 | `missing` · `invalid-number` | — | `DATA_ERROR` |
 | `other-invoice` | — | `failed_condition` |
 
-[Workflow-Übungspaket](../administration-and-setup/workflow/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
+[Workflow-Übungspaket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
 Kurzvideo · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-validate) · [Untertitel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/de.vtt)
 

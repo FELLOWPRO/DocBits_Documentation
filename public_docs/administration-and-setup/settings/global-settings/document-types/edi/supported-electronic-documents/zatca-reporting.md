@@ -42,4 +42,4 @@ DocBits liest das XML einer gemeldeten Rechnung und extrahiert ihre Felder. Ob e
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Anleitung Saudi-Arabien](saudi-arabia.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

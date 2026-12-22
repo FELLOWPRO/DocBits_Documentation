@@ -1,813 +1,816 @@
-# PO Matching Cards - Complete Guide
+# PO-Matching-Karten – Vollständiger Leitfaden
 
-## Purchase Order (PO) Matching Cards - Complete Guide
+## Passende Karten für Bestellungen (PO) – Vollständiger Leitfaden
 
-Die PO-Abgleichskarten auf dieser Seite gehören in die **And**-Gruppe des Workflow Builders – sie vergleichen die Rechnungsdaten mit der zugeordneten Bestellung, bevor die Then-Aktionen laufen:
-
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Arbeitsfläche des Workflow-Builders mit den Kartengruppen When, And und Then"><figcaption><p>PO-Abgleichskarten werden über <strong>Add Card</strong> zur <strong>And</strong>-Gruppe hinzugefügt.</p></figcaption></figure>
-
-{% embed url="https://youtu.be/qR-lrSaj4Ug" %}
-DocBits PO Matching Tutorial: Auto/Manual Line Matching, Tolerances & Mismatch Indicators
-{% endembed %}
-
-**Status:** Covers 15 PO comparison cards with detailed calculations
+**Status:** Deckt 15 PO-Vergleichskarten mit detaillierten Berechnungen ab
 
 ***
 
-### 📌 Version Information
+Die PO-Vergleichskarten auf dieser Seite gehen in die **Und**-Gruppe des Workflow Builders – sie vergleichen Rechnungsdaten mit der abgeglichenen Bestellung, bevor die Dann-Aktionen ausgeführt werden:
 
-**Most Evolved Card:** CONDITION\_DOC\_TO\_PO\_UNIT\_PRICE (5 versions, v5 latest) **Other Complex Cards:** CONDITION\_OC\_TO\_PO\_ITEMS (v4), CONDITION\_LESS\_THAN\_TOLERANCE\_AS\_VALUE\_OF\_ORDERED\_QUANTITY (v4)
-
-**Key Patterns:**
-
-* **v2 → v3+:** Addition of tolerance parameters for flexible matching
-* **v3 → v4:** Addition of comparison mode parameters
-* **v4 → v5:** Enhanced tolerance with multiple units (%, EUR, $, etc.)
-
-📖 [Vollständige Versionsgeschichte](../release.md) | [Kartenversionen und Verhalten](card-versions-guide.md)
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-canvas-e5e45b3054fa-de.png" alt="Nicht gespeichertes Beispiel mit Wenn-, Und- und Dann-Karten. Füllen Sie alle Platzhalter vor der Ausführung aus."><figcaption><p>Nicht gespeichertes Beispiel mit Wenn-, Und- und Dann-Karten. Füllen Sie alle Platzhalter vor der Ausführung aus.</p></figcaption></figure>
 
 ***
 
-### Understanding PO Matching
+### 📌 Versionsinformationen
 
-When you receive an invoice, it should match the Purchase Order (PO) placed earlier. PO matching cards automatically check if invoice data matches PO data.
+**Am weitesten entwickelte Karte:** CONDITION\_DOC\_TO\_PO\_UNIT\_PRICE (5 Versionen, neueste Version 5) **Andere komplexe Karten:** CONDITION\_OC\_TO\_PO\_ITEMS (Version 4), CONDITION\_LESS\_THAN\_TOLERANCE\_AS\_VALUE\_OF\_ORDERED\_QUANTITY (Version 4)
 
-**The Big Picture:**
+**Versionsmuster:**
 
-```
-PO Placed     Invoice Arrives     PO Matching     Decision
-(€100)    →   (€103)          →   (Check if       → Approve/Reject
-Qty: 100      Qty: 100            within tolerance)
-```
+* **v2 → v3+:** Hinzufügung von Toleranzparametern für eine flexible Anpassung
+* **v3 → v4:** Hinzufügung von Vergleichsmodus-Parametern
+* **v4 → v5:** Erweiterte Toleranz mit mehreren Einheiten (%, EUR, $ usw.)
 
-<figure><img src="../../../.gitbook/assets/anatomy-po-matching.svg" alt="Isometrische Balkenwaage: Die linke Waagschale trägt den Stückpreis der Bestellung von 100, die rechte den Stückpreis der Rechnung von 103 (100 plus ein kleines Zusatzgewicht). Der Balken neigt sich, und sein Zeiger steht in dem grünen Band, das die Toleranz von 5 % markiert." width="768"><figcaption><p>Der Bestellpreis (100 €) liegt auf der linken Waagschale, der Rechnungspreis (103 €) auf der rechten. Die Differenz von 3 € sind 3 % des Bestellpreises, der Zeiger bleibt daher im grünen Toleranzband von ±5 % und die Prüfung besteht. Jenseits von ±5 % (rot) muss die Rechnung geprüft werden.</p></figcaption></figure>
+📖 [Vollständiger Versionsverlauf](../release.md) | [Kartenversionen und Verhalten](card-versions-guide.md)
 
 ***
 
-## 1. Purchase Order Full Match
+### PO-Matching verstehen
 
-### Purpose
+Wenn Sie eine Rechnung erhalten, sollte diese mit der zuvor aufgegebenen Bestellung (PO) übereinstimmen. Bestellabgleichskarten prüfen automatisch, ob Rechnungsdaten mit Bestelldaten übereinstimmen.
 
-Checks if the entire invoice matches the PO perfectly or within tolerance
-
-### When to Use
-
-* Before approving an invoice
-* As a preliminary quality check
-* To identify problems early
-
-### How It Works
-
-System compares:
-
-* Invoice quantities vs PO quantities
-* Invoice prices vs PO prices
-* Invoice items vs PO items
-* Invoice total vs PO total
-
-### Result
-
-* **TRUE** (Full Match): Everything matches, proceed
-* **FALSE** (Mismatch): Something doesn't match, needs review
-
-### Example
+**Das große Ganze:**
 
 ```
-PO:
-- Item ABC: Qty 100, Unit Price €50 = €5000
-- Item XYZ: Qty 50, Unit Price €20 = €1000
-- Total: €6000
-
-Invoice:
-- Item ABC: Qty 100, Unit Price €50 = €5000
-- Item XYZ: Qty 50, Unit Price €20 = €1000
-- Total: €6000
-
-Result: ✅ FULL MATCH
+PO aufgegeben    Rechnung trifft ein    PO-Matching        Entscheidung
+(€100)     →     (€103)             →   (Prüfen, ob        → Genehmigen/Ablehnen
+Menge: 100       Menge: 100             innerhalb der Toleranz)
 ```
+
+<figure><img src="../../../.gitbook/assets/anatomy-po-matching.svg" alt="Isometrische Balkenwaage: Die linke Schale trägt den Bestell-Stückpreis von 100, die rechte Schale den Rechnungs-Stückpreis von 103 (100 plus ein kleines Zusatzgewicht). Der Waagebalken neigt sich leicht, und sein Zeiger steht im grünen Band, das die Toleranz von 5 % markiert." width="768"><figcaption><p>Der Bestellpreis (€100) liegt auf der linken Schale, der Rechnungspreis (€103) auf der rechten. Die Differenz von €3 entspricht 3 % des Bestellpreises, der Zeiger bleibt also im grünen Toleranzband von ±5 %, und die Prüfung gilt als bestanden. Jenseits von ±5 % (rot) muss die Rechnung geprüft werden.</p></figcaption></figure>
 
 ***
 
-## 2. Unit Price Comparison (Document vs PO)
+## 1. Vollständige Übereinstimmung der Bestellung
 
-### Purpose
+### Zweck
 
-Compares the unit price on the invoice with the unit price on the PO
+Überprüft, ob die gesamte Rechnung perfekt oder innerhalb der Toleranz mit der Bestellung übereinstimmt
 
-### Parameters
+### Wann zu verwenden
 
-* **Unit Price Tolerance**: Allow variance up to this amount
-* **Tolerance Type**: Percentage (%) or Absolute (€/$)
-* **Operator**: Is Equal to, Is Greater than, Is Less than, etc.
+* Bevor Sie eine Rechnung genehmigen
+* Als vorläufige Qualitätskontrolle
+* Um Probleme frühzeitig zu erkennen
 
-### How It Works (Percentage Tolerance)
+### Wie es funktioniert
 
-**Formula:**
+System vergleicht:
 
-```
-Variance % = |(Invoice Price - PO Price)| / PO Price × 100
+* Rechnungsmengen im Vergleich zu Bestellmengen
+* Rechnungspreise vs. PO-Preise
+* Rechnungspositionen vs. Bestellpositionen
+* Gesamtsumme der Rechnung im Vergleich zur Gesamtsumme der Bestellung
 
-Check: Is Variance % ≤ Tolerance %?
-```
+### Ergebnis
 
-**Step-by-Step Example:**
+* **TRUE** (Vollständige Übereinstimmung): Alles stimmt, fortfahren
+* **FALSE** (Nichtübereinstimmung): Etwas stimmt nicht überein, muss überprüft werden
 
-```
-Step 1: Get prices
-  PO Unit Price: €100.00
-  Invoice Unit Price: €103.00
-
-Step 2: Calculate difference
-  Difference = |€103.00 - €100.00| = €3.00
-
-Step 3: Calculate percentage
-  Percentage = (€3.00 / €100.00) × 100 = 3%
-
-Step 4: Check tolerance (5% allowed)
-  Is 3% ≤ 5%? YES ✅
-
-Result: PASS - Within tolerance
-```
-
-### Real-World Examples
-
-#### Example 1: Small Increase (Accepted)
+### Beispiel
 
 ```
-PO Price: €50.00
-Invoice Price: €51.50
-Tolerance: ±3%
+Bestellung:
+- Artikel ABC: Menge 100, Stückpreis €50 = €5000
+- Artikel XYZ: Menge 50, Stückpreis €20 = €1000
+- Gesamt: €6000
 
-Calculation:
-  Variance = |(€51.50 - €50.00)| / €50.00 × 100
-  Variance = €1.50 / €50.00 × 100 = 3%
+Rechnung:
+- Artikel ABC: Menge 100, Stückpreis €50 = €5000
+- Artikel XYZ: Menge 50, Stückpreis €20 = €1000
+- Gesamt: €6000
 
-Is 3% ≤ 3%? YES ✅ ACCEPT
-```
-
-#### Example 2: Large Increase (Rejected)
-
-```
-PO Price: €50.00
-Invoice Price: €55.00
-Tolerance: ±3%
-
-Calculation:
-  Variance = |(€55.00 - €50.00)| / €50.00 × 100
-  Variance = €5.00 / €50.00 × 100 = 10%
-
-Is 10% ≤ 3%? NO ❌ REJECT - NEEDS REVIEW
-```
-
-#### Example 3: Discount (Also Checked)
-
-```
-PO Price: €100.00
-Invoice Price: €97.00
-Tolerance: ±5%
-
-Calculation:
-  Variance = |(€97.00 - €100.00)| / €100.00 × 100
-  Variance = €3.00 / €100.00 × 100 = 3%
-
-Is 3% ≤ 5%? YES ✅ ACCEPT (Discount is within tolerance)
-```
-
-#### Example 4: Absolute Value Tolerance
-
-```
-PO Price: €10.00
-Invoice Price: €10.50
-Tolerance: ±€1.00 (absolute, not %)
-
-Calculation:
-  Variance = |€10.50 - €10.00| = €0.50
-
-Is €0.50 ≤ €1.00? YES ✅ ACCEPT
-```
-
-### What to Do With Results
-
-**If PASS ✅:**
-
-* Continue to next check
-* Or approve invoice
-* Or proceed with export
-
-**If FAIL ❌:**
-
-* Flag for manual review
-* Ask supplier for explanation
-* Contact procurement team
-* Approve with note if acceptable
-
-***
-
-## 3. Quantity Comparison
-
-### Purpose
-
-Checks if the quantity ordered matches the quantity invoiced
-
-### Parameters
-
-* **Tolerance**: Amount or % allowed to differ
-* **Operator**: Equals, Greater than, Less than
-* **Quantity Type**: Ordered, Received, Open
-
-### Calculation Example
-
-**Percentage Tolerance:**
-
-```
-Formula:
-  Quantity Variance % = |(Invoice Qty - PO Qty)| / PO Qty × 100
-
-Example:
-  PO Quantity: 100 units
-  Invoice Quantity: 103 units
-  Tolerance: ±5%
-
-  Variance = |(103 - 100)| / 100 × 100
-  Variance = 3 / 100 × 100 = 3%
-
-  Is 3% ≤ 5%? YES ✅ ACCEPT
-```
-
-**Absolute Tolerance:**
-
-```
-Formula:
-  Quantity Variance = |Invoice Qty - PO Qty|
-
-Example:
-  PO Quantity: 100 units
-  Invoice Quantity: 102 units
-  Tolerance: ±5 units
-
-  Variance = |102 - 100| = 2 units
-
-  Is 2 units ≤ 5 units? YES ✅ ACCEPT
-```
-
-### Real-World Scenarios
-
-#### Over-Delivery (More than Ordered)
-
-```
-Ordered: 100 units
-Invoiced: 110 units
-Tolerance: ±5%
-
-Variance = |(110-100)|/100 × 100 = 10%
-
-Is 10% ≤ 5%? NO ❌
-
-Decision: Contact supplier - more delivered than ordered
-Possible reason: Error by supplier, partial shipment already received
-```
-
-#### Under-Delivery (Less than Ordered)
-
-```
-Ordered: 100 units
-Invoiced: 95 units
-Tolerance: ±5%
-
-Variance = |(95-100)|/100 × 100 = 5%
-
-Is 5% ≤ 5%? YES ✅
-
-Decision: Accept - within tolerance
-Possible reason: Partial shipment, rest to follow
+Ergebnis: ✅ VOLLSTÄNDIGE ÜBEREINSTIMMUNG
 ```
 
 ***
 
-## 4. Combined Price of Quantity Difference
+## 2. Vergleich der Stückpreise (Dokument vs. Bestellung)
 
-### Purpose
+### Zweck
 
-When quantity differs, calculates if the total price difference is acceptable
+Vergleicht den Stückpreis auf der Rechnung mit dem Stückpreis auf der Bestellung
 
-### Why This Matters
+### Parameter
 
-```
-Scenario: You ordered 100 units but received 110
-- Quantity is 10% over (bad)
-- BUT: You're only charged for 10% extra
-- Combined effect might be acceptable
-```
+* **Stückpreistoleranz**: Abweichungen bis zu diesem Betrag zulassen
+* **Toleranztyp**: Prozentsatz (%) oder Absolut (€/$)
+* **Operator**: Ist gleich, ist größer als, ist kleiner als usw.
 
-### Calculation
+### So funktioniert es (prozentuale Toleranz)
 
-**Formula:**
+**Formel:**
 
 ```
-Combined Variance = Quantity Variance × Price Variance
+Abweichung % = |(Rechnungspreis - Bestellpreis)| / Bestellpreis × 100
 
-If both are within tolerance, combined is usually acceptable
+Prüfung: Ist Abweichung % ≤ Toleranz %?
 ```
 
-**Example:**
+**Schritt-für-Schritt-Beispiel:**
 
 ```
-PO:
-- Unit Price: €100
-- Quantity: 100
-- Total: €10,000
+Schritt 1: Preise ermitteln
+  Bestell-Stückpreis: €100.00
+  Rechnungs-Stückpreis: €103.00
 
-Invoice:
-- Unit Price: €102 (2% higher)
-- Quantity: 105 (5% higher)
-- Total: €10,710
+Schritt 2: Differenz berechnen
+  Differenz = |€103.00 - €100.00| = €3.00
 
-Analysis:
-- Price variance: 2% ✅
-- Quantity variance: 5% ✅
-- Combined effect: 1.02 × 1.05 = 1.071 = 7.1% total increase
+Schritt 3: Prozentsatz berechnen
+  Prozentsatz = (€3.00 / €100.00) × 100 = 3%
 
-Is combined variance acceptable? Usually YES ✅
+Schritt 4: Toleranz prüfen (5 % erlaubt)
+  Ist 3% ≤ 5%? JA ✅
+
+Ergebnis: PASS - Innerhalb der Toleranz
+```
+
+### Beispiele aus der Praxis
+
+#### Beispiel 1: Kleine Erhöhung (akzeptiert)
+
+```
+Bestellpreis: €50.00
+Rechnungspreis: €51.50
+Toleranz: ±3%
+
+Berechnung:
+  Abweichung = |(€51.50 - €50.00)| / €50.00 × 100
+  Abweichung = €1.50 / €50.00 × 100 = 3%
+
+Ist 3% ≤ 3%? JA ✅ AKZEPTIEREN
+```
+
+#### Beispiel 2: Große Erhöhung (abgelehnt)
+
+```
+Bestellpreis: €50.00
+Rechnungspreis: €55.00
+Toleranz: ±3%
+
+Berechnung:
+  Abweichung = |(€55.00 - €50.00)| / €50.00 × 100
+  Abweichung = €5.00 / €50.00 × 100 = 10%
+
+Ist 10% ≤ 3%? NEIN ❌ ABLEHNEN - PRÜFUNG ERFORDERLICH
+```
+
+#### Beispiel 3: Rabatt (auch geprüft)
+
+```
+Bestellpreis: €100.00
+Rechnungspreis: €97.00
+Toleranz: ±5%
+
+Berechnung:
+  Abweichung = |(€97.00 - €100.00)| / €100.00 × 100
+  Abweichung = €3.00 / €100.00 × 100 = 3%
+
+Ist 3% ≤ 5%? JA ✅ AKZEPTIEREN (Rabatt liegt innerhalb der Toleranz)
+```
+
+#### Beispiel 4: Absolute Werttoleranz
+
+```
+Bestellpreis: €10.00
+Rechnungspreis: €10.50
+Toleranz: ±€1.00 (absolut, nicht %)
+
+Berechnung:
+  Abweichung = |€10.50 - €10.00| = €0.50
+
+Ist €0.50 ≤ €1.00? JA ✅ AKZEPTIEREN
+```
+
+### Was tun mit Ergebnissen?
+
+**Wenn PASS ✅:**
+
+* Fahren Sie mit der nächsten Prüfung fort
+* Oder Rechnung genehmigen
+* Oder fahren Sie mit dem Export fort
+
+**Wenn FAIL ❌:**
+
+* Zur manuellen Überprüfung kennzeichnen
+* Bitten Sie den Lieferanten um eine Erklärung
+* Kontaktieren Sie das Beschaffungsteam
+* Genehmigen Sie mit einer Notiz, wenn dies akzeptabel ist
+
+***
+
+## 3. Mengenvergleich
+
+### Zweck
+
+Prüft, ob die bestellte Menge mit der in Rechnung gestellten Menge übereinstimmt
+
+### Parameter
+
+* **Toleranz**: Betrag oder % dürfen abweichen
+* **Operator**: Gleich, Größer als, Kleiner als
+* **Mengentyp**: Bestellt, Erhalten, Offen
+
+### Berechnungsbeispiel
+
+**Prozent-Toleranz:**
+
+```
+Formel:
+  Mengenabweichung % = |(Rechnungsmenge - Bestellmenge)| / Bestellmenge × 100
+
+Beispiel:
+  Bestellmenge: 100 Einheiten
+  Rechnungsmenge: 103 Einheiten
+  Toleranz: ±5%
+
+  Abweichung = |(103 - 100)| / 100 × 100
+  Abweichung = 3 / 100 × 100 = 3%
+
+  Ist 3% ≤ 5%? JA ✅ AKZEPTIEREN
+```
+
+**Absolute Toleranz:**
+
+```
+Formel:
+  Mengenabweichung = |Rechnungsmenge - Bestellmenge|
+
+Beispiel:
+  Bestellmenge: 100 Einheiten
+  Rechnungsmenge: 102 Einheiten
+  Toleranz: ±5 Einheiten
+
+  Abweichung = |102 - 100| = 2 Einheiten
+
+  Ist 2 Einheiten ≤ 5 Einheiten? JA ✅ AKZEPTIEREN
+```
+
+### Szenarien aus der realen Welt
+
+#### Überlieferung (mehr als bestellt)
+
+```
+Bestellt: 100 Einheiten
+In Rechnung gestellt: 110 Einheiten
+Toleranz: ±5%
+
+Abweichung = |(110-100)|/100 × 100 = 10%
+
+Ist 10% ≤ 5%? NEIN ❌
+
+Entscheidung: Lieferanten kontaktieren - mehr geliefert als bestellt
+Mögliche Ursache: Fehler des Lieferanten, Teillieferung bereits erhalten
+```
+
+#### Unterlieferung (weniger als bestellt)
+
+```
+Bestellt: 100 Einheiten
+In Rechnung gestellt: 95 Einheiten
+Toleranz: ±5%
+
+Abweichung = |(95-100)|/100 × 100 = 5%
+
+Ist 5% ≤ 5%? JA ✅
+
+Entscheidung: Akzeptieren - innerhalb der Toleranz
+Mögliche Ursache: Teillieferung, Rest folgt
 ```
 
 ***
 
-## 5. Item ID / Supplier Item Number Comparison
+## 4. Kombinierter Preis der Mengendifferenz
 
-### Purpose
+### Zweck
 
-Checks if the items in the invoice match the items in the PO
+Bei Mengenunterschieden wird berechnet, ob der Gesamtpreisunterschied akzeptabel ist
 
-### How It Works
-
-**Exact Match (Simplest):**
+### Warum das wichtig ist
 
 ```
-PO Item ID: ABC-123
-Invoice Item ID: ABC-123
-Result: ✅ MATCH
+Szenario: Sie haben 100 Einheiten bestellt, aber 110 erhalten
+- Die Menge liegt 10 % darüber (schlecht)
+- ABER: Ihnen werden nur 10 % Mehrmenge berechnet
+- Die kombinierte Wirkung kann akzeptabel sein
 ```
 
-**Supplier Item Number (More Common):**
+### Berechnung
+
+**Formel:**
 
 ```
-PO Item: ABC-123 (Our internal code)
-Supplier Item: SUPP-456 (Their code for same item)
-System matches these as same item
-Result: ✅ MATCH
+Kombinierte Abweichung = Mengenabweichung × Preisabweichung
+
+Wenn beide innerhalb der Toleranz liegen, ist die Kombination in der Regel akzeptabel
 ```
 
-### Scenario: What If It Doesn't Match?
+**Beispiel:**
 
 ```
-PO Item: ABC-123 (Copper Wire, 2mm)
-Invoice Item: ABC-124 (Steel Wire, 2mm)
+Bestellung:
+- Stückpreis: €100
+- Menge: 100
+- Gesamt: €10,000
 
-Result: ❌ NO MATCH
+Rechnung:
+- Stückpreis: €102 (2 % höher)
+- Menge: 105 (5 % höher)
+- Gesamt: €10,710
 
-Actions:
-1. Is this a substitution? Check with procurement
-2. Is this an error? Contact supplier
-3. Is the description similar? Verify manually
-```
+Analyse:
+- Preisabweichung: 2% ✅
+- Mengenabweichung: 5% ✅
+- Kombinierte Wirkung: 1.02 × 1.05 = 1.071 = 7.1% Gesamtanstieg
 
-***
-
-## 6. Order Type Verification
-
-### Purpose
-
-Verifies the purchase order type is correct
-
-### Order Types
-
-* **Standard Order**: Regular purchase
-* **Rush Order**: Urgent, may have premium
-* **Frame Agreement**: Long-term contract
-* **Blanket Order**: Open-ended contract
-* **Consignment**: You don't pay until used
-
-### Check Example
-
-```
-PO Order Type: Standard Order
-Invoice Order Type: Standard Order
-Result: ✅ MATCH
-
-If mismatch: Could affect terms, payment, pricing
+Ist die kombinierte Abweichung akzeptabel? In der Regel JA ✅
 ```
 
 ***
 
-## 7. Delivery Date Verification
+## 5. Vergleich zwischen Artikel-ID und Lieferantenartikelnummer
 
-### Purpose
+### Zweck
 
-Checks if delivery date matches the promised date on the PO
+Prüft, ob die Artikel in der Rechnung mit den Artikeln in der Bestellung übereinstimmen
 
-### Calculation
+### Wie es funktioniert
 
-**Late Delivery:**
-
-```
-Formula:
-  Days Late = Invoice Delivery Date - PO Promised Date
-
-Example:
-  PO Promised: 2025-10-15
-  Actual Delivery: 2025-10-22
-  Days Late = 7 days
-
-If tolerance is ±3 days:
-  Is 7 ≤ 3? NO ❌ LATE
-```
-
-**Early Delivery:**
+**Genaue Übereinstimmung (am einfachsten):**
 
 ```
-Formula:
-  Days Early = PO Promised Date - Invoice Delivery Date
-
-Example:
-  PO Promised: 2025-10-15
-  Actual Delivery: 2025-10-10
-  Days Early = 5 days
-
-Early delivery is usually OK ✅
-Unless you need it at specific time
+Artikel-ID der Bestellung: ABC-123
+Artikel-ID der Rechnung: ABC-123
+Ergebnis: ✅ ÜBEREINSTIMMUNG
 ```
 
-### Tolerance Settings
+**Lieferantenartikelnummer (häufiger):**
 
 ```
-±3 days: Allow 3 days late or early
-±5 days: Allow up to 5 days variance
-0 days: Must match exactly
+Bestellartikel: ABC-123 (Unser interner Code)
+Lieferantenartikel: SUPP-456 (Dessen Code für denselben Artikel)
+Das System ordnet diese als denselben Artikel zu
+Ergebnis: ✅ ÜBEREINSTIMMUNG
+```
+
+### Szenario: Was passiert, wenn es nicht übereinstimmt?
+
+```
+Bestellartikel: ABC-123 (Kupferdraht, 2 mm)
+Rechnungsartikel: ABC-124 (Stahldraht, 2 mm)
+
+Ergebnis: ❌ KEINE ÜBEREINSTIMMUNG
+
+Maßnahmen:
+1. Handelt es sich um eine Substitution? Mit dem Einkauf klären
+2. Handelt es sich um einen Fehler? Lieferanten kontaktieren
+3. Ist die Beschreibung ähnlich? Manuell prüfen
 ```
 
 ***
 
-## 8. Charge Verification (Taxes, Shipping, Etc.)
+## 6. Überprüfung des Auftragstyps
 
-### Purpose
+### Zweck
 
-Checks if additional charges (taxes, shipping, handling) match PO
+Überprüft, ob der Bestelltyp korrekt ist
 
-### Common Charges
+### Auftragsarten
 
-```
-- Shipping: €50
-- Handling: €10
-- Packaging: €5
-- Insurance: €15
-- Taxes: €300
-```
+* **Standardbestellung**: Regulärer Kauf
+* **Eilauftrag**: Dringend, möglicherweise mit Aufpreis
+* **Rahmenvereinbarung**: Langfristiger Vertrag
+* **Pauschalauftrag**: Unbefristeter Vertrag
+* **Einlieferung**: Sie zahlen erst bei Nutzung
 
-### Calculation
-
-**Example: Shipping Charge Check**
+### Beispielprüfung
 
 ```
-PO Shipping: €50.00
-Invoice Shipping: €51.00
-Tolerance: ±3%
+Bestellart der Bestellung: Standardbestellung
+Bestellart der Rechnung: Standardbestellung
+Ergebnis: ✅ ÜBEREINSTIMMUNG
 
-Variance = |€51.00 - €50.00| / €50.00 × 100 = 2%
-
-Is 2% ≤ 3%? YES ✅ ACCEPT
-```
-
-**Example: Multiple Charges**
-
-```
-PO Total Charges:
-  - Shipping: €50
-  - Taxes: €300
-  - Handling: €10
-  Total: €360
-
-Invoice Total Charges:
-  - Shipping: €50
-  - Taxes: €312 (11% tax)
-  - Handling: €10
-  Total: €372
-
-Difference: €12
-Check if within tolerance ✅ or ❌
+Bei Abweichung: Kann Konditionen, Zahlung und Preise beeinflussen
 ```
 
 ***
 
-## 9. Tax Verification
+## 7. Überprüfung des Lieferdatums
 
-### Purpose
+### Zweck
 
-Verifies tax amounts are calculated correctly
+Überprüft, ob das Lieferdatum mit dem versprochenen Datum auf der Bestellung übereinstimmt
 
-### Calculation
+### Berechnung
 
-**Formula:**
-
-```
-Tax Amount = Subtotal × Tax Rate
-
-Example:
-  Subtotal: €1000
-  Tax Rate: 19%
-  Expected Tax: €1000 × 0.19 = €190
-
-Invoice Tax: €190
-Match? YES ✅
-```
-
-**Common Issues:**
+**Verspätete Lieferung:**
 
 ```
-1. Tax rate changed (region-based)
-2. Tax applied to wrong amount (before/after discounts)
-3. Multiple tax rates (some items 7%, others 19%)
-4. Tax exempt items (0% tax)
+Formel:
+  Tage zu spät = Lieferdatum der Rechnung - zugesagtes Bestelldatum
+
+Beispiel:
+  Bestellung zugesagt: 2025-10-15
+  Tatsächliche Lieferung: 2025-10-22
+  Tage zu spät = 7 Tage
+
+Bei einer Toleranz von ±3 Tagen:
+  Ist 7 ≤ 3? NEIN ❌ ZU SPÄT
 ```
 
-**Example: Multi-Rate Taxation**
+**Frühe Lieferung:**
 
 ```
-Item A: €100 @ 19% tax = €119
-Item B: €100 @ 7% tax = €107
-Item C: €100 @ 0% tax = €100
-Total: €326
+Formel:
+  Tage zu früh = zugesagtes Bestelldatum - Lieferdatum der Rechnung
 
-Invoice shows €325 (€1 error)
+Beispiel:
+  Bestellung zugesagt: 2025-10-15
+  Tatsächliche Lieferung: 2025-10-10
+  Tage zu früh = 5 Tage
 
-Check: Within tolerance or needs attention?
+Eine frühe Lieferung ist in der Regel in Ordnung ✅
+Es sei denn, Sie benötigen sie zu einem bestimmten Zeitpunkt
 ```
 
-***
-
-## 10. Facility/Cost Center Matching
-
-### Purpose
-
-Ensures the invoice is for the correct facility/cost center
-
-### Example
+### Toleranzeinstellungen
 
 ```
-PO is for:
-- Facility: Berlin Plant
-- Cost Center: CC-2025
-
-Invoice should have:
-- Facility: Berlin Plant ✅
-- Cost Center: CC-2025 ✅
-
-If different facility: May need different approval
+±3 Tage: 3 Tage zu spät oder zu früh zulassen
+±5 Tage: Abweichung von bis zu 5 Tagen zulassen
+0 Tage: Muss exakt übereinstimmen
 ```
 
 ***
 
-## 11. Supplier Status Validation
+## 8. Gebührenüberprüfung (Steuern, Versand usw.)
 
-### Purpose
+### Zweck
 
-Checks if the supplier is still approved/active
+Prüft, ob zusätzliche Kosten (Steuern, Versand, Bearbeitung) mit der Bestellung übereinstimmen
 
-### Status Types
-
-```
-✅ ACTIVE: Approved, can do business
-⚠️ ON HOLD: Temporarily blocked
-❌ INACTIVE: No longer doing business
-⚠️ CONDITIONAL: Only for specific items
-```
-
-### Check Example
+### Typische Gebühren
 
 ```
-Supplier: ABC Corp
-Status in Database: ACTIVE
-Status when creating PO: ACTIVE
-Status when invoice arrives: INACTIVE
-
-Alert: Supplier status changed! Investigate why.
+- Versand: €50
+- Bearbeitung: €10
+- Verpackung: €5
+- Versicherung: €15
+- Steuern: €300
 ```
 
-***
+### Berechnung
 
-## Which Tolerance Should I Use?
-
-### Strict Tolerances (Lower Risk, More Manual Work)
+**Beispiel: Versandkostenprüfung**
 
 ```
-Use for:
-- High-value items
-- Items where exactness matters
-- Regulated industries
+Bestellversand: €50.00
+Rechnungsversand: €51.00
+Toleranz: ±3%
 
-Settings:
-- Unit Price: ±1%
-- Quantity: ±1%
-- Delivery Date: ±1 day
-- Charges: ±1%
+Abweichung = |€51.00 - €50.00| / €50.00 × 100 = 2%
+
+Ist 2% ≤ 3%? JA ✅ AKZEPTIEREN
 ```
 
-### Moderate Tolerances (Balanced)
+**Beispiel: Mehrfachladungen**
 
 ```
-Use for:
-- Most business transactions
-- Standard items
-- Normal purchasing
+Gesamtgebühren der Bestellung:
+  - Versand: €50
+  - Steuern: €300
+  - Bearbeitung: €10
+  Gesamt: €360
 
-Settings:
-- Unit Price: ±3-5%
-- Quantity: ±3-5%
-- Delivery Date: ±3 days
-- Charges: ±5%
-```
+Gesamtgebühren der Rechnung:
+  - Versand: €50
+  - Steuern: €312 (11 % Steuer)
+  - Bearbeitung: €10
+  Gesamt: €372
 
-### Loose Tolerances (Higher Risk, Less Manual Work)
-
-```
-Use for:
-- Low-value items
-- Bulk purchases
-- Supplier agreements with flexibility
-
-Settings:
-- Unit Price: ±10%
-- Quantity: ±10%
-- Delivery Date: ±7 days
-- Charges: ±10%
+Differenz: €12
+Prüfen, ob innerhalb der Toleranz ✅ oder ❌
 ```
 
 ***
 
-## PO Matching Workflow Example
+## 9. Steuerprüfung
+
+### Zweck
+
+Überprüft, ob die Steuerbeträge korrekt berechnet werden
+
+### Berechnung
+
+**Formel:**
 
 ```
-Invoice Arrives
+Steuerbetrag = Zwischensumme × Steuersatz
+
+Beispiel:
+  Zwischensumme: €1000
+  Steuersatz: 19%
+  Erwartete Steuer: €1000 × 0.19 = €190
+
+Steuer auf der Rechnung: €190
+Übereinstimmung? JA ✅
+```
+
+**Häufige Probleme:**
+
+```
+1. Steuersatz geändert (regionsabhängig)
+2. Steuer auf falschen Betrag angewendet (vor/nach Rabatten)
+3. Mehrere Steuersätze (einige Artikel 7 %, andere 19 %)
+4. Steuerbefreite Artikel (0 % Steuer)
+```
+
+**Beispiel: Mehrfachbesteuerung**
+
+```
+Artikel A: €100 @ 19% Steuer = €119
+Artikel B: €100 @ 7% Steuer = €107
+Artikel C: €100 @ 0% Steuer = €100
+Gesamt: €326
+
+Die Rechnung zeigt €325 (€1 Fehler)
+
+Prüfung: Innerhalb der Toleranz oder Handlungsbedarf?
+```
+
+***
+
+## 10. Zuordnung von Einrichtung und Kostenstelle
+
+### Zweck
+
+Stellt sicher, dass die Rechnung für die richtige Einrichtung/Kostenstelle ausgestellt ist
+
+### Beispiel
+
+```
+Die Bestellung gilt für:
+- Einrichtung: Werk Berlin
+- Kostenstelle: CC-2025
+
+Die Rechnung sollte enthalten:
+- Einrichtung: Werk Berlin ✅
+- Kostenstelle: CC-2025 ✅
+
+Bei abweichender Einrichtung: Möglicherweise ist eine andere Freigabe erforderlich
+```
+
+***
+
+## 11. Validierung des Lieferantenstatus
+
+### Zweck
+
+Prüft, ob der Lieferant noch zugelassen/aktiv ist
+
+### Statustypen
+
+```
+✅ ACTIVE: Zugelassen, Geschäftsbeziehung möglich
+⚠️ ON HOLD: Vorübergehend gesperrt
+❌ INACTIVE: Keine Geschäftsbeziehung mehr
+⚠️ CONDITIONAL: Nur für bestimmte Artikel
+```
+
+### Beispielprüfung
+
+```
+Lieferant: ABC Corp
+Status in der Datenbank: ACTIVE
+Status beim Erstellen der Bestellung: ACTIVE
+Status beim Eingang der Rechnung: INACTIVE
+
+Warnung: Der Lieferantenstatus hat sich geändert! Ursache prüfen.
+```
+
+***
+
+## Welche Toleranz sollte ich verwenden?
+
+### Strenge Toleranzen (geringeres Risiko, mehr manuelle Arbeit)
+
+```
+Verwenden für:
+- Artikel mit hohem Wert
+- Artikel, bei denen Genauigkeit wichtig ist
+- Regulierte Branchen
+
+Einstellungen:
+- Stückpreis: ±1%
+- Menge: ±1%
+- Lieferdatum: ±1 Tag
+- Gebühren: ±1%
+```
+
+### Moderate Toleranzen (ausgewogen)
+
+```
+Verwenden für:
+- Die meisten Geschäftsvorgänge
+- Standardartikel
+- Normaler Einkauf
+
+Einstellungen:
+- Stückpreis: ±3-5%
+- Menge: ±3-5%
+- Lieferdatum: ±3 Tage
+- Gebühren: ±5%
+```
+
+### Lockere Toleranzen (höheres Risiko, weniger manuelle Arbeit)
+
+```
+Verwenden für:
+- Artikel mit geringem Wert
+- Großeinkäufe
+- Lieferantenvereinbarungen mit Spielraum
+
+Einstellungen:
+- Stückpreis: ±10%
+- Menge: ±10%
+- Lieferdatum: ±7 Tage
+- Gebühren: ±10%
+```
+
+***
+
+## Beispiel für einen PO-Matching-Workflow
+
+```
+Rechnung trifft ein
     ↓
-Condition: "Is amount > €5000?" → YES
+Bedingung: „Ist der Betrag > €5000?“ → JA
     ↓
-Check: Full Match? → NO (10% price difference)
+Prüfung: Vollständige Übereinstimmung? → NEIN (10 % Preisdifferenz)
     ↓
-Check: Unit Price within 5%? → NO (12% difference)
+Prüfung: Stückpreis innerhalb von 5 %? → NEIN (12 % Differenz)
     ↓
-Check: Quantity within 5%? → YES (2% difference)
+Prüfung: Menge innerhalb von 5 %? → JA (2 % Differenz)
     ↓
-Decision: FAIL - Price variance too high
+Entscheidung: FAIL - Preisabweichung zu hoch
     ↓
-Flag for: Manual review / Buyer approval
+Kennzeichnen für: Manuelle Prüfung / Freigabe durch den Einkäufer
     ↓
-Wait for: Buyer comment
+Warten auf: Kommentar des Einkäufers
     ↓
-If Approved: Continue to Export
-If Rejected: Return to Supplier
+Bei Genehmigung: Weiter zum Export
+Bei Ablehnung: An den Lieferanten zurücksenden
 ```
 
 ***
 
-## Troubleshooting PO Matching
+## Fehlerbehebung beim Bestellabgleich
 
-### "PO Not Found"
-
-```
-Cause: Invoice PO number doesn't exist in system
-Fix:
-1. Verify PO number spelling
-2. Check if PO was created
-3. Verify PO is in correct organization
-4. Ask supplier for PO reference
-```
-
-### "Items Don't Match"
+### „Bestellung nicht gefunden“
 
 ```
-Cause: Invoice items are different from PO items
-Possible Reasons:
-1. Substitution approved by procurement
-2. Different item numbers for same item
-3. Error by supplier
-Fix: Contact procurement or supplier
+Ursache: Die Bestellnummer der Rechnung existiert nicht im System
+Lösung:
+1. Schreibweise der Bestellnummer prüfen
+2. Prüfen, ob die Bestellung angelegt wurde
+3. Prüfen, ob die Bestellung in der richtigen Organisation liegt
+4. Lieferanten nach der Bestellreferenz fragen
 ```
 
-### "Price Higher Than PO"
+### „Artikel stimmen nicht überein“
 
 ```
-Cause: Invoice price > PO price
-Possible Reasons:
-1. Price increase approved
-2. Supplier error
-3. Currency difference
-4. Additional services included
-Fix: Verify with procurement
+Ursache: Die Rechnungsartikel unterscheiden sich von den Bestellartikeln
+Mögliche Ursachen:
+1. Substitution vom Einkauf genehmigt
+2. Unterschiedliche Artikelnummern für denselben Artikel
+3. Fehler des Lieferanten
+Lösung: Einkauf oder Lieferanten kontaktieren
 ```
 
-### "Delivery Date Wrong"
+### „Preis höher als Bestellwert“
 
 ```
-Cause: Invoice dated after promised delivery
-Possible Reasons:
-1. Shipment was delayed
-2. Receiving date different from invoice date
-3. Partial shipment
-Fix: Check shipping documents or contact supplier
+Ursache: Rechnungspreis > Bestellpreis
+Mögliche Ursachen:
+1. Preiserhöhung genehmigt
+2. Fehler des Lieferanten
+3. Währungsunterschied
+4. Zusätzliche Leistungen enthalten
+Lösung: Mit dem Einkauf abklären
+```
+
+### „Lieferdatum falsch“
+
+```
+Ursache: Die Rechnung ist nach der zugesagten Lieferung datiert
+Mögliche Ursachen:
+1. Lieferung verzögerte sich
+2. Wareneingangsdatum weicht vom Rechnungsdatum ab
+3. Teillieferung
+Lösung: Versanddokumente prüfen oder Lieferanten kontaktieren
 ```
 
 ***
 
-## Summary Table
+## Übersichtstabelle
 
-| Card           | What It Checks        | Main Calculation     | Common Tolerance |
+| Karte           | Was es überprüft        | Hauptberechnung     | Übliche Toleranz |
 | -------------- | --------------------- | -------------------- | ---------------- |
-| Full Match     | Everything            | All checks           | Varies           |
-| Unit Price     | Price per unit        | % or € difference    | ±3-5%            |
-| Quantity       | Amount ordered        | % or unit difference | ±3-5%            |
-| Combined Price | Total with qty change | Qty × Price          | ±5-10%           |
-| Item ID        | Right items           | String match         | Exact            |
-| Order Type     | Type of purchase      | String match         | Exact            |
-| Delivery Date  | When arrived          | Day difference       | ±3 days          |
-| Charges        | Extra fees            | % or € difference    | ±5%              |
-| Tax            | Tax amount            | Tax % calculation    | ±1%              |
-| Facility       | Cost center           | String match         | Exact            |
-| Supplier       | Approved?             | Status check         | Active only      |
+| Vollständige Übereinstimmung     | Alles            | Alle Prüfungen         | Variiert           |
+| Stückpreis     | Preis pro Einheit        | % oder € Differenz    | ±3-5%            |
+| Menge       | Bestellte Menge        | % oder Einheitsdifferenz | ±3-5%            |
+| Kombipreis | Gesamt mit Mengenänderung | Menge × Preis          | ±5-10%           |
+| Artikel-ID        | Richtige Artikel           | Zeichenfolgenübereinstimmung         | Genau            |
+| Auftragsart     | Art des Kaufs      | Zeichenfolgenübereinstimmung         | Genau            |
+| Liefertermin  | Wann geliefert         | Tagesunterschied       | ±3 Tage          |
+| Gebühren        | Zusätzliche Gebühren            | % oder € Differenz    | ±5%              |
+| Steuer            | Steuerbetrag            | Berechnung des Steuerprozentsatzes    | ±1%              |
+| Einrichtung       | Kostenstelle           | Zeichenfolgenübereinstimmung         | Genau            |
+| Lieferant       | Genehmigt?             | Statusprüfung         | Nur aktiv      |
 
 ***
 
-## Related Documentation
+## Verwandte Dokumentation
 
-* See "Invoice Validation" guide for complete workflow
-* See "Tolerance Settings" for recommended values by industry
-* See "Exception Handling" for what to do with failures
-* Contact your procurement team for specific tolerance policies
+* Den vollständigen Arbeitsablauf finden Sie im Leitfaden „Rechnungsvalidierung“.
+* Empfohlene Werte nach Branche finden Sie unter „Toleranzeinstellungen“.
+* Informationen zum Umgang mit Fehlern finden Sie unter „Ausnahmebehandlung“.
+* Kontaktieren Sie Ihr Beschaffungsteam für spezifische Toleranzrichtlinien
 
 <!-- workflow-card-example-condition_promised_delivery_date_to_current-20261021 -->
 
-### Zugesagter Liefertermin gegenüber dem Referenzdatum
+### Zugesagter Liefertermin im Vergleich zum Referenzdatum
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-ca4dcfa998e7-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-ca4dcfa998e7-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt.</p></figcaption></figure>
 
-`CONDITION_PROMISED_DELIVERY_DATE_TO_CURRENT` · version 2
+`CONDITION_PROMISED_DELIVERY_DATE_TO_CURRENT` · Version 2
 
-Gehen Sie von einem Referenzdatum von `2026-10-21` und einem zugesagten Liefertermin der Position von `2026-10-23` aus. Wählen Sie den Vergleich „später als“ und eine Toleranz von null Tagen. Das zukünftige Datum erfüllt diesen Vergleich, `2026-10-20` nicht. Konfigurieren Sie die Optionen Any/All und die akzeptierten Toleranztage bewusst und testen Sie ein fehlendes Datum separat.
+Gehen Sie von einem Referenzdatum von `2026-10-21` und einem versprochenen Positionslieferdatum von `2026-10-23` aus. Wählen Sie den Später-als-Vergleich und die Null-Tage-Toleranz aus. Das zukünftige Datum erfüllt diesen Vergleich; `2026-10-20` nicht. Konfigurieren Sie die Optionen „Alle/Alle“ und „Akzeptierter Toleranztag“ gezielt und testen Sie ein fehlendes Datum separat.
 
 <!-- workflow-card-example-condition_po_extracted_table_column-20261021 -->
 
-### Bestellspalte gegenüber einer ausgelesenen Spalte
+### Bestellspalte im Vergleich zu einer extrahierten Spalte
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-e2c12dd67cc0-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-e2c12dd67cc0-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt.</p></figcaption></figure>
 
-`CONDITION_PO_EXTRACTED_TABLE_COLUMN` · version 2
+`CONDITION_PO_EXTRACTED_TABLE_COLUMN` · Version 2
 
-Vergleichen Sie die übereinstimmende Artikelspalte der Bestellung mit der ausgelesenen Spalte `article_number`, mit Gleichheit und All. Übereinstimmende Werte `DEMO-A` bestehen die Prüfung; ein ausgelesener Wert `DEMO-B` scheitert. Wählen Sie nur dann eine Lookup-Tabelle, wenn eine dokumentierte Ersetzung von ID zu Wert nötig ist; prüfen Sie diese Zuordnung vor dem Vergleich.
+Vergleichen Sie die übereinstimmende Bestellartikelspalte mit der extrahierten Spalte `article_number` unter Verwendung von Gleichheit und Alle. Passende Werte `DEMO-A` bestanden; ein extrahierter Wert `DEMO-B` schlägt fehl. Wählen Sie eine Nachschlagetabelle nur aus, wenn eine dokumentierte ID-Wert-Ersetzung erforderlich ist. Überprüfen Sie diese Zuordnung vor dem Vergleich.
 
 <!-- workflow-card-example-condition_check_facility_in_po-20261021 -->
 
-### Zulässige Einrichtungen der Bestellung
+### Zulässige Einrichtungen in der Bestellung
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-813ff783b1f2-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-813ff783b1f2-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt.</p></figcaption></figure>
 
-`CONDITION_CHECK_FACILITY_IN_PO` · version 2
+`CONDITION_CHECK_FACILITY_IN_PO` · Version 2
 
-Wählen Sie All, den Vergleich „ist enthalten in“ und den konfigurierten Einrichtungscode `DEMO-NORTH`. Übereinstimmende Bestellpositionen dieser Einrichtung bestehen die Prüfung; eine Position in `DEMO-SOUTH` scheitert. Verwenden Sie Einrichtungscodes aus den Bestelldaten, statt anzunehmen, eine Anzeigebezeichnung sei der Code.
+Wählen Sie „Alle“, den Ist-Vergleich und den konfigurierten Anlagencode `DEMO-NORTH`. Übereinstimmende Bestellposten in diesem Einrichtungspass; eine Position mit `DEMO-SOUTH` schlägt fehl. Verwenden Sie Einrichtungscodes aus den Bestelldaten, anstatt davon auszugehen, dass es sich bei einem Anzeigeetikett um den Code handelt.
 
 <!-- workflow-card-example-condition_purchase_order_full_match-20261021 -->
 
 ### Vollständiger Bestellabgleich
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-91a5b2a70e88-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-91a5b2a70e88-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt.</p></figcaption></figure>
 
-`CONDITION_PURCHASE_ORDER_FULL_MATCH` · version 2
+`CONDITION_PURCHASE_ORDER_FULL_MATCH` · Version 2
 
-Verwenden Sie eine vollständig übereinstimmende Demo-Rechnung und Bestellung mit der Menge `2` und dem Stückpreis `100` auf beiden Seiten sowie konfigurierten Mengen- und Preistoleranzen. Wählen Sie die Bedingung für den vollständigen Abgleich: Sie besteht die Prüfung. Testen Sie anschließend einen Preis außerhalb der konfigurierten Toleranz. Fehlende Vergleichsdaten oder eine fehlende Bestellung sind kein erfolgreicher vollständiger Abgleich. Ein Lieferschein hat einen reinen Mengenvergleich; gehen Sie nicht davon aus, dass die Preisregeln der Rechnung dafür gelten.
+Verwenden Sie eine vollständig abgestimmte Demo-Rechnung und Bestellung mit der Menge `2` und dem Stückpreis `100` auf beiden Seiten sowie konfigurierten Mengen-/Preistoleranzen. Wählen Sie die Bedingung „Vollständige Übereinstimmung“ aus: Sie ist erfüllt. Testen Sie dann einen Preis außerhalb der konfigurierten Toleranz. Fehlende Vergleichsdaten oder eine fehlende Bestellung stellen keinen erfolgreichen vollständigen Abgleich dar. Ein Lieferschein hat einen reinen Mengenvergleich; Gehen Sie nicht davon aus, dass die Regeln für den Rechnungspreis gelten.
 
 <!-- workflow-card-example-condition_po_update_empty_column_check-20261021 -->
 
 ### Leere Spalte in der Bestelldatenbank
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-f20345d72edd-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-f20345d72edd-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt. Einzelne Beschriftungen dieser Kartenversion sind in der Oberfläche noch unübersetzt oder fachlich ungenau. Die Erläuterungen auf dieser Seite verwenden die passenden Begriffe." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt. Einzelne Beschriftungen dieser Kartenversion sind in der Oberfläche noch unübersetzt oder fachlich ungenau. Die Erläuterungen auf dieser Seite verwenden die passenden Begriffe.</p></figcaption></figure>
 
-`CONDITION_PO_UPDATE_EMPTY_COLUMN_CHECK` · version 2
+`CONDITION_PO_UPDATE_EMPTY_COLUMN_CHECK` · Version 2
 
-Wählen Sie eine gültige, von der Karte angebotene Tabelle und Spalte der Bestellung sowie den Operator „ist leer“. Bei einem vorhandenen übereinstimmenden Bestelldatensatz mit leerem Wert besteht die Bedingung die Prüfung; ein gefüllter Wert scheitert. Prüfen Sie zuerst die Bestellreferenz und die Zuordnung von Tabelle und Spalte. Der boolesche Wert `false` ist weiterhin ein vorhandener boolescher Wert; ein fehlender Bestelldatensatz ist ein eigener Datenfehler.
+Wählen Sie eine gültige PO-Tabelle und -Spalte aus, die von der Karte und dem Ist-Leer-Operator angeboten wird. Für einen vorhandenen übereinstimmenden Bestelldatensatz mit einem leeren Wert ist die Bedingung erfüllt; ein ausgefüllter Wert schlägt fehl. Überprüfen Sie zunächst die PO-Referenz und die Tabellen-/Spaltenzuordnung. Boolescher Wert `false` ist immer noch ein aktueller boolescher Wert; Ein fehlender Bestelldatensatz ist ein separater Datenfehler.
 
 <!-- workflow-card-example-condition_compare_unit_price_percent_per-20261021 -->
 
-### Prozentuale Toleranz je Preisbasis
+### Prozentuale Toleranz pro Preisbasis
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-14ec95131dfc-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-14ec95131dfc-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt.</p></figcaption></figure>
 
-`CONDITION_COMPARE_UNIT_PRICE_PERCENT_PER` · version 2
+`CONDITION_COMPARE_UNIT_PRICE_PERCENT_PER` · Version 2
 
-Beispiel: Bestell-Stückpreis `200`, Grundpreis `100` und konfigurierte Toleranz `1` ergeben einen wirksamen Satz von `(200 / 100) * (1 / 100) = 0.02`, also `2%`. Das Vergleichsband ist `196–204`. Gleichheit innerhalb der Toleranz akzeptiert einen Dokumentpreis von `203` und lehnt `210` ab. Gehen Sie nicht davon aus, dass diese Karte einer festen Toleranz von 1 % entspricht.
+Beispiel: Bestelleinheitspreis `200`, Grundpreis `100` und konfigurierte Toleranz `1` ergeben einen effektiven Satz von `(200 / 100) * (1 / 100) = 0.02` oder `2%`. Das Vergleichsband ist `196–204`. Gleichheit innerhalb der Toleranz akzeptiert einen Dokumentenpreis von `203` und lehnt `210` ab. Gehen Sie nicht davon aus, dass es sich bei dieser Karte um eine feste Toleranz von 1 % handelt.
 
 <!-- workflow-card-example-condition_compare_po_line_value-20261021 -->
 
-### Wert der Bestellposition gegenüber einer Referenz
+### Wert der Bestellposition im Vergleich zu einer Referenz
 
-<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-43a5d2686fb7-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind nicht konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-card-extra-43a5d2686fb7-de.png" alt="Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt." width="563"><figcaption><p>Kartenfelder in der angezeigten Version. Die Platzhalter sind noch nicht ausgefüllt.</p></figcaption></figure>
 
-`CONDITION_COMPARE_PO_LINE_VALUE` · version 2
+`CONDITION_COMPARE_PO_LINE_VALUE` · Version 2
 
-Wählen Sie die übereinstimmende Spalte der Bestellung `item_number`, Gleichheit und den Wert `DEMO-A`. Eine Position mit `DEMO-A` besteht die Prüfung; `DEMO-B` scheitert. Verwenden Sie nur Operatoren, die für den ausgewählten Datentyp unterstützt werden, und testen Sie fehlende Daten der abgeglichenen Position separat.
+Wählen Sie die übereinstimmende PO-Spalte `item_number`, Gleichheit und Wert `DEMO-A` aus. Eine Position mit `DEMO-A` besteht die Prüfung; `DEMO-B` schlägt fehl. Verwenden Sie nur Operatoren, die für den ausgewählten Datentyp unterstützt werden, und testen Sie fehlende Daten der abgeglichenen Position separat.
+
+
+## Aktueller Konfigurations- und Ergebnisvertrag
+
+[P1: Toleranzen und PO-Vergleich mit eindeutiger Referenz](../workflow-learning-path/tolerances-and-po.md)

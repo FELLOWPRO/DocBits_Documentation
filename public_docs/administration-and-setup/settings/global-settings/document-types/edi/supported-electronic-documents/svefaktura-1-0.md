@@ -29,6 +29,6 @@ DocBits hat für diesen Standard einen eigenen Formateintrag (genaue Bezeichnung
 
 ## Verwandte Themen
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Schweden](sweden.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

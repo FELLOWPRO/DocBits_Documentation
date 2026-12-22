@@ -1,6 +1,6 @@
 # Änderungsprotokoll
 
-Das **Änderungsprotokoll** zeichnet jede Änderung der Validierungseinstellungen auf. Es gehört zur [E-Rechnungs-Prüfung](./). Nur Organisationsadministratoren können es sehen.
+Das **Änderungsprotokoll** zeichnet jede Änderung der Validierungseinstellungen auf. Es gehört zur [E-Rechnungs-Prüfung](.). Nur Organisationsadministratoren können es sehen.
 
 Öffnen Sie den Tab **Änderungsprotokoll** neben **Regeln und Richtlinie**. Damit finden Sie heraus, wer eine Einstellung wann geändert hat, zum Beispiel wenn Rechnungen plötzlich blockiert werden.
 

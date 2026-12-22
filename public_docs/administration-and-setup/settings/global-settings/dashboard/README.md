@@ -36,7 +36,7 @@ Die folgenden Details sind enthalten:
 * **Verwendete Filter**: Bis zu drei aktive Filter erscheinen als Chips in einer Zeile. Wurden mehr Filter angewendet, zeigt ein **+N**-Chip, wie viele weitere es sind. Zeigen Sie auf die Filterzelle, um die vollständige Liste in einem Tooltip zu sehen. Filter mit dem Wert **None** werden nicht angezeigt.
 
 {% hint style="info" %}
-Um Dashboard-Daten zu exportieren, muss die Option **Dashboard-Daten exportieren** im Abschnitt [Allgemein](./#allgemein) aktiviert sein.
+Um Dashboard-Daten zu exportieren, muss die Option **Dashboard-Daten exportieren** im Abschnitt [Allgemein](.#allgemein) aktiviert sein.
 {% endhint %}
 
 ## **Aktion**

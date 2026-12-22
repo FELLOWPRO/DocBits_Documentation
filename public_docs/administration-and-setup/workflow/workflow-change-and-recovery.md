@@ -73,4 +73,4 @@ Bereits ausgeführte fachliche Aktionen benötigen eine eigene Korrektur im jewe
 | Wiederherstellung | Konkrete Vergleichskopie und wiederholte Prüfergebnisse |
 | Fachliche Wirkungen | Bereits erzeugte Aufgaben, Zustellungen und notwendige Korrekturen |
 
-[Lernweg](workflow-learning-path.md) · [Kontrollierte Aktivierung](workflow-go-live.md) · [Fehlerdiagnose](workflow-troubleshooting.md) · [Toleranzen und PO](masterclass/tolerances-and-po.md)
+[Lernweg](workflow-learning-path/README.md) · [Kontrollierte Aktivierung](workflow-go-live.md) · [Fehlerdiagnose](workflow-learning-path/workflow-troubleshooting.md) · [Toleranzen und PO](workflow-learning-path/tolerances-and-po.md)

@@ -47,6 +47,6 @@ Wählen Sie nach **Abgeschlossen** im Bericht **90D**. Die früheren Dokumente s
 
 ## Weiterführende Seiten
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Dashboard bedienen](touchless-dashboard.md)
 * [Kennzahlen und Berechnung](touchless-metrics.md)

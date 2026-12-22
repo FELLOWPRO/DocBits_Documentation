@@ -25,5 +25,5 @@ DocBits hat für diesen Standard einen eigenen Formateintrag (genaue Bezeichnung
 
 ## Verwandte Themen
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung International](international.md)

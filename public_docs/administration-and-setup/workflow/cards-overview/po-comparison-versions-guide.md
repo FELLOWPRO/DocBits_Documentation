@@ -45,4 +45,4 @@ Wählen Sie eine absolute Toleranz für einen festen Betrag und eine prozentuale
 
 Eine nicht übereinstimmende Bestellung, ein nicht numerischer Wert und eine falsche Geschäftsbedingung sind unterschiedliche Ergebnisse. Behandeln Sie fehlende Daten nicht als erfolgreichen Abgleich. Für Gebühren verwenden Sie [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md), was das Verhalten bei fehlenden Ladungen und v2/v3 separat erklärt.
 
-Fahren Sie mit dem [PO Matching Guide](../and/compare-with-purchase-order/po-matching-complete-guide.md)] und der individuellen Kartenreferenz für die übrigen Felder fort.
+Fahren Sie mit dem [PO Matching Guide](po-matching-complete-guide.md)] und der individuellen Kartenreferenz für die übrigen Felder fort.

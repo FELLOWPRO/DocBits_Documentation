@@ -90,4 +90,4 @@ Typ `001` entspricht **Factura A** (Rechnung an mehrwertsteuerpflichtige Käufer
 ## Verwandte Seiten
 
 * [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

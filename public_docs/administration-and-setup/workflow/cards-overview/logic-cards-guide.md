@@ -8,7 +8,7 @@ Verwenden Sie diese Karten im Advanced Workflow Builder, wo die ausgewählte Kar
 
 Eine aus dem Bedienfeld „Variablen“ ausgewählte Workflow-Variable der Organisation wird in allen Workflows gemeinsam genutzt und unabhängig von der Canvas gespeichert. Ein benanntes Tag, das von Konvertierungs-, JSON- und Tag-Vergleichskarten verwendet wird, gehört zum aktuellen Ausführungskontext. Durch das Erstellen eines Tags wird keine Organisationsvariable erstellt. Geben Sie den Tag-Namen ohne internes Speicherpräfix ein. Ein Dokumentfeld ist eine dritte, separate Datenquelle.
 
-Eine Organisationsvariable und ein Ausführungstag bleiben getrennt, auch wenn ihre Namen übereinstimmen. Wählen Sie ein kompatibles Variablenfeld aus oder geben Sie explizit den Wert an, den die empfangende Karte erwartet. Siehe [Variablen](../advanced-workflow/variables.md) für Organisationsumfang und sofortiges Speichern.
+Eine Organisationsvariable und ein Ausführungstag bleiben getrennt, auch wenn ihre Namen übereinstimmen. Wählen Sie ein kompatibles Variablenfeld aus oder geben Sie explizit den Wert an, den die empfangende Karte erwartet. Siehe [Variablen](../advanced-workflow-builder/variables.md) für Organisationsumfang und sofortiges Speichern.
 
 ## Aktionen für Organisationsvariablen
 

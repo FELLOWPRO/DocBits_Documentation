@@ -80,6 +80,6 @@ Auf einem schmalen Bildschirm, zum Beispiel auf einem Telefon, wird aus jedem Be
 
 ## Verwandte Seiten
 
-* [E-Rechnungs-Prüfung](./): akzeptierte Versionen, Profile und der Schweregrad jeder Regel.
+* [E-Rechnungs-Prüfung](.): akzeptierte Versionen, Profile und der Schweregrad jeder Regel.
 * [Prüfung je Dokumenttyp](validation-per-document-type.md): Prüfung aktivieren und Blockieren festlegen.
 * [Benachrichtigungsrouting](../notification-routing.md): wer welchen Befund bearbeitet.

@@ -45,8 +45,8 @@ Fehlt Ihnen die Berechtigung, zeigt DocBits eine Meldung, dass ein Organisations
 
 ## Verwandte Seiten
 
-* [E-Rechnungs-Prüfung](./)
+* [E-Rechnungs-Prüfung](.)
 * [Änderungsprotokoll](validation-change-log.md)
 * [Validierungs-Setup und akzeptierte Versionen](validation-setup.md)
 * [Prüfbericht](validation-report.md)
-* [E-Rechnungs-Validierung aktivieren oder deaktivieren](../#e-rechnungs-validierung-aktivieren-oder-deaktivieren)
+* [E-Rechnungs-Validierung aktivieren oder deaktivieren](..#e-rechnungs-validierung-aktivieren-oder-deaktivieren)

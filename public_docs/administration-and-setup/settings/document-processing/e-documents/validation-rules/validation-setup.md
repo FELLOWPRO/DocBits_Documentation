@@ -1,6 +1,6 @@
 # Validierungs-Setup und akzeptierte Versionen
 
-Diese Seite erklärt den Setup-Assistenten, die akzeptierten XRechnung-Versionen und die akzeptierten ZUGFeRD-/Factur-X-Profile der Seite [E-Rechnungs-Prüfung](./) (**Einstellungen → Dokumentenverarbeitung → E-Dokumente → E-Rechnungs-Prüfung**, Tab **Regeln und Richtlinie**). Nur Organisationsadministratoren können diese Einstellungen ändern.
+Diese Seite erklärt den Setup-Assistenten, die akzeptierten XRechnung-Versionen und die akzeptierten ZUGFeRD-/Factur-X-Profile der Seite [E-Rechnungs-Prüfung](.) (**Einstellungen → Dokumentenverarbeitung → E-Dokumente → E-Rechnungs-Prüfung**, Tab **Regeln und Richtlinie**). Nur Organisationsadministratoren können diese Einstellungen ändern.
 
 Wenn die Schnellprofile nicht zu Ihrem Ablauf passen, gehen Sie die [zwölf Fragen zur eigenen Konfiguration](validation-questions.md) durch.
 

@@ -27,4 +27,4 @@ DocBits stellt für ZUGFeRD 2.3.2 Einträge für Vorschau, Feldextraktion und Tr
 * [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
 * [ZUGFeRD-2.3.2-Feldzuordnung](../zugferd/README.md)
 * [ZUGFeRD-Konfiguration](../zugferd/configuration.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

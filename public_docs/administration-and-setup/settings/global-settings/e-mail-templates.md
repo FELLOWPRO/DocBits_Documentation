@@ -40,4 +40,4 @@ Klicken Sie im Editor auf **Send Test**, geben Sie eine **Receiver Email**-Adres
 
 ## **Vorlagen in Benachrichtigungen verwenden**
 
-Gespeicherte Vorlagen können mit [**E-Mail-Benachrichtigungs**](email-notification/)-Workflows verknüpft werden — zum Beispiel Genehmigungserinnerungen oder Statusänderungs-Updates.
+Gespeicherte Vorlagen können mit [**E-Mail-Benachrichtigungs**](email-notification)-Workflows verknüpft werden — zum Beispiel Genehmigungserinnerungen oder Statusänderungs-Updates.

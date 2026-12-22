@@ -103,4 +103,4 @@ Die obige Feldzuordnung gilt für ebInterface 6.0 und 6.1, die sich nur durch ih
 | ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Aktualisierte Validierungsregeln, verbesserte Unterstützung von Gutschriften und bessere Kompatibilität mit dem Peppol-Netzwerk für grenzüberschreitende Rechnungen. |
 
 ## Verwandte
-- [Unterstützte elektronische Dokumente](./)
+- [Unterstützte elektronische Dokumente](.)

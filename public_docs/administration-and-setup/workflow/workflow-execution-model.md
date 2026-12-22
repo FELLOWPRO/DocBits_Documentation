@@ -87,7 +87,7 @@ Kleinere Werte der **Ausführungsreihenfolge** laufen zuerst. Beispiel: Workflow
 
 **Change Status to → Trigger Workflows** kann eine weitere Workflow-Ausführung anstoßen. **Run Workflow** ruft einen ausgewählten Workflow auf. Beide Mechanismen benötigen bewusst gesetzte Bedingungen; sie sind keine Zusicherung einer einmaligen Ausführung. Begrenzen Sie Aufgaben und Exporte über einen fachlichen Bearbeitungszustand und prüfen Sie den zweiten Lauf ausdrücklich. Ein Erledigt-Merkmal allein ist bei gleichzeitigen Aufrufen kein allgemeiner Schutz vor Doppelverarbeitung.
 
-Weiter mit dem [Advanced-Geschäftsfall](advanced-workflow-case-study.md), dem [Übungspaket](workflow-training-kit.md) und der [Fehlerdiagnose](workflow-troubleshooting.md).
+Weiter mit dem [Advanced-Geschäftsfall](workflow-learning-path/advanced-workflow-case-study.md), dem [Übungspaket](workflow-learning-path/workflow-training-kit.md) und der [Fehlerdiagnose](workflow-learning-path/workflow-troubleshooting.md).
 
 ## Zustand und Ausführung getrennt am Bildschirm prüfen
 
@@ -101,4 +101,4 @@ Im [bestehenden Lernvideo Stufe 1](https://docbits-videos.fra1.cdn.digitaloceans
 
 Notieren Sie für Ihre Regel Anlass, Filter, Aktivzustand und Kartenversion. Prüfen Sie zwei aufeinanderfolgende Ausführungen und die Reihenfolge 100/200 mit einem tatsächlich gelesenen Folgefeld. Trennen Sie erwartete Folgeausführung und beobachteten Lauf.
 
-[Lernweg](workflow-learning-path.md)
+[Lernweg](workflow-learning-path/README.md)

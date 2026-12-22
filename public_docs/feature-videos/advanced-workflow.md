@@ -24,6 +24,6 @@ Eine eingehende Rechnung startet das Beispiel. Ein Gesamtbetrag über 1.000 füh
 
 ## Den eigenen Workflow aufbauen
 
-<a href="../administration-and-setup/workflow/advanced-workflow-builder.md" class="button primary">Zur Anleitung für Advanced Workflow</a>
+<a href="../administration-and-setup/workflow/advanced-workflow-builder/README.md" class="button primary">Zur Anleitung für Advanced Workflow</a>
 
 [Den eigenen Prozess mit DocBits besprechen](https://docbits.com/en/book-demo/)

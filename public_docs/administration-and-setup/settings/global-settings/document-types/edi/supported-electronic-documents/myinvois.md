@@ -29,5 +29,5 @@ DocBits hat einen eigenen Formateintrag für diesen Standard (genaue Bezeichnung
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Malaysia](malaysia.md)

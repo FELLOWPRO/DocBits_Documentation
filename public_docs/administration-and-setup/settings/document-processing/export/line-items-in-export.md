@@ -9,7 +9,7 @@ Was mit der Positionstabelle geschieht, wenn ein Dokument freigegeben und export
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Die Tabelle so, wie sie im Validierungsbildschirm steht: jede nicht versteckte [Tabellenspalte](../../global-settings/document-types/table-columns/README.md) jeder Zeile, mit Wert, formatiertem Wert und Konfidenz. |
 | **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (Infor ERP / SAP BODs) | Nicht die Rohtabelle. DocBits bildet daraus **Wareneingangszeilen** (receipt lines) und **Kostenzeilen** (cost lines) (siehe unten) und bildet sie mit dem unter [Exportieren nach INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md) konfigurierten Mapping auf die BOD-Felder ab. |
 
-Die Exportmethoden in der Tabelle sind die technischen Bezeichner der Exporttypen, die Sie unter [Export](./) konfigurieren. JSON-/XML-Methoden (Webhook, SFTP) senden die Tabelle unverändert. Die Infor-Methoden senden, was DocBits daraus für das ERP ableitet.
+Die Exportmethoden in der Tabelle sind die technischen Bezeichner der Exporttypen, die Sie unter [Export](.) konfigurieren. JSON-/XML-Methoden (Webhook, SFTP) senden die Tabelle unverändert. Die Infor-Methoden senden, was DocBits daraus für das ERP ableitet.
 
 ## Wareneingangszeilen und Kostenzeilen (Infor-Exporte)
 

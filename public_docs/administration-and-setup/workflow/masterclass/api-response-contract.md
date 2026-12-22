@@ -111,4 +111,4 @@ Identität: `18d06ca4-3aca-4e49-b75c-566ade2fcb10`
 
 Die HTTPS-Praxisnachweise stammen aus echten ausgewählten Läufen auf Dev vom 22. Oktober 2026, mit Kartenversion 2 und deutscher Oberfläche 10.77.5. Der Empfänger verarbeitete ausschließlich die angegebenen synthetischen Werte. Die Ergebnisse belegen diese HTTPS-Karte und die genannten Fälle. Ein Call-API-Aufruf, eine fachliche Buchung oder ein Callback mit Rückschreiben wurde damit nicht getestet.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

@@ -133,4 +133,4 @@ Der Dienst ergänzt im Laufprotokoll die Ergebnis- und Laufzeitausgabe. Diese zu
 | Import und Auswahl | Konkrete Version unter Einreichungen und tatsächliche Karte in der Auswahl |
 | Tatsächlicher Lauf mit `greeting=Hallo` | Dokumenttyp-Bedingung und Partnerkarte erfolgreich; `Hallo!`; Geschäftsdaten unverändert |
 
-Für fachliche Erweiterungen ergänzen Sie gezielte Fehlerfälle und dokumentieren jede reale Nebenwirkung. Weiter mit [Ergebnispfaden und Kontrollknoten](masterclass/control-nodes.md), [API-Aufrufen](masterclass/api-response-contract.md) und [Regressionstests](workflow-regression-tests.md).
+Für fachliche Erweiterungen ergänzen Sie gezielte Fehlerfälle und dokumentieren jede reale Nebenwirkung. Weiter mit [Ergebnispfaden und Kontrollknoten](workflow-learning-path/control-nodes.md), [API-Aufrufen](workflow-learning-path/api-response-contract.md) und [Regressionstests](workflow-regression-tests.md).

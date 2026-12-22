@@ -4,4 +4,4 @@ Dieser Abschnitt bietet einen detaillierten Überblick über alle Bestellungen. 
 
 <figure><img src="../../.gitbook/assets/s150-purchase-order-de.png" alt="Bestellübersicht mit deutschen Spaltenüberschriften und ausgeblendeten Bestelldaten."><figcaption><p>Bestellübersicht mit deutschen Spaltenüberschriften und ausgeblendeten Bestelldaten.</p></figcaption></figure>
 
-**Passende Anleitungen** · [Bestellnummer-Abgleich-Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Passende Anleitungen** · [Bestellnummer-Abgleich-Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

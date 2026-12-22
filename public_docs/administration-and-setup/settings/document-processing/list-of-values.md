@@ -2,7 +2,7 @@
 
 ## Überblick
 
-Eine Werteliste liefert vordefinierte Auswahlmöglichkeiten für ein Feld, etwa Rechnungstypen oder Währungen. Jeder Eintrag hat einen gespeicherten **Wert** und kann **Synonyme** sowie übersetzte **Bezeichnungen** haben. Verwenden Sie Listen, wenn Sie Dropdowns in den [Feldern](../global-settings/document-types/fields/) und die Feldvalidierung konfigurieren.
+Eine Werteliste liefert vordefinierte Auswahlmöglichkeiten für ein Feld, etwa Rechnungstypen oder Währungen. Jeder Eintrag hat einen gespeicherten **Wert** und kann **Synonyme** sowie übersetzte **Bezeichnungen** haben. Verwenden Sie Listen, wenn Sie Dropdowns in den [Feldern](../global-settings/document-types/fields) und die Feldvalidierung konfigurieren.
 
 Listen und Einträge können auf eine Unterorganisation begrenzt werden. Übersetzungen steuern die Bezeichnung, die für eine Sprache angezeigt wird; der zugrunde liegende Wert bleibt gleich.
 

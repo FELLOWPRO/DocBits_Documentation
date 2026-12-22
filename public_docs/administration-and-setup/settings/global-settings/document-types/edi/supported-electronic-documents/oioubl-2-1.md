@@ -34,6 +34,6 @@ DocBits hat einen eigenen Formateintrag für diesen Standard (genaue Bezeichnung
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Dänemark](denmark.md)
 * [Denmark OIOUBL](denmark-oioubl.md)

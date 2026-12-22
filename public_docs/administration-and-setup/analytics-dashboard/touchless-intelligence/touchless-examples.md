@@ -19,7 +19,7 @@ Dies ist ein Veranschaulichungsfall, getrennt von den Screenshots. Die Rechnung 
 Ändern Sie einen korrekt ausgelesenen Wert von 10,00 € nicht auf 9,00 €, nur damit er zu einer falschen Bestellung passt, und erweitern Sie keine Toleranz allein, um die Abweichung zu verdecken. Bestätigen Sie den vereinbarten Wert und korrigieren Sie die verantwortlichen Daten oder die Konfiguration. Ein Abgleichblocker zeigt, wo der Prozess gestoppt hat, nicht wer die Ursache gesetzt hat.
 {% endhint %}
 
-Die getrennte Betrachtung der Auslesequalität und die AP-Touchless-Berechnung finden Sie unter [Touchless Intelligence](./), die zu vergleichenden Nachweise unter [Document Trace](touchless-document-trace.md).
+Die getrennte Betrachtung der Auslesequalität und die AP-Touchless-Berechnung finden Sie unter [Touchless Intelligence](.), die zu vergleichenden Nachweise unter [Document Trace](touchless-document-trace.md).
 
 ## Drei eigene Demo-Bestellungen: passende Werte, Preis und Menge
 
@@ -39,7 +39,7 @@ Diese Bestellungen wurden eigens in **Dev** angelegt. Lieferant, Artikel und Rec
 
 ## Weiterführende Seiten
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Kennzahlen und Berechnung](touchless-metrics.md)
 * [Dashboard bedienen](touchless-dashboard.md)
 * [Lieferantendiagnose und Fehlermuster](touchless-supplier-diagnosis.md)

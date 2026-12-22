@@ -9,7 +9,7 @@ Bevor Sie eine Aufforderung mit einem Workflow verknüpfen:
 * Stellen Sie sicher, dass Ihre Aufforderung bereits erstellt wurde
 * Fügen Sie alle erforderlichen **Variablen** im Aufforderungstext ein
 
-Wenn Sie Hilfe beim Schreiben oder Speichern von Aufforderungen benötigen, lesen Sie den [Leitfaden zum Schreiben von Aufforderungen](../prompt-writing-guide.md) und die [Übersicht des Operator-Interfaces](../).
+Wenn Sie Hilfe beim Schreiben oder Speichern von Aufforderungen benötigen, lesen Sie den [Leitfaden zum Schreiben von Aufforderungen](../prompt-writing-guide.md) und die [Übersicht des Operator-Interfaces](..).
 
 ## Schritt 2: Einrichten des Workflows
 

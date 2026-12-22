@@ -85,4 +85,4 @@ flowchart LR
 
 Die Vergleichsmatrix zu ALL/ANY/OR wurde mit synthetischen Daten in Advanced Test geprüft. Zusätzlich belegt die oben beschriebene Gegenprobe einen gespeicherten tatsächlichen Dokumentlauf mit unerreichbarem Alternativzweig. In diesem Lauf wurde die Abschlussaktion nicht ausgeführt. Die übrigen Advanced-Test-Aktionen bleiben simuliert; externe Zustellung ist nicht belegt.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

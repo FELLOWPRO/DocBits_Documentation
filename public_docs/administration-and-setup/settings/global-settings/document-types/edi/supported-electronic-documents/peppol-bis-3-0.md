@@ -7,7 +7,7 @@ description: PEPPOL BIS 3.0 elektronische Dokumentenunterstützung in DocBits
 Verwenden Sie diese Seite, wenn Lieferanten Rechnungen als Peppol BIS Billing 3.0 senden, dem gängigen europäischen E-Rechnungsprofil. DocBits liest das UBL-XML und verwendet es für die Vorschau und die Rechnungsfelder.
 
 {% hint style="info" %}
-Das Lesen einer Peppol-Datei in DocBits verbindet Sie nicht mit dem Peppol-Netzwerk. Der Empfang von Dateien über einen Zugangspunkt ist eine separate Anbindung. Für Deutschland siehe auch [XRechnung](../xrechnung/). Peppol-Rechnungen, -Bestellungen, -Bestellantworten und -Lieferavise haben jeweils eigene Einträge.
+Das Lesen einer Peppol-Datei in DocBits verbindet Sie nicht mit dem Peppol-Netzwerk. Der Empfang von Dateien über einen Zugangspunkt ist eine separate Anbindung. Für Deutschland siehe auch [XRechnung](../xrechnung). Peppol-Rechnungen, -Bestellungen, -Bestellantworten und -Lieferavise haben jeweils eigene Einträge.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -43,6 +43,6 @@ DocBits hat einen eigenen Formateintrag für diesen Standard (genaue Bezeichnung
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung International](international.md)
-* [Peppol BIS Billing 3.0](../peppol-bis-billing-3.0/)
+* [Peppol BIS Billing 3.0](../peppol-bis-billing-3.0)

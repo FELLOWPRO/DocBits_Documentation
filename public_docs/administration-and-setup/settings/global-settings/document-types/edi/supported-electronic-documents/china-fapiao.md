@@ -96,4 +96,4 @@ Das Wurzelelement ist `<fapiao>` mit dem Namespace `urn:china:tax:fapiao:1.0`. D
 ## Siehe auch
 
 * [eDocs-Formate, Versionen und Länderanleitungen](README.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

@@ -102,4 +102,4 @@ Identität: `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Parameter und Verhalten wurden gegen den Dev-Katalog und die geprüfte Quellversion kontrolliert. Die fachlichen Prüffälle sind ein Abnahmeverfahren. Persönliche Freigaben, echte Datenänderungen und eine Auslieferung wurden für dieses Kapitel nicht durchgeführt.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

@@ -1,6 +1,6 @@
 # Regel-Schweregrade
 
-Jede Validierungsregel hat einen Schweregrad. Sie können den Schweregrad jeder Regel für Ihre Organisation ändern, zum Beispiel um ein kleines Formatierungsproblem eines guten Lieferanten zu tolerieren. Diese Seite gehört zur [E-Rechnungs-Prüfung](./). Nur Organisationsadministratoren können die Schweregrade ändern.
+Jede Validierungsregel hat einen Schweregrad. Sie können den Schweregrad jeder Regel für Ihre Organisation ändern, zum Beispiel um ein kleines Formatierungsproblem eines guten Lieferanten zu tolerieren. Diese Seite gehört zur [E-Rechnungs-Prüfung](.). Nur Organisationsadministratoren können die Schweregrade ändern.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207-de.png" alt="Die Karte Was bedeuten diese Schweregrade und darunter die Regeltabelle mit Filtern, dem Link zum Zurücksetzen und dem Schweregrad-Dropdown je Regel"><figcaption><p>Die Schweregrad-Erklärung und die Regeltabelle mit dem Schweregrad-Dropdown je Regel</p></figcaption></figure>
 

@@ -86,7 +86,7 @@ Siehe [Touchless with MCP](touchless-mcp.md) für die Aufrufe der Abgleichswerkz
 
 ## Verwandte Seiten
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [PO Matching Diagnosis](touchless-po-matching-diagnosis.md)
 * [Document Trace](touchless-document-trace.md)
 * [Change Proposals and Reports](touchless-change-proposals.md)

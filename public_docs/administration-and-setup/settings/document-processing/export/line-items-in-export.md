@@ -22,7 +22,7 @@ Een ERP-factuurregel is ofwel een **ontvangstregel** (receipt line), die een ink
 Voor Infor-exports is de regelitemtabel dus de *invoer* voor PO-matching en boekhouding; wat het ERP ontvangt, is het resultaat van die twee stappen. Een regel die noch PO-gematcht noch geboekt is, bereikt het ERP niet.
 
 {% hint style="warning" %}
-Om PO-matching te laten werken, moet de tabel de standaardkolommen **artikelnummer, eenheidsprijs, hoeveelheid en totaalbedrag** hebben. Als een daarvan verborgen is, toont het validatiescherm *Line Item Table is missing Mandatory column for PO* en kunnen er geen ontvangstregels worden opgebouwd.
+Om PO-matching te laten werken, moet de tabel de standaardkolommen **item number, unit price, quantity and total amount** hebben. Als een daarvan verborgen is, toont het validatiescherm *Line Item Table is missing Mandatory column for PO* en kunnen er geen ontvangstregels worden opgebouwd.
 {% endhint %}
 
 ## Verplichte kolommen en het goedkeuringsdialoogvenster

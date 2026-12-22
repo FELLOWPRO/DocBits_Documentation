@@ -35,7 +35,7 @@ Ajoutez une colonne lorsqu'une valeur doit être saisie pour chaque ligne et que
 * La colonne est **vide sur les documents existants**. Elle est remplie sur les documents téléversés ou redémarrés après la modification.
 * Pour les fournisseurs avec des **règles entraînées**, ouvrez l'un de leurs documents dans l'entraînement de tableau et associez la nouvelle colonne, sinon la colonne reste vide pour ce fournisseur. Voir [Defining tables and columns](../../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 * Pour l'extraction structurée par IA, réglez Use AI sur Oui pour la colonne personnalisée et vérifiez l'aperçu. Sa création seule ne la demande pas. Vérifiez les mappages et instructions du fournisseur, retraitez un document de test et contrôlez le résultat.
-* Ajoutez la colonne au **mapping d'export** si l'ERP doit la recevoir, voir [Export](../../../document-processing/export.md).
+* Ajoutez la colonne au **mapping d'export** si l'ERP doit la recevoir, voir [Export](../../../document-processing/export/README.md).
 
 ## Messages
 

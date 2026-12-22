@@ -4,12 +4,12 @@ Ce qu'il advient du tableau des éléments de ligne lorsqu'un document est appro
 
 ## Deux types d'exportation
 
-Les noms de méthodes d'exportation du tableau sont les identifiants techniques des types d'exportation que vous configurez sous [Exportation](export.md). Les méthodes JSON/XML (webhook, SFTP) envoient le tableau tel quel. Les méthodes Infor envoient ce que DocBits en déduit pour l'ERP.
+Les noms de méthodes d'exportation du tableau sont les identifiants techniques des types d'exportation que vous configurez sous [Exportation](./). Les méthodes JSON/XML (webhook, SFTP) envoient le tableau tel quel. Les méthodes Infor envoient ce que DocBits en déduit pour l'ERP.
 
 | Méthode d'exportation | Ce qui est envoyé pour le tableau |
 |---|---|
-| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Le tableau tel qu'il apparaît sur l'écran de validation : chaque [colonne de tableau](../global-settings/document-types/table-columns/README.md) non masquée de chaque ligne, avec la valeur, la valeur formatée et le niveau de confiance. |
-| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BOD Infor ERP / SAP) | Pas le tableau brut. DocBits en construit des **lignes de réception** et des **lignes de coût** (voir ci-dessous) et les mappe sur les champs du BOD avec le mappage configuré sous [Exportation vers INFOR](../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
+| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Le tableau tel qu'il apparaît sur l'écran de validation : chaque [colonne de tableau](../../global-settings/document-types/table-columns/README.md) non masquée de chaque ligne, avec la valeur, la valeur formatée et le niveau de confiance. |
+| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BOD Infor ERP / SAP) | Pas le tableau brut. DocBits en construit des **lignes de réception** et des **lignes de coût** (voir ci-dessous) et les mappe sur les champs du BOD avec le mappage configuré sous [Exportation vers INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
 
 ## Lignes de réception et lignes de coût (exportations Infor)
 
@@ -22,20 +22,20 @@ Une ligne de facture ERP est soit une **ligne de réception**, qui solde une ré
 Pour les exportations Infor, le tableau des éléments de ligne est donc l'*entrée* de la correspondance de bon de commande et de la comptabilité ; ce que l'ERP reçoit est le résultat de ces deux étapes. Une ligne qui n'est ni rapprochée d'un bon de commande ni comptabilisée n'atteint pas l'ERP.
 
 {% hint style="warning" %}
-Pour que la correspondance de bon de commande fonctionne, le tableau doit comporter les colonnes par défaut **numéro d'article, prix unitaire, quantité et montant total**. Si l'une d'elles est masquée, l'écran de validation affiche *Line Item Table is missing Mandatory column for PO* et aucune ligne de réception ne peut être construite.
+Pour que la correspondance de bon de commande fonctionne, le tableau doit comporter les colonnes par défaut **item number, unit price, quantity and total amount**. Si l'une d'elles est masquée, l'écran de validation affiche *Line Item Table is missing Mandatory column for PO* et aucune ligne de réception ne peut être construite.
 {% endhint %}
 
 ## Colonnes obligatoires et boîte de dialogue d'approbation
 
 Avant qu'un document puisse être approuvé, DocBits contrôle le tableau :
 
-1. Chaque colonne marquée **Obligatoire** (**Paramètres → Types de documents → Colonnes de tableau**) doit avoir une valeur dans chaque ligne.
-2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantité × prix unitaire + frais − remise`, à 0,02 près. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
+1. Chaque colonne marquée **Is Required** (**Settings → Document Types → Table Columns**) doit avoir une valeur dans chaque ligne.
+2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantity × unit price + charges − discount`, à 0,02 près. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
 3. La **somme des totaux de ligne** est comparée au montant net de l'en-tête. Un écart est un avertissement et ne bloque pas l'approbation.
 
-La boîte de dialogue d'approbation liste ce qui manque encore. Un administrateur peut désactiver tous les contrôles de tableau par type de document avec **Ignorer la validation du tableau** (Types de documents → Plus de paramètres) ; les totaux de ligne et les colonnes obligatoires ne sont alors plus contrôlés, les contrôles d'en-tête restent actifs.
+La boîte de dialogue d'approbation liste ce qui manque encore. Un administrateur peut désactiver tous les contrôles de tableau par type de document avec **Skip table validation** (Document Types → More Settings) ; les totaux de ligne et les colonnes obligatoires ne sont alors plus contrôlés, les contrôles d'en-tête restent actifs.
 
-Détail des messages : [Dépannage de l'extraction de table](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md), section « Messages sur le tableau ».
+Détail des messages : [Dépannage de l'extraction de table](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md), section « Messages sur le tableau ».
 
 ## Tableau vide
 
@@ -51,6 +51,6 @@ _Pour les partenaires disposant d'un accès API ou MCP : l'outil MCP `get_export
 
 ## Pages associées
 
-* [Exportation](export.md) : configurations et méthodes d'exportation
-* [Colonnes de Tableau](../global-settings/document-types/table-columns/README.md)
-* [Exportation vers INFOR](../../../infor-integration-and-configuration/exporting-to-infor/README.md) : mappages des champs BOD pour les lignes de réception, de coût et de taxe
+* [Exportation](./) : configurations et méthodes d'exportation
+* [Colonnes de Tableau](../../global-settings/document-types/table-columns/README.md)
+* [Exportation vers INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md) : mappages des champs BOD pour les lignes de réception, de coût et de taxe

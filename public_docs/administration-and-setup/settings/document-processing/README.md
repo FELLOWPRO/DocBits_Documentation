@@ -13,10 +13,10 @@ La plupart des domaines modifient le comportement pour **chaque nouveau document
 | [Recherche de données de référence](master-data-lookup.md) | Compare les valeurs extraites avec vos données de référence. | Lorsque des valeurs doivent être complétées ou contrôlées par rapport à des données de référence. |
 | [Listes de valeurs](list-of-values.md) | Listes de valeurs autorisées pour les champs. | Lorsqu'un champ ne doit accepter que des valeurs définies. |
 | [Gestion des règles](rule-manager/README.md) | Règles de résolution des écarts entre les données de la facture et celles de la commande. | Lorsque le rapprochement de commandes ou l'exportation nécessite vos propres règles de résolution. |
-| [Arbres de décision](decision-trees.md) | Routage et décisions basés sur des règles. | Lorsque des documents doivent être routés ou valorisés selon des conditions. |
+| [Arbres de décision](decision-trees/README.md) | Routage et décisions basés sur des règles. | Lorsque des documents doivent être routés ou valorisés selon des conditions. |
 | [Documents électroniques](e-documents/README.md) | Validation des factures électroniques (par exemple XRechnung, ZUGFeRD). | Lorsque les factures électroniques entrantes doivent être contrôlées par rapport aux normes. |
 | [Calcul de la date d'échéance](due-date-calculation.md) | Comment les dates d'échéance et d'escompte sont déduites des conditions de paiement. | Lorsque les dates d'échéance diffèrent de vos conditions de paiement. |
-| [Exportation](export.md) | Où et comment les documents traités sont exportés. | Lorsque les documents doivent quitter DocBits d'une autre manière. |
+| [Exportation](export/README.md) | Où et comment les documents traités sont exportés. | Lorsque les documents doivent quitter DocBits d'une autre manière. |
 | [Module](module/README.md) | Commutateurs des modules optionnels, par exemple commandes et finances. | Lorsqu'un module doit être activé ou désactivé. |
 | [Expiration des documents](documents-expiry.md) | Durée de conservation des documents avant leur suppression. | Lorsque les règles de conservation changent. |
 
@@ -27,5 +27,5 @@ La plupart des domaines modifient le comportement pour **chaque nouveau document
 | Du texte est manquant ou mal lu | [Paramètres OCR](ocr-settings.md) |
 | Une valeur doit être comparée à des données de référence | [Recherche de données de référence](master-data-lookup.md) ou [Listes de valeurs](list-of-values.md) |
 | Une date d'échéance est inattendue | [Calcul de la date d'échéance](due-date-calculation.md) |
-| Un document doit quitter DocBits | [Exportation](export.md) |
-| Une règle doit router ou modifier un document | [Arbres de décision](decision-trees.md) |
+| Un document doit quitter DocBits | [Exportation](export/README.md) |
+| Une règle doit router ou modifier un document | [Arbres de décision](decision-trees/README.md) |

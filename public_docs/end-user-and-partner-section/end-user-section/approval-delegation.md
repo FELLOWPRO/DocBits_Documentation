@@ -21,7 +21,7 @@ Use the sitemap search `/sitemap?q=Vertretung` to find the pages available to yo
 ## Plan your own deputy
 
 1. On **My delegation**, select **Set up delegation**. The **Represented person** field is fixed to **You**.
-2. Choose one **Period**. It covers whole days in the time zone shown, including the last day. Open the dialog again to add another period.
+2. Choose one **Period**. It covers whole days in the time zone shown, including the last day. The calendar stays open after you choose the last day so you can correct the period until you select another field. Open the dialog again to add another period.
 3. Under **Delegate**, search by name and select an available person.
 4. Check the preview. **Currently open: N** shows the number of open approvals only if the period includes today. Zero counts are omitted. The preview does not predict future counts.
 5. Select **Save deputy**. Delegation ends automatically after the last day.
@@ -40,7 +40,7 @@ To notify your delegate by email, select the email option before saving. It is o
 
 ### Change or revoke a delegation
 
-Open the calendar entry. Select **Edit deputy** to adjust the dates. If you return early, select **Revoke deputy**. The person being covered, their current team lead and organisation administrators can manage the rule. The deputy cannot change or revoke it.
+Open the calendar entry. Use the pencil icon (**Edit this delegation**) to adjust the dates. For your own delegation, the copy icon (**Copy to new dates**) keeps the deputy and settings and asks only for the first and last day. If you return early, use the trash icon (**Delete this delegation**). The person being covered, their current team lead and organisation administrators can manage the rule. The deputy cannot change or revoke it.
 
 ## Approve for someone else
 

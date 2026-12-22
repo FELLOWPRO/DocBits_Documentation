@@ -100,4 +100,4 @@ Les deux motifs sont classés sous le type de document électronique `PINT A-NZ`
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

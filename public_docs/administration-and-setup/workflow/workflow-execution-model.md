@@ -87,10 +87,10 @@ Les plus petites valeurs d’**ordre d’exécution** passent en premier. Par ex
 
 **Change Status to → Trigger Workflows** peut provoquer une autre exécution. **Run Workflow** appelle un workflow sélectionné. Les deux nécessitent des conditions réfléchies ; aucun ne garantit une exécution unique. Limitez les tâches et exports par l’état métier et testez explicitement un deuxième passage. Un indicateur de fin ne protège pas, à lui seul, contre tous les doublons simultanés.
 
-Poursuivez avec le [cas Advanced](advanced-workflow-case-study.md), le [kit de formation](workflow-training-kit.md) et le [diagnostic](workflow-troubleshooting.md).
+Poursuivez avec le [cas Advanced](workflow-learning-path/advanced-workflow-case-study.md), le [kit de formation](workflow-learning-path/workflow-training-kit.md) et le [diagnostic](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-01: Exercice et recette
 
 Notez événement, filtre, activation et version. Vérifiez deux exécutions puis l’ordre 100/200 avec un champ effectivement lu ensuite. Distinguez demande attendue et exécution observée.
 
-[Parcours](workflow-learning-path.md)
+[Parcours](workflow-learning-path/README.md)

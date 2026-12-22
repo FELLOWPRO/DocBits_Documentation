@@ -2,7 +2,7 @@
 
 ## Vue d'ensemble
 
-Une liste de valeurs fournit des choix prédéfinis pour un champ, par exemple des types de facture ou des devises. Chaque entrée possède une **Valeur** stockée et peut avoir des **Synonymes** et des **Étiquettes** traduites. Utilisez les listes lors de la configuration des listes déroulantes dans les [Champs](../global-settings/document-types/fields/) et pour la validation des champs.
+Une liste de valeurs fournit des choix prédéfinis pour un champ, par exemple des types de facture ou des devises. Chaque entrée possède une **Valeur** stockée et peut avoir des **Synonymes** et des **Étiquettes** traduites. Utilisez les listes lors de la configuration des listes déroulantes dans les [Champs](../global-settings/document-types/fields) et pour la validation des champs.
 
 Les listes et les entrées peuvent être limitées à une sous-organisation. Les traductions déterminent l'étiquette affichée pour une langue ; la valeur sous-jacente reste identique.
 

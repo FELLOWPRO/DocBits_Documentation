@@ -38,4 +38,4 @@ Identité: `bb773bc7-b258-49b9-b0e9-b1c28ac227cb`
 
 Des résultats sélectionnés de cartes et de nœuds ont été vérifiés avec des données synthétiques dans Advanced Test. Les réponses sont dans le kit. Les actions documentaires sont simulées ; elles ne prouvent ni exécution persistante ni livraison externe.
 
-[Poursuivre l’apprentissage](../workflow-learning-path.md) · [Kit de formation](../workflow-training-kit.md)
+[Poursuivre l’apprentissage](../workflow-learning-path/README.md) · [Kit de formation](../workflow-learning-path/workflow-training-kit.md)

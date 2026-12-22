@@ -84,4 +84,4 @@ dans l'espace de noms XML (le code `mod=55` pour NF-e et `mod=65` pour NFC-e son
 - [BRAZIL NFC-E](brazil-nfce.md)
 - [BRAZIL CT-E](brazil-cte.md)
 - [BRAZIL NFS-E](brazil-nfse.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

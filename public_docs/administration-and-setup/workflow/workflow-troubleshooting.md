@@ -22,7 +22,7 @@ Commencez par une exécution affectée. Notez organisation et environnement, nom
 
 ## Interpréter les messages
 
-Dans l’[exemple Advanced](advanced-workflow-case-study.md), un montant absent suit rouge vers la correction. Le traitement et OR peuvent réussir tandis que l’ensemble conserve l’erreur initiale. Une condition normalement fausse suit orange et peut terminer avec succès sur le chemin standard.
+Dans l’[exemple Advanced](workflow-learning-path/advanced-workflow-case-study.md), un montant absent suit rouge vers la correction. Le traitement et OR peuvent réussir tandis que l’ensemble conserve l’erreur initiale. Une condition normalement fausse suit orange et peut terminer avec succès sur le chemin standard.
 
 Deux connexions issues de la même source ne sont pas deux approbations indépendantes. Les jonctions évaluent les résultats connectés des sources. Examinez le flux complet : un test partiel depuis un nœud intermédiaire peut omettre des prédécesseurs requis.
 
@@ -30,7 +30,7 @@ Deux connexions issues de la même source ne sont pas deux approbations indépen
 
 1. Conserver le constat original et l’attente métier.
 2. Modifier précisément données ou configuration. Changer l’attente uniquement si l’exigence change.
-3. Répéter échec, cas positif et limites concernées avec le [kit](workflow-training-kit.md).
+3. Répéter échec, cas positif et limites concernées avec le [kit](workflow-learning-path/workflow-training-kit.md).
 4. Enregistrer la règle et vérifier son activation séparément.
 5. Comparer une nouvelle exécution réelle à l’ancienne. Les anciens journaux décrivent toujours leur révision d’origine.
 
@@ -40,7 +40,7 @@ Consignez cause, correction, résultat démontré et limites restantes. Séparez
 
 Commencez par invalid-number. Conservez la première erreur amount et le résultat error. Répétez avec above et comparez les nouvelles preuves. Gardez l’ancien constat ; traiter l’erreur avec succès ne suffit pas.
 
-[Parcours](workflow-learning-path.md)
+[Parcours](workflow-learning-path/README.md)
 
 ## Répéter les tests de carte avec un périmètre explicite
 

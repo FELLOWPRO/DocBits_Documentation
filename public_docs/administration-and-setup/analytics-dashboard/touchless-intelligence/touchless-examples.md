@@ -19,7 +19,7 @@ Il s'agit d'un cas illustratif, distinct des captures d'écran. La facture indiq
 Ne remplacez pas une valeur de 10,00 € correctement extraite par 9,00 € uniquement pour correspondre à une commande incorrecte, et n'élargissez pas une tolérance juste pour masquer l'écart. Confirmez la valeur convenue et corrigez la donnée ou la configuration responsable. Un blocage de correspondance indique où le processus s'est arrêté, pas qui l'a causé.
 {% endhint %}
 
-Voir [Touchless Intelligence](./) pour l'exemple distinct de qualité d'extraction et le calcul AP touchless, et [Trace du document](touchless-document-trace.md) pour les preuves à comparer.
+Voir [Touchless Intelligence](.) pour l'exemple distinct de qualité d'extraction et le calcul AP touchless, et [Trace du document](touchless-document-trace.md) pour les preuves à comparer.
 
 ## Trois PO de démonstration créés pour nous : valeurs concordantes, prix et quantité
 
@@ -39,7 +39,7 @@ Ces PO ont été créés spécialement en **Dev**. Le fournisseur, l'article et 
 
 ## Pages associées
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Indicateurs et calcul](touchless-metrics.md)
 * [Utiliser le tableau de bord](touchless-dashboard.md)
 * [Diagnostic fournisseur et clusters de problèmes](touchless-supplier-diagnosis.md)

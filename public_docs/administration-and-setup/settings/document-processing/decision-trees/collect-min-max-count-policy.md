@@ -29,4 +29,4 @@ Cette politique collecte toutes les règles correspondantes et sélectionne soit
    * Pour la même évaluation que ci-dessus, le résultat sera :
    * **Résultat** : **3** (puisque 3 règles correspondent).
 
-**Guides associés** · [Arbres de décision](README.md) · [P1 : suivre la table de décision jusqu’à l’affectation](../../../workflow/masterclass/decision-table-routing.md)
+**Guides associés** · [Arbres de décision](README.md) · [P1 : suivre la table de décision jusqu’à l’affectation](../../../workflow/workflow-learning-path/decision-table-routing.md)

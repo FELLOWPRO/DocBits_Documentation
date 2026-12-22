@@ -34,7 +34,7 @@ Les détails suivants sont inclus :
 * **Filtres utilisés** : jusqu'à trois filtres actifs apparaissent sous forme de pastilles sur une seule ligne. Si davantage de filtres ont été appliqués, une pastille **+N** indique combien il y en a en plus. Pointez la cellule des filtres pour afficher la liste complète dans une infobulle. Les filtres dont la valeur est **None** ne sont pas affichés.
 
 {% hint style="info" %}
-Pour exporter les données du tableau de bord, l'option **Exporter les données du tableau de bord** de la section [Général](./#general) doit être active.
+Pour exporter les données du tableau de bord, l'option **Exporter les données du tableau de bord** de la section [Général](.#general) doit être active.
 {% endhint %}
 
 ## **Action**

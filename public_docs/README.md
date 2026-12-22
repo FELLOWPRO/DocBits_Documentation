@@ -33,7 +33,7 @@ Du OCR/IDP à la logique métier, aux approbations et à Advanced Workflows.
 
 Bienvenue sur DocBits
 
-Vous trouverez ici des guides pour les [utilisateurs finaux](end-user-and-partner-section/end-user-section/), les [administrateurs](administration-and-setup/settings/) et les [partenaires](end-user-and-partner-section/partner-section/).
+Vous trouverez ici des guides pour les [utilisateurs finaux](end-user-and-partner-section/end-user-section), les [administrateurs](administration-and-setup/settings) et les [partenaires](end-user-and-partner-section/partner-section).
 
 [**DocBits**](https://www.docbits.com) **de** [**FELLOWPRO AG**](https://www.fellowpro.com) est une solution avancée de traitement intelligent des documents (IDP) conçue pour optimiser et automatiser la gestion des documents commerciaux. 
 
@@ -50,7 +50,7 @@ Voici un résumé de ses fonctionnalités et avantages uniques :
 2. **Intelligence en essaim**
    * Exploite la puissance de l'intelligence en essaim de l'IA pour offrir des bénéfices partagés à l'ensemble des clients.
    * Améliore l'entraînement des modèles de classification et d'extraction grâce aux contributions d'un large éventail d'utilisateurs.
-3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
+3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching)
    * Automatise le rapprochement des bons de commande avec les factures entrantes.
    * Garantit des transactions financières exactes et traite rapidement les écarts.
    * Prend en charge le rapprochement de différents types de documents, pas uniquement des factures.
@@ -60,10 +60,10 @@ Voici un résumé de ses fonctionnalités et avantages uniques :
    * Permet à l'équipe comptable fournisseurs de définir les comptes du grand livre.
 5. **Processus de validation et d'**[**approbation**](administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) **intégrés**
    * Propose des processus de validation intégrés pour garantir l'exactitude des données.
-   * Comprend des [workflows](administration-and-setup/workflow/) d'approbation pour simplifier le traitement des documents.
+   * Comprend des [workflows](administration-and-setup/workflow) d'approbation pour simplifier le traitement des documents.
 6. **Intégration transparente**
-   * S'intègre de manière transparente aux systèmes Infor IDM (Intelligent Document Management) et Infor ERP (Enterprise Resource Planning), y compris [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) et [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
-   * Prend en charge l'import de données par [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) ou par connexion [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) et l'export vers les modules ERP concernés.
+   * S'intègre de manière transparente aux systèmes Infor IDM (Intelligent Document Management) et Infor ERP (Enterprise Resource Planning), y compris [M3](infor-integration-and-configuration/importing-customer-master-data/m3) et [LN](infor-integration-and-configuration/importing-customer-master-data/ln).
+   * Prend en charge l'import de données par [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email) ou par connexion [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) et l'export vers les modules ERP concernés.
 7. **Interface conviviale**
    * [Recherche rapide](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Écran de validation](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Solution cloud sécurisée**

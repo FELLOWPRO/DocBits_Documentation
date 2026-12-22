@@ -100,4 +100,4 @@ L'élément racine est `<Invoice>` (ou `<CreditNote>`) dans l'espace de noms UBL
 - [Formats eDocs, versions et guides par pays](README.md)
 - [OIOUBL 2.1](oioubl-2-1.md)
 - [Peppol BIS 3.0](peppol-bis-3-0.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

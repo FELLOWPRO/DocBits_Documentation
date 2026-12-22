@@ -12,7 +12,7 @@ Voyez-la comme une équipe que vous gérez plutôt qu'un outil que vous manipule
 * Le plan est décomposé en **Problèmes** (tâches individuelles), chacun traité par un **agent Spécialiste** ou par un **humain**.
 * Les Spécialistes rendent compte de leurs résultats, et l'Orchestrateur synthétise le résultat final.
 
-Les _agents_ qui remplissent ces rôles ne sont pas figés : DocBits fournit un **DocBits Orchestrator** prêt à l'emploi ainsi que deux spécialistes par défaut, et vous pouvez créer les vôtres (voir [Agents](./#agents)).
+Les _agents_ qui remplissent ces rôles ne sont pas figés : DocBits fournit un **DocBits Orchestrator** prêt à l'emploi ainsi que deux spécialistes par défaut, et vous pouvez créer les vôtres (voir [Agents](.#agents)).
 
 Un déroulement type, de bout en bout : une facture arrive par e-mail → une Mission est créée → l'Orchestrateur la planifie et distribue des Problèmes aux spécialistes (classer, extraire, valider, rapprocher la commande) → une étape sensible s'arrête dans la **Boîte de réception** pour qu'un humain l'approuve → une fois approuvée, le document est exporté et la Mission se termine. Vous suivez l'ensemble depuis le **Tableau de bord**, regroupez les exécutions connexes dans des **Projets**, et intervenez via la **Boîte de réception** et les **Problèmes** dès qu'une décision humaine est requise.
 

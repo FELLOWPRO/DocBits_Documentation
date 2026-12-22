@@ -92,4 +92,4 @@ L'élément racine est `<Invoice>` (UBL 2.1) pour les factures et `<CreditNote>`
 ## Liens connexes
 
 - [Standards de facturation électronique pris en charge](README.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

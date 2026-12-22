@@ -32,7 +32,7 @@ Par exemple, deux lignes comparables produisent des résultats vrai et faux pour
 
 Utilisez les identifiants exacts des articles et des fournisseurs, la source de prix prévue et les unités correspondantes. Testez la correspondance de toutes les lignes, un résultat mitigé, des prix non comparables, des données de devis manquantes et un identifiant de fournisseur erroné. Vérifiez à la fois le résultat de la comparaison et quelles lignes ont été ignorées. Conservez l’approbation ou l’exportation derrière les contrôles commerciaux réellement requis ; une vérification d’identifiant réussie ne constitue pas une validation complète de l’approvisionnement.
 
-Voir [PO Matching](../and/compare-with-purchase-order/po-matching-complete-guide.md) pour les comparaisons de bons de commande et [Workflow Logs](../workflow-logs.md) pour le dépannage.
+Voir [PO Matching](po-matching-complete-guide.md) pour les comparaisons de bons de commande et [Workflow Logs](../workflow-logs.md) pour le dépannage.
 
 
 

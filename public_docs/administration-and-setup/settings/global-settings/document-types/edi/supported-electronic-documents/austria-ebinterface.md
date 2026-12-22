@@ -104,4 +104,4 @@ Le mappage des champs ci-dessus s’applique à ebInterface 6.0 et 6.1, qui ne d
 
 ## Voir aussi
 
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

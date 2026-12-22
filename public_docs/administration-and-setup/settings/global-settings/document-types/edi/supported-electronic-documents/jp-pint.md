@@ -42,5 +42,5 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 ## Voir aussi
 
 * [Japon](japan.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * JP PINT Self-Billing

@@ -102,5 +102,5 @@ Je vais modifier un workflow et montrer comment les tests enregistrés permetten
 
 ## Pages associées
 
-- [Créer et tester un Standard Workflow](standard-workflow-builder.md#standard-workflow-tutorial)
+- [Créer et tester un Standard Workflow](standard-workflow-builder/README.md#standard-workflow-tutorial)
 - [Tableau de bord des workflows](workflow-dashboard.md)

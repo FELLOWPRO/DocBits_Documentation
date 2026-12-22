@@ -42,4 +42,4 @@ DocBits lit le XML d’une facture déclarée et en extrait les champs. DocBits 
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Guide du pays Arabie saoudite](saudi-arabia.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

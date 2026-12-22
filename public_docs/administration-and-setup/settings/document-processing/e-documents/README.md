@@ -20,7 +20,7 @@ Accédez à **Paramètres → Traitement des documents → Types de document**, 
 
 * **Valider les factures électroniques entrantes**
 
-  Si le traitement continue malgré une erreur dans le rapport, vérifiez l’option **Blocage** du type de document. Quand elle est désactivée, DocBits enregistre l’erreur et poursuit le traitement. [Valider les factures électroniques avec les règles de KoSIT](validation-rules/)
+  Si le traitement continue malgré une erreur dans le rapport, vérifiez l’option **Blocage** du type de document. Quand elle est désactivée, DocBits enregistre l’erreur et poursuit le traitement. [Valider les factures électroniques avec les règles de KoSIT](validation-rules)
 * **Notifier le fournisseur en cas de rejet**
 
   Vérifiez cette option même si le blocage est désactivé. Choisissez l’agent chargé de chaque anomalie dans **Actions**. Le rejet manuel enregistre le motif sans envoyer de courriel. Avant de contacter le fournisseur, vérifiez si la validation automatique a déjà déclenché une notification. [Routage des notifications](notification-routing.md)

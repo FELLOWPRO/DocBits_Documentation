@@ -1,6 +1,6 @@
 # Journal des modifications
 
-Le **journal des modifications** enregistre chaque changement des paramètres de validation. Il fait partie de [Validation des factures électroniques](./). Seuls les administrateurs de l'organisation peuvent le voir.
+Le **journal des modifications** enregistre chaque changement des paramètres de validation. Il fait partie de [Validation des factures électroniques](.). Seuls les administrateurs de l'organisation peuvent le voir.
 
 Ouvrez l'onglet **Journal des modifications** à côté de **Règles et politique**. Utilisez-le pour savoir qui a modifié un paramètre et quand, par exemple lorsque des factures sont soudainement bloquées.
 

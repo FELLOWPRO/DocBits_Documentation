@@ -84,4 +84,4 @@ DocBits détecte les documents BRAZIL NFC-E via le motif `<mod>65</mod>` dans le
 - [BRAZIL NF-E](brazil-nfe.md)
 - [BRAZIL CT-E](brazil-cte.md)
 - [BRAZIL NFS-E](brazil-nfse.md)
-- [Documents électroniques pris en charge](./)
+- [Documents électroniques pris en charge](.)

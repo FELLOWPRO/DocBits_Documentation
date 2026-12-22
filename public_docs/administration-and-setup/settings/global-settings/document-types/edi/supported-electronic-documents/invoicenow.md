@@ -43,4 +43,4 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 
 * [Singapour](singapore.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

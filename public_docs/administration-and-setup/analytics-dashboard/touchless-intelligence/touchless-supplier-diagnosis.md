@@ -86,7 +86,7 @@ Voir [Touchless avec MCP](touchless-mcp.md) pour les appels d'outils du rapproch
 
 ## Pages connexes
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Diagnostic du rapprochement avec le BC](touchless-po-matching-diagnosis.md)
 * [Document Trace](touchless-document-trace.md)
 * [Change Proposals et rapports](touchless-change-proposals.md)

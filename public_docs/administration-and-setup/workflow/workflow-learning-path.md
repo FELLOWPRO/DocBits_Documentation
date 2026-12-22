@@ -36,7 +36,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** Vous savez dire quand une règle est seulement prise en compte et quelle preuve sépare une simulation d’une exécution sur un document réel.
 
-**Pour aller plus loin:** [Quand mon workflow s’exécute-t-il ?](workflow-execution-model.md) · [Changer le statut sans relancer le workflow](masterclass/status-and-reentry.md)
+**Pour aller plus loin:** [Quand mon workflow s’exécute-t-il ?](workflow-learning-path/workflow-execution-model.md) · [Changer le statut sans relancer le workflow](workflow-learning-path/status-and-reentry.md)
 
 ## 2. Votre première règle <a href="#level-2" id="level-2"></a>
 
@@ -52,7 +52,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** REVIEW n’est atteint qu’avec 1000.01, un montant absent apparaît comme une erreur et non comme un résultat ordinaire sous le seuil, et la règle est de nouveau désactivée à la fin.
 
-**Pour aller plus loin:** [Cas métier Advanced : routage des factures](advanced-workflow-case-study.md) · [Kit d’exercices workflow](workflow-training-kit.md)
+**Pour aller plus loin:** [Cas métier Advanced : routage des factures](workflow-learning-path/advanced-workflow-case-study.md) · [Kit d’exercices workflow](workflow-learning-path/workflow-training-kit.md)
 
 ## 3. Champs, types et limites <a href="#level-3" id="level-3"></a>
 
@@ -68,7 +68,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** Vous expliquez vrai, faux et erreur à partir de la valeur, du type, de la référence et des données présentes. Dans la version 5 de la carte de commande, un document sans ligne comparable est une erreur de données et non une approbation réussie.
 
-**Pour aller plus loin:** [Field is, Docfield is et comparer deux champs](masterclass/field-conditions.md) · [Rendre les tolérances et la référence de commande non ambiguës](masterclass/tolerances-and-po.md)
+**Pour aller plus loin:** [Field is, Docfield is et comparer deux champs](workflow-learning-path/field-conditions.md) · [Rendre les tolérances et la référence de commande non ambiguës](workflow-learning-path/tolerances-and-po.md)
 
 ## 4. Règles métier et approbations <a href="#level-4" id="level-4"></a>
 
@@ -92,7 +92,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** Vous distinguez responsabilité, tâche, notification et approbation réelle ; A → approbation → B → approbation s’est produit dans cet ordre ; un refus de A a empêché l’export ; et un destinataire manquant n’a pas été compté comme une approbation terminée.
 
-**Pour aller plus loin:** [Suivre la table de décision jusqu’à l’affectation](masterclass/decision-table-routing.md) · [Distinguer affectation, tâche et approbation séquentielle](masterclass/assignment-task-sequential.md)
+**Pour aller plus loin:** [Suivre la table de décision jusqu’à l’affectation](workflow-learning-path/decision-table-routing.md) · [Distinguer affectation, tâche et approbation séquentielle](workflow-learning-path/assignment-task-sequential.md)
 
 ## 5. Contrôle Advanced et sous-workflows <a href="#level-5" id="level-5"></a>
 
@@ -108,7 +108,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** Vous expliquez la différence du cas MERGE-04 entre test et exécution de l’étape 2, la façon dont les sources sont comptées et où va une erreur. Un appel Run Workflow au vert exige tout de même une vérification dans la cible. V2 désigne ici la deuxième version du graphe de l’étude de cas : la carte de statut de chaque chemin mène directement à la carte de clôture commune, sans nœud OR en attente.
 
-**Pour aller plus loin:** [Bien connecter Wait ALL, Wait ANY et OR](masterclass/control-nodes.md) · [Comprendre Run Workflow, les conditions de cible et les erreurs](masterclass/run-workflow.md) · [Cas métier Advanced : routage des factures](advanced-workflow-case-study.md)
+**Pour aller plus loin:** [Bien connecter Wait ALL, Wait ANY et OR](workflow-learning-path/control-nodes.md) · [Comprendre Run Workflow, les conditions de cible et les erreurs](workflow-learning-path/run-workflow.md) · [Cas métier Advanced : routage des factures](workflow-learning-path/advanced-workflow-case-study.md)
 
 ## 6. Calcul, intégration et export <a href="#level-6" id="level-6"></a>
 
@@ -124,7 +124,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** Les valeurs suivantes dans le champ, la réception chez le destinataire et le traitement dans l’ERP ont chacun leur propre preuve. Une simulation ou un export mis en file n’est pas une livraison.
 
-**Pour aller plus loin:** [Calculer des tableaux et vérifier la dépendance à la regex](masterclass/table-calculations.md) · [Vérifier l’appel API et la réutilisation de la réponse](masterclass/api-response-contract.md) · [Variantes d’export, tâches ouvertes et statut de clôture](masterclass/export-lifecycle.md)
+**Pour aller plus loin:** [Calculer des tableaux et vérifier la dépendance à la regex](workflow-learning-path/table-calculations.md) · [Vérifier l’appel API et la réutilisation de la réponse](workflow-learning-path/api-response-contract.md) · [Variantes d’export, tâches ouvertes et statut de clôture](workflow-learning-path/export-lifecycle.md)
 
 ## 7. Gestion des changements et exploitation experte <a href="#level-7" id="level-7"></a>
 
@@ -140,7 +140,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 **Critère de fin:** Vous savez accepter la modification, restaurer la configuration enregistrée et comparer une nouvelle exécution documentaire avec ses preuves. Notez la cause, la correction et les limites qui subsistent.
 
-**Pour aller plus loin:** [Diagnostiquer méthodiquement les erreurs de workflow](workflow-troubleshooting.md) · [Comprendre les cartes et les configurer de façon fiable](card-reference-standard.md)
+**Pour aller plus loin:** [Diagnostiquer méthodiquement les erreurs de workflow](workflow-learning-path/workflow-troubleshooting.md) · [Comprendre les cartes et les configurer de façon fiable](workflow-learning-path/card-reference-standard.md)
 
 ## Vérifier ses connaissances
 
@@ -154,6 +154,6 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 ## Consigner ce que vous avez accepté
 
-Téléchargez `workflow-training-kit-v2.zip` depuis le [kit d’exercices workflow](workflow-training-kit.md), décompressez-le et ouvrez `acceptance-record-template.json`. C’est un registre vierge et non quelque chose à importer ; la même archive contient aussi les données, les attentes et les réponses de test enregistrées auxquelles les niveaux se réfèrent.
+Téléchargez `workflow-training-kit-v2.zip` depuis le [kit d’exercices workflow](workflow-learning-path/workflow-training-kit.md), décompressez-le et ouvrez `acceptance-record-template.json`. C’est un registre vierge et non quelque chose à importer ; la même archive contient aussi les données, les attentes et les réponses de test enregistrées auxquelles les niveaux se réfèrent.
 
 Notez ce que vous avez testé et comment vous le savez : le scénario, la configuration (empreinte de l’export du workflow, versions des cartes), ce que vous attendiez, ce que vous avez observé et le type de preuve dont vous disposez. Gardez séparés un test dans Advanced Test, une vérification isolée de la source, une exécution sur document réel, la réception chez le destinataire et le traitement dans l’ERP, et laissez ouverts les étapes que vous n’avez pas testées.

@@ -9,7 +9,7 @@ Avant de lier une invite à un flux de travail :
 * Assurez-vous que votre invite est déjà créée
 * Incluez toutes les **variables** nécessaires dans le corps de l'invite.
 
-Si vous avez besoin d'aide pour rédiger ou enregistrer des invites, consultez le [Guide d'écriture d'invite](../prompt-writing-guide.md) et [Aperçu de l'interface de l'opérateur](../).
+Si vous avez besoin d'aide pour rédiger ou enregistrer des invites, consultez le [Guide d'écriture d'invite](../prompt-writing-guide.md) et [Aperçu de l'interface de l'opérateur](..).
 
 ## Étape 2 : Configurer le flux de travail
 

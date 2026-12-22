@@ -2,7 +2,7 @@
 
 Lorsque DocBits rejette une facture électronique, vous pouvez lire exactement pourquoi. Le **rapport de validation** liste chaque résultat en langage clair, vous indique quoi corriger et affiche l'étape suivante. Vous l'ouvrez depuis le document, pas depuis les paramètres. L'écran où vous le trouvez est décrit dans [L'écran d'erreur d'une facture électronique rejetée](validation-error-screen.md).
 
-Cette page s'adresse aux personnes qui traitent les factures. Les administrateurs définissent les règles sur la page [Validation des factures électroniques](./) et choisissent pour chaque type de document si un contrôle échoué bloque la facture, voir [Validation pour chaque type de document](validation-per-document-type.md).
+Cette page s'adresse aux personnes qui traitent les factures. Les administrateurs définissent les règles sur la page [Validation des factures électroniques](.) et choisissent pour chaque type de document si un contrôle échoué bloque la facture, voir [Validation pour chaque type de document](validation-per-document-type.md).
 
 ## Quand un document passe en erreur
 
@@ -82,6 +82,6 @@ Sur un écran étroit, par exemple sur un téléphone, chaque résultat devient 
 
 ## Pages associées
 
-* [Validation des factures électroniques](./) : versions et profils acceptés, gravité de chaque règle.
+* [Validation des factures électroniques](.) : versions et profils acceptés, gravité de chaque règle.
 * [Validation pour chaque type de document](validation-per-document-type.md) : activer la validation et définir le blocage.
 * [Routage des notifications](../notification-routing.md) : qui traite quel résultat.

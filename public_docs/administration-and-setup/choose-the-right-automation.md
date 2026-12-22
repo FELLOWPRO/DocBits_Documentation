@@ -10,12 +10,12 @@ DocBits propose plusieurs moyens de modifier, de contrôler et d'acheminer les d
 
 | Je veux … | Utiliser | Pourquoi |
 | --- | --- | --- |
-| Nettoyer ou réécrire une valeur (suppression d'espaces, préfixe, format de date, mappage d'unités, valeur par défaut) | [Règles de transformation](settings/global-settings/document-types/transformation-rules/) | Sans code, aperçu en direct, exécution à chaque passage et à chaque enregistrement |
+| Nettoyer ou réécrire une valeur (suppression d'espaces, préfixe, format de date, mappage d'unités, valeur par défaut) | [Règles de transformation](settings/global-settings/document-types/transformation-rules) | Sans code, aperçu en direct, exécution à chaque passage et à chaque enregistrement |
 | S'assurer que les données sont complètes et plausibles, et bloquer les documents qui ne le sont pas | [Règles de validation personnalisées](settings/global-settings/document-types/custom-validation-rules.md) | Contrôles déclaratifs, erreur ou avertissement, bloquent l'export automatique |
 | Rapprocher les lignes de facture des lignes de bon de commande | [Règles de correspondance des bons de commande](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Ensembles de règles avec tolérances, solutions de repli et diagramme visuel |
 | Faire ce qu'une règle ne sait pas exprimer : une recherche, un calcul sur plusieurs champs et tableaux, une tâche, un changement de statut à un moment précis | [Script](settings/global-settings/document-types/script/README.md) | Python à 13 points de déclenchement du flux |
-| Décider **de la suite** à donner à un document : attribuer, approuver, créer une tâche, envoyer un e-mail, exporter, appeler une API | [Standard Workflow](workflow/standard-workflow-builder.md) | Cartes When / And / Then sur les événements de statut |
-| Faire de même avec des branches, plusieurs conditions et des chemins d'erreur | [Advanced Workflow](workflow/advanced-workflow-builder.md) | Graphe visuel de nœuds |
+| Décider **de la suite** à donner à un document : attribuer, approuver, créer une tâche, envoyer un e-mail, exporter, appeler une API | [Standard Workflow](workflow/standard-workflow-builder/README.md) | Cartes When / And / Then sur les événements de statut |
+| Faire de même avec des branches, plusieurs conditions et des chemins d'erreur | [Advanced Workflow](workflow/advanced-workflow-builder/README.md) | Graphe visuel de nœuds |
 | Besoin d'une action qu'aucune carte intégrée ne propose | [Workflow SDK (Card SDK)](workflow/card-sdk.md) | Votre propre carte, examinée par DocBits |
 
 **Règle pratique : utilisez l'outil le moins puissant qui fait le travail.** D'abord les règles, ensuite un script, en dernier un workflow ou une carte SDK. Les règles sont plus faciles à lire, plus faciles à tester et ne peuvent pas endommager un document ; le code peut faire davantage et demande donc plus de soin.
@@ -74,7 +74,7 @@ Un workflow qui écrit dans un champ se comporte comme une personne qui enregist
 * **Elles s'exécutent** au premier passage de transformation, lors d'un passage optionnel après la recherche dans les données de base, de nouveau après le rapprochement avec le bon de commande, et à chaque enregistrement. L'écran de validation affiche un aperçu.
 * **Elles peuvent** modifier les champs d'en-tête, les colonnes et les lignes de tableau, ainsi que la sous-organisation. Chaque règle peut être limitée à certains fournisseurs ou conditions.
 * **Elles ne peuvent pas** bloquer un document, appeler d'autres systèmes, utiliser des recherches dans les données de base ni créer de tâches. Une règle qui ne peut pas être appliquée laisse la valeur telle quelle.
-* **En savoir plus :** [Règles de transformation](settings/global-settings/document-types/transformation-rules/)
+* **En savoir plus :** [Règles de transformation](settings/global-settings/document-types/transformation-rules)
 
 ### Règles de validation personnalisées
 
@@ -106,7 +106,7 @@ Un workflow qui écrit dans un champ se comporte comme une personne qui enregist
 * **Il s'exécute** lorsqu'un document atteint un statut que vous avez choisi, donc après la validation. Il peut aussi démarrer depuis un web hook, une planification ou manuellement.
 * **Il peut** exécuter une chaîne de cartes : **When** (démarrage), **And** (conditions, toutes doivent être remplies), **Then** (actions dans l'ordre).
 * **Il ne peut pas** créer de branches, attendre plusieurs conditions ni réagir à l'erreur d'une carte dans un chemin distinct. Utilisez pour cela un Advanced Workflow.
-* **En savoir plus :** [Standard Workflow](workflow/standard-workflow-builder.md)
+* **En savoir plus :** [Standard Workflow](workflow/standard-workflow-builder/README.md)
 
 ### Workflow avancé
 
@@ -114,7 +114,7 @@ Un workflow qui écrit dans un champ se comporte comme une personne qui enregist
 * **Il s'exécute** sur les mêmes événements qu'un Standard Workflow. Il nécessite l'abonnement DocFlow Advanced.
 * **Il peut** utiliser les mêmes cartes qu'un Standard Workflow, plus des cartes de logique et de variables, représentées sous forme de graphe.
 * **Il ne peut pas** agir avant la validation : il démarre après un changement de statut. La logique préalable à la validation relève d'un script ou d'une règle.
-* **En savoir plus :** [Advanced Workflow](workflow/advanced-workflow-builder.md)
+* **En savoir plus :** [Advanced Workflow](workflow/advanced-workflow-builder/README.md)
 
 ### SDK de workflow (Card SDK)
 
@@ -149,7 +149,7 @@ Un workflow qui écrit dans un champ se comporte comme une personne qui enregist
 
 ## Pages associées
 
-* [Règles de transformation](settings/global-settings/document-types/transformation-rules/)
+* [Règles de transformation](settings/global-settings/document-types/transformation-rules)
 * [Règles de validation personnalisées](settings/global-settings/document-types/custom-validation-rules.md)
 * [Règles de correspondance des bons de commande](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

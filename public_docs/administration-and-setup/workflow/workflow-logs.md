@@ -1,6 +1,6 @@
 # Journaux de workflow
 
-Pour des explications commentées de la vue avancée des journaux, regardez [Trouver la bonne exécution](advanced-workflow-videos.md#find-the-relevant-execution) et [Suivre les nœuds et diagnostiquer](advanced-workflow-videos.md#trace-nodes-and-diagnose).
+Pour des explications commentées de la vue avancée des journaux, regardez [Trouver la bonne exécution](advanced-workflow-builder/videos.md#find-the-relevant-execution) et [Suivre les nœuds et diagnostiquer](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose).
 
 ## **Aperçu**
 

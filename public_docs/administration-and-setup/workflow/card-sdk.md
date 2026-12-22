@@ -13,4 +13,4 @@ Le **Kit de développement logiciel pour cartes** permet aux partenaires et aux 
 
 Une fois validées et acceptées, vos cartes personnalisées apparaissent dans la bibliothèque **Ajouter une carte** aux côtés des cartes intégrées.
 
-**Guides associés** · [Quand mon workflow s’exécute-t-il ?](workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](workflow-troubleshooting.md)
+**Guides associés** · [Quand mon workflow s’exécute-t-il ?](workflow-learning-path/workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](workflow-learning-path/workflow-troubleshooting.md)

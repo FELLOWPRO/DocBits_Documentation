@@ -333,4 +333,4 @@ Pour arrêter une commande (p. ex. un doublon ou un message qui n'est pas une vr
 
 Si DocBits détecte qu'une commande pourrait être un **doublon** d'une commande antérieure (même client et même numéro de commande, ou positions très similaires), une bannière propose **Rejeter comme doublon**, **Voir les doublons** et **Poursuivre quand même**.
 
-**Guides associés** · [Outils de Correspondance de Bon de Commande](purchase-order-matching/purchase-order-matching-tools.md) · [préciser la référence des tolérances et comparaisons PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guides associés** · [Outils de Correspondance de Bon de Commande](purchase-order-matching/purchase-order-matching-tools.md) · [préciser la référence des tolérances et comparaisons PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

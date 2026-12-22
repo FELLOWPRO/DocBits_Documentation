@@ -33,4 +33,4 @@ Les factures simplifiées aux particuliers utilisent à la place [ZATCA SIMPLIFI
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Guide du pays Arabie saoudite](saudi-arabia.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

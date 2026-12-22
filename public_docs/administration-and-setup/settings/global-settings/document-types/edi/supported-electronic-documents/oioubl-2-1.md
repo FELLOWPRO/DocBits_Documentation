@@ -34,6 +34,6 @@ DocBits dispose d’une entrée de format dédiée pour cette norme (libellé ex
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * [Guide Danemark](denmark.md)
 * [Denmark OIOUBL](denmark-oioubl.md)

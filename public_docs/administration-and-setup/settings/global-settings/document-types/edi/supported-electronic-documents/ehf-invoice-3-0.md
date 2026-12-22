@@ -37,5 +37,5 @@ Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni u
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

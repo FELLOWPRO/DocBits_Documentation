@@ -33,6 +33,6 @@ DocBits dispose d’une entrée de format dédiée pour cette norme (libellé ex
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * [Guide Corée du Sud](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

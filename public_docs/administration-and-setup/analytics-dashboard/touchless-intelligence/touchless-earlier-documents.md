@@ -47,6 +47,6 @@ Après **Complété**, sélectionnez **90D** dans le rapport. Les documents ant�
 
 ## Pages associées
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Utiliser le tableau de bord](touchless-dashboard.md)
 * [Indicateurs et calcul](touchless-metrics.md)

@@ -41,5 +41,5 @@ Chaque entrée du tableau dispose de sa propre règle avec classification, trans
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)
 * [Guide Pologne](poland.md)

@@ -37,4 +37,4 @@ DocBits fournit des entrées Preview, Field Extraction et Transformation pour ZU
 
 * [Correspondance des champs ZUGFeRD 1.0](../zugferd/README.md)
 * [Configuration ZUGFeRD](../zugferd/configuration.md)
-* [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](.)

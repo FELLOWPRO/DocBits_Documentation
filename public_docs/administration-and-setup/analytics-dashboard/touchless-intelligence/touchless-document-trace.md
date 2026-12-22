@@ -94,7 +94,7 @@ Voir [Touchless avec MCP](touchless-mcp.md) pour les appels d'outils corresponda
 
 ## Pages associées
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Diagnostic fournisseur et clusters de problèmes](touchless-supplier-diagnosis.md)
 * [Diagnostic du rapprochement avec le BC](touchless-po-matching-diagnosis.md)
 

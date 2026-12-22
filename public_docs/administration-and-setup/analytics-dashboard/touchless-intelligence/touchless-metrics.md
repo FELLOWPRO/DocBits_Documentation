@@ -138,7 +138,7 @@ Uitkomsten worden **elke 15 minuten opnieuw berekend**. De uitkomst van een docu
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Het dashboard gebruiken](touchless-dashboard.md)
 * [Uitgewerkte voorbeelden: prijs en aantal](touchless-examples.md)
 * [Leveranciersdiagnose en probleemclusters](touchless-supplier-diagnosis.md)

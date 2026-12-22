@@ -2,11 +2,11 @@
 
 ## **Overzicht**
 
-Als uw geëxtraheerde tabel de **Korting** of **Kortingspercentage** kolom bevat, zal **DocBits** automatisch de bijbehorende korting toepassen op de eenheidsprijs tijdens de verwerking in het [**Inkooporder Matching scherm**.](./)
+Als uw geëxtraheerde tabel de **Korting** of **Kortingspercentage** kolom bevat, zal **DocBits** automatisch de bijbehorende korting toepassen op de eenheidsprijs tijdens de verwerking in het [**Inkooporder Matching scherm**.](.)
 
 ## Uitzonderingen
 
-Kortingen worden niet automatisch toegepast wanneer de Meerdere Matches functie wordt gebruikt. Meer informatie over de Meerdere Matches functie is [hier](./#meerdere-matches) te vinden.
+Kortingen worden niet automatisch toegepast wanneer de Meerdere Matches functie wordt gebruikt. Meer informatie over de Meerdere Matches functie is [hier](.#meerdere-matches) te vinden.
 
 ## Korting Berekening
 

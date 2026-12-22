@@ -33,4 +33,4 @@ Vereenvoudigde business-to-consumer-facturen gebruiken in plaats daarvan [ZATCA 
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Landengids Saoedi-Arabië](saudi-arabia.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

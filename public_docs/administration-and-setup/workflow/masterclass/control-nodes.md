@@ -41,4 +41,4 @@ flowchart LR
 
 Geselecteerde kaart- en knoopresultaten zijn met synthetische gegevens in Advanced Test gecontroleerd. Antwoorden staan in het oefenpakket. Documentacties zijn gesimuleerd en bewijzen geen opgeslagen documentuitvoering of externe aflevering.
 
-[Verder leren](../workflow-learning-path.md) · [Oefenpakket](../workflow-training-kit.md)
+[Verder leren](../workflow-learning-path/README.md) · [Oefenpakket](../workflow-learning-path/workflow-training-kit.md)

@@ -33,7 +33,7 @@ Van OCR/IDP naar businesslogica, goedkeuringen en Advanced Workflows.
 
 Welkom bij DocBits
 
-Hier vindt u handleidingen voor [eindgebruikers](end-user-and-partner-section/end-user-section/), [beheerders](administration-and-setup/settings/) en [partners](end-user-and-partner-section/partner-section/).
+Hier vindt u handleidingen voor [eindgebruikers](end-user-and-partner-section/end-user-section), [beheerders](administration-and-setup/settings) en [partners](end-user-and-partner-section/partner-section).
 
 [**DocBits**](https://www.docbits.com) **van** [**FELLOWPRO AG**](https://www.fellowpro.com) is een geavanceerde oplossing voor intelligente documentverwerking (IDP), ontworpen om het verwerken van bedrijfsdocumenten te optimaliseren en te automatiseren. 
 
@@ -50,7 +50,7 @@ Hieronder vindt u een overzicht van de unieke kenmerken en voordelen:
 2. **Zwermintelligentie**
    * Benut de kracht van AI-zwermintelligentie om gemeenschappelijke voordelen te bieden aan klanten.
    * Verbetert de training van classificatie- en extractiemodellen met input van een breed scala aan gebruikers.
-3. [**PO-matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
+3. [**PO-matching**](end-user-and-partner-section/end-user-section/purchase-order-matching)
    * Automatiseert de afstemming van inkooporders met binnenkomende facturen.
    * Zorgt voor nauwkeurige financiële transacties en lost afwijkingen snel op.
    * Ondersteunt de afstemming van verschillende documenttypen, niet alleen facturen.
@@ -60,10 +60,10 @@ Hieronder vindt u een overzicht van de unieke kenmerken en voordelen:
    * Ondersteunt het toewijzen van grootboekrekeningen door het team voor crediteurenbeheer.
 5. **Geïntegreerde validatie- en** [**goedkeuringsprocessen**](administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
    * Biedt geïntegreerde validatieprocessen om gegevensnauwkeurigheid te waarborgen.
-   * Beschikt over goedkeurings[workflows](administration-and-setup/workflow/) om het documentbeheer te stroomlijnen.
+   * Beschikt over goedkeurings[workflows](administration-and-setup/workflow) om het documentbeheer te stroomlijnen.
 6. **Naadloze integratie**
-   * Integreert naadloos met Infor IDM (Intelligent Document Management) en Infor ERP-systemen (Enterprise Resource Planning), waaronder [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) en [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
-   * Ondersteunt gegevensimport via [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) of [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) en export naar relevante ERP-modules.
+   * Integreert naadloos met Infor IDM (Intelligent Document Management) en Infor ERP-systemen (Enterprise Resource Planning), waaronder [M3](infor-integration-and-configuration/importing-customer-master-data/m3) en [LN](infor-integration-and-configuration/importing-customer-master-data/ln).
+   * Ondersteunt gegevensimport via [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email) of [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) en export naar relevante ERP-modules.
 7. **Gebruiksvriendelijke interface**
    * [Snel zoeken](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Validatiescherm](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Veilige cloudgebaseerde oplossing**

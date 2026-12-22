@@ -33,7 +33,7 @@ Elke groep bevat specifieke velden. Klik op een groep om deze te **uitklappen** 
 Om Fuzzy Data correct te laten functioneren, moeten de relevante **mastergegevens** worden geïmporteerd. Zonder dit heeft het systeem geen referentiegegevens om te gebruiken. Hier is hoe u mastergegevens importeert:
 
 {% content-ref url="../../../infor-integration-and-configuration/importing-customer-master-data/" %}
-[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data/)
+[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data)
 {% endcontent-ref %}
 
 ## **Beheer van opzoekgroepen**
@@ -112,7 +112,7 @@ Om een nieuw veld toe te voegen binnen een groep:
 Na het configureren van Fuzzy Data-velden, **zorg ervoor dat u ze toevoegt aan het ontwerp met de Layout Builder**. Als velden niet aan het ontwerp worden toegevoegd, zijn ze niet beschikbaar voor gebruik.
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Hoe DocBits één leverancier kiest**

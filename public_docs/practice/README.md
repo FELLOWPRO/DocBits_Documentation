@@ -68,7 +68,7 @@ Controleer omgeving, organisatie en ingeschakelde modules. Gebruik fictieve docu
 
 ## Drie goedkeuringsscenario’s om te testen
 
-Test precies op de grens en met het kleinste bedrag erboven. [Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Test precies op de grens en met het kleinste bedrag erboven. [Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Test bij beschikbare vervanging vóór, tijdens en na de afwezigheid. [Goedkeuringen delegeren](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

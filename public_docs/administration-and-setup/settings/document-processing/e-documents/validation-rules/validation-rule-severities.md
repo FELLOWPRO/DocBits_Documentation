@@ -1,6 +1,6 @@
 # Ernst van regels
 
-Elke validatieregel heeft een ernstniveau. U kunt de ernst van elke regel voor uw organisatie wijzigen, bijvoorbeeld om een kleine opmaakkwestie van een goede leverancier te tolereren. Deze pagina hoort bij [Validatie van elektronische facturen](./). Alleen organisatiebeheerders kunnen de ernst wijzigen.
+Elke validatieregel heeft een ernstniveau. U kunt de ernst van elke regel voor uw organisatie wijzigen, bijvoorbeeld om een kleine opmaakkwestie van een goede leverancier te tolereren. Deze pagina hoort bij [Validatie van elektronische facturen](.). Alleen organisatiebeheerders kunnen de ernst wijzigen.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207-nl.png" alt="De kaart Wat betekenen deze ernstgraden? gevolgd door de regeltabel met filters, de link om aanpassingen te resetten en de keuzelijst Ernst per regel"><figcaption><p>De uitleg van de ernstniveaus en de regeltabel met de keuzelijst Ernst per regel.</p></figcaption></figure>
 

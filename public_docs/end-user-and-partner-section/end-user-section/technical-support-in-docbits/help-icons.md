@@ -9,5 +9,5 @@ Deze help-pictogrammen zien er als volgt uit
 Klik op een help-pictogram en de bijbehorende pagina van deze documentatie opent in een nieuw tabblad, zodat je niet hoeft te zoeken naar het juiste artikel. Het pictogram volgt de taal waarin je DocBits gebruikt en valt terug op Engels wanneer een vertaling nog niet is gepubliceerd.
 
 {% hint style="info" %}
-Niet elk scherm heeft een help-pictogram. Heeft jouw scherm er geen, open dan de [Sitemap](../../end-user-section/sitemap.md) of gebruik de [Globale Snelzoek](../../end-user-section/global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) om het artikel te vinden.
+Niet elk scherm heeft een help-pictogram. Heeft jouw scherm er geen, open dan de [Sitemap](../sitemap.md) of gebruik de [Globale Snelzoek](../global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>) om het artikel te vinden.
 {% endhint %}

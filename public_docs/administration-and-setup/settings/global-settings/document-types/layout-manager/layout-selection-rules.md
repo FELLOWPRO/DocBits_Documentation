@@ -2,7 +2,7 @@
 
 ## Overzicht
 
-Een **layout** bepaalt welke velden en groepen een gebruiker ziet — en in welke volgorde — op de schermen **Field Validation**, **Approval**, **Reject** en **Review** van een document. Je ontwerpt layouts in de [Layout Manager](./).
+Een **layout** bepaalt welke velden en groepen een gebruiker ziet — en in welke volgorde — op de schermen **Field Validation**, **Approval**, **Reject** en **Review** van een document. Je ontwerpt layouts in de [Layout Manager](.).
 
 Klassiek koos DocBits de layout op basis van de **herkomst** van het document: het land of de regio uit de taalinstellingen van het document, zoals `DE` of `US`. Elke herkomst had een eigen kopie van de layout, en niets anders kon de keuze beïnvloeden.
 
@@ -233,5 +233,5 @@ Scherm **Reject** · prioriteit **10** · _Supplier ID is one of_ `10040, 10041`
 
 * [Regelvoorwaarden (Applies when)](../rule-conditions-applies-when.md)
 * [Aangepaste validatieregels](../custom-validation-rules.md)
-* [Transformatieregels](../transformation-rules/)
+* [Transformatieregels](../transformation-rules)
 * [Navigeren in de Layout Manager](navigating-the-layout-manager.md)

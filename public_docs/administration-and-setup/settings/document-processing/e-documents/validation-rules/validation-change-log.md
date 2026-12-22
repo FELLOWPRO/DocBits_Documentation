@@ -1,6 +1,6 @@
 # Wijzigingslogboek
 
-Het **wijzigingslogboek** legt elke wijziging van de validatie-instellingen vast. Het hoort bij [Validatie van elektronische facturen](./). Alleen organisatiebeheerders kunnen het zien.
+Het **wijzigingslogboek** legt elke wijziging van de validatie-instellingen vast. Het hoort bij [Validatie van elektronische facturen](.). Alleen organisatiebeheerders kunnen het zien.
 
 Open het tabblad **Wijzigingslogboek** naast **Regels en beleid**. Gebruik het om te achterhalen wie een instelling wanneer heeft gewijzigd, bijvoorbeeld als facturen plotseling worden geblokkeerd.
 

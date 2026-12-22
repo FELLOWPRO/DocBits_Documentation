@@ -38,4 +38,4 @@ Wanneer **Automatische controle op PO-updates** aan staat, verschijnt daaronder 
 Een verversing vervangt de inkoopordergegevens op het document door de actuele gegevens uit het ERP. Controleer het matchingresultaat na een verversing, vooral wanneer **PO-gegevens automatisch bijwerken** aan staat.
 {% endhint %}
 
-**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

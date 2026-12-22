@@ -98,4 +98,4 @@ Beide patronen worden geclassificeerd onder het elektronische documenttype `PINT
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

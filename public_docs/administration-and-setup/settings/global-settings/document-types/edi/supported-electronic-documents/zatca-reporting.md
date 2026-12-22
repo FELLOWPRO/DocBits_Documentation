@@ -42,4 +42,4 @@ DocBits leest de XML van een gerapporteerde factuur en haalt de velden eruit. Of
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Landengids Saoedi-Arabië](saudi-arabia.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

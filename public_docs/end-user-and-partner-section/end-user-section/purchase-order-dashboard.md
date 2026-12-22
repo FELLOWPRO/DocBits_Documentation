@@ -4,4 +4,4 @@ Deze sectie biedt een gedetailleerd overzicht van alle aankooporders. Het bevat 
 
 <figure><img src="../../.gitbook/assets/s150-purchase-order-nl.png" alt="Inkooporderweergave met afgeschermde ordergegevens."><figcaption><p>Inkooporderweergave met afgeschermde ordergegevens.</p></figcaption></figure>
 
-**Gerelateerde handleidingen** · [Inkooporder Matching Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Gerelateerde handleidingen** · [Inkooporder Matching Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

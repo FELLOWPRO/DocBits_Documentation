@@ -104,4 +104,4 @@ De veldtoewijzing hierboven geldt voor ebInterface 6.0 en 6.1. Die verschillen a
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

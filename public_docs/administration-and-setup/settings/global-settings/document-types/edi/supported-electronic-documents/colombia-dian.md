@@ -92,4 +92,4 @@ Het hoofdelement is `<Invoice>` (UBL 2.1) voor facturen, `<CreditNote>` voor cre
 ## Gerelateerd
 
 - [eDocs-formaten, versies en landengidsen](README.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

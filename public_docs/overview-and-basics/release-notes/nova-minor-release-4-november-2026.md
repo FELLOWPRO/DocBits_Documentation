@@ -16,7 +16,7 @@ De snapshot identificeert de builds die door deze notities worden gedekt. Voor b
 
 ## Voormalige VESTA bètafuncties: opgenomen in NOVA <a href="#former-vesta-beta-features-included-in-nova" id="former-vesta-beta-features-included-in-nova"></a>
 
-**Alle voormalige VESTA-bètafuncties zijn als reguliere functies opgenomen in de NOVA-sandbox.** Voor klanten die de VESTA bèta niet hebben gebruikt, breidt dit de functies uit die beschikbaar zijn voor hun team, inclusief **Lay-outs beheren**, [**Aangepaste validatieregels**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) en [**Transformatieregels**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/). Organisatie-instellingen, schakelaars voor documenttypes en toegangsrechten blijven van toepassing.
+**Alle voormalige VESTA-bètafuncties zijn als reguliere functies opgenomen in de NOVA-sandbox.** Voor klanten die de VESTA bèta niet hebben gebruikt, breidt dit de functies uit die beschikbaar zijn voor hun team, inclusief **Lay-outs beheren**, [**Aangepaste validatieregels**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) en [**Transformatieregels**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules). Organisatie-instellingen, schakelaars voor documenttypes en toegangsrechten blijven van toepassing.
 
 Sinds V2611 maken alle voormalige bètafuncties van VESTA deel uit van de standaardversie. Beheerders kunnen ze per documenttype inschakelen. [VESTA V2611](vesta-hotfix-18-november-2026.md)
 
@@ -87,7 +87,7 @@ Een organisatiebeheerder schakelt de Validatieassistent apart in van de Instelli
 
 Het bestaande [Touchless Intelligence](../../administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)-dashboard krijgt een review- en opvolgingsproces:
 
-* **Voorgestelde geleerde regels.** Herhaalde handmatige correcties kunnen een [transformatieregel](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) voorstellen. Beheerders zien wat de regel zou schrijven, de ondersteunende voorbeelden en de documenten waarop deze een door het team geaccepteerde waarde zou vervangen. Een voorstel wordt beoordeeld voordat het een actieve regel wordt.
+* **Voorgestelde geleerde regels.** Herhaalde handmatige correcties kunnen een [transformatieregel](../../administration-and-setup/settings/global-settings/document-types/transformation-rules) voorstellen. Beheerders zien wat de regel zou schrijven, de ondersteunende voorbeelden en de documenten waarop deze een door het team geaccepteerde waarde zou vervangen. Een voorstel wordt beoordeeld voordat het een actieve regel wordt.
 * **Verbeterverzoeken van reviewers.** Gebruikers kunnen een verbetering indienen vanuit de documentassistent voor beoordeling door een beheerder in Touchless Intelligence. Het verzoek houdt de uitleg en het besluit bij elkaar.
 * **Meten wat er na activering is gebeurd.** Voor ondersteunde transformatieregels vergelijkt DocBits handmatige correcties voor en na activering en toont de touchless-rate ernaast. Meting gebruikt periodes van 14 dagen en identificeert ontoereikende gegevens in plaats van een verbetering te verzinnen. Een wijziging van een regel start een nieuwe meting voor die revisie.
 * **Consultingrapport.** Beheerders kunnen een gerangschikt overzicht genereren van verbetermogelijkheden over extractie, masterdata, inkoopordermatching, boekhouding, instellingen en het verwerkingsproces. Geschatte impact wordt als schatting gelabeld totdat deze is gemeten.
@@ -106,7 +106,7 @@ De [Instellingenassistent](../../administration-and-setup/settings/settings-assi
 
 ## Regels en lay-outs: directe toegang en betere diagnostiek
 
-* **Voormalige bèta-besturingselementen worden reguliere functies.** Lay-outs beheren, [Aangepaste validatieregels](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) en [Transformatieregels](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) zijn zichtbaar in de geavanceerde instellingen voor documenttypes van NOVA zonder bètalink. Hun inschakelschakelaars blijven onder beheerderscontrole.
+* **Voormalige bèta-besturingselementen worden reguliere functies.** Lay-outs beheren, [Aangepaste validatieregels](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) en [Transformatieregels](../../administration-and-setup/settings/global-settings/document-types/transformation-rules) zijn zichtbaar in de geavanceerde instellingen voor documenttypes van NOVA zonder bètalink. Hun inschakelschakelaars blijven onder beheerderscontrole.
 * **Nuttigere regeldiagnostiek.** Regels voor lay-outselectie krijgen een optie **Uitvoering loggen**. Regelzoeken accepteert regel-ID's, en het openen van een editor laadt de huidige opgeslagen regel. Het bestaande logboek voor regeluitvoering blijft de plaats om te bekijken wat er is uitgevoerd.
 * **Kies en open lay-outs met meer context.** Zoek doellay-outs, bekijk hun inhoud en open het doel rechtstreeks vanuit een selectieregel. Goedkeuringsselectieregels accepteren correct de ondersteunde lay-outtypes voor goedkeuring. Beheerders krijgen ook een snelkoppeling van documentvalidatie naar de lay-outeditor van dat documenttype.
 * **Selecteer meerdere voorwaardewaarden.** Voorwaarden zoals **is een van** ondersteunen meerdere geselecteerde waarden.
@@ -114,7 +114,7 @@ De [Instellingenassistent](../../administration-and-setup/settings/settings-assi
 
 Transformaties na masterdata-opzoeking, het basisuitvoeringslogboek van regels, bredere regel-editors en de fixes voor het klonen van standaardregels hebben reeds implementaties in de VESTA-baseline. NOVA draagt die functionaliteit door en maakt de voormalige bèta-beheersfuncties beschikbaar als reguliere functies.
 
-Zie [Aangepaste validatieregels](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) en [Transformatieregels](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) voor instelstappen, voorbeelden en testen. Zie [Lay-outselectieregels](../../administration-and-setup/settings/global-settings/document-types/layout-manager/layout-selection-rules.md) om te kiezen welke lay-out een document gebruikt.
+Zie [Aangepaste validatieregels](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) en [Transformatieregels](../../administration-and-setup/settings/global-settings/document-types/transformation-rules) voor instelstappen, voorbeelden en testen. Zie [Lay-outselectieregels](../../administration-and-setup/settings/global-settings/document-types/layout-manager/layout-selection-rules.md) om te kiezen welke lay-out een document gebruikt.
 
 ## E-factuurvalidatie: duidelijkere bevindingen en beleidscontroles
 

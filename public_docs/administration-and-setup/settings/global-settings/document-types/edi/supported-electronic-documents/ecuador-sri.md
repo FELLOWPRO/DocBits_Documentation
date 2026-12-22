@@ -100,4 +100,4 @@ Het hoofdelement is `<factura>` met `id="comprobante"`. Het `version`-attribuut 
 ## Gerelateerd
 
 - [eDocs-formaten, versies en landengidsen](README.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

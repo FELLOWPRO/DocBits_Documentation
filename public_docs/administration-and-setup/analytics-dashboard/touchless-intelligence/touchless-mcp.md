@@ -115,7 +115,7 @@ Bekijk een wijziging vooraf met `touchless_list_change_proposals` en `touchless_
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Metrieken en berekening](touchless-metrics.md)
 * [Het dashboard gebruiken](touchless-dashboard.md)
 * [Uitgewerkte voorbeelden: prijs en aantal](touchless-examples.md)

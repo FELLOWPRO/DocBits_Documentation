@@ -10,12 +10,12 @@ DocBits biedt meerdere manieren om documenten te wijzigen, te controleren en te 
 
 | Ik wil … | Gebruik | Waarom |
 | --- | --- | --- |
-| Een waarde opschonen of herschrijven (trimmen, voorvoegsel, datumformaat, eenheidsmapping, standaardwaarde) | [Transformatieregels](settings/global-settings/document-types/transformation-rules/) | Geen code, live voorbeeld, draait bij elke verwerking en elke opslag |
+| Een waarde opschonen of herschrijven (trimmen, voorvoegsel, datumformaat, eenheidsmapping, standaardwaarde) | [Transformatieregels](settings/global-settings/document-types/transformation-rules) | Geen code, live voorbeeld, draait bij elke verwerking en elke opslag |
 | Zorgen dat gegevens compleet en aannemelijk zijn, en documenten stoppen die dat niet zijn | [Aangepaste validatieregels](settings/global-settings/document-types/custom-validation-rules.md) | Declaratieve controles, fout of waarschuwing, blokkeert automatische export |
 | Factuurregels matchen met inkooporderregels | [Regels voor het matchen van inkooporders](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Regelsets met toleranties, terugvalopties en een visueel diagram |
 | Iets doen wat een regel niet kan uitdrukken: een lookup, een berekening over velden en tabellen heen, een taak, een statuswijziging op een exact moment | [Script](settings/global-settings/document-types/script/README.md) | Python op 13 triggerpunten in de flow |
-| Bepalen **wat er hierna gebeurt** met een document: toewijzen, goedkeuren, een taak aanmaken, een e-mail versturen, exporteren, een API aanroepen | [Standaard workflow](workflow/standard-workflow-builder.md) | Kaarten Wanneer / En / Dan op statusgebeurtenissen |
-| Hetzelfde doen met vertakkingen, meerdere voorwaarden en foutpaden | [Geavanceerde workflow](workflow/advanced-workflow-builder.md) | Visuele knooppuntengrafiek |
+| Bepalen **wat er hierna gebeurt** met een document: toewijzen, goedkeuren, een taak aanmaken, een e-mail versturen, exporteren, een API aanroepen | [Standaard workflow](workflow/standard-workflow-builder/README.md) | Kaarten Wanneer / En / Dan op statusgebeurtenissen |
+| Hetzelfde doen met vertakkingen, meerdere voorwaarden en foutpaden | [Geavanceerde workflow](workflow/advanced-workflow-builder/README.md) | Visuele knooppuntengrafiek |
 | Een actie nodig hebben die geen ingebouwde kaart biedt | [Workflow SDK (Card SDK)](workflow/card-sdk.md) | Uw eigen kaart, gecontroleerd door DocBits |
 
 **Vuistregel: gebruik het minst krachtige hulpmiddel dat de klus klaart.** Eerst regels, dan Script, als laatste Workflow of SDK-kaart. Regels zijn makkelijker te lezen, makkelijker te testen en kunnen een document niet kapotmaken; code kan meer en vraagt daarom meer zorg.
@@ -74,7 +74,7 @@ Een workflow die een veld schrijft, gedraagt zich als een persoon die het docume
 * **Ze draaien** in de eerste transformatieronde, in een optionele ronde na de stamgegevens-lookup, opnieuw na de PO-matching en bij elke opslag. Het validatiescherm toont een voorbeeld.
 * **Ze kunnen** headervelden, tabelkolommen en -rijen en de suborganisatie wijzigen. Elke regel kan worden beperkt tot bepaalde leveranciers of voorwaarden.
 * **Ze kunnen niet** een document stoppen, andere systemen aanroepen, stamgegevens-lookups gebruiken of taken aanmaken. Een regel die niet kan worden toegepast, laat de waarde ongewijzigd.
-* **Meer lezen:** [Transformatieregels](settings/global-settings/document-types/transformation-rules/)
+* **Meer lezen:** [Transformatieregels](settings/global-settings/document-types/transformation-rules)
 
 ### Aangepaste validatieregels
 
@@ -106,7 +106,7 @@ Een workflow die een veld schrijft, gedraagt zich als een persoon die het docume
 * **Hij draait** wanneer een document een status bereikt die u hebt gekozen, dus na de validatie. Hij kan ook starten vanuit een webhook, een schema of handmatig.
 * **Hij kan** een keten van kaarten uitvoeren: **Wanneer** (start), **En** (voorwaarden, alle moeten slagen), **Dan** (acties in volgorde).
 * **Hij kan niet** vertakken, op meerdere voorwaarden wachten of in een apart pad reageren op de fout van een kaart. Gebruik daarvoor een Geavanceerde workflow.
-* **Meer lezen:** [Standaard workflow](workflow/standard-workflow-builder.md)
+* **Meer lezen:** [Standaard workflow](workflow/standard-workflow-builder/README.md)
 
 ### Geavanceerde workflow
 
@@ -114,7 +114,7 @@ Een workflow die een veld schrijft, gedraagt zich als een persoon die het docume
 * **Hij draait** op dezelfde gebeurtenissen als een Standaard workflow. Hij vereist het abonnement DocFlow Advanced.
 * **Hij kan** dezelfde kaarten gebruiken als een Standaard workflow, plus logica- en variabelenkaarten, getekend als grafiek.
 * **Hij kan niet** wat vóór de validatie gebeurt: hij start na een statuswijziging. Logica vóór de validatie hoort in een Script of een regel.
-* **Meer lezen:** [Geavanceerde workflow](workflow/advanced-workflow-builder.md)
+* **Meer lezen:** [Geavanceerde workflow](workflow/advanced-workflow-builder/README.md)
 
 ### Workflow-SDK (Card SDK)
 
@@ -149,7 +149,7 @@ Een workflow die een veld schrijft, gedraagt zich als een persoon die het docume
 
 ## Gerelateerde pagina's
 
-* [Transformatieregels](settings/global-settings/document-types/transformation-rules/)
+* [Transformatieregels](settings/global-settings/document-types/transformation-rules)
 * [Aangepaste validatieregels](settings/global-settings/document-types/custom-validation-rules.md)
 * [Regels voor het matchen van inkooporders](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

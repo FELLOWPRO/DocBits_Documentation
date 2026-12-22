@@ -37,10 +37,10 @@ Onderscheid deze kaart van expliciete tolerantiekaarten. Leid gelijkheid of incl
 
 ## Vervolgstappen
 
-Verbind succes met controle, onwaar met standaardverwerking en fout met gegevenscorrectie. Het [volledige voorbeeld](advanced-workflow-case-study.md) bevat configuratie, vervolgkaarten en echte testresultaten. Het [uitvoeringsmodel](workflow-execution-model.md) beschrijft opslaan en activeren; de [diagnose](workflow-troubleshooting.md) helpt afwijkende resultaten onderzoeken.
+Verbind succes met controle, onwaar met standaardverwerking en fout met gegevenscorrectie. Het [volledige voorbeeld](workflow-learning-path/advanced-workflow-case-study.md) bevat configuratie, vervolgkaarten en echte testresultaten. Het [uitvoeringsmodel](workflow-learning-path/workflow-execution-model.md) beschrijft opslaan en activeren; de [diagnose](workflow-learning-path/workflow-troubleshooting.md) helpt afwijkende resultaten onderzoeken.
 
 ## WF-05: Oefening en acceptatie
 
 Beschrijf Run Workflow en een PO-kaart met dezelfde opbouw: parameters, onderzochte standaardwaarden, paden, effecten en versies. Controleer inactief doel, ontbrekende gegevens en procentbasis.
 
-[Leerpad](workflow-learning-path.md)
+[Leerpad](workflow-learning-path/README.md)

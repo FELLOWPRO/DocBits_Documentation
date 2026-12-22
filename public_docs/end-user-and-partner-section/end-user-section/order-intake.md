@@ -333,4 +333,4 @@ Om een bestelling te stoppen (bijvoorbeeld een duplicaat of geen echte bestellin
 
 Herkent DocBits dat een bestelling mogelijk een **duplicaat** van een eerdere bestelling is (dezelfde klant en hetzelfde bestelnummer, of zeer vergelijkbare posities), dan biedt een banner **Afwijzen als duplicaat**, **Duplicaten bekijken** en **Ga toch door**.
 
-**Gerelateerde handleidingen** · [Inkooporder Matching Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Gerelateerde handleidingen** · [Inkooporder Matching Tools](purchase-order-matching/purchase-order-matching-tools.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

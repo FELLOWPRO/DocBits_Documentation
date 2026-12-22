@@ -1,6 +1,6 @@
 # Workflowlogboeken
 
-Voor gesproken uitleg over de geavanceerde logweergave bekijkt u [De juiste uitvoering vinden](advanced-workflow-videos.md#find-the-relevant-execution) en [Knooppunten volgen en onderzoeken](advanced-workflow-videos.md#trace-nodes-and-diagnose).
+Voor gesproken uitleg over de geavanceerde logweergave bekijkt u [De juiste uitvoering vinden](advanced-workflow-builder/videos.md#find-the-relevant-execution) en [Knooppunten volgen en onderzoeken](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose).
 
 ## **Overzicht**
 

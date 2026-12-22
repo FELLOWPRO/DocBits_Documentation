@@ -32,4 +32,4 @@ Vietnam E-Invoice is de elektronische factuurstandaard die door het General Depa
 ## Gerelateerd
 
 * [Vietnam-landengids](vietnam.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

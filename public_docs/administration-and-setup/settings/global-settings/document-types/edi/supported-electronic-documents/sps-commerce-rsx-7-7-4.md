@@ -25,5 +25,5 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `SPS
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 * [Internationale gids](international.md)

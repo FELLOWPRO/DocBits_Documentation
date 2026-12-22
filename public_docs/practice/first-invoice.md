@@ -6,7 +6,7 @@ Werk in een testomgeving zonder automatische goedkeuring, verzending of export n
 
 Download het oefenpakket en open de voorbeeldfactuur. Controleer nummer en valuta. De factuur is fictief en mag niet worden betaald.
 
-**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow-oefenpakket](../administration-and-setup/workflow/workflow-training-kit.md)
+**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Workflow-oefenpakket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md)
 
 ## 3–6 min · Handmatige Import
 
@@ -32,7 +32,7 @@ Vergelijk beide regels met het origineel. Controleer bij verschillen achtereenvo
 
 Bekijk de opgeslagen testresultaten. Bedragen boven 1.000 EUR gaan ter controle, ook deze factuur. Een simulatie bewijst geen goedkeuring of boeking in het ERP.
 
-[Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Factuurgoedkeuringen configureren en testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Goedkeuringsgeschiedenis](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
+[Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) · [Factuurgoedkeuringen configureren en testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Goedkeuringsgeschiedenis](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 
 ## Acceptatietests
 
@@ -47,7 +47,7 @@ Valideer de structuur voordat u de werking test. Elk JSON-geval varieert de invo
 | `missing` · `invalid-number` | — | `DATA_ERROR` |
 | `other-invoice` | — | `failed_condition` |
 
-[Workflow-oefenpakket](../administration-and-setup/workflow/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
+[Workflow-oefenpakket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
 Korte video · [Een Workflow valideren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/36815467f9d6d7ef/index.html?v=short-workflow-validate) · [Ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/nl.vtt)
 

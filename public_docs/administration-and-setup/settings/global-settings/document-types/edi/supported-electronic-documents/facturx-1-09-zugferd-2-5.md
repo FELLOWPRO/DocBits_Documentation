@@ -42,5 +42,5 @@ Deze vermeldingen bevestigen beschikbare configuratie, geen geslaagde verwerking
 
 - [ZUGFeRD 2.5](zugferd-2-5.md)
 - [ZUGFeRD-configuratie](../zugferd/configuration.md)
-- [ZUGFeRD-veldtoewijzing](../zugferd/)
-- [Ondersteunde elektronische documenten](./)
+- [ZUGFeRD-veldtoewijzing](../zugferd)
+- [Ondersteunde elektronische documenten](.)

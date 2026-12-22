@@ -24,6 +24,6 @@ Een binnenkomende factuur start het voorbeeld. Een totaalbedrag boven 1.000 volg
 
 ## Bouw je eigen workflow
 
-<a href="../administration-and-setup/workflow/advanced-workflow-builder.md" class="button primary">Open de handleiding voor Advanced Workflow</a>
+<a href="../administration-and-setup/workflow/advanced-workflow-builder/README.md" class="button primary">Open de handleiding voor Advanced Workflow</a>
 
 [Bespreek je proces met DocBits](https://docbits.com/en/book-demo/)

@@ -4,7 +4,7 @@ Wat er met de regelitemtabel gebeurt wanneer een document wordt goedgekeurd en g
 
 ## Twee soorten export
 
-De exportmethoden in de tabel zijn de technische identificaties van de exporttypen die u onder [Exporteren](./) configureert. JSON/XML-methoden (webhook, SFTP) sturen de tabel zoals die is. De Infor-methoden sturen wat DocBits daaruit voor het ERP afleidt.
+De exportmethoden in de tabel zijn de technische identificaties van de exporttypen die u onder [Exporteren](.) configureert. JSON/XML-methoden (webhook, SFTP) sturen de tabel zoals die is. De Infor-methoden sturen wat DocBits daaruit voor het ERP afleidt.
 
 | Exportmethode | Wat er voor de tabel wordt verzonden |
 |---|---|
@@ -51,6 +51,6 @@ _Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)`
 
 ## Gerelateerde pagina's
 
-* [Exporteren](./): exportconfiguraties en -methoden
+* [Exporteren](.): exportconfiguraties en -methoden
 * [Tabelkolommen](../../global-settings/document-types/table-columns/README.md)
 * [Exporteren naar Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): BOD-veldmappings voor ontvangst-, kosten- en belastingregels

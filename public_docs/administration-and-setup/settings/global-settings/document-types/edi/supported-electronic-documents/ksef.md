@@ -41,5 +41,5 @@ Elke vermelding in de tabel heeft een eigen regel met classificatie, Transformat
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Polen](poland.md)

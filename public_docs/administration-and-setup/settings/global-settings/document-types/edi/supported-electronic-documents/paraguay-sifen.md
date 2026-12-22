@@ -39,5 +39,5 @@ Voor facturen heeft elke vermelding classificatie, Transformation, Preview en Ex
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Paraguay](paraguay.md)

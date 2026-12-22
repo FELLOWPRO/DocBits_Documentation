@@ -30,6 +30,6 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `TUR
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Turkije-gids](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

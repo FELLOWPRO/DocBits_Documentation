@@ -47,6 +47,6 @@ Selecteer na **Voltooid** de periode **90D** in het rapport. De eerdere document
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Het dashboard gebruiken](touchless-dashboard.md)
 * [Metrieken en berekening](touchless-metrics.md)

@@ -54,4 +54,4 @@ Zowel self-billing als reguliere facturatie worden geclassificeerd onder het ele
 ## Zie ook
 
 - [AUNZ PINT](aunz-pint.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

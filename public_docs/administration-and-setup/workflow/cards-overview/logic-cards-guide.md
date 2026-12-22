@@ -8,7 +8,7 @@ Gebruik deze kaarten in de Advanced Workflow Builder waar de geselecteerde kaart
 
 Een organisatiewerkstroomvariabele die is geselecteerd in het deelvenster Variabelen, wordt gedeeld tussen werkstromen en wordt onafhankelijk van het canvas opgeslagen. Een benoemde tag die wordt gebruikt door conversie-, JSON- en tag-vergelijkingskaarten behoort tot de huidige uitvoeringscontext. Door een tag te maken, wordt er geen organisatievariabele gemaakt. Voer de tagnaam in zonder een voorvoegsel voor de interne opslag. Een documentveld is een derde, afzonderlijke gegevensbron.
 
-Een organisatievariabele en een uitvoeringstag blijven gescheiden, zelfs als hun namen overeenkomen. Selecteer een compatibel variabel veld of geef expliciet de waarde op die de ontvangende kaart verwacht. Zie [Variabelen](../advanced-workflow/variables.md) voor de reikwijdte van de organisatie en onmiddellijke persistentie.
+Een organisatievariabele en een uitvoeringstag blijven gescheiden, zelfs als hun namen overeenkomen. Selecteer een compatibel variabel veld of geef expliciet de waarde op die de ontvangende kaart verwacht. Zie [Variabelen](../advanced-workflow-builder/variables.md) voor de reikwijdte van de organisatie en onmiddellijke persistentie.
 
 ## Organisatievariabele acties
 

@@ -101,4 +101,4 @@ Het envelop-element is `<EnvioDTE>` en elke DTE is verpakt in `<DTE><Documento>`
 ## Zie ook
 
 - [eDocs-formaten, versies en landengidsen](README.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

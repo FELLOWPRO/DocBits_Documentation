@@ -34,5 +34,5 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `PHI
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor de Filipijnen](philippines.md)

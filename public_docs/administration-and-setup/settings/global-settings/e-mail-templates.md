@@ -40,4 +40,4 @@ Klik in de editor op **Send Test**, voer een **Receiver Email**-adres in en klik
 
 ## **Templates gebruiken in meldingen**
 
-Opgeslagen templates kunnen worden gekoppeld aan [**E-mailmelding**](email-notification/)-workflows — bijvoorbeeld goedkeuringsherinneringen of statuswijzigingen.
+Opgeslagen templates kunnen worden gekoppeld aan [**E-mailmelding**](email-notification)-workflows — bijvoorbeeld goedkeuringsherinneringen of statuswijzigingen.

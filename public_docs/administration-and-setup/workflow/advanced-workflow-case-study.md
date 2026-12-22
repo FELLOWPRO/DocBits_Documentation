@@ -23,11 +23,11 @@ flowchart LR
 
 ## Voorwaarden en opbouw
 
-Gebruik een testorganisatie met actieve Advanced-toegang en het [oefenpakket](workflow-training-kit.md). Importeer `advanced-workflow.json` via **Import Workflow**, houd de regel uitgeschakeld en open de graaf. When controleert Factuur; de eerste And-kaart beperkt de oefening tot `invoice_id = WF-TRAINING-001`. Er zijn geen ontvangers of exports ingesteld.
+Gebruik een testorganisatie met actieve Advanced-toegang en het [oefenpakket](workflow-learning-path/workflow-training-kit.md). Importeer `advanced-workflow.json` via **Import Workflow**, houd de regel uitgeschakeld en open de graaf. When controleert Factuur; de eerste And-kaart beperkt de oefening tot `invoice_id = WF-TRAINING-001`. Er zijn geen ontvangers of exports ingesteld.
 
 De eerste controle gebruikt `invoice_id`, `eq` en `WF-TRAINING-001`; een ander nummer slaat alle volgende acties over. De bedragcontrole gebruikt **Docfield is**, versie 2, met `total_amount`, `gt`, `1000`. Tekstacties schrijven `wf_training_route`. Statuskaarten gebruiken versie 3 en **Trigger Workflows = false**.
 
-**v2:** De statuskaart van de gekozen route verbindt rechtstreeks met de gezamenlijke Then-kaart `complete`, die `wf_training_complete = YES` schrijft. Hier wacht geen OR-knoop. V1 bewees alleen testgedrag: bij niet-bereikte voorgangers kan de planner een samenvoeging overslaan die de test toch beoordeelt. De [P0-handleiding](masterclass/control-nodes.md) verklaart dit. Een gezamenlijke directe Then is geen barrière voor meerdere gelijktijdige verplichte acties.
+**v2:** De statuskaart van de gekozen route verbindt rechtstreeks met de gezamenlijke Then-kaart `complete`, die `wf_training_complete = YES` schrijft. Hier wacht geen OR-knoop. V1 bewees alleen testgedrag: bij niet-bereikte voorgangers kan de planner een samenvoeging overslaan die de test toch beoordeelt. De [P0-handleiding](workflow-learning-path/control-nodes.md) verklaart dit. Een gezamenlijke directe Then is geen barrière voor meerdere gelijktijdige verplichte acties.
 
 ## Bouwen en controleren
 
@@ -53,12 +53,12 @@ Bij een fout kunnen `data_error` en `complete` slagen terwijl het totaalresultaa
 
 De tests zijn op 21 oktober 2026 uitgevoerd tegen de uitgerolde Dev-dienst DocFlow **2.10.38**. Het pakket bevat echte testantwoorden; veld- en statuswijzigingen waren gesimuleerd. Het bevat geen opgeslagen document-Workflow Logs en bewijst geen persoonlijke goedkeuring of werkelijke exportontvangst.
 
-Vervang routemarkeringen door geconfigureerde toewijzings- en goedkeuringsacties. Verbind export uitsluitend met een expliciet gecontroleerde goedkeuringsvoorwaarde. Bevestig een echte uitvoering op het document en ontvangst bij de ontvanger, met uw eigen oefendocument en een aangewezen testbestemming. Zie de [diagnosehandleiding](workflow-troubleshooting.md).
+Vervang routemarkeringen door geconfigureerde toewijzings- en goedkeuringsacties. Verbind export uitsluitend met een expliciet gecontroleerde goedkeuringsvoorwaarde. Bevestig een echte uitvoering op het document en ontvangst bij de ontvanger, met uw eigen oefendocument en een aangewezen testbestemming. Zie de [diagnosehandleiding](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-02: Oefening en acceptatie
 
 Voer de zeven gevallen uit en noteer amount-uitgang, route, status, complete en totaalresultaat. Accepteer test en echte uitvoering apart. Een afgehandelde fout is geen foutloze uitvoering doordat complete slaagt.
 
-[Leerpad](workflow-learning-path.md)
+[Leerpad](workflow-learning-path/README.md)
 
 **Wat gebeurt er bij precies 1.000 EUR?** · [Goedkeuring en workflow](../../practice/50-cases.md#set-5)

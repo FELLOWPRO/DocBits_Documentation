@@ -20,4 +20,4 @@ Het PO-matching scherm heeft speciale sneltoetsen om het matchingproces te stroo
 * **Control + V** – Maakt de geselecteerde inkooporderregels aan de factuurregels, en koppelt gegevens efficiënt.
 * **Option + Shift + Left Click** – Selecteert alle inkooporderregels tussen de eerste geselecteerde en de laatste geselecteerde rij, wat het bulkselectieproces vereenvoudigt.
 
-**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

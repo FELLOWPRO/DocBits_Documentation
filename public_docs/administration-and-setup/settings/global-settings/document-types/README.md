@@ -98,5 +98,5 @@ Alleen aangepaste documenttypen kunnen worden verwijderd. Standaardtypen hebben 
 Bij het verwijderen verdwijnt het type samen met zijn veldgroepen, velden, veldvalidatieregels, tabellen en tabelkolommen. Er wordt niet gecontroleerd of er documenten van dit type bestaan, en bestaande documenten worden niet gewijzigd of verwijderd. Deactiveer het type in plaats van het te verwijderen als u alleen de verwerking wilt stoppen, omdat deactiveren de volledige configuratie behoudt (zie [Een documenttype activeren of deactiveren](activation.md)).
 
 {% hint style="info" %}
-Zie [Documenttype instellen](../../../setup/document-types/) voor gedetailleerde installatie-instructies.
+Zie [Documenttype instellen](../../../setup/document-types) voor gedetailleerde installatie-instructies.
 {% endhint %}

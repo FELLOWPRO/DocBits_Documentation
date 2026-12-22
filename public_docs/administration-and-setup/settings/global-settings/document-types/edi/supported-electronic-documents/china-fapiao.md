@@ -96,4 +96,4 @@ Het rootelement is `<fapiao>` met naamruimte `urn:china:tax:fapiao:1.0`. Classif
 ## Gerelateerd
 
 - [eDocs-formaten, versies en landengidsen](README.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

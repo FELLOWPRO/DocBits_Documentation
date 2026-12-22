@@ -33,6 +33,6 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `KOR
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Zuid-Korea](korea.md)
 - [Korea E-Tax Invoice](korea-e-tax-invoice.md)

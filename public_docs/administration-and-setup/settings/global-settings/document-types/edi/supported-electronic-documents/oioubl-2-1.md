@@ -34,6 +34,6 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `OIO
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Denemarken](denmark.md)
 - [Denemarken OIOUBL](denmark-oioubl.md)

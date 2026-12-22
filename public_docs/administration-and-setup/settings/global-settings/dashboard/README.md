@@ -36,7 +36,7 @@ De volgende details zijn inbegrepen:
 * **Gebruikte filters**: Maximaal drie actieve filters verschijnen als chips op één regel. Zijn er meer filters toegepast, dan toont een **+N**-chip hoeveel extra er zijn. Wijs de filtercel aan om de volledige lijst in een tooltip te zien. Filters met de waarde **None** worden niet weergegeven.
 
 {% hint style="info" %}
-Om dashboardgegevens te exporteren, moet de optie **Dashboardgegevens exporteren** in de sectie [Algemeen](./#algemeen) actief zijn.
+Om dashboardgegevens te exporteren, moet de optie **Dashboardgegevens exporteren** in de sectie [Algemeen](.#algemeen) actief zijn.
 {% endhint %}
 
 ## **Actie**

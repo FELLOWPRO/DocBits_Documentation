@@ -27,4 +27,4 @@ DocBits biedt vermeldingen voor voorvertoning, veldextractie en transformatie vo
 * [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
 * [ZUGFeRD 2.3.2-veldtoewijzing](../zugferd/README.md)
 * [ZUGFeRD-configuratie](../zugferd/configuration.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

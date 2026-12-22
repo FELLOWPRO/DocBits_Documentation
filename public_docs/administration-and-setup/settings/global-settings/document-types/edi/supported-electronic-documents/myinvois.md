@@ -29,5 +29,5 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `MYI
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Maleisië](malaysia.md)

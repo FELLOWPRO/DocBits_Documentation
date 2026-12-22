@@ -49,4 +49,4 @@ De workflow-kaart "Single Assigned User Condition" is essentieel voor nauwkeurig
 
 Dit is een illustratieve configuratie en een verwacht resultaat. Gebruik velden, gebruikers en groepen die in uw testorganisatie zijn geconfigureerd; het is geen bewering dat dit voorbeeld is uitgevoerd.
 
-**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../../masterclass/assignment-task-sequential.md) · [Workflowlogboeken](../../../workflow-logs.md)
+**Gerelateerde handleidingen** · [P1: Toewijzing, taken en opeenvolgende goedkeuring onderscheiden](../../../workflow-learning-path/assignment-task-sequential.md) · [Workflowlogboeken](../../../workflow-logs.md)

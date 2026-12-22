@@ -33,4 +33,4 @@ Tabeli nie można edytować w miejscu. Usuń przypisanie, gdy jest błędne, pon
 Usunięcia wpisu nie można cofnąć z poziomu tej tabeli. Przed potwierdzeniem sprawdź ID dostawcy i oba numery pozycji.
 {% endhint %}
 
-**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

@@ -41,5 +41,5 @@ Każdy wpis w tabeli ma własną regułę z klasyfikacją, transformacją, podgl
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Polska](poland.md)

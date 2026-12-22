@@ -33,5 +33,5 @@ DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `TH
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Tajlandia](thailand.md)

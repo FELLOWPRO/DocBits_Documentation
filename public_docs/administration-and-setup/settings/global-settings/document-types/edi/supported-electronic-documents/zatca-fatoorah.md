@@ -31,4 +31,4 @@ Użyj `ZATCA FATOORAH` dla faktur UBL 2.1 od saudyjskich dostawców, które DocB
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Przewodnik krajowy: Arabia Saudyjska](saudi-arabia.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

@@ -36,7 +36,7 @@ Zawarte są następujące szczegóły:
 * **Użyte filtry**: Maksymalnie trzy aktywne filtry są widoczne jako chipy w jednym wierszu. Jeśli zastosowano więcej filtrów, chip **+N** pokazuje, ile ich jeszcze jest. Wskaż komórkę filtrów, aby zobaczyć pełną listę w podpowiedzi. Filtry o wartości **None** są pomijane.
 
 {% hint style="info" %}
-Aby eksportować dane pulpitu, opcja **Eksportuj dane pulpitu** w sekcji [Ogólne](./) musi być aktywna.
+Aby eksportować dane pulpitu, opcja **Eksportuj dane pulpitu** w sekcji [Ogólne](.) musi być aktywna.
 {% endhint %}
 
 ## **Akcja**

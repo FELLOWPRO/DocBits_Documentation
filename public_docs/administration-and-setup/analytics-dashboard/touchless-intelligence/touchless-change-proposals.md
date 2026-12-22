@@ -44,7 +44,7 @@ Dopasowane wywołania narzędzi i klasyfikację działań człowieka znajdziesz 
 
 ## Powiązane strony
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Diagnoza dostawcy i klastry problemów](touchless-supplier-diagnosis.md)
 * [Diagnoza dopasowania PO](touchless-po-matching-diagnosis.md)
 

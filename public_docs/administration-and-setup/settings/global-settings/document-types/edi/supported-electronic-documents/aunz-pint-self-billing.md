@@ -54,4 +54,4 @@ Zarówno self-billing, jak i zwykłe fakturowanie są klasyfikowane pod elektron
 ## Zobacz także
 
 - [AUNZ PINT](aunz-pint.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

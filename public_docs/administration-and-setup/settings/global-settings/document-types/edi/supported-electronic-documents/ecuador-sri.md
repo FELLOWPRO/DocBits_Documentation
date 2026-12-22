@@ -100,4 +100,4 @@ Elementem głównym jest `<factura>` z `id="comprobante"`. Atrybut `version` okr
 ## Powiązane
 
 * [Formaty eDocs, wersje i przewodniki krajowe](README.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

@@ -20,4 +20,4 @@ Ekran dopasowywania PO ma dedykowane skróty, aby uprościć proces dopasowywani
 * **Control + V** – Mapuje wybrane linie zamówienia zakupu do linii faktury, efektywnie łącząc dane.
 * **Shift + Left Click** – Zaznacza linie zamówienia zakupu między ostatnio wybraną linią a linią, w którą klikniesz.
 
-**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

@@ -2,7 +2,7 @@
 
 ## Przegląd
 
-Lista wartości dostarcza predefiniowane opcje dla pola, takie jak typy faktur lub waluty. Każdy wpis ma zapisaną **Wartość** i może mieć **Synonimy** oraz przetłumaczone **Etykiety**. Używaj list przy konfigurowaniu pól rozwijanych w [Polach](../global-settings/document-types/fields/) oraz w walidacji pól.
+Lista wartości dostarcza predefiniowane opcje dla pola, takie jak typy faktur lub waluty. Każdy wpis ma zapisaną **Wartość** i może mieć **Synonimy** oraz przetłumaczone **Etykiety**. Używaj list przy konfigurowaniu pól rozwijanych w [Polach](../global-settings/document-types/fields) oraz w walidacji pól.
 
 Listy i wpisy mogą być przypisane do podorganizacji. Tłumaczenia określają etykietę wyświetlaną dla danego języka; wartość techniczna pozostaje taka sama.
 

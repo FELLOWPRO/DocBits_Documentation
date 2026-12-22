@@ -15,7 +15,7 @@ Używaj AI Table do przeglądania odczytanych pozycji, poprawiania kolumn i zapi
 
 ## Kiedy otrzymujesz tabelę AI
 
-* Administrator włączył **AI Table extraction** (Settings → Document Processing → Classification and Extraction, patrz [Settings for admins](./#settings-for-admins)). Jeśli jest wyłączona, w obszarze tabeli wyświetla się _AI Table will display here. Enable in …_.
+* Administrator włączył **AI Table extraction** (Settings → Document Processing → Classification and Extraction, patrz [Settings for admins](.#settings-for-admins)). Jeśli jest wyłączona, w obszarze tabeli wyświetla się _AI Table will display here. Enable in …_.
 * Sprawdź czytelny tekst lub wybrane wejście Vision. Zapisane klasyczne reguły tabel mogą nadal określać efektywną ścieżkę odczytu tabeli; sprawdź [która ścieżka odczytu została faktycznie użyta](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Poszczególne kolumny mają własny, trójstanowy wybór Use AI. Sprawdź efektywne reguły źródła i dostawcy oraz ten wybór; włączenie Structured Output nie zastępuje każdej tabeli opartej na regułach.
 
@@ -28,8 +28,8 @@ Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organi
 * **Zakładki.** _AI Extracted table_ to to, co odczytała AI. _Extracted table_ to klasyczna tabela z wytrenowanych reguł. Zakładka AI otwiera się domyślnie, gdy dokument ma tabelę AI.
 * **Nagłówek kolumny.** Każda kolumna pokazuje swoją nazwę, mały symbol **origin** (najedź na niego kursorem: _AI · mapping_, _AI · synonym_ itd. informują, jak AI dopasowała kolumnę), menu **three-dots** oraz, dla kolumny zmapowanej, **name button**, który możesz kliknąć, aby zmienić, którą kolumną jest.
 * **Przyciski wierszy.** **x** na początku wiersza usuwa ten wiersz. Kliknij wiersz prawym przyciskiem myszy, aby wybrać _Select as additional cost_ / _Remove as additional cost_.
-* **Pasek narzędzi w stopce.** Ikony na dole ekranu dodają lub ukrywają kolumny i wiersze, patrz [Footer toolbar](./#footer-toolbar).
-* **Karta AI instructions** pod tabelą: prompt, dodatkowe kolumny, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, patrz [Give the AI instructions](./#give-the-ai-instructions).
+* **Pasek narzędzi w stopce.** Ikony na dole ekranu dodają lub ukrywają kolumny i wiersze, patrz [Footer toolbar](.#footer-toolbar).
+* **Karta AI instructions** pod tabelą: prompt, dodatkowe kolumny, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, patrz [Give the AI instructions](.#give-the-ai-instructions).
 
 {% hint style="info" %}
 Elementy sterowania kolumnami działają tylko wtedy, gdy możesz edytować dokument. Jeśli są wyszarzone, dokument jest tylko do odczytu lub zablokowany w innej sesji. Gdy czerwony baner informuje, że dokument jest zablokowany przez Twojego użytkownika w innej sesji, **Unlock** przejmuje blokadę.
@@ -99,7 +99,7 @@ Czytaj dalej: [Filmy](videos.md#admin-column).
 ## Powiązane strony
 
 * [Tagi i instrukcje AI Table](ai-table-tags.md)
-* [Training Line Fields / Table Training](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/)
+* [Training Line Fields / Table Training](../../../administration-and-setup/setup/document-training/training-line-fields-table-training)
 * [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)
 * [Which Extraction Path Was Used?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md)
-* [Touchless Intelligence](../../../administration-and-setup/analytics-dashboard/touchless-intelligence/)
+* [Touchless Intelligence](../../../administration-and-setup/analytics-dashboard/touchless-intelligence)

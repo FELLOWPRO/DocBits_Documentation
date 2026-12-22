@@ -24,6 +24,6 @@ Przykład rozpoczyna faktura przychodząca. Kwota całkowita powyżej 1 000 wybi
 
 ## Zbuduj własny workflow
 
-<a href="../administration-and-setup/workflow/advanced-workflow-builder.md" class="button primary">Otwórz instrukcję Advanced Workflow</a>
+<a href="../administration-and-setup/workflow/advanced-workflow-builder/README.md" class="button primary">Otwórz instrukcję Advanced Workflow</a>
 
 [Omów swój proces z DocBits](https://docbits.com/en/book-demo/)

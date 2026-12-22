@@ -9,5 +9,5 @@ Te ikony pomocy wyglądają następująco
 Kliknięcie ikony pomocy otwiera w nowej karcie odpowiednią stronę tej dokumentacji, więc nie musisz szukać właściwego artykułu. Ikona działa w języku, w którym używasz DocBits, i wraca do angielskiego, jeśli tłumaczenie nie zostało jeszcze opublikowane.
 
 {% hint style="info" %}
-Nie każdy ekran ma ikonę pomocy. Jeśli Twój jej nie ma, otwórz [Mapę Witryny](../../end-user-section/sitemap.md) lub użyj [Globalnego Szybkiego Wyszukiwania](../../end-user-section/global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>), aby znaleźć artykuł.
+Nie każdy ekran ma ikonę pomocy. Jeśli Twój jej nie ma, otwórz [Mapę Witryny](../sitemap.md) lub użyj [Globalnego Szybkiego Wyszukiwania](../global-quick-search.md) (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>), aby znaleźć artykuł.
 {% endhint %}

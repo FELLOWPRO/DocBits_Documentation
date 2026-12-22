@@ -87,10 +87,10 @@ Niższe wartości **kolejności wykonywania** są realizowane wcześniej. Na prz
 
 **Change Status to → Trigger Workflows** może zainicjować kolejne wykonanie. **Run Workflow** wywołuje wybrany workflow. Oba mechanizmy wymagają świadomych warunków; żaden nie gwarantuje jednokrotnego wykonania. Ogranicz zadania i eksport przez stan procesu biznesowego i jawnie przetestuj drugie uruchomienie. Sam znacznik zakończenia nie chroni ogólnie przed równoczesnym podwójnym przetwarzaniem.
 
-Przejdź do [przykładu Advanced](advanced-workflow-case-study.md), [pakietu szkoleniowego](workflow-training-kit.md) i [diagnostyki](workflow-troubleshooting.md).
+Przejdź do [przykładu Advanced](workflow-learning-path/advanced-workflow-case-study.md), [pakietu szkoleniowego](workflow-learning-path/workflow-training-kit.md) i [diagnostyki](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-01: Ćwiczenie i odbiór
 
 Zapisz zdarzenie, filtr, aktywność i wersję. Sprawdź dwa wykonania oraz kolejność 100/200 z rzeczywiście odczytanym polem. Oddziel oczekiwane żądanie od zaobserwowanego wykonania.
 
-[Ścieżka nauki](workflow-learning-path.md)
+[Ścieżka nauki](workflow-learning-path/README.md)

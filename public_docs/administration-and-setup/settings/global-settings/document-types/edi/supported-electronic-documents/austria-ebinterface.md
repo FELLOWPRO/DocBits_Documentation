@@ -97,4 +97,4 @@ Wszystkie wersje współdzielą element główny `<eb:Invoice>` z odpowiednim UR
 
 - [Austria ebInterface 6.0](austria-ebinterface.md)
 - [Austria ebInterface 6.1](austria-ebinterface.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

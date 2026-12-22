@@ -29,5 +29,5 @@ DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `MY
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Malezja](malaysia.md)

@@ -82,4 +82,4 @@ w przestrzeni nazw XML (`mod=55` dla NF-e i `mod=65` dla NFC-e są rozróżniane
 * [BRAZIL NFC-E](brazil-nfce.md)
 * [BRAZIL CT-E](brazil-cte.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

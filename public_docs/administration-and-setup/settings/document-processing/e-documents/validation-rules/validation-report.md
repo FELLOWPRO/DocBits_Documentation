@@ -2,7 +2,7 @@
 
 Gdy DocBits odrzuca e-fakturę, możesz sprawdzić przyczynę. **Raport walidacyjny** wymienia każdy wynik prostym językiem, mówi, co poprawić, i pokazuje następny krok. Otwierasz go z dokumentu, a nie z ustawień. Ekran, na którym go znajdziesz, opisuje strona [Ekran błędu odrzuconej e-faktury](validation-error-screen.md).
 
-Ta strona jest dla osób, które przetwarzają faktury. Administratorzy ustawiają reguły na stronie [Walidacja e-faktury](./) i wybierają dla każdego typu dokumentu, czy nieudana kontrola blokuje fakturę, zobacz [Walidacja dla każdego typu dokumentu](validation-per-document-type.md).
+Ta strona jest dla osób, które przetwarzają faktury. Administratorzy ustawiają reguły na stronie [Walidacja e-faktury](.) i wybierają dla każdego typu dokumentu, czy nieudana kontrola blokuje fakturę, zobacz [Walidacja dla każdego typu dokumentu](validation-per-document-type.md).
 
 ## Kiedy dokument otrzymuje status Error
 
@@ -82,6 +82,6 @@ Na wąskim ekranie, na przykład w telefonie, każdy wynik staje się kartą zam
 
 ## Powiązane strony
 
-* [Walidacja e-faktury](./): akceptowane wersje, profile i poziom ważności każdej reguły.
+* [Walidacja e-faktury](.): akceptowane wersje, profile i poziom ważności każdej reguły.
 * [Walidacja dla każdego typu dokumentu](validation-per-document-type.md): włączanie walidacji i ustawianie blokowania.
 * [Routing powiadomień](../notification-routing.md): kto obsługuje który wynik.

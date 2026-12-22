@@ -37,5 +37,5 @@ Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają on
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

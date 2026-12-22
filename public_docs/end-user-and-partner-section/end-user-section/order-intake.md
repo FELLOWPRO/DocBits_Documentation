@@ -332,4 +332,4 @@ Aby zatrzymać zamówienie (np. duplikat lub coś, co nie jest prawdziwym zamów
 
 Jeśli DocBits wykryje, że zamówienie może być **duplikatem** wcześniejszego (ten sam klient i numer zamówienia albo bardzo podobne pozycje), baner oferuje opcje **Odrzuć jako duplikat**, **Wyświetl duplikaty** i **Kontynuuj mimo wszystko**.
 
-**Powiązane instrukcje** · [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching/purchase-order-matching-tools.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Powiązane instrukcje** · [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching/purchase-order-matching-tools.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

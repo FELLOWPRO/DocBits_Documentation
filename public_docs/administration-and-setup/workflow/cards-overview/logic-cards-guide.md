@@ -8,7 +8,7 @@ Użyj tych kart w Advanced Workflow Builder, gdzie dostępna jest wybrana karta.
 
 Zmienna przepływu pracy organizacji wybrana z panelu Zmienne jest współużytkowana przez przepływy pracy i zapisywana niezależnie od obszaru roboczego. Nazwany tag używany przez karty konwersji, JSON i porównania tagów należy do bieżącego kontekstu wykonania. Utworzenie tagu nie powoduje utworzenia zmiennej organizacyjnej. Wprowadź nazwę tagu bez prefiksu pamięci wewnętrznej. Pole dokumentu to trzecie, osobne źródło danych.
 
-Zmienna organizacyjna i znacznik wykonania pozostają oddzielne, nawet jeśli ich nazwy są zgodne. Wybierz kompatybilne pole zmiennej lub jawnie podaj wartość, jakiej oczekuje karta odbiorcza. Zobacz [Zmienne](../advanced-workflow/variables.md), aby zapoznać się z zakresem organizacji i natychmiastową trwałością.
+Zmienna organizacyjna i znacznik wykonania pozostają oddzielne, nawet jeśli ich nazwy są zgodne. Wybierz kompatybilne pole zmiennej lub jawnie podaj wartość, jakiej oczekuje karta odbiorcza. Zobacz [Zmienne](../advanced-workflow-builder/variables.md), aby zapoznać się z zakresem organizacji i natychmiastową trwałością.
 
 ## Działania zmiennych organizacji
 

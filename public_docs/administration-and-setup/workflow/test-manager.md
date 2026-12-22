@@ -25,4 +25,4 @@ Widok szczegółów pokazuje nazwę scenariusza i **status**, **nazwę przepływ
 To dwie różne rzeczy:
 
 - **Zarządzanie testami** (ta strona) — *zapisane, powtarzalne* scenariusze z oczekiwanymi wynikami, uruchamiane razem za pomocą **Uruchom wszystkie testy**. Używaj go do testów regresji po wprowadzeniu zmian.
-- **Testowanie w kreatorze** — wbudowane elementy sterujące **Uprawomocnić** i **Test** wewnątrz kreatora Advanced Workflow, do szybkich kontroli podczas budowania. Zobacz [Walidacja i testowanie](advanced-workflow/validation-and-testing.md).
+- **Testowanie w kreatorze** — wbudowane elementy sterujące **Uprawomocnić** i **Test** wewnątrz kreatora Advanced Workflow, do szybkich kontroli podczas budowania. Zobacz [Walidacja i testowanie](advanced-workflow-builder/validation-and-testing.md).

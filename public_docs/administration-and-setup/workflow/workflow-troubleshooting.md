@@ -22,7 +22,7 @@ Zacznij od jednego dotkniętego problemem wykonania. Zanotuj organizację i śro
 
 ## Interpretacja komunikatów
 
-W [przykładzie Advanced](advanced-workflow-case-study.md) brak kwoty prowadzi czerwonym wyjściem do korekty. Obsługa i OR mogą zakończyć się sukcesem, podczas gdy całość zachowuje pierwotny błąd. Normalnie fałszywy warunek kwoty wybiera pomarańczowy i może pomyślnie zakończyć ścieżkę standardową.
+W [przykładzie Advanced](workflow-learning-path/advanced-workflow-case-study.md) brak kwoty prowadzi czerwonym wyjściem do korekty. Obsługa i OR mogą zakończyć się sukcesem, podczas gdy całość zachowuje pierwotny błąd. Normalnie fałszywy warunek kwoty wybiera pomarańczowy i może pomyślnie zakończyć ścieżkę standardową.
 
 Dwa połączenia z jednego źródła nie są dwiema niezależnymi akceptacjami. Scalenia oceniają podłączone wyniki źródeł. Sprawdź cały przepływ: test częściowy od środkowego węzła może pominąć potrzebnych poprzedników.
 
@@ -30,7 +30,7 @@ Dwa połączenia z jednego źródła nie są dwiema niezależnymi akceptacjami. 
 
 1. Zachowaj pierwotny problem i oczekiwanie biznesowe.
 2. Zmień celowo dane lub konfigurację. Zmieniaj oczekiwania wyłącznie po zmianie wymagania.
-3. Powtórz błąd, przypadek pozytywny i istotne granice z [pakietem](workflow-training-kit.md).
+3. Powtórz błąd, przypadek pozytywny i istotne granice z [pakietem](workflow-learning-path/workflow-training-kit.md).
 4. Zapisz regułę i osobno sprawdź aktywację.
 5. Porównaj nowe prawdziwe wykonanie ze starym. Dawne logi nadal opisują pierwotną rewizję.
 
@@ -40,7 +40,7 @@ Zapisz przyczynę, poprawkę, wykazany wynik i pozostałe ograniczenia. Oddziel 
 
 Zacznij od invalid-number. Zachowaj pierwszy błąd amount i wynik error. Powtórz z above, porównaj nowe dowody i zachowaj stary zapis. Udana obsługa błędu nie wystarcza.
 
-[Ścieżka nauki](workflow-learning-path.md)
+[Ścieżka nauki](workflow-learning-path/README.md)
 
 ## Powtarzanie testu karty z jawnym zakresem
 

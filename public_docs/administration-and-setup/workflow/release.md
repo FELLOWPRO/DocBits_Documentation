@@ -46,7 +46,7 @@ Silnik przepływów pracy DocBits wdraża solidną kontrolę wersji dla wszystki
 #### 1. CALL_API
 **Wersje:** v1, v2 (Bieżąca: v2)
 
-📖 **Przewodnik:** [Przewodnik Call External API](then/action/call-api-guide.md)
+📖 **Przewodnik:** [Przewodnik Call External API](cards-overview/call-api-guide.md)
 
 | Wersja | Tłumaczenie | Status | Kluczowe zmiany |
 |---------|-------------|--------|-------------|
@@ -106,7 +106,7 @@ trnsl_%call_api trnsl_be_% Call Api: [endpoint] with method: [method], params: [
 #### 4. ACTION_TASK_FOR_GROUP
 **Wersje:** v2, v3 (Wycofana), v4 (Bieżąca)
 
-📖 **Przewodnik:** [Przewodnik Task Assignment](then/task/task-assignment-guide.md)
+📖 **Przewodnik:** [Przewodnik Task Assignment](cards-overview/task-assignment-guide.md)
 
 | Wersja | Zmiany | Status | Parametr typu |
 |---------|---------|--------|-----------------|
@@ -167,7 +167,7 @@ After (v4):  "Create a new [param] with the title: [param] ... "
 #### 1. CONDITION_DOC_TO_PO_UNIT_PRICE ⭐ (Najbardziej ewoluowana - 5 wersji)
 **Wersje:** v2, v3, v4, v5 (Bieżąca)
 
-📖 **Przewodnik:** [Pełny przewodnik PO Matching](and/compare-with-purchase-order/po-matching-complete-guide.md)
+📖 **Przewodnik:** [Pełny przewodnik PO Matching](cards-overview/po-matching-complete-guide.md)
 
 | Wersja | Zmiany | Status | Tolerancja | Porównanie |
 |---------|---------|--------|-----------|------------|
@@ -351,7 +351,7 @@ After:  "[document] unit price is [operator] to purchase order, with tolerance o
 #### 1. tasks_create ⭐ (Najbardziej ewoluowana karta zadań - 4 wersje)
 **Wersje:** v1 (Wycofana), v2 (Wycofana), v3 (Wycofana), v4 (Bieżąca)
 
-📖 **Przewodnik:** [Przewodnik Task Assignment](then/task/task-assignment-guide.md)
+📖 **Przewodnik:** [Przewodnik Task Assignment](cards-overview/task-assignment-guide.md)
 
 | Wersja | Tłumaczenie | Drzewo decyzyjne | Typ pozycji roboczej | Status |
 |---------|-------------|---------------|-----------------|--------|

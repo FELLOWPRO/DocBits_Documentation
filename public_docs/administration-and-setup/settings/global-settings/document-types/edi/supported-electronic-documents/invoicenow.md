@@ -43,4 +43,4 @@ Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają on
 
 * [Singapur](singapore.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

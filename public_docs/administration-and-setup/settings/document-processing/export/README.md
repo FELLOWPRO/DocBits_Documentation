@@ -158,7 +158,7 @@ Te pola występują w każdym typie eksportu:
 | --- | --- |
 | **ION Mapping File** | Wybierz plik mapowania z menedżera plików. |
 | **IDM Mapping File** | Wybierz plik mapowania z menedżera plików. Zobacz [Przewodnik po mapowaniu IDM](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **LN Mapping File** | Wybierz plik mapowania z menedżera plików. Zobacz [Przykład mapowania LN](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
+| **LN Mapping File** | Wybierz plik mapowania z menedżera plików. Zobacz [Przykład mapowania LN](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln). |
 
 ### Infor IDM + M3 (CloudSuite)
 
@@ -180,7 +180,7 @@ Aby poznać strukturę mapowania, konfigurację i weryfikację, zobacz [Eksport 
 | --- | --- |
 | **ION Mapping File** | Wybierz plik mapowania z menedżera plików. |
 | **IDM Mapping File** | Wybierz plik mapowania z menedżera plików. Zobacz [Przewodnik po mapowaniu IDM](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 toml Mapping File** | Wybierz plik mapowania z menedżera plików lub użyj opcji **Select TOML**, aby użyć pliku TOML utworzonego w menedżerze reguł. Zobacz [Przewodnik po menedżerze reguł](../rule-manager/). |
+| **M3 toml Mapping File** | Wybierz plik mapowania z menedżera plików lub użyj opcji **Select TOML**, aby użyć pliku TOML utworzonego w menedżerze reguł. Zobacz [Przewodnik po menedżerze reguł](../rule-manager). |
 
 ## Samouczek wideo: Konfiguracja i testowanie eksportu ERP
 

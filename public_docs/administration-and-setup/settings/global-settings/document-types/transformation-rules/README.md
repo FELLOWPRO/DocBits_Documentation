@@ -129,7 +129,7 @@ Dwie opcje kontrolują, jak często reguła jest stosowana:
 
 | Opcja | Efekt |
 | --- | --- |
-| **Run only once per document** | Zwykle reguły uruchamiają się ponownie przy każdym zapisie. Po włączeniu tej opcji reguła jest stosowana do dokumentu **co najwyżej raz** i następnie zostaje z nim zakończona. Przebieg, w którym warunki nie są spełnione, nie jest liczony, więc reguła może jeszcze zostać zastosowana przy późniejszym zapisie. Potrzebne dla kroków, które przy każdym zapisie zmieniłyby wartość ponownie (zobacz [Idempotency](./#run-once-and-idempotency)), oraz dla reguł tabeli danych, które nie powinny ponownie odtwarzać wierszy. |
+| **Run only once per document** | Zwykle reguły uruchamiają się ponownie przy każdym zapisie. Po włączeniu tej opcji reguła jest stosowana do dokumentu **co najwyżej raz** i następnie zostaje z nim zakończona. Przebieg, w którym warunki nie są spełnione, nie jest liczony, więc reguła może jeszcze zostać zastosowana przy późniejszym zapisie. Potrzebne dla kroków, które przy każdym zapisie zmieniłyby wartość ponownie (zobacz [Idempotency](.#run-once-and-idempotency)), oraz dla reguł tabeli danych, które nie powinny ponownie odtwarzać wierszy. |
 | **Also run after master data lookup** | Uruchamia regułę w dodatkowym przebiegu po uzupełnieniu danych Lookup (na przykład danych podstawowych dostawcy) i przed PO matching. Użyj tej opcji, gdy reguła potrzebuje wartości dostarczanej przez Lookup. Reguła nadal uruchamia się też na zwykłych etapach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. |
 
 ### Krok 3 — Potok
@@ -283,10 +283,10 @@ Reguły uruchamiają się **przed** PO matching, więc mogą przygotować dokła
 
 | Moduł dopasowujący odczytuje | Reguła może | Przykład |
 | --- | --- | --- |
-| Numer zamówienia w nagłówku | skopiować go z innego pola formularza, wyodrębnić z tekstu, usunąć prefiksy i zera wiodące | [Uzupełnianie zamówienia z pola numeru faktury](./#fill-the-purchase-order-from-the-invoice-number-field) |
-| Numery pozycji wierszy | usunąć prefiksy, usunąć znaki specjalne, ujednolicić wielkość liter | [Uporównywalnianie numerów pozycji](./#make-item-numbers-comparable-for-purchase-order-matching) |
-| Kody jednostek | mapować kody dostawcy na Twoje | [Mapowanie kodów jednostek](./#map-unit-codes) |
-| Liczbę wierszy | scalić wiersze w jeden wiersz sumy | [Jeden wiersz sumy](./#one-total-line-for-a-supplier-matched-on-the-total) |
+| Numer zamówienia w nagłówku | skopiować go z innego pola formularza, wyodrębnić z tekstu, usunąć prefiksy i zera wiodące | [Uzupełnianie zamówienia z pola numeru faktury](.#fill-the-purchase-order-from-the-invoice-number-field) |
+| Numery pozycji wierszy | usunąć prefiksy, usunąć znaki specjalne, ujednolicić wielkość liter | [Uporównywalnianie numerów pozycji](.#make-item-numbers-comparable-for-purchase-order-matching) |
+| Kody jednostek | mapować kody dostawcy na Twoje | [Mapowanie kodów jednostek](.#map-unit-codes) |
+| Liczbę wierszy | scalić wiersze w jeden wiersz sumy | [Jeden wiersz sumy](.#one-total-line-for-a-supplier-matched-on-the-total) |
 
 Reguły tabeli danych i reguły kolumn zmieniają to, co widzi moduł dopasowujący PO:
 

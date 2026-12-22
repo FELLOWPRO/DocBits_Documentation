@@ -33,5 +33,5 @@ DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `SI
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Holandia](netherlands.md)

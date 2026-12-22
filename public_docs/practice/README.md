@@ -68,7 +68,7 @@ Sprawdź środowisko, organizację i włączone moduły. Używaj fikcyjnych doku
 
 ## Trzy scenariusze zatwierdzania do sprawdzenia
 
-Sprawdź dokładną wartość progową i najmniejszą kwotę powyżej progu. [Przykład Advanced: kierowanie faktur](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Sprawdź dokładną wartość progową i najmniejszą kwotę powyżej progu. [Przykład Advanced: kierowanie faktur](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Jeśli zastępstwa są dostępne, wykonaj test przed nieobecnością, w jej trakcie i po niej. [Zastępstwo przy zatwierdzaniu](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

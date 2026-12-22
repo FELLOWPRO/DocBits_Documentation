@@ -45,4 +45,4 @@ Wybierz tolerancję bezwzględną dla stałej kwoty i tolerancję procentową dl
 
 Niedopasowane zamówienie zakupu, wartość nieliczbowa i fałszywy warunek biznesowy to różne wyniki. Nie traktuj brakujących danych jako udanego dopasowania. W przypadku opłat użyj opcji [Wszystkie/Wszystkie opłaty](and/compare-with-purchase-order/any-all-charges.md), która osobno wyjaśnia zachowanie braku ładunku oraz wersję 2/v3.
 
-Kontynuuj, korzystając z [Przewodnika dopasowywania PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) i indywidualnego odniesienia do karty w pozostałych polach.
+Kontynuuj, korzystając z [Przewodnika dopasowywania PO](po-matching-complete-guide.md) i indywidualnego odniesienia do karty w pozostałych polach.

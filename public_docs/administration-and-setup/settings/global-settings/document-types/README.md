@@ -98,5 +98,5 @@ Usunąć można tylko niestandardowe typy dokumentów. Typy domyślne nie mają 
 Usunięcie powoduje usunięcie typu wraz z jego grupami pól, polami, regułami walidacji pól, tabelami i kolumnami tabel. Nie sprawdza, czy istnieją dokumenty tego typu, a istniejące dokumenty nie są zmieniane ani usuwane. Jeśli chcesz tylko zatrzymać przetwarzanie, zamiast usuwać typ, dezaktywuj go, ponieważ dezaktywacja zachowuje całą konfigurację (zobacz [Aktywacja lub dezaktywacja typu dokumentu](activation.md)).
 
 {% hint style="info" %}
-Szczegółowe instrukcje konfiguracji znajdziesz w [Konfiguracja typu dokumentu](../../../setup/document-types/).
+Szczegółowe instrukcje konfiguracji znajdziesz w [Konfiguracja typu dokumentu](../../../setup/document-types).
 {% endhint %}

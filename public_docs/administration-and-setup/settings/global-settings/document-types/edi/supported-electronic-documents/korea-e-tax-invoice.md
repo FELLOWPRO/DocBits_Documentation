@@ -38,4 +38,4 @@ Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają on
 ## Powiązane
 
 * [Korea NTS](korea-nts.md) (szersza rodzina dokumentów NTS, w tym paragony gotówkowe)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

@@ -33,5 +33,5 @@ DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `ME
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Meksyk](mexico.md)

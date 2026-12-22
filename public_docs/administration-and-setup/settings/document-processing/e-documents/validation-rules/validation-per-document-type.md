@@ -43,8 +43,8 @@ Jeśli nie masz uprawnień, DocBits pokazuje komunikat, że wymagany jest admini
 
 ## Powiązane strony
 
-* [Walidacja e-faktur](./)
+* [Walidacja e-faktur](.)
 * [Dziennik zmian](validation-change-log.md)
 * [Konfiguracja walidacji i akceptowane wersje](validation-setup.md)
 * [Raport walidacyjny](validation-report.md)
-* [Włączanie lub wyłączanie walidacji e-faktur](../#włączanie-lub-wyłączanie-walidacji-e-faktur)
+* [Włączanie lub wyłączanie walidacji e-faktur](..#włączanie-lub-wyłączanie-walidacji-e-faktur)

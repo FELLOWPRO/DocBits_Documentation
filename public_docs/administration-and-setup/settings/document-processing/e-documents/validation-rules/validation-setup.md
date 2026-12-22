@@ -1,6 +1,6 @@
 # Konfiguracja walidacji i akceptowane wersje
 
-Ta strona opisuje kreator konfiguracji, akceptowane wersje XRechnung oraz akceptowane profile ZUGFeRD / Factur-X na stronie [Walidacja e-faktur](./) (**Ustawienia → Przetwarzanie dokumentów → Dokumenty elektroniczne → Walidacja e-faktury**, zakładka **Zasady i polityka**). Te ustawienia mogą zmieniać tylko administratorzy organizacji.
+Ta strona opisuje kreator konfiguracji, akceptowane wersje XRechnung oraz akceptowane profile ZUGFeRD / Factur-X na stronie [Walidacja e-faktur](.) (**Ustawienia → Przetwarzanie dokumentów → Dokumenty elektroniczne → Walidacja e-faktury**, zakładka **Zasady i polityka**). Te ustawienia mogą zmieniać tylko administratorzy organizacji.
 
 [Dwanaście pytań w kreatorze walidacji](validation-questions.md)
 

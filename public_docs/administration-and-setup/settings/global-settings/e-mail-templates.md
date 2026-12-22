@@ -40,4 +40,4 @@ Kliknij **Send Test** w edytorze, wpisz adres e-mail w polu **Receiver Email** i
 
 ## **Używanie szablonów w powiadomieniach**
 
-Zapisane szablony można powiązać z przepływami [**Email Notification**](email-notification/) — na przykład z przypomnieniami o zatwierdzeniu lub aktualizacjami przy zmianie statusu.
+Zapisane szablony można powiązać z przepływami [**Email Notification**](email-notification) — na przykład z przypomnieniami o zatwierdzeniu lub aktualizacjami przy zmianie statusu.

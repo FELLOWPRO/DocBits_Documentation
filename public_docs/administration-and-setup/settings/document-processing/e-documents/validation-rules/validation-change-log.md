@@ -1,6 +1,6 @@
 # Dziennik zmian
 
-**Dziennik zmian** rejestruje każdą zmianę ustawień walidacji. Należy do strony [Walidacja e-faktur](./). Widzą go tylko administratorzy organizacji.
+**Dziennik zmian** rejestruje każdą zmianę ustawień walidacji. Należy do strony [Walidacja e-faktur](.). Widzą go tylko administratorzy organizacji.
 
 Otwórz zakładkę **Dziennik zmian** obok **Zasady i polityka**. Użyj jej, aby sprawdzić, kto i kiedy zmienił ustawienie, na przykład gdy faktury nagle zaczynają być blokowane.
 

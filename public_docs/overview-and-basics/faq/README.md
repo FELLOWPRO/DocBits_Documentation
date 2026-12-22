@@ -21,7 +21,7 @@ Dla często zadawanych pytań i wskazówek dotyczących działania DocBits, jak 
 Wszystko, co związane z ekstrakcją, obsługą i przetwarzaniem dokumentów w DocBits.
 
 {% content-ref url="document-processing/" %}
-[document-processing](document-processing/)
+[document-processing](document-processing)
 {% endcontent-ref %}
 
 ## **3. Infor LN (Integracja LN)**
@@ -29,7 +29,7 @@ Wszystko, co związane z ekstrakcją, obsługą i przetwarzaniem dokumentów w D
 Wytyczne i często zadawane pytania dotyczące integracji DocBits z Infor LN, importu dokumentów oraz konfiguracji specyficznych dla LN.
 
 {% content-ref url="infor-ln-ln-integration/" %}
-[infor-ln-ln-integration](infor-ln-ln-integration/)
+[infor-ln-ln-integration](infor-ln-ln-integration)
 {% endcontent-ref %}
 
 ## **4. Infor M3 (Integracja M3)**
@@ -37,5 +37,5 @@ Wytyczne i często zadawane pytania dotyczące integracji DocBits z Infor LN, im
 Wytyczne i często zadawane pytania dotyczące integracji DocBits z Infor M3, importu dokumentów oraz konfiguracji specyficznych dla M3.
 
 {% content-ref url="infor-m3-m3-integration/" %}
-[infor-m3-m3-integration](infor-m3-m3-integration/)
+[infor-m3-m3-integration](infor-m3-m3-integration)
 {% endcontent-ref %}

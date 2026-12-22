@@ -84,4 +84,4 @@ Oba są klasyfikowane pod elektronicznym typem dokumentu `PINT A-NZ`.
 
 - [AUNZ PINT](aunz-pint.md) — Przegląd i funkcje specyficzne dla A-NZ
 - [AUNZ PINT Samofakturowanie](aunz-pint-self-billing.md) — Wariant samofakturowania
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

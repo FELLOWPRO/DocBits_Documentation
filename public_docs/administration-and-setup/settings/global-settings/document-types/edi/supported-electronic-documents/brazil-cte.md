@@ -73,4 +73,4 @@ w przestrzeni nazw XML (element główny `<cteProc>`).
 * [BRAZIL NF-E](brazil-nfe.md)
 * [BRAZIL NFC-E](brazil-nfce.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

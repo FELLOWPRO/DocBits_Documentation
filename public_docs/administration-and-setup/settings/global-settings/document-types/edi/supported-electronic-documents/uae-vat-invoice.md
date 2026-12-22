@@ -34,5 +34,5 @@ DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `UA
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Zjednoczone Emiraty Arabskie](united-arab-emirates.md)

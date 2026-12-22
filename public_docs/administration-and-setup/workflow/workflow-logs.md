@@ -1,6 +1,6 @@
 # Dzienniki przepływów pracy
 
-Objaśnienia w formie narracji do widoku zaawansowanych dzienników znajdziesz w rozdziałach [Znajdź właściwe wykonanie](advanced-workflow-videos.md#find-the-relevant-execution) i [Śledź węzły i diagnozuj](advanced-workflow-videos.md#trace-nodes-and-diagnose).
+Objaśnienia w formie narracji do widoku zaawansowanych dzienników znajdziesz w rozdziałach [Znajdź właściwe wykonanie](advanced-workflow-builder/videos.md#find-the-relevant-execution) i [Śledź węzły i diagnozuj](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose).
 
 ## **Przegląd**
 

@@ -33,5 +33,5 @@ DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `TE
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Finlandia](finland.md)

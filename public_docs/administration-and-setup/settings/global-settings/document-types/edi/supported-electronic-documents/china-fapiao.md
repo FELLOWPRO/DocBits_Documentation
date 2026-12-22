@@ -96,4 +96,4 @@ Elementem głównym jest `<fapiao>` z przestrzenią nazw `urn:china:tax:fapiao:1
 ## Powiązane
 
 * [Formaty eDocs, wersje i przewodniki krajowe](README.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

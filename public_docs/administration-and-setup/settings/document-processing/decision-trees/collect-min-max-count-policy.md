@@ -29,4 +29,4 @@ Ta polityka zbiera wszystkie dopasowane reguły i wybiera wartość **minimalną
    * Dla tej samej oceny co powyżej wynikiem będzie:
    * **Wynik**: **3** (ponieważ dopasowano 3 reguły).
 
-**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)
+**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/workflow-learning-path/decision-table-routing.md)

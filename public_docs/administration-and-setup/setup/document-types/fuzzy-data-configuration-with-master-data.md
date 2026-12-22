@@ -33,7 +33,7 @@ Każda grupa zawiera określone pola. Kliknij na grupę, aby ją **rozszerzyć**
 Aby Dane Rozmyte działały poprawnie, odpowiednie **dane główne** muszą być zaimportowane. Bez tego system nie ma danych referencyjnych do użycia. Oto jak zaimportować dane główne:
 
 {% content-ref url="../../../infor-integration-and-configuration/importing-customer-master-data/" %}
-[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data/)
+[importing-customer-master-data](../../../infor-integration-and-configuration/importing-customer-master-data)
 {% endcontent-ref %}
 
 ## **Zarządzanie grupami wyszukiwań**
@@ -112,7 +112,7 @@ Aby dodać nowe pole w ramach grupy:
 Po skonfigurowaniu pól Danych Rozmytych, **upewnij się, że dodano je do układu za pomocą Kreatora układu**. Jeśli pola nie są dodane do układu, nie będą dostępne do użycia.
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Jak DocBits wybiera jednego dostawcę**

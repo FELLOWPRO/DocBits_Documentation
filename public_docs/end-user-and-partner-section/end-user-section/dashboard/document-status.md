@@ -11,7 +11,7 @@ Role są przykładowe. Nazwy i widoczne statusy zależą od modułów i obiegu d
 | `Pending Input` | Oczekiwanie na odpowiedź | Użytkownicy | [Pending Input](../pending-input.md) |
 | `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | Zatwierdzenie | Użytkownicy | [Historia zatwierdzeń](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | `rejected` | Błąd | Księgowość | [Historia zatwierdzeń](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
-| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Eksport | Administratorzy | [Eksport](../../../administration-and-setup/settings/document-processing/export.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | Eksport | Administratorzy | [Eksport](../../../administration-and-setup/settings/document-processing/export/README.md) |
 | `exporting` · `ai_exporting` · `restart_export` | Eksport | Administratorzy | [Przepływ Dokumentów](document-flow.md) |
 | `pending_vertex_verification` · `vertex_invoice_verification` | Podatek | Księgowość | [Przepływ Dokumentów](document-flow.md) |
 | `vertex_tax_rejected` | Błąd | Księgowość | [Przepływ Dokumentów](document-flow.md) |

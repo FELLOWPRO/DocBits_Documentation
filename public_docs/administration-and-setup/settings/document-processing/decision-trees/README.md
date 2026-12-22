@@ -8,7 +8,7 @@ Jak utworzyć drzewo decyzyjne w DocBits (warunki, polityki, testowanie i ekspor
 
 Drzewo decyzyjne to tabela reguł: opisujesz warunki dla pól dokumentu (na przykład *Total Amount <= 1000*) oraz to, co ma zostać zwrócone, gdy warunki są spełnione (na przykład użytkownika lub grupę). DocBits ocenia reguły dla dokumentu i zwraca wynik, dzięki czemu możesz automatyzować decyzje o kierowaniu i przypisywaniu bez skryptów. Typowe zastosowanie to wybór grupy zatwierdzającej fakturę na podstawie jej kwoty.
 
-Drzewa decyzyjne są używane z przepływów pracy: karta przepływu może zapytać drzewo decyzyjne o użytkownika lub grupę, na przykład w celu przypisania zadania. Zobacz [Workflow](../../workflow/README.md).
+Drzewa decyzyjne są używane z przepływów pracy: karta przepływu może zapytać drzewo decyzyjne o użytkownika lub grupę, na przykład w celu przypisania zadania. Zobacz [Workflow](../../../workflow/README.md).
 
 Otwórz stronę w **Settings → Document Processing → Decision Trees**. Widzą ją tylko administratorzy.
 
@@ -23,7 +23,7 @@ Otwórz stronę w **Settings → Document Processing → Decision Trees**. Widz�
 
 Lista drzew decyzyjnych wyświetla wszystkie skonfigurowane drzewa decyzyjne.
 
-<figure><img src="../../../.gitbook/assets/site-extra-decision-trees-pl.png" alt="Lista drzew decyzyjnych z ukrytymi nazwami i danymi organizacji. Zamaskowane wiersze nie oznaczają pustej listy."><figcaption><p>Lista drzew decyzyjnych z ukrytymi nazwami i danymi organizacji. Zamaskowane wiersze nie oznaczają pustej listy.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-extra-decision-trees-pl.png" alt="Lista drzew decyzyjnych z ukrytymi nazwami i danymi organizacji. Zamaskowane wiersze nie oznaczają pustej listy."><figcaption><p>Lista drzew decyzyjnych z ukrytymi nazwami i danymi organizacji. Zamaskowane wiersze nie oznaczają pustej listy.</p></figcaption></figure>
 
 Każdy wpis pokazuje:
 
@@ -80,7 +80,7 @@ To drzewo decyzyjne ocenia pole **Total Amount** i przypisuje je do różnych gr
 
 To drzewo decyzyjne ocenia dwa kluczowe warunki, aby ustalić, którą grupę należy przypisać: **Total Amount** oraz **Warehouse Status**. Drzewo wykorzystuje progi oparte na kwocie całkowitej, aby określić, która grupa jest zwracana, z dodatkowym rozróżnieniem, czy magazyn jest oznaczony jako „Warehouse Main", „Warehouse Sub", czy „Not Warehouse Main".
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Przykład drzewa decyzyjnego – Warehouse Status"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Przykład drzewa decyzyjnego – Warehouse Status"><figcaption></figcaption></figure>
 
 To, jak kilka pasujących reguł jest łączonych, zależy od wybranej polityki (patrz poniżej). Zwróć uwagę, że w powyższym przykładzie kwota 800 pasuje do wszystkich trzech reguł, więc o zwróconej grupie decyduje polityka.
 
@@ -90,25 +90,25 @@ Polityka drzewa decyzyjnego określa sposób przetwarzania wielu reguł w obręb
 
 | Jeśli chcesz... | Użyj |
 | --- | --- |
-| Upewnić się, że może pasować dokładnie jedna reguła, a wszystko inne traktować jako błąd | [Unikalny](decision-trees/unique-policy.md) |
-| Wziąć pierwszą pasującą regułę od góry | [Pierwszy](decision-trees/first-policy.md) |
-| Nadać każdej regule priorytet i wziąć najlepszą | [Priorytet](decision-trees/priority-policy.md) |
-| Zsumować wartości wszystkich pasujących reguł | [Zbierz (Suma)](decision-trees/collect-sum-policy.md) |
-| Uzyskać najmniejszą lub największą wartość albo liczbę pasujących reguł | [Zbierz (min./maks./Licz)](decision-trees/collect-min-max-count-policy.md) |
-| Uzyskać wyniki wszystkich pasujących reguł jako listę, w kolejności reguł | [Kolejność reguł](decision-trees/rule-order-policy.md) |
-| Zaakceptować kilka pasujących reguł tylko wtedy, gdy wszystkie zwracają ten sam wynik | [Każdy](decision-trees/any-policy.md) |
-| Znaleźć łańcuch dwóch osób zatwierdzających poprzez zamawiającego | [Pierwszy i Sąsiedni](decision-trees/first-and-adjacent-policy.md) |
+| Upewnić się, że może pasować dokładnie jedna reguła, a wszystko inne traktować jako błąd | [Unikalny](unique-policy.md) |
+| Wziąć pierwszą pasującą regułę od góry | [Pierwszy](first-policy.md) |
+| Nadać każdej regule priorytet i wziąć najlepszą | [Priorytet](priority-policy.md) |
+| Zsumować wartości wszystkich pasujących reguł | [Zbierz (Suma)](collect-sum-policy.md) |
+| Uzyskać najmniejszą lub największą wartość albo liczbę pasujących reguł | [Zbierz (min./maks./Licz)](collect-min-max-count-policy.md) |
+| Uzyskać wyniki wszystkich pasujących reguł jako listę, w kolejności reguł | [Kolejność reguł](rule-order-policy.md) |
+| Zaakceptować kilka pasujących reguł tylko wtedy, gdy wszystkie zwracają ten sam wynik | [Każdy](any-policy.md) |
+| Znaleźć łańcuch dwóch osób zatwierdzających poprzez zamawiającego | [Pierwszy i Sąsiedni](first-and-adjacent-policy.md) |
 
 Możesz wybrać spośród tych polityk:
 
-* [Unikalny](decision-trees/unique-policy.md)
-* [Pierwszy](decision-trees/first-policy.md)
-* [Priorytet](decision-trees/priority-policy.md)
-* [Zbierz (Suma)](decision-trees/collect-sum-policy.md)
-* [Zbierz (min./maks./Licz)](decision-trees/collect-min-max-count-policy.md)
-* [Kolejność reguł](decision-trees/rule-order-policy.md)
-* [Każdy](decision-trees/any-policy.md)
-* [Pierwszy i Sąsiedni](decision-trees/first-and-adjacent-policy.md)
+* [Unikalny](unique-policy.md)
+* [Pierwszy](first-policy.md)
+* [Priorytet](priority-policy.md)
+* [Zbierz (Suma)](collect-sum-policy.md)
+* [Zbierz (min./maks./Licz)](collect-min-max-count-policy.md)
+* [Kolejność reguł](rule-order-policy.md)
+* [Każdy](any-policy.md)
+* [Pierwszy i Sąsiedni](first-and-adjacent-policy.md)
 * **First & Next**: zwraca wynik pierwszej pasującej reguły oraz wynik reguły znajdującej się bezpośrednio pod nią.
 
 ## **Testowanie drzewa decyzyjnego**
@@ -122,23 +122,23 @@ Projektant drzewa decyzyjnego zawiera funkcję testowania, która umożliwia wal
 
     * W Projektancie drzewa decyzyjnego znajdź przycisk **Test**.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_button.png" alt="Przycisk Test drzewa decyzyjnego" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_button.png" alt="Przycisk Test drzewa decyzyjnego" width="563"><figcaption></figcaption></figure>
 2.  **Otwórz okno testowe:**
 
     * Kliknij przycisk **Test**.
     * Pojawi się okno podręczne z polami wejściowymi odpowiadającymi kryteriom używanym w drzewie decyzyjnym.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_popup.png" alt="Okno testowe drzewa decyzyjnego" width="421"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_popup.png" alt="Okno testowe drzewa decyzyjnego" width="421"><figcaption></figcaption></figure>
 3. **Podaj wartości wejściowe:**
    *   Wprowadź wartości w polach wejściowych, aby zasymulować rzeczywisty scenariusz.
 
-       <figure><img src="../../../.gitbook/assets/decision_tree_test_input.png" alt="Dane wejściowe testu drzewa decyzyjnego" width="428"><figcaption></figcaption></figure>
+       <figure><img src="../../../../.gitbook/assets/decision_tree_test_input.png" alt="Dane wejściowe testu drzewa decyzyjnego" width="428"><figcaption></figcaption></figure>
 4.  **Oceń wyniki:**
 
     * Po wprowadzeniu danych wejściowych drzewo przetwarza je na podstawie wybranej polityki.
     * System wyróżnia regułę (lub reguły), które pasują do podanych danych wejściowych.
 
-    <figure><img src="../../../.gitbook/assets/decision_tree_test_result.png" alt="Wynik testu drzewa decyzyjnego" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/decision_tree_test_result.png" alt="Wynik testu drzewa decyzyjnego" width="563"><figcaption></figcaption></figure>
 5. **Przejrzyj informacje zwrotne w przypadku braku dopasowania:**
    * Jeśli żadna reguła nie zostanie wyróżniona, system wyświetli informację zwrotną wyjaśniającą, dlaczego żadna reguła nie została dopasowana.
    * Skorzystaj z tej informacji zwrotnej, aby dostosować dane wejściowe lub przejrzeć konfigurację drzewa pod kątem potencjalnych problemów.

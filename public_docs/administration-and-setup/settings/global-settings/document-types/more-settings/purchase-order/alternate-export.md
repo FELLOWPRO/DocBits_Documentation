@@ -23,7 +23,7 @@ Po włączeniu ustawienia możesz wybrać status dokumentu i przypisać zdefinio
 * **Status** - status dokumentu, w którym oferowana jest dodatkowa opcja eksportu.
 * **Eksportuj konfigurację** - konfiguracja eksportu używana przez tę opcję.
 
-Aby utworzyć lub zmienić konfiguracje eksportu, zobacz [Eksport](../../../../document-processing/export.md).
+Aby utworzyć lub zmienić konfiguracje eksportu, zobacz [Eksport](../../../../document-processing/export/README.md).
 
 Wybierz jeden z poniższych statusów. Typowym wyborem są statusy takie jak **Zatwierdzono, oczekuje na eksport** lub **Zatwierdzono w oczekiwaniu na eksport**, ponieważ w nich dokument jest gotowy do opuszczenia DocBits:
 

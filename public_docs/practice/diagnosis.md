@@ -1,6 +1,6 @@
 # Diagnostyka według objawów
 
-[Odbiór](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Przetwarzanie](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Kontrola](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Zamówienie](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Zatwierdzenie](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Eksport](../administration-and-setup/settings/document-processing/export.md)
+[Odbiór](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Przetwarzanie](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Kontrola](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Zamówienie](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Zatwierdzenie](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Eksport](../administration-and-setup/settings/document-processing/export/README.md)
 
 ## Dlaczego zamówienie się nie zgadza?
 

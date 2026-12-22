@@ -35,7 +35,7 @@ Dodaj kolumnę, gdy dla każdej pozycji trzeba zapisać wartość, której nie o
 * Kolumna jest **pusta w istniejących dokumentach**. Jest wypełniana w dokumentach przesłanych lub zrestartowanych po zmianie.
 * Dla dostawców z **wytrenowanymi regułami** otwórz jeden z ich dokumentów w trenowaniu tabel i zmapuj nową kolumnę, w przeciwnym razie kolumna pozostanie dla tego dostawcy pusta. Zobacz [Defining tables and columns](../../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 * Dla strukturalnej ekstrakcji AI ustaw Use AI własnej kolumny na Tak i sprawdź podgląd. Samo utworzenie kolumny nie wystarcza. Sprawdź mapowania i instrukcje dostawcy, ponownie przetwórz dokument testowy i zweryfikuj wynik.
-* Dodaj kolumnę do **mapowania eksportu**, jeśli system ERP ma ją otrzymywać, zobacz [Export](../../../document-processing/export.md).
+* Dodaj kolumnę do **mapowania eksportu**, jeśli system ERP ma ją otrzymywać, zobacz [Export](../../../document-processing/export/README.md).
 
 ## Komunikaty
 

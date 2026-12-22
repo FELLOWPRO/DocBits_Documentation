@@ -4,12 +4,12 @@ To, co dzieje się z tabelą pozycji, gdy dokument zostaje zatwierdzony i wyeksp
 
 ## Dwa rodzaje eksportu
 
-Nazwy metod eksportu w tabeli to techniczne identyfikatory typów eksportu konfigurowanych w sekcji [Eksport](export.md). Metody JSON/XML (webhook, SFTP) wysyłają tabelę w niezmienionej postaci. Metody Infor wysyłają to, co DocBits z niej wyprowadza dla ERP.
+Nazwy metod eksportu w tabeli to techniczne identyfikatory typów eksportu konfigurowanych w sekcji [Eksport](./). Metody JSON/XML (webhook, SFTP) wysyłają tabelę w niezmienionej postaci. Metody Infor wysyłają to, co DocBits z niej wyprowadza dla ERP.
 
 | Metoda eksportu | Co jest wysyłane dla tabeli |
 |---|---|
-| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Tabela w takiej postaci, jak na ekranie walidacji: każda nieukryta [kolumna tabeli](../global-settings/document-types/table-columns/README.md) każdego wiersza, z wartością, wartością sformatowaną i pewnością. |
-| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BOD-y Infor ERP / SAP) | Nie surowa tabela. DocBits buduje z niej **pozycje przyjęcia** (receipt lines) i **pozycje kosztowe** (cost lines) (patrz poniżej) i mapuje je na pola BOD zgodnie z mapowaniem skonfigurowanym w sekcji [Eksportowanie do Infor](../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
+| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Tabela w takiej postaci, jak na ekranie walidacji: każda nieukryta [kolumna tabeli](../../global-settings/document-types/table-columns/README.md) każdego wiersza, z wartością, wartością sformatowaną i pewnością. |
+| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (BOD-y Infor ERP / SAP) | Nie surowa tabela. DocBits buduje z niej **pozycje przyjęcia** (receipt lines) i **pozycje kosztowe** (cost lines) (patrz poniżej) i mapuje je na pola BOD zgodnie z mapowaniem skonfigurowanym w sekcji [Eksportowanie do Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md). |
 
 ## Pozycje przyjęcia i pozycje kosztowe (eksporty Infor)
 
@@ -30,12 +30,12 @@ Aby dopasowanie PO działało, tabela musi mieć kolumny domyślne **numer pozyc
 Zanim dokument będzie można zatwierdzić, DocBits sprawdza tabelę:
 
 1. Każda kolumna oznaczona **Wymagana** (*Is Required*, **Ustawienia → Typy dokumentów → Kolumny tabeli**) musi mieć wartość w każdym wierszu.
-2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `suma = ilość × cena jednostkowa + opłaty − rabat` z tolerancją 0,02. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
+2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `total = quantity × unit price + charges − discount` z tolerancją 0,02. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
 3. **Suma sum pozycji** jest porównywana z kwotą netto w nagłówku. Różnica jest ostrzeżeniem i nie blokuje zatwierdzenia.
 
 Okno zatwierdzania wymienia, czego jeszcze brakuje. Administrator może wyłączyć wszystkie kontrole tabeli dla typu dokumentu opcją **Pomiń walidację tabeli** (Typy dokumentów → Więcej ustawień); sumy pozycji i wymagane kolumny nie są wtedy sprawdzane, kontrole nagłówka pozostają.
 
-Szczegóły komunikatów: [Rozwiązywanie problemów z ekstrakcją tabeli](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#komunikaty-na-tabeli).
+Szczegóły komunikatów: [Rozwiązywanie problemów z ekstrakcją tabeli](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#komunikaty-na-tabeli).
 
 ## Pusta tabela
 
@@ -51,6 +51,6 @@ _Dla partnerów z dostępem do API lub MCP: narzędzie MCP `get_export_preview(d
 
 ## Powiązane strony
 
-* [Eksport](export.md): konfiguracje i metody eksportu
-* [Kolumny tabeli](../global-settings/document-types/table-columns/README.md)
-* [Eksportowanie do Infor](../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapowania pól BOD dla pozycji przyjęcia, kosztowych i podatkowych
+* [Eksport](./): konfiguracje i metody eksportu
+* [Kolumny tabeli](../../global-settings/document-types/table-columns/README.md)
+* [Eksportowanie do Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapowania pól BOD dla pozycji przyjęcia, kosztowych i podatkowych

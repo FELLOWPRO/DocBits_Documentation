@@ -102,7 +102,7 @@ Sprawdź w ION Desk, czy aktywna ścieżka prowadzi ze źródła DocBits do wła
 1. Otwórz **DocBits**.
 2.  Przejdź do **Ustawienia > Przetwarzanie dokumentów > Eksportuj**.
 
-    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../../administration-and-setup/settings/document-processing/export.md)
+    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Utwórz nowy eksport:
    * **Wybierz**: **Infor IDM + ION BOD**.
    * **Tytuł**: Wybierz znaczący tytuł.
@@ -118,7 +118,7 @@ Sprawdź w ION Desk, czy aktywna ścieżka prowadzi ze źródła DocBits do wła
 1. Otwórz **DocBits**.
 2.  Przejdź do **Ustawienia > Przetwarzanie dokumentów > Eksportuj**.
 
-    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../../administration-and-setup/settings/document-processing/export.md)
+    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Utwórz nowy eksport:
    * **Wybierz**: **Infor IDM + M3 (API)**.
    * **Tytuł**: Wybierz znaczący tytuł.
@@ -134,7 +134,7 @@ Sprawdź w ION Desk, czy aktywna ścieżka prowadzi ze źródła DocBits do wła
 1. Otwórz **DocBits**.
 2.  Przejdź do **Ustawienia > Przetwarzanie dokumentów > Eksportuj**.
 
-    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../../administration-and-setup/settings/document-processing/export.md)
+    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../../administration-and-setup/settings/document-processing/export/README.md)
 3. Utwórz nowy eksport:
    * **Wybierz**: **Infor IDM + M3 (API)**.
    * **Tytuł**: Wybierz znaczący tytuł.

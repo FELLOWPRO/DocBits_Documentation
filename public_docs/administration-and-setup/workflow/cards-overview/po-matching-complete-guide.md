@@ -6,9 +6,9 @@
 
 ***
 
-Las tarjetas de comparación de órdenes de compra en esta página van en el grupo **And** del Generador de flujo de trabajo: comparan los datos de la factura con la orden de compra coincidente antes de que se ejecuten las acciones **Then**:
+Las tarjetas de comparación de órdenes de compra en esta página van en el grupo **Y** del Generador de flujo de trabajo: comparan los datos de la factura con la orden de compra coincidente antes de que se ejecuten las acciones Luego:
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Lienzo del Generador de flujo de trabajo con los grupos de tarjetas When, And y Then"><figcaption><p>Las tarjetas de comparación de PO se añaden al grupo <strong>And</strong> mediante <strong>Add Card</strong>.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-canvas-e5e45b3054fa-es.png" alt="Ejemplo sin guardar con tarjetas Cuando, Y y Entonces. Configure todos los campos antes de ejecutarlo. Algunas etiquetas de esta versión de la tarjeta todavía tienen una traducción incompleta o incorrecta en la interfaz. Las explicaciones de esta página utilizan los términos correctos."><figcaption><p>Ejemplo sin guardar con tarjetas Cuando, Y y Entonces. Configure todos los campos antes de ejecutarlo. Algunas etiquetas de esta versión de la tarjeta todavía tienen una traducción incompleta o incorrecta en la interfaz. Las explicaciones de esta página utilizan los términos correctos.</p></figcaption></figure>
 
 ***
 

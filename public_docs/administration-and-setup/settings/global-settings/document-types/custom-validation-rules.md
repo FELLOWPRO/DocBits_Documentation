@@ -312,7 +312,7 @@ Copia estas reglas como punto de partida. Las claves de campos y columnas son la
 ## Relacionado
 
 * [Condiciones de la regla (Se aplica cuando)](rule-conditions-applies-when.md) — las condiciones en profundidad
-* [Reglas de transformación](transformation-rules/) — corrige los valores antes de validarlos
+* [Reglas de transformación](transformation-rules) — corrige los valores antes de validarlos
 * [Reglas de selección de diseño](layout-manager/layout-selection-rules.md) — elige el diseño que usa un documento
 * [Configurar la validación y la puntuación de coincidencia](fields/setting-validation-and-match-score.md) — ajustes de validación por campo
 

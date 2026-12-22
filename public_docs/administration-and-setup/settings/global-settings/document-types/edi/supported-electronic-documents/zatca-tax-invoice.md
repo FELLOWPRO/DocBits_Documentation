@@ -35,4 +35,4 @@ Las facturas simplificadas a consumidores (B2C) utilizan en su lugar [ZATCA SIMP
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Guía de Arabia Saudí](saudi-arabia.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

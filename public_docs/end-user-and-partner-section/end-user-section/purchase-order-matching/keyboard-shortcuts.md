@@ -20,4 +20,4 @@ La pantalla de coincidencia de PO tiene atajos dedicados para agilizar el proces
 * **Control + V** – Mapea las líneas de órdenes de compra seleccionadas a las líneas de la factura, vinculando datos de manera eficiente.
 * **Option + Shift + Left Click** – Selecciona todas las líneas de órdenes de compra entre la primera seleccionada y la última seleccionada, simplificando el proceso de selección masiva.
 
-**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

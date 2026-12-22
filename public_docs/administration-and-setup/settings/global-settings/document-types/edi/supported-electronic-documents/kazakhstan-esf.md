@@ -37,4 +37,4 @@ Estos son los pasos que DocBits ofrece para este formato. No certifican una firm
 
 ## Relacionado
 
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

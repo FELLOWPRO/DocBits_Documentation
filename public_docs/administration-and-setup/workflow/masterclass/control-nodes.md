@@ -41,4 +41,4 @@ flowchart LR
 
 Se comprobaron resultados seleccionados de tarjetas y nodos con datos sintéticos en Advanced Test. Las respuestas están en el paquete. Las acciones documentales son simuladas; no prueban una ejecución persistida ni una entrega externa.
 
-[Continuar aprendiendo](../workflow-learning-path.md) · [Paquete de formación](../workflow-training-kit.md)
+[Continuar aprendiendo](../workflow-learning-path/README.md) · [Paquete de formación](../workflow-learning-path/workflow-training-kit.md)

@@ -2,11 +2,11 @@
 
 ## **Descripción general**
 
-Si su tabla extraída contiene la columna **Descuento** o **Porcentaje de descuento**, **DocBits** aplicará automáticamente el descuento correspondiente al Precio unitario durante el procesamiento en la [**pantalla de coincidencia de órdenes de compra**](./).
+Si su tabla extraída contiene la columna **Descuento** o **Porcentaje de descuento**, **DocBits** aplicará automáticamente el descuento correspondiente al Precio unitario durante el procesamiento en la [**pantalla de coincidencia de órdenes de compra**](.).
 
 ## Excepciones
 
-Los descuentos no se aplicarán automáticamente cuando se utilice la función de coincidencias múltiples. Más información sobre la función de coincidencias múltiples se puede encontrar [aquí](./#coincidencias-multiples).
+Los descuentos no se aplicarán automáticamente cuando se utilice la función de coincidencias múltiples. Más información sobre la función de coincidencias múltiples se puede encontrar [aquí](.#coincidencias-multiples).
 
 ## Cálculo del Descuento
 

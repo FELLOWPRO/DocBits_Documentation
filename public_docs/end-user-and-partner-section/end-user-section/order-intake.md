@@ -333,4 +333,4 @@ Para detener un pedido (p. ej., un duplicado o algo que no es un pedido real), a
 
 Si DocBits detecta que un pedido puede ser un **duplicado** de otro anterior (mismo cliente y número de pedido, o posiciones muy similares), un banner ofrece **Rechazar como duplicado**, **Ver duplicados** y **Proceder de todos modos**.
 
-**Guías relacionadas** · [Herramientas de coincidencia de órdenes de compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir la referencia de tolerancias y comparación PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guías relacionadas** · [Herramientas de coincidencia de órdenes de compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir la referencia de tolerancias y comparación PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

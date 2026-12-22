@@ -43,8 +43,8 @@ Si no tiene el permiso, DocBits muestra un mensaje indicando que se necesita un 
 
 ## Páginas relacionadas
 
-* [Validación de facturas electrónicas](./)
+* [Validación de facturas electrónicas](.)
 * [Registro de cambios](validation-change-log.md)
 * [Configuración de validación y versiones aceptadas](validation-setup.md)
 * [Informe de validación](validation-report.md)
-* [Activar o desactivar la validación de facturas electrónicas](../#activar-o-desactivar-la-validacion-de-facturas-electronicas)
+* [Activar o desactivar la validación de facturas electrónicas](..#activar-o-desactivar-la-validacion-de-facturas-electronicas)

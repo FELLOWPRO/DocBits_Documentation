@@ -115,7 +115,7 @@ Previsualice un cambio con `touchless_list_change_proposals` y `touchless_previe
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Métricas y cálculo](touchless-metrics.md)
 * [Usar el panel](touchless-dashboard.md)
 * [Ejemplos: precio y cantidad](touchless-examples.md)

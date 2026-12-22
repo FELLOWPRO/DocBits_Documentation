@@ -34,4 +34,4 @@ Vietnam E-Invoice es el estándar de facturación electrónica impuesto por la D
 ## Relacionados
 
 * [Guía de Vietnam](vietnam.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

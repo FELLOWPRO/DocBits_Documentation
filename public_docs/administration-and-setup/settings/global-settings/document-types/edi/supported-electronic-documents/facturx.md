@@ -49,5 +49,5 @@ Estos son los pasos que DocBits ofrece para este formato. No certifican una firm
 
 * [Francia](france.md)
 * [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
-* [Configuración de ZUGFeRD](../zugferd/)
-* [Documentos electrónicos compatibles](./)
+* [Configuración de ZUGFeRD](../zugferd)
+* [Documentos electrónicos compatibles](.)

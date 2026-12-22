@@ -40,4 +40,4 @@ Haga clic en **Send Test** en el editor, introduzca una dirección en **Receiver
 
 ## **Uso de plantillas en las notificaciones**
 
-Las plantillas guardadas se pueden vincular a los flujos de trabajo de [**Email Notification**](email-notification/), por ejemplo recordatorios de aprobación o actualizaciones de cambio de estado.
+Las plantillas guardadas se pueden vincular a los flujos de trabajo de [**Email Notification**](email-notification), por ejemplo recordatorios de aprobación o actualizaciones de cambio de estado.

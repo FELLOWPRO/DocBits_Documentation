@@ -129,7 +129,7 @@ Dos opciones controlan con qué frecuencia se aplica la regla:
 
 | Opción | Efecto |
 | --- | --- |
-| **Run only once per document** | Normalmente las reglas se ejecutan de nuevo en cada guardado. Con esta opción activada, la regla se aplica **como máximo una vez** a un documento y después queda terminada para él. Una pasada en la que las condiciones no coinciden no cuenta, así que la regla aún puede aplicarse en un guardado posterior. Necesario para pasos que volverían a cambiar el valor en cada guardado (consulte [Idempotencia](./#run-once-and-idempotency)) y para reglas de tabla de datos que no deben reconstruir las líneas otra vez. |
+| **Run only once per document** | Normalmente las reglas se ejecutan de nuevo en cada guardado. Con esta opción activada, la regla se aplica **como máximo una vez** a un documento y después queda terminada para él. Una pasada en la que las condiciones no coinciden no cuenta, así que la regla aún puede aplicarse en un guardado posterior. Necesario para pasos que volverían a cambiar el valor en cada guardado (consulte [Idempotencia](.#run-once-and-idempotency)) y para reglas de tabla de datos que no deben reconstruir las líneas otra vez. |
 | **Also run after master data lookup** | Ejecuta la regla en una pasada adicional después de rellenar los datos del lookup (por ejemplo, los datos maestros del proveedor) y antes de la comparación de pedidos. Úsela cuando la regla necesite un valor que proporciona un lookup. La regla se sigue ejecutando también en las etapas habituales. Una regla de ejecución única con esta opción se retiene durante la pasada posterior a la extracción; si se omite el lookup, una pasada posterior aún puede aplicarla. |
 
 ### Paso 3 — El pipeline
@@ -283,10 +283,10 @@ Las reglas se ejecutan **antes** de la comparación de pedidos, así que pueden 
 
 | El comparador lee | Una regla puede | Ejemplo |
 | --- | --- | --- |
-| El número de pedido de la cabecera | copiarlo desde otro campo, extraerlo de un texto, quitar prefijos y ceros iniciales | [Rellenar el pedido desde el campo del número de factura](./#fill-the-purchase-order-from-the-invoice-number-field) |
-| Los números de artículo de las líneas | quitar prefijos, eliminar caracteres especiales, unificar mayúsculas y minúsculas | [Hacer comparables los números de artículo](./#make-item-numbers-comparable-for-purchase-order-matching) |
-| Los códigos de unidad | asignar los códigos del proveedor a los suyos | [Asignar códigos de unidad](./#map-unit-codes) |
-| El número de líneas | agrupar las líneas en una única línea de total | [Una única línea de total](./#one-total-line-for-a-supplier-matched-on-the-total) |
+| El número de pedido de la cabecera | copiarlo desde otro campo, extraerlo de un texto, quitar prefijos y ceros iniciales | [Rellenar el pedido desde el campo del número de factura](.#fill-the-purchase-order-from-the-invoice-number-field) |
+| Los números de artículo de las líneas | quitar prefijos, eliminar caracteres especiales, unificar mayúsculas y minúsculas | [Hacer comparables los números de artículo](.#make-item-numbers-comparable-for-purchase-order-matching) |
+| Los códigos de unidad | asignar los códigos del proveedor a los suyos | [Asignar códigos de unidad](.#map-unit-codes) |
+| El número de líneas | agrupar las líneas en una única línea de total | [Una única línea de total](.#one-total-line-for-a-supplier-matched-on-the-total) |
 
 Las reglas de tabla de datos y las reglas de columna cambian lo que ve el comparador de pedidos:
 

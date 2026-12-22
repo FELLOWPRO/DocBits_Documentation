@@ -98,5 +98,5 @@ Solo se pueden eliminar los tipos de documentos personalizados. Los tipos predet
 La eliminación borra el tipo junto con sus grupos de campos, campos, reglas de validación de campos, tablas y columnas de tabla. No comprueba si existen documentos de este tipo, y los documentos existentes no se modifican ni se eliminan. Si solo desea dejar de procesar, desactive el tipo en lugar de eliminarlo, porque al desactivar se conserva toda la configuración (consulte [Activar o desactivar un tipo de documento](activation.md)).
 
 {% hint style="info" %}
-Consulte [Configurar un tipo de documento](../../../setup/document-types/) para conocer el procedimiento de configuración detallado.
+Consulte [Configurar un tipo de documento](../../../setup/document-types) para conocer el procedimiento de configuración detallado.
 {% endhint %}

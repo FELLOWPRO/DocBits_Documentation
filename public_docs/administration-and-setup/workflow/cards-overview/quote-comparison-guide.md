@@ -32,7 +32,7 @@ Por ejemplo, dos líneas comparables producen resultados verdaderos y falsos par
 
 Utilice los ID exactos de artículos y proveedores, la fuente de precios prevista y las unidades coincidentes. Pruebe que todas las líneas coincidan, obtendrá un resultado mixto, no hay precios comparables, faltan datos de cotización y una identificación de proveedor incorrecta. Verifique tanto el resultado de la comparación como las líneas que se omitieron. Mantener la aprobación o exportación detrás de los controles comerciales que realmente se requieren; una verificación exitosa del identificador no es una validación completa de la adquisición.
 
-Consulte [Coincidencia de órdenes de compra](../and/compare-with-purchase-order/po-matching-complete-guide.md) para comparar comparaciones de órdenes de compra y [Registros de flujo de trabajo](../workflow-logs.md)] para solucionar problemas.
+Consulte [Coincidencia de órdenes de compra](po-matching-complete-guide.md) para comparar comparaciones de órdenes de compra y [Registros de flujo de trabajo](../workflow-logs.md)] para solucionar problemas.
 
 
 

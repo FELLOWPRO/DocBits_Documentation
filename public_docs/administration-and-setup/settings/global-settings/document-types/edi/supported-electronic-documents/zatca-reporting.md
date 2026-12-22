@@ -44,4 +44,4 @@ DocBits lee el XML de una factura notificada y extrae sus campos. DocBits no com
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Guía de Arabia Saudí](saudi-arabia.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

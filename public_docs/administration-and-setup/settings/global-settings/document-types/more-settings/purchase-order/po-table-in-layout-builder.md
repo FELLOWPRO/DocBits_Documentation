@@ -46,4 +46,4 @@ Una vez añadida y habilitada, la **tabla de PO** será visible en el **Construc
 
 ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FvDUUXZQhtPS1TkaqeHm1%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250210133655.jpg%3Falt%3Dmedia%26token%3D3bebdb16-d12a-4224-b4e6-a3cb1fa60b9f\&width=768\&dpr=4\&quality=100\&sign=aa88173a\&sv=2)
 
-**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guías relacionadas** · [Reglas de Coincidencia de Órdenes de Compra](purchase-order-matching-rules.md) · [Definir la referencia de tolerancias y comparación PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

@@ -12,7 +12,7 @@ Piense en ello como un equipo que usted dirige, no como una herramienta que uste
 * El plan se descompone en **Asuntos** (tareas individuales), cada uno gestionado por un **agente Especialista** o por una **persona**.
 * Los Especialistas informan de sus resultados y el Orquestador sintetiza el resultado final.
 
-Los _agentes_ que desempeñan esos roles no son fijos: DocBits incluye un **DocBits Orchestrator** listo para usar y dos especialistas predeterminados, y usted puede crear los suyos propios (consulte [Agentes](./#agents)).
+Los _agentes_ que desempeñan esos roles no son fijos: DocBits incluye un **DocBits Orchestrator** listo para usar y dos especialistas predeterminados, y usted puede crear los suyos propios (consulte [Agentes](.#agents)).
 
 Una ejecución típica, de principio a fin: llega una factura por correo electrónico → se crea una Misión → el Orquestador la planifica y despacha Asuntos a los especialistas (clasificar, extraer, validar, conciliar con la orden de compra) → un paso sensible se detiene en la **Bandeja de entrada** para que una persona lo apruebe → tras la aprobación, el documento se exporta y la Misión se completa. Usted observa todo el proceso desde el **Panel**, mantiene juntas las ejecuciones relacionadas en **Proyectos** e interviene a través de la **Bandeja de entrada** y los **Asuntos** siempre que se necesite una decisión humana.
 
@@ -41,7 +41,7 @@ Los widgets disponibles incluyen:
 
 ## Bandeja de entrada
 
-La **Bandeja de entrada** es donde el trabajo espera la **atención humana**. Cuando un agente está a punto de ejecutar una herramienta que necesita autorización, detiene la tarea y genera aquí una **solicitud de aprobación**. Esto es la supervisión humana (HITL, Human-in-the-Loop): la acción no se ejecuta hasta que una persona lo decide. Que una herramienta concreta necesite autorización lo determinan el **modo de aprobación** del agente y los marcadores de **crítico** de sus herramientas (consulte [Ajustes del agente](./#agent-settings)).
+La **Bandeja de entrada** es donde el trabajo espera la **atención humana**. Cuando un agente está a punto de ejecutar una herramienta que necesita autorización, detiene la tarea y genera aquí una **solicitud de aprobación**. Esto es la supervisión humana (HITL, Human-in-the-Loop): la acción no se ejecuta hasta que una persona lo decide. Que una herramienta concreta necesite autorización lo determinan el **modo de aprobación** del agente y los marcadores de **crítico** de sus herramientas (consulte [Ajustes del agente](.#agent-settings)).
 
 Cada elemento de la Bandeja de entrada muestra el título de la solicitud, el agente que la generó y una breve descripción de lo que requiere una decisión. Desde el elemento puede:
 
@@ -125,7 +125,7 @@ Cada agente —del sistema o personalizado— tiene un menú de ajustes con las 
   * **Medium** _(predeterminado)_: calidad y coste equilibrados.
   * **High**: razonamiento profundo para tareas más difíciles; mayor coste.
   * **X-High**: máximo razonamiento; coste más alto.
-* **Modo de aprobación**: cuánto del trabajo del agente necesita autorización humana en la [Bandeja de entrada](./#inbox):
+* **Modo de aprobación**: cuánto del trabajo del agente necesita autorización humana en la [Bandeja de entrada](.#inbox):
   * **None**: el agente ejecuta cada herramienta automáticamente; no se envía nada para aprobación.
   * **Critical** _(predeterminado)_: solo las herramientas marcadas como **críticas** requieren aprobación; todo lo demás se ejecuta automáticamente. Las herramientas críticas son las acciones sensibles, de escritura o externas (por ejemplo, _cargar/importar documento_, _actualizar campos del documento_, _responder correo electrónico_, _enviar notificación_). En este modo, una herramienta crítica **siempre** genera una solicitud de aprobación en la Bandeja de entrada. Puede ajustar herramientas individuales (marcar una herramienta normalmente segura como que necesita aprobación, o quitar esa marca a una crítica); estas anulaciones por herramienta solo se aplican en el modo Critical.
   * **All**: cada herramienta que ejecuta el agente requiere aprobación.

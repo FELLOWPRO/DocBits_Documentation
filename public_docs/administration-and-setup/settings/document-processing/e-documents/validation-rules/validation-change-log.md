@@ -1,6 +1,6 @@
 # Registro de cambios
 
-El **registro de cambios** recoge cada cambio de los ajustes de validación. Pertenece a [Validación de facturas electrónicas](./). Solo los administradores de la organización pueden verlo.
+El **registro de cambios** recoge cada cambio de los ajustes de validación. Pertenece a [Validación de facturas electrónicas](.). Solo los administradores de la organización pueden verlo.
 
 Abra la pestaña **Registro de cambios**, junto a **Normas y políticas**. Úsela para averiguar quién cambió un ajuste y cuándo, por ejemplo si de repente se bloquean facturas.
 

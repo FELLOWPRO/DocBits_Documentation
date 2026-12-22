@@ -102,4 +102,4 @@ Identidad: `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Los parámetros y el comportamiento se comprobaron contra el catálogo de Dev y la revisión de código examinada. Los casos de prueba de negocio son un procedimiento de aceptación. En este capítulo no se realizaron aprobaciones personales, cambios de datos reales ni entregas.
 
-[Continuar aprendiendo](../workflow-learning-path.md) · [Paquete de formación](../workflow-training-kit.md)
+[Continuar aprendiendo](../workflow-learning-path/README.md) · [Paquete de formación](../workflow-learning-path/workflow-training-kit.md)

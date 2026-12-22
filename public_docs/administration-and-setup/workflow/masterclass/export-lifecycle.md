@@ -59,4 +59,4 @@ Identidad: `060ef4c8-625f-447c-83c9-2ca3f680d88d`
 
 Parámetros y comportamiento se contrastaron con el catálogo Dev y el código revisado. Los casos de negocio son instrucciones de aceptación. No se realizaron aprobaciones personales, cambios reales ni entregas para este capítulo.
 
-[Continuar aprendiendo](../workflow-learning-path.md) · [Paquete de formación](../workflow-training-kit.md)
+[Continuar aprendiendo](../workflow-learning-path/README.md) · [Paquete de formación](../workflow-learning-path/workflow-training-kit.md)

@@ -96,4 +96,4 @@ El elemento raíz es `<fapiao>` con el espacio de nombres `urn:china:tax:fapiao:
 ## Relacionado
 
 - [Formatos, versiones y guías por país de eDocs](README.md)
-- [Documentos electrónicos soportados](./)
+- [Documentos electrónicos soportados](.)

@@ -90,4 +90,4 @@ El tipo `001` corresponde a **Factura A** (factura a compradores registrados en 
 ## Documentos relacionados
 
 * [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

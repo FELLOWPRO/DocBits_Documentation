@@ -75,4 +75,4 @@ DocBits detecta los documentos ARGENTINA FACTURA ELECTRONICA por la ausencia del
 ## Relacionados
 
 * [ARGENTINA AFIP](argentina-afip.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

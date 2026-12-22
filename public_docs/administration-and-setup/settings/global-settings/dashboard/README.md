@@ -36,7 +36,7 @@ Se incluyen los siguientes detalles:
 * **Filtros utilizados**: hasta tres filtros activos aparecen como chips en una sola línea. Si se aplicaron más filtros, un chip **+N** indica cuántos más hay. Pase el puntero sobre la celda de filtros para ver la lista completa en una información emergente. Se omiten los filtros con el valor **None**.
 
 {% hint style="info" %}
-Para exportar los datos del panel, la opción **Exportar datos del cuadro de mandos** de la sección [General](./#general) debe estar activa.
+Para exportar los datos del panel, la opción **Exportar datos del cuadro de mandos** de la sección [General](.#general) debe estar activa.
 {% endhint %}
 
 ## **Acción**

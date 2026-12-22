@@ -42,5 +42,5 @@ Estas entradas confirman la configuración disponible, no el procesamiento corre
 
 * [ZUGFeRD 2.5](zugferd-2-5.md)
 * [Configuración de ZUGFeRD](../zugferd/configuration.md)
-* [Mapeo de campos de ZUGFeRD](../zugferd/)
-* [Documentos electrónicos compatibles](./)
+* [Mapeo de campos de ZUGFeRD](../zugferd)
+* [Documentos electrónicos compatibles](.)

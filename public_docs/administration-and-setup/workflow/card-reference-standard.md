@@ -37,10 +37,10 @@ Distinga esta tarjeta de las tarjetas explícitas de tolerancia. No deduzca igua
 
 ## Pasos siguientes
 
-Conecte éxito a revisión, falso a ruta estándar y error a corrección de datos. El [caso completo](advanced-workflow-case-study.md) incluye configuración, tarjetas posteriores y resultados reales. El [modelo de ejecución](workflow-execution-model.md) explica guardado y activación; el [diagnóstico](workflow-troubleshooting.md) ayuda a investigar resultados diferentes.
+Conecte éxito a revisión, falso a ruta estándar y error a corrección de datos. El [caso completo](workflow-learning-path/advanced-workflow-case-study.md) incluye configuración, tarjetas posteriores y resultados reales. El [modelo de ejecución](workflow-learning-path/workflow-execution-model.md) explica guardado y activación; el [diagnóstico](workflow-learning-path/workflow-troubleshooting.md) ayuda a investigar resultados diferentes.
 
 ## WF-05: Ejercicio y aceptación
 
 Describa Run Workflow y una tarjeta PO con la misma estructura: parámetros, valores predeterminados revisados, rutas, efectos y versiones. Compruebe destino inactivo, datos ausentes y base porcentual.
 
-[Ruta de aprendizaje](workflow-learning-path.md)
+[Ruta de aprendizaje](workflow-learning-path/README.md)

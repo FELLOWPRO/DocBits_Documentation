@@ -22,7 +22,7 @@ Empiece con una ejecución afectada. Anote organización y entorno, nombre y rev
 
 ## Interpretar los mensajes
 
-En el [ejemplo Advanced](advanced-workflow-case-study.md), un importe ausente toma la salida roja. El tratamiento y la unión OR pueden tener éxito mientras el resultado global conserva el error original. Un importe normalmente falso toma naranja y puede terminar correctamente por la ruta estándar.
+En el [ejemplo Advanced](workflow-learning-path/advanced-workflow-case-study.md), un importe ausente toma la salida roja. El tratamiento y la unión OR pueden tener éxito mientras el resultado global conserva el error original. Un importe normalmente falso toma naranja y puede terminar correctamente por la ruta estándar.
 
 Dos conexiones de una fuente no son dos aprobaciones independientes. Las uniones evalúan resultados conectados de sus fuentes. Revise el flujo completo: una prueba parcial desde un nodo intermedio puede omitir predecesores necesarios.
 
@@ -30,7 +30,7 @@ Dos conexiones de una fuente no son dos aprobaciones independientes. Las uniones
 
 1. Conserve el hallazgo original y la expectativa funcional.
 2. Cambie datos o configuración de forma concreta. Modifique expectativas solo si cambia el requisito.
-3. Repita fallo, caso positivo y límites afectados con el [paquete](workflow-training-kit.md).
+3. Repita fallo, caso positivo y límites afectados con el [paquete](workflow-learning-path/workflow-training-kit.md).
 4. Guarde la regla y compruebe su activación por separado.
 5. Compare una ejecución real nueva con la anterior. Los registros antiguos describen su revisión original.
 
@@ -40,7 +40,7 @@ Registre causa, corrección, resultado demostrado y limitaciones. Separe tiempo 
 
 Empiece con invalid-number. Guarde el primer error de amount y resultado error. Repita con above y compare nuevas pruebas. Conserve el registro antiguo; tratar correctamente el error no basta.
 
-[Ruta de aprendizaje](workflow-learning-path.md)
+[Ruta de aprendizaje](workflow-learning-path/README.md)
 
 ## Repetir pruebas de tarjeta con alcance explícito
 

@@ -16,7 +16,7 @@ Haga los ejercicios en Advanced Test, en su propia organización de pruebas y co
 | un campo frente a un valor que usted introduce | **Docfield is** | `condition_docfield_operator_value` v2 |
 | dos campos del mismo documento entre sí | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Las tres son condiciones: devuelven un resultado y no cambian nada en el documento. Una comprobación de estado vacío no demuestra que un campo exista en el layout ni que su contenido sea válido para el negocio. Las páginas de cada tarjeta detallan todos los ajustes: [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) y [Compare two Fields](../and/document-field/compare-two-fields.md).
+Las tres son condiciones: devuelven un resultado y no cambian nada en el documento. Una comprobación de estado vacío no demuestra que un campo exista en el layout ni que su contenido sea válido para el negocio. Las páginas de cada tarjeta detallan todos los ajustes: [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) y [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Ejercicio 1: averiguar qué significa «vacío»
 
@@ -107,4 +107,4 @@ Identidad: `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Algunos resultados de tarjeta y de nodo se comprobaron con datos sintéticos en Advanced Test. Las respuestas están en el paquete de formación. Las acciones de documento son simuladas; estas pruebas no demuestran una ejecución de documento guardada ni una entrega externa.
 
-[Continuar aprendiendo](../workflow-learning-path.md) · [Paquete de formación](../workflow-training-kit.md)
+[Continuar aprendiendo](../workflow-learning-path/README.md) · [Paquete de formación](../workflow-learning-path/workflow-training-kit.md)

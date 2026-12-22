@@ -39,4 +39,4 @@ DocBits ofrece entradas de Preview, Field Extraction y Transformation para ZUGFe
 
 * [Asignación de campos de ZUGFeRD 1.0](../zugferd/README.md)
 * [Configuración de ZUGFeRD](../zugferd/configuration.md)
-* [Documentos electrónicos compatibles](./)
+* [Documentos electrónicos compatibles](.)

@@ -87,10 +87,10 @@ Los valores menores del **orden de ejecución** se procesan primero. Por ejemplo
 
 **Change Status to → Trigger Workflows** puede iniciar otra ejecución. **Run Workflow** invoca un workflow seleccionado. Ambos necesitan condiciones deliberadas; ninguno garantiza una única ejecución. Limite tareas y exportaciones mediante el estado del proceso y pruebe expresamente una segunda ejecución. Una marca de finalización por sí sola no evita en general duplicados simultáneos.
 
-Continúe con el [caso Advanced](advanced-workflow-case-study.md), el [paquete de formación](workflow-training-kit.md) y la [guía de diagnóstico](workflow-troubleshooting.md).
+Continúe con el [caso Advanced](workflow-learning-path/advanced-workflow-case-study.md), el [paquete de formación](workflow-learning-path/workflow-training-kit.md) y la [guía de diagnóstico](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-01: Ejercicio y aceptación
 
 Registre evento, filtro, activación y versión de tarjeta. Compruebe dos ejecuciones y el orden 100/200 con un campo posterior realmente leído. Distinga solicitud esperada y ejecución observada.
 
-[Ruta de aprendizaje](workflow-learning-path.md)
+[Ruta de aprendizaje](workflow-learning-path/README.md)

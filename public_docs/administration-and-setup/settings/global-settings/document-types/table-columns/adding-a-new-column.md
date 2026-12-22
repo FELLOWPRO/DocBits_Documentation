@@ -35,7 +35,7 @@ Adicione uma coluna quando um valor precisar ser capturado por item de linha e a
 * A coluna fica **vazia nos documentos existentes**. Ela é preenchida nos documentos enviados ou reiniciados após a alteração.
 * Para fornecedores com **regras treinadas**, abra um dos documentos deles no treinamento de tabelas e mapeie a nova coluna; caso contrário, a coluna permanece vazia para esse fornecedor. Consulte [Defining tables and columns](../../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 * Para extração estruturada por IA, defina Use AI da coluna própria como Sim e verifique a prévia. Criar a coluna não basta para solicitá-la. Confira associações e instruções do fornecedor, reprocesse um documento de teste e verifique o resultado.
-* Adicione a coluna ao **mapeamento de exportação** se o ERP deve recebê-la; consulte [Export](../../../document-processing/export.md).
+* Adicione a coluna ao **mapeamento de exportação** se o ERP deve recebê-la; consulte [Export](../../../document-processing/export/README.md).
 
 ## Mensagens
 

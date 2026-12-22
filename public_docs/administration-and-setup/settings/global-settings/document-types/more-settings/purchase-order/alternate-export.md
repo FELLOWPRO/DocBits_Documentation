@@ -23,7 +23,7 @@ Uma vez que a configuração esteja ativada, você pode escolher um status de do
 * **Status** - o status do documento em que a opção de exportação adicional é oferecida.
 * **Configuração de exportação** - a configuração de exportação usada por esta opção.
 
-Para criar ou alterar configurações de exportação, consulte [Exportação](../../../../document-processing/export.md).
+Para criar ou alterar configurações de exportação, consulte [Exportação](../../../../document-processing/export/README.md).
 
 Escolha um dos status seguintes. Status como **Validado, exportação pendente** ou **Exportação pendente aprovada** são escolhas típicas, porque o documento está pronto para sair do DocBits nesses status:
 

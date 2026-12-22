@@ -81,7 +81,7 @@ A field can be built from several parts, and each part can have a condition: **e
 
 ### Extraction paths
 
-The extraction paths builder shows the DocBits XML on the left, the fields in the middle and the path each field uses on the right. Select a field and set its path; existing entries, including older flat entries, keep working.
+The extraction paths builder shows the DocBits XML on the left, the fields in the middle and the path each field uses on the right. Select a field and set its path; existing entries, including older flat entries, keep working. When a stored rule key is a field UUID, the builder lists the field by its name.
 
 <figure><img src="../../../../../.gitbook/assets/edoc-extraction-paths-builder.png" alt="The extraction paths builder with the DocBits XML tree on the left, the field list in the middle and the XPath of each field on the right"><figcaption><p>The extraction paths builder: DocBits XML, fields and their paths.</p></figcaption></figure>
 

@@ -2,7 +2,7 @@
 
 ## Przegląd
 
-Ustawienie **Purchase Order** włącza sekcję [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/), która staje się dostępna po walidacji dokumentu.
+Ustawienie **Purchase Order** włącza sekcję [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching), która staje się dostępna po walidacji dokumentu.
 
 {% hint style="warning" %}
 Dla typu dokumentu **Invoice** muszą być spełnione wszystkie poniższe warunki, zanim sekcja dopasowania stanie się dostępna:
@@ -22,7 +22,7 @@ Dla typu dokumentu **Invoice** muszą być spełnione wszystkie poniższe warunk
 
 ## **Funkcjonalność**
 
-Po włączeniu ustawienia sekcja [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/) jest dostępna po walidacji dokumentu.
+Po włączeniu ustawienia sekcja [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching) jest dostępna po walidacji dokumentu.
 
 ### Która ilość jest porównywana
 
@@ -45,6 +45,6 @@ Przełącznik pojawia się tylko wtedy, gdy spełnione są wszystkie trzy warunk
 * **Purchase Order** jest włączone,
 * a dopasowywana ilość to **Received Quantity**.
 
-Jeśli zmienisz dopasowywaną ilość na inną wartość, przełącznik zniknie z ustawień. Na [PO matching screen](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/) pojawia się wtedy **Match as pre-payment** poniżej **Use Lines Net Amount for Matched Total**, z podpowiedzią *Match on ordered quantity instead of received quantity*. Przełącznik jest wyszarzony i opatrzony notatką, gdy dostawca nie może być zafakturowany przed przyjęciem towaru w ERP.
+Jeśli zmienisz dopasowywaną ilość na inną wartość, przełącznik zniknie z ustawień. Na [PO matching screen](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching) pojawia się wtedy **Match as pre-payment** poniżej **Use Lines Net Amount for Matched Total**, z podpowiedzią *Match on ordered quantity instead of received quantity*. Przełącznik jest wyszarzony i opatrzony notatką, gdy dostawca nie może być zafakturowany przed przyjęciem towaru w ERP.
 
 Dopóki przełącznik jest włączony, ekran odczytuje ilość zamówioną, a nie otrzymaną, dla ręcznych powiązań i dla dopasowanej sumy. Wybór jest zapisywany na dokumencie i **Auto Match** uruchamia się ponownie; jeśli to dopasowanie się nie powiedzie, wybór wraca do poprzedniej wartości.

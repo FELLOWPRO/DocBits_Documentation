@@ -1,6 +1,6 @@
 # Poziomy ważności reguł
 
-Każda reguła walidacji ma poziom ważności. Możesz zmienić poziom ważności każdej reguły dla swojej organizacji, na przykład aby tolerować drobny problem z formatowaniem u dobrego dostawcy. Ta strona należy do sekcji [Walidacja e-faktur](./). Poziomy ważności mogą zmieniać tylko administratorzy organizacji.
+Każda reguła walidacji ma poziom ważności. Możesz zmienić poziom ważności każdej reguły dla swojej organizacji, na przykład aby tolerować drobny problem z formatowaniem u dobrego dostawcy. Ta strona należy do sekcji [Walidacja e-faktur](.). Poziomy ważności mogą zmieniać tylko administratorzy organizacji.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207-pl.png" alt="Karta Co oznaczają te stopnie powagi? oraz tabela reguł z filtrami, linkiem resetu i listą Powaga przy każdej regule"><figcaption><p>Objaśnienie poziomów ważności i tabela reguł z listą Powaga przy każdej regule.</p></figcaption></figure>
 

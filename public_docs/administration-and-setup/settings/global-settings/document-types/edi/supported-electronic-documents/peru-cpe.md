@@ -40,5 +40,5 @@ Dla faktur każdy wpis ma klasyfikację, transformację, podgląd i ścieżki ek
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Peru](peru.md)

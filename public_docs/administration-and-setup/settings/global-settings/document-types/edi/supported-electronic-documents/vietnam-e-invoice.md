@@ -24,4 +24,4 @@ Vietnam E-Invoice to standard fakturowania elektronicznego wymagany przez Genera
 ## Powiązane
 
 * [Przewodnik krajowy: Wietnam](vietnam.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

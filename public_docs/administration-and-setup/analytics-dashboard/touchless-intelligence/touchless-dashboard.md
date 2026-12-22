@@ -190,7 +190,7 @@ Jeśli nie masz uprawnień, strona pokazuje _Action not allowed, please contact 
 
 ## Powiązane strony
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Wskaźniki i obliczenia](touchless-metrics.md)
 * [Przykłady: cena i ilość](touchless-examples.md)
 * [Diagnoza dostawcy i klastry problemów](touchless-supplier-diagnosis.md)

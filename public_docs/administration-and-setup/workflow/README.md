@@ -142,17 +142,17 @@ W dziedzinie automatyzacji procesów DocBits Workflow Engine wyróżnia się pro
 
 DocBits Workflow Engine działa w oparciu o prostą, a zarazem potężną zasadę, dzięki której automatyzacja workflow jest dostępna dla użytkowników na każdym poziomie zaawansowania. Zasada ta jest ujęta w regule „Easy When-And-Then”, którą można rozłożyć w następujący sposób:
 
-#### [When](./#when-trigger) (Wyzwalacz)
+#### [When](.#when-trigger) (Wyzwalacz)
 
 * **Definicja**: Element „When” reprezentuje _wyzwalacz_ workflow. Jest to zdarzenie lub warunek, który inicjuje wykonanie workflow. Wyzwalaczem może być wiele zdarzeń, takich jak nadejście nowej wiadomości e-mail, określona data i godzina albo utworzenie nowego dokumentu.
 * **Przykład**: „Gdy zostanie przesłany nowy formularz klienta...”
 
-#### [And](./#and-condition) (Warunek)
+#### [And](.#and-condition) (Warunek)
 
 * **Definicja**: Element „And” wprowadza _warunek_, który musi zostać spełniony, aby akcja mogła być kontynuowana. Warunki działają jak filtry lub kryteria, które zawężają działanie wyzwalacza, dzięki czemu workflow jest wykonywany tylko w określonych okolicznościach.
 * **Przykład**: „...i klient należy do segmentu „Enterprise”...”
 
-#### [Then](./#then-action) (Akcja)
+#### [Then](.#then-action) (Akcja)
 
 * **Definicja**: Wreszcie część „Then” określa _akcję_, która ma zostać wykonana, gdy wystąpi wyzwalacz i zostanie spełniony warunek. Akcje to zadania lub operacje wykonywane przez workflow, takie jak wysłanie wiadomości e-mail, aktualizacja bazy danych lub utworzenie zadania w narzędziu do zarządzania projektami.
 * **Przykład**: „...wtedy przypisz lead do zespołu sprzedaży korporacyjnej i wyślij wiadomość powitalną.”
@@ -163,6 +163,6 @@ DocBits Workflow Engine działa w oparciu o prostą, a zarazem potężną zasad�
 
 ## Ścieżka od początkującego do eksperta
 
-[Ścieżka od początkującego do eksperta](workflow-learning-path.md). Przechodź poziomy po kolei. Samo czytanie nie wystarcza: każdy kończy się własną konfiguracją, sprawdzalnym oczekiwaniem i dowodem. P0 zapobiega podstawowym błędom wykonania; P1 rozwija dane, decyzje biznesowe i integracje.
+[Ścieżka od początkującego do eksperta](workflow-learning-path/README.md). Przechodź poziomy po kolei. Samo czytanie nie wystarcza: każdy kończy się własną konfiguracją, sprawdzalnym oczekiwaniem i dowodem. P0 zapobiega podstawowym błędom wykonania; P1 rozwija dane, decyzje biznesowe i integracje.
 
 **Kiedy uruchamia się workflow?** · [Zatwierdzanie i workflow](../../practice/50-cases.md#set-5) · [Walidacja Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/08d7e62168bc4fd0/index.html?v=short-workflow-validate)

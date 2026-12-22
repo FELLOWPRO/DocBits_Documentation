@@ -10,12 +10,12 @@ DocBits oferuje kilka sposobów zmiany, sprawdzania i kierowania dokumentów: **
 
 | Chcę … | Użyj | Dlaczego |
 | --- | --- | --- |
-| Oczyścić lub przepisać wartość (przycięcie, prefiks, format daty, mapowanie jednostek, wartość domyślna) | [Zasady transformacji](settings/global-settings/document-types/transformation-rules/) | Bez kodu, podgląd na żywo, działają przy każdym przebiegu i zapisie |
+| Oczyścić lub przepisać wartość (przycięcie, prefiks, format daty, mapowanie jednostek, wartość domyślna) | [Zasady transformacji](settings/global-settings/document-types/transformation-rules) | Bez kodu, podgląd na żywo, działają przy każdym przebiegu i zapisie |
 | Upewnić się, że dane są kompletne i wiarygodne, oraz zatrzymać dokumenty, które takie nie są | [Niestandardowe reguły walidacji](settings/global-settings/document-types/custom-validation-rules.md) | Deklaratywne kontrole, błąd lub ostrzeżenie, blokują automatyczny eksport |
 | Dopasować pozycje faktury do pozycji zamówienia zakupu | [Zasady Dopasowywania Zamówień Zakupu](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Zestawy reguł z tolerancjami, regułami awaryjnymi i diagramem wizualnym |
 | Zrobić coś, czego reguła nie wyrazi: wyszukiwanie, obliczenie na polach i tabelach, zadanie, zmianę statusu w dokładnie określonym momencie | [Skrypt](settings/global-settings/document-types/script/README.md) | Python w 13 punktach wyzwalania w przepływie |
-| Zdecydować, **co dzieje się dalej** z dokumentem: przypisać, zatwierdzić, utworzyć zadanie, wysłać e-mail, wyeksportować, wywołać API | [Standard Workflow](workflow/standard-workflow-builder.md) | Karty When / And / Then na zdarzeniach statusu |
-| Zrobić to samo z rozgałęzieniami, wieloma warunkami i ścieżkami błędów | [Advanced Workflow](workflow/advanced-workflow-builder.md) | Wizualny graf węzłów |
+| Zdecydować, **co dzieje się dalej** z dokumentem: przypisać, zatwierdzić, utworzyć zadanie, wysłać e-mail, wyeksportować, wywołać API | [Standard Workflow](workflow/standard-workflow-builder/README.md) | Karty When / And / Then na zdarzeniach statusu |
+| Zrobić to samo z rozgałęzieniami, wieloma warunkami i ścieżkami błędów | [Advanced Workflow](workflow/advanced-workflow-builder/README.md) | Wizualny graf węzłów |
 | Potrzebuję akcji, której nie oferuje żadna wbudowana karta | [Workflow SDK (Card SDK)](workflow/card-sdk.md) | Własna karta, sprawdzana przez DocBits |
 
 **Zasada praktyczna: używaj najmniej zaawansowanego narzędzia, które wykonuje zadanie.** Najpierw reguły, potem Skrypt, na końcu Workflow lub karta SDK. Reguły łatwiej czytać i testować, a nie mogą zepsuć dokumentu; kod potrafi więcej, więc wymaga większej ostrożności.
@@ -74,7 +74,7 @@ Workflow, który zapisuje pole, zachowuje się jak osoba zapisująca dokument: d
 * **Działają** w pierwszym przebiegu transformacji, w opcjonalnym przebiegu po wyszukiwaniu danych głównych, ponownie po dopasowaniu zamówienia zakupu oraz przy każdym zapisie. Ekran walidacji pokazuje podgląd.
 * **Mogą** zmieniać pola nagłówka, kolumny i wiersze tabel oraz podorganizację. Każdą zasadę można ograniczyć do wybranych dostawców lub warunków.
 * **Nie mogą** zatrzymać dokumentu, wywoływać innych systemów, używać wyszukiwań danych głównych ani tworzyć zadań. Zasada, której nie da się zastosować, pozostawia wartość bez zmian.
-* **Więcej informacji:** [Zasady transformacji](settings/global-settings/document-types/transformation-rules/)
+* **Więcej informacji:** [Zasady transformacji](settings/global-settings/document-types/transformation-rules)
 
 ### Niestandardowe reguły walidacji
 
@@ -106,7 +106,7 @@ Workflow, który zapisuje pole, zachowuje się jak osoba zapisująca dokument: d
 * **Działa**, gdy dokument osiągnie wybrany przez Ciebie status, czyli po walidacji. Może też wystartować z webhooka, według harmonogramu lub ręcznie.
 * **Może** uruchomić łańcuch kart: **When** (start), **And** (warunki, wszystkie muszą być spełnione), **Then** (akcje po kolei).
 * **Nie może** się rozgałęziać, czekać na kilka warunków ani reagować na błąd karty w osobnej ścieżce. Do tego użyj Advanced Workflow.
-* **Więcej informacji:** [Standard Workflow](workflow/standard-workflow-builder.md)
+* **Więcej informacji:** [Standard Workflow](workflow/standard-workflow-builder/README.md)
 
 ### Zaawansowany przepływ pracy
 
@@ -114,7 +114,7 @@ Workflow, który zapisuje pole, zachowuje się jak osoba zapisująca dokument: d
 * **Działa** na tych samych zdarzeniach co Standard Workflow. Wymaga subskrypcji DocFlow Advanced.
 * **Może** używać tych samych kart co Standard Workflow, plus kart logiki i zmiennych, rysowanych jako graf.
 * **Nie może** robić tego, co dzieje się przed walidacją: startuje po zmianie statusu. Logika sprzed walidacji należy do Skryptu lub reguły.
-* **Więcej informacji:** [Advanced Workflow](workflow/advanced-workflow-builder.md)
+* **Więcej informacji:** [Advanced Workflow](workflow/advanced-workflow-builder/README.md)
 
 ### SDK przepływów pracy (Card SDK)
 
@@ -149,7 +149,7 @@ Workflow, który zapisuje pole, zachowuje się jak osoba zapisująca dokument: d
 
 ## Powiązane strony
 
-* [Zasady transformacji](settings/global-settings/document-types/transformation-rules/)
+* [Zasady transformacji](settings/global-settings/document-types/transformation-rules)
 * [Niestandardowe reguły walidacji](settings/global-settings/document-types/custom-validation-rules.md)
 * [Zasady Dopasowywania Zamówień Zakupu](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Skrypt](settings/global-settings/document-types/script/README.md)

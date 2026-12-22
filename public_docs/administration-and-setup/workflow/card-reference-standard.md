@@ -37,10 +37,10 @@ Odróżnij tę kartę od jawnych kart tolerancji. Nie wywodź równości ani ope
 
 ## Dalsze kroki
 
-Połącz sukces z weryfikacją, fałsz z przetwarzaniem standardowym i błąd z korektą danych. [Pełny przykład](advanced-workflow-case-study.md) zawiera konfigurację, kolejne karty i rzeczywiste wyniki. [Model wykonania](workflow-execution-model.md) opisuje zapis i aktywację, a [diagnostyka](workflow-troubleshooting.md) pomaga badać inne wyniki.
+Połącz sukces z weryfikacją, fałsz z przetwarzaniem standardowym i błąd z korektą danych. [Pełny przykład](workflow-learning-path/advanced-workflow-case-study.md) zawiera konfigurację, kolejne karty i rzeczywiste wyniki. [Model wykonania](workflow-learning-path/workflow-execution-model.md) opisuje zapis i aktywację, a [diagnostyka](workflow-learning-path/workflow-troubleshooting.md) pomaga badać inne wyniki.
 
 ## WF-05: Ćwiczenie i odbiór
 
 Opisz Run Workflow i kartę PO według jednego planu: parametry, sprawdzone wartości domyślne, ścieżki, skutki i wersje. Zbadaj nieaktywny cel, brak danych i podstawę procentu.
 
-[Ścieżka nauki](workflow-learning-path.md)
+[Ścieżka nauki](workflow-learning-path/README.md)

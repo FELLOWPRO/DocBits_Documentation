@@ -4,7 +4,7 @@ To, co dzieje się z tabelą pozycji, gdy dokument zostaje zatwierdzony i wyeksp
 
 ## Dwa rodzaje eksportu
 
-Nazwy metod eksportu w tabeli to techniczne identyfikatory typów eksportu konfigurowanych w sekcji [Eksport](./). Metody JSON/XML (webhook, SFTP) wysyłają tabelę w niezmienionej postaci. Metody Infor wysyłają to, co DocBits z niej wyprowadza dla ERP.
+Nazwy metod eksportu w tabeli to techniczne identyfikatory typów eksportu konfigurowanych w sekcji [Eksport](.). Metody JSON/XML (webhook, SFTP) wysyłają tabelę w niezmienionej postaci. Metody Infor wysyłają to, co DocBits z niej wyprowadza dla ERP.
 
 | Metoda eksportu | Co jest wysyłane dla tabeli |
 |---|---|
@@ -51,6 +51,6 @@ _Dla partnerów z dostępem do API lub MCP: narzędzie MCP `get_export_preview(d
 
 ## Powiązane strony
 
-* [Eksport](./): konfiguracje i metody eksportu
+* [Eksport](.): konfiguracje i metody eksportu
 * [Kolumny tabeli](../../global-settings/document-types/table-columns/README.md)
 * [Eksportowanie do Infor](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): mapowania pól BOD dla pozycji przyjęcia, kosztowych i podatkowych

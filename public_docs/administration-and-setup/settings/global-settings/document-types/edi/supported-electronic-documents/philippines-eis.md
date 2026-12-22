@@ -34,5 +34,5 @@ DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `PH
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Filipiny](philippines.md)

@@ -59,4 +59,4 @@ Identyfikacja: `060ef4c8-625f-447c-83c9-2ca3f680d88d`
 
 Parametry i zachowanie porównano z katalogiem Dev oraz sprawdzonym kodem. Przypadki biznesowe są instrukcją odbioru. W tym rozdziale nie wykonano osobistych zatwierdzeń, rzeczywistych zmian ani dostarczeń.
 
-[Dalsza nauka](../workflow-learning-path.md) · [Pakiet ćwiczeń](../workflow-training-kit.md)
+[Dalsza nauka](../workflow-learning-path/README.md) · [Pakiet ćwiczeń](../workflow-learning-path/workflow-training-kit.md)

@@ -34,4 +34,4 @@ DocBits odczytuje XML raportowanej faktury i wyodrębnia jej pola. DocBits nie s
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Przewodnik krajowy: Arabia Saudyjska](saudi-arabia.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

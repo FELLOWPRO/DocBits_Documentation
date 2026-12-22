@@ -25,5 +25,5 @@ DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `SP
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Międzynarodowe](international.md)

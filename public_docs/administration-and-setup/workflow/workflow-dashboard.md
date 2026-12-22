@@ -118,7 +118,7 @@ Karty wskazujące użytkowników, grupy, podorganizacje lub tabele decyzyjne odw
 - **Licencja** — informacje o licencjonowaniu przepływów pracy.
 - **Card SDK** — tworzenie i przesyłanie własnych kart przepływów pracy (zobacz [Card SDK](card-sdk.md)).
 
-Pasek narzędzi oferuje także **Szablony**, który otwiera bibliotekę [Workflow Templates](standard-workflow-builder.md#workflow-templates), oraz **Importuj przepływ pracy**, który importuje przepływ pracy z pliku JSON.
+Pasek narzędzi oferuje także **Szablony**, który otwiera bibliotekę [Workflow Templates](standard-workflow-builder/README.md#workflow-templates), oraz **Importuj przepływ pracy**, który importuje przepływ pracy z pliku JSON.
 
 **Zarządzanie testami** pozwala zapisywać scenariusze testowe dla każdego przepływu pracy i uruchamiać je razem, dzięki czemu możesz sprawdzić, czy Twoje przepływy pracy nadal działają poprawnie po wprowadzeniu zmian:
 

@@ -92,4 +92,4 @@ Element główny to `<Invoice>` (UBL 2.1) dla faktur, `<CreditNote>` dla not kre
 ## Powiązane
 
 * [Formaty eDocs, wersje i przewodniki krajowe](README.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

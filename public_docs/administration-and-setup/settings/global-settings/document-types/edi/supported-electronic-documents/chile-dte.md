@@ -101,4 +101,4 @@ Element koperty to `<EnvioDTE>`, a każdy DTE jest opakowany w `<DTE><Documento>
 ## Zobacz również
 
 * [Formaty eDocs, wersje i przewodniki krajowe](README.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

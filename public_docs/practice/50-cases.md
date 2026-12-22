@@ -116,9 +116,9 @@ Sprawdź organizację i zmianę z **włączone na wyłączone**. Anulowanie pozo
 
 | № | Pytanie ćwiczeniowe | Instrukcja |
 | --- | --- | --- |
-| 26 | Co się stanie przy kwocie dokładnie 1 000 EUR? | [Przykład Advanced: kierowanie faktur](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | Co się stanie przy kwocie dokładnie 1 000 EUR? | [Przykład Advanced: kierowanie faktur](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | Kto zatwierdza w drugim etapie? | [Konfiguruj i testuj zatwierdzenia faktur](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | Jak przetestować brak sumy? | [Pakiet szkoleniowy workflow](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | Jak przetestować brak sumy? | [Pakiet szkoleniowy workflow](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | Kto już podjął decyzję? | [Historia zatwierdzeń](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | Kiedy uruchamia się przepływ pracy? | [Przepływ pracy](../administration-and-setup/workflow/README.md) |
 

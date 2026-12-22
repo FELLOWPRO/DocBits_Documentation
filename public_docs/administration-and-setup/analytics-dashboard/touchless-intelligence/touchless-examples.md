@@ -19,7 +19,7 @@ To przypadek ilustracyjny, odrębny od zrzutów ekranu. Faktura pokazuje **10 je
 Nie zmieniaj poprawnie odczytanych €10.00 na €9.00 tylko po to, aby dopasować nieprawidłowe zamówienie, i nie poszerzaj tolerancji wyłącznie po to, aby ukryć rozbieżność. Potwierdź uzgodnioną wartość i popraw odpowiedzialne dane lub konfigurację. Blokada dopasowania wskazuje, gdzie zatrzymał się proces, a nie kto go spowodował.
 {% endhint %}
 
-Odrębny przykład jakości odczytu i obliczenie AP touchless znajdziesz w [Touchless Intelligence](./), a dowody do porównania w [Document Trace](touchless-document-trace.md).
+Odrębny przykład jakości odczytu i obliczenie AP touchless znajdziesz w [Touchless Intelligence](.), a dowody do porównania w [Document Trace](touchless-document-trace.md).
 
 ## Trzy własne demonstracyjne PO: wartości zgodne, cena i ilość
 
@@ -39,7 +39,7 @@ Te PO zostały utworzone specjalnie w **Dev**. Dostawca, pozycje i faktury są f
 
 ## Powiązane strony
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Wskaźniki i obliczenia](touchless-metrics.md)
 * [Korzystanie z panelu](touchless-dashboard.md)
 * [Diagnoza dostawcy i klastry problemów](touchless-supplier-diagnosis.md)

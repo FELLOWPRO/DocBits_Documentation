@@ -32,4 +32,4 @@ Aby polityka **Każdy** została zastosowana, wszystkie dopasowane reguły musz�
 
 Jeśli kwota całkowita wynosi **800**, pasują reguły 1 i 2. Obie zwracają **GROUP_A**, więc wynikiem jest **GROUP_A**. Reguła 3 nie pasuje, ponieważ liczą się tylko reguły, których warunki są prawdziwe.
 
-**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/masterclass/decision-table-routing.md)
+**Powiązane instrukcje** · [Drzewa decyzyjne](README.md) · [P1: od tabeli decyzyjnej do przypisania dokumentu](../../../workflow/workflow-learning-path/decision-table-routing.md)

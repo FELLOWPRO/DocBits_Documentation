@@ -102,4 +102,4 @@ Tożsamość: `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Parametry i zachowanie sprawdzono wobec katalogu Dev oraz badanej wersji kodu. Biznesowe przypadki testowe są procedurą odbioru. W tym rozdziale nie wykonano osobistych zatwierdzeń, zmian prawdziwych danych ani dostarczenia.
 
-[Dalsza nauka](../workflow-learning-path.md) · [Pakiet ćwiczeń](../workflow-training-kit.md)
+[Dalsza nauka](../workflow-learning-path/README.md) · [Pakiet ćwiczeń](../workflow-learning-path/workflow-training-kit.md)

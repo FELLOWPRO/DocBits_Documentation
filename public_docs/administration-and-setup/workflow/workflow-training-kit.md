@@ -4,7 +4,7 @@ description: "Pobierz syntetyczną fakturę, workflow JSON, dane wejściowe, ocz
 
 # Pakiet szkoleniowy workflow
 
-Używaj pakietu z [przykładem Advanced](advanced-workflow-case-study.md). Zawiera syntetyczną fakturę, importowalny workflow, siedem pełnych wejść dokumentowych, niezależne oczekiwania oraz zapisane prawdziwe odpowiedzi. Klucze techniczne i nazwy ścieżek pozostają identyczne we wszystkich językach.
+Używaj pakietu z [przykładem Advanced](workflow-learning-path/advanced-workflow-case-study.md). Zawiera syntetyczną fakturę, importowalny workflow, siedem pełnych wejść dokumentowych, niezależne oczekiwania oraz zapisane prawdziwe odpowiedzi. Klucze techniczne i nazwy ścieżek pozostają identyczne we wszystkich językach.
 
 {% file src="../../.gitbook/assets/workflow-training-kit-v2.zip" %}
 Pakiet szkoleniowy z przykładami i wynikami
@@ -34,7 +34,7 @@ python3 verify_results.py
 ```
 
 4. Użyj plików z `prepared/` w oknie Advanced. Nie zastępuj syntetycznej ID dokumentu identyfikatorem rzeczywistej faktury klienta.
-5. Sprawdź siedem przypadków według [tabeli wyników](advanced-workflow-case-study.md). Różnice kwoty są celowymi wariantami testowymi; nie zmieniają załączonej faktury.
+5. Sprawdź siedem przypadków według [tabeli wyników](workflow-learning-path/advanced-workflow-case-study.md). Różnice kwoty są celowymi wariantami testowymi; nie zmieniają załączonej faktury.
 
 Dane zawierają `id`, `org_id`, `doc_type`, `status` i `extracted_data` z `layout.groups`, `fields` oraz `tables`. Organizacja na najwyższym poziomie i w `extracted_data` musi odpowiadać zalogowanemu kontu. Wartość bez definicji w layout może nie zostać odczytana jako istniejące pole dokumentu.
 
@@ -42,12 +42,12 @@ Dane zawierają `id`, `org_id`, `doc_type`, `status` i `extracted_data` z `layou
 
 Oczekiwania sprawdzają wybrane ścieżki, tekst kierowania, komunikaty statusu i węzły końcowe, a nie tylko status dokumentu. Nie odpowiadają porównaniu statusu w zapisanym scenariuszu Test Manager.
 
-Pomyślny test Advanced potwierdza przetworzenie dostarczonych danych. Symulowane działania nie są rzeczywistym przypisaniem, emailem lub dostarczeniem. Aktywacja wymaga odpowiedniego wejścia zdarzenia i osobno zweryfikowanego prawdziwego wykonania. Zobacz [Kiedy uruchamia się mój workflow?](workflow-execution-model.md).
+Pomyślny test Advanced potwierdza przetworzenie dostarczonych danych. Symulowane działania nie są rzeczywistym przypisaniem, emailem lub dostarczeniem. Aktywacja wymaga odpowiedniego wejścia zdarzenia i osobno zweryfikowanego prawdziwego wykonania. Zobacz [Kiedy uruchamia się mój workflow?](workflow-learning-path/workflow-execution-model.md).
 
 ## WF-03: Ćwiczenie i odbiór
 
 Rozpakuj v2, dostosuj organizację przez prepare_inputs.py i uruchom verify_results.py. decision-table-setup.json opisuje konfigurację, acceptance-record-template.json to wzór protokołu; żaden nie importuje workflow. Potwierdź nieaktywny stan przed importem.
 
-[Ścieżka nauki](workflow-learning-path.md)
+[Ścieżka nauki](workflow-learning-path/README.md)
 
 **Jak przetestować brak sumy?** · [Zatwierdzanie i przepływ pracy](../../practice/50-cases.md#set-5)

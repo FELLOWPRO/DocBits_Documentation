@@ -100,4 +100,4 @@ Oba wzorce są klasyfikowane pod elektronicznym typem dokumentu `PINT A-NZ`. Ele
 
 - [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)
 - [PINT A-NZ](pint-a-nz.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

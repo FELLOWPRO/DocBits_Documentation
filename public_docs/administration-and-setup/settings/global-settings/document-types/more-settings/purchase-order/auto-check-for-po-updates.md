@@ -38,4 +38,4 @@ Gdy **Auto check for PO updates** jest włączone, poniżej pojawia się drugi p
 Odświeżenie zastępuje dane zamówienia zakupu w dokumencie aktualnymi danymi z ERP. Po odświeżeniu sprawdź wynik dopasowania, zwłaszcza gdy **Auto update PO data** jest włączone.
 {% endhint %}
 
-**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

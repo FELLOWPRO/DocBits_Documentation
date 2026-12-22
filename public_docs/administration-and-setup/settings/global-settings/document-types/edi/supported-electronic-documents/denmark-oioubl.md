@@ -98,6 +98,6 @@ Elementem głównym jest `<Invoice>` (lub `<CreditNote>`) w przestrzeni nazw UBL
 ## Powiązane
 
 * [Formaty eDocs, wersje i przewodniki krajowe](README.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)
 - [OIOUBL 2.1](oioubl-2-1.md)
 - [Peppol BIS 3.0](peppol-bis-3-0.md)

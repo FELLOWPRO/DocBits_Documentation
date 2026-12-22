@@ -49,5 +49,5 @@ Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają on
 
 * [Francja](france.md)
 * [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
-* [Konfiguracja ZUGFeRD](../zugferd/)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Konfiguracja ZUGFeRD](../zugferd)
+* [Obsługiwane dokumenty elektroniczne](.)

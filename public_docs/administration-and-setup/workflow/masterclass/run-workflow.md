@@ -38,4 +38,4 @@ Identyfikacja: `bb773bc7-b258-49b9-b0e9-b1c28ac227cb`
 
 Wybrane wyniki kart i węzłów sprawdzono na danych syntetycznych w Advanced Test. Odpowiedzi są w pakiecie. Działania dokumentalne są symulowane i nie dowodzą zapisanego wykonania ani zewnętrznego dostarczenia.
 
-[Dalsza nauka](../workflow-learning-path.md) · [Pakiet ćwiczeń](../workflow-training-kit.md)
+[Dalsza nauka](../workflow-learning-path/README.md) · [Pakiet ćwiczeń](../workflow-learning-path/workflow-training-kit.md)

@@ -36,7 +36,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** Umiesz powiedzieć, kiedy reguła jest w ogóle brana pod uwagę i jaki dowód oddziela symulację od wykonania na rzeczywistym dokumencie.
 
-**Pogłębienie:** [Kiedy uruchamia się mój workflow?](workflow-execution-model.md) · [Zmiana statusu bez ponownego uruchamiania workflow](masterclass/status-and-reentry.md)
+**Pogłębienie:** [Kiedy uruchamia się mój workflow?](workflow-learning-path/workflow-execution-model.md) · [Zmiana statusu bez ponownego uruchamiania workflow](workflow-learning-path/status-and-reentry.md)
 
 ## 2. Pierwsza własna reguła <a href="#level-2" id="level-2"></a>
 
@@ -52,7 +52,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** REVIEW jest osiągane tylko przy 1000.01, brakująca kwota pojawia się jako błąd, a nie jako zwykły wynik poniżej progu, i na końcu reguła jest znów wyłączona.
 
-**Pogłębienie:** [Przypadek biznesowy Advanced: trasowanie faktur](advanced-workflow-case-study.md) · [Zestaw ćwiczeń workflow](workflow-training-kit.md)
+**Pogłębienie:** [Przypadek biznesowy Advanced: trasowanie faktur](workflow-learning-path/advanced-workflow-case-study.md) · [Zestaw ćwiczeń workflow](workflow-learning-path/workflow-training-kit.md)
 
 ## 3. Pola, typy i granice <a href="#level-3" id="level-3"></a>
 
@@ -68,7 +68,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** Wyjaśniasz prawdę, fałsz i błąd na podstawie wartości, typu, odniesienia i dostępnych danych. W wersji 5 karty zamówienia dokument bez porównywalnej pozycji to błąd danych, a nie udane zatwierdzenie.
 
-**Pogłębienie:** [Field is, Docfield is i porównanie dwóch pól](masterclass/field-conditions.md) · [Jednoznaczne tolerancje i odniesienie do zamówienia](masterclass/tolerances-and-po.md)
+**Pogłębienie:** [Field is, Docfield is i porównanie dwóch pól](workflow-learning-path/field-conditions.md) · [Jednoznaczne tolerancje i odniesienie do zamówienia](workflow-learning-path/tolerances-and-po.md)
 
 ## 4. Reguły biznesowe i zatwierdzenia <a href="#level-4" id="level-4"></a>
 
@@ -92,7 +92,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** Rozróżniasz odpowiedzialność, zadanie, powiadomienie i rzeczywiste zatwierdzenie; A → zatwierdzenie → B → zatwierdzenie nastąpiło w tej kolejności; odrzucenie przez A uniemożliwiło eksport; a brakujący odbiorca nie został uznany za zakończone zatwierdzenie.
 
-**Pogłębienie:** [Prześledzenie tabeli decyzyjnej do przypisania](masterclass/decision-table-routing.md) · [Rozróżnianie przypisania, zadania i zatwierdzenia sekwencyjnego](masterclass/assignment-task-sequential.md)
+**Pogłębienie:** [Prześledzenie tabeli decyzyjnej do przypisania](workflow-learning-path/decision-table-routing.md) · [Rozróżnianie przypisania, zadania i zatwierdzenia sekwencyjnego](workflow-learning-path/assignment-task-sequential.md)
 
 ## 5. Sterowanie Advanced i podworkflow <a href="#level-5" id="level-5"></a>
 
@@ -108,7 +108,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** Wyjaśniasz różnicę z przypadku MERGE-04 między testem a przebiegiem z kroku 2, sposób liczenia źródeł i to, dokąd trafia błąd. Zielone wywołanie Run Workflow nadal wymaga sprawdzenia w celu. V2 oznacza tutaj drugą wersję grafu studium przypadku: karta statusu każdej ścieżki prowadzi bezpośrednio do wspólnej karty zakończenia, bez oczekującego węzła OR.
 
-**Pogłębienie:** [Poprawne łączenie Wait ALL, Wait ANY i OR](masterclass/control-nodes.md) · [Run Workflow, warunki celu i błędy](masterclass/run-workflow.md) · [Przypadek biznesowy Advanced: trasowanie faktur](advanced-workflow-case-study.md)
+**Pogłębienie:** [Poprawne łączenie Wait ALL, Wait ANY i OR](workflow-learning-path/control-nodes.md) · [Run Workflow, warunki celu i błędy](workflow-learning-path/run-workflow.md) · [Przypadek biznesowy Advanced: trasowanie faktur](workflow-learning-path/advanced-workflow-case-study.md)
 
 ## 6. Obliczenia, integracja i eksport <a href="#level-6" id="level-6"></a>
 
@@ -124,7 +124,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** Kolejne wartości w polu, odbiór u odbiorcy i przetworzenie w ERP mają każdy własny dowód. Symulacja ani eksport w kolejce nie są dostarczeniem.
 
-**Pogłębienie:** [Obliczenia w tabeli i sprawdzenie zależności od regex](masterclass/table-calculations.md) · [Wywołanie API i wykorzystanie odpowiedzi](masterclass/api-response-contract.md) · [Warianty eksportu, otwarte zadania i status zakończenia](masterclass/export-lifecycle.md)
+**Pogłębienie:** [Obliczenia w tabeli i sprawdzenie zależności od regex](workflow-learning-path/table-calculations.md) · [Wywołanie API i wykorzystanie odpowiedzi](workflow-learning-path/api-response-contract.md) · [Warianty eksportu, otwarte zadania i status zakończenia](workflow-learning-path/export-lifecycle.md)
 
 ## 7. Zmiany i eksploatacja ekspercka <a href="#level-7" id="level-7"></a>
 
@@ -140,7 +140,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 **Warunek ukończenia:** Umiesz odebrać zmianę, przywrócić zapisaną konfigurację i porównać nowy przebieg dokumentu z dowodami. Zanotuj przyczynę, poprawkę i granice, które pozostają.
 
-**Pogłębienie:** [Systematyczne diagnozowanie błędów workflow](workflow-troubleshooting.md) · [Rozumienie kart i niezawodna konfiguracja](card-reference-standard.md)
+**Pogłębienie:** [Systematyczne diagnozowanie błędów workflow](workflow-learning-path/workflow-troubleshooting.md) · [Rozumienie kart i niezawodna konfiguracja](workflow-learning-path/card-reference-standard.md)
 
 ## Sprawdź wiedzę
 
@@ -154,6 +154,6 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 ## Zapisanie tego, co zostało odebrane
 
-Pobierz `workflow-training-kit-v2.zip` z [zestawu ćwiczeń workflow](workflow-training-kit.md), rozpakuj i otwórz `acceptance-record-template.json`. To pusty protokół, a nie coś do zaimportowania; ten sam plik ZIP zawiera też dane, oczekiwania i zapisane odpowiedzi testowe, do których odwołują się poziomy.
+Pobierz `workflow-training-kit-v2.zip` z [zestawu ćwiczeń workflow](workflow-learning-path/workflow-training-kit.md), rozpakuj i otwórz `acceptance-record-template.json`. To pusty protokół, a nie coś do zaimportowania; ten sam plik ZIP zawiera też dane, oczekiwania i zapisane odpowiedzi testowe, do których odwołują się poziomy.
 
 Zapisz, co przetestowałeś i skąd to wiesz: scenariusz, konfigurację (hash eksportu workflow, wersje kart), swoje oczekiwanie, obserwację i rodzaj dowodu, jaki masz. Rozdzielaj test w Advanced Test, odosobnioną kontrolę źródła, rzeczywisty przebieg dokumentu, odbiór u odbiorcy i przetworzenie w ERP, a kroki, których nie przetestowałeś, pozostaw jako otwarte.

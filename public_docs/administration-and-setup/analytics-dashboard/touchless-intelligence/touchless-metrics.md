@@ -137,7 +137,7 @@ Wyniki są **przeliczane co 15 minut**. Wynik dokumentu może się jeszcze zmien
 
 ## Powiązane strony
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Korzystanie z dashboardu](touchless-dashboard.md)
 * [Przykłady obliczeń: cena i ilość](touchless-examples.md)
 * [Supplier Diagnosis i klastry problemów](touchless-supplier-diagnosis.md)

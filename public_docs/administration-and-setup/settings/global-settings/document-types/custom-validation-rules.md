@@ -312,7 +312,7 @@ Skopiuj te reguły jako punkt wyjścia. Klucze pól i kolumn pochodzą ze standa
 ## Powiązane
 
 * [Warunki reguł (Applies when)](rule-conditions-applies-when.md) — warunki szczegółowo
-* [Reguły transformacji](transformation-rules/) — popraw wartości przed ich walidacją
+* [Reguły transformacji](transformation-rules) — popraw wartości przed ich walidacją
 * [Reguły wyboru układu](layout-manager/layout-selection-rules.md) — wybierz układ, którego używa dokument
 * [Ustawianie walidacji i wyniku dopasowania](fields/setting-validation-and-match-score.md) — ustawienia walidacji dla pola
 

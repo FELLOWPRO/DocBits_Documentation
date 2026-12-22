@@ -34,6 +34,6 @@ DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `OI
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Dania](denmark.md)
 * [Denmark OIOUBL](denmark-oioubl.md)

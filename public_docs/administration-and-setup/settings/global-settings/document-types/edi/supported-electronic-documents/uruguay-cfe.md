@@ -42,6 +42,6 @@ Dla faktur każdy wpis ma klasyfikację, transformację, podgląd i ścieżki ek
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Urugwaj](uruguay.md)
 * [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)

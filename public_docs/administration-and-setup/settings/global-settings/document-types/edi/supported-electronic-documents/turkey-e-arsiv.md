@@ -30,6 +30,6 @@ DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `TU
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Turcja](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

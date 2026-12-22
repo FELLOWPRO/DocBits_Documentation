@@ -9,7 +9,7 @@ Przed połączeniem monitora z przepływem pracy:
 * Upewnij się, że twój monitor jest już utworzony
 * Dołącz wszystkie niezbędne **zmienne** do treści monitora.
 
-Jeśli potrzebujesz pomocy przy pisaniu lub zapisywaniu monitorów, odwołaj się do [Przewodnika po pisaniu monitów](../prompt-writing-guide.md) i [Przeglądu interfejsu Operatora](../).
+Jeśli potrzebujesz pomocy przy pisaniu lub zapisywaniu monitorów, odwołaj się do [Przewodnika po pisaniu monitów](../prompt-writing-guide.md) i [Przeglądu interfejsu Operatora](..).
 
 ## Krok 2: Skonfiguruj przepływ pracy
 

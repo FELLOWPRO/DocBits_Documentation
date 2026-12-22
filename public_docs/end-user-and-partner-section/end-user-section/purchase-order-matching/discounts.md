@@ -2,11 +2,11 @@
 
 ## **Przegląd**
 
-Jeśli twoja wyodrębniona tabela zawiera kolumnę **Rabat** lub **Procent rabatu**, **DocBits** automatycznie zastosuje odpowiedni rabat do Ceny jednostkowej podczas przetwarzania w [**ekranie dopasowywania zamówienia zakupu**](./).
+Jeśli twoja wyodrębniona tabela zawiera kolumnę **Rabat** lub **Procent rabatu**, **DocBits** automatycznie zastosuje odpowiedni rabat do Ceny jednostkowej podczas przetwarzania w [**ekranie dopasowywania zamówienia zakupu**](.).
 
 ## Wyjątki
 
-Rabaty nie będą automatycznie stosowane, gdy używana jest funkcja wiele dopasowań. Więcej informacji na temat funkcji Wiele dopasowań można znaleźć [tutaj](./#wiele-dopasowan).
+Rabaty nie będą automatycznie stosowane, gdy używana jest funkcja wiele dopasowań. Więcej informacji na temat funkcji Wiele dopasowań można znaleźć [tutaj](.#wiele-dopasowan).
 
 ## Obliczanie rabatu
 

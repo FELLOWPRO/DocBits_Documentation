@@ -47,6 +47,6 @@ Po stanie **Zakończony** wybierz w raporcie **90D**. Wcześniejsze dokumenty s�
 
 ## Powiązane strony
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Korzystanie z panelu](touchless-dashboard.md)
 * [Wskaźniki i obliczenia](touchless-metrics.md)

@@ -29,4 +29,4 @@ DocBits rozpoznaje dokument jako notę kredytową (dedykowana klasyfikacja). Eks
 
 * [Przewodnik krajowy: Urugwaj](uruguay.md)
 * [URUGUAY CFE](uruguay-cfe.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

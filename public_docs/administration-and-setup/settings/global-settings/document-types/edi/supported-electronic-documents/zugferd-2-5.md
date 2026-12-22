@@ -43,4 +43,4 @@ Te wpisy potwierdzają dostępną konfigurację, a nie pomyślne przetworzenie k
 - [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
 - [Konfiguracja ZUGFeRD](../zugferd/configuration.md)
 - [Mapowanie pól ZUGFeRD](../zugferd/README.md)
-- [Obsługiwane dokumenty elektroniczne](./)
+- [Obsługiwane dokumenty elektroniczne](.)

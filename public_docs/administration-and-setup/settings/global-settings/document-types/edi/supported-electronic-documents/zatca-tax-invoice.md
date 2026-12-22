@@ -29,4 +29,4 @@ Uproszczone faktury business-to-consumer korzystają zamiast tego z [ZATCA SIMPL
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Przewodnik krajowy: Arabia Saudyjska](saudi-arabia.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

@@ -2,7 +2,7 @@
 
 ## Przegląd
 
-**Układ** decyduje, które pola i grupy użytkownik widzi — i w jakiej kolejności — na ekranach **Field Validation**, **Approval**, **Reject** i **Review** dokumentu. Układy projektujesz w [Layout Manager](./).
+**Układ** decyduje, które pola i grupy użytkownik widzi — i w jakiej kolejności — na ekranach **Field Validation**, **Approval**, **Reject** i **Review** dokumentu. Układy projektujesz w [Layout Manager](.).
 
 Klasycznie DocBits wybierał układ na podstawie **pochodzenia** dokumentu: kraju lub regionu pobranego z ustawień językowych dokumentu, takiego jak `DE` czy `US`. Każde pochodzenie miało własną kopię układu i nic innego nie mogło wpłynąć na wybór.
 
@@ -233,5 +233,5 @@ Ekran **Reject** · priorytet **10** · *Supplier ID is one of* `10040, 10041` �
 
 * [Rule Conditions (Applies when)](../rule-conditions-applies-when.md)
 * [Niestandardowe reguły walidacji](../custom-validation-rules.md)
-* [Reguły transformacji](../transformation-rules/)
+* [Reguły transformacji](../transformation-rules)
 * [Nawigacja w Layout Manager](navigating-the-layout-manager.md)

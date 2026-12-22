@@ -32,7 +32,7 @@ Na przykład dwie porównywalne linie dają wyniki „prawda” i „fałsz” w
 
 Użyj dokładnych identyfikatorów produktów i dostawców, zamierzonego źródła ceny i pasujących jednostek. Przetestuj dopasowanie wszystkich wierszy, mieszany wynik, brak porównywalnych cen, brak danych ofertowych i błędny identyfikator dostawcy. Sprawdź zarówno wynik porównania, jak i które linie zostały pominięte. Zachowaj zatwierdzenie lub eksport za faktycznie wymaganymi kontrolami biznesowymi; pomyślna kontrola identyfikatora nie oznacza pełnej walidacji zamówienia.
 
-Zobacz [Dopasowanie PO](../and/compare-with-purchase-order/po-matching-complete-guide.md), aby uzyskać porównania zamówień zakupu i [Dzienniki przepływu pracy](../workflow-logs.md), aby uzyskać informacje na temat rozwiązywania problemów.
+Zobacz [Dopasowanie PO](po-matching-complete-guide.md), aby uzyskać porównania zamówień zakupu i [Dzienniki przepływu pracy](../workflow-logs.md), aby uzyskać informacje na temat rozwiązywania problemów.
 
 
 

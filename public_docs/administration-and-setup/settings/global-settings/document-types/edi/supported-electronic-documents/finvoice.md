@@ -49,4 +49,4 @@ Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają on
 ## Powiązane
 
 * [Finlandia](finland.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

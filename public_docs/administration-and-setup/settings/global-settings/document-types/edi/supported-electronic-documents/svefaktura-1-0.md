@@ -29,6 +29,6 @@ DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `SV
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Szwecja](sweden.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

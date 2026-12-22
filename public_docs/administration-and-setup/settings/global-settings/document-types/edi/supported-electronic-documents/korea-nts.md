@@ -33,6 +33,6 @@ DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `KO
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)
 * [Przewodnik: Korea Południowa](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

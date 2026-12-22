@@ -27,4 +27,4 @@ DocBits udostępnia wpisy Podglądu (Preview), Ekstrakcji pól (Field Extraction
 * [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
 * [Mapowanie pól ZUGFeRD 2.3.2](../zugferd/README.md)
 * [Konfiguracja ZUGFeRD](../zugferd/configuration.md)
-* [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](.)

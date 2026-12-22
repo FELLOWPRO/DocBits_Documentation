@@ -16,7 +16,7 @@ Trzy karty warunków wyglądają w projektancie podobnie, a ich różnica decydu
 | pole wobec wartości, którą wpisujesz | **Docfield is** | `condition_docfield_operator_value` v2 |
 | dwa pola tego samego dokumentu względem siebie | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Wszystkie trzy są warunkami: zwracają wynik i niczego nie zmieniają w dokumencie. Sprawdzenie stanu pustego nie dowodzi, że pole istnieje w layoucie ani że jego zawartość jest poprawna biznesowo. Strony poszczególnych kart opisują każde ustawienie: [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) oraz [Compare two Fields](../and/document-field/compare-two-fields.md).
+Wszystkie trzy są warunkami: zwracają wynik i niczego nie zmieniają w dokumencie. Sprawdzenie stanu pustego nie dowodzi, że pole istnieje w layoucie ani że jego zawartość jest poprawna biznesowo. Strony poszczególnych kart opisują każde ustawienie: [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) oraz [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Ćwiczenie 1: ustalić, co znaczy „puste”
 
@@ -107,4 +107,4 @@ Tożsamość: `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Wybrane wyniki kart i węzłów sprawdzono na danych syntetycznych w Advanced Test. Odpowiedzi znajdują się w pakiecie ćwiczeń. Akcje na dokumencie są symulowane; te testy nie dowodzą zapisanego przebiegu dokumentu ani dostarczenia na zewnątrz.
 
-[Dalsza nauka](../workflow-learning-path.md) · [Pakiet ćwiczeń](../workflow-training-kit.md)
+[Dalsza nauka](../workflow-learning-path/README.md) · [Pakiet ćwiczeń](../workflow-learning-path/workflow-training-kit.md)

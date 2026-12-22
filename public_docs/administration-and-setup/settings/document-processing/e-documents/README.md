@@ -2,7 +2,7 @@
 
 DocBits waliduje przychodzące faktury elektroniczne (e-faktury) według oficjalnych standardów — **XRechnung**, **ZUGFeRD** i **Factur-X** — oraz kieruje wykryte problemy do właściwego odbiorcy. Standardy te opisują ustrukturyzowane dane wewnątrz pliku faktury, dzięki czemu fakturę można przetwarzać bez ręcznego wprowadzania danych. Grupa ustawień **Dokumenty elektroniczne** (**Ustawienia → Przetwarzanie dokumentów → Dokumenty elektroniczne**) zawiera następujące strony:
 
-* [**Walidacja e-faktur**](validation-rules/) — wybierz, które wersje i profile e-faktur akceptujesz, oraz ustaw poziom ważności każdej reguły walidacji dla swojej organizacji.
+* [**Walidacja e-faktur**](validation-rules) — wybierz, które wersje i profile e-faktur akceptujesz, oraz ustaw poziom ważności każdej reguły walidacji dla swojej organizacji.
 * [**Raport walidacyjny**](validation-rules/validation-report.md) — co widzi użytkownik, gdy faktura nie przejdzie walidacji: wyniki prostym językiem, następny krok i możliwość odrzucenia dokumentu.
 * [**Walidacja dla każdego typu dokumentu**](validation-rules/validation-per-document-type.md) — dla administratorów: włącz walidację i ustaw, czy blokuje dokument, osobno dla każdego typu dokumentu, wraz z dziennikiem zmian.
 * [**Routing powiadomień**](notification-routing.md) — w menu bocznym widoczny jako **Akcje**; zdecyduj, które wyniki są przekazywane do którego odbiorcy (automatycznego agenta) w celu dalszej obsługi.
@@ -20,7 +20,7 @@ Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, w
 
 * **Waliduj przychodzące e-faktury**
 
-  Jeśli raport zawiera błąd, a faktura przechodzi dalej, sprawdź ustawienie blokady dla danego typu dokumentu. Gdy blokada jest wyłączona, DocBits zapisuje błąd i kontynuuje przetwarzanie. [Sprawdzanie e-faktur według reguł KoSIT](validation-rules/)
+  Jeśli raport zawiera błąd, a faktura przechodzi dalej, sprawdź ustawienie blokady dla danego typu dokumentu. Gdy blokada jest wyłączona, DocBits zapisuje błąd i kontynuuje przetwarzanie. [Sprawdzanie e-faktur według reguł KoSIT](validation-rules)
 * **Powiadom dostawcę o odrzuceniu**
 
   Sprawdź tę opcję również przy wyłączonej blokadzie. W sekcji **Akcje** wybierz agenta dla danego zgłoszenia. Ręczne odrzucenie zapisuje przyczynę bez wysyłania wiadomości. Zanim napiszesz do dostawcy, sprawdź, czy automatyczna walidacja uruchomiła już powiadomienie. [Routing powiadomień](notification-routing.md)

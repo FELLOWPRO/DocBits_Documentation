@@ -29,11 +29,11 @@ Para que a correspondência de PO funcione, a tabela tem de ter as colunas prede
 
 Antes de um documento poder ser aprovado, o DocBits verifica a tabela:
 
-1. Todas as colunas marcadas como **Obrigatória** (**Definições → Tipos de Documento → Colunas da Tabela**) têm de ter um valor em todas as linhas.
+1. Todas as colunas marcadas como **Is Required** (**Settings → Document Types → Table Columns**) têm de ter um valor em todas as linhas.
 2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantity × unit price + charges − discount`, com uma tolerância de 0,02. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
 3. A **soma dos totais das linhas** é comparada com o valor líquido no cabeçalho. Uma diferença é um aviso e não bloqueia a aprovação.
 
-A caixa de diálogo de aprovação lista o que ainda falta. Um administrador pode desativar todas as verificações de tabela por tipo de documento com **Ignorar validação da tabela** (Tipos de Documento → Mais definições); os totais das linhas e as colunas obrigatórias deixam então de ser verificados, mas as verificações do cabeçalho mantêm-se.
+A caixa de diálogo de aprovação lista o que ainda falta. Um administrador pode desativar todas as verificações de tabela por tipo de documento com **Skip table validation** (Document Types → More Settings); os totais das linhas e as colunas obrigatórias deixam então de ser verificados, mas as verificações do cabeçalho mantêm-se.
 
 Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensagens-na-tabela).
 

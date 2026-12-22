@@ -32,4 +32,4 @@ Om **Elk** toe te passen, moeten alle overeenkomende regels dezelfde **Return Gr
 
 Als het totaalbedrag **800** is, komen regel 1 en 2 overeen. Beide geven **GROUP_A** terug, dus het resultaat is **GROUP_A**. Regel 3 komt niet overeen, want alleen regels waarvan de voorwaarden waar zijn, tellen mee.
 
-**Gerelateerde handleidingen** · [Beslissingsbomen](../decision-trees.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)
+**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)

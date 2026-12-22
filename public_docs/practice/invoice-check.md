@@ -4,7 +4,7 @@ Gebruik een testorganisatie zonder automatische goedkeuring, verzending of expor
 
 {% file src="../.gitbook/assets/transformation-training-invoice-nl-20261028.pdf" %}
 
-[Ontvangst](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Verwerking](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Controle](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Inkooporder](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Goedkeuring](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Export](../administration-and-setup/settings/document-processing/export.md)
+[Ontvangst](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) → [Verwerking](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) → [Controle](../end-user-and-partner-section/end-user-section/validation-screen/README.md) → [Inkooporder](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) → [Goedkeuring](../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) → [Export](../administration-and-setup/settings/document-processing/export/README.md)
 
 ## 0–1 min · [Handmatige Import](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md)
 

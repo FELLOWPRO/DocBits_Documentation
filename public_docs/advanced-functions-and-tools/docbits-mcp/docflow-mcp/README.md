@@ -14,7 +14,7 @@ Met DocFlow MCP kunt u:
 
 ## Overzicht van tools
 
-DocFlow MCP biedt **18 tools** verdeeld over vier categorieën:
+DocFlow MCP verdeelt zijn tools over de volgende categorieën. De workflows zelf worden aangemaakt en bewerkt in de DocFlow-ontwerper; de MCP leest, test, voert ze uit en verwijdert ze. De meeste workflow- en Card-SDK-tools komen overeen met bestaande REST-endpoints — zie de API-referentie daarvoor. De onderstaande categorieën behandelen de MCP-specifieke functionaliteit en de workflowconcepten die u nodig hebt om deze te gebruiken.
 
 ### Workflowbeheer
 
@@ -23,14 +23,17 @@ DocFlow MCP biedt **18 tools** verdeeld over vier categorieën:
 | `list_workflows` | Alle workflows van de huidige organisatie weergeven |
 | `get_workflow` | Details van een specifieke workflow ophalen op basis van ID |
 | `delete_workflow` | Een workflow verwijderen op basis van ID |
+| `list_workflow_variables` / `set_workflow_variable` | Workflowvariabelen lezen en instellen |
 
 ### Workflow testen
 
 | Tool | Beschrijving |
 |------|-------------|
 | `test_advanced_workflow` | Een geavanceerde workflow-uitvoering testen met optioneel document |
+| `run_workflow_with_assertions` | Variabelen instellen, een workflow uitvoeren met de echte executor en het resultaat controleren |
 | `list_test_scenarios` | Alle testscenario's voor workflows weergeven |
 | `list_cards` | Beschikbare workflowkaarten/acties weergeven |
+| `search_workflow_logs` / `get_workflow_log_detail` | Workflowuitvoeringen zoeken en inspecteren |
 
 ### Card SDK-beheer
 
@@ -48,7 +51,7 @@ DocFlow MCP biedt **18 tools** verdeeld over vier categorieën:
 | Tool | Beschrijving |
 |------|-------------|
 | `sdk_create_card` | Een nieuwe partnerkaart aanmaken vanuit broncode |
-| `sdk_validate_card` | 5-fasen validatie uitvoeren zonder op te slaan |
+| `sdk_validate_card` | Validatiepipeline uitvoeren zonder op te slaan |
 | `sdk_test_card` | Een kaart uitvoeren in een sandboxomgeving |
 | `sdk_import_github` | Een partnerapp importeren vanuit GitHub |
 
@@ -60,5 +63,5 @@ DocFlow MCP biedt **18 tools** verdeeld over vier categorieën:
 4. Volg de volledige [Voorbeelden](examples.md)
 
 {% hint style="info" %}
-DocFlow MCP gebruikt **Streamable HTTP**-transport. Het servereindpunt is `/api/mcp/` op uw DocBits API-host.
+DocFlow MCP gebruikt **Streamable HTTP**-transport. Het servereindpunt is `/v3/mcp/` op de DocFlow-host (bijv. `https://docflow.docbits.com/v3/mcp/`). Zie [Installatie en configuratie](setup-and-configuration.md) voor de volledige lijst met URL's.
 {% endhint %}

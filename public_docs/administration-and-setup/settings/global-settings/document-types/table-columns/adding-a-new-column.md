@@ -35,7 +35,7 @@ Voeg een kolom toe wanneer per regelitem een waarde moet worden vastgelegd die d
 * De kolom is **leeg op bestaande documenten**. Ze wordt gevuld op documenten die na de wijziging worden geüpload of opnieuw gestart.
 * Voor leveranciers met **getrainde regels** opent u een van hun documenten in de tabeltraining en koppelt u de nieuwe kolom; anders blijft de kolom voor die leverancier leeg. Zie [Tabellen en kolommen definiëren](../../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 * Zet voor gestructureerde AI-extractie Use AI van de eigen kolom op Ja en controleer het voorbeeld. Alleen de kolom aanmaken vraagt haar niet aan. Controleer leverancierskoppelingen en instructies, verwerk een testdocument opnieuw en controleer het resultaat.
-* Voeg de kolom toe aan de **exportmapping** als het ERP de kolom moet ontvangen, zie [Exporteren](../../../document-processing/export.md).
+* Voeg de kolom toe aan de **exportmapping** als het ERP de kolom moet ontvangen, zie [Exporteren](../../../document-processing/export/README.md).
 
 ## Meldingen
 

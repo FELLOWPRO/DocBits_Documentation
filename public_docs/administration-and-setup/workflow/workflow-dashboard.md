@@ -118,7 +118,7 @@ Karten mit Benutzern, Gruppen, Unterorganisationen oder Entscheidungstabellen ve
 - **Lizenz** — Informationen zur Workflow-Lizenzierung.
 - **Card SDK** — eigene Workflow-Karten erstellen und hochladen (siehe [Card SDK](card-sdk.md)).
 
-Die Symbolleiste bietet außerdem **Vorlagen**, das die Bibliothek [Workflow Templates](standard-workflow-builder.md#workflow-templates) öffnet, und **Workflow importieren**, das einen Workflow aus einer JSON-Datei importiert.
+Die Symbolleiste bietet außerdem **Vorlagen**, das die Bibliothek [Workflow Templates](standard-workflow-builder/README.md#workflow-templates) öffnet, und **Workflow importieren**, das einen Workflow aus einer JSON-Datei importiert.
 
 Im **Testverwaltung** können Sie Testszenarien pro Workflow speichern und gemeinsam ausführen, um zu bestätigen, dass Ihre Workflows sich nach Änderungen weiterhin korrekt verhalten:
 

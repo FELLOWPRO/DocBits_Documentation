@@ -10,12 +10,12 @@ DocBits bietet mehrere Möglichkeiten, Dokumente zu ändern, zu prüfen und weit
 
 | Ich möchte … | Verwenden | Warum |
 | --- | --- | --- |
-| Einen Wert bereinigen oder umschreiben (Trimmen, Präfix, Datumsformat, Einheiten-Mapping, Standardwert) | [Transformationsregeln](settings/global-settings/document-types/transformation-rules/) | Kein Code, Live-Vorschau, läuft bei jedem Durchlauf und jedem Speichern |
+| Einen Wert bereinigen oder umschreiben (Trimmen, Präfix, Datumsformat, Einheiten-Mapping, Standardwert) | [Transformationsregeln](settings/global-settings/document-types/transformation-rules) | Kein Code, Live-Vorschau, läuft bei jedem Durchlauf und jedem Speichern |
 | Sicherstellen, dass Daten vollständig und plausibel sind, und Dokumente stoppen, bei denen das nicht der Fall ist | [Benutzerdefinierte Validierungsregeln](settings/global-settings/document-types/custom-validation-rules.md) | Deklarative Prüfungen, Error oder Warning, blockiert den Auto-Export |
 | Rechnungspositionen mit Bestellpositionen abgleichen | [PO-Abgleichsregeln](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Regelwerke mit Toleranzen, Fallbacks und einem visuellen Diagramm |
 | Etwas tun, das eine Regel nicht ausdrücken kann: ein Lookup, eine Berechnung über Felder und Tabellen, eine Aufgabe, eine Statusänderung zu einem exakten Zeitpunkt | [Skript](settings/global-settings/document-types/script/README.md) | Python an 13 Auslösepunkten im Ablauf |
 | Entscheiden, **was als Nächstes** mit einem Dokument passiert: zuweisen, genehmigen, eine Aufgabe erstellen, eine E-Mail senden, exportieren, eine API aufrufen | [Standard-Workflow](workflow/README.md) | When-/And-/Then-Karten auf Statusereignisse |
-| Dasselbe mit Verzweigungen, mehreren Bedingungen und Fehlerpfaden | [Erweiterter Workflow](workflow/advanced-workflow-builder.md) | Visueller Node-Graph |
+| Dasselbe mit Verzweigungen, mehreren Bedingungen und Fehlerpfaden | [Erweiterter Workflow](workflow/advanced-workflow-builder/README.md) | Visueller Node-Graph |
 | Eine Aktion benötigen, die keine eingebaute Karte bietet | [Workflow SDK (Card SDK)](workflow/card-sdk.md) | Ihre eigene Karte, von DocBits geprüft |
 
 **Faustregel: Verwenden Sie das am wenigsten mächtige Werkzeug, das die Aufgabe erledigt.** Zuerst Regeln, dann Skript, zuletzt Workflow oder SDK-Karte. Regeln sind leichter zu lesen, leichter zu testen und können ein Dokument nicht beschädigen; Code kann mehr und braucht daher mehr Sorgfalt.
@@ -74,7 +74,7 @@ Ein Workflow, der ein Feld schreibt, verhält sich wie eine Person, die das Doku
 * **Sie laufen** beim ersten Transformationsdurchlauf, in einem optionalen Durchlauf nach dem Stammdaten-Lookup, erneut nach dem Bestellabgleich und bei jedem Speichern. Der Validierungsbildschirm zeigt eine Vorschau.
 * **Sie können** Kopffelder, Tabellenspalten und -zeilen sowie die Unterorganisation ändern. Jede Regel lässt sich auf bestimmte Lieferanten oder Bedingungen beschränken.
 * **Sie können nicht** ein Dokument stoppen, andere Systeme aufrufen, Stammdaten-Lookups verwenden oder Aufgaben erstellen. Eine Regel, die sich nicht anwenden lässt, belässt den Wert unverändert.
-* **Mehr dazu:** [Transformationsregeln](settings/global-settings/document-types/transformation-rules/)
+* **Mehr dazu:** [Transformationsregeln](settings/global-settings/document-types/transformation-rules)
 
 ### Benutzerdefinierte Validierungsregeln
 
@@ -114,7 +114,7 @@ Ein Workflow, der ein Feld schreibt, verhält sich wie eine Person, die das Doku
 * **Er läuft** bei denselben Ereignissen wie ein Standard Workflow. Er benötigt das Abonnement DocFlow Advanced.
 * **Er kann** dieselben Karten wie ein Standard Workflow verwenden, plus Logik- und Variablenkarten, dargestellt als Graph.
 * **Er kann nicht** erledigen, was vor der Validierung geschieht: Er startet nach einer Statusänderung. Logik vor der Validierung gehört in ein Skript oder eine Regel.
-* **Mehr dazu:** [Erweiterter Workflow](workflow/advanced-workflow-builder.md)
+* **Mehr dazu:** [Erweiterter Workflow](workflow/advanced-workflow-builder/README.md)
 
 ### Workflow SDK (Card SDK)
 
@@ -149,7 +149,7 @@ Ein Workflow, der ein Feld schreibt, verhält sich wie eine Person, die das Doku
 
 ## Verwandte Seiten
 
-* [Transformationsregeln](settings/global-settings/document-types/transformation-rules/)
+* [Transformationsregeln](settings/global-settings/document-types/transformation-rules)
 * [Benutzerdefinierte Validierungsregeln](settings/global-settings/document-types/custom-validation-rules.md)
 * [PO-Abgleichsregeln](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Skript](settings/global-settings/document-types/script/README.md)

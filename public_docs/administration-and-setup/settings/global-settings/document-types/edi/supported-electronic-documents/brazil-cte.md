@@ -74,4 +74,4 @@ im XML-Namensraum (Wurzelelement `<cteProc>`).
 * [BRAZIL NF-E](brazil-nfe.md)
 * [BRAZIL NFC-E](brazil-nfce.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

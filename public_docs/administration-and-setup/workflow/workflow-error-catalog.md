@@ -39,7 +39,7 @@ ALL nimmt in demselben Fall `failed_condition`, besitzt den oben gezeigten Fehle
 
 Bei SDK-Verbesserungsvorschlägen prüfen Sie die heruntergeladenen Dateien erneut. Eine erzeugte Erwartung von einer Logzeile passt nicht zu einer Implementierung, die zwei Logzeilen schreibt. Ein zuvor grüner Prüflauf gilt für seine damaligen Dateien.
 
-[Systematische Fehlerdiagnose](workflow-troubleshooting.md) · [Workflow-Protokolle](workflow-logs.md) · [Kontrollknoten](masterclass/control-nodes.md) · [Run Workflow](masterclass/run-workflow.md) · [Card SDK](card-sdk.md)
+[Systematische Fehlerdiagnose](workflow-learning-path/workflow-troubleshooting.md) · [Workflow-Protokolle](workflow-logs.md) · [Kontrollknoten](workflow-learning-path/control-nodes.md) · [Run Workflow](workflow-learning-path/run-workflow.md) · [Card SDK](card-sdk.md)
 
 ## Nichttreffer im Knotenprotokoll erkennen
 

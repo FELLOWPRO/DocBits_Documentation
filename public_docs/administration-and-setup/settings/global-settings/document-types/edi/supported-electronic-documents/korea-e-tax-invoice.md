@@ -38,4 +38,4 @@ Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestät
 ## Verwandte Seiten
 
 * [Korea NTS](korea-nts.md) (umfassendere NTS-Dokumentfamilie, einschließlich Kassenbelegen)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

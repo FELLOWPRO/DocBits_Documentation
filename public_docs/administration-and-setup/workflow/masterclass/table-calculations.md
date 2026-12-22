@@ -113,4 +113,4 @@ Identität: `dbf035c8-927b-444a-9e5a-18555f5deacf`
 
 Parameter und Verhalten wurden gegen den Dev-Katalog und den geprüften Quellstand abgeglichen. Normale Berechnung und Regex-Auswahl sind zusätzlich durch tatsächliche gespeicherte Änderungen am eigenen synthetischen Trainingsbeleg belegt. Der ungültige Zahlentext wurde im Advanced-Test simuliert. Die weiteren fachlichen Prüffälle bleiben eine Abnahmeanleitung; persönliche Freigaben und externe Zustellungen wurden hier nicht durchgeführt.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

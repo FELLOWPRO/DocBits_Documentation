@@ -82,4 +82,4 @@ DocBits erkennt BRAZIL NFC-E über `<mod>65</mod>` innerhalb des Namensraums `ht
 - [BRAZIL NF-E](brazil-nfe.md)
 - [BRAZIL CT-E](brazil-cte.md)
 - [BRAZIL NFS-E](brazil-nfse.md)
-- [Unterstützte elektronische Dokumente](./)
+- [Unterstützte elektronische Dokumente](.)

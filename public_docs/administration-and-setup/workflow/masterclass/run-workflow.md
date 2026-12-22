@@ -94,4 +94,4 @@ Identität: `bb773bc7-b258-49b9-b0e9-b1c28ac227cb`
 
 Die ursprünglichen Selbstaufruf- und unbekannte-ID-Fälle stammen aus synthetischen Advanced Tests im Übungspaket. Die drei zusätzlich beschriebenen Aufrufer-/Zielvarianten wurden am 22. Oktober 2026 tatsächlich auf dem eigenen Dev-Trainingsbeleg ausgeführt; die deutschen Screenshots stammen aus Oberfläche 10.77.6. Die Kontextgrenze wurde beobachtet und dokumentiert, nicht durch diese Anleitung im Produkt behoben. Eine externe Zustellung war nicht Teil dieser Läufe.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

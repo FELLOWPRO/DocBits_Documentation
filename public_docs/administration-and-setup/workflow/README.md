@@ -143,17 +143,17 @@ Im Bereich der Prozessautomatisierung zeichnet sich die DocBits Workflow Engine 
 
 Die DocBits Workflow Engine arbeitet nach einem einfachen, aber leistungsstarken Prinzip, das Workflow-Automatisierung für Anwender aller Stufen zugänglich macht. Dieses Prinzip steckt in der Regel „Easy When-And-Then“, die sich wie folgt aufschlüsseln lässt:
 
-#### [When](./#when-trigger) (Auslöser)
+#### [When](.#when-trigger) (Auslöser)
 
 * **Definition**: Die Komponente „When“ steht für den _Auslöser_ des Workflows. Das ist das Ereignis oder die Bedingung, die die Ausführung des Workflows startet. Auslöser können verschiedene Vorgänge sein, etwa der Eingang einer neuen E-Mail, ein bestimmtes Datum und eine bestimmte Uhrzeit oder das Anlegen eines neuen Dokuments.
 * **Beispiel**: „Wenn ein neues Kundenformular übermittelt wird...“
 
-#### [And](./#and-condition) (Bedingung)
+#### [And](.#and-condition) (Bedingung)
 
 * **Definition**: Die Komponente „And“ führt die _Bedingung_ ein, die erfüllt sein muss, damit die Aktion ausgeführt wird. Bedingungen dienen als Filter oder Kriterien, die den Auslöser verfeinern, damit der Workflow nur unter bestimmten Umständen ausgeführt wird.
 * **Beispiel**: „...und der Kunde gehört zum Segment 'Enterprise'...“
 
-#### [Then](./#then-action) (Aktion)
+#### [Then](.#then-action) (Aktion)
 
 * **Definition**: Schließlich legt der Teil „Then“ die _Aktion_ fest, die ausgeführt wird, sobald der Auslöser eingetreten und die Bedingung erfüllt ist. Aktionen sind die Aufgaben oder Vorgänge, die der Workflow ausführt, etwa eine E-Mail senden, eine Datenbank aktualisieren oder eine Aufgabe in einem Projektmanagementwerkzeug erstellen.
 * **Beispiel**: „...dann weisen Sie den Lead dem Enterprise-Vertriebsteam zu und senden Sie eine Willkommens-E-Mail.“
@@ -164,6 +164,6 @@ Indem Anwender diese drei Komponenten – Auslöser, Bedingung und Aktion – zu
 
 ## Lernweg vom Anfänger zum Experten
 
-[Lernweg vom Anfänger zum Experten](workflow-learning-path/). Arbeiten Sie die Stufen der Reihe nach durch. Lesen allein genügt nicht: Schließen Sie jede Stufe mit einer eigenen Konfiguration, einer prüfbaren Erwartung und einem Nachweis ab. P0 verhindert grundlegende Ausführungsfehler; P1 entwickelt Datenhandling, Geschäftsentscheidungen und Integrationen.
+[Lernweg vom Anfänger zum Experten](workflow-learning-path). Arbeiten Sie die Stufen der Reihe nach durch. Lesen allein genügt nicht: Schließen Sie jede Stufe mit einer eigenen Konfiguration, einer prüfbaren Erwartung und einem Nachweis ab. P0 verhindert grundlegende Ausführungsfehler; P1 entwickelt Datenhandling, Geschäftsentscheidungen und Integrationen.
 
 **Wann startet der Workflow?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5) · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-validate)

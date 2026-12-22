@@ -22,7 +22,7 @@ Beginnen Sie mit genau einem betroffenen Lauf. Notieren Sie Organisation und Umg
 
 ## Eine Meldung richtig lesen
 
-Im [Advanced-Beispiel](advanced-workflow-case-study.md) führt ein fehlender Betrag über Rot zur Datenkorrektur. Der Fehlerhandler und die OR-Zusammenführung können anschließend erfolgreich sein. Der Gesamtlauf bleibt fehlerhaft, weil die Betragsauswertung einen Fehler hatte. Eine gewöhnlich falsche Betragsbedingung nimmt dagegen Orange und kann mit der Standardroute erfolgreich enden.
+Im [Advanced-Beispiel](workflow-learning-path/advanced-workflow-case-study.md) führt ein fehlender Betrag über Rot zur Datenkorrektur. Der Fehlerhandler und die OR-Zusammenführung können anschließend erfolgreich sein. Der Gesamtlauf bleibt fehlerhaft, weil die Betragsauswertung einen Fehler hatte. Eine gewöhnlich falsche Betragsbedingung nimmt dagegen Orange und kann mit der Standardroute erfolgreich enden.
 
 Zwei Linien von derselben Quelle sind keine zwei unabhängigen Freigaben. Bei Zusammenführungen zählen die verbundenen Ergebnisse der Quellen. Prüfen Sie den ganzen Ablauf; ein Teiltest ab einem mittleren Knoten kann die erforderlichen Vorgänger auslassen.
 
@@ -30,7 +30,7 @@ Zwei Linien von derselben Quelle sind keine zwei unabhängigen Freigaben. Bei Zu
 
 1. Sichern Sie den ursprünglichen Befund und die fachliche Erwartung.
 2. Ändern Sie gezielt Daten oder Konfiguration. Passen Sie die Erwartung nur an, wenn sich die Anforderung geändert hat.
-3. Wiederholen Sie Fehlerfall, Positivfall und betroffene Grenzfälle mit dem [Übungspaket](workflow-training-kit.md).
+3. Wiederholen Sie Fehlerfall, Positivfall und betroffene Grenzfälle mit dem [Übungspaket](workflow-learning-path/workflow-training-kit.md).
 4. Speichern Sie die korrigierte Regel und prüfen Sie den Aktivzustand separat.
 5. Vergleichen Sie einen neuen echten Lauf mit dem alten. Alte Protokolle bleiben Nachweise ihres damaligen Stands.
 
@@ -52,7 +52,7 @@ Die Bilder stammen aus den vorhandenen deutschen Lernaufnahmen. [Stufe 2](https:
 
 Starten Sie mit invalid-number. Sichern Sie die erste Fehlermeldung von amount und den Gesamtausgang error. Wiederholen Sie mit above und vergleichen Sie die neuen Ergebnisse. Das alte Fehlerprotokoll bleibt erhalten; eine erfolgreiche Fehlerbehandlung allein genügt nicht.
 
-[Lernweg](workflow-learning-path.md)
+[Lernweg](workflow-learning-path/README.md)
 
 ## Einzelkartentests gezielt wiederholen
 

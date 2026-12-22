@@ -6,7 +6,7 @@ description: "Svefaktura 1.0 ist der namentlich aufgeführte schwedische Eintrag
 
 Diese Anleitung zeigt, welche E-Rechnungsformate DocBits für Schweden konfiguriert hat, welche Versionen und Syntaxen die Einträge abdecken und wo Sie sie in den Einstellungen finden. Sie sagt Ihnen, was Sie prüfen sollten, bevor Sie eine eingehende schwedische E-Rechnung testen.
 
-[Alle Länder und Umfang der Unterstützung](./)
+[Alle Länder und Umfang der Unterstützung](.)
 
 ## Varianten und Versionsgrenzen
 

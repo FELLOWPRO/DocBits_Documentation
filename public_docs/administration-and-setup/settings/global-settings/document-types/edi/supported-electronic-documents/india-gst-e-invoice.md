@@ -109,4 +109,4 @@ DocBits erkennt Indien GST E-Rechnungsdokumente anhand des Wurzelelements:
 ## Verwandte Themen
 
 * [eDocs-Formate, Versionen und Länderanleitungen](README.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

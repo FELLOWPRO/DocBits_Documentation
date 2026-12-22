@@ -139,7 +139,7 @@ Ergebnisse werden **alle 15 Minuten neu berechnet**. Das Ergebnis eines Dokument
 
 ## Verwandte Seiten
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Das Dashboard verwenden](touchless-dashboard.md)
 * [Durchgerechnete Beispiele: Preis und Menge](touchless-examples.md)
 * [Supplier Diagnosis and Issue Clusters](touchless-supplier-diagnosis.md)

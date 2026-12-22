@@ -101,4 +101,4 @@ Das Hüllenelement ist `<EnvioDTE>` und jedes DTE ist in `<DTE><Documento>` eing
 ## Siehe auch
 
 * [eDocs-Formate, Versionen und Länderanleitungen](README.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

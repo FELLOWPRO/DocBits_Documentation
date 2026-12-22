@@ -92,4 +92,4 @@ Das Wurzelelement ist `<Invoice>` (UBL 2.1) für Rechnungen und `<CreditNote>` f
 ## Verwandte Themen
 
 * [eDocs-Formate, Versionen und Länderanleitungen](README.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

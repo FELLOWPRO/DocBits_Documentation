@@ -1,6 +1,6 @@
 # Workflow-Protokolle
 
-Für erzählte Erklärungen der erweiterten Protokollansicht sehen Sie [Die relevante Ausführung finden](advanced-workflow-videos.md#die-passende-ausfuhrung-finden) und [Knoten verfolgen und diagnostizieren](advanced-workflow-videos.md#knoten-verfolgen-und-fehler-diagnostizieren).
+Für erzählte Erklärungen der erweiterten Protokollansicht sehen Sie [Die relevante Ausführung finden](advanced-workflow-builder/videos.md#die-passende-ausfuhrung-finden) und [Knoten verfolgen und diagnostizieren](advanced-workflow-builder/videos.md#knoten-verfolgen-und-fehler-diagnostizieren).
 
 ## **Übersicht**
 

@@ -68,7 +68,7 @@ Prüfen Sie Umgebung, Organisation und freigegebene Module. Verwenden Sie synthe
 
 ## Drei Freigabefälle zum Testen
 
-Betragsgrenze mit Gleichheit und kleinstem Mehrbetrag prüfen. [Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Betragsgrenze mit Gleichheit und kleinstem Mehrbetrag prüfen. [Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Sofern die Vertretung verfügbar ist, je einen Vorgang vor, während und nach der Vertretung testen. [Vertreterregel für Genehmigungen](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

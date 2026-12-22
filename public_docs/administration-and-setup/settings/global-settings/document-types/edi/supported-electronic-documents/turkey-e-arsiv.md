@@ -30,6 +30,6 @@ DocBits hat für diesen Standard einen eigenen Formateintrag (genaue Bezeichnung
 
 ## Verwandte Themen
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Türkei](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

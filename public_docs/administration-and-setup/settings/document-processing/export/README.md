@@ -171,7 +171,7 @@ Diese Felder gibt es in jedem Exporttyp:
 | --- | --- |
 | **ION API-Datei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager. |
 | **IDM-Mapping-Datei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager. Siehe den [IDM-Mapping-Leitfaden](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **LN-Mapping-Datei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager. Siehe das [LN-Mapping-Beispiel](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
+| **LN-Mapping-Datei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager. Siehe das [LN-Mapping-Beispiel](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln). |
 
 ### Infor IDM + M3 (CloudSuite)
 
@@ -193,7 +193,7 @@ Diese Felder gibt es in jedem Exporttyp:
 | --- | --- |
 | **ION API-Datei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager. |
 | **IDM-Mapping-Datei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager. Siehe den [IDM-Mapping-Leitfaden](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3-TOML-Zuordnungsdatei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager oder verwenden Sie die Option **Select TOML**, um eine mit dem Regelmanager erstellte TOML-Datei zu verwenden. Siehe den [Regelmanager-Leitfaden](../rule-manager/). |
+| **M3-TOML-Zuordnungsdatei** | Wählen Sie eine Mapping-Datei aus dem Dateimanager oder verwenden Sie die Option **Select TOML**, um eine mit dem Regelmanager erstellte TOML-Datei zu verwenden. Siehe den [Regelmanager-Leitfaden](../rule-manager). |
 
 ## Videoanleitung: ERP-Export einrichten und testen
 

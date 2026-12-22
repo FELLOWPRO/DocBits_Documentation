@@ -39,5 +39,5 @@ Für Rechnungen hat jeder Eintrag Klassifizierung, Transformation, Vorschau und 
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Paraguay](paraguay.md)

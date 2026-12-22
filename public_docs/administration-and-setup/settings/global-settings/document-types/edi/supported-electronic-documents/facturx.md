@@ -49,5 +49,5 @@ Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestät
 
 * [Frankreich](france.md)
 * [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
-* [ZUGFeRD-Konfiguration](../zugferd/)
-* [Unterstützte elektronische Dokumente](./)
+* [ZUGFeRD-Konfiguration](../zugferd)
+* [Unterstützte elektronische Dokumente](.)

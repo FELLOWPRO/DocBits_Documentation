@@ -114,5 +114,5 @@ Zum Schluss kontrolliere ich den ausgeschalteten Trainingsworkflow und die vier 
 
 ## Weiterführende Seiten
 
-- [Einen Standard Workflow erstellen und testen](standard-workflow-builder.md#standard-workflow-tutorial)
+- [Einen Standard Workflow erstellen und testen](standard-workflow-builder/README.md#standard-workflow-tutorial)
 - [Workflow Dashboard](workflow-dashboard.md)

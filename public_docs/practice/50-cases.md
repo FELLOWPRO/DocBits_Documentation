@@ -116,9 +116,9 @@ Prüfen Sie die Organisation und die Richtung **An → Aus**. **Abbrechen** läs
 
 | № | Lernfrage | Anleitung |
 | --- | --- | --- |
-| 26 | Was passiert bei genau 1.000 EUR? | [Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | Was passiert bei genau 1.000 EUR? | [Advanced-Geschäftsfall: Rechnungsrouting](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | Wer muss als Zweiter freigeben? | [Rechnungsfreigaben konfigurieren und testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | Wie teste ich eine fehlende Summe? | [Workflow-Übungspaket](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | Wie teste ich eine fehlende Summe? | [Workflow-Übungspaket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | Wer hat bereits entschieden? | [Genehmigungsverlauf](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | Wann startet der Workflow? | [Workflow](../administration-and-setup/workflow/README.md) |
 

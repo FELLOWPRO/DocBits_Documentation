@@ -50,4 +50,4 @@ Sobald hinzugefügt und aktiviert, wird die **PO-Tabelle** im **Layout Builder**
 
 ​
 
-**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Passende Anleitungen** · [Regeln für die Übereinstimmung von Bestellungen](purchase-order-matching-rules.md) · [Toleranzen und PO-Vergleich mit eindeutiger Referenz](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

@@ -82,4 +82,4 @@ im XML-Namensraum (`mod=55` für NF-e und `mod=65` für NFC-e werden separat unt
 * [BRAZIL NFC-E](brazil-nfce.md)
 * [BRAZIL CT-E](brazil-cte.md)
 * [BRAZIL NFS-E](brazil-nfse.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

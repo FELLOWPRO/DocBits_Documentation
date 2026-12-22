@@ -12,7 +12,7 @@ Betrachten Sie es als ein Team, das Sie führen, und nicht als ein Werkzeug, das
 * Der Plan wird in **Issues** (einzelne Aufgaben) unterteilt, die jeweils von einem **Spezialisten-Agenten** oder einem **Menschen** bearbeitet werden.
 * Die Spezialisten melden ihre Ergebnisse zurück, und der Orchestrator führt das Gesamtergebnis zusammen.
 
-Die _Agenten_, die diese Rollen ausfüllen, sind nicht festgelegt: DocBits liefert einen einsatzbereiten **DocBits Orchestrator** und zwei Standard-Spezialisten mit, und Sie können eigene erstellen (siehe [Agenten](./#agents)).
+Die _Agenten_, die diese Rollen ausfüllen, sind nicht festgelegt: DocBits liefert einen einsatzbereiten **DocBits Orchestrator** und zwei Standard-Spezialisten mit, und Sie können eigene erstellen (siehe [Agenten](.#agents)).
 
 Ein typischer Durchlauf von Anfang bis Ende: Eine Rechnung trifft per E-Mail ein → eine Mission wird erstellt → der Orchestrator plant sie und verteilt Issues an die Spezialisten (klassifizieren, extrahieren, validieren, PO-Abgleich) → ein sensibler Schritt pausiert im **Posteingang**, damit ihn ein Mensch genehmigt → nach der Genehmigung wird das Dokument exportiert und die Mission abgeschlossen. Das gesamte Geschehen verfolgen Sie über das **Dashboard**, halten zusammengehörige Durchläufe in **Projekten** zusammen und greifen über den **Posteingang** und die **Issues** ein, wann immer eine menschliche Entscheidung erforderlich ist.
 
@@ -41,7 +41,7 @@ Zu den verfügbaren Widgets gehören:
 
 ## Posteingang
 
-Der **Posteingang** ist der Ort, an dem Arbeit auf **menschliche Aufmerksamkeit** wartet. Wenn ein Agent im Begriff ist, ein Tool auszuführen, das eine Freigabe erfordert, pausiert er die Aufgabe und stellt hier eine **Genehmigungsanfrage**. Dies ist Human-in-the-Loop (HITL): Die Aktion wird erst ausgeführt, wenn ein Mensch entscheidet. Ob ein bestimmtes Tool eine Freigabe benötigt, wird durch den **Genehmigungsmodus** des Agenten und die **Kritisch**-Markierungen seiner Tools bestimmt (siehe [Agenteneinstellungen](./#agent-settings)).
+Der **Posteingang** ist der Ort, an dem Arbeit auf **menschliche Aufmerksamkeit** wartet. Wenn ein Agent im Begriff ist, ein Tool auszuführen, das eine Freigabe erfordert, pausiert er die Aufgabe und stellt hier eine **Genehmigungsanfrage**. Dies ist Human-in-the-Loop (HITL): Die Aktion wird erst ausgeführt, wenn ein Mensch entscheidet. Ob ein bestimmtes Tool eine Freigabe benötigt, wird durch den **Genehmigungsmodus** des Agenten und die **Kritisch**-Markierungen seiner Tools bestimmt (siehe [Agenteneinstellungen](.#agent-settings)).
 
 Jedes Posteingangs-Element zeigt den Titel der Anfrage, den Agenten, der sie ausgelöst hat, und eine kurze Beschreibung dessen, was eine Entscheidung erfordert. Von einem Element aus können Sie:
 
@@ -125,7 +125,7 @@ Jeder Agent – ob System- oder benutzerdefinierter Agent – verfügt über ein
   * **Medium** _(Standard)_ – ausgewogenes Verhältnis von Qualität und Kosten.
   * **High** – tiefgründiges Reasoning für schwierigere Aufgaben; höhere Kosten.
   * **X-High** – maximales Reasoning; höchste Kosten.
-* **Genehmigungsmodus** – wie viel der Arbeit des Agenten eine menschliche Freigabe im [Posteingang](./#inbox) erfordert:
+* **Genehmigungsmodus** – wie viel der Arbeit des Agenten eine menschliche Freigabe im [Posteingang](.#inbox) erfordert:
   * **None** – der Agent führt jedes Tool automatisch aus; nichts wird zur Genehmigung geschickt.
   * **Critical** _(Standard)_ – nur als **kritisch** markierte Tools erfordern eine Genehmigung; alles andere läuft automatisch. Kritische Tools sind die sensiblen, schreibenden/externen Aktionen (zum Beispiel _Dokument hochladen/importieren_, _Dokumentfelder aktualisieren_, _auf E-Mail antworten_, _Benachrichtigung senden_). In diesem Modus löst ein kritisches Tool **immer** eine Genehmigungsanfrage im Posteingang aus. Sie können einzelne Tools feinabstimmen (ein normalerweise sicheres Tool als genehmigungspflichtig markieren oder ein kritisches freigeben) – diese Überschreibungen pro Tool gelten nur im Critical-Modus.
   * **All** – jedes Tool, das der Agent ausführt, erfordert eine Genehmigung.

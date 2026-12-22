@@ -28,4 +28,4 @@ Da die Policy **Sammeln (Summe)** angewendet wird, summieren wir die **Rückgabe
 
 Das vom Entscheidungsbaum zurückgegebene Ergebnis wäre somit **12**, also die Summe aller zutreffenden Rückgabewerte.
 
-**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/masterclass/decision-table-routing.md)
+**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/workflow-learning-path/decision-table-routing.md)

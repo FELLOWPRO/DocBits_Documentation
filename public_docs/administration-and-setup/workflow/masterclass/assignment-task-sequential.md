@@ -190,4 +190,4 @@ Identität: `548b3583-6a96-483f-8c66-7871d5b067fa`
 
 Parameter und Verhalten wurden gegen Dev-Katalog und Quellstand abgeglichen. Der oben beschriebene Übergang A→persönliche Genehmigung→B wurde tatsächlich ausgeführt und mit deutscher Oberfläche, Build 10.77.9, aufgenommen. Die drei zusätzlichen Empfängerfälle sind als Advanced-Tests belegt. Der getrennte eigene Dokumenttyp ergänzt beide persönlichen Entscheidungen, die tatsächliche Ablehnung und zwei Wiederholungsereignisse mit fachlichem API-Nachweis. Eine tatsächlich ausgeführte Rückfallroute und ein vollständiger nativer Klickablauf des eigenen Dokumenttyps bleiben gesonderte Abnahmepunkte.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

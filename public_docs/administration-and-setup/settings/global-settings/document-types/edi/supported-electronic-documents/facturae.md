@@ -48,4 +48,4 @@ Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestät
 ## Verwandte Themen
 
 * [Spanien](spain.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

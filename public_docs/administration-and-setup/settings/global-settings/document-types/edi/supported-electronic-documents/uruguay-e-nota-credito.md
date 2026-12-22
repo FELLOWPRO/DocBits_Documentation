@@ -29,4 +29,4 @@ DocBits erkennt das Dokument als Gutschrift (eigene Klassifizierung). Feldextrak
 
 * [Länderanleitung Uruguay](uruguay.md)
 * [URUGUAY CFE](uruguay-cfe.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

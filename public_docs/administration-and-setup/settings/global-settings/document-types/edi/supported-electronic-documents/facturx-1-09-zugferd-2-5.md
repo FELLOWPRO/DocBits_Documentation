@@ -43,4 +43,4 @@ Diese Einträge bestätigen vorhandene Konfiguration, nicht die erfolgreiche Ver
 - [ZUGFeRD 2.5](zugferd-2-5.md)
 - [ZUGFeRD-Konfiguration](../zugferd/configuration.md)
 - [ZUGFeRD-Feldzuordnung](../zugferd/README.md)
-- [Unterstützte elektronische Dokumente](./)
+- [Unterstützte elektronische Dokumente](.)

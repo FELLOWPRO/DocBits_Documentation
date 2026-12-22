@@ -29,4 +29,4 @@ Diese Policy sammelt alle zutreffenden Regeln und wählt entweder das **Minimum*
    * Bei derselben Auswertung wie oben lautet das Ergebnis:
    * **Ergebnis**: **3** (da 3 Regeln zutreffen).
 
-**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/masterclass/decision-table-routing.md)
+**Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/workflow-learning-path/decision-table-routing.md)

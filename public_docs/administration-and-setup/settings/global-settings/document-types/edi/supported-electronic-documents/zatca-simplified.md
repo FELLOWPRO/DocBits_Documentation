@@ -34,4 +34,4 @@ Die ZATCA Simplified Tax Invoice (vereinfachte Steuerrechnung) wird für B2C-Tra
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [ZATCA REPORTING](zatca-reporting.md)
 * [Anleitung Saudi-Arabien](saudi-arabia.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

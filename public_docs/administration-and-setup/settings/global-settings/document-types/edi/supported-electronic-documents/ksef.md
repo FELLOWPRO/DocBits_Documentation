@@ -41,5 +41,5 @@ Jeder Eintrag in der Tabelle hat für Rechnungen eine eigene Regel mit Klassifiz
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Polen](poland.md)

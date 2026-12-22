@@ -126,6 +126,6 @@ Identität: `060ef4c8-625f-447c-83c9-2ca3f680d88d`
 
 ## Prüfstand und Aussagegrenzen
 
-Geprüft am 22. Oktober 2026 in Dev, deutsche Oberfläche Build 10.77.9: vier tatsächliche ausgewählte Workflowläufe, offene und erledigte Aufgabe, eine bestätigte Webhook-Zustellung und ein am Statusschutz gestoppter Wiederholungslauf. Persönliche Freigaben werden im [separaten Mehrpersonenfall](assignment-task-sequential.md) geprüft. Der ergänzende isolierte Fall belegt außerdem den tatsächlich ausgeführten finalen verzögerten Export, `finished` und einen am Ausgangsstatus gestoppten Folgelauf. Der alternative Export bleibt bis zu seinem eigenen Nachweis eine Abnahmeanleitung.
+Geprüft am 22. Oktober 2026 in Dev, deutsche Oberfläche Build 10.77.9: vier tatsächliche ausgewählte Workflowläufe, offene und erledigte Aufgabe, eine bestätigte Webhook-Zustellung und ein am Statusschutz gestoppter Wiederholungslauf. Persönliche Freigaben werden im [separaten Mehrpersonenfall](../workflow-learning-path/assignment-task-sequential.md) geprüft. Der ergänzende isolierte Fall belegt außerdem den tatsächlich ausgeführten finalen verzögerten Export, `finished` und einen am Ausgangsstatus gestoppten Folgelauf. Der alternative Export bleibt bis zu seinem eigenen Nachweis eine Abnahmeanleitung.
 
-[Weiter im Lernweg](../workflow-learning-path.md) · [Übungspaket](../workflow-training-kit.md)
+[Weiter im Lernweg](../workflow-learning-path/README.md) · [Übungspaket](../workflow-learning-path/workflow-training-kit.md)

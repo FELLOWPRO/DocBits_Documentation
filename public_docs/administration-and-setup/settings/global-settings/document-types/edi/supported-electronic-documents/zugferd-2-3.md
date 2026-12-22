@@ -26,4 +26,4 @@ DocBits stellt für ZUGFeRD 2.3 Einträge für Vorschau, Feldextraktion und Tran
 
 * [ZUGFeRD-2.3-Feldzuordnung](../zugferd/README.md)
 * [ZUGFeRD-Konfiguration](../zugferd/configuration.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

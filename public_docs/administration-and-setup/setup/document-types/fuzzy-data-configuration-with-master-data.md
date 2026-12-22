@@ -117,7 +117,7 @@ Nachdem Sie die Fuzzy-Datenfelder konfiguriert haben, **stellen Sie sicher, dass
 
 
 {% content-ref url="../../settings/global-settings/document-types/layout-manager/" %}
-[layout-manager](../../settings/global-settings/document-types/layout-manager/)
+[layout-manager](../../settings/global-settings/document-types/layout-manager)
 {% endcontent-ref %}
 
 ## **Wie DocBits einen Lieferanten auswählt**

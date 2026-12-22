@@ -33,4 +33,4 @@ Vereinfachte Rechnungen an Verbraucher (Business-to-Consumer) verwenden stattdes
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Anleitung Saudi-Arabien](saudi-arabia.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

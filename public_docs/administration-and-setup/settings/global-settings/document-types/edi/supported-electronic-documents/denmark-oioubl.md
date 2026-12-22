@@ -100,4 +100,4 @@ Das Wurzelelement ist `<Invoice>` (oder `<CreditNote>`) im UBL 2.1-Namespace `ur
 * [eDocs-Formate, Versionen und Länderanleitungen](README.md)
 * [OIOUBL 2.1](oioubl-2-1.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)

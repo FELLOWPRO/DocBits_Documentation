@@ -33,6 +33,6 @@ DocBits hat einen eigenen Formateintrag für diesen Standard (genaue Bezeichnung
 
 ## Verwandte Seiten
 
-* [Unterstützte elektronische Dokumente](./)
+* [Unterstützte elektronische Dokumente](.)
 * [Anleitung Südkorea](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

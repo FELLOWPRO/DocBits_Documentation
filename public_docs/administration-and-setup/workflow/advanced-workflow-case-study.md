@@ -8,7 +8,7 @@ Eine Trainingsrechnung über 1000 Euro benötigt eine Prüfung. Bis einschließl
 
 ## Voraussetzungen und Aufbau
 
-Verwenden Sie eine Testorganisation mit aktiver Advanced-Freigabe und das [Übungspaket](workflow-training-kit.md). Importieren Sie `advanced-workflow.json` über **Workflow importieren**, lassen Sie die Regel inaktiv und öffnen Sie den importierten Graphen. Der When-Einstieg prüft Rechnung; die erste And-Karte begrenzt die Übung auf `invoice_id = WF-TRAINING-001`. Die Regel wird inaktiv importiert und enthält keine Empfänger und keinen Export.
+Verwenden Sie eine Testorganisation mit aktiver Advanced-Freigabe und das [Übungspaket](workflow-learning-path/workflow-training-kit.md). Importieren Sie `advanced-workflow.json` über **Workflow importieren**, lassen Sie die Regel inaktiv und öffnen Sie den importierten Graphen. Der When-Einstieg prüft Rechnung; die erste And-Karte begrenzt die Übung auf `invoice_id = WF-TRAINING-001`. Die Regel wird inaktiv importiert und enthält keine Empfänger und keinen Export.
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,7 @@ flowchart LR
 
 Die vorgeschaltete Feldprüfung verwendet `invoice_id`, `eq` und `WF-TRAINING-001`. Ein abweichender Wert lässt alle nachfolgenden Aktionen aus. Die Betragsprüfung verwendet **Docfield is**, Version 2, mit `total_amount`, `gt` und `1000`. Die drei Textaktionen schreiben `wf_training_route`. Die Statuskarten verwenden Version 3 und **Trigger Workflows = false**.
 
-**v2:** Die Statuskarte der gewählten Route verbindet sich direkt mit der gemeinsamen Then-Karte `complete`, die `wf_training_complete = YES` schreibt. Es gibt hier keinen wartenden OR-Knoten. v1 belegte nur den Testmodus: Bei unerreichten Vorgängern kann der echte Scheduler eine Zusammenführung überspringen, die der Test trotzdem auswertet. Die [P0-Knotenreferenz](masterclass/control-nodes.md) zeigt den Unterschied. Eine direkte gemeinsame Then-Karte ersetzt bei mehreren gleichzeitig laufenden Pflichtaktionen keine Wartebarriere.
+**v2:** Die Statuskarte der gewählten Route verbindet sich direkt mit der gemeinsamen Then-Karte `complete`, die `wf_training_complete = YES` schreibt. Es gibt hier keinen wartenden OR-Knoten. v1 belegte nur den Testmodus: Bei unerreichten Vorgängern kann der echte Scheduler eine Zusammenführung überspringen, die der Test trotzdem auswertet. Die [P0-Knotenreferenz](workflow-learning-path/control-nodes.md) zeigt den Unterschied. Eine direkte gemeinsame Then-Karte ersetzt bei mehreren gleichzeitig laufenden Pflichtaktionen keine Wartebarriere.
 
 ## Den vollständigen Aufbau in zwei Ansichten verfolgen
 
@@ -63,12 +63,12 @@ Im Fehlerfall können `data_error` und `complete` erfolgreich sein, während der
 
 Die Prüfung wurde am 21. Oktober 2026 gegen den bereitgestellten Dev-Dienst DocFlow **2.10.38** durchgeführt. Das Paket enthält echte Testantworten; Status- und Feldänderungen darin sind simuliert. Es enthält keine gespeicherten Dokument-Workflow-Logs und belegt weder eine persönliche Freigabe noch einen tatsächlichen Export.
 
-Ersetzen Sie die Routenmarkierung für Ihren Geschäftsprozess durch konfigurierte Zuständigkeiten und Freigabeaktionen. Schließen Sie einen Export erst an eine ausdrücklich geprüfte Freigabebedingung an. Bestätigen Sie einen echten Lauf anschließend am Dokument und die Zustellung beim Empfänger; verwenden Sie dafür einen eigenen Trainingsbeleg und ein vorgesehenes Testziel. Die [Fehlerdiagnose](workflow-troubleshooting.md) beschreibt die nötigen Nachweise.
+Ersetzen Sie die Routenmarkierung für Ihren Geschäftsprozess durch konfigurierte Zuständigkeiten und Freigabeaktionen. Schließen Sie einen Export erst an eine ausdrücklich geprüfte Freigabebedingung an. Bestätigen Sie einen echten Lauf anschließend am Dokument und die Zustellung beim Empfänger; verwenden Sie dafür einen eigenen Trainingsbeleg und ein vorgesehenes Testziel. Die [Fehlerdiagnose](workflow-learning-path/workflow-troubleshooting.md) beschreibt die nötigen Nachweise.
 
 ## WF-02: Übung und Abnahme
 
 Führen Sie alle sieben Fälle aus. Halten Sie Ausgang von amount, gewählte Route, Statusmeldung, complete und Gesamtergebnis fest. Nehmen Sie Test und echten Dokumentlauf getrennt ab; einen Fehlerweg trotz erfolgreichem Abschluss nicht als fehlerfreien Lauf markieren.
 
-[Lernweg](workflow-learning-path.md)
+[Lernweg](workflow-learning-path/README.md)
 
 **Was passiert bei genau 1.000 EUR?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5)

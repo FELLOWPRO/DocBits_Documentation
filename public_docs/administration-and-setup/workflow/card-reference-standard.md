@@ -47,10 +47,10 @@ Das Ergebnisbild bestätigt den getrennten Grenzfall 1000,01 und die danach erre
 
 ## Geeignete Folgeschritte
 
-Verbinden Sie Erfolg mit einer Prüfroute, die falsche Bedingung mit einer Standardroute und Fehler mit einer Datenkorrektur. [Der vollständige Geschäftsfall](advanced-workflow-case-study.md) zeigt die konfigurierte Karte, die Folgekarten und tatsächliche Testergebnisse. Die [Ausführungsanleitung](workflow-execution-model.md) erklärt Speichern und Aktivierung; die [Fehlerdiagnose](workflow-troubleshooting.md) hilft bei abweichenden Ergebnissen.
+Verbinden Sie Erfolg mit einer Prüfroute, die falsche Bedingung mit einer Standardroute und Fehler mit einer Datenkorrektur. [Der vollständige Geschäftsfall](workflow-learning-path/advanced-workflow-case-study.md) zeigt die konfigurierte Karte, die Folgekarten und tatsächliche Testergebnisse. Die [Ausführungsanleitung](workflow-learning-path/workflow-execution-model.md) erklärt Speichern und Aktivierung; die [Fehlerdiagnose](workflow-learning-path/workflow-troubleshooting.md) hilft bei abweichenden Ergebnissen.
 
 ## WF-05: Übung und Abnahme
 
 Beschreiben Sie Run Workflow und eine PO-Vergleichskarte nach demselben Raster. Ergänzen Sie Parameter, Defaults aus dem geprüften Code, Ergebnispfade, Nebenwirkungen und Versionsgrenzen. Prüfen Sie insbesondere inaktives Ziel, fehlende Daten und die Prozentbasis.
 
-[Lernweg](workflow-learning-path.md)
+[Lernweg](workflow-learning-path/README.md)

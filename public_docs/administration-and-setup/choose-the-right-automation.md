@@ -10,12 +10,12 @@ DocBits offre diversi modi per modificare, controllare e instradare i documenti:
 
 | Voglio … | Usa | Perché |
 | --- | --- | --- |
-| Pulire o riscrivere un valore (rimuovere spazi, aggiungere un prefisso, formato data, mappatura unità, valore predefinito) | [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules/) | Nessun codice, anteprima dal vivo, viene eseguita a ogni passaggio e a ogni salvataggio |
+| Pulire o riscrivere un valore (rimuovere spazi, aggiungere un prefisso, formato data, mappatura unità, valore predefinito) | [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules) | Nessun codice, anteprima dal vivo, viene eseguita a ogni passaggio e a ogni salvataggio |
 | Assicurarmi che i dati siano completi e plausibili e fermare i documenti che non lo sono | [Regole di convalida personalizzate](settings/global-settings/document-types/custom-validation-rules.md) | Controlli dichiarativi, errore o avviso, bloccano l'esportazione automatica |
 | Abbinare le righe della fattura alle righe dell'ordine di acquisto | [Regole di Corrispondenza degli Ordini di Acquisto](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Set di regole con tolleranze, alternative e un diagramma visivo |
 | Fare qualcosa che una regola non può esprimere: una ricerca, un calcolo tra campi e tabelle, un'attività, un cambio di stato in un momento preciso | [Script](settings/global-settings/document-types/script/README.md) | Python in 13 punti di attivazione del flusso |
-| Decidere **cosa succede dopo** con un documento: assegnare, approvare, creare un'attività, inviare un'e-mail, esportare, chiamare un'API | [Standard Workflow](workflow/standard-workflow-builder.md) | Schede When / And / Then su eventi di stato |
-| Fare lo stesso con rami, più condizioni e percorsi di errore | [Advanced Workflow](workflow/advanced-workflow-builder.md) | Grafo visivo di nodi |
+| Decidere **cosa succede dopo** con un documento: assegnare, approvare, creare un'attività, inviare un'e-mail, esportare, chiamare un'API | [Standard Workflow](workflow/standard-workflow-builder/README.md) | Schede When / And / Then su eventi di stato |
+| Fare lo stesso con rami, più condizioni e percorsi di errore | [Advanced Workflow](workflow/advanced-workflow-builder/README.md) | Grafo visivo di nodi |
 | Serve un'azione che nessuna scheda integrata offre | [Workflow SDK (Card SDK)](workflow/card-sdk.md) | La tua scheda, verificata da DocBits |
 
 **Regola pratica: usa lo strumento meno potente che svolge il compito.** Prima le regole, poi uno Script, per ultimo un Workflow o una scheda SDK. Le regole sono più facili da leggere, più facili da testare e non possono danneggiare un documento; il codice può fare di più e richiede quindi più attenzione.
@@ -74,7 +74,7 @@ Un workflow che scrive un campo si comporta come una persona che salva il docume
 * **Vengono eseguite** al primo passaggio di trasformazione, a un passaggio facoltativo dopo la ricerca nei dati anagrafici, di nuovo dopo l'abbinamento PO e a ogni salvataggio. La schermata di convalida mostra un'anteprima.
 * **Possono** modificare campi di intestazione, colonne e righe di tabella e la sotto-organizzazione. Ogni regola può essere limitata a determinati fornitori o condizioni.
 * **Non possono** fermare un documento, chiamare altri sistemi, usare ricerche nei dati anagrafici o creare attività. Una regola che non può essere applicata lascia il valore com'è.
-* **Approfondisci:** [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules/)
+* **Approfondisci:** [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules)
 
 ### Regole di convalida personalizzate
 
@@ -106,7 +106,7 @@ Un workflow che scrive un campo si comporta come una persona che salva il docume
 * **Viene eseguito** quando un documento raggiunge uno stato che hai scelto, cioè dopo la convalida. Può anche partire da un web hook, da una pianificazione o manualmente.
 * **Può** eseguire una catena di schede: **When** (avvio), **And** (condizioni, tutte devono essere soddisfatte), **Then** (azioni in ordine).
 * **Non può** creare rami, attendere più condizioni o reagire all'errore di una scheda in un percorso separato. Per questo usa un Advanced Workflow.
-* **Approfondisci:** [Standard Workflow](workflow/standard-workflow-builder.md)
+* **Approfondisci:** [Standard Workflow](workflow/standard-workflow-builder/README.md)
 
 ### Flusso di lavoro avanzato
 
@@ -114,7 +114,7 @@ Un workflow che scrive un campo si comporta come una persona che salva il docume
 * **Viene eseguito** sugli stessi eventi di uno Standard Workflow. Richiede l'abbonamento DocFlow Advanced.
 * **Può** usare le stesse schede di uno Standard Workflow, più schede di logica e variabili, disegnate come grafo.
 * **Non può** agire su ciò che accade prima della convalida: parte dopo un cambio di stato. La logica precedente alla convalida appartiene a uno Script o a una regola.
-* **Approfondisci:** [Advanced Workflow](workflow/advanced-workflow-builder.md)
+* **Approfondisci:** [Advanced Workflow](workflow/advanced-workflow-builder/README.md)
 
 ### SDK dei flussi di lavoro (Card SDK)
 
@@ -149,7 +149,7 @@ Un workflow che scrive un campo si comporta come una persona che salva il docume
 
 ## Pagine correlate
 
-* [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules/)
+* [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules)
 * [Regole di convalida personalizzate](settings/global-settings/document-types/custom-validation-rules.md)
 * [Regole di Corrispondenza degli Ordini di Acquisto](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

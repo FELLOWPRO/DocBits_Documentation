@@ -32,4 +32,4 @@ Vietnam E-Invoice è lo standard di fatturazione elettronica prescritto dal Gene
 ## Correlati
 
 * [Guida paese Vietnam](vietnam.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

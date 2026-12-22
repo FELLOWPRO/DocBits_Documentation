@@ -100,4 +100,4 @@ L'elemento radice è `<Invoice>` (o `<CreditNote>`) nel namespace UBL 2.1 `urn:o
 * [Formati eDocs, versioni e guide per paese](README.md)
 * [OIOUBL 2.1](oioubl-2-1.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

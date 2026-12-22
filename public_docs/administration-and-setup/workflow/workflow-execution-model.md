@@ -87,10 +87,10 @@ I valori inferiori dell’**ordine di esecuzione** vengono elaborati prima. Per 
 
 **Change Status to → Trigger Workflows** può avviare un’altra esecuzione. **Run Workflow** richiama un workflow selezionato. Entrambi richiedono condizioni deliberate; nessuno garantisce una sola esecuzione. Limitare attività ed esportazioni mediante lo stato del processo e provare esplicitamente un secondo passaggio. Una semplice marca di completamento non protegge in generale dai duplicati simultanei.
 
-Proseguire con il [caso Advanced](advanced-workflow-case-study.md), il [pacchetto di formazione](workflow-training-kit.md) e la [diagnosi](workflow-troubleshooting.md).
+Proseguire con il [caso Advanced](workflow-learning-path/advanced-workflow-case-study.md), il [pacchetto di formazione](workflow-learning-path/workflow-training-kit.md) e la [diagnosi](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-01: Esercizio e collaudo
 
 Registrare evento, filtro, attivazione e versione. Verificare due esecuzioni e ordine 100/200 con un campo successivo realmente letto. Distinguere richiesta attesa ed esecuzione osservata.
 
-[Percorso](workflow-learning-path.md)
+[Percorso](workflow-learning-path/README.md)

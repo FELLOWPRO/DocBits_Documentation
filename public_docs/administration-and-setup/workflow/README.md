@@ -143,17 +143,17 @@ Nel campo dell'automazione dei processi, il DocBits Workflow Engine si distingue
 
 Il DocBits Workflow Engine opera su un principio di base ma potente che rende l'automazione dei Workflow accessibile agli utenti di tutti i livelli di competenza. Questo principio è racchiuso nella regola "Easy When-And-Then", che può essere suddivisa come segue:
 
-#### [When](./#when-trigger) (Trigger)
+#### [When](.#when-trigger) (Trigger)
 
 * **Definizione**: Il componente "When" rappresenta il _Trigger_ del Workflow. Questo è l'evento o la condizione che avvia l'esecuzione del Workflow. I trigger possono essere una varietà di occorrenze come l'arrivo di una nuova email, una data e un'ora specifiche o la creazione di un nuovo documento.
 * **Esempio**: "Quando viene inviato un nuovo modulo cliente..."
 
-#### [And](./#and-condition) (Condizione)
+#### [And](.#and-condition) (Condizione)
 
 * **Definizione**: Il componente "And" introduce la _Condizione_ che deve essere soddisfatta affinché l'azione proceda. Le condizioni servono come filtri o criteri che affinano il trigger, garantendo che il Workflow venga eseguito solo in determinate circostanze.
 * **Esempio**: "...e il cliente proviene dal segmento 'Enterprise'..."
 
-#### [Then](./#then-action) (Azione)
+#### [Then](.#then-action) (Azione)
 
 * **Definizione**: Infine, la parte "Then" specifica l'_Azione_ da intraprendere una volta che si verifica il trigger e la condizione è soddisfatta. Le azioni sono i compiti o le operazioni eseguiti dal Workflow, come l'invio di un'email, l'aggiornamento di un database o la creazione di un'attività in uno strumento di gestione dei progetti.
 * **Esempio**: "...allora assegna il lead al team di vendita enterprise e invia un'email di benvenuto."
@@ -164,6 +164,6 @@ Assemblando questi tre componenti—Trigger, Condizione e Azione—il DocBits Wo
 
 ## Percorso dal principiante all’esperto
 
-[Percorso dal principiante all’esperto](workflow-learning-path.md). Seguire i livelli nell’ordine. Leggere non basta: ogni livello termina con una configurazione propria, un’aspettativa verificabile e una prova. P0 evita errori fondamentali di esecuzione; P1 approfondisce dati, decisioni aziendali e integrazioni.
+[Percorso dal principiante all’esperto](workflow-learning-path/README.md). Seguire i livelli nell’ordine. Leggere non basta: ogni livello termina con una configurazione propria, un’aspettativa verificabile e una prova. P0 evita errori fondamentali di esecuzione; P1 approfondisce dati, decisioni aziendali e integrazioni.
 
 **Quando parte il Workflow?** · [Approvazione e Workflow](../../practice/50-cases.md#set-5) · [Convalidare un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/d6b72f78d768a04b/index.html?v=short-workflow-validate)

@@ -42,4 +42,4 @@ Questi sono i passaggi che DocBits offre per questo formato. Non certificano una
 ## Correlati
 
 * [Giappone](japan.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

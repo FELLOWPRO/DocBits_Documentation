@@ -9,7 +9,7 @@ Prima di collegare un prompt a un flusso di lavoro:
 * Assicurati che il tuo prompt sia già stato creato
 * Includi tutte le **variabili** necessarie nel corpo del prompt.
 
-Se hai bisogno di aiuto per scrivere o salvare i prompt, consulta la [Guida alla Scrittura dei Prompts](../prompt-writing-guide.md) e la [Panoramica dell'Interfaccia dell'Operatore](../).
+Se hai bisogno di aiuto per scrivere o salvare i prompt, consulta la [Guida alla Scrittura dei Prompts](../prompt-writing-guide.md) e la [Panoramica dell'Interfaccia dell'Operatore](..).
 
 ## Passo 2: Configurare il Workflow
 

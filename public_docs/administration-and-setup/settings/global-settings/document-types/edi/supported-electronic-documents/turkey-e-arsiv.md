@@ -30,6 +30,6 @@ DocBits dispone di una voce di formato dedicata per questo standard (etichetta e
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Turchia](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

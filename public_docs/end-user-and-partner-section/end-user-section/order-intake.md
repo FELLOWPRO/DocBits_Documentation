@@ -333,4 +333,4 @@ Per fermare un ordine (ad es. un duplicato o un messaggio che non è un vero ord
 
 Se DocBits rileva che un ordine potrebbe essere un **duplicato** di uno precedente (stesso cliente e stesso numero d'ordine, oppure posizioni molto simili), un banner offre **Rifiuta in quanto duplicato**, **Visualizza i duplicati** e **Procedere comunque**.
 
-**Guide correlate** · [Strumenti di Abbinamento Ordine di Acquisto](purchase-order-matching/purchase-order-matching-tools.md) · [definire riferimento delle tolleranze e confronto PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guide correlate** · [Strumenti di Abbinamento Ordine di Acquisto](purchase-order-matching/purchase-order-matching-tools.md) · [definire riferimento delle tolleranze e confronto PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

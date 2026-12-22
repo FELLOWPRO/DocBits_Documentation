@@ -22,7 +22,7 @@ Partire da una singola esecuzione interessata. Annotare organizzazione e ambient
 
 ## Interpretare i messaggi
 
-Nel [caso Advanced](advanced-workflow-case-study.md), un importo assente segue rosso verso la correzione. Gestore e unione OR possono riuscire mentre l’insieme conserva l’errore iniziale. Una condizione normalmente falsa segue arancione e può terminare correttamente sulla via standard.
+Nel [caso Advanced](workflow-learning-path/advanced-workflow-case-study.md), un importo assente segue rosso verso la correzione. Gestore e unione OR possono riuscire mentre l’insieme conserva l’errore iniziale. Una condizione normalmente falsa segue arancione e può terminare correttamente sulla via standard.
 
 Due collegamenti dalla stessa sorgente non sono due approvazioni indipendenti. Le unioni valutano i risultati collegati delle sorgenti. Controllare il flusso completo: un test parziale da un nodo intermedio può omettere predecessori necessari.
 
@@ -30,7 +30,7 @@ Due collegamenti dalla stessa sorgente non sono due approvazioni indipendenti. L
 
 1. Conservare evidenza originale e aspettativa funzionale.
 2. Modificare dati o configurazione in modo mirato. Cambiare l’aspettativa solo se cambia il requisito.
-3. Ripetere errore, caso positivo e soglie interessate con il [pacchetto](workflow-training-kit.md).
+3. Ripetere errore, caso positivo e soglie interessate con il [pacchetto](workflow-learning-path/workflow-training-kit.md).
 4. Salvare la regola e verificarne separatamente l’attivazione.
 5. Confrontare una nuova esecuzione reale con la precedente. I vecchi log descrivono la revisione originaria.
 
@@ -40,7 +40,7 @@ Registrare causa, correzione, risultato dimostrato e limiti residui. Separare at
 
 Iniziare con invalid-number. Salvare il primo errore amount e risultato error. Ripetere con above e confrontare le prove. Conservare il vecchio errore; la gestione riuscita non basta.
 
-[Percorso](workflow-learning-path.md)
+[Percorso](workflow-learning-path/README.md)
 
 ## Ripetere i test di scheda con ambito esplicito
 

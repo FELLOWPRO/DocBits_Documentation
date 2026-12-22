@@ -2,7 +2,7 @@
 
 ## Panoramica
 
-Un **layout** stabilisce quali campi e gruppi vede un utente — e in quale ordine — nelle schermate di **convalida**, **approvazione**, **rifiuto** e **revisione** di un documento. I layout si progettano nel [Layout Manager](./).
+Un **layout** stabilisce quali campi e gruppi vede un utente — e in quale ordine — nelle schermate di **convalida**, **approvazione**, **rifiuto** e **revisione** di un documento. I layout si progettano nel [Layout Manager](.).
 
 Tradizionalmente DocBits sceglieva il layout in base all'**origine** del documento: il paese o la regione ricavati dalle impostazioni di lingua del documento, ad esempio `DE` o `US`. Ogni origine aveva la propria copia del layout e nient'altro poteva influenzare la scelta.
 
@@ -227,5 +227,5 @@ Schermata **Reject** · priorità **10** · _Supplier ID is one of_ `10040, 1004
 
 * [Condizioni delle regole (Applies when)](../rule-conditions-applies-when.md)
 * [Regole di convalida personalizzate](../custom-validation-rules.md)
-* [Regole di trasformazione](../transformation-rules/)
+* [Regole di trasformazione](../transformation-rules)
 * [Navigare nel Layout Manager](navigating-the-layout-manager.md)

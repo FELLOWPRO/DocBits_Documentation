@@ -46,7 +46,7 @@ Il Motore di Workflow DocBits implementa un solido controllo delle versioni per 
 #### 1. CALL_API
 **Versioni:** v1, v2 (Corrente: v2)
 
-📖 **Guida:** [Guida alla Chiamata di API Esterne](then/action/call-api-guide.md)
+📖 **Guida:** [Guida alla Chiamata di API Esterne](cards-overview/call-api-guide.md)
 
 | Versione | Traduzione | Stato | Modifiche Principali |
 |---------|-------------|--------|-------------|
@@ -106,7 +106,7 @@ trnsl_%call_api trnsl_be_% Call Api: [endpoint] with method: [method], params: [
 #### 4. ACTION_TASK_FOR_GROUP
 **Versioni:** v2, v3 (Deprecata), v4 (Corrente)
 
-📖 **Guida:** [Guida all'Assegnazione delle Attività](then/task/task-assignment-guide.md)
+📖 **Guida:** [Guida all'Assegnazione delle Attività](cards-overview/task-assignment-guide.md)
 
 | Versione | Modifiche | Stato | Parametro Type |
 |---------|---------|--------|-----------------|
@@ -167,7 +167,7 @@ After (v4):  "Create a new [param] with the title: [param] ... "
 #### 1. CONDITION_DOC_TO_PO_UNIT_PRICE ⭐ (La Più Evoluta - 5 Versioni)
 **Versioni:** v2, v3, v4, v5 (Corrente)
 
-📖 **Guida:** [Guida Completa al PO Matching](and/compare-with-purchase-order/po-matching-complete-guide.md)
+📖 **Guida:** [Guida Completa al PO Matching](cards-overview/po-matching-complete-guide.md)
 
 | Versione | Modifiche | Stato | Tolleranza | Confronto |
 |---------|---------|--------|-----------|------------|
@@ -351,7 +351,7 @@ After:  "[document] unit price is [operator] to purchase order, with tolerance o
 #### 1. tasks_create ⭐ (La Card Attività Più Evoluta - 4 Versioni)
 **Versioni:** v1 (Deprecata), v2 (Deprecata), v3 (Deprecata), v4 (Corrente)
 
-📖 **Guida:** [Guida all'Assegnazione delle Attività](then/task/task-assignment-guide.md)
+📖 **Guida:** [Guida all'Assegnazione delle Attività](cards-overview/task-assignment-guide.md)
 
 | Versione | Traduzione | Decision Tree | Tipo Elemento di Lavoro | Stato |
 |---------|-------------|---------------|-----------------|--------|

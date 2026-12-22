@@ -33,4 +33,4 @@ Le fatture semplificate business-to-consumer utilizzano invece [ZATCA SIMPLIFIED
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [Guida paese Arabia Saudita](saudi-arabia.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

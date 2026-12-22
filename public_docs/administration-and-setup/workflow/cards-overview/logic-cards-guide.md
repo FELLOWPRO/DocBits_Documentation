@@ -8,7 +8,7 @@ Utilizza queste schede nell'Advanced Workflow Builder dove la scheda selezionata
 
 Una variabile del flusso di lavoro dell'organizzazione selezionata dal pannello Variabili viene condivisa tra i flussi di lavoro e viene salvata indipendentemente dall'area di disegno. Un tag denominato utilizzato dalle schede di conversione, JSON e di confronto tag appartiene al contesto di esecuzione corrente. La creazione di un tag non crea una variabile organizzativa. Immettere il nome del tag senza prefisso di archiviazione interna. Un campo documento è una terza origine dati separata.
 
-Una variabile di organizzazione e un tag di esecuzione rimangono separati anche quando i loro nomi corrispondono. Seleziona un campo variabile compatibile o fornisci esplicitamente il valore previsto dalla carta ricevente. Vedere [Variabili](../advanced-workflow/variables.md) per l'ambito dell'organizzazione e la persistenza immediata.
+Una variabile di organizzazione e un tag di esecuzione rimangono separati anche quando i loro nomi corrispondono. Seleziona un campo variabile compatibile o fornisci esplicitamente il valore previsto dalla carta ricevente. Vedere [Variabili](../advanced-workflow-builder/variables.md) per l'ambito dell'organizzazione e la persistenza immediata.
 
 ## Azioni variabili dell'organizzazione
 

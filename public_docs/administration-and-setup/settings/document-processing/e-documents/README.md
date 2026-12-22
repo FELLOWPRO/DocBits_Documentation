@@ -20,7 +20,7 @@ Vai a **Settings → Document Processing → Document Types**, seleziona l'icona
 
 * **Convalida le fatture elettroniche in entrata**
 
-  Se il rapporto mostra un errore ma la fattura prosegue, controlla **Blocco** per il tipo di documento. Quando è disattivato, DocBits registra l’errore e continua a elaborare la fattura. [Controllare le fatture elettroniche con le regole KoSIT](validation-rules/)
+  Se il rapporto mostra un errore ma la fattura prosegue, controlla **Blocco** per il tipo di documento. Quando è disattivato, DocBits registra l’errore e continua a elaborare la fattura. [Controllare le fatture elettroniche con le regole KoSIT](validation-rules)
 * **Notifica al fornitore in caso di rifiuto**
 
   Verifica questa opzione anche se il blocco è disattivato. In **Azioni** scegli l’agente che gestisce ogni segnalazione. Il rifiuto manuale salva il motivo senza inviare email. Prima di scrivere al fornitore, verifica se la convalida automatica ha già generato una notifica. [Instradamento delle notifiche](notification-routing.md)

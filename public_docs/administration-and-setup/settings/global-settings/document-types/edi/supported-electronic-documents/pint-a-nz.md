@@ -84,4 +84,4 @@ Entrambi sono classificati sotto il tipo di documento elettronico `PINT A-NZ`.
 
 * [AUNZ PINT](aunz-pint.md) — Panoramica e funzionalità specifiche A-NZ
 * [AUNZ PINT Self-Billing](aunz-pint-self-billing.md) — Variante di autofatturazione
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

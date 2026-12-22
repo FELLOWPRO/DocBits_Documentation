@@ -116,9 +116,9 @@ Verifica l’organizzazione e il passaggio da **Attivo** a **Spento**. Se annull
 
 | № | Domanda pratica | Guida |
 | --- | --- | --- |
-| 26 | Cosa succede a esattamente 1.000 EUR? | [Caso Advanced: instradamento delle fatture](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | Cosa succede a esattamente 1.000 EUR? | [Caso Advanced: instradamento delle fatture](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | Chi dà la seconda approvazione? | [Configurare e testare le approvazioni delle fatture](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | Come provo un totale mancante? | [Pacchetto di formazione sui workflow](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | Come provo un totale mancante? | [Pacchetto di formazione sui workflow](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | Chi ha già deciso? | [Storia dell'approvazione](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | Quando parte il workflow? | [Flusso di lavoro](../administration-and-setup/workflow/README.md) |
 

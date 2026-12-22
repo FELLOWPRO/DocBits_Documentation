@@ -129,4 +129,4 @@ Il **Gestione dei test** ti permette di salvare scenari di test per ogni workflo
 - Crea un'automazione lineare con il builder **Flusso standard**.
 - Crea un flusso con diramazioni con il builder **Flusso di lavoro avanzato**.
 
-Per modificare un workflow lineare, consulta l’[apertura del builder Flusso standard](standard-workflow-builder.md#come-accedere).
+Per modificare un workflow lineare, consulta l’[apertura del builder Flusso standard](standard-workflow-builder/README.md#come-accedere).

@@ -33,4 +33,4 @@ La tabella non può essere modificata direttamente. Elimina un'assegnazione quan
 L'eliminazione di una voce non può essere annullata da questa tabella. Controlla l'ID fornitore e i due numeri di articolo prima di confermare.
 {% endhint %}
 
-**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

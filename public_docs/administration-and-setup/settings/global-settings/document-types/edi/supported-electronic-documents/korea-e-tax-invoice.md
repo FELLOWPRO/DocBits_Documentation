@@ -38,4 +38,4 @@ Questi sono i passaggi che DocBits offre per questo formato. Non certificano una
 ## Correlati
 
 * [Korea NTS](korea-nts.md) (famiglia di documenti NTS più ampia, comprese le ricevute di cassa)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

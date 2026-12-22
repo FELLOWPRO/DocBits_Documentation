@@ -74,7 +74,7 @@ Tre schede si trovano direttamente sotto la scheda Ordine di acquisto:
 
 * **Gestisci i layout** attiva la panoramica Gestisci i layout per questo tipo di documento. Vedi il [Layout Manager](../layout-manager/README.md).
 * **Regole di convalida personalizzate** attiva le tue regole di convalida. **Gestisci le regole di convalida** le apre. Vedi [Regole di convalida personalizzate](../custom-validation-rules.md).
-* **Regole di trasformazione** attiva le regole di trasformazione. **Gestire le regole di trasformazione** le apre. Vedi [Regole di trasformazione](../transformation-rules/).
+* **Regole di trasformazione** attiva le regole di trasformazione. **Gestire le regole di trasformazione** le apre. Vedi [Regole di trasformazione](../transformation-rules).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-it.png" alt="Le schede Gestisci i layout, Regole di convalida personalizzate e Regole di trasformazione"><figcaption><p>Le tre schede con i loro interruttori.</p></figcaption></figure>
 
@@ -104,7 +104,7 @@ L'interruttore **Vertex Tax Integration** si trova in **Settings → Third-party
 
 ## Validazione della fattura elettronica
 
-La scheda **Validazione della fattura elettronica** attiva la convalida delle fatture elettroniche in arrivo e ti permette di decidere se il fornitore viene informato quando una fattura viene rifiutata. Usala quando ricevi fatture elettroniche e vuoi intercettare subito quelle non valide; informare il fornitore è facoltativo, quindi verifica che i tuoi fornitori debbano ricevere tali messaggi prima di attivarlo. Vedi [Validazione della fattura elettronica](../../../document-processing/e-documents/validation-rules/).
+La scheda **Validazione della fattura elettronica** attiva la convalida delle fatture elettroniche in arrivo e ti permette di decidere se il fornitore viene informato quando una fattura viene rifiutata. Usala quando ricevi fatture elettroniche e vuoi intercettare subito quelle non valide; informare il fornitore è facoltativo, quindi verifica che i tuoi fornitori debbano ricevere tali messaggi prima di attivarlo. Vedi [Validazione della fattura elettronica](../../../document-processing/e-documents/validation-rules).
 
 ## Estrazione della tabella
 

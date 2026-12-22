@@ -139,7 +139,7 @@ Gli esiti vengono **ricalcolati ogni 15 minuti**. L'esito di un documento può c
 
 ## Pagine correlate
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Usare il pannello](touchless-dashboard.md)
 * [Esempi pratici: prezzo e quantità](touchless-examples.md)
 * [Diagnosi fornitori e cluster di problemi](touchless-supplier-diagnosis.md)

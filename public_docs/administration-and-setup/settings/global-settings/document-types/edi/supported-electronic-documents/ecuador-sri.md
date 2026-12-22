@@ -100,4 +100,4 @@ L'elemento radice è `<factura>` con `id="comprobante"`. L'attributo `version` d
 ## Correlati
 
 * [Formati eDocs, versioni e guide per paese](README.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

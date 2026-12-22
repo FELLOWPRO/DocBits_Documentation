@@ -45,4 +45,4 @@ Scegli una tolleranza assoluta per un importo fisso e una tolleranza percentuale
 
 Un ordine d'acquisto senza corrispondenza, un valore non numerico e una condizione aziendale falsa sono risultati diversi. Non considerare i dati mancanti come una corrispondenza riuscita. Per gli addebiti, utilizzare [Qualsiasi / Tutti gli addebiti](and/compare-with-purchase-order/any-all-charges.md), che spiega separatamente il comportamento di carica mancante e v2/v3.
 
-Continua con la [Guida alla corrispondenza PO](../and/compare-with-purchase-order/po-matching-complete-guide.md) e il riferimento della carta individuale per i campi rimanenti.
+Continua con la [Guida alla corrispondenza PO](po-matching-complete-guide.md) e il riferimento della carta individuale per i campi rimanenti.

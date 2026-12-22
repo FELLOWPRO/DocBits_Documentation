@@ -92,4 +92,4 @@ L'elemento radice è `<Invoice>` (UBL 2.1) per le fatture e `<CreditNote>` per l
 ## Correlati
 
 * [Formati eDocs, versioni e guide per paese](README.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

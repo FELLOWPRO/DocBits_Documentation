@@ -33,5 +33,5 @@ DocBits dispone di una voce di formato dedicata per questo standard (etichetta e
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Thailandia](thailand.md)

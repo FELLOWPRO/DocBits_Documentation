@@ -24,6 +24,6 @@ Una fattura in ingresso avvia l’esempio. Un importo totale superiore a 1.000 s
 
 ## Crea il tuo workflow
 
-<a href="../administration-and-setup/workflow/advanced-workflow-builder.md" class="button primary">Apri la guida di Advanced Workflow</a>
+<a href="../administration-and-setup/workflow/advanced-workflow-builder/README.md" class="button primary">Apri la guida di Advanced Workflow</a>
 
 [Parla del tuo processo con DocBits](https://docbits.com/en/book-demo/)

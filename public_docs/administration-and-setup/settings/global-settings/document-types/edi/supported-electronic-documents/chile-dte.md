@@ -101,4 +101,4 @@ L'elemento involucro è `<EnvioDTE>` e ogni DTE è racchiuso in `<DTE><Documento
 ## Correlati
 
 * [Formati eDocs, versioni e guide per paese](README.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

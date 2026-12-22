@@ -42,5 +42,5 @@ Queste voci confermano una configurazione disponibile, non l’elaborazione rius
 
 * [ZUGFeRD 2.5](zugferd-2-5.md)
 * [ZUGFeRD Configuration](../zugferd/configuration.md)
-* [ZUGFeRD Field Mapping](../zugferd/)
-* [Documenti elettronici supportati](./)
+* [ZUGFeRD Field Mapping](../zugferd)
+* [Documenti elettronici supportati](.)

@@ -39,5 +39,5 @@ Per le fatture ogni voce dispone di classificazione, trasformazione, anteprima e
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Paraguay](paraguay.md)

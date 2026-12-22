@@ -37,10 +37,10 @@ Distinguere la scheda da quelle esplicite di tolleranza. Non dedurre uguaglianza
 
 ## Passi successivi
 
-Collegare successo a revisione, falso al percorso standard ed errore alla correzione dei dati. Il [caso completo](advanced-workflow-case-study.md) presenta configurazione, schede successive e risultati reali. Il [modello di esecuzione](workflow-execution-model.md) spiega salvataggio e attivazione; la [diagnosi](workflow-troubleshooting.md) aiuta a indagare risultati diversi.
+Collegare successo a revisione, falso al percorso standard ed errore alla correzione dei dati. Il [caso completo](workflow-learning-path/advanced-workflow-case-study.md) presenta configurazione, schede successive e risultati reali. Il [modello di esecuzione](workflow-learning-path/workflow-execution-model.md) spiega salvataggio e attivazione; la [diagnosi](workflow-learning-path/workflow-troubleshooting.md) aiuta a indagare risultati diversi.
 
 ## WF-05: Esercizio e collaudo
 
 Descrivere Run Workflow e una scheda PO con la stessa struttura: parametri, valori predefiniti esaminati, percorsi, effetti e versioni. Verificare destinazione inattiva, dati assenti e base percentuale.
 
-[Percorso](workflow-learning-path.md)
+[Percorso](workflow-learning-path/README.md)

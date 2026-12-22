@@ -29,4 +29,4 @@ Questo criterio raccoglie tutte le regole corrispondenti e seleziona il **minimo
    * Per la stessa valutazione di cui sopra, il risultato sarà:
    * **Risultato**: **3** (poiché hanno corrisposto 3 regole).
 
-**Guide correlate** · [Alberi decisionali](README.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/masterclass/decision-table-routing.md)
+**Guide correlate** · [Alberi decisionali](README.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/workflow-learning-path/decision-table-routing.md)

@@ -30,4 +30,4 @@ Docbits è un sistema avanzato progettato per automatizzare l'abbinamento dei da
 
 La definizione precisa di queste regole e l'impostazione dei limiti di tolleranza sono cruciali per l'efficienza dell'abbinamento automatico e la riduzione degli interventi manuali. Docbits consente una configurazione flessibile di questi parametri per soddisfare le esigenze di varie aziende e settori.
 
-**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Guide correlate** · [Regole di Corrispondenza degli Ordini di Acquisto](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [definire riferimento delle tolleranze e confronto PO](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

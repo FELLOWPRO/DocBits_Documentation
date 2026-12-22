@@ -49,4 +49,4 @@ La scheda di Workflow "Assigned User Condition" è uno strumento fondamentale pe
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
 
-**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../../masterclass/assignment-task-sequential.md) · [Registri dei Workflow](../../../workflow-logs.md)
+**Guide correlate** · [P1: distinguere assegnazione, attività e approvazione sequenziale](../../../workflow-learning-path/assignment-task-sequential.md) · [Registri dei Workflow](../../../workflow-logs.md)

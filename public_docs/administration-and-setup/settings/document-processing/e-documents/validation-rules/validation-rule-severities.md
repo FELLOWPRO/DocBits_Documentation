@@ -1,6 +1,6 @@
 # Gravità delle regole
 
-Ogni regola di validazione ha una gravità. Puoi cambiare la gravità di ogni regola per la tua organizzazione, ad esempio per tollerare un problema di formattazione minore di un buon fornitore. Questa pagina fa parte di [Validazione delle fatture elettroniche](./). Solo gli amministratori dell'organizzazione possono cambiare le gravità.
+Ogni regola di validazione ha una gravità. Puoi cambiare la gravità di ogni regola per la tua organizzazione, ad esempio per tollerare un problema di formattazione minore di un buon fornitore. Questa pagina fa parte di [Validazione delle fatture elettroniche](.). Solo gli amministratori dell'organizzazione possono cambiare le gravità.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207-it.png" alt="La scheda Che cosa significano questi livelli di gravità seguita dalla tabella delle regole con i filtri, il link di ripristino e il menu a discesa Gravità per ogni regola"><figcaption><p>La spiegazione dei livelli di gravità e la tabella delle regole con un menu a discesa Gravità per ogni regola.</p></figcaption></figure>
 

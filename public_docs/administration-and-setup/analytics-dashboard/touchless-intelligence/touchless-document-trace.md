@@ -94,7 +94,7 @@ Vedi [Touchless con MCP](touchless-mcp.md) per le chiamate agli strumenti corris
 
 ## Pagine correlate
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Diagnosi del fornitore e cluster di problemi](touchless-supplier-diagnosis.md)
 * [Diagnosi dell'abbinamento ordini](touchless-po-matching-diagnosis.md)
 

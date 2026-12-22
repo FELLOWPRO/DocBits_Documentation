@@ -42,4 +42,4 @@ DocBits legge l’XML di una fattura segnalata ed estrae i relativi campi. DocBi
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Guida paese Arabia Saudita](saudi-arabia.md)
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)

@@ -16,7 +16,7 @@ Eseguite gli esercizi in Advanced Test, nella vostra organizzazione di test, con
 | un campo rispetto a un valore che inserite voi | **Docfield is** | `condition_docfield_operator_value` v2 |
 | due campi dello stesso documento uno rispetto all’altro | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Tutte e tre sono condizioni: restituiscono un risultato e non modificano nulla sul documento. Un controllo dello stato vuoto non dimostra che un campo esista nel layout né che il suo contenuto sia valido per l’azienda. Le pagine delle singole schede elencano ogni impostazione: [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) e [Compare two Fields](../and/document-field/compare-two-fields.md).
+Tutte e tre sono condizioni: restituiscono un risultato e non modificano nulla sul documento. Un controllo dello stato vuoto non dimostra che un campo esista nel layout né che il suo contenuto sia valido per l’azienda. Le pagine delle singole schede elencano ogni impostazione: [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) e [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Esercizio 1: scoprire che cosa significa «vuoto»
 
@@ -107,4 +107,4 @@ Identità: `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Alcuni risultati di schede e nodi sono stati verificati con dati sintetici in Advanced Test. Le risposte sono nel kit di esercizi. Le azioni sul documento sono simulate; questi test non dimostrano un’esecuzione del documento salvata né una consegna esterna.
 
-[Continuare il percorso](../workflow-learning-path.md) · [Kit di esercitazione](../workflow-training-kit.md)
+[Continuare il percorso](../workflow-learning-path/README.md) · [Kit di esercitazione](../workflow-learning-path/workflow-training-kit.md)

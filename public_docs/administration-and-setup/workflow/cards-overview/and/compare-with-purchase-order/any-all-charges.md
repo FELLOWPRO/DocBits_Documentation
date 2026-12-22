@@ -101,4 +101,4 @@ Anche la versione 2 confronta addebito per addebito e combina i risultati a live
 
 La scheda "Any / All Charges" automatizza la verifica che gli addebiti accessori fatturati o confermati corrispondano agli addebiti accessori ordinati. Poiché l'assenza di addebiti su entrambi i lati vale come accordo nelle versioni 3 e 4, i documenti senza addebiti accessori passano senza intervento manuale, mentre gli addebiti che compaiono su un solo lato vengono trattenuti per la verifica, a meno che ciò non sia deliberatamente consentito.
 
-**Guide correlate** · [Rendere espliciti tolleranza e direzione del riferimento PO](../../../masterclass/tolerances-and-po.md) · [Schede di abbinamento ordini di acquisto - Guida completa](../../../and/compare-with-purchase-order/po-matching-complete-guide.md)
+**Guide correlate** · [Rendere espliciti tolleranza e direzione del riferimento PO](../../../workflow-learning-path/tolerances-and-po.md) · [Schede di abbinamento ordini di acquisto - Guida completa](../../po-matching-complete-guide.md)

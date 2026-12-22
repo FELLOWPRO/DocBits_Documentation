@@ -37,5 +37,5 @@ Questi sono i passaggi che DocBits offre per questo formato. Non certificano una
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

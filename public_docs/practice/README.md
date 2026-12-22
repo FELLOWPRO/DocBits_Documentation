@@ -68,7 +68,7 @@ Controlla ambiente, organizzazione e moduli attivi. Usa documenti fittizi. Regis
 
 ## Tre scenari di approvazione da provare
 
-Prova la soglia esatta e l’importo minimo superiore. [Caso Advanced: instradamento delle fatture](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+Prova la soglia esatta e l’importo minimo superiore. [Caso Advanced: instradamento delle fatture](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 Se è disponibile la delega, prova prima, durante e dopo l’assenza. [Delega delle approvazioni](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

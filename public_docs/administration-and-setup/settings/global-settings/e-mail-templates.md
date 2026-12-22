@@ -40,4 +40,4 @@ Clicca su **Send Test** nell'editor, inserisci un indirizzo **Receiver Email** e
 
 ## **Utilizzo dei Modelli nelle Notifiche**
 
-I modelli salvati possono essere collegati ai flussi di lavoro delle [**Notifiche Email**](email-notification/) — ad esempio promemoria di approvazione o aggiornamenti di cambio stato.
+I modelli salvati possono essere collegati ai flussi di lavoro delle [**Notifiche Email**](email-notification) — ad esempio promemoria di approvazione o aggiornamenti di cambio stato.

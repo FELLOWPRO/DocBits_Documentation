@@ -41,5 +41,5 @@ Ogni voce della tabella ha una propria regola con classificazione, trasformazion
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
+* [Documenti elettronici supportati](.)
 * [Guida Polonia](poland.md)

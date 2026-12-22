@@ -29,11 +29,11 @@ Perché il PO matching funzioni, la tabella deve avere le colonne predefinite **
 
 Prima che un documento possa essere approvato, DocBits controlla la tabella:
 
-1. Ogni colonna contrassegnata **Obbligatoria** (**Settings → Document Types → Table Columns**) deve avere un valore in ogni riga.
+1. Ogni colonna contrassegnata **Is Required** (**Settings → Document Types → Table Columns**) deve avere un valore in ogni riga.
 2. Ogni riga deve superare il **controllo del totale riga**: `total = quantity × unit price + charges − discount` con una tolleranza di 0,02. Le righe che non lo superano vengono evidenziate; il messaggio indica il valore atteso e quello effettivo.
 3. La **somma dei totali di riga** viene confrontata con l'importo netto nell'intestazione. Una differenza genera un avviso e non blocca l'approvazione.
 
-La finestra di approvazione elenca ciò che manca ancora. Un amministratore può disattivare tutti i controlli sulla tabella per tipo di documento con **Salta la validazione della tabella** (Tipi di Documento → Altre impostazioni): totali di riga e colonne obbligatorie non vengono più controllati; i controlli dell'intestazione restano attivi.
+La finestra di approvazione elenca ciò che manca ancora. Un amministratore può disattivare tutti i controlli sulla tabella per tipo di documento con **Skip table validation** (Document Types → More Settings): totali di riga e colonne obbligatorie non vengono più controllati; i controlli dell'intestazione restano attivi.
 
 Dettagli sui messaggi: [Risoluzione dei Problemi di Estrazione delle Tabelle](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#messaggi-sulla-tabella).
 

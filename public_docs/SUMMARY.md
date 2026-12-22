@@ -524,7 +524,7 @@
   * [Infrastructuur](administration-and-setup/settings/infrastructure.md)
   * [Weergave](administration-and-setup/settings/appearance.md)
 * [Workflow](administration-and-setup/workflow/README.md)
-  * [Leerpad van beginner tot expert](administration-and-setup/workflow/workflow-learning-path.md "Leertraject – van beginner tot expert")
+  * [Leerpad van beginner tot expert](administration-and-setup/workflow/workflow-learning-path/README.md "Leertraject – van beginner tot expert")
     * [Wanneer wordt mijn workflow uitgevoerd?](administration-and-setup/workflow/workflow-learning-path/workflow-execution-model.md)
     * [Status wijzigen zonder uw Workflow opnieuw te starten](administration-and-setup/workflow/workflow-learning-path/status-and-reentry.md)
     * [Advanced-praktijkvoorbeeld: factuurrouting](administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)

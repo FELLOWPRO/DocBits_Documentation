@@ -29,11 +29,11 @@ Pour que la correspondance de bon de commande fonctionne, le tableau doit compor
 
 Avant qu'un document puisse être approuvé, DocBits contrôle le tableau :
 
-1. Chaque colonne marquée **Obligatoire** (**Paramètres → Types de documents → Colonnes de tableau**) doit avoir une valeur dans chaque ligne.
+1. Chaque colonne marquée **Is Required** (**Settings → Document Types → Table Columns**) doit avoir une valeur dans chaque ligne.
 2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantity × unit price + charges − discount`, à 0,02 près. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
 3. La **somme des totaux de ligne** est comparée au montant net de l'en-tête. Un écart est un avertissement et ne bloque pas l'approbation.
 
-La boîte de dialogue d'approbation liste ce qui manque encore. Un administrateur peut désactiver tous les contrôles de tableau par type de document avec **Ignorer la validation du tableau** (Types de documents → Plus de paramètres) ; les totaux de ligne et les colonnes obligatoires ne sont alors plus contrôlés, les contrôles d'en-tête restent actifs.
+La boîte de dialogue d'approbation liste ce qui manque encore. Un administrateur peut désactiver tous les contrôles de tableau par type de document avec **Skip table validation** (Document Types → More Settings) ; les totaux de ligne et les colonnes obligatoires ne sont alors plus contrôlés, les contrôles d'en-tête restent actifs.
 
 Détail des messages : [Dépannage de l'extraction de table](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md), section « Messages sur le tableau ».
 

@@ -13,10 +13,10 @@ La maggior parte delle aree modifica il comportamento per **ogni nuovo documento
 | [Ricerca dei dati anagrafici](master-data-lookup.md) | Confronta i valori estratti con i tuoi dati anagrafici. | Quando i valori devono essere completati o controllati rispetto a dati di riferimento. |
 | [Elenchi di valori](list-of-values.md) | Elenchi di valori consentiti per i campi. | Quando un campo deve accettare solo valori definiti. |
 | [Gestione delle regole](rule-manager/README.md) | Regole per risolvere le differenze tra i dati della fattura e dell'ordine di acquisto. | Quando l'abbinamento degli ordini o l'esportazione richiedono regole di risoluzione proprie. |
-| [Alberi decisionali](decision-trees.md) | Instradamento e decisioni basati su regole. | Quando i documenti devono essere instradati o valorizzati in base a condizioni. |
+| [Alberi decisionali](decision-trees/README.md) | Instradamento e decisioni basati su regole. | Quando i documenti devono essere instradati o valorizzati in base a condizioni. |
 | [E-Documents](e-documents/README.md) | Convalida delle fatture elettroniche (ad esempio XRechnung, ZUGFeRD). | Quando le fatture elettroniche in arrivo devono essere controllate rispetto agli standard. |
 | [Calcolo della data di scadenza](due-date-calculation.md) | Come le date di scadenza e di sconto derivano dalle condizioni di pagamento. | Quando le date di scadenza differiscono dalle tue condizioni di pagamento. |
-| [Esportazione](export.md) | Dove e come vengono esportati i documenti elaborati. | Quando i documenti devono lasciare DocBits in un altro modo. |
+| [Esportazione](export/README.md) | Dove e come vengono esportati i documenti elaborati. | Quando i documenti devono lasciare DocBits in un altro modo. |
 | [Modulo](module/README.md) | Interruttori per i moduli opzionali, ad esempio ordini e finanza. | Quando un modulo deve essere attivato o disattivato. |
 | [Scadenza dei documenti](documents-expiry.md) | Per quanto tempo i documenti vengono conservati prima di essere eliminati. | Quando cambiano le regole di conservazione. |
 
@@ -27,5 +27,5 @@ La maggior parte delle aree modifica il comportamento per **ogni nuovo documento
 | Il testo manca o viene letto in modo errato | [Impostazioni OCR](ocr-settings.md) |
 | Un valore deve essere confrontato con dati di riferimento | [Ricerca dei dati anagrafici](master-data-lookup.md) o [Elenchi di valori](list-of-values.md) |
 | Una data di scadenza è inattesa | [Calcolo della data di scadenza](due-date-calculation.md) |
-| Un documento deve lasciare DocBits | [Esportazione](export.md) |
-| Una regola deve instradare o modificare un documento | [Alberi decisionali](decision-trees.md) |
+| Un documento deve lasciare DocBits | [Esportazione](export/README.md) |
+| Una regola deve instradare o modificare un documento | [Alberi decisionali](decision-trees/README.md) |

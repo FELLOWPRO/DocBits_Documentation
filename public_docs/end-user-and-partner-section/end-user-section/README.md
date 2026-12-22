@@ -1,6 +1,6 @@
 # Sezione utente finale
 
-[Ingresso](how-to-import-documents/manual-import.md) → [Elaborazione](dashboard/document-status.md) → [Verifica](validation-screen/README.md) → [Ordine](purchase-order-matching/README.md) → [Approvazione](approve-or-reject-invoices.md) → [Esportazione](../../administration-and-setup/settings/document-processing/export.md)
+[Ingresso](how-to-import-documents/manual-import.md) → [Elaborazione](dashboard/document-status.md) → [Verifica](validation-screen/README.md) → [Ordine](purchase-order-matching/README.md) → [Approvazione](approve-or-reject-invoices.md) → [Esportazione](../../administration-and-setup/settings/document-processing/export/README.md)
 
 [Verificare una fattura in 5 minuti](../../practice/invoice-check.md) · [20 esempi di ricerca](../../practice/search-examples.md) · [Diagnosi per sintomo](../../practice/diagnosis.md) · [Pending Input](pending-input.md) · [Crea un ticket](technical-support-in-docbits/create-a-ticket.md)
 

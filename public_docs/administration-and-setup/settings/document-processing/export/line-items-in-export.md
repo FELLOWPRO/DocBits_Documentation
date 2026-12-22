@@ -29,11 +29,11 @@ Aby dopasowanie PO działało, tabela musi mieć kolumny domyślne **numer pozyc
 
 Zanim dokument będzie można zatwierdzić, DocBits sprawdza tabelę:
 
-1. Każda kolumna oznaczona **Wymagana** (*Is Required*, **Ustawienia → Typy dokumentów → Kolumny tabeli**) musi mieć wartość w każdym wierszu.
+1. Każda kolumna oznaczona **Is Required** (**Settings → Document Types → Table Columns**) musi mieć wartość w każdym wierszu.
 2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `total = quantity × unit price + charges − discount` z tolerancją 0,02. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
 3. **Suma sum pozycji** jest porównywana z kwotą netto w nagłówku. Różnica jest ostrzeżeniem i nie blokuje zatwierdzenia.
 
-Okno zatwierdzania wymienia, czego jeszcze brakuje. Administrator może wyłączyć wszystkie kontrole tabeli dla typu dokumentu opcją **Pomiń walidację tabeli** (Typy dokumentów → Więcej ustawień); sumy pozycji i wymagane kolumny nie są wtedy sprawdzane, kontrole nagłówka pozostają.
+Okno zatwierdzania wymienia, czego jeszcze brakuje. Administrator może wyłączyć wszystkie kontrole tabeli dla typu dokumentu opcją **Skip table validation** (Document Types → More Settings); sumy pozycji i wymagane kolumny nie są wtedy sprawdzane, kontrole nagłówka pozostają.
 
 Szczegóły komunikatów: [Rozwiązywanie problemów z ekstrakcją tabeli](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#komunikaty-na-tabeli).
 

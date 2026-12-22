@@ -42,4 +42,4 @@ Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen dig
 ## Gerelateerd
 
 - [Japan](japan.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

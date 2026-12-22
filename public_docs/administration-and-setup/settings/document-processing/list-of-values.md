@@ -2,7 +2,7 @@
 
 ## Overzicht
 
-Een waardenlijst levert vooraf gedefinieerde keuzes voor een veld, zoals factuurtypen of valuta's. Elke waarde heeft een opgeslagen **Waarde** en kan **Synoniemen** en vertaalde **Labels** hebben. Gebruik lijsten bij het configureren van keuzelijsten in [Velden](../global-settings/document-types/fields/) en bij veldvalidatie.
+Een waardenlijst levert vooraf gedefinieerde keuzes voor een veld, zoals factuurtypen of valuta's. Elke waarde heeft een opgeslagen **Waarde** en kan **Synoniemen** en vertaalde **Labels** hebben. Gebruik lijsten bij het configureren van keuzelijsten in [Velden](../global-settings/document-types/fields) en bij veldvalidatie.
 
 Lijsten en waarden kunnen aan een suborganisatie worden gekoppeld. Vertalingen bepalen het label dat voor een taal wordt getoond; de onderliggende waarde blijft gelijk.
 

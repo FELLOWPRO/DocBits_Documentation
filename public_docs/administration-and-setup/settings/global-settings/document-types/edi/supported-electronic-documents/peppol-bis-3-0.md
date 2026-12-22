@@ -7,7 +7,7 @@ description: Ondersteuning voor PEPPOL BIS 3.0 elektronische documenten in DocBi
 Gebruik deze pagina wanneer leveranciers facturen als Peppol BIS Billing 3.0 sturen, het gangbare Europese e-factuurprofiel. DocBits leest de UBL-XML en gebruikt die voor het voorbeeld en de factuurvelden.
 
 {% hint style="info" %}
-Het inlezen van een Peppol-bestand in DocBits verbindt u niet met het Peppol-netwerk. Bestanden ontvangen via een toegangspunt is een afzonderlijke koppeling. Zie voor Duitsland ook [XRechnung](../xrechnung/). Peppol-facturen, -orders, -orderbevestigingen en -verzendberichten hebben afzonderlijke vermeldingen.
+Het inlezen van een Peppol-bestand in DocBits verbindt u niet met het Peppol-netwerk. Bestanden ontvangen via een toegangspunt is een afzonderlijke koppeling. Zie voor Duitsland ook [XRechnung](../xrechnung). Peppol-facturen, -orders, -orderbevestigingen en -verzendberichten hebben afzonderlijke vermeldingen.
 {% endhint %}
 
 | Eigenschap           | Waarde                                            |
@@ -43,6 +43,6 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `PEP
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Internationale gids](international.md)
-- [Peppol BIS Billing 3.0](../peppol-bis-billing-3.0/)
+- [Peppol BIS Billing 3.0](../peppol-bis-billing-3.0)

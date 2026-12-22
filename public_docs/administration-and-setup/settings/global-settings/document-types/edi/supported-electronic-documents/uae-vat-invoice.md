@@ -34,5 +34,5 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `UAE
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Gids voor de Verenigde Arabische Emiraten](united-arab-emirates.md)

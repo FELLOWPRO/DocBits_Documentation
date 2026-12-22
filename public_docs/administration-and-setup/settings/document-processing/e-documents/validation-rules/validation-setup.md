@@ -1,6 +1,6 @@
 # Validatie-instellingen en geaccepteerde versies
 
-Op deze pagina leest u over de installatiewizard, de geaccepteerde XRechnung-versies en de geaccepteerde ZUGFeRD- / Factur-X-profielen van de pagina [Validatie van elektronische facturen](./) (**Instellingen → Documentverwerking → E-documenten → Validatie van elektronische facturen**, tabblad **Regels en beleid**). Alleen organisatiebeheerders kunnen deze instellingen wijzigen.
+Op deze pagina leest u over de installatiewizard, de geaccepteerde XRechnung-versies en de geaccepteerde ZUGFeRD- / Factur-X-profielen van de pagina [Validatie van elektronische facturen](.) (**Instellingen → Documentverwerking → E-documenten → Validatie van elektronische facturen**, tabblad **Regels en beleid**). Alleen organisatiebeheerders kunnen deze instellingen wijzigen.
 
 [De twaalf vragen van de validatiewizard](validation-questions.md)
 

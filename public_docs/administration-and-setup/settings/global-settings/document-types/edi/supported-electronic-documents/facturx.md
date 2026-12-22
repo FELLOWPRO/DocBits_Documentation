@@ -49,5 +49,5 @@ Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen dig
 
 - [Frankrijk](france.md)
 - [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
-- [ZUGFeRD-configuratie](../zugferd/)
-- [Ondersteunde elektronische documenten](./)
+- [ZUGFeRD-configuratie](../zugferd)
+- [Ondersteunde elektronische documenten](.)

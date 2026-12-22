@@ -75,4 +75,4 @@ DocBits herkent ARGENTINA FACTURA ELECTRONICA-documenten aan de afwezigheid van 
 ## Gerelateerd
 
 * [ARGENTINA AFIP](argentina-afip.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

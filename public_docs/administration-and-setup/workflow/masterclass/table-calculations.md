@@ -57,4 +57,4 @@ Identiteit: `dbf035c8-927b-444a-9e5a-18555f5deacf`
 
 Parameters en gedrag zijn vergeleken met de Dev-catalogus en onderzochte broncode. Zakelijke testgevallen vormen een acceptatieprocedure. Voor dit hoofdstuk zijn geen persoonlijke goedkeuringen, echte wijzigingen of afleveringen uitgevoerd.
 
-[Verder leren](../workflow-learning-path.md) · [Oefenpakket](../workflow-training-kit.md)
+[Verder leren](../workflow-learning-path/README.md) · [Oefenpakket](../workflow-learning-path/workflow-training-kit.md)

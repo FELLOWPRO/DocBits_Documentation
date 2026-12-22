@@ -158,7 +158,7 @@ Deze velden bestaan in elk exporttype:
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
 | **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **LN Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie het [LN-mappingvoorbeeld](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
+| **LN Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie het [LN-mappingvoorbeeld](../../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln). |
 
 ### Infor IDM + M3 (CloudSuite)
 
@@ -180,7 +180,7 @@ Voor de mappingstructuur, instellingen en verificatie, zie [M3-export met een TO
 | --- | --- |
 | **ION Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. |
 | **IDM Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder. Zie de [IDM-mappinghandleiding](../../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
-| **M3 toml Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder, of gebruik de optie **Select TOML** om een TOML-bestand te gebruiken dat met de Rule Manager is gemaakt. Zie de [Rule Manager-handleiding](../rule-manager/). |
+| **M3 toml Mapping File** | Selecteer een mappingbestand in de bestandsbeheerder, of gebruik de optie **Select TOML** om een TOML-bestand te gebruiken dat met de Rule Manager is gemaakt. Zie de [Rule Manager-handleiding](../rule-manager). |
 
 ## Videohandleiding: ERP-export instellen en testen
 

@@ -37,4 +37,4 @@ DocBits biedt vermeldingen voor voorvertoning, veldextractie en transformatie vo
 
 * [ZUGFeRD 1.0-veldtoewijzing](../zugferd/README.md)
 * [ZUGFeRD-configuratie](../zugferd/configuration.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

@@ -33,5 +33,5 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `MEX
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Mexico](mexico.md)

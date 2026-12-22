@@ -22,4 +22,4 @@ Als het totaalbedrag **1500** is, worden de volgende regels geëvalueerd:
 
 Omdat er meerdere regels overeenkomen (**Regel 2**, **Regel 3**, **Regel 4**, **Regel 5**), retourneert de beslissingsboom **false**, omdat het **Unieke** beleid ervoor zorgt dat slechts één regel kan overeenkomen.
 
-**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)
+**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/workflow-learning-path/decision-table-routing.md)

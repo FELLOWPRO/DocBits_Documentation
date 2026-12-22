@@ -38,4 +38,4 @@ Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen dig
 ## Gerelateerd
 
 - [Korea NTS](korea-nts.md) (bredere NTS-documentfamilie, inclusief kassabonnen)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

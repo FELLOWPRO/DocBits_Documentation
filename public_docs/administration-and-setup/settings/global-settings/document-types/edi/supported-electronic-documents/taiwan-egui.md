@@ -33,5 +33,5 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `TAI
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Taiwan-gids](taiwan.md)

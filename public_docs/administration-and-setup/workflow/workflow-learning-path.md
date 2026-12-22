@@ -36,7 +36,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** U kunt zeggen wanneer een regel eigenlijk wordt bekeken en welk bewijs een simulatie van een uitvoering op een echt document scheidt.
 
-**Verdieping:** [Wanneer wordt mijn workflow uitgevoerd?](workflow-execution-model.md) · [Status wijzigen zonder de workflow opnieuw te starten](masterclass/status-and-reentry.md)
+**Verdieping:** [Wanneer wordt mijn workflow uitgevoerd?](workflow-learning-path/workflow-execution-model.md) · [Status wijzigen zonder de workflow opnieuw te starten](workflow-learning-path/status-and-reentry.md)
 
 ## 2. Uw eerste eigen regel <a href="#level-2" id="level-2"></a>
 
@@ -52,7 +52,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** REVIEW wordt alleen bij 1000.01 bereikt, een ontbrekend bedrag verschijnt als fout en niet als gewoon resultaat onder de grens, en de regel staat aan het eind weer uit.
 
-**Verdieping:** [Advanced-bedrijfscasus: factuurroutering](advanced-workflow-case-study.md) · [Workflow-oefenpakket](workflow-training-kit.md)
+**Verdieping:** [Advanced-bedrijfscasus: factuurroutering](workflow-learning-path/advanced-workflow-case-study.md) · [Workflow-oefenpakket](workflow-learning-path/workflow-training-kit.md)
 
 ## 3. Velden, types en grenzen <a href="#level-3" id="level-3"></a>
 
@@ -68,7 +68,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** U verklaart waar, onwaar en fout vanuit waarde, type, referentie en aanwezige gegevens. In versie 5 van de bestelkaart is een document zonder vergelijkbare regel een gegevensfout en geen geslaagde goedkeuring.
 
-**Verdieping:** [Field is, Docfield is en twee velden vergelijken](masterclass/field-conditions.md) · [Toleranties en bestelreferentie ondubbelzinnig maken](masterclass/tolerances-and-po.md)
+**Verdieping:** [Field is, Docfield is en twee velden vergelijken](workflow-learning-path/field-conditions.md) · [Toleranties en bestelreferentie ondubbelzinnig maken](workflow-learning-path/tolerances-and-po.md)
 
 ## 4. Bedrijfsregels en goedkeuringen <a href="#level-4" id="level-4"></a>
 
@@ -92,7 +92,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** U onderscheidt verantwoordelijkheid, taak, melding en werkelijke goedkeuring; A → goedkeuring → B → goedkeuring is in die volgorde gebeurd; een afwijzing van A heeft de export verhinderd; en een ontbrekende ontvanger gold niet als afgeronde goedkeuring.
 
-**Verdieping:** [De beslissingstabel tot en met de toewijzing volgen](masterclass/decision-table-routing.md) · [Toewijzing, taak en sequentiële goedkeuring onderscheiden](masterclass/assignment-task-sequential.md)
+**Verdieping:** [De beslissingstabel tot en met de toewijzing volgen](workflow-learning-path/decision-table-routing.md) · [Toewijzing, taak en sequentiële goedkeuring onderscheiden](workflow-learning-path/assignment-task-sequential.md)
 
 ## 5. Advanced-besturing en onderliggende workflows <a href="#level-5" id="level-5"></a>
 
@@ -108,7 +108,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** U legt het verschil uit geval MERGE-04 tussen test en uitvoering uit stap 2 uit, hoe bronnen worden geteld en waar een fout naartoe gaat. Een groene Run Workflow-aanroep vraagt nog steeds om een controle in het doel. V2 betekent hier de tweede versie van de casusgraaf: de statuskaart van elk pad leidt direct naar de gezamenlijke afrondingskaart, zonder wachtend OR-knooppunt.
 
-**Verdieping:** [Wait ALL, Wait ANY en OR correct verbinden](masterclass/control-nodes.md) · [Run Workflow, doelvoorwaarden en fouten begrijpen](masterclass/run-workflow.md) · [Advanced-bedrijfscasus: factuurroutering](advanced-workflow-case-study.md)
+**Verdieping:** [Wait ALL, Wait ANY en OR correct verbinden](workflow-learning-path/control-nodes.md) · [Run Workflow, doelvoorwaarden en fouten begrijpen](workflow-learning-path/run-workflow.md) · [Advanced-bedrijfscasus: factuurroutering](workflow-learning-path/advanced-workflow-case-study.md)
 
 ## 6. Berekening, integratie en export <a href="#level-6" id="level-6"></a>
 
@@ -124,7 +124,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** Vervolgwaarden in het veld, ontvangst bij de ontvanger en verwerking in het ERP hebben elk hun eigen bewijs. Een simulatie of een in de rij gezette export is geen aflevering.
 
-**Verdieping:** [Tabellen berekenen en regex-afhankelijkheid controleren](masterclass/table-calculations.md) · [API-aanroep en hergebruik van het antwoord controleren](masterclass/api-response-contract.md) · [Exportvarianten, open taken en afrondingsstatus](masterclass/export-lifecycle.md)
+**Verdieping:** [Tabellen berekenen en regex-afhankelijkheid controleren](workflow-learning-path/table-calculations.md) · [API-aanroep en hergebruik van het antwoord controleren](workflow-learning-path/api-response-contract.md) · [Exportvarianten, open taken en afrondingsstatus](workflow-learning-path/export-lifecycle.md)
 
 ## 7. Wijzigingen en deskundig beheer <a href="#level-7" id="level-7"></a>
 
@@ -140,7 +140,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 **Afrondingscriterium:** U kunt de wijziging accepteren, de bewaarde configuratie herstellen en een nieuwe documentuitvoering met bewijs vergelijken. Noteer oorzaak, correctie en de grenzen die blijven.
 
-**Verdieping:** [Workflowfouten systematisch diagnosticeren](workflow-troubleshooting.md) · [Kaarten begrijpen en betrouwbaar configureren](card-reference-standard.md)
+**Verdieping:** [Workflowfouten systematisch diagnosticeren](workflow-learning-path/workflow-troubleshooting.md) · [Kaarten begrijpen en betrouwbaar configureren](workflow-learning-path/card-reference-standard.md)
 
 ## Toets uw kennis
 
@@ -154,6 +154,6 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 ## Vastleggen wat u hebt geaccepteerd
 
-Download `workflow-training-kit-v2.zip` uit het [workflow-oefenpakket](workflow-training-kit.md), pak het uit en open `acceptance-record-template.json`. Dat is een leeg verslag en niets dat u importeert; dezelfde ZIP bevat ook de gegevens, de verwachtingen en de bewaarde testantwoorden waar de niveaus naar verwijzen.
+Download `workflow-training-kit-v2.zip` uit het [workflow-oefenpakket](workflow-learning-path/workflow-training-kit.md), pak het uit en open `acceptance-record-template.json`. Dat is een leeg verslag en niets dat u importeert; dezelfde ZIP bevat ook de gegevens, de verwachtingen en de bewaarde testantwoorden waar de niveaus naar verwijzen.
 
 Noteer wat u hebt getest en waaraan u dat ziet: het scenario, de configuratie (hash van de workflow-export, kaartversies), uw verwachting, uw waarneming en welk soort bewijs u hebt. Houd een test in Advanced Test, een geïsoleerde broncontrole, een echte documentuitvoering, ontvangst bij de ontvanger en ERP-verwerking uit elkaar, en laat stappen die u niet hebt getest open staan.

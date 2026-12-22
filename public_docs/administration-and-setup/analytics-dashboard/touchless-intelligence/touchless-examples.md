@@ -19,7 +19,7 @@ Dit is een illustratief geval, los van de schermopnamen. De factuur toont **10 e
 Wijzig een correct geëxtraheerde €10,00 niet in €9,00 alleen om bij een onjuiste order te passen, en verbreed een tolerantie niet louter om de afwijking te verbergen. Bevestig de afgesproken waarde en corrigeer de verantwoordelijke gegevens of configuratie. Een matchingblokkade wijst aan waar het proces stopte, niet wie de oorzaak is.
 {% endhint %}
 
-Zie [Touchless Intelligence](./) voor het afzonderlijke voorbeeld van extractiekwaliteit en de berekening van AP touchless, en [Document Trace](touchless-document-trace.md) voor het bewijs dat u vergelijkt.
+Zie [Touchless Intelligence](.) voor het afzonderlijke voorbeeld van extractiekwaliteit en de berekening van AP touchless, en [Document Trace](touchless-document-trace.md) voor het bewijs dat u vergelijkt.
 
 ## Drie eigen demo-PO's: overeenkomende waarden, prijs en aantal
 
@@ -39,7 +39,7 @@ Deze PO's zijn speciaal in **Dev** aangemaakt. De leverancier, het artikel en de
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Metrieken en berekening](touchless-metrics.md)
 * [Het dashboard gebruiken](touchless-dashboard.md)
 * [Leveranciersdiagnose en probleemclusters](touchless-supplier-diagnosis.md)

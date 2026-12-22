@@ -32,7 +32,7 @@ Twee vergelijkbare lijnen leveren bijvoorbeeld de resultaten 'waar' en 'onwaar' 
 
 Gebruik exacte artikel- en leveranciers-ID's, de beoogde prijsbron en overeenkomende eenheden. Test alle regels die overeenkomen, een gemengd resultaat, geen vergelijkbare prijzen, ontbrekende offertegegevens en een verkeerde leverancier-ID. Controleer zowel het vergelijkingsresultaat als welke regels zijn overgeslagen. Houd de goedkeuring of export achter de bedrijfscontroles die daadwerkelijk nodig zijn; een succesvolle identificatiecontrole is geen volledige aanbestedingsvalidatie.
 
-Zie [PO Matching](../and/compare-with-purchase-order/po-matching-complete-guide.md) voor vergelijkingen van inkooporders en [Workflowlogboeken](../workflow-logs.md) voor probleemoplossing.
+Zie [PO Matching](po-matching-complete-guide.md) voor vergelijkingen van inkooporders en [Workflowlogboeken](../workflow-logs.md) voor probleemoplossing.
 
 
 

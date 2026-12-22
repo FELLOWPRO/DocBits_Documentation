@@ -2,7 +2,7 @@
 
 Wanneer DocBits een e-factuur afwijst, kunt u precies lezen waarom. Het **validatierapport** toont elke bevinding in begrijpelijke taal, vertelt u wat u moet herstellen en toont de volgende stap. U opent het vanuit het document, niet vanuit de instellingen. Het scherm waar u het vindt, wordt beschreven in [Het foutscherm voor een afgewezen e-factuur](validation-error-screen.md).
 
-Deze pagina is bedoeld voor mensen die facturen verwerken. Beheerders stellen de regels in op de pagina [Validatie van elektronische facturen](./) en kiezen per documenttype of een mislukte controle de factuur blokkeert, zie [Validatie voor elk documenttype](validation-per-document-type.md).
+Deze pagina is bedoeld voor mensen die facturen verwerken. Beheerders stellen de regels in op de pagina [Validatie van elektronische facturen](.) en kiezen per documenttype of een mislukte controle de factuur blokkeert, zie [Validatie voor elk documenttype](validation-per-document-type.md).
 
 ## Wanneer een document een fout krijgt
 
@@ -82,6 +82,6 @@ Op een smal scherm, bijvoorbeeld op een telefoon, wordt elke bevinding een kaart
 
 ## Gerelateerde pagina's
 
-* [Validatie van elektronische facturen](./): geaccepteerde versies, profielen en de ernst van elke regel.
+* [Validatie van elektronische facturen](.): geaccepteerde versies, profielen en de ernst van elke regel.
 * [Validatie voor elk documenttype](validation-per-document-type.md): validatie inschakelen en blokkeren instellen.
 * [Notificatierouting](../notification-routing.md): wie welke bevinding afhandelt.

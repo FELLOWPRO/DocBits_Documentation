@@ -37,5 +37,5 @@ Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen dig
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Peppol BIS 3.0](peppol-bis-3-0.md)

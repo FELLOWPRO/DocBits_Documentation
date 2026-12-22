@@ -116,9 +116,9 @@ Controleer de organisatie en de wijziging van **aan naar uit**. Als u annuleert,
 
 | № | Oefenvraag | Handleiding |
 | --- | --- | --- |
-| 26 | Wat gebeurt er bij precies 1.000 EUR? | [Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | Wat gebeurt er bij precies 1.000 EUR? | [Advanced-praktijkvoorbeeld: factuurrouting](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | Wie geeft de tweede goedkeuring? | [Factuurgoedkeuringen configureren en testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | Hoe test ik een ontbrekend totaal? | [Workflow-oefenpakket](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | Hoe test ik een ontbrekend totaal? | [Workflow-oefenpakket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | Wie heeft al beslist? | [Goedkeuringsgeschiedenis](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | Wanneer start de workflow? | [Workflow](../administration-and-setup/workflow/README.md) |
 

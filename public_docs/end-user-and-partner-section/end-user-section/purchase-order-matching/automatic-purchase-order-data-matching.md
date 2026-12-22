@@ -30,4 +30,4 @@ Docbits is een geavanceerd systeem dat is ontworpen om de afstemming van inkoopo
 
 De precieze definitie van deze regels en het instellen van tolerantielimieten zijn cruciaal voor de efficiëntie van de automatische afstemming en de vermindering van handmatige interventies. Docbits biedt flexibele configuratie van deze parameters om te voldoen aan de behoeften van verschillende bedrijven en industrieën.
 
-**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

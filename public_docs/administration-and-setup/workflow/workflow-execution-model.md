@@ -87,10 +87,10 @@ Lagere waarden van de **uitvoeringsvolgorde** komen eerst. Workflow 100 kan bijv
 
 **Change Status to → Trigger Workflows** kan een nieuwe uitvoering starten. **Run Workflow** roept een geselecteerde workflow aan. Beide vereisen bewuste voorwaarden; geen van beide garandeert eenmalige uitvoering. Beperk taken en exports via de zakelijke verwerkingsstatus en test expliciet een tweede uitvoering. Een voltooiingsmarkering alleen beschermt niet algemeen tegen gelijktijdige dubbele verwerking.
 
-Ga verder met het [Advanced-praktijkvoorbeeld](advanced-workflow-case-study.md), het [oefenpakket](workflow-training-kit.md) en de [diagnosehandleiding](workflow-troubleshooting.md).
+Ga verder met het [Advanced-praktijkvoorbeeld](workflow-learning-path/advanced-workflow-case-study.md), het [oefenpakket](workflow-learning-path/workflow-training-kit.md) en de [diagnosehandleiding](workflow-learning-path/workflow-troubleshooting.md).
 
 ## WF-01: Oefening en acceptatie
 
 Noteer gebeurtenis, filter, activatie en kaartversie. Controleer twee uitvoeringen en volgorde 100/200 met een werkelijk gelezen vervolgveld. Onderscheid verwachte aanvraag en waargenomen uitvoering.
 
-[Leerpad](workflow-learning-path.md)
+[Leerpad](workflow-learning-path/README.md)

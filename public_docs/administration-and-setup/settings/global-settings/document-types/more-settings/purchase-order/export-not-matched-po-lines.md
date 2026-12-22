@@ -22,4 +22,4 @@ Een inkooporder heeft drie regels, maar de leverancier stuurt een orderbevestigi
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-nl-light-20261029.png" alt="Begrijp het exportbereik met drie inkooporderregels"></picture><figcaption><p>Het exportbereik met drie inkooporderregels, waarvan er één is gematcht.</p></figcaption></figure>
 
-**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../../../workflow/masterclass/tolerances-and-po.md)
+**Gerelateerde handleidingen** · [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) · [Referentie voor toleranties en PO-vergelijkingen vastleggen](../../../../../workflow/workflow-learning-path/tolerances-and-po.md)

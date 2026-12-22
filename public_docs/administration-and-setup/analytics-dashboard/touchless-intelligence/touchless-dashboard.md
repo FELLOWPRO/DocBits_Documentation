@@ -190,7 +190,7 @@ Hebt u geen toestemming, dan toont de pagina *Action not allowed, please contact
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Metrieken en berekening](touchless-metrics.md)
 * [Uitgewerkte voorbeelden: prijs en aantal](touchless-examples.md)
 * [Leveranciersdiagnose en probleemclusters](touchless-supplier-diagnosis.md)

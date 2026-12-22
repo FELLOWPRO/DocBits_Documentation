@@ -12,7 +12,7 @@ Zie het als een team dat je aanstuurt in plaats van een tool die je bedient. Elk
 * Het plan wordt opgesplitst in **Problemen** (afzonderlijke taken), die elk worden afgehandeld door een **Specialist-agent** of een **mens**.
 * Specialisten rapporteren hun resultaten terug en de Orchestrator brengt het resultaat samen.
 
-De _agenten_ die deze rollen invullen liggen niet vast: DocBits levert een kant-en-klare **DocBits Orchestrator** en twee standaardspecialisten, en je kunt je eigen agenten aanmaken (zie [Agenten](./#agents)).
+De _agenten_ die deze rollen invullen liggen niet vast: DocBits levert een kant-en-klare **DocBits Orchestrator** en twee standaardspecialisten, en je kunt je eigen agenten aanmaken (zie [Agenten](.#agents)).
 
 Een typische uitvoering, van begin tot eind: er komt een factuur binnen per e-mail → er wordt een Missie aangemaakt → de Orchestrator plant deze en verstuurt Problemen naar specialisten (classificeren, extraheren, valideren, PO-matchen) → een gevoelige stap pauzeert in de **Inbox** zodat een mens kan goedkeuren → na goedkeuring wordt het document geëxporteerd en de Missie voltooid. Je volgt het hele proces vanuit het **Dashboard**, houdt gerelateerde uitvoeringen bij elkaar in **Projecten**, en grijpt in via de **Inbox** en **Problemen** wanneer een menselijke beslissing nodig is.
 
@@ -41,7 +41,7 @@ Beschikbare widgets zijn onder meer:
 
 ## Inbox
 
-De **Inbox** is de plek waar werk wacht op **menselijke aandacht**. Wanneer een agent op het punt staat een tool uit te voeren die goedkeuring vereist, pauzeert deze de taak en stelt hier een **goedkeuringsverzoek** in. Dit is Human-in-the-Loop (HITL): de actie wordt niet uitgevoerd totdat een persoon een beslissing neemt. Of een bepaalde tool goedkeuring vereist, wordt bepaald door de **goedkeuringsmodus** van de agent en de **kritisch**-markeringen van zijn tools (zie [Agentinstellingen](./#agent-settings)).
+De **Inbox** is de plek waar werk wacht op **menselijke aandacht**. Wanneer een agent op het punt staat een tool uit te voeren die goedkeuring vereist, pauzeert deze de taak en stelt hier een **goedkeuringsverzoek** in. Dit is Human-in-the-Loop (HITL): de actie wordt niet uitgevoerd totdat een persoon een beslissing neemt. Of een bepaalde tool goedkeuring vereist, wordt bepaald door de **goedkeuringsmodus** van de agent en de **kritisch**-markeringen van zijn tools (zie [Agentinstellingen](.#agent-settings)).
 
 Elk Inbox-item toont de titel van het verzoek, de agent die het heeft ingesteld en een korte beschrijving van waarover een beslissing nodig is. Vanuit het item kun je:
 
@@ -125,7 +125,7 @@ Elke agent — systeem of aangepast — heeft een instellingenmenu met de volgen
   * **Medium** _(standaard)_ — gebalanceerde kwaliteit en kosten.
   * **Hoog** — diepe redenering voor moeilijkere taken; hogere kosten.
   * **X-Hoog** — maximale redenering; hoogste kosten.
-* **Goedkeuringsmodus** — hoeveel van het werk van de agent menselijke goedkeuring nodig heeft in de [Inbox](./#inbox):
+* **Goedkeuringsmodus** — hoeveel van het werk van de agent menselijke goedkeuring nodig heeft in de [Inbox](.#inbox):
   * **Geen** — de agent voert elke tool automatisch uit; er wordt niets ter goedkeuring verzonden.
   * **Kritisch** _(standaard)_ — alleen tools die als **kritisch** zijn gemarkeerd vereisen goedkeuring; al het andere wordt automatisch uitgevoerd. Kritische tools zijn de gevoelige schrijf-/externe acties (bijvoorbeeld _document uploaden/importeren_, _documentvelden bijwerken_, _e-mail beantwoorden_, _melding versturen_). In deze modus stelt een kritische tool **altijd** een goedkeuringsverzoek in de Inbox in. Je kunt individuele tools verfijnen (een normaal veilige tool markeren als goedkeuring vereisend, of een kritische tool vrijgeven) — deze overrides per tool gelden alleen in de Kritisch-modus.
   * **Alle** — elke tool die de agent uitvoert vereist goedkeuring.

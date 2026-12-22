@@ -6,43 +6,43 @@ In de **Workflow Builder** selecteert u **Add Card** onder **And...**. Kies een 
 
 ## Vergelijk met inkooporder
 
-Gebruik deze kaarten om bestel- of factuurgegevens te vergelijken met een inkooporder, zoals eenheidsprijs, beloofde leverdatum, kosten of hoeveelheid. Kies de velden, operator en eventuele tolerantie waar de geselecteerde kaart om vraagt. Zie [Vergelijken met inkooporder](../../and/compare-with-purchase-order) voor de afzonderlijke kaarten.
+Gebruik deze kaarten om bestel- of factuurgegevens te vergelijken met een inkooporder, zoals eenheidsprijs, beloofde leverdatum, kosten of hoeveelheid. Kies de velden, operator en eventuele tolerantie waar de geselecteerde kaart om vraagt. Zie [Vergelijken met inkooporder](compare-with-purchase-order) voor de afzonderlijke kaarten.
 
 <figure><img src="../../../../.gitbook/assets/prior-u035-nl.png" alt="Voorwaarden voor inkoopordervergelijking. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor inkoopordervergelijking. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
 ## Documentveld
 
-Kies deze categorie om de status van een selectievakje of veld te controleren, een veld met een waarde te vergelijken of twee velden te vergelijken. Vul de tijdelijke aanduidingen **Field Name** en **Operator** in op de gekozen kaart. Sommige vergelijkingen vragen ook om tolerantie. Zie [Documentveld](../../and/document-field).
+Kies deze categorie om de status van een selectievakje of veld te controleren, een veld met een waarde te vergelijken of twee velden te vergelijken. Vul de tijdelijke aanduidingen **Field Name** en **Operator** in op de gekozen kaart. Sommige vergelijkingen vragen ook om tolerantie. Zie [Documentveld](document-field).
 
 <figure><img src="../../../../.gitbook/assets/prior-u036-nl.png" alt="Voorwaarden voor documentvelden. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor documentvelden. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
 ## Datum en tijd
 
-Gebruik **Date & Time** om een datum of tijd met een bereik te vergelijken, of vergelijk **Today** met een gekozen datum. Selecteer de **Operator** en datumwaarden op de kaart. Zie [Datum en tijd](../../and/date-and-time).
+Gebruik **Date & Time** om een datum of tijd met een bereik te vergelijken, of vergelijk **Today** met een gekozen datum. Selecteer de **Operator** en datumwaarden op de kaart. Zie [Datum en tijd](date-and-time).
 
 <figure><img src="../../../../.gitbook/assets/prior-u037-nl.png" alt="Voorwaarden voor datum en tijd. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor datum en tijd. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
 ## Document
 
-Gebruik deze kaarten wanneer een workflow afhankelijk moet zijn van het **document type** of **sub-organization**. Kies het type of de organisatie genoemd op de kaart. Zie [Document](../../and/document).
+Gebruik deze kaarten wanneer een workflow afhankelijk moet zijn van het **document type** of **sub-organization**. Kies het type of de organisatie genoemd op de kaart. Zie [Document](document).
 
 <figure><img src="../../../../.gitbook/assets/prior-u038-nl.png" alt="Voorwaarden voor documenten. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor documenten. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
 ## Logica
 
-Deze categorie omvat controles met behulp van een beslissingstabel, een HTTPS-antwoord, de beschikbaarheid van modules, een opgegeven artikelprijs, een kanswaarde of twee waarden. Open de specifieke kaart en vul de benoemde tijdelijke aanduidingen in; de HTTPS-kaart vraagt ​​bijvoorbeeld om een ​​URL, methode en geaccepteerde statuscode. Zie [Logica](../../and/logic).
+Deze categorie omvat controles met behulp van een beslissingstabel, een HTTPS-antwoord, de beschikbaarheid van modules, een opgegeven artikelprijs, een kanswaarde of twee waarden. Open de specifieke kaart en vul de benoemde tijdelijke aanduidingen in; de HTTPS-kaart vraagt ​​bijvoorbeeld om een ​​URL, methode en geaccepteerde statuscode. Zie [Logica](logic).
 
 <figure><img src="../../../../.gitbook/assets/prior-u039-nl.png" alt="Logische voorwaarden. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Logische voorwaarden. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
 ## Status
 
-Gebruik **Status** om te controleren of een document een gekozen status heeft of dat de status zich in een geselecteerde set bevindt. Kies de **Operator** en **Status** op de kaart. Zie [Status](../../and/status).
+Gebruik **Status** om te controleren of een document een gekozen status heeft of dat de status zich in een geselecteerde set bevindt. Kies de **Operator** en **Status** op de kaart. Zie [Status](status).
 
 <figure><img src="../../../../.gitbook/assets/prior-u040-nl.png" alt="Statusvoorwaarden. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Statusvoorwaarden. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
 ## Tabel
 
-Deze kaarten onderzoeken documenttabelrijen. De zichtbare opties omvatten datumcontroles, tekstpatronen, houdbaarheid en vergelijkingen tussen kolommen. Selecteer de tabelnaam en de kolomnaam voordat u een operator of patroon kiest. Zie [Tabel](../../and/table).
+Deze kaarten onderzoeken documenttabelrijen. De zichtbare opties omvatten datumcontroles, tekstpatronen, houdbaarheid en vergelijkingen tussen kolommen. Selecteer de tabelnaam en de kolomnaam voordat u een operator of patroon kiest. Zie [Tabel](table).
 
 <figure><img src="../../../../.gitbook/assets/prior-u041-nl.png" alt="Voorwaarden voor gegevenstabellen. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor gegevenstabellen. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 
@@ -54,7 +54,7 @@ Gebruik deze kaarten om een artikel te vergelijken met prijsgegevens. De zichtba
 
 ## Toewijzing
 
-Gebruik de categorie voor **Assignee** wanneer de voorwaarde afhangt van de toegewezen gebruiker of groep. Kies of u wilt vergelijken met één gebruiker of groep of met een geselecteerde set. Zie [Toewijzing](../../and/assignee).
+Gebruik de categorie voor **Assignee** wanneer de voorwaarde afhangt van de toegewezen gebruiker of groep. Kies of u wilt vergelijken met één gebruiker of groep of met een geselecteerde set. Zie [Toewijzing](assignee).
 
 <figure><img src="../../../../.gitbook/assets/prior-u043-nl.png" alt="Voorwaarden voor toewijzingen. De categorie Cessionaris betreft toewijzing aan gebruikers en groepen. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor toewijzingen. De categorie Cessionaris betreft toewijzing aan gebruikers en groepen. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 

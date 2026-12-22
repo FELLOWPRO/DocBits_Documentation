@@ -42,6 +42,6 @@ Voor facturen heeft elke vermelding classificatie, transformatie, voorvertoning 
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Uruguay-gids](uruguay.md)
 * [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)

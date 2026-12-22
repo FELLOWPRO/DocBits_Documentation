@@ -34,4 +34,4 @@ ZATCA Simplified Tax Invoice wordt gebruikt voor B2C-transacties in Saudi-ArabiÃ
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [ZATCA REPORTING](zatca-reporting.md)
 * [Landengids Saoedi-ArabiÃ«](saudi-arabia.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

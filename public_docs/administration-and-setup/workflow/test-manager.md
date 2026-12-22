@@ -25,4 +25,4 @@ De detailweergave toont de scenarionaam en **status**, de **workflownaam**, de *
 Dit zijn twee verschillende dingen:
 
 - **Testbeheer** (deze pagina) — *opgeslagen, herhaalbare* scenario's met verwachte uitkomsten, samen uitgevoerd met **Alle tests uitvoeren**. Gebruik dit voor regressietests na wijzigingen.
-- **Testen in de builder** — de inline **Valideren**- en **Test**-knoppen in de Advanced Workflow-builder, voor snelle controles terwijl u aan het bouwen bent. Zie [Validatie & Testen](advanced-workflow/validation-and-testing.md).
+- **Testen in de builder** — de inline **Valideren**- en **Test**-knoppen in de Advanced Workflow-builder, voor snelle controles terwijl u aan het bouwen bent. Zie [Validatie & Testen](advanced-workflow-builder/validation-and-testing.md).

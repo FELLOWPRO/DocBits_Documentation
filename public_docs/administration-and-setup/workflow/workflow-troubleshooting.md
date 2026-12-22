@@ -22,7 +22,7 @@ Begin met één betrokken uitvoering. Noteer organisatie en omgeving, workflowna
 
 ## Meldingen begrijpen
 
-In het [Advanced-voorbeeld](advanced-workflow-case-study.md) gaat een ontbrekend bedrag via rood naar gegevenscorrectie. De afhandeling en OR kunnen slagen terwijl het totaal de oorspronkelijke fout houdt. Een normaal onware bedragvoorwaarde gaat via oranje en kan succesvol de standaardroute afronden.
+In het [Advanced-voorbeeld](workflow-learning-path/advanced-workflow-case-study.md) gaat een ontbrekend bedrag via rood naar gegevenscorrectie. De afhandeling en OR kunnen slagen terwijl het totaal de oorspronkelijke fout houdt. Een normaal onware bedragvoorwaarde gaat via oranje en kan succesvol de standaardroute afronden.
 
 Twee verbindingen van één bron zijn geen twee onafhankelijke goedkeuringen. Samenvoegingen beoordelen verbonden resultaten van hun bronnen. Controleer de volledige route: een deeltest vanaf een middelste knoop kan vereiste voorgangers overslaan.
 
@@ -30,7 +30,7 @@ Twee verbindingen van één bron zijn geen twee onafhankelijke goedkeuringen. Sa
 
 1. Bewaar de oorspronkelijke bevinding en functionele verwachting.
 2. Wijzig gegevens of configuratie gericht. Pas verwachtingen alleen aan als de eis verandert.
-3. Herhaal foutgeval, positief geval en betrokken grenzen met het [oefenpakket](workflow-training-kit.md).
+3. Herhaal foutgeval, positief geval en betrokken grenzen met het [oefenpakket](workflow-learning-path/workflow-training-kit.md).
 4. Sla de regel op en controleer de activering afzonderlijk.
 5. Vergelijk een nieuwe echte uitvoering met de oude. Oude logs blijven hun oorspronkelijke revisie beschrijven.
 
@@ -40,7 +40,7 @@ Leg oorzaak, correctie, aangetoond resultaat en resterende beperkingen vast. Sch
 
 Begin met invalid-number. Bewaar de eerste amount-fout en resultaat error. Herhaal met above en vergelijk nieuw bewijs. Behoud het oude foutverslag; geslaagde foutafhandeling is onvoldoende.
 
-[Leerpad](workflow-learning-path.md)
+[Leerpad](workflow-learning-path/README.md)
 
 ## Kaarttests herhalen met een expliciete scope
 

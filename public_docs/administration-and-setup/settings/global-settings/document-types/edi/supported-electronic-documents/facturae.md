@@ -48,4 +48,4 @@ Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen dig
 ## Gerelateerd
 
 - [Spanje](spain.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

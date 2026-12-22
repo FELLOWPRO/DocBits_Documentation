@@ -16,4 +16,4 @@ Als het totaalbedrag **1500** is, worden de volgende regels geëvalueerd:
 
 Aangezien de prioriteit wordt toegepast in de volgorde **5, 4, 3, 2, 1**, is de overeenkomende regel met de hoogste prioriteit **Regel 5** (**GROUP_5**). De beslissingsboom retourneert **GROUP_5** omdat **Regel 5** de hoogste prioriteit heeft (prioriteit 1).
 
-**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)
+**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/workflow-learning-path/decision-table-routing.md)

@@ -46,10 +46,10 @@ Alle verbindingen tussen componenten zijn beveiligd met versleutelingsprotocolle
 
 ## Gegevens exporteren naar Infor
 
-We gebruiken de ION API om de PDF met attributen naar IDM te sturen en de BOD Sync.CaptureDocument naar ION Desk. In ION Desk transformeren we de [Sync.CaptureDocument](../../infor-integration-and-configuration/exporting-in-docbits/) naar de gewenste doel-BODs, afhankelijk van het documenttype dat wordt verwerkt. Deze getransformeerde Infor BODs worden vervolgens automatisch geïmporteerd in LN of M3.
+We gebruiken de ION API om de PDF met attributen naar IDM te sturen en de BOD Sync.CaptureDocument naar ION Desk. In ION Desk transformeren we de [Sync.CaptureDocument](../../infor-integration-and-configuration/exporting-in-docbits) naar de gewenste doel-BODs, afhankelijk van het documenttype dat wordt verwerkt. Deze getransformeerde Infor BODs worden vervolgens automatisch geïmporteerd in LN of M3.
 
 {% hint style="info" %}
-Exporteren naar [Infor](../../infor-integration-and-configuration/exporting-to-infor/)
+Exporteren naar [Infor](../../infor-integration-and-configuration/exporting-to-infor)
 {% endhint %}
 
 ## Masterdata-validatie in DocBits
@@ -59,7 +59,7 @@ Om de leverancier te identificeren of inkooporderregels te vergelijken/te matche
 <figure><img src="../../.gitbook/assets/docbits_architecture (1).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-[Masterdata-validatie](../../infor-integration-and-configuration/importing-customer-master-data/)
+[Masterdata-validatie](../../infor-integration-and-configuration/importing-customer-master-data)
 {% endhint %}
 
 ## E-mailimport OAuth Office365

@@ -118,7 +118,7 @@ Kaarten die gebruikers, groepen, suborganisaties of beslistabellen noemen, verwi
 - **Licentie** — informatie over workflowlicenties.
 - **Card SDK** — bouw en upload aangepaste workflowkaarten (zie [Card SDK](card-sdk.md)).
 
-De werkbalk biedt ook **Sjablonen**, waarmee de bibliotheek [Workflow Templates](standard-workflow-builder.md#workflow-templates) wordt geopend, en **Workflow importeren**, waarmee u een workflow uit een JSON-bestand importeert.
+De werkbalk biedt ook **Sjablonen**, waarmee de bibliotheek [Workflow Templates](standard-workflow-builder/README.md#workflow-templates) wordt geopend, en **Workflow importeren**, waarmee u een workflow uit een JSON-bestand importeert.
 
 Met de **Testbeheer** kunt u per workflow testscenario's opslaan en gezamenlijk uitvoeren, zodat u kunt bevestigen dat uw workflows na wijzigingen nog steeds correct werken:
 

@@ -44,7 +44,7 @@ Zie [Touchless met MCP](touchless-mcp.md) voor de bijbehorende toolaanroepen en 
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](./)
+* [Touchless Intelligence](.)
 * [Leveranciersdiagnose en probleemclusters](touchless-supplier-diagnosis.md)
 * [PO-matchingdiagnose](touchless-po-matching-diagnosis.md)
 

@@ -13,4 +13,4 @@ De **Card SDK** stelt partners en ontwikkelaars in staat om aangepaste workflow-
 
 Zodra ze zijn gevalideerd en geaccepteerd, verschijnen uw aangepaste kaarten in de **Kaart toevoegen**-bibliotheek naast de ingebouwde kaarten.
 
-**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](workflow-troubleshooting.md)
+**Gerelateerde handleidingen** · [Wanneer wordt mijn workflow uitgevoerd?](workflow-learning-path/workflow-execution-model.md) · [Workflowproblemen systematisch onderzoeken](workflow-learning-path/workflow-troubleshooting.md)

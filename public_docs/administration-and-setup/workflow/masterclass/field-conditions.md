@@ -16,7 +16,7 @@ Doe de oefeningen in Advanced Test, in uw eigen testorganisatie, met een synthet
 | een veld tegen een waarde die u zelf invoert | **Docfield is** | `condition_docfield_operator_value` v2 |
 | twee velden van hetzelfde document tegen elkaar | **Compare two Fields** | `condition_compare_two_docfield_values` v2 |
 
-Alle drie zijn voorwaarden: ze geven een resultaat terug en veranderen niets aan het document. Een controle op de lege status bewijst niet dat een veld in de layout bestaat of dat de inhoud ervan zakelijk geldig is. De afzonderlijke kaartpagina's noemen elke instelling: [Field is](../and/document-field/field-is.md), [Docfield is](../and/document-field/docfield-is.md) en [Compare two Fields](../and/document-field/compare-two-fields.md).
+Alle drie zijn voorwaarden: ze geven een resultaat terug en veranderen niets aan het document. Een controle op de lege status bewijst niet dat een veld in de layout bestaat of dat de inhoud ervan zakelijk geldig is. De afzonderlijke kaartpagina's noemen elke instelling: [Field is](../cards-overview/and/document-field/field-is.md), [Docfield is](../cards-overview/and/document-field/docfield-is.md) en [Compare two Fields](../cards-overview/and/document-field/compare-two-fields.md).
 
 ## Oefening 1: uitzoeken wat "leeg" betekent
 
@@ -107,4 +107,4 @@ Identiteit: `3b3cdc55-6afe-4797-ae8b-9480ec3a8a30`
 
 Geselecteerde kaart- en knooppuntresultaten zijn met synthetische gegevens in Advanced Test gecontroleerd. De antwoorden staan in het oefenpakket. Documentacties zijn gesimuleerd; deze tests bewijzen geen opgeslagen documentuitvoering en geen externe levering.
 
-[Verder leren](../workflow-learning-path.md) · [Oefenpakket](../workflow-training-kit.md)
+[Verder leren](../workflow-learning-path/README.md) · [Oefenpakket](../workflow-learning-path/workflow-training-kit.md)

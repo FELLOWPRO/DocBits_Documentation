@@ -100,4 +100,4 @@ Het rootelement is `<Invoice>` (of `<CreditNote>`) in de UBL 2.1-namespace `urn:
 - [eDocs-formaten, versies en landengidsen](README.md)
 - [OIOUBL 2.1](oioubl-2-1.md)
 - [Peppol BIS 3.0](peppol-bis-3-0.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

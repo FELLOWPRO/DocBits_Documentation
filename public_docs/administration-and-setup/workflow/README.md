@@ -142,17 +142,17 @@ Op het gebied van procesautomatisering onderscheidt de DocBits Workflow Engine z
 
 De DocBits Workflow Engine werkt volgens een eenvoudig maar krachtig principe dat workflowautomatisering toegankelijk maakt voor gebruikers van alle niveaus. Dit principe is vervat in de "Easy When-And-Then"-regel, die als volgt kan worden uitgesplitst:
 
-#### [Wanneer](./#wanneer-trigger) (Trigger)
+#### [Wanneer](.#wanneer-trigger) (Trigger)
 
 * **Definitie**: Het onderdeel "Wanneer" vertegenwoordigt de _Trigger_ van de workflow. Dit is de gebeurtenis of voorwaarde die de uitvoering van de workflow in gang zet. Triggers kunnen uiteenlopende gebeurtenissen zijn, zoals de ontvangst van een nieuwe e-mail, een bepaalde datum en tijd, of het aanmaken van een nieuw document.
 * **Voorbeeld**: "Wanneer een nieuw klantformulier wordt ingediend..."
 
-#### [En](./#en-voorwaarde) (Voorwaarde)
+#### [En](.#en-voorwaarde) (Voorwaarde)
 
 * **Definitie**: Het onderdeel "En" introduceert de _Voorwaarde_ waaraan moet worden voldaan voordat de actie kan doorgaan. Voorwaarden fungeren als filters of criteria die de trigger verfijnen, zodat de workflow alleen onder bepaalde omstandigheden wordt uitgevoerd.
 * **Voorbeeld**: "...en de klant behoort tot het segment 'Enterprise'..."
 
-#### [Dan](./#dan-actie) (Actie)
+#### [Dan](.#dan-actie) (Actie)
 
 * **Definitie**: Ten slotte geeft het onderdeel "Dan" de _Actie_ aan die moet worden uitgevoerd zodra de trigger optreedt en aan de voorwaarde is voldaan. Acties zijn de taken of handelingen die de workflow uitvoert, zoals het versturen van een e-mail, het bijwerken van een database of het aanmaken van een taak in een projectmanagementtool.
 * **Voorbeeld**: "...wijs de lead dan toe aan het enterprise-verkoopteam en stuur een welkomstmail."
@@ -163,6 +163,6 @@ Door deze drie componenten, Trigger, Voorwaarde en Actie, te combineren, kunnen 
 
 ## Leerpad van beginner tot expert
 
-[Leerpad van beginner tot expert](workflow-learning-path.md). Werk de niveaus op volgorde af. Alleen lezen volstaat niet: elk niveau eindigt met een eigen configuratie, toetsbare verwachting en bewijs. P0 voorkomt fundamentele uitvoeringsfouten; P1 verdiept gegevensverwerking, zakelijke besluiten en integraties.
+[Leerpad van beginner tot expert](workflow-learning-path/README.md). Werk de niveaus op volgorde af. Alleen lezen volstaat niet: elk niveau eindigt met een eigen configuratie, toetsbare verwachting en bewijs. P0 voorkomt fundamentele uitvoeringsfouten; P1 verdiept gegevensverwerking, zakelijke besluiten en integraties.
 
 **Wanneer start de workflow?** · [Goedkeuring en workflow](../../practice/50-cases.md#set-5) · [Een Workflow valideren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/36815467f9d6d7ef/index.html?v=short-workflow-validate)

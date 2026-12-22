@@ -39,5 +39,5 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `UBL
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Internationale gids](international.md)

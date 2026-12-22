@@ -2,7 +2,7 @@
 
 DocBits valideert binnenkomende elektronische facturen (e-facturen) aan de hand van de officiële standaarden — **XRechnung**, **ZUGFeRD** en **Factur-X** — en stuurt eventuele gevonden problemen door naar de juiste afhandelaar. Deze standaarden beschrijven de gestructureerde gegevens in een factuurbestand, zodat de factuur zonder handmatig overtypen kan worden verwerkt. De instellingengroep **E-documenten** (**Instellingen → Documentverwerking → E-documenten**) heeft deze pagina's:
 
-* [**Validatie van elektronische facturen**](validation-rules/) — kies welke e-factuurversies en -profielen u accepteert en stel de ernst van elke validatieregel in voor uw organisatie.
+* [**Validatie van elektronische facturen**](validation-rules) — kies welke e-factuurversies en -profielen u accepteert en stel de ernst van elke validatieregel in voor uw organisatie.
 * [**Validatierapport**](validation-rules/validation-report.md) — wat een gebruiker ziet wanneer een factuur de validatie niet doorstaat: de bevindingen in begrijpelijke taal, de volgende stap en de mogelijkheid om het document af te wijzen.
 * [**Validatie voor elk documenttype**](validation-rules/validation-per-document-type.md) — voor beheerders: schakel validatie in en bepaal per documenttype of ze blokkeert, met een wijzigingslogboek.
 * [**Notificatierouting**](notification-routing.md) — in de zijbalk weergegeven als **Acties**; bepaal welke bevindingen naar welke afhandelaar (een geautomatiseerde agent) worden doorgestuurd voor opvolging.
@@ -20,7 +20,7 @@ Ga naar **Instellingen → Documentverwerking → Documenttypen**, selecteer het
 
 * **Valideer binnenkomende e-facturen**
 
-  Gaat de verwerking door terwijl het rapport een fout vermeldt? Controleer **Blokkeren** voor het documenttype. Als deze optie uitstaat, slaat DocBits de fout op en gaat de factuur verder. [E-facturen controleren met de regels van KoSIT](validation-rules/)
+  Gaat de verwerking door terwijl het rapport een fout vermeldt? Controleer **Blokkeren** voor het documenttype. Als deze optie uitstaat, slaat DocBits de fout op en gaat de factuur verder. [E-facturen controleren met de regels van KoSIT](validation-rules)
 * **Informeer de leverancier over de afwijzing**
 
   Controleer deze optie ook als blokkering uitstaat. Kies onder **Acties** welke agent de melding behandelt. Bij handmatig afwijzen slaat DocBits de reden op zonder een e-mail te versturen. Controleer of de automatische validatie al een melding heeft verstuurd voordat u de leverancier benadert. [Notificatierouting](notification-routing.md)

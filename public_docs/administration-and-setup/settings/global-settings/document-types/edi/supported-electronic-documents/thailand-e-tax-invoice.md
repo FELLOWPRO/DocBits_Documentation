@@ -33,5 +33,5 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `THA
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Thailand-gids](thailand.md)

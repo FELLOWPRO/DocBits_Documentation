@@ -45,4 +45,4 @@ Kies een absolute tolerantie voor een vast bedrag en een procentuele tolerantie 
 
 Een ongeëvenaarde inkooporder, een niet-numerieke waarde en een valse bedrijfsvoorwaarde zijn verschillende resultaten. Beschouw ontbrekende gegevens niet als een succesvolle match. Voor kosten gebruikt u [Alle / Alle kosten](and/compare-with-purchase-order/any-all-charges.md), waarin het gedrag van ontbrekende kosten en v2/v3 afzonderlijk wordt uitgelegd.
 
-Ga verder met de [PO Matching Guide](../and/compare-with-purchase-order/po-matching-complete-guide.md) en de individuele kaartreferentie voor de resterende velden.
+Ga verder met de [PO Matching Guide](po-matching-complete-guide.md) en de individuele kaartreferentie voor de resterende velden.

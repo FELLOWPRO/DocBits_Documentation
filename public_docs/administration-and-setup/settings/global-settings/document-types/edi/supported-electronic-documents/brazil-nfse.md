@@ -70,4 +70,4 @@ http://www.abrasf.org.br/nfse.xsd
 - [BRAZIL NF-E](brazil-nfe.md)
 - [BRAZIL NFC-E](brazil-nfce.md)
 - [BRAZIL CT-E](brazil-cte.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

@@ -9,7 +9,7 @@ Voordat je een prompt aan een workflow koppelt:
 * Zorg ervoor dat je prompt al is aangemaakt
 * Neem alle benodigde **variabelen** op in de prompttekst.
 
-Als je hulp nodig hebt bij het schrijven of opslaan van prompts, raadpleeg dan de [Prompt Writing Guide](../prompt-writing-guide.md) en [Operator Interface Overview](../).
+Als je hulp nodig hebt bij het schrijven of opslaan van prompts, raadpleeg dan de [Prompt Writing Guide](../prompt-writing-guide.md) en [Operator Interface Overview](..).
 
 ## Stap 2: Stel de workflow in
 

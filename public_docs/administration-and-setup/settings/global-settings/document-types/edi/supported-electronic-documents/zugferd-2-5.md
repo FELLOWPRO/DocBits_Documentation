@@ -44,4 +44,4 @@ Deze vermeldingen bevestigen beschikbare configuratie, geen geslaagde verwerking
 - [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
 - [ZUGFeRD-configuratie](../zugferd/configuration.md)
 - [ZUGFeRD veldomapping](../zugferd/README.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

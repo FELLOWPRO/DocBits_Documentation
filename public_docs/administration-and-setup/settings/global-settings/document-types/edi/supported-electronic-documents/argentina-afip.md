@@ -90,4 +90,4 @@ Type `001` komt overeen met **Factura A** (factuur aan btw-geregistreerde kopers
 ## Gerelateerd
 
 * [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

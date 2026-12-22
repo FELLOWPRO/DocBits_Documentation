@@ -102,4 +102,4 @@ Identiteit: `ed2cd0fe-ac87-4bae-9a86-0b0576159b28`
 
 Parameters en gedrag zijn gecontroleerd tegen de Dev-catalogus en de onderzochte coderevisie. De zakelijke testgevallen zijn een acceptatieprocedure. Persoonlijke goedkeuringen, wijzigingen in echte gegevens en levering zijn voor dit hoofdstuk niet uitgevoerd.
 
-[Verder leren](../workflow-learning-path.md) · [Oefenpakket](../workflow-training-kit.md)
+[Verder leren](../workflow-learning-path/README.md) · [Oefenpakket](../workflow-learning-path/workflow-training-kit.md)

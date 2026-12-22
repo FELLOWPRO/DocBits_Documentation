@@ -35,4 +35,4 @@ Gebruik `ZATCA FATOORAH` voor UBL 2.1-facturen van Saoedische leveranciers die D
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
 * [Landengids Saoedi-Arabië](saudi-arabia.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

@@ -33,5 +33,5 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `TEA
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Finland-gids](finland.md)

@@ -29,4 +29,4 @@ DocBits herkent het document als creditnota (eigen classificatie). Veldextractie
 
 * [Uruguay-landengids](uruguay.md)
 * [URUGUAY CFE](uruguay-cfe.md)
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)

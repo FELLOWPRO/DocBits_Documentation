@@ -43,8 +43,8 @@ Als u de rechten niet hebt, toont DocBits een melding dat een organisatiebeheerd
 
 ## Gerelateerde pagina's
 
-* [Validatie van elektronische facturen](./)
+* [Validatie van elektronische facturen](.)
 * [Wijzigingslogboek](validation-change-log.md)
 * [Validatie-instellingen en geaccepteerde versies](validation-setup.md)
 * [Validatierapport](validation-report.md)
-* [E-factuurvalidatie in- of uitschakelen](../#e-factuurvalidatie-in--of-uitschakelen)
+* [E-factuurvalidatie in- of uitschakelen](..#e-factuurvalidatie-in--of-uitschakelen)

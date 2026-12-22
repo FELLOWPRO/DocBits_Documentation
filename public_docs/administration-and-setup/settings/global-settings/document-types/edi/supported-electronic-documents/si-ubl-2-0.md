@@ -33,5 +33,5 @@ DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `SI-
 
 ## Gerelateerd
 
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)
 - [Gids voor Nederland](netherlands.md)

@@ -29,4 +29,4 @@ Dit beleid verzamelt alle overeenkomende regels en selecteert ofwel het **minimu
    * Voor dezelfde evaluatie als hierboven is het resultaat:
    * **Resultaat**: **3** (aangezien 3 regels overeenkwamen).
 
-**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/masterclass/decision-table-routing.md)
+**Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/workflow-learning-path/decision-table-routing.md)

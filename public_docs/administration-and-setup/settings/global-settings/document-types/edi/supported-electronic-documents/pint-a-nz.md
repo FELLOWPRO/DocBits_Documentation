@@ -84,4 +84,4 @@ Beide worden geclassificeerd onder het elektronische documenttype `PINT A-NZ`.
 
 - [AUNZ PINT](aunz-pint.md) — Overzicht en A-NZ-specifieke functies
 - [AUNZ PINT Selfbilling](aunz-pint-self-billing.md) — Selfbilling-variant
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

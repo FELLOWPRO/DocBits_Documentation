@@ -84,4 +84,4 @@ in de XML-naamruimte (`mod=55` voor NF-e, `mod=65` voor NFC-e worden afzonderlij
 - [BRAZIL NFC-E](brazil-nfce.md)
 - [BRAZIL CT-E](brazil-cte.md)
 - [BRAZIL NFS-E](brazil-nfse.md)
-- [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](.)

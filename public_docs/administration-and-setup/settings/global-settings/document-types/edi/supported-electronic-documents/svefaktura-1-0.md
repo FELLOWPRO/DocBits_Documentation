@@ -29,6 +29,6 @@ DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `SVE
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+* [Ondersteunde elektronische documenten](.)
 * [Zweedse gids](sweden.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

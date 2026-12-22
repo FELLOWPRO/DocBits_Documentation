@@ -22,7 +22,7 @@ Une ligne de facture ERP est soit une **ligne de réception**, qui solde une ré
 Pour les exportations Infor, le tableau des éléments de ligne est donc l'*entrée* de la correspondance de bon de commande et de la comptabilité ; ce que l'ERP reçoit est le résultat de ces deux étapes. Une ligne qui n'est ni rapprochée d'un bon de commande ni comptabilisée n'atteint pas l'ERP.
 
 {% hint style="warning" %}
-Pour que la correspondance de bon de commande fonctionne, le tableau doit comporter les colonnes par défaut **numéro d'article, prix unitaire, quantité et montant total**. Si l'une d'elles est masquée, l'écran de validation affiche *Line Item Table is missing Mandatory column for PO* et aucune ligne de réception ne peut être construite.
+Pour que la correspondance de bon de commande fonctionne, le tableau doit comporter les colonnes par défaut **item number, unit price, quantity and total amount**. Si l'une d'elles est masquée, l'écran de validation affiche *Line Item Table is missing Mandatory column for PO* et aucune ligne de réception ne peut être construite.
 {% endhint %}
 
 ## Colonnes obligatoires et boîte de dialogue d'approbation

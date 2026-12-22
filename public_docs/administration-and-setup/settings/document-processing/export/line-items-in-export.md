@@ -22,7 +22,7 @@ Una riga di fattura nell'ERP è o una **riga di ricevimento**, che salda un rice
 Quindi, per le esportazioni Infor, la tabella delle voci di riga è l'*input* del PO matching e della contabilità; ciò che l'ERP riceve è il risultato di questi due passaggi. Una riga che non è né abbinata a un PO né contabilizzata non arriva all'ERP.
 
 {% hint style="warning" %}
-Perché il PO matching funzioni, la tabella deve avere le colonne predefinite **numero articolo, prezzo unitario, quantità e importo totale**. Se una di esse è nascosta, la schermata di validazione mostra *Line Item Table is missing Mandatory column for PO* e non è possibile costruire righe di ricevimento.
+Perché il PO matching funzioni, la tabella deve avere le colonne predefinite **item number, unit price, quantity and total amount**. Se una di esse è nascosta, la schermata di validazione mostra *Line Item Table is missing Mandatory column for PO* e non è possibile costruire righe di ricevimento.
 {% endhint %}
 
 ## Colonne obbligatorie e finestra di approvazione

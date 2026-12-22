@@ -22,7 +22,7 @@ Pozycja faktury w ERP jest albo **pozycją przyjęcia**, która rozlicza przyję
 Dlatego w eksportach Infor tabela pozycji jest *danymi wejściowymi* dla dopasowania PO i księgowania; to, co otrzymuje ERP, jest wynikiem tych dwóch kroków. Pozycja, która nie jest ani dopasowana do PO, ani zaksięgowana, nie trafia do ERP.
 
 {% hint style="warning" %}
-Aby dopasowanie PO działało, tabela musi mieć kolumny domyślne **numer pozycji, cena jednostkowa, ilość i kwota całkowita**. Jeśli jedna z nich jest ukryta, ekran walidacji pokazuje komunikat *Line Item Table is missing Mandatory column for PO* i nie można zbudować pozycji przyjęcia.
+Aby dopasowanie PO działało, tabela musi mieć kolumny domyślne **item number, unit price, quantity and total amount**. Jeśli jedna z nich jest ukryta, ekran walidacji pokazuje komunikat *Line Item Table is missing Mandatory column for PO* i nie można zbudować pozycji przyjęcia.
 {% endhint %}
 
 ## Kolumny obowiązkowe i okno zatwierdzania

@@ -9,6 +9,7 @@ Sie entscheiden das für jeden Benutzer einzeln. Alle anderen Benutzer behalten 
 ## Bevor Sie beginnen
 
 * Richten Sie SAML für Ihre Organisation ein und testen Sie es mit einem Benutzer. Siehe [Single Sign-On (SSO) konfigurieren](../integration/configuring-single-sign-on-sso/README.md). Ohne SAML-Konfiguration lehnt DocBits die Beschränkung ab.
+* Lieber geführt? Der Assistent begleitet Sie durch die Einrichtung und kann mehrere Benutzer auf einmal umstellen: [SSO mit dem Einstellungs-Assistenten einrichten](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md).
 * Behalten Sie mindestens einen Administrator, der sich ohne SSO anmelden kann. Den letzten können Sie in DocBits nicht beschränken.
 * Ihr eigenes Konto können Sie nicht beschränken, ebenso wenig einen Benutzer, der auch zu einer anderen Organisation gehört. Unterorganisationen Ihrer eigenen Organisation zählen nicht als andere Organisation.
 
@@ -44,6 +45,7 @@ Der Schalter ändert nichts an bestehenden Benutzern.
 
 ## Was beschränkte Benutzer sehen
 
+* Sie klicken auf der Anmeldeseite auf **Mit SSO anmelden** und geben ihre geschäftliche E-Mail-Adresse ein. DocBits leitet sie zu Ihrem Identitätsanbieter weiter.
 * Bei einem Anmeldeversuch mit Passwort weist DocBits sie auf SSO hin.
 * Fordern sie ein neues Passwort an, erhalten sie stattdessen eine E-Mail mit einem Link zur SSO-Anmeldung.
 

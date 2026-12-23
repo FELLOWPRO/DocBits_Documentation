@@ -179,6 +179,7 @@
       * [API-Aufrufe und Beispiele](administration-and-setup/settings/global-settings/integration/api-calls-and-examples.md)
       * [API-Schlüsselverwaltung](administration-and-setup/settings/global-settings/integration/api-key-management.md)
       * [Single Sign-On (SSO) konfigurieren](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md)
+        * [SSO mit dem Einstellungs-Assistenten einrichten](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)
         * [V1: Infor Ming.le Portal SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v1.md)
         * [V2](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v2.md)
         * [Microsoft Entra SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/azure-sso.md)

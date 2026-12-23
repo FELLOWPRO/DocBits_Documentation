@@ -8,6 +8,10 @@ Sie benötigen Administratorzugriff auf DocBits und auf Ihren Identitätsanbiete
 Halten Sie eine vorhandene Administrator-Anmeldung bereit, bis ein Testbenutzer sich erfolgreich über SSO angemeldet hat. Eine falsche Konfiguration kann verhindern, dass sich Benutzer anmelden.
 {% endhint %}
 
+{% hint style="success" %}
+**Empfohlen:** Lassen Sie sich vom Assistenten führen. Er zeigt jeden Wert, prüft die Datei des Anbieters, wartet auf eine Test-Anmeldung und hilft Ihnen, die Anmeldung abzusichern: [SSO mit dem Einstellungs-Assistenten einrichten](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Ihren Identitätsanbieter wählen
 
 | Ihr Identitätsanbieter | Anleitung |

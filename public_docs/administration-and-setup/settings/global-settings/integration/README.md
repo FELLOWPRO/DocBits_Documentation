@@ -1,23 +1,23 @@
 # Integração e SSO
 
-A página **Integração e SSO** é onde os administradores permitem que outros sistemas e fornecedores de identidade se liguem ao DocBits: as **chaves de API** dão acesso a scripts, ao seu ERP ou a aplicações de parceiros sem que um usuário inicie sessão, e o **início de sessão único (SSO)** permite que os seus usuários iniciem sessão com o login da empresa. Abra-a em **Configurações → Sistema e Administração → Integração e SSO**.
+A página **Integration & SSO** é onde os administradores permitem que outros sistemas e provedores de identidade se conectem ao DocBits: as **API keys** dão a scripts, ao seu ERP ou a aplicações parceiras acesso sem que um usuário inicie sessão, e o **single sign-on (SSO)** permite que os seus usuários iniciem sessão com o login da empresa. Abra-a em **Settings → System & Administration → Integration & SSO**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t010-pt.png" alt="Página Integração e SSO com as secções Chave de API, ID, Configurações do provedor de serviços SSO e Configurações do Provedor de Serviços de Identidade"><figcaption><p>A página Integração e SSO.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t010-en.png" alt="Integration and SSO page with the sections API Key, ID, SSO Service Provider Settings and Identity Service Provider Settings"><figcaption><p>A página Integration & SSO.</p></figcaption></figure>
 
-| Secção da página | Para que serve | Detalhes |
+| Seção da página | Para que serve | Detalhes |
 |---|---|---|
-| **Chave de API** | Criar, nomear, editar, revogar e excluir as chaves que outros sistemas usam para chamar a API do DocBits | [Gestão de chaves API](api-key-management.md), [Chamadas de API e Exemplos](api-calls-and-examples.md) |
-| **ID** | Mostra o seu **ID da organização** e o **ID da suborganização** da suborganização em que está a trabalhar. Precisa deles quando contacta o suporte ou quando uma integração pede a sua organização | abaixo |
-| **Configurações do provedor de serviços SSO** | Os valores do DocBits (ID da entidade, URL do SSO, URL SLO, certificado, metadados) que fornece ao seu fornecedor de identidade. Visível para administradores | [Configurar o início de sessão único (SSO)](configuring-single-sign-on-sso/README.md) |
-| **Configurações do Provedor de Serviços de Identidade** | Onde introduz o ID do tenant e carrega os metadados XML do seu fornecedor de identidade. Visível para administradores | [Configuração do fornecedor de serviços de identidade](identity-service-provider-configuration.md) |
+| **API Key** | Criar, nomear, editar, revogar e excluir as chaves que outros sistemas usam para chamar a API do DocBits | [Gerenciar API keys](api-key-management.md), [Chamadas à API e exemplos](api-calls-and-examples.md) |
+| **ID** | Mostra o seu **Org ID** e o **Sub Org ID** da suborganização em que está trabalhando. Você precisa deles quando contata o suporte ou quando uma integração pede a sua organização | abaixo |
+| **SSO Service Provider Settings** | Os valores do DocBits (Entity ID, SSO Url, SLO Url, certificado, metadados) que você fornece ao seu provedor de identidade. Visível para os administradores | [Configurar o single sign-on (SSO)](configuring-single-sign-on-sso/README.md) |
+| **Identity Service Provider Settings** | Onde você insere o Tenant ID e envia o XML de metadados do seu provedor de identidade. Visível para os administradores | [Configurar o Identity Service Provider](identity-service-provider-configuration.md) |
 
 ## ID
 
 | Campo | Descrição |
 |-------|-------------|
-| **ID da organização** | O identificador único da sua organização. |
-| **ID da suborganização** | O ID da suborganização atualmente selecionada. Muda quando troca de suborganização. |
+| **Org ID** | O identificador único da sua organização. |
+| **Sub Org ID** | O ID da suborganização selecionada no momento. Ele muda quando você troca de suborganização. |
 
-## Planear uma integração
+## Planejar uma integração
 
-Antes de configurar uma integração, identifique que sistemas precisam de trocar dados e que fluxos de trabalho pretende automatizar. Use uma chave de API por sistema, para poder desligar uma sem perturbar as outras. Consulte [Resolução de problemas comuns](troubleshooting-common-issues.md).
+Antes de configurar uma integração, identifique quais sistemas precisam trocar dados e quais workflows você quer automatizar. Use uma API key por sistema, para poder desativar uma sem perturbar as outras. Consulte [Gerenciar API keys](api-key-management.md) e [Resolver problemas comuns](troubleshooting-common-issues.md).

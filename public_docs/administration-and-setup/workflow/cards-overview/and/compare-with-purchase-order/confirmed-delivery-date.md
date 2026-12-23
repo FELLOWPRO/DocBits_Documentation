@@ -1,39 +1,35 @@
 # 确认交货日期
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_confirmed_delivery_accepted_date_in_calendar_master_data_v2-zh-cn.png" alt="确认交货日期, 版本 2" width="634"><figcaption><p>版本 2</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_confirmed_delivery_accepted_date_in_calendar_master_data_v2.png" alt="Workflow card Compare with Purchase Order: Confirmed delivery date Operator accepted delivery date in master data lookup table Master Data Table, version 2" width="634"><figcaption><p>版本 2</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_confirmed_delivery_accepted_date_in_calendar_master_data_v3-zh-cn.png" alt="确认交货日期, 版本 3" width="634"><figcaption><p>版本 3</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_condition_confirmed_delivery_accepted_date_in_calendar_master_data_v3.png" alt="Workflow card Compare with Purchase Order: Delivery Date Type delivery date Operator accepted delivery date in master data lookup table Master Data Table, version 3" width="634"><figcaption><p>版本 3</p></figcaption></figure>
 
-## **用途**
+## **目的**
 
-此工作流卡片用于验证发票或运输单据上的确认交货日期是否与主数据查找表中定义的已接受交货日期一致。通过比较这些日期，它有助于确保遵守约定的交货计划，并提高供应链的可靠性。
+此卡片将发票或送货单上的确认交货日期与主数据查找表中的已接受交货日期进行比较。
 
-## **卡片组件**
+## **卡片的组成部分**
 
-1. **运算符**
-   * **描述：**定义用于比较确认交货日期与已接受交货日期的条件。
-   * **选项：**
-     * **是：**确认交货日期与主数据中的已接受交货日期一致。
-     * **不是：**确保交货日期与主数据中的已接受交货日期不一致。
-2. **主数据表查找**
-   * **描述：**指定用于比较的参考表，其中包含已接受交货日期。
-   * **详情：**该表由 **主数据表** 参数定义，并且可能包含订单编号或交货区域等其他元数据。
+1. **Operator**
+   * **Description:** 定义将确认交货日期与已接受交货日期进行比较的条件。
+   * **Options:**
+     * **Is:** 确认交货日期与主数据中的已接受交货日期一致。
+     * **Is Not:** 确保交货日期与主数据中的已接受交货日期不一致。
+2. **Master Data Table Lookup**
+   * **Description:** 指定包含用于比较的已接受交货日期的参考表。
+   * **Detail:** 该表由 **Master Data Table** 参数定义，可能包含其他元数据，例如订单号或交付区域。
 
 ## **功能**
 
-* **日期比较：**系统会将发票或运输单据中的确认交货日期与指定主数据查找表中的已接受交货日期进行比较。
-* **执行操作：**根据比较结果，该卡片可以触发后续操作，例如发送通知。
+* **Date Comparison:** 系统将发票或送货单上的确认交货日期与指定主数据查找表中的已接受交货日期进行比较。
+* **Action Execution:** 根据比较结果，卡片可以触发后续操作，例如通知。
 
 ## **设置与配置**
 
-* 要配置此卡片，用户需在文档中选择代表确认交货日期的字段，并指定包含已接受交货日期的主数据查找表。随后选择一个运算符，以定义两个日期的比较方式（例如 **是** 或 **不是**）。
+* 要配置此卡片，用户在文档中选择表示确认交货日期的字段，并指定包含已接受交货日期的主数据查找表。然后选择一个运算符来定义两个日期的比较方式（例如 **Is** 或 **Is Not**）。
 
 ## **示例场景**
 
-* 发票列出的确认交货日期为 6 月 10 日，而主数据查找表指定的已接受交货日期为 6 月 15 日。使用 **不是** 运算符时，该卡片会标记此差异以供审核，使物流团队能够调查原因并相应调整计划。
+* 一张发票列出的确认交货日期为六月 10 日，而主数据查找表指定已接受交货日期为六月 15 日。使用 **Is Not** 运算符时，卡片会将差异标记出来以供审核，让物流团队调查原因并相应调整计划。
 
-## **结论**
-
-**“确认交货日期与已接受交货日期比较”**工作流卡片可自动比较确认交货日期与已接受交货日期，帮助组织遵守约定的交货计划。这种主动的交货管理方式能够提高运营效率、减少延误，并促进供应链各方更好地协作。
-
-**相关指南** · [明确容差参考侧与采购订单比较方向](../../../masterclass/tolerances-and-po.md) · [PO 匹配卡 - 完整指南](../../po-matching-complete-guide.md)
+**相关指南** · [明确容差和 PO 参考方向](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching 卡片 - 完整指南](../../po-matching-complete-guide.md)

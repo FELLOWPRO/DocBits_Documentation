@@ -21,6 +21,7 @@ Il colore dell'interfaccia (App-Color) e il piano di abbonamento **non** fanno p
 | Domini di posta elettronica | Quali accessi vengono assegnati automaticamente a questa organizzazione | più sotto |
 | Canale di rilascio | Solo hotfix (Vesta) o nuove funzionalità a ogni rilascio (Nova) | più sotto |
 | Autenticazione a due fattori | Richiedere un secondo fattore di accesso a tutti i membri | [Autenticazione a due fattori (Admin)](two-factor-authentication.md) |
+| Accesso solo tramite SSO | Limitare i nuovi utenti SSO al single sign-on | [Accesso solo tramite SSO](sso-only-sign-in.md) |
 | Assistenti | Interruttori per l'assistente delle impostazioni, l'assistente di convalida e la voce narrante dei video esplicativi | [Settings Assistant](../../settings-assistant/README.md) |
 
 ## Informazioni sulla società

@@ -27,7 +27,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/zh.mp4" %}
 
-*90秒 · FullHD（1920 × 1080）· 从OCR和IDP发展到全面自动化*
+*90秒 · FullHD· 从OCR和IDP发展到全面自动化*
 
 [带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/zh.html) · [阅读文稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/zh-transcript.md) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/zh.mp4)
 

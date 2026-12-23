@@ -179,6 +179,7 @@
       * [API-aanroepen en voorbeelden](administration-and-setup/settings/global-settings/integration/api-calls-and-examples.md)
       * [API-sleutels beheren](administration-and-setup/settings/global-settings/integration/api-key-management.md)
       * [Single Sign-On (SSO) configureren](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md)
+        * [SSO instellen met de Instellingenassistent](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)
         * [V1: Infor Ming.le Portal SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v1.md)
         * [V2](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v2.md)
         * [Azure-SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/azure-sso.md)

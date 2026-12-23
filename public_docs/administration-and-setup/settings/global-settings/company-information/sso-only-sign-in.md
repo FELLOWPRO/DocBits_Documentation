@@ -9,6 +9,7 @@ U bepaalt dit per gebruiker. Alle andere gebruikers houden hun huidige aanmeldme
 ## Voordat u begint
 
 * Stel SAML in voor uw organisatie en test het met één gebruiker. Zie [Single Sign-On (SSO) configureren](../integration/configuring-single-sign-on-sso/README.md). Zonder SAML-configuratie weigert DocBits de beperking.
+* Liever begeleiding? De assistent leidt u door de configuratie en kan meerdere gebruikers tegelijk omzetten: [SSO instellen met de Instellingenassistent](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md).
 * Houd ten minste één beheerder die zich zonder SSO kan aanmelden. De laatste kunt u in DocBits niet beperken.
 * U kunt uw eigen account niet beperken, en ook geen gebruiker die tevens bij een andere organisatie hoort. Suborganisaties van uw eigen organisatie tellen niet als een andere organisatie.
 
@@ -44,6 +45,7 @@ De schakelaar wijzigt niets voor bestaande gebruikers.
 
 ## Wat beperkte gebruikers zien
 
+* Ze klikken op de aanmeldpagina op **Aanmelden met SSO** en voeren hun zakelijke e-mailadres in. DocBits stuurt hen door naar uw identiteitsprovider.
 * Als ze zich met een wachtwoord proberen aan te melden, verwijst DocBits hen naar SSO.
 * Als ze een nieuw wachtwoord aanvragen, ontvangen ze in plaats daarvan een e-mail met een link naar de SSO-aanmelding.
 

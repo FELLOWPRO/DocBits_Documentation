@@ -8,6 +8,10 @@ U hebt beheerderstoegang nodig tot DocBits en tot uw identiteitsprovider. Alleen
 Houd een bestaande beheerdersaanmelding beschikbaar totdat een testgebruiker zich succesvol via SSO heeft aangemeld. Een onjuiste configuratie kan verhinderen dat gebruikers zich kunnen aanmelden.
 {% endhint %}
 
+{% hint style="success" %}
+**Aanbevolen:** laat u begeleiden door de assistent. Die toont elke waarde, controleert het bestand van de provider, wacht op een testaanmelding en helpt u de aanmelding te beveiligen: [SSO instellen met de Instellingenassistent](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Kies uw identiteitsprovider
 
 | Uw identiteitsprovider | Handleiding |

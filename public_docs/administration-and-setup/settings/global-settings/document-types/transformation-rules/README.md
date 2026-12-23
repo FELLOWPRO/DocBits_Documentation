@@ -49,6 +49,7 @@ Transformation rules replace most of the small scripts organisations used to wri
 | The PO number sits in the wrong field (for example in _Invoice Number_)                      | Header field _Purchase Order_: read from _Invoice Number_, only when _Purchase Order is empty_     |
 | The PO number carries leading zeros or a prefix that the purchase order does not have        | Header field _Purchase Order_: Trim `0` on the left, or Affix: strip prefix                        |
 | Item numbers differ from the purchase order lines in case, spaces or prefixes                | Table column _ITEM\_NUMBER_: Affix: strip prefix → Sanitise → UPPERCASE                            |
+| A supplier states the price per piece, but the order is per package                          | Table column _UNIT\_PRICE_: **Calculate** `row.UNIT_PRICE * row.PACK_CONTENT`, only when the pack content is greater than 1, run once |
 
 ## Enable transformation rules
 
@@ -148,6 +149,7 @@ In the examples below, `·` marks one space so that leading, trailing and repeat
 
 | Step               | Settings                                                                                  | Example input → output                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Calculate**      | formula with numbers, brackets, the operators `+` `-` `*` `/`, fields and functions; **Round to decimals** 0 to 6 (default 2) | formula `row.UNIT_PRICE * row.PACK_CONTENT` with 2 decimals: `0.515` × `12` → `6.18`       |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
 | **Trim**           | side (both, left, right); characters (blank = whitespace)                                 | `··4711·` → `4711`; with characters `0` and side left: `004711` → `4711`                   |
 | **Pad**            | length, fill character, side                                                              | length 10, `0`, left: `4711` → `0000004711`                                                |
@@ -172,6 +174,38 @@ In the examples below, `·` marks one space so that leading, trailing and repeat
 | **Clear all rows** | deletes every extracted row. Rows added by a later step survive.                                                                                                                                |
 | **Add a row**      | adds one row **after the last row** or **before the first row**. For each column choose **Value** (a fixed value) or **Field** (the value of a header field). Columns you leave out stay empty. |
 
+#### Calculate — set the value from a formula
+
+**Calculate** is in the **CALCULATE** group, the first group in the **Add a step** menu. The step sets the target from a plain arithmetic formula. It is offered on **Header field**, **Table column** and **Field group** rules. It is not offered on **Table rows** or **Routing** rules.
+
+The formula is one arithmetic expression without a comparison. It accepts:
+
+* numbers with a dot as decimal separator, for example `0.515` or `1234.5`;
+* brackets and a unary minus;
+* the operators `+`, `-`, `*` and `/`. Write multiplication as `*` and division as `/`;
+* field references: `row.COLUMN` (a column of the same row), `header.FIELD` and `doc.ATTRIBUTE`. A **Field group** rule also reads `group.FIELD`, the field of the same copy of the group;
+* the functions `default()` and `coalesce()`. For a header target, `sum()`, `min()` and `max()` also work over the rows of the table that the validation screen shows.
+
+References and function names are not case-sensitive. The field picker lists the fields that the builder offers for the rule's scope and the document attributes; for a header target it also lists the columns of the document type's table. Header fields include custom fields. The formula language is the same as in [Custom Validation Rules](../custom-validation-rules.md).
+
+**Round to decimals** offers 0 to 6 decimals. The default is 2. DocBits calculates with exact decimals, rounds half away from zero and stores the result as a plain number with a dot as decimal separator, for example `6.18` or `1234.5`.
+
+The step runs only when the rule's **Only when** conditions match. It also runs when the target field is empty, so it can fill an empty field. The written value is the value that the rest of the document and purchase order matching use.
+
+The calculation can fail:
+
+* An empty field, a non-numeric field or a division by zero leaves the value unchanged. DocBits writes the reason to the rule execution log, even when **Log execution** is off.
+* For a header `sum()`, `min()` or `max()`, rows with an empty or non-numeric value are skipped. The step fails only when no row has a number.
+* A valid result of `0` is written.
+
+A formula that DocBits cannot parse, or that reads a field outside the rule's scope, is refused when you save the rule.
+
+**Self-reference and run once:** a formula that reads its own target field cannot be saved unless **Run only once per document** is on. The save is blocked and the message names the field and the option. A **Field group** rule has no run-once option, so a group formula that reads its own field is always refused; the message says that the field cannot be calculated from itself. A field with the same name in another scope is a different field: a header field `LINE_TOTAL` can read `sum(row.LINE_TOTAL)` and save.
+
+**Preview:** the live preview shows a **Formula reads** block with one sample input for each field that the formula reads. Type a value for each field. A field that a condition also uses is typed once. The existing **Sample input** is the value of the rule's own target; do not type it again. For a header `sum()`, `min()` or `max()`, one value stands for one row. The preview shows the working, for example `0.515 × 12 = 6.18` or `sum(74.16) = 74.16`, and the calculated value. On a failure it shows the reason, and the value stays unchanged. The rule test shows the calculated value or the failure reason. When the rule scope changes, DocBits clears a formula that reads fields the new scope cannot use.
+
+**Example:** Table column **INVOICE\_TABLE / UNIT\_PRICE** · only when _row.PACK\_CONTENT is greater than 1_ · **Calculate** `row.UNIT_PRICE * row.PACK_CONTENT` · **Round to decimals** 2 · **Run only once per document**. Sample: `0.515 × 12 = 6.18`. See [Calculate the price per package](./#calculate-the-price-per-package).
+
 {% hint style="info" %}
 **Reformat date** expects the date as DocBits stores it internally (`YYYY-MM-DD`). Apply it to the field itself, not to a text that already contains a formatted date.
 {% endhint %}
@@ -182,6 +216,7 @@ The live preview runs the rule on a sample while you build it:
 
 * **Sample input** — type a value as it would come from the document. For table rules, enter the number of extracted rows (**Sample table**) and values for the fields that new rows read (**Row source values**).
 * **Condition values** — for rules with a condition, type the values of the condition fields. The preview shows **Conditions match — rule runs** or **Conditions do not match — rule is skipped**.
+* **Calculate samples** — for a rule with a **Calculate** step, **Formula reads** shows one input for each field that the formula reads. Type each value once; a field that a condition also uses is typed once. For a header `sum()`, `min()` or `max()`, one value stands for one row. The step shows the working (for example `0.515 × 12 = 6.18`) and the result. On a failure it shows the reason, and the value stays unchanged.
 * Below, you see the value after **every step** and the final result that would be written ("invoice\_id → INV-230620-03A", or "unchanged").
 
 **Spaces in sample values:** `·` below represents one ordinary space. The markers make the input readable; enter actual spaces in **Sample input**.
@@ -231,6 +266,12 @@ Table column **INVOICE\_TABLE / ITEM\_NUMBER** · always · Affix: strip prefix 
 
 If the invoice writes `Art.-Nr. ab-12/3` and the purchase order has `AB123`, the lines do not match. The rule brings the invoice value into the form of the purchase order. Check the form that your purchase orders use and adapt the steps.
 
+### Calculate the price per package
+
+Table column **INVOICE\_TABLE / UNIT\_PRICE** · only when _row.PACK\_CONTENT is greater than 1_ · **Calculate** `row.UNIT_PRICE * row.PACK_CONTENT` · **Round to decimals** 2 · **Run only once per document** on.
+
+Sample: `0.515 × 12 = 6.18`. The line's unit price becomes `6.18`, and purchase order matching uses the new value. A second save does not multiply again, because the rule runs once per document.
+
 ### More examples
 
 | Goal                                             | Scope                                            | Condition                                 | Steps                                                   |
@@ -270,12 +311,15 @@ DocBits does not stop at the first matching rule. **Every rule whose condition m
 
 * If the condition of a rule cannot be evaluated, the rule counts as **not matching** and is skipped; the error is written to the logs.
 * If a regular expression in an **Extract** or **Find & replace** step takes too long, DocBits stops it and leaves the value **unchanged**.
+* If a **Calculate** step cannot use its input — an empty field, a non-numeric field or a division by zero — the value stays **unchanged**. DocBits writes the reason to the rule execution log even when **Log execution** is off.
 
 ### Run once and idempotency
 
 Most steps give the same result when they run on their own output — trimming a trimmed value, mapping `PCE` again, adding a prefix that is already there. These rules can safely run on every save.
 
 The current editor treats **Take a slice**, **Extract** and **Find & replace** as position-dependent steps and requires **Read from another field**, so their input stays separate from the target. **Run only once per document** does not remove this restriction. Where the requirement is a conditional prefix replacement, use the [two Affix steps in the PO prefix example](correct-po-number-ocr-error.md).
+
+**Calculate** can change its own input: a formula that reads its target field multiplies or adds again on every save. DocBits therefore refuses to save such a formula unless **Run only once per document** is on. A **Field group** rule has no run-once option, so a group formula that reads its own field is always refused; the field cannot be calculated from itself.
 
 ## Transformation rules and purchase order matching
 
@@ -286,6 +330,7 @@ Rules run **before** purchase order matching, so they can prepare exactly what t
 | The purchase order number in the header | copy it from another field, extract it from a text, remove prefixes and leading zeros | [Fill the purchase order from the invoice number field](./#fill-the-purchase-order-from-the-invoice-number-field) |
 | The item numbers of the lines           | strip prefixes, remove special characters, unify the case                             | [Make item numbers comparable](./#make-item-numbers-comparable-for-purchase-order-matching)                       |
 | The unit codes                          | map the supplier's codes to yours                                                     | [Map unit codes](./#map-unit-codes)                                                                               |
+| The unit prices of the lines            | calculate a price per package from the price per piece and the pack content            | [Calculate the price per package](./#calculate-the-price-per-package)                                             |
 | The number of lines                     | collapse the lines into one total line                                                | [One total line](./#one-total-line-for-a-supplier-matched-on-the-total)                                           |
 
 Table rules and column rules change what the PO matcher sees:
@@ -296,7 +341,7 @@ Table rules and column rules change what the PO matcher sees:
 
 ## Logs
 
-With **Log execution** on, every application of the rule is written to **Document Types → (document type) → Logs**, with the outcome (applied, no change, skipped), the document and — for skipped rules — the condition trace that explains why. See [Rule Execution Logs](../rule-execution-logs.md) and [Read the condition trace](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
+With **Log execution** on, every application of the rule is written to **Document Types → (document type) → Logs**, with the outcome (applied, no change, skipped), the document and — for skipped rules — the condition trace that explains why. A failed **Calculate** step writes its reason even when **Log execution** is off. See [Rule Execution Logs](../rule-execution-logs.md) and [Read the condition trace](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
 
 ## Best practices
 

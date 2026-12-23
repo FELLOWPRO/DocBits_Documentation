@@ -8,6 +8,10 @@
 在测试用户通过 SSO 成功登录之前，请保留现有的管理员登录方式。错误的配置可能导致用户无法登录。
 {% endhint %}
 
+{% hint style="success" %}
+**推荐：** 让助手引导您完成。它会显示每个值，检查提供商的文件，等待一次测试登录，并帮助您加强登录安全：[使用 Settings Assistant 设置 SSO](set-up-sso-with-the-assistant.md)。
+{% endhint %}
+
 ## 选择您的身份提供商
 
 | 您的身份提供商 | 指南 |

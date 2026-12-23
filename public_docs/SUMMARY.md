@@ -184,6 +184,7 @@
       * [API 调用与示例](administration-and-setup/settings/global-settings/integration/api-calls-and-examples.md)
       * [API 密钥管理](administration-and-setup/settings/global-settings/integration/api-key-management.md)
       * [配置单点登录（SSO）](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md)
+        * [使用 Settings Assistant 设置 SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)
         * [V1](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v1.md)
         * [V2：Infor OS Portal SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v2.md)
         * [Azure 单点登录](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/azure-sso.md)

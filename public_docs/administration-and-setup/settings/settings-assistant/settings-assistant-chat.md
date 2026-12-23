@@ -153,6 +153,7 @@
 | 从目录创建未激活的验证规则 | 打开 **Custom Validation Rules** 并描述该检查 |
 | 创建未激活的转换规则 | “创建一条从供应商增值税号中删除连字符的规则” |
 | 关闭或删除导入连接 | 使用发现卡片中的按钮 |
+| 逐步设置 SSO 并加强登录安全 | “设置 SSO”。参见[使用 Settings Assistant 设置 SSO](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)。 |
 
 关闭文档类型、删除字段和删除导入连接会影响正在运行的处理。请反复检查预览。删除导入连接无法撤销，对于其他更改，也不要假定会提供 **Undo**。
 

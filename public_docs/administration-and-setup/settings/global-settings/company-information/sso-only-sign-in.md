@@ -9,6 +9,7 @@
 ## 开始之前
 
 * 为贵组织设置 SAML，并先用一位用户进行测试。参见[配置单点登录（SSO）](../integration/configuring-single-sign-on-sso/README.md)。如果没有 SAML 配置，DocBits 会拒绝此限制。
+* 希望有引导？助手会带您完成设置，并可一次切换多位用户：[使用 Settings Assistant 设置 SSO](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)。
 * 至少保留一位无需 SSO 即可登录的管理员。DocBits 不允许限制最后一位这样的管理员。
 * 您不能限制自己的账户，也不能限制同时属于其他组织的用户。贵组织的子组织不算作其他组织。
 
@@ -44,6 +45,7 @@
 
 ## 受限用户会看到什么
 
+* 他们在登录页面点击 **使用 SSO 登录**，然后输入工作邮箱地址。DocBits 会将他们转到您的身份提供商。
 * 如果他们尝试使用密码登录，DocBits 会提示他们使用 SSO。
 * 如果他们请求重置密码，则会改为收到一封包含 SSO 登录链接的电子邮件。
 

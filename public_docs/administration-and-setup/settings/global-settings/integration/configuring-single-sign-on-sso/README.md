@@ -36,6 +36,7 @@ Connectez-vous à DocBits en tant qu'administrateur et ouvrez **Paramètres → 
 ## Recommandations
 
 * **Conservez une connexion d'administrateur fonctionnelle** pendant que vous configurez et testez le SSO, et testez avec un utilisateur affecté avant de basculer tout le monde.
+* **Limitez les utilisateurs au SSO** une fois qu'il fonctionne, s'ils ne doivent plus utiliser de mot de passe DocBits. Voir [Connexion SSO uniquement](../../company-information/sso-only-sign-in.md).
 * **Surveillez l'expiration du certificat et des métadonnées** chez votre fournisseur d'identité. Lorsque le certificat est renouvelé, exportez les nouvelles métadonnées et importez-les de nouveau sous Identity Service Provider Settings.
 * **Traitez les certificats et les métadonnées comme confidentiels** et conservez-les à un endroit accessible uniquement aux administrateurs.
 * **Consignez les modifications** des paramètres SSO (qui, quand, quel fichier de métadonnées) afin de pouvoir revenir à la configuration précédente si nécessaire.

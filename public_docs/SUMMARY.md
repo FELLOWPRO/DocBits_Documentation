@@ -163,6 +163,7 @@
     * [Assistant de paramètres : ce que peut faire le chat](administration-and-setup/settings/settings-assistant/settings-assistant-chat.md)
       * [Définir la couleur de l'application dans les paramètres de l'entreprise](administration-and-setup/settings/global-settings/company-information/defining-app-color-in-company-settings.md)
       * [Authentification à deux facteurs (Admin)](administration-and-setup/settings/global-settings/company-information/two-factor-authentication.md)
+      * [Connexion SSO uniquement](administration-and-setup/settings/global-settings/company-information/sso-only-sign-in.md)
     * [Groupes, utilisateurs et autorisations](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md)
       * [Utilisateurs](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/README.md)
         * [Modification des détails de l'utilisateur](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/modifying-user-details.md)

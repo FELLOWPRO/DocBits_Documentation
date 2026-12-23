@@ -168,6 +168,7 @@
       * [公司偏好](administration-and-setup/settings/global-settings/company-information/company-preferences.md)
       * [定义应用程序颜色](administration-and-setup/settings/global-settings/company-information/defining-app-color-in-company-settings.md)
       * [双重身份验证（管理员）](administration-and-setup/settings/global-settings/company-information/two-factor-authentication.md)
+      * [仅限单点登录](administration-and-setup/settings/global-settings/company-information/sso-only-sign-in.md)
     * [用户组、用户和权限](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md)
       * [用户](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/README.md)
         * [修改用户详细信息](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/modifying-user-details.md)

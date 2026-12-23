@@ -153,6 +153,7 @@ Se o valor mudou desde que você abriu a caixa de diálogo, você vê _Essa conf
 | Criar uma regra de validação inativa a partir de um catálogo | Abra **Custom Validation Rules** e descreva a verificação |
 | Criar uma regra de transformação inativa | «Crie uma regra que remova os hífenes do NIF do fornecedor» |
 | Desligar ou excluir uma conexão de importação | Use os botões no cartão de deteção |
+| Configurar o SSO e proteger o início de sessão, passo a passo | "Configurar o SSO". Consulte [Configurar o SSO com o Assistente de Configurações](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Desligar um tipo de documento, excluir um campo e excluir uma conexão de importação afetam o processamento em produção. Verifique a pré-visualização duas vezes. Excluir uma conexão de importação não pode ser desfeito e, nas outras alterações, não parta do princípio de que **Undo** é oferecido.
 

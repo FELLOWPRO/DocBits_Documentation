@@ -179,6 +179,7 @@
       * [Chamadas de API e Exemplos](administration-and-setup/settings/global-settings/integration/api-calls-and-examples.md)
       * [Gestão de chaves API](administration-and-setup/settings/global-settings/integration/api-key-management.md)
       * [Configurar o início de sessão único (SSO)](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md)
+        * [Configurar o SSO com o Assistente de Configurações](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)
         * [V1](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v1.md)
         * [V2](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v2.md)
         * [SSO do Azure](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/azure-sso.md)

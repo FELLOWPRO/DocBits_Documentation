@@ -8,6 +8,10 @@ Precisa de acesso de administrador ao DocBits e ao seu fornecedor de identidade.
 Mantenha disponível um início de sessão de administrador existente até um usuário de teste ter iniciado sessão com sucesso através do SSO. Uma configuração errada pode impedir os usuários de iniciar sessão.
 {% endhint %}
 
+{% hint style="success" %}
+**Recomendado:** deixe o assistente guiá-lo. Mostra cada valor, verifica o ficheiro do fornecedor, aguarda um início de sessão de teste e ajuda a proteger o início de sessão: [Configurar o SSO com o Assistente de Configurações](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Escolher o seu fornecedor de identidade
 
 | O seu fornecedor de identidade | Guia |

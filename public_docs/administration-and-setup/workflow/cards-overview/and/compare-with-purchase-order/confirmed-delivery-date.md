@@ -21,8 +21,8 @@ Cette carte compare les dates de livraison confirmées figurant sur les factures
 
 ## **Fonctionnement**
 
-* **Date Comparison:** Le système compare la date de livraison confirmée de la facture ou du document d'expédition avec la date de livraison acceptée dans la table de recherche des données de base indiquée.
-* **Action Execution:** Selon le résultat de la comparaison, la carte peut déclencher des actions suivantes, comme des notifications.
+* **Comparaison des dates :** Le système compare la date de livraison confirmée de la facture ou du document d'expédition avec la date de livraison acceptée dans la table de recherche des données de base indiquée.
+* **Exécution de l'action :** Selon le résultat de la comparaison, la carte peut déclencher des actions suivantes, comme des notifications.
 
 ## **Configuration**
 

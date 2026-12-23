@@ -9,6 +9,7 @@ You decide this per user. All other users keep their current ways to sign in, so
 ## Before you start
 
 * Set up SAML for your organisation and test it with one user. See [Configuring Single Sign-On (SSO)](../integration/configuring-single-sign-on-sso/README.md). Without a SAML configuration, DocBits refuses the restriction.
+* Prefer to be guided? The assistant takes you through the set-up and can switch several users at once: [Set Up SSO with the Settings Assistant](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md).
 * Keep at least one administrator who can sign in without SSO. DocBits does not let you restrict the last one.
 * You cannot restrict your own account, or a user who also belongs to another organisation. Sub-organisations of your own organisation do not count as another organisation.
 
@@ -44,6 +45,7 @@ The switch does not change existing users.
 
 ## What restricted users see
 
+* They click **Sign in with SSO** on the sign-in page and enter their work e-mail address. DocBits takes them to your identity provider.
 * If they try to sign in with a password, DocBits tells them to use SSO.
 * If they request a password reset, they receive an e-mail with a link to the SSO sign-in instead.
 

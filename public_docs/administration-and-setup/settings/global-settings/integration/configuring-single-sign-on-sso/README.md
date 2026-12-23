@@ -8,6 +8,10 @@ You need administrator access to DocBits and to your identity provider. Only Doc
 Keep an existing administrator sign-in available until a test user has signed in through SSO successfully. A wrong configuration can prevent users from signing in.
 {% endhint %}
 
+{% hint style="success" %}
+**Recommended:** let the assistant guide you. It shows every value, checks the provider's file, waits for a test sign-in and helps you to secure the sign-in: [Set Up SSO with the Settings Assistant](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Choose your identity provider
 
 | Your identity provider | Guide |

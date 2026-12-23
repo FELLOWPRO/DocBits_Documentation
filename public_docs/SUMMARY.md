@@ -190,6 +190,7 @@
       * [API Calls and Examples](administration-and-setup/settings/global-settings/integration/api-calls-and-examples.md)
       * [API Key Management](administration-and-setup/settings/global-settings/integration/api-key-management.md)
       * [Configuring Single Sign-On (SSO)](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md)
+        * [Set Up SSO with the Settings Assistant](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)
         * [V1](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v1.md)
         * [V2](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v2.md)
         * [Microsoft Entra SSO](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/azure-sso.md)

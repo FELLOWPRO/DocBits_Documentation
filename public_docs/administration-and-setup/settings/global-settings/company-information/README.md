@@ -21,6 +21,7 @@ The colour of the interface (App-Color) and the subscription plan are **not** pa
 | E-mail domains | Which sign-ins are assigned to this organisation automatically | below |
 | Release Channel | Hotfixes only (Vesta) or new features after every release (Nova) | below |
 | Two-factor authentication | Require a second sign-in factor for all members | [Two-Factor Authentication (Admin)](two-factor-authentication.md) |
+| SSO-only sign-in | Restrict new SSO users to single sign-on | [SSO-Only Sign-In](sso-only-sign-in.md) |
 | Assistants | Switches for the Settings assistant, the Validation assistant and the explainer voice-over | [Settings Assistant](../../settings-assistant/README.md) |
 
 ## Company information

@@ -36,6 +36,7 @@ Sign in to DocBits as an administrator and open **Settings → System & Administ
 ## Recommendations
 
 * **Keep a working administrator sign-in** while you configure and test SSO, and test with one assigned user before switching everybody.
+* **Restrict users to SSO** once it works, if they should no longer use a DocBits password. See [SSO-Only Sign-In](../../company-information/sso-only-sign-in.md).
 * **Watch the certificate and metadata expiry** at your identity provider. When the certificate is renewed, export the new metadata and import it again under Identity Service Provider Settings.
 * **Treat certificates and metadata as confidential** and store them where only administrators can reach them.
 * **Write down changes** to the SSO settings (who, when, which metadata file) so that you can return to the previous configuration if necessary.

@@ -8,6 +8,10 @@ Servono l'accesso amministrativo a DocBits e al tuo identity provider. Solo gli 
 Mantieni disponibile un accesso amministrativo esistente finché un utente di prova non ha effettuato correttamente l'accesso tramite SSO. Una configurazione errata può impedire agli utenti di accedere.
 {% endhint %}
 
+{% hint style="success" %}
+**Consigliato:** lasciati guidare dall'assistente. Mostra ogni valore, controlla il file del provider, attende un accesso di prova e ti aiuta a rendere più sicuro l'accesso: [Configurare l’SSO con il Settings Assistant](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Scegliere il proprio identity provider
 
 | Il tuo identity provider | Guida |

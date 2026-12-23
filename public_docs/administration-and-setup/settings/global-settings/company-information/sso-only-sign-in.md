@@ -9,6 +9,7 @@ Lo decidi per ogni utente. Tutti gli altri mantengono i metodi di accesso attual
 ## Prima di iniziare
 
 * Configura SAML per la tua organizzazione e provalo con un utente. Vedi [Configurazione del Single Sign-On (SSO)](../integration/configuring-single-sign-on-sso/README.md). Senza una configurazione SAML, DocBits rifiuta la limitazione.
+* Preferisci essere guidato? L'assistente ti accompagna nella configurazione e può convertire più utenti in una volta: [Configurare l’SSO con il Settings Assistant](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md).
 * Mantieni almeno un amministratore che possa accedere senza SSO. DocBits non consente di limitare l'ultimo.
 * Non puoi limitare il tuo account, né un utente che appartiene anche a un'altra organizzazione. Le sotto-organizzazioni della tua organizzazione non contano come un'altra organizzazione.
 
@@ -44,6 +45,7 @@ L'interruttore non modifica gli utenti esistenti.
 
 ## Che cosa vedono gli utenti limitati
 
+* Fanno clic su **Accedi con SSO** nella pagina di accesso e inseriscono il proprio indirizzo e-mail aziendale. DocBits li porta al tuo identity provider.
 * Se provano ad accedere con una password, DocBits li invita a usare l'SSO.
 * Se richiedono la reimpostazione della password, ricevono invece un'e-mail con un link all'accesso SSO.
 

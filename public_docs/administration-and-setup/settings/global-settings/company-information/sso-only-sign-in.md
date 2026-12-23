@@ -9,6 +9,7 @@ Usted lo decide para cada usuario. Los demás conservan sus formas actuales de i
 ## Antes de empezar
 
 * Configure SAML para su organización y pruébelo con un usuario. Consulte [Configurar el inicio de sesión único (SSO)](../integration/configuring-single-sign-on-sso/README.md). Sin una configuración SAML, DocBits rechaza la restricción.
+* ¿Prefiere una guía? El asistente le acompaña en la configuración y puede cambiar varios usuarios a la vez: [Configurar SSO con el Settings Assistant](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md).
 * Mantenga al menos un administrador que pueda iniciar sesión sin SSO. DocBits no permite restringir al último.
 * No puede restringir su propia cuenta ni a un usuario que también pertenezca a otra organización. Las suborganizaciones de su propia organización no cuentan como otra organización.
 
@@ -44,6 +45,7 @@ El interruptor no modifica a los usuarios existentes.
 
 ## Qué ven los usuarios restringidos
 
+* Hacen clic en **Iniciar sesión con SSO** en la página de inicio de sesión e introducen su dirección de correo electrónico profesional. DocBits los lleva a su proveedor de identidad.
 * Si intentan iniciar sesión con una contraseña, DocBits les indica que usen el SSO.
 * Si solicitan restablecer la contraseña, reciben en su lugar un correo electrónico con un enlace al inicio de sesión SSO.
 

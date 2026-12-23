@@ -9,6 +9,7 @@ Decydujesz o tym osobno dla każdego użytkownika. Pozostali zachowują dotychcz
 ## Zanim zaczniesz
 
 * Skonfiguruj SAML dla swojej organizacji i przetestuj go z jednym użytkownikiem. Zobacz [Konfigurowanie jednokrotnego logowania (SSO)](../integration/configuring-single-sign-on-sso/README.md). Bez konfiguracji SAML DocBits odrzuca ograniczenie.
+* Wolisz prowadzenie krok po kroku? Asystent przeprowadzi Cię przez konfigurację i może przełączyć wielu użytkowników naraz: [Konfigurowanie SSO za pomocą Settings Assistant](../integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md).
 * Zachowaj co najmniej jednego administratora, który może logować się bez SSO. DocBits nie pozwala ograniczyć ostatniego.
 * Nie możesz ograniczyć własnego konta ani użytkownika, który należy także do innej organizacji. Podorganizacje Twojej organizacji nie są traktowane jako inna organizacja.
 
@@ -44,6 +45,7 @@ Przełącznik nie zmienia istniejących użytkowników.
 
 ## Co widzą ograniczeni użytkownicy
 
+* Na stronie logowania klikają **Zaloguj się za pomocą SSO** i podają służbowy adres e-mail. DocBits przekierowuje ich do Twojego dostawcy tożsamości.
 * Jeśli spróbują zalogować się hasłem, DocBits poinformuje ich, że mają użyć SSO.
 * Jeśli poproszą o zresetowanie hasła, otrzymają zamiast tego wiadomość e-mail z linkiem do logowania SSO.
 

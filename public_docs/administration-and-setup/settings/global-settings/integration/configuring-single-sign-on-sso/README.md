@@ -8,6 +8,10 @@ Potrzebujesz dostępu administratora do DocBits i do dostawcy tożsamości. Sekc
 Zachowaj dostępne dotychczasowe logowanie administratora, dopóki użytkownik testowy nie zaloguje się pomyślnie przez SSO. Błędna konfiguracja może uniemożliwić użytkownikom logowanie.
 {% endhint %}
 
+{% hint style="success" %}
+**Zalecane:** pozwól, aby poprowadził Cię asystent. Pokazuje każdą wartość, sprawdza plik dostawcy, czeka na logowanie testowe i pomaga zabezpieczyć logowanie: [Konfigurowanie SSO za pomocą Settings Assistant](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Wybierz swojego dostawcę tożsamości
 
 | Twój dostawca tożsamości | Przewodnik |

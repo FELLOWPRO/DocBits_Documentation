@@ -32,4 +32,4 @@
 
 * 一张发票列出的确认交货日期为六月 10 日，而主数据查找表指定已接受交货日期为六月 15 日。使用 **Is Not** 运算符时，卡片会将差异标记出来以供审核，让物流团队调查原因并相应调整计划。
 
-**相关指南** · [明确容差和 PO 参考方向](../../../workflow-learning-path/tolerances-and-po.md) · [PO Matching 卡片 - 完整指南](../../po-matching-complete-guide.md)
+**相关指南** · [明确容差和 PO 参考方向](../../../masterclass/tolerances-and-po.md) · [PO Matching 卡片 - 完整指南](../../po-matching-complete-guide.md)

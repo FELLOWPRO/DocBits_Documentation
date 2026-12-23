@@ -8,6 +8,10 @@ Vous avez besoin d'un accès administrateur à DocBits et à votre fournisseur d
 Conservez une connexion d'administrateur existante disponible jusqu'à ce qu'un utilisateur de test se soit connecté avec succès via SSO. Une configuration erronée peut empêcher les utilisateurs de se connecter.
 {% endhint %}
 
+{% hint style="success" %}
+**Recommandé :** laissez l'assistant vous guider. Il affiche chaque valeur, vérifie le fichier du fournisseur, attend une connexion de test et vous aide à sécuriser la connexion : [Configurer le SSO avec l’assistant de paramètres](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Choisir votre fournisseur d'identité
 
 | Votre fournisseur d'identité | Guide |

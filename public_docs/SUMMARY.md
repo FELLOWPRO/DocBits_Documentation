@@ -179,6 +179,7 @@
       * [Appels API et Exemples](administration-and-setup/settings/global-settings/integration/api-calls-and-examples.md)
       * [Gestion des clés API](administration-and-setup/settings/global-settings/integration/api-key-management.md)
       * [Configurer l’authentification unique (SSO)](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md)
+        * [Configurer le SSO avec l’assistant de paramètres](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md)
         * [V1 : SSO Infor Ming.le Portal](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v1.md)
         * [V2 : SSO du portail Infor OS Portal](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/v2.md)
         * [SSO Azure](administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration/azure-sso.md)

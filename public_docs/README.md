@@ -27,7 +27,7 @@ Do OCR/IDP à lógica de negócio, aprovações e Advanced Workflows.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/pt.mp4" %}
 
-*90 segundos · FullHD (1920 × 1080) · De OCR e IDP à automatização completa*
+*90 segundos · FullHD · De OCR e IDP à automatização completa*
 
 [Vídeo com legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/pt.html) · [Ler transcrição](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/pt-transcript.md) · [Descarregar vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/pt.mp4)
 

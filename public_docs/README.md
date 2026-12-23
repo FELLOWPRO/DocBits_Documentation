@@ -65,7 +65,7 @@ A seguir, um resumo de seus recursos e benefícios exclusivos:
    * Integra-se perfeitamente aos sistemas Infor IDM (Intelligent Document Management) e Infor ERP (Enterprise Resource Planning), incluindo [M3](infor-integration-and-configuration/importing-customer-master-data/m3) e [LN](infor-integration-and-configuration/importing-customer-master-data/ln).
    * Oferece suporte à importação de dados por [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email) ou conexão [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e à exportação para os módulos de ERP relevantes.
 7. **Interface fácil de usar**
-   * [Pesquisa rápida](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Ecrã de validação](end-user-and-partner-section/end-user-section/validation-screen/README.md)
+   * [Pesquisa rápida](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Validation Screen](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Solução em nuvem segura**
    * [Armazenamento por região](security/data-storage-and-retention.md)
    * Facilita a migração a partir de soluções legadas.

@@ -21,6 +21,25 @@ This page complements [Transformation Rules](README.md). The overview explains w
 
 Inputs and results below were verified with the server-side test of the rule editor. Such a test does not change saved documents.
 
+### Calculate a value from a formula
+
+The **Calculate** step sets a header field, a table column or a field-group field from a plain arithmetic formula. The formula accepts numbers with a dot decimal separator, brackets, a unary minus and the operators `+`, `-`, `*` and `/`. It reads `row.` columns, `header.` fields, `doc.` attributes and, in a field group, `group.` fields. It uses `default()`, `coalesce()` and, for a header target, `sum()`, `min()` and `max()`. The rule runs only when its **Only when** conditions match.
+
+| Case | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| Formula `row.UNIT_PRICE * row.PACK_CONTENT`, 2 decimals | `0.515` and `12` | `6.18` | The preview shows the working as `0.515 × 12 = 6.18`. |
+| Round to decimals 2 | `1.005` | `1.01` | DocBits rounds half away from zero: `-1.005` becomes `-1.01`. |
+| Round to decimals 0 to 6 | 2 decimals (default) | `6.18` | Set the decimals for each step from 0 to 6. The default is 2. |
+| Valid result of zero | `1 - 1` | `0` | A result of `0` from valid numbers is written. |
+| Empty field | `row.QUANTITY` is empty | unchanged | The reason in the log names the empty field. |
+| Non-numeric field | `ABC` in `row.UNIT_PRICE` | unchanged | The reason in the log names the non-numeric field. |
+| Division by zero | `row.AMOUNT / row.QUANTITY` with `row.QUANTITY` = `0` | unchanged | The reason in the log names the division by zero. |
+| Header `sum(row.LINE_TOTAL)` | `74.16`, empty, `ABC` | `74.16` | Empty and non-numeric rows are skipped. The step fails only when no row has a number; `min()` and `max()` work the same way. |
+
+The preview shows one sample input for each field that the formula reads. A field that a condition uses is typed once. For a header `sum()`, `min()` or `max()`, one value stands for one row.
+
+A formula that reads its own target field cannot be saved unless **Run only once per document** is on. The message names the field and the option. A **Field group** rule has no run-once option, so a group formula that reads its own field is refused: the field cannot be calculated from itself.
+
 ### Change case, Trim and Sanitise
 
 | Step | Input | Result | Watch out |
@@ -178,7 +197,7 @@ Choose a scope, configure source and target, and verify the result.
 
 ## Limits
 
-Transformation rules do not run OCR again, do not convert units or currencies mathematically, do not aggregate arbitrary table lines and do not complete an ERP posting. Routing is limited to the sub-organisation. A preview, a saved value, a PO match and an ERP receipt are separate checks.
+Transformation rules do not run OCR again and do not complete an ERP posting. The **Calculate** step does only the arithmetic that you write; it does not know units, currencies or exchange rates. A header `sum()`, `min()` or `max()` reads only the table that the validation screen shows. Routing is limited to the sub-organisation. A preview, a saved value, a PO match and an ERP receipt are separate checks.
 
 ## Training document
 

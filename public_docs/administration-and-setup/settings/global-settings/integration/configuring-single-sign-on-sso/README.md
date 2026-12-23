@@ -36,6 +36,7 @@ Meld u als beheerder aan bij DocBits en open **Settings → System & Administrat
 ## Aanbevelingen
 
 * **Houd een werkende beheerdersaanmelding beschikbaar** terwijl u SSO configureert en test, en test met één toegewezen gebruiker voordat u iedereen overzet.
+* **Beperk gebruikers tot SSO** zodra het werkt, als ze geen DocBits-wachtwoord meer mogen gebruiken. Zie [Aanmelden alleen via SSO](../../company-information/sso-only-sign-in.md).
 * **Let op de vervaldatum van certificaat en metadata** bij uw identiteitsprovider. Exporteer na vernieuwing van het certificaat de nieuwe metadata en importeer die opnieuw onder Identity Service Provider Settings.
 * **Behandel certificaten en metadata als vertrouwelijk** en bewaar ze op een plek die alleen beheerders kunnen bereiken.
 * **Leg wijzigingen vast** aan de SSO-instellingen (wie, wanneer, welk metadatabestand), zodat u zo nodig kunt terugkeren naar de vorige configuratie.

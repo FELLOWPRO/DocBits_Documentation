@@ -163,6 +163,7 @@
       * [Bedrijfsvoorkeuren](administration-and-setup/settings/global-settings/company-information/company-preferences.md)
       * [Het definiëren van App-kleur in Bedrijfsinstellingen](administration-and-setup/settings/global-settings/company-information/defining-app-color-in-company-settings.md)
       * [Twee-factor-authenticatie (Admin)](administration-and-setup/settings/global-settings/company-information/two-factor-authentication.md)
+      * [Aanmelden alleen via SSO](administration-and-setup/settings/global-settings/company-information/sso-only-sign-in.md)
     * [Groepen, gebruikers en machtigingen](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md)
       * [Gebruikers](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/README.md)
         * [Gebruikersgegevens wijzigen](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/modifying-user-details.md)

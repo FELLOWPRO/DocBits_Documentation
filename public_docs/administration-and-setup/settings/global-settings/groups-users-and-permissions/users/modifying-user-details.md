@@ -16,6 +16,7 @@ Use esta página para alterar os dados ou os direitos de um usuário, desativar 
    | **E-mail** | Somente leitura. O endereço de e-mail não pode ser alterado. |
    | **Senha** e **Confirme sua senha** | Opcionais. Preencha-os apenas se quiser definir uma nova senha para o usuário. A senha precisa de pelo menos 8 caracteres, com uma letra minúscula, uma maiúscula, um dígito e um caractere especial; a caixa de diálogo mostra que regras estão cumpridas e avisa se as duas entradas não coincidirem. Uma nova senha definida aqui encerra as sessões atuais do usuário. |
    | **Conta ativa** | Desligue-a para impedir o usuário de fazer login sem excluir a conta. |
+   | **Só é possível fazer login através do SSO (Single Sign-On).** | Restringe o usuário ao seu provedor de identidade e desativa o login com senha. Consulte [Login somente com SSO](../../company-information/sso-only-sign-in.md). |
    | **Administrador** | Concede direitos de administrador: acesso a todas as configurações e à gestão de usuários. Marcar **Administrador do sistema** define-o automaticamente. |
    | **Administrador do sistema** | A única conta que o DocBits usa para ações automáticas. Se a organização já tiver uma, o DocBits recusa uma segunda. Não pode alterar isto para a sua própria conta. Consulte [Privilégios de Administrador](admin-privileges.md#administrador-vs-administrador-do-sistema). |
 

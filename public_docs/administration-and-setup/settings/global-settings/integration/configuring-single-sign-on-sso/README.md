@@ -36,6 +36,7 @@ Inicie sessão no DocBits como administrador e abra **Configurações → Sistem
 ## Recomendações
 
 * **Mantenha um início de sessão de administrador funcional** enquanto configura e testa o SSO, e teste com um usuário atribuído antes de mudar todos.
+* **Restrinja os usuários ao SSO** quando ele estiver funcionando, se não devem mais usar uma senha do DocBits. Consulte [Login somente com SSO](../../company-information/sso-only-sign-in.md).
 * **Acompanhe a validade do certificado e dos metadados** no seu fornecedor de identidade. Quando o certificado for renovado, exporte os novos metadados e importe-os novamente em Configurações do Provedor de Serviços de Identidade.
 * **Trate certificados e metadados como confidenciais** e guarde-os onde apenas os administradores lhes possam aceder.
 * **Registe as alterações** às configurações de SSO (quem, quando, que arquivo de metadados) para poder voltar à configuração anterior, se necessário.

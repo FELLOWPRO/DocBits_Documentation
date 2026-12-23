@@ -21,6 +21,7 @@ A cor da interface (App-Color) e o plano de assinatura **não** fazem mais parte
 | Domínios de e-mail | Quais logins são atribuídos automaticamente a esta organização | abaixo |
 | Canal de lançamento | Apenas correções urgentes (Vesta) ou novos recursos a cada lançamento (Nova) | abaixo |
 | Autenticação de dois fatores | Exigir um segundo fator de login de todos os membros | [Autenticação de Dois Fatores (Admin)](two-factor-authentication.md) |
+| Login somente com SSO | Restringir novos usuários de SSO ao Single Sign-On | [Login somente com SSO](sso-only-sign-in.md) |
 | Assistentes | Chaves do Assistente de configurações, do Assistente de validação e da narração dos vídeos explicativos | [Assistente de Configurações](../../settings-assistant/README.md) |
 
 ## Informações da empresa

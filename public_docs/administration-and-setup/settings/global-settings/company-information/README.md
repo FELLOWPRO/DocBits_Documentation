@@ -21,6 +21,7 @@ Die Farbe der Oberfläche (App-Farbe) und der Abonnement-Plan gehören **nicht**
 | E-Mail-Domains | Welche Anmeldungen dieser Organisation automatisch zugeordnet werden | weiter unten |
 | Release-Kanal | Nur Hotfixes (Vesta) oder neue Funktionen nach jedem Release (Nova) | weiter unten |
 | Zwei-Faktor-Authentifizierung | Einen zweiten Anmeldefaktor für alle Mitglieder verlangen | [Zwei-Faktor-Authentifizierung (Admin)](two-factor-authentication.md) |
+| Anmeldung nur per SSO | Neue SSO-Benutzer auf Single Sign-On beschränken | [Anmeldung nur per SSO](sso-only-sign-in.md) |
 | Assistenten | Schalter für den Einstellungsassistenten, den Validierungsassistenten und die Sprachausgabe der Erklärvideos | [Einstellungsassistent](../../settings-assistant/README.md) |
 
 ## Unternehmensinformationen

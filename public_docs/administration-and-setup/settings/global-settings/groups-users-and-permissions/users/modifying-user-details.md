@@ -16,6 +16,7 @@ Auf dieser Seite ändern Sie Daten oder Rechte eines Benutzers, schalten ein Kon
    | **E-Mail** | Nur lesbar. Die E-Mail-Adresse lässt sich nicht ändern. |
    | **Passwort** und **Passwort bestätigen** | Optional. Füllen Sie sie nur aus, wenn Sie ein neues Passwort für den Benutzer setzen möchten. Das Passwort benötigt mindestens 8 Zeichen mit einem Kleinbuchstaben, einem Großbuchstaben, einer Ziffer und einem Sonderzeichen; der Dialog zeigt, welche Regeln erfüllt sind, und warnt, wenn beide Eingaben nicht übereinstimmen. Ein hier gesetztes neues Passwort beendet die aktuellen Sitzungen des Benutzers. |
    | **Konto aktiv** | Schalten Sie es aus, um dem Benutzer die Anmeldung zu verwehren, ohne das Konto zu löschen. |
+   | **Darf sich nur per SSO anmelden** | Beschränkt den Benutzer auf Ihren Identitätsanbieter und schaltet die Anmeldung mit Passwort ab. Siehe [Anmeldung nur per SSO](../../company-information/sso-only-sign-in.md). |
    | **Administrator** | Erteilt Administratorrechte: Zugriff auf alle Einstellungen und die Benutzerverwaltung. Mit **System-Administrator** wird es automatisch gesetzt. |
    | **System-Administrator** | Das einzige Konto, das DocBits für automatische Aktionen nutzt. Hat die Organisation bereits eines, lehnt DocBits ein zweites ab. Für das eigene Konto lässt sich dies nicht ändern. Siehe [Admin-Privilegien](admin-privileges.md#admin-vs-system-admin). |
 

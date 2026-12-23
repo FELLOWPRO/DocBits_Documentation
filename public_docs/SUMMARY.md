@@ -163,6 +163,7 @@
       * [Unternehmenspräferenzen](administration-and-setup/settings/global-settings/company-information/company-preferences.md)
       * [Definieren der App-Farbe in den Unternehmens-Einstellungen](administration-and-setup/settings/global-settings/company-information/defining-app-color-in-company-settings.md)
       * [Zwei-Faktor-Authentifizierung (Admin)](administration-and-setup/settings/global-settings/company-information/two-factor-authentication.md)
+      * [Anmeldung nur per SSO](administration-and-setup/settings/global-settings/company-information/sso-only-sign-in.md)
     * [Gruppen, Benutzer und Berechtigungen](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md)
       * [Benutzer](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/README.md)
         * [Benutzerdetails bearbeiten](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/modifying-user-details.md)

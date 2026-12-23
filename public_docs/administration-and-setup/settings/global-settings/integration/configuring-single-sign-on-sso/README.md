@@ -36,6 +36,7 @@ Zaloguj się do DocBits jako administrator i otwórz **Settings → System & Adm
 ## Zalecenia
 
 * **Zachowaj działające logowanie administratora** podczas konfigurowania i testowania SSO i przetestuj je na jednym przypisanym użytkowniku, zanim przełączysz wszystkich.
+* **Ogranicz użytkowników do SSO**, gdy już działa, jeśli nie mają dłużej używać hasła DocBits. Zobacz [Logowanie tylko przez SSO](../../company-information/sso-only-sign-in.md).
 * **Pilnuj ważności certyfikatu i metadanych** u dostawcy tożsamości. Po odnowieniu certyfikatu wyeksportuj nowe metadane i zaimportuj je ponownie w Identity Service Provider Settings.
 * **Traktuj certyfikaty i metadane jako poufne** i przechowuj je w miejscu dostępnym tylko dla administratorów.
 * **Zapisuj zmiany** w ustawieniach SSO (kto, kiedy, jaki plik metadanych), aby w razie potrzeby wrócić do poprzedniej konfiguracji.

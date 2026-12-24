@@ -162,6 +162,16 @@ Se chiedi una **regola di trasformazione**, l'assistente mostra prima una **Rule
 
 Con **Create rule** la salvi. La regola viene creata **inattiva**: la attivi tu dopo averla controllata. Puoi annullare la creazione per 15 minuti; dopo, elimina la regola nell'elenco delle regole.
 
+## Guide passo dopo passo
+
+Per le attività più ampie, l’assistente La guida passo dopo passo:
+
+* [Recuperare le esportazioni non riuscite](rescue-failed-exports.md): `/export`
+* [Go-live passo dopo passo](go-live-step-by-step.md): `/golive`
+* [Migliorare un fornitore](improve-a-supplier.md): `/suppliers`
+* [Trasferire le impostazioni a un’altra organizzazione](bring-settings-to-another-organisation.md): `/transport`
+* [Perché non è possibile vedere o modificare un documento?](ask-for-document-access.md): per tutti gli utenti, nella dashboard e nel documento
+
 ## Spiegazioni video
 
 In pagine selezionate (attualmente **Layouts**, **Users** e **Sub-Organizations**) l'assistente offre **Watch video explanation**. Il video viene riprodotto nel pannello, ha sottotitoli e una trascrizione (**Show transcript**) e usa la tua lingua quando esiste una versione.

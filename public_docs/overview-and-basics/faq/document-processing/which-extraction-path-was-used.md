@@ -68,7 +68,7 @@ Pour une question de tableau :
 
 | Symptôme | Cause la plus probable | Étape suivante |
 |---|---|---|
-| Tableau correct pour le fournisseur A, erroné pour le fournisseur B, même type de document | Par fournisseur : B n'a pas de règles, ou d'anciennes règles qui ne correspondent plus à la mise en page de B | Entraînez une fois le tableau de B (ou supprimez les règles de B pour que l'IA prenne le relais). |
+| Tableau correct pour le fournisseur A, erroné pour le fournisseur B, même type de document | Propre à la mise en page : la mise en page de B n'a pas de règles, ou d'anciennes règles qui ne lui correspondent plus | Entraînez une fois le tableau de B (ou supprimez les règles de B pour que l'IA prenne le relais). |
 | Tableau erroné pour tous les fournisseurs depuis une certaine date | Un paramètre d'organisation a changé (niveau d'IA, extraction structurée, vision, colonnes de tableau) | Comparez les paramètres avec la date du changement ; redémarrez un document pour confirmer. |
 | Même document : chemin des règles vide, chemin IA correct | Les règles ne correspondent pas à cette variante de mise en page | Réentraînez avec ce document, ou supprimez les règles. |
 | Même document : les deux chemins vides | Pas de texte lisible (scan sans texte OCR, PDF image uniquement) | Vue OCR sur l'écran de validation ; activez l'E-Text si le PDF a une couche de texte ; essayez une autre version d'OCR. |

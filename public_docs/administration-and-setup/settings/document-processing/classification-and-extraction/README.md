@@ -105,18 +105,18 @@ Un seul des deux interrupteurs peut être actif à la fois ; activer l'un désac
 * Le type de document dispose de **colonnes de tableau** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sans colonnes, il n'y a rien dans quoi extraire.
 * **Table Extraction** ou **AI Table Extraction** est activé ci-dessous, pour toute l'organisation.
 * Le document contient du texte lisible : l'OCR a été exécuté, ou l'E-Text est utilisé pour les PDF nativement numériques ([OCR Settings](../ocr-settings.md)).
-* L'entraînement et les modèles d'IA sont définis **par fournisseur**. Un tableau entraîné ne s'applique qu'aux documents du fournisseur sur lequel il a été entraîné.
+* L'entraînement et les dérogations de modèle d'IA s'appliquent **par mise en page**, et non par nom de fournisseur. Un tableau entraîné s'applique à tous les documents que DocBits associe à cette mise en page. Ils proviennent généralement d'un seul fournisseur, mais peuvent aussi provenir d'un autre fournisseur avec une mise en page très similaire.
 {% endhint %}
 
-Vous pouvez extraire des tableaux des documents en activant soit **Table Extraction**, soit **AI Table Extraction**. Un tableau entraîné (qu'il soit basé sur l'IA ou manuel) est toujours lié à un fournisseur précis.
+Vous pouvez extraire des tableaux des documents en activant soit **Table Extraction**, soit **AI Table Extraction**. Un tableau entraîné (qu'il soit basé sur l'IA ou manuel) est toujours lié à une mise en page reconnue.
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Contrôles d'extraction pour l'extraction de tableaux par règles et par IA, le mode vision, l'extraction structurée, les champs masqués et le sélecteur de modèle d'IA"><figcaption><p><em>Illustration · anglais</em> — Le sélecteur de niveau d'extraction se trouve dans General → Extraction.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png -->
 
-**Table Extraction :** active l'extraction de tableaux basée sur des règles. Les tableaux sont entraînés par fournisseur sur l'écran de validation (*Go to table extraction view*).\
+**Table Extraction :** active l'extraction de tableaux basée sur des règles. Les tableaux sont entraînés par mise en page sur l'écran de validation (*Go to table extraction view*).\
 En savoir plus sur l'entraînement [ici](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction :** utilise l'IA pour extraire le tableau de n'importe quel fournisseur sans entraînement. Si les résultats pour un fournisseur ne sont pas assez précis, entraînez le tableau de ce fournisseur ; les règles enregistrées prennent alors le pas sur l'IA pour ce fournisseur.
+**AI Table Extraction :** utilise l'IA pour extraire le tableau de n'importe quel fournisseur sans entraînement. Si les résultats pour une mise en page ne sont pas assez précis, entraînez le tableau sur un document ayant cette mise en page ; les règles enregistrées prennent alors le pas sur l'IA pour cette mise en page.
 
 **Use Table Extraction Vision (AI) :** choisissez l'entrée de l'extraction de tableaux par IA dans une liste déroulante à quatre modes. Il s'agit d'une sélection de mode, et non d'un interrupteur marche/arrêt distinct. Changer le mode sélectionné enregistre immédiatement le paramètre :
 
@@ -155,10 +155,10 @@ Ce paramètre est expliqué en détail [ici](ai-model.md).
 Le traitement des tableaux dépend des règles et paramètres enregistrés dans le contexte du fournisseur ou du modèle concerné :
 
 * **Règles enregistrées** (entraînement de tableau) : position du tableau et mappage de ses colonnes sur la mise en page de ce fournisseur.
-* **Étiquettes de tableau IA et règles de formatage** : indications que l'utilisateur a enregistrées pour le tableau IA de ce fournisseur.
+* **Étiquettes de tableau IA et règles de formatage** : indications que l'utilisateur a enregistrées pour le tableau IA de cette mise en page.
 * **Modèle d'IA spécifique au modèle :** la sélection effectuée sur l'écran de validation est enregistrée par organisation et par modèle d'extraction courant. Elle ne modifie pas automatiquement tous les modèles du même fournisseur. Sans dérogation, le paramètre d'organisation applicable est utilisé.
 
-Ainsi, le fournisseur A, qui dispose de règles enregistrées, affiche un tableau déterministe dans l'onglet *Extracted table* de l'écran de validation, tandis que le fournisseur B, sans règles, obtient le *AI Extracted table*. Pour que le fournisseur B se comporte comme A, entraînez une fois le tableau de B. Pour réinitialiser un fournisseur, supprimez ses règles sur l'écran de validation ou réinitialisez ses données d'entraînement dans le tableau AI Model.
+Ainsi, le fournisseur A, qui dispose de règles enregistrées, affiche un tableau déterministe dans l'onglet *Extracted table* de l'écran de validation, tandis que le fournisseur B, sans règles, obtient le *AI Extracted table*. Pour que le fournisseur B se comporte comme A, entraînez une fois le tableau de B. Pour réinitialiser un fournisseur, supprimez ses règles sur l'écran de validation ou réinitialisez ses données d'entraînement dans le tableau AI Model. Cela suppose que DocBits associe A et B à des mises en page différentes : si les deux partagent une mise en page, ils partagent aussi les règles enregistrées, et la suppression des règles concerne les deux.
 
 <a id="preference-keys"></a>
 

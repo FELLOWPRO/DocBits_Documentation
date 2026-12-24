@@ -176,7 +176,7 @@
 
 <details>
 
-<summary>管理 (21)</summary>
+<summary>管理 (19)</summary>
 
 * [用户](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=users)
 * [子组织](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=sub-organizations)
@@ -184,7 +184,6 @@
 * [文档类型与字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=document-types-fields-admin)
 * [管理脚本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=doc-config-manage-scripts)
 * [最重要的脚本函数](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=doc-config-script-functions)
-* [通过 MCP 管理 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=docbits-mcp-admin)
 * [订单与财务设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=order-finance)
 * [发票计算设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=invoice-calculation)
 * [文档过期](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=document-expiry)
@@ -195,7 +194,6 @@
 * [检查 ERP 导出错误](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=erp-export-admin)
 * [设置发票审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=invoice-approval-admin)
 * [按物料 ID 查找发货](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=shipment-order-search-admin)
-* [公司、订阅与审计](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=company-subscription-audit-admin)
 * [设置概览与模块](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=settings-hub-modules-admin)
 * [主数据与值列表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=master-data-lists-admin)
 * [Testing 模块：首次浏览器测试（审核版）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=testing-module-overview-preview-admin)

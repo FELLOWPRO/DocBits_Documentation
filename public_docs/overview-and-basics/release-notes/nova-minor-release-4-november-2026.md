@@ -59,16 +59,15 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 * [用户和管理员访问（简体中文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/zh.mp4)
 * [子组织（简体中文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/sub_organizations/v1/zh.mp4)
 
-### AI 表格：六段短视频 <a id="ai-table-liu-duan-duan-shi-pin"></a>
+### AI 表格：五段短视频 <a id="ai-table-liu-duan-duan-shi-pin"></a>
 
 这些视频为英文。可观看完整系列或选择您需要的主题。
 
-1. [阅读 AI 表格](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
-2. [修正列并教导 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [三个典型问题](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-san-ge-dian-xing-wen-ti)
-4. [折扣、税和零数量行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [AI 已正确识别的内容](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4)
-6. [助手及权限说明](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+1. [修正列并教导 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
+2. [三个典型问题](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-san-ge-dian-xing-wen-ti)
+3. [折扣、税和零数量行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+4. [AI 已正确识别的内容](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4)
+5. [助手及权限说明](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
 
 有关截图和详细操作说明，请参阅 [AI 表格指南](../../end-user-and-partner-section/end-user-section/ai-table/README.md)。
 

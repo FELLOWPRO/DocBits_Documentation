@@ -59,16 +59,15 @@ Korzystaj z tych przewodników równolegle z notami wydania, aby zrozumieć powi
 * [Użytkownicy i dostęp administratora](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/pl.mp4)
 * [Podorganizacje](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/sub_organizations/v1/pl.mp4)
 
-### AI Table: sześć krótkich filmów
+### AI Table: pięć krótkich filmów
 
 Te filmy są w języku angielskim. Obejrzyj całą serię lub wybierz interesujący Cię temat.
 
-1. [Odczyt tabeli AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/034cc96cfa6f/pl.mp4)
-2. [Popraw kolumnę i naucz DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Trzy typowe problemy](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trzy-typowe-problemy)
-4. [Linie rabatowe, podatkowe i z zerową ilością](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
-6. [Asystent i zakres możliwości zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+1. [Popraw kolumnę i naucz DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
+2. [Trzy typowe problemy](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trzy-typowe-problemy)
+3. [Linie rabatowe, podatkowe i z zerową ilością](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+4. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
+5. [Asystent i zakres możliwości zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
 
 Aby zobaczyć zrzuty ekranu i szczegółowe instrukcje, zapoznaj się z [przewodnikiem po AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 

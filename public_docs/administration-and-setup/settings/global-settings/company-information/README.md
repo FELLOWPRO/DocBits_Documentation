@@ -1,13 +1,5 @@
 # Informacje o firmie
 
-## Samouczek wideo: Firma, subskrypcja i audyt
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/pl.mp4" %}
-Informacje o firmie, plan subskrypcji i dzienniki audytu w DocBits
-{% endembed %}
-
-Film pokazuje informacje i preferencje firmy, plan subskrypcji, aktywność logowania oraz dzienniki audytu.
-
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207-pl.png" alt="Strona Informacje o firmie z sekcjami Informacje o firmie, Preferencje firmy, Domeny e-mail, Kanał wydania, Uwierzytelnianie dwuskładnikowe i Asystenci"><figcaption><p>Ustawienia → Organizacja i dostęp → Informacje o firmie. Po załadowaniu strony otwarta jest tylko pierwsza sekcja.</p></figcaption></figure>
 
 **Informacje o firmie** zawierają dane podstawowe Twojej organizacji oraz kilka przełączników obowiązujących w całej organizacji: sposób dostarczania DocBits, wymóg drugiego składnika logowania oraz dostępność asystentów. Otwórz tę stronę w **Ustawienia → Organizacja i dostęp → Informacje o firmie**. Wybierz nagłówek sekcji, aby ją rozwinąć lub zwinąć; po załadowaniu strony otwarta jest tylko pierwsza sekcja, a ikona linku do dokumentacji w nagłówku każdej sekcji prowadzi do tej strony. Pierwsze dwie sekcje są dostępne dla każdego, kto może otworzyć stronę; Domeny e-mail, Kanał wydań, Uwierzytelnianie dwuskładnikowe i Asystenci są widoczne wyłącznie dla administratorów organizacji. Sekcje z formularzem (Informacje o firmie, Preferencje firmy, Kanał wydań, Uwierzytelnianie dwuskładnikowe) mają własny przycisk **Zapisz**; w sekcjach Domeny e-mail i Asystenci każda czynność zapisuje się natychmiast.

@@ -152,7 +152,7 @@ Deze instelling wordt in detail uitgelegd [hier](ai-model.md).
 Tabelverwerking hangt af van de opgeslagen regels en instellingen in de context van de betreffende leverancier of het betreffende sjabloon:
 
 * **Opgeslagen regels** (tabeltraining): positie van de tabel en de koppeling van de kolommen op de lay-out van die leverancier.
-* **AI-tabeltags en opmaakregels**: aanwijzingen die de gebruiker voor de AI-tabel van die leverancier heeft opgeslagen.
+* **AI-tabeltags en opmaakregels**: aanwijzingen die de gebruiker voor de AI-tabel van die lay-out heeft opgeslagen.
 * **Sjabloonspecifiek AI-model:** De keuze op het validatiescherm wordt per organisatie en per huidig extractiesjabloon opgeslagen. Die wijzigt niet automatisch elk sjabloon van dezelfde leverancier. Zonder afwijking geldt de toepasselijke organisatie-instelling.
 
 Leverancier A met opgeslagen regels toont dus een deterministische tabel in het tabblad *Extracted table* van het validatiescherm, terwijl leverancier B zonder regels de *AI Extracted table* krijgt. Om leverancier B zich als A te laten gedragen, train je de tabel van B één keer. Om een leverancier te resetten, verwijder je de regels op het validatiescherm of reset je de trainingsgegevens in de tabel van AI Model. Dit veronderstelt dat DocBits A en B aan verschillende lay-outs toewijst: delen beide een lay-out, dan delen ze ook de opgeslagen regels en geldt het verwijderen van de regels voor allebei.

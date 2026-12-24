@@ -30,7 +30,7 @@ Pesquise por palavra-chave ou filtre por tema e público. Use **Anterior** e **S
 
 <details>
 
-<summary>Processamento de documentos (16)</summary>
+<summary>Processamento de documentos (15)</summary>
 
 * [Visita ao painel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=dashboard-tour-customer)
 * [Trabalhar com tarefas de documentos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=document-tasks-customer)
@@ -44,7 +44,6 @@ Pesquise por palavra-chave ou filtre por tema e público. Use **Anterior** e **S
 * [Entrada de Pedidos: do pedido do cliente ao Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=order-intake)
 * [Ordenar os resultados da pesquisa inteligente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=docs-smart-search-ranking)
 * [Introdução ao DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=docs-2026-11-07)
-* [Tabela IA, Parte 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=ai-table-part1)
 * [Layouts e Regras de Aprovação no DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=layouts)
 * [DocBits: Faturas com Formatos Especiais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=ai-table-part5)
 * [Tabela de IA, parte 6 – assistente, regras de campo e permissões](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=ai-table-part6)
@@ -214,7 +213,7 @@ Pesquise por palavra-chave ou filtre por tema e público. Use **Anterior** e **S
 
 <details>
 
-<summary>Administração (21)</summary>
+<summary>Administração (19)</summary>
 
 * [Utilizadores](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=users)
 * [Suborganizações](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=sub-organizations)
@@ -222,7 +221,6 @@ Pesquise por palavra-chave ou filtre por tema e público. Use **Anterior** e **S
 * [Tipos de documento e campos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=document-types-fields-admin)
 * [Gerir roteiros](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=doc-config-manage-scripts)
 * [As funções de roteiro mais importantes](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=doc-config-script-functions)
-* [Administrar o DocBits com MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=docbits-mcp-admin)
 * [Definições de encomendas e finanças](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=order-finance)
 * [Definições de cálculo de faturas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=invoice-calculation)
 * [Expiração de documentos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=document-expiry)
@@ -233,7 +231,6 @@ Pesquise por palavra-chave ou filtre por tema e público. Use **Anterior** e **S
 * [Verificar erros de exportação ERP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=erp-export-admin)
 * [Configurar a aprovação de faturas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=invoice-approval-admin)
 * [Encontrar um envio por ID do artigo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=shipment-order-search-admin)
-* [Empresa, assinatura e auditoria](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=company-subscription-audit-admin)
 * [Configurações e módulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=settings-hub-modules-admin)
 * [Dados mestres e listas de valores](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=master-data-lists-admin)
 * [Módulo Testing: primeiro teste no navegador (revisão)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/05abc9d09af3e2c2/index.html?v=testing-module-overview-preview-admin)

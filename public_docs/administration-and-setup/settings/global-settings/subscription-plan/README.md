@@ -1,13 +1,5 @@
 # Plano de subscrição
 
-## Vídeo tutorial: Empresa, assinatura e auditoria
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/pt.mp4" %}
-Informações da empresa, plano de assinatura e registros de auditoria no DocBits
-{% endembed %}
-
-O vídeo mostra as informações e as preferências da empresa, o plano de assinatura, a atividade de login e os registros de auditoria.
-
 <figure><img src="../../../../.gitbook/assets/subscriptions_overview.png" alt="Plano de subscrição"><figcaption><p>Página Plano de subscrição</p></figcaption></figure>
 
 A página **Plano de subscrição** oferece aos administradores uma visão geral completa da subscrição DocBits num único local: o próprio plano, as subscrições de aplicações e funcionalidades ativadas para a sua organização e a utilização de tokens. Abra-a em **Configurações → Organização e Acesso → Plano de Assinatura**.

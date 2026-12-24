@@ -10,11 +10,13 @@ Rabaty nie będą automatycznie stosowane, gdy używana jest funkcja wiele dopas
 
 ## Obliczanie rabatu
 
-Gdy obecny jest **Rabat**, cena jednostkowa po rabacie jest obliczana poprzez odjęcie kwoty rabatu od ceny jednostkowej:
+**Rabat** to kwota za cały wiersz. DocBits dzieli ją przez ilość i odejmuje wynik od ceny jednostkowej:
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+Przykład: ilość 10, cena jednostkowa 100, rabat 100. Cena jednostkowa po rabacie wynosi 100 - 100 / 10 = 90.
 
 ## Obliczanie procentu rabatu
 
@@ -22,6 +24,14 @@ Gdy obecny jest **Procent rabatu**, cena jednostkowa po rabacie jest obliczana z
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## Obliczanie rabatu za jednostkę
+
+Gdy obecny jest **Rabat za jednostkę**, DocBits odejmuje go bezpośrednio od ceny jednostkowej:
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## Zaokrąglanie

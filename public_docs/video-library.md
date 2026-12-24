@@ -93,7 +93,6 @@
 * [查找相关的工作流执行记录](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=docs-advanced_workflow_logs_search)
 * [使用变量、测试并启用工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=docs-advanced_workflows_testing)
 * [创建并测试标准工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=docs-standard-workflow-admin)
-* [如何选择合适的自动化工具](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3a352a4bf2836c25/index.html?v=docs-choose-automation)
 
 </details>
 

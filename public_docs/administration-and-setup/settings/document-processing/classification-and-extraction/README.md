@@ -158,35 +158,37 @@ Así, el proveedor A con reglas guardadas muestra una tabla determinista en la p
 
 Cada interruptor de esta sección se guarda como una preferencia de la organización. Utilice la clave cuando establezca el valor a través de la API (`/preferences/set_preference`), un script o el DocBits MCP (`get_preference` / `set_preference`).
 
-| Ajuste (etiqueta en la interfaz) | Clave de preferencia | Valores |
-|---|---|---|
-| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` |
-| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | lista de nombres de tipos de código de barras |
-| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | cadena regex |
-| Pages to process | `RESTRICT_TO_PAGES` | número; vacío o `0` = todas las páginas |
-| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` |
-| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` |
-| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` |
-| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` |
-| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; cuando no está definida, la preferencia anterior determina el modo |
-| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; en la práctica significa `vision` |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` |
-| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` |
-| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
-| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
-| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | nombre del nivel: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (se establece con el selector AI Model; los valores técnicos almacenados los gestiona DocBits) |
-| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | cadena de versión |
-| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
-| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
+| Ajuste (etiqueta en la interfaz) | Clave de preferencia | Valores | Valor predeterminado | Ámbito |
+|---|---|---|---|---|
+| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` | `false` | Organización |
+| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | lista de nombres de tipos de código de barras | vacío | Organización |
+| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | cadena regex | vacío | Organización |
+| Pages to process | `RESTRICT_TO_PAGES` | número; vacío o `0` = todas las páginas | `150` (consulte las notas) | Organización |
+| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` | `false` | Organización |
+| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` | `false` | Organización |
+| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` | `false` | Organización |
+| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | Organización |
+| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; cuando no está definida, la preferencia anterior determina el modo | vacío, equivale a `off` (consulte las notas) | Organización |
+| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; en la práctica significa `vision` | `false` | Organización |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | `false` | Organización; se puede anular por layout |
+| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | Organización |
+| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | Organización |
+| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | Organización |
+| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | Organización |
+| AI Model | `AI_MODEL` | nombre del nivel: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (se establece con el selector AI Model; los valores técnicos almacenados los gestiona DocBits) | Fast | Organización; se puede anular por layout |
+| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | cadena de versión | – | Organización |
+| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | Organización |
+| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | Organización; se puede anular por layout |
 
 Notas:
 
-* Las preferencias booleanas se guardan como las cadenas `true` / `false`. Una clave no definida utiliza el valor predeterminado de ese ajuste; la interfaz muestra **Extract hidden fields** como activado cuando no está definida. No suponga que toda clave ausente significa false. Si envía `1` o `0`, DocBits guarda `true` / `false`.
+* Las preferencias booleanas se guardan como las cadenas `true` / `false`. Una clave no definida utiliza el valor predeterminado de ese ajuste; la interfaz muestra **Extract hidden fields** como activado cuando no está definida. No suponga que toda clave ausente significa false. En la mayoría de estas claves, DocBits convierte `1` o `0` en `true` / `false`. No lo hace con `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` y `CHARGES_TABLE_EXTRACTION`: estas tres se guardan exactamente como se envían. Envíe siempre `true` o `false`.
+* `RESTRICT_TO_PAGES`: mientras su organización no haya guardado un valor propio, se aplica el valor predeterminado de `150` páginas. Un valor vacío guardado o `0` significa todas las páginas.
 * `AI_MODEL` sin definir significa **Fast**.
 * Un `TABLE_EXTRACTION_VISION_MODE` sin definir se resuelve a partir del interruptor anterior `TABLE_EXTRACTION_USE_VISION`: `true` se resuelve como `vision`, cualquier otro valor como `off`.
 * Cambiar una clave surte efecto en los documentos procesados a partir de ese momento. Reinicie un documento para volver a extraerlo con el nuevo ajuste.
-* Las anulaciones de plantilla difieren de las preferencias de la organización. La guía de AI Model explica el alcance exacto.
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` y `USE_ETEXT_IF_AVAILABLE` se pueden anular para un solo layout: un administrador abre un documento con ese layout en la pantalla de validación y cambia el ajuste en **Más opciones**. La anulación tiene entonces prioridad sobre la preferencia de la organización y el documento se reinicia. Consulte [Modelo de IA específico del proveedor](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) y [Structured Output para tablas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* A través del [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md), `get_preference` lee una clave y `set_preference` la escribe. Para escribir se necesitan permisos de administrador de la organización.
 
 ### Electronic Document
 

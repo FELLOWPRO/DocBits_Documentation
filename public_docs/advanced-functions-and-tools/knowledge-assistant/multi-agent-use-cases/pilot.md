@@ -27,7 +27,9 @@
 
 ### 交互式计算器
 
-[下载时间计算工具 (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/pilot-zh.zip)
+{% file src="../../../.gitbook/assets/pilot-zh.zip" %}
+下载时间计算工具 (ZIP)
+{% endfile %}
 
 ZIP → pilot-zh.html
 
@@ -57,6 +59,8 @@ ZIP → pilot-zh.html
 
 交接前六个月记录重复出现的决策。前三个月由交接人员独立执行一个案例。最后一个月团队补齐知识缺口、核查权限，并为每份指引确定一名责任人。
 
-[全部十二个练习包](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-zh-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-zh-144.zip" %}
+全部十二个练习包
+{% endfile %}
 
 [全部实操案例](../multi-agent-use-cases.md)

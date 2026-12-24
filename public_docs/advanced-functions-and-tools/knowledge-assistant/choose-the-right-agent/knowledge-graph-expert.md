@@ -4,7 +4,9 @@ Demo Nord 同时供应 P7 和 P8。9 月停止供货的只有 P7。哪些产线�
 
 ## 练习准备步骤
 
-[下载练习资料包 (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/P7-V57-zh.zip)
+{% file src="../../../.gitbook/assets/P7-V57-zh.zip" %}
+下载练习资料包 (ZIP)
+{% endfile %}
 
 ZIP 文件包含六份虚构的 PDF 和一份 CSV 文件。请解压。第一次尝试只需使用 K57.pdf。要比较全部五个智能体，你需要自建一个练习知识库。
 

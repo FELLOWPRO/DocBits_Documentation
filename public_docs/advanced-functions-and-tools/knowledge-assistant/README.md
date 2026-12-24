@@ -10,7 +10,9 @@
 
 [学习路径 · 知识传递](knowledge-transfer.md) · [律所与合同审查](industry-templates/legal-and-contracts.md)
 
-[下载练习包 · 四个文件夹中的十二份虚构 PDF](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-12-zh.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-zh.zip" %}
+下载练习包 · 四个文件夹中的十二份虚构 PDF
+{% endfile %}
 
 **找到答案，让知识发挥作用。**
 

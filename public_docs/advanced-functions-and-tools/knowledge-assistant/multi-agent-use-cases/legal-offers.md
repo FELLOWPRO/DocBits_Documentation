@@ -22,7 +22,9 @@
 
 ## 2. 下载文件
 
-[包含十二份文件的练习包](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/CB05-zh.zip)
+{% file src="../../../.gitbook/assets/CB05-zh.zip" %}
+包含十二份文件的练习包
+{% endfile %}
 
 解压该 ZIP。只使用本页的练习包。前三份文件构成核心案例。04 至 10 提供背景和职责分工。11 和 12 包含一个未决问题和一处可能的矛盾。
 

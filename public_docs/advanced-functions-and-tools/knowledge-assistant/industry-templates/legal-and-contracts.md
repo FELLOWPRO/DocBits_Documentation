@@ -2,7 +2,9 @@
 
 ## 面向律师的练习
 
-[下载练习包 · 四个文件夹中的十二份虚构 PDF](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-12-zh.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-zh.zip" %}
+下载练习包 · 四个文件夹中的十二份虚构 PDF
+{% endfile %}
 
 为给委托人的回电做准备。打开文件夹 04，其中有三份虚构文件。A 是催款函，B 是 Studio Westbogen 的报价，C 是一份内部通话记录。
 

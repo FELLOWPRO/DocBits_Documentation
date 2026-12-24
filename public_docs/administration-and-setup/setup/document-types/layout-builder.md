@@ -13,7 +13,7 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 3. 在某个布局上选择 **Edit**，或选择 **New layout** 开始新建。**System default** 布局以只读方式打开（**View**）。
 4. 检查页眉。它显示布局名称（带有用于重命名的铅笔图标），其后依次是 **Document Type**（例如 **Invoice**）和 **Layout type**（例如 **Field Validation**）。每个选择器都会打开一个列表；选择其他条目会加载该类型的布局，或提示创建一个。当 **Manage Layouts** 关闭时，左侧选择器是 **origin**，而不是布局名称，参见[来源布局](origin-layouts.md)。如果无法使用 Layout Builder，可能需要管理员为您的组织启用该模块。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="DocBits 中一张发票的 Layout Builder，包含页眉选择器，Structure、Fields 和 Elements 选项卡，布局区域以及右侧的 Properties 面板"><figcaption><p>Layout Builder：页眉、左侧的元素列表、中间的布局区域以及右侧的 Properties 面板。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-overview.png" alt="DocBits 中一张发票的 Layout Builder，包含页眉选择器，Structure、Fields 和 Elements 选项卡，布局区域以及右侧的 Properties 面板"><figcaption><p>Layout Builder：页眉、左侧的元素列表、中间的布局区域以及右侧的 Properties 面板。</p></figcaption></figure>
 
 ## 使用页眉
 
@@ -35,7 +35,7 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 | **Fields** | 为该文档类型配置的所有字段，按字段组分组并默认折叠。筛选器可在 **All**、**Unused** 和 **Hidden** 字段之间切换，技术字段名称以灰色显示在字段标签旁边。 |
 | **Elements** | 呈现和交互控件，例如 Text、Label、Check Box、分隔符、表格、按钮和子分组。Approval、Reject 和 Review 布局有各自的一组控件，例如 Document Approver、Second Approver 和 Notes。 |
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="Layout Builder 的 Structure 选项卡，显示展开为字段的分组 Invoice details、Payment details、Purchase Order 和 Delivery Details"><figcaption><p>Structure 选项卡以分组和字段的树状结构显示已构建的布局。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-structure.png" alt="Layout Builder 的 Structure 选项卡，显示展开为字段的分组 Invoice details、Payment details、Purchase Order 和 Delivery Details"><figcaption><p>Structure 选项卡以分组和字段的树状结构显示已构建的布局。</p></figcaption></figure>
 
 选择一个条目即可添加，或将其拖入布局区域。分组标题告诉验证文档的人员该部分应包含什么内容。请先在 [Document Types](README.md) 中创建或重命名可复用的文档字段。
 

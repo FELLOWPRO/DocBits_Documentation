@@ -12,7 +12,7 @@ Abra o documento e observe os separadores por cima da tabela de itens de linha:
 | Linhas no separador **Tabela extraída de IA**, campo *Etiquetas* por baixo | Caminho de IA. Nenhuma regra guardada correspondeu; a extração de tabelas por IA produziu as linhas, usando o nível de IA da organização ou o nível definido para este fornecedor em *Mais configurações* → *Modelo de IA baseado no fornecedor*. |
 | O separador **Tabela extraída de IA** aparece a cinzento, dica *Tabela AI desativada: uma tabela personalizada está em uso.* | Este documento não tem tabela de IA. Ou as regras guardadas produziram a tabela, ou a IA não devolveu nenhuma. A dica é a mesma em ambos os casos; verifique as linhas no outro separador. |
 | Nenhum separador de tabela | Ambas as definições de tabela estão desativadas para a organização; nada extraiu a tabela. |
-| *No line items yet* | O caminho correu, mas não encontrou linhas (sem texto legível, sem tabela na página, ou as regras não corresponderam a este layout). |
+| *Nenhum item de linha encontrado* | O caminho correu, mas não encontrou linhas (sem texto legível, sem tabela na página, ou as regras não corresponderam a este layout). |
 
 Os campos de cabeçalho têm o seu próprio ícone de origem ao lado do valor. O texto aparece ao passar o rato sobre o ícone. Descreve o campo de cabeçalho, não a tabela.
 

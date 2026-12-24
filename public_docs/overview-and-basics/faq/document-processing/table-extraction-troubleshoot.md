@@ -67,7 +67,7 @@ A extração pode parecer correta e, ainda assim, o documento recusar-se a ser a
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | A correspondência de PO precisa dessas quatro colunas predefinidas e uma delas está oculta ou foi substituída por uma coluna personalizada. | Administrador: torne a coluna predefinida visível em Colunas da Tabela, ou mapeie o valor para ela no treino de tabelas. |
 | **Table is already extracted by AI. Do you want to train manually?** | Abriu o treino de tabelas para um fornecedor cuja tabela vem da IA. | Confirme para treinar; as regras guardadas substituem então a tabela de IA para este layout. Cancele para manter a tabela de IA. |
 | **AI Table will display here. Enable in …** | A extração de tabelas por IA está desativada para a organização. | Administrador: Definições → Processamento de Documentos → Classificação e Extração → *Extração de tabelas por IA*. |
-| **No line items yet** | Nada foi extraído: não há regras para este fornecedor e a IA não encontrou tabela, ou o documento não tem texto legível. | Siga os Passos 1 a 4 acima (Visualização OCR, E-Text). Depois, treine a tabela uma vez ou adicione linhas manualmente com *Adicionar nova linha à tabela*. |
+| **Nenhum item de linha encontrado** | Nada foi extraído: não há regras para este layout e a IA não encontrou tabela, ou o documento não tem texto legível. | Siga os Passos 1 a 4 acima (Visualização OCR, E-Text). Depois, treine a tabela uma vez ou adicione linhas manualmente com *Adicionar nova linha à tabela*. |
 
 ### A IA continua a preencher uma coluna com o valor errado
 

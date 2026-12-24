@@ -49,7 +49,7 @@ Valideer de structuur voordat u de werking test. Elk JSON-geval varieert de invo
 
 [Workflow-oefenpakket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Korte video · [Een Workflow valideren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/36815467f9d6d7ef/index.html?v=short-workflow-validate) · [Ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/nl.vtt)
+Korte video · [Een Workflow valideren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/nl/index.html?v=short-workflow-validate) · [Ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/nl.vtt)
 
 * `00:00` · Valideren controleert de opbouw van de Workflow
 * `00:16` · Klik op een melding om de kaart te vinden

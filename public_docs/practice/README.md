@@ -74,6 +74,6 @@ Test bij beschikbare vervanging vóór, tijdens en na de afwezigheid. [Goedkeuri
 
 Controleer bij twee niveaus de ontvangers per kostenplaats en hun volgorde. Ontbreekt een toewijzing, leg de escalatie dan vast en stop de export. [Factuurgoedkeuringen configureren en testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Goedkeuring in twee stappen met beslissingstabellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/36815467f9d6d7ef/index.html?v=short-workflow-two-step)
+[Goedkeuring in twee stappen met beslissingstabellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/nl/index.html?v=short-workflow-two-step)
 
 Niets gevonden? Vermeld de zoekterm, pagina, taal en het verwachte resultaat in een supportticket. Verwijder klantgegevens en inloggegevens uit schermafbeeldingen. [Maak een ticket aan](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

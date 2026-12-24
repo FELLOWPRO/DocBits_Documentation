@@ -10,11 +10,13 @@ Os descontos não serão aplicados automaticamente quando o recurso de correspon
 
 ## Cálculo de Desconto
 
-Quando um **Desconto** está presente, o preço unitário com desconto é calculado subtraindo o valor do desconto do preço unitário:
+O **Desconto** é um valor para a linha inteira. O DocBits divide-o pela quantidade e subtrai o resultado do preço unitário:
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+Exemplo: quantidade 10, preço unitário 100, desconto 100. O preço unitário com desconto é 100 - 100 / 10 = 90.
 
 ## Cálculo de Porcentagem de Desconto
 
@@ -22,6 +24,14 @@ Quando uma **Porcentagem de desconto** está presente, o preço unitário com de
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## Cálculo do Desconto por unidade
+
+Quando um **Desconto por unidade** está presente, o DocBits subtrai-o diretamente do preço unitário:
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## Arredondamento

@@ -119,7 +119,7 @@ IF Condition is true
     THEN Check/Uncheck the "Approved" box
 ```
 
-#### True = 已选中，False = 未选中
+#### 真 = 已选中，假 = 未选中
 
 **示例：**
 
@@ -157,8 +157,8 @@ Result: ☐ Approved_for_Payment (unchecked - blocked)
 
 ```
 Checkbox Field: [Choose field]
-Set To: ☑ Checked (✅ True)
-   or: ☐ Unchecked (❌ False)
+Set To: ☑ Checked (✅ 真)
+   or: ☐ Unchecked (❌ 假)
 ```
 
 ***

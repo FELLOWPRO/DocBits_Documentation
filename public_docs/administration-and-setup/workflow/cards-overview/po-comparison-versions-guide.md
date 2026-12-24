@@ -43,6 +43,6 @@ PO 比较卡将所选面与参考面进行比较。该参考确定百分比公�
 4. 使用多条线，使用一条通过线和一条失败线来验证“任何”与“全部”。
 5. 检查日志的比较值、选定的边、运算符和容差，然后验证生成的工作流分支。
 
-不匹配的 PO、非数字值和错误的业务条件是不同的结果。不要将缺失数据视为成功匹配。对于费用，请使用 [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md)，它分别解释了缺失费用行为和 v2/v3。
+不匹配的 PO、非数字值和结果为假的业务条件是不同的结果。不要将缺失数据视为成功匹配。对于费用，请使用 [Any / All Charges](and/compare-with-purchase-order/any-all-charges.md)，它分别解释了缺失费用行为和 v2/v3。
 
 继续使用 [PO 匹配指南](po-matching-complete-guide.md) 及其剩余字段的单个卡参考。

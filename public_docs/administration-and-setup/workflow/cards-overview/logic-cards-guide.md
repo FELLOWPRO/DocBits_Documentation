@@ -72,19 +72,19 @@
 | --- | --- |
 | `ACTION_LOGIC_JSON_SET_NUMBER` | 数值，例如`125.5`；存储一个 JSON 数字。无效的数字文本失败。 |
 | `ACTION_LOGIC_JSON_SET_TEXT` | 文字，如`review`；存储 JSON 字符串。 |
-| `ACTION_LOGIC_JSON_SET_BOOLEAN` | 文本`true`、`1`或`yes`小写后设置为true；其他文本设置为 false。更喜欢`true`和`false`。 |
+| `ACTION_LOGIC_JSON_SET_BOOLEAN` | 文本`true`、`1`或`yes`小写后设置为真；其他文本设置为假。更喜欢`true`和`false`。 |
 | `ACTION_LOGIC_JSON_SET_JSON` | 有效的 JSON，例如 `{"status":"review"}`；插入已解析的值，而不是其引用的文本。无效 JSON 失败。 |
 
-例如，使用 JSON set Boolean 将`payload`中的路径`invoice.approved`设置为`true`。然后用 JSON 读取相同的路径进行布尔值并验证 true。在继续之前，必须在卡日志中诊断丢失的源标签、无效的 JSON 或无效路径。
+例如，使用 JSON set Boolean 将`payload`中的路径`invoice.approved`设置为`true`。然后用 JSON 读取相同的路径进行布尔值并验证结果为真。在继续之前，必须在卡日志中诊断丢失的源标签、无效的 JSON 或无效路径。
 
 ## 条件
 
-以下所有六个条件都是版本 2。错误条件是业务结果，而不是成功的操作或执行错误。在标准样式条件序列中，它会阻止以下操作；在高级工作流程中，将结果连接到预期分支。
+以下所有六个条件都是版本 2。条件为假是业务结果，而不是成功的操作或执行错误。在标准样式条件序列中，它会阻止以下操作；在高级工作流程中，将结果连接到预期分支。
 
 | 卡 | 领域 | 评价与重要边界 |
 | --- | --- | --- |
 | `CONDITION_LOGIC_VALUE_EQUALS` | `tag_name`, `value` | 准确比较文本表示，包括大小写。不要将此用作存在检查：丢失的标签不会自动报告为错误。 |
-| `CONDITION_LOGIC_BOOLEAN_IS` | `tag_name` | 检查标签是否真实。缺失的标签评估为 false。使用真正的布尔值以获得可靠的结果。 |
+| `CONDITION_LOGIC_BOOLEAN_IS` | `tag_name` | 检查标签是否为真。缺失的标签评估为假。使用真正的布尔值以获得可靠的结果。 |
 | `CONDITION_LOGIC_TEXT_CONTAINS` | `tag_name`, `value` | 区分大小写的子字符串搜索。缺少的标签将被视为空文本。空搜索字符串匹配；始终有意设置搜索值。 |
 | `CONDITION_LOGIC_NUMBER_LESS` | `tag_name`，数字`value` | 严格小于。缺少标签或省略比较值默认为零；无效的数值数据是设置错误。 |
 | `CONDITION_LOGIC_NUMBER_GREATER` | `tag_name`，数字`value` | 严格大于。等于阈值的值不满足此条件。相同的零默认值和数字错误行为也适用。 |
@@ -97,13 +97,13 @@
 | 卡 | 配置 | 当它匹配时 |
 | --- | --- | --- |
 | `CONDITION_LOGIC_VAR_CHANGED` | 选择组织变量。存储的引用使用其 ID，因此重命名变量不会有意更改目标。 | 提供的当前变量值和之前的变量值不同。重复相同的值并不是改变。缺少变量参考报告`MISSING_VARIABLE`。 |
-| `CONDITION_LOGIC_WEBHOOK_EVENT` | 可选`event_name`。 | Webhook 负载存在于工作流执行上下文中。有了名称，有效负载的`event`值必须完全匹配；如果没有名称，任何提供的 Webhook 事件都会匹配。没有事件意味着错误。 |
+| `CONDITION_LOGIC_WEBHOOK_EVENT` | 可选`event_name`。 | Webhook 负载存在于工作流执行上下文中。有了名称，有效负载的`event`值必须完全匹配；如果没有名称，任何提供的 Webhook 事件都会匹配。没有事件则结果为假。 |
 
 选择 Webhook 事件不会创建公共 Webhook 端点或其身份验证。您的集成必须通过配置的入口点提供事件。测试匹配事件、另一个事件和无事件。对于变量触发器，测试真实值变化和未变化值，并避免重复重写同一共享变量的链。
 
 ## 测试和诊断
 
-验证图表，使用代表性输入测试每个分支，并检查[工作流程日志](../workflow-logs.md)。包括缺失标签、无效 JSON、错误变量类型、数字边界和错误条件。没有文档的测试无法证明依赖于文档的操作。在依赖自动执行之前重新检查保存的卡版本和启用状态。
+验证图表，使用代表性输入测试每个分支，并检查[工作流程日志](../workflow-logs.md)。包括缺失标签、无效 JSON、错误变量类型、数字边界和条件为假的情况。没有文档的测试无法证明依赖于文档的操作。在依赖自动执行之前重新检查保存的卡版本和启用状态。
 
 <!-- workflow-card-logic-examples-20261021 -->
 
@@ -116,21 +116,21 @@
 | `ACTION_LOGIC_SET_TEXT_VAR` | 将组织文本变量 `routing_label` 设置为 `review`。 | 共享变量包含`review`。稍后的工作流程可以读取相同的组织变量。 |
 | `ACTION_LOGIC_SET_NUMBER_VAR` | 将数字变量`approval_limit`设置为`1000.50`。 | 它存储数字`1000.5`。文本 `EUR 1000,50` 不是有效的数字输入。 |
 | `ACTION_LOGIC_CALC_NUMBER` | 将表达式`(100 + 20) / 2`存储在数字变量`calculated_limit`中。 | 结果是`60`。文档字段名称或除以零不是有效的替代。 |
-| `ACTION_LOGIC_SET_BOOLEAN_VAR` | 将是/否变量 `review_required` 设置为提供的布尔值 `true`。 | 组织旗帜是真实的。在单独的情况下使用布尔值`false`将其清除。 |
+| `ACTION_LOGIC_SET_BOOLEAN_VAR` | 将是/否变量 `review_required` 设置为提供的布尔值 `true`。 | 组织标志为真。在单独的情况下使用布尔值`false`将其清除。 |
 | `ACTION_LOGIC_INVERT_BOOLEAN` | 从组织变量 `demo_flag` 等于 `true` 开始。 | 执行一次即可实现`false`。再次执行则`true`，所以重复执行不是幂等的。 |
 | `ACTION_LOGIC_CREATE_TEXT_TAG` | 使用文本 `125.50` 创建执行标签 `raw_amount`。 | 标签包含此执行中的文本；它不是新的组织变量或文档字段。 |
 | `ACTION_LOGIC_CONVERT_TO_NUMBER` | 将包含`125.50`的输入标签`raw_amount`转换为输出标签`amount_number`。 | 输出是数字`125.5`。 `EUR 125,50` 产生转换错误。 |
 | `ACTION_LOGIC_CONVERT_TO_TEXT` | 将包含`125.5`的数字标签`amount_number`转换为`amount_text`。 | 输出为文本`125.5`；它没有本地化为货币金额。 |
-| `ACTION_LOGIC_CONVERT_TO_BOOLEAN` | 将包含`1`的数字输入标签转换为输出标签`has_value`。 | 输出结果为真。数字 `0` 产生 false。 |
+| `ACTION_LOGIC_CONVERT_TO_BOOLEAN` | 将包含`1`的数字输入标签转换为输出标签`has_value`。 | 输出结果为真。数字 `0` 产生假。 |
 | `ACTION_LOGIC_JSON_TO_NUMBER` | 使用`{"invoice":{"amount":"125.50"}}`创建源标签`payload`；读取路径`invoice.amount`到`amount_number`。 | 输出是数字`125.5`。不存在的路径是一个错误，而不是有效的零。 |
 | `ACTION_LOGIC_JSON_TO_TEXT` | 使用包含`{"invoice":{"status":"review"}}`和路径`invoice.status`的源标签`payload`。 | 输出标签包含文本`review`。 |
-| `ACTION_LOGIC_JSON_TO_BOOLEAN` | 使用包含`{"invoice":{"approved":false}}`和路径`invoice.approved`的源标签`payload`。 | 输出为布尔值 false。丢失的路径与存储的错误不同。 |
+| `ACTION_LOGIC_JSON_TO_BOOLEAN` | 使用包含`{"invoice":{"approved":false}}`和路径`invoice.approved`的源标签`payload`。 | 输出为布尔值假。丢失的路径与存储的假值不同。 |
 | `ACTION_LOGIC_JSON_SET_NUMBER` | 使用包含`{"invoice":{}}`的现有JSON标签`payload`；将 `invoice.total` 设置为 `125.5`。 | 该标签包含 JSON 数字总计，而不是带引号的数字字符串。 |
 | `ACTION_LOGIC_JSON_SET_TEXT` | 使用包含`{"invoice":{}}`的现有JSON标签`payload`；将 `invoice.status` 设置为 `review`。 | 存储的 JSON 值是一个字符串：`{"invoice":{"status":"review"}}`。 |
-| `ACTION_LOGIC_JSON_SET_BOOLEAN` | 使用包含`{"invoice":{}}`的现有JSON标签`payload`；将 `invoice.approved` 设置为文本 `true`。 | 存储的 JSON 值为布尔 true。使用`false`清除它。 |
+| `ACTION_LOGIC_JSON_SET_BOOLEAN` | 使用包含`{"invoice":{}}`的现有JSON标签`payload`；将 `invoice.approved` 设置为文本 `true`。 | 存储的 JSON 值为布尔真。使用`false`清除它。 |
 | `ACTION_LOGIC_JSON_SET_JSON` | 使用包含`{"invoice":{}}`的现有JSON标签`payload`；将 `invoice.metadata` 设置为有效的 JSON `{"source":"demo"}`。 | 插入的值是一个对象。必须报告无效的 JSON，而不是将其存储为成功的对象更新。 |
 | `CONDITION_LOGIC_VALUE_EQUALS` | 使用文本 `review` 创建标签 `route` 并将其与 `review` 进行比较。 | 它过去了。与 `Review` 比较失败，因为比较区分大小写。 |
-| `CONDITION_LOGIC_BOOLEAN_IS` | 使用包含真实布尔值`true`的标签`review_required`。 | 它过去了；错误或缺失标签不能得出正确的结果。 |
+| `CONDITION_LOGIC_BOOLEAN_IS` | 使用包含真正的布尔值`true`的标签`review_required`。 | 条件通过；标签为假或缺失时，结果不为真。 |
 | `CONDITION_LOGIC_TEXT_CONTAINS` | 使用标签 `note` 和文本 `manual review` 并搜索 `review`。 | 它过去了。搜索大写字母 `REVIEW` 失败。空搜索字符串匹配，除非有意为之，否则应避免使用。 |
 | `CONDITION_LOGIC_NUMBER_LESS` | 使用等于`50`的数字标签`amount`和比较值`100`。 | 它过去了。 `100` 值无法进行严格的小于比较。 |
 | `CONDITION_LOGIC_NUMBER_GREATER` | 使用等于`125`的数字标签`amount`和比较值`100`。 | 它过去了。 `100` 无法进行严格的大于比较。 |

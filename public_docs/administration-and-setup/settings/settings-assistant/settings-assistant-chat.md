@@ -155,6 +155,7 @@ Si la valeur a changé depuis l'ouverture de la boîte de dialogue, vous voyez *
 | Créer une règle de validation inactive à partir d'un catalogue | Ouvrez **Custom Validation Rules** et décrivez le contrôle |
 | Créer une règle de transformation inactive | « Créer une règle qui supprime les tirets du numéro de TVA du fournisseur » |
 | Désactiver ou supprimer une connexion d'importation | Utilisez les boutons de la carte de constat |
+| Configurer le SSO et sécuriser la connexion, pas à pas | « Configurer le SSO ». Voir [Configurer le SSO avec l’assistant de paramètres](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Désactiver un type de document, supprimer un champ et supprimer une connexion d'importation affectent le traitement en production. Vérifiez deux fois l'aperçu. La suppression d'une connexion d'importation ne peut pas être annulée, et pour les autres modifications, ne supposez pas qu'un **Undo** est proposé.
 

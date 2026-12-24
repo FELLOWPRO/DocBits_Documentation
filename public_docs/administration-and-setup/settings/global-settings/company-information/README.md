@@ -21,6 +21,7 @@ La couleur de l’interface (couleur de l’application) et le plan d’abonneme
 | Domaines de messagerie | Les connexions qui sont automatiquement affectées à cette organisation | ci-dessous |
 | Canal de diffusion | Correctifs uniquement (Vesta) ou nouvelles fonctionnalités après chaque version (Nova) | ci-dessous |
 | Authentification à deux facteurs | Exiger un second facteur de connexion pour tous les membres | [Authentification à deux facteurs (Admin)](two-factor-authentication.md) |
+| Connexion SSO uniquement | Limiter les nouveaux utilisateurs SSO à l'authentification unique | [Connexion SSO uniquement](sso-only-sign-in.md) |
 | Assistants | Commutateurs de l’assistant de configuration, de l’assistant de validation et de la voix off des vidéos explicatives | [Assistant de configuration](../../settings-assistant/README.md) |
 
 ## Informations sur l’entreprise

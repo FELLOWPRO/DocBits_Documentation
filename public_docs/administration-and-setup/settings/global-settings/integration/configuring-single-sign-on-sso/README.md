@@ -8,6 +8,10 @@ Vous avez besoin d'un accès administrateur à DocBits et à votre fournisseur d
 Conservez une connexion d'administrateur existante disponible jusqu'à ce qu'un utilisateur de test se soit connecté avec succès via SSO. Une configuration erronée peut empêcher les utilisateurs de se connecter.
 {% endhint %}
 
+{% hint style="success" %}
+**Recommandé :** laissez l'assistant vous guider. Il affiche chaque valeur, vérifie le fichier du fournisseur, attend une connexion de test et vous aide à sécuriser la connexion : [Configurer le SSO avec l’assistant de paramètres](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Choisir votre fournisseur d'identité
 
 | Votre fournisseur d'identité | Guide |
@@ -36,6 +40,7 @@ Connectez-vous à DocBits en tant qu'administrateur et ouvrez **Paramètres → 
 ## Recommandations
 
 * **Conservez une connexion d'administrateur fonctionnelle** pendant que vous configurez et testez le SSO, et testez avec un utilisateur affecté avant de basculer tout le monde.
+* **Limitez les utilisateurs au SSO** une fois qu'il fonctionne, s'ils ne doivent plus utiliser de mot de passe DocBits. Voir [Connexion SSO uniquement](../../company-information/sso-only-sign-in.md).
 * **Surveillez l'expiration du certificat et des métadonnées** chez votre fournisseur d'identité. Lorsque le certificat est renouvelé, exportez les nouvelles métadonnées et importez-les de nouveau sous Identity Service Provider Settings.
 * **Traitez les certificats et les métadonnées comme confidentiels** et conservez-les à un endroit accessible uniquement aux administrateurs.
 * **Consignez les modifications** des paramètres SSO (qui, quand, quel fichier de métadonnées) afin de pouvoir revenir à la configuration précédente si nécessaire.

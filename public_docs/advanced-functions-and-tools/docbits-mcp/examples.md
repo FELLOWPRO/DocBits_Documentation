@@ -112,7 +112,7 @@
 
 > *“为我们的组织启用二维码提取，并确认该偏好设置已生效。”*
 
-使用 `set_preference`（该操作会自动清除缓存）+ `get_preference` 进行确认。文档提取相关的键，请参阅[偏好键](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys)。
+使用 `set_preference`（该操作会自动清除缓存）+ `get_preference` 进行确认。文档提取相关的键，请参阅[偏好键](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#pian-hao-jian)。
 
 > *“列出我们的文档类型，并显示 'Invoice' 的字段设置。”*
 

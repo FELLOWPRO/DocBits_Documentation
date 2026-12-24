@@ -186,7 +186,7 @@ DocBits MCP 将一百多个工具分为以下类别（具体数量会随着每�
 | `check_api_health`<br>`check_celery_health` | 服务运行状况 | 读取<br>读取 | –<br>– |
 | `get_current_user`<br>`get_api_info` | 身份和 API 元数据 | 读取<br>读取 | –<br>– |
 
-文档提取相关的键，请参阅[偏好键](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys)。
+文档提取相关的键，请参阅[偏好键](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#pian-hao-jian)。
 
 ## 后续步骤
 

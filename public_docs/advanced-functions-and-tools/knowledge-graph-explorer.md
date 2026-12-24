@@ -22,4 +22,4 @@ O **Explorador de Gráficos de Conhecimento** ajuda-o a ver as ligações entre 
 | **Reconstruir gráfico** | Inicia um novo cálculo do gráfico. Aguarde que o progresso termine antes de voltar a pesquisar. |
 | **Explorador de Gráficos / Análise** | Alterna entre o gráfico interativo e gráficos de resumo. A Análise mostra contagens e gráficos quando existem dados do gráfico; um gráfico vazio deixa também a Análise vazia. |
 
-Se precisar de resolver uma diferença entre uma fatura e a sua ordem de compra, continue com o ecrã de [Correspondência de Ordem de Compra](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Para métricas mais amplas fora do gráfico, consulte o [Painel de Análises](../administration-and-setup/analytics-dashboard.md).
+Se precisar de resolver uma diferença entre uma fatura e a sua ordem de compra, continue com o ecrã de [Correspondência de Ordem de Compra](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Para métricas mais amplas fora do gráfico, consulte o [Painel de Análises](../administration-and-setup/analytics-dashboard/README.md).

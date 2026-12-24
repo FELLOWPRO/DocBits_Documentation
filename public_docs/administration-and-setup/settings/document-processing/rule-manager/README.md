@@ -2,7 +2,7 @@
 
 A Gestão de regras define o que o DocBits faz quando uma fatura não corresponde ao seu pedido de compra (PO): por exemplo, quando a quantidade, o preço unitário, os encargos adicionais ou o imposto diferem. Um conjunto de regras descreve, por tipo de diferença, se os valores da fatura são aceites, se são usados os valores do PO e como uma diferença restante é transmitida na exportação (por exemplo, como encargo de linha ou como nota de débito/crédito).
 
-Use-a quando exporta para um ERP e o seu processo exige um tratamento definido dos desvios do PO. Os conjuntos de regras são editados por administradores, normalmente em conjunto com quem é responsável pelo mapeamento da exportação para o ERP. Um conjunto de regras é um ficheiro TOML: pode ser selecionado como ficheiro de mapeamento de uma exportação M3 (veja [Exportação](../export.md), opção **Select TOML**) e, por isso, também determina o que é enviado para o ERP.
+Use-a quando exporta para um ERP e o seu processo exige um tratamento definido dos desvios do PO. Os conjuntos de regras são editados por administradores, normalmente em conjunto com quem é responsável pelo mapeamento da exportação para o ERP. Um conjunto de regras é um ficheiro TOML: pode ser selecionado como ficheiro de mapeamento de uma exportação M3 (veja [Exportação](../export/README.md), opção **Select TOML**) e, por isso, também determina o que é enviado para o ERP.
 
 ## Onde encontrar
 

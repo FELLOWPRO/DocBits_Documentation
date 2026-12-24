@@ -34,6 +34,8 @@ UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+本页示例假定价格单位为 1。单位折扣与单价采用相同的价格单位。
+
 ## 舍入
 
 所有折后单价结果均舍入到小数点后四位，以确保后续处理的一致性。

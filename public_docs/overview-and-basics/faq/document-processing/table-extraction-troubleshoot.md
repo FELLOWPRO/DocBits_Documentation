@@ -52,7 +52,7 @@
 | 消息 | 原因 | 解决方法 |
 |---|---|---|
 | **必填列为空**（单元格标记为红色，工具提示中显示列名） | 此行中，表格列设置里标记为 *Is Required*（必填）的列没有值。 | 填写该单元格。如果此类文档中始终不存在该值，管理员可以在 Settings → Document Types → Table Columns（设置 → 文档类型 → 表格列）中取消勾选 *Is Required*，然后重新启动文档。 |
-| **Line total does not match quantity x unit price (expected …, got …)**（行总额与数量 × 单价不匹配） | DocBits 会检查每一行：`TOTAL_AMOUNT = QUANTITY × UNIT_PRICE + CHARGES`，再减去 `DISCOUNT`；或者乘以 (100 − `DISCOUNT_PERCENT`) / 100；或者减去 `DISCOUNT_PER_UNIT × QUANTITY`，具体取决于哪个折扣列已填写。差额超过 0.02 时会显示此消息。只有在数量、单价和总额均已填写时才会执行此检查。 | 将这四个值与文档进行对比。通常是某个值被读取到了错误的列中；最常见的情况是费用或折扣值被读入了错误的单元格。更正单元格后，保存时此消息会消失。 |
+| **Line total does not match quantity x unit price (expected …, got …)**（行总额与数量 × 单价不匹配） | DocBits 会检查每一行：`TOTAL_AMOUNT = QUANTITY × UNIT_PRICE ÷ UNIT_PRICE_PER + CHARGES`，再减去 `DISCOUNT`；或者乘以 (100 − `DISCOUNT_PERCENT`) / 100；或者减去 `DISCOUNT_PER_UNIT × QUANTITY ÷ UNIT_PRICE_PER`。价格单位（`UNIT_PRICE_PER`）为空或为 0 时按 1 计算。如果填写了多个折扣列，则只有一个生效：优先使用折扣金额，其次是折扣百分比，最后是单位折扣。差额超过 0.02 时会显示此消息。只有在数量、单价和总额均已填写时才会执行此检查。 | 将这四个值与文档进行对比。通常是某个值被读取到了错误的列中；最常见的情况是费用或折扣值被读入了错误的单元格。更正单元格后，保存时此消息会消失。 |
 | **Line total does not match quantity x unit price minus discount / minus percentage discount / minus per-unit discount**（行总额与扣除折扣后的金额不匹配） | 同一项检查，具体取决于已填写的折扣列。 | 同上；请先检查折扣单元格。 |
 | **Line items add up to … but the net total is …**（行项目总和与净额不一致；警告） | 所有 `TOTAL_AMOUNT` 单元格的总和与抬头中的净额不一致。 | 检查是否缺少行、存在重复行，或抬头净额读取错误。文档会被拦截，直到您选择 **承认**；之后如果更改该值，警告会再次出现。 |
 | **Total does not add up: expected …, got …**（抬头） | 净额 + 税额（美国版式中还包括运费）与抬头总额不一致。 | 这是抬头检查，不是表格问题：请更正抬头金额。 |
@@ -60,6 +60,10 @@
 | **AI 已提取表格。是否要手动训练？** | 你为使用 AI 提取表格的供应商打开了表格训练。 | 确认以进行训练；保存的规则随后会替代此版式的 AI 表格。取消则保留 AI 表格。 |
 | **AI 表格将在此处显示。请在 … 中启用** | 组织已关闭 AI 表格提取。 | 管理员：Settings → Document Processing → Classification and Extraction（设置 → 文档处理 → 分类与提取）> *AI Table extraction*（AI 表格提取）。 |
 | **未找到订单项** | 未提取到任何内容：此版式没有规则，且 AI 未找到表格；或者文档中没有可读取的文本。 | 按照上面的步骤 1–4 操作（OCR 视图、电子文本）。然后训练一次表格，或使用 *Add new table row*（添加新表格行）手动添加行。 |
+
+{% hint style="info" %}
+**行总额检查中的价格单位：** 从下一个版本起，此检查会按上述公式计入 `UNIT_PRICE_PER`。在此之前，检查会忽略价格单位，因此单价和单位折扣均按每件计算。在该版本之前启用或修改的规则会保留旧公式。管理员可以在[自定义验证规则](../../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)中修改公式。
+{% endhint %}
 
 ### AI 持续将错误的值填入某一列
 

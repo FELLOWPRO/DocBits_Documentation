@@ -24,9 +24,9 @@ El menú ofrece actualmente **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Au
 
 Seleccionar otro modelo puede requerir confirmación y reiniciar la extracción. Compruebe el documento y el ámbito antes de confirmar. Abrir el menú por sí solo no cambia el ajuste; para estas ilustraciones no se ha seleccionado ni confirmado ningún modelo.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menú de opciones para el contexto de plantilla de extracción ilustrado, con una factura de ejemplo sintética."><figcaption><p>Menú de opciones para el contexto de plantilla de extracción ilustrado, con una factura de ejemplo sintética.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menú de opciones para el contexto de plantilla de extracción ilustrado, con una factura de ejemplo sintética."><figcaption><p>Menú de opciones para el contexto de plantilla de extracción ilustrado, con una factura de ejemplo sintética.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="El desplegable AI Model con seis opciones y una factura de ejemplo sintética; no se muestra ningún cambio de modelo."><figcaption><p>El desplegable AI Model con seis opciones y una factura de ejemplo sintética; no se muestra ningún cambio de modelo.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="El desplegable AI Model con seis opciones y una factura de ejemplo sintética; no se muestra ningún cambio de modelo."><figcaption><p>El desplegable AI Model con seis opciones y una factura de ejemplo sintética; no se muestra ningún cambio de modelo.</p></figcaption></figure>
 
 Si los resultados de extracción no son satisfactorios, compare otros modelos disponibles con documentos de prueba aprobados y compruebe los valores extraídos, el tiempo de procesamiento y los costes. Un cambio puede reprocesar un documento y no garantiza una mejora.
 

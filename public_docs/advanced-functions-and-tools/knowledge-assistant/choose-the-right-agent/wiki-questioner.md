@@ -4,7 +4,9 @@ Una nueva compañera asume compras. Todavía no conoce los nombres de los archiv
 
 ## Cómo preparar el ejercicio
 
-[Descargar el paquete de ejercicios (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/P7-V57-es.zip)
+{% file src="../../../.gitbook/assets/P7-V57-es.zip" %}
+Descargar el paquete de ejercicios (ZIP)
+{% endfile %}
 
 El ZIP contiene seis PDF ficticios y un archivo CSV. Descomprímalo. Para el primer intento basta K57.pdf. Para comparar los cinco agentes necesita una base de conocimiento de ejercicios propia.
 

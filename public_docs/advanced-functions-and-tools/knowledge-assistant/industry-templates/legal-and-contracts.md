@@ -2,7 +2,9 @@
 
 ## Ejercicio para abogadas y abogados
 
-[Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/Company-Brain-12-es.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-es.zip" %}
+Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas
+{% endfile %}
 
 Prepare la llamada de devolución al cliente. Abra la carpeta 04 con tres archivos ficticios. A es la carta de reclamación, B la oferta de Studio Westbogen y C una nota interna de llamada.
 

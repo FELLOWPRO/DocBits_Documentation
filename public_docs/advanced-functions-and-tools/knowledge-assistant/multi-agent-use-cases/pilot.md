@@ -27,7 +27,9 @@ Para la comparación, utilice dos grupos de casos de igual dificultad. Pida a un
 
 ### Calculadora interactiva
 
-[Descargar herramienta de cálculo del tiempo (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/pilot-es.zip)
+{% file src="../../../.gitbook/assets/pilot-es.zip" %}
+Descargar herramienta de cálculo del tiempo (ZIP)
+{% endfile %}
 
 ZIP → pilot-es.html
 
@@ -57,6 +59,8 @@ Pida a una persona con experiencia que repase en voz alta un caso difícil. Preg
 
 Seis meses antes del cambio registre decisiones recurrentes. Tres meses antes, la suplencia ejecuta un caso de forma autónoma. En el último mes el equipo cierra vacíos de conocimiento, revisa los permisos y designa una persona responsable para cada instrucción.
 
-[Los doce paquetes de ejercicio](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/Company-Brain-es-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-es-144.zip" %}
+Los doce paquetes de ejercicio
+{% endfile %}
 
 [Todos los casos prácticos](../multi-agent-use-cases.md)

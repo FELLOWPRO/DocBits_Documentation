@@ -15,11 +15,11 @@
      * Busque `"ci"` dentro del archivo.
      * Copie el valor dentro de las comillas (sin las comillas).
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_1.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_1.png)
 
 4. En **Documents**, agregue `Sync.CaptureDocument`.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_2.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_2.png)
 
 5. Haga clic en **Save** para finalizar la configuración.
 
@@ -31,11 +31,11 @@
 2. Navegue a **Infor** > **OS** > **ION** > **Connect** > **Mappings**.
 3. Haga clic en **Import** y seleccione el archivo de mapping apropiado para **M3**.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_3.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_3.png)
 
 4. Una vez importados los archivos, apruebe los mappings para activarlos.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_4.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_4.png)
 
 ## Paso 3: Crear el Data Flow
 
@@ -51,12 +51,12 @@
    * **Name**: `DocBits` o `DocBits-Export`.
 2. Haga clic en **Add** y seleccione el **Connection Point** creado en el Paso 1.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_5.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_5.png)
 
 3. Haga clic en el **Document Icon** junto al Application Node.
    * Haga clic en **Add** y seleccione `Sync.CaptureDocument`.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_6.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_6.png)
 
 #### Nodo de asignación
 
@@ -64,7 +64,7 @@
    * **Name**: `Capt2process`.
    * **Mapping**: `CaptureDocument_to_ProcessSupplierInvoice`.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_7.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_7.png)
 
 #### Nodo de aplicación
 
@@ -72,12 +72,12 @@
    * **Name**: `M3`.
 2. Haga clic en **Add** y seleccione la **M3 Application** del cliente.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_8.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_8.png)
 
 3. Haga clic en el **Document Icon** junto al Application Node.
    * Haga clic en **Add** y seleccione `Acknowledge.SupplierInvoice`.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_9.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_9.png)
 
 #### Nodo de API
 
@@ -86,7 +86,7 @@
    * **ION API Connector**: `DocBits_Import`.
    * Si `DocBits_Import` no existe, consulte el **Paso 1** y el **Paso 2** de la documentación Import from M3 para crear el Connection Point.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_10.png)
+![](../../../.gitbook/assets/export_to_m3_from_docbits_10.png)
 
 #### Guardar y activar el Flow
 

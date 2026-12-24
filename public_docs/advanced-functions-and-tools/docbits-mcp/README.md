@@ -62,11 +62,11 @@ DocBits MCP gruppiert weit über hundert Tools in die unten stehenden Kategorien
 | `validate_document` | Feldvalidierungsregeln ausführen | Schreiben | `doc_id`\* |
 | `approve_document` | Ein validiertes Dokument genehmigen | Schreiben | `doc_id`\*, `notes` |
 | `validate_and_export` | Validieren und anschließend ins ERP exportieren | Schreiben | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Vorschau der Export-Payload vor dem Senden | Lesen | `doc_id`\* |
+| `get_export_preview` | Zusammenfassung der Kopffelder und abgeglichenen Zeilen vor dem Export; nicht die Datei, die an das ERP gesendet wird | Lesen | `doc_id`\* |
 
 ### Tabellenextraktion
 
-Alles, was der Validierungsbildschirm und die Einstellungen der Tabellenspalten mit Positionstabellen tun können. Konfigurations-Tools ändern die Dokumenttypen der Organisation; Extraktions- und Korrektur-Tools arbeiten an einem Dokument; Regel-Tools speichern, was DocBits für einen Lieferanten gelernt hat.
+Alles, was der Validierungsbildschirm und die Einstellungen der Tabellenspalten mit Positionstabellen tun können. Konfigurations-Tools ändern die Dokumenttypen der Organisation; Extraktions- und Korrektur-Tools arbeiten an einem Dokument; Regel-Tools speichern, was DocBits für ein erkanntes Layout gelernt hat.
 
 #### Konfiguration
 
@@ -103,9 +103,9 @@ Alles, was der Validierungsbildschirm und die Einstellungen der Tabellenspalten 
 | Tool | Beschreibung | Wirkung | Wichtige Parameter |
 | --- | --- | --- | --- |
 | `list_table_rules` | Alle gespeicherten Tabellenregeln, die für ein Dokument gelten | Lesen | `doc_id`\* |
-| `save_table_rules` | Die Koordinatenregeln aus `extract_table_nonai` für das Lieferantenlayout speichern | Schreiben | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Die Koordinatenregeln aus `extract_table_nonai` für das erkannte Layout speichern | Schreiben | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Die fertige, korrigierte Tabelle als Regel speichern, damit das nächste Dokument dieses Layouts genauso extrahiert wird | Schreiben | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Die gespeicherten Regeln eines Lieferanten entfernen; das nächste Dokument fällt auf die KI zurück | Schreiben | `doc_id`\* |
+| `delete_table_training_rules` | Die gespeicherten Regeln für das Layout des Dokuments entfernen; das nächste Dokument mit diesem Layout wird wieder von der KI extrahiert | Schreiben | `doc_id`\* |
 
 #### Bericht
 

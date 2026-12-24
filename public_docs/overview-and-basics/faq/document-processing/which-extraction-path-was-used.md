@@ -52,10 +52,15 @@ Die DocBits-MCP-Tools sind unter [DocBits MCP](../../../advanced-functions-and-t
 
 ## 4. Die Protokolle lesen
 
-**Einstellungen → System & Administration → Aktivitätsprotokollierung** zeigt die Ereignisse der DocBits-Dienste. Für eine Tabellenfrage:
+Welche Seite Sie sehen, hängt von Ihrer DocBits-Version ab:
 
-* Filtern Sie unter *Protokolle durchsuchen* nach dem Dateinamen oder der ID des Dokuments.
-* Verwenden Sie den Filter *Dienst*. Die Dokumentschritte laufen in `api-celery`, die Tabellenextraktion in `extraction-service` und die Texterkennung in den Diensten, deren Name mit `ocr` beginnt. Wenn Sie nur den Dienst `api` ansehen, fehlen diese Zeilen. Der Filter zeigt nur Dienste, die in den letzten 30 Tagen etwas für Ihre Organisation protokolliert haben.
+* **Einstellungen → System & Administration → Aktivitätsprotokollierung** zeigt die Ereignisse der DocBits-Dienste. Filtern Sie unter *Protokolle durchsuchen* nach dem Dateinamen oder der ID des Dokuments und verwenden Sie den Filter *Dienst*.
+* **Einstellungen → System & Administration → Aktivität & Audit** ersetzt diese Seite in neueren Versionen. Im Tab *System* zeigt *Probleme mit Dokumenten*, was bei welchem Dokument schiefgelaufen ist. Diese Seite hat keine Protokollsuche und keinen Dienstfilter.
+* Mit MCP-Zugang liefert `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` in beiden Versionen die Protokollzeilen dieser Dienste. Ohne `hours` reicht die Suche nur eine Stunde zurück; höchstens sind 168 Stunden möglich.
+
+Für eine Tabellenfrage:
+
+* Die Dokumentschritte laufen in `api-celery`, die Tabellenextraktion in `extraction-service` und die Texterkennung in den Diensten, deren Name mit `ocr` beginnt. Wenn Sie nur den Dienst `api` ansehen, fehlen diese Zeilen. Der Filter *Dienst* zeigt nur Dienste, die in den letzten 30 Tagen etwas für Ihre Organisation protokolliert haben.
 * Ein normaler Lauf protokolliert der Reihe nach: Dokument empfangen → OCR / E-Text → Klassifizierung → Feldextraktion → Tabellenextraktion (Regelsuche, dann KI, wenn keine Regeln passen) → Validierung → Statuswechsel. Der Schritt, der fehlt oder einen Fehler meldet, ist der, den Sie sich ansehen müssen.
 
 ## 5. Entscheiden: Konfiguration, Daten oder Fehler

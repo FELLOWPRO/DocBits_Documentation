@@ -30,7 +30,7 @@ Damit der Bestellabgleich funktioniert, muss die Tabelle die Standardspalten **A
 Bevor ein Dokument freigegeben werden kann, prüft DocBits die Tabelle:
 
 1. Jede Spalte mit **Erforderlich** (**Einstellungen → Dokumenttypen → Tabellenspalten**) muss in jeder Zeile einen Wert haben.
-2. Jede Zeile muss die **Positionssummenprüfung** bestehen: `Summe = Menge × Einzelpreis + Zuschläge − Rabatt` innerhalb von 0,02. Fehlgeschlagene Zeilen werden markiert; die Meldung nennt den erwarteten und den tatsächlichen Wert.
+2. Jede Zeile muss die **Positionssummenprüfung** bestehen: `Summe = Menge × Einzelpreis + Zuschläge − Rabatt` innerhalb der erlaubten Toleranz. Die mitgelieferten Validierungsregeln erlauben 0,02; die eingebaute Prüfung, die bei ausgeschalteten Validierungsregeln läuft, erlaubt standardmäßig 0,05. Fehlgeschlagene Zeilen werden markiert; die Meldung nennt den erwarteten und den tatsächlichen Wert.
 3. Die **Summe der Positionssummen** wird mit dem Nettobetrag im Kopf verglichen. Eine Abweichung löst eine Warnung aus. Sie hält das Dokument zurück, bis Sie **Zur Kenntnis genommen** wählen.
 
 Der Freigabedialog listet auf, was noch fehlt. Mit **Tabellenvalidierung überspringen** (Dokumenttypen → Weitere Einstellungen) kann ein Administrator die Tabelle eines Dokumenttyps als gültig behandeln lassen; Positionssummen und erforderliche Spalten blockieren das Dokument dann nicht mehr, ihre Meldungen können aber weiterhin in den Zeilen erscheinen. Die Kopfprüfungen bleiben.
@@ -39,7 +39,7 @@ Details zu den Meldungen: [Tabellenauszug Fehlerbehebung](../../../../overview-a
 
 ## Leere Tabelle
 
-* **JSON- / XML-Exporte** senden das Dokument mit `tables: []` (oder die Tabelle mit null Zeilen). Das empfangende System muss mit einer leeren Tabelle umgehen können.
+* **JSON- / XML-Exporte** lassen eine Tabelle ohne Zeilen weg. Hat das Dokument keine andere Tabelle, enthält das Standard-JSON `tables: []`. Das empfangende System muss mit einer fehlenden Tabelle umgehen können.
 * **Infor-Exporte** ohne Wareneingangszeilen und ohne Kostenzeilen senden nur den Kopf und die Steuerzeilen. Die meisten ERP-Systeme lehnen eine Rechnung ohne Zeilen ab: Konfigurieren Sie Auto Accounting oder eine Standard-Kostenzeile für solche Dokumenttypen, oder leiten Sie sie an einen anderen Export weiter.
 * Ein Dokumenttyp **ohne Tabelle** (keine Tabelle konfiguriert) sendet nie Positionsdaten; das ist bei Dokumenttypen wie Auftragsbestätigungen, die auf Kopfebene abgeglichen werden, so vorgesehen.
 
@@ -53,10 +53,11 @@ Für Partner mit API- oder MCP-Zugang: Das MCP-Tool `get_export_preview(doc_id)`
 | --- | --- |
 | `fields` | Die Kopffelder mit Wert und formatiertem Wert |
 | `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Werden nur aus Rechnungszeilen gefüllt, die einer Bestellung zugeordnet wurden. Ohne Bestellabgleich sind alle drei leer. |
-| `invoice_data` → `cost_lines` | Wird in der Vorschau nicht gefüllt. DocBits bildet die Kostenzeilen erst beim Export aus dem Buchungssatz. |
-| `debit_note_data`, `credit_note_data` | Dieselbe Struktur für Belastungsanzeigen und Gutschriften |
+| `invoice_data` → `header_charges` | Zuschläge auf Kopfebene, die sich aus dem Bestellabgleich ergeben |
+| `invoice_data` → `cost_lines` | Der Schlüssel ist vorhanden, für die Rechnung aber immer leer. DocBits bildet die Kostenzeilen erst beim Export aus dem Buchungssatz. |
+| `debit_note_data`, `credit_note_data` | Dieselbe Struktur für Belastungsanzeigen und Gutschriften. Hier können `cost_lines` gefüllt sein, mit Abweichungen aus dem Bestellabgleich. |
 
-Leere `cost_lines` oder `tax_lines` in der Vorschau beweisen daher nicht, dass diese Zeilen im Export fehlen. Einen Eintrag `tables` hat die Vorschau nicht. Lesen Sie die Tabelle für JSON- oder XML-Exporte mit `get_extracted_tables(doc_id)`.
+Leere `cost_lines` in der Vorschau beweisen daher nicht, dass der Buchungssatz fehlt, und leere `tax_lines` nicht, dass der Export keine Steuerzeilen enthält. Einen Eintrag `tables` hat die Vorschau nicht. Lesen Sie die Tabelle für JSON- oder XML-Exporte mit `get_extracted_tables(doc_id)`.
 
 ## Weitere Seiten
 

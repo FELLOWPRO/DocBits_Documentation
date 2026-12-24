@@ -86,9 +86,7 @@ Les champs disposant d’une recherche configurée peuvent consulter les fournis
 
 Un champ en lecture seule ne propose pas la commande de recherche. La lecture seule peut provenir d'un document verrouillé, de vos droits sur les champs ou de la configuration du champ elle-même. Un tel champ conserve la valeur qu'une règle ou la mise en page y écrit ; contrôlez cette valeur au lieu de la rechercher à nouveau.
 
-<a id="review-line-items"></a>
-
-## Vérifier les lignes de facture dans le tableau extrait
+## Vérifier les lignes de facture dans le tableau extrait <a id="review-line-items"></a>
 
 Le tableau de l’écran de validation affiche les lignes que DocBits a lues dans le document. Comparez lignes, descriptions, quantités, prix et montants avec l’original.
 
@@ -124,7 +122,7 @@ Ces modifications concernent le document actuel ; enregistrez-le pour les conser
 
 ### Symboles du tableau
 
-* **Point d’exclamation rouge dans une cellule :** la valeur échoue à un contrôle. Survolez-le pour lire le message.
+* **Point d’exclamation rouge dans une cellule ou au début d’une ligne :** une valeur ou la ligne échoue à un contrôle. Survolez-le pour lire le message.
 * **Coche verte ou triangle d’avertissement dans une cellule :** la recherche a trouvé ou non un enregistrement correspondant dans les données de référence.
 * **Petit symbole à côté d’un nom de colonne dans le tableau IA :** indique comment l’IA a associé la colonne. Vous ne le voyez que si vous avez accès aux analyses.
 * **Formation appliquée** ou **Aucune formation appliquée** sous le tableau IA : indique si la dernière exécution a utilisé un apprentissage enregistré.
@@ -164,9 +162,9 @@ Survolez une icône pour lire son libellé. Certains outils dépendent des modul
 
 ## Autres options et réglages administrateur
 
-Pour les factures, **More options → Document Flow** ouvre le parcours de traitement. Selon vos droits et la configuration, le menu peut aussi proposer le fractionnement, l’accès au modèle de mise en page et les préférences d’extraction du fournisseur.
+Pour les factures, **More options → Document Flow** ouvre le parcours de traitement. Selon vos droits et la configuration, le menu peut aussi proposer le fractionnement, l’accès au modèle de mise en page et les paramètres d’extraction pour la mise en page de ce document.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** et **AI Model** sont des paramètres d’extraction du fournisseur. Seuls les administrateurs autorisés peuvent les modifier. Respectez la confirmation de redémarrage lorsqu’un nouveau traitement est nécessaire. Un modèle de mise en page configure le formulaire de validation ; il ne modifie pas la présentation imprimée de la facture. Voir [Modèle IA par fournisseur](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** et **AI Model** sont des paramètres d’extraction pour la mise en page que DocBits a reconnue dans ce document, et non de simples corrections de champ. Seuls les administrateurs autorisés peuvent les modifier. Respectez la confirmation de redémarrage lorsqu’un nouveau traitement est nécessaire. Un modèle de mise en page configure le formulaire de validation ; il ne modifie pas la présentation imprimée de la facture. Voir [Modèle IA par fournisseur](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Si vous ne pouvez pas modifier ou poursuivre
 

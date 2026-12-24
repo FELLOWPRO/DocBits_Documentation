@@ -103,17 +103,17 @@ Nur einer der beiden Schalter kann gleichzeitig aktiv sein; das Einschalten des 
 * Der Dokumenttyp hat **table columns** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Ohne Spalten gibt es nichts, in das extrahiert werden könnte.
 * **Table Extraction** oder **AI Table Extraction** ist unten für die gesamte Organisation eingeschaltet.
 * Das Dokument hat lesbaren Text: OCR wurde ausgeführt, oder für digital erzeugte PDFs wird E-Text verwendet ([OCR Settings](../ocr-settings.md)).
-* Training und KI-Modelle gelten **pro Lieferant**. Eine trainierte Tabelle gilt nur für Dokumente des Lieferanten, für den sie trainiert wurde.
+* Training und abweichende KI-Modelle gelten **pro Layout**, nicht pro Lieferantenname. Eine trainierte Tabelle gilt für alle Dokumente, die DocBits diesem Layout zuordnet. Meist stammen sie von einem Lieferanten, können aber auch von einem anderen Lieferanten mit sehr ähnlichem Layout kommen.
 {% endhint %}
 
-Sie können Tabellen aus Dokumenten extrahieren, indem Sie entweder **Table Extraction** oder **AI Table Extraction** einschalten. Eine trainierte Tabelle (ob KI-basiert oder manuell) ist immer mit einem bestimmten Lieferanten verknüpft.
+Sie können Tabellen aus Dokumenten extrahieren, indem Sie entweder **Table Extraction** oder **AI Table Extraction** einschalten. Eine trainierte Tabelle (ob KI-basiert oder manuell) ist immer mit einem erkannten Layout verknüpft.
 
 <figure><img src="../../../../.gitbook/assets/settings-classification-table-20261208-de.png" alt="Abschnitt Extraktion mit den Schaltern Tabelle Extraktion und AI-Tabellen-Extraktion"><figcaption><p>Die beiden Schalter aktivieren die regelbasierte beziehungsweise die KI-gestützte Tabellenextraktion. Die Einstellung für Vision wird darunter angezeigt.</p></figcaption></figure>
 
-**Table Extraction:** Aktiviert die regelbasierte Tabellenextraktion. Tabellen werden pro Lieferant im Validierungsbildschirm trainiert (*Go to table extraction view*).\
+**Table Extraction:** Aktiviert die regelbasierte Tabellenextraktion. Tabellen werden pro Layout im Validierungsbildschirm trainiert (*Go to table extraction view*).\
 Mehr zum Training erfahren Sie [hier](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Nutzt KI, um die Tabelle jedes Lieferanten ohne Training zu extrahieren. Sind die Ergebnisse für einen Lieferanten nicht genau genug, trainieren Sie die Tabelle dieses Lieferanten; die gespeicherten Regeln haben dann für diesen Lieferanten Vorrang vor der KI.
+**AI Table Extraction:** Nutzt KI, um die Tabelle jedes Lieferanten ohne Training zu extrahieren. Sind die Ergebnisse für ein Layout nicht genau genug, trainieren Sie die Tabelle an einem Dokument mit diesem Layout; die gespeicherten Regeln haben dann für dieses Layout Vorrang vor der KI.
 
 **Use Table Extraction Vision (AI):** Wählen Sie die Eingabe für die KI-Tabellenextraktion aus einem Dropdown mit vier Modi. Das ist eine Modusauswahl und kein eigener Ein-/Aus-Schalter. Ein Wechsel des gewählten Modus speichert die Einstellung sofort:
 
@@ -155,7 +155,7 @@ Die Tabellenverarbeitung hängt von gespeicherten Regeln und Einstellungen im je
 * **KI-Tabellen-Tags und Formatierungsregeln**: Hinweise, die der Benutzer für die KI-Tabelle dieses Lieferanten gespeichert hat.
 * **Vorlagenbezogenes KI-Modell:** Die im Validierungsbildschirm getroffene Auswahl wird je Organisation und aktueller Extraktionsvorlage gespeichert. Sie ändert nicht automatisch jede Vorlage desselben Lieferanten. Ohne Überschreibung gilt die anwendbare Organisationseinstellung.
 
-Lieferant A mit gespeicherten Regeln zeigt daher im Tab *Extracted table* des Validierungsbildschirms eine deterministische Tabelle, während Lieferant B ohne Regeln die *AI Extracted table* erhält. Damit Lieferant B sich wie A verhält, trainieren Sie die Tabelle von B einmal. Um einen Lieferanten zurückzusetzen, löschen Sie seine Regeln im Validierungsbildschirm oder setzen Sie seine Trainingsdaten in der Tabelle AI Model zurück.
+Lieferant A mit gespeicherten Regeln zeigt daher im Tab *Extracted table* des Validierungsbildschirms eine deterministische Tabelle, während Lieferant B ohne Regeln die *AI Extracted table* erhält. Damit Lieferant B sich wie A verhält, trainieren Sie die Tabelle von B einmal. Um einen Lieferanten zurückzusetzen, löschen Sie seine Regeln im Validierungsbildschirm oder setzen Sie seine Trainingsdaten in der Tabelle AI Model zurück. Das setzt voraus, dass DocBits A und B verschiedenen Layouts zuordnet: Teilen sich beide ein Layout, teilen sie sich auch die gespeicherten Regeln, und das Löschen der Regeln betrifft beide.
 
 #### Preference-Schlüssel
 

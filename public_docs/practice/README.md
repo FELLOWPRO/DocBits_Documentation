@@ -74,6 +74,6 @@ Sofern die Vertretung verfügbar ist, je einen Vorgang vor, während und nach de
 
 Bei zwei Stufen Empfänger je Kostenstelle und Reihenfolge prüfen. Bei fehlender Zuordnung die Eskalation dokumentieren und den Export stoppen. [Rechnungsfreigaben konfigurieren und testen](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Zweistufige Genehmigung mit Entscheidungstabellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-two-step)
+[Zweistufige Genehmigung mit Entscheidungstabellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/de/index.html?v=short-workflow-two-step)
 
 Nichts gefunden? Nennen Sie im Support-Ticket den Suchbegriff, die Seite, Ihre Sprache und das erwartete Ergebnis. Entfernen Sie Kundendaten und Zugangsdaten aus Screenshots. [Ticket erstellen](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

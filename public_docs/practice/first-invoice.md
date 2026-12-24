@@ -49,7 +49,7 @@ Testen Sie den Aufbau vor dem fachlichen Ablauf. Die JSON-Fälle ändern die Wer
 
 [Workflow-Übungspaket](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Kurzvideo · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-validate) · [Untertitel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/de.vtt)
+Kurzvideo · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/de/index.html?v=short-workflow-validate) · [Untertitel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/de.vtt)
 
 * `00:00` · Validieren prüft den Aufbau
 * `00:16` · Meldung anklicken, Karte finden

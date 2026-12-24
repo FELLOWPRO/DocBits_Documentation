@@ -166,4 +166,4 @@ Indem Anwender diese drei Komponenten – Auslöser, Bedingung und Aktion – zu
 
 [Lernweg vom Anfänger zum Experten](workflow-learning-path). Arbeiten Sie die Stufen der Reihe nach durch. Lesen allein genügt nicht: Schließen Sie jede Stufe mit einer eigenen Konfiguration, einer prüfbaren Erwartung und einem Nachweis ab. P0 verhindert grundlegende Ausführungsfehler; P1 entwickelt Datenhandling, Geschäftsentscheidungen und Integrationen.
 
-**Wann startet der Workflow?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5) · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/b4e0e626e99a1297/index.html?v=short-workflow-validate)
+**Wann startet der Workflow?** · [Freigabe und Workflow](../../practice/50-cases.md#set-5) · [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/de/index.html?v=short-workflow-validate)

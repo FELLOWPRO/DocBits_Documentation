@@ -34,6 +34,8 @@ Quando um **Desconto por unidade** está presente, o DocBits subtrai-o diretamen
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+Os exemplos desta página pressupõem uma unidade de preço de 1. O desconto por unidade refere-se à mesma unidade de preço que o preço unitário.
+
 ## Arredondamento
 
 Todos os resultados de preço unitário com desconto são arredondados para quatro casas decimais para consistência no processamento subsequente.

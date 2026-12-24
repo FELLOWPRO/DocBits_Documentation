@@ -284,12 +284,9 @@ Cada padrão inclui estas seções padronizadas:
 * [Índice completo do guia de fluxo de trabalho](../..)
 * [Guias de cartões individuais](../then/action)
 * [Referência de cartões de condição](../condition-cards-complete-guide.md)
-* [Mapa de vinculação de fluxo de trabalho](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Recursos Adicionais:**
 
-* [Guia de referência rápida](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [Notas de versão de outubro de 2025](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Referência de versão de cartão](../po-comparison-versions-guide.md)
 
 **Contato:**
@@ -380,7 +377,6 @@ Tem um padrão de fluxo de trabalho que beneficiaria outras pessoas?
 **Precisa de mais ajuda?**
 
 * Revise [Visão geral da documentação do fluxo de trabalho](../..)
-* Verifique [Guia de referência rápida](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Entre em contato com a equipe de suporte
 
 ***

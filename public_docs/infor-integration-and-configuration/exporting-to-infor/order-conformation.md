@@ -4,14 +4,13 @@ Pequena atualização para a Confirmação de Pedido (Order Confirmation)
 
 
 
-{% hint style="info" %}
-Link para o [arquivo](<../../.gitbook/assets/BOD-Mapping (OrderConfirmation).properties>)
-{% endhint %}
+{% file src="../../.gitbook/assets/bod-mapping-order-confirmation.properties" %}
+Mapeamento BOD para confirmações de pedido
+{% endfile %}
 
 ```
 # BOD Mapping Order Confirmation Docbits
 # Version: 1.0.1
-# last edited by: Daniel Jordan
 # edited: 7.06.2024
 # Update Subline 
 

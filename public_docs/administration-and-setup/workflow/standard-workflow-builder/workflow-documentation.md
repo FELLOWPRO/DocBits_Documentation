@@ -60,7 +60,7 @@ Then: **Assign document to:** Delivery-note reviewer
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-zh.png" alt="示例草稿中的“然后”卡片把状态设置为待批准。触发条件和筛选条件尚未配置。"><figcaption><p>示例草稿中的“然后”卡片把状态设置为待批准。触发条件和筛选条件尚未配置。</p></figcaption></figure>
 
-![Document row for a delivery note with status Pending approval, assigned to Amier Haider](<../../../.gitbook/assets/8 (2).png>)
+![Document row for a delivery note with status Pending approval, assigned to a user](<../../../.gitbook/assets/8 (2).png>)
 
 **Test 5: Logic Card**
 

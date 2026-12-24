@@ -11,13 +11,9 @@
 1. Haz clic en el **nombre de la columna** en el encabezado.
 2. Elige la columna de tabla configurada a la que pertenecen realmente los valores.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-es.png" alt="La lista de nombres de columna abierta sobre el encabezado de la tabla"><figcaption><p>Haz clic en el nombre de la columna y elige cuál debe ser. La lista muestra todas las columnas de tabla configuradas.</p></figcaption></figure>
-
 DocBits reformatea la tabla de inmediato, solo para este documento. Si la columna que has elegido ya la usa otra columna, un diálogo *¿Reasignar "…"?* avisa de que la otra columna quedará sin asignar. Confirma para continuar; la otra columna muestra entonces el icono de error *Seleccione una columna para mapear desde el menú desplegable* para que también puedas elegirle una columna.
 
 ### El menú de tres puntos
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-es.png" alt="Menú de tres puntos con Eliminar columna y Extract From"><figcaption><p>El menú de tres puntos de una columna.</p></figcaption></figure>
 
 | Entrada | Qué hace |
 | --- | --- |

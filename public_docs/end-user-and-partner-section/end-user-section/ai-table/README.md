@@ -23,8 +23,6 @@ El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización 
 
 ## La tabla AI de un vistazo
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-es.png" alt="Tabla AI extraída con sus encabezados de columna y cuatro filas"><figcaption><p>Las dos pestañas, la tabla AI extraída y sus encabezados de columna.</p></figcaption></figure>
-
 * **Pestañas.** _AI Extracted table_ es lo que ha leído la IA. _Extracted table_ es la tabla clásica de las reglas entrenadas. La pestaña AI se abre por defecto cuando el documento tiene una tabla AI.
 * **Encabezado de columna.** Cada columna muestra su nombre, un pequeño símbolo de **origen** (pase el cursor por encima: _AI · mapping_, _AI · synonym_, etc. indican cómo ha emparejado la IA la columna), un menú de **tres puntos** y, en una columna asignada, un **botón con el nombre** en el que puede hacer clic para cambiar de qué columna se trata.
 * **Botones de fila.** La **x** al inicio de una fila elimina esa fila. Haga clic con el botón derecho en una fila para _Select as additional cost_ / _Remove as additional cost_.

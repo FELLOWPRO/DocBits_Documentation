@@ -42,8 +42,6 @@ Las reasignaciones de encabezado, **Eliminar columna**, **Formato de cantidad**,
 
 Si el documento ya tiene líneas emparejadas con una orden de compra, Aplicar y Guardar avisan de que **podrías perder las conexiones con la OC**. Elige **Hecho** para continuar y vuelve a emparejar después.
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-es.png" alt="Diálogo Cambio de prueba que compara la tabla actual con el nuevo resultado"><figcaption><p>El diálogo <strong>Cambio de prueba</strong> compara el nuevo resultado con la tabla que ves ahora.</p></figcaption></figure>
-
 El diálogo **Cambio de prueba** cuenta lo que cambiaría: celdas modificadas, columnas añadidas, columnas faltantes y columnas reasignadas. Cada celda se marca como **Agregado**, **Cambió**, **Desaparecido**, **Reasignado** o **Sin alterar**. En la parte inferior, el diálogo enumera las pruebas de la ejecución: *Consejos efectivos*, *Formación seleccionada*, *Política de columnas* y *Anulaciones de solicitud utilizadas*. Elige **Aplicar el resultado a este documento** para adoptarlo (guarda después el documento) o **Desechar** para descartarlo. Si cambias el prompt después de probar, el resultado se marca como obsoleto y debes volver a probar.
 
 Después de **Guardar como entrenamiento**, DocBits te indica que el entrenamiento se usará en el próximo reprocesamiento; la ejecución actual todavía no lo usó. Comprueba en el siguiente documento con este layout que el chip indica **Entrenamiento aplicado**.

@@ -19,7 +19,7 @@ Mit AI Table prüfen Sie extrahierte Positionen, korrigieren Spalten und speiche
 * Prüfen Sie lesbaren Text beziehungsweise die gewählte Vision-Eingabe. Gespeicherte klassische Tabellenregeln können weiterhin den wirksamen Tabellenpfad bestimmen; prüfen Sie [welcher Extraktionspfad tatsächlich verwendet wurde](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Einzelne Spalten haben ihre eigene dreistufige Use AI-Auswahl. Prüfen Sie neben dieser Auswahl auch die wirksame Quelle und die Lieferantenregeln; das Aktivieren von Structured Output ersetzt nicht jede regelbasierte Tabelle.
 
-Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation festgelegt und kann pro Lieferant überschrieben werden, siehe [Lieferantenspezifisches KI-Modell](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation festgelegt und kann pro Layout überschrieben werden, siehe [Lieferantenspezifisches KI-Modell](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Die AI Table im Überblick
 
@@ -34,6 +34,25 @@ Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation fes
 {% hint style="info" %}
 Die Spaltenfunktionen arbeiten nur, wenn Sie das Dokument bearbeiten können. Sind sie ausgegraut, ist das Dokument schreibgeschützt oder in einer anderen Sitzung gesperrt. Meldet das rote Banner, dass das Dokument von Ihrem eigenen Benutzer in einer anderen Sitzung gesperrt ist, übernimmt **Unlock** die Sperre.
 {% endhint %}
+
+## AI Table erneut extrahieren <a id="re-extract-the-ai-table"></a>
+
+Es gibt keine einzelne Schaltfläche für einen neuen KI-Lauf. Was passiert, hängt davon ab, was Sie ändern:
+
+| Sie möchten | Verwenden Sie | Was passiert |
+| --- | --- | --- |
+| Die Tabelle von der KI anders lesen lassen | **Prompt für die KI** oder **Zusätzliche Spalten für die KI**, dann **Anwenden** | Die KI liest die Tabelle dieses Dokuments erneut. |
+| Spaltenzuordnung, ausgeblendete Spalten oder **Extract From** ändern | Die Spaltenfunktionen | DocBits baut die Tabelle aus dem gespeicherten KI-Ergebnis neu auf. Kein neuer KI-Lauf. |
+| Das Ergebnis zuerst sehen | **Änderung testen** (erscheint nach einer Änderung) | Zeigt einen Vergleich. Es wird nichts geschrieben. |
+| Ohne die gespeicherten Regeln extrahieren | **Löschen** in der Karte mit den KI-Anweisungen | Löscht die gespeicherten Tabellenregeln dieses Layouts, auch für die nächsten Dokumente, und extrahiert die Tabelle erneut. |
+| Ein anderes KI-Modell, strukturierte Extraktion oder E-Text verwenden | **Mehr Optionen** (nur Administratoren) | Speichert die Einstellung für dieses Layout und startet das Dokument neu. |
+| Das ganze Dokument erneut verarbeiten | [Dokument neu starten](../dashboard/row-actions.md) | Liest alle Felder und die Tabelle erneut, mit den aktuellen Einstellungen und dem gespeicherten Training. |
+
+{% hint style="info" %}
+**Anwenden** startet keinen neuen KI-Lauf, wenn Prompt und zusätzliche Spalten unverändert sind. Auch nach **Löschen** oder einem Neustart kann DocBits eine gespeicherte KI-Antwort zu diesem Dokument wiederverwenden, wenn Inhalt, Anweisungen und Einstellungen gleich sind. Die Tabelle kann dann genauso aussehen wie vorher.
+{% endhint %}
+
+Schritte: [AI Table Schritt für Schritt erneut extrahieren](ai-instructions.md#re-extract-the-ai-table-step-by-step).
 
 
 ## Einstellungen für Administratoren<a id="settings-for-admins"></a>

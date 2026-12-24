@@ -157,7 +157,7 @@ Zurück in der Workflow-Liste aktiviere ich die getestete Regel und prüfe den e
 
 ## Das When- / And- / Then-Modell
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Standard-Workflow-Canvas mit When-, And- und Then-Karten"><figcaption><p>Die Standard-Workflow-Canvas. Dieses Beispiel wird bei Rechnungen einer Unterorganisation ausgelöst und weist sie einem Benutzer zu.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_routing.png" alt="Standard-Workflow-Canvas mit When-, And- und Then-Karten"><figcaption><p>Die Standard-Workflow-Canvas. Dieses Beispiel wird bei Rechnungen einer Unterorganisation ausgelöst und weist sie einem Benutzer zu.</p></figcaption></figure>
 
 - **Wenn** — der Auslöser, der den Workflow startet (z. B. *Document type is Invoice*).
 - **And** — zusätzliche Bedingungen, die ebenfalls erfüllt sein müssen (z. B. *Document is part of sub-organization*). Leer lassen, um bei jedem Treffer der When-Karte zu laufen.

@@ -10,11 +10,13 @@ Les remises ne seront pas appliquées automatiquement lorsque la fonctionnalité
 
 ## Calcul de la remise
 
-Lorsqu'une **Remise** est présente, le prix unitaire remisé est calculé en soustrayant le montant de la remise du prix unitaire :
+La **Remise** est un montant pour toute la ligne. DocBits la divise par la quantité et soustrait le résultat du prix unitaire :
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+Exemple : quantité 10, prix unitaire 100, remise 100. Le prix unitaire remisé est 100 - 100 / 10 = 90.
 
 ## Calcul du pourcentage de remise
 
@@ -22,6 +24,14 @@ Lorsqu'un **Pourcentage de remise** est présent, le prix unitaire remisé est c
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## Calcul de la remise par unité
+
+Lorsqu'une **Remise par unité** est présente, DocBits la soustrait directement du prix unitaire :
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## Arrondi

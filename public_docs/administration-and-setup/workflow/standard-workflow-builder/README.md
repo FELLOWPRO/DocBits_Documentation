@@ -157,7 +157,7 @@ Open **Workflowdashboard → Workflowlijst** en klik vervolgens op **Workflow to
 
 ## Het When / And / Then-model
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Standard Workflow-canvas met When-, And- en Then-kaarten"><figcaption><p>Het Standard Workflow-canvas. Dit voorbeeld triggert op facturen in een suborganisatie en wijst ze toe aan een gebruiker.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_routing.png" alt="Standard Workflow-canvas met When-, And- en Then-kaarten"><figcaption><p>Het Standard Workflow-canvas. Dit voorbeeld triggert op facturen in een suborganisatie en wijst ze toe aan een gebruiker.</p></figcaption></figure>
 
 - **Wanneer** — de trigger die de workflow start (bijv. *Document type is Invoice*).
 - **En** — extra voorwaarden die ook waar moeten zijn (bijv. *Document is part of sub-organization*). Laat leeg om bij elke match van de When-kaart uit te voeren.

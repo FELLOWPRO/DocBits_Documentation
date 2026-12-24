@@ -12,7 +12,7 @@
 | Zeilen im Tab **AI Extracted table**, Feld *Tags* darunter | KI-Pfad. Keine gespeicherten Regeln haben gepasst; die KI-Tabellenextraktion hat die Zeilen erzeugt, mit der KI-Stufe der Organisation oder der Stufe, die für diesen Lieferanten unter *More Settings* → *Lieferantenbasiertes KI-Modell* festgelegt ist. |
 | Der Tab **KI Extrahierte Tabelle** ist ausgegraut, Tooltip *Tabelle AI Deaktiviert: Es wird eine benutzerdefinierte Tabelle verwendet.* | Dieses Dokument hat keine KI-Tabelle. Entweder haben gespeicherte Regeln die Tabelle erzeugt oder die KI hat keine geliefert. Der Tooltip ist in beiden Fällen gleich; prüfen Sie die Zeilen im anderen Tab. |
 | Gar keine Tabellen-Tabs | Beide Tabelleneinstellungen sind für die Organisation ausgeschaltet; nichts hat die Tabelle extrahiert. |
-| *No line items yet* (Noch keine Einzelposten) | Der Pfad ist gelaufen, hat aber keine Zeilen gefunden (kein lesbarer Text, keine Tabelle auf der Seite, oder die Regeln haben auf dieses Layout nicht gepasst). |
+| *Keine Positionen gefunden* | Der Pfad ist gelaufen, hat aber keine Zeilen gefunden (kein lesbarer Text, keine Tabelle auf der Seite, oder die Regeln haben auf dieses Layout nicht gepasst). |
 
 Kopffelder tragen neben dem Wert ein eigenes Quellensymbol. Der Text erscheint, wenn Sie mit der Maus darauf zeigen. Er beschreibt das Kopffeld, nicht die Tabelle.
 

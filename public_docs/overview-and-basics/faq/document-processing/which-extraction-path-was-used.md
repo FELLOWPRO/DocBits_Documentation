@@ -68,7 +68,7 @@ For a table question:
 
 | Symptom | Most likely | Next step |
 |---|---|---|
-| Table right for supplier A, wrong for supplier B, same document type | Per-supplier: B has no rules, or old rules that no longer match B's layout | Train B's table once (or delete B's rules so the AI takes over). |
+| Table right for supplier A, wrong for supplier B, same document type | Layout-specific: B's layout has no rules, or old rules that no longer match it | Train B's table once (or delete B's rules so the AI takes over). |
 | Table wrong for every supplier since a certain date | Organization setting changed (AI tier, structured extraction, vision, table columns) | Compare the settings with the change date; restart one document to confirm. |
 | Same document: rules path empty, AI path correct | Rules do not match this layout variant | Re-train with this document, or delete the rules. |
 | Same document: both paths empty | No readable text (scan without OCR text, image-only PDF) | OCR view on the validation screen; enable E-Text if the PDF has a text layer; try another OCR version. |

@@ -1,6 +1,6 @@
 # Save and Delete Rules
 
-Once you’ve completed the training or correction of a table, it’s important to **save your rules** so that DocBits can apply them automatically to future documents from the same supplier.
+Once you’ve completed the training or correction of a table, it’s important to **save your rules** so that DocBits can apply them automatically to future documents with the same layout.
 
 ### Saving Rules
 
@@ -19,7 +19,7 @@ To create and map columns before saving, see [Defining Tables and Columns](defin
 
 You can remove saved rules using the **DELETE RULES** button if they were configured incorrectly or if the document layout has changed significantly.
 
-<mark style="color:red;">**Warning**</mark>: Deleting rules affects all documents from the same supplier with the same layout. You will need to **retrain the table extraction from scratch**.
+<mark style="color:red;">**Warning**</mark>: Deleting rules affects all documents with the same layout, including documents from other suppliers that DocBits assigns to it. You will need to **retrain the table extraction from scratch**.
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-en-20261006.png" alt="Confirmation dialog shown after clicking Delete Rules."><figcaption><p>Deleting rules has to be confirmed.</p></figcaption></figure>
 

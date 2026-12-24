@@ -35,7 +35,7 @@ DocBits formatiert die Tabelle sofort neu, nur für dieses Dokument. Wird die ge
 | **Zur Ansicht der Tabellenextraktion wechseln** | Öffnet das klassische Tabellentraining. Hat das Dokument eine KI-Tabelle, warnt DocBits: *Die Tabelle wurde bereits von der KI extrahiert. Möchten Sie manuell trainieren? In Zukunft wird die KI-Tabelle für diesen Lieferanten nicht mehr extrahiert* |
 | **Leere gemappte Spalten hinzufügen** | Öffnet **Einstellungen für Spalten**, um konfigurierte Spalten hinzuzufügen, die die KI nicht gefüllt hat, damit Sie die Werte von Hand eintragen können. |
 | **Nicht zugeordnete Spalten anzeigen** / **Nicht zugeordnete Spalten ausblenden** | Zeigt oder verbirgt die Spalten, die die KI geliefert hat und die keiner konfigurierten Spalte zugeordnet sind. Standardmäßig sind sie ausgeblendet. Das ändert nur die Ansicht dieses Dokuments. |
-| **Tabelle für diesen Lieferanten blockieren** | Schaltet die Tabellenextraktion für den Lieferanten aus. |
+| **Tabelle für diesen Lieferanten blockieren** | Schaltet die Tabellenextraktion für dieses Layout aus, nicht für den Lieferantennamen. Die Sperre gilt für alle Dokumente desselben Dokumenttyps in Ihrer Organisation, die DocBits diesem Layout zuordnet, auch für Dokumente anderer Lieferanten. |
 | **Tabelle löschen** | Leert die Tabelle im Editor. |
 | **Neue Tabellenspalte hinzufügen** | Fügt eine benutzerdefinierte Spalte hinzu. Nur für Administratoren. |
 | **Neue Tabellenzeile hinzufügen** | Fügt eine leere Zeile hinzu. |

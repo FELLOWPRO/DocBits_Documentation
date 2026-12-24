@@ -152,7 +152,7 @@ Diese Einstellung wird [hier](ai-model.md) ausführlich erklärt.
 Die Tabellenverarbeitung hängt von gespeicherten Regeln und Einstellungen im jeweiligen Lieferanten- oder Vorlagenkontext ab:
 
 * **Gespeicherte Regeln** (Tabellentraining): Position der Tabelle und Zuordnung ihrer Spalten im Layout dieses Lieferanten.
-* **KI-Tabellen-Tags und Formatierungsregeln**: Hinweise, die der Benutzer für die KI-Tabelle dieses Lieferanten gespeichert hat.
+* **KI-Tabellen-Tags und Formatierungsregeln**: Hinweise, die der Benutzer für die KI-Tabelle dieses Layouts gespeichert hat.
 * **Vorlagenbezogenes KI-Modell:** Die im Validierungsbildschirm getroffene Auswahl wird je Organisation und aktueller Extraktionsvorlage gespeichert. Sie ändert nicht automatisch jede Vorlage desselben Lieferanten. Ohne Überschreibung gilt die anwendbare Organisationseinstellung.
 
 Lieferant A mit gespeicherten Regeln zeigt daher im Tab *Extracted table* des Validierungsbildschirms eine deterministische Tabelle, während Lieferant B ohne Regeln die *AI Extracted table* erhält. Damit Lieferant B sich wie A verhält, trainieren Sie die Tabelle von B einmal. Um einen Lieferanten zurückzusetzen, löschen Sie seine Regeln im Validierungsbildschirm oder setzen Sie seine Trainingsdaten in der Tabelle AI Model zurück. Das setzt voraus, dass DocBits A und B verschiedenen Layouts zuordnet: Teilen sich beide ein Layout, teilen sie sich auch die gespeicherten Regeln, und das Löschen der Regeln betrifft beide.

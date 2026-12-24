@@ -40,6 +40,6 @@ Comparez les lignes extraites à la facture. L’image suivante montre les ligne
 
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-fr.png" alt="Lignes extraites automatiquement de la facture fictive dans la validation."><figcaption><p>Lignes extraites automatiquement de la facture fictive dans la validation.</p></figcaption></figure>
 
-Après l’enregistrement prévu, testez d’autres documents du même fournisseur. Une facture ne démontre pas une extraction fiable pour toutes les mises en page.
+Après l’enregistrement prévu, testez d’autres documents du même fournisseur. Une facture ne démontre pas une extraction fiable pour toutes les mises en page. Les règles s’appliquent à la mise en page reconnue, et non au nom du fournisseur. Si un autre fournisseur utilise une mise en page très similaire, vérifiez aussi l’un de ses documents.
 
 **Guides associés** · [Entraînement des champs de ligne et des tableaux](README.md) · [Entraînement des documents](../README.md)

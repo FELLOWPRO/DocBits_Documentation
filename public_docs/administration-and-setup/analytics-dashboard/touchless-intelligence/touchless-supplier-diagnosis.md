@@ -6,7 +6,7 @@
 
 Cliquez sur un fournisseur dans la file d'attente pour ouvrir sa page de diagnostic.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/touchless-supplier-detail.png" alt="La page Supplier Diagnosis avec les tuiles de résultat, la tendance et deux clusters de problèmes"><figcaption><p>La page Supplier Diagnosis : tuiles de résultat, tendance avec sélecteur de période et deux clusters de problèmes classés par gain attendu. Organisation d'exemple avec des données de démonstration ; les noms de fournisseurs sont fictifs.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-supplier-detail.png" alt="La page Supplier Diagnosis avec les tuiles de résultat, la tendance et deux clusters de problèmes"><figcaption><p>La page Supplier Diagnosis : tuiles de résultat, tendance avec sélecteur de période et deux clusters de problèmes classés par gain attendu. Organisation d'exemple avec des données de démonstration ; les noms de fournisseurs sont fictifs.</p></figcaption></figure>
 
 La page affiche :
 
@@ -25,7 +25,7 @@ Une courte note explique une page vide, par exemple : _5 documents de ce fournis
 
 Un **cluster** regroupe les documents d'un fournisseur qui se sont arrêtés pour la **même première raison**. Au lieu de 40 problèmes isolés, vous voyez « 3 problèmes ».
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/touchless-issue-cluster.png" alt="Une carte de cluster de problèmes ouverte avec le premier blocage, ce qu'il faut modifier et la proposition de modification"><figcaption><p>Une carte de cluster ouverte : le premier blocage, <strong>What to change</strong> et une <strong>Change proposal</strong> avec le risque, la portée et les questions ouvertes. Ici, le cluster couvre 58 documents et vaut +18,7 pp. Organisation d'exemple avec des données de démonstration ; les noms de fournisseurs sont fictifs.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-issue-cluster.png" alt="Une carte de cluster de problèmes ouverte avec le premier blocage, ce qu'il faut modifier et la proposition de modification"><figcaption><p>Une carte de cluster ouverte : le premier blocage, <strong>What to change</strong> et une <strong>Change proposal</strong> avec le risque, la portée et les questions ouvertes. Ici, le cluster couvre 58 documents et vaut +18,7 pp. Organisation d'exemple avec des données de démonstration ; les noms de fournisseurs sont fictifs.</p></figcaption></figure>
 
 **Exemple de cluster (illustratif).**
 

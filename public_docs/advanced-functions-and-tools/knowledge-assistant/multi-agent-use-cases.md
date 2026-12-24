@@ -21,7 +21,11 @@ Choisissez votre domaine ci-dessous. Les cas courts fonctionnent directement dan
 | [Qualité](multi-agent-use-cases/quality-check.md) | L'action corrective a-t-elle été vérifiée sur le lot suivant ? | Actions sans revérification documentée |
 | [Service client](multi-agent-use-cases/customer-promises.md) | Quelles engagements du dernier échange sont encore ouverts ? | Engagements au statut non résolu |
 
-[Les douze paquets d'exercice (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-fr-144.zip) · [Temps nécessaire et projet pilote](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-fr-144.zip" %}
+Les douze paquets d'exercice (ZIP)
+{% endfile %}
+
+[Temps nécessaire et projet pilote](multi-agent-use-cases/pilot.md)
 
 ## Démarrage avec deux agents
 

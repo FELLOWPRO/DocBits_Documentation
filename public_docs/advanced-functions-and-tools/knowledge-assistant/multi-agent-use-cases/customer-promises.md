@@ -20,7 +20,9 @@ Quelle information retenir quand deux documents se contredisent ? Comparez les v
 
 ## 2. Télécharger les fichiers
 
-[Paquet d'exercice avec douze documents](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/CB12-fr.zip)
+{% file src="../../../.gitbook/assets/CB12-fr.zip" %}
+Paquet d'exercice avec douze documents
+{% endfile %}
 
 Décompressez le ZIP. N'utilisez que le paquet de cette page. Les trois premiers fichiers constituent le cas central. Dans 04 à 10, vous trouverez le contexte et les responsabilités. 11 et 12 contiennent une question ouverte et une contradiction possible.
 

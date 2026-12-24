@@ -12,7 +12,7 @@ La **Swiss QR Bill** est le standard national de bulletin de paiement qui, depui
 
 Les Swiss QR Bills suivent le standard de paiement **ISO 20022** et sont émises en deux versions : **v1.0** (déploiement initial) et **v2.0** (actuelle). L'extracteur DocBits prend en charge les deux. Les payloads reconnus sont décodés en un ensemble complet de champs — créancier, débiteur, IBAN / QR-IBAN, montant, devise, type de référence (QRR, SCOR ou NON), messages structurés et libres, schémas de paiement alternatifs.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/qr_code_extraction_example.png" alt="Un bulletin de paiement Swiss QR Bill avec le QR code que DocBits décode"><figcaption><p>Exemple de QR code que DocBits décode en champs de paiement.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="Un bulletin de paiement Swiss QR Bill avec le QR code que DocBits décode"><figcaption><p>Exemple de QR code que DocBits décode en champs de paiement.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/qr_code_extraction_example.png -->
 
 ***

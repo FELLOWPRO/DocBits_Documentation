@@ -13,7 +13,7 @@ L'authentification à deux facteurs, les passkeys et la deuxième étape de conn
 
 Ouvrez l'adresse web DocBits fournie à votre organisation — par exemple `https://app.docbits.com` — et connectez-vous sur l'écran de connexion.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/getting-access-login-en-20261107.png" alt="Écran de connexion DocBits en anglais avec les champs E-Mail et Password vides, Remember me, le sélecteur Auth region réglé sur Europe, Log In, Sign in with a passkey, Sign in with Google et Sign in with Microsoft"><figcaption><p><em>Illustration · anglais</em> — L'écran de connexion : e-mail et mot de passe, Remember me, le sélecteur Auth region, Log In, la passkey et les boutons de connexion Google et Microsoft.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/getting-access-login-en-20261107.png" alt="Écran de connexion DocBits en anglais avec les champs E-Mail et Password vides, Remember me, le sélecteur Auth region réglé sur Europe, Log In, Sign in with a passkey, Sign in with Google et Sign in with Microsoft"><figcaption><p><em>Illustration · anglais</em> — L'écran de connexion : e-mail et mot de passe, Remember me, le sélecteur Auth region, Log In, la passkey et les boutons de connexion Google et Microsoft.</p></figcaption></figure>
 
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/getting-access-login-en-20261107.png -->
 

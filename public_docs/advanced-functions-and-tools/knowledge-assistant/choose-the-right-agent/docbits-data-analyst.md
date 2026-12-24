@@ -4,7 +4,9 @@ Le service achats a besoin d'un montant pour les commandes concernées. Les lign
 
 ## Comment préparer l'exercice
 
-[Télécharger le pack d'exercices (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/P7-V57-fr.zip)
+{% file src="../../../.gitbook/assets/P7-V57-fr.zip" %}
+Télécharger le pack d'exercices (ZIP)
+{% endfile %}
 
 Le ZIP contient six PDF fictifs et un fichier CSV. Décompressez-le. Pour une première tentative, K57.pdf suffit. Pour comparer les cinq agents, vous avez besoin d'une base de connaissances d’exercice dédiée.
 

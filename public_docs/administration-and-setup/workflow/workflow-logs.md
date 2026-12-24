@@ -54,7 +54,7 @@ To access workflow logs:
    * <mark style="color:red;">**Note**</mark>: The Workflow feature must be enabled to access this option.
 4.  A **side panel** opens showing a summary of executed workflows.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Workflow logs side panel with summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_panel.png" alt="Workflow logs of a sample invoice with summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
 
 ## **Open a log as its own page**
 
@@ -91,7 +91,7 @@ Each row in the table represents one workflow execution and includes:
 
 Clicking the **arrow** on the left of each row expands the **workflow detail view**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207.png" alt="Expanded workflow log row showing the When card with a green check, a grayed Then card that was not executed, and the card log" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_detail.png" alt="Expanded workflow log row showing the When card with a green check, a grayed Then card that was not executed, and the card log" width="563"><figcaption></figcaption></figure></div>
 
 ### **Workflow Detail View**
 

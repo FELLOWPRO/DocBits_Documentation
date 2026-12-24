@@ -4,17 +4,17 @@ Die neuen Abbildungen zeigen ungespeicherte Entwürfe der jeweiligen Aktion. Rol
 
 Um den Überblick zu behalten, können Sie den Workflows verschiedene Überschriften geben, damit Sie sofort erkennen, worum es bei diesem Workflow geht.
 
-Erstellen Sie einen neuen Workflow: Klicken Sie auf + ADD WORKFLOW
+Erstellen Sie einen neuen Workflow: Klicken Sie auf **+ Neuer Workflow**.
 
-![](<../../../.gitbook/assets/workflow_add_button.png>)
+![Workflow-Liste mit den Schaltflächen Neuer Workflow, Vorlagen und Workflow importieren](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Sie können diese Workflows (Test 1, 2, 3) verwenden, um verschiedene Dokumente automatisch dem richtigen Mitarbeiter im Unternehmen zuzuweisen.
+Sie können diese Workflows verwenden, um verschiedene Dokumente automatisch dem richtigen Mitarbeiter im Unternehmen zuzuweisen.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Workflow-Liste mit drei Beispiel-Workflows](../../../.gitbook/assets/workflow_example_list.png)
 
 Wenn eine Rechnung oder ein anderes Dokument einen bestimmten Gesamtbetrag überschreitet, der eine vorherige Prüfung und Genehmigung erfordert, können diese Dokumente sofort der richtigen Person zugewiesen werden.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Betragsprüfung im Workflow"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Beispiel-Workflow: Rechnungen mit einem Gesamtbetrag über 1000 werden einem Testbenutzer zugewiesen"><figcaption></figcaption></figure>
 
 **Test 1: Logikkarte**
 
@@ -106,7 +106,7 @@ Es ist auch möglich, den Status in den Workflow einzutragen, sodass die zugewie
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-de.png" alt="Statusänderung als Aktion in einem ungespeicherten Workflow-Entwurf."><figcaption><p>Statusänderung als Aktion in einem ungespeicherten Workflow-Entwurf.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Dokumentzeile einer Beispielrechnung mit Status „Pending Approval“, einem Testbenutzer zugewiesen"><figcaption></figcaption></figure>
 
 Wenn beispielsweise bestimmte oder wichtige Informationen in einem Dokument fehlen, die aber für die weitere Verarbeitung wichtig sind und enthalten sein müssen, können Sie den Workflow so einrichten, dass diese Dokumente sofort an den Einkäufer und einen Stellvertreter (Ersatz) weitergeleitet werden.
 
@@ -143,7 +143,7 @@ Diese Logic Card ist entscheidend, um sicherzustellen, dass die Details einer Au
 
 Wenn Sie eine andere Berechnung für Zuschläge haben oder diese nur bei einigen Artikeln auftreten, können Sie die generischen Tabellenberechnungs-Cards verwenden. Einige davon erlauben auch das Filtern nach regulären Ausdrücken.
 
-<figure><img src="../../../.gitbook/assets/19 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_surcharge_calculation.png" alt="Then-Karte: Berechnung in der Auftragsbestätigungstabelle für Artikelnummern, die zu einem regulären Ausdruck passen, mit Ergebnis in der Spalte MTZ"><figcaption></figcaption></figure>
 
 Oben sehen Sie ein Berechnungsbeispiel für MTZ mit einem Filter für Artikelnummern, die mit 01, 06, 9, 001 oder 000 beginnen.
 
@@ -151,7 +151,7 @@ Bei einer manuellen Einrichtung wird empfohlen, Berechnungen, die von neuen Spal
 
 **Workflow ausführen**
 
-<figure><img src="../../../.gitbook/assets/20 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_run_workflow.png" alt="Then-Karte, die einen weiteren Workflow ausführt"><figcaption></figcaption></figure>
 
 Mit dieser Card können Sie den Namen eines Workflows angeben, der nach dem aktuellen Workflow ausgeführt werden soll, wenn dessen Bedingungen erfüllt sind und nach den vorherigen Then-Cards des aktuellen Workflows. Während sie ausführbare, aktive Workflows priorisiert, ermöglicht sie auch das Ausführen deaktivierter Workflows, sofern das Dokument die Bedingungen des Workflows erfüllt.
 

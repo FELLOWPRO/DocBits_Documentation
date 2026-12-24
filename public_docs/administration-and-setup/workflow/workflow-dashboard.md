@@ -2,7 +2,7 @@
 
 Das **Workflow-Dashboard** ist die Startseite des Workflow-Bereichs. Es zeigt, wie Ihre Workflows laufen – Ausführungssummen, Erfolgs- und Fehlerquoten, ein Diagramm der Ausführungen im Zeitverlauf und die letzte Aktivität – und bietet Zugriff auf die Workflow-Liste, den Test Manager und das Card SDK.
 
-<figure><img src="../../.gitbook/assets/workflow_dashboard.png" alt="Workflow Dashboard mit Ausführungssummen, Erfolgs- und Fehlerquoten, dem Ausführungsdiagramm und der letzten Aktivität"><figcaption><p>Das Workflow Dashboard – Ausführungssummen, Erfolgs-/Fehlerquoten und letzte Aktivität für jeden Workflow.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_dashboard.png" alt="Workflow Dashboard mit Ausführungssummen, Erfolgs- und Fehlerquoten, dem Ausführungsdiagramm und der letzten Aktivität"><figcaption><p>Das Workflow Dashboard – Ausführungssummen, Erfolgs-/Fehlerquoten und letzte Aktivität für jeden Workflow.</p></figcaption></figure>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-list/v1/de.mp4" %}
 

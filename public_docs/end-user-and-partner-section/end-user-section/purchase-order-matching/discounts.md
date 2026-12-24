@@ -34,6 +34,8 @@ Cuando hay un **Descuento por unidad**, DocBits lo resta directamente del precio
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+Los ejemplos de esta página suponen una unidad de precio de 1. El descuento por unidad se refiere a la misma unidad de precio que el precio unitario.
+
 ## Redondeo
 
 Todos los resultados del precio unitario descontado se redondean a cuatro decimales para mantener la consistencia en el procesamiento posterior.

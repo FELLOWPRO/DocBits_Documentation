@@ -20,7 +20,9 @@ Welche Angabe gilt, wenn sich zwei Unterlagen widersprechen? Vergleichen Sie die
 
 ## 2. Dateien herunterladen
 
-[Übungspaket mit zwölf Dokumenten](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/CB03-de.zip)
+{% file src="../../../.gitbook/assets/CB03-de.zip" %}
+Übungspaket mit zwölf Dokumenten
+{% endfile %}
 
 Entpacken Sie das ZIP. Nutzen Sie nur das Paket dieser Seite. Die ersten drei Dateien bilden den Kernfall. In 04 bis 10 finden Sie Kontext und Verantwortlichkeiten. 11 und 12 enthalten eine offene Frage und einen möglichen Widerspruch.
 

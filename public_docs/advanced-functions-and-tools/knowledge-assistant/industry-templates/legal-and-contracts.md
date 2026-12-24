@@ -10,7 +10,9 @@
 
 Laden Sie die Übungsakte über den folgenden Link herunter. Öffnen Sie Ihren Download-Ordner. Unter Windows wählen Sie per Rechtsklick auf die ZIP-Datei **Alle extrahieren**, auf dem Mac genügt ein Doppelklick. Öffnen Sie den entpackten Ordner und prüfen Sie, ob diese drei PDFs enthalten sind. Für diese Übung brauchen Sie weder echte Mandatsdaten noch eine eigene Wissensbasis.
 
-[Musterakte FL-2026-017 herunterladen · ZIP mit drei fiktiven PDFs](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/1f71f28a7e4071b81c063ed5d39ac6ee6f3c6bbe/public_docs/.gitbook/assets/FL-2026-017-de.zip)
+{% file src="../../../.gitbook/assets/FL-2026-017-de.zip" %}
+Musterakte FL-2026-017 herunterladen · ZIP mit drei fiktiven PDFs
+{% endfile %}
 
 * **A · 2026-12-01** — Forderungsschreiben der Kanzlei
 * **B · 2026-12-03** — Vergleichsvorschlag der Gegenseite

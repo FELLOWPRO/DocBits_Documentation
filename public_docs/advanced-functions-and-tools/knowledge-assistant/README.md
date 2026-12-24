@@ -10,7 +10,9 @@ Am Freitag verabschiedet sich die Serviceleiterin in den Ruhestand. Am Montag fr
 
 [Lernpfad · Wissen weitergeben](knowledge-transfer.md) · [Kanzlei und Vertragsprüfung](industry-templates/legal-and-contracts.md)
 
-[Übungspaket herunterladen · zwölf fiktive PDFs in vier Ordnern](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/Company-Brain-12-de.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-de.zip" %}
+Übungspaket herunterladen · zwölf fiktive PDFs in vier Ordnern
+{% endfile %}
 
 **Ihre erste Aufgabe in Company Brain**
 
@@ -20,7 +22,9 @@ Eine Rechnung ist **80 Euro höher als die Bestellung**. Hat der Lieferant mehr 
 
 ### 1. Die drei Dateien vorbereiten
 
-[Übung RE-2026-042 herunterladen · ZIP mit drei PDFs](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/1f71f28a7e4071b81c063ed5d39ac6ee6f3c6bbe/public_docs/.gitbook/assets/RE-2026-042-de.zip)
+{% file src="../../.gitbook/assets/RE-2026-042-de.zip" %}
+Übung RE-2026-042 herunterladen · ZIP mit drei PDFs
+{% endfile %}
 
 Öffnen Sie die ZIP-Datei und entpacken Sie sie in einen Ordner. Dort sollten Sie drei Dateien sehen.
 

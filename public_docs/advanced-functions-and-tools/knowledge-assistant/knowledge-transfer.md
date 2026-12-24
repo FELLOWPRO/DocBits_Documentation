@@ -12,7 +12,9 @@ Aus einer Rechnung liest DocBits Artikelnummer und Preis. Der Kunde fragt aber n
 
 Erfahrung, die nur im Kopf einer Person steckt, lässt sich nicht durchsuchen. Halten Sie vor dem Wechsel einen echten Ausnahmefall fest. Fragen Sie: Woran haben Sie das Problem erkannt? Welche Regel greift hier nicht? Wen haben Sie gefragt? Wo liegt der Nachweis? Lassen Sie die Fachkraft das Protokoll vor der Ablage prüfen.
 
-[Übungspaket herunterladen · zwölf fiktive PDFs in vier Ordnern](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/Company-Brain-12-de.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-de.zip" %}
+Übungspaket herunterladen · zwölf fiktive PDFs in vier Ordnern
+{% endfile %}
 
 Öffnen Sie den Download-Ordner. Unter Windows wählen Sie beim ZIP per Rechtsklick „Alle extrahieren“, auf dem Mac doppelklicken Sie darauf. Für den ersten Versuch genügen die drei PDFs aus dem Ordner 01. Verwenden Sie für die Übung keine echten Kundenakten.
 

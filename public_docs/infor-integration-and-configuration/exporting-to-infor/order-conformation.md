@@ -6,12 +6,13 @@ Kleines Update für die Bestellbestätigung
 
 Beispielmapping als Originaldatei:
 
-{% file src="../../.gitbook/assets/BOD-Mapping (OrderConfirmation).properties" %}
+{% file src="../../.gitbook/assets/bod-mapping-order-confirmation.properties" %}
+BOD-Mapping für Bestellbestätigungen
+{% endfile %}
 
 ```
 # BOD Mapping Order Confirmation Docbits
 # Version: 1.0.1
-# last edited by: Daniel Jordan
 # edited: 7.06.2024
 # Update Subline 
 

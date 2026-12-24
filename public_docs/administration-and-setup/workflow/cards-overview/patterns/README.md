@@ -284,12 +284,9 @@ Elk patroon bevat deze gestandaardiseerde secties:
 * [Volledige workflowgidsindex](../..)
 * [Individuele kaartgidsen](../then/action)
 * [Conditiekaartenreferentie](../condition-cards-complete-guide.md)
-* [Werkstroomkoppelingskaart](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Extra bronnen:**
 
-* [Snelle referentiehandleiding](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [Releaseopmerkingen oktober 2025](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Kaartversiereferentie](../po-comparison-versions-guide.md)
 
 **Contactpersoon:**
@@ -380,7 +377,6 @@ Heeft u een workflowpatroon waar anderen voordeel uit kunnen halen?
 **Meer hulp nodig?**
 
 * Bekijk [Overzicht workflowdocumentatie](../..)
-* Controleer [Beknopte referentiehandleiding](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Neem contact op met het ondersteuningsteam
 
 ***

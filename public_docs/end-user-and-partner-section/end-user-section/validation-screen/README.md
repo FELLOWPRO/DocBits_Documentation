@@ -90,8 +90,6 @@ Un campo di sola lettura non offre il controllo di ricerca. La sola lettura può
 
 La tabella nella schermata di validazione mostra le righe che DocBits ha letto dal documento. Confronta righe, descrizioni, quantità, prezzi e importi con l’originale.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-it.png" alt="Area della tabella con le schede AI Tabella estratta e Tabella estratta, una scheda dell’ordine e quattro righe"><figcaption><p>L’area della tabella: in alto le schede, sotto le intestazioni di colonna e una riga per ogni posizione.</p></figcaption></figure>
-
 ### Schede sopra la tabella
 
 * **AI Tabella estratta:** la tabella letta dall’IA. Si apre per prima quando il documento ha una tabella IA. Se la scheda è disattivata e mostra il tooltip *Tabella AI disattivata: È in uso una tabella addestrata su misura.*, questo documento non ha una tabella IA: o le regole salvate hanno prodotto la tabella, o l’IA non ne ha restituita nessuna.

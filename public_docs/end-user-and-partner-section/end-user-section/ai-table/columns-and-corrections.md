@@ -11,13 +11,9 @@ Usa questa funzione quando un valore si trova nella colonna sbagliata, ad esempi
 1. Fai clic sul **nome della colonna** nell'intestazione.
 2. Scegli la colonna della tabella configurata a cui i valori appartengono davvero.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-it.png" alt="L'elenco dei nomi di colonna aperto sopra l'intestazione della tabella"><figcaption><p>Fai clic sul nome della colonna e scegli quale colonna deve essere. L'elenco mostra tutte le colonne della tabella configurate.</p></figcaption></figure>
-
 DocBits riformatta subito la tabella, solo per questo documento. Se la colonna scelta è già usata da un'altra colonna, una finestra di dialogo *Rimappare "…"?* avvisa che l'altra colonna diventerà non mappata. Conferma per continuare; l'altra colonna mostra allora l'icona di errore *Select a column to map from dropdown*, così puoi scegliere una colonna anche per essa.
 
 ### Il menu con i tre puntini
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-it.png" alt="Menu con i tre puntini con Cancellare la colonna ed Extract From"><figcaption><p>Il menu con i tre puntini di una colonna.</p></figcaption></figure>
 
 | Voce | Cosa fa |
 | --- | --- |

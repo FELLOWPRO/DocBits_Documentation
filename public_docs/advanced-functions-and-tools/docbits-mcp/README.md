@@ -186,7 +186,7 @@ De volledige cyclus, van het vinden van een probleem tot het controleren van een
 | `check_api_health`<br>`check_celery_health` | Servicestatus | Lezen<br>Lezen | –<br>– |
 | `get_current_user`<br>`get_api_info` | Identiteit en API-metagegevens | Lezen<br>Lezen | –<br>– |
 
-De sleutels voor documentextractie staan onder [Voorkeurssleutels](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+De sleutels voor documentextractie staan onder [Voorkeurssleutels](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#voorkeurssleutels).
 
 ## Volgende stappen
 

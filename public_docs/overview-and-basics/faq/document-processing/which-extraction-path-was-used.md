@@ -52,10 +52,16 @@ De DocBits MCP-tools worden beschreven onder [DocBits MCP](../../../advanced-fun
 
 ## 4. Lees de logs
 
-**Instellingen → Systeem & Beheer → Activiteitenregistratie** toont de gebeurtenissen van de DocBits-services. Voor een tabelvraag:
+Open **Instellingen → Systeem & Beheer**. Afhankelijk van uw DocBits toont het menu een van deze twee pagina's:
 
-* Filter op de bestandsnaam of het ID van het document in *Search logs*.
-* Gebruik het filter *Dienst*. De documentstappen draaien in `api-celery`, de tabelextractie in `extraction-service` en de tekstherkenning in de services waarvan de naam met `ocr` begint. Kijkt u alleen naar de service `api`, dan mist u deze logregels. Het filter toont alleen services die in de afgelopen 30 dagen iets voor uw organisatie hebben gelogd.
+* **Activiteitenregistratie** toont de gebeurtenissen van de DocBits-services. Filter op de bestandsnaam of het ID van het document in *Zoek logs* en gebruik het filter *Dienst*.
+* **Activiteiten en controle** vervangt Activiteitenregistratie. Op het tabblad *Systeem* staat onder *Problemen met documenten* wat er bij welk document is misgegaan. Deze pagina heeft geen zoekfunctie voor logs en geen servicefilter.
+
+Als u een DocBits MCP-verbinding hebt ingesteld, geeft `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` de logregels van deze services terug, ongeacht welke pagina uw menu toont. Zonder `hours` wordt slechts één uur teruggekeken; het maximum is 168.
+
+Voor een tabelvraag:
+
+* De documentstappen draaien in `api-celery`, de tabelextractie in `extraction-service` en de tekstherkenning in de services waarvan de naam met `ocr` begint. Kijkt u alleen naar de service `api`, dan mist u deze logregels. Het filter *Dienst* toont alleen services die in de afgelopen 30 dagen iets voor uw organisatie hebben gelogd.
 * Een normale run logt, in deze volgorde: document ontvangen → OCR / E-Text → classificatie → veldextractie → tabelextractie (regels opzoeken, daarna AI wanneer geen regels overeenkomen) → validatie → statuswijziging. De stap die ontbreekt of een fout meldt, is de stap waar u naar moet kijken.
 
 ## 5. Beslissen: configuratie, gegevens of bug

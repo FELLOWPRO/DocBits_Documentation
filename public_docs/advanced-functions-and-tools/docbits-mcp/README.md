@@ -62,11 +62,11 @@ DocBits MCP groepeert ruim honderd tools in de onderstaande categorieën (het ex
 | `validate_document` | Veldvalidatieregels uitvoeren | Schrijven | `doc_id`\* |
 | `approve_document` | Een gevalideerd document goedkeuren | Schrijven | `doc_id`\*, `notes` |
 | `validate_and_export` | Valideren en daarna exporteren naar het ERP | Schrijven | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | De exportpayload bekijken voordat deze wordt verzonden | Lezen | `doc_id`\* |
+| `get_export_preview` | Samenvatting van de koptekstvelden en gekoppelde regels vóór de export; niet het bestand dat naar het ERP wordt verzonden | Lezen | `doc_id`\* |
 
 ### Tabelextractie
 
-Alles wat het validatiescherm en de instellingen voor tabelkolommen met regelitemtabellen kunnen doen. Configuratietools wijzigen de documenttypen van de organisatie; extractie- en correctietools werken op één document; regeltools slaan op wat DocBits voor een leverancier heeft geleerd.
+Alles wat het validatiescherm en de instellingen voor tabelkolommen met regelitemtabellen kunnen doen. Configuratietools wijzigen de documenttypen van de organisatie; extractie- en correctietools werken op één document; regeltools slaan op wat DocBits voor een herkende lay-out heeft geleerd.
 
 #### Configuratie
 
@@ -103,9 +103,9 @@ Alles wat het validatiescherm en de instellingen voor tabelkolommen met regelite
 | Tool | Beschrijving | Effect | Belangrijkste parameters |
 | --- | --- | --- | --- |
 | `list_table_rules` | Alle opgeslagen tabelregels die voor een document gelden | Lezen | `doc_id`\* |
-| `save_table_rules` | De coördinatenregels uit `extract_table_nonai` opslaan voor de leverancierslay-out | Schrijven | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | De coördinatenregels uit `extract_table_nonai` opslaan voor de herkende lay-out | Schrijven | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | De definitieve, gecorrigeerde tabel als regel opslaan, zodat het volgende document met deze lay-out op dezelfde manier wordt geëxtraheerd | Schrijven | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | De opgeslagen regels van een leverancier verwijderen; het volgende document valt terug op de AI | Schrijven | `doc_id`\* |
+| `delete_table_training_rules` | De opgeslagen regels van de lay-out van het document verwijderen; het volgende document met deze lay-out valt terug op de AI | Schrijven | `doc_id`\* |
 
 #### Rapport
 

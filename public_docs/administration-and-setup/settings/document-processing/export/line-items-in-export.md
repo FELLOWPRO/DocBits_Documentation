@@ -30,7 +30,7 @@ Om PO-matching te laten werken, moet de tabel de standaardkolommen **item number
 Voordat een document kan worden goedgekeurd, controleert DocBits de tabel:
 
 1. Elke kolom met de markering **Is Required** (**Settings → Document Types → Table Columns**) moet in elke rij een waarde hebben.
-2. Elke rij moet de **regeltotaalcontrole** doorstaan: `total = quantity × unit price + charges − discount` binnen 0,02. Rijen die niet slagen, worden gemarkeerd; de melding noemt de verwachte en de werkelijke waarde.
+2. Elke rij moet de **regeltotaalcontrole** doorstaan: `total = quantity × unit price + charges − discount` binnen de toegestane tolerantie. De meegeleverde validatieregels staan 0,02 toe; de ingebouwde controle, die wordt uitgevoerd wanneer de validatieregels zijn uitgeschakeld, staat standaard 0,05 toe. Rijen die niet slagen, worden gemarkeerd; de melding noemt de verwachte en de werkelijke waarde.
 3. De **som van de regeltotalen** wordt vergeleken met het nettobedrag in de koptekst. Een verschil geeft een waarschuwing. Die houdt het document tegen totdat u **Erkennen** kiest.
 
 Het goedkeuringsdialoogvenster toont wat er nog ontbreekt. Met **Tabelvalidatie overslaan** (Documenttypen → Meer instellingen) kan een beheerder de tabel van een documenttype als geldig laten behandelen; regeltotalen en verplichte kolommen blokkeren het document dan niet meer, maar hun meldingen kunnen nog in de rijen verschijnen. De koptekstcontroles blijven.
@@ -39,7 +39,7 @@ Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../../overvi
 
 ## Lege tabel
 
-* **JSON / XML-exports** verzenden het document met `tables: []` (of de tabel met nul rijen). Het ontvangende systeem moet een lege tabel kunnen verwerken.
+* **JSON / XML-exports** laten een tabel zonder rijen weg. Heeft het document geen andere tabel, dan bevat de standaard-JSON `tables: []`. Het ontvangende systeem moet met een ontbrekende tabel kunnen omgaan.
 * **Infor-exports** zonder ontvangstregels en zonder kostenregels verzenden alleen de koptekst en de belastingregels. De meeste ERP's weigeren een factuur zonder regels; configureer Auto Accounting of een standaardkostenregel voor zulke documenttypen, of stuur ze naar een andere export.
 * Een documenttype **zonder tabel** (geen tabel geconfigureerd) verzendt nooit regelgegevens; dat is normaal voor documenttypen zoals orderbevestigingen die op koptekstniveau worden gematcht.
 
@@ -53,10 +53,11 @@ Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)` 
 | --- | --- |
 | `fields` | De koptekstvelden met waarde en opgemaakte waarde |
 | `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Worden alleen gevuld uit factuurregels die aan een inkooporder zijn gekoppeld. Zonder PO-match zijn alle drie leeg. |
-| `invoice_data` → `cost_lines` | Wordt in de voorvertoning niet gevuld. DocBits maakt de kostenregels tijdens de export op basis van het boekingsrecord. |
-| `debit_note_data`, `credit_note_data` | Dezelfde structuur voor debet- en creditnota's |
+| `invoice_data` → `header_charges` | Kosten op koptekstniveau die uit de inkooporderkoppeling voortkomen |
+| `invoice_data` → `cost_lines` | De sleutel is aanwezig, maar voor de factuur altijd leeg. DocBits maakt de kostenregels tijdens de export op basis van het boekingsrecord. |
+| `debit_note_data`, `credit_note_data` | Dezelfde structuur voor debet- en creditnota's. Hier kan `cost_lines` wel gevuld zijn, met verschillen uit de inkooporderkoppeling. |
 
-Lege `cost_lines` of `tax_lines` in de voorvertoning bewijzen dus niet dat deze regels in de export ontbreken. De voorvertoning heeft geen onderdeel `tables`. Lees de tabel voor JSON- of XML-exports met `get_extracted_tables(doc_id)`.
+Lege `cost_lines` in de voorvertoning bewijzen dus niet dat het boekingsrecord ontbreekt, en lege `tax_lines` bewijzen niet dat de export geen belastingregels heeft. De voorvertoning heeft geen onderdeel `tables`. Lees de tabel voor JSON- of XML-exports met `get_extracted_tables(doc_id)`.
 
 ## Gerelateerde pagina's
 

@@ -92,9 +92,9 @@ Gebruikt `get_export_preview` en daarna `validate_and_export` zodra u bevestigt.
 
 ## Een tabelextractie herstellen
 
-> *"In de tabel met artikelregels op deze pakbon ontbreken twee rijen; extraheer hem opnieuw met AI, verberg de kolom *Charges* en houd dat vast voor deze leverancier."*
+> *"In de tabel met artikelregels op deze pakbon ontbreken twee rijen; extraheer hem opnieuw met AI, verberg de kolom *Charges* en houd dat vast voor de volgende pakbonnen met deze lay-out."*
 
-Gebruikt `extract_table_ai` om de AI-tabel op het document opnieuw uit te voeren, `apply_ai_table_formatting` om de kolom te verbergen en `save_table_training_rules` om het resultaat voor de leverancier op te slaan; de volgende pakbon van die leverancier wordt op dezelfde manier geëxtraheerd. `get_extracted_tables` toont de uiteindelijke tabel. Nuttig voor documenten waarbij de regelgebaseerde extractie rijen heeft gemist.
+Gebruikt `extract_table_ai` om de AI-tabel op het document opnieuw uit te voeren, `apply_ai_table_formatting` om de kolom te verbergen en `save_table_training_rules` om het resultaat voor de herkende lay-out op te slaan; de volgende pakbon met deze lay-out wordt op dezelfde manier geëxtraheerd. `get_extracted_tables` toont de uiteindelijke tabel. Nuttig voor documenten waarbij de regelgebaseerde extractie rijen heeft gemist.
 
 ## Analyses en rapportage
 
@@ -185,6 +185,6 @@ Gebruikt `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Tips
 
 - **Wees specifiek over het document** — een ID of exacte bestandsnaam is het snelst; anders zoekt de assistent eerst.
-- **Vraag om een voorvertoning voordat u exporteert** — met `get_export_preview` bevestigt u de ERP-payload voordat `validate_and_export` die verzendt.
+- **Vraag om een voorvertoning voordat u exporteert** — `get_export_preview` toont een samenvatting van de koptekstvelden en gekoppelde regels voordat `validate_and_export` de export start. Het is niet het bestand dat naar het ERP wordt verzonden.
 - **Machtigingen gelden** — de assistent kan alleen doen wat uw DocBits-gebruiker of API-sleutel mag doen. Goedkeuringen en exports respecteren uw rol en ACL's.
 - **Voorzichtigheid in productie** — de MCP werkt op echte gegevens. Geef in klant- en productieomgevingen de voorkeur aan lees- en voorvertoningsacties en bevestig voordat u goedkeurt, exporteert of verwijdert.

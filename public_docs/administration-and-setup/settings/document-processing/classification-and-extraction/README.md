@@ -102,18 +102,18 @@ Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen 
 * Het documenttype heeft **tabelkolommen** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Zonder kolommen is er niets om in te extraheren.
 * **Table Extraction** of **AI Table Extraction** is hieronder ingeschakeld, voor de hele organisatie.
 * Het document heeft leesbare tekst: OCR is uitgevoerd, of E-Text wordt gebruikt voor digitaal aangemaakte PDF's ([OCR Settings](../ocr-settings.md)).
-* Training en AI-modellen zijn **per leverancier**. Een getrainde tabel geldt alleen voor documenten van de leverancier waarop ze is getraind.
+* Training en afwijkende AI-modellen gelden **per lay-out**, niet per leveranciersnaam. Een getrainde tabel geldt voor alle documenten die DocBits aan deze lay-out toewijst. Meestal komen die van één leverancier, maar ze kunnen ook van een andere leverancier met een sterk gelijkende lay-out komen.
 {% endhint %}
 
-Je kunt tabellen uit documenten extraheren door **Table Extraction** of **AI Table Extraction** in te schakelen. Een getrainde tabel (of die nu AI-gebaseerd of handmatig is) is altijd gekoppeld aan een specifieke leverancier.
+Je kunt tabellen uit documenten extraheren door **Table Extraction** of **AI Table Extraction** in te schakelen. Een getrainde tabel (of die nu AI-gebaseerd of handmatig is) is altijd gekoppeld aan een herkende lay-out.
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Bedieningselementen voor tabelextractie op basis van regels en AI, visiemodus, gestructureerde extractie, verborgen velden en de AI-modelselector"><figcaption><p><em>Afbeelding · Engels</em> — De selectie van de extractielaag staat in General → Extraction.</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
-**Table Extraction:** Activeert regelgebaseerde tabelextractie. Tabellen worden per leverancier getraind op het validatiescherm (*Go to table extraction view*).\
+**Table Extraction:** Activeert regelgebaseerde tabelextractie. Tabellen worden per lay-out getraind op het validatiescherm (*Go to table extraction view*).\
 Meer informatie over trainen vind je [hier](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Gebruikt AI om de tabel van elke leverancier zonder training te extraheren. Zijn de resultaten voor één leverancier niet nauwkeurig genoeg, train dan de tabel van die leverancier; de opgeslagen regels krijgen voor die leverancier dan voorrang op de AI.
+**AI Table Extraction:** Gebruikt AI om de tabel van elke leverancier zonder training te extraheren. Zijn de resultaten voor één lay-out niet nauwkeurig genoeg, train de tabel dan met een document met deze lay-out; de opgeslagen regels krijgen voor deze lay-out dan voorrang op de AI.
 
 **Use Table Extraction Vision (AI):** Kies de invoer voor AI-tabelextractie uit een keuzelijst met vier modi. Dit is een moduskeuze en geen aparte aan/uit-schakelaar. Het wijzigen van de geselecteerde modus slaat de instelling direct op:
 
@@ -152,10 +152,10 @@ Deze instelling wordt in detail uitgelegd [hier](ai-model.md).
 Tabelverwerking hangt af van de opgeslagen regels en instellingen in de context van de betreffende leverancier of het betreffende sjabloon:
 
 * **Opgeslagen regels** (tabeltraining): positie van de tabel en de koppeling van de kolommen op de lay-out van die leverancier.
-* **AI-tabeltags en opmaakregels**: aanwijzingen die de gebruiker voor de AI-tabel van die leverancier heeft opgeslagen.
+* **AI-tabeltags en opmaakregels**: aanwijzingen die de gebruiker voor de AI-tabel van die lay-out heeft opgeslagen.
 * **Sjabloonspecifiek AI-model:** De keuze op het validatiescherm wordt per organisatie en per huidig extractiesjabloon opgeslagen. Die wijzigt niet automatisch elk sjabloon van dezelfde leverancier. Zonder afwijking geldt de toepasselijke organisatie-instelling.
 
-Leverancier A met opgeslagen regels toont dus een deterministische tabel in het tabblad *Extracted table* van het validatiescherm, terwijl leverancier B zonder regels de *AI Extracted table* krijgt. Om leverancier B zich als A te laten gedragen, train je de tabel van B één keer. Om een leverancier te resetten, verwijder je de regels op het validatiescherm of reset je de trainingsgegevens in de tabel van AI Model.
+Leverancier A met opgeslagen regels toont dus een deterministische tabel in het tabblad *Extracted table* van het validatiescherm, terwijl leverancier B zonder regels de *AI Extracted table* krijgt. Om leverancier B zich als A te laten gedragen, train je de tabel van B één keer. Om een leverancier te resetten, verwijder je de regels op het validatiescherm of reset je de trainingsgegevens in de tabel van AI Model. Dit veronderstelt dat DocBits A en B aan verschillende lay-outs toewijst: delen beide een lay-out, dan delen ze ook de opgeslagen regels en geldt het verwijderen van de regels voor allebei.
 
 <a id="preference-keys"></a>
 

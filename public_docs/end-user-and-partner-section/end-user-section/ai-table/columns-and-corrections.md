@@ -35,7 +35,7 @@ DocBits maakt de tabel direct opnieuw op, alleen voor dit document. Als de gekoz
 | **Ga naar tabel-extractieweergave** | Opent de klassieke tabeltraining. Als het document een AI-tabel heeft, waarschuwt DocBits: *De tabel is al door AI geëxtraheerd. Wilt u handmatig trainen? In de toekomst wordt de AI-tabel voor deze leverancier niet meer geëxtraheerd.* |
 | **Lege toegewezen kolommen toevoegen** | Opent **Kolommeninstellingen** om geconfigureerde kolommen toe te voegen die de AI niet heeft gevuld, zodat u de waarden met de hand kunt invoeren. |
 | **Niet-toegewezen kolommen weergeven** / **Niet-toegewezen kolommen verbergen** | Toont of verbergt de kolommen die de AI heeft teruggegeven en die niet aan een geconfigureerde kolom zijn gekoppeld. Standaard zijn ze verborgen. Dit wijzigt alleen de weergave van dit document. |
-| **Bloktabelextractie voor deze leverancier** | Schakelt de tabelextractie voor de leverancier uit. |
+| **Bloktabelextractie voor deze leverancier** | Schakelt de tabelextractie uit voor deze indeling, niet voor de naam van de leverancier. De blokkering geldt voor alle documenten van hetzelfde documenttype in uw organisatie die DocBits aan deze indeling toewijst, ook voor documenten van andere leveranciers. |
 | **Tabel verwijderen** | Wist de tabel in de editor. |
 | **Nieuwe tabelkolom toevoegen** | Voegt een eigen kolom toe. Alleen voor beheerders. |
 | **Nieuwe tabelrij toevoegen** | Voegt een lege rij toe. |

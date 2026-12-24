@@ -57,7 +57,7 @@ De extractie kan er goed uitzien en toch weigert het document om goedgekeurd te 
 | **Line items add up to … but the net total is …** (waarschuwing) | De som van alle `TOTAL_AMOUNT`-cellen wijkt af van het nettobedrag in de koptekst. | Zoek naar een ontbrekende rij, een dubbele rij of een verkeerd gelezen nettobedrag in de koptekst. Het document wordt tegengehouden totdat u **Erkennen** kiest; wijzigt u de waarde daarna, dan komt de waarschuwing terug. |
 | **Total does not add up: expected …, got …** (koptekst) | Netto + belasting (+ verzendkosten in Amerikaanse lay-outs) wijkt af van het totaal in de koptekst. | Koptekstcontrole, geen tabelprobleem: corrigeer de kopbedragen. |
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | PO-matching heeft die vier standaardkolommen nodig en een ervan is verborgen of vervangen door een eigen kolom. | Beheerder: maak de standaardkolom weer zichtbaar onder Tabelkolommen, of koppel de waarde eraan in de tabeltraining. |
-| **Table is already extracted by AI. Do you want to train manually?** | U hebt de tabeltraining geopend voor een leverancier van wie de tabel uit de AI komt. | Bevestig om te trainen; de opgeslagen regels vervangen dan de AI-tabel voor deze leverancier. Annuleer om de AI-tabel te behouden. |
+| **Table is already extracted by AI. Do you want to train manually?** | U hebt de tabeltraining geopend voor een leverancier van wie de tabel uit de AI komt. | Bevestig om te trainen; de opgeslagen regels vervangen dan de AI-tabel voor deze lay-out. Annuleer om de AI-tabel te behouden. |
 | **AI Table will display here. Enable in …** | AI-tabelextractie is voor de organisatie uitgeschakeld. | Beheerder: Instellingen → Documentverwerking → Classificatie en extractie → *AI-tabel extractie*. |
 | **No line items yet** | Er is niets geëxtraheerd: geen regels voor deze leverancier en de AI heeft geen tabel gevonden, of het document heeft geen leesbare tekst. | Volg Stap 1–4 hierboven (OCR-weergave, E-tekst). Train daarna de tabel eenmalig, of voeg handmatig rijen toe met *Nieuwe tabelrij toevoegen*. |
 
@@ -67,7 +67,7 @@ Voorbeeld uit de praktijk: de AI schrijft het regeltotaal in `CHARGES`. Elke rij
 
 1. Als de leverancier opgeslagen regels heeft, schakel dan *Gebruik AI* voor die kolom uit (Instellingen → Documenttypen → Tabelkolommen), zodat de regels de kolom vullen.
 2. Als de leverancier geen regels heeft, train de tabel dan eenmalig zodat de kolom aan de positie op de pagina is gebonden, of verberg de kolom als de leverancier die waarde nooit afdrukt.
-3. Voeg een [AI-tabeltag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) toe zoals *"charges column is empty on this supplier"*; tags worden per leverancier opgeslagen.
+3. Voeg een [AI-tabeltag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) toe zoals *"charges column is empty on this supplier"*; tags worden per lay-out opgeslagen.
 
 ### De tabelcontroles uitschakelen
 

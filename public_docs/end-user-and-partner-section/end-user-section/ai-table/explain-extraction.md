@@ -31,9 +31,9 @@ Deze uitleg hoort bij de module **Analytics Dashboard**. Zonder modulelicentie, 
 | Een prijs moet worden gedeeld of afgerond | Schrijf de regel in de prompt, bijvoorbeeld *De eenheidsprijs is het nettobedrag gedeeld door de hoeveelheid*. |
 | Bedragen worden met de verkeerde scheidingstekens gelezen (1.234,50 versus 1,234.50) | Open het menu met drie puntjes van de kolom, kies **Bedrag opmaak** en selecteer de juiste notatie. |
 | Het label staat onder de waarde | Menu met drie puntjes → **Extract From** → **Below**. |
-| Een kolom is niet nodig voor deze leverancier | Menu met drie puntjes → **Kolom verwijderen**. **Opslaan als training** houdt de kolom voor de leverancier verborgen. |
+| Een kolom is niet nodig voor deze leverancier | Menu met drie puntjes → **Kolom verwijderen**. **Opslaan als training** houdt de kolom voor deze indeling verborgen. |
 | Een rij is fout of ontbreekt | Verwijder de rij met het **x**, of voeg er een toe met **Nieuwe tabelrij toevoegen** en typ de waarden. |
-| Dezelfde correcties zijn steeds opnieuw nodig | Gebruik **Opslaan als training**, zodat de volgende documenten van deze leverancier goed uitkomen. Voor complexe indelingen [traint u in plaats daarvan de tabel](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
+| Dezelfde correcties zijn steeds opnieuw nodig | Gebruik **Opslaan als training**, zodat de volgende documenten met deze indeling goed uitkomen. Voor complexe indelingen [traint u in plaats daarvan de tabel](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
 
 {% hint style="info" %}
 Niet elke omgebroken omschrijvingsregel kan met een instructie worden hersteld. Als regels van één artikel over meerdere rijen zijn verdeeld, bewerk dan de rijen of gebruik de klassieke tabeltraining.

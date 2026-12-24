@@ -68,7 +68,7 @@ Voor een tabelvraag:
 
 | Symptoom | Meest waarschijnlijk | Volgende stap |
 |---|---|---|
-| Tabel klopt voor leverancier A, niet voor leverancier B, zelfde documenttype | Per leverancier: B heeft geen regels, of oude regels die niet meer overeenkomen met de lay-out van B | Train de tabel van B eenmalig (of verwijder de regels van B zodat de AI het overneemt). |
+| Tabel klopt voor leverancier A, niet voor leverancier B, zelfde documenttype | Lay-outspecifiek: de lay-out van B heeft geen regels, of oude regels die er niet meer mee overeenkomen | Train de tabel van B eenmalig (of verwijder de regels van B zodat de AI het overneemt). |
 | Tabel klopt voor geen enkele leverancier sinds een bepaalde datum | Organisatie-instelling gewijzigd (AI-tier, gestructureerde extractie, vision, tabelkolommen) | Vergelijk de instellingen met de wijzigingsdatum; start één document opnieuw om het te bevestigen. |
 | Zelfde document: regelpad leeg, AI-pad correct | De regels komen niet overeen met deze lay-outvariant | Train opnieuw met dit document, of verwijder de regels. |
 | Zelfde document: beide paden leeg | Geen leesbare tekst (scan zonder OCR-tekst, pdf met alleen afbeeldingen) | OCR-weergave op het validatiescherm; schakel E-Text in als de pdf een tekstlaag heeft; probeer een andere OCR-versie. |

@@ -179,21 +179,21 @@
 | AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | 组织 |
 | Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`、`vision`、`hybrid`、`auto`；未设置时由旧版偏好决定模式 | 空，解析为 `off`（见备注） | 组织 |
 | Use Table Extraction Vision (AI) – 旧版开关 | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`；实际含义为 `vision` | `false` | 组织 |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | `false` | 组织；可按版式覆盖 |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | 环境默认值（见说明） | 组织；可按版式覆盖 |
 | Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | 组织 |
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | 组织 |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | 组织 |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | 组织 |
-| AI Model | `AI_MODEL` | 层级名称：Full、Fast、Nexus、Nexus Flash、Auto、Auto Nexus（通过 AI Model 选择器设置；存储的技术值由 DocBits 管理） | Fast | 组织；可按版式覆盖 |
+| AI Model | `AI_MODEL` | 层级名称：Full、Fast、Nexus、Nexus Flash、Auto、Auto Nexus（通过 AI Model 选择器设置；存储的技术值由 DocBits 管理） | 环境默认值（见说明） | 组织；可按版式覆盖 |
 | Table extraction version（确认对话框） | `TBL_EXT_VERSION` | 版本字符串 | – | 组织 |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | 组织 |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | 组织；可按版式覆盖 |
 
 备注：
 
-* 布尔偏好以字符串 `true` / `false` 保存。未设置的键使用该设置的默认值；未设置时，界面上 **Extract hidden fields** 显示为开启。不要假定每个缺失的键都表示 false。对于其中大多数键，DocBits 会将 `1` 或 `0` 转换为 `true` / `false`。但 `USE_STRUCTURED_EXTRACTION`、`EXTRACT_HIDDEN_FIELDS` 和 `CHARGES_TABLE_EXTRACTION` 除外：这三个键会按发送的内容原样保存。请始终发送 `true` 或 `false`。
+* 布尔偏好以字符串 `true` / `false` 保存。未设置的键使用该设置的默认值；未设置时，界面上 **Extract hidden fields** 显示为开启。不要假定每个缺失的键都表示 false。对于其中大多数键，DocBits 会将 `1` 或 `0` 转换为 `true` / `false`。但并非所有键都如此：例如 `USE_STRUCTURED_EXTRACTION`、`EXTRACT_HIDDEN_FIELDS` 和 `CHARGES_TABLE_EXTRACTION` 会按发送的内容原样保存。请始终发送 `true` 或 `false`。
 * `RESTRICT_TO_PAGES`：只要您的组织尚未保存自己的值，就会使用默认值 `150` 页。已保存的空值或 `0` 表示所有页面。
-* `AI_MODEL` 未设置表示 **Fast**。
+* `AI_MODEL` 和 `USE_STRUCTURED_EXTRACTION` 没有固定的默认值：在您的组织保存自己的值之前，适用您所在 DocBits 环境的默认值。设置页面会显示当前生效的值。对于没有已保存表格规则的新版式，DocBits 可以自动启用结构化提取，并为该版式保存此设置，参见[表格的 Structured Output](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
 * `TABLE_EXTRACTION_VISION_MODE` 未设置时，由旧版 `TABLE_EXTRACTION_USE_VISION` 开关决定：`true` 解析为 `vision`，其他情况解析为 `off`。
 * 更改某个键后，对之后处理的文档生效。重新启动文档即可用新设置重新提取。
 * `AI_MODEL`、`USE_STRUCTURED_EXTRACTION` 和 `USE_ETEXT_IF_AVAILABLE` 可以针对单个版式进行覆盖：管理员在验证界面打开该版式的文档，并在 **更多选项** 下更改设置。此后该覆盖设置优先于组织偏好，文档会重新启动。参见[供应商专属 AI 模型](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)和[表格的 Structured Output](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。

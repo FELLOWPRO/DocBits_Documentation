@@ -19,7 +19,7 @@
 * 检查可识别的文本或所选的 Vision 输入。已保存的传统表格规则仍可能决定实际的表格路径；请核对[实际使用的是哪条提取路径](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md)。
 * 各列有独立的三态 Use AI 选择。请同时检查实际生效的来源规则和供应商规则，而不只看这个选择；启用 Structured Output 并不会取代所有基于规则的表格。
 
-由哪个 AI 层级（Fast、Full、Nexus）读取表格，按组织设置，并可按供应商覆盖，参见[供应商专属 AI 模型](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)。
+由哪个 AI 层级（Fast、Full、Nexus）读取表格，按组织设置，并可按版式覆盖，参见[供应商专属 AI 模型](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)。
 
 ## AI 表格一览
 

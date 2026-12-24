@@ -20,7 +20,7 @@ L'interruttore aggiunge soltanto il pannello **PO Shipment Order** alla schermat
 
 Una volta abilitata, la sezione PO Ordine di spedizione diventa visibile nell'interfaccia di Corrispondenza dell'Ordine di Acquisto.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2R9tB3JySdIMk8meRSVZ%252FPO-Shipment-Order-1.jpg%3Falt%3Dmedia%26token%3D70aa50f4-84cd-4a55-b580-037b893d1f5b\&width=768\&dpr=4\&quality=100\&sign=e4619335\&sv=2)
+![](../../../../.gitbook/assets/PO-Shipment-Order-1.jpg)
 
 ### **PO Ordine di spedizione – Descrizioni dei Campi**
 

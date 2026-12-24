@@ -45,7 +45,7 @@ Se il numero di fattura non è stato letto correttamente:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-it-2026.png" alt="Il numero selezionato sull’originale e la sua associazione al campo. Conferma l’associazione prima di salvare la regola."><figcaption><p>Il numero selezionato sull’originale e la sua associazione al campo. Conferma l’associazione prima di salvare la regola.</p></figcaption></figure>
 
 {% hint style="info" %}
-Digitare un valore sostitutivo corregge questo documento, ma non crea l’associazione all’area di origine necessaria per questo apprendimento. Seleziona il valore sull’originale, conferma l’associazione e salva la regola per riutilizzarla sui documenti corrispondenti di questo fornitore. L’apprendimento dall’immagine non è disponibile per i documenti letti direttamente come dati di fattura elettronica.
+Digitare un valore sostitutivo corregge questo documento, ma non crea l’associazione all’area di origine necessaria per questo apprendimento. Seleziona il valore sull’originale, conferma l’associazione e salva la regola per riutilizzarla sui documenti che DocBits assegna allo stesso layout. Di solito provengono dallo stesso fornitore. L’apprendimento dall’immagine non è disponibile per i documenti letti direttamente come dati di fattura elettronica.
 {% endhint %}
 
 ### I pulsanti nella finestra del valore del campo
@@ -86,13 +86,63 @@ I campi con una ricerca configurata possono consultare fornitori, ordini d’acq
 
 Un campo di sola lettura non offre il controllo di ricerca. La sola lettura può derivare da un documento bloccato, dai permessi sui campi o dalla configurazione del campo stesso. Un campo di questo tipo conserva il valore scritto da una regola o dal layout; controlla quel valore invece di cercarlo di nuovo.
 
-## Verificare le righe della fattura
+<a id="review-line-items"></a>
 
-Se il layout comprende tabelle, confronta righe, descrizioni, quantità, prezzi e importi con il documento. **Extracted table** e **AI Extracted table** sono viste di estrazione diverse. La loro disponibilità dipende dai metodi attivati e dal layout. Una scheda vuota o assente non basta a spiegare un problema di estrazione.
+## Verificare le righe della fattura nella tabella estratta
 
-Correggi celle e righe mancanti o duplicate con i comandi disponibili. Le modifiche riguardano il documento corrente. L’addestramento riutilizzabile delle tabelle, i tag IA e l’addestramento dei campi di intestazione sono operazioni distinte. Vedi [Tag delle tabelle IA](../ai-table/ai-table-tags.md) e [Addestramento delle tabelle](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+La tabella nella schermata di validazione mostra le righe che DocBits ha letto dal documento. Confronta righe, descrizioni, quantità, prezzi e importi con l’originale.
 
-Leggi gli avvisi su colonne obbligatorie, calcoli di riga e totali. Prima di applicare una nuova estrazione IA o riestrarre una tabella, leggi la conferma: potrebbe essere necessario rimuovere e ricreare gli abbinamenti agli ordini d’acquisto.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-it.png" alt="Area della tabella con le schede AI Tabella estratta e Tabella estratta, una scheda dell’ordine e quattro righe"><figcaption><p>L’area della tabella: in alto le schede, sotto le intestazioni di colonna e una riga per ogni posizione.</p></figcaption></figure>
+
+### Schede sopra la tabella
+
+* **AI Tabella estratta:** la tabella letta dall’IA. Si apre per prima quando il documento ha una tabella IA. Se la scheda è disattivata e mostra il tooltip *Tabella AI disattivata: È in uso una tabella addestrata su misura.*, questo documento non ha una tabella IA: o le regole salvate hanno prodotto la tabella, o l’IA non ne ha restituita nessuna.
+* **Tabella estratta:** la tabella classica ottenuta dalle regole di tabella addestrate.
+* **Numero d’ordine:** le righe di un ordine d’acquisto, se il layout include la tabella degli ordini.
+
+Le schede visibili dipendono dai metodi di estrazione attivati e dal layout. Una scheda vuota o assente non basta a spiegare un problema di estrazione; vedi [Quale percorso di estrazione è stato usato?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Correggere la tabella con la barra degli strumenti
+
+Fai clic su una cella per modificarne il valore. Nella tabella IA, la **x** all’inizio di una riga rimuove la riga. Le icone della tabella si trovano nella barra in fondo alla schermata; passa il mouse su un’icona per leggerne il nome.
+
+| Icona (tooltip) | Uso | Disponibile |
+| --- | --- | --- |
+| **Vai alla vista di estrazione della tabella** | Aprire l’addestramento delle tabelle per questo documento. | Sempre |
+| **Aggiungere colonne mappate vuote** | Aggiungere colonne configurate che l’IA non ha compilato, per digitare i valori. | Tabella IA |
+| **Mostra le colonne non mappate** / **Nascondere le colonne non mappate** | Mostrare o nascondere le colonne non associate a una colonna configurata. | Qualsiasi tabella |
+| **Estrazione della tabella dei blocchi per questo fornitore** | Disattivare l’estrazione delle tabelle per il layout di questo documento. Svuota anche la sua tabella. | Sempre |
+| **Cancellare la tabella** | Svuotare la tabella nell’editor. | Tabella IA |
+| **Aggiungere una nuova colonna alla tabella** | Aggiungere una colonna personalizzata. | Tabella IA, solo amministratori |
+| **Aggiungere una nuova riga di tabella** | Aggiungere una riga vuota. | Tabella IA |
+| **Ignorare la convalida della tabella** | Ignorare i controlli della tabella per questo documento. | Sempre |
+| **Ripristino della colonna della tabella** | Ripristinare le colonne eliminate. | Tabella IA |
+
+Se l’estrazione delle tabelle è disattivata per il layout, la barra mostra *L'estrazione della tabella è disabilitata* e l’icona **Sbloccare il fornitore** al posto di queste icone.
+
+Queste modifiche riguardano il documento corrente; salvalo per conservarle. L’addestramento riutilizzabile delle tabelle, i tag IA e l’addestramento dei campi di intestazione sono operazioni distinte. Vedi [Colonne e correzioni](../ai-table/columns-and-corrections.md), [Tag delle tabelle IA](../ai-table/ai-table-tags.md) e [Addestramento delle tabelle](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Per far rileggere la tabella all’IA, vedi [Estrarre di nuovo la tabella AI](../ai-table/README.md#re-extract-the-ai-table).
+
+### Simboli nella tabella
+
+* **Punto esclamativo rosso in una cella:** il valore non supera un controllo. Passa il mouse sopra per leggere il messaggio.
+* **Segno di spunta verde o triangolo di avviso in una cella:** la ricerca ha trovato oppure no un record corrispondente nei dati anagrafici.
+* **Piccolo simbolo accanto al nome di una colonna nella tabella IA:** indica come l’IA ha associato la colonna. Lo vedi solo se hai accesso alle analisi.
+* **Addestramento applicato** o **Nessun addestramento applicato** sotto la tabella IA: indica se l’ultima esecuzione ha usato un addestramento salvato.
+
+### Che cosa blocca l’approvazione
+
+La tabella trattiene il documento in questi casi:
+
+* Una colonna obbligatoria è vuota in una riga oppure una cella che richiede conferma non è stata confermata.
+* Una data, un numero o un importo non può essere interpretato come tale.
+* Il totale di riga non corrisponde a quantità, prezzo unitario, costi e sconto.
+* Una colonna compilata non è associata mentre le colonne non associate sono visibili. Associa la colonna o nascondi le colonne non associate.
+
+Se la somma dei totali di riga differisce dall’importo netto dell’intestazione, un avviso può trattenere il documento finché non selezioni **Riconoscere**.
+
+**Ignorare la convalida della tabella** consente a questo solo documento di passare senza i controlli della tabella. Un amministratore può fare lo stesso per un intero tipo di documento con **Saltare la convalida della tabella** nelle impostazioni del tipo di documento. I messaggi possono comunque comparire nelle righe e i controlli dell’intestazione restano attivi. Per i messaggi e la loro soluzione vedi [Risoluzione dei problemi di estrazione delle tabelle](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Prima di applicare una nuova estrazione IA, leggi la conferma: gli abbinamenti esistenti agli ordini d’acquisto possono essere rimossi e vanno ricreati.
 
 ## Visualizzazione e collaborazione
 

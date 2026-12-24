@@ -31,9 +31,9 @@ Se la tua organizzazione ha disattivato il consulente AI, DocBits te lo comunica
 | Pulsante | Cosa succede | Memorizzato per i documenti successivi? |
 | --- | --- | --- |
 | **Modifica del test** | Esegue la tua modifica e mostra un confronto. **Non viene scritto nulla**, né nel documento né come regola. | No |
-| **Applicare** | Rilegge la tabella con le tue modifiche e inserisce il risultato in questo documento nell'editor. Diventa permanente solo quando salvi il documento. | No |
+| **Applicare** | Ricostruisce la tabella con le tue modifiche e inserisce il risultato in questo documento nell'editor. L'AI rilegge la tabella solo se il prompt o le colonne aggiuntive sono cambiati; altrimenti DocBits riutilizza il risultato AI salvato. Il risultato diventa permanente solo quando salvi il documento. | No |
 | **Salva come addestramento** (tooltip *Salva regole*) | Memorizza il prompt, le colonne aggiuntive, la mappatura delle colonne, le colonne nascoste, i formati degli importi e le impostazioni **Extract From** per questo layout del fornitore. I documenti successivi con questo layout vengono letti allo stesso modo. | Sì |
-| **Cancellare** (tooltip *Elimina regole*) | Elimina le regole di tabella salvate di questo layout del fornitore, senza ulteriore conferma, ed esegue di nuovo l'AI senza di esse. Rimuove anche l'addestramento classico della tabella salvato per lo stesso layout. | Le rimuove |
+| **Cancellare** (tooltip *Elimina regole*) | Elimina le regole di tabella salvate di questo layout del fornitore, senza ulteriore conferma, ed estrae di nuovo la tabella senza di esse. Rimuove anche l'addestramento classico della tabella salvato per lo stesso layout. Salva il documento per conservare la nuova tabella. | Le rimuove |
 | **Esportazione** | Scarica la tabella come file CSV. | No |
 
 {% hint style="info" %}
@@ -47,3 +47,14 @@ Se il documento ha già righe abbinate a un ordine di acquisto, Applicare e Salv
 La finestra **Modifica del test** conta cosa cambierebbe: celle modificate, colonne aggiunte, colonne mancanti e colonne riassegnate. Ogni cella è contrassegnata come **Aggiunto**, **Modificato**, **Mancante**, **Riassegnato** o **Invariato**. In fondo, la finestra elenca le evidenze dell'esecuzione: *Suggerimenti efficaci*, *Formazione selezionata*, *Politica della rubrica* e *Sovrascritture della richiesta utilizzate*. Scegli **Applica il risultato a questo documento** per recepirlo (poi salva il documento) oppure **Scartare** per eliminarlo. Se modifichi il prompt dopo il test, il risultato viene contrassegnato come obsoleto e devi testare di nuovo.
 
 Dopo **Salva come addestramento** DocBits ti informa che l'addestramento verrà usato alla successiva rielaborazione; l'esecuzione corrente non lo ha ancora usato. Verifica sul documento successivo del fornitore che il chip indichi **Addestramento applicato**.
+
+### Estrarre di nuovo la tabella AI passo per passo <a id="re-extract-the-ai-table-step-by-step"></a>
+
+1. Apri il documento nella schermata di validazione e seleziona la scheda **AI Tabella estratta**. Devi poter modificare il documento.
+2. Sotto la tabella, modifica **Prompt per l'IA** o **Colonne aggiuntive per l'IA**. Senza una modifica qui, l'AI non rilegge la tabella.
+3. Scegli **Modifica del test** per confrontare prima, poi **Applica il risultato a questo documento**. Oppure scegli direttamente **Applicare**.
+4. Se il documento è abbinato a un ordine d'acquisto, compare un avviso. **Fatto** prosegue e rimuove gli abbinamenti; poi abbina di nuovo le righe.
+5. Controlla l'intera tabella, poi salva il documento. Se non salvi, la nuova tabella va persa.
+6. Se i documenti successivi con questo layout devono essere letti allo stesso modo, scegli **Salva come addestramento**.
+
+Altri modi per estrarre di nuovo la tabella, per esempio dopo un cambio del modello AI: [Estrarre di nuovo la tabella AI](README.md#re-extract-the-ai-table).

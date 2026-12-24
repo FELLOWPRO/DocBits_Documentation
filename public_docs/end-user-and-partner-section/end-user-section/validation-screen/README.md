@@ -45,7 +45,7 @@ Se o número da fatura não tiver sido lido corretamente:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-pt-2026.png" alt="O número selecionado no original e a associação ao campo. Confirme a associação antes de guardar a regra."><figcaption><p>O número selecionado no original e a associação ao campo. Confirme a associação antes de guardar a regra.</p></figcaption></figure>
 
 {% hint style="info" %}
-Escrever um valor de substituição corrige este documento, mas não cria a associação à área de origem necessária para esta aprendizagem. Selecione o valor no original, confirme a associação e guarde a regra para a reutilizar em documentos correspondentes deste fornecedor. A aprendizagem a partir da imagem não está disponível para documentos lidos diretamente como dados de fatura eletrónica.
+Escrever um valor de substituição corrige este documento, mas não cria a associação à área de origem necessária para esta aprendizagem. Selecione o valor no original, confirme a associação e guarde a regra para a reutilizar em documentos que o DocBits atribui ao mesmo layout. Normalmente provêm do mesmo fornecedor. A aprendizagem a partir da imagem não está disponível para documentos lidos diretamente como dados de fatura eletrónica.
 {% endhint %}
 
 ### Os botões na janela do valor do campo
@@ -86,13 +86,63 @@ Os campos com uma pesquisa configurada podem consultar fornecedores, encomendas 
 
 Um campo só de leitura não oferece o controlo de pesquisa. O modo só de leitura pode dever-se a um documento bloqueado, às suas permissões de campo ou à própria configuração do campo. Esse campo mantém o valor que uma regra ou o esquema lhe escreve; confira esse valor em vez de o procurar novamente.
 
-## Conferir as linhas da fatura
+<a id="review-line-items"></a>
 
-Se o esquema incluir tabelas, compare linhas, descrições, quantidades, preços e montantes com o documento. **Extracted table** e **AI Extracted table** são vistas de extração diferentes. A disponibilidade depende dos métodos ativos e do esquema. Um separador vazio ou ausente não explica, por si só, um problema de extração.
+## Conferir as linhas da fatura na tabela extraída
 
-Corrija células e linhas em falta ou duplicadas com os controlos disponíveis. As alterações dizem respeito ao documento atual. O treino reutilizável de tabelas, as etiquetas de IA e o treino dos campos de cabeçalho são operações distintas. Consulte [Etiquetas das tabelas IA](../ai-table/ai-table-tags.md) e [Treino de tabelas](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+A tabela no ecrã de validação mostra as linhas que o DocBits leu do documento. Compare linhas, descrições, quantidades, preços e montantes com o original.
 
-Leia os avisos sobre colunas obrigatórias, cálculos de linha e totais. Antes de aplicar outra extração IA ou voltar a extrair uma tabela, leia a confirmação: pode ser necessário remover e recriar associações existentes a encomendas.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-pt.png" alt="Área da tabela com os separadores Tabela extraída de IA e Tabela extraída, um separador de encomenda e quatro linhas"><figcaption><p>A área da tabela: em cima os separadores, por baixo os cabeçalhos das colunas e uma linha por item.</p></figcaption></figure>
+
+### Separadores por cima da tabela
+
+* **Tabela extraída de IA:** a tabela que a IA leu. Abre em primeiro lugar quando o documento tem uma tabela de IA. Se o separador estiver esbatido com a dica *Tabela AI desativada: uma tabela personalizada está em uso.*, este documento não tem tabela de IA: ou as regras guardadas produziram a tabela, ou a IA não devolveu nenhuma.
+* **Tabela extraída:** a tabela clássica obtida das regras de tabela treinadas.
+* **Número da encomenda:** as linhas de uma encomenda, se o esquema incluir a tabela de encomendas.
+
+Os separadores apresentados dependem dos métodos de extração ativos e do esquema. Um separador vazio ou ausente não explica, por si só, um problema de extração; consulte [Que caminho de extração foi utilizado?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Corrigir a tabela com a barra de ferramentas
+
+Clique numa célula para alterar o valor. Na tabela de IA, o **x** no início de uma linha remove essa linha. Os ícones da tabela encontram-se na barra na parte inferior do ecrã; passe o rato sobre um ícone para ler o respetivo nome.
+
+| Ícone (dica) | Utilização | Disponível |
+| --- | --- | --- |
+| **Ir para a visualização de extração da tabela** | Abrir o treino de tabelas para este documento. | Sempre |
+| **Adicionar colunas mapeadas vazias** | Adicionar colunas configuradas que a IA não preencheu, para escrever os valores. | Tabela de IA |
+| **Mostrar colunas não mapeadas** / **Ocultar colunas não mapeadas** | Mostrar ou ocultar colunas não associadas a uma coluna configurada. | Qualquer tabela |
+| **Extração de tabela de blocos para este fornecedor** | Desativar a extração de tabelas para o layout deste documento. Também esvazia a respetiva tabela. | Sempre |
+| **Excluir tabela** | Esvaziar a tabela no editor. | Tabela de IA |
+| **Adicionar nova coluna de tabela** | Adicionar uma coluna personalizada. | Tabela de IA, só administradores |
+| **Adicionar nova linha de tabela** | Adicionar uma linha vazia. | Tabela de IA |
+| **Ignorar validação de tabela** | Ignorar as verificações da tabela neste documento. | Sempre |
+| **Restaurar coluna da tabela** | Recuperar colunas eliminadas. | Tabela de IA |
+
+Se a extração de tabelas estiver desativada para o layout, a barra mostra *A extração da tabela está desabilitada* e o ícone **Desbloquear fornecedor** em vez destes ícones.
+
+Estas alterações dizem respeito ao documento atual; guarde-o para as conservar. O treino reutilizável de tabelas, as etiquetas de IA e o treino dos campos de cabeçalho são operações distintas. Consulte [Colunas e correções](../ai-table/columns-and-corrections.md), [Etiquetas das tabelas IA](../ai-table/ai-table-tags.md) e [Treino de tabelas](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Para que a IA volte a ler a tabela, consulte [Extrair novamente a tabela de IA](../ai-table/README.md#re-extract-the-ai-table).
+
+### Símbolos na tabela
+
+* **Ponto de exclamação vermelho numa célula:** o valor falha uma verificação. Passe o rato por cima para ler a mensagem.
+* **Visto verde ou triângulo de aviso numa célula:** a pesquisa encontrou ou não um registo correspondente nos dados mestre.
+* **Pequeno símbolo junto ao nome de uma coluna na tabela de IA:** indica como a IA associou a coluna. Só o vê se tiver acesso às análises.
+* **Treinamento aplicado** ou **Nenhum treinamento aplicado** por baixo da tabela de IA: indica se a última execução utilizou um treino guardado.
+
+### O que bloqueia a aprovação
+
+A tabela retém o documento nestes casos:
+
+* Uma coluna obrigatória está vazia numa linha, ou uma célula que exige confirmação não foi confirmada.
+* Uma data, um número ou um montante não pode ser interpretado como tal.
+* O total da linha não corresponde à quantidade, ao preço unitário, aos encargos e ao desconto.
+* Uma coluna preenchida não está associada enquanto as colunas não associadas estão visíveis. Associe a coluna ou oculte as colunas não associadas.
+
+Se a soma dos totais das linhas diferir do montante líquido no cabeçalho, um aviso pode reter o documento até selecionar **Reconhecer**.
+
+**Ignorar validação de tabela** deixa passar este documento sem as verificações da tabela. Um administrador pode fazer o mesmo para todo um tipo de documento com **Pular validação de tabela** nas definições do tipo de documento. As mensagens podem continuar a aparecer nas linhas e as verificações do cabeçalho mantêm-se. Consulte as mensagens e a sua resolução em [Resolução de problemas de extração de tabelas](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Antes de aplicar uma nova extração de IA, leia a confirmação: as associações existentes a encomendas podem ser removidas e terão de ser criadas de novo.
 
 ## Visualização e colaboração
 

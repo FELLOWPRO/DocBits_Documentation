@@ -101,17 +101,17 @@ Solo uno de los dos interruptores puede estar activo a la vez; activar uno desac
 * El tipo de documento tiene **columnas de tabla** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sin columnas no hay dónde extraer.
 * **Table Extraction** o **AI Table Extraction** está activado más abajo, para toda la organización.
 * El documento tiene texto legible: se ejecutó el OCR, o se usa E-Text en los PDF generados digitalmente ([OCR Settings](../ocr-settings.md)).
-* El entrenamiento y los modelos de IA son **por proveedor**. Una tabla entrenada solo se aplica a los documentos del proveedor con el que se entrenó.
+* El entrenamiento y las anulaciones del modelo de IA se aplican **por layout**, no por nombre de proveedor. Una tabla entrenada se aplica a todos los documentos que DocBits asigna a ese layout. Normalmente proceden de un solo proveedor, pero también pueden ser de otro proveedor con un layout muy similar.
 {% endhint %}
 
-Puede extraer tablas de los documentos activando **Table Extraction** o **AI Table Extraction**. Una tabla entrenada (ya sea basada en IA o manual) siempre está vinculada a un proveedor concreto.
+Puede extraer tablas de los documentos activando **Table Extraction** o **AI Table Extraction**. Una tabla entrenada (ya sea basada en IA o manual) siempre está vinculada a un layout reconocido.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controles de extracción para la extracción de tablas por reglas y por IA, el modo de visión, la extracción estructurada, los campos ocultos y el selector de modelo de IA"><figcaption><p><em>Imagen · inglés</em> — El selector de nivel de extracción está dentro de General → Extraction.</p></figcaption></figure>
 
-**Table Extraction:** activa la extracción de tablas basada en reglas. Las tablas se entrenan por proveedor en la pantalla de validación (*Go to table extraction view*).\
+**Table Extraction:** activa la extracción de tablas basada en reglas. Las tablas se entrenan por layout en la pantalla de validación (*Go to table extraction view*).\
 Más información sobre el entrenamiento [aquí](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** usa IA para extraer la tabla de cualquier proveedor sin entrenamiento. Si los resultados de un proveedor no son lo bastante precisos, entrene la tabla de ese proveedor; las reglas guardadas tienen entonces prioridad sobre la IA para ese proveedor.
+**AI Table Extraction:** usa IA para extraer la tabla de cualquier proveedor sin entrenamiento. Si los resultados de un layout no son lo bastante precisos, entrene la tabla con un documento de ese layout; las reglas guardadas tienen entonces prioridad sobre la IA para ese layout.
 
 **Use Table Extraction Vision (AI):** elija la entrada para la extracción de tablas por IA en un desplegable de cuatro modos. Se trata de una selección de modo, no de un interruptor de encendido/apagado aparte. Cambiar el modo seleccionado guarda el ajuste de inmediato:
 
@@ -152,7 +152,7 @@ El procesamiento de tablas depende de las reglas y los ajustes guardados en el c
 * **Etiquetas de tabla AI y reglas de formato**: indicaciones que el usuario guardó para la tabla AI de ese proveedor.
 * **Modelo de IA específico de la plantilla:** la selección realizada en la pantalla de validación se guarda por organización y plantilla de extracción actual. No cambia automáticamente todas las plantillas del mismo proveedor. Sin una anulación, se utiliza el ajuste de organización aplicable.
 
-Así, el proveedor A con reglas guardadas muestra una tabla determinista en la pestaña *Extracted table* de la pantalla de validación, mientras que el proveedor B sin reglas recibe la *AI Extracted table*. Para que el proveedor B se comporte como A, entrene una vez la tabla de B. Para restablecer un proveedor, elimine sus reglas en la pantalla de validación o restablezca sus datos de entrenamiento en la tabla AI Model.
+Así, el proveedor A con reglas guardadas muestra una tabla determinista en la pestaña *Extracted table* de la pantalla de validación, mientras que el proveedor B sin reglas recibe la *AI Extracted table*. Para que el proveedor B se comporte como A, entrene una vez la tabla de B. Para restablecer un proveedor, elimine sus reglas en la pantalla de validación o restablezca sus datos de entrenamiento en la tabla AI Model. Esto presupone que DocBits asigna A y B a layouts distintos: si ambos comparten un layout, también comparten las reglas guardadas, y eliminarlas afecta a los dos.
 
 #### Claves de preferencia
 

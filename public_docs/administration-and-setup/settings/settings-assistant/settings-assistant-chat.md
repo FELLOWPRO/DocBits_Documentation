@@ -162,6 +162,16 @@
 
 使用 **Create rule** 保存它。规则创建后处于**未激活**状态：请在检查之后自行激活。您可以在 15 分钟内撤销该创建；之后，请在规则列表中删除该规则。
 
+## 分步指南
+
+对于较大的任务，助手会逐步引导您：
+
+* [挽救失败的导出](rescue-failed-exports.md)：`/export`
+* [逐步上线](go-live-step-by-step.md)：`/golive`
+* [改进供应商](improve-a-supplier.md)：`/suppliers`
+* [将设置转移到另一个组织](bring-settings-to-another-organisation.md)：`/transport`
+* [为什么我无法查看或更改单据？](ask-for-document-access.md)：适用于所有用户，在仪表板和单据中使用
+
 ## 视频讲解
 
 在选定的页面上（目前为 **Layouts**、**Users** 和 **Sub-Organizations**），助手提供 **Watch video explanation**。视频在面板中播放，带有字幕和文字稿（**Show transcript**），并且在存在相应版本时使用您的语言。

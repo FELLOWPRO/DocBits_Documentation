@@ -79,6 +79,6 @@ Exemplo visto na prática: a IA escreve o total da linha em `CHARGES`. Todas as 
 
 ### Desativar as verificações da tabela
 
-Definições → Tipos de Documento → *o seu tipo* → Mais definições → **Ignorar validação da tabela** marca a tabela de todos os documentos desse tipo como válida: as discrepâncias no total da linha e as colunas obrigatórias vazias deixam de bloquear o documento. As mensagens podem continuar a aparecer nas linhas. As verificações do cabeçalho (total = líquido + imposto) mantêm-se. Use-a apenas para tipos de documento cujas tabelas são informativas e não são exportadas para o ERP.
+Configurações → Tipos de documentos → *o seu tipo* → Mais configurações → **Pular validação de tabela** marca a tabela de todos os documentos desse tipo como válida: as discrepâncias no total da linha e as colunas obrigatórias vazias deixam de bloquear o documento. As mensagens podem continuar a aparecer nas linhas. As verificações do cabeçalho (total = líquido + imposto) mantêm-se. Use-a apenas para tipos de documento cujas tabelas são informativas e não são exportadas para o ERP.
 
 **Porque faltam linhas na segunda página?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

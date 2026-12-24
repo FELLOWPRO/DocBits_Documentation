@@ -9,8 +9,8 @@ Abra o documento e observe os separadores por cima da tabela de itens de linha:
 | O que vê | Caminho |
 |---|---|
 | Linhas no separador **Tabela extraída** | Caminho baseado em regras. O fornecedor tem uma tabela treinada; as linhas vêm das regras de coordenadas guardadas e a IA não participou (exceto nas colunas marcadas como *Usar IA*). |
-| Linhas no separador **Tabela extraída por IA**, campo *Tags* por baixo | Caminho de IA. Nenhuma regra guardada correspondeu; a extração de tabelas por IA produziu as linhas, usando o nível de IA da organização ou o nível definido para este fornecedor em *Mais definições* → *Modelo de IA baseado no fornecedor*. |
-| O separador **Tabela extraída de IA** está desativado, dica *Tabela AI desativada: uma tabela personalizada está em uso.* | Este documento não tem tabela de IA. Ou as regras guardadas produziram a tabela, ou a IA não devolveu nenhuma. A dica é a mesma em ambos os casos; verifique as linhas no outro separador. |
+| Linhas no separador **Tabela extraída de IA**, campo *Etiquetas* por baixo | Caminho de IA. Nenhuma regra guardada correspondeu; a extração de tabelas por IA produziu as linhas, usando o nível de IA da organização ou o nível definido para este fornecedor em *Mais configurações* → *Modelo de IA baseado no fornecedor*. |
+| O separador **Tabela extraída de IA** aparece a cinzento, dica *Tabela AI desativada: uma tabela personalizada está em uso.* | Este documento não tem tabela de IA. Ou as regras guardadas produziram a tabela, ou a IA não devolveu nenhuma. A dica é a mesma em ambos os casos; verifique as linhas no outro separador. |
 | Nenhum separador de tabela | Ambas as definições de tabela estão desativadas para a organização; nada extraiu a tabela. |
 | *No line items yet* | O caminho correu, mas não encontrou linhas (sem texto legível, sem tabela na página, ou as regras não corresponderam a este layout). |
 
@@ -23,13 +23,13 @@ Os campos de cabeçalho têm o seu próprio ícone de origem ao lado do valor. O
 | *Regra treinada* | Uma regra de extração guardada leu o valor na posição treinada. |
 | *Extraído da fatura eletrônica* | O valor provém dos dados XML ou EDI do documento, não foi lido na página. |
 | *Calculado a partir de outros campos* | O DocBits calculou o valor. |
-| *Preenchido a partir de dados mestres* | O valor provém dos dados mestres. Um texto mais específico pode indicar a tabela de dados mestres ou que o valor veio da encomenda. |
+| *Preenchido a partir de dados mestres* | O valor provém dos dados mestres. Um texto mais específico pode indicar a tabela de dados mestres ou que o valor veio da ordem de compra. |
 | *Não registrado* | Não foi guardada nenhuma origem para este valor. |
 
 ## 2. Verifique a configuração do fornecedor
 
 * **Definições → Document Processing → Classificação e Extração → Modelo de IA**: a tabela por baixo do seletor lista todos os fornecedores com um modelo guardado ou treino. Um fornecedor nesta lista com *dados de treino* tem regras guardadas; *repor os dados de treino* remove-as.
-* **Definições → Document Processing → Definições OCR**: *Usar E-Text, se disponível* e *Usar dados de IA para tabelas* alteram o texto que a extração vê. Um fornecedor pode substituir a definição de E-Text em *Mais definições* no ecrã de validação.
+* **Definições → Document Processing → Definições OCR**: *Usar E-Text, se disponível* e *Usar dados de IA para tabelas* alteram o texto que a extração vê. Um fornecedor pode substituir a definição de E-Text em *Mais configurações* no ecrã de validação.
 * **Definições → Definições Globais → Tipos de Documento → Colunas da Tabela**: as opções oculta, obrigatória e *Usar IA*. Uma coluna oculta nunca é preenchida; uma coluna *Usar IA* é preenchida pela IA mesmo para fornecedores com regras.
 
 ## 3. Reproduza sem a interface (API / MCP)
@@ -73,7 +73,7 @@ As ferramentas do DocBits MCP estão descritas em [DocBits MCP](../../../advance
 ## O que enviar ao suporte
 
 * ID do documento e organização
-* Qual o separador que contém as linhas (Tabela extraída / Tabela extraída por IA / nenhum) e o nível de IA em uso
+* Qual o separador que contém as linhas (Tabela extraída / Tabela extraída de IA / nenhum) e o nível de IA em uso
 * Se o fornecedor tem regras guardadas e quando foram guardadas pela última vez
 * Um documento de exemplo em que funciona e outro em que não funciona, se tiver ambos
 

@@ -2,7 +2,9 @@
 
 ## Esercizio per avvocati e avvocate
 
-[Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-12-it.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-it.zip" %}
+Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle
+{% endfile %}
 
 Prepara la richiamo alla clientela. Apri la cartella 04 con tre file fittizi. A è la lettera di costituzione in mora, B è l'offerta di Studio Westbogen e C una nota telefonica interna.
 

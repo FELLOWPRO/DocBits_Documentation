@@ -28,7 +28,7 @@ Questa pagina descrive il builder basato sull'origine. Viene usato per i tipi di
 * Personalizzare i campi: Adatta il layout aggiungendo o rimuovendo campi. Ad esempio, includi 'City Tax' per un layout USA.
 * Applicare e testare: Una volta personalizzato, applica il layout ai tuoi documenti e verifica per garantire l'accuratezza.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/origin_layout_2.svg)
+![](../../../.gitbook/assets/origin_layout_2.svg)
 
 ## **Suggerimenti per una personalizzazione efficace**
 

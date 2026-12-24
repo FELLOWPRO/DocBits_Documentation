@@ -10,7 +10,9 @@ Venerdì la responsabile del servizio va in pensione. Lunedì un cliente chiede 
 
 [Percorso formativo · Trasferire le competenze](knowledge-transfer.md) · [Studio legale e verifica dei contratti](industry-templates/legal-and-contracts.md)
 
-[Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-12-it.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-it.zip" %}
+Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle
+{% endfile %}
 
 **Trova la risposta e metti la conoscenza al lavoro.**
 

@@ -21,7 +21,11 @@ Seleziona qui sotto il tuo ambito. I casi brevi funzionano direttamente nella ch
 | [Qualità](multi-agent-use-cases/quality-check.md) | La misura correttiva è stata verificata sul lotto successivo? | Misure senza ricontrollo documentato |
 | [Supporto clienti](multi-agent-use-cases/customer-promises.md) | Quali impegni dell'ultima conversazione sono ancora aperti? | Impegni con stato non chiarito |
 
-[Tutti i dodici pacchetti di esercizio (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-it-144.zip) · [Tempo necessario e progetto pilota](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-it-144.zip" %}
+Tutti i dodici pacchetti di esercizio (ZIP)
+{% endfile %}
+
+[Tempo necessario e progetto pilota](multi-agent-use-cases/pilot.md)
 
 ## Avvio con due agenti
 

@@ -20,7 +20,9 @@ Quale informazione è ancora valida se due documenti si contraddicono? Confronta
 
 ## 2. Scarica i file
 
-[Pacchetto di esercizio con dodici documenti](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/CB10-it.zip)
+{% file src="../../../.gitbook/assets/CB10-it.zip" %}
+Pacchetto di esercizio con dodici documenti
+{% endfile %}
 
 Scompatta il file ZIP. Usa solo il pacchetto di questa pagina. I primi tre file costituiscono il caso principale. Da 04 a 10 trovi contesto e responsabilità. 11 e 12 contengono una domanda aperta e una possibile contraddizione.
 

@@ -13,7 +13,7 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 3. Seleziona **Edit** su un layout, oppure **New layout** per iniziarne uno nuovo. Un layout **System default** si apre in sola lettura (**View**).
 4. Controlla l'intestazione. Mostra il nome del layout con una matita per rinominarlo, seguito da **Document Type** (ad esempio **Invoice**) e **Layout type** (ad esempio **Field Validation**). Ogni selettore apre un elenco; scegliendo un'altra voce viene caricato un layout di quel tipo, oppure viene offerto di crearne uno. Quando **Manage Layouts** è disattivato, il selettore a sinistra è l'**origin** al posto del nome del layout, vedi [Origin Layouts](origin-layouts.md). Se il Costruttore di Layout non è disponibile, un amministratore potrebbe dover attivare il modulo per la tua organizzazione.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="Il Costruttore di Layout per una fattura in DocBits, con i selettori nell’intestazione, le schede Structure, Fields ed Elements, l’area del layout e il pannello Properties a destra"><figcaption><p>Il Costruttore di Layout: l’intestazione, gli elenchi di elementi a sinistra, l’area del layout al centro e il pannello Properties a destra.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-overview.png" alt="Il Costruttore di Layout per una fattura in DocBits, con i selettori nell’intestazione, le schede Structure, Fields ed Elements, l’area del layout e il pannello Properties a destra"><figcaption><p>Il Costruttore di Layout: l’intestazione, gli elenchi di elementi a sinistra, l’area del layout al centro e il pannello Properties a destra.</p></figcaption></figure>
 
 ## Lavorare con l'intestazione
 
@@ -35,7 +35,7 @@ A sinistra sono disponibili tre schede:
 | **Fields** | Tutti i campi configurati per il tipo di documento, raggruppati per gruppo di campi e compressi per impostazione predefinita. Il filtro passa tra i campi **All**, **Unused** e **Hidden**, e accanto all'etichetta del campo è indicato in grigio il nome tecnico. |
 | **Elements** | Controlli di presentazione e interazione come Text, Label, Check Box, separatori, tabelle, pulsanti e sottogruppi. I layout Approval, Reject e Review hanno un proprio insieme, per esempio Document Approver, Second Approver e Notes. |
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="La scheda Structure del Costruttore di Layout con i gruppi Invoice details, Payment details, Purchase Order e Delivery Details espansi nei rispettivi campi"><figcaption><p>La scheda Structure mostra il layout costruito come struttura ad albero di gruppi e campi.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-structure.png" alt="La scheda Structure del Costruttore di Layout con i gruppi Invoice details, Payment details, Purchase Order e Delivery Details espansi nei rispettivi campi"><figcaption><p>La scheda Structure mostra il layout costruito come struttura ad albero di gruppi e campi.</p></figcaption></figure>
 
 Seleziona un elemento per aggiungerlo oppure trascinalo nell'area del layout. Il titolo di un gruppo indica a chi convalida il documento che cosa appartiene a quella sezione. Crea o rinomina prima i campi riutilizzabili del documento in [Document Types](README.md).
 

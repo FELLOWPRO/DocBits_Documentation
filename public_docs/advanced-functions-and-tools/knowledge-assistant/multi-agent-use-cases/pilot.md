@@ -27,7 +27,9 @@ Per il confronto usa due gruppi di casi di pari difficoltà. Fai verificare a un
 
 ### Calcolatore interattivo
 
-[Scarica lo strumento per il calcolo del tempo (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/pilot-it.zip)
+{% file src="../../../.gitbook/assets/pilot-it.zip" %}
+Scarica lo strumento per il calcolo del tempo (ZIP)
+{% endfile %}
 
 ZIP → pilot-it.html
 
@@ -57,6 +59,8 @@ Chiedi a una persona esperta di esaminare ad alta voce un caso difficile. Chiedi
 
 Sei mesi prima del passaggio registra le decisioni ricorrenti. Tre mesi prima la persona sostituta gestisce un caso in autonomia. Nell'ultimo mese il team colma le lacune di conoscenza, verifica i diritti e designa una persona responsabile per ogni istruzione.
 
-[Tutti i dodici pacchetti di esercizio](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-it-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-it-144.zip" %}
+Tutti i dodici pacchetti di esercizio
+{% endfile %}
 
 [Tutti i casi pratici](../multi-agent-use-cases.md)

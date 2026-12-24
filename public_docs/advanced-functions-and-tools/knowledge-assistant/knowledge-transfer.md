@@ -12,7 +12,9 @@ DocBits può leggere il codice articolo e il prezzo su una fattura. Qui il clien
 
 L'esperienza che risiede solo nella testa di una persona non è ricercabile. Prima del passaggio documentate un caso di eccezione reale. Chiedete: Come avete riconosciuto il problema? Quale regola non si applica in questo caso? A chi vi siete rivolti? Dove si trova la prova? Fate verificare il protocollo al specialista prima dell'archiviazione.
 
-[Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/Company-Brain-12-it.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-it.zip" %}
+Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle
+{% endfile %}
 
 Aprite la cartella di download. Su Windows fate clic destro sul file ZIP e scegliete «Estrai tutto», su Mac fate doppio clic. Per il primo tentativo bastano i tre PDF della cartella 01. Non utilizzate dossei di clienti reali per l'esercizio.
 

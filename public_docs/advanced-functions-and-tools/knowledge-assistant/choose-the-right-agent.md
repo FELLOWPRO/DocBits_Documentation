@@ -24,7 +24,9 @@ Alcuni nomi nelle schermate sono in tedesco. Ecco a quali agenti corrispondono. 
 
 ## Come preparare l'esercizio
 
-[Scaricare il pacchetto di esercizio (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/it/public_docs/.gitbook/assets/P7-V57-it.zip)
+{% file src="../../.gitbook/assets/P7-V57-it.zip" %}
+Scaricare il pacchetto di esercizio (ZIP)
+{% endfile %}
 
 Lo ZIP contiene sei PDF fittizi e un file CSV. Estragga il contenuto. Per il primo tentativo basta K57.pdf. Per il confronto di tutti e cinque gli agenti le serve una base di conoscenza di esercizio propria.
 

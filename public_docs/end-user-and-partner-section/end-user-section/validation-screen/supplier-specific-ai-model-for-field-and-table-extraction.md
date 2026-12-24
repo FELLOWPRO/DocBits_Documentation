@@ -24,9 +24,9 @@ Il menu offre attualmente **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto
 
 Selezionare un altro modello può richiedere una conferma e riavviare l'estrazione. Verifica documento e ambito prima di confermare. Aprire il menu da solo non cambia l'impostazione; per queste illustrazioni non è stato selezionato né confermato alcun modello.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu delle opzioni per il contesto del modello di estrazione illustrato, con una fattura di esempio sintetica."><figcaption><p>Menu delle opzioni per il contesto del modello di estrazione illustrato, con una fattura di esempio sintetica.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu delle opzioni per il contesto del modello di estrazione illustrato, con una fattura di esempio sintetica."><figcaption><p>Menu delle opzioni per il contesto del modello di estrazione illustrato, con una fattura di esempio sintetica.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Il menu a discesa AI Model con sei opzioni e una fattura di esempio sintetica; non viene mostrato alcun cambio di modello."><figcaption><p>Il menu a discesa AI Model con sei opzioni e una fattura di esempio sintetica; non viene mostrato alcun cambio di modello.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Il menu a discesa AI Model con sei opzioni e una fattura di esempio sintetica; non viene mostrato alcun cambio di modello."><figcaption><p>Il menu a discesa AI Model con sei opzioni e una fattura di esempio sintetica; non viene mostrato alcun cambio di modello.</p></figcaption></figure>
 
 Se i risultati di estrazione non sono soddisfacenti, confronta altri modelli disponibili con documenti di test approvati e verifica i valori estratti, il tempo di elaborazione e i costi. Un cambio può rielaborare un documento e non garantisce un miglioramento.
 

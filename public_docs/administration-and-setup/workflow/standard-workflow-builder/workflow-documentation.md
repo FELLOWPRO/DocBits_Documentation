@@ -2,11 +2,11 @@
 
 Aby zachować przejrzystość, możesz nadać przepływom pracy różne nagłówki, dzięki czemu od razu będziesz wiedzieć, czego dotyczy dany przepływ pracy.
 
-Utwórz nowy przepływ pracy: Kliknij + ADD WORKFLOW
+Utwórz nowy przepływ pracy: Kliknij **+ Nowy przepływ pracy**.
 
-![Lista przepływów pracy z polem wyszukiwania i przyciskiem dodawania przepływu pracy](../../../.gitbook/assets/workflow_example_add_workflow.png)
+![Lista przepływów pracy z przyciskami Nowy przepływ pracy, Szablony i Importuj przepływ pracy](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Możesz użyć tych przepływów pracy (Test 1,2,3), aby automatycznie przypisywać różne dokumenty do właściwego pracownika w firmie.
+Możesz użyć tych przepływów pracy, aby automatycznie przypisywać różne dokumenty do właściwego pracownika w firmie.
 
 ![Lista przepływów pracy z trzema przykładowymi przepływami](../../../.gitbook/assets/workflow_example_list.png)
 

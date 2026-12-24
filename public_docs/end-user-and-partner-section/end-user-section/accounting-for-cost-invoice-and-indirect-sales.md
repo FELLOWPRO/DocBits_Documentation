@@ -103,9 +103,9 @@ Für Rechnungen, die nicht automatisch abgeglichen wurden:
 
 ## Videoanleitung: Kostenrechnung kontieren und auf Kostenstellen aufteilen
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/cost-invoice-accounting-customer/v3/de.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/cost-invoice-accounting-customer/v4/de.mp4" %}
 
-[Video mit Untertiteln, Kapitelwahl und Transkript öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/cost-invoice-accounting-customer/v3/de.html).
+[Video mit Untertiteln, Kapitelwahl und Transkript öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/cost-invoice-accounting-customer/v4/de.html).
 
 Einzelne native Produktbeschriftungen können abweichend übersetzt sein. Technische Feld-IDs bleiben erhalten.
 

@@ -4,14 +4,13 @@ Piccolo aggiornamento per la Conferma dell'Ordine
 
 
 
-{% hint style="info" %}
-Link al [File](<../../.gitbook/assets/BOD-Mapping (OrderConfirmation).properties>)
-{% endhint %}
+{% file src="../../.gitbook/assets/bod-mapping-order-confirmation.properties" %}
+Mappatura BOD per le conferme d’ordine
+{% endfile %}
 
 ```
 # BOD Mapping Order Confirmation Docbits
 # Version: 1.0.1
-# last edited by: Daniel Jordan
 # edited: 7.06.2024
 # Update Subline 
 

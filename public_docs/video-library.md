@@ -30,7 +30,7 @@ Wpisz słowo kluczowe lub wybierz temat i grupę odbiorców. Przeglądaj wyniki 
 
 <details>
 
-<summary>Przetwarzanie dokumentów (16)</summary>
+<summary>Przetwarzanie dokumentów (15)</summary>
 
 * [Przewodnik po dashboardzie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=dashboard-tour-customer)
 * [Wyszukiwanie faktury](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=dashboard-search-customer)
@@ -45,7 +45,6 @@ Wpisz słowo kluczowe lub wybierz temat i grupę odbiorców. Przeglądaj wyniki 
 * [Przyjmowanie zamówień: od zamówienia klienta do Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=order-intake)
 * [Sortowanie wyników inteligentnego wyszukiwania](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=docs-smart-search-ranking)
 * [Wprowadzenie do DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=docs-2026-11-07)
-* [Tabela AI w DocBits: przegląd i funkcje](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=ai-table-part1)
 * [DocBits: Tabela AI, część 5](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=ai-table-part5)
 * [Układy i reguły zatwierdzania w DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=layouts)
 
@@ -215,7 +214,7 @@ Wpisz słowo kluczowe lub wybierz temat i grupę odbiorców. Przeglądaj wyniki 
 
 <details>
 
-<summary>Administracja (20)</summary>
+<summary>Administracja (18)</summary>
 
 * [Użytkownicy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=users)
 * [Suborganizacje](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=sub-organizations)
@@ -223,7 +222,6 @@ Wpisz słowo kluczowe lub wybierz temat i grupę odbiorców. Przeglądaj wyniki 
 * [Typy dokumentów i pola](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=document-types-fields-admin)
 * [Zarządzanie skryptami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=doc-config-manage-scripts)
 * [Najważniejsze funkcje skryptów](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=doc-config-script-functions)
-* [Administrowanie DocBits przez MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=docbits-mcp-admin)
 * [Ustawienia zamówień i finansów](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=order-finance)
 * [Ustawienia obliczeń faktur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=invoice-calculation)
 * [Wygasanie dokumentów](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=document-expiry)
@@ -233,7 +231,6 @@ Wpisz słowo kluczowe lub wybierz temat i grupę odbiorców. Przeglądaj wyniki 
 * [Import e-mail i diagnostyka błędów](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=email-import-admin)
 * [Sprawdzanie błędów eksportu ERP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=erp-export-admin)
 * [Konfiguracja zatwierdzania faktur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=invoice-approval-admin)
-* [Firma, subskrypcja i audyt](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=company-subscription-audit-admin)
 * [Przegląd ustawień i moduły](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=settings-hub-modules-admin)
 * [Dane główne i listy wartości](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=master-data-lists-admin)
 * [Moduł Testing: pierwszy test przeglądarki (do weryfikacji)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/81294aff8a267a26/index.html?v=testing-module-overview-preview-admin)

@@ -6,15 +6,7 @@
 
 Krótkie filmy do codziennej pracy. Obejrzyj je po kolei lub przejdź do tego, którego potrzebujesz.
 
-### 1. Odczyt tabeli AI
-
-[▶ Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/034cc96cfa6f/pl.mp4) · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/034cc96cfa6f/pl.vtt) · *Język filmu · angielski*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
-
-Co widać na ekranie walidacji i co robi każda ikona, kolumna i przycisk. Około 1,5 minuty.
-
-### 2. Poprawianie kolumny i uczenie DocBits
+### Poprawianie kolumny i uczenie DocBits <a href="#id-2.-poprawianie-kolumny-i-uczenie-docbits" id="id-2.-poprawianie-kolumny-i-uczenie-docbits"></a>
 
 *Język filmu · angielski*
 
@@ -22,7 +14,7 @@ Co widać na ekranie walidacji i co robi każda ikona, kolumna i przycisk. Okoł
 
 Jak wybrać właściwą kolumnę, przekazać AI instrukcje, przetestować zmianę i zachować ją dla kolejnych faktur. Około 1,7 minuty.
 
-### 3. Trzy typowe problemy
+### Trzy typowe problemy <a href="#id-3.-trzy-typowe-problemy" id="id-3.-trzy-typowe-problemy"></a>
 
 *Język filmu · angielski*
 
@@ -39,7 +31,7 @@ Nigdy nie używaj ceny po rabacie razem z rabatem, bo DocBits odejmie rabat dwa 
 
 Jedna kolumna wypełnia trzy pola, rabat, który nie został odczytany, i dodatkowe wiersze na fracht i dopłatę. Co widać, co wpisać, jak sprawdzić. Około 1,7 minuty.
 
-### 4. Rabat, podatek i wiersze z zerową ilością
+### Rabat, podatek i wiersze z zerową ilością <a href="#id-4.-rabat-podatek-i-wiersze-z-zerowa-iloscia" id="id-4.-rabat-podatek-i-wiersze-z-zerowa-iloscia"></a>
 
 *Język filmu · angielski*
 
@@ -47,7 +39,7 @@ Jedna kolumna wypełnia trzy pola, rabat, który nie został odczytany, i dodatk
 
 Brakujący rabat i podatek na fakturach kanadyjskich i brytyjskich oraz wiersze, które nie zostały wysłane. Około 1,4 minuty.
 
-### 5. Co AI już odczytuje poprawnie
+### Co AI już odczytuje poprawnie <a href="#id-5.-co-ai-juz-odczytuje-poprawnie" id="id-5.-co-ai-juz-odczytuje-poprawnie"></a>
 
 [▶ Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4) · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.vtt) · *Język filmu · angielski*
 
@@ -55,7 +47,7 @@ Brakujący rabat i podatek na fakturach kanadyjskich i brytyjskich oraz wiersze,
 
 Pięć nietypowych układów faktur, które DocBits odczytuje poprawnie bez żadnej pomocy, i co zrobić najpierw.
 
-### 6. Asystent i kto może co zmieniać
+### Asystent i kto może co zmieniać <a href="#id-6.-asystent-i-kto-moze-co-zmieniac" id="id-6.-asystent-i-kto-moze-co-zmieniac"></a>
 
 *Język filmu · angielski*
 

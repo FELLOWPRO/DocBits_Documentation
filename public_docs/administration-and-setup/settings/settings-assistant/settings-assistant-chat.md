@@ -162,6 +162,16 @@ Si pide una **regla de transformación**, el asistente muestra primero una **Rul
 
 Con **Create rule** la guarda. La regla se crea **inactiva**: usted la activa después de comprobarla. Puede deshacer la creación durante 15 minutos; pasado ese tiempo, elimine la regla en la lista de reglas.
 
+## Guías paso a paso
+
+Para tareas más grandes, el asistente le guía paso a paso:
+
+* [Rescatar exportaciones fallidas](rescue-failed-exports.md): `/export`
+* [Go-live paso a paso](go-live-step-by-step.md): `/golive`
+* [Mejorar un proveedor](improve-a-supplier.md): `/suppliers`
+* [Llevar la configuración a otra organización](bring-settings-to-another-organisation.md): `/transport`
+* [¿Por qué no puedo ver o cambiar un documento?](ask-for-document-access.md): para todos los usuarios, en el panel y en el documento
+
 ## Explicaciones en vídeo
 
 En páginas seleccionadas (actualmente **Layouts**, **Users** y **Sub-Organizations**) el asistente ofrece **Watch video explanation**. El vídeo se reproduce en el panel, tiene subtítulos y una transcripción (**Show transcript**) y usa su idioma cuando existe una versión.

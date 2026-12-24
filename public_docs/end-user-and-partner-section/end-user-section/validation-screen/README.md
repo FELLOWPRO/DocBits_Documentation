@@ -90,8 +90,6 @@ Pole tylko do odczytu nie udostępnia kontrolki wyszukiwania. Tryb tylko do odcz
 
 Tabela na ekranie walidacji pokazuje pozycje, które DocBits odczytał z dokumentu. Porównaj wiersze, opisy, ilości, ceny i kwoty z oryginałem.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-pl.png" alt="Obszar tabeli z kartami Wyodrębniona tabela AI i Wyodrębniona tabela, kartą zamówienia i czterema pozycjami"><figcaption><p>Obszar tabeli: u góry karty, poniżej nagłówki kolumn i jeden wiersz na pozycję.</p></figcaption></figure>
-
 ### Karty nad tabelą
 
 * **Wyodrębniona tabela AI:** tabela odczytana przez AI. Otwiera się jako pierwsza, gdy dokument ma tabelę AI. Jeśli karta jest wyszarzona z podpowiedzią *Tabela AI wyłączona: używana jest niestandardowo wytrenowana tabela.*, ten dokument nie ma tabeli AI: utworzyły ją zapisane reguły albo AI żadnej nie zwróciła.

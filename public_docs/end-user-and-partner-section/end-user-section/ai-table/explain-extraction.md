@@ -13,8 +13,6 @@ Cztery przyciski pod tabelą wyjaśniają ekstrakcję.
 * **Przetwarzanie rurociągu** wylicza etapy przetwarzania dokumentu i miejsce, w którym się zatrzymał.
 * **Porady dotyczące sztucznej inteligencji** pytają Nexus, jak poprawić ekstrakcję, i wymieniają konkretne zalecenia, na przykład *Enable structured output* lub *Add an instruction tag → Net Amount*. To tylko porada; decydujesz Ty.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-pl.png" alt="Okno Wyjaśnij ekstrakcję z czterema krokami"><figcaption><p>Wyjaśnij ekstrakcję: cztery kroki od dokumentu do wyniku.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-pl.png" alt="Okno Porady dotyczące sztucznej inteligencji z dwoma zaleceniami"><figcaption><p>Porady dotyczące sztucznej inteligencji proponują kolejne kroki.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-pl.png" alt="Okno Przetwarzanie rurociągu"><figcaption><p>Przetwarzanie rurociągu pokazuje, gdzie dokument się zatrzymał, tutaj na walidacji pól.</p></figcaption></figure>

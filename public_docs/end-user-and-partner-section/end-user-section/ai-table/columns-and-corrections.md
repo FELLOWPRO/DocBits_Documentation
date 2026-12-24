@@ -11,13 +11,9 @@ Użyj tej funkcji, gdy wartość znajduje się w złej kolumnie, na przykład kw
 1. Kliknij **nazwę kolumny** w nagłówku.
 2. Wybierz skonfigurowaną kolumnę tabeli, do której wartości naprawdę należą.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-pl.png" alt="Lista nazw kolumn otwarta nad nagłówkiem tabeli"><figcaption><p>Kliknij nazwę kolumny i wybierz kolumnę, którą ma być. Lista pokazuje każdą skonfigurowaną kolumnę tabeli.</p></figcaption></figure>
-
 DocBits od razu formatuje tabelę na nowo, tylko dla tego dokumentu. Jeśli wybrana kolumna jest już używana przez inną kolumnę, okno dialogowe *Zmapować "…"?* ostrzega, że tamta kolumna stanie się niezmapowana. Potwierdź, aby kontynuować; tamta kolumna pokazuje wtedy ikonę błędu *Wybierz kolumnę do mapowania z listy rozwijanej*, abyś mógł wybrać kolumnę także dla niej.
 
 ### Menu trzech kropek
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-pl.png" alt="Menu trzech kropek z pozycjami Usuń kolumnę i Extract From"><figcaption><p>Menu trzech kropek kolumny.</p></figcaption></figure>
 
 | Pozycja | Co robi |
 | --- | --- |

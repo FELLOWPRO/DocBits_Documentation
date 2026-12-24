@@ -23,8 +23,6 @@ Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organi
 
 ## Tabela AI w skrócie
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-pl.png" alt="Tabela AI Extracted z nagłówkami kolumn i czterema wierszami"><figcaption><p>Dwie zakładki, tabela AI Extracted i jej nagłówki kolumn.</p></figcaption></figure>
-
 * **Zakładki.** _AI Extracted table_ to to, co odczytała AI. _Extracted table_ to klasyczna tabela z wytrenowanych reguł. Zakładka AI otwiera się domyślnie, gdy dokument ma tabelę AI.
 * **Nagłówek kolumny.** Każda kolumna pokazuje swoją nazwę, mały symbol **origin** (najedź na niego kursorem: _AI · mapping_, _AI · synonym_ itd. informują, jak AI dopasowała kolumnę), menu **three-dots** oraz, dla kolumny zmapowanej, **name button**, który możesz kliknąć, aby zmienić, którą kolumną jest.
 * **Przyciski wierszy.** **x** na początku wiersza usuwa ten wiersz. Kliknij wiersz prawym przyciskiem myszy, aby wybrać _Select as additional cost_ / _Remove as additional cost_.

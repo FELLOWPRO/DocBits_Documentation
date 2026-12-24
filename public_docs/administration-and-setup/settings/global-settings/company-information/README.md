@@ -1,13 +1,5 @@
 # Informations sur l’entreprise
 
-## Tutoriel vidéo : entreprise, abonnement et audit
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/fr.mp4" %}
-Informations sur l'entreprise, formule d'abonnement et journaux d'audit dans DocBits
-{% endembed %}
-
-La vidéo présente les informations et les préférences de l'entreprise, la formule d'abonnement, l'activité de connexion et les journaux d'audit.
-
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207-fr.png" alt="Page Informations sur l’entreprise avec les sections Informations sur l’entreprise, Préférences de l’entreprise, Domaines de messagerie, Canal de diffusion, Authentification à deux facteurs et Assistants"><figcaption><p>Paramètres → Organisation et accès → Informations sur l’entreprise. Seule la première section est ouverte au chargement de la page.</p></figcaption></figure>
 
 **Informations sur l’entreprise** regroupe les données de base de votre organisation et quelques commutateurs valables pour toute l’organisation : la manière dont DocBits vous est livré, l’obligation d’un second facteur de connexion et la disponibilité des assistants. Ouvrez la page sous **Paramètres → Organisation et accès → Informations sur l’entreprise**. Sélectionnez le titre d’une section pour la développer ou la réduire ; seule la première section est ouverte au chargement de la page, et une icône de lien vers la documentation dans l’en-tête de chaque section renvoie à cette page. Les deux premières sections sont accessibles à toute personne pouvant ouvrir la page ; les sections Domaines de messagerie, Canal de diffusion, Authentification à deux facteurs et Assistants ne sont affichées qu’aux administrateurs de l’organisation. Les sections avec formulaire (Informations sur l’entreprise, Préférences de l’entreprise, Canal de diffusion, Authentification à deux facteurs) ont leur propre bouton **Enregistrer** ; les sections Domaines de messagerie et Assistants enregistrent chaque action immédiatement.

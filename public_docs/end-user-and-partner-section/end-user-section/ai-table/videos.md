@@ -6,17 +6,7 @@
 
 De courtes vidéos pour le quotidien. Regardez-les dans l'ordre ou passez directement à celle dont vous avez besoin.
 
-### 1. Lire le tableau IA
-
-[▶ Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/dc6a721ed189/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/dc6a721ed189/fr.vtt)
-
-*Langue de la vidéo intégrée · anglais*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
-
-Ce que vous voyez sur l'écran de validation et ce que fait chaque icône, chaque colonne et chaque bouton. Environ 1,5 minute.
-
-### 2. Corriger une colonne et apprendre à DocBits
+### Corriger une colonne et apprendre à DocBits <a href="#id-2.-corriger-une-colonne-et-apprendre-a-docbits" id="id-2.-corriger-une-colonne-et-apprendre-a-docbits"></a>
 
 *Langue de la vidéo · anglais*
 
@@ -24,7 +14,7 @@ Ce que vous voyez sur l'écran de validation et ce que fait chaque icône, chaqu
 
 Comment choisir la bonne colonne, donner des instructions à l'IA, tester un changement et le conserver pour les factures suivantes. Environ 1,7 minute.
 
-### 3. Trois problèmes typiques
+### Trois problèmes typiques <a href="#id-3.-trois-problemes-typiques" id="id-3.-trois-problemes-typiques"></a>
 
 *Langue de la vidéo · anglais*
 
@@ -41,7 +31,7 @@ N'utilisez jamais le prix net et la remise ensemble, sinon DocBits déduit la re
 
 Une colonne qui remplit trois champs, une remise qui n'est pas lue et des lignes supplémentaires pour le fret et la surcharge. Ce que vous voyez, ce que vous écrivez, comment vérifier. Environ 1,7 minute.
 
-### 4. Remise, taxes et lignes à quantité nulle
+### Remise, taxes et lignes à quantité nulle <a href="#id-4.-remise-taxes-et-lignes-a-quantite-nulle" id="id-4.-remise-taxes-et-lignes-a-quantite-nulle"></a>
 
 *Langue de la vidéo · anglais*
 
@@ -49,7 +39,7 @@ Une colonne qui remplit trois champs, une remise qui n'est pas lue et des lignes
 
 Remise et taxes manquantes sur des factures canadiennes et britanniques, et des lignes qui n'ont pas été expédiées. Environ 1,4 minute.
 
-### 5. Ce que l'IA lit déjà correctement
+### Ce que l'IA lit déjà correctement <a href="#id-5.-ce-que-lia-lit-deja-correctement" id="id-5.-ce-que-lia-lit-deja-correctement"></a>
 
 [▶ Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.vtt)
 
@@ -59,7 +49,7 @@ Remise et taxes manquantes sur des factures canadiennes et britanniques, et des 
 
 Cinq mises en page de facture inhabituelles que DocBits lit correctement sans aucune aide, et ce qu'il faut faire en premier.
 
-### 6. L'Assistant et qui peut modifier quoi
+### L'Assistant et qui peut modifier quoi <a href="#id-6.-lassistant-et-qui-peut-modifier-quoi" id="id-6.-lassistant-et-qui-peut-modifier-quoi"></a>
 
 [▶ Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.vtt)
 

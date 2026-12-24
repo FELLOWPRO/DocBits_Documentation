@@ -68,7 +68,7 @@ W przypadku pytania o tabelę:
 
 | Objaw | Najbardziej prawdopodobne | Następny krok |
 |---|---|---|
-| Tabela poprawna u dostawcy A, błędna u dostawcy B, ten sam typ dokumentu | Kwestia dostawcy: B nie ma reguł albo ma stare reguły, które już nie pasują do układu B | Wytrenuj raz tabelę dostawcy B (albo usuń reguły B, aby przejęło AI). |
+| Tabela poprawna u dostawcy A, błędna u dostawcy B, ten sam typ dokumentu | Kwestia układu: układ B nie ma reguł albo ma stare reguły, które już do niego nie pasują | Wytrenuj raz tabelę dostawcy B (albo usuń reguły B, aby przejęło AI). |
 | Tabela błędna u każdego dostawcy od pewnej daty | Zmieniono ustawienie organizacji (poziom AI, ekstrakcja strukturalna, Vision, kolumny tabeli) | Porównaj ustawienia z datą zmiany; uruchom ponownie jeden dokument, aby potwierdzić. |
 | Ten sam dokument: ścieżka reguł pusta, ścieżka AI poprawna | Reguły nie pasują do tego wariantu układu | Wytrenuj ponownie z tym dokumentem albo usuń reguły. |
 | Ten sam dokument: obie ścieżki puste | Brak czytelnego tekstu (skan bez tekstu OCR, PDF zawierający tylko obraz) | Widok OCR na ekranie walidacji; włącz E-Text, jeśli PDF ma warstwę tekstową; spróbuj innej wersji OCR. |

@@ -1,6 +1,6 @@
 # Zapisywanie i Usuwanie Reguł
 
-Po zakończeniu szkolenia lub korekty tabeli ważne jest **zapisanie swoich reguł**, aby DocBits mógł automatycznie zastosować je do przyszłych dokumentów od tego samego dostawcy.
+Po zakończeniu szkolenia lub korekty tabeli ważne jest **zapisanie swoich reguł**, aby DocBits mógł automatycznie zastosować je do przyszłych dokumentów o tym samym układzie.
 
 ### Zapisywanie Reguł
 
@@ -13,13 +13,13 @@ To zapewnia, że DocBits automatycznie użyje Twojego przeszkolonego układu, gd
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-save-rules-pl-20261009.png" alt="Ekran ekstrakcji tabeli w trybie szkoleniowym z przyciskami Ratować, Zapisz zasady i Usuń zasady oraz licznikiem reguł równym 3."><figcaption><p>Zapisz zasady zapisuje reguły; licznik pokazuje, ile reguł istnieje.</p></figcaption></figure>
 
-Przycisk **Ratować** zapisuje zmiany w otwartym dokumencie, natomiast **Zapisz zasady** przechowuje układ dla przyszłych dokumentów od tego samego dostawcy. Jak definiować i mapować kolumny, opisano w sekcji [Definiowanie Tabel i Kolumn](defining-tables-and-columns.md).
+Przycisk **Ratować** zapisuje zmiany w otwartym dokumencie, natomiast **Zapisz zasady** przechowuje strukturę tabeli dla przyszłych dokumentów o tym samym układzie. Jak definiować i mapować kolumny, opisano w sekcji [Definiowanie Tabel i Kolumn](defining-tables-and-columns.md).
 
 ### Usuwanie Reguł
 
 Możesz usunąć zapisane reguły przyciskiem **Usuń zasady**, jeśli zostały skonfigurowane nieprawidłowo lub jeśli układ dokumentu znacznie się zmienił.
 
-<mark style="color:red;">**Ostrzeżenie**</mark>: usunięcie reguł dotyczy wszystkich dokumentów od tego samego dostawcy o tym samym układzie. Konieczne będzie **ponowne przeszkolenie ekstrakcji tabeli od zera**.
+<mark style="color:red;">**Ostrzeżenie**</mark>: usunięcie reguł dotyczy wszystkich dokumentów o tym samym układzie, także dokumentów innych dostawców, które DocBits przypisuje do tego układu. Konieczne będzie **ponowne przeszkolenie ekstrakcji tabeli od zera**.
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-pl-20261009.png" alt="Okno potwierdzenia wyświetlane po kliknięciu przycisku Usuń zasady."><figcaption><p>Usunięcie reguł trzeba potwierdzić.</p></figcaption></figure>
 

@@ -57,7 +57,7 @@ Ekstrakcja może wyglądać poprawnie, a dokument mimo to nie daje się zatwierd
 | **Line items add up to … but the net total is …** (ostrzeżenie) | Suma wszystkich komórek `TOTAL_AMOUNT` różni się od kwoty netto w nagłówku. | Poszukaj brakującego wiersza, zdublowanego wiersza albo źle odczytanej kwoty netto w nagłówku. Dokument jest wstrzymany, dopóki nie wybierzesz **Uznawać**; jeśli później zmienisz wartość, ostrzeżenie pojawi się ponownie. |
 | **Total does not add up: expected …, got …** (nagłówek) | Netto + podatek (+ wysyłka w układach US) różni się od kwoty całkowitej w nagłówku. | Kontrola nagłówka, nie problem tabeli: popraw kwoty w nagłówku. |
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | Dopasowanie PO wymaga tych czterech kolumn domyślnych, a jedna z nich jest ukryta lub zastąpiona kolumną własną. | Administrator: odkryj kolumnę domyślną w Kolumnach tabeli albo zmapuj wartość na nią w szkoleniu tabeli. |
-| **Table is already extracted by AI. Do you want to train manually?** | Otworzono szkolenie tabeli dla dostawcy, którego tabela pochodzi z AI. | Potwierdź, aby trenować; zapisane reguły zastąpią wtedy tabelę AI dla tego dostawcy. Anuluj, aby zachować tabelę AI. |
+| **Table is already extracted by AI. Do you want to train manually?** | Otworzono szkolenie tabeli dla dostawcy, którego tabela pochodzi z AI. | Potwierdź, aby trenować; zapisane reguły zastąpią wtedy tabelę AI dla tego układu. Anuluj, aby zachować tabelę AI. |
 | **AI Table will display here. Enable in …** | Ekstrakcja tabeli AI jest wyłączona dla organizacji. | Administrator: Ustawienia → Przetwarzanie dokumentów → Klasyfikacja i ekstrakcja → *AI Table extraction*. |
 | **No line items yet** | Nic nie zostało wyodrębnione: brak reguł dla tego dostawcy i AI nie znalazło tabeli, albo dokument nie ma czytelnego tekstu. | Wykonaj Kroki 1–4 powyżej (widok OCR, E-Text). Następnie wytrenuj tabelę raz albo dodaj wiersze ręcznie za pomocą *Add new table row*. |
 
@@ -67,7 +67,7 @@ Przykład z praktyki: AI wpisuje sumę pozycji do kolumny `CHARGES`. Każdy wier
 
 1. Jeśli dostawca ma zapisane reguły, odznacz *Użyj sztucznej inteligencji* dla tej kolumny (Ustawienia → Typy dokumentów → Kolumny tabeli), aby wypełniały ją reguły.
 2. Jeśli dostawca nie ma reguł, wytrenuj tabelę raz, aby kolumna została powiązana ze swoją pozycją na stronie, albo ukryj kolumnę, jeśli dostawca nigdy nie drukuje tej wartości.
-3. Dodaj [tag tabeli AI](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md), na przykład *"kolumna opłat jest pusta u tego dostawcy"*; tagi są zapisywane dla każdego dostawcy osobno.
+3. Dodaj [tag tabeli AI](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md), na przykład *"kolumna opłat jest pusta u tego dostawcy"*; tagi są zapisywane dla każdego układu osobno.
 
 ### Wyłączanie kontroli tabeli
 

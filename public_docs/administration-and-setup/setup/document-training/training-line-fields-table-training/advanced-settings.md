@@ -96,6 +96,6 @@ Skorzystaj z _Ustawień zaawansowanych_, aby nauczyć DocBits dokładnego obsłu
 * Zgrupowane pozycje
 * Odwróconą kolejność zgrupowanych danych
 
-Włączenie tych opcji podczas trenowania sprawia, że DocBits zapamiętuje prawidłowy układ dla przyszłych dokumentów od tego samego dostawcy.
+Włączenie tych opcji podczas trenowania sprawia, że DocBits zapamiętuje prawidłową strukturę tabeli dla przyszłych dokumentów o tym samym układzie.
 
 **Powiązane instrukcje** · [Trenowanie pól pozycji i tabel](README.md) · [Trenowanie dokumentów](../README.md)

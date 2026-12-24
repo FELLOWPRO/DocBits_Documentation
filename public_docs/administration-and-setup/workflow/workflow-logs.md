@@ -54,7 +54,7 @@ Pour accéder aux Workflow Logs :
    * <mark style="color:red;">**Note**</mark> : la fonctionnalité Workflow doit être activée pour accéder à cette option.
 4.  Un **panneau latéral** s'ouvre et présente un résumé des Workflows exécutés.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Panneau latéral des journaux de flux de travail avec des compteurs récapitulatifs et un tableau des flux de travail exécutés avec leurs icônes de résultat" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_panel.png" alt="Journaux de flux de travail d'une facture d'exemple avec des compteurs récapitulatifs et un tableau des flux de travail exécutés avec leurs icônes de résultat" width="563"><figcaption></figcaption></figure></div>
 
 ## **Ouvrir un journal sur sa propre page**
 
@@ -91,7 +91,7 @@ Chaque ligne du tableau représente une exécution de Workflow et comprend :
 
 Cliquer sur la **flèche** à gauche de chaque ligne développe la **vue détaillée du Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-fr.png" alt="Ligne de journal de flux de travail développée avec la carte Quand… marquée d'une coche verte, une carte Dans ce cas… grisée qui n'a pas été exécutée et le journal des cartes" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_detail.png" alt="Ligne de journal de flux de travail développée avec la carte Quand… marquée d'une coche verte, une carte Dans ce cas… grisée qui n'a pas été exécutée et le journal des cartes" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vue détaillée du Workflow**
 

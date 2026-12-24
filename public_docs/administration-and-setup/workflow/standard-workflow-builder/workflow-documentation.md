@@ -2,17 +2,17 @@
 
 Pour garder une vue d'ensemble, vous pouvez donner aux flux de travail différents intitulés afin de savoir immédiatement de quelle tâche ce flux de travail traite.
 
-Créer un nouveau flux de travail : Cliquez sur + ADD WORKFLOW
+Créer un nouveau flux de travail : Cliquez sur **+ Nouveau flux de travail**.
 
-![](<../../../.gitbook/assets/workflow_add_button.png>)
+![Liste des flux de travail avec les boutons Nouveau flux de travail, Modèles et Processus d'importation](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Vous pouvez utiliser ces flux de travail (Test 1, 2, 3) pour assigner automatiquement divers documents au bon employé de l'entreprise.
+Vous pouvez utiliser ces flux de travail pour assigner automatiquement divers documents au bon employé de l'entreprise.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Liste des flux de travail avec trois flux d'exemple](../../../.gitbook/assets/workflow_example_list.png)
 
 Si une facture ou un autre document dépasse un certain montant total qui nécessite un examen et une approbation préalables, ces documents peuvent être immédiatement assignés à la bonne personne.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Vérification du montant du flux de travail"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Flux de travail d'exemple : les factures dont le montant total dépasse 1000 sont attribuées à un utilisateur de test"><figcaption></figcaption></figure>
 
 **Test 1 : Logic Card**
 

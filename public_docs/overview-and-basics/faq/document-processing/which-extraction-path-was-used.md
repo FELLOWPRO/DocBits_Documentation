@@ -52,11 +52,12 @@ The DocBits MCP tools are described under [DocBits MCP](../../../advanced-functi
 
 ## 4. Read the logs
 
-Which page you see depends on your DocBits version:
+Open **Settings → System & Administration**. Depending on your DocBits, the menu shows one of two pages:
 
-* **Settings → System & Administration → Activity Logging** shows the events of the DocBits services. Filter by the document's file name or ID in *Search logs* and use the *Service* filter.
-* **Settings → System & Administration → Activity & Audit** replaces that page in newer versions. On the *System* tab, *Problems with documents* lists what went wrong with which document. This page has no log search and no service filter.
-* With MCP access, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` returns the log lines of these services in both versions. Without `hours` it only looks back one hour; the maximum is 168.
+* **Activity Logging** shows the events of the DocBits services. Filter by the document's file name or ID in *Search logs* and use the *Service* filter.
+* **Activity & Audit** replaces Activity Logging. On the *System* tab, *Problems with documents* lists what went wrong with which document. This page has no log search and no service filter.
+
+If you have set up a DocBits MCP connection, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` returns the log lines of these services, whichever page your menu shows. Without `hours` it only looks back one hour; the maximum is 168.
 
 For a table question:
 

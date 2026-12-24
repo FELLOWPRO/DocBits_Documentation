@@ -1,6 +1,6 @@
 # Regeln speichern und löschen
 
-Nachdem Sie das Training oder die Korrektur einer Tabelle abgeschlossen haben, ist es wichtig, **Ihre Regeln zu speichern**, damit DocBits sie automatisch auf zukünftige Dokumente desselben Lieferanten anwenden kann.
+Nachdem Sie das Training oder die Korrektur einer Tabelle abgeschlossen haben, ist es wichtig, **Ihre Regeln zu speichern**, damit DocBits sie automatisch auf zukünftige Dokumente mit demselben Layout anwenden kann.
 
 ### Regeln speichern
 
@@ -19,7 +19,7 @@ Wie Sie Spalten im Vorfeld anlegen und zuordnen, ist unter [Definieren von Tabel
 
 Sie können gespeicherte Regeln mithilfe der Schaltfläche **Regeln löschen** entfernen, wenn sie falsch konfiguriert wurden oder wenn sich das Layout des Dokuments erheblich geändert hat.
 
-<mark style="color:red;">**Warnung**</mark>: Das Löschen von Regeln wirkt sich auf alle Dokumente desselben Lieferanten mit demselben Layout aus. Sie müssen die **Extraktion der Tabelle von Grund auf neu trainieren**.
+<mark style="color:red;">**Warnung**</mark>: Das Löschen von Regeln wirkt sich auf alle Dokumente mit demselben Layout aus, auch auf Dokumente anderer Lieferanten, die DocBits diesem Layout zuordnet. Sie müssen die **Extraktion der Tabelle von Grund auf neu trainieren**.
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-de-20261009.png" alt="Bestätigungsdialog, der nach dem Klick auf Regeln löschen erscheint."><figcaption><p>Das Löschen von Regeln muss bestätigt werden.</p></figcaption></figure>
 

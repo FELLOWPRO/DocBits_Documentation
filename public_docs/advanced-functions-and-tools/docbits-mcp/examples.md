@@ -92,9 +92,9 @@ Verwendet `get_export_preview` und nach der Bestätigung `validate_and_export`.
 
 ## Eine Tabellenextraktion korrigieren
 
-> *„In der Positionstabelle dieses Lieferscheins fehlen zwei Zeilen; extrahiere die Tabelle erneut mit KI, blende die Spalte *Charges* aus und behalte das für diesen Lieferanten bei."*
+> *„In der Positionstabelle dieses Lieferscheins fehlen zwei Zeilen; extrahiere die Tabelle erneut mit KI, blende die Spalte *Charges* aus und behalte das für die nächsten Lieferscheine mit diesem Layout bei."*
 
-Verwendet `extract_table_ai`, um die KI-Tabelle auf dem Dokument erneut auszuführen, `apply_ai_table_formatting`, um die Spalte auszublenden, und `save_table_training_rules`, um das Ergebnis für den Lieferanten zu speichern; der nächste Lieferschein dieses Lieferanten wird genauso extrahiert. `get_extracted_tables` zeigt die endgültige Tabelle. Nützlich bei Dokumenten, bei denen die regelbasierte Extraktion Zeilen übersehen hat.
+Verwendet `extract_table_ai`, um die KI-Tabelle auf dem Dokument erneut auszuführen, `apply_ai_table_formatting`, um die Spalte auszublenden, und `save_table_training_rules`, um das Ergebnis für das erkannte Layout zu speichern; der nächste Lieferschein mit diesem Layout wird genauso extrahiert. `get_extracted_tables` zeigt die endgültige Tabelle. Nützlich bei Dokumenten, bei denen die regelbasierte Extraktion Zeilen übersehen hat.
 
 ## Analysen & Berichte
 
@@ -108,17 +108,11 @@ Verwendet `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `ge
 
 Verwendet `list_electronic_document_types` + `test_electronic_document`, anschließend `verify_electronic_documents`, um die extrahierten Felder zu bestätigen.
 
-## Stammdaten & Lieferantenanreicherung
-
-> *„Lege einen neuen Lieferanten (Name, USt-ID, IBAN) in den Stammdaten an und führe anschließend die Lieferantensuche für Dokument 84500 erneut aus."*
-
-Verwendet `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Konfigurationsänderungen
 
 > *„Aktiviere die QR-Code-Extraktion für unsere Organisation und bestätige, dass die Einstellung gesetzt ist."*
 
-Verwendet `set_preference` (der den Cache automatisch leert) + `get_preference` zur Bestätigung.
+Verwendet `set_preference` (der den Cache automatisch leert) + `get_preference` zur Bestätigung. Die Schlüssel für die Dokumentextraktion stehen unter [Preference-Schlüssel](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-schlussel).
 
 > *„Liste unsere Dokumenttypen auf und zeige die Feldeinstellungen für ‚Invoice'."*
 
@@ -191,6 +185,6 @@ Verwendet `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Tipps
 
 - **Beim Dokument konkret sein** – eine ID oder ein exakter Dateiname ist am schnellsten; andernfalls sucht der Assistent zuerst.
-- **Vor dem Export eine Vorschau anfordern** – mit `get_export_preview` lässt sich die ERP-Payload bestätigen, bevor `validate_and_export` sie sendet.
+- **Vor dem Export eine Vorschau anfordern** – `get_export_preview` zeigt eine Zusammenfassung der Kopffelder und abgeglichenen Zeilen, bevor `validate_and_export` den Export startet. Sie ist nicht die Datei, die an das ERP gesendet wird.
 - **Berechtigungen gelten** – der Assistent kann nur das tun, was der eigene DocBits-Benutzer oder API-Schlüssel erlaubt. Genehmigungen und Exporte berücksichtigen Rolle und ACLs.
 - **Vorsicht in Produktion** – der MCP arbeitet auf echten Daten. In Kunden- und Produktionsumgebungen sind Lese- und Vorschau-Aktionen zu bevorzugen, und vor dem Genehmigen, Exportieren oder Löschen ist eine Bestätigung einzuholen.

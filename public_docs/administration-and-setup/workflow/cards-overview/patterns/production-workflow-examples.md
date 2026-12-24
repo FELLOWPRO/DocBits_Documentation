@@ -44,13 +44,13 @@
 | AND · condition_doc_status_is_isnot · v2 | operator = is; status = approved_pending_second_approval | 配置的状态表示“首次审批已通过，第二次审批待处理”。此处不会将其替换为更笼统的审批状态。 |
 | AND · condition_docfield_operator_value · v2 | field_name = 检查字段 A; operator = eq; field_value = 比较值 A | 字段内容必须等于配置的值；此条件不只是检查字段是否已填写。 |
 | THEN 1 · action_set_boolean_field · v2 | field_name = 标志 B; boolean = true | 尝试将配置的布尔字段设为真。 |
-| THEN 2 · export · v3 | boolean = false | 启动导出，并设置 ignore_field_validation_errors = true 和 validate_po_match = false。此处的 false 停用的是验证检查，而非导出。 |
+| THEN 2 · export · v3 | boolean = false | 启动导出，并设置 ignore_field_validation_errors = true 和 validate_po_match = false。此处的假值停用的是验证检查，而非导出。 |
 
 </details>
 
 ### 复现配置时的检查事项
 
-- 导出选项 false 是特定客户的设置，并非通用建议。复现配置前，尤其需要检查字段验证、采购订单匹配和审批要求。
+- 将导出选项设为假是特定客户的设置，并非通用建议。复现配置前，尤其需要检查字段验证、采购订单匹配和审批要求。
 - 设置标志与导出之间没有配置其他条件。执行顺序本身并不保证第一个操作成功；异常和操作错误需要单独检查。
 - 本工作流不包含等待第二次人工审批的步骤。工作流运行成功不能替代 ERP 已收到数据的证明。
 

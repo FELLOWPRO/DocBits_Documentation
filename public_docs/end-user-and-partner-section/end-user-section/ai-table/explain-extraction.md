@@ -31,9 +31,9 @@
 | 价格需要进行除法计算或舍入 | 在提示中写入规则，例如 _The unit price is the net amount divided by the quantity_。 |
 | 金额使用了错误的分隔符（1.234,50 与 1,234.50） | 打开该列的三点菜单，选择 **Amount Formatting**，然后选择正确的格式。 |
 | 标签位于值的下方 | 三点菜单 → **Extract From** → **Below**。 |
-| 该供应商不需要某列 | 三点菜单 → **Delete column**。点击 **Save as training** 可将该列保持隐藏状态，供该供应商后续使用。 |
+| 该供应商不需要某列 | 三点菜单 → **Delete column**。点击 **Save as training** 可使该列在此版式中保持隐藏。 |
 | 某一行错误或缺失 | 使用 **x** 删除该行，或使用 **Add new table row** 添加一行并输入值。 |
-| 需要反复进行相同的修正 | 使用 **Save as training**，让该供应商的后续文档正确读取。对于复杂版式，请改为[训练表格](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/)。 |
+| 需要反复进行相同的修正 | 使用 **Save as training**，让此版式的后续文档正确读取。对于复杂版式，请改为[训练表格](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/)。 |
 
 {% hint style="info" %}
 并非每种换行的描述都能通过指令修复。如果同一项目的多行内容被拆分到多个行中，请编辑这些行，或使用传统表格训练。

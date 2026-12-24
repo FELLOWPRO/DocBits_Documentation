@@ -33,7 +33,7 @@
 已保存运行：2026 年 10 月 26 日 12:01:54 UTC。N01 和 ready_for_validation 检查 N05 返回 success；随后分配操作 N12 返回 success。其他五项状态检查返回 failed_condition，其余节点在本次运行中没有记录结果。整体记录为 failed_condition。因此，本次运行展示的是 N01 → N05 → N12 组分配路径，没有展示复选框、导出或邮件路径。
 
 - N01 成功后，状态检查 N02、N03、N04、N05、N17 和 N19 通过各自独立的 success 连接加入队列。它们不是 else-if 阶梯。
-- 详细审批分支沿 success 连接依次经过 N02 → N06 → N07 → N08。N08 测试字段 B 是否为 true。其 success 连接通向 N10；其 failed_condition 连接通向 N09。
+- 详细审批分支沿 success 连接依次经过 N02 → N06 → N07 → N08。N08 测试字段 B 是否为真。其 success 连接通向 N10；其 failed_condition 连接通向 N09。
 - N10 是 action_export_with v1，配置了导出配置 A 和 ignore_pending_tasks=true。图中说明的是配置，不声称导出成功或外部系统已收件。在此卡片中，ignore_pending_tasks=true 会为导出请求关闭待处理任务检查；这是本示例特有的选项。
 - N09 配置为根据字段 C 进行分配，并使用回退用户 A。仅其 success 连接通向 N16，该节点配置了邮件模板 C 和邮件收件人 A。
 - 字段 C 必须包含用户 ID。用户 ID 无匹配项时可以使用已配置的回退用户；但文档字段缺失时，可能在进入回退处理之前就失败。回退设置不保证在所有字段缺失的情况下都能完成分配。
@@ -109,12 +109,12 @@
 已保存运行：2026 年 10 月 27 日 11:56:25 UTC。N01、N02、finished 状态检查 N16、字段 B=true 检查 N19、字段 C=true 检查 N20 以及组分配 N17 返回 success。N03、N12、N18 和 N26 返回 failed_condition；其他节点在本次运行中没有记录结果。整体记录为 failed_condition。本次运行展示的是已完成文档的分配路径，不是任一决策表路径、状态变更或导出。
 
 - 发票类型和子组织 A 的检查成功后，N02 将状态检查 N03、N12、N16 和 N26 加入队列。关系图不会等待一条状态分支完成后才定义另一条。
-- N03 返回 success 时，N06 测试字段 B=false，N07 测试字段 B=true。N06 的 success 通向 N10，将字段 B 设置为 true，然后进入备用导出卡片 N11。N07 的 success 将字段 A 的两项比较 N04 和 N05 都加入队列。
-- N06 和 N07 在字段 B 更新节点 N10 之前加入队列。两项检查都会在更新之前求值；将字段 B 设置为 true，不会使 N07 在同一次遍历中稍后转为成功。较晚加入队列的卡片可以看到先前操作返回的值；各分支不是相互隔离的快照。
-- 比较值 A 的路径通向 N08 的决策表 A，再进入顺序分配 N09。比较值 B 的路径依次检查 N22 的字段 D=false、N23 的字段 E=false 和 N30 的字段 C=false，然后在 N25 将字段 C 设置为 true，并调用导出 N24。
+- N03 返回 success 时，N06 测试字段 B=false，N07 测试字段 B=true。N06 的 success 通向 N10，将字段 B 设置为真，然后进入备用导出卡片 N11。N07 的 success 将字段 A 的两项比较 N04 和 N05 都加入队列。
+- N06 和 N07 在字段 B 更新节点 N10 之前加入队列。两项检查都会在更新之前求值；将字段 B 设置为真，不会使 N07 在同一次遍历中稍后转为成功。较晚加入队列的卡片可以看到先前操作返回的值；各分支不是相互隔离的快照。
+- 比较值 A 的路径通向 N08 的决策表 A，再进入顺序分配 N09。比较值 B 的路径依次检查 N22 的字段 D=false、N23 的字段 E=false 和 N30 的字段 C=false，然后在 N25 将字段 C 设置为真，并调用导出 N24。
 - N22 或 N23 任一节点返回 failed_condition，都可以将普通条件卡片 N14 加入队列；该卡片用于决策表 B。N14 不是等待所有输入的汇合点，也不是新增的 ANY 卡片。其 success 连接通向顺序分配 N15。
 - 对于已完成的文档，N19 测试字段 B=true，然后将 N18 和 N20 都加入队列。N20 的字段 C=true 通向组 A 分配 N17。N18 的字段 C=false 通向状态变更卡片 N21，其配置为 validated_pending_approval 和 trigger_docflow=true。这不是等待步骤。
-- approved_pending_second_approval 路径沿 success 连接执行 N29 → N28 → N27：测试字段 C=false，将字段 C 设置为 true，然后调用导出。导出卡片 N24 和 N27 保留 boolean=false。这是验证选项，不是关闭导出调用的指令。
+- approved_pending_second_approval 路径沿 success 连接执行 N29 → N28 → N27：测试字段 C=false，将字段 C 设置为真，然后调用导出。导出卡片 N24 和 N27 保留 boolean=false。这是验证选项，不是关闭导出调用的指令。
 - 两张决策表条件卡片都以 wf_store_data 保存数据。对应的顺序分配操作没有自身设置。表规则和实际接收人不在此公开，关系图也不能证明审批已完成。
 - 备用导出 N11 取决于文档类型的导出属性。不能根据该节点的空设置推断导出配置或目标。状态变更 N21 请求后续触发工作流；它不会向当前这次遍历添加隐含的回连。
 

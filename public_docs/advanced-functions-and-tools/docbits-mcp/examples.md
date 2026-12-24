@@ -92,9 +92,9 @@
 
 ## 修复表格提取
 
-> *“这张交货单上的行项目表格缺少两行，请用 AI 重新提取，隐藏 *Charges* 列，并为该供应商保留这一设置。”*
+> *“这张交货单上的行项目表格缺少两行，请用 AI 重新提取，隐藏 *Charges* 列，并为之后采用此版式的交货单保留这一设置。”*
 
-使用 `extract_table_ai` 在文档上重新运行 AI 表格提取，使用 `apply_ai_table_formatting` 隐藏该列，并使用 `save_table_training_rules` 为该供应商保存结果；该供应商下一张交货单也会以相同方式提取。`get_extracted_tables` 会显示最终表格。对于基于规则的提取漏掉行的文档很有用。
+使用 `extract_table_ai` 在文档上重新运行 AI 表格提取，使用 `apply_ai_table_formatting` 隐藏该列，并使用 `save_table_training_rules` 为已识别的版式保存结果；下一张采用此版式的交货单也会以相同方式提取。`get_extracted_tables` 会显示最终表格。对于基于规则的提取漏掉行的文档很有用。
 
 ## 分析与报告
 
@@ -108,17 +108,11 @@
 
 使用 `list_electronic_document_types` + `test_electronic_document`，然后使用 `verify_electronic_documents` 确认已提取的字段。
 
-## 主数据与供应商信息补充
-
-> *“向主数据中添加一个新供应商（名称、VAT、IBAN），然后在文档 84500 上重新运行供应商 Lookup。”*
-
-使用 `upsert_vendor_master_data` + `trigger_supplier_lookup`。
-
 ## 配置更改
 
 > *“为我们的组织启用二维码提取，并确认该偏好设置已生效。”*
 
-使用 `set_preference`（该操作会自动清除缓存）+ `get_preference` 进行确认。
+使用 `set_preference`（该操作会自动清除缓存）+ `get_preference` 进行确认。文档提取相关的键，请参阅[偏好键](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#pian-hao-jian)。
 
 > *“列出我们的文档类型，并显示 'Invoice' 的字段设置。”*
 
@@ -191,6 +185,6 @@
 ## 提示
 
 - **明确指定文档**——提供 ID 或准确的文件名最快；否则助手会先进行搜索。
-- **导出前先请求预览**——`get_export_preview` 可让你在 `validate_and_export` 发送 ERP 数据之前确认载荷。
+- **导出前先请求预览**——`get_export_preview` 会在 `validate_and_export` 开始导出之前显示抬头字段和已匹配行的摘要。它并不是发送到 ERP 的文件。
 - **权限仍然适用**——助手只能执行你的 DocBits 用户或 API 密钥获准执行的操作。审批和导出会遵循你的角色和 ACL。
 - **谨慎对待生产环境**——MCP 会操作真实数据。在客户/生产环境中，优先使用读取/预览操作，并在审批、导出或删除前进行确认。

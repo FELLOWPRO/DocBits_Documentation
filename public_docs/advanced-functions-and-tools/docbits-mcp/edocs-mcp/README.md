@@ -30,40 +30,42 @@ Default rule   ──► built-in, immutable via MCP
 
 ## 工具概览
 
+**作用**表示工具仅读取数据（*读取*），还是可以进行更改（*写入*）。写入类工具会更改组织的文档、设置或规则，或者启动处理。**主要参数**列出最重要的参数；`*` 表示必填参数。
+
 ### 检查（只读）
 
-| 工具 | 说明 |
-|------|-------------|
-| `test_electronic_document` | 对完整 eDoc 管道进行试运行，包括分类、提取和预览；不会保存文档 |
-| `list_electronic_document_types` | 列出所有受支持的 eDoc 类型及其配置状态 |
-| `get_extraction_rules` | 显示用于为指定文档类型提取字段的 XPath 规则 |
-| `get_extracted_fields` | 获取从已处理文档中提取的表头字段 |
-| `get_extracted_tables` | 获取从已处理文档中提取的行项目 |
-| `get_preview_pdf` | 获取通过 XSLT 渲染的文档预览 PDF |
-| `get_preview_image` | 获取已处理文档的渲染页面图像 |
-| `extract_edoc_table` | 提取你提供的 XML/EDI 文件，并以平面表格形式返回字段及生成每个字段的规则 |
-| `compare_edoc_extraction` | 比较一个文档的默认提取结果、自定义提取结果，以及可选的候选规则结果 |
+| 工具 | 说明 | 作用 | 主要参数 |
+| --- | --- | --- | --- |
+| `test_electronic_document` | 对完整 eDoc 管道进行试运行，包括分类、提取和预览；不会保存文档 | 读取 | `file_content_base64`, `file_name`, `doc_type` |
+| `list_electronic_document_types` | 列出所有受支持的 eDoc 类型及其配置状态 | 读取 | – |
+| `get_extraction_rules` | 显示用于为指定文档类型提取字段的 XPath 规则 | 读取 | `electronic_document_type`\*, `doc_type_key` |
+| `get_extracted_fields` | 获取从已处理文档中提取的抬头字段 | 读取 | `doc_id`\* |
+| `get_extracted_tables` | 获取从已处理文档中提取的行项目 | 读取 | `doc_id`\*, `table_name` |
+| `get_preview_pdf` | 获取通过 XSLT 渲染的文档预览 PDF | 读取 | `doc_id`\* |
+| `get_preview_image` | 获取已处理文档的渲染页面图像 | 读取 | `doc_id`\*, `page` |
+| `extract_edoc_table` | 提取你提供的 XML/EDI 文件，并以平面表格形式返回字段及生成每个字段的规则 | 读取 | `file_content_base64`\*, `file_name`, `doc_type` |
+| `compare_edoc_extraction` | 比较一个文档的默认提取结果、自定义提取结果，以及可选的候选规则结果 | 读取 | `electronic_document_type`\*, `doc_id`\*, `candidate_value`, `doc_type_key` |
 
 ### 自定义（限定组织范围，默认组织被禁止）
 
-| 工具 | 说明 |
-|------|-------------|
-| `list_edoc_custom_attributes` | 列出指定文档类型的组织自定义覆盖项和内置默认项 |
-| `create_edoc_custom_attribute` | 创建一条自定义规则（EXTRACTION_PATHS、TRANSFORMATION 或 PREVIEW） |
-| `update_edoc_custom_attribute` | 为自定义规则添加新版本，可选择立即激活 |
-| `delete_edoc_custom_attribute` | 删除自定义规则；系统会自动回退到默认规则 |
-| `preview_edoc_custom_xslt` | 在激活前，对 XML 文档试运行 XSLT 转换 |
-| `get_edoc_attribute_source` | 获取属性（PREVIEW、EXTRACTION_PATHS、TRANSFORMATION）的可编辑源内容，以便修改 |
-| `list_edoc_attribute_versions` | 查看自定义属性的版本历史，包括草稿和当前生效版本 |
-| `activate_edoc_attribute_version` | 激活指定版本或草稿（用于回滚） |
-| `delete_edoc_attribute_draft` | 删除尚未激活的草稿 |
+| 工具 | 说明 | 作用 | 主要参数 |
+| --- | --- | --- | --- |
+| `list_edoc_custom_attributes` | 列出指定文档类型的组织自定义覆盖项和内置默认项 | 读取 | `electronic_document_type`\*, `doc_type_key` |
+| `create_edoc_custom_attribute` | 创建一条自定义规则（EXTRACTION_PATHS、TRANSFORMATION 或 PREVIEW） | 写入 | `electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
+| `update_edoc_custom_attribute` | 为自定义规则添加新版本，可选择立即激活 | 写入 | `attribute_id`\*, `new_value`\*, `activate` |
+| `delete_edoc_custom_attribute` | 删除自定义规则；系统会自动回退到默认规则 | 写入 | `attribute_id`\* |
+| `preview_edoc_custom_xslt` | 在激活前，对 XML 文档试运行 XSLT 转换 | 读取 | `attribute_id`\*, `candidate_value`\*, `doc_id`\* |
+| `get_edoc_attribute_source` | 获取属性（PREVIEW、EXTRACTION_PATHS、TRANSFORMATION）的可编辑源内容，以便修改 | 读取 | `electronic_document_type`\*, `attribute_name`\*, `doc_type_key`, `source` |
+| `list_edoc_attribute_versions` | 查看自定义属性的版本历史，包括草稿和当前生效版本 | 读取 | `attribute_id`\*, `include_values` |
+| `activate_edoc_attribute_version` | 激活指定版本或草稿（用于回滚） | 写入 | `attribute_id`\*, `draft_id`\* |
+| `delete_edoc_attribute_draft` | 删除尚未激活的草稿 | 写入 | `attribute_id`\*, `draft_id`\* |
 
 ### 验证
 
-| 工具 | 说明 |
-|------|-------------|
-| `verify_electronic_documents` | 上传测试样例，并端到端验证分类、提取和预览 |
-| `validate_all_edocs` | 对所有 eDoc 测试样例运行试运行管道并报告问题 |
+| 工具 | 说明 | 作用 | 主要参数 |
+| --- | --- | --- | --- |
+| `verify_electronic_documents` | 上传测试样例，并端到端验证分类、提取和预览 | 写入 | `limit`, `fixture_filter`, `pdf_only` |
+| `validate_all_edocs` | 对所有 eDoc 测试样例运行试运行管道并报告问题 | 读取 | `fixture_filter`, `limit` |
 
 ## 属性类型
 

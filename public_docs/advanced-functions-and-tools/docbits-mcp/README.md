@@ -186,7 +186,7 @@ Cały cykl, od znalezienia problemu do sprawdzenia zastosowanej zmiany, opisuje 
 | `check_api_health`<br>`check_celery_health` | Stan usług | Odczyt<br>Odczyt | –<br>– |
 | `get_current_user`<br>`get_api_info` | Tożsamość i metadane API | Odczyt<br>Odczyt | –<br>– |
 
-Klucze dotyczące ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Klucze dotyczące ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#klucze-preferencji).
 
 ## Następne kroki
 

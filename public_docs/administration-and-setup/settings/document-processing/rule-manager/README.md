@@ -2,7 +2,7 @@
 
 Regelbeheer (**Rule Management**) bepaalt wat DocBits doet wanneer een factuur niet overeenkomt met de bijbehorende inkooporder (PO): bijvoorbeeld wanneer hoeveelheid, eenheidsprijs, extra kosten of belasting afwijken. Een regelset beschrijft per soort afwijking of de factuurwaarden worden geaccepteerd, of in plaats daarvan de PO-waarden worden gebruikt, en hoe een resterend verschil in de export wordt doorgegeven (bijvoorbeeld als regelkosten of als debet-/creditnota).
 
-Gebruik het wanneer u naar een ERP exporteert en uw proces een gedefinieerde afhandeling van PO-afwijkingen vereist. Regelsets worden bewerkt door beheerders, meestal samen met degene die verantwoordelijk is voor de mapping van de ERP-export. Een regelset is een TOML-bestand: het kan worden gekozen als mappingbestand van een M3-export (zie [Exporteren](../export.md), optie **Select TOML**) en stuurt dus ook wat naar het ERP wordt verzonden.
+Gebruik het wanneer u naar een ERP exporteert en uw proces een gedefinieerde afhandeling van PO-afwijkingen vereist. Regelsets worden bewerkt door beheerders, meestal samen met degene die verantwoordelijk is voor de mapping van de ERP-export. Een regelset is een TOML-bestand: het kan worden gekozen als mappingbestand van een M3-export (zie [Exporteren](../export/README.md), optie **Select TOML**) en stuurt dus ook wat naar het ERP wordt verzonden.
 
 ## Waar vindt u het
 

@@ -22,4 +22,4 @@ El **Explorador de gráficos de conocimiento** te ayuda a ver las conexiones ent
 | **Reconstruir gráfico** | Inicia un nuevo cálculo del gráfico. Espera a que termine su progreso antes de volver a buscar. |
 | **Explorador de gráficos / Analítica** | Cambia entre el gráfico interactivo y los gráficos resumen. Analítica muestra recuentos y gráficos cuando existen datos del gráfico; un gráfico vacío también deja Analítica vacía. |
 
-Si necesitas resolver una diferencia entre una factura y su orden, continúa con la [Pantalla de coincidencia de órdenes de compra](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Para métricas más amplias fuera del gráfico, consulta el [Panel de Analítica](../administration-and-setup/analytics-dashboard.md).
+Si necesitas resolver una diferencia entre una factura y su orden, continúa con la [Pantalla de coincidencia de órdenes de compra](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Para métricas más amplias fuera del gráfico, consulta el [Panel de Analítica](../administration-and-setup/analytics-dashboard/README.md).

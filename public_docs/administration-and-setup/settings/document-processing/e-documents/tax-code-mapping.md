@@ -65,4 +65,4 @@ Los registros no se pueden editar. Para cambiar uno, elimínelo con el icono roj
 
 Ante un error de asignación ausente, compare el país, la categoría, el tipo impositivo y la suborganización de la factura con sus registros. Compruebe la respuesta de la integración antes de repetir una exportación con un resultado de destino incierto.
 
-Consulte [Validación de facturas electrónicas](validation-rules/README.md) y [Exportación](../export.md).
+Consulte [Validación de facturas electrónicas](validation-rules/README.md) y [Exportación](../export/README.md).

@@ -28,7 +28,7 @@ Das Analytics Dashboard wird über eine Moduleinstellung gesteuert. Nach der Akt
 
 <mark style="color:red;">**Note**</mark>: Der Zugriff auf das Analytics Dashboard ist auf Benutzer mit **Administrator**-Rechten beschränkt.
 
-## Flow-Typen
+## Flow Types
 
 Wählen Sie die passende Perspektive für Ihre Analyse. Jeder Flow-Typ bietet Ihnen eine andere Sicht auf dieselben Daten.
 
@@ -42,13 +42,13 @@ Verwenden Sie den Schalter **Flow Type** oben im Dashboard, um zwischen den Pers
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_flow_types-de.png" alt="Verarbeitungs-, Benutzerinteraktions- und Statusansichten der Analyse."><figcaption><p>Verarbeitungs-, Benutzerinteraktions- und Statusansichten der Analyse.</p></figcaption></figure>
 
-### Status-Flow
+### Status Flow
 
 Verfolgt den Dokumentenweg von **New** bis **Exported** – nützlich für eine End-to-End-Analyse des Lebenszyklus.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_status_flow-de.png" alt="Statusansicht der Analyse."><figcaption><p>Statusansicht der Analyse.</p></figcaption></figure>
 
-### Processing-Flow
+### Processing Flow
 
 Analysiert die Leistung über alle **technischen Verarbeitungsmodule** (OCR, Klassifizierung, Extraktion, Validierung) hinweg – nützlich zum Identifizieren systemseitiger Engpässe.
 
@@ -64,7 +64,7 @@ Konzentriert sich auf **menschliche Berührungspunkte** – Wartezeit in der War
 
 Sie können mehrere Filter kombinieren. Diagramme, Karten und Tabellen aktualisieren sich in Echtzeit anhand der aktiven Filter.
 
-### Suche
+### Search
 
 Finden Sie sofort jedes Dokument anhand des **Namens** oder der **eindeutigen ID**.
 
@@ -89,7 +89,7 @@ Vergleichen Sie die Leistung über:
 
 <mark style="color:red;">**Note**</mark>: Der Filter **Group** gilt nur für Dokumente, die **direkt einer Gruppe zugewiesen** sind. Dokumente, die einem einzelnen Benutzer zugewiesen sind – selbst wenn dieser Benutzer Mitglied einer Gruppe ist – sind **nicht** in den Ergebnissen des Gruppenfilters enthalten.
 
-### Nur exportierte Dokumente
+### Only Exported Documents
 
 Standardmäßig aktiviert – nur Dokumente, die den Export abgeschlossen haben, werden in den Dashboard-Metriken berücksichtigt.
 
@@ -97,13 +97,13 @@ Standardmäßig aktiviert – nur Dokumente, die den Export abgeschlossen haben,
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_only_exported_toggle-de.png" alt="Schalter für nur exportierte Dokumente in der Analyse."><figcaption><p>Schalter für nur exportierte Dokumente in der Analyse.</p></figcaption></figure>
 
-### Zeitbereich
+### Time Range
 
 Analysieren Sie einen beliebigen Zeitraum von **7 Tagen** bis zu einem **vollen Jahr**, oder legen Sie mit der Datumsauswahl einen **benutzerdefinierten Bereich** fest.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_filter_time_range-de.png" alt="Benutzerdefinierter Zeitraum in der englischen Filterleiste der Analyse."><figcaption><p>Benutzerdefinierter Zeitraum in der englischen Filterleiste der Analyse.</p></figcaption></figure>
 
-## Flow Steps-Karten
+## Flow Steps Cards
 
 Jede Karte repräsentiert einen Flow-Schritt basierend auf dem ausgewählten **Flow Type**. Die Karten passen sich Ihrer Auswahl an – sie zeigen Lebenszyklusphasen für _Status_, Verarbeitungsmodule für _Processing_ oder Benutzerberührungspunkte für _User Interaction_.
 

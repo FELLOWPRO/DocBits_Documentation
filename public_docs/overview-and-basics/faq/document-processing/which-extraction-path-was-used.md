@@ -68,7 +68,7 @@ Für eine Tabellenfrage:
 
 | Symptom | Wahrscheinlichste Ursache | Nächster Schritt |
 |---|---|---|
-| Tabelle bei Lieferant A richtig, bei Lieferant B falsch, gleicher Dokumenttyp | Lieferantenspezifisch: B hat keine Regeln, oder alte Regeln, die nicht mehr auf das Layout von B passen | Tabelle von B einmal trainieren (oder die Regeln von B löschen, damit die KI übernimmt). |
+| Tabelle bei Lieferant A richtig, bei Lieferant B falsch, gleicher Dokumenttyp | Layoutspezifisch: Für das Layout von B gibt es keine Regeln, oder alte Regeln, die nicht mehr dazu passen | Tabelle von B einmal trainieren (oder die Regeln von B löschen, damit die KI übernimmt). |
 | Tabelle seit einem bestimmten Datum bei jedem Lieferanten falsch | Organisationseinstellung geändert (KI-Stufe, strukturierte Extraktion, Vision, Tabellenspalten) | Einstellungen mit dem Änderungsdatum vergleichen; ein Dokument neu starten, um es zu bestätigen. |
 | Gleiches Dokument: Regelpfad leer, KI-Pfad richtig | Die Regeln passen nicht auf diese Layoutvariante | Mit diesem Dokument neu trainieren, oder die Regeln löschen. |
 | Gleiches Dokument: beide Pfade leer | Kein lesbarer Text (Scan ohne OCR-Text, reines Bild-PDF) | OCR-Ansicht im Validierungsbildschirm; E-Text aktivieren, wenn das PDF eine Textebene hat; eine andere OCR-Version ausprobieren. |

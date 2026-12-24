@@ -57,7 +57,7 @@ Die Extraktion kann richtig aussehen, und das Dokument lässt sich trotzdem nich
 | **Line items add up to … but the net total is …** (Warnung) | Die Summe aller `TOTAL_AMOUNT`-Zellen weicht vom Nettobetrag im Kopf ab. | Suchen Sie nach einer fehlenden Zeile, einer doppelten Zeile oder einem falsch gelesenen Nettobetrag im Kopf. Das Dokument wird zurückgehalten, bis Sie **Zur Kenntnis genommen** wählen; ändern Sie den Wert danach, erscheint die Warnung erneut. |
 | **Total does not add up: expected …, got …** (Kopf) | Netto + Steuer (+ Versand in US-Layouts) weicht vom Gesamtbetrag im Kopf ab. | Kopfprüfung, kein Tabellenproblem: Korrigieren Sie die Kopfbeträge. |
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** (In der Positionstabelle fehlt eine obligatorische Spalte für die Bestellung) | Der Bestellabgleich benötigt diese vier Standardspalten, und eine davon ist versteckt oder durch eine eigene Spalte ersetzt. | Administrator: Verstecken der Standardspalte unter Tabellenspalten aufheben, oder den Wert im Tabellentraining dieser Spalte zuordnen. |
-| **Table is already extracted by AI. Do you want to train manually?** (Die Tabelle wurde bereits von der KI extrahiert. Möchten Sie manuell trainieren?) | Sie haben das Tabellentraining für einen Lieferanten geöffnet, dessen Tabelle von der KI stammt. | Bestätigen Sie, um zu trainieren; die gespeicherten Regeln ersetzen dann die KI-Tabelle für diesen Lieferanten. Abbrechen, um die KI-Tabelle zu behalten. |
+| **Table is already extracted by AI. Do you want to train manually?** (Die Tabelle wurde bereits von der KI extrahiert. Möchten Sie manuell trainieren?) | Sie haben das Tabellentraining für einen Lieferanten geöffnet, dessen Tabelle von der KI stammt. | Bestätigen Sie, um zu trainieren; die gespeicherten Regeln ersetzen dann die KI-Tabelle für dieses Layout. Abbrechen, um die KI-Tabelle zu behalten. |
 | **AI Table will display here. Enable in …** (Hier wird die KI-Tabelle angezeigt. Aktivieren in …) | Die KI-Tabellenextraktion ist für die Organisation ausgeschaltet. | Administrator: Einstellungen → Dokumentenverarbeitung → Klassifizierung und Extraktion → *AI-Tabellen-Extraktion*. |
 | **No line items yet** (Noch keine Einzelposten) | Nichts wurde extrahiert: keine Regeln für diesen Lieferanten und die KI hat keine Tabelle gefunden, oder das Dokument hat keinen lesbaren Text. | Folgen Sie den Schritten 1 bis 4 oben (OCR-Ansicht, E-Text). Trainieren Sie dann die Tabelle einmal, oder fügen Sie Zeilen manuell mit *Neue Tabellenzeile hinzufügen* hinzu. |
 
@@ -67,7 +67,7 @@ Ein Beispiel aus der Praxis: Die KI schreibt die Positionssumme in `CHARGES`. Je
 
 1. Hat der Lieferant gespeicherte Regeln, entfernen Sie *KI nutzen* bei dieser Spalte (Einstellungen → Dokumenttypen → Tabellenspalten), damit die Regeln sie füllen.
 2. Hat der Lieferant keine Regeln, trainieren Sie die Tabelle einmal, damit die Spalte an ihre Position auf der Seite gebunden ist, oder verstecken Sie die Spalte, wenn der Lieferant diesen Wert nie druckt.
-3. Fügen Sie ein [KI-Tabellen-Tag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) hinzu wie *„die Zuschlagsspalte ist bei diesem Lieferanten leer“*; Tags werden pro Lieferant gespeichert.
+3. Fügen Sie ein [KI-Tabellen-Tag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) hinzu wie *„die Zuschlagsspalte ist bei diesem Lieferanten leer“*; Tags werden pro Layout gespeichert.
 
 ### Die Tabellenprüfungen abschalten
 

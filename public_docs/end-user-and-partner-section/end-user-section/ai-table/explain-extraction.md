@@ -31,9 +31,9 @@ Diese Erklärungen gehören zum Modul „Analytics Dashboard“. Ohne die Modull
 | Ein Preis muss dividiert oder gerundet werden | Schreiben Sie die Regel in den Prompt, zum Beispiel *Der Einzelpreis ist der Nettobetrag geteilt durch die Menge.* |
 | Beträge werden mit den falschen Trennzeichen gelesen (1.234,50 gegenüber 1,234.50) | Öffnen Sie das Drei-Punkte-Menü der Spalte, wählen Sie **Betragsformatierung** und wählen Sie das richtige Format. |
 | Die Bezeichnung steht unter dem Wert | Drei-Punkte-Menü → **Extract From** → **Below**. |
-| Eine Spalte wird für diesen Lieferanten nicht gebraucht | Drei-Punkte-Menü → **Spalte löschen**. **Als Training speichern** hält sie für den Lieferanten ausgeblendet. |
+| Eine Spalte wird für diesen Lieferanten nicht gebraucht | Drei-Punkte-Menü → **Spalte löschen**. **Als Training speichern** hält sie für dieses Layout ausgeblendet. |
 | Eine Zeile ist falsch oder fehlt | Entfernen Sie sie mit dem **x** oder fügen Sie mit **Neue Tabellenzeile hinzufügen** eine hinzu und tragen Sie die Werte ein. |
-| Dieselben Korrekturen sind immer wieder nötig | Verwenden Sie **Als Training speichern**, damit die nächsten Dokumente dieses Lieferanten richtig herauskommen. Bei komplexen Layouts [trainieren Sie stattdessen die Tabelle](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
+| Dieselben Korrekturen sind immer wieder nötig | Verwenden Sie **Als Training speichern**, damit die nächsten Dokumente mit diesem Layout richtig herauskommen. Bei komplexen Layouts [trainieren Sie stattdessen die Tabelle](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
 
 {% hint style="info" %}
 Nicht jede umbrochene Beschreibungszeile lässt sich mit einer Anweisung reparieren. Sind die Zeilen einer Position auf mehrere Zeilen verteilt, bearbeiten Sie die Zeilen oder verwenden Sie das klassische Tabellentraining.

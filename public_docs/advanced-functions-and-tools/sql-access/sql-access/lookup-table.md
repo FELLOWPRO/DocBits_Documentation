@@ -45,7 +45,7 @@ Die Tabelle `public.lookup_table` speichert Metadaten zu verschiedenen Eigenscha
 
 * **Bedeutung**: Ein Schlüssel, der einen bestimmten Datensatz oder Kontext innerhalb der Organisation darstellt.
 * **Rolle**: Kontextkennung zur Gruppierung zusammengehöriger Eigenschaften.
-* **Typischer Inhalt**: Alphanumerische Zeichenfolge, die eine Kategorie angibt, etwa `customer_amier`.
+* **Typischer Inhalt**: Alphanumerische Zeichenfolge, die eine Kategorie angibt, etwa `customer_example`.
 
 #### `rec_id`
 

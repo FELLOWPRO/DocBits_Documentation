@@ -13,8 +13,6 @@ Vier knoppen onder de tabel verklaren de extractie.
 * **Verwerkingspijplijn** toont de verwerkingsstappen van het document en waar het is gestopt.
 * **AI-advies** vraagt Nexus hoe de extractie beter kan en toont concrete aanbevelingen, bijvoorbeeld *Enable structured output* of *Add an instruction tag → Net Amount*. Het is alleen advies; u beslist.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-nl.png" alt="Dialoogvenster Leg extractie uit met vier stappen"><figcaption><p>Leg extractie uit: vier stappen van document tot resultaat.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-nl.png" alt="Dialoogvenster AI-advies met twee aanbevelingen"><figcaption><p>AI-advies stelt de volgende stappen voor.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-nl.png" alt="Dialoogvenster Verwerkingspijplijn"><figcaption><p>De verwerkingspijplijn toont waar een document is gestopt, hier bij de veldvalidatie.</p></figcaption></figure>

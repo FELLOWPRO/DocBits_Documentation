@@ -11,13 +11,9 @@ Gebruik dit wanneer een waarde in de verkeerde kolom staat, bijvoorbeeld wanneer
 1. Klik op de **kolomnaam** in de kop.
 2. Kies de geconfigureerde tabelkolom waartoe de waarden werkelijk behoren.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-nl.png" alt="De lijst met kolomnamen geopend boven de tabelkop"><figcaption><p>Klik op de kolomnaam en kies de kolom die het moet zijn. De lijst toont elke geconfigureerde tabelkolom.</p></figcaption></figure>
-
 DocBits maakt de tabel direct opnieuw op, alleen voor dit document. Als de gekozen kolom al door een andere kolom wordt gebruikt, waarschuwt een dialoogvenster *"…" opnieuw toewijzen?* dat de andere kolom niet meer gekoppeld zal zijn. Bevestig om door te gaan; de andere kolom toont dan het foutpictogram *Select a column to map from dropdown*, zodat u ook daarvoor een kolom kunt kiezen.
 
 ### Het menu met drie puntjes
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-nl.png" alt="Menu met drie puntjes met Kolom verwijderen en Extract From"><figcaption><p>Het menu met drie puntjes van een kolom.</p></figcaption></figure>
 
 | Optie | Wat het doet |
 | --- | --- |

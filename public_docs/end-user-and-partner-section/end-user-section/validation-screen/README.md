@@ -90,8 +90,6 @@ Een alleen-lezen veld biedt de zoekfunctie niet aan. Alleen-lezen kan komen door
 
 De tabel op het validatiescherm toont de regels die DocBits uit het document heeft gelezen. Vergelijk regels, omschrijvingen, aantallen, prijzen en bedragen met het origineel.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-nl.png" alt="Tabelgebied met de tabbladen AI-geëxtraheerde tabel en Geëxtraheerde tabel, een inkoopordertabblad en vier regels"><figcaption><p>Het tabelgebied: bovenaan de tabbladen, daaronder de kolomkoppen en één rij per regel.</p></figcaption></figure>
-
 ### Tabbladen boven de tabel
 
 * **AI-geëxtraheerde tabel:** de tabel die de AI heeft gelezen. Dit tabblad opent als eerste wanneer het document een AI-tabel heeft. Is het grijs met de tooltip *Tabel AI gedeactiveerd: Er is een op maat getrainde tabel in gebruik.*, dan heeft dit document geen AI-tabel: opgeslagen regels hebben de tabel gemaakt, of de AI heeft er geen teruggegeven.

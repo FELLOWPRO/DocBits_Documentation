@@ -42,8 +42,6 @@ Koptekst-herkoppelingen, **Kolom verwijderen**, **Bedrag opmaak**, **Extract Fro
 
 Als het document al regels heeft die aan een inkooporder zijn gekoppeld, waarschuwen Toepassen en Opslaan dat **u PO-verbindingen kunt verliezen**. Kies **Klaar** om door te gaan en koppel daarna opnieuw.
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-nl.png" alt="Dialoogvenster Test wijziging dat de huidige tabel met het nieuwe resultaat vergelijkt"><figcaption><p>Het dialoogvenster <strong>Test wijziging</strong> vergelijkt het nieuwe resultaat met de tabel die u nu ziet.</p></figcaption></figure>
-
 Het dialoogvenster **Test wijziging** telt wat er zou veranderen: gewijzigde cellen, toegevoegde kolommen, ontbrekende kolommen en opnieuw toegewezen kolommen. Elke cel is gemarkeerd als **Toegevoegd**, **Gewijzigd**, **Vermist**, **Herplaatst** of **Onveranderd**. Onderaan toont het dialoogvenster het bewijs voor de run: *Effectieve tips*, *Geselecteerde training*, *Kolombeleid* en *Verzoekoverrides gebruikt*. Kies **Pas het resultaat toe op dit document.** om het over te nemen (sla daarna het document op) of **Weggooien** om het te verwerpen. Als u de prompt na het testen wijzigt, wordt het resultaat als verouderd gemarkeerd en moet u opnieuw testen.
 
 Na **Opslaan als training** meldt DocBits dat de training bij de volgende verwerking wordt gebruikt; de huidige run heeft die nog niet gebruikt. Controleer bij het volgende document met deze lay-out of de chip **Training toegepast** toont.

@@ -2,11 +2,11 @@
 
 Om het overzicht te bewaren, kunt u de workflows verschillende koppen geven, zodat u meteen weet waarover deze workflow gaat.
 
-Maak een nieuwe Workflow aan: Klik op + WORKFLOW TOEVOEGEN
+Maak een nieuwe Workflow aan: Klik op **+ Nieuwe workflow**.
 
-![Workflowlijst met zoekveld en knop om een workflow toe te voegen](../../../.gitbook/assets/workflow_example_add_workflow.png)
+![Workflowlijst met de knoppen Nieuwe workflow, Sjablonen en Workflow importeren](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-U kunt deze workflows (Test 1, 2, 3) gebruiken om verschillende documenten automatisch toe te wijzen aan de juiste medewerker in het bedrijf.
+U kunt deze workflows gebruiken om verschillende documenten automatisch toe te wijzen aan de juiste medewerker in het bedrijf.
 
 ![Workflowlijst met drie voorbeeldworkflows](../../../.gitbook/assets/workflow_example_list.png)
 

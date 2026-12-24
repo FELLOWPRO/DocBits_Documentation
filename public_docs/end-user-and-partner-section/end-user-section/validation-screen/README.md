@@ -45,7 +45,7 @@ Jeśli numer faktury został odczytany nieprawidłowo:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-pl-2026.png" alt="Numer zaznaczony na oryginale i jego przypisanie do pola. Potwierdź przypisanie przed zapisaniem reguły."><figcaption><p>Numer zaznaczony na oryginale i jego przypisanie do pola. Potwierdź przypisanie przed zapisaniem reguły.</p></figcaption></figure>
 
 {% hint style="info" %}
-Wpisanie nowej wartości poprawia ten dokument, ale nie tworzy powiązania z obszarem źródłowym wymaganego do tego uczenia. Zaznacz wartość na oryginale, potwierdź przypisanie i zapisz regułę, aby móc wykorzystać ją w pasujących dokumentach tego dostawcy. Uczenie na podstawie obrazu nie jest dostępne dla dokumentów odczytanych bezpośrednio jako dane e-faktury.
+Wpisanie nowej wartości poprawia ten dokument, ale nie tworzy powiązania z obszarem źródłowym wymaganego do tego uczenia. Zaznacz wartość na oryginale, potwierdź przypisanie i zapisz regułę, aby móc wykorzystać ją w dokumentach, które DocBits przypisuje do tego samego układu. Zwykle pochodzą one od tego samego dostawcy. Uczenie na podstawie obrazu nie jest dostępne dla dokumentów odczytanych bezpośrednio jako dane e-faktury.
 {% endhint %}
 
 ### Przyciski w okienku wartości pola
@@ -86,13 +86,63 @@ Pola ze skonfigurowanym wyszukiwaniem mogą korzystać z danych dostawców, zam�
 
 Pole tylko do odczytu nie udostępnia kontrolki wyszukiwania. Tryb tylko do odczytu może wynikać z zablokowanego dokumentu, uprawnień do pól lub samej konfiguracji pola. Takie pole zachowuje wartość zapisaną przez regułę lub układ, więc sprawdź tę wartość, zamiast szukać jej ponownie.
 
-## Sprawdzanie pozycji faktury
+<a id="review-line-items"></a>
 
-Jeśli układ zawiera tabele, porównaj wiersze, opisy, ilości, ceny i kwoty z dokumentem. **Extracted table** i **AI Extracted table** to różne widoki ekstrakcji. Ich dostępność zależy od włączonych metod i układu. Pusta lub nieobecna karta sama w sobie nie wyjaśnia przyczyny problemu ekstrakcji.
+## Sprawdzanie pozycji faktury w wyodrębnionej tabeli
 
-Popraw komórki oraz brakujące lub powielone wiersze za pomocą dostępnych narzędzi. Zmiany dotyczą bieżącego dokumentu. Wielokrotne wykorzystanie treningu tabel, tagi AI i trening pól nagłówka to odrębne operacje. Zobacz [Tagi tabel AI](../ai-table/ai-table-tags.md) i [Trening tabel](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+Tabela na ekranie walidacji pokazuje pozycje, które DocBits odczytał z dokumentu. Porównaj wiersze, opisy, ilości, ceny i kwoty z oryginałem.
 
-Przeczytaj ostrzeżenia o wymaganych kolumnach, obliczeniach pozycji i sumach. Przed nową ekstrakcją AI lub ponownym wyodrębnieniem tabeli przeczytaj potwierdzenie: istniejące powiązania z zamówieniami mogą wymagać usunięcia i odtworzenia.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-pl.png" alt="Obszar tabeli z kartami Wyodrębniona tabela AI i Wyodrębniona tabela, kartą zamówienia i czterema pozycjami"><figcaption><p>Obszar tabeli: u góry karty, poniżej nagłówki kolumn i jeden wiersz na pozycję.</p></figcaption></figure>
+
+### Karty nad tabelą
+
+* **Wyodrębniona tabela AI:** tabela odczytana przez AI. Otwiera się jako pierwsza, gdy dokument ma tabelę AI. Jeśli karta jest wyszarzona z podpowiedzią *Tabela AI wyłączona: używana jest niestandardowo wytrenowana tabela.*, ten dokument nie ma tabeli AI: utworzyły ją zapisane reguły albo AI żadnej nie zwróciła.
+* **Wyodrębniona tabela:** klasyczna tabela z wytrenowanych reguł tabeli.
+* **Numer zamówienia:** pozycje zamówienia, jeśli układ zawiera tabelę zamówień.
+
+To, które karty się pojawiają, zależy od włączonych metod ekstrakcji i układu. Pusta lub nieobecna karta sama w sobie nie wyjaśnia problemu ekstrakcji; zobacz [Która ścieżka ekstrakcji została użyta?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Poprawianie tabeli za pomocą paska narzędzi
+
+Kliknij komórkę, aby zmienić jej wartość. W tabeli AI znak **x** na początku wiersza usuwa ten wiersz. Ikony tabeli znajdują się na pasku u dołu ekranu; najedź kursorem na ikonę, aby odczytać jej nazwę.
+
+| Ikona (podpowiedź) | Zastosowanie | Dostępność |
+| --- | --- | --- |
+| **Przejdź do widoku ekstrakcji tabeli** | Otwiera trening tabeli dla tego dokumentu. | Zawsze |
+| **Dodaj puste kolumny mapowane** | Dodaje skonfigurowane kolumny, których AI nie wypełniła, aby można było wpisać wartości. | Tabela AI |
+| **Pokaż kolumny niemapowane** / **Ukryj kolumny niemapowane** | Pokazuje lub ukrywa kolumny nieprzypisane do skonfigurowanej kolumny. | Każda tabela |
+| **Ekstrakcja tabeli bloków dla tego dostawcy** | Wyłącza ekstrakcję tabeli dla układu tego dokumentu. Czyści też jego tabelę. | Zawsze |
+| **Usuń tabelę** | Czyści tabelę w edytorze. | Tabela AI |
+| **Dodaj nową kolumnę tabeli** | Dodaje własną kolumnę. | Tabela AI, tylko administratorzy |
+| **Dodaj nowy wiersz tabeli** | Dodaje pusty wiersz. | Tabela AI |
+| **Ignoruj walidację tabeli** | Ignoruje kontrole tabeli w tym dokumencie. | Zawsze |
+| **Przywróć kolumnę tabeli** | Przywraca usunięte kolumny. | Tabela AI |
+
+Jeśli ekstrakcja tabeli jest wyłączona dla układu, pasek pokazuje *Ekstrakcja tabeli jest wyłączona* i ikonę **Odblokuj dostawcę** zamiast tych ikon.
+
+Te zmiany dotyczą bieżącego dokumentu; zapisz go, aby je zachować. Wielokrotne wykorzystanie treningu tabel, tagi AI i trening pól nagłówka to odrębne operacje. Zobacz [Kolumny i poprawki](../ai-table/columns-and-corrections.md), [Tagi tabel AI](../ai-table/ai-table-tags.md) i [Trening tabel](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Jak sprawić, by AI ponownie odczytała tabelę, opisuje [Ponowne wyodrębnianie tabeli AI](../ai-table/README.md#re-extract-the-ai-table).
+
+### Symbole w tabeli
+
+* **Czerwony wykrzyknik w komórce:** wartość nie przechodzi kontroli. Najedź na niego kursorem, aby przeczytać komunikat.
+* **Zielony znacznik lub trójkąt ostrzegawczy w komórce:** wyszukiwanie znalazło lub nie znalazło pasującego rekordu danych podstawowych.
+* **Mały symbol obok nazwy kolumny w tabeli AI:** pokazuje, jak AI dopasowała kolumnę. Widzisz go tylko wtedy, gdy masz dostęp do analiz.
+* **Szkolenie zastosowane** lub **Brak zastosowanego szkolenia** pod tabelą AI: informuje, czy ostatnie uruchomienie użyło zapisanego treningu.
+
+### Co blokuje zatwierdzenie
+
+Tabela wstrzymuje dokument w następujących przypadkach:
+
+* Wymagana kolumna jest pusta w wierszu albo komórka wymagająca potwierdzenia nie została potwierdzona.
+* Daty, liczby lub kwoty nie da się odczytać jako takiej wartości.
+* Suma pozycji nie zgadza się z ilością, ceną jednostkową, opłatami i rabatem.
+* Wypełniona kolumna nie jest przypisana, a kolumny nieprzypisane są pokazane. Przypisz kolumnę albo ukryj kolumny nieprzypisane.
+
+Jeśli suma pozycji różni się od kwoty netto w nagłówku, ostrzeżenie może wstrzymać dokument, dopóki nie wybierzesz **Uznawać**.
+
+**Ignoruj walidację tabeli** przepuszcza ten jeden dokument bez kontroli tabeli. Administrator może zrobić to samo dla całego typu dokumentu za pomocą **Pomiń walidację tabeli** w ustawieniach typu dokumentu. Komunikaty mogą nadal pojawiać się w wierszach, a kontrole nagłówka pozostają. Komunikaty i sposoby ich usunięcia opisuje [Rozwiązywanie problemów z ekstrakcją tabel](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Przed zastosowaniem nowej ekstrakcji AI przeczytaj potwierdzenie: istniejące powiązania z zamówieniami mogą zostać usunięte i trzeba je utworzyć ponownie.
 
 ## Podgląd dokumentu i współpraca
 

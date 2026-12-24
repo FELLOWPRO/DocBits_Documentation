@@ -35,6 +35,25 @@ Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organi
 Elementy sterowania kolumnami działają tylko wtedy, gdy możesz edytować dokument. Jeśli są wyszarzone, dokument jest tylko do odczytu lub zablokowany w innej sesji. Gdy czerwony baner informuje, że dokument jest zablokowany przez Twojego użytkownika w innej sesji, **Unlock** przejmuje blokadę.
 {% endhint %}
 
+## Ponowne wyodrębnianie tabeli AI <a id="re-extract-the-ai-table"></a>
+
+Nie ma jednego przycisku do ponownego uruchomienia AI. To, co się stanie, zależy od tego, co zmienisz:
+
+| Chcesz | Użyj | Co się dzieje |
+| --- | --- | --- |
+| Aby AI inaczej odczytała tabelę | **Prompt dla sztucznej inteligencji** lub **Dodatkowe kolumny dla sztucznej inteligencji**, a następnie **Zastosuj** | AI ponownie odczytuje tabelę tego dokumentu. |
+| Zmienić mapowanie kolumn, ukryte kolumny lub **Extract From** | Funkcje kolumn | DocBits odbudowuje tabelę z zapisanego wyniku AI. Bez nowego uruchomienia AI. |
+| Najpierw zobaczyć wynik | **Zmiana testu** (pojawia się po zmianie) | Pokazuje porównanie. Nic nie jest zapisywane. |
+| Wyodrębnić bez zapisanych reguł | **Usuwać** na karcie instrukcji AI | Usuwa zapisane reguły tabeli tego układu, także dla kolejnych dokumentów, i ponownie wyodrębnia tabelę. |
+| Użyć innego modelu AI, ekstrakcji strukturalnej lub E-Text | **Więcej opcji** (tylko administratorzy) | Zapisuje ustawienie dla tego układu i ponownie uruchamia dokument. |
+| Ponownie przetworzyć cały dokument | [Uruchom dokument ponownie](../dashboard/row-actions.md) | Ponownie odczytuje wszystkie pola i tabelę z bieżącymi ustawieniami i zapisanym szkoleniem. |
+
+{% hint style="info" %}
+**Zastosuj** nie uruchamia AI ponownie, jeśli prompt i dodatkowe kolumny się nie zmieniły. Także po użyciu **Usuwać** lub ponownym uruchomieniu DocBits może wykorzystać zapisaną odpowiedź AI dla tego dokumentu, jeśli treść, instrukcje i ustawienia są takie same. Tabela może wtedy wyglądać tak samo jak wcześniej.
+{% endhint %}
+
+Kroki: [Ponowne wyodrębnianie tabeli AI krok po kroku](ai-instructions.md#re-extract-the-ai-table-step-by-step).
+
 
 ## Ustawienia dla administratorów <a id="settings-for-admins"></a>
 

@@ -68,9 +68,9 @@ Ein roter Rahmen oder ein Warnsymbol weist auf ein Feld hin. Lesen Sie die Infom
 
 Vergleichen Sie Lieferant, Rechnungsnummer, Datumsangaben, Beträge und Währung mit dem Original. Prüfen Sie bei Summen die betroffenen Kopffelder und gegebenenfalls die Positionen. Beheben Sie vor dem Weitergeben die in der Meldung genannte Ursache.
 
-Manche Meldungen stammen aus einer Regel mit der Schwere **Warning**. Sie verschwinden nicht von selbst: Wählen Sie unter dem Feld **Acknowledge**, um den Wert zu bestätigen; die Meldung wird dann durch **Acknowledged. Changing the value asks again.** ersetzt. Bearbeiten Sie den Wert danach, kommt die Warnung zurück und Sie müssen sie erneut bestätigen. Ein Feld mit einem harten Fehler muss stattdessen korrigiert werden — dafür gibt es keine Schaltfläche.
+Manche Meldungen stammen aus einer Regel mit der Schwere **Warning**. Sie verschwinden nicht von selbst: Wählen Sie unter dem Feld **Zur Kenntnis genommen**, um den Wert zu bestätigen; die Meldung wird dann durch **Zur Kenntnis genommen. Die Änderung des Wertes erfordert eine erneute Anfrage.** ersetzt. Bearbeiten Sie den Wert danach, kommt die Warnung zurück und Sie müssen sie erneut bestätigen. Ein Feld mit einem harten Fehler muss stattdessen korrigiert werden — dafür gibt es keine Schaltfläche.
 
-Halten nur Warnungen ein Speichern oder einen Export zurück, zeigt der Bildschirm den Warntext des Felds in einem gelben Hinweis mit der Schaltfläche **Acknowledge** an und scrollt zu diesem Feld. Dieselbe Schaltfläche bestätigt alle gewarnten Felder auf einmal, wie der Link unter einem Feld. Ein echter Fehler erzeugt weiterhin die rote Meldung **One or more fields needs validation.**
+Halten nur Warnungen ein Speichern oder einen Export zurück, zeigt der Bildschirm den Warntext des Felds in einem gelben Hinweis mit der Schaltfläche **Zur Kenntnis genommen** an und scrollt zu diesem Feld. Dieselbe Schaltfläche bestätigt alle gewarnten Felder auf einmal, wie der Link unter einem Feld. Ein echter Fehler erzeugt weiterhin die rote Meldung **One or more fields needs validation.**
 
 Die Prüfungen hängen vom Dokumenttyp und der Einrichtung Ihrer Organisation ab; siehe [Automatische Prüfungen](automatic-checks-on-the-validation-screen.md).
 

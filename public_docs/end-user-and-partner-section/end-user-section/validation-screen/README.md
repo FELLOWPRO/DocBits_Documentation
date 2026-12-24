@@ -68,9 +68,9 @@ Czerwona ramka lub ikona ostrzeżenia wskazuje pole wymagające uwagi. Odczytaj 
 
 Porównaj dostawcę, numer, daty, kwoty i walutę z oryginałem. Przy sumach sprawdź odpowiednie pola nagłówka i pozycje. Usuń przyczynę wskazaną w komunikacie przed przekazaniem dalej.
 
-Niektóre komunikaty pochodzą z reguły o ważności **Warning**. Nie znikają same: wybierz **Acknowledge** pod polem, aby potwierdzić wartość, a komunikat zastępuje informacja **Acknowledged. Changing the value asks again.** Jeśli wartość zostanie później zmieniona, ostrzeżenie wraca i trzeba je potwierdzić ponownie. Pole z błędem twardym trzeba natomiast poprawić — nie ma dla niego przycisku.
+Niektóre komunikaty pochodzą z reguły o ważności **Warning**. Nie znikają same: wybierz **Uznawać** pod polem, aby potwierdzić wartość, a komunikat zastępuje informacja **Potwierdzono. Zmiana wartości powoduje ponowne żądanie.** Jeśli wartość zostanie później zmieniona, ostrzeżenie wraca i trzeba je potwierdzić ponownie. Pole z błędem twardym trzeba natomiast poprawić — nie ma dla niego przycisku.
 
-Jeśli zapis lub eksport wstrzymują wyłącznie ostrzeżenia, ekran pokazuje tekst ostrzeżenia pola w pomarańczowym komunikacie z przyciskiem **Acknowledge** i przewija do tego pola. Ten sam przycisk potwierdza jednocześnie wszystkie pola z ostrzeżeniami, podobnie jak link pod polem. Rzeczywisty błąd nadal daje czerwony komunikat **One or more fields needs validation.**
+Jeśli zapis lub eksport wstrzymują wyłącznie ostrzeżenia, ekran pokazuje tekst ostrzeżenia pola w pomarańczowym komunikacie z przyciskiem **Uznawać** i przewija do tego pola. Ten sam przycisk potwierdza jednocześnie wszystkie pola z ostrzeżeniami, podobnie jak link pod polem. Rzeczywisty błąd nadal daje czerwony komunikat **One or more fields needs validation.**
 
 Kontrole zależą od typu dokumentu i konfiguracji organizacji; zobacz [Kontrole automatyczne](automatic-checks-on-the-validation-screen.md).
 

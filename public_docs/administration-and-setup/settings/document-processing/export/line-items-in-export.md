@@ -30,24 +30,34 @@ For PO matching to work, the table must have the default columns **item number, 
 Before a document can be approved, DocBits checks the table:
 
 1. Every column marked **Is Required** (**Settings → Document Types → Table Columns**) must have a value in every row.
-2. Every row must pass the **line-total check**: `total = quantity × unit price + charges − discount` within 0.02. Failing rows are marked; the message names the expected and the actual value.
-3. The **sum of the line totals** is compared with the net amount in the header. A difference is a warning and does not block approval.
+2. Every row must pass the **line-total check**: `total = quantity × unit price + charges − discount` within the allowed tolerance. The supplied validation rules allow 0.02; the built-in check, which runs when validation rules are switched off, allows 0.05 by default. Failing rows are marked; the message names the expected and the actual value.
+3. The **sum of the line totals** is compared with the net amount in the header. A difference raises a warning. It holds the document back until you select **Acknowledge**.
 
-The approval dialog lists what is still missing. An admin can switch every table check off per document type with **Skip table validation** (Document Types → More Settings), line totals and required columns are then no longer checked; the header checks stay.
+The approval dialog lists what is still missing. With **Skip table validation** (Document Types → More settings) an admin can treat the table of a document type as valid; line totals and required columns then no longer block the document, although their messages can still appear in the rows. The header checks stay.
 
 Details of the messages: [Table Extraction Troubleshoot](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#messages-on-the-table).
 
 ## Empty table
 
-* **JSON / XML exports** send the document with `tables: []` (or the table with zero rows). The receiving system must handle an empty table.
+* **JSON / XML exports** leave out a table that has no rows. If the document has no other table, the standard JSON contains `tables: []`. The receiving system must handle a missing table.
 * **Infor exports** with no receipt lines and no cost lines send only the header and tax lines. Most ERPs reject an invoice without lines, configure Auto Accounting or a default cost line for such document types, or route them to a different export.
 * A document type **without a table** (no table configured) never sends line data; that is expected for document types such as order confirmations that are matched at header level.
 
 ## Checking before you approve
 
-If the ERP reports missing lines, ask support or your DocBits partner to check the export payload for the document before it is sent. It shows exactly what the export sends: `receipt_lines`, `cost_lines` and `tax_lines` for Infor exports, `tables` for JSON exports. If `receipt_lines` is empty, the invoice was not PO-matched; if `cost_lines` is empty, no accounting record exists.
+If the ERP reports missing lines, check the two inputs first: was the invoice line matched to a purchase order line, or does it have an accounting record? Support or your DocBits partner can also read the export preview of the document.
 
-_For partners with API or MCP access: the MCP tool `get_export_preview(doc_id)` returns this payload._
+For partners with API or MCP access: the MCP tool `get_export_preview(doc_id)` returns a summary. It is not the file that is sent to the ERP.
+
+| Part of the preview | What it contains |
+| --- | --- |
+| `fields` | The header fields with value and formatted value |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Filled only from invoice lines that were matched to a purchase order. Without a PO match all three are empty. |
+| `invoice_data` → `header_charges` | Charges at header level that result from the purchase order match |
+| `invoice_data` → `cost_lines` | The key is present, but always empty for the invoice. DocBits builds the cost lines from the accounting record during the export. |
+| `debit_note_data`, `credit_note_data` | The same structure for debit and credit notes. Here `cost_lines` can be filled, with differences from the purchase order match. |
+
+Empty `cost_lines` in the preview therefore do not prove that the accounting record is missing, and empty `tax_lines` do not prove that the export has no tax lines. The preview has no `tables` entry. For JSON or XML exports, read the table with `get_extracted_tables(doc_id)`.
 
 ## Related pages
 

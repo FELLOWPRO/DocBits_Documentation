@@ -4,10 +4,10 @@
 
 DocBits uses AI-based table extraction by default, which works across suppliers. However, when you need more control over how line items are extracted for a specific supplier, you can use **Table Training** to define the structure manually.
 
-#### &#x20;**Important: Supplier-Specific Training**
+#### &#x20;**Important: Training Applies to the Layout**
 
-Table training is **specific to each supplier**. If you train a table layout for one supplier, the rules apply only to that supplier’s documents.\
-Other suppliers will continue to use AI-based table extraction unless trained separately.
+Table training is saved for the **document layout that DocBits recognizes**, not for the supplier name. The rules apply to all documents of the same document type in your organization that DocBits assigns to this layout. These are usually documents from the same supplier, but a document from another supplier with a very similar layout can receive the same rules.\
+Documents with a different layout continue to use AI-based table extraction unless trained separately.
 
 #### When Should You Use Table Training?
 
@@ -38,14 +38,14 @@ When you're in Training Mode, you define:
 * **Where the table is located** on the document.
 * **Which areas correspond to each column** (e.g., Quantity, Description, Unit Price).
 
-This mode creates a **reusable extraction template** for that supplier, so future documents with the same layout will be processed automatically — no need to retrain.
+This mode creates a **reusable extraction template** for this layout, so future documents with the same layout will be processed automatically — no need to retrain.
 
 **Key Characteristics:**
 
 * **Mapped columns are read-only** — you can’t manually change the text.
 * You **cannot add or delete rows**.
 * The focus is on **mapping positions**, not correcting values.
-* Once you’ve finished mapping the table and its columns, click **“Save Rules”** so DocBits learns and applies this training to similar documents from the same supplier.
+* Once you’ve finished mapping the table and its columns, click **“Save Rules”** so DocBits learns and applies this training to documents with the same layout.
 
 
 

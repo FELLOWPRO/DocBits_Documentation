@@ -92,9 +92,9 @@ Uses `get_export_preview`, then `validate_and_export` once you confirm.
 
 ## Fix a table extraction
 
-> *"The line-item table on this delivery note is missing two rows, re-extract it with AI, hide the *Charges* column, and keep that for this supplier."*
+> *"The line-item table on this delivery note is missing two rows, re-extract it with AI, hide the *Charges* column, and keep that for the next delivery notes with this layout."*
 
-Uses `extract_table_ai` to re-run the AI table on the document, `apply_ai_table_formatting` to hide the column, and `save_table_training_rules` to store the result for the supplier; the next delivery note from them is extracted the same way. `get_extracted_tables` shows the final table. Useful for documents where the rule-based extraction missed rows.
+Uses `extract_table_ai` to re-run the AI table on the document, `apply_ai_table_formatting` to hide the column, and `save_table_training_rules` to store the result for the recognized layout; the next delivery note with this layout is extracted the same way. `get_extracted_tables` shows the final table. Useful for documents where the rule-based extraction missed rows.
 
 ## Analytics & reporting
 
@@ -108,17 +108,11 @@ Uses `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_top
 
 Uses `list_electronic_document_types` + `test_electronic_document`, then `verify_electronic_documents` to confirm the extracted fields.
 
-## Master data & supplier enrichment
-
-> *"Add a new vendor (name, VAT, IBAN) to master data, then re-run supplier lookup on document 84500."*
-
-Uses `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Configuration changes
 
 > *"Enable QR-code extraction for our organization and confirm the preference is set."*
 
-Uses `set_preference` (which clears the cache automatically) + `get_preference` to confirm.
+Uses `set_preference` (which clears the cache automatically) + `get_preference` to confirm. The keys for document extraction are listed under [Preference keys](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"List our document types and show the field settings for 'Invoice'."*
 
@@ -191,6 +185,6 @@ Uses `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Tips
 
 - **Be specific about the document** — an ID or exact filename is fastest; otherwise the assistant will search first.
-- **Ask for a preview before exporting** — `get_export_preview` lets you confirm the ERP payload before `validate_and_export` sends it.
+- **Ask for a preview before exporting** — `get_export_preview` shows a summary of the header fields and matched lines before `validate_and_export` starts the export. It is not the file that is sent to the ERP.
 - **Permissions apply** — the assistant can only do what your DocBits user or API key is allowed to do. Approvals and exports respect your role and ACLs.
 - **Production care** — the MCP acts on real data. On customer/production environments, prefer read/preview actions and confirm before approving, exporting, or deleting.

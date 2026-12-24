@@ -136,4 +136,4 @@ Use the _Advanced Settings_ to teach DocBits how to accurately handle more compl
 * Reverse order of grouped data
 * Text that needs to be split at a column separator
 
-Enabling these options during training ensures DocBits remembers the correct layout for future documents from the same supplier. Once the extraction looks right, store the configuration with the **Save Rules** action described in [Save and Delete Rules](save-and-delete-rules.md).
+Enabling these options during training ensures DocBits remembers the correct table structure for future documents with the same layout. Once the extraction looks right, store the configuration with the **Save Rules** action described in [Save and Delete Rules](save-and-delete-rules.md).

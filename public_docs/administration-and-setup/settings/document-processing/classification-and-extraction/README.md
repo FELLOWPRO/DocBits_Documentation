@@ -101,17 +101,17 @@ Only one of the two switches can be active at a time; enabling one disables the 
 * The document type has **table columns** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Without columns there is nothing to extract into.
 * **Table Extraction** or **AI Table Extraction** is switched on below, for the whole organization.
 * The document has readable text: OCR ran, or E-Text is used for born-digital PDFs ([OCR Settings](../ocr-settings.md)).
-* Training and AI models are **per supplier**. A trained table applies only to documents of the supplier it was trained on.
+* Training and AI model overrides apply **per layout**, not per supplier name. A trained table applies to all documents that DocBits assigns to this layout. These usually come from one supplier, but can also come from another supplier with a very similar layout.
 {% endhint %}
 
-You can extract tables from documents by enabling either **Table Extraction** or **AI Table Extraction**. A trained table (whether AI-based or manual) is always linked to a specific supplier.
+You can extract tables from documents by enabling either **Table Extraction** or **AI Table Extraction**. A trained table (whether AI-based or manual) is always linked to a recognized layout.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Extraction controls for rule and AI table extraction, vision mode, structured extraction, hidden fields and the AI model selector"><figcaption><p>The extraction-tier selector is inside General → Extraction.</p></figcaption></figure>
 
-**Table Extraction:** Activates rule-based table extraction. Tables are trained per supplier on the validation screen (*Go to table extraction view*).\
+**Table Extraction:** Activates rule-based table extraction. Tables are trained per layout on the validation screen (*Go to table extraction view*).\
 Learn more about training [here](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Uses AI to extract the table of any supplier without training. If the results for one supplier are not accurate enough, train that supplier's table; the saved rules then take precedence over the AI for that supplier.
+**AI Table Extraction:** Uses AI to extract the table of any supplier without training. If the results for one layout are not accurate enough, train the table on a document with this layout; the saved rules then take precedence over the AI for this layout.
 
 **Use Table Extraction Vision (AI):** Choose the input for AI table extraction from a four-mode dropdown. This is a mode selection, rather than a separate on/off switch. Changing the selected mode saves the setting immediately:
 
@@ -149,10 +149,10 @@ This setting is explained in detail [here](ai-model.md).
 Table processing depends on saved rules and settings in the relevant supplier or template context:
 
 * **Saved rules** (table training): position of the table and mapping of its columns on that supplier's layout.
-* **AI table tags and formatting rules**: hints the user saved for that supplier's AI table.
+* **AI table tags and formatting rules**: hints the user saved for the AI table of that layout.
 * **Template-specific AI model:** The selection made on the validation screen is saved per organization and current extraction template. It does not automatically change every template of the same supplier. Without an override, the applicable organization setting is used.
 
-So supplier A with saved rules shows a deterministic table in the *Extracted table* tab of the validation screen, while supplier B without rules gets the *AI Extracted table*. To make supplier B behave like A, train B's table once. To reset a supplier, delete its rules on the validation screen or reset its training data in the AI Model table.
+So supplier A with saved rules shows a deterministic table in the *Extracted table* tab of the validation screen, while supplier B without rules gets the *AI Extracted table*. To make supplier B behave like A, train B's table once. To reset a supplier, delete its rules on the validation screen or reset its training data in the AI Model table. This assumes that DocBits assigns A and B to different layouts: if both share a layout, they also share the saved rules, and deleting the rules affects both.
 
 #### Preference keys
 

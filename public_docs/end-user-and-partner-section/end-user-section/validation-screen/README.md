@@ -68,9 +68,9 @@ Un borde rojo o un icono de aviso llama la atención sobre un campo. Lee su mens
 
 Compara proveedor, número, fechas, importes y moneda con el original. Para los totales, revisa los campos de cabecera afectados y las líneas correspondientes. Corrige la causa indicada antes de continuar.
 
-Algunos mensajes proceden de una regla con la gravedad **Warning**. No desaparecen por sí solos: selecciona **Acknowledge** bajo el campo para confirmar el valor y el mensaje se sustituye por **Acknowledged. Changing the value asks again.** Si modificas el valor después, la advertencia vuelve y tienes que confirmarla de nuevo. Un campo que muestra un error estricto debe corregirse: no hay botón para él.
+Algunos mensajes proceden de una regla con la gravedad **Warning**. No desaparecen por sí solos: selecciona **Reconocer** bajo el campo para confirmar el valor y el mensaje se sustituye por **Entendido. Cambiar el valor vuelve a preguntar.** Si modificas el valor después, la advertencia vuelve y tienes que confirmarla de nuevo. Un campo que muestra un error estricto debe corregirse: no hay botón para él.
 
-Si solo las advertencias impiden guardar o exportar, la pantalla muestra el texto de advertencia del campo en un aviso ámbar con el botón **Acknowledge**, y se desplaza hasta ese campo. El mismo botón confirma de una vez todos los campos advertidos, como el enlace bajo un campo. Un error real sigue generando el mensaje rojo **One or more fields needs validation.**
+Si solo las advertencias impiden guardar o exportar, la pantalla muestra el texto de advertencia del campo en un aviso ámbar con el botón **Reconocer**, y se desplaza hasta ese campo. El mismo botón confirma de una vez todos los campos advertidos, como el enlace bajo un campo. Un error real sigue generando el mensaje rojo **One or more fields needs validation.**
 
 Los controles dependen del tipo de documento y de la configuración de la organización; consulta [Comprobaciones automáticas](automatic-checks-on-the-validation-screen.md).
 

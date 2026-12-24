@@ -108,17 +108,11 @@
 
 使用 `list_electronic_document_types` + `test_electronic_document`，然后使用 `verify_electronic_documents` 确认已提取的字段。
 
-## 主数据与供应商信息补充
-
-> *“向主数据中添加一个新供应商（名称、VAT、IBAN），然后在文档 84500 上重新运行供应商 Lookup。”*
-
-使用 `upsert_vendor_master_data` + `trigger_supplier_lookup`。
-
 ## 配置更改
 
 > *“为我们的组织启用二维码提取，并确认该偏好设置已生效。”*
 
-使用 `set_preference`（该操作会自动清除缓存）+ `get_preference` 进行确认。
+使用 `set_preference`（该操作会自动清除缓存）+ `get_preference` 进行确认。文档提取相关的键，请参阅[偏好键](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys)。
 
 > *“列出我们的文档类型，并显示 'Invoice' 的字段设置。”*
 

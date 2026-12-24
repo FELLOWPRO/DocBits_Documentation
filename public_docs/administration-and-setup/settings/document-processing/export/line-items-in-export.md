@@ -31,9 +31,9 @@ ERP 发票行可以是**收货行**（结算采购订单收货），也可以是
 
 1. 标记为 **Is Required**（**设置 → 文档类型 → 表格列**）的每一列，在每一行中都必须有值。
 2. 每一行都必须通过**行总额检查**：在误差范围 0.02 内满足 `total = quantity × unit price + charges − discount`。未通过检查的行会被标记，并显示预期值和实际值。
-3. 系统会将**行总额之和**与抬头中的净额进行比较。差异会显示为警告，但不会阻止审批。
+3. 系统会将**行总额之和**与抬头中的净额进行比较。如有差异，会显示警告，并拦截文档，直到您选择 **Acknowledge**。
 
-审批对话框会列出尚未满足的项目。管理员可以在每种文档类型的设置中通过 **Skip table validation**（文档类型 → 更多设置）关闭所有表格检查；此后不再检查行总额和必填列，但仍会执行抬头检查。
+审批对话框会列出尚未满足的项目。管理员可以通过 **跳过表验证**（文档类型 → 更多设置）让某种文档类型的表格被视为有效；此后行总额和必填列不再阻止文档，但相关消息仍可能显示在行中。抬头检查仍会执行。
 
 有关这些消息的详细说明，请参阅：[表格提取故障排除](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#messages-on-the-table)。
 
@@ -45,9 +45,18 @@ ERP 发票行可以是**收货行**（结算采购订单收货），也可以是
 
 ## 审批前检查
 
-如果 ERP 报告缺少行，请让支持团队或您的 DocBits 合作伙伴在文档发送之前检查其导出负载。它会准确显示导出将发送的内容：对于 Infor 导出，包括 `receipt_lines`、`cost_lines` 和 `tax_lines`；对于 JSON 导出，则包括 `tables`。如果 `receipt_lines` 为空，说明发票未与采购订单匹配；如果 `cost_lines` 为空，说明不存在会计记录。
+如果 ERP 报告缺少行，请先检查两个来源：发票行是否已与采购订单行匹配，或者是否存在对应的会计记录？支持团队或您的 DocBits 合作伙伴也可以读取文档的导出预览。
 
-_适用于拥有 API 或 MCP 访问权限的合作伙伴：MCP 工具 `get_export_preview(doc_id)` 会返回此负载。_
+适用于拥有 API 或 MCP 访问权限的合作伙伴：MCP 工具 `get_export_preview(doc_id)` 会返回摘要。它不是发送到 ERP 的文件。
+
+| 预览部分 | 内容 |
+| --- | --- |
+| `fields` | 抬头字段及其值和格式化值 |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | 仅由已与采购订单匹配的发票行填充。没有采购订单匹配时，三者均为空。 |
+| `invoice_data` → `cost_lines` | 预览中不填充。DocBits 在导出时才根据会计记录生成成本行。 |
+| `debit_note_data`, `credit_note_data` | 借项通知单和贷项通知单的相同结构 |
+
+因此，预览中的 `cost_lines` 或 `tax_lines` 为空并不能证明导出中缺少这些行。预览没有 `tables` 条目。对于 JSON 或 XML 导出，请使用 `get_extracted_tables(doc_id)` 读取表格。
 
 ## 相关页面
 

@@ -10,11 +10,21 @@
 |---|---|
 | **Extracted table** 选项卡中的行 | 基于规则的路径。该供应商已有经过训练的表格；这些行来自已保存的坐标规则，未使用 AI（标记为 *Use AI* 的列除外）。 |
 | **AI Extracted table** 选项卡中的行，以及下方的 *Tags* 字段 | AI 路径。没有匹配的已保存规则；AI 表格提取生成了这些行，使用的是组织的 AI 层级，或在 *More settings* → *Supplier-Based AI Model* 中为该供应商Settings的层级。 |
-| AI 选项卡上的 *AI table not found* 提示 | AI 路径已运行，但没有为此文档返回内容。 |
+| **AI提取表**选项卡显示为灰色，提示为 *表 AI 已停用：自定义训练表正在使用中。* | 此文档没有 AI 表格。表格由已保存的规则生成，或者 AI 没有返回表格。两种情况下提示相同；请检查另一个选项卡中的行。 |
 | 没有任何表格选项卡 | 组织已关闭两项表格设置，因此没有任何内容提取表格。 |
 | *No line items yet* | 路径已运行，但未找到行（没有可读取的文本、页面上没有表格，或规则与此版式不匹配）。 |
 
-抬头字段会在值旁显示各自的来源标记：*Extracted using AI*、*Learned from validated AI extraction*、*Extracted using saved rules (FELLOW_KV2)*、*Extracted from electronic document*、*Calculated from vendor master data*。这些标记描述的是抬头字段，而不是表格。
+抬头字段会在值旁显示各自的来源图标。将鼠标悬停在图标上即可看到文字。该文字描述的是抬头字段，而不是表格。
+
+| 图标文字 | 值的来源 |
+|---|---|
+| *被人工智能识别* | AI 从文档中读取了该值。 |
+| *由训练有素的规则发现* | DocBits 从先前的文档或选择中学习到该值。 |
+| *训练规则* | 已保存的提取规则从训练过的位置读取了该值。 |
+| *摘自电子发票* | 该值取自文档的 XML 或 EDI 数据，而不是从页面读取。 |
+| *由其他字段计算得出* | DocBits 计算得出该值。 |
+| *由主数据填充* | 该值来自主数据。更具体的文字可能会注明主数据表，或说明该值取自采购订单。 |
+| *未记录* | 未保存此值的来源。 |
 
 ## 2. 检查供应商的配置
 
@@ -28,10 +38,13 @@
 
 | 问题 | 工具 |
 |---|---|
+| DocBits 总共提取了什么？ | `get_document(doc_id)`：状态以及包含抬头字段和表格的完整 `extracted_data`。 |
 | 这个表格是由 AI 生成的吗？ | `get_extracted_tables(doc_id)`：每个表格都带有 `is_ai_table: true/false`。 |
 | 规则会提取什么，AI 会提取什么？ | 调用 `get_table_extraction_report(doc_id, mode="nonai")`，再调用 `mode="ai"`；报告会显示每种路径的已配置结构、提取的行和页面预览。对比两份报告。 |
+| 哪次运行生成了表格，使用了哪些设置？ | `get_table_extraction_report(doc_id)` 返回结果中的 `extraction_evidence`：`saved_document_runs` 包含随文档保存的记录，`report_runs` 包含为此报告执行的运行，`current_organization_policy` 为当前设置。对于较早的文档，`historic_evidence_available` 可能为 `false`；此时无法得知已保存的运行。 |
+| 该供应商的表格通常如何提取？ | `get_table_extraction_report(supplier_number="…", scope="supplier")`，不带 `doc_id`：该供应商文档的概览，可用 `start_date`、`end_date` 和 `limit` 限定范围。 |
 | 配置了哪些列，各自带有什么标记？ | `get_table_config(doc_type)` |
-| AI 层级是否有影响？ | `compare_table_extraction_models(doc_id)` 会对同一文档运行两个层级（需要文档中有供应商编号）。 |
+| AI 层级是否有影响？ | `compare_table_extraction_models(supplier_number, doc_id)` 会对该供应商的同一文档运行 Full、Fast 和 Nexus。不保存任何内容；AI 调用会计费。 |
 | 重新提取此文档 | `extract_table_ai(doc_id)`（AI）或 `restart_document(doc_id)`（整个工作流）。 |
 | 工作流记录了此文档的哪些日志？ | `get_document_logs(doc_id)` |
 
@@ -39,10 +52,10 @@ DocBits MCP 工具的说明见 [DocBits MCP](../../../advanced-functions-and-too
 
 ## 4. 查看日志
 
-**Settings → Log Settings**（Activity Logging）显示所有服务的事件。排查表格问题时：
+**设置 → 系统与管理 → 活动记录** 显示 DocBits 各服务的事件。排查表格问题时：
 
 * 在 *Search logs* 中按文档文件名或 ID 筛选。
-* 使用 *Service* 筛选器：提取本身运行于提取服务和 Celery 工作进程中，而不是 `api` 服务。如果只看到 `api` 日志行，请扩大筛选范围。
+* 使用 *服务* 筛选器。文档处理步骤在 `api-celery` 中运行，表格提取在 `extraction-service` 中运行，文字识别在名称以 `ocr` 开头的服务中运行。如果只查看 `api` 服务，就会遗漏这些日志。筛选器只列出过去 30 天内为您的组织记录过日志的服务。
 * 正常运行会按顺序记录：收到文档 → OCR / E-Text → 分类 → 字段提取 → 表格提取（查询规则，然后在无规则匹配时使用 AI）→ 验证 → 状态更改。缺失或报告错误的步骤就是需要检查的步骤。
 
 ## 5. 判断问题出在配置、数据还是程序错误
@@ -69,6 +82,6 @@ DocBits MCP 工具的说明见 [DocBits MCP](../../../advanced-functions-and-too
 * [Table Extraction Troubleshoot](table-extraction-troubleshoot.md)：提取质量、OCR、E-Text、表格消息
 * [训练行字段／表格训练](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [AI Table](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
-* [Log Settings](../../../administration-and-setup/settings/log-settings/README.md)
+* [活动记录](../../../administration-and-setup/settings/log-settings/README.md)
 
 **系统用什么方法提取了该值？** · [排查故障](../../../practice/50-cases.md#set-6)

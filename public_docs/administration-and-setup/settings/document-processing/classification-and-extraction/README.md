@@ -161,6 +161,8 @@
 
 因此，具有已保存规则的供应商 A 会在验证界面的 *Extracted table* 选项卡中显示确定性表格，而没有规则的供应商 B 会得到 *AI Extracted table*。要让供应商 B 表现得像 A，请训练一次 B 的表格。要重置某个供应商，请在验证界面上删除其规则，或在 AI Model 表中重置其训练数据。
 
+<a id="preference-keys"></a>
+
 #### 偏好键
 
 本节的每个开关都会作为组织偏好保存。当您通过 API（`/preferences/set_preference`）、脚本或 DocBits MCP（`get_preference` / `set_preference`）设置该值时，请使用对应的键。

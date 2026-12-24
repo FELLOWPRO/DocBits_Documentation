@@ -8,7 +8,7 @@
 
 **Geprüfter Umfang:** Dieses Pattern ist ein konzeptioneller Entwurf, keine importierbare Workflow-Konfiguration. In der geprüften Bibliothek liegt `tasks_create` unter **Aufgabe**, `doc_user_assign` unter **Zuweisung** und `action_send_email_to_groups` unter **E-Mail**.
 
-Die früheren Namen `ACTION_ASSIGN_TO_USER` und `CONDITION_TASK_STATUS` sind beispielhafte Bezeichnungen, keine auswählbaren registrierten Karten dieser Bibliothek. Die folgenden JSON-Beispiele sind schematisch. Das Erstellen einer Aufgabe pausiert einen Workflow nicht automatisch und richtet keine automatische Wiederaufnahme ein. Weiterleitung nach Aufgabenabschluss, Wartezeiten und Eskalation benötigen eine eigene Konfiguration und Prüfung.
+Die Namen `ACTION_ASSIGN_TO_USER`, `ACTION_ASSIGN_TO_GROUP`, `ACTION_ASSIGN_SEQUENTIALLY_TO_USER`, `CONDITION_DOC_FIELD_AMOUNT`, `CONDITION_TASK_STATUS`, `ACTION_APPROVE_DOCUMENT` und `ACTION_REJECT_DOCUMENT` sind beispielhafte Bezeichnungen, keine auswählbaren registrierten Karten dieser Bibliothek. `ACTION_SEND_EMAIL_TO_GROUPS`, `ACTION_SET_FIELD_TO_TEXT` und `CONDITION_USER_IS_ISNOT` sind Großschreibungen registrierter Kartentypen; die registrierten Kennungen sind kleingeschrieben. Alle folgenden JSON- und Codeblöcke sind schematisch. Das Erstellen einer Aufgabe pausiert einen Workflow nicht automatisch und richtet keine automatische Wiederaufnahme ein. Weiterleitung nach Aufgabenabschluss, Wartezeiten und Eskalation benötigen eine eigene Konfiguration und Prüfung.
 
 [Aktuelle Aufgabenkarten](../then/task/README.md) · [Exportschutz und offene Aufgaben](../export-cards-guide.md).
 
@@ -65,12 +65,12 @@ Verwenden Sie dieses Pattern, wenn Sie Folgendes benötigen:
 
 **Verwendete Workflow-Karten:**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT – Rechnungsbetrag prüfen
-2. tasks\_create – Freigabeaufgabe erstellen
-3. ACTION\_ASSIGN\_TO\_USER – Aufgabe dem Freigeber zuweisen
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS – Benachrichtigung senden
-5. CONDITION\_TASK\_STATUS – Prüfen, ob die Aufgabe abgeschlossen ist
-6. ACTION\_APPROVE\_DOCUMENT – Nach Aufgabenabschluss freigeben
+1. condition\_docfield\_operator\_value (**Dokumentfeld**) – Rechnungsbetrag prüfen
+2. tasks\_create (**Aufgabe**) – Freigabeaufgabe erstellen
+3. doc\_user\_assign (**Zuweisung**) – Dokument dem Freigeber zuweisen
+4. action\_send\_email\_to\_groups (**E-Mail**) – Benachrichtigung senden
+5. Keine registrierte Karte (beispielhafte Bezeichnung: `CONDITION_TASK_STATUS`) – Prüfen, ob die Aufgabe abgeschlossen ist
+6. approve (**Dokument**) – Nach Aufgabenabschluss freigeben
 
 ***
 
@@ -78,9 +78,11 @@ Verwenden Sie dieses Pattern, wenn Sie Folgendes benötigen:
 
 ### Schritt 1: Betragsschwelle prüfen
 
-**Karte:** CONDITION\_DOC\_FIELD\_AMOUNT oder eine ähnliche Feldbedingung
+**Karte:** condition\_docfield\_operator\_value (**Dokumentfeld**) oder eine ähnliche Feldbedingung
 
 **Konfiguration für Pfad 1 (< 1.000 €):**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 Field: Total_Amount
@@ -91,6 +93,8 @@ Currency: EUR
 
 **Konfiguration für Pfad 2 (1.000–10.000 €):**
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 Field: Total_Amount
 Operator: IS BETWEEN
@@ -100,6 +104,8 @@ Currency: EUR
 ```
 
 **Konfiguration für Pfad 3 (> 10.000 €):**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 Field: Total_Amount
@@ -118,10 +124,10 @@ Currency: EUR
 
 **Karten:**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text (**Dokumentfeld**)
   * „Approval\_Type" = „AUTO" setzen
   * „Approval\_Reason“ = „Betrag unter Schwellenwert“ setzen
-* ACTION\_APPROVE\_DOCUMENT
+* approve (**Dokument**)
 
 **Ergebnis:** Dokument automatisch freigegeben, keine Aufgabe erstellt
 
@@ -129,7 +135,7 @@ Currency: EUR
 
 ### Schritt 2B: Freigabeaufgabe für die Führungskraft erstellen (1.000–10.000 €)
 
-**Karte:** tasks\_create (v4 empfohlen)
+**Karte:** tasks\_create (**Aufgabe**; v4 empfohlen)
 
 **Konfiguration:**
 
@@ -203,9 +209,13 @@ Currency: EUR
 
 ### Schritt 3: Aufgabe einem Benutzer/einer Gruppe zuweisen
 
-**Karte:** ACTION\_ASSIGN\_TO\_USER oder ACTION\_ASSIGN\_TO\_GROUP
+**Karte:** doc\_user\_assign (**Zuweisung**) oder doc\_group\_assign (**Zuweisung**)
+
+Beide Karten weisen das Dokument zu. Den Empfänger der Aufgabe selbst legen Sie in der Aufgabenkarte fest.
 
 **Option 1: Einem bestimmten Benutzer zuweisen**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 User: John.Smith@company.com
@@ -214,6 +224,8 @@ User Field: {{DOCUMENT_FIELD:Approving_Manager}}
 ```
 
 **Option 2: Einer Gruppe zuweisen**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 Group: Finance Managers
@@ -226,8 +238,10 @@ Assignment Mode: All (everyone in group gets task)
 
 **Option 3: Sequenzielle Zuweisung**
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
-Card: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+Card: action_assign_doc_to_user_sequential (Zuweisung)
 
 User 1: Finance_Manager
 User 2: Finance_Director (only if User 1 approves)
@@ -240,7 +254,7 @@ User 3: CFO (only if User 2 approves)
 
 ### Schritt 4: E-Mail-Benachrichtigung senden
 
-**Karte:** ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**Karte:** action\_send\_email\_to\_groups (**E-Mail**)
 
 **Konfiguration:**
 
@@ -272,9 +286,13 @@ User 3: CFO (only if User 2 approves)
 
 ### Schritt 5: Aufgabenstatus verfolgen
 
-**Karte:** CONDITION\_TASK\_STATUS oder ein ähnlicher Aufgabenstatus-Prüfer
+**Karte:** Keine. Für den Aufgabenstatus gibt es keine registrierte Bedingungskarte; `CONDITION_TASK_STATUS` ist eine beispielhafte Bezeichnung. Eine Weiterleitung, die vom Abschluss der Aufgabe abhängt, muss separat konfiguriert und geprüft werden.
+
+Die folgende Konfiguration, die Statuswerte und die Logik veranschaulichen nur das beabsichtigte Verhalten. Sie sind keine Einstellungen einer auswählbaren Karte.
 
 **Konfiguration:**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 Task ID: {{CREATED_TASK_ID}}
@@ -293,6 +311,8 @@ Status Check: IS COMPLETED
 * OVERDUE – Aufgabe überfällig
 
 **Logik:**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 IF TASK_STATUS = COMPLETED AND TASK_RESULT = APPROVED:
@@ -319,26 +339,32 @@ IF TASK_STATUS = OVERDUE:
 
 **Szenario A: Aufgabe freigegeben**
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 1. Set field "Approval_Status" = "APPROVED"
 2. Set field "Approved_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Approval_Date" = {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (Dokument)
 5. Export document (if configured)
 ```
 
 **Szenario B: Aufgabe abgelehnt**
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 1. Set field "Approval_Status" = "REJECTED"
 2. Set field "Rejected_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Rejection_Reason" = {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (Dokument)
 5. Send rejection notification to supplier
 6. Create "Correction Needed" task
 ```
 
 **Szenario C: Aufgabe überfällig**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 1. Set field "Task_Status" = "OVERDUE"
@@ -351,6 +377,8 @@ IF TASK_STATUS = OVERDUE:
 ***
 
 ## Vollständiges Workflow-Diagramm
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 INVOICE ARRIVES
@@ -518,6 +546,8 @@ INVOICE ARRIVES
 
 **Verwendung:** Rechnungen müssen mehrere Freigeber nacheinander durchlaufen
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 Level 1: Accounts Clerk (verify data)
   → IF APPROVED:
@@ -529,6 +559,8 @@ Level 1: Accounts Clerk (verify data)
 ```
 
 **Umsetzung:**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 1. Create Task 1 for Clerk
@@ -549,6 +581,8 @@ Level 1: Accounts Clerk (verify data)
 
 **Verwendung:** Mehrere Personen müssen gleichzeitig freigeben
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 Send to ALL approvers at once:
 - Finance Manager
@@ -559,6 +593,8 @@ Document approved only when ALL approve
 ```
 
 **Umsetzung:**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 1. Create 3 tasks simultaneously
@@ -576,6 +612,8 @@ Document approved only when ALL approve
 
 **Verwendung:** Unterschiedliche Aufgaben anhand von Bedingungen erstellen
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 IF Supplier = "New":
   → Create "New Supplier Review" task
@@ -592,6 +630,8 @@ ELSE:
 ### Pattern 4: Fristbasierte Eskalation
 
 **Verwendung:** Automatisch eskalieren, wenn die Aufgabe nicht rechtzeitig abgeschlossen wird
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 Day 0: Create task for User A (3-day deadline)
@@ -615,6 +655,8 @@ Day 5: IF still not completed:
 
 **Lösung:**
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 1. Check user status with CONDITION_USER_IS_ISNOT
 2. IF User = INACTIVE:
@@ -632,6 +674,8 @@ Day 5: IF still not completed:
 
 **Lösung:**
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 1. Check task creation status
 2. IF Failed:
@@ -648,6 +692,8 @@ Day 5: IF still not completed:
 **Problem:** Benutzer schließt die Aufgabe nicht fristgerecht ab
 
 **Lösung:**
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 1. Monitor task deadline
@@ -687,6 +733,8 @@ Day 5: IF still not completed:
 
 **Szenario:** Rechnung stimmt nicht mit der Bestellung überein, Prüfung nötig
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 1. PO Matching fails (price variance > 5%)
 2. Create Task: "Review PO Mismatch"
@@ -705,6 +753,8 @@ Day 5: IF still not completed:
 
 **Szenario:** Rechnung eines neuen Lieferanten benötigt eine besondere Freigabe
 
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
+
 ```
 1. Check if supplier is new (< 6 months old)
 2. IF New:
@@ -722,6 +772,8 @@ Day 5: IF still not completed:
 ### Beispiel 3: Monatsabschluss-Verarbeitung
 
 **Szenario:** Rechnungen zum Monatsende benötigen dringende Verarbeitung
+
+**Schematisch:** Nur zur Veranschaulichung; nicht als ausführbaren Workflow importieren.
 
 ```
 1. Check if document date in last 3 days of month
@@ -784,9 +836,9 @@ Day 5: IF still not completed:
 ### Verwandte Karten
 
 * **tasks\_create** – [Leitfaden Aufgabenzuweisung](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** – [Zuweisungs-Leitfaden](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** – [E-Mail-Leitfaden](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** – [Leitfaden Bedingungskarten](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** – [Zuweisungs-Leitfaden](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** – [E-Mail-Leitfaden](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** – [Leitfaden Bedingungskarten](../condition-cards-complete-guide.md)
 
 ### Nächste Schritte
 

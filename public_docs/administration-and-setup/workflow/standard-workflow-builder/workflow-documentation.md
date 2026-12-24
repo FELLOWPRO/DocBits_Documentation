@@ -22,7 +22,7 @@ E: **Il tipo di documento è:** Fattura
 
 Then: **Assign document to:** Revisore delle fatture
 
-![](<../../../.gitbook/assets/3 (1).png>)
+![Riga del documento di una fattura di esempio con stato «Ready for validation», assegnata a un utente di prova](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2: Scheda logica**
 
@@ -32,7 +32,7 @@ E: **Il tipo di documento è:** Nota di consegna
 
 Then: **Assign document to:** Revisore delle consegne
 
-![](<../../../.gitbook/assets/4 (1).png>)
+![Riga del documento di una nota di consegna di esempio con stato «Ready for validation», assegnata a un utente di prova](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3: Scheda logica**
 
@@ -42,7 +42,7 @@ Then: **Assign document to:** Revisore delle consegne
 
 **Then:** **Assign document to:** Revisore degli ordini
 
-![](<../../../.gitbook/assets/5 (1).png>)
+![Riga del documento di una conferma d’ordine di esempio con stato «Ready for validation», assegnata a un utente di prova](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 È inoltre possibile, se il documento non è assegnato a una singola persona, assegnarlo fin dall'inizio a un dipendente specifico.
 
@@ -60,7 +60,7 @@ Per avere una visione più semplice di cosa debba accadere a un documento, puoi 
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-it.png" alt="Bozza non salvata di un workflow di modifica dello stato."><figcaption><p>Bozza non salvata di un workflow di modifica dello stato.</p></figcaption></figure>
 
-![](<../../../.gitbook/assets/8 (1).png>)
+![Riga del documento di una nota di consegna di esempio con stato «Pending Approval», assegnata a un utente di prova](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5: Scheda logica**
 
@@ -72,7 +72,7 @@ Quindi: **Cambia stato in:** In attesa di seconda approvazione
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Workflow Test 5 Invoice Approval Status"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/10 (1).png>)
+![Riga del documento di una fattura di esempio con stato «Pending second approval», assegnata a un utente di prova](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 Se una fattura o un altro documento supera un determinato importo totale che richiede una revisione e un'approvazione preventive, questi documenti possono essere assegnati immediatamente alla persona giusta.
 
@@ -88,7 +88,7 @@ Then: **Assign document to:** Responsabile delle approvazioni
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Workflow Test 6 Total Amount Assign"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/13 (1).png>)
+![Elenco documenti: una fattura di esempio con stato «Ready for validation», assegnata a un utente di prova, sopra una seconda fattura con stato «Pending Approval»](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 È inoltre possibile inserire lo stato nel workflow, in modo che la persona assegnata possa vedere immediatamente in quale stato si trova il documento e cosa dovrà accadere successivamente.
 
@@ -104,7 +104,7 @@ Then: **Assign document to:** Responsabile delle approvazioni
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-it.png" alt="Azione di modifica dello stato in una bozza di workflow."><figcaption><p>Azione di modifica dello stato in una bozza di workflow.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Riga del documento di una fattura di esempio con stato «Pending Approval», assegnata a un utente di prova"><figcaption></figcaption></figure>
 
 Ad esempio, se in un documento mancano informazioni specifiche o importanti, ma necessarie e che devono essere incluse per l'ulteriore elaborazione, puoi configurare il workflow in modo che questi documenti vengano immediatamente inoltrati all'acquirente e a un sostituto (rimpiazzo).
 

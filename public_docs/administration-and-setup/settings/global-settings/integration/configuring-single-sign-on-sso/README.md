@@ -8,6 +8,10 @@ U hebt beheerderstoegang nodig tot DocBits en tot uw identiteitsprovider. Alleen
 Houd een bestaande beheerdersaanmelding beschikbaar totdat een testgebruiker zich succesvol via SSO heeft aangemeld. Een onjuiste configuratie kan verhinderen dat gebruikers zich kunnen aanmelden.
 {% endhint %}
 
+{% hint style="success" %}
+**Aanbevolen:** laat u begeleiden door de assistent. Die toont elke waarde, controleert het bestand van de provider, wacht op een testaanmelding en helpt u de aanmelding te beveiligen: [SSO instellen met de Instellingenassistent](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Kies uw identiteitsprovider
 
 | Uw identiteitsprovider | Handleiding |
@@ -36,6 +40,7 @@ Meld u als beheerder aan bij DocBits en open **Settings → System & Administrat
 ## Aanbevelingen
 
 * **Houd een werkende beheerdersaanmelding beschikbaar** terwijl u SSO configureert en test, en test met één toegewezen gebruiker voordat u iedereen overzet.
+* **Beperk gebruikers tot SSO** zodra het werkt, als ze geen DocBits-wachtwoord meer mogen gebruiken. Zie [Aanmelden alleen via SSO](../../company-information/sso-only-sign-in.md).
 * **Let op de vervaldatum van certificaat en metadata** bij uw identiteitsprovider. Exporteer na vernieuwing van het certificaat de nieuwe metadata en importeer die opnieuw onder Identity Service Provider Settings.
 * **Behandel certificaten en metadata als vertrouwelijk** en bewaar ze op een plek die alleen beheerders kunnen bereiken.
 * **Leg wijzigingen vast** aan de SSO-instellingen (wie, wanneer, welk metadatabestand), zodat u zo nodig kunt terugkeren naar de vorige configuratie.

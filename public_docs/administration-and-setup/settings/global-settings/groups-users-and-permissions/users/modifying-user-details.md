@@ -16,6 +16,7 @@ Gebruik deze pagina om de gegevens of rechten van een gebruiker te wijzigen, een
    | **E-Mail** | Alleen-lezen. Het e-mailadres kan niet worden gewijzigd. |
    | **Password** en **Confirm Password** | Optioneel. Vul ze alleen in als u een nieuw wachtwoord voor de gebruiker wilt instellen. Het wachtwoord moet minimaal 8 tekens bevatten, met een kleine letter, een hoofdletter, een cijfer en een speciaal teken; het venster toont welke regels zijn vervuld en waarschuwt als de twee invoeren niet overeenkomen. Een hier ingesteld nieuw wachtwoord beëindigt de huidige sessies van de gebruiker. |
    | **Account Active** | Schakel het uit om de gebruiker te blokkeren zonder het account te verwijderen. |
+   | **Aanmelden is alleen mogelijk via SSO.** | Beperkt de gebruiker tot uw identiteitsprovider en schakelt de aanmelding met wachtwoord uit. Zie [Aanmelden alleen via SSO](../../company-information/sso-only-sign-in.md). |
    | **Admin** | Geeft beheerdersrechten: toegang tot alle instellingen en het gebruikersbeheer. Als u **System Admin** aanvinkt, wordt dit automatisch ingesteld. |
    | **System Admin** | Het enige account dat DocBits voor automatische acties gebruikt. Heeft de organisatie er al een, dan weigert DocBits een tweede. U kunt dit voor uw eigen account niet wijzigen. Zie [Admin- en System Admin-rollen](admin-privileges.md#admin-vs-system-admin). |
 

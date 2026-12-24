@@ -21,6 +21,7 @@ De kleur van de interface (App-kleur) en het abonnementsplan maken **geen** deel
 | E-maildomeinen | Welke aanmeldingen automatisch aan deze organisatie worden toegewezen | hieronder |
 | Releasekanaal | Alleen hotfixes (Vesta) of nieuwe functies na elke release (Nova) | hieronder |
 | Tweefactorauthenticatie | Een tweede aanmeldfactor vereisen voor alle leden | [Twee-factor-authenticatie (Admin)](two-factor-authentication.md) |
+| Aanmelden alleen via SSO | Nieuwe SSO-gebruikers beperken tot single sign-on | [Aanmelden alleen via SSO](sso-only-sign-in.md) |
 | Assistenten | Schakelaars voor de instellingenassistent, de validatieassistent en de voice-over bij uitlegvideo's | [Instellingenassistent](../../settings-assistant/README.md) |
 
 ## Bedrijfsinformatie

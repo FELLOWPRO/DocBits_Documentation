@@ -189,7 +189,7 @@ Una domanda può contenere fino a 4000 caratteri, una conversazione conserva gli
 ## Pagine correlate
 
 * [Settings Assistant](README.md)
-* [Dashboard di analisi](../../analytics-dashboard.md)
+* [Dashboard di analisi](../../analytics-dashboard/README.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
 
 **Come verifico una proposta di modifica?** · [Gestione e consegna](../../../practice/50-cases.md#set-9) · [Amministratore dell’organizzazione · modificare l’estrazione dei codici QR](../../../practice/50-cases.md#chat-5)

@@ -35,7 +35,7 @@ DocBits riformatta subito la tabella, solo per questo documento. Se la colonna s
 | **Vai alla vista di estrazione della tabella** | Apre l'addestramento classico della tabella. Se il documento ha una tabella AI, DocBits avvisa: *La tabella è già stata estratta dall'intelligenza artificiale. Volete allenarvi manualmente? In futuro la tabella AI non verrà estratta per questo fornitore.* |
 | **Aggiungere colonne mappate vuote** | Apre **Impostazioni delle colonne** per aggiungere le colonne configurate che l'AI non ha compilato, così puoi digitare i valori a mano. |
 | **Mostra le colonne non mappate** / **Nascondere le colonne non mappate** | Mostra o nasconde le colonne restituite dall'AI che non sono mappate a una colonna configurata. Per impostazione predefinita sono nascoste. Questo modifica solo la vista di questo documento. |
-| **Estrazione della tabella dei blocchi per questo fornitore** | Disattiva l'estrazione della tabella per il fornitore. |
+| **Estrazione della tabella dei blocchi per questo fornitore** | Disattiva l'estrazione della tabella per questo layout, non per il nome del fornitore. Il blocco vale per tutti i documenti dello stesso tipo di documento della tua organizzazione che DocBits assegna a questo layout, compresi quelli di altri fornitori. |
 | **Cancellare la tabella** | Svuota la tabella nell'editor. |
 | **Aggiungere una nuova colonna alla tabella** | Aggiunge una colonna personalizzata. Solo amministratori. |
 | **Aggiungere una nuova riga di tabella** | Aggiunge una riga vuota. |

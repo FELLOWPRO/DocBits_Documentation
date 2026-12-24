@@ -2,7 +2,7 @@
 
 **Gestione Regole** definisce che cosa fa DocBits quando una fattura non corrisponde al proprio ordine di acquisto (PO): ad esempio quando quantità, prezzo unitario, costi aggiuntivi o imposte differiscono. Un set di regole descrive, per ogni tipo di differenza, se i valori della fattura vengono accettati, se vengono usati invece i valori del PO e come una differenza residua viene trasmessa nell'esportazione (ad esempio come costo di riga o come nota di debito/credito).
 
-Usalo quando esporti verso un ERP e il tuo processo richiede una gestione definita degli scostamenti rispetto al PO. I set di regole vengono modificati dagli amministratori, di solito insieme a chi è responsabile della mappatura di esportazione verso l'ERP. Un set di regole è un file TOML: può essere selezionato come file di mappatura di un'esportazione M3 (vedi [Esportazione](../export.md), opzione **Select TOML**), quindi guida anche ciò che viene inviato all'ERP.
+Usalo quando esporti verso un ERP e il tuo processo richiede una gestione definita degli scostamenti rispetto al PO. I set di regole vengono modificati dagli amministratori, di solito insieme a chi è responsabile della mappatura di esportazione verso l'ERP. Un set di regole è un file TOML: può essere selezionato come file di mappatura di un'esportazione M3 (vedi [Esportazione](../export/README.md), opzione **Select TOML**), quindi guida anche ciò che viene inviato all'ERP.
 
 ## Dove si trova
 

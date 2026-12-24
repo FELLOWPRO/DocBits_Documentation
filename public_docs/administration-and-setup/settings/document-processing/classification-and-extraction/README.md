@@ -105,18 +105,18 @@ Solo uno dei due interruttori può essere attivo alla volta; abilitarne uno disa
 * Il tipo di documento ha delle **colonne di tabella** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Senza colonne non c'è nulla in cui estrarre.
 * **Table Extraction** o **AI Table Extraction** è attivata qui sotto, per l'intera organizzazione.
 * Il documento ha testo leggibile: l'OCR è stato eseguito oppure si usa l'E-Text per i PDF nativi digitali ([OCR Settings](../ocr-settings.md)).
-* Addestramento e modelli AI sono **per fornitore**. Una tabella addestrata vale solo per i documenti del fornitore su cui è stata addestrata.
+* Addestramento e sostituzioni del modello AI valgono **per layout**, non per nome del fornitore. Una tabella addestrata vale per tutti i documenti che DocBits assegna a questo layout. Di solito provengono da un solo fornitore, ma possono provenire anche da un altro fornitore con un layout molto simile.
 {% endhint %}
 
-Puoi estrarre tabelle dai documenti abilitando **Table Extraction** oppure **AI Table Extraction**. Una tabella addestrata (basata sull'AI o manuale) è sempre collegata a un fornitore specifico.
+Puoi estrarre tabelle dai documenti abilitando **Table Extraction** oppure **AI Table Extraction**. Una tabella addestrata (basata sull'AI o manuale) è sempre collegata a un layout riconosciuto.
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controlli di estrazione per l'estrazione delle tabelle con regole e con AI, vision mode, estrazione strutturata, campi nascosti e selettore del modello AI"><figcaption><p><em>Immagine · inglese</em> — Il selettore del livello di estrazione si trova in General → Extraction.</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
-**Table Extraction:** attiva l'estrazione delle tabelle basata su regole. Le tabelle vengono addestrate per fornitore nella schermata di convalida (*Go to table extraction view*).\
+**Table Extraction:** attiva l'estrazione delle tabelle basata su regole. Le tabelle vengono addestrate per layout nella schermata di convalida (*Go to table extraction view*).\
 Maggiori informazioni sull'addestramento [qui](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** usa l'AI per estrarre la tabella di qualsiasi fornitore senza addestramento. Se i risultati per un fornitore non sono abbastanza accurati, addestra la tabella di quel fornitore; le regole salvate hanno quindi la precedenza sull'AI per quel fornitore.
+**AI Table Extraction:** usa l'AI per estrarre la tabella di qualsiasi fornitore senza addestramento. Se i risultati per un layout non sono abbastanza accurati, addestra la tabella su un documento con questo layout; le regole salvate hanno quindi la precedenza sull'AI per questo layout.
 
 **Use Table Extraction Vision (AI):** scegli l'input per l'estrazione delle tabelle con AI da un menu a discesa a quattro modalità. È una selezione di modalità, non un interruttore separato acceso/spento. La modifica della modalità selezionata salva subito l'impostazione:
 
@@ -155,10 +155,12 @@ Questa impostazione è spiegata in dettaglio [qui](ai-model.md).
 L'elaborazione della tabella dipende dalle regole e dalle impostazioni salvate nel contesto del fornitore o del template pertinente:
 
 * **Regole salvate** (addestramento della tabella): posizione della tabella e mappatura delle sue colonne sul layout di quel fornitore.
-* **Tag della tabella AI e regole di formattazione**: i suggerimenti che l'utente ha salvato per la tabella AI di quel fornitore.
+* **Tag della tabella AI e regole di formattazione**: i suggerimenti che l'utente ha salvato per la tabella AI di quel layout.
 * **Modello AI specifico del template:** la selezione effettuata nella schermata di convalida viene salvata per organizzazione e template di estrazione corrente. Non cambia automaticamente ogni template dello stesso fornitore. Senza una sostituzione si usa l'impostazione dell'organizzazione applicabile.
 
-Quindi il fornitore A con regole salvate mostra una tabella deterministica nella scheda *Extracted table* della schermata di convalida, mentre il fornitore B senza regole riceve la *AI Extracted table*. Per far comportare il fornitore B come A, addestra una volta la tabella di B. Per reimpostare un fornitore, elimina le sue regole nella schermata di convalida oppure reimposta i suoi dati di addestramento nella tabella di AI Model.
+Quindi il fornitore A con regole salvate mostra una tabella deterministica nella scheda *Extracted table* della schermata di convalida, mentre il fornitore B senza regole riceve la *AI Extracted table*. Per far comportare il fornitore B come A, addestra una volta la tabella di B. Per reimpostare un fornitore, elimina le sue regole nella schermata di convalida oppure reimposta i suoi dati di addestramento nella tabella di AI Model. Questo presuppone che DocBits assegni A e B a layout diversi: se entrambi condividono un layout, condividono anche le regole salvate e la loro eliminazione riguarda entrambi.
+
+<a id="preference-keys"></a>
 
 #### Chiavi delle preferenze
 

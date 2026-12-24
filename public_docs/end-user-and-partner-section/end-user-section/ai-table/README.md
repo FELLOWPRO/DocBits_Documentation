@@ -19,7 +19,7 @@ Use AI Table to review extracted line items, correct columns and save suitable i
 * Check readable text or the selected Vision input. Saved classic table rules can still determine the effective table path; check [which extraction path was actually used](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Individual columns have their own three-state Use AI selection. Check the effective source and supplier rules as well as this selection; enabling Structured Output does not replace every rule-based table.
 
-Which AI tier reads the table (Fast, Full, Nexus) is set per organization and can be overridden per supplier, see [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Which AI tier reads the table (Fast, Full, Nexus) is set per organization and can be overridden per layout, see [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## The AI table at a glance
 

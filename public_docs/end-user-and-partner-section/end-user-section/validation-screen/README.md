@@ -86,9 +86,7 @@ Fields with a configured lookup can search supplier, purchase-order or other mas
 
 A read-only field does not offer the lookup control. Read-only can come from a locked document, your field permissions, or the field configuration itself. Such a field keeps the value that a rule or the layout writes to it, so check that value instead of looking it up again.
 
-<a id="review-line-items"></a>
-
-## Review line items in the extracted table
+## Review line items in the extracted table <a id="review-line-items"></a>
 
 The table on the validation screen shows the line items that DocBits read from the document. Compare rows, descriptions, quantities, prices and amounts with the original.
 
@@ -124,7 +122,7 @@ These edits correct the current document; save it to keep them. Reusable table t
 
 ### Symbols in the table
 
-* **Red exclamation mark in a cell:** the value fails a check. Hover over it to read the message.
+* **Red exclamation mark in a cell or at the start of a row:** a value or the row fails a check. Hover over it to read the message.
 * **Green check mark or warning triangle in a cell:** the lookup did or did not find a matching master-data record.
 * **Small symbol next to a column name in the AI table:** shows how the AI matched the column. You only see it if you have access to analytics.
 * **Training applied** or **No training applied** below the AI table: tells you whether the last run used a saved training.
@@ -164,9 +162,9 @@ Hover over a toolbar icon to read its label. Some tools are available only for c
 
 ## More options and administrator settings
 
-For invoices, **More options → Document Flow** opens the processing flow. Depending on access and configuration, the menu can also contain document splitting, a layout-template shortcut and supplier extraction preferences.
+For invoices, **More options → Document Flow** opens the processing flow. Depending on access and configuration, the menu can also contain document splitting, a layout-template shortcut and extraction settings for the layout of this document.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** and **AI Model** are supplier extraction settings, not ordinary field corrections. Only authorized administrators can change them. Follow the restart confirmation when a change requires reprocessing. A layout template configures the validation form; it does not edit the invoice's printed layout. See [Supplier-Specific AI Model](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** and **AI Model** are extraction settings for the layout that DocBits recognized for this document, not ordinary field corrections. Only authorized administrators can change them. Follow the restart confirmation when a change requires reprocessing. A layout template configures the validation form; it does not edit the invoice's printed layout. See [Supplier-Specific AI Model](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## If you cannot edit or continue
 

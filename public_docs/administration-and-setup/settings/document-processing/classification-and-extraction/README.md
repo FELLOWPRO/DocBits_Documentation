@@ -170,21 +170,21 @@ Every toggle in this section is stored as an organization preference. Use the ke
 | AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | Organization |
 | Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; when unset, the legacy preference determines the mode | empty, resolves to `off` (see notes) | Organization |
 | Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; effectively means `vision` | `false` | Organization |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | `false` | Organization; override per layout |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | environment default (see notes) | Organization; override per layout |
 | Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | Organization |
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | Organization |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | Organization |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | Organization |
-| AI Model | `AI_MODEL` | tier name: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (set through the AI Model selector; the stored technical values are managed by DocBits) | Fast | Organization; override per layout |
+| AI Model | `AI_MODEL` | tier name: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (set through the AI Model selector; the stored technical values are managed by DocBits) | environment default (see notes) | Organization; override per layout |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | version string | – | Organization |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | Organization |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | Organization; override per layout |
 
 Notes:
 
-* Boolean preferences are stored as the strings `true` / `false`. An unset key uses the default for that setting; the UI shows **Extract hidden fields** as on when unset. Do not assume every absent key means false. For most of these keys, DocBits converts `1` or `0` to `true` / `false`. It does not do this for `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` and `CHARGES_TABLE_EXTRACTION`: these three are stored exactly as sent. Always send `true` or `false`.
+* Boolean preferences are stored as the strings `true` / `false`. An unset key uses the default for that setting; the UI shows **Extract hidden fields** as on when unset. Do not assume every absent key means false. For most of these keys, DocBits converts `1` or `0` to `true` / `false`. It does not do this for every key: `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` and `CHARGES_TABLE_EXTRACTION`, for example, are stored exactly as sent. Always send `true` or `false`.
 * `RESTRICT_TO_PAGES`: as long as your organization has not saved its own value, the default of `150` pages applies. A saved empty value or `0` means all pages.
-* `AI_MODEL` unset means **Fast**.
+* `AI_MODEL` and `USE_STRUCTURED_EXTRACTION` have no fixed default: as long as your organization has not saved its own value, the default of your DocBits environment applies. The settings page shows the value in effect. For a new layout without saved table rules, DocBits can switch structured extraction on automatically and save that for the layout, see [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * `TABLE_EXTRACTION_VISION_MODE` unset is resolved from the legacy `TABLE_EXTRACTION_USE_VISION` switch: `true` resolves to `vision`, anything else to `off`.
 * Changing a key takes effect for documents processed afterwards. Restart a document to re-extract it with the new setting.
 * `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` and `USE_ETEXT_IF_AVAILABLE` can be overridden for a single layout: an admin opens a document with this layout on the validation screen and changes the setting under **More options**. The override then takes precedence over the organization preference, and the document restarts. See [Supplier-Specific AI Model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) and [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

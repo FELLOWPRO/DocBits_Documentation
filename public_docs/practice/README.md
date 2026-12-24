@@ -74,6 +74,6 @@
 
 对于两级审批，按成本中心检查接收人及顺序。若缺少分配关系，请记录上报过程并停止导出。 [配置和测试发票审批](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[使用决策表的两步审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/fe13bd32715ad751/index.html?v=short-workflow-two-step)
+[使用决策表的两步审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/zh/index.html?v=short-workflow-two-step)
 
 没有找到答案？请在支持工单中注明搜索词、页面、语言和预期结果。请从截图中移除客户数据和登录凭据。 [创建工单](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

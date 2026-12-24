@@ -49,7 +49,7 @@
 
 [工作流练习包](../administration-and-setup/workflow/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-短视频 · [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/fe13bd32715ad751/index.html?v=short-workflow-validate) · [字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.vtt)
+短视频 · [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/zh/index.html?v=short-workflow-validate) · [字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.vtt)
 
 * `00:00` · 验证检查 Workflow 的结构
 * `00:14` · 点击消息找到卡片

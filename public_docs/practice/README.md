@@ -74,6 +74,6 @@ If delegation is available, test before, during and after the absence. [Approval
 
 For two stages, verify recipients by cost centre and their order. If a mapping is missing, record the escalation and stop the export. [Configure and test invoice approvals](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Two-step approval with decision tables](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=short-workflow-two-step)
+[Two-step approval with decision tables](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/en/index.html?v=short-workflow-two-step)
 
 No results? Include the search term, page, language and expected result in a support ticket. Remove customer data and credentials from screenshots. [Create a ticket](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

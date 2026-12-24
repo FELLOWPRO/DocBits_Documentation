@@ -49,7 +49,7 @@ Validate the structure before testing the business logic. Each JSON case varies 
 
 [Workflow training kit](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Short video · [Validate a workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=short-workflow-validate) · [Captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.vtt)
+Short video · [Validate a workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/en/index.html?v=short-workflow-validate) · [Captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.vtt)
 
 * `00:00` · Validate checks how the workflow is built
 * `00:16` · Click a message to find the card

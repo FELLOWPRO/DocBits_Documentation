@@ -25,10 +25,9 @@ Avec DocBits MCP, un assistant peut, en votre nom :
 
 - **Trouver et lire des documents** — lister, rechercher (texte intégral et par champs), ouvrir un document, lire son statut, ses journaux, ses images de page et son aperçu d'export
 - **Travailler sur les données extraites** — lire les champs et tableaux extraits, corriger des valeurs de champs, extraire des tableaux avec l'IA, valider, approuver et exporter vers votre ERP
-- **Interroger le tableau de bord** — exécuter des requêtes de tableau de bord en langage naturel, comparer les modes de recherche et inspecter les capacités de recherche
+- **Interroger le tableau de bord** — exécuter des requêtes de tableau de bord en langage naturel et inspecter les capacités de recherche
 - **Obtenir des analyses** — synthèses de direction, taux de réussite, tendances de volume, types de documents les plus fréquents et détail des tâches en attente
 - **Gérer les factures électroniques (eDocs)** — lister les types de documents électroniques, tester et vérifier les e-documents, gérer les attributs d'extraction personnalisés
-- **Gérer les données de référence** — créer ou mettre à jour les données de référence fournisseurs, déclencher des recherches de fournisseurs, importer des BOD de factures fournisseurs, maintenir les mappages des conditions de paiement et des remises
 - **Lire et modifier la configuration** — préférences de l'organisation, types de documents, paramètres de champs, utilisateurs et cache
 - **Vérifier l'état de santé** — santé de l'API et de Celery, utilisateur courant et informations sur l'API
 
@@ -36,126 +35,158 @@ Avec DocBits MCP, un assistant peut, en votre nom :
 
 DocBits MCP regroupe bien plus d'une centaine d'outils dans les catégories ci-dessous (le nombre exact augmente à chaque version ; votre assistant liste l'ensemble actuel). La plupart reflètent des points de terminaison REST DocBits existants ; consultez la [Référence de l'API](../../README.md) pour le détail des requêtes et des réponses. Un assistant choisit automatiquement l'outil adapté à partir de votre demande ; les tableaux constituent une carte de ce qui est disponible.
 
+**Effet** indique si un outil lit seulement des données (*Lecture*) ou peut modifier quelque chose (*Écriture*). Les outils d'écriture modifient des documents, des paramètres ou des règles de votre organisation, ou lancent un traitement. **Paramètres principaux** cite les paramètres les plus importants ; `*` signale un paramètre obligatoire.
+
 ### Documents et traitement
 
-| Outil | Description |
-|------|-------------|
-| `list_documents` | Lister les documents de l'organisation (filtrable) |
-| `get_document` / `get_document_by_name` | Ouvrir un document par ID ou par nom de fichier |
-| `upload_document` | Charger un nouveau document à traiter |
-| `get_document_status` | Statut actuel d'un document dans le pipeline |
-| `get_document_logs` | Entrées du journal de traitement d'un document |
-| `query_org_logs` | Parcourir page par page les journaux de service de l'organisation |
-| `restart_document` | Relancer le pipeline de traitement |
-| `delete_document` | Supprimer un document |
-| `get_pending_documents_count` | Nombre de documents en attente de validation |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `list_documents` | Lister les documents de l'organisation (filtrable) | Lecture | `limit`, `skip` |
+| `get_document`<br>`get_document_by_name` | Ouvrir un document par ID ou par nom de fichier | Lecture<br>Lecture | `doc_id`\*<br>`name`\* |
+| `upload_document` | Charger un nouveau document à traiter | Écriture | `file_content_base64`, `file_name`, `doc_type`, `source` |
+| `get_document_status` | Statut actuel d'un document dans le pipeline | Lecture | `doc_id`\* |
+| `get_document_logs` | Entrées du journal de traitement d'un document | Lecture | `doc_id`\*, `hours`, `services`, `log_level`, `limit` |
+| `query_org_logs` | Parcourir page par page les journaux de service de l'organisation | Lecture | `page` |
+| `restart_document` | Relancer le pipeline de traitement | Écriture | `doc_id`\* |
+| `delete_document` | Supprimer un document | Écriture | `doc_id`\* |
+| `get_pending_documents_count` | Nombre de documents en attente de validation | Lecture | – |
 
 ### Extraction et validation
 
-| Outil | Description |
-|------|-------------|
-| `get_extracted_fields` / `get_document_fields` | Lire les champs d'en-tête extraits |
-| `get_extracted_tables` | Lire les tableaux de lignes extraits |
-| `get_document_for_validation` / `get_next_document` | Ouvrir un document comme le fait l'écran de validation ; récupérer le suivant dans la file |
-| `get_page_image` | Image de page pour les contrôles visuels |
-| `update_document_fields` | Corriger ou définir des valeurs de champs |
-| `validate_document` | Exécuter les règles de validation des champs |
-| `approve_document` | Approuver un document validé |
-| `validate_and_export` | Valider puis exporter vers l'ERP |
-| `get_export_preview` | Prévisualiser la charge utile de l'export avant l'envoi |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `get_extracted_fields`<br>`get_document_fields` | Lire les champs d'en-tête extraits | Lecture<br>Lecture | `doc_id`\*<br>`doc_id`\* |
+| `get_document_for_validation`<br>`get_next_document` | Ouvrir un document comme le fait l'écran de validation ; récupérer le suivant dans la file | Lecture<br>Lecture | `doc_id`\*<br>`current_doc_id`\*, `status`, `doc_type` |
+| `get_page_image` | Image de page pour les contrôles visuels | Lecture | `doc_id`\*, `page` |
+| `update_document_fields` | Corriger ou définir des valeurs de champs | Écriture | `doc_id`\*, `fields`\*, `tables` |
+| `validate_document` | Exécuter les règles de validation des champs | Écriture | `doc_id`\* |
+| `approve_document` | Approuver un document validé | Écriture | `doc_id`\*, `notes` |
+| `validate_and_export` | Valider puis exporter vers l'ERP | Écriture | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
+| `get_export_preview` | Prévisualiser la charge utile de l'export avant l'envoi | Lecture | `doc_id`\* |
 
 ### Extraction de tableaux
 
 Tout ce que l'écran de validation et les paramètres des colonnes de tableau permettent de faire avec les tableaux de lignes. Les outils de configuration modifient les types de documents de l'organisation ; les outils d'extraction et de correction travaillent sur un seul document ; les outils de règles enregistrent ce que DocBits a appris pour un fournisseur.
 
-| Outil | Description |
-|------|-------------|
-| `list_tables` / `get_table_config` | Tableaux et colonnes d'un type de document, avec les indicateurs Required / Read Only / Hidden / Use AI |
-| `create_table` | Ajouter un second tableau de lignes à un type de document |
-| `add_table_column` / `delete_table_column` | Ajouter une colonne de tableau ou la supprimer (suppression logique) |
-| `set_ai_table_config` | Activer l'extraction de tableaux par IA, la vision et le mode structuré pour l'organisation |
-| `extract_table_ai` | Exécuter l'extraction de tableau par IA sur un document (texte ou vision) |
-| `extract_table_only` | Extraire le tableau sans toucher aux champs d'en-tête (règles ou IA) |
-| `extract_table_nonai` | Extraction par règles à partir de coordonnées que vous transmettez, première étape d'un entraînement de tableau via l'API |
-| `apply_ai_table_formatting` / `apply_table_feedback` | Remettre en forme un tableau IA : masquer des colonnes, remapper, appliquer le retour d'un utilisateur |
-| `remap_table_columns` | Changer quelle colonne extraite alimente quelle colonne configurée |
-| `save_table_rules` / `save_table_training_rules` | Enregistrer les règles de coordonnées ou les règles de mise en forme IA pour le fournisseur, afin que le document suivant soit extrait de la même manière |
-| `delete_table_training_rules` | Supprimer les règles enregistrées d'un fournisseur ; le document suivant revient à l'IA |
-| `get_table_extraction_report` / `list_table_report_suppliers` | Rapport par fournisseur sur la manière dont les tableaux sont extraits (règles, IA, modèle), avec un aperçu |
-| `compare_table_extraction_models` | Extraire le même document avec deux niveaux d'IA et comparer les tableaux |
+#### Configuration
+
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `list_tables` | Tous les tableaux de lignes de l'organisation, y compris les tableaux par défaut hérités | Lecture | – |
+| `get_table_config` | Colonnes d'un type de document, avec les indicateurs Required / Read Only / Hidden / Use AI | Lecture | `doc_type`\* |
+| `create_table` | Ajouter un second tableau de lignes à un type de document | Écriture | `doc_type_name`\*, `table_name`\* |
+| `delete_table` | Retirer un tableau de lignes et ses colonnes d'un type de document ; les tableaux par défaut ne peuvent pas être supprimés | Écriture | `table_id`\* |
+| `add_table_column` | Ajouter une colonne à un tableau | Écriture | `table_name`\*, `column_name`\*, `title`\*, `column_type`, `is_required`, `is_hidden` |
+| `delete_table_column` | Retirer une colonne d'un tableau | Écriture | `column_id`\* |
+| `set_ai_table_config` | Activer ou désactiver l'extraction de tableaux et l'extraction de tableaux par IA pour l'organisation et définir le mode vision (`off`, `vision`, `hybrid`, `auto`) | Écriture | `enabled`, `use_vision`, `vision_mode` |
+
+#### Extraction
+
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `extract_table_ai` | Exécuter l'extraction de tableau par IA sur un document (texte ou vision) | Écriture | `doc_id`\*, `table_name` |
+| `extract_table_only` | Extraire le tableau sans toucher aux champs d'en-tête (règles ou IA) | Écriture | `doc_id`\*, `mode`, `table_name` |
+| `extract_table_nonai` | Extraction par règles à partir de coordonnées que vous transmettez, première étape d'un entraînement de tableau via l'API | Écriture | `doc_id`\*, `table_extraction_data`\*, `table_name` |
+| `get_extracted_tables` | Lire les tableaux de lignes extraits | Lecture | `doc_id`\*, `table_name` |
+
+#### Correction
+
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `preview_ai_table_formatting` | Montrer l'effet d'une modification de mise en forme sur un tableau IA, sans enregistrer le document ni une règle | Lecture | `doc_id`\*, `data`\*, `ai_tags`, `column_mapping_indexes`, `column_origins`, `columns_to_hide` |
+| `apply_ai_table_formatting` | Remettre en forme un tableau IA : ajouter des instructions IA, remapper ou masquer des colonnes | Écriture | `doc_id`\*, `data`\*, `ai_tags`, `column_mapping_indexes`, `column_origins`, `columns_to_hide` |
+| `apply_table_feedback` | Appliquer la correction d'un utilisateur à un tableau IA ou à un tableau issu de règles | Écriture | `doc_id`\*, `table`\*, `mode`, `table_name`, `feedback`, `ai_tags` |
+| `remap_table_columns` | Changer quelle colonne extraite alimente quelle colonne configurée ; uniquement pour les tableaux issus de règles | Écriture | `doc_id`\*, `data`\*, `table_name`, `column_mapping_indexes`, `column_origins`, `columns_to_hide` |
+
+#### Règles
+
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `list_table_rules` | Toutes les règles de tableau enregistrées qui s'appliquent à un document | Lecture | `doc_id`\* |
+| `save_table_rules` | Enregistrer les règles de coordonnées issues de `extract_table_nonai` pour la mise en page du fournisseur | Écriture | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_training_rules` | Enregistrer le tableau final corrigé comme règle, afin que le document suivant de cette mise en page soit extrait de la même manière | Écriture | `doc_id`\*, `table`\*, `doc_type` |
+| `delete_table_training_rules` | Supprimer les règles enregistrées d'un fournisseur ; le document suivant revient à l'IA | Écriture | `doc_id`\* |
+
+#### Rapport
+
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `get_table_extraction_report` | Comment le tableau d'un document, ou les tableaux d'un fournisseur, ont été extraits (règles, IA, modèle), avec un aperçu | Lecture | `doc_id`, `supplier_number`, `scope`, `mode`, `start_date` |
+| `list_table_report_suppliers` | Fournisseurs pour lesquels vous pouvez générer le rapport | Lecture | `limit`, `include_configuration` |
+| `explain_table_extraction` | Expliquer comment le tableau IA d'un document a obtenu ses valeurs : configuration, exécution, mappage des colonnes et recommandations | Lecture | `doc_id`\*, `table_name`, `language` |
+| `compare_table_extraction_models` | Extraire un document d'un fournisseur avec les niveaux Full, Fast et Nexus et comparer les tableaux ; rien n'est enregistré, les appels IA sont facturables | Lecture | `supplier_number`\*, `doc_id`, `table_name`, `page` |
 
 ### Recherche et tableau de bord
 
-| Outil | Description |
-|------|-------------|
-| `search_documents` / `search_documents_by_name` | Recherche en texte intégral et par nom de fichier |
-| `query_document_dashboard` | Requête de tableau de bord en langage naturel |
-| `explain_document_dashboard_query` | Montrer comment une requête a été interprétée |
-| `get_search_capabilities` | Quelles fonctions de recherche l'organisation a activées |
-| `compare_search_modes` | Comparer les résultats par mots-clés et vectoriels |
-| `diagnose_document_search` | Pourquoi un document apparaît ou non pour une recherche donnée, recherche classique et texte intégral côte à côte |
-| `inspect_document_search_index` | Si un document est présent dans les index de documents, de texte et vectoriel, et quand chacun a été écrit |
-| `get_dashboard_columns` / `set_dashboard_columns` | Lire ou modifier les colonnes affichées sur le tableau de bord des documents |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `search_documents`<br>`search_documents_by_name` | Recherche en texte intégral et par nom de fichier | Lecture<br>Lecture | `keyword`, `limit`, `raw_query`, `is_fulltext`<br>`name`\*, `limit` |
+| `query_document_dashboard` | Requête de tableau de bord en langage naturel | Lecture | `order_by_field`, `search`, `doc_type`, `limit` |
+| `explain_document_dashboard_query` | Montrer comment une requête a été interprétée | Lecture | `order_by_field`, `search`, `doc_type` |
+| `get_search_capabilities` | Quelles fonctions de recherche l'organisation a activées | Lecture | – |
+| `diagnose_document_search` | Pourquoi un document apparaît ou non pour une recherche donnée, recherche classique et texte intégral côte à côte | Lecture | `doc_id`\*, `raw_query`\*, `expected_org_id`\* |
+| `inspect_document_search_index` | Si un document est présent dans les index de documents, de texte et vectoriel, et quand chacun a été écrit | Lecture | `doc_id`\*, `expected_org_id`\* |
+| `get_dashboard_columns` | Lire les colonnes affichées sur le tableau de bord des documents | Lecture | `dashboard_type`, `doc_type` |
 
 ### Touchless Intelligence
 
 Pourquoi des documents nécessitent une intervention humaine et que modifier pour qu'il y en ait moins. Tous les outils ci-dessous sont en lecture seule, sauf `touchless_apply_change`, qui écrit exactement une modification de paramètre prévisualisée.
 
-| Outil | Description |
-|------|-------------|
-| `touchless_get_summary` | Tableau de bord touchless de l'organisation : combien de documents ont été traités sans intervention, par période et par segment |
-| `touchless_list_segments` | Valeurs selon lesquelles vous pouvez segmenter les chiffres (fournisseur, type de document, …) |
-| `touchless_rank_supplier_opportunities` | Fournisseurs classés selon le volume de travail manuel qu'ils génèrent |
-| `touchless_diagnose_supplier` | Pourquoi les documents d'un fournisseur s'arrêtent en attente d'une personne |
-| `touchless_get_issue_cluster` | Un problème récurrent et les documents qu'il a touchés |
-| `touchless_get_document_trace` | Historique touchless complet d'un document |
-| `touchless_explain_pipeline` | À quel endroit du pipeline un document ou un cluster s'est arrêté |
-| `touchless_explain_po_match` / `touchless_get_po_match_evidence` | Pourquoi le rapprochement des bons de commande a réussi ou échoué, avec le jeu de règles et le calcul des tolérances |
-| `touchless_get_recommendations` | Que modifier, et pas seulement ce qui a mal tourné |
-| `touchless_list_change_proposals` | Modifications de paramètres qui augmenteraient le taux touchless, avec le gain attendu |
-| `touchless_preview_change` | Simuler une proposition : rien n'est écrit |
-| `touchless_apply_change` | Appliquer une proposition prévisualisée à l'organisation |
-| `touchless_verify_change` | Ce que valait finalement une modification appliquée |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `touchless_get_summary` | Tableau de bord touchless de l'organisation : combien de documents ont été traités sans intervention, par période et par segment | Lecture | `period`, `doc_type` |
+| `touchless_list_segments` | Valeurs selon lesquelles vous pouvez segmenter les chiffres (fournisseur, type de document, …) | Lecture | `field`, `period`, `doc_type` |
+| `touchless_rank_supplier_opportunities` | Fournisseurs classés selon le volume de travail manuel qu'ils génèrent | Lecture | `period`, `limit`, `offset`, `order_by_field` |
+| `touchless_diagnose_supplier` | Pourquoi les documents d'un fournisseur s'arrêtent en attente d'une personne | Lecture | `supplier_key`\*, `period`, `window` |
+| `touchless_get_issue_cluster` | Un problème récurrent et les documents qu'il a touchés | Lecture | `issue_signature`\*, `window`, `limit`, `offset` |
+| `touchless_get_document_trace` | Historique touchless complet d'un document | Lecture | `doc_id`\* |
+| `touchless_explain_pipeline` | À quel endroit du pipeline un document ou un cluster s'est arrêté | Lecture | exactement un parmi `doc_id`, `issue_signature`; `window` |
+| `touchless_explain_po_match`<br>`touchless_get_po_match_evidence` | Pourquoi le rapprochement des bons de commande a réussi ou échoué, avec le jeu de règles et le calcul des tolérances | Lecture<br>Lecture | exactement un parmi `doc_id`, `issue_signature`; `window`<br>`issue_signature`\*, `window` |
+| `touchless_get_recommendations` | Que modifier, et pas seulement ce qui a mal tourné | Lecture | `supplier_key`, `window` |
+| `touchless_list_change_proposals` | Modifications de paramètres qui augmenteraient le taux touchless, avec le gain attendu | Lecture | `issue_signature`, `window`, `min_lift_pp` |
+| `touchless_preview_change` | Simuler une proposition : rien n'est écrit | Lecture | `proposal_id`\*, `issue_signature`\*, `overrides`, `window` |
+| `touchless_apply_change` | Appliquer une proposition prévisualisée à l'organisation | Écriture | `proposal_id`\*, `preview_token`\*, `issue_signature`\*, `overrides`, `window` |
+| `touchless_verify_change` | Ce que valait finalement une modification appliquée | Lecture | `change_id`\*, `window` |
+
+Le cycle complet, de la détection d'un problème à la vérification d'une modification appliquée, est décrit sous [Touchless MCP](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-mcp.md).
 
 ### Analyses et BI
 
-| Outil | Description |
-|------|-------------|
-| `get_executive_summary` | KPI de haut niveau de l'organisation |
-| `get_success_rates` | Taux touchless / de traitement direct |
-| `get_volume_trends` | Volume de documents dans le temps |
-| `get_top_document_types` | Types de documents les plus fréquents |
-| `get_pending_tasks_detail` | Détail du travail en attente |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `get_executive_summary` | KPI de haut niveau de l'organisation | Lecture | `period` |
+| `get_success_rates` | Taux touchless / de traitement direct | Lecture | `period` |
+| `get_volume_trends` | Volume de documents dans le temps | Lecture | `period`, `step` |
+| `get_top_document_types` | Types de documents les plus fréquents | Lecture | `period` |
+| `get_pending_tasks_detail` | Détail du travail en attente | Lecture | `max_age_hours` |
 
 ### Documents électroniques (factures électroniques)
 
-| Outil | Description |
-|------|-------------|
-| `list_electronic_document_types` | Formats de factures électroniques pris en charge (ZUGFeRD, XRechnung, Factur-X, UBL, …) |
-| `test_electronic_document` | Classer et extraire un exemple d'e-document |
-| `verify_electronic_documents` / `validate_all_edocs` | Vérifier l'extraction des e-documents |
-| `list_edoc_custom_attributes` / `create_edoc_custom_attribute` | Gérer les attributs d'extraction personnalisés |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `list_electronic_document_types` | Formats de factures électroniques pris en charge (ZUGFeRD, XRechnung, Factur-X, UBL, …) | Lecture | – |
+| `test_electronic_document` | Classer et extraire un exemple d'e-document | Lecture | `file_content_base64`, `file_name`, `doc_type` |
+| `verify_electronic_documents`<br>`validate_all_edocs` | Vérifier l'extraction des e-documents | Écriture<br>Lecture | `limit`, `fixture_filter`, `pdf_only`<br>`fixture_filter`, `limit` |
+| `list_edoc_custom_attributes`<br>`create_edoc_custom_attribute` | Gérer les attributs d'extraction personnalisés | Lecture<br>Écriture | `electronic_document_type`\*, `doc_type_key`<br>`electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
 
 ### Données de référence
 
-| Outil | Description |
-|------|-------------|
-| `upsert_vendor_master_data` | Créer ou mettre à jour les données de référence d'un fournisseur |
-| `trigger_supplier_lookup` | Enrichir un document à partir des données de référence fournisseurs |
-| `import_supplier_invoice_bod` | Importer un BOD de facture fournisseur |
-| `get_supplier_invoice` | Lire les données de facture fournisseur (BOD) enregistrées, par facture, fournisseur ou document |
-| `upsert_payment_term_mapping` / `upsert_discount_mapping` | Maintenir les mappages de calcul |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `get_supplier_invoice` | Lire les données de facture fournisseur (BOD) enregistrées, par facture, fournisseur ou document | Lecture | exactement un parmi `invoice_id`, `supplier_id`, `document_id` |
 
 ### Configuration, administration et santé
 
-| Outil | Description |
-|------|-------------|
-| `get_preferences` / `get_preference` / `set_preference` | Lire et modifier les préférences de l'organisation |
-| `list_document_types` / `get_field_settings` | Inspecter la configuration des types de documents et des champs |
-| `list_users` | Lister les utilisateurs de l'organisation |
-| `clear_org_cache` | Vider la configuration en cache |
-| `check_api_health` / `check_celery_health` | Santé des services |
-| `get_current_user` / `get_api_info` | Identité et métadonnées de l'API |
+| Outil | Description | Effet | Paramètres principaux |
+| --- | --- | --- | --- |
+| `get_preferences`<br>`get_preference`<br>`set_preference` | Lire et modifier les préférences de l'organisation | Lecture<br>Lecture<br>Écriture | –<br>`key`\*<br>`key`\*, `value`\* |
+| `list_document_types`<br>`get_field_settings` | Inspecter la configuration des types de documents et des champs | Lecture<br>Lecture | –<br>`doc_type`\*, `profile` |
+| `list_users` | Lister les utilisateurs de l'organisation | Lecture | – |
+| `clear_org_cache` | Vider la configuration en cache | Écriture | – |
+| `check_api_health`<br>`check_celery_health` | Santé des services | Lecture<br>Lecture | –<br>– |
+| `get_current_user`<br>`get_api_info` | Identité et métadonnées de l'API | Lecture<br>Lecture | –<br>– |
+
+Les clés pour l'extraction de documents figurent sous [Clés de préférence](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 ## Étapes suivantes
 

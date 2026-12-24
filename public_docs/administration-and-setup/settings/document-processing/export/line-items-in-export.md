@@ -31,9 +31,9 @@ Avant qu'un document puisse être approuvé, DocBits contrôle le tableau :
 
 1. Chaque colonne marquée **Is Required** (**Settings → Document Types → Table Columns**) doit avoir une valeur dans chaque ligne.
 2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantity × unit price + charges − discount`, à 0,02 près. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
-3. La **somme des totaux de ligne** est comparée au montant net de l'en-tête. Un écart est un avertissement et ne bloque pas l'approbation.
+3. La **somme des totaux de ligne** est comparée au montant net de l'en-tête. Un écart déclenche un avertissement, qui retient le document jusqu'à ce que vous sélectionniez **Reconnaître**.
 
-La boîte de dialogue d'approbation liste ce qui manque encore. Un administrateur peut désactiver tous les contrôles de tableau par type de document avec **Skip table validation** (Document Types → More Settings) ; les totaux de ligne et les colonnes obligatoires ne sont alors plus contrôlés, les contrôles d'en-tête restent actifs.
+La boîte de dialogue d'approbation liste ce qui manque encore. Avec **Ignorer la validation du tableau** (Types de documents → Plus de paramètres), un administrateur peut faire traiter le tableau d'un type de document comme valide ; les totaux de ligne et les colonnes obligatoires ne bloquent alors plus le document, mais leurs messages peuvent toujours apparaître dans les lignes. Les contrôles d'en-tête restent actifs.
 
 Détail des messages : [Dépannage de l'extraction de table](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md), section « Messages sur le tableau ».
 
@@ -45,9 +45,18 @@ Détail des messages : [Dépannage de l'extraction de table](../../../../overvie
 
 ## Vérifier avant d'approuver
 
-Si l'ERP signale des lignes manquantes, demandez au support ou à votre partenaire DocBits de vérifier la charge utile d'exportation du document avant son envoi. Elle montre exactement ce que l'exportation envoie : `receipt_lines`, `cost_lines` et `tax_lines` pour les exportations Infor, `tables` pour les exportations JSON. Si `receipt_lines` est vide, la facture n'a pas été rapprochée d'un bon de commande ; si `cost_lines` est vide, aucun enregistrement comptable n'existe.
+Si l'ERP signale des lignes manquantes, vérifiez d'abord les deux données d'entrée : la ligne de facture a-t-elle été rapprochée d'une ligne de commande, ou existe-t-il un enregistrement comptable pour elle ? Le support ou votre partenaire DocBits peut aussi lire l'aperçu d'exportation du document.
 
-_Pour les partenaires disposant d'un accès API ou MCP : l'outil MCP `get_export_preview(doc_id)` renvoie cette charge utile._
+Pour les partenaires disposant d'un accès API ou MCP : l'outil MCP `get_export_preview(doc_id)` renvoie un résumé. Ce n'est pas le fichier envoyé à l'ERP.
+
+| Partie de l'aperçu | Contenu |
+| --- | --- |
+| `fields` | Les champs d'en-tête avec valeur et valeur formatée |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Remplis uniquement à partir des lignes de facture rapprochées d'un bon de commande. Sans rapprochement, les trois sont vides. |
+| `invoice_data` → `cost_lines` | N'est pas rempli dans l'aperçu. DocBits construit les lignes de coût à partir de l'enregistrement comptable pendant l'exportation. |
+| `debit_note_data`, `credit_note_data` | La même structure pour les notes de débit et les avoirs |
+
+Des `cost_lines` ou `tax_lines` vides dans l'aperçu ne prouvent donc pas que ces lignes manquent dans l'exportation. L'aperçu n'a pas d'entrée `tables`. Pour les exportations JSON ou XML, lisez le tableau avec `get_extracted_tables(doc_id)`.
 
 ## Pages associées
 

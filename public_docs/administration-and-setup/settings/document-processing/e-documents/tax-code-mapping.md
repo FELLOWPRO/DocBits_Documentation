@@ -63,4 +63,4 @@ Le voci non possono essere modificate. Per cambiarne una, eliminala con l'icona 
 
 In caso di errore di mappatura mancante, confronta paese, categoria, aliquota e sotto-organizzazione della fattura con le tue voci. Controlla la risposta dell'integrazione prima di ripetere un'esportazione con un risultato di destinazione incerto.
 
-Vedi [Validazione delle fatture elettroniche](validation-rules/README.md) ed [Esportazione](../export.md).
+Vedi [Validazione delle fatture elettroniche](validation-rules/README.md) ed [Esportazione](../export/README.md).

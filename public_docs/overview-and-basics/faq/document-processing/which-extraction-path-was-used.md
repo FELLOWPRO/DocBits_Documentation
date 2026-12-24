@@ -68,7 +68,7 @@ Per una domanda sulla tabella:
 
 | Sintomo | Causa più probabile | Passo successivo |
 |---|---|---|
-| Tabella corretta per il fornitore A, sbagliata per il fornitore B, stesso tipo di documento | Per fornitore: B non ha regole, oppure ha regole vecchie che non corrispondono più al layout di B | Addestra una volta la tabella di B (oppure elimina le regole di B in modo che subentri l'AI). |
+| Tabella corretta per il fornitore A, sbagliata per il fornitore B, stesso tipo di documento | Specifico del layout: il layout di B non ha regole, oppure ha regole vecchie che non gli corrispondono più | Addestra una volta la tabella di B (oppure elimina le regole di B in modo che subentri l'AI). |
 | Tabella sbagliata per tutti i fornitori a partire da una certa data | Impostazione dell'organizzazione modificata (livello AI, estrazione strutturata, vision, colonne della tabella) | Confronta le impostazioni con la data della modifica; riavvia un documento per conferma. |
 | Stesso documento: percorso regole vuoto, percorso AI corretto | Le regole non corrispondono a questa variante di layout | Addestra di nuovo con questo documento, oppure elimina le regole. |
 | Stesso documento: entrambi i percorsi vuoti | Nessun testo leggibile (scansione senza testo OCR, PDF solo immagine) | Vista OCR nella schermata di validazione; abilita l'E-Text se il PDF ha un livello di testo; prova un'altra versione OCR. |

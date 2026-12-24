@@ -4,10 +4,10 @@
 
 DocBits utilizza per impostazione predefinita l'estrazione di tabelle basata su AI, che funziona con tutti i fornitori. Tuttavia, quando hai bisogno di un maggiore controllo sul modo in cui vengono estratte le voci per un fornitore specifico, puoi utilizzare **addestramento delle tabelle** per definire manualmente la struttura.
 
-#### &#x20;**Importante: addestramento specifico del fornitore**
+#### &#x20;**Importante: l’addestramento vale per il layout**
 
-L’addestramento delle tabelle è **specifica per ciascun fornitore**. Se addestri un layout di tabella per un fornitore, le regole si applicano solo ai documenti di quel fornitore.\
-Altri fornitori continueranno a utilizzare l'estrazione di tabelle basata su AI a meno che non vengano formati separatamente.
+L’addestramento delle tabelle viene salvato per il **layout del documento riconosciuto da DocBits**, non per il nome del fornitore. Le regole si applicano a tutti i documenti dello stesso tipo di documento della tua organizzazione che DocBits assegna a questo layout. Di solito si tratta di documenti dello stesso fornitore, ma un documento di un altro fornitore con un layout molto simile può ricevere le stesse regole.\
+I documenti con un layout diverso continuano a utilizzare l'estrazione di tabelle basata su AI, a meno che non vengano addestrati separatamente.
 
 #### Quando usare l’addestramento delle tabelle?
 
@@ -38,14 +38,14 @@ Quando sei in modalità Training, definisci:
 * **Dove si trova la tabella** sul documento.
 * **Quali aree corrispondono a ciascuna colonna** (ad esempio, Quantità, Descrizione, Prezzo unitario).
 
-Questa modalità crea un **modello di estrazione riutilizzabile** per quel fornitore, quindi i documenti futuri con lo stesso layout verranno elaborati automaticamente, senza dover ripetere l’addestramento.
+Questa modalità crea un **modello di estrazione riutilizzabile** per questo layout, quindi i documenti futuri con lo stesso layout verranno elaborati automaticamente, senza dover ripetere l’addestramento.
 
 **Key Characteristics:**
 
 * **Le colonne mappate sono di sola lettura** — non puoi modificare manualmente il testo.
 * Non puoi **aggiungere o eliminare righe**.
 * Il focus è sulla **mappatura delle posizioni**, non sulla correzione dei valori.
-* Una volta terminata la mappatura della tabella e delle sue colonne, fai clic su **“Save Rules”** così DocBits apprende e applica questo addestramento a documenti simili dello stesso fornitore.
+* Una volta terminata la mappatura della tabella e delle sue colonne, fai clic su **“Save Rules”** così DocBits apprende e applica questo addestramento ai documenti con lo stesso layout.
 
 
 

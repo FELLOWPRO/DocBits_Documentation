@@ -157,8 +157,8 @@ Result: ☐ Approved_for_Payment (unchecked - blocked)
 
 ```
 Checkbox Field: [Choose field]
-Set To: ☑ Checked (✅ True)
-   or: ☐ Unchecked (❌ False)
+Set To: ☑ Checked (✅ 真)
+   or: ☐ Unchecked (❌ 假)
 ```
 
 ***

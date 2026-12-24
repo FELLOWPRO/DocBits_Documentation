@@ -8,7 +8,7 @@ Create a new Workflow: Click on + ADD WORKFLOW
 
 You can use these workflows (Test 1,2,3) to automatically assign various documents to the right employee in the company.
 
-![Document list with three documents in Ready for validation status: an invoice, an order confirmation and a delivery note](<../../../.gitbook/assets/1 (3).png>)
+![Document list with an order confirmation, a delivery note and an invoice in Ready for validation status, each assigned to a different test user](../../../.gitbook/assets/workflow_example_documents_ready_for_validation.png)
 
 If an invoice or other document exceeds a certain total amount that requires prior review and approval, these documents can be immediately assigned to the correct person.
 
@@ -22,7 +22,7 @@ And: **Document type is:** Invoice
 
 Then: **Assign document to:** Invoice reviewer
 
-![Document row for Banana\_invoice\_de (1).pdf, type Invoice, status Ready for validation, assigned to Stefan Reppermund](<../../../.gitbook/assets/3 (2).png>)
+![Document row for a sample invoice with status Ready for validation, assigned to a test user](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2: Logic Card**
 
@@ -32,7 +32,7 @@ And: **Document type is:** Delivery Note
 
 Then: **Assign document to:** Delivery-note reviewer
 
-![Document row for Lieferschein\_Dum (1) (1).pdf, type Delivery Note, status Ready for validation, assigned to James Edwards](<../../../.gitbook/assets/4 (2).png>)
+![Document row for a sample delivery note with status Ready for validation, assigned to a test user](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3: Logic Card**
 
@@ -42,7 +42,7 @@ Then: **Assign document to:** Delivery-note reviewer
 
 **Then:** **Assign document to:** Order reviewer
 
-![Document row for Order\_Confirmation\_444.pdf, type Order Confirmation, status Ready for validation, assigned to Anian Sollinger](<../../../.gitbook/assets/5 (2).png>)
+![Document row for a sample order confirmation with status Ready for validation, assigned to a test user](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 It is also possible, if the document is not assigned to a single person, to assign it to a specific employee from the start.
 
@@ -60,7 +60,7 @@ For an easier overview of what should happen to a document, you can set the stat
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status.png" alt="Unsaved workflow draft for changing a document status."><figcaption><p>Unsaved workflow draft for changing a document status.</p></figcaption></figure>
 
-![Document row for a delivery note with status Pending approval, assigned to a user](<../../../.gitbook/assets/8 (2).png>)
+![Document row for a sample delivery note with status Pending Approval, assigned to a test user](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5: Logic Card**
 
@@ -72,7 +72,7 @@ Then: **Change Status to:** Pending Second Approval
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Workflow Test 5 Invoice Approval Status"><figcaption></figcaption></figure>
 
-![Document list row for Banana\_invoice\_de (1).pdf, type Invoice, status Pending second approval, assigned to Stefan Reppermund](<../../../.gitbook/assets/10 (2).png>)
+![Document row for a sample invoice with status Pending second approval, assigned to a test user](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 If an invoice or other document exceeds a certain total amount that requires prior review and approval, these documents can be assigned to the right person immediately.
 
@@ -88,7 +88,7 @@ Then: **Assign document to:** Approval owner
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Workflow Test 6 Total Amount Assign"><figcaption></figcaption></figure>
 
-![Document list with Banana\_invoice\_de (1).pdf in Ready for validation, assigned to Asad Usman Khan, above a second invoice in Pending approval](<../../../.gitbook/assets/13 (1).png>)
+![Document list with a sample invoice in Ready for validation, assigned to a test user, above a second invoice in Pending Approval](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 It is also possible to enter the status into the workflow, so the assigned person can immediately see what status this document is and what should happen next with it.
 
@@ -104,7 +104,7 @@ It is also possible to enter the status into the workflow, so the assigned perso
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update.png" alt="Status-change action in an unsaved workflow draft."><figcaption><p>Status-change action in an unsaved workflow draft.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt="Document row for Banana_invoice_de (1).pdf with status Pending approval, assigned to Asad Usman Khan"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Document row for a sample invoice with status Pending Approval, assigned to a test user"><figcaption></figcaption></figure>
 
 For example, if certain or important information is missing from a document, but is important and must be included for further processing, you can set up the workflow so that these documents are immediately forwarded to the buyer and a substitute (replacement).
 

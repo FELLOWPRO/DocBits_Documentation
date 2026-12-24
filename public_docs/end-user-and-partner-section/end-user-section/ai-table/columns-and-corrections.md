@@ -35,7 +35,7 @@ DocBits reformatea la tabla de inmediato, solo para este documento. Si la column
 | **Ir a la vista de extracción de tabla** | Abre el entrenamiento de tabla clásico. Si el documento tiene una tabla AI, DocBits avisa: *La tabla ya está extraída por la IA. ¿Quiere entrenar manualmente? En el futuro, la IA no extraerá la tabla de este proveedor.* |
 | **Añadir columnas vacías** | Abre **Configuración de columnas** para añadir columnas configuradas que la IA no ha rellenado, de modo que puedas escribir los valores a mano. |
 | **Mostrar columnas no asignadas** / **Ocultar columnas no asignadas** | Muestra u oculta las columnas que ha devuelto la IA y que no están asignadas a una columna configurada. Por defecto están ocultas. Esto solo cambia la vista de este documento. |
-| **Extracción de la tabla de bloque para este proveedor** | Desactiva la extracción de tabla para el proveedor. |
+| **Extracción de la tabla de bloque para este proveedor** | Desactiva la extracción de tabla para este diseño, no para el nombre del proveedor. El bloqueo se aplica a todos los documentos del mismo tipo de documento de tu organización que DocBits asigna a este diseño, incluidos los de otros proveedores. |
 | **Eliminar tabla** | Vacía la tabla en el editor. |
 | **Agregar nueva columna de tabla** | Añade una columna personalizada. Solo administradores. |
 | **Añadir nueva fila de tabla** | Añade una fila vacía. |

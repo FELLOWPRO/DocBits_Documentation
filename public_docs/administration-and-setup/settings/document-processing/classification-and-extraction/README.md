@@ -149,7 +149,7 @@ Este ajuste se explica en detalle [aquí](ai-model.md).
 El procesamiento de tablas depende de las reglas y los ajustes guardados en el contexto del proveedor o la plantilla correspondiente:
 
 * **Reglas guardadas** (entrenamiento de tablas): posición de la tabla y asignación de sus columnas en el layout de ese proveedor.
-* **Etiquetas de tabla AI y reglas de formato**: indicaciones que el usuario guardó para la tabla AI de ese proveedor.
+* **Etiquetas de tabla AI y reglas de formato**: indicaciones que el usuario guardó para la tabla AI de ese layout.
 * **Modelo de IA específico de la plantilla:** la selección realizada en la pantalla de validación se guarda por organización y plantilla de extracción actual. No cambia automáticamente todas las plantillas del mismo proveedor. Sin una anulación, se utiliza el ajuste de organización aplicable.
 
 Así, el proveedor A con reglas guardadas muestra una tabla determinista en la pestaña *Extracted table* de la pantalla de validación, mientras que el proveedor B sin reglas recibe la *AI Extracted table*. Para que el proveedor B se comporte como A, entrene una vez la tabla de B. Para restablecer un proveedor, elimine sus reglas en la pantalla de validación o restablezca sus datos de entrenamiento en la tabla AI Model. Esto presupone que DocBits asigna A y B a layouts distintos: si ambos comparten un layout, también comparten las reglas guardadas, y eliminarlas afecta a los dos.

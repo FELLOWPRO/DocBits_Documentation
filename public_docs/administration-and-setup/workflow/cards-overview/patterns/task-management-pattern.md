@@ -8,7 +8,7 @@
 
 **Verified scope:** This is a conceptual orchestration pattern, not an importable workflow configuration. In the verified library, `tasks_create` belongs to **Task**, `doc_user_assign` to **Assignee**, and `action_send_email_to_groups` to **Email**.
 
-The earlier names `ACTION_ASSIGN_TO_USER` and `CONDITION_TASK_STATUS` are illustrative aliases, not selectable registered cards in this library. The JSON below is schematic. Creating a task alone does not pause a workflow or arrange automatic resumption. Completion-dependent routing, waiting and escalation need separately configured and verified behavior.
+The names `ACTION_ASSIGN_TO_USER`, `ACTION_ASSIGN_TO_GROUP`, `ACTION_ASSIGN_SEQUENTIALLY_TO_USER`, `CONDITION_DOC_FIELD_AMOUNT`, `CONDITION_TASK_STATUS`, `ACTION_APPROVE_DOCUMENT` and `ACTION_REJECT_DOCUMENT` are illustrative aliases, not selectable registered cards in this library. `ACTION_SEND_EMAIL_TO_GROUPS`, `ACTION_SET_FIELD_TO_TEXT` and `CONDITION_USER_IS_ISNOT` are uppercase spellings of registered card types; the registered identifiers are lowercase. All JSON and code blocks below are schematic. Creating a task alone does not pause a workflow or arrange automatic resumption. Completion-dependent routing, waiting and escalation need separately configured and verified behavior.
 
 [Current task cards](../then/task/README.md) · [Export guards and pending tasks](../export-cards-guide.md).
 
@@ -65,12 +65,12 @@ Use this pattern when you need to:
 
 **Workflow Cards Used:**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT - Check invoice amount
-2. tasks\_create - Create approval task
-3. ACTION\_ASSIGN\_TO\_USER - Assign task to approver
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS - Send notification
-5. CONDITION\_TASK\_STATUS - Check if task completed
-6. ACTION\_APPROVE\_DOCUMENT - Approve after task completion
+1. condition\_docfield\_operator\_value (**Document Field**) - Check invoice amount
+2. tasks\_create (**Task**) - Create approval task
+3. doc\_user\_assign (**Assignee**) - Assign the document to the approver
+4. action\_send\_email\_to\_groups (**Email**) - Send notification
+5. No registered card (illustrative alias: `CONDITION_TASK_STATUS`) - Check if task completed
+6. approve (**Document**) - Approve after task completion
 
 ***
 
@@ -78,9 +78,11 @@ Use this pattern when you need to:
 
 ### Step 1: Check Amount Threshold
 
-**Card:** CONDITION\_DOC\_FIELD\_AMOUNT or similar field condition
+**Card:** condition\_docfield\_operator\_value (**Document Field**) or similar field condition
 
 **Configuration for Path 1 (< €1,000):**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 Field: Total_Amount
@@ -91,6 +93,8 @@ Currency: EUR
 
 **Configuration for Path 2 (€1,000-€10,000):**
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 Field: Total_Amount
 Operator: IS BETWEEN
@@ -100,6 +104,8 @@ Currency: EUR
 ```
 
 **Configuration for Path 3 (> €10,000):**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 Field: Total_Amount
@@ -118,10 +124,10 @@ Currency: EUR
 
 **Cards:**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text (**Document Field**)
   * Set "Approval\_Type" = "AUTO"
   * Set "Approval\_Reason" = "Amount below threshold"
-* ACTION\_APPROVE\_DOCUMENT
+* approve (**Document**)
 
 **Result:** Document automatically approved, no task created
 
@@ -129,7 +135,7 @@ Currency: EUR
 
 ### Step 2B: Create Manager Approval Task (€1,000-€10,000)
 
-**Card:** tasks\_create (v4 recommended)
+**Card:** tasks\_create (**Task**; v4 recommended)
 
 **Configuration:**
 
@@ -203,9 +209,13 @@ Currency: EUR
 
 ### Step 3: Assign Task to User/Group
 
-**Card:** ACTION\_ASSIGN\_TO\_USER or ACTION\_ASSIGN\_TO\_GROUP
+**Card:** doc\_user\_assign (**Assignee**) or doc\_group\_assign (**Assignee**)
+
+Both cards assign the document. The recipient of the task itself is set in the task card.
 
 **Option 1: Assign to Specific User**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 User: John.Smith@company.com
@@ -214,6 +224,8 @@ User Field: {{DOCUMENT_FIELD:Approving_Manager}}
 ```
 
 **Option 2: Assign to Group**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 Group: Finance Managers
@@ -226,8 +238,10 @@ Assignment Mode: All (everyone in group gets task)
 
 **Option 3: Sequential Assignment**
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
-Card: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+Card: action_assign_doc_to_user_sequential (Assignee)
 
 User 1: Finance_Manager
 User 2: Finance_Director (only if User 1 approves)
@@ -240,7 +254,7 @@ User 3: CFO (only if User 2 approves)
 
 ### Step 4: Send Email Notification
 
-**Card:** ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**Card:** action\_send\_email\_to\_groups (**Email**)
 
 **Configuration:**
 
@@ -272,9 +286,13 @@ User 3: CFO (only if User 2 approves)
 
 ### Step 5: Track Task Status
 
-**Card:** CONDITION\_TASK\_STATUS or similar task status checker
+**Card:** None. There is no registered condition card for the task status; `CONDITION_TASK_STATUS` is an illustrative alias. Routing that depends on task completion must be configured and verified separately.
+
+The configuration, status values and logic below only illustrate the intended behavior. They are not settings of a selectable card.
 
 **Configuration:**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 Task ID: {{CREATED_TASK_ID}}
@@ -293,6 +311,8 @@ Status Check: IS COMPLETED
 * OVERDUE - Task past deadline
 
 **Logic:**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 IF TASK_STATUS = COMPLETED AND TASK_RESULT = APPROVED:
@@ -319,26 +339,32 @@ IF TASK_STATUS = OVERDUE:
 
 **Scenario A: Task Approved**
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 1. Set field "Approval_Status" = "APPROVED"
 2. Set field "Approved_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Approval_Date" = {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (Document)
 5. Export document (if configured)
 ```
 
 **Scenario B: Task Rejected**
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 1. Set field "Approval_Status" = "REJECTED"
 2. Set field "Rejected_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Rejection_Reason" = {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (Document)
 5. Send rejection notification to supplier
 6. Create "Correction Needed" task
 ```
 
 **Scenario C: Task Overdue**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 1. Set field "Task_Status" = "OVERDUE"
@@ -351,6 +377,8 @@ IF TASK_STATUS = OVERDUE:
 ***
 
 ## Complete Workflow Diagram
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 INVOICE ARRIVES
@@ -518,6 +546,8 @@ INVOICE ARRIVES
 
 **Use:** Invoices must go through multiple approvers in sequence
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 Level 1: Accounts Clerk (verify data)
   → IF APPROVED:
@@ -529,6 +559,8 @@ Level 1: Accounts Clerk (verify data)
 ```
 
 **Implementation:**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 1. Create Task 1 for Clerk
@@ -549,6 +581,8 @@ Level 1: Accounts Clerk (verify data)
 
 **Use:** Multiple people must approve simultaneously
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 Send to ALL approvers at once:
 - Finance Manager
@@ -559,6 +593,8 @@ Document approved only when ALL approve
 ```
 
 **Implementation:**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 1. Create 3 tasks simultaneously
@@ -576,6 +612,8 @@ Document approved only when ALL approve
 
 **Use:** Create different tasks based on conditions
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 IF Supplier = "New":
   → Create "New Supplier Review" task
@@ -592,6 +630,8 @@ ELSE:
 ### Pattern 4: Deadline-Based Escalation
 
 **Use:** Auto-escalate if task not completed on time
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 Day 0: Create task for User A (3-day deadline)
@@ -615,6 +655,8 @@ Day 5: IF still not completed:
 
 **Solution:**
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 1. Check user status with CONDITION_USER_IS_ISNOT
 2. IF User = INACTIVE:
@@ -632,6 +674,8 @@ Day 5: IF still not completed:
 
 **Solution:**
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 1. Check task creation status
 2. IF Failed:
@@ -648,6 +692,8 @@ Day 5: IF still not completed:
 **Problem:** User doesn't complete task by deadline
 
 **Solution:**
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 1. Monitor task deadline
@@ -687,6 +733,8 @@ Day 5: IF still not completed:
 
 **Scenario:** Invoice doesn't match PO, needs review
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 1. PO Matching fails (price variance > 5%)
 2. Create Task: "Review PO Mismatch"
@@ -705,6 +753,8 @@ Day 5: IF still not completed:
 
 **Scenario:** New supplier invoice needs special approval
 
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
+
 ```
 1. Check if supplier is new (< 6 months old)
 2. IF New:
@@ -722,6 +772,8 @@ Day 5: IF still not completed:
 ### Example 3: Month-End Processing
 
 **Scenario:** Month-end invoices need urgent processing
+
+**Schematic:** Illustrative structure only; do not import it as a runnable workflow.
 
 ```
 1. Check if document date in last 3 days of month
@@ -784,9 +836,9 @@ Day 5: IF still not completed:
 ### Related Cards
 
 * **tasks\_create** - [Task Assignment Guide](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** - [Assignment Guide](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** - [Email Guide](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** - [Condition Cards Guide](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** - [Assignment Guide](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** - [Email Guide](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** - [Condition Cards Guide](../condition-cards-complete-guide.md)
 
 ### Next Steps
 

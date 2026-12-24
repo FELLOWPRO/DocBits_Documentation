@@ -89,7 +89,7 @@ Confronta le prestazioni tra:
 
 <mark style="color:red;">**Note**</mark>: Il filtro **Group** si applica solo ai documenti **assegnati direttamente a un gruppo**. I documenti assegnati a un singolo utente — anche se tale utente è membro di un gruppo — **non** sono inclusi nei risultati del filtro per gruppo.
 
-### Solo documenti esportati
+### Only Exported Documents
 
 Attivo per impostazione predefinita — nelle metriche della dashboard vengono considerati solo i documenti che hanno completato l'esportazione.
 

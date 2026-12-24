@@ -184,11 +184,11 @@ Aby poznać strukturę mapowania, konfigurację i weryfikację, zobacz [Eksport 
 
 ## Samouczek wideo: Konfiguracja i testowanie eksportu ERP
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/pl.mp4" %}
 Konfiguracja i testowanie eksportu ERP
 {% endembed %}
 
-[Oglądaj z napisami i nawigacją po rozdziałach](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
+[Oglądaj z napisami i nawigacją po rozdziałach](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/pl.html)
 
 W filmie wykorzystano dedykowaną konfigurację testową z syntetycznymi fakturami i odbiornik testowy, który nie wykonuje żadnych księgowań w produkcyjnym ERP. Niektóre natywne etykiety produktu mogą pozostać w innym języku; techniczne identyfikatory pól są zachowane.
 

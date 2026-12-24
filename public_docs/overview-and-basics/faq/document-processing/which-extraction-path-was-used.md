@@ -12,7 +12,7 @@ Otwórz dokument i spójrz na zakładki nad tabelą pozycji:
 | Wiersze w zakładce **Wyodrębniona tabela AI**, pole *Tagi* poniżej | Ścieżka AI. Żadne zapisane reguły nie pasowały; wiersze utworzyła ekstrakcja tabeli AI, używając poziomu AI organizacji albo poziomu ustawionego dla tego dostawcy w *Więcej ustawień* → *Supplier-Based AI Model*. |
 | Zakładka **Wyodrębniona tabela AI** jest wyszarzona, podpowiedź *Tabela AI wyłączona: używana jest niestandardowo wytrenowana tabela.* | Ten dokument nie ma tabeli AI. Tabelę utworzyły zapisane reguły albo AI żadnej nie zwróciło. Podpowiedź jest w obu przypadkach taka sama; sprawdź wiersze w drugiej zakładce. |
 | Brak jakichkolwiek zakładek tabeli | Oba ustawienia tabeli są wyłączone dla organizacji, nic nie wyodrębniło tabeli. |
-| *No line items yet* | Ścieżka została uruchomiona, ale nie znalazła wierszy (brak czytelnego tekstu, brak tabeli na stronie albo reguły nie pasowały do tego układu). |
+| *Nie znaleziono pozycji wiersza* | Ścieżka została uruchomiona, ale nie znalazła wierszy (brak czytelnego tekstu, brak tabeli na stronie albo reguły nie pasowały do tego układu). |
 
 Pola nagłówka mają własną ikonę źródła obok wartości. Tekst pojawia się po najechaniu na ikonę. Opisuje pole nagłówka, a nie tabelę.
 

@@ -10,11 +10,13 @@ Kortingen worden niet automatisch toegepast wanneer de Meerdere Matches functie 
 
 ## Korting Berekening
 
-Wanneer er een **Korting** aanwezig is, wordt de verlaagde eenheidsprijs berekend door het kortingsbedrag van de eenheidsprijs af te trekken:
+De **Korting** is een bedrag voor de hele regel. DocBits deelt het door de hoeveelheid en trekt het resultaat van de eenheidsprijs af:
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+Voorbeeld: hoeveelheid 10, eenheidsprijs 100, korting 100. De verlaagde eenheidsprijs is 100 - 100 / 10 = 90.
 
 ## Kortingspercentage Berekening
 
@@ -22,6 +24,14 @@ Wanneer er een **Kortingspercentage** aanwezig is, wordt de verlaagde eenheidspr
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## Berekening van de Korting per eenheid
+
+Wanneer er een **Korting per eenheid** aanwezig is, trekt DocBits deze rechtstreeks van de eenheidsprijs af:
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## Afronding

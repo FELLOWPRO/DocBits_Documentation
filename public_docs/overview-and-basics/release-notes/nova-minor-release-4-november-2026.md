@@ -65,7 +65,7 @@ Deze video's zijn in het Engels. Bekijk de volledige serie of kies het onderwerp
 
 1. [Lees de AI-tabel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/22efd38ef446/nl.mp4)
 2. [Corrigeer een kolom en leer DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Drie typische problemen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
+3. [Drie typische problemen](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-drie-typische-problemen)
 4. [Kortings-, belasting- en nulhoeveelheidsregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4)
 6. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4)

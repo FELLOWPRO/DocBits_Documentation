@@ -22,4 +22,4 @@ L'**Esploratore di grafici della conoscenza** ti aiuta a vedere le connessioni t
 | **Ricostruisci il grafico** | Avvia un nuovo calcolo del grafo. Attendi la fine dell'avanzamento prima di cercare di nuovo. |
 | **Esploratore di grafici / Analisi** | Passa dal grafo interattivo ai grafici di riepilogo. Analisi mostra conteggi e grafici quando esistono dati del grafo; anche un grafo vuoto lascia Analisi vuota. |
 
-Se devi risolvere una differenza tra una fattura e il suo ordine, continua con la [Schermata di Abbinamento Ordini di Acquisto](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Per metriche più ampie al di fuori del grafo, consulta il [Dashboard di analisi](../administration-and-setup/analytics-dashboard.md).
+Se devi risolvere una differenza tra una fattura e il suo ordine, continua con la [Schermata di Abbinamento Ordini di Acquisto](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Per metriche più ampie al di fuori del grafo, consulta il [Dashboard di analisi](../administration-and-setup/analytics-dashboard/README.md).

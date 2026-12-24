@@ -186,7 +186,7 @@ O ciclo completo, da identificação de um problema à verificação de uma alte
 | `check_api_health`<br>`check_celery_health` | Saúde dos serviços | Leitura<br>Leitura | –<br>– |
 | `get_current_user`<br>`get_api_info` | Identidade e metadados da API | Leitura<br>Leitura | –<br>– |
 
-As chaves para a extração de documentos estão listadas em [Chaves de preferência](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+As chaves para a extração de documentos estão listadas em [Chaves de preferência](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#chaves-de-preferencia).
 
 ## Próximos passos
 

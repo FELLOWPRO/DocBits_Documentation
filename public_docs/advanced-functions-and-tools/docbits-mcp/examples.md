@@ -112,7 +112,7 @@ Utiliza `list_electronic_document_types` + `test_electronic_document` e, em segu
 
 > *"Ative a extração de códigos QR para a nossa organização e confirme que a preferência está definida."*
 
-Utiliza `set_preference` (que limpa a cache automaticamente) + `get_preference` para confirmar. As chaves para a extração de documentos estão listadas em [Chaves de preferência](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Utiliza `set_preference` (que limpa a cache automaticamente) + `get_preference` para confirmar. As chaves para a extração de documentos estão listadas em [Chaves de preferência](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#chaves-de-preferencia).
 
 > *"Liste os nossos tipos de documento e mostre as definições de campos de 'Invoice'."*
 

@@ -92,9 +92,9 @@ Używa `get_export_preview`, a po Twoim potwierdzeniu `validate_and_export`.
 
 ## Naprawa ekstrakcji tabeli
 
-> *"W tabeli pozycji tego dokumentu dostawy brakuje dwóch wierszy — wyodrębnij ją ponownie za pomocą AI, ukryj kolumnę *Charges* i zachowaj to dla tego dostawcy."*
+> *"W tabeli pozycji tego dokumentu dostawy brakuje dwóch wierszy — wyodrębnij ją ponownie za pomocą AI, ukryj kolumnę *Charges* i zachowaj to dla kolejnych dokumentów dostawy z tym układem."*
 
-Używa `extract_table_ai`, aby ponownie uruchomić tabelę AI na dokumencie, `apply_ai_table_formatting`, aby ukryć kolumnę, oraz `save_table_training_rules`, aby zapisać wynik dla dostawcy; kolejny dokument dostawy od tego dostawcy jest wyodrębniany w ten sam sposób. `get_extracted_tables` pokazuje końcową tabelę. Przydatne w dokumentach, w których ekstrakcja oparta na regułach pominęła wiersze.
+Używa `extract_table_ai`, aby ponownie uruchomić tabelę AI na dokumencie, `apply_ai_table_formatting`, aby ukryć kolumnę, oraz `save_table_training_rules`, aby zapisać wynik dla rozpoznanego układu; kolejny dokument dostawy z tym układem jest wyodrębniany w ten sam sposób. `get_extracted_tables` pokazuje końcową tabelę. Przydatne w dokumentach, w których ekstrakcja oparta na regułach pominęła wiersze.
 
 ## Analityka i raportowanie
 
@@ -108,17 +108,11 @@ Używa `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_t
 
 Używa `list_electronic_document_types` oraz `test_electronic_document`, a następnie `verify_electronic_documents`, aby potwierdzić wyodrębnione pola.
 
-## Dane podstawowe i wzbogacanie danych dostawców
-
-> *"Dodaj nowego dostawcę (nazwa, VAT, IBAN) do danych podstawowych, a potem ponownie uruchom Lookup dostawcy dla dokumentu 84500."*
-
-Używa `upsert_vendor_master_data` oraz `trigger_supplier_lookup`.
-
 ## Zmiany konfiguracji
 
 > *"Włącz ekstrakcję kodów QR dla naszej organizacji i potwierdź, że preferencja jest ustawiona."*
 
-Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz `get_preference` do potwierdzenia.
+Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz `get_preference` do potwierdzenia. Klucze dotyczące ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#klucze-preferencji).
 
 > *"Wyświetl nasze typy dokumentów i pokaż ustawienia pól dla 'Invoice'."*
 
@@ -191,6 +185,6 @@ Używa `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Wskazówki
 
 - **Precyzyjnie wskaż dokument** — ID lub dokładna nazwa pliku działa najszybciej; w przeciwnym razie asystent najpierw wyszuka dokument.
-- **Poproś o podgląd przed eksportem** — `get_export_preview` pozwala potwierdzić ładunek dla ERP, zanim `validate_and_export` go wyśle.
+- **Poproś o podgląd przed eksportem** — `get_export_preview` pokazuje podsumowanie pól nagłówka i dopasowanych pozycji, zanim `validate_and_export` rozpocznie eksport. To nie jest plik wysyłany do ERP.
 - **Obowiązują uprawnienia** — asystent może zrobić tylko to, na co pozwala Twój użytkownik DocBits lub klucz API. Zatwierdzenia i eksporty respektują Twoją rolę i ACL.
 - **Ostrożność na produkcji** — MCP działa na rzeczywistych danych. W środowiskach klienta/produkcyjnych preferuj akcje odczytu i podglądu oraz potwierdzaj przed zatwierdzeniem, eksportem lub usunięciem.

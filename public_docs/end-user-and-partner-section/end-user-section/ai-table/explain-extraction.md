@@ -31,9 +31,9 @@ Te wyjaśnienia należą do modułu **Panel analityczny**. Bez licencji na modu�
 | Cenę trzeba podzielić lub zaokrąglić | Zapisz regułę w prompcie, na przykład *Cena jednostkowa to kwota netto podzielona przez ilość*. |
 | Kwoty są odczytywane z błędnymi separatorami (1.234,50 zamiast 1,234.50) | Otwórz menu trzech kropek kolumny, wybierz **Formatowanie kwoty** i wskaż właściwy format. |
 | Etykieta znajduje się pod wartością | Menu trzech kropek → **Extract From** → **Below**. |
-| Kolumna nie jest potrzebna dla tego dostawcy | Menu trzech kropek → **Usuń kolumnę**. **Zapisz jako szkolenie** zachowuje ją jako ukrytą dla dostawcy. |
+| Kolumna nie jest potrzebna dla tego dostawcy | Menu trzech kropek → **Usuń kolumnę**. **Zapisz jako szkolenie** zachowuje ją jako ukrytą dla tego układu. |
 | Wiersz jest błędny lub go brakuje | Usuń go przyciskiem **x** albo dodaj wiersz za pomocą **Dodaj nowy wiersz tabeli** i wpisz wartości. |
-| Te same poprawki są potrzebne raz za razem | Użyj **Zapisz jako szkolenie**, aby kolejne dokumenty tego dostawcy były poprawne. Przy złożonych układach zamiast tego [wytrenuj tabelę](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
+| Te same poprawki są potrzebne raz za razem | Użyj **Zapisz jako szkolenie**, aby kolejne dokumenty o tym układzie były poprawne. Przy złożonych układach zamiast tego [wytrenuj tabelę](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
 
 {% hint style="info" %}
 Nie każdy zawinięty wiersz opisu da się naprawić instrukcją. Jeśli wiersze jednej pozycji są rozbite na kilka wierszy, edytuj wiersze lub użyj klasycznego szkolenia tabeli.

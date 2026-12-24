@@ -8,7 +8,7 @@
 
 **Zweryfikowany zakres:** Jest to koncepcyjny wzorzec koordynacji, a nie konfiguracja przepływu pracy gotowa do importu. W zweryfikowanej bibliotece `tasks_create` należy do kategorii **Zadanie**, `doc_user_assign` do **Osoba przypisana**, a `action_send_email_to_groups` do **E-mail**.
 
-Wcześniejsze nazwy `ACTION_ASSIGN_TO_USER` i `CONDITION_TASK_STATUS` są oznaczeniami poglądowymi, a nie zarejestrowanymi kartami dostępnymi do wyboru w tej bibliotece. Poniższy JSON jest schematem. Samo utworzenie zadania nie wstrzymuje przepływu pracy ani nie konfiguruje jego automatycznego wznowienia. Kierowanie po zakończeniu zadania, oczekiwanie i eskalacja wymagają oddzielnej konfiguracji i weryfikacji.
+Nazwy `ACTION_ASSIGN_TO_USER`, `ACTION_ASSIGN_TO_GROUP`, `ACTION_ASSIGN_SEQUENTIALLY_TO_USER`, `CONDITION_DOC_FIELD_AMOUNT`, `CONDITION_TASK_STATUS`, `ACTION_APPROVE_DOCUMENT` i `ACTION_REJECT_DOCUMENT` są oznaczeniami poglądowymi, a nie zarejestrowanymi kartami dostępnymi do wyboru w tej bibliotece. `ACTION_SEND_EMAIL_TO_GROUPS`, `ACTION_SET_FIELD_TO_TEXT` i `CONDITION_USER_IS_ISNOT` to zapisane wielkimi literami nazwy zarejestrowanych typów kart; zarejestrowane identyfikatory są pisane małymi literami. Wszystkie poniższe bloki JSON i kodu są schematyczne. Samo utworzenie zadania nie wstrzymuje przepływu pracy ani nie konfiguruje jego automatycznego wznowienia. Kierowanie po zakończeniu zadania, oczekiwanie i eskalacja wymagają oddzielnej konfiguracji i weryfikacji.
 
 [Aktualne karty zadań](../then/task/README.md) · [Zabezpieczenia eksportu i oczekujące zadania](../export-cards-guide.md).
 
@@ -65,12 +65,12 @@ Stosuj ten wzorzec, gdy potrzebujesz:
 
 **Użyte karty workflow:**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT – Sprawdź kwotę faktury
-2. tasks\_create – Utwórz zadanie zatwierdzenia
-3. ACTION\_ASSIGN\_TO\_USER – Przypisz zadanie zatwierdzającemu
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS – Wyślij powiadomienie
-5. CONDITION\_TASK\_STATUS – Sprawdź, czy zadanie zostało ukończone
-6. ACTION\_APPROVE\_DOCUMENT – Zatwierdź po ukończeniu zadania
+1. condition\_docfield\_operator\_value (**Pole dokumentu**) – Sprawdź kwotę faktury
+2. tasks\_create (**Zadanie**) – Utwórz zadanie zatwierdzenia
+3. doc\_user\_assign (**Osoba przypisana**) – Przypisz dokument zatwierdzającemu
+4. action\_send\_email\_to\_groups (**E-mail**) – Wyślij powiadomienie
+5. Brak zarejestrowanej karty (oznaczenie poglądowe: `CONDITION_TASK_STATUS`) – Sprawdź, czy zadanie zostało ukończone
+6. approve (**Dokument**) – Zatwierdź po ukończeniu zadania
 
 ***
 
@@ -78,9 +78,11 @@ Stosuj ten wzorzec, gdy potrzebujesz:
 
 ### Krok 1: Sprawdź próg kwotowy
 
-**Karta:** CONDITION\_DOC\_FIELD\_AMOUNT lub podobny warunek pola
+**Karta:** condition\_docfield\_operator\_value (**Pole dokumentu**) lub podobny warunek pola
 
 **Konfiguracja dla ścieżki 1 (< 1 000 €):**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 Field: Total_Amount
@@ -91,6 +93,8 @@ Currency: EUR
 
 **Konfiguracja dla ścieżki 2 (1 000–10 000 €):**
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 Field: Total_Amount
 Operator: IS BETWEEN
@@ -100,6 +104,8 @@ Currency: EUR
 ```
 
 **Konfiguracja dla ścieżki 3 (> 10 000 €):**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 Field: Total_Amount
@@ -118,10 +124,10 @@ Currency: EUR
 
 **Karty:**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text (**Pole dokumentu**)
   * Ustaw „Approval\_Type" = „AUTO"
   * Ustaw „Approval\_Reason” = „Kwota poniżej progu”
-* ACTION\_APPROVE\_DOCUMENT
+* approve (**Dokument**)
 
 **Wynik:** Dokument zatwierdzony automatycznie, zadanie nie zostało utworzone
 
@@ -129,7 +135,7 @@ Currency: EUR
 
 ### Krok 2B: Utwórz zadanie zatwierdzenia dla kierownika (1 000–10 000 €)
 
-**Karta:** tasks\_create (zalecana v4)
+**Karta:** tasks\_create (**Zadanie**; zalecana v4)
 
 **Konfiguracja:**
 
@@ -203,9 +209,13 @@ Currency: EUR
 
 ### Krok 3: Przypisz zadanie użytkownikowi/grupie
 
-**Karta:** ACTION\_ASSIGN\_TO\_USER lub ACTION\_ASSIGN\_TO\_GROUP
+**Karta:** doc\_user\_assign (**Osoba przypisana**) lub doc\_group\_assign (**Osoba przypisana**)
+
+Obie karty przypisują dokument. Odbiorcę samego zadania ustawia się w karcie zadania.
 
 **Opcja 1: Przypisz do konkretnego użytkownika**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 User: John.Smith@company.com
@@ -214,6 +224,8 @@ User Field: {{DOCUMENT_FIELD:Approving_Manager}}
 ```
 
 **Opcja 2: Przypisz do grupy**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 Group: Finance Managers
@@ -226,8 +238,10 @@ Assignment Mode: All (everyone in group gets task)
 
 **Opcja 3: Przypisanie sekwencyjne**
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
-Card: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+Card: action_assign_doc_to_user_sequential (Osoba przypisana)
 
 User 1: Finance_Manager
 User 2: Finance_Director (only if User 1 approves)
@@ -240,7 +254,7 @@ User 3: CFO (only if User 2 approves)
 
 ### Krok 4: Wyślij powiadomienie e-mail
 
-**Karta:** ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**Karta:** action\_send\_email\_to\_groups (**E-mail**)
 
 **Konfiguracja:**
 
@@ -272,9 +286,13 @@ User 3: CFO (only if User 2 approves)
 
 ### Krok 5: Śledź status zadania
 
-**Karta:** CONDITION\_TASK\_STATUS lub podobny weryfikator statusu zadania
+**Karta:** Brak. Nie ma zarejestrowanej karty warunku dla statusu zadania; `CONDITION_TASK_STATUS` to oznaczenie poglądowe. Kierowanie zależne od ukończenia zadania należy skonfigurować i zweryfikować oddzielnie.
+
+Poniższa konfiguracja, wartości statusu i logika jedynie ilustrują zamierzone działanie. Nie są to ustawienia karty dostępnej do wyboru.
 
 **Konfiguracja:**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 Task ID: {{CREATED_TASK_ID}}
@@ -293,6 +311,8 @@ Status Check: IS COMPLETED
 * OVERDUE – Zadanie przeterminowane
 
 **Logika:**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 IF TASK_STATUS = COMPLETED AND TASK_RESULT = APPROVED:
@@ -319,26 +339,32 @@ IF TASK_STATUS = OVERDUE:
 
 **Scenariusz A: Zadanie zatwierdzone**
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 1. Set field "Approval_Status" = "APPROVED"
 2. Set field "Approved_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Approval_Date" = {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (Dokument)
 5. Export document (if configured)
 ```
 
 **Scenariusz B: Zadanie odrzucone**
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 1. Set field "Approval_Status" = "REJECTED"
 2. Set field "Rejected_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Rejection_Reason" = {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (Dokument)
 5. Send rejection notification to supplier
 6. Create "Correction Needed" task
 ```
 
 **Scenariusz C: Zadanie przeterminowane**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 1. Set field "Task_Status" = "OVERDUE"
@@ -351,6 +377,8 @@ IF TASK_STATUS = OVERDUE:
 ***
 
 ## Kompletny schemat przepływu pracy
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 INVOICE ARRIVES
@@ -518,6 +546,8 @@ INVOICE ARRIVES
 
 **Zastosowanie:** Faktury muszą przejść przez kilku zatwierdzających kolejno
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 Level 1: Accounts Clerk (verify data)
   → IF APPROVED:
@@ -529,6 +559,8 @@ Level 1: Accounts Clerk (verify data)
 ```
 
 **Wdrożenie:**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 1. Create Task 1 for Clerk
@@ -549,6 +581,8 @@ Level 1: Accounts Clerk (verify data)
 
 **Zastosowanie:** Wiele osób musi zatwierdzić jednocześnie
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 Send to ALL approvers at once:
 - Finance Manager
@@ -559,6 +593,8 @@ Document approved only when ALL approve
 ```
 
 **Wdrożenie:**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 1. Create 3 tasks simultaneously
@@ -576,6 +612,8 @@ Document approved only when ALL approve
 
 **Zastosowanie:** Tworzenie różnych zadań na podstawie warunków
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 IF Supplier = "New":
   → Create "New Supplier Review" task
@@ -592,6 +630,8 @@ ELSE:
 ### Wzorzec 4: Eskalacja oparta na terminie
 
 **Zastosowanie:** Automatyczna eskalacja, gdy zadanie nie zostanie ukończone w terminie
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 Day 0: Create task for User A (3-day deadline)
@@ -615,6 +655,8 @@ Day 5: IF still not completed:
 
 **Rozwiązanie:**
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 1. Check user status with CONDITION_USER_IS_ISNOT
 2. IF User = INACTIVE:
@@ -632,6 +674,8 @@ Day 5: IF still not completed:
 
 **Rozwiązanie:**
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 1. Check task creation status
 2. IF Failed:
@@ -648,6 +692,8 @@ Day 5: IF still not completed:
 **Problem:** Użytkownik nie ukończy zadania w terminie
 
 **Rozwiązanie:**
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 1. Monitor task deadline
@@ -687,6 +733,8 @@ Day 5: IF still not completed:
 
 **Scenariusz:** Faktura nie zgadza się z zamówieniem, wymagany przegląd
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 1. PO Matching fails (price variance > 5%)
 2. Create Task: "Review PO Mismatch"
@@ -705,6 +753,8 @@ Day 5: IF still not completed:
 
 **Scenariusz:** Faktura od nowego dostawcy wymaga specjalnego zatwierdzenia
 
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
+
 ```
 1. Check if supplier is new (< 6 months old)
 2. IF New:
@@ -722,6 +772,8 @@ Day 5: IF still not completed:
 ### Przykład 3: Przetwarzanie na zamknięcie miesiąca
 
 **Scenariusz:** Faktury z końca miesiąca wymagają pilnego przetwarzania
+
+**Schemat:** Wyłącznie ilustracja struktury; nie importuj go jako wykonywalnego przepływu pracy.
 
 ```
 1. Check if document date in last 3 days of month
@@ -784,9 +836,9 @@ Day 5: IF still not completed:
 ### Powiązane karty
 
 * **tasks\_create** – [Przewodnik po przypisywaniu zadań](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** – [Przewodnik po przypisaniu](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** – [Przewodnik po e-mailach](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** – [Przewodnik po kartach warunków](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** – [Przewodnik po przypisaniu](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** – [Przewodnik po e-mailach](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** – [Przewodnik po kartach warunków](../condition-cards-complete-guide.md)
 
 ### Następne kroki
 

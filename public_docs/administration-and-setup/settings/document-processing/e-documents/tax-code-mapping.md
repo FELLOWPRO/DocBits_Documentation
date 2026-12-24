@@ -65,4 +65,4 @@ Wpisów nie można edytować. Aby coś zmienić, usuń wpis czerwoną ikoną kos
 
 W przypadku błędu brakującego mapowania porównaj kraj, kategorię, stawkę i podorganizację z faktury z Twoimi wpisami. Sprawdź odpowiedź integracji, zanim ponowisz eksport przy niepewnym wyniku w systemie docelowym.
 
-Zobacz [Walidacja e-faktur](validation-rules/README.md) oraz [Eksport](../export.md).
+Zobacz [Walidacja e-faktur](validation-rules/README.md) oraz [Eksport](../export/README.md).

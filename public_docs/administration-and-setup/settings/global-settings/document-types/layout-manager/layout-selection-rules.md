@@ -30,7 +30,7 @@ Os layouts baseados em regras são ativados **por tipo de documento** por um **a
 2. Clique no ícone de **settings** (engrenagem) no cartão do tipo de documento.
 3. Abra **Manage Layouts** e ligue o interruptor.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="A secção Manage Layouts nas configurações adicionais de um tipo de documento, com o subtítulo Enable Layout Management, e o interruptor Manage Layouts ligado."><figcaption><p><em>Imagem · inglês</em> — O interruptor Manage Layouts nas configurações adicionais de um tipo de documento</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="A secção Manage Layouts nas configurações adicionais de um tipo de documento, com o subtítulo Enable Layout Management, e o interruptor Manage Layouts ligado."><figcaption><p><em>Imagem · inglês</em> — O interruptor Manage Layouts nas configurações adicionais de um tipo de documento</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
 O link **Layouts** no cartão do tipo de documento abre sempre **Layouts & Selection Rules**. O que o interruptor altera é a forma como o layout é escolhido e aberto: com **Manage Layouts** ligado, as [regras de seleção](#como-um-layout-é-escolhido) escolhem o layout e os layouts abrem no construtor baseado em regras; com o interruptor desligado, a página mostra apenas os layouts, que abrem no construtor baseado na origem ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)), e a origem do documento escolhe o layout. O separador **Selection rules** permanece visível nos dois casos.
@@ -42,7 +42,7 @@ O DocBits converte os layouts existentes baseados na origem em regras — uma ú
 * O layout da origem **DEFAULT** passa a ser o **layout padrão** (o fallback).
 * Cada layout de uma origem específica passa a ser uma regra **"Layout for XX"** com a condição _Document Origin is XX_, a apontar para esse layout. Estas regras recebem prioridades em passos de 10 (por exemplo 2000, 2010, 2020 …), para poder colocar as suas próprias regras antes, entre ou depois delas.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="O fim da lista de regras de seleção: as últimas regras de origem Layout for UY e Layout for VN, seguidas da linha FALLBACK Default layout marcada is_default, que é usada quando nenhuma regra acima corresponde."><figcaption><p><em>Imagem · inglês</em> — As regras de origem criadas na ativação, seguidas do layout padrão (FALLBACK)</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="O fim da lista de regras de seleção: as últimas regras de origem Layout for UY e Layout for VN, seguidas da linha FALLBACK Default layout marcada is_default, que é usada quando nenhuma regra acima corresponde."><figcaption><p><em>Imagem · inglês</em> — As regras de origem criadas na ativação, seguidas do layout padrão (FALLBACK)</p></figcaption></figure>
 <!-- English source image: lsr-default-layout-row-en-20261102.png -->
 
 Nada é eliminado nem alterado nos próprios layouts. Logo após a ativação, cada documento recebe portanto exatamente o layout que recebia antes. O comportamento só muda quando adiciona ou altera regras.
@@ -51,7 +51,7 @@ Nada é eliminado nem alterado nos próprios layouts. Logo após a ativação, c
 
 ## O ecrã Layouts & Selection Rules
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="O separador Layouts de Layouts and Selection Rules para o tipo de documento INVOICE: os separadores de ecrã Field Validation, Approval, Reject e Review, o filtro All, My layouts e System, o botão New layout e cartões de layout com Edit, Clone e Delete."><figcaption><p><em>Imagem · inglês</em> — O separador Layouts: cada layout do tipo de documento como um cartão</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="O separador Layouts de Layouts and Selection Rules para o tipo de documento INVOICE: os separadores de ecrã Field Validation, Approval, Reject e Review, o filtro All, My layouts e System, o botão New layout e cartões de layout com Edit, Clone e Delete."><figcaption><p><em>Imagem · inglês</em> — O separador Layouts: cada layout do tipo de documento como um cartão</p></figcaption></figure>
 <!-- English source image: lsr-layouts-overview-en-20261102.png -->
 
 * **Layouts / Selection rules** (no cabeçalho da página) alternam entre a lista de layouts e a lista de regras. Os números mostram quantos existem.
@@ -100,7 +100,7 @@ O layout é sempre escolhido a partir dos valores **atuais** do documento. Se um
 
 ## Gerir as regras de seleção
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rules-list-en-20261102.png" alt="O separador Selection rules do ecrã Field Validation: uma tabela com as colunas Priority, Rule e condições, Target layout, Source e Active, a primeira linha marcada FIRST, pegas de arrasto à esquerda e um menu de três pontos em cada linha."><figcaption><p><em>Imagem · inglês</em> — O separador Selection rules do ecrã Field Validation</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="O separador Selection rules do ecrã Field Validation: uma tabela com as colunas Priority, Rule e condições, Target layout, Source e Active, a primeira linha marcada FIRST, pegas de arrasto à esquerda e um menu de três pontos em cada linha."><figcaption><p><em>Imagem · inglês</em> — O separador Selection rules do ecrã Field Validation</p></figcaption></figure>
 <!-- English source image: lsr-rules-list-en-20261102.png -->
 
 Cada linha mostra a **prioridade** (a primeira linha está marcada **FIRST**), o **nome e a chave da regra** com as suas **condições**, o **layout de destino**, o selo de **origem** e um interruptor **Active**.
@@ -134,7 +134,7 @@ Para usar outro layout de fallback, crie uma regra **sem qualquer condição** e
 
 Clique em **New rule** no separador Selection rules do ecrã que pretende alterar.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="O editor de regras de seleção de layout para uma fatura: a frase de resumo no topo, depois Step 1 Scope and priority com Rule name, Rule key, Document Type, Layout Type, Priority e uma caixa Log execution, Step 2 Applies when com a condição Document Origin is AR e os botões Add Condition e Add nested group, Step 3 Target layout com o Field Validation Layout (AR) selecionado, e o painel de pré-visualização em tempo real à direita com Sample document, matched_by, Resolved layout, Priority hit e watched_fields."><figcaption><p><em>Imagem · inglês</em> — O editor de regras: âmbito e prioridade, as condições, o layout de destino e a pré-visualização em tempo real do que a regra faria.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="O editor de regras de seleção de layout para uma fatura: a frase de resumo no topo, depois Step 1 Scope and priority com Rule name, Rule key, Document Type, Layout Type, Priority e uma caixa Log execution, Step 2 Applies when com a condição Document Origin is AR e os botões Add Condition e Add nested group, Step 3 Target layout com o Field Validation Layout (AR) selecionado, e o painel de pré-visualização em tempo real à direita com Sample document, matched_by, Resolved layout, Priority hit e watched_fields."><figcaption><p><em>Imagem · inglês</em> — O editor de regras: âmbito e prioridade, as condições, o layout de destino e a pré-visualização em tempo real do que a regra faria.</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-en-20261104.png -->
 
 A frase no topo resume a regra à medida que a constrói — "When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins."
@@ -201,7 +201,7 @@ Ecrã **Approval** · prioridade **10** · _Total Amount greater than 10000_ · 
 
 Ecrã **Approval** · prioridade **5** · _Document Status is Pending second approval_ · destino _Second Approval Layout_. Os documentos na primeira etapa de aprovação não correspondem e recebem o layout padrão de Approval.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Uma regra de seleção de Approval no editor: Rule name Layout for DE, prioridade 2000, as condições Document Status is Pending second approval e Document Origin is Deutsch, o layout de destino Second Approval Layout (DE), e a pré-visualização em tempo real a mostrar o documento de exemplo, matched_by rule, o layout resolvido e priority hit 2000."><figcaption><p><em>Imagem · inglês</em> — Uma regra de Approval para a segunda etapa de aprovação — a pré-visualização à direita mostra já que esta regra vence com prioridade 2000.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Uma regra de seleção de Approval no editor: Rule name Layout for DE, prioridade 2000, as condições Document Status is Pending second approval e Document Origin is Deutsch, o layout de destino Second Approval Layout (DE), e a pré-visualização em tempo real a mostrar o documento de exemplo, matched_by rule, o layout resolvido e priority hit 2000."><figcaption><p><em>Imagem · inglês</em> — Uma regra de Approval para a segunda etapa de aprovação — a pré-visualização à direita mostra já que esta regra vence com prioridade 2000.</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
 
 ### Um ecrã de rejeição especial para alguns fornecedores

@@ -2,7 +2,9 @@
 
 ## Exercício para advogadas e advogados
 
-[Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-12-pt.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-pt.zip" %}
+Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas
+{% endfile %}
 
 Prepare o contacto de retorno com o cliente. Abra a pasta 04 com três ficheiros fictícios. A é a carta de cobrança, B é a proposta da Studio Westbogen e C é uma nota interna de telefonema.
 

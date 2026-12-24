@@ -27,7 +27,9 @@ Utilize para a comparação dois grupos de casos de igual dificuldade. Peça a u
 
 ### Calculadora interativa
 
-[Transferir ferramenta de cálculo temporal (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/pilot-pt.zip)
+{% file src="../../../.gitbook/assets/pilot-pt.zip" %}
+Transferir ferramenta de cálculo temporal (ZIP)
+{% endfile %}
 
 ZIP → pilot-pt.html
 
@@ -57,6 +59,8 @@ Peça a uma pessoa experiente que percorra em voz alta um caso difícil. Pergunt
 
 Seis meses antes da mudança, registe decisões recorrentes. Três meses antes, o substituto executa autonomamente um caso. No último mês, a equipa fecha lacunas de conhecimento, verifica os direitos e define para cada orientação uma pessoa responsável.
 
-[Todos os doze pacotes de exercícios](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-pt-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-pt-144.zip" %}
+Todos os doze pacotes de exercícios
+{% endfile %}
 
 [Todos os casos práticos](../multi-agent-use-cases.md)

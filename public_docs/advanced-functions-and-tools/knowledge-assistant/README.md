@@ -10,7 +10,9 @@ Na sexta-feira a chefe de serviço reforma-se. Na segunda-feira, um cliente perg
 
 [Percurso de aprendizagem · Transmitir conhecimento](knowledge-transfer.md) · [Escritório de advogados e verificação de contratos](industry-templates/legal-and-contracts.md)
 
-[Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-12-pt.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-pt.zip" %}
+Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas
+{% endfile %}
 
 **Encontrar a resposta. Pôr o conhecimento a trabalhar.**
 

@@ -20,7 +20,9 @@ Que informação continua válida quando dois documentos se contradizem? Compare
 
 ## 2. Transferir ficheiros
 
-[Pacote de exercícios com doze documentos](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/CB09-pt.zip)
+{% file src="../../../.gitbook/assets/CB09-pt.zip" %}
+Pacote de exercícios com doze documentos
+{% endfile %}
 
 Descompacte o ZIP. Utilize apenas o pacote desta página. Os três primeiros ficheiros constituem o caso central. Em 04 a 10 encontra contexto e responsabilidades. 11 e 12 contêm uma questão em aberto e uma possível contradição.
 

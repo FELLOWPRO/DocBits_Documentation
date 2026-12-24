@@ -24,9 +24,9 @@ O menu oferece atualmente **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto
 
 Selecionar outro modelo pode exigir confirmação e reiniciar a extração. Verifique o documento e o âmbito antes de confirmar. Abrir o menu por si só não altera a definição; para estas ilustrações não foi selecionado nem confirmado qualquer modelo.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu de opções para o contexto de modelo de extração ilustrado, com uma fatura de exemplo sintética."><figcaption><p>Menu de opções para o contexto de modelo de extração ilustrado, com uma fatura de exemplo sintética.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu de opções para o contexto de modelo de extração ilustrado, com uma fatura de exemplo sintética."><figcaption><p>Menu de opções para o contexto de modelo de extração ilustrado, com uma fatura de exemplo sintética.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="O menu pendente AI Model com seis opções e uma fatura de exemplo sintética; não é mostrada qualquer alteração de modelo."><figcaption><p>O menu pendente AI Model com seis opções e uma fatura de exemplo sintética; não é mostrada qualquer alteração de modelo.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="O menu pendente AI Model com seis opções e uma fatura de exemplo sintética; não é mostrada qualquer alteração de modelo."><figcaption><p>O menu pendente AI Model com seis opções e uma fatura de exemplo sintética; não é mostrada qualquer alteração de modelo.</p></figcaption></figure>
 
 Se os resultados da extração não forem satisfatórios, compare outros modelos disponíveis com documentos de teste aprovados e verifique os valores extraídos, o tempo de processamento e os custos. Uma mudança pode reprocessar um documento e não garante uma melhoria.
 

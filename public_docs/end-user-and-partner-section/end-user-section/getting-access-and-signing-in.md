@@ -13,7 +13,7 @@ A Autenticação de Dois Fatores, as passkeys e o segundo passo de início de se
 
 Abra o endereço web do DocBits que a sua organização recebeu — por exemplo `https://app.docbits.com` — e inicie sessão no ecrã de início de sessão.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/getting-access-login-en-20261107.png" alt="Ecrã de início de sessão do DocBits em inglês com os campos E-Mail e Password vazios, Remember me, o seletor Auth region definido como Europe, Log In, Sign in with a passkey, Sign in with Google e Sign in with Microsoft"><figcaption><p><em>Imagem · inglês</em> — O ecrã de início de sessão: e-mail e palavra-passe, Remember me, o seletor Auth region, Log In, passkey e os botões de início de sessão Google e Microsoft.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/getting-access-login-en-20261107.png" alt="Ecrã de início de sessão do DocBits em inglês com os campos E-Mail e Password vazios, Remember me, o seletor Auth region definido como Europe, Log In, Sign in with a passkey, Sign in with Google e Sign in with Microsoft"><figcaption><p><em>Imagem · inglês</em> — O ecrã de início de sessão: e-mail e palavra-passe, Remember me, o seletor Auth region, Log In, passkey e os botões de início de sessão Google e Microsoft.</p></figcaption></figure>
 
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/getting-access-login-en-20261107.png -->
 

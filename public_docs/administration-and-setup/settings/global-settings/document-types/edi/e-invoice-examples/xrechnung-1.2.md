@@ -1,6 +1,10 @@
 # XRechnung 1.2
 
-Deze pagina laat zien hoe een XRechnung 1.2-factuur eruitziet nadat DocBits haar heeft geëxporteerd. Het bronbestand is het [voorbeeldbestand XRechnung UBL 1.2](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml). XRechnung 1.2 is een oude versie; controleer welke versies uw ontvanger en installatie ondersteunen. De schermafbeeldingen zijn historische voorbeelden uit externe systemen. De taal en lay-out van die systemen staan los van de DocBits-interface.
+Deze pagina laat zien hoe een XRechnung 1.2-factuur eruitziet nadat DocBits haar heeft geëxporteerd. Het bronbestand is het voorbeeldbestand XRechnung UBL 1.2. XRechnung 1.2 is een oude versie; controleer welke versies uw ontvanger en installatie ondersteunen. De schermafbeeldingen zijn historische voorbeelden uit externe systemen. De taal en lay-out van die systemen staan los van de DocBits-interface.
+
+{% file src="../../../../../../.gitbook/assets/Xrechung_1-2_example.xml" %}
+voorbeeldbestand XRechnung UBL 1.2
+{% endfile %}
 
 ## Export naar het documentbeheersysteem (IDM)
 

@@ -27,7 +27,9 @@ Gebruik voor de vergelijking twee even moeilijke groepen zaken. Laat een tweede 
 
 ### Interactieve rekenmodule
 
-[Hulpmiddel voor tijd berekenen downloaden (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/pilot-nl.zip)
+{% file src="../../../.gitbook/assets/pilot-nl.zip" %}
+Hulpmiddel voor tijd berekenen downloaden (ZIP)
+{% endfile %}
 
 ZIP → pilot-nl.html
 
@@ -57,6 +59,8 @@ Vraag een ervaren persoon om een moeilijke zaak hardop door te lopen. Vraag naar
 
 Zes maanden vóór de overgang legt u terugkerende beslissingen vast. Drie maanden ervoor voert de vervanging zelf een zaak uit. In de laatste maand sluit het team kennisgaten, controleert de rechten en wijst het voor elke handleiding een verantwoordelijke persoon aan.
 
-[Alle twaalf oefenpakketten](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-nl-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-nl-144.zip" %}
+Alle twaalf oefenpakketten
+{% endfile %}
 
 [Alle praktijkgevallen](../multi-agent-use-cases.md)

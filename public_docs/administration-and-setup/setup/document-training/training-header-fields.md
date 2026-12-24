@@ -20,7 +20,7 @@ U kunt DocBits helpen om deze velden te herkennen door handmatig de juiste gegev
 Herhaal dit proces voor alle vereiste velden.\
 Zodra alle noodzakelijke velden zijn ingevuld, **klik op "Regels opslaan"** om de training op te slaan. Hiermee leert DocBits waar elk stuk informatie te vinden is voor vergelijkbare documenten in de toekomst.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/header_field_training_2.png)
+![](../../../.gitbook/assets/header_field_training_2-address-masked-20261224.png)
 
 Na het opslaan is uw document klaar om te worden geëxporteerd - en de volgende keer zal DocBits automatisch de getrainde velden extraheren.
 

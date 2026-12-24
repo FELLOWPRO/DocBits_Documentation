@@ -4,7 +4,9 @@ Een nieuwe collega neemt de inkoop over. Ze kent de bestandsnamen nog niet en wi
 
 ## Zo bereidt u de oefening voor
 
-[Oefenpakket downloaden (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/P7-V57-nl.zip)
+{% file src="../../../.gitbook/assets/P7-V57-nl.zip" %}
+Oefenpakket downloaden (ZIP)
+{% endfile %}
 
 Het ZIP-bestand bevat zes fictieve pdf-bestanden en een csv-bestand. Pak het uit. Voor de eerste poging is K57.pdf voldoende. Voor het vergelijken van alle vijf agents heeft u een eigen oefenkennisbank nodig.
 

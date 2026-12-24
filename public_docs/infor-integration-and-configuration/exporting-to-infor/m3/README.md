@@ -15,11 +15,11 @@
      * Zoek naar `"ci"` binnen het bestand.
      * Kopieer de waarde binnen de aanhalingstekens (zonder de aanhalingstekens).
 
-![Venster Infor Application Connection Point IMS via API Gateway met de tabbladen Usage, Connection en Documents, de naam DocBits_Export, de niet aangevinkte optie Application has IMS End Point, het veld ION API Client ID en de Logical ID inforims.docbits_export](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_1.png)
+![Venster Infor Application Connection Point IMS via API Gateway met de tabbladen Usage, Connection en Documents, de naam DocBits_Export, de niet aangevinkte optie Application has IMS End Point, het veld ION API Client ID en de Logical ID inforims.docbits_export](../../../.gitbook/assets/export_to_m3_from_docbits_1.png)
 
 4. Voeg onder **Documents** `Sync.CaptureDocument` toe.
 
-![Tabblad Connection van het toepassingspunt met de naam DocBits_Export, het document sync.captureDocument als Send from Application en de Logical ID inforims.docbits_export](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_2.png)
+![Tabblad Connection van het toepassingspunt met de naam DocBits_Export, het document sync.captureDocument als Send from Application en de Logical ID inforims.docbits_export](../../../.gitbook/assets/export_to_m3_from_docbits_2.png)
 
 5. Klik op **Save** om de configuratie te voltooien.
 
@@ -31,11 +31,11 @@
 2. Navigeer naar **Infor** > **OS** > **ION** > **Connect** > **Mappings**.
 3. Klik op **Import** en selecteer het juiste mapping bestand voor **M3**.
 
-![Pagina Mappings in ION Desk met het zoekveld, de filterbediening en de knop Add](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_3.png)
+![Pagina Mappings in ION Desk met het zoekveld, de filterbediening en de knop Add](../../../.gitbook/assets/export_to_m3_from_docbits_3.png)
 
 4. Zodra de bestanden zijn geïmporteerd, keur de mappings goed om ze te activeren.
 
-![Geïmporteerde toewijzing met de bron Sync.CaptureDocument en het doel Process.SupplierInvoice](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_4.png)
+![Geïmporteerde toewijzing met de bron Sync.CaptureDocument en het doel Process.SupplierInvoice](../../../.gitbook/assets/export_to_m3_from_docbits_4.png)
 
 ## Stap 3: De Data Flow aanmaken
 
@@ -51,12 +51,12 @@
    * **Name**: `DocBits` of `DocBits-Export`.
 2. Klik op **Add** en selecteer het **Connection Point** dat in Stap 1 is aangemaakt.
 
-![Gegevensstroom in ION Desk met de knooppuntkeuze boven en het paneel Application Activity Properties rechts met de naam DocBits-Dev-Demo-Export](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_5.png)
+![Gegevensstroom in ION Desk met de knooppuntkeuze boven en het paneel Application Activity Properties rechts met de naam DocBits-Dev-Demo-Export](../../../.gitbook/assets/export_to_m3_from_docbits_5.png)
 
 3. Klik op het **Document Icon** naast de Application Node.
    * Klik op **Add** en selecteer `Sync.CaptureDocument`.
 
-![Gegevensstroom in ION Desk met het toepassingsknooppunt geselecteerd en het paneel Documents open met de vermelding Sync.CaptureDocument](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_6.png)
+![Gegevensstroom in ION Desk met het toepassingsknooppunt geselecteerd en het paneel Documents open met de vermelding Sync.CaptureDocument](../../../.gitbook/assets/export_to_m3_from_docbits_6.png)
 
 #### Mappingknooppunt
 
@@ -64,7 +64,7 @@
    * **Name**: `Capt2process`.
    * **Mapping**: `CaptureDocument_to_ProcessSupplierInvoice`.
 
-![Gegevensstroom in ION Desk met het toewijzingsknooppunt geselecteerd en het paneel Mapping Properties rechts met de naam en de toewijzing SyncCaptDoc_SyncSuppInv](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_7.png)
+![Gegevensstroom in ION Desk met het toewijzingsknooppunt geselecteerd en het paneel Mapping Properties rechts met de naam en de toewijzing SyncCaptDoc_SyncSuppInv](../../../.gitbook/assets/export_to_m3_from_docbits_7.png)
 
 #### Applicatieknooppunt
 
@@ -72,12 +72,12 @@
    * **Name**: `M3`.
 2. Klik op **Add** en selecteer de **M3 Application** van de klant.
 
-![Gegevensstroom in ION Desk met het M3-toepassingsknooppunt geselecteerd en het paneel Application Activity Properties rechts met de vermelding M3 BODs](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_8.png)
+![Gegevensstroom in ION Desk met het M3-toepassingsknooppunt geselecteerd en het paneel Application Activity Properties rechts met de vermelding M3 BODs](../../../.gitbook/assets/export_to_m3_from_docbits_8.png)
 
 3. Klik op het **Document Icon** naast de Application Node.
    * Klik op **Add** en selecteer `Acknowledge.SupplierInvoice`.
 
-![Gegevensstroom in ION Desk met het M3-toepassingsknooppunt geselecteerd en het paneel Documents open met de vermelding Acknowledge.SupplierInvoice](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_9.png)
+![Gegevensstroom in ION Desk met het M3-toepassingsknooppunt geselecteerd en het paneel Documents open met de vermelding Acknowledge.SupplierInvoice](../../../.gitbook/assets/export_to_m3_from_docbits_9.png)
 
 #### API-knooppunt
 
@@ -86,7 +86,7 @@
    * **ION API Connector**: `DocBits_Import`.
    * Als `DocBits_Import` niet bestaat, raadpleeg **Stap 1** en **Stap 2** van de Import from M3 documentatie om het Connection Point aan te maken.
 
-![Gegevensstroom in ION Desk met het API-knooppunt geselecteerd en het paneel ION API Activity Properties rechts met de ION API Connector DocBits Dev Demo-Import](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_to_m3_from_docbits_10.png)
+![Gegevensstroom in ION Desk met het API-knooppunt geselecteerd en het paneel ION API Activity Properties rechts met de ION API Connector DocBits Dev Demo-Import](../../../.gitbook/assets/export_to_m3_from_docbits_10.png)
 
 #### Flow opslaan en activeren
 

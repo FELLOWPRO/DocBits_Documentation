@@ -12,7 +12,9 @@ DocBits kan het artikelnummer en de prijs van een factuur lezen. Deze klant wil 
 
 Ervaring die alleen in iemands hoofd zit, is niet doorzoekbaar. Leg vóór de overdracht een echte uitzonderingsgeval vast. Stel de vragen: Waaraan hebt u het probleem herkend? Welke regel geldt hier niet? Wie hebt u geraadpleegd? Waar ligt het bewijs? Laat de vakbekwame medewerker het protocol vóór de opslag controleren.
 
-[Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-12-nl.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-nl.zip" %}
+Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen
+{% endfile %}
 
 Open de downloadmap. Kies op Windows bij het zip-bestand met de rechtermuisknop „Alles uitpakken”, dubbelklik erop op de Mac. Voor de eerste poging zijn de drie pdf-bestanden uit map 01 voldoende. Gebruik geen echte klantdossiers voor de oefening.
 

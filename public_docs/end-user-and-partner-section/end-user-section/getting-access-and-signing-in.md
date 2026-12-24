@@ -13,7 +13,7 @@ Tweefactorauthenticatie, passkeys en de tweede inlogstap worden behandeld in [Tw
 
 Open het DocBits-webadres dat uw organisatie heeft gekregen — bijvoorbeeld `https://app.docbits.com` — en log in op het inlogscherm.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/getting-access-login-en-20261107.png" alt="Engels DocBits-inlogscherm met lege velden E-Mail en Password, Remember me, de Auth region-keuze op Europe, Log In, Sign in with a passkey, Sign in with Google en Sign in with Microsoft"><figcaption><p><em>Afbeelding · Engels</em> — Het inlogscherm: e-mail en wachtwoord, Remember me, de Auth region-keuze, Log In, passkey en de inlogknoppen van Google en Microsoft.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/getting-access-login-en-20261107.png" alt="Engels DocBits-inlogscherm met lege velden E-Mail en Password, Remember me, de Auth region-keuze op Europe, Log In, Sign in with a passkey, Sign in with Google en Sign in with Microsoft"><figcaption><p><em>Afbeelding · Engels</em> — Het inlogscherm: e-mail en wachtwoord, Remember me, de Auth region-keuze, Log In, passkey en de inlogknoppen van Google en Microsoft.</p></figcaption></figure>
 
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/getting-access-login-en-20261107.png -->
 

@@ -4,11 +4,11 @@ Las imágenes actualizadas muestran borradores de condiciones y acciones sin gua
 
 Para mantener una visión general, puede asignar a los flujos de trabajo diferentes títulos para saber de inmediato de qué tarea trata cada flujo de trabajo.
 
-Cree un nuevo flujo de trabajo: Haga clic en + ADD WORKFLOW
+Cree un nuevo flujo de trabajo: Haga clic en **+ Nuevo flujo de trabajo**.
 
-![Lista de flujos de trabajo con campo de búsqueda y botón para añadir un flujo de trabajo](../../../.gitbook/assets/workflow_example_add_workflow.png)
+![Lista de flujos de trabajo con los botones Nuevo flujo de trabajo, Plantillas e Importar flujo de trabajo](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Puede utilizar estos flujos de trabajo (Test 1,2,3) para asignar automáticamente diversos documentos al empleado adecuado de la empresa.
+Puede utilizar estos flujos de trabajo para asignar automáticamente diversos documentos al empleado adecuado de la empresa.
 
 ![Lista de flujos de trabajo con tres flujos de ejemplo](../../../.gitbook/assets/workflow_example_list.png)
 

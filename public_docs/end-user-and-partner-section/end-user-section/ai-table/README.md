@@ -17,7 +17,7 @@ Mit AI Table prüfen Sie extrahierte Positionen, korrigieren Spalten und speiche
 
 * Ein Administrator hat **AI Table extraction** eingeschaltet (Settings → Document Processing → Classification and Extraction, siehe [Einstellungen für Administratoren](.#settings-for-admins)). Ist sie ausgeschaltet, zeigt der Tabellenbereich _AI Table will display here. Enable in …_.
 * Prüfen Sie lesbaren Text beziehungsweise die gewählte Vision-Eingabe. Gespeicherte klassische Tabellenregeln können weiterhin den wirksamen Tabellenpfad bestimmen; prüfen Sie [welcher Extraktionspfad tatsächlich verwendet wurde](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Einzelne Spalten haben ihre eigene dreistufige Use AI-Auswahl. Prüfen Sie neben dieser Auswahl auch die wirksame Quelle und die Lieferantenregeln; das Aktivieren von Structured Output ersetzt nicht jede regelbasierte Tabelle.
+* Einzelne Spalten haben ihre eigene dreistufige Use AI-Auswahl. Prüfen Sie neben dieser Auswahl auch die wirksame Quelle und die für das Layout gespeicherten Regeln; das Aktivieren von Structured Output ersetzt nicht jede regelbasierte Tabelle.
 
 Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation festgelegt und kann pro Layout überschrieben werden, siehe [Lieferantenspezifisches KI-Modell](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
@@ -28,7 +28,7 @@ Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation fes
 * **Tabs.** _AI Extracted table_ zeigt, was die KI gelesen hat. _Extracted table_ ist die klassische Tabelle aus trainierten Regeln. Der AI-Tab öffnet sich standardmäßig, wenn das Dokument eine AI Table hat.
 * **Spaltenüberschrift.** Jede Spalte zeigt ihren Namen, ein kleines **origin**-Symbol (beim Darüberfahren zeigen _AI · mapping_, _AI · synonym_ und so weiter, wie die KI die Spalte zugeordnet hat), ein **three-dots**-Menü und, bei einer zugeordneten Spalte, eine **name button**, mit der Sie ändern können, um welche Spalte es sich handelt.
 * **Zeilenschaltflächen.** Das **x** am Zeilenanfang entfernt die Zeile. Ein Rechtsklick auf eine Zeile öffnet _Select as additional cost_ / _Remove as additional cost_.
-* **Footer toolbar.** Die Symbole am unteren Bildschirmrand fügen Spalten und Zeilen hinzu oder blenden sie aus, siehe [Footer toolbar](.#footer-toolbar).
+* **Footer toolbar.** Die Symbole am unteren Bildschirmrand fügen Spalten und Zeilen hinzu oder blenden sie aus, siehe [Footer toolbar](columns-and-corrections.md#symbolleiste-im-fussbereich).
 * **KI-Anweisungskarte** unter der Tabelle: Prompt, zusätzliche Spalten, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, siehe [KI-Anweisungen geben](.#give-the-ai-instructions).
 
 {% hint style="info" %}

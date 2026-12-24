@@ -34,6 +34,8 @@ When a **Discount per Unit** is present, DocBits subtracts it directly from the 
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+The examples on this page assume a price unit of 1. The discount per unit refers to the same price unit as the unit price.
+
 ## Rounding
 
 All discounted unit price results are rounded to four decimal places for consistency in downstream processing.

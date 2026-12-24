@@ -19,7 +19,7 @@ Utilisez AI Table pour vérifier les lignes extraites, corriger les colonnes et 
 * Vérifiez le texte lisible ou l'entrée Vision sélectionnée. Des règles de tableau classiques enregistrées peuvent encore déterminer le chemin de tableau effectif ; vérifiez [quel chemin d'extraction a réellement été utilisé](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Chaque colonne dispose de sa propre sélection Use AI à trois états. Vérifiez la source effective et les règles fournisseur ainsi que cette sélection ; activer Structured Output ne remplace pas tous les tableaux issus de règles.
 
-Le niveau d'IA qui lit le tableau (Fast, Full, Nexus) est défini par organisation et peut être remplacé par fournisseur, voir [Modèle d'IA spécifique au fournisseur](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Le niveau d'IA qui lit le tableau (Fast, Full, Nexus) est défini par organisation et peut être remplacé pour chaque mise en page, voir [Modèle d'IA spécifique au fournisseur](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Le tableau AI en un coup d'œil
 
@@ -34,6 +34,25 @@ Le niveau d'IA qui lit le tableau (Fast, Full, Nexus) est défini par organisati
 {% hint style="info" %}
 Les commandes de colonne ne fonctionnent que si vous pouvez modifier le document. Si elles sont grisées, le document est en lecture seule ou verrouillé dans une autre session. Lorsque le bandeau rouge indique que le document est verrouillé par votre propre utilisateur dans une autre session, **Unlock** reprend le verrou.
 {% endhint %}
+
+## Réextraire le tableau AI <a id="re-extract-the-ai-table"></a>
+
+Il n'existe pas de bouton unique pour relancer l'IA. Le résultat dépend de ce que vous modifiez :
+
+| Vous voulez | Utilisez | Ce qui se passe |
+| --- | --- | --- |
+| Que l'IA lise le tableau autrement | **Prompt pour l'IA** ou **Colonnes supplémentaires pour l'IA**, puis **Appliquer** | L'IA relit le tableau de ce document. |
+| Modifier l'association des colonnes, les colonnes masquées ou **Extract From** | Les commandes de colonne | DocBits reconstruit le tableau à partir du résultat IA enregistré. Pas de nouvelle exécution de l'IA. |
+| Voir d'abord le résultat | **Test de changement** (apparaît après une modification) | Affiche une comparaison. Rien n'est écrit. |
+| Extraire sans les règles enregistrées | **Supprimer** dans la carte d'instructions IA | Supprime les règles de tableau enregistrées de cette mise en page, y compris pour les documents suivants, et réextrait le tableau. |
+| Utiliser un autre modèle d'IA, l'extraction structurée ou E-Text | **Plus d'options** (administrateurs uniquement) | Enregistre le réglage pour cette mise en page et redémarre le document. |
+| Retraiter tout le document | [Redémarrer le document](../dashboard/row-actions.md) | Relit tous les champs et le tableau avec les paramètres actuels et l'entraînement enregistré. |
+
+{% hint style="info" %}
+**Appliquer** ne lance pas de nouvelle exécution de l'IA si le prompt et les colonnes supplémentaires sont inchangés. Même après **Supprimer** ou un redémarrage, DocBits peut réutiliser une réponse IA enregistrée pour ce document si son contenu, les instructions et les paramètres sont identiques. Le tableau peut alors rester le même.
+{% endhint %}
+
+Étapes : [Réextraire le tableau AI étape par étape](ai-instructions.md#re-extract-the-ai-table-step-by-step).
 
 
 ## Paramètres pour les administrateurs <a id="settings-for-admins"></a>

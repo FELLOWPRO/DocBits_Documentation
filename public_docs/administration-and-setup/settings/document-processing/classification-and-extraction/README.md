@@ -166,35 +166,37 @@ Ainsi, le fournisseur A, qui dispose de règles enregistrées, affiche un tablea
 
 Chaque interrupteur de cette section est stocké sous forme de préférence d'organisation. Utilisez la clé lorsque vous définissez la valeur via l'API (`/preferences/set_preference`), un script ou le DocBits MCP (`get_preference` / `set_preference`).
 
-| Paramètre (libellé dans l'interface) | Clé de préférence | Valeurs |
-|---|---|---|
-| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` |
-| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | liste des noms de types de codes-barres |
-| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | chaîne regex |
-| Pages to process | `RESTRICT_TO_PAGES` | nombre ; vide ou `0` = toutes les pages |
-| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` |
-| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` |
-| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` |
-| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` |
-| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto` ; si non défini, la préférence héritée détermine le mode |
-| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false` ; équivaut en pratique à `vision` |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` |
-| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` |
-| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
-| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
-| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | nom du niveau : Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (défini via le sélecteur AI Model ; les valeurs techniques stockées sont gérées par DocBits) |
-| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | chaîne de version |
-| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
-| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
+| Paramètre (libellé dans l'interface) | Clé de préférence | Valeurs | Valeur par défaut | Portée |
+|---|---|---|---|---|
+| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` | `false` | Organisation |
+| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | liste des noms de types de codes-barres | vide | Organisation |
+| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | chaîne regex | vide | Organisation |
+| Pages to process | `RESTRICT_TO_PAGES` | nombre ; vide ou `0` = toutes les pages | `150` (voir les remarques) | Organisation |
+| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` | `false` | Organisation |
+| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` | `false` | Organisation |
+| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` | `false` | Organisation |
+| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | Organisation |
+| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto` ; si non défini, la préférence héritée détermine le mode | vide, équivaut à `off` (voir les remarques) | Organisation |
+| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false` ; équivaut en pratique à `vision` | `false` | Organisation |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | valeur de l'environnement (voir les remarques) | Organisation ; dérogation possible par mise en page |
+| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | Organisation |
+| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | Organisation |
+| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | Organisation |
+| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | Organisation |
+| AI Model | `AI_MODEL` | nom du niveau : Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (défini via le sélecteur AI Model ; les valeurs techniques stockées sont gérées par DocBits) | valeur de l'environnement (voir les remarques) | Organisation ; dérogation possible par mise en page |
+| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | chaîne de version | – | Organisation |
+| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | Organisation |
+| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | Organisation ; dérogation possible par mise en page |
 
 Remarques :
 
-* Les préférences booléennes sont stockées sous forme des chaînes `true` / `false`. Une clé non définie utilise la valeur par défaut de ce paramètre ; l'interface affiche **Extract hidden fields** comme activé lorsqu'il n'est pas défini. Ne partez pas du principe que toute clé absente signifie false. Si vous envoyez `1` ou `0`, DocBits stocke `true` / `false`.
-* `AI_MODEL` non défini signifie **Fast**.
+* Les préférences booléennes sont stockées sous forme des chaînes `true` / `false`. Une clé non définie utilise la valeur par défaut de ce paramètre ; l'interface affiche **Extract hidden fields** comme activé lorsqu'il n'est pas défini. Ne partez pas du principe que toute clé absente signifie false. Pour la plupart de ces clés, DocBits convertit `1` ou `0` en `true` / `false`. Ce n'est pas le cas de toutes : `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` et `CHARGES_TABLE_EXTRACTION`, par exemple, sont stockées exactement telles qu'elles sont envoyées. Envoyez toujours `true` ou `false`.
+* `RESTRICT_TO_PAGES` : tant que votre organisation n'a pas enregistré sa propre valeur, la valeur par défaut de `150` pages s'applique. Une valeur vide enregistrée ou `0` signifie toutes les pages.
+* `AI_MODEL` et `USE_STRUCTURED_EXTRACTION` n'ont pas de valeur par défaut fixe : tant que votre organisation n'a pas enregistré sa propre valeur, la valeur par défaut de votre environnement DocBits s'applique. La page des paramètres affiche la valeur en vigueur. Pour une nouvelle mise en page sans règles de tableau enregistrées, DocBits peut activer automatiquement l'extraction structurée et l'enregistrer pour cette mise en page, voir [Structured Output pour les tableaux](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * `TABLE_EXTRACTION_VISION_MODE` non défini est résolu à partir de l'ancien interrupteur `TABLE_EXTRACTION_USE_VISION` : `true` donne `vision`, toute autre valeur donne `off`.
 * La modification d'une clé prend effet pour les documents traités ensuite. Redémarrez un document pour le réextraire avec le nouveau paramètre.
-* Les dérogations de modèle diffèrent des préférences d'organisation. Le guide AI Model explique la portée exacte.
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` et `USE_ETEXT_IF_AVAILABLE` peuvent faire l'objet d'une dérogation pour une seule mise en page : un administrateur ouvre un document ayant cette mise en page sur l'écran de validation et modifie le réglage sous **Plus d'options**. La dérogation prend alors le pas sur la préférence de l'organisation et le document redémarre. Voir [Modèle d'IA propre au fournisseur](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) et [Structured Output pour les tableaux](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* Avec le [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md), `get_preference` lit une clé et `set_preference` l'écrit. L'écriture exige des droits d'administrateur de l'organisation.
 
 ### Electronic Document
 

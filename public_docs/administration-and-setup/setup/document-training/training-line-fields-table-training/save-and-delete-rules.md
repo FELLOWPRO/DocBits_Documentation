@@ -1,6 +1,6 @@
 # Salvar e Excluir Regras
 
-Depois de concluir o treinamento ou a correção de uma tabela, é importante **salvar suas regras** para que o DocBits possa aplicá-las automaticamente a documentos futuros do mesmo fornecedor.
+Depois de concluir o treinamento ou a correção de uma tabela, é importante **salvar suas regras** para que o DocBits possa aplicá-las automaticamente a documentos futuros com o mesmo layout.
 
 ### Salvando Regras
 
@@ -13,13 +13,13 @@ Isso garante que o DocBits usará automaticamente o layout treinado na próxima 
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-save-rules-pt-20261009.png" alt="Tela de extração de tabelas no modo de treinamento com os botões Salvar, Salvar regras e Excluir regras e um contador de regras igual a 3."><figcaption><p>Salvar regras grava as regras; o contador mostra quantas regras existem.</p></figcaption></figure>
 
-O botão **Salvar** grava as alterações no documento aberto, enquanto **Salvar regras** armazena o layout para documentos futuros do mesmo fornecedor. Como definir e mapear colunas está descrito em [Definindo Tabelas e Colunas](defining-tables-and-columns.md).
+O botão **Salvar** grava as alterações no documento aberto, enquanto **Salvar regras** armazena a estrutura da tabela para documentos futuros com o mesmo layout. Como definir e mapear colunas está descrito em [Definindo Tabelas e Colunas](defining-tables-and-columns.md).
 
 ### Excluindo Regras
 
 Você pode remover as regras salvas usando o botão **Excluir regras** se elas foram configuradas incorretamente ou se o layout do documento mudou significativamente.
 
-<mark style="color:red;">**Aviso**</mark>: excluir regras afeta todos os documentos do mesmo fornecedor com o mesmo layout. Você precisará **retreinar a extração da tabela do zero**.
+<mark style="color:red;">**Aviso**</mark>: excluir regras afeta todos os documentos com o mesmo layout, incluindo os de outros fornecedores que o DocBits atribui a esse layout. Você precisará **retreinar a extração da tabela do zero**.
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-pt-20261009.png" alt="Diálogo de confirmação exibido após clicar no botão Excluir regras."><figcaption><p>A exclusão das regras precisa ser confirmada.</p></figcaption></figure>
 

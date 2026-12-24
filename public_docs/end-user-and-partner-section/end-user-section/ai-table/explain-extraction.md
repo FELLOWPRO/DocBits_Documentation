@@ -31,9 +31,9 @@ Essas explicações pertencem ao módulo **Painel de Análise**. Sem a licença 
 | Um preço deve ser dividido ou arredondado | Escreva a regra no prompt, por exemplo, *O preço unitário é o valor líquido dividido pela quantidade.* |
 | Os valores são lidos com separadores errados (1.234,50 versus 1,234.50) | Abra o menu de três pontos da coluna, escolha **Formatação de Quantidade** e selecione o formato certo. |
 | O rótulo fica abaixo do valor | Menu de três pontos → **Extract From** → **Abaixo**. |
-| Uma coluna não é necessária para este fornecedor | Menu de três pontos → **Excluir coluna**. **Salvar como treinamento** a mantém oculta para o fornecedor. |
+| Uma coluna não é necessária para este fornecedor | Menu de três pontos → **Excluir coluna**. **Salvar como treinamento** a mantém oculta para este layout. |
 | Uma linha está errada ou faltando | Remova-a com o **x** ou adicione uma com **Adicionar nova linha de tabela** e digite os valores. |
-| As mesmas correções são necessárias o tempo todo | Use **Salvar como treinamento** para que os próximos documentos deste fornecedor saiam corretos. Para layouts complexos, [treine a tabela](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
+| As mesmas correções são necessárias o tempo todo | Use **Salvar como treinamento** para que os próximos documentos com este layout saiam corretos. Para layouts complexos, [treine a tabela](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
 
 {% hint style="info" %}
 Nem toda linha de descrição quebrada pode ser corrigida com uma instrução. Se as linhas de um item forem divididas em várias linhas da tabela, edite as linhas ou use o treinamento clássico de tabela.

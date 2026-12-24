@@ -4,7 +4,7 @@ The **Test Manager** lets you save reusable **test scenarios** for your workflow
 
 Open it from **Workflow Dashboard → Test Manager List**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Test Manager List with test scenarios, status and Run All Tests"><figcaption><p>The Test Manager List — each saved scenario shows a pass/fail result.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Test Manager List with test scenarios, status and Run All Tests"><figcaption><p>The Test Manager List — each saved scenario shows a pass/fail result.</p></figcaption></figure>
 
 ## What a test scenario is
 

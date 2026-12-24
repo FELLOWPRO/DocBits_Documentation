@@ -149,7 +149,7 @@ It is shown to administrators if Workflows are enabled, and only for documents t
 
 **Workflow Logs** opens a side panel next to the table with the workflow runs of the document; it can be opened as a full page. It is shown to administrators when Workflows are enabled. See [Workflow Logs](../../../administration-and-setup/workflow/workflow-logs.md).
 
-![The Workflow Logs side panel](../../../.gitbook/assets/workflow-logs-panel-20261207.png)
+![Workflow logs of a sample invoice](../../../.gitbook/assets/workflow_example_logs_panel.png)
 
 *The Workflow Logs side panel next to the table*
 

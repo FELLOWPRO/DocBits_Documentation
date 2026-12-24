@@ -284,12 +284,9 @@ Każdy wzór zawiera te ustandaryzowane sekcje:
 * [Kompletny przewodnik dotyczący przepływu pracy Indeks](../..)
 * [Indywidualne przewodniki po kartach](../then/action)
 * [Odniesienia do kart stanu](../condition-cards-complete-guide.md)
-* [Mapa łącząca przepływ pracy](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Dodatkowe zasoby:**
 
-* [Skrócony przewodnik](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [Informacje o wydaniu z października 2025 r.](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Odniesienie do wersji karty](../po-comparison-versions-guide.md)
 
 **Kontakt:**
@@ -380,7 +377,6 @@ Masz wzorzec przepływu pracy, który przyniesie korzyści innym?
 **Potrzebujesz dodatkowej pomocy?**
 
 * Przejrzyj [Przegląd dokumentacji przepływu pracy](../..)
-* Sprawdź [Skrócony przewodnik](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Skontaktuj się z zespołem wsparcia
 
 ***

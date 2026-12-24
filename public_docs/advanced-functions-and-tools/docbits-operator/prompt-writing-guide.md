@@ -35,7 +35,7 @@ Om de Prompt Variabelen pop-up te openen, klik je op het **tandwielicoon** naast
 
 ## Pop-up Lay-out en Bedieningselementen
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FftlMKp0ql0miqBTdCtt3%252Fimage.png%3Falt%3Dmedia%26token%3D979b7c8e-0728-4a10-bb8a-3275203c4c3d&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b07844a9&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><img src="../../.gitbook/assets/image (6).png" alt="" width="375"></div>
 
 * **Sleutel Invoerveld:** Voer hier de variabelenaam in (zonder accolades).
 * **Waarde Invoerveld:** Voer de waarde in die moet worden gebruikt voor deze variabele wanneer de prompt wordt uitgevoerd.

@@ -112,7 +112,7 @@ Używa `list_electronic_document_types` oraz `test_electronic_document`, a nast�
 
 > *"Włącz ekstrakcję kodów QR dla naszej organizacji i potwierdź, że preferencja jest ustawiona."*
 
-Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz `get_preference` do potwierdzenia. Klucze ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz `get_preference` do potwierdzenia. Klucze dotyczące ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"Wyświetl nasze typy dokumentów i pokaż ustawienia pól dla 'Invoice'."*
 

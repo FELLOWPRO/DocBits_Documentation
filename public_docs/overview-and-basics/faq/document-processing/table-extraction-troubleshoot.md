@@ -65,7 +65,7 @@ Ekstrakcja może wyglądać poprawnie, a dokument mimo to nie daje się zatwierd
 
 Przykład z praktyki: AI wpisuje sumę pozycji do kolumny `CHARGES`. Każdy wiersz nie przechodzi wtedy kontroli sumy pozycji, ponieważ opłaty są dodawane do iloczynu ilość × cena jednostkowa.
 
-1. Jeśli dostawca ma zapisane reguły, odznacz *Use AI* dla tej kolumny (Ustawienia → Typy dokumentów → Kolumny tabeli), aby wypełniały ją reguły.
+1. Jeśli dostawca ma zapisane reguły, odznacz *Użyj sztucznej inteligencji* dla tej kolumny (Ustawienia → Typy dokumentów → Kolumny tabeli), aby wypełniały ją reguły.
 2. Jeśli dostawca nie ma reguł, wytrenuj tabelę raz, aby kolumna została powiązana ze swoją pozycją na stronie, albo ukryj kolumnę, jeśli dostawca nigdy nie drukuje tej wartości.
 3. Dodaj [tag tabeli AI](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md), na przykład *"kolumna opłat jest pusta u tego dostawcy"*; tagi są zapisywane dla każdego dostawcy osobno.
 

@@ -8,8 +8,8 @@ Otwórz dokument i spójrz na zakładki nad tabelą pozycji:
 
 | Co widzisz | Ścieżka |
 |---|---|
-| Wiersze w zakładce **Extracted table** | Ścieżka oparta na regułach. Dostawca ma wytrenowaną tabelę; wiersze pochodzą z zapisanych reguł współrzędnych, a AI nie brało udziału (z wyjątkiem kolumn oznaczonych *Use AI*). |
-| Wiersze w zakładce **AI Extracted table**, pole *Tags* poniżej | Ścieżka AI. Żadne zapisane reguły nie pasowały; wiersze utworzyła ekstrakcja tabeli AI, używając poziomu AI organizacji albo poziomu ustawionego dla tego dostawcy w *More settings* → *Supplier-Based AI Model*. |
+| Wiersze w zakładce **Wyodrębniona tabela** | Ścieżka oparta na regułach. Dostawca ma wytrenowaną tabelę; wiersze pochodzą z zapisanych reguł współrzędnych, a AI nie brało udziału (z wyjątkiem kolumn oznaczonych *Użyj sztucznej inteligencji*). |
+| Wiersze w zakładce **Wyodrębniona tabela AI**, pole *Tagi* poniżej | Ścieżka AI. Żadne zapisane reguły nie pasowały; wiersze utworzyła ekstrakcja tabeli AI, używając poziomu AI organizacji albo poziomu ustawionego dla tego dostawcy w *Więcej ustawień* → *Supplier-Based AI Model*. |
 | Zakładka **Wyodrębniona tabela AI** jest wyszarzona, podpowiedź *Tabela AI wyłączona: używana jest niestandardowo wytrenowana tabela.* | Ten dokument nie ma tabeli AI. Tabelę utworzyły zapisane reguły albo AI żadnej nie zwróciło. Podpowiedź jest w obu przypadkach taka sama; sprawdź wiersze w drugiej zakładce. |
 | Brak jakichkolwiek zakładek tabeli | Oba ustawienia tabeli są wyłączone dla organizacji, nic nie wyodrębniło tabeli. |
 | *No line items yet* | Ścieżka została uruchomiona, ale nie znalazła wierszy (brak czytelnego tekstu, brak tabeli na stronie albo reguły nie pasowały do tego układu). |
@@ -29,8 +29,8 @@ Pola nagłówka mają własną ikonę źródła obok wartości. Tekst pojawia si
 ## 2. Sprawdź konfigurację dostawcy
 
 * **Settings → Document Processing → Classification and Extraction → Model AI**: tabela pod selektorem wymienia każdego dostawcę z zapisanym modelem lub szkoleniem. Dostawca na tej liście z *danymi szkoleniowymi* ma zapisane reguły; *zresetowanie danych szkoleniowych* je usuwa.
-* **Settings → Document Processing → OCR Settings**: opcje *Use E-Text if available* i *Use AI data for tables* zmieniają tekst, który widzi ekstrakcja. Dostawca może nadpisać E-Text w *More settings* na ekranie walidacji.
-* **Settings → Document Processing → Document Types → Table Columns**: flagi ukryta, wymagana i *Use AI*. Ukryta kolumna nigdy nie jest wypełniana; kolumnę *Use AI* wypełnia AI nawet u dostawców z regułami.
+* **Settings → Document Processing → OCR Settings**: opcje *Use E-Text if available* i *Use AI data for tables* zmieniają tekst, który widzi ekstrakcja. Dostawca może nadpisać E-Text w *Więcej ustawień* na ekranie walidacji.
+* **Settings → Document Processing → Document Types → Table Columns**: flagi ukryta, wymagana i *Użyj sztucznej inteligencji*. Ukryta kolumna nigdy nie jest wypełniana; kolumnę *Użyj sztucznej inteligencji* wypełnia AI nawet u dostawców z regułami.
 
 ## 3. Odtwórz bez interfejsu (API / MCP)
 
@@ -55,7 +55,7 @@ Narzędzia DocBits MCP są opisane na stronie [DocBits MCP](../../../advanced-fu
 **Ustawienia → System i administracja → Rejestrowanie aktywności** pokazuje zdarzenia usług DocBits. W przypadku pytania o tabelę:
 
 * Filtruj po nazwie pliku lub ID dokumentu w polu *Search logs*.
-* Użyj filtra *Service*. Kroki dokumentu działają w `api-celery`, ekstrakcja tabeli w `extraction-service`, a rozpoznawanie tekstu w usługach, których nazwa zaczyna się od `ocr`. Jeśli patrzysz tylko na usługę `api`, nie zobaczysz ich. Filtr pokazuje tylko usługi, które w ciągu ostatnich 30 dni zapisały coś dla Twojej organizacji.
+* Użyj filtra *Praca*. Kroki dokumentu działają w `api-celery`, ekstrakcja tabeli w `extraction-service`, a rozpoznawanie tekstu w usługach, których nazwa zaczyna się od `ocr`. Jeśli patrzysz tylko na usługę `api`, nie zobaczysz ich. Filtr pokazuje tylko usługi, które w ciągu ostatnich 30 dni zapisały coś dla Twojej organizacji.
 * Normalny przebieg zapisuje kolejno: dokument odebrany → OCR / E-Text → klasyfikacja → ekstrakcja pól → ekstrakcja tabeli (wyszukanie reguł, a gdy żadne nie pasują, AI) → walidacja → zmiana statusu. Krok, którego brakuje lub który zgłasza błąd, to ten, któremu trzeba się przyjrzeć.
 
 ## 5. Zdecyduj: konfiguracja, dane czy błąd
@@ -66,14 +66,14 @@ Narzędzia DocBits MCP są opisane na stronie [DocBits MCP](../../../advanced-fu
 | Tabela błędna u każdego dostawcy od pewnej daty | Zmieniono ustawienie organizacji (poziom AI, ekstrakcja strukturalna, Vision, kolumny tabeli) | Porównaj ustawienia z datą zmiany; uruchom ponownie jeden dokument, aby potwierdzić. |
 | Ten sam dokument: ścieżka reguł pusta, ścieżka AI poprawna | Reguły nie pasują do tego wariantu układu | Wytrenuj ponownie z tym dokumentem albo usuń reguły. |
 | Ten sam dokument: obie ścieżki puste | Brak czytelnego tekstu (skan bez tekstu OCR, PDF zawierający tylko obraz) | Widok OCR na ekranie walidacji; włącz E-Text, jeśli PDF ma warstwę tekstową; spróbuj innej wersji OCR. |
-| Jedna kolumna błędna w każdym wierszu, reszta w porządku | Mapowanie kolumn lub flaga *Use AI* | Ustawienia Kolumny tabeli; zmapuj ponownie w szkoleniu tabeli. |
+| Jedna kolumna błędna w każdym wierszu, reszta w porządku | Mapowanie kolumn lub flaga *Użyj sztucznej inteligencji* | Ustawienia Kolumny tabeli; zmapuj ponownie w szkoleniu tabeli. |
 | Brakuje wierszy przy podziale stron lub po sumie częściowej | Układ, za którym AI lub reguły nie podążyły | Wytrenuj tabelę na dokumencie wielostronicowym; dodaj tag, na przykład *"tabela jest kontynuowana na stronie 2"*. |
 | Brak kroku ekstrakcji w logach, dokument utknął w statusie *running* | Infrastruktura (zaległości workerów), nie konfiguracja | Sprawdź oczekujące zadania (`get_pending_tasks_detail` przez MCP) i skontaktuj się ze wsparciem, podając ID dokumentu. |
 
 ## Co wysłać do wsparcia
 
 * ID dokumentu i organizację
-* Która zakładka zawiera wiersze (Extracted table / AI Extracted table / żadna) oraz używany poziom AI
+* Która zakładka zawiera wiersze (Wyodrębniona tabela / Wyodrębniona tabela AI / żadna) oraz używany poziom AI
 * Czy dostawca ma zapisane reguły i kiedy zostały ostatnio zapisane
 * Jeden przykładowy dokument, na którym działa, i jeden, na którym nie działa, jeśli masz oba
 

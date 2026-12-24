@@ -73,7 +73,7 @@ Wszystko, co ekran walidacji i ustawienia kolumn tabeli potrafią zrobić z tabe
 | Narzędzie | Opis | Działanie | Główne parametry |
 | --- | --- | --- | --- |
 | `list_tables` | Wszystkie tabele pozycji organizacji, w tym odziedziczone tabele domyślne | Odczyt | – |
-| `get_table_config` | Kolumny typu dokumentu z flagami Required / Read Only / Hidden / Use AI | Odczyt | `doc_type`\* |
+| `get_table_config` | Kolumny typu dokumentu z flagami Jest wymagane / Tylko do czytania / Ukryty / Użyj sztucznej inteligencji | Odczyt | `doc_type`\* |
 | `create_table` | Dodaje drugą tabelę pozycji do typu dokumentu | Zapis | `doc_type_name`\*, `table_name`\* |
 | `delete_table` | Usuwa tabelę pozycji wraz z kolumnami z typu dokumentu; tabel domyślnych nie można usunąć | Zapis | `table_id`\* |
 | `add_table_column` | Dodaje kolumnę do tabeli | Zapis | `table_name`\*, `column_name`\*, `title`\*, `column_type`, `is_required`, `is_hidden` |
@@ -105,7 +105,7 @@ Wszystko, co ekran walidacji i ustawienia kolumn tabeli potrafią zrobić z tabe
 | `list_table_rules` | Wszystkie zapisane reguły tabeli, które dotyczą dokumentu | Odczyt | `doc_id`\* |
 | `save_table_rules` | Zapisuje reguły współrzędnych z `extract_table_nonai` dla układu dostawcy | Zapis | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Zapisuje końcową, poprawioną tabelę jako regułę, aby kolejny dokument o tym układzie był wyodrębniany tak samo | Zapis | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Usuwa zapisane reguły dostawcy; kolejny dokument wraca do AI | Zapis | `doc_id`\* |
+| `delete_table_training_rules` | Usuwa zapisane reguły dostawcy; dla kolejnego dokumentu ponownie używane jest AI | Zapis | `doc_id`\* |
 
 #### Raport
 
@@ -186,7 +186,7 @@ Cały cykl, od znalezienia problemu do sprawdzenia zastosowanej zmiany, opisuje 
 | `check_api_health`<br>`check_celery_health` | Stan usług | Odczyt<br>Odczyt | –<br>– |
 | `get_current_user`<br>`get_api_info` | Tożsamość i metadane API | Odczyt<br>Odczyt | –<br>– |
 
-Klucze ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Klucze dotyczące ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 ## Następne kroki
 

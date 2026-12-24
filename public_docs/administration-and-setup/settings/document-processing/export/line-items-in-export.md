@@ -31,7 +31,7 @@ Zanim dokument będzie można zatwierdzić, DocBits sprawdza tabelę:
 
 1. Każda kolumna oznaczona **Is Required** (**Settings → Document Types → Table Columns**) musi mieć wartość w każdym wierszu.
 2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `total = quantity × unit price + charges − discount` z tolerancją 0,02. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
-3. **Suma sum pozycji** jest porównywana z kwotą netto w nagłówku. Różnica powoduje ostrzeżenie, które wstrzymuje dokument, dopóki nie wybierzesz **Uznawać**.
+3. **Suma wartości wszystkich pozycji** jest porównywana z kwotą netto w nagłówku. Różnica powoduje ostrzeżenie, które wstrzymuje dokument, dopóki nie wybierzesz **Uznawać**.
 
 Okno zatwierdzania wymienia, czego jeszcze brakuje. Za pomocą opcji **Pomiń walidację tabeli** (Typy dokumentów → Więcej ustawień) administrator może sprawić, że tabela danego typu dokumentu będzie traktowana jako poprawna; sumy pozycji i wymagane kolumny nie blokują wtedy dokumentu, choć ich komunikaty mogą nadal pojawiać się w wierszach. Kontrole nagłówka pozostają.
 
@@ -45,14 +45,14 @@ Szczegóły komunikatów: [Rozwiązywanie problemów z ekstrakcją tabeli](../..
 
 ## Sprawdzenie przed zatwierdzeniem
 
-Jeśli ERP zgłasza brakujące pozycje, najpierw sprawdź dwa źródła: czy pozycję faktury dopasowano do pozycji zamówienia albo czy istnieje dla niej rekord księgowy? Wsparcie lub partner DocBits może też odczytać podgląd eksportu dokumentu.
+Jeśli ERP zgłasza brakujące pozycje, najpierw sprawdź dwa źródła: czy pozycję faktury dopasowano do pozycji zamówienia zakupu albo czy istnieje dla niej rekord księgowy? Wsparcie lub partner DocBits może też odczytać podgląd eksportu dokumentu.
 
 Dla partnerów z dostępem do API lub MCP: narzędzie MCP `get_export_preview(doc_id)` zwraca podsumowanie. Nie jest to plik wysyłany do ERP.
 
 | Część podglądu | Zawartość |
 | --- | --- |
 | `fields` | Pola nagłówka z wartością i wartością sformatowaną |
-| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Wypełniane tylko z pozycji faktury dopasowanych do zamówienia. Bez dopasowania wszystkie trzy są puste. |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Wypełniane tylko z pozycji faktury dopasowanych do zamówienia zakupu. Bez dopasowania PO wszystkie trzy są puste. |
 | `invoice_data` → `cost_lines` | Nie jest wypełniane w podglądzie. DocBits tworzy pozycje kosztowe z rekordu księgowego podczas eksportu. |
 | `debit_note_data`, `credit_note_data` | Ta sama struktura dla not obciążeniowych i kredytowych |
 

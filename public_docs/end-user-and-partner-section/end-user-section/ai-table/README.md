@@ -23,8 +23,6 @@ Welke AI-tier de tabel leest (Fast, Full, Nexus) wordt per organisatie ingesteld
 
 ## De AI-tabel in één oogopslag
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-nl.png" alt="AI-geëxtraheerde tabel met de kolomkoppen en vier rijen"><figcaption><p>De twee tabbladen, de AI-geëxtraheerde tabel en de bijbehorende kolomkoppen.</p></figcaption></figure>
-
 * **Tabs.** _AI Extracted table_ is wat de AI heeft gelezen. _Extracted table_ is de klassieke tabel uit getrainde regels. Het AI-tabblad opent standaard wanneer het document een AI-tabel heeft.
 * **Column header.** Elke kolom toont de naam, een klein **origin**-symbool (houd de muisaanwijzer erop: _AI · mapping_, _AI · synonym_ enzovoort vertellen u hoe de AI de kolom heeft gematcht), een **three-dots**-menu en, voor een gekoppelde kolom, een **name button** waarop u kunt klikken om te wijzigen om welke kolom het gaat.
 * **Row buttons.** De **x** aan het begin van een rij verwijdert die rij. Klik met de rechtermuisknop op een rij voor _Select as additional cost_ / _Remove as additional cost_.

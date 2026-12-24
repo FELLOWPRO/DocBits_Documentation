@@ -119,7 +119,7 @@ IF Condition is true
     THEN Check/Uncheck the "Approved" box
 ```
 
-#### True = 已选中，False = 未选中
+#### 真 = 已选中，假 = 未选中
 
 **示例：**
 

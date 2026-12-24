@@ -12,7 +12,7 @@ Ouvrez le document et regardez les onglets au-dessus du tableau des éléments d
 | Des lignes dans l'onglet **Tableau extrait par IA**, champ *Étiquettes* en dessous | Chemin IA. Aucune règle enregistrée ne correspondait ; l'extraction de tableau par IA a produit les lignes, avec le niveau d'IA de l'organisation ou celui défini pour ce fournisseur sous *More Settings* → *Modèle AI basé sur le fournisseur*. |
 | L'onglet **TABLEAU EXTRAIT IA** est grisé, info-bulle *IA de Table Désactivée : Une table personnalisée est en cours d'utilisation.* | Ce document n'a pas de tableau IA. Soit des règles enregistrées ont produit le tableau, soit l'IA n'en a renvoyé aucun. L'info-bulle est la même dans les deux cas ; vérifiez les lignes de l'autre onglet. |
 | Aucun onglet de tableau | Les deux paramètres de tableau sont désactivés pour l'organisation ; rien n'a extrait le tableau. |
-| *No line items yet* | Le chemin s'est exécuté mais n'a trouvé aucune ligne (pas de texte lisible, pas de tableau sur la page, ou les règles ne correspondaient pas à cette mise en page). |
+| *Aucun article de commande trouvé* | Le chemin s'est exécuté mais n'a trouvé aucune ligne (pas de texte lisible, pas de tableau sur la page, ou les règles ne correspondaient pas à cette mise en page). |
 
 Les champs d'en-tête portent leur propre icône de source à côté de la valeur. Le texte apparaît au survol de l'icône. Il décrit le champ d'en-tête, pas le tableau.
 

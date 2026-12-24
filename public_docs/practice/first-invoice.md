@@ -49,7 +49,7 @@ Validez la structure avant de tester la logique métier. Chaque cas JSON modifie
 
 [Kit de formation aux workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Vidéo courte · [Valider un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=short-workflow-validate) · [Sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/fr.vtt)
+Vidéo courte · [Valider un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/fr/index.html?v=short-workflow-validate) · [Sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/fr.vtt)
 
 * `00:00` · Valider vérifie la construction
 * `00:16` · Un clic sur un message montre la carte

@@ -74,6 +74,6 @@ Si la délégation est disponible, testez avant, pendant et après l’absence. 
 
 À deux niveaux, vérifiez les destinataires par centre de coûts et leur ordre. Si une affectation manque, signalez le problème et bloquez l’export. [Configurer et tester les approbations de factures](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Approbation en deux étapes avec des tables de décision](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=short-workflow-two-step)
+[Approbation en deux étapes avec des tables de décision](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/fr/index.html?v=short-workflow-two-step)
 
 Aucun résultat ? Indiquez dans le ticket la recherche, la page, la langue et le résultat attendu. Retirez les données clients et les identifiants de connexion des captures. [Créer un ticket](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

@@ -6,15 +6,15 @@ Para mantener una visión general, puede asignar a los flujos de trabajo diferen
 
 Cree un nuevo flujo de trabajo: Haga clic en + ADD WORKFLOW
 
-![](<../../../.gitbook/assets/workflow_add_button.png>)
+![Lista de flujos de trabajo con campo de búsqueda y botón para añadir un flujo de trabajo](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
 Puede utilizar estos flujos de trabajo (Test 1,2,3) para asignar automáticamente diversos documentos al empleado adecuado de la empresa.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Lista de flujos de trabajo con tres flujos de ejemplo](../../../.gitbook/assets/workflow_example_list.png)
 
 Si una factura u otro documento supera un determinado importe total que requiere revisión y aprobación previas, estos documentos pueden asignarse de inmediato a la persona correcta.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Comprobación de importe del flujo de trabajo"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Flujo de trabajo de ejemplo: las facturas con un importe total superior a 1000 se asignan a un usuario de prueba"><figcaption></figcaption></figure>
 
 **Prueba 1: Tarjeta Lógica**
 

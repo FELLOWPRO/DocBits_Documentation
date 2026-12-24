@@ -157,7 +157,7 @@ Abra **Panel de flujos de trabajo → Lista de flujos de trabajo** y, a continua
 
 ## El modelo When / And / Then
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Lienzo de Standard Workflow con tarjetas When, And y Then"><figcaption><p>El lienzo de Standard Workflow. Este ejemplo se dispara con facturas en una suborganización y se las asigna a un usuario.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_routing.png" alt="Lienzo de Standard Workflow con tarjetas When, And y Then"><figcaption><p>El lienzo de Standard Workflow. Este ejemplo se dispara con facturas en una suborganización y se las asigna a un usuario.</p></figcaption></figure>
 
 - **Cuando** — el disparador que inicia el flujo de trabajo (p. ej. *Document type is Invoice*).
 - **Y** — condiciones adicionales que también deben cumplirse (p. ej. *Document is part of sub-organization*). Déjelo vacío para ejecutarlo en cada coincidencia de la tarjeta When.

@@ -17,7 +17,7 @@
 
 * 管理员已开启 **AI Table extraction**（Settings → Document Processing → Classification and Extraction，参见[管理员设置](./#settings-for-admins)）。如果该功能已关闭，表格区域会显示 _AI Table will display here. Enable in …_。
 * 检查可识别的文本或所选的 Vision 输入。已保存的传统表格规则仍可能决定实际的表格路径；请核对[实际使用的是哪条提取路径](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md)。
-* 各列有独立的三态 Use AI 选择。请同时检查实际生效的来源规则和供应商规则，而不只看这个选择；启用 Structured Output 并不会取代所有基于规则的表格。
+* 各列有独立的三态 Use AI 选择。请同时检查实际生效的来源和为该版式保存的规则，而不只看这个选择；启用 Structured Output 并不会取代所有基于规则的表格。
 
 由哪个 AI 层级（Fast、Full、Nexus）读取表格，按组织设置，并可按版式覆盖，参见[供应商专属 AI 模型](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)。
 
@@ -28,7 +28,7 @@
 * **选项卡。** _AI Extracted table_ 是 AI 读取的内容。_Extracted table_ 是根据已训练规则生成的传统表格。文档存在 AI 表格时，默认打开 AI 选项卡。
 * **列标题。** 每一列都显示列名、一个小的**来源**符号（将鼠标悬停其上会显示 _AI · mapping_、_AI · synonym_ 等，说明 AI 是如何匹配该列的）、一个**三点**菜单，以及（对已映射的列）一个**名称按钮**，点击即可更改该列对应到哪个列。
 * **行按钮。** 行首的 **x** 会删除该行。右键单击某行可选择 _Select as additional cost_ / _Remove as additional cost_。
-* **页脚工具栏。** 屏幕底部的图标用于添加或隐藏列和行，参见[页脚工具栏](./#footer-toolbar)。
+* **页脚工具栏。** 屏幕底部的图标用于添加或隐藏列和行，参见[页脚工具栏](columns-and-corrections.md#footer-toolbar)。
 * 表格下方的 **AI instructions** 卡片：提示词、额外列、**Test change**、**Apply**、**Save as training**、**Delete**、**Export**，参见[向 AI 提供指令](./#give-the-ai-instructions)。
 
 {% hint style="info" %}

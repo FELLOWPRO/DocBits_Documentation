@@ -22,7 +22,7 @@ En: **Documenttype is:** Factuur
 
 Then: **Assign document to:** Factuurcontroleur
 
-![](<../../../.gitbook/assets/3 (1).png>)
+![Documentregel van een voorbeeldfactuur met status ‘Ready for validation’, toegewezen aan een testgebruiker](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2: Logicakaart**
 
@@ -42,7 +42,7 @@ Then: **Assign document to:** Leveringscontroleur
 
 **Then:** **Assign document to:** Ordercontroleur
 
-![](<../../../.gitbook/assets/5 (1).png>)
+![Documentregel van een voorbeeldorderbevestiging met status ‘Ready for validation’, toegewezen aan een testgebruiker](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 Het is ook mogelijk om, als het document niet aan één enkele persoon is toegewezen, het vanaf het begin aan een specifieke medewerker toe te wijzen.
 
@@ -88,7 +88,7 @@ Then: **Assign document to:** Goedkeuringsverantwoordelijke
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Workflow Test 6 Total Amount Assign"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/13 (1).png>)
+![Documentenlijst: een voorbeeldfactuur met status ‘Ready for validation’, toegewezen aan een testgebruiker, boven een tweede factuur met status ‘Pending Approval’](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 Het is ook mogelijk om de status in de workflow in te voeren, zodat de toegewezen persoon meteen kan zien welke status dit document heeft en wat er vervolgens mee moet gebeuren.
 
@@ -104,7 +104,7 @@ Het is ook mogelijk om de status in de workflow in te voeren, zodat de toegeweze
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-nl.png" alt="Actie voor statuswijziging in een workflowconcept."><figcaption><p>Actie voor statuswijziging in een workflowconcept.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Documentregel van een voorbeeldfactuur met status ‘Pending Approval’, toegewezen aan een testgebruiker"><figcaption></figcaption></figure>
 
 Als er bijvoorbeeld bepaalde of belangrijke informatie in een document ontbreekt die echter belangrijk is en voor verdere verwerking moet worden opgenomen, kunt u de workflow zo instellen dat deze documenten onmiddellijk worden doorgestuurd naar de inkoper en een vervanger.
 

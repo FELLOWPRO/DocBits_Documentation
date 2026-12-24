@@ -15,10 +15,9 @@ MD = MarkdownIt("commonmark").enable("table")
 LOCALES = "en de es fr it nl pl pt zh".split()
 MEDIA = re.compile(r"(?:^|[-_/.])(en|de|es|fr|it|nl|pl|pt|zh)(?:-\d{4,8})?\.(?:png|webp|jpe?g|mp4|vtt)$", re.I)
 VERSION = re.compile(r"^(https://docbits-videos\.fra1\.cdn\.digitaloceanspaces\.com/.*)/v(\d+)/([^/]+)\.mp4$")
-
-
-SHARED = ("https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/"
-          "refs/heads/main/public_docs/")
+# Readers cannot open files of this repository. Assets belong in .gitbook/assets.
+REPOSITORY = re.compile(r"^(?:https?:)?//(?:raw\.githubusercontent\.com|(?:www\.|raw\.)?github\.com)"
+                        r"/FELLOWPRO/DocBits_Documentation(?:[/?#.]|$)", re.I)
 
 
 class Tags(HTMLParser):
@@ -50,7 +49,7 @@ def canonical(path):
     return re.sub(r"(?:/README)?\.md$", "", path)
 
 
-def inspect(lang, pages, files, shared=None):
+def inspect(lang, pages, files):
     problems, versions = [], []
     def report(kind, page, target=""):
         problems.append([lang, kind, page, target])
@@ -68,6 +67,8 @@ def inspect(lang, pages, files, shared=None):
             report("heading-only", path)
         has_next = False
         for href in set(links(body)):
+            if REPOSITORY.match(href):
+                report("repository-link", path, href)
             url = urlsplit(href)
             if not url.path:
                 continue
@@ -77,9 +78,6 @@ def inspect(lang, pages, files, shared=None):
             match = VERSION.fullmatch(href)
             if match:
                 versions.append((match[1], int(match[2]), lang, path))
-            if shared is not None and href.startswith(SHARED):
-                asset = unquote(urlsplit(href[len(SHARED):]).path)
-                shared.append([lang, path, asset])
             if url.scheme or url.netloc:
                 continue
             dest = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if not url.path.startswith("/") else unquote(url.path[1:])
@@ -105,22 +103,15 @@ def snapshot(folder, lang):
     files = {f.removeprefix("public_docs/") for f in files if f}
     root = Path(folder) / "public_docs"
     pages = {f: (root / f).read_text() for f in files if f.endswith(".md") and not f.startswith(".gitbook/") and (root / f).is_file()}
-    shared = []
-    topics, issues, videos = inspect(lang, pages, files, shared)
+    topics, issues, videos = inspect(lang, pages, files)
     if not topics:
         raise ValueError(f"{lang}: no navigation entries")
-    return {"topics": sorted(topics), "issues": issues, "videos": videos,
-            "shared": shared,
-            "assets": sorted(f for f in files if f.startswith(".gitbook/assets/")) if lang == "en" else []}
+    return {"topics": sorted(topics), "issues": issues, "videos": videos}
 
 
 def compare(data):
     issues = [i for d in data.values() for i in d["issues"]]
-    assets = set(data["en"].get("assets", []))
     for lang, d in data.items():
-        for _, page, asset in d.get("shared", []):
-            if asset not in assets:
-                issues.append([lang, "missing-shared-asset", page, asset])
         for topic in set(data["en"]["topics"]) - set(d["topics"]):
             issues.append([lang, "check-translation", topic, ""])
     videos = [v for d in data.values() for v in d["videos"]]
@@ -151,7 +142,7 @@ if __name__ == "__main__":
             print(f"::warning::{kind}: {count} — see report.json")
         # Filenames and cross-language version differences are review hints.
         blocking = {"missing-page", "duplicate-navigation", "missing-target",
-                    "unpublished-target", "heading-only", "no-related-page", "missing-shared-asset"}
+                    "unpublished-target", "heading-only", "no-related-page", "repository-link"}
         failures = [row for row in issues if row[1] in blocking]
         for language, kind, page, target in failures[:30]:
             print(f"::error::{language} {kind} {page} {target}")

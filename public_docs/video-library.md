@@ -39,7 +39,7 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 
 <details>
 
-<summary>Document processing (22)</summary>
+<summary>Document processing (21)</summary>
 
 * [Finding an invoice](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=dashboard-search-customer)
 * [Working with document tasks](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=document-tasks-customer)
@@ -47,7 +47,6 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 * [Review and Finish an Invoice](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=invoice-review-customer)
 * [What's New in Nova](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=nova-release)
 * [Release Notes — 14 October 2026](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=release-notes-2026-10-14)
-* [AI Table, Part 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part1)
 * [AI Table, Part 2](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part2)
 * [AI Table, Part 3](end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-three-typical-problems)
 * [AI Table, Part 4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part4)
@@ -268,7 +267,7 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 
 <details>
 
-<summary>Administration (21)</summary>
+<summary>Administration (19)</summary>
 
 * [Users](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=users)
 * [Sub-Organizations](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=sub-organizations)
@@ -276,7 +275,6 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 * [Document types and fields](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=document-types-fields-admin)
 * [Managing Scripts](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=doc-config-manage-scripts)
 * [The Most Important Script Functions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=doc-config-script-functions)
-* [Administering DocBits with MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=docbits-mcp-admin)
 * [Order and Finance Settings](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=order-finance)
 * [Invoice Calculation Settings](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=invoice-calculation)
 * [Document Expiry](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=document-expiry)
@@ -287,7 +285,6 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 * [Check ERP Export Errors](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=erp-export-admin)
 * [Set Up Invoice Approval](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=invoice-approval-admin)
 * [Find a Shipment by Item ID](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=shipment-order-search-admin)
-* [Company, Subscription and Audit](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=company-subscription-audit-admin)
 * [Settings Hub and Modules](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=settings-hub-modules-admin)
 * [Master Data and Lists of Values](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=master-data-lists-admin)
 * [Testing module: first browser test (review)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=testing-module-overview-preview-admin)
@@ -341,9 +338,8 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 
 <details>
 
-<summary>DocBits MCP (6)</summary>
+<summary>DocBits MCP (5)</summary>
 
-* [DocBits MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=docs-docbits-mcp-admin)
 * [Administration with Claude](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=docs-mcp-administration-feature)
 * [ERP Insights · London](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=docs-mcp-erp-insights-office-preview-admin)
 * [Everyday tasks with DocBits MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=docs-mcp-everyday-work-admin)

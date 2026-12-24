@@ -6,19 +6,13 @@
 
 Short videos for everyday users. Watch them in order, or jump to the one you need.
 
-### 1. Read the AI table
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
-
-What you see on the validation screen and what each icon, column and button does. About 1.5 minutes.
-
-### 2. Fix a column and teach DocBits
+### Fix a column and teach DocBits <a href="#id-2.-fix-a-column-and-teach-docbits" id="id-2.-fix-a-column-and-teach-docbits"></a>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
 
 How to pick the right column, give the AI instructions, test a change, and keep it for the next invoices. About 1.7 minutes.
 
-### 3. Three typical problems
+### Three typical problems <a href="#id-3.-three-typical-problems" id="id-3.-three-typical-problems"></a>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
@@ -33,19 +27,19 @@ Never use the net price and the discount together, or DocBits deducts the discou
 
 One column fills three fields, a discount that is not read, and extra rows for freight and surcharge. What you see, what to write, how to check. About 1.7 minutes.
 
-### 4. Discount, tax and zero-quantity lines
+### Discount, tax and zero-quantity lines <a href="#id-4.-discount-tax-and-zero-quantity-lines" id="id-4.-discount-tax-and-zero-quantity-lines"></a>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
 
 Discount and tax missing on Canadian and British invoices, and lines that were not shipped. About 1.4 minutes.
 
-### 5. What the AI already reads correctly
+### What the AI already reads correctly <a href="#id-5.-what-the-ai-already-reads-correctly" id="id-5.-what-the-ai-already-reads-correctly"></a>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
 
 Five unusual invoice layouts that DocBits reads right without any help, and what to do first.
 
-### 6. The Assistant and who can change what
+### The Assistant and who can change what <a href="#id-6.-the-assistant-and-who-can-change-what" id="id-6.-the-assistant-and-who-can-change-what"></a>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
 

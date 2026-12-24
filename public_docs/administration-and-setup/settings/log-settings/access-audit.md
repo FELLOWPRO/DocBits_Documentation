@@ -1,13 +1,5 @@
 # Access Audit
 
-## Video tutorial: Company, subscription and audit
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/en.mp4" %}
-Company information, subscription plan and audit logs in DocBits
-{% endembed %}
-
-The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
-
 <figure><img src="../../../.gitbook/assets/dbdc-11-audit-overview-en-20261030.png" alt="English audit log controls with the service enabled, filters and summary cards; individual event rows are outside the view"><figcaption><p>The audit trail service is already enabled in this example. The summary cards describe the selected time range.</p></figcaption></figure>
 
 Access Audit records who created, changed, or deleted a resource and when. Open **Settings → Activity Logging → Access Audit** to review the log. Only enable the service for an organization when you intend to collect audit events.

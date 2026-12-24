@@ -1,13 +1,5 @@
 # Company Information
 
-## Video tutorial: Company, subscription and audit
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/en.mp4" %}
-Company information, subscription plan and audit logs in DocBits
-{% endembed %}
-
-The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
-
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207.png" alt="Company Information page with the sections Company Information, Company Preferences, E-mail domains, Release Channel, Two-factor authentication and Assistants"><figcaption><p>Settings → Organization & Access → Company Information. Only the first section is open when the page loads.</p></figcaption></figure>
 
 **Company Information** holds the master data of your organisation and a few organisation-wide switches: how DocBits is delivered to you, whether a second sign-in factor is required, and whether the assistants are available. Open it under **Settings → Organization & Access → Company Information**. Select a section heading to expand or collapse it; only the first section is open when the page loads, and a documentation link icon in each section header leads to this page. The first two sections are available to everyone who can open the page; E-mail domains, Release Channel, Two-factor authentication and Assistants are shown to organisation administrators only. Sections with a form (Company Information, Company Preferences, Release Channel, Two-factor authentication) have their own **Save** button; E-mail domains and Assistants save each action immediately.

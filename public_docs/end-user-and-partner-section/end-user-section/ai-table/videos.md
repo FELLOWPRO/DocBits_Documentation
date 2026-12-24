@@ -6,15 +6,7 @@
 
 Vídeos curtos para o dia a dia. Veja-os por ordem ou salte para o que precisar.
 
-### 1. Ler a tabela de IA
-
-[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/b2c9338ea687/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/b2c9338ea687/pt.vtt) · *Idioma do vídeo · inglês*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
-
-O que vê no ecrã de validação e o que faz cada ícone, coluna e botão. Cerca de 1,5 minutos.
-
-### 2. Corrigir uma coluna e ensinar o DocBits
+### Corrigir uma coluna e ensinar o DocBits <a href="#id-2.-corrigir-uma-coluna-e-ensinar-o-docbits" id="id-2.-corrigir-uma-coluna-e-ensinar-o-docbits"></a>
 
 *Idioma do vídeo · inglês*
 
@@ -22,7 +14,7 @@ O que vê no ecrã de validação e o que faz cada ícone, coluna e botão. Cerc
 
 Como escolher a coluna certa, dar instruções à IA, testar uma alteração e mantê-la para as faturas seguintes. Cerca de 1,7 minutos.
 
-### 3. Três problemas típicos
+### Três problemas típicos <a href="#id-3.-tres-problemas-tipicos" id="id-3.-tres-problemas-tipicos"></a>
 
 *Idioma do vídeo · inglês*
 
@@ -39,7 +31,7 @@ Nunca use o preço líquido e o desconto em conjunto, senão o DocBits deduz o d
 
 Uma coluna preenche três campos, um desconto que não é lido e linhas adicionais de frete e sobretaxa. O que vê, o que escrever, como verificar. Cerca de 1,7 minutos.
 
-### 4. Desconto, imposto e linhas com quantidade zero
+### Desconto, imposto e linhas com quantidade zero <a href="#id-4.-desconto-imposto-e-linhas-com-quantidade-zero" id="id-4.-desconto-imposto-e-linhas-com-quantidade-zero"></a>
 
 *Idioma do vídeo · inglês*
 
@@ -47,7 +39,7 @@ Uma coluna preenche três campos, um desconto que não é lido e linhas adiciona
 
 Desconto e imposto em falta em faturas canadianas e britânicas, e linhas que não foram expedidas. Cerca de 1,4 minutos.
 
-### 5. O que a IA já lê corretamente
+### O que a IA já lê corretamente <a href="#id-5.-o-que-a-ia-ja-le-corretamente" id="id-5.-o-que-a-ia-ja-le-corretamente"></a>
 
 [▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.vtt) · *Idioma do vídeo · inglês*
 
@@ -55,7 +47,7 @@ Desconto e imposto em falta em faturas canadianas e britânicas, e linhas que n�
 
 Cinco layouts de fatura invulgares que o DocBits lê corretamente sem qualquer ajuda, e o que fazer primeiro.
 
-### 6. O Assistente e quem pode alterar o quê
+### O Assistente e quem pode alterar o quê <a href="#id-6.-o-assistente-e-quem-pode-alterar-o-que" id="id-6.-o-assistente-e-quem-pode-alterar-o-que"></a>
 
 [▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.vtt) · *Idioma do vídeo · inglês*
 

@@ -4,8 +4,6 @@ A função profissional não atribui permissões. É preciso ter acesso às defi
 
 [Exemplos](examples.md) · [50 casos práticos por tarefa](../../practice/50-cases.md) · [Assistente de Configurações](../../administration-and-setup/settings/settings-assistant/README.md)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/docbits-mcp-admin/v1/pt.mp4" %}
-
 O DocBits expõe um servidor **Model Context Protocol (MCP)** que permite que assistentes de IA trabalhem com os seus documentos, a extração, a pesquisa, as análises e a configuração — diretamente a partir de um chat ou de uma sessão de programação. Qualquer cliente compatível com MCP pode ligar-se: **Claude Code**, **Claude Desktop**, **Google Gemini CLI**, **OpenAI Codex** ou qualquer integração personalizada.
 
 O servidor é montado na API do DocBits em `/v3/mcp` e está limitado à sua organização — cada chamada é executada com as permissões do utilizador (ou da chave de API) que estabeleceu a ligação.

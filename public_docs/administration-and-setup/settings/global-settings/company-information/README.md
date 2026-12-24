@@ -1,13 +1,5 @@
 # Informações da empresa
 
-## Vídeo tutorial: Empresa, assinatura e auditoria
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/pt.mp4" %}
-Informações da empresa, plano de assinatura e registros de auditoria no DocBits
-{% endembed %}
-
-O vídeo mostra as informações e as preferências da empresa, o plano de assinatura, a atividade de login e os registros de auditoria.
-
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207-pt.png" alt="Página Informações da empresa com as seções Informações da empresa, Preferências da empresa, Domínios de e-mail, Canal de lançamento, Autenticação de dois fatores e Assistentes"><figcaption><p>Configurações → Organização e Acesso → Informações da empresa. Somente a primeira seção fica aberta quando a página é carregada.</p></figcaption></figure>
 
 **Informações da empresa** reúne os dados cadastrais da sua organização e algumas chaves que valem para toda a organização: como o DocBits é entregue a você, se um segundo fator de login é exigido e se os assistentes estão disponíveis. Abra em **Configurações → Organização e Acesso → Informações da empresa**. Selecione o título de uma seção para expandi-la ou recolhê-la; apenas a primeira seção fica aberta quando a página é carregada, e um ícone de link para a documentação no cabeçalho de cada seção leva a esta página. As duas primeiras seções estão disponíveis para todos que podem abrir a página; Domínios de e-mail, Canal de lançamento, Autenticação de dois fatores e Assistentes são exibidos somente para administradores da organização. As seções com formulário (Informações da empresa, Preferências da empresa, Canal de lançamento, Autenticação de dois fatores) têm o próprio botão **Salvar**; Domínios de e-mail e Assistentes salvam cada ação imediatamente.

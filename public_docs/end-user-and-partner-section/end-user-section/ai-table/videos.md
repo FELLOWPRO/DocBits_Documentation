@@ -26,7 +26,16 @@ Hoe u de juiste kolom kiest, de AI instructies geeft, een wijziging test en die 
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-Eén kolom vult drie velden, een onjuiste stuksprijs en extra regels voor vracht en toeslag. Wat u ziet, wat u schrijft, hoe u het controleert. Ongeveer 1,7 minuten.
+{% hint style="warning" %}
+**Volg het advies in deze video over probleem 2 (korting) niet.** Doe in plaats daarvan dit:
+
+* **De factuur toont een catalogusprijs en een korting:** zet de catalogusprijs in **Eenheidsprijs**. Zet de korting in **Kortingspercentage**, of in **Kortingsbedrag** als het een bedrag voor de hele regel is.
+* **De factuur toont alleen de nettoprijs, of u wilt de nettoprijs gebruiken:** zet de nettoprijs in **Eenheidsprijs** en laat de kortingskolommen leeg.
+
+Gebruik de nettoprijs en de korting nooit samen, anders trekt DocBits de korting twee keer af. Voorbeeld: 10 stuks, catalogusprijs 100, korting 10%, regelbedrag 900. Met nettoprijs 90 en 10% verwacht DocBits 810 en meldt het een fout.
+{% endhint %}
+
+Eén kolom vult drie velden, een korting die niet wordt gelezen en extra regels voor vracht en toeslag. Wat u ziet, wat u schrijft, hoe u het controleert. Ongeveer 1,7 minuten.
 
 ### 4. Korting, belasting en regels met hoeveelheid nul
 

@@ -90,8 +90,6 @@ Un campo de solo lectura no ofrece el control de búsqueda. El modo de solo lect
 
 La tabla de la pantalla de validación muestra las líneas que DocBits ha leído del documento. Compara filas, descripciones, cantidades, precios e importes con el original.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-es.png" alt="Área de la tabla con las pestañas TABLA AI EXTRAÍDA y TABLA EXTRAÍDA, una pestaña de pedido y cuatro líneas"><figcaption><p>El área de la tabla: arriba las pestañas, debajo los encabezados de columna y una fila por línea.</p></figcaption></figure>
-
 ### Pestañas encima de la tabla
 
 * **TABLA AI EXTRAÍDA:** la tabla que ha leído la IA. Se abre primero cuando el documento tiene una tabla de IA. Si la pestaña aparece atenuada con el tooltip *IA de Tabla Desactivada: Se está utilizando una tabla entrenada personalizada.*, este documento no tiene tabla de IA: o bien la generaron las reglas guardadas, o bien la IA no devolvió ninguna.

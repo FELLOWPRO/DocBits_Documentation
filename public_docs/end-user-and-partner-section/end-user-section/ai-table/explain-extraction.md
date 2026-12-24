@@ -13,8 +13,6 @@ Cuatro botones debajo de la tabla explican la extracción.
 * **Canal de procesamiento** enumera los pasos de procesamiento del documento y dónde se detuvo.
 * **asesoramiento de IA** pregunta a Nexus cómo se puede mejorar la extracción y enumera recomendaciones concretas, por ejemplo *Enable structured output* o *Add an instruction tag → Net Amount*. Es solo un consejo; la decisión es tuya.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-es.png" alt="Diálogo Explicar la extracción con cuatro pasos"><figcaption><p>Explicar la extracción: cuatro pasos, del documento al resultado.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-es.png" alt="Diálogo de asesoramiento de IA con dos recomendaciones"><figcaption><p>El asesoramiento de IA propone los siguientes pasos.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-es.png" alt="Diálogo Canal de procesamiento"><figcaption><p>El canal de procesamiento muestra dónde se detuvo un documento, aquí en Field Validation.</p></figcaption></figure>

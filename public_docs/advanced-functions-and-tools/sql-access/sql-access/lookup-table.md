@@ -45,7 +45,7 @@ La table `public.lookup_table` est conçue pour stocker des métadonnées sur di
 
 * **Signification** : clé représentant un jeu de données ou un contexte précis au sein de l'organisation.
 * **Rôle** : identifiant contextuel servant à regrouper des propriétés liées.
-* **Contenu typique** : chaîne alphanumérique indiquant une catégorie, comme `customer_amier`.
+* **Contenu typique** : chaîne alphanumérique indiquant une catégorie, comme `customer_example`.
 
 #### `rec_id`
 

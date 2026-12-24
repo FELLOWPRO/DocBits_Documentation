@@ -1039,7 +1039,7 @@ Dans la prochaine version, une amélioration importante des capacités de classi
 
 #### Améliorations :
 
-▪ Améliorations du workflow Ruiz : correction de bugs liés à la navigation dans le workflow, notamment concernant les étapes masquées.
+▪ Améliorations du workflow : correction de bugs liés à la navigation dans le workflow, notamment concernant les étapes masquées.
 
 ▪ Ajustements de l'interface utilisateur : amélioration d'éléments de l'interface tels que les conditions d'escompte sous les conditions de paiement pour plus de clarté et une meilleure expérience utilisateur.
 

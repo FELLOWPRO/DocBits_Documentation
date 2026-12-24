@@ -91,7 +91,7 @@ Tabela `public.email_template` służy do przechowywania szablonów wiadomości 
 ### subject
 - **Znaczenie**: Temat wiadomości w szablonie e-mail.
 - **Rola**: Pole treści.
-- **Typowa zawartość**: Tekst, np. `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Typowa zawartość**: Tekst, np. `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Uwaga**: Używany jako temat wiadomości e-mail podczas wysyłania szablonu.
 
 ### last_modified_by

@@ -59,7 +59,7 @@ De extractie kan er goed uitzien en toch weigert het document om goedgekeurd te 
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | PO-matching heeft die vier standaardkolommen nodig en een ervan is verborgen of vervangen door een eigen kolom. | Beheerder: maak de standaardkolom weer zichtbaar onder Tabelkolommen, of koppel de waarde eraan in de tabeltraining. |
 | **Table is already extracted by AI. Do you want to train manually?** | U hebt de tabeltraining geopend voor een leverancier van wie de tabel uit de AI komt. | Bevestig om te trainen; de opgeslagen regels vervangen dan de AI-tabel voor deze lay-out. Annuleer om de AI-tabel te behouden. |
 | **AI Table will display here. Enable in …** | AI-tabelextractie is voor de organisatie uitgeschakeld. | Beheerder: Instellingen → Documentverwerking → Classificatie en extractie → *AI-tabel extractie*. |
-| **No line items yet** | Er is niets geëxtraheerd: geen regels voor deze leverancier en de AI heeft geen tabel gevonden, of het document heeft geen leesbare tekst. | Volg Stap 1–4 hierboven (OCR-weergave, E-tekst). Train daarna de tabel eenmalig, of voeg handmatig rijen toe met *Nieuwe tabelrij toevoegen*. |
+| **Geen regelposten gevonden** | Er is niets geëxtraheerd: geen regels voor deze lay-out en de AI heeft geen tabel gevonden, of het document heeft geen leesbare tekst. | Volg Stap 1–4 hierboven (OCR-weergave, E-tekst). Train daarna de tabel eenmalig, of voeg handmatig rijen toe met *Nieuwe tabelrij toevoegen*. |
 
 ### De AI blijft een kolom met de verkeerde waarde vullen
 

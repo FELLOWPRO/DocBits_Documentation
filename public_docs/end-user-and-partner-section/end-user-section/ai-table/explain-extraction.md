@@ -13,8 +13,6 @@ Vier Schaltflächen unter der Tabelle erklären die Extraktion.
 * **Verarbeitungskette** listet die Verarbeitungsschritte des Dokuments auf und zeigt, wo es stehen geblieben ist.
 * **KI-Empfehlung** fragt Nexus, wie die Extraktion besser werden kann, und listet konkrete Empfehlungen auf, zum Beispiel *Strukturierte Ausgabe einschalten* oder *Anleitungs-Tag hinzufügen* für Net Amount. Es ist nur ein Rat; Sie entscheiden.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-de.png" alt="Dialog Extraktion erklären mit vier Schritten"><figcaption><p>Extraktion erklären: vier Schritte vom Dokument zum Ergebnis.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-de.png" alt="Dialog KI-Empfehlung mit zwei Empfehlungen"><figcaption><p>Die KI-Empfehlung schlägt die nächsten Schritte vor.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-de.png" alt="Dialog Verarbeitungskette"><figcaption><p>Die Verarbeitungskette zeigt, wo ein Dokument stehen geblieben ist, hier bei der Feldvalidierung.</p></figcaption></figure>

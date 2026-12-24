@@ -11,13 +11,9 @@ Verwenden Sie dies, wenn ein Wert in der falschen Spalte steht, zum Beispiel der
 1. Klicken Sie in der Überschrift auf den **Spaltennamen**.
 2. Wählen Sie die konfigurierte Tabellenspalte, zu der die Werte tatsächlich gehören.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-de.png" alt="Die Liste der Spaltennamen, geöffnet über der Tabellenüberschrift"><figcaption><p>Klicken Sie auf den Spaltennamen und wählen Sie die gewünschte Spalte. Die Liste zeigt jede konfigurierte Tabellenspalte.</p></figcaption></figure>
-
 DocBits formatiert die Tabelle sofort neu, nur für dieses Dokument. Wird die gewählte Spalte bereits von einer anderen Spalte verwendet, warnt ein Dialog, dass die andere Spalte danach nicht mehr zugeordnet ist. Bestätigen Sie, um fortzufahren. Die andere Spalte zeigt dann das Fehlersymbol *Wählen Sie aus der Dropdown-Liste eine Spalte aus, die Sie zuordnen möchten.*, damit Sie auch für sie eine Spalte wählen können.
 
 ### Das Drei-Punkte-Menü
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-de.png" alt="Drei-Punkte-Menü mit Spalte löschen und Extract From"><figcaption><p>Das Drei-Punkte-Menü einer Spalte.</p></figcaption></figure>
 
 | Eintrag | Was er bewirkt |
 | --- | --- |

@@ -45,7 +45,7 @@ A `public.lookup_table` foi projetada para armazenar metadados sobre diversas pr
 
 * **Significado**: uma chave que representa um conjunto de dados ou um contexto específico dentro da organização.
 * **Função**: identificador contextual para agrupar propriedades relacionadas.
-* **Conteúdo típico**: string alfanumérica que indica uma categoria, como `customer_amier`.
+* **Conteúdo típico**: string alfanumérica que indica uma categoria, como `customer_example`.
 
 #### `rec_id`
 

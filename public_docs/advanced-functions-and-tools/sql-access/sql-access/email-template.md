@@ -91,7 +91,7 @@ A tabela `public.email_template` foi projetada para armazenar modelos de e-mail 
 ### subject
 - **Significado**: a linha de assunto do modelo de e-mail.
 - **Função**: campo de conteúdo.
-- **Conteúdo típico**: texto como `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Conteúdo típico**: texto como `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Observação**: usado como assunto do e-mail quando o modelo é enviado.
 
 ### last_modified_by

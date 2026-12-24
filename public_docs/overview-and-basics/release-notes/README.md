@@ -1040,7 +1040,7 @@ Na próxima release, será introduzida uma melhoria significativa nas capacidade
 
 #### Melhorias:
 
-▪ Ruiz Workflow Enhancements: corrigidos bugs relacionados à navegação no workflow, particularmente envolvendo etapas ocultas.
+▪ Workflow Enhancements: corrigidos bugs relacionados à navegação no workflow, particularmente envolvendo etapas ocultas.
 
 ▪ User Interface Adjustments: elementos da interface melhorados, como os termos de desconto à vista em condições de pagamento, para maior clareza e melhor experiência do usuário.
 

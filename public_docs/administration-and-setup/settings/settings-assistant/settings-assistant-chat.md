@@ -153,6 +153,7 @@ If the value changed since you opened the dialog, you see _This setting changed 
 | Create an inactive validation rule from a catalogue | Open **Custom Validation Rules** and describe the check |
 | Create an inactive transformation rule | "Create a rule that removes dashes from the supplier VAT number" |
 | Switch off or delete an import connection | Use the buttons in the finding card |
+| Set up SSO and secure the sign-in, step by step | "Set up SSO". See [Set Up SSO with the Settings Assistant](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Switching off a document type, deleting a field and deleting an import connection affect live processing. Check the preview twice. Deleting an import connection cannot be undone, and for the other changes do not assume that **Undo** is offered.
 

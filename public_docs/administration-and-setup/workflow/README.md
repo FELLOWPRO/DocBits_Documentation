@@ -166,4 +166,4 @@ Ao reunir estes três componentes — Gatilho, Condição e Ação —, o Motor 
 
 [Percurso de principiante a especialista](workflow-learning-path/README.md). Percorra os níveis por ordem. Ler não basta: cada nível termina com configuração própria, expectativa verificável e provas. P0 evita erros fundamentais de execução; P1 aprofunda dados, decisões de negócio e integrações.
 
-**Quando começa o workflow?** · [Aprovação e workflow](../../practice/50-cases.md#set-5) · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/4a66f115ff05dbc3/index.html?v=short-workflow-validate)
+**Quando começa o workflow?** · [Aprovação e workflow](../../practice/50-cases.md#set-5) · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/pt/index.html?v=short-workflow-validate)

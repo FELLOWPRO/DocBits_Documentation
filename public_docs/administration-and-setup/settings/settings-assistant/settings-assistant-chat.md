@@ -189,7 +189,7 @@ Una pregunta puede tener hasta 4000 caracteres, una conversación conserva los �
 ## Páginas relacionadas
 
 * [Settings Assistant](README.md)
-* [Panel de Análisis](../../analytics-dashboard.md)
+* [Panel de Análisis](../../analytics-dashboard/README.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
 
 **¿Cómo reviso una propuesta de cambio?** · [Operación y entrega](../../../practice/50-cases.md#set-9) · [Administración de la organización · cambiar la extracción de códigos QR](../../../practice/50-cases.md#chat-5)

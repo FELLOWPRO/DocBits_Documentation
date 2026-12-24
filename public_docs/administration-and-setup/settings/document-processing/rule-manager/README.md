@@ -2,7 +2,7 @@
 
 Rule Management define lo que hace DocBits cuando una factura no coincide con su pedido de compra (PO): por ejemplo, cuando difieren la cantidad, el precio unitario, los cargos adicionales o los impuestos. Un conjunto de reglas describe, para cada tipo de diferencia, si se aceptan los valores de la factura, si se usan en su lugar los valores del PO y cómo se transmite en la exportación una diferencia restante (por ejemplo, como cargo de línea o como nota de débito/crédito).
 
-Úselo cuando exporte a un ERP y su proceso necesite un tratamiento definido de las desviaciones del PO. Los conjuntos de reglas los editan los administradores, normalmente junto con la persona responsable del mapeo de exportación al ERP. Un conjunto de reglas es un archivo TOML: puede seleccionarse como archivo de mapeo de una exportación a M3 (véase [Exportar](../export.md), opción **Select TOML**), por lo que también determina lo que se envía al ERP.
+Úselo cuando exporte a un ERP y su proceso necesite un tratamiento definido de las desviaciones del PO. Los conjuntos de reglas los editan los administradores, normalmente junto con la persona responsable del mapeo de exportación al ERP. Un conjunto de reglas es un archivo TOML: puede seleccionarse como archivo de mapeo de una exportación a M3 (véase [Exportar](../export/README.md), opción **Select TOML**), por lo que también determina lo que se envía al ERP.
 
 ## Dónde encontrarlo
 

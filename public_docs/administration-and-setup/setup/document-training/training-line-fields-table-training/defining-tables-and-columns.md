@@ -42,6 +42,6 @@ Compare cada posición con la factura. La imagen siguiente muestra las filas ya 
 
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-es.png" alt="Posiciones extraídas automáticamente de la factura ficticia."><figcaption><p>Posiciones extraídas automáticamente de la factura ficticia.</p></figcaption></figure>
 
-Cuando guarde un entrenamiento previsto, pruébelo con otros documentos del mismo proveedor. Una factura no demuestra una extracción fiable para todos los diseños.
+Cuando guarde un entrenamiento previsto, pruébelo con otros documentos del mismo proveedor. Una factura no demuestra una extracción fiable para todos los diseños. Las reglas se aplican al diseño reconocido, no al nombre del proveedor. Si otro proveedor utiliza un diseño muy similar, compruebe también uno de sus documentos.
 
 **Guías relacionadas** · [Entrenamiento de campos de línea y tablas](README.md) · [Entrenamiento de documentos](../README.md)

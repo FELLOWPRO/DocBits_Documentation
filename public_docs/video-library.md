@@ -216,7 +216,7 @@ Busca por palabra clave o filtra por tema y público. Usa **Anterior** y **Sigui
 
 <details>
 
-<summary>Administración (20)</summary>
+<summary>Administración (18)</summary>
 
 * [Usuarios](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=users)
 * [Suborganizaciones](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=sub-organizations)
@@ -224,7 +224,6 @@ Busca por palabra clave o filtra por tema y público. Usa **Anterior** y **Sigui
 * [Tipos de documento y campos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=document-types-fields-admin)
 * [Gestionar guiones](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=doc-config-manage-scripts)
 * [Las funciones de guion más importantes](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=doc-config-script-functions)
-* [Administrar DocBits con MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=docbits-mcp-admin)
 * [Ajustes de pedidos y finanzas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=order-finance)
 * [Ajustes de cálculo de facturas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=invoice-calculation)
 * [Caducidad de documentos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=document-expiry)
@@ -234,7 +233,6 @@ Busca por palabra clave o filtra por tema y público. Usa **Anterior** y **Sigui
 * [Importación por correo y solución de errores](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=email-import-admin)
 * [Comprobar errores de exportación ERP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=erp-export-admin)
 * [Configurar la aprobación de facturas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=invoice-approval-admin)
-* [Empresa, suscripción y auditoría](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=company-subscription-audit-admin)
 * [Configuración y Módulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=settings-hub-modules-admin)
 * [Datos maestros y listas de valores](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=master-data-lists-admin)
 * [Módulo Testing: primera prueba de navegador (revisión)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=testing-module-overview-preview-admin)

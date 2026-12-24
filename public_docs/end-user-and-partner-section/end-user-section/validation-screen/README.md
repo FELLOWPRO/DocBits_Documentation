@@ -45,7 +45,7 @@ Si le numéro de facture est mal lu :
 <figure><img src="../../../.gitbook/assets/validation-source-selection-fr-2026.png" alt="Le numéro sélectionné sur l’original et son association au champ. Confirmez cette association avant d’enregistrer la règle."><figcaption><p>Le numéro sélectionné sur l’original et son association au champ. Confirmez cette association avant d’enregistrer la règle.</p></figcaption></figure>
 
 {% hint style="info" %}
-Saisir une nouvelle valeur corrige ce document, mais ne crée pas l’association à la zone source nécessaire à cet apprentissage. Sélectionnez la valeur dans l’original, confirmez l’association et enregistrez la règle pour la réutiliser sur les documents correspondants de ce fournisseur. Cet apprentissage à partir de l’image n’est pas disponible pour les documents lus directement comme données de facture électronique.
+Saisir une nouvelle valeur corrige ce document, mais ne crée pas l’association à la zone source nécessaire à cet apprentissage. Sélectionnez la valeur dans l’original, confirmez l’association et enregistrez la règle pour la réutiliser sur les documents que DocBits associe à la même mise en page. Ils proviennent généralement du même fournisseur. Cet apprentissage à partir de l’image n’est pas disponible pour les documents lus directement comme données de facture électronique.
 {% endhint %}
 
 ### Les boutons de la fenêtre contextuelle des valeurs de champ
@@ -86,13 +86,63 @@ Les champs disposant d’une recherche configurée peuvent consulter les fournis
 
 Un champ en lecture seule ne propose pas la commande de recherche. La lecture seule peut provenir d'un document verrouillé, de vos droits sur les champs ou de la configuration du champ elle-même. Un tel champ conserve la valeur qu'une règle ou la mise en page y écrit ; contrôlez cette valeur au lieu de la rechercher à nouveau.
 
-## Vérifier les lignes de facture
+<a id="review-line-items"></a>
 
-Si la mise en page comprend des tableaux, comparez lignes, descriptions, quantités, prix et montants avec le document. **Extracted table** et **AI Extracted table** correspondent à des vues d’extraction différentes. Leur disponibilité dépend des méthodes activées et de la mise en page. Un onglet vide ou absent ne suffit pas à expliquer un problème d’extraction.
+## Vérifier les lignes de facture dans le tableau extrait
 
-Corrigez les cellules et les lignes manquantes ou dupliquées avec les commandes disponibles. Ces modifications concernent le document actuel. L’apprentissage de tableau réutilisable, les tags IA et l’apprentissage des champs d’en-tête sont des opérations distinctes. Voir [Tags des tableaux IA](../ai-table/ai-table-tags.md) et [Apprentissage des tableaux](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+Le tableau de l’écran de validation affiche les lignes que DocBits a lues dans le document. Comparez lignes, descriptions, quantités, prix et montants avec l’original.
 
-Lisez les messages sur les colonnes obligatoires, calculs de ligne et totaux. Avant de relancer une extraction IA ou de réextraire un tableau, lisez la confirmation : des associations existantes aux commandes peuvent devoir être supprimées puis recréées.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-fr.png" alt="Zone du tableau avec les onglets TABLEAU EXTRAIT IA et TABLEAU EXTRAIT, un onglet de commande et quatre lignes"><figcaption><p>La zone du tableau : les onglets en haut, puis les en-têtes de colonne et une ligne par poste.</p></figcaption></figure>
+
+### Onglets au-dessus du tableau
+
+* **TABLEAU EXTRAIT IA :** le tableau que l’IA a lu. Cet onglet s’ouvre en premier lorsque le document possède un tableau IA. S’il est grisé avec l’info-bulle *IA de Table Désactivée : Une table personnalisée est en cours d'utilisation.*, ce document n’a pas de tableau IA : soit des règles enregistrées ont produit le tableau, soit l’IA n’en a renvoyé aucun.
+* **TABLEAU EXTRAIT :** le tableau classique issu des règles de tableau entraînées.
+* **Numéro de commande :** les lignes d’une commande, si la mise en page comprend le tableau des commandes.
+
+Les onglets affichés dépendent des méthodes d’extraction activées et de la mise en page. Un onglet vide ou absent n’explique pas à lui seul un problème d’extraction ; voir [Quel chemin d’extraction a été utilisé ?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Corriger le tableau avec la barre d’outils
+
+Cliquez sur une cellule pour modifier sa valeur. Dans le tableau IA, le **x** au début d’une ligne supprime la ligne. Les icônes du tableau se trouvent dans la barre en bas de l’écran ; survolez une icône pour lire son nom.
+
+| Icône (info-bulle) | Utilité | Disponible |
+| --- | --- | --- |
+| **Aller à la vue d'extraction de tableau** | Ouvrir l’apprentissage de tableau pour ce document. | Toujours |
+| **Ajouter des colonnes mappées vides** | Ajouter des colonnes configurées que l’IA n’a pas remplies, pour saisir les valeurs. | Tableau IA |
+| **Afficher les colonnes non mappées** / **Masquer les colonnes non mappées** | Afficher ou masquer les colonnes non associées à une colonne configurée. | Tout tableau |
+| **Blocage de l'extraction de table pour ce fournisseur** | Désactiver l’extraction de tableau pour la mise en page de ce document. Son tableau est aussi vidé. | Toujours |
+| **Supprimer le tableau** | Vider le tableau dans l’éditeur. | Tableau IA |
+| **Ajouter une nouvelle colonne de tableau** | Ajouter une colonne personnalisée. | Tableau IA, administrateurs uniquement |
+| **Ajouter une nouvelle ligne de tableau** | Ajouter une ligne vide. | Tableau IA |
+| **Ignorer la validation du tableau** | Ignorer les contrôles du tableau pour ce document. | Toujours |
+| **Restaurer colonne du tableau** | Rétablir les colonnes supprimées. | Tableau IA |
+
+Si l’extraction de tableau est désactivée pour la mise en page, la barre affiche *L'extraction de table est désactivée* et l’icône **Débloquer le fournisseur** à la place de ces icônes.
+
+Ces modifications concernent le document actuel ; enregistrez-le pour les conserver. L’apprentissage de tableau réutilisable, les tags IA et l’apprentissage des champs d’en-tête sont des opérations distinctes. Voir [Colonnes et corrections](../ai-table/columns-and-corrections.md), [Tags des tableaux IA](../ai-table/ai-table-tags.md) et [Apprentissage des tableaux](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Pour que l’IA relise le tableau, voir [Réextraire le tableau AI](../ai-table/README.md#re-extract-the-ai-table).
+
+### Symboles du tableau
+
+* **Point d’exclamation rouge dans une cellule :** la valeur échoue à un contrôle. Survolez-le pour lire le message.
+* **Coche verte ou triangle d’avertissement dans une cellule :** la recherche a trouvé ou non un enregistrement correspondant dans les données de référence.
+* **Petit symbole à côté d’un nom de colonne dans le tableau IA :** indique comment l’IA a associé la colonne. Vous ne le voyez que si vous avez accès aux analyses.
+* **Formation appliquée** ou **Aucune formation appliquée** sous le tableau IA : indique si la dernière exécution a utilisé un apprentissage enregistré.
+
+### Ce qui bloque l’approbation
+
+Le tableau retient le document dans les cas suivants :
+
+* Une colonne obligatoire est vide dans une ligne, ou une cellule à confirmer ne l’a pas été.
+* Une date, un nombre ou un montant ne peut pas être interprété comme tel.
+* Le total de ligne ne correspond pas à la quantité, au prix unitaire, aux frais et à la remise.
+* Une colonne remplie n’est pas associée alors que les colonnes non associées sont affichées. Associez la colonne ou masquez les colonnes non associées.
+
+Si la somme des totaux de ligne diffère du montant net de l’en-tête, un avertissement peut retenir le document jusqu’à ce que vous sélectionniez **Reconnaître**.
+
+**Ignorer la validation du tableau** permet à ce seul document de passer sans les contrôles du tableau. Un administrateur peut faire de même pour tout un type de document avec **Ignorer la validation du tableau** dans les paramètres du type de document. Des messages peuvent encore apparaître dans les lignes et les contrôles d’en-tête restent actifs. Les messages et leur résolution sont décrits dans [Dépannage de l’extraction de tableaux](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Avant d’appliquer une nouvelle extraction IA, lisez la confirmation : les associations existantes aux commandes peuvent être supprimées et devront être recréées.
 
 ## Affichage et collaboration
 

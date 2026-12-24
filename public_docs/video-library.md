@@ -30,7 +30,7 @@ Recherchez un mot-clé ou filtrez par thème et par public. Utilisez **Précéde
 
 <details>
 
-<summary>Traitement des documents (17)</summary>
+<summary>Traitement des documents (16)</summary>
 
 * [Visite du tableau de bord](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=dashboard-tour-customer)
 * [Retrouver une facture](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=dashboard-search-customer)
@@ -45,7 +45,6 @@ Recherchez un mot-clé ou filtrez par thème et par public. Utilisez **Précéde
 * [Trier les résultats de la recherche intelligente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=docs-smart-search-ranking)
 * [Présentation de DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=docs-2026-11-07)
 * [Tâches](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=docs-document-tasks-customer)
-* [Tableau IA, Partie 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=ai-table-part1)
 * [Mises en page et règles d'approbation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=layouts)
 * [DocBits : 5 factures complexes lues automatiquement](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=ai-table-part5)
 * [Table IA : Gestion des factures et règles](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=ai-table-part6)
@@ -216,7 +215,7 @@ Recherchez un mot-clé ou filtrez par thème et par public. Utilisez **Précéde
 
 <details>
 
-<summary>Administration (20)</summary>
+<summary>Administration (18)</summary>
 
 * [Utilisateurs](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=users)
 * [Sous-organisations](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=sub-organizations)
@@ -224,7 +223,6 @@ Recherchez un mot-clé ou filtrez par thème et par public. Utilisez **Précéde
 * [Types de documents et champs](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=document-types-fields-admin)
 * [Gérer les scénarios](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=doc-config-manage-scripts)
 * [Les fonctions de script essentielles](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=doc-config-script-functions)
-* [Administrer DocBits avec MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=docbits-mcp-admin)
 * [Paramètres commandes et finances](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=order-finance)
 * [Paramètres de calcul des factures](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=invoice-calculation)
 * [Expiration des documents](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=document-expiry)
@@ -234,7 +232,6 @@ Recherchez un mot-clé ou filtrez par thème et par public. Utilisez **Précéde
 * [Import par e-mail et dépannage](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=email-import-admin)
 * [Vérifier les erreurs d'export ERP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=erp-export-admin)
 * [Configurer l'approbation des factures](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=invoice-approval-admin)
-* [Entreprise, abonnement et audit](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=company-subscription-audit-admin)
 * [Aperçu des paramètres et modules](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=settings-hub-modules-admin)
 * [Données de base et listes de valeurs](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=master-data-lists-admin)
 * [Module Testing : premier test dans le navigateur (révision)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html?v=testing-module-overview-preview-admin)

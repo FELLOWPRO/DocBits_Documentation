@@ -1039,7 +1039,7 @@ Im kommenden Release wird eine wesentliche Erweiterung der Klassifizierungs- und
 
 #### Verbesserungen:
 
-▪ Ruiz-Workflow-Verbesserungen: Fehler bei der Workflow-Navigation, insbesondere bei ausgeblendeten Schritten, wurden behoben.
+▪ Workflow-Verbesserungen: Fehler bei der Workflow-Navigation, insbesondere bei ausgeblendeten Schritten, wurden behoben.
 
 ▪ Anpassungen der Benutzeroberfläche: Elemente der Benutzeroberfläche wie Skontobedingungen unter den Zahlungsbedingungen wurden für mehr Klarheit und ein besseres Benutzererlebnis verbessert.
 

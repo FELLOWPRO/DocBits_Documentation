@@ -99,7 +99,7 @@ Die Vektor-Indizierung wird auf der Seite **Volltextsuche-Einstellungen** getren
 Die KI-Suche akzeptiert natürlichsprachliche Abfragen und nutzt ein LLM, um daraus strukturierte Filter abzuleiten, die anschließend gegen den Volltext-Index laufen. Stellen Sie der Abfrage `ai:` voran.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 KI-Suche und Vektorsuche sind nicht austauschbar: Die Vektorsuche findet ähnliche Inhalte, die KI-Suche übersetzt Sprache in Filter. Die KI-Suche hat keinen eigenen Schalter — sie nutzt den vorhandenen Volltext- und Vektor-Index.

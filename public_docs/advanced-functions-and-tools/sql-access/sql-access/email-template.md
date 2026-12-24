@@ -91,7 +91,7 @@ Die Tabelle `public.email_template` speichert E-Mail-Vorlagen, die im System ver
 ### subject
 - **Bedeutung**: Die Betreffzeile der E-Mail-Vorlage.
 - **Rolle**: Inhaltsfeld.
-- **Typischer Inhalt**: Text wie `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Typischer Inhalt**: Text wie `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Hinweis**: Wird als E-Mail-Betreff verwendet, wenn die Vorlage versendet wird.
 
 ### last_modified_by

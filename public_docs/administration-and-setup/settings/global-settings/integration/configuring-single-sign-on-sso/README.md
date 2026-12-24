@@ -8,6 +8,10 @@ Precisa de acesso de administrador ao DocBits e ao seu fornecedor de identidade.
 Mantenha disponível um início de sessão de administrador existente até um usuário de teste ter iniciado sessão com sucesso através do SSO. Uma configuração errada pode impedir os usuários de iniciar sessão.
 {% endhint %}
 
+{% hint style="success" %}
+**Recomendado:** deixe o assistente guiá-lo. Mostra cada valor, verifica o ficheiro do fornecedor, aguarda um início de sessão de teste e ajuda a proteger o início de sessão: [Configurar o SSO com o Assistente de Configurações](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Escolher o seu fornecedor de identidade
 
 | O seu fornecedor de identidade | Guia |
@@ -36,6 +40,7 @@ Inicie sessão no DocBits como administrador e abra **Configurações → Sistem
 ## Recomendações
 
 * **Mantenha um início de sessão de administrador funcional** enquanto configura e testa o SSO, e teste com um usuário atribuído antes de mudar todos.
+* **Restrinja os usuários ao SSO** quando ele estiver funcionando, se não devem mais usar uma senha do DocBits. Consulte [Login somente com SSO](../../company-information/sso-only-sign-in.md).
 * **Acompanhe a validade do certificado e dos metadados** no seu fornecedor de identidade. Quando o certificado for renovado, exporte os novos metadados e importe-os novamente em Configurações do Provedor de Serviços de Identidade.
 * **Trate certificados e metadados como confidenciais** e guarde-os onde apenas os administradores lhes possam aceder.
 * **Registe as alterações** às configurações de SSO (quem, quando, que arquivo de metadados) para poder voltar à configuração anterior, se necessário.

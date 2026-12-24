@@ -22,4 +22,4 @@ Eksplorator grafów wiedzy (Knowledge Graph Explorer) pomaga zobaczyć powiązan
 | **Odbuduj wykres** | Uruchamia nowe obliczanie grafu. Poczekaj na zakończenie postępu, zanim ponownie wyszukasz. |
 | **Eksplorator grafów / Analityka** | Przełączaj między interaktywnym grafem a wykresami podsumowującymi. Analityka pokazuje liczby i wykresy, gdy dane grafu istnieją; pusty graf pozostawia również pustą Analitykę. |
 
-Jeśli musisz rozstrzygnąć różnicę między fakturą a zamówieniem, przejdź do ekranu [Dopasowanie zamówienia zakupu](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Aby zobaczyć szersze wskaźniki poza grafem, zobacz [Panel Analityczny](../administration-and-setup/analytics-dashboard.md).
+Jeśli musisz rozstrzygnąć różnicę między fakturą a zamówieniem, przejdź do ekranu [Dopasowanie zamówienia zakupu](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Aby zobaczyć szersze wskaźniki poza grafem, zobacz [Panel Analityczny](../administration-and-setup/analytics-dashboard/README.md).

@@ -8,7 +8,7 @@
 
 **已核实的范围：** 本页是概念性的流程设计，不是可直接导入的工作流配置。在已核实的卡片库中，`tasks_create` 属于**任务**，`doc_user_assign` 属于**分配对象**，`action_send_email_to_groups` 属于**电子邮件**。
 
-原有名称 `ACTION_ASSIGN_TO_USER` 和 `CONDITION_TASK_STATUS` 是示意性名称，不是此卡片库中可选择的已注册卡片。下方 JSON 仅用于说明结构。创建任务本身不会暂停工作流，也不会自动设置恢复执行。根据任务完成情况进行路由、等待和升级处理，需要另行配置并验证。
+名称 `ACTION_ASSIGN_TO_USER`、`ACTION_ASSIGN_TO_GROUP`、`ACTION_ASSIGN_SEQUENTIALLY_TO_USER`、`CONDITION_DOC_FIELD_AMOUNT`、`CONDITION_TASK_STATUS`、`ACTION_APPROVE_DOCUMENT` 和 `ACTION_REJECT_DOCUMENT` 是示意性名称，不是此卡片库中可选择的已注册卡片。`ACTION_SEND_EMAIL_TO_GROUPS`、`ACTION_SET_FIELD_TO_TEXT` 和 `CONDITION_USER_IS_ISNOT` 是已注册卡片类型的大写写法；已注册的标识符均为小写。下方所有 JSON 和代码块仅用于说明结构。创建任务本身不会暂停工作流，也不会自动设置恢复执行。根据任务完成情况进行路由、等待和升级处理，需要另行配置并验证。
 
 [当前任务卡片](../then/task/README.md) · [导出保护与待处理任务](../export-cards-guide.md).
 
@@ -65,12 +65,12 @@
 
 **使用的工作流卡片：**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT - 检查发票金额
-2. tasks\_create - 创建审批任务
-3. ACTION\_ASSIGN\_TO\_USER - 将任务分配给审批人
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS - 发送通知
-5. CONDITION\_TASK\_STATUS - 检查任务是否已完成
-6. ACTION\_APPROVE\_DOCUMENT - 任务完成后审批
+1. condition\_docfield\_operator\_value（**文档字段**） - 检查发票金额
+2. tasks\_create（**任务**） - 创建审批任务
+3. doc\_user\_assign（**分配对象**） - 将文档分配给审批人
+4. action\_send\_email\_to\_groups（**电子邮件**） - 发送通知
+5. 没有已注册的卡片（示意性名称：`CONDITION_TASK_STATUS`） - 检查任务是否已完成
+6. approve（**文档**） - 任务完成后审批
 
 ***
 
@@ -78,9 +78,11 @@
 
 ### 步骤 1：检查金额阈值
 
-**卡片：**CONDITION\_DOC\_FIELD\_AMOUNT 或类似的字段条件
+**卡片：** condition\_docfield\_operator\_value（**文档字段**）或类似的字段条件
 
 **路径 1（< €1,000）的配置：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 字段: Total_Amount
@@ -91,6 +93,8 @@
 
 **路径 2（€1,000-€10,000）的配置：**
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 字段: Total_Amount
 运算符: IS BETWEEN
@@ -100,6 +104,8 @@
 ```
 
 **路径 3（> €10,000）的配置：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 字段: Total_Amount
@@ -118,10 +124,10 @@
 
 **卡片：**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text（**文档字段**）
   * 将 "Approval\_Type" 设为 "AUTO"
   * 将“Approval\_Reason”设为“金额低于阈值”
-* ACTION\_APPROVE\_DOCUMENT
+* approve（**文档**）
 
 **结果：**文档自动获批，不会创建任务
 
@@ -129,7 +135,7 @@
 
 ### 步骤 2B：创建经理审批任务（€1,000-€10,000）
 
-**卡片：**tasks\_create（推荐 v4）
+**卡片：** tasks\_create（**任务**；推荐 v4）
 
 **配置：**
 
@@ -203,9 +209,13 @@
 
 ### 步骤 3：将任务分配给用户/群组
 
-**卡片：**ACTION\_ASSIGN\_TO\_USER 或 ACTION\_ASSIGN\_TO\_GROUP
+**卡片：** doc\_user\_assign（**分配对象**）或 doc\_group\_assign（**分配对象**）
+
+这两张卡片分配的是文档。任务本身的接收人在任务卡片中设置。
 
 **选项 1：分配给特定用户**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 用户: John.Smith@company.com
@@ -214,6 +224,8 @@ OR
 ```
 
 **选项 2：分配给群组**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 组: Finance Managers
@@ -226,8 +238,10 @@ OR
 
 **选项 3：依次分配**
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
-卡片: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+卡片: action_assign_doc_to_user_sequential (分配对象)
 
 用户 1: Finance_Manager
 用户 2: Finance_Director (仅当用户 1 批准时)
@@ -240,7 +254,7 @@ OR
 
 ### 步骤 4：发送电子邮件通知
 
-**卡片：**ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**卡片：** action\_send\_email\_to\_groups（**电子邮件**）
 
 **配置：**
 
@@ -272,9 +286,13 @@ OR
 
 ### 步骤 5：跟踪任务状态
 
-**卡片：**CONDITION\_TASK\_STATUS 或类似的任务状态检查器
+**卡片：** 无。卡片库中没有用于检查任务状态的已注册条件卡片；`CONDITION_TASK_STATUS` 是示意性名称。取决于任务完成情况的路由需要另行配置并验证。
+
+下方的配置、状态值和逻辑仅说明预期行为，不是某张可选卡片的设置。
 
 **配置：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 任务 ID: {{CREATED_TASK_ID}}
@@ -293,6 +311,8 @@ OR
 * OVERDUE - 任务已超过截止日期
 
 **逻辑：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 IF TASK_STATUS = COMPLETED AND TASK_RESULT = APPROVED：
@@ -319,26 +339,32 @@ IF TASK_STATUS = OVERDUE：
 
 **场景 A：任务已批准**
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 1. 将字段 "Approval_Status" 设置为 "APPROVED"
 2. 将字段 "Approved_By" 设置为 {{TASK_COMPLETED_BY}}
 3. 将字段 "Approval_Date" 设置为 {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (文档)
 5. 导出文档（如果已配置）
 ```
 
 **场景 B：任务已拒绝**
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 1. 将字段 "Approval_Status" 设置为 "REJECTED"
 2. 将字段 "Rejected_By" 设置为 {{TASK_COMPLETED_BY}}
 3. 将字段 "Rejection_Reason" 设置为 {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (文档)
 5. 向供应商发送拒绝通知
 6. 创建 "Correction Needed"（需要更正）任务
 ```
 
 **场景 C：任务已逾期**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 1. 将字段 "Task_Status" 设置为 "OVERDUE"
@@ -351,6 +377,8 @@ IF TASK_STATUS = OVERDUE：
 ***
 
 ## 完整工作流图
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 发票到达
@@ -518,6 +546,8 @@ IF TASK_STATUS = OVERDUE：
 
 **用途：**发票必须依次经过多个审批人
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 级别 1: Accounts Clerk（验证数据）
   → IF APPROVED:
@@ -529,6 +559,8 @@ IF TASK_STATUS = OVERDUE：
 ```
 
 **实施：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 1. 为文员创建任务 1
@@ -549,6 +581,8 @@ IF TASK_STATUS = OVERDUE：
 
 **用途：**多人必须同时审批
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 同时发送给所有审批人:
 - Finance Manager
@@ -559,6 +593,8 @@ IF TASK_STATUS = OVERDUE：
 ```
 
 **实施：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 1. 同时创建 3 个任务
@@ -576,6 +612,8 @@ IF TASK_STATUS = OVERDUE：
 
 **用途：**根据条件创建不同任务
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 IF 供应商 = "New"（新供应商）：
   → 创建 "New Supplier Review"（新供应商审核）任务
@@ -592,6 +630,8 @@ ELSE：
 ### 模式 4：基于截止日期的升级
 
 **用途：**任务未能按时完成时自动升级
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 第 0 天：为用户 A 创建任务（截止时间为 3 天）
@@ -615,6 +655,8 @@ ELSE：
 
 **解决方案：**
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 1. 使用 CONDITION_USER_IS_ISNOT 检查用户状态
 2. IF 用户 = INACTIVE:
@@ -632,6 +674,8 @@ ELSE：
 
 **解决方案：**
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 1. 检查任务创建状态
 2. IF Failed:
@@ -648,6 +692,8 @@ ELSE：
 **问题：**用户未能在截止日期前完成任务
 
 **解决方案：**
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 1. 监控任务截止日期
@@ -687,6 +733,8 @@ ELSE：
 
 **场景：**发票与采购订单不匹配，需要审核
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 1. 采购订单匹配失败（价格差异 > 5%）
 2. 创建任务："Review PO Mismatch"
@@ -705,6 +753,8 @@ ELSE：
 
 **场景：**新供应商的发票需要特别审批
 
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
+
 ```
 1. 检查供应商是否为新供应商（成立时间 < 6 个月）
 2. IF 是新供应商：
@@ -722,6 +772,8 @@ ELSE：
 ### 示例 3：月末处理
 
 **场景：**月末发票需要紧急处理
+
+**结构示意：** 仅用于说明，不可作为可执行工作流直接导入。
 
 ```
 1. 检查文档日期是否处于月末最后 3 天
@@ -784,9 +836,9 @@ ELSE：
 ### 相关卡片
 
 * **tasks\_create** - [任务分配指南](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** - [分配指南](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** - [电子邮件指南](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** - [条件卡片完整指南](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** - [分配指南](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** - [电子邮件指南](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** - [条件卡片完整指南](../condition-cards-complete-guide.md)
 
 ### 后续步骤
 

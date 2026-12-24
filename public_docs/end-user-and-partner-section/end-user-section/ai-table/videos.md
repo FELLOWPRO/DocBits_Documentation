@@ -28,7 +28,16 @@ Jak wybrać właściwą kolumnę, przekazać AI instrukcje, przetestować zmian�
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-Jedna kolumna wypełnia trzy pola, błędna cena jednostkowa i dodatkowe wiersze na fracht i dopłatę. Co widać, co wpisać, jak sprawdzić. Około 1,7 minuty.
+{% hint style="warning" %}
+**Nie stosuj porady z tego filmu dotyczącej problemu 2 (rabat).** Zamiast tego zrób tak:
+
+* **Faktura zawiera cenę katalogową i rabat:** wpisz cenę katalogową w kolumnie **Cena jednostkowa**. Rabat wpisz w kolumnie **Procent rabatu** albo w kolumnie **Kwota rabatu**, jeśli jest to kwota za cały wiersz.
+* **Faktura zawiera tylko cenę netto po rabacie albo chcesz użyć tej ceny:** wpisz ją w kolumnie **Cena jednostkowa** i pozostaw kolumny rabatu puste.
+
+Nigdy nie używaj ceny po rabacie razem z rabatem, bo DocBits odejmie rabat dwa razy. Przykład: 10 sztuk, cena katalogowa 100, rabat 10%, kwota wiersza 900. Przy cenie po rabacie 90 i rabacie 10% DocBits oczekuje 810 i zgłasza błąd.
+{% endhint %}
+
+Jedna kolumna wypełnia trzy pola, rabat, który nie został odczytany i dodatkowe wiersze na fracht i dopłatę. Co widać, co wpisać, jak sprawdzić. Około 1,7 minuty.
 
 ### 4. Rabat, podatek i wiersze z zerową ilością
 

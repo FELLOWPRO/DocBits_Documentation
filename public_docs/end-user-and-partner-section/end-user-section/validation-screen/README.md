@@ -164,7 +164,7 @@
 
 对于发票，**More options → Document Flow**可打开处理流程。根据权限和配置，菜单还可能包含文档拆分、布局模板入口以及此文档所属版式的提取设置。
 
-**Use E-Text if available**、**Use Structured Extraction (AI)**和 **AI Model**是针对 DocBits 为此文档识别出的版式的提取设置，不是普通字段修正。只有获授权的管理员可以更改。若更改需要重新处理文档，请按照重启确认提示操作。布局模板配置的是验证表单，并不会修改发票的印刷版式。参见[供应商专用 AI 模型](supplier-specific-ai-model-for-field-and-table-extraction.md)。
+**Use E-Text if available**、**Use Structured Extraction (AI)** 和 **AI Model** 是针对 DocBits 为此文档识别出的版式的提取设置，不是普通字段修正。只有获授权的管理员可以更改。若更改需要重新处理文档，请按照重启确认提示操作。布局模板配置的是验证表单，并不会修改发票的印刷版式。参见[供应商专用 AI 模型](supplier-specific-ai-model-for-field-and-table-extraction.md)。
 
 ## 无法编辑或继续时
 

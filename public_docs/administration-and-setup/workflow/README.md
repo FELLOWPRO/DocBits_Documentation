@@ -166,4 +166,4 @@ Assemblando questi tre componenti—Trigger, Condizione e Azione—il DocBits Wo
 
 [Percorso dal principiante all’esperto](workflow-learning-path/README.md). Seguire i livelli nell’ordine. Leggere non basta: ogni livello termina con una configurazione propria, un’aspettativa verificabile e una prova. P0 evita errori fondamentali di esecuzione; P1 approfondisce dati, decisioni aziendali e integrazioni.
 
-**Quando parte il Workflow?** · [Approvazione e Workflow](../../practice/50-cases.md#set-5) · [Convalidare un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/d6b72f78d768a04b/index.html?v=short-workflow-validate)
+**Quando parte il Workflow?** · [Approvazione e Workflow](../../practice/50-cases.md#set-5) · [Convalidare un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/it/index.html?v=short-workflow-validate)

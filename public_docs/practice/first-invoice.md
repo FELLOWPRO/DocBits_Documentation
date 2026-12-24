@@ -49,7 +49,7 @@ Convalida la struttura prima di provare la logica. Ogni caso JSON varia separata
 
 [Pacchetto di formazione sui workflow](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Video breve · [Convalidare un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/d6b72f78d768a04b/index.html?v=short-workflow-validate) · [Sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/it.vtt)
+Video breve · [Convalidare un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/it/index.html?v=short-workflow-validate) · [Sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/it.vtt)
 
 * `00:00` · Convalida controlla la struttura
 * `00:16` · Clic sul messaggio: ecco la scheda

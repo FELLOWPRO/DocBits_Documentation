@@ -91,7 +91,7 @@ La tabla `public.email_template` está diseñada para almacenar las plantillas d
 ### subject
 - **Significado**: La línea de asunto de la plantilla de correo electrónico.
 - **Función**: Campo de contenido.
-- **Contenido típico**: Texto como `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Contenido típico**: Texto como `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Nota**: Se utiliza como asunto del correo electrónico cuando se envía la plantilla.
 
 ### last_modified_by

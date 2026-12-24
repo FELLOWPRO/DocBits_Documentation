@@ -1039,7 +1039,7 @@ En la próxima versión se introducirá una mejora significativa de las capacida
 
 #### Mejoras:
 
-▪ Mejoras de workflow de Ruiz: se corrigieron errores relacionados con la navegación del workflow, en particular con los pasos ocultos.
+▪ Mejoras de workflow: se corrigieron errores relacionados con la navegación del workflow, en particular con los pasos ocultos.
 
 ▪ Ajustes de la interfaz de usuario: se mejoraron elementos de la interfaz de usuario, como los términos de descuento por pronto pago bajo las condiciones de pago, para mayor claridad y una mejor experiencia de usuario.
 

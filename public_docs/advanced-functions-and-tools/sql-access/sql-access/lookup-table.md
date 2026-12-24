@@ -45,7 +45,7 @@ La tabla `public.lookup_table` está diseñada para almacenar metadatos sobre di
 
 * **Significado**: Una clave que representa un conjunto de datos o un contexto concreto dentro de la organización.
 * **Función**: Identificador contextual para agrupar propiedades relacionadas.
-* **Contenido típico**: Cadena alfanumérica que indica una categoría, como `customer_amier`.
+* **Contenido típico**: Cadena alfanumérica que indica una categoría, como `customer_example`.
 
 #### `rec_id`
 

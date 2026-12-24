@@ -1039,7 +1039,7 @@ In the upcoming release, a significant enhancement to the classification and ext
 
 #### Improvements:
 
-▪ Ruiz Workflow Enhancements: Fixed bugs related to workflow navigation, particularly involving hidden steps.
+▪ Workflow Enhancements: Fixed bugs related to workflow navigation, particularly involving hidden steps.
 
 ▪ User Interface Adjustments: Improved user interface elements such as cash discount terms under payment terms for better clarity and user experience.
 

@@ -45,7 +45,7 @@ The `public.lookup_table` is designed to store metadata about various properties
 
 * **Meaning**: A key representing a specific dataset or context within the organization.
 * **Role**: Contextual identifier for grouping related properties.
-* **Typical Contents**: Alphanumeric string indicating a category, such as `customer_amier`.
+* **Typical Contents**: Alphanumeric string indicating a category, such as `customer_example`.
 
 #### `rec_id`
 

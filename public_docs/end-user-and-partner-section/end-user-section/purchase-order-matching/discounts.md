@@ -34,6 +34,8 @@ Lorsqu'une **Remise par unité** est présente, DocBits la soustrait directement
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+Les exemples de cette page supposent une unité de prix de 1. La remise par unité se rapporte à la même unité de prix que le prix unitaire.
+
 ## Arrondi
 
 Tous les résultats de prix unitaire remisé sont arrondis à quatre décimales pour garantir la cohérence dans le traitement en aval.

@@ -30,40 +30,42 @@ Default rule   ──► built-in, immutable via MCP
 
 ## Tools Overview
 
+**Effect** shows whether a tool only reads data (*Read*) or can change something (*Write*). Write tools change documents, settings or rules of your organization, or start processing. **Key parameters** lists the most important parameters; `*` marks a required one.
+
 ### Inspection (read-only)
 
-| Tool | Description |
-|------|-------------|
-| `test_electronic_document` | Dry-run the full eDoc pipeline — classification, extraction, preview — without saving |
-| `list_electronic_document_types` | List all supported eDoc types with configuration status |
-| `get_extraction_rules` | Show the XPath rules used to extract fields for a given document type |
-| `get_extracted_fields` | Get header fields extracted from a processed document |
-| `get_extracted_tables` | Get line items extracted from a processed document |
-| `get_preview_pdf` | Retrieve the XSLT-rendered preview PDF for a document |
-| `get_preview_image` | Retrieve a rendered page image for a processed document |
-| `extract_edoc_table` | Extract an XML/EDI file you pass in and return the fields as a flat table together with the rule that produced each one |
-| `compare_edoc_extraction` | Compare the default and your custom extraction (and optionally a candidate rule) on one document |
+| Tool | Description | Effect | Key parameters |
+| --- | --- | --- | --- |
+| `test_electronic_document` | Dry-run the full eDoc pipeline — classification, extraction, preview — without saving | Read | `file_content_base64`, `file_name`, `doc_type` |
+| `list_electronic_document_types` | List all supported eDoc types with configuration status | Read | – |
+| `get_extraction_rules` | Show the XPath rules used to extract fields for a given document type | Read | `electronic_document_type`\*, `doc_type_key` |
+| `get_extracted_fields` | Get header fields extracted from a processed document | Read | `doc_id`\* |
+| `get_extracted_tables` | Get line items extracted from a processed document | Read | `doc_id`\*, `table_name` |
+| `get_preview_pdf` | Retrieve the XSLT-rendered preview PDF for a document | Read | `doc_id`\* |
+| `get_preview_image` | Retrieve a rendered page image for a processed document | Read | `doc_id`\*, `page` |
+| `extract_edoc_table` | Extract an XML/EDI file you pass in and return the fields as a flat table together with the rule that produced each one | Read | `file_content_base64`\*, `file_name`, `doc_type` |
+| `compare_edoc_extraction` | Compare the default and your custom extraction (and optionally a candidate rule) on one document | Read | `electronic_document_type`\*, `doc_id`\*, `candidate_value`, `doc_type_key` |
 
 ### Customization (org-scoped, default org blocked)
 
-| Tool | Description |
-|------|-------------|
-| `list_edoc_custom_attributes` | List your org's custom overrides vs. built-in defaults for a document type |
-| `create_edoc_custom_attribute` | Create a new custom rule (EXTRACTION_PATHS, TRANSFORMATION, or PREVIEW) |
-| `update_edoc_custom_attribute` | Add a new version of a custom rule, optionally activating it immediately |
-| `delete_edoc_custom_attribute` | Delete a custom rule — the system falls back to the default automatically |
-| `preview_edoc_custom_xslt` | Dry-run a XSLT transformation against an XML document before activating |
-| `get_edoc_attribute_source` | Fetch the editable source of an attribute (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) to change it |
-| `list_edoc_attribute_versions` | Version history of a custom attribute: drafts and the active version |
-| `activate_edoc_attribute_version` | Activate a specific version or draft (this is how you roll back) |
-| `delete_edoc_attribute_draft` | Delete a draft that was never activated |
+| Tool | Description | Effect | Key parameters |
+| --- | --- | --- | --- |
+| `list_edoc_custom_attributes` | List your org's custom overrides vs. built-in defaults for a document type | Read | `electronic_document_type`\*, `doc_type_key` |
+| `create_edoc_custom_attribute` | Create a new custom rule (EXTRACTION_PATHS, TRANSFORMATION, or PREVIEW) | Write | `electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
+| `update_edoc_custom_attribute` | Add a new version of a custom rule, optionally activating it immediately | Write | `attribute_id`\*, `new_value`\*, `activate` |
+| `delete_edoc_custom_attribute` | Delete a custom rule — the system falls back to the default automatically | Write | `attribute_id`\* |
+| `preview_edoc_custom_xslt` | Dry-run a XSLT transformation against an XML document before activating | Read | `attribute_id`\*, `candidate_value`\*, `doc_id`\* |
+| `get_edoc_attribute_source` | Fetch the editable source of an attribute (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) to change it | Read | `electronic_document_type`\*, `attribute_name`\*, `doc_type_key`, `source` |
+| `list_edoc_attribute_versions` | Version history of a custom attribute: drafts and the active version | Read | `attribute_id`\*, `include_values` |
+| `activate_edoc_attribute_version` | Activate a specific version or draft (this is how you roll back) | Write | `attribute_id`\*, `draft_id`\* |
+| `delete_edoc_attribute_draft` | Delete a draft that was never activated | Write | `attribute_id`\*, `draft_id`\* |
 
 ### Verification
 
-| Tool | Description |
-|------|-------------|
-| `verify_electronic_documents` | Upload fixtures and verify classification, extraction, and preview end-to-end |
-| `validate_all_edocs` | Run all eDoc fixtures through a dry-run pipeline and report issues |
+| Tool | Description | Effect | Key parameters |
+| --- | --- | --- | --- |
+| `verify_electronic_documents` | Upload fixtures and verify classification, extraction, and preview end-to-end | Write | `limit`, `fixture_filter`, `pdf_only` |
+| `validate_all_edocs` | Run all eDoc fixtures through a dry-run pipeline and report issues | Read | `fixture_filter`, `limit` |
 
 ## Attribute Types
 

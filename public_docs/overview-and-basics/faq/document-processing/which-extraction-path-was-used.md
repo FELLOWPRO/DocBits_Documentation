@@ -10,11 +10,21 @@ Open the document and look at the tabs above the line-item table:
 |---|---|
 | Rows in the **Extracted table** tab | Rule-based path. The supplier has a trained table; the rows come from the saved coordinate rules and the AI was not involved (except for columns marked *Use AI*). |
 | Rows in the **AI Extracted table** tab, *Tags* field below | AI path. No saved rules matched; the AI table extraction produced the rows, using the organization's AI tier or the tier set for this supplier under *More settings* → *Supplier-Based AI Model*. |
-| *AI table not found* tooltip on the AI tab | The AI path ran and returned nothing for this document. |
+| The **AI Extracted table** tab is greyed out, tooltip *Table AI Deactivated: A custom-trained table is in use.* | This document has no AI table. Either saved rules produced the table, or the AI returned none. The tooltip is the same in both cases; check the rows in the other tab. |
 | No table tabs at all | Both table settings are off for the organization, nothing extracted the table. |
 | *No line items yet* | The path ran but found no rows (no readable text, no table on the page, or the rules did not match this layout). |
 
-Header fields carry their own source badge next to the value: *Extracted using AI*, *Learned from validated AI extraction*, *Extracted using saved rules (FELLOW_KV2)*, *Extracted from electronic document*, *Calculated from vendor master data*. These badges describe the header field, not the table.
+Header fields carry their own source icon next to the value. The text appears when you hover over the icon. It describes the header field, not the table.
+
+| Text on the icon | Where the value comes from |
+|---|---|
+| *Recognised by the AI* | The AI read the value from the document. |
+| *Found by a trained rule* | DocBits learned the value from an earlier document or selection. |
+| *Trained rule* | A saved extraction rule read the value from its trained position. |
+| *Taken from the electronic invoice* | The value was taken from the XML or EDI data of the document, not read from the page. |
+| *Calculated from other fields* | DocBits computed the value. |
+| *Filled from master data* | The value comes from master data. A more specific text can name the master-data table or say that the value was filled from the purchase order. |
+| *Not recorded* | No source was stored for this value. |
 
 ## 2. Check the supplier's configuration
 
@@ -28,10 +38,13 @@ With API or MCP access you can ask the same questions programmatically:
 
 | Question | Tool |
 |---|---|
+| What did DocBits extract in total? | `get_document(doc_id)`: status and the complete `extracted_data` with header fields and tables. |
 | Was this table produced by the AI? | `get_extracted_tables(doc_id)`: each table carries `is_ai_table: true/false`. |
 | What do the rules give, what does the AI give? | `get_table_extraction_report(doc_id, mode="nonai")` and again with `mode="ai"`, the report shows the configured structure, the extracted rows and the page preview for each path. Compare the two. |
+| Which run produced the table, with which settings? | `extraction_evidence` in the answer of `get_table_extraction_report(doc_id)`: `saved_document_runs` holds the evidence saved with the document, `report_runs` the runs made for this report, `current_organization_policy` today's setting. For older documents `historic_evidence_available` can be `false`; the saved run is then unknown. |
+| How are this supplier's tables extracted in general? | `get_table_extraction_report(supplier_number="…", scope="supplier")`, without `doc_id`: overview across the supplier's documents, optionally limited with `start_date`, `end_date` and `limit`. |
 | Which columns are configured, with which flags? | `get_table_config(doc_type)` |
-| Does the AI tier matter? | `compare_table_extraction_models(doc_id)`, runs two tiers on the same document (needs a document with a supplier number). |
+| Does the AI tier matter? | `compare_table_extraction_models(supplier_number, doc_id)` runs Full, Fast and Nexus on the same document of the supplier. Nothing is saved; the AI calls are billable. |
 | Redo the extraction on this document | `extract_table_ai(doc_id)` (AI) or `restart_document(doc_id)` (whole pipeline). |
 | What did the pipeline log for this document? | `get_document_logs(doc_id)` |
 
@@ -39,10 +52,10 @@ The DocBits MCP tools are described under [DocBits MCP](../../../advanced-functi
 
 ## 4. Read the logs
 
-**Settings → Log Settings** (Activity Logging) shows the events of all services. For a table question:
+**Settings → System & Administration → Activity Logging** shows the events of the DocBits services. For a table question:
 
 * Filter by the document's file name or ID in *Search logs*.
-* Use the *Service* filter: the extraction itself runs in the extraction service and the Celery workers, not in the `api` service. If you only see `api` lines, widen the filter.
+* Use the *Service* filter. The document steps run in `api-celery`, the table extraction in `extraction-service`, and the text recognition in the services whose name starts with `ocr`. If you only look at the `api` service, you miss them. The filter lists only services that logged something for your organization in the last 30 days.
 * A normal run logs, in order: document received → OCR / E-Text → classification → field extraction → table extraction (rules lookup, then AI when no rules match) → validation → status change. The step that is missing or reports an error is the one to look at.
 
 ## 5. Decide: configuration, data, or bug
@@ -69,6 +82,6 @@ The DocBits MCP tools are described under [DocBits MCP](../../../advanced-functi
 * [Table Extraction Troubleshoot](table-extraction-troubleshoot.md): extraction quality, OCR, E-Text, table messages
 * [Training Line Fields / Table Training](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [AI Table](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
-* [Log Settings](../../../administration-and-setup/settings/log-settings/README.md)
+* [Activity Logging](../../../administration-and-setup/settings/log-settings/README.md)
 
 **Which method extracted this value?** · [Troubleshooting](../../../practice/50-cases.md#set-6)

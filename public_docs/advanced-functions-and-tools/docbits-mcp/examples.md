@@ -108,17 +108,11 @@ Uses `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_top
 
 Uses `list_electronic_document_types` + `test_electronic_document`, then `verify_electronic_documents` to confirm the extracted fields.
 
-## Master data & supplier enrichment
-
-> *"Add a new vendor (name, VAT, IBAN) to master data, then re-run supplier lookup on document 84500."*
-
-Uses `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Configuration changes
 
 > *"Enable QR-code extraction for our organization and confirm the preference is set."*
 
-Uses `set_preference` (which clears the cache automatically) + `get_preference` to confirm.
+Uses `set_preference` (which clears the cache automatically) + `get_preference` to confirm. The keys for document extraction are listed under [Preference keys](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"List our document types and show the field settings for 'Invoice'."*
 

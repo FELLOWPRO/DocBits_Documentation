@@ -31,7 +31,7 @@ Dzięki temu polecenia stają się wielokrotnego użytku i dostosowalne do róż
 
 Aby otworzyć okno dialogowe zmiennych polecenia, kliknij ikonę **koła zębatego** znajdującą się obok pola wprowadzania polecenia.
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FvEC6vmU6CCsAa36OK9V6%252Fimage.png%3Falt%3Dmedia%26token%3Dfd26ce70-0de4-4bdb-adf4-85d0052f9d53&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=fc29eaa3&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><img src="../../.gitbook/assets/prompt_variables_icon_location.png" alt="" width="375"></div>
 
 ## Układ i kontrolki okna dialogowego
 

@@ -2,11 +2,11 @@
 
 Per mantenere una visione d'insieme, puoi assegnare ai workflow intestazioni diverse, così da capire immediatamente di quale attività si occupa ciascun workflow.
 
-Crea un nuovo Workflow: fai clic su + ADD WORKFLOW
+Crea un nuovo Workflow: fai clic su **+ Nuovo flusso di lavoro**.
 
-![Elenco dei workflow con campo di ricerca e pulsante per aggiungere un workflow](../../../.gitbook/assets/workflow_example_add_workflow.png)
+![Elenco dei workflow con i pulsanti Nuovo flusso di lavoro, Modelli e Flusso di lavoro dell'importazione](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Puoi utilizzare questi workflow (Test 1,2,3) per assegnare automaticamente i vari documenti al dipendente giusto in azienda.
+Puoi utilizzare questi workflow per assegnare automaticamente i vari documenti al dipendente giusto in azienda.
 
 ![Elenco dei workflow con tre workflow di esempio](../../../.gitbook/assets/workflow_example_list.png)
 

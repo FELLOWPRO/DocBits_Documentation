@@ -284,12 +284,9 @@ Ogni modello include queste sezioni standardizzate:
 * [Indice completo della guida al flusso di lavoro](../..)
 * [Guide alle carte individuali](../then/action)
 * [Riferimento Carte Condizione](../condition-cards-complete-guide.md)
-* [Mappa collegamento flusso di lavoro](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Risorse aggiuntive:**
 
-* [Guida di riferimento rapido](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [Note sulla versione di ottobre 2025](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Riferimento versione scheda](../po-comparison-versions-guide.md)
 
 **Contatto:**
@@ -380,7 +377,6 @@ Hai un modello di flusso di lavoro che potrebbe avvantaggiare gli altri?
 **Hai bisogno di ulteriore aiuto?**
 
 * Rivedi [Panoramica della documentazione del flusso di lavoro](../..)
-* Controlla la [Guida di riferimento rapido](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Contatta il team di supporto
 
 ***

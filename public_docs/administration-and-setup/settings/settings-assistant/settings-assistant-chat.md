@@ -162,6 +162,16 @@ Jeśli poprosisz o **regułę transformacji**, asystent najpierw pokazuje **Rule
 
 Przyciskiem **Create rule** zapisujesz regułę. Reguła jest tworzona jako **nieaktywna**: aktywujesz ją sam po sprawdzeniu. Utworzenie można cofnąć przez 15 minut; potem usuń regułę na liście reguł.
 
+## Przewodniki krok po kroku
+
+Przy większych zadaniach asystent prowadzi Cię krok po kroku:
+
+* [Ratowanie nieudanych eksportów](rescue-failed-exports.md): `/export`
+* [Go-live krok po kroku](go-live-step-by-step.md): `/golive`
+* [Ulepszanie dostawcy](improve-a-supplier.md): `/suppliers`
+* [Przenoszenie ustawień do innej organizacji](bring-settings-to-another-organisation.md): `/transport`
+* [Dlaczego nie mogę zobaczyć lub zmienić dokumentu?](ask-for-document-access.md): dla wszystkich użytkowników, na pulpicie i w dokumencie
+
 ## Wyjaśnienia wideo
 
 Na wybranych stronach (obecnie **Layouts**, **Users** i **Sub-Organizations**) asystent oferuje **Watch video explanation**. Film odtwarza się w panelu, ma napisy i transkrypcję (**Show transcript**) oraz używa Twojego języka, gdy istnieje taka wersja.

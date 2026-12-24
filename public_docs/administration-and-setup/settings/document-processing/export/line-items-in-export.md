@@ -30,7 +30,7 @@ Para que a correspondência de PO funcione, a tabela tem de ter as colunas prede
 Antes de um documento poder ser aprovado, o DocBits verifica a tabela:
 
 1. Todas as colunas marcadas como **Is Required** (**Settings → Document Types → Table Columns**) têm de ter um valor em todas as linhas.
-2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantity × unit price + charges − discount`, com uma tolerância de 0,02. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
+2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantity × unit price + charges − discount` dentro da tolerância permitida. As regras de validação fornecidas permitem 0,02; a verificação integrada, que é executada quando as regras de validação estão desativadas, permite 0,05 por predefinição. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
 3. A **soma dos totais das linhas** é comparada com o valor líquido no cabeçalho. Uma diferença gera um aviso, que retém o documento até selecionar **Reconhecer**.
 
 A caixa de diálogo de aprovação lista o que ainda falta. Com **Pular validação de tabela** (Tipos de documentos → Mais configurações), um administrador pode fazer com que a tabela de um tipo de documento seja tratada como válida; os totais das linhas e as colunas obrigatórias deixam então de bloquear o documento, embora as mensagens possam continuar a aparecer nas linhas. As verificações do cabeçalho mantêm-se.
@@ -39,7 +39,7 @@ Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../.
 
 ## Tabela vazia
 
-* As **exportações JSON / XML** enviam o documento com `tables: []` (ou a tabela com zero linhas). O sistema recetor tem de lidar com uma tabela vazia.
+* As **exportações JSON / XML** omitem uma tabela sem linhas. Se o documento não tiver outra tabela, o JSON padrão contém `tables: []`. O sistema recetor tem de lidar com uma tabela em falta.
 * As **exportações Infor** sem linhas de receção nem linhas de custo enviam apenas o cabeçalho e as linhas de imposto. A maioria dos ERPs rejeita uma fatura sem linhas; configure o Auto Accounting ou uma linha de custo predefinida para esses tipos de documento, ou encaminhe-os para uma exportação diferente.
 * Um tipo de documento **sem tabela** (nenhuma tabela configurada) nunca envia dados de linhas; isso é o esperado para tipos de documento como confirmações de encomenda, que são correspondidos ao nível do cabeçalho.
 
@@ -53,10 +53,11 @@ Para parceiros com acesso à API ou ao MCP: a ferramenta MCP `get_export_preview
 | --- | --- |
 | `fields` | Os campos de cabeçalho com valor e valor formatado |
 | `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Preenchidos apenas a partir de linhas de fatura com correspondência a uma ordem de compra. Sem correspondência, os três estão vazios. |
-| `invoice_data` → `cost_lines` | Não é preenchido na pré-visualização. O DocBits cria as linhas de custo a partir do registo contabilístico durante a exportação. |
-| `debit_note_data`, `credit_note_data` | A mesma estrutura para notas de débito e de crédito |
+| `invoice_data` → `header_charges` | Encargos ao nível do cabeçalho que resultam da correspondência com a ordem de compra |
+| `invoice_data` → `cost_lines` | A chave está presente, mas sempre vazia para a fatura. O DocBits cria as linhas de custo a partir do registo contabilístico durante a exportação. |
+| `debit_note_data`, `credit_note_data` | A mesma estrutura para notas de débito e de crédito. Aqui, `cost_lines` pode estar preenchido, com diferenças da correspondência com a ordem de compra. |
 
-Por isso, `cost_lines` ou `tax_lines` vazios na pré-visualização não provam que essas linhas faltem na exportação. A pré-visualização não tem uma entrada `tables`. Para exportações JSON ou XML, leia a tabela com `get_extracted_tables(doc_id)`.
+Por isso, `cost_lines` vazio na pré-visualização não prova que falte o registo contabilístico, e `tax_lines` vazio não prova que a exportação não tenha linhas de imposto. A pré-visualização não tem uma entrada `tables`. Para exportações JSON ou XML, leia a tabela com `get_extracted_tables(doc_id)`.
 
 ## Páginas relacionadas
 

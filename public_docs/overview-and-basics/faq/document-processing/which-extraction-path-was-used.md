@@ -52,10 +52,16 @@ As ferramentas do DocBits MCP estão descritas em [DocBits MCP](../../../advance
 
 ## 4. Leia os registos
 
-**Configurações → Sistema e Administração → Registro de atividades** mostra os eventos dos serviços DocBits. Para uma questão de tabela:
+Abra **Configurações → Sistema e Administração**. Consoante o seu DocBits, o menu mostra uma de duas páginas:
 
-* Filtre pelo nome de ficheiro ou pelo ID do documento em *Pesquisar registos*.
-* Use o filtro *Serviço*. Os passos do documento correm em `api-celery`, a extração de tabelas em `extraction-service` e o reconhecimento de texto nos serviços cujo nome começa por `ocr`. Se olhar apenas para o serviço `api`, não os vê. O filtro mostra apenas os serviços que registaram algo para a sua organização nos últimos 30 dias.
+* **Registro de atividades** mostra os eventos dos serviços DocBits. Filtre pelo nome de ficheiro ou pelo ID do documento em *Pesquisar registros* e use o filtro *Serviço*.
+* **Atividade e Auditoria** substitui Registro de atividades. No separador *Sistema*, *Problemas com documentos* lista o que correu mal e com que documento. Esta página não tem pesquisa de registos nem filtro de serviços.
+
+Se tiver configurado uma ligação DocBits MCP, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` devolve as linhas de registo destes serviços, seja qual for a página que o seu menu mostra. Sem `hours`, só recua uma hora; o máximo é 168.
+
+Para uma questão de tabela:
+
+* Os passos do documento correm em `api-celery`, a extração de tabelas em `extraction-service` e o reconhecimento de texto nos serviços cujo nome começa por `ocr`. Se olhar apenas para o serviço `api`, não os vê. O filtro *Serviço* mostra apenas os serviços que registaram algo para a sua organização nos últimos 30 dias.
 * Uma execução normal regista, por ordem: documento recebido → OCR / E-Text → classificação → extração de campos → extração de tabelas (consulta das regras e, depois, IA quando nenhuma regra corresponde) → validação → mudança de estado. O passo que falta ou que comunica um erro é aquele a analisar.
 
 ## 5. Decida: configuração, dados ou bug

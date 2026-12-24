@@ -62,11 +62,11 @@ O DocBits MCP agrupa bem mais de cem ferramentas nas categorias abaixo (o númer
 | `validate_document` | Executa as regras de validação de campos | Escrita | `doc_id`\* |
 | `approve_document` | Aprova um documento validado | Escrita | `doc_id`\*, `notes` |
 | `validate_and_export` | Valida e depois exporta para o ERP | Escrita | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Pré-visualiza o payload de exportação antes do envio | Leitura | `doc_id`\* |
+| `get_export_preview` | Resumo dos campos de cabeçalho e das linhas com correspondência antes da exportação; não é o ficheiro enviado para o ERP | Leitura | `doc_id`\* |
 
 ### Extração de Tabelas
 
-Tudo o que o ecrã de validação e as configurações de colunas de tabela podem fazer com tabelas de itens de linha. As ferramentas de configuração alteram os tipos de documento da organização; as ferramentas de extração e correção atuam sobre um documento; as ferramentas de regras armazenam o que o DocBits aprendeu sobre um fornecedor.
+Tudo o que o ecrã de validação e as configurações de colunas de tabela podem fazer com tabelas de itens de linha. As ferramentas de configuração alteram os tipos de documento da organização; as ferramentas de extração e correção atuam sobre um documento; as ferramentas de regras armazenam o que o DocBits aprendeu para um layout reconhecido.
 
 #### Configuração
 
@@ -103,9 +103,9 @@ Tudo o que o ecrã de validação e as configurações de colunas de tabela pode
 | Ferramenta | Descrição | Efeito | Parâmetros principais |
 | --- | --- | --- | --- |
 | `list_table_rules` | Todas as regras de tabela guardadas que se aplicam a um documento | Leitura | `doc_id`\* |
-| `save_table_rules` | Guarda as regras de coordenadas de `extract_table_nonai` para o layout do fornecedor | Escrita | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Guarda as regras de coordenadas de `extract_table_nonai` para o layout reconhecido | Escrita | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Guarda a tabela final corrigida como regra, para que o próximo documento desse layout seja extraído da mesma forma | Escrita | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Remove as regras guardadas de um fornecedor; o próximo documento volta a usar a IA | Escrita | `doc_id`\* |
+| `delete_table_training_rules` | Remove as regras guardadas do layout do documento; o próximo documento com este layout volta a usar a IA | Escrita | `doc_id`\* |
 
 #### Relatório
 

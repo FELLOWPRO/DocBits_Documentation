@@ -92,9 +92,9 @@ Utiliza `get_export_preview` e, depois de confirmar, `validate_and_export`.
 
 ## Corrigir uma extração de tabela
 
-> *"A tabela de linhas de item desta guia de entrega tem duas linhas em falta: volte a extraí-la com IA, oculte a coluna *Charges* e mantenha isso para este fornecedor."*
+> *"A tabela de linhas de item desta guia de entrega tem duas linhas em falta: volte a extraí-la com IA, oculte a coluna *Charges* e mantenha isso para as próximas guias de entrega com este layout."*
 
-Utiliza `extract_table_ai` para voltar a executar a tabela de IA no documento, `apply_ai_table_formatting` para ocultar a coluna e `save_table_training_rules` para guardar o resultado para o fornecedor; a guia de entrega seguinte desse fornecedor é extraída da mesma forma. `get_extracted_tables` mostra a tabela final. Útil para documentos em que a extração baseada em regras não detetou linhas.
+Utiliza `extract_table_ai` para voltar a executar a tabela de IA no documento, `apply_ai_table_formatting` para ocultar a coluna e `save_table_training_rules` para guardar o resultado para o layout reconhecido; a guia de entrega seguinte com este layout é extraída da mesma forma. `get_extracted_tables` mostra a tabela final. Útil para documentos em que a extração baseada em regras não detetou linhas.
 
 ## Análises e relatórios
 
@@ -185,6 +185,6 @@ Utiliza `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Dicas
 
 - **Seja específico quanto ao documento** — um ID ou um nome de ficheiro exato é o mais rápido; caso contrário, o assistente pesquisa primeiro.
-- **Peça uma pré-visualização antes de exportar** — `get_export_preview` permite confirmar o payload do ERP antes de `validate_and_export` o enviar.
+- **Peça uma pré-visualização antes de exportar** — `get_export_preview` mostra um resumo dos campos de cabeçalho e das linhas com correspondência antes de `validate_and_export` iniciar a exportação. Não é o ficheiro enviado para o ERP.
 - **As permissões aplicam-se** — o assistente só pode fazer o que o seu utilizador do DocBits ou a sua chave de API estiver autorizado a fazer. As aprovações e exportações respeitam o seu perfil e as ACL.
 - **Cuidado em produção** — o MCP atua sobre dados reais. Em ambientes de cliente/produção, prefira ações de leitura/pré-visualização e confirme antes de aprovar, exportar ou eliminar.

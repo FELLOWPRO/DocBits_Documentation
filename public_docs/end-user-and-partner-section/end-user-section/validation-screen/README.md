@@ -45,7 +45,7 @@ Si el número de factura no se ha leído correctamente:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-es-2026.png" alt="El número seleccionado en el original y su asociación al campo. Confirma la asociación antes de guardar la regla."><figcaption><p>El número seleccionado en el original y su asociación al campo. Confirma la asociación antes de guardar la regla.</p></figcaption></figure>
 
 {% hint style="info" %}
-Escribir un valor de reemplazo corrige este documento, pero no crea la asociación al área de origen necesaria para este aprendizaje. Selecciona el valor en el original, confirma la asociación y guarda la regla para reutilizarla en documentos correspondientes de este proveedor. Este aprendizaje a partir de la imagen no está disponible para documentos leídos directamente como datos de factura electrónica.
+Escribir un valor de reemplazo corrige este documento, pero no crea la asociación al área de origen necesaria para este aprendizaje. Selecciona el valor en el original, confirma la asociación y guarda la regla para reutilizarla en documentos que DocBits asigne al mismo layout. Normalmente proceden del mismo proveedor. Este aprendizaje a partir de la imagen no está disponible para documentos leídos directamente como datos de factura electrónica.
 {% endhint %}
 
 ### Los botones de la ventana emergente del valor del campo
@@ -86,13 +86,61 @@ Los campos con una búsqueda configurada pueden consultar proveedores, pedidos u
 
 Un campo de solo lectura no ofrece el control de búsqueda. El modo de solo lectura puede deberse a un documento bloqueado, a tus permisos de campo o a la propia configuración del campo. Ese campo conserva el valor que le escribe una regla o el diseño; comprueba ese valor en lugar de volver a buscarlo.
 
-## Revisar las líneas de factura
+## Revisar las líneas de factura en la tabla extraída <a id="review-line-items"></a>
 
-Si el diseño incluye tablas, compara filas, descripciones, cantidades, precios e importes con el documento. **Extracted table** y **AI Extracted table** son vistas de extracción diferentes. Su disponibilidad depende de los métodos activados y del diseño. Una pestaña vacía o ausente no explica por sí sola un problema de extracción.
+La tabla de la pantalla de validación muestra las líneas que DocBits ha leído del documento. Compara filas, descripciones, cantidades, precios e importes con el original.
 
-Corrige celdas y filas que falten o estén duplicadas con los controles disponibles. Los cambios afectan al documento actual. El entrenamiento reutilizable de tablas, las etiquetas de IA y el entrenamiento de cabeceras son operaciones distintas. Consulta [Etiquetas de tablas IA](../ai-table/ai-table-tags.md) y [Entrenamiento de tablas](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+<figure><img src="../../../.gitbook/assets/ai-table-overview-es.png" alt="Área de la tabla con las pestañas TABLA AI EXTRAÍDA y TABLA EXTRAÍDA, una pestaña de pedido y cuatro líneas"><figcaption><p>El área de la tabla: arriba las pestañas, debajo los encabezados de columna y una fila por línea.</p></figcaption></figure>
 
-Lee los avisos sobre columnas obligatorias, cálculos de línea y totales. Antes de aplicar otra extracción IA o volver a extraer una tabla, lee la confirmación: puede ser necesario eliminar y rehacer las asociaciones existentes con pedidos.
+### Pestañas encima de la tabla
+
+* **TABLA AI EXTRAÍDA:** la tabla que ha leído la IA. Se abre primero cuando el documento tiene una tabla de IA. Si la pestaña aparece atenuada con el tooltip *IA de Tabla Desactivada: Se está utilizando una tabla entrenada personalizada.*, este documento no tiene tabla de IA: o bien la generaron las reglas guardadas, o bien la IA no devolvió ninguna.
+* **TABLA EXTRAÍDA:** la tabla clásica de las reglas de tabla entrenadas.
+* **Número de pedido:** las líneas de un pedido, si el diseño incluye la tabla de pedidos.
+
+Las pestañas que aparecen dependen de los métodos de extracción activados y del diseño. Una pestaña vacía o ausente no explica por sí sola un problema de extracción; consulta [¿Qué ruta de extracción se usó?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Corregir la tabla con la barra de herramientas
+
+Haz clic en una celda para cambiar su valor. En la tabla de IA, la **x** al inicio de una fila elimina la fila. Los iconos de la tabla están en la barra inferior de la pantalla; pasa el cursor por encima de un icono para leer su nombre.
+
+| Icono (tooltip) | Uso | Disponible |
+| --- | --- | --- |
+| **Ir a la vista de extracción de tabla** | Abrir el entrenamiento de tablas de este documento. | Siempre |
+| **Añadir columnas vacías** | Añadir columnas configuradas que la IA no ha rellenado, para escribir los valores. | Tabla de IA |
+| **Mostrar columnas no asignadas** / **Ocultar columnas no asignadas** | Mostrar u ocultar las columnas que no están asignadas a una columna configurada. | Cualquier tabla |
+| **Extracción de la tabla de bloque para este proveedor** | Desactivar la extracción de tablas para el layout de este documento. También vacía su tabla. | Siempre |
+| **Eliminar tabla** | Vaciar la tabla en el editor. | Tabla de IA |
+| **Agregar nueva columna de tabla** | Añadir una columna propia. | Tabla de IA, solo administradores |
+| **Añadir nueva fila de tabla** | Añadir una fila vacía. | Tabla de IA |
+| **Ignorar validación de tabla** | Ignorar las comprobaciones de tabla de este documento. | Siempre |
+| **Restaurar columna de tabla** | Recuperar las columnas eliminadas. | Tabla de IA |
+
+Si la extracción de tablas está desactivada para el layout, la barra muestra *La extracción de tabla está deshabilitada* y el icono **Desbloquear proveedor** en lugar de estos iconos.
+
+Estos cambios afectan al documento actual; guárdalo para conservarlos. El entrenamiento reutilizable de tablas, las etiquetas de IA y el entrenamiento de cabeceras son operaciones distintas. Consulta [Columnas y correcciones](../ai-table/columns-and-corrections.md), [Etiquetas de tablas IA](../ai-table/ai-table-tags.md) y [Entrenamiento de tablas](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Para que la IA vuelva a leer la tabla, consulta [Volver a extraer la tabla AI](../ai-table/README.md#re-extract-the-ai-table).
+
+### Símbolos de la tabla
+
+* **Signo de exclamación rojo en una celda o al inicio de una fila:** un valor o la fila no supera una comprobación. Pasa el cursor por encima para leer el mensaje.
+* **Marca verde o triángulo de advertencia en una celda:** la búsqueda ha encontrado o no un registro coincidente en los datos maestros.
+* **Símbolo pequeño junto al nombre de una columna en la tabla de IA:** indica cómo ha asignado la IA la columna. Solo lo ves si tienes acceso a los análisis.
+* **Entrenamiento aplicado** o **Ningún entrenamiento aplicado** debajo de la tabla de IA: indica si la última ejecución usó un entrenamiento guardado.
+
+### Qué bloquea la aprobación
+
+La tabla retiene el documento en estos casos:
+
+* Una columna obligatoria está vacía en una fila, o no se ha confirmado una celda que requiere confirmación.
+* Una fecha, un número o un importe no se puede interpretar como tal.
+* El total de línea no coincide con la cantidad, el precio unitario, los cargos y el descuento.
+* Una columna con datos no está asignada mientras se muestran las columnas no asignadas. Asigna la columna u oculta las columnas no asignadas.
+
+Si la suma de los totales de línea difiere del importe neto de la cabecera, una advertencia puede retener el documento hasta que selecciones **Reconocer**.
+
+**Ignorar validación de tabla** permite que este documento pase sin las comprobaciones de tabla. Un administrador puede hacer lo mismo para todo un tipo de documento con **Saltar validación de tabla** en los ajustes del tipo de documento. Los mensajes pueden seguir apareciendo en las filas y las comprobaciones de cabecera se mantienen. Consulta los mensajes y cómo resolverlos en [Solución de problemas de extracción de tablas](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Antes de aplicar otra extracción de IA, lee la confirmación: las asociaciones existentes con pedidos pueden eliminarse y habrá que rehacerlas.
 
 ## Visor y colaboración
 
@@ -114,9 +162,9 @@ Pasa el cursor sobre un icono para leer su nombre. Algunas herramientas dependen
 
 ## Más opciones y ajustes de administración
 
-En las facturas, **More options → Document Flow** abre el recorrido de procesamiento. Según permisos y configuración, el menú también puede incluir división de documentos, acceso a la plantilla de diseño y preferencias de extracción del proveedor.
+En las facturas, **More options → Document Flow** abre el recorrido de procesamiento. Según permisos y configuración, el menú también puede incluir división de documentos, acceso a la plantilla de diseño y ajustes de extracción para el layout de este documento.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** y **AI Model** son ajustes de extracción del proveedor, no correcciones normales de campos. Solo los administradores autorizados pueden modificarlos. Sigue la confirmación de reinicio cuando sea necesario volver a procesar el documento. Una plantilla de diseño configura el formulario de validación; no modifica el diseño impreso de la factura. Consulta [Modelo IA por proveedor](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** y **AI Model** son ajustes de extracción para el layout que DocBits ha reconocido en este documento, no correcciones normales de campos. Solo los administradores autorizados pueden modificarlos. Sigue la confirmación de reinicio cuando sea necesario volver a procesar el documento. Una plantilla de diseño configura el formulario de validación; no modifica el diseño impreso de la factura. Consulta [Modelo IA por proveedor](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Si no puedes editar o continuar
 

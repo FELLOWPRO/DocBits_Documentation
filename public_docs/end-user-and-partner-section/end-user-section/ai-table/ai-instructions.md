@@ -31,9 +31,9 @@ Si tu organización ha desactivado el asesor de IA, DocBits te lo indica en luga
 | Botón | Qué ocurre | ¿Se guarda para los próximos documentos? |
 | --- | --- | --- |
 | **Cambio de prueba** | Ejecuta tu cambio y muestra una comparación. **No se escribe nada**, ni en el documento ni como regla. | No |
-| **Aplicar** | Vuelve a leer la tabla con tus cambios y pone el resultado en este documento en el editor. Solo es permanente cuando guardas el documento. | No |
+| **Aplicar** | Reconstruye la tabla con tus cambios y pone el resultado en este documento en el editor. La IA solo vuelve a leer la tabla si han cambiado el prompt o las columnas adicionales; si no, DocBits reutiliza el resultado de IA guardado. El resultado solo es permanente cuando guardas el documento. | No |
 | **Guardar como entrenamiento** (tooltip *Guardar reglas*) | Almacena el prompt, las columnas adicionales, la asignación de columnas, las columnas ocultas, los formatos de importe y los ajustes de **Extract From** para este diseño de proveedor. Los siguientes documentos con este diseño se leen de la misma manera. | Sí |
-| **Borrar** (tooltip *Eliminar reglas*) | Elimina las reglas de tabla guardadas de este diseño de proveedor, sin confirmación adicional, y vuelve a ejecutar la IA sin ellas. También elimina el entrenamiento de tabla clásico guardado para el mismo diseño. | Las elimina |
+| **Borrar** (tooltip *Eliminar reglas*) | Elimina las reglas de tabla guardadas de este diseño de proveedor, sin confirmación adicional, y vuelve a extraer la tabla sin ellas. También elimina el entrenamiento de tabla clásico guardado para el mismo diseño. Guarda el documento para conservar la nueva tabla. | Las elimina |
 | **Exportar** | Descarga la tabla como archivo CSV. | No |
 
 {% hint style="info" %}
@@ -46,4 +46,15 @@ Si el documento ya tiene líneas emparejadas con una orden de compra, Aplicar y 
 
 El diálogo **Cambio de prueba** cuenta lo que cambiaría: celdas modificadas, columnas añadidas, columnas faltantes y columnas reasignadas. Cada celda se marca como **Agregado**, **Cambió**, **Desaparecido**, **Reasignado** o **Sin alterar**. En la parte inferior, el diálogo enumera las pruebas de la ejecución: *Consejos efectivos*, *Formación seleccionada*, *Política de columnas* y *Anulaciones de solicitud utilizadas*. Elige **Aplicar el resultado a este documento** para adoptarlo (guarda después el documento) o **Desechar** para descartarlo. Si cambias el prompt después de probar, el resultado se marca como obsoleto y debes volver a probar.
 
-Después de **Guardar como entrenamiento**, DocBits te indica que el entrenamiento se usará en el próximo reprocesamiento; la ejecución actual todavía no lo usó. Comprueba en el siguiente documento del proveedor que el chip indica **Entrenamiento aplicado**.
+Después de **Guardar como entrenamiento**, DocBits te indica que el entrenamiento se usará en el próximo reprocesamiento; la ejecución actual todavía no lo usó. Comprueba en el siguiente documento con este layout que el chip indica **Entrenamiento aplicado**.
+
+### Volver a extraer la tabla AI paso a paso <a id="re-extract-the-ai-table-step-by-step"></a>
+
+1. Abre el documento en la pantalla de validación y selecciona la pestaña **TABLA AI EXTRAÍDA**. Debes poder editar el documento.
+2. Debajo de la tabla, cambia **Prompt para la IA** o **Columnas adicionales para la IA**. Sin un cambio aquí, la IA no vuelve a leer la tabla.
+3. Elige **Cambio de prueba** para comparar primero y, después, **Aplicar el resultado a este documento**. O elige directamente **Aplicar**.
+4. Si el documento está asociado a un pedido, aparece una advertencia. **Hecho** continúa y elimina las asociaciones; vuelve a asociar las líneas después.
+5. Revisa toda la tabla y guarda el documento. Si no lo guardas, la nueva tabla se pierde.
+6. Si los próximos documentos con este layout deben leerse igual, elige **Guardar como entrenamiento**.
+
+Otras formas de volver a extraer la tabla, por ejemplo tras cambiar el modelo de IA: [Volver a extraer la tabla AI](README.md#re-extract-the-ai-table).

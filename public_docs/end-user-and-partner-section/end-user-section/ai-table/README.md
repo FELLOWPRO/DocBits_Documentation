@@ -19,7 +19,7 @@ Con AI Table puede revisar las posiciones extraídas, corregir columnas y guarda
 * Compruebe el texto legible o la entrada Vision seleccionada. Las reglas de tabla clásicas guardadas todavía pueden determinar la ruta efectiva de la tabla; verifique [qué ruta de extracción se usó realmente](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Cada columna tiene su propia selección Use AI de tres estados. Compruebe también el origen efectivo y las reglas del proveedor; activar Structured Output no sustituye todas las tablas basadas en reglas.
 
-El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización y puede sobrescribirse por proveedor; consulte [Modelo de IA específico del proveedor](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización y puede sobrescribirse por layout; consulte [Modelo de IA específico del proveedor](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## La tabla AI de un vistazo
 
@@ -34,6 +34,25 @@ El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización 
 {% hint style="info" %}
 Los controles de columna solo funcionan cuando puede editar el documento. Si aparecen en gris, el documento es de solo lectura o está bloqueado en otra sesión. Cuando el banner rojo indica que el documento está bloqueado por su propio usuario en otra sesión, **Unlock** toma el bloqueo.
 {% endhint %}
+
+## Volver a extraer la tabla AI <a id="re-extract-the-ai-table"></a>
+
+No hay un único botón para una nueva ejecución de la IA. Lo que ocurre depende de lo que cambie:
+
+| Quiere | Use | Qué ocurre |
+| --- | --- | --- |
+| Que la IA lea la tabla de otra forma | **Prompt para la IA** o **Columnas adicionales para la IA** y, después, **Aplicar** | La IA vuelve a leer la tabla de este documento. |
+| Cambiar la asignación de columnas, las columnas ocultas o **Extract From** | Los controles de columna | DocBits reconstruye la tabla a partir del resultado de IA guardado. No hay una nueva ejecución de la IA. |
+| Ver antes el resultado | **Cambio de prueba** (aparece tras un cambio) | Muestra una comparación. No se escribe nada. |
+| Extraer sin las reglas guardadas | **Borrar** en la tarjeta de instrucciones de IA | Elimina las reglas de tabla guardadas de este layout, también para los próximos documentos, y vuelve a extraer la tabla. |
+| Usar otro modelo de IA, extracción estructurada o E-Text | **Más opciones** (solo administradores) | Guarda el ajuste para este layout y reinicia el documento. |
+| Volver a procesar todo el documento | [Reiniciar el documento](../dashboard/row-actions.md) | Vuelve a leer todos los campos y la tabla con los ajustes actuales y el entrenamiento guardado. |
+
+{% hint style="info" %}
+**Aplicar** no inicia una nueva ejecución de la IA si el prompt y las columnas adicionales no han cambiado. También después de **Borrar** o de un reinicio, DocBits puede reutilizar una respuesta de IA guardada para este documento si el contenido, las instrucciones y los ajustes son los mismos. La tabla puede quedar entonces igual que antes.
+{% endhint %}
+
+Pasos: [Volver a extraer la tabla AI paso a paso](ai-instructions.md#re-extract-the-ai-table-step-by-step).
 
 
 ## Ajustes para administradores <a id="settings-for-admins"></a>

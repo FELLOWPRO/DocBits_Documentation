@@ -12,7 +12,7 @@ Zoek op trefwoord of filter op onderwerp en doelgroep. Blader met **Vorige** en 
 
 <details>
 
-<summary>Documentverwerking (16)</summary>
+<summary>Documentverwerking (15)</summary>
 
 * [Rondleiding door het dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=dashboard-tour-customer)
 * [Werken met documenttaken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=document-tasks-customer)
@@ -26,7 +26,6 @@ Zoek op trefwoord of filter op onderwerp en doelgroep. Blader met **Vorige** en 
 * [Orderverwerking: van klantorder naar Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=order-intake)
 * [Resultaten van slim zoeken sorteren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=docs-smart-search-ranking)
 * [Kennismaken met DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=docs-2026-11-07)
-* [DocBits AI Tabel: Deel 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=ai-table-part1)
 * [Goedkeuringslayouts en -regels in DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=layouts)
 * [DocBits AI Tabel: 5 ongewone factuurlay-outs](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=ai-table-part5)
 * [AI-tabel, deel 6 – de assistent, veldregels en rechten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=ai-table-part6)
@@ -195,14 +194,13 @@ Zoek op trefwoord of filter op onderwerp en doelgroep. Blader met **Vorige** en 
 
 <details>
 
-<summary>Beheer (20)</summary>
+<summary>Beheer (18)</summary>
 
 * [Gebruikers](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=users)
 * [Suborganisaties](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=sub-organizations)
 * [Documenttypen en velden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=document-types-fields-admin)
 * [Scripts beheren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=doc-config-manage-scripts)
 * [De belangrijkste scriptfuncties](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=doc-config-script-functions)
-* [DocBits beheren met MCP](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=docbits-mcp-admin)
 * [Instellingen bestellingen en financiën](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=order-finance)
 * [Instellingen factuurberekening](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=invoice-calculation)
 * [Documentverval](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=document-expiry)
@@ -213,7 +211,6 @@ Zoek op trefwoord of filter op onderwerp en doelgroep. Blader met **Vorige** en 
 * [ERP-exportfouten controleren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=erp-export-admin)
 * [Factuurgoedkeuring instellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=invoice-approval-admin)
 * [Zending zoeken op artikel-ID](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=shipment-order-search-admin)
-* [Bedrijf, abonnement en audit](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=company-subscription-audit-admin)
 * [Instellingenoverzicht en modules](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=settings-hub-modules-admin)
 * [Stamgegevens en waardelijsten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=master-data-lists-admin)
 * [Testing-module: eerste browsertest (review)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/eadd26abdd7165a0/index.html?v=testing-module-overview-preview-admin)

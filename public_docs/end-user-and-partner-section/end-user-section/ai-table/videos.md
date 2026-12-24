@@ -6,13 +6,7 @@
 
 Korte video's voor dagelijks gebruik. Bekijk ze op volgorde of spring naar degene die u nodig hebt.
 
-### 1. De AI-tabel lezen
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/22efd38ef446/nl.mp4" %}
-
-Wat u op het validatiescherm ziet en wat elk pictogram, elke kolom en elke knop doet. Ongeveer 1,5 minuut.
-
-### 2. Een kolom corrigeren en DocBits leren
+### Een kolom corrigeren en DocBits leren <a href="#id-2.-een-kolom-corrigeren-en-docbits-leren" id="id-2.-een-kolom-corrigeren-en-docbits-leren"></a>
 
 *Videotaal · Engels*
 
@@ -20,7 +14,7 @@ Wat u op het validatiescherm ziet en wat elk pictogram, elke kolom en elke knop 
 
 Hoe u de juiste kolom kiest, de AI instructies geeft, een wijziging test en die bewaart voor de volgende facturen. Ongeveer 1,7 minuten.
 
-### 3. Drie typische problemen
+### Drie typische problemen <a href="#id-3.-drie-typische-problemen" id="id-3.-drie-typische-problemen"></a>
 
 *Videotaal · Engels*
 
@@ -37,7 +31,7 @@ Gebruik de nettoprijs en de korting nooit samen, anders trekt DocBits de korting
 
 Eén kolom vult drie velden, een korting die niet wordt gelezen en extra regels voor vracht en toeslag. Wat u ziet, wat u schrijft, hoe u het controleert. Ongeveer 1,7 minuten.
 
-### 4. Korting, belasting en regels met hoeveelheid nul
+### Korting, belasting en regels met hoeveelheid nul <a href="#id-4.-korting-belasting-en-regels-met-hoeveelheid-nul" id="id-4.-korting-belasting-en-regels-met-hoeveelheid-nul"></a>
 
 *Videotaal · Engels*
 
@@ -45,7 +39,7 @@ Eén kolom vult drie velden, een korting die niet wordt gelezen en extra regels 
 
 Ontbrekende korting en belasting op Canadese en Britse facturen, en regels die niet zijn verzonden. Ongeveer 1,4 minuten.
 
-### 5. Wat de AI al goed leest
+### Wat de AI al goed leest <a href="#id-5.-wat-de-ai-al-goed-leest" id="id-5.-wat-de-ai-al-goed-leest"></a>
 
 [▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.vtt) · *Videotaal · Engels*
 
@@ -53,7 +47,7 @@ Ontbrekende korting en belasting op Canadese en Britse facturen, en regels die n
 
 Vijf ongebruikelijke factuurlay-outs die DocBits zonder enige hulp goed leest, en wat u eerst moet doen.
 
-### 6. De Assistent en wie wat mag wijzigen
+### De Assistent en wie wat mag wijzigen <a href="#id-6.-de-assistent-en-wie-wat-mag-wijzigen" id="id-6.-de-assistent-en-wie-wat-mag-wijzigen"></a>
 
 [▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.vtt) · *Videotaal · Engels*
 

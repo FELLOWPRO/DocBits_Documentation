@@ -1,13 +1,5 @@
 # Bedrijfsinformatie
 
-## Videotutorial: Bedrijf, abonnement en audit
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/nl.mp4" %}
-Bedrijfsinformatie, abonnementsplan en auditlogboeken in DocBits
-{% endembed %}
-
-De video toont de bedrijfsinformatie en bedrijfsvoorkeuren, het abonnementsplan, de aanmeldingsactiviteit en de auditlogboeken.
-
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207-nl.png" alt="Pagina Bedrijfsinformatie met de secties Bedrijfsinformatie, Bedrijfsvoorkeuren, E-maildomeinen, Releasekanaal, Tweefactorauthenticatie en Assistenten"><figcaption><p>Instellingen → Organisatie & Toegang → Bedrijfsinformatie. Bij het laden van de pagina is alleen de eerste sectie geopend.</p></figcaption></figure>
 
 **Bedrijfsinformatie** bevat de stamgegevens van uw organisatie en een paar organisatiebrede schakelaars: hoe DocBits aan u wordt geleverd, of een tweede aanmeldfactor vereist is en of de assistenten beschikbaar zijn. U opent de pagina via **Instellingen → Organisatie & Toegang → Bedrijfsinformatie**. Selecteer de kop van een sectie om die uit of in te klappen; bij het laden van de pagina is alleen de eerste sectie geopend, en een documentatiepictogram in de kop van elke sectie leidt naar deze pagina. De eerste twee secties zijn beschikbaar voor iedereen die de pagina kan openen; E-maildomeinen, Releasekanaal, Tweefactorauthenticatie en Assistenten worden alleen aan organisatiebeheerders getoond. Secties met een formulier (Bedrijfsinformatie, Bedrijfsvoorkeuren, Releasekanaal, Tweefactorauthenticatie) hebben een eigen knop **Opslaan**; E-maildomeinen en Assistenten slaan elke actie direct op.

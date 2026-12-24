@@ -42,8 +42,6 @@
 
 如果文档中的行已与采购订单匹配，点击 Apply 和 Save 时会收到警告：**你可能会丢失 PO 关联**。选择 **Done** 继续，然后重新进行匹配。
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-en.png" alt="对比当前表格和新结果的 Test change 对话框"><figcaption><p><em>图示语言 · 英语</em> — <strong>Test change</strong> 对话框会将新结果与当前显示的表格进行对比。</p></figcaption></figure>
-
 **Test change** 对话框会统计可能发生的更改：已更改单元格、新增列、缺失列和重新分配的列。每个单元格都会标记为 **Added**、**Changed**、**Missing**、**Reassigned** 或 **Unchanged**。对话框底部会列出此次运行的依据：_Effective hints_、_Selected training_、_Column policy_ 和 _Request overrides used_。选择 **Apply result to this document** 以应用结果（然后保存文档），或选择 **Discard** 放弃结果。如果测试后更改了提示，测试结果会标记为过期，你必须重新测试。
 
 点击 **Save as training** 后，DocBits 会告知你该训练将在下次重新处理时使用；当前这次运行尚未使用该训练。请在该版式的下一个文档中检查状态标签是否显示 **Training applied**。

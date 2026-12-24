@@ -13,8 +13,6 @@
 * **Processing pipeline** 会列出文档的处理步骤，以及处理在哪一步停止。
 * **AI advice** 会询问 Nexus 如何改进提取结果，并列出具体建议，例如 _Enable structured output_ 或 _Add an instruction tag for Net Amount_。这些只是建议，由你决定是否采纳。
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-en.png" alt="包含四个步骤的 Explain extraction 对话框"><figcaption><p><em>图示语言 · 英语</em> — Explain extraction：从文档到结果的四个步骤。</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-en.png" alt="包含两条建议的 AI advice 对话框"><figcaption><p><em>图示语言 · 英语</em> — AI advice 会提出后续步骤建议。</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-en.png" alt="Processing pipeline 对话框"><figcaption><p><em>图示语言 · 英语</em> — Processing pipeline 会显示文档在哪一步停止；此处显示文档停在字段验证阶段。</p></figcaption></figure>

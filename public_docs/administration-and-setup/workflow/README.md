@@ -166,4 +166,4 @@ DocBits Workflow Engine 遵循一个简单而强大的原则，让各种技能�
 
 [从入门到专家的学习路径](workflow-learning-path.md)。请按顺序完成各阶段。仅阅读并不足够：每个阶段都要形成自己的配置、可核对的预期与验证依据。P0 用于避免根本性的执行误判；P1 深入讲解数据、业务决策和集成。
 
-**工作流何时启动？** · [审批和工作流](../../practice/50-cases.md#set-5) · [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/fe13bd32715ad751/index.html?v=short-workflow-validate)
+**工作流何时启动？** · [审批和工作流](../../practice/50-cases.md#set-5) · [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/zh/index.html?v=short-workflow-validate)

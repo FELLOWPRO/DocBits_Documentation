@@ -284,12 +284,9 @@ Jedes Muster enthält diese standardisierten Abschnitte:
 * [Vollständiger Workflow-Leitfaden-Index](../..)
 * [Individuelle Kartenführer](../then/action)
 * [Bedingungskarten-Referenz](../condition-cards-complete-guide.md)
-* [Workflow-Verknüpfungskarte](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Zusätzliche Ressourcen:**
 
-* [Kurzanleitung](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [Versionshinweise Oktober 2025](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Referenz zur Kartenversionierung](../po-comparison-versions-guide.md)
 
 **Kontakt:**
@@ -380,7 +377,6 @@ Haben Sie ein Arbeitsablaufmuster, von dem andere profitieren würden?
 **Benötigen Sie weitere Hilfe?**
 
 * Überprüfen Sie [Übersicht über die Workflow-Dokumentation](../..)
-* Überprüfen Sie [Kurzanleitung](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Kontaktieren Sie das Support-Team
 
 ***

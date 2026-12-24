@@ -27,7 +27,9 @@ Verwenden Sie für den Vergleich zwei gleich schwierige Gruppen von Fällen. Las
 
 ### Interaktiver Rechner
 
-[Werkzeug zur Zeitberechnung herunterladen (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/pilot-de.zip)
+{% file src="../../../.gitbook/assets/pilot-de.zip" %}
+Werkzeug zur Zeitberechnung herunterladen (ZIP)
+{% endfile %}
 
 ZIP → pilot-de.html
 
@@ -57,6 +59,8 @@ Bitten Sie eine erfahrene Person, einen schwierigen Fall laut durchzugehen. Frag
 
 Sechs Monate vor dem Wechsel erfassen Sie wiederkehrende Entscheidungen. Drei Monate vorher führt die Vertretung einen Fall selbst aus. Im letzten Monat schließt das Team Wissenslücken, prüft die Rechte und bestimmt für jede Anleitung eine verantwortliche Person.
 
-[Alle zwölf Übungspakete](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/Company-Brain-de-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-de-144.zip" %}
+Alle zwölf Übungspakete
+{% endfile %}
 
 [Alle Praxisfälle](../multi-agent-use-cases.md)

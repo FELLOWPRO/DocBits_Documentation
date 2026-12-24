@@ -13,7 +13,7 @@ Zwei-Faktor-Authentifizierung, Passkeys und der zweite Anmeldeschritt werden unt
 
 Öffnen Sie die DocBits-Webadresse, die Ihre Organisation erhalten hat — zum Beispiel `https://app.docbits.com` — und melden Sie sich auf dem Anmeldebildschirm an.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/getting-access-login-en-20261107.png" alt="Englischer DocBits-Anmeldebildschirm mit leeren Feldern E-Mail und Password, Remember me, dem auf Europe gestellten Auth region, Log In, Sign in with a passkey, Sign in with Google und Sign in with Microsoft"><figcaption><p><em>Abbildung · Englisch</em> — Der Anmeldebildschirm: E-Mail und Passwort, Remember me, der Auth region, Log In, Passkey sowie die Anmeldeschaltflächen von Google und Microsoft.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/getting-access-login-en-20261107.png" alt="Englischer DocBits-Anmeldebildschirm mit leeren Feldern E-Mail und Password, Remember me, dem auf Europe gestellten Auth region, Log In, Sign in with a passkey, Sign in with Google und Sign in with Microsoft"><figcaption><p><em>Abbildung · Englisch</em> — Der Anmeldebildschirm: E-Mail und Passwort, Remember me, der Auth region, Log In, Passkey sowie die Anmeldeschaltflächen von Google und Microsoft.</p></figcaption></figure>
 
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/getting-access-login-en-20261107.png -->
 

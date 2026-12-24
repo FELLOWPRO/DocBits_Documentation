@@ -4,7 +4,9 @@ Ein Lieferant kann mehrere Produkte liefern. Für die Einsatzplanung zählt, wel
 
 ## So bereiten Sie die Übung vor
 
-[Übungspaket herunterladen (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/P7-V57-de.zip)
+{% file src="../../../.gitbook/assets/P7-V57-de.zip" %}
+Übungspaket herunterladen (ZIP)
+{% endfile %}
 
 Das ZIP enthält sechs fiktive PDFs und eine CSV-Datei. Entpacken Sie es. Für den ersten Versuch genügt K57.pdf. Für den Vergleich aller fünf Agenten benötigen Sie eine eigene Übungswissensbasis.
 

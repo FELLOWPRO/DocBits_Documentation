@@ -6,7 +6,7 @@
 
 Klicken Sie in der Warteschlange auf einen Lieferanten, um seine Diagnoseseite zu öffnen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/touchless-supplier-detail.png" alt="Die Seite Supplier Diagnosis mit Ergebnis-Kacheln, Trend und zwei Problemclustern"><figcaption><p>Die Seite Supplier Diagnosis: Ergebnis-Kacheln, Trend mit Zeitraumauswahl und zwei nach erwartetem Zuwachs sortierte Problemcluster. Beispielorganisation mit Demodaten; die Lieferantennamen sind fiktiv.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-supplier-detail.png" alt="Die Seite Supplier Diagnosis mit Ergebnis-Kacheln, Trend und zwei Problemclustern"><figcaption><p>Die Seite Supplier Diagnosis: Ergebnis-Kacheln, Trend mit Zeitraumauswahl und zwei nach erwartetem Zuwachs sortierte Problemcluster. Beispielorganisation mit Demodaten; die Lieferantennamen sind fiktiv.</p></figcaption></figure>
 
 Die Seite zeigt:
 
@@ -25,7 +25,7 @@ Ein kurzer Hinweis erklärt eine leere Seite, zum Beispiel: _5 Dokumente dieses 
 
 Ein **Cluster** fasst die Dokumente eines Lieferanten zusammen, die aus **demselben ersten Grund** angehalten haben. Statt 40 einzelner Probleme sehen Sie „3 Probleme".
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/touchless-issue-cluster.png" alt="Eine geöffnete Problemcluster-Karte mit erstem Blocker, empfohlener Änderung und Änderungsvorschlag"><figcaption><p>Eine geöffnete Cluster-Karte: der erste Blocker, <strong>What to change</strong> und ein <strong>Change proposal</strong> mit Risiko, Umfang und offenen Fragen. Hier umfasst der Cluster 58 Dokumente und ist +18,7 pp wert. Beispielorganisation mit Demodaten; die Lieferantennamen sind fiktiv.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-issue-cluster.png" alt="Eine geöffnete Problemcluster-Karte mit erstem Blocker, empfohlener Änderung und Änderungsvorschlag"><figcaption><p>Eine geöffnete Cluster-Karte: der erste Blocker, <strong>What to change</strong> und ein <strong>Change proposal</strong> mit Risiko, Umfang und offenen Fragen. Hier umfasst der Cluster 58 Dokumente und ist +18,7 pp wert. Beispielorganisation mit Demodaten; die Lieferantennamen sind fiktiv.</p></figcaption></figure>
 
 **Beispielcluster (illustrativ).**
 

@@ -24,9 +24,9 @@ Das Menü bietet derzeit **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto*
 
 Die Auswahl eines anderen Modells kann eine Bestätigung erfordern und die Extraktion neu starten. Prüfen Sie Dokument und Geltungsbereich vor dem Bestätigen. Das bloße Öffnen des Menüs ändert die Einstellung nicht; für diese Abbildungen wurde kein Modell ausgewählt oder bestätigt.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Optionsmenü für den dargestellten Extraktionsvorlagen-Kontext anhand einer synthetischen Beispielrechnung."><figcaption><p>Optionsmenü für den dargestellten Extraktionsvorlagen-Kontext anhand einer synthetischen Beispielrechnung.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Optionsmenü für den dargestellten Extraktionsvorlagen-Kontext anhand einer synthetischen Beispielrechnung."><figcaption><p>Optionsmenü für den dargestellten Extraktionsvorlagen-Kontext anhand einer synthetischen Beispielrechnung.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Das Dropdown AI Model mit sechs Optionen und einer synthetischen Beispielrechnung; es wird kein Modellwechsel gezeigt."><figcaption><p>Das Dropdown AI Model mit sechs Optionen und einer synthetischen Beispielrechnung; es wird kein Modellwechsel gezeigt.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Das Dropdown AI Model mit sechs Optionen und einer synthetischen Beispielrechnung; es wird kein Modellwechsel gezeigt."><figcaption><p>Das Dropdown AI Model mit sechs Optionen und einer synthetischen Beispielrechnung; es wird kein Modellwechsel gezeigt.</p></figcaption></figure>
 
 Sind die Extraktionsergebnisse unbefriedigend, vergleichen Sie andere verfügbare Modelle mit freigegebenen Testdokumenten und prüfen Sie die extrahierten Werte, die Verarbeitungszeit und die Kosten. Ein Wechsel kann ein Dokument erneut verarbeiten und garantiert keine Verbesserung.
 

@@ -1,6 +1,10 @@
 # XRechnung 1.2
 
-Diese Seite zeigt, wie eine XRechnung-1.2-Rechnung aussieht, nachdem DocBits sie exportiert hat. Die Quelldatei ist die [XRechnung-UBL-1.2-Beispieldatei](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml). XRechnung 1.2 ist eine alte Version; prüfen Sie die von Ihrem Empfänger und Ihrer Installation unterstützten Versionen. Die Screenshots sind historische Beispiele aus externen Systemen. Sprache und Layout dieser Systeme sind unabhängig von der DocBits-Oberfläche.
+Diese Seite zeigt, wie eine XRechnung-1.2-Rechnung aussieht, nachdem DocBits sie exportiert hat. Die Quelldatei ist die XRechnung-UBL-1.2-Beispieldatei. XRechnung 1.2 ist eine alte Version; prüfen Sie die von Ihrem Empfänger und Ihrer Installation unterstützten Versionen. Die Screenshots sind historische Beispiele aus externen Systemen. Sprache und Layout dieser Systeme sind unabhängig von der DocBits-Oberfläche.
+
+{% file src="../../../../../../.gitbook/assets/Xrechung_1-2_example.xml" %}
+XRechnung-UBL-1.2-Beispieldatei
+{% endfile %}
 
 ## Export in das Dokumentenmanagementsystem (IDM)
 

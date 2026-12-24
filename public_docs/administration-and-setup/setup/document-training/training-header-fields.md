@@ -17,7 +17,7 @@ Sie können DocBits dabei helfen, diese Felder zu erkennen, indem Sie die richti
 
 Wiederholen Sie diesen Vorgang für alle erforderlichen Felder. Sobald alle notwendigen Felder ausgefüllt sind, klicken Sie auf **"Regeln speichern"**, um das Training zu speichern. Dadurch lernt DocBits, wo es jedes Stück Information für ähnliche Dokumente in Zukunft finden kann.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/header_field_training_2.png)
+![](../../../.gitbook/assets/header_field_training_2-address-masked-20261224.png)
 
 Prüfen Sie das gespeicherte Training an weiteren Dokumenten desselben Lieferanten. Ob das Dokument exportiert werden kann, hängt zusätzlich von seinen Validierungen und dem eingerichteten Workflow ab.
 

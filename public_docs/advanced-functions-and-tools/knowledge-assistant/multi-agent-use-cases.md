@@ -21,7 +21,11 @@ Wählen Sie unten Ihren Bereich. Die Kurzfälle funktionieren direkt im Chat. Au
 | [Qualität](multi-agent-use-cases/quality-check.md) | Wurde die Abstellmaßnahme beim nächsten Los überprüft? | Maßnahmen ohne dokumentierte Nachprüfung |
 | [Kundenbetreuung](multi-agent-use-cases/customer-promises.md) | Welche Zusagen aus dem letzten Gespräch sind noch offen? | Zusagen mit ungeklärtem Status |
 
-[Alle zwölf Übungspakete (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/de/public_docs/.gitbook/assets/Company-Brain-de-144.zip) · [Zeitaufwand und Pilotprojekt](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-de-144.zip" %}
+Alle zwölf Übungspakete (ZIP)
+{% endfile %}
+
+[Zeitaufwand und Pilotprojekt](multi-agent-use-cases/pilot.md)
 
 ## Start mit zwei Agenten
 

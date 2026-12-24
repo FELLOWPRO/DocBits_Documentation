@@ -13,7 +13,7 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 3. Wählen Sie bei einem Layout **Edit** oder **New layout**, um ein neues anzulegen. Ein **System default**-Layout öffnet sich schreibgeschützt (**View**).
 4. Prüfen Sie die Aktionsleiste. Sie zeigt den Layoutnamen mit einem Stift zum Umbenennen, danach **Document Type** (zum Beispiel **Invoice**) und **Layout type** (zum Beispiel **Field Validation**). Jede Auswahl öffnet eine Liste; die Wahl eines anderen Eintrags lädt ein Layout dieses Typs oder bietet an, eines anzulegen. Ist **Manage Layouts** ausgeschaltet, ist die linke Auswahl statt des Layoutnamens die **origin**, siehe [Herkunfts-Layouts](origin-layouts.md). Ist der Layout Builder nicht verfügbar, muss ein Administrator das Modul möglicherweise für Ihre Organisation freischalten.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="Der Layout Builder für eine Rechnung in DocBits mit den Auswahlen der Aktionsleiste, den Reitern Structure, Fields und Elements, der Layoutfläche und dem Bereich Properties rechts"><figcaption><p>Der Layout Builder: die Aktionsleiste, die Elementlisten links, die Layoutfläche in der Mitte und der Bereich Properties rechts.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-overview.png" alt="Der Layout Builder für eine Rechnung in DocBits mit den Auswahlen der Aktionsleiste, den Reitern Structure, Fields und Elements, der Layoutfläche und dem Bereich Properties rechts"><figcaption><p>Der Layout Builder: die Aktionsleiste, die Elementlisten links, die Layoutfläche in der Mitte und der Bereich Properties rechts.</p></figcaption></figure>
 
 ## Mit der Aktionsleiste arbeiten
 
@@ -35,7 +35,7 @@ Die linke Seite hat drei Reiter:
 | **Fields** | Alle für den Dokumenttyp konfigurierten Felder, nach Feldgruppe gruppiert und standardmäßig eingeklappt. Der Filter wechselt zwischen **All**, **Unused** und **Hidden**; der technische Feldname steht grau neben der Feldbezeichnung. |
 | **Elements** | Darstellungs- und Interaktionselemente wie Text, Label, Check Box, Trennlinien, Tabellen, Schaltflächen und Untergruppen. Approval-, Reject- und Review-Layouts haben einen eigenen Satz, zum Beispiel Document Approver, Second Approver und Notes. |
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="Der Reiter Structure des Layout Builders mit den aufgeklappten Gruppen Invoice details, Payment details, Purchase Order und Delivery Details und ihren Feldern"><figcaption><p>Der Reiter Structure zeigt das erstellte Layout als Baum aus Gruppen und Feldern.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-structure.png" alt="Der Reiter Structure des Layout Builders mit den aufgeklappten Gruppen Invoice details, Payment details, Purchase Order und Delivery Details und ihren Feldern"><figcaption><p>Der Reiter Structure zeigt das erstellte Layout als Baum aus Gruppen und Feldern.</p></figcaption></figure>
 
 Wählen Sie einen Eintrag, um ihn hinzuzufügen, oder ziehen Sie ihn auf die Layoutfläche. Ein Gruppentitel sagt der Person, die das Dokument validiert, was in diesen Abschnitt gehört. Wiederverwendbare Dokumentfelder erstellen oder benennen Sie zuerst unter [Document Types](README.md) um.
 

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Example only. Shows the structure of an ION document flow that passes
+  documents from DocBits to Infor M3. Every value is invented.
+  This file cannot be imported as it is: create the connection points in your
+  own Infor OS tenant and enter your own values there.
+  Never store real credentials or a real tenant ID in this file.
+-->
+<DocumentFlows>
+  <DocumentFlow>
+    <Name>EXAMPLE_DocBits_to_M3</Name>
+    <Description>Example flow from DocBits to M3</Description>
+    <FlowPart>
+      <FlowPartContainer>
+        <SequenceNumber>1</SequenceNumber>
+        <FlowParts>
+          <FlowPart>
+            <Activity>
+              <SequenceNumber>1</SequenceNumber>
+              <Name>DocBits</Name>
+              <Description>Sends the document</Description>
+            </Activity>
+          </FlowPart>
+          <FlowPart>
+            <Activity>
+              <SequenceNumber>2</SequenceNumber>
+              <Name>Mapping</Name>
+              <Description>Converts the document to the M3 format</Description>
+            </Activity>
+          </FlowPart>
+          <FlowPart>
+            <Activity>
+              <SequenceNumber>3</SequenceNumber>
+              <Name>M3</Name>
+              <Description>Receives the document</Description>
+            </Activity>
+          </FlowPart>
+        </FlowParts>
+      </FlowPartContainer>
+    </FlowPart>
+  </DocumentFlow>
+  <ConnectionPoints>
+    <ConnectionPoint>
+      <Name>EXAMPLE_DocBits</Name>
+      <Description>Example connection point for DocBits</Description>
+      <ConnectionPointProperties>
+        <ConnectionPointProperty>
+          <Name>ExampleProperty</Name>
+          <Value>YOUR_VALUE</Value>
+        </ConnectionPointProperty>
+      </ConnectionPointProperties>
+    </ConnectionPoint>
+    <ConnectionPoint>
+      <Name>EXAMPLE_M3</Name>
+      <Description>Example connection point for M3</Description>
+    </ConnectionPoint>
+  </ConnectionPoints>
+</DocumentFlows>

@@ -290,12 +290,9 @@ Each pattern includes these standardized sections:
 * [Complete Workflow Guide Index](../../)
 * [Individual Card Guides](../then/action/)
 * [Condition Cards Reference](../condition-cards-complete-guide.md)
-* [Workflow Linking Map](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Additional Resources:**
 
-* [Quick Reference Guide](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [October 2025 Release Notes](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Card Versioning Reference](../po-comparison-versions-guide.md)
 
 **Contact:**
@@ -386,7 +383,6 @@ Have a workflow pattern that would benefit others?
 **Need More Help?**
 
 * Review [Workflow Documentation Overview](../../)
-* Check [Quick Reference Guide](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Contact support team
 
 ***

@@ -13,7 +13,7 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 3. Seleccione **Edit** en un diseño, o **New layout** para empezar uno nuevo. Un diseño **System default** se abre en solo lectura (**View**).
 4. Compruebe la cabecera. Muestra el nombre del diseño con un lápiz para renombrarlo, seguido de **Document Type** (por ejemplo **Invoice**) y **Layout type** (por ejemplo **Field Validation**). Cada selector abre una lista; si elige otra entrada, se carga un diseño de ese tipo o se ofrece crear uno. Cuando **Manage Layouts** está desactivado, el selector de la izquierda es el **origin** en lugar del nombre del diseño, véase [Diseños por origen](origin-layouts.md). Si el Layout Builder no está disponible, puede que un administrador deba activar el módulo para su organización.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="El Layout Builder de una factura en DocBits, con los selectores de la cabecera, las pestañas Structure, Fields y Elements, el lienzo del diseño y el panel Properties a la derecha"><figcaption><p>El Layout Builder: la cabecera, las listas de elementos a la izquierda, el lienzo en el centro y el panel Properties a la derecha.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-overview.png" alt="El Layout Builder de una factura en DocBits, con los selectores de la cabecera, las pestañas Structure, Fields y Elements, el lienzo del diseño y el panel Properties a la derecha"><figcaption><p>El Layout Builder: la cabecera, las listas de elementos a la izquierda, el lienzo en el centro y el panel Properties a la derecha.</p></figcaption></figure>
 
 ## Trabajar con la cabecera
 
@@ -35,7 +35,7 @@ El lado izquierdo tiene tres pestañas:
 | **Fields** | Todos los campos configurados para el tipo de documento, agrupados por grupo de campos y contraídos de forma predeterminada. El filtro alterna entre los campos **All**, **Unused** y **Hidden**, y el nombre técnico del campo se muestra en gris junto a la etiqueta del campo. |
 | **Elements** | Controles de presentación e interacción como Text, Label, Check Box, separadores, tablas, botones y subgrupos. Los diseños Approval, Reject y Review tienen su propio conjunto, por ejemplo Document Approver, Second Approver y Notes. |
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="La pestaña Structure del Layout Builder con los grupos Invoice details, Payment details, Purchase Order y Delivery Details desplegados en sus campos"><figcaption><p>La pestaña Structure muestra el diseño construido como un árbol de grupos y campos.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-structure.png" alt="La pestaña Structure del Layout Builder con los grupos Invoice details, Payment details, Purchase Order y Delivery Details desplegados en sus campos"><figcaption><p>La pestaña Structure muestra el diseño construido como un árbol de grupos y campos.</p></figcaption></figure>
 
 Seleccione un elemento para añadirlo o arrástrelo al lienzo. El título de un grupo indica a la persona que valida el documento qué corresponde a esa sección. Cree o renombre los campos de documento reutilizables en [Document Types](README.md) primero.
 

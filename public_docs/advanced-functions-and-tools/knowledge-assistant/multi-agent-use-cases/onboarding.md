@@ -20,7 +20,9 @@ Las capturas del entorno de pruebas muestran los datos antes de enviarlos. Compr
 
 ## 2. Descargar archivos
 
-[Paquete de ejercicio con doce documentos](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/CB07-es.zip)
+{% file src="../../../.gitbook/assets/CB07-es.zip" %}
+Paquete de ejercicio con doce documentos
+{% endfile %}
 
 Descomprima el ZIP. Utilice solo el paquete de esta página. Los tres primeros archivos forman el caso central. En 04 a 10 encontrará contexto y responsabilidades. 11 y 12 contienen una pregunta abierta y una posible contradicción.
 

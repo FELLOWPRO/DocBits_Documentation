@@ -10,7 +10,9 @@ El viernes la jefa de servicio se jubila. El lunes un cliente pregunta cuándo p
 
 [Ruta de aprendizaje · Transmitir el conocimiento](knowledge-transfer.md) · [Despacho y revisión de contratos](industry-templates/legal-and-contracts.md)
 
-[Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/Company-Brain-12-es.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-es.zip" %}
+Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas
+{% endfile %}
 
 **Encuentra la respuesta y pon el conocimiento a trabajar.**
 

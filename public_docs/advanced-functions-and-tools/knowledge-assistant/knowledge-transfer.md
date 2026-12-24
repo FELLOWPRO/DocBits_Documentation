@@ -12,7 +12,9 @@ DocBits puede leer la referencia y el precio de una factura. Este cliente quiere
 
 La experiencia que solo está en la cabeza de una persona no se puede buscar. Antes del cambio, documente un caso real de excepción. Pregunte: ¿Cómo detectó usted el problema? ¿Qué regla no se aplica aquí? ¿A quién consultó? ¿Dónde está la prueba? Pida al especialista que revise el protocolo antes de archivarlo.
 
-[Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/es/public_docs/.gitbook/assets/Company-Brain-12-es.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-es.zip" %}
+Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas
+{% endfile %}
 
 Abra la carpeta de descargas. En Windows, haga clic derecho en el ZIP y elija «Extraer todo»; en Mac, haga doble clic. Para el primer intento bastan los tres PDF de la carpeta 01. No utilice expedientes reales de clientes para el ejercicio.
 

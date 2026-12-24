@@ -45,7 +45,7 @@ Tabela `public.lookup_table` służy do przechowywania metadanych o różnych w�
 
 * **Znaczenie**: Klucz reprezentujący konkretny zbiór danych lub kontekst w organizacji.
 * **Rola**: Identyfikator kontekstowy do grupowania powiązanych właściwości.
-* **Typowa zawartość**: Ciąg alfanumeryczny wskazujący kategorię, taki jak `customer_amier`.
+* **Typowa zawartość**: Ciąg alfanumeryczny wskazujący kategorię, taki jak `customer_example`.
 
 #### `rec_id`
 

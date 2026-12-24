@@ -1039,7 +1039,7 @@ W nadchodzącym wydaniu zostanie wprowadzone istotne ulepszenie możliwości kla
 
 #### Ulepszenia:
 
-▪ Ulepszenia workflow Ruiz: Naprawiono błędy związane z nawigacją w workflow, szczególnie dotyczące ukrytych kroków.
+▪ Ulepszenia workflow: Naprawiono błędy związane z nawigacją w workflow, szczególnie dotyczące ukrytych kroków.
 
 ▪ Dostosowania interfejsu użytkownika: Ulepszono elementy interfejsu, takie jak warunki rabatu gotówkowego w warunkach płatności, dla lepszej przejrzystości i wygody użytkowania.
 

@@ -95,7 +95,7 @@ Indeksowanie wektorowe jest sterowane niezależnie od indeksu tekstu pełnotekst
 Wyszukiwanie AI przyjmuje zapytania w języku naturalnym i wykorzystuje LLM do wyodrębnienia ustrukturyzowanych filtrów, które następnie są uruchamiane na indeksie pełnotekstowym. Poprzedź zapytanie ciągiem `ai:`.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 Wyszukiwanie AI i wyszukiwanie wektorowe nie są wymienne: wektorowe znajduje podobną treść, AI tłumaczy język na filtry. Wyszukiwanie AI nie ma własnego przełącznika — korzysta z istniejących indeksów pełnotekstowego i wektorowego.

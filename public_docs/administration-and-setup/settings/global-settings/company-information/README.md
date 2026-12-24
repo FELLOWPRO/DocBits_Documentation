@@ -21,6 +21,7 @@ El color de la interfaz (color de la aplicación) y el plan de suscripción **ya
 | Dominios de correo electrónico | Qué inicios de sesión se asignan automáticamente a esta organización | más abajo |
 | Canal de lanzamiento | Solo parches (Vesta) o nuevas funciones tras cada versión (Nova) | más abajo |
 | Autenticación de dos factores | Exigir un segundo factor de inicio de sesión a todos los miembros | [Autenticación de dos factores (Admin)](two-factor-authentication.md) |
+| Inicio de sesión solo mediante SSO | Restringir a los nuevos usuarios de SSO al inicio de sesión único | [Inicio de sesión solo mediante SSO](sso-only-sign-in.md) |
 | Asistentes | Interruptores del asistente de configuración, del asistente de validación y de la narración de los vídeos explicativos | [Asistente de configuración](../../settings-assistant/README.md) |
 
 ## Información de la empresa

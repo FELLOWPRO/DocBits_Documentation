@@ -16,6 +16,7 @@ Utilice esta página para cambiar los datos o los derechos de un usuario, desact
    | **Correo electrónico** | Solo lectura. La dirección de correo electrónico no se puede cambiar. |
    | **Contraseña** y **Confirmar contraseña** | Opcionales. Rellénelas solo si desea establecer una nueva contraseña para el usuario. La contraseña necesita al menos 8 caracteres con una letra minúscula, una mayúscula, un dígito y un carácter especial; el diálogo muestra qué reglas se cumplen y avisa si las dos entradas no coinciden. Una nueva contraseña establecida aquí cierra las sesiones actuales del usuario. |
    | **Cuenta activa** | Desactívela para impedir que el usuario inicie sesión sin eliminar la cuenta. |
+   | **Solo se puede iniciar sesión a través de SSO** | Restringe al usuario a su proveedor de identidad y desactiva el inicio de sesión con contraseña. Consulte [Inicio de sesión solo mediante SSO](../../company-information/sso-only-sign-in.md). |
    | **Admin** | Concede derechos de administrador: acceso a todos los ajustes y a la gestión de usuarios. Al marcar **System Admin** se establece automáticamente. |
    | **System Admin** | La única cuenta que DocBits utiliza para acciones automáticas. Si la organización ya tiene una, DocBits rechaza una segunda. No puede cambiarlo para su propia cuenta. Consulte [Privilegios de administrador](admin-privileges.md#administrador-y-administrador-del-sistema). |
 

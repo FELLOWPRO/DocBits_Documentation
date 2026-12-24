@@ -20,13 +20,13 @@ Avant de configurer la carte d'invite d'opérateur, assurez-vous que votre flux 
 3. Définissez les **conditions de déclenchement** - celles-ci déterminent quand le flux de travail démarrera (par exemple, type de document, statut, présence de champ, etc.).
 4. Ajoutez les étapes d'action nécessaires à votre flux de travail selon vos besoins.
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fd3qJJhFDHTXDUfUedjaF%252Fimage.png%3Falt%3Dmedia%26token%3D310f9e9c-9e79-4987-af01-2d914f1abbe7&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=873cf566&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><img src="../../../.gitbook/assets/workflow_setup_example.png" alt="" width="375"></div>
 
 ## Étape 3 : Configurer la carte d'invite d'opérateur dans le flux de travail
 
 Dans le Constructeur de flux de travail, utilisez la **carte d'invite d'opérateur** pour configurer une invite qui doit s'exécuter lorsque les conditions du flux de travail sont remplies.
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fg11jtpdL4j3mJveYvWSX%252Fimage.png%3Falt%3Dmedia%26token%3Db208669e-b6a8-4879-b08b-d9ba353e908d&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=974876f7&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><img src="../../../.gitbook/assets/operator_prompt_card_configuration.png" alt="" width="375"></div>
 
 ### Options de configuration clés
 

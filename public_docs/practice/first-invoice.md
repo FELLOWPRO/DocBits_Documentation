@@ -49,7 +49,7 @@ Przed testem logiki zweryfikuj strukturę. Każdy przypadek JSON osobno zmienia 
 
 [Pakiet szkoleniowy workflow](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Krótki film · [Walidacja Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/08d7e62168bc4fd0/index.html?v=short-workflow-validate) · [Napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/pl.vtt)
+Krótki film · [Walidacja Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/pl/index.html?v=short-workflow-validate) · [Napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/pl.vtt)
 
 * `00:00` · Walidacja sprawdza budowę Workflow
 * `00:20` · Kliknij komunikat, aby znaleźć kartę

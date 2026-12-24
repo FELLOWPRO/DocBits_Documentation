@@ -165,4 +165,4 @@ DocBits Workflow Engine działa w oparciu o prostą, a zarazem potężną zasad�
 
 [Ścieżka od początkującego do eksperta](workflow-learning-path/README.md). Przechodź poziomy po kolei. Samo czytanie nie wystarcza: każdy kończy się własną konfiguracją, sprawdzalnym oczekiwaniem i dowodem. P0 zapobiega podstawowym błędom wykonania; P1 rozwija dane, decyzje biznesowe i integracje.
 
-**Kiedy uruchamia się workflow?** · [Zatwierdzanie i workflow](../../practice/50-cases.md#set-5) · [Walidacja Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/08d7e62168bc4fd0/index.html?v=short-workflow-validate)
+**Kiedy uruchamia się workflow?** · [Zatwierdzanie i workflow](../../practice/50-cases.md#set-5) · [Walidacja Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/pl/index.html?v=short-workflow-validate)

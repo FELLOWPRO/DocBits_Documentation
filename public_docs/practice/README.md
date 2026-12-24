@@ -74,6 +74,6 @@ Jeśli zastępstwa są dostępne, wykonaj test przed nieobecnością, w jej trak
 
 Dla dwóch etapów sprawdź odbiorców według miejsca powstawania kosztów i ich kolejność. Gdy brakuje przypisania, zgłoś sprawę przełożonemu i zatrzymaj eksport. [Konfiguruj i testuj zatwierdzenia faktur](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Dwuetapowe zatwierdzanie z tabelami decyzyjnymi](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/08d7e62168bc4fd0/index.html?v=short-workflow-two-step)
+[Dwuetapowe zatwierdzanie z tabelami decyzyjnymi](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/pl/index.html?v=short-workflow-two-step)
 
 Brak wyników? Podaj w zgłoszeniu wyszukiwaną frazę, stronę, język i oczekiwany wynik. Usuń ze zrzutów dane klientów i dane logowania. [Utwórz zgłoszenie](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

@@ -105,18 +105,18 @@ Apenas um dos dois interruptores pode estar ativo de cada vez; ativar um desativ
 * O tipo de documento tem **colunas de tabela** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sem colunas, não há nada para onde extrair.
 * **Table Extraction** ou **AI Table Extraction** está ligado abaixo, para toda a organização.
 * O documento tem texto legível: o OCR foi executado ou usa-se E-Text para PDFs nativos digitais ([OCR Settings](../ocr-settings.md)).
-* O treino e os modelos de IA são **por fornecedor**. Uma tabela treinada aplica-se apenas a documentos do fornecedor com que foi treinada.
+* O treino e as substituições do modelo de IA aplicam-se **por layout**, não por nome de fornecedor. Uma tabela treinada aplica-se a todos os documentos que o DocBits atribui a esse layout. Normalmente provêm de um só fornecedor, mas também podem provir de outro fornecedor com um layout muito semelhante.
 {% endhint %}
 
-Pode extrair tabelas de documentos ativando **Table Extraction** ou **AI Table Extraction**. Uma tabela treinada (com base em IA ou manual) está sempre associada a um fornecedor específico.
+Pode extrair tabelas de documentos ativando **Table Extraction** ou **AI Table Extraction**. Uma tabela treinada (com base em IA ou manual) está sempre associada a um layout reconhecido.
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controlos de extração para extração de tabelas por regras e por IA, modo vision, extração estruturada, campos ocultos e o seletor de modelo de IA"><figcaption><p><em>Imagem · inglês</em> — O seletor de nível de extração está em General → Extraction. </p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
-**Table Extraction:** Ativa a extração de tabelas baseada em regras. As tabelas são treinadas por fornecedor no ecrã de validação (*Go to table extraction view*).\
+**Table Extraction:** Ativa a extração de tabelas baseada em regras. As tabelas são treinadas por layout no ecrã de validação (*Go to table extraction view*).\
 Saiba mais sobre o treino [aqui](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Usa IA para extrair a tabela de qualquer fornecedor sem treino. Se os resultados de um fornecedor não forem suficientemente precisos, treine a tabela desse fornecedor; as regras guardadas passam então a ter precedência sobre a IA para esse fornecedor.
+**AI Table Extraction:** Usa IA para extrair a tabela de qualquer fornecedor sem treino. Se os resultados de um layout não forem suficientemente precisos, treine a tabela num documento com esse layout; as regras guardadas passam então a ter precedência sobre a IA para esse layout.
 
 **Use Table Extraction Vision (AI):** Escolha a entrada para a extração de tabelas por IA numa lista pendente com quatro modos. Trata-se de uma seleção de modo, não de um interruptor separado de ligar/desligar. Alterar o modo selecionado guarda a configuração imediatamente:
 
@@ -155,10 +155,12 @@ Esta configuração é explicada em detalhe [aqui](ai-model.md).
 O processamento da tabela depende das regras guardadas e das configurações no contexto do fornecedor ou do modelo em causa:
 
 * **Regras guardadas** (treino de tabelas): posição da tabela e mapeamento das suas colunas no layout desse fornecedor.
-* **Etiquetas e regras de formatação da tabela de IA**: indicações que o utilizador guardou para a tabela de IA desse fornecedor.
+* **Etiquetas e regras de formatação da tabela de IA**: indicações que o utilizador guardou para a tabela de IA desse layout.
 * **Modelo de IA específico do modelo:** A seleção feita no ecrã de validação é guardada por organização e modelo de extração atual. Não altera automaticamente todos os modelos do mesmo fornecedor. Sem uma substituição, usa-se a configuração aplicável da organização.
 
-Assim, o fornecedor A com regras guardadas mostra uma tabela determinística no separador *Extracted table* do ecrã de validação, enquanto o fornecedor B sem regras recebe a *AI Extracted table*. Para que o fornecedor B se comporte como o A, treine a tabela de B uma vez. Para repor um fornecedor, elimine as suas regras no ecrã de validação ou reponha os seus dados de treino na tabela do AI Model.
+Assim, o fornecedor A com regras guardadas mostra uma tabela determinística no separador *Extracted table* do ecrã de validação, enquanto o fornecedor B sem regras recebe a *AI Extracted table*. Para que o fornecedor B se comporte como o A, treine a tabela de B uma vez. Para repor um fornecedor, elimine as suas regras no ecrã de validação ou reponha os seus dados de treino na tabela do AI Model. Isto pressupõe que o DocBits atribui A e B a layouts diferentes: se ambos partilharem um layout, partilham também as regras guardadas, e eliminá-las afeta os dois.
+
+<a id="preference-keys"></a>
 
 #### Chaves de preferência
 

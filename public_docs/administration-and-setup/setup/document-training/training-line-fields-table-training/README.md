@@ -4,10 +4,10 @@
 
 Por predefinição, o DocBits utiliza extração de tabelas por IA em vários fornecedores. Quando precisar de maior controlo sobre a extração dos itens de um fornecedor específico, utilize o **Treino de tabelas** para definir manualmente a estrutura.
 
-#### &#x20;**Importante: treino específico do fornecedor**
+#### &#x20;**Importante: o treino aplica-se ao layout**
 
-O treino de tabelas é **específico de cada fornecedor**. As regras de um layout treinado aplicam-se apenas aos documentos desse fornecedor.\
-Os outros fornecedores continuam a utilizar a extração por IA, salvo se forem treinados separadamente.
+O treino de tabelas é guardado para o **layout de documento reconhecido pelo DocBits**, não para o nome do fornecedor. As regras aplicam-se a todos os documentos do mesmo tipo de documento da sua organização que o DocBits atribui a esse layout. Normalmente são documentos do mesmo fornecedor, mas um documento de outro fornecedor com um layout muito semelhante pode receber as mesmas regras.\
+Os documentos com um layout diferente continuam a utilizar a extração por IA, salvo se forem treinados separadamente.
 
 #### Quando utilizar o treino de tabelas?
 
@@ -38,14 +38,14 @@ No modo de treino, define:
 * **Onde se encontra a tabela** no documento.
 * **Que áreas correspondem a cada coluna**, como quantidade, descrição ou preço unitário.
 
-Este modo cria um **modelo de extração reutilizável** para o fornecedor. Os documentos futuros com o mesmo layout são processados automaticamente, sem repetir o treino.
+Este modo cria um **modelo de extração reutilizável** para este layout. Os documentos futuros com o mesmo layout são processados automaticamente, sem repetir o treino.
 
 **Principais características:**
 
 * **As colunas mapeadas são apenas de leitura**: não pode alterar o texto manualmente.
 * **Não pode adicionar nem eliminar linhas**.
 * O objetivo é **mapear posições**, e não corrigir valores.
-* Depois de mapear a tabela e as colunas, clique em **«Save Rules»** (guardar regras) para aplicar o treino a documentos semelhantes do mesmo fornecedor.
+* Depois de mapear a tabela e as colunas, clique em **«Save Rules»** (guardar regras) para aplicar o treino a documentos com o mesmo layout.
 
 
 

@@ -8,7 +8,7 @@
 
 **Âmbito verificado:** Este é um modelo conceptual de coordenação, não uma configuração de fluxo de trabalho pronta para importar. Na biblioteca verificada, `tasks_create` pertence a **Tarefa**, `doc_user_assign` a **Responsável** e `action_send_email_to_groups` a **E-mail**.
 
-Os nomes anteriores `ACTION_ASSIGN_TO_USER` e `CONDITION_TASK_STATUS` são designações ilustrativas, não cartões registados que possam ser selecionados nesta biblioteca. O JSON abaixo é esquemático. Criar uma tarefa, por si só, não pausa um fluxo de trabalho nem configura a sua retoma automática. O encaminhamento após a conclusão, a espera e a escalada exigem configuração e verificação separadas.
+Os nomes `ACTION_ASSIGN_TO_USER`, `ACTION_ASSIGN_TO_GROUP`, `ACTION_ASSIGN_SEQUENTIALLY_TO_USER`, `CONDITION_DOC_FIELD_AMOUNT`, `CONDITION_TASK_STATUS`, `ACTION_APPROVE_DOCUMENT` e `ACTION_REJECT_DOCUMENT` são designações ilustrativas, não cartões registados que possam ser selecionados nesta biblioteca. `ACTION_SEND_EMAIL_TO_GROUPS`, `ACTION_SET_FIELD_TO_TEXT` e `CONDITION_USER_IS_ISNOT` são grafias em maiúsculas de tipos de cartão registados; os identificadores registados são escritos em minúsculas. Todos os blocos JSON e de código abaixo são esquemáticos. Criar uma tarefa, por si só, não pausa um fluxo de trabalho nem configura a sua retoma automática. O encaminhamento após a conclusão, a espera e a escalada exigem configuração e verificação separadas.
 
 [Cartões de tarefas atuais](../then/task/README.md) · [Proteções de exportação e tarefas pendentes](../export-cards-guide.md).
 
@@ -65,12 +65,12 @@ Utilize este padrão quando precisar de:
 
 **Cartas de workflow utilizadas:**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT – Verificar o montante da fatura
-2. tasks\_create – Criar a tarefa de aprovação
-3. ACTION\_ASSIGN\_TO\_USER – Atribuir a tarefa ao aprovador
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS – Enviar a notificação
-5. CONDITION\_TASK\_STATUS – Verificar se a tarefa foi concluída
-6. ACTION\_APPROVE\_DOCUMENT – Aprovar após a conclusão da tarefa
+1. condition\_docfield\_operator\_value (**Campo do documento**) – Verificar o montante da fatura
+2. tasks\_create (**Tarefa**) – Criar a tarefa de aprovação
+3. doc\_user\_assign (**Responsável**) – Atribuir o documento ao aprovador
+4. action\_send\_email\_to\_groups (**E-mail**) – Enviar a notificação
+5. Nenhum cartão registado (designação ilustrativa: `CONDITION_TASK_STATUS`) – Verificar se a tarefa foi concluída
+6. approve (**Documento**) – Aprovar após a conclusão da tarefa
 
 ***
 
@@ -78,9 +78,11 @@ Utilize este padrão quando precisar de:
 
 ### Passo 1: Verificar o limiar de valor
 
-**Carta:** CONDITION\_DOC\_FIELD\_AMOUNT ou uma condição de campo semelhante
+**Carta:** condition\_docfield\_operator\_value (**Campo do documento**) ou uma condição de campo semelhante
 
 **Configuração para o caminho 1 (< 1.000 €):**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 Field: Total_Amount
@@ -91,6 +93,8 @@ Currency: EUR
 
 **Configuração para o caminho 2 (1.000–10.000 €):**
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 Field: Total_Amount
 Operator: IS BETWEEN
@@ -100,6 +104,8 @@ Currency: EUR
 ```
 
 **Configuração para o caminho 3 (> 10.000 €):**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 Field: Total_Amount
@@ -118,10 +124,10 @@ Currency: EUR
 
 **Cartas:**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text (**Campo do documento**)
   * Definir «Approval\_Type» = «AUTO»
   * Definir «Approval\_Reason» = «Valor abaixo do limite»
-* ACTION\_APPROVE\_DOCUMENT
+* approve (**Documento**)
 
 **Resultado:** Documento aprovado automaticamente, sem criação de tarefa
 
@@ -129,7 +135,7 @@ Currency: EUR
 
 ### Passo 2B: Criar a tarefa de aprovação para a Direção (1.000–10.000 €)
 
-**Carta:** tasks\_create (recomendado para v4)
+**Carta:** tasks\_create (**Tarefa**; recomendado para v4)
 
 **Configuração:**
 
@@ -203,9 +209,13 @@ Currency: EUR
 
 ### Passo 3: Atribuir a tarefa a um utilizador/grupo
 
-**Carta:** ACTION\_ASSIGN\_TO\_USER ou ACTION\_ASSIGN\_TO\_GROUP
+**Carta:** doc\_user\_assign (**Responsável**) ou doc\_group\_assign (**Responsável**)
+
+Ambos os cartões atribuem o documento. O destinatário da própria tarefa é definido no cartão de tarefa.
 
 **Opção 1: Atribuir a um utilizador específico**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 User: John.Smith@company.com
@@ -214,6 +224,8 @@ User Field: {{DOCUMENT_FIELD:Approving_Manager}}
 ```
 
 **Opção 2: Atribuir a um grupo**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 Group: Finance Managers
@@ -226,8 +238,10 @@ Assignment Mode: All (everyone in group gets task)
 
 **Opção 3: Atribuição sequencial**
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
-Card: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+Card: action_assign_doc_to_user_sequential (Responsável)
 
 User 1: Finance_Manager
 User 2: Finance_Director (only if User 1 approves)
@@ -240,7 +254,7 @@ User 3: CFO (only if User 2 approves)
 
 ### Passo 4: Enviar a notificação por e-mail
 
-**Carta:** ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**Carta:** action\_send\_email\_to\_groups (**E-mail**)
 
 **Configuração:**
 
@@ -272,9 +286,13 @@ User 3: CFO (only if User 2 approves)
 
 ### Passo 5: Acompanhar o estado da tarefa
 
-**Carta:** CONDITION\_TASK\_STATUS ou um verificador de estado de tarefa semelhante
+**Carta:** Nenhuma. Não existe um cartão de condição registado para o estado da tarefa; `CONDITION_TASK_STATUS` é uma designação ilustrativa. O encaminhamento que depende da conclusão da tarefa tem de ser configurado e verificado separadamente.
+
+A configuração, os valores de estado e a lógica abaixo apenas ilustram o comportamento pretendido. Não são definições de um cartão selecionável.
 
 **Configuração:**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 Task ID: {{CREATED_TASK_ID}}
@@ -293,6 +311,8 @@ Status Check: IS COMPLETED
 * OVERDUE – Tarefa em atraso
 
 **Lógica:**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 IF TASK_STATUS = COMPLETED AND TASK_RESULT = APPROVED:
@@ -319,26 +339,32 @@ IF TASK_STATUS = OVERDUE:
 
 **Cenário A: Tarefa aprovada**
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 1. Set field "Approval_Status" = "APPROVED"
 2. Set field "Approved_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Approval_Date" = {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (Documento)
 5. Export document (if configured)
 ```
 
 **Cenário B: Tarefa rejeitada**
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 1. Set field "Approval_Status" = "REJECTED"
 2. Set field "Rejected_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Rejection_Reason" = {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (Documento)
 5. Send rejection notification to supplier
 6. Create "Correction Needed" task
 ```
 
 **Cenário C: Tarefa em atraso**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 1. Set field "Task_Status" = "OVERDUE"
@@ -351,6 +377,8 @@ IF TASK_STATUS = OVERDUE:
 ***
 
 ## Diagrama completo de fluxo de trabalho
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 INVOICE ARRIVES
@@ -518,6 +546,8 @@ INVOICE ARRIVES
 
 **Utilização:** As faturas têm de passar por vários aprovadores em sequência
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 Level 1: Accounts Clerk (verify data)
   → IF APPROVED:
@@ -529,6 +559,8 @@ Level 1: Accounts Clerk (verify data)
 ```
 
 **Implementação:**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 1. Create Task 1 for Clerk
@@ -549,6 +581,8 @@ Level 1: Accounts Clerk (verify data)
 
 **Utilização:** Várias pessoas têm de aprovar em simultâneo
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 Send to ALL approvers at once:
 - Finance Manager
@@ -559,6 +593,8 @@ Document approved only when ALL approve
 ```
 
 **Implementação:**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 1. Create 3 tasks simultaneously
@@ -576,6 +612,8 @@ Document approved only when ALL approve
 
 **Utilização:** Criar tarefas diferentes com base em condições
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 IF Supplier = "New":
   → Create "New Supplier Review" task
@@ -592,6 +630,8 @@ ELSE:
 ### Padrão 4: Escalonamento baseado em prazos
 
 **Utilização:** Escalar automaticamente se a tarefa não for concluída a tempo
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 Day 0: Create task for User A (3-day deadline)
@@ -615,6 +655,8 @@ Day 5: IF still not completed:
 
 **Solução:**
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 1. Check user status with CONDITION_USER_IS_ISNOT
 2. IF User = INACTIVE:
@@ -632,6 +674,8 @@ Day 5: IF still not completed:
 
 **Solução:**
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 1. Check task creation status
 2. IF Failed:
@@ -648,6 +692,8 @@ Day 5: IF still not completed:
 **Problema:** O utilizador não conclui a tarefa dentro do prazo
 
 **Solução:**
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 1. Monitor task deadline
@@ -687,6 +733,8 @@ Day 5: IF still not completed:
 
 **Cenário:** A fatura não corresponde à encomenda, é necessária revisão
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 1. PO Matching fails (price variance > 5%)
 2. Create Task: "Review PO Mismatch"
@@ -705,6 +753,8 @@ Day 5: IF still not completed:
 
 **Cenário:** A fatura de um novo fornecedor requer uma aprovação especial
 
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
+
 ```
 1. Check if supplier is new (< 6 months old)
 2. IF New:
@@ -722,6 +772,8 @@ Day 5: IF still not completed:
 ### Exemplo 3: Processamento de fim de mês
 
 **Cenário:** As faturas de fim de mês requerem processamento urgente
+
+**Esquema:** Apenas ilustra a estrutura; não o importe como um fluxo de trabalho executável.
 
 ```
 1. Check if document date in last 3 days of month
@@ -784,9 +836,9 @@ Day 5: IF still not completed:
 ### Cartas relacionadas
 
 * **tasks\_create** – [Guia de atribuição de tarefas](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** – [Guia de atribuição](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** – [Guia de e-mail](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** – [Guia de cartas de condição](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** – [Guia de atribuição](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** – [Guia de e-mail](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** – [Guia de cartas de condição](../condition-cards-complete-guide.md)
 
 ### Próximos passos
 

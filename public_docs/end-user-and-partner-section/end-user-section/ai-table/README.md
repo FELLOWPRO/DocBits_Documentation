@@ -23,8 +23,6 @@ Le niveau d'IA qui lit le tableau (Fast, Full, Nexus) est défini par organisati
 
 ## Le tableau AI en un coup d'œil
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-fr.png" alt="Tableau AI Extracted avec ses en-têtes de colonnes et quatre lignes"><figcaption><p>Les deux onglets, le tableau AI Extracted et ses en-têtes de colonnes.</p></figcaption></figure>
-
 * **Onglets.** _AI Extracted table_ est ce que l'IA a lu. _Extracted table_ est le tableau classique issu des règles entraînées. L'onglet IA s'ouvre par défaut lorsque le document possède un tableau AI.
 * **En-tête de colonne.** Chaque colonne affiche son nom, un petit symbole d'**origine** (survolez-le : _AI · mapping_, _AI · synonym_, etc. indiquent comment l'IA a associé la colonne), un menu **trois points** et, pour une colonne associée, un **bouton de nom** sur lequel vous pouvez cliquer pour changer la colonne concernée.
 * **Boutons de ligne.** Le **x** au début d'une ligne supprime cette ligne. Un clic droit sur une ligne ouvre _Select as additional cost_ / _Remove as additional cost_.

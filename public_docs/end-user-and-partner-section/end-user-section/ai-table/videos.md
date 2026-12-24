@@ -6,15 +6,7 @@
 
 面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。演示视频使用英语。
 
-### 1. 阅读 AI 表格
-
-*视频语言 · 英语*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
-
-校验屏幕上您看到的内容，以及每个图标、列和按钮的作用。约 1.5 分钟。
-
-### 2. 修一列并教会 DocBits
+### 修一列并教会 DocBits <a href="#id-2.-xiu-yi-lie-bing-jiao-hui-docbits" id="id-2.-xiu-yi-lie-bing-jiao-hui-docbits"></a>
 
 *视频语言 · 英语*
 
@@ -22,7 +14,7 @@
 
 如何选择正确的列、向 AI 给出指令、测试更改并为后续发票保留它。约 1.7 分钟。
 
-### 3. 三个典型问题
+### 三个典型问题 <a href="#id-3.-san-ge-dian-xing-wen-ti" id="id-3.-san-ge-dian-xing-wen-ti"></a>
 
 *视频语言 · 英语*
 
@@ -39,7 +31,7 @@
 
 一列填充三个字段、折扣未被读取，以及运费和附加费的额外行。您看到什么、要写什么、如何检查。约 1.7 分钟。
 
-### 4. 折扣、税额和数量为零的行
+### 折扣、税额和数量为零的行 <a href="#id-4.-zhe-kou-shuiehe-shu-liang-wei-ling-de-xing" id="id-4.-zhe-kou-shuiehe-shu-liang-wei-ling-de-xing"></a>
 
 *视频语言 · 英语*
 
@@ -47,7 +39,7 @@
 
 加拿大和英国发票上缺失的折扣和税额，以及未发货的行。约 1.4 分钟。
 
-### 5. AI 已经能正确读取的内容
+### AI 已经能正确读取的内容 <a href="#id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong" id="id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong"></a>
 
 [▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt) · *视频语言 · 英语*
 
@@ -55,7 +47,7 @@
 
 五种 DocBits 无需任何帮助即可正确读取的非常规发票版式，以及首先该做什么。
 
-### 6. 助手以及谁可以更改什么
+### 助手以及谁可以更改什么 <a href="#id-6.-zhu-shou-yi-ji-shui-ke-yi-geng-gai-shen-me" id="id-6.-zhu-shou-yi-ji-shui-ke-yi-geng-gai-shen-me"></a>
 
 *视频语言 · 英语*
 

@@ -4,15 +4,15 @@ Per mantenere una visione d'insieme, puoi assegnare ai workflow intestazioni div
 
 Crea un nuovo Workflow: fai clic su + ADD WORKFLOW
 
-![](<../../../.gitbook/assets/workflow_add_button.png>)
+![Elenco dei workflow con campo di ricerca e pulsante per aggiungere un workflow](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
 Puoi utilizzare questi workflow (Test 1,2,3) per assegnare automaticamente i vari documenti al dipendente giusto in azienda.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Elenco dei workflow con tre workflow di esempio](../../../.gitbook/assets/workflow_example_list.png)
 
 Se una fattura o un altro documento supera un determinato importo totale che richiede una revisione e un'approvazione preventive, questi documenti possono essere assegnati immediatamente alla persona corretta.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Workflow Amount Check"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Workflow di esempio: le fatture con un importo totale superiore a 1000 vengono assegnate a un utente di prova"><figcaption></figcaption></figure>
 
 **Test 1: Scheda logica**
 

@@ -534,7 +534,7 @@ ocr: IBAN
 用通俗英语描述您要查找的内容；AI 会读取您的描述，并从中提取供应商、日期、金额等筛选条件，生成结构化查询。与向量搜索不同，它会**构建查询**，而不是查找相似文档。
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ai: overdue invoices waiting on approval
 ai: shipping documents from Hamburg last month
 ```

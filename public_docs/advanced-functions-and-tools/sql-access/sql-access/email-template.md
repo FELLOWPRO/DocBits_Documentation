@@ -91,7 +91,7 @@
 ### subject
 - **含义**：电子邮件模板的主题行。
 - **作用**：内容字段。
-- **典型内容**：文本，例如 `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`。
+- **典型内容**：文本，例如 `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`。
 - **说明**：发送模板时用作电子邮件主题。
 
 ### last_modified_by

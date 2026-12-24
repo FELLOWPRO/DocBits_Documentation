@@ -8,11 +8,11 @@ Criar um novo fluxo de trabalho: clique em + ADD WORKFLOW
 
 Você pode usar esses workflows (Test 1,2,3) para atribuir automaticamente diversos documentos ao colaborador certo na empresa.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Lista de fluxos de trabalho com três fluxos de exemplo](../../../.gitbook/assets/workflow_example_list.png)
 
 Se uma fatura ou outro documento exceder um determinado valor total que exija revisão e aprovação prévias, esses documentos podem ser atribuídos imediatamente à pessoa correta.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Workflow Amount Check"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Fluxo de trabalho de exemplo: as faturas com um valor total superior a 1000 são atribuídas a um utilizador de teste"><figcaption></figcaption></figure>
 
 **Teste 1: Cartão lógico**
 

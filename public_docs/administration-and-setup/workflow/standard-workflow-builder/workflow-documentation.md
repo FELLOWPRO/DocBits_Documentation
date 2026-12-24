@@ -2,11 +2,11 @@
 
 Pour garder une vue d'ensemble, vous pouvez donner aux flux de travail différents intitulés afin de savoir immédiatement de quelle tâche ce flux de travail traite.
 
-Créer un nouveau flux de travail : Cliquez sur + ADD WORKFLOW
+Créer un nouveau flux de travail : Cliquez sur **+ Nouveau flux de travail**.
 
-![Liste des flux de travail avec champ de recherche et bouton d'ajout d'un flux de travail](../../../.gitbook/assets/workflow_example_add_workflow.png)
+![Liste des flux de travail avec les boutons Nouveau flux de travail, Modèles et Processus d'importation](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Vous pouvez utiliser ces flux de travail (Test 1, 2, 3) pour assigner automatiquement divers documents au bon employé de l'entreprise.
+Vous pouvez utiliser ces flux de travail pour assigner automatiquement divers documents au bon employé de l'entreprise.
 
 ![Liste des flux de travail avec trois flux d'exemple](../../../.gitbook/assets/workflow_example_list.png)
 

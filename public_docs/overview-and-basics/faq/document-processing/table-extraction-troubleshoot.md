@@ -59,7 +59,7 @@ Ekstrakcja może wyglądać poprawnie, a dokument mimo to nie daje się zatwierd
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | Dopasowanie PO wymaga tych czterech kolumn domyślnych, a jedna z nich jest ukryta lub zastąpiona kolumną własną. | Administrator: odkryj kolumnę domyślną w Kolumnach tabeli albo zmapuj wartość na nią w szkoleniu tabeli. |
 | **Table is already extracted by AI. Do you want to train manually?** | Otworzono szkolenie tabeli dla dostawcy, którego tabela pochodzi z AI. | Potwierdź, aby trenować; zapisane reguły zastąpią wtedy tabelę AI dla tego układu. Anuluj, aby zachować tabelę AI. |
 | **AI Table will display here. Enable in …** | Ekstrakcja tabeli AI jest wyłączona dla organizacji. | Administrator: Ustawienia → Przetwarzanie dokumentów → Klasyfikacja i ekstrakcja → *AI Table extraction*. |
-| **No line items yet** | Nic nie zostało wyodrębnione: brak reguł dla tego dostawcy i AI nie znalazło tabeli, albo dokument nie ma czytelnego tekstu. | Wykonaj Kroki 1–4 powyżej (widok OCR, E-Text). Następnie wytrenuj tabelę raz albo dodaj wiersze ręcznie za pomocą *Add new table row*. |
+| **Nie znaleziono pozycji wiersza** | Nic nie zostało wyodrębnione: brak reguł dla tego układu i AI nie znalazło tabeli, albo dokument nie ma czytelnego tekstu. | Wykonaj Kroki 1–4 powyżej (widok OCR, E-Text). Następnie wytrenuj tabelę raz albo dodaj wiersze ręcznie za pomocą *Add new table row*. |
 
 ### AI wciąż wypełnia kolumnę niewłaściwą wartością
 

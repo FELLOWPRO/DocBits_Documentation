@@ -71,6 +71,6 @@ Example seen in practice: the AI writes the line total into `CHARGES`. Every row
 
 ### Switching the table checks off
 
-Settings → Document Types → *your type* → More Settings → **Skip table validation** marks the table of every document of that type as valid: line-total mismatches and empty required columns no longer block the document. The messages can still appear in the rows. The header checks (total = net + tax) stay. Use it only for document types whose tables are informational and not exported to the ERP.
+Settings → Document Types → *your type* → More settings → **Skip table validation** marks the table of every document of that type as valid: line-total mismatches and empty required columns no longer block the document. The messages can still appear in the rows. The header checks (total = net + tax) stay. Use it only for document types whose tables are informational and not exported to the ERP.
 
 **Why are rows missing on page two?** · [Troubleshooting](../../../practice/50-cases.md#set-6)

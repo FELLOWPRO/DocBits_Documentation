@@ -62,11 +62,11 @@ DocBits MCP groups well over a hundred tools into the categories below (the exac
 | `validate_document` | Run field validation rules | Write | `doc_id`\* |
 | `approve_document` | Approve a validated document | Write | `doc_id`\*, `notes` |
 | `validate_and_export` | Validate then export to the ERP | Write | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Preview the export payload before sending | Read | `doc_id`\* |
+| `get_export_preview` | Summary of the header fields and matched lines before the export; not the file sent to the ERP | Read | `doc_id`\* |
 
 ### Table Extraction
 
-Everything the validation screen and the table-column settings can do with line-item tables. Configuration tools change the organization's document types; extraction and correction tools work on one document; rule tools store what DocBits learned for a supplier.
+Everything the validation screen and the table-column settings can do with line-item tables. Configuration tools change the organization's document types; extraction and correction tools work on one document; rule tools store what DocBits learned for a recognized layout.
 
 #### Configuration
 
@@ -103,9 +103,9 @@ Everything the validation screen and the table-column settings can do with line-
 | Tool | Description | Effect | Key parameters |
 | --- | --- | --- | --- |
 | `list_table_rules` | All saved table rules that apply to a document | Read | `doc_id`\* |
-| `save_table_rules` | Store the coordinate rules from `extract_table_nonai` for the supplier layout | Write | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Store the coordinate rules from `extract_table_nonai` for the recognized layout | Write | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Store the final, corrected table as a rule, so the next document of this layout is extracted the same way | Write | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Remove a supplier's saved rules; the next document falls back to the AI | Write | `doc_id`\* |
+| `delete_table_training_rules` | Remove the saved rules of the document's layout; the next document with this layout falls back to the AI | Write | `doc_id`\* |
 
 #### Report
 

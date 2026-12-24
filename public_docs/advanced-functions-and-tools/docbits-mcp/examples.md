@@ -92,9 +92,9 @@ Uses `get_export_preview`, then `validate_and_export` once you confirm.
 
 ## Fix a table extraction
 
-> *"The line-item table on this delivery note is missing two rows, re-extract it with AI, hide the *Charges* column, and keep that for this supplier."*
+> *"The line-item table on this delivery note is missing two rows, re-extract it with AI, hide the *Charges* column, and keep that for the next delivery notes with this layout."*
 
-Uses `extract_table_ai` to re-run the AI table on the document, `apply_ai_table_formatting` to hide the column, and `save_table_training_rules` to store the result for the supplier; the next delivery note from them is extracted the same way. `get_extracted_tables` shows the final table. Useful for documents where the rule-based extraction missed rows.
+Uses `extract_table_ai` to re-run the AI table on the document, `apply_ai_table_formatting` to hide the column, and `save_table_training_rules` to store the result for the recognized layout; the next delivery note with this layout is extracted the same way. `get_extracted_tables` shows the final table. Useful for documents where the rule-based extraction missed rows.
 
 ## Analytics & reporting
 
@@ -185,6 +185,6 @@ Uses `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Tips
 
 - **Be specific about the document** — an ID or exact filename is fastest; otherwise the assistant will search first.
-- **Ask for a preview before exporting** — `get_export_preview` lets you confirm the ERP payload before `validate_and_export` sends it.
+- **Ask for a preview before exporting** — `get_export_preview` shows a summary of the header fields and matched lines before `validate_and_export` starts the export. It is not the file that is sent to the ERP.
 - **Permissions apply** — the assistant can only do what your DocBits user or API key is allowed to do. Approvals and exports respect your role and ACLs.
 - **Production care** — the MCP acts on real data. On customer/production environments, prefer read/preview actions and confirm before approving, exporting, or deleting.

@@ -52,10 +52,15 @@ The DocBits MCP tools are described under [DocBits MCP](../../../advanced-functi
 
 ## 4. Read the logs
 
-**Settings → System & Administration → Activity Logging** shows the events of the DocBits services. For a table question:
+Which page you see depends on your DocBits version:
 
-* Filter by the document's file name or ID in *Search logs*.
-* Use the *Service* filter. The document steps run in `api-celery`, the table extraction in `extraction-service`, and the text recognition in the services whose name starts with `ocr`. If you only look at the `api` service, you miss them. The filter lists only services that logged something for your organization in the last 30 days.
+* **Settings → System & Administration → Activity Logging** shows the events of the DocBits services. Filter by the document's file name or ID in *Search logs* and use the *Service* filter.
+* **Settings → System & Administration → Activity & Audit** replaces that page in newer versions. On the *System* tab, *Problems with documents* lists what went wrong with which document. This page has no log search and no service filter.
+* With MCP access, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` returns the log lines of these services in both versions. Without `hours` it only looks back one hour; the maximum is 168.
+
+For a table question:
+
+* The document steps run in `api-celery`, the table extraction in `extraction-service`, and the text recognition in the services whose name starts with `ocr`. If you only look at the `api` service, you miss them. The *Service* filter lists only services that logged something for your organization in the last 30 days.
 * A normal run logs, in order: document received → OCR / E-Text → classification → field extraction → table extraction (rules lookup, then AI when no rules match) → validation → status change. The step that is missing or reports an error is the one to look at.
 
 ## 5. Decide: configuration, data, or bug

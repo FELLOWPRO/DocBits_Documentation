@@ -2,7 +2,7 @@
 
 La gestion des règles (Rule Management) définit ce que fait DocBits lorsqu'une facture ne correspond pas à sa commande d'achat (PO), par exemple lorsque la quantité, le prix unitaire, les frais supplémentaires ou la taxe diffèrent. Un jeu de règles décrit, pour chaque type d'écart, si les valeurs de la facture sont acceptées, si les valeurs de la PO sont utilisées à la place, et comment un écart restant est transmis dans l'export (par exemple comme frais de ligne ou comme note de débit/crédit).
 
-Utilisez-la lorsque vous exportez vers un ERP et que votre processus exige un traitement défini des écarts de PO. Les jeux de règles sont modifiés par les administrateurs, en général avec la personne responsable du mappage d'export vers l'ERP. Un jeu de règles est un fichier TOML : il peut être choisi comme fichier de mappage d'un export M3 (voir [Exportation](../export.md), option **Select TOML**) et pilote donc aussi ce qui est envoyé à l'ERP.
+Utilisez-la lorsque vous exportez vers un ERP et que votre processus exige un traitement défini des écarts de PO. Les jeux de règles sont modifiés par les administrateurs, en général avec la personne responsable du mappage d'export vers l'ERP. Un jeu de règles est un fichier TOML : il peut être choisi comme fichier de mappage d'un export M3 (voir [Exportation](../export/README.md), option **Select TOML**) et pilote donc aussi ce qui est envoyé à l'ERP.
 
 ## Où la trouver
 

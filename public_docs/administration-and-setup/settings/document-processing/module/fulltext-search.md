@@ -95,7 +95,7 @@ L'indexation vectorielle se gère séparément de l'index de texte sur la page *
 La recherche IA accepte des requêtes en langage naturel et utilise un LLM pour en extraire des filtres structurés, qui sont ensuite exécutés contre l'index plein texte. Préfixez la requête par `ai:`.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 La recherche IA et la recherche vectorielle ne sont pas interchangeables : la vectorielle trouve du contenu similaire, la recherche IA traduit le langage naturel en filtres. La recherche IA n'a pas d'interrupteur dédié — elle s'appuie sur les index plein texte et vectoriel existants.

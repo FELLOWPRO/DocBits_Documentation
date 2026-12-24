@@ -91,7 +91,7 @@ La table `public.email_template` est conçue pour stocker les modèles d'e-mail 
 ### subject
 - **Signification** : ligne d'objet du modèle d'e-mail.
 - **Rôle** : champ de contenu.
-- **Contenu typique** : texte comme `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Contenu typique** : texte comme `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Remarque** : utilisé comme objet de l'e-mail lors de l'envoi du modèle.
 
 ### last_modified_by

@@ -28,7 +28,7 @@ O DocBits se destaca na adaptação de layouts de documentos de acordo com suas 
 * Personalizar campos: Adapte o layout adicionando ou removendo campos. Por exemplo, inclua 'City Tax' para um layout dos EUA.
 * Aplicar e testar: Uma vez personalizado, aplique o layout aos seus documentos e teste para garantir a precisão.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/origin_layout_2.svg)
+![](../../../.gitbook/assets/origin_layout_2.svg)
 
 ## **Dicas para personalização eficaz**
 

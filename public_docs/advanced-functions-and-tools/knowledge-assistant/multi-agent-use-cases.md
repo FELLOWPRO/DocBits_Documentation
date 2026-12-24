@@ -21,7 +21,11 @@ Selecione abaixo o seu domínio. Os casos breves funcionam diretamente no chat. 
 | [Qualidade](multi-agent-use-cases/quality-check.md) | A medida corretiva foi verificada no lote seguinte? | Medidas sem reverificação documentada |
 | [Atendimento ao cliente](multi-agent-use-cases/customer-promises.md) | Que compromissos da última conversa estão ainda em aberto? | Compromissos com estado não esclarecido |
 
-[Todos os doze pacotes de exercícios (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-pt-144.zip) · [Tempo necessário e projeto-piloto](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-pt-144.zip" %}
+Todos os doze pacotes de exercícios (ZIP)
+{% endfile %}
+
+[Tempo necessário e projeto-piloto](multi-agent-use-cases/pilot.md)
 
 ## Início com dois agentes
 

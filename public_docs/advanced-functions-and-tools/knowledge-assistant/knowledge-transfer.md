@@ -12,7 +12,9 @@ O DocBits consegue ler a referência e o preço numa fatura. Este cliente quer s
 
 A experiência que existe apenas na cabeça de uma pessoa não é pesquisável. Registe antes da transição um caso de exceção real. Pergunte: Como detetou o problema? Que regra não se aplica aqui? A quem perguntou? Onde está a prova? Peça ao especialista para verificar o registo antes do arquivamento.
 
-[Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/Company-Brain-12-pt.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-pt.zip" %}
+Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas
+{% endfile %}
 
 Abra a pasta de transferências. No Windows, faça cliques com o botão direito no ficheiro ZIP e escolha «Extrair tudo»; no Mac, faça dois cliques sobre ele. Para a primeira tentativa bastam os três PDFs da pasta 01. Não utilize processos reais de clientes no exercício.
 

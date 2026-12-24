@@ -24,7 +24,9 @@ Alguns nomes aparecem em alemão nas capturas de ecrã. Consulte as correspondê
 
 ## Como preparar o exercício
 
-[Transferir o pacote de exercícios (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pt/public_docs/.gitbook/assets/P7-V57-pt.zip)
+{% file src="../../.gitbook/assets/P7-V57-pt.zip" %}
+Transferir o pacote de exercícios (ZIP)
+{% endfile %}
 
 O ZIP contém seis PDFs fictícios e um ficheiro CSV. Descompacte-o. Para a primeira tentativa, basta o K57.pdf. Para comparar os cinco agentes, necessita de uma base de conhecimentos de exercícios própria.
 

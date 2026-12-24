@@ -33,7 +33,7 @@ Se la tua organizzazione ha disattivato il consulente AI, DocBits te lo comunica
 | **Modifica del test** | Esegue la tua modifica e mostra un confronto. **Non viene scritto nulla**, né nel documento né come regola. | No |
 | **Applicare** | Ricostruisce la tabella con le tue modifiche e inserisce il risultato in questo documento nell'editor. L'AI rilegge la tabella solo se il prompt o le colonne aggiuntive sono cambiati; altrimenti DocBits riutilizza il risultato AI salvato. Il risultato diventa permanente solo quando salvi il documento. | No |
 | **Salva come addestramento** (tooltip *Salva regole*) | Memorizza il prompt, le colonne aggiuntive, la mappatura delle colonne, le colonne nascoste, i formati degli importi e le impostazioni **Extract From** per questo layout del fornitore. I documenti successivi con questo layout vengono letti allo stesso modo. | Sì |
-| **Cancellare** (tooltip *Elimina regole*) | Elimina le regole di tabella salvate di questo layout del fornitore, senza ulteriore conferma, ed estrae di nuovo la tabella senza di esse. Rimuove anche l'addestramento classico della tabella salvato per lo stesso layout. Salva il documento per conservare la nuova tabella. | Le rimuove |
+| **Cancellare** (tooltip *Eliminare le regole*) | Elimina le regole di tabella salvate di questo layout del fornitore, senza ulteriore conferma, ed estrae di nuovo la tabella senza di esse. Rimuove anche l'addestramento classico della tabella salvato per lo stesso layout. Salva il documento per conservare la nuova tabella. | Le rimuove |
 | **Esportazione** | Scarica la tabella come file CSV. | No |
 
 {% hint style="info" %}
@@ -46,7 +46,7 @@ Se il documento ha già righe abbinate a un ordine di acquisto, Applicare e Salv
 
 La finestra **Modifica del test** conta cosa cambierebbe: celle modificate, colonne aggiunte, colonne mancanti e colonne riassegnate. Ogni cella è contrassegnata come **Aggiunto**, **Modificato**, **Mancante**, **Riassegnato** o **Invariato**. In fondo, la finestra elenca le evidenze dell'esecuzione: *Suggerimenti efficaci*, *Formazione selezionata*, *Politica della rubrica* e *Sovrascritture della richiesta utilizzate*. Scegli **Applica il risultato a questo documento** per recepirlo (poi salva il documento) oppure **Scartare** per eliminarlo. Se modifichi il prompt dopo il test, il risultato viene contrassegnato come obsoleto e devi testare di nuovo.
 
-Dopo **Salva come addestramento** DocBits ti informa che l'addestramento verrà usato alla successiva rielaborazione; l'esecuzione corrente non lo ha ancora usato. Verifica sul documento successivo del fornitore che il chip indichi **Addestramento applicato**.
+Dopo **Salva come addestramento** DocBits ti informa che l'addestramento verrà usato alla successiva rielaborazione; l'esecuzione corrente non lo ha ancora usato. Verifica sul documento successivo con questo layout che il chip indichi **Addestramento applicato**.
 
 ### Estrarre di nuovo la tabella AI passo per passo <a id="re-extract-the-ai-table-step-by-step"></a>
 

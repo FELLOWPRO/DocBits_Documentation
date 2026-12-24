@@ -19,7 +19,7 @@ Usa AI Table per verificare le righe estratte, correggere le colonne e salvare i
 * Controlla il testo leggibile o l'input Vision selezionato. Le regole classiche di tabella salvate possono ancora determinare il percorso effettivo della tabella; controlla [quale percorso di estrazione è stato realmente usato](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Le singole colonne hanno una propria selezione Use AI a tre stati. Controlla anche la fonte effettiva e le regole del fornitore, oltre a questa selezione; attivare Structured Output non sostituisce ogni tabella basata su regole.
 
-Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizzazione e può essere sovrascritto per fornitore, vedi [Modello AI specifico per fornitore](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizzazione e può essere sovrascritto per layout, vedi [Modello AI specifico per fornitore](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## La tabella AI a colpo d'occhio
 

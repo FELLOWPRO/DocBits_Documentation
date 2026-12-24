@@ -74,6 +74,6 @@ Se houver delegação, teste antes, durante e depois da ausência. [Delegação 
 
 Para dois níveis, confirme os destinatários por centro de custo e a respetiva ordem. Se faltar uma atribuição, registe o encaminhamento para o responsável e pare a exportação. [Configurar e testar aprovações de faturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Aprovação em duas etapas com tabelas de decisão](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/4a66f115ff05dbc3/index.html?v=short-workflow-two-step)
+[Aprovação em duas etapas com tabelas de decisão](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/pt/index.html?v=short-workflow-two-step)
 
 Sem resultados? Indique no pedido de suporte o termo pesquisado, a página, o idioma e o resultado esperado. Remova os dados de clientes e as credenciais das capturas de ecrã. [Criar um ticket](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

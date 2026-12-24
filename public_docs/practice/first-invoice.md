@@ -49,7 +49,7 @@ Valide a estrutura antes de testar a lógica. Cada caso JSON varia os dados de e
 
 [Pacote de formação de workflows](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
-Vídeo curto · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/4a66f115ff05dbc3/index.html?v=short-workflow-validate) · [Legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/pt.vtt)
+Vídeo curto · [Validar um Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/pt/index.html?v=short-workflow-validate) · [Legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/pt.vtt)
 
 * `00:00` · Validar verifica a montagem
 * `00:16` · Clique na mensagem para achar o cartão

@@ -54,7 +54,7 @@ Om toegang te krijgen tot de workflowlogboeken:
    * <mark style="color:red;">**Opmerking**</mark>: De functie Workflow moet zijn ingeschakeld om deze optie te kunnen gebruiken.
 4.  Er opent een **zijpaneel** met een samenvatting van de uitgevoerde workflows.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Zijpaneel met workflowlogboeken, met samenvattende tellers en een tabel met uitgevoerde workflows en resultaatpictogrammen" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_panel.png" alt="Workflowlogboeken van een voorbeeldfactuur met samenvattende tellers en een tabel met uitgevoerde workflows en resultaatpictogrammen" width="563"><figcaption></figcaption></figure></div>
 
 ## **Een logboek als eigen pagina openen**
 
@@ -91,7 +91,7 @@ Elke rij in de tabel staat voor één workflowuitvoering en bevat:
 
 Als u op de **pijl** links van een rij klikt, wordt de **workflowdetailweergave** uitgevouwen.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-nl.png" alt="Uitgeklapte logboekregel van een workflow met de kaart Wanneer… met een groen vinkje, een grijze kaart Dan… die niet is uitgevoerd en de kaartlogboeken" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_detail.png" alt="Uitgeklapte logboekregel van een workflow met de kaart Wanneer… met een groen vinkje, een grijze kaart Dan… die niet is uitgevoerd en de kaartlogboeken" width="563"><figcaption></figcaption></figure></div>
 
 ### **Workflowdetailweergave**
 

@@ -4,7 +4,7 @@ Met de **Testbeheer** kunt u herbruikbare **testscenario's** voor uw workflows o
 
 Open hem via **Workflowdashboard → Testlijst**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Test Manager List met testscenario's, status en Run All Tests"><figcaption><p>De Test Manager List — elk opgeslagen scenario toont een geslaagd/mislukt-resultaat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Test Manager List met testscenario's, status en Run All Tests"><figcaption><p>De Test Manager List — elk opgeslagen scenario toont een geslaagd/mislukt-resultaat.</p></figcaption></figure>
 
 ## Wat een testscenario is
 

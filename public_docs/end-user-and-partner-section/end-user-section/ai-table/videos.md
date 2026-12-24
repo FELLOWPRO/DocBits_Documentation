@@ -18,11 +18,11 @@ Was Sie im Validierungsbildschirm sehen und was jedes Symbol, jede Spalte und je
 
 Wie Sie die richtige Spalte wählen, der KI Anweisungen geben, eine Änderung testen und für die nächsten Rechnungen behalten. Etwa 1,7 Minuten.
 
-### 3. Drei typische Probleme
+### 3. Zwei typische Probleme <a href="#id-3.-drei-typische-probleme" id="id-3.-drei-typische-probleme"></a>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/de.mp4" %}
 
-Eine Spalte füllt drei Felder, ein falscher Stückpreis und zusätzliche Zeilen für Fracht und Zuschlag. Was Sie sehen, was Sie schreiben, wie Sie prüfen. Etwa 1,7 Minuten.
+Eine Preiseinheit, die in der falschen Spalte steht, und ein Rabatt, der doppelt abgezogen wird. Was Sie sehen, was Sie schreiben, wie Sie prüfen. Etwa 1,6 Minuten.
 
 ### 4. Rabatt, Steuer und Zeilen mit Menge null
 

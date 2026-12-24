@@ -42,8 +42,6 @@ Zmiany mapowania nagłówków, **Usuń kolumnę**, **Formatowanie kwoty**, **Ext
 
 Jeśli dokument ma już pozycje dopasowane do zamówienia zakupu, Zastosuj i zapis ostrzegają, że **możesz utracić połączenia z zamówieniem**. Wybierz **Zrobione**, aby kontynuować, i dopasuj ponownie później.
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-pl.png" alt="Okno Zmiana testu porównujące bieżącą tabelę z nowym wynikiem"><figcaption><p>Okno <strong>Zmiana testu</strong> porównuje nowy wynik z tabelą, którą widzisz teraz.</p></figcaption></figure>
-
 Okno **Zmiana testu** zlicza, co by się zmieniło: zmienione komórki, dodane kolumny, brakujące kolumny i ponownie przypisane kolumny. Każda komórka jest oznaczona jako **W dodatku**, **Zmieniono**, **Zaginiony**, **Ponownie przypisany** lub **Bez zmian**. Na dole okno wymienia dowody dla uruchomienia: *Skuteczne wskazówki*, *Wybrane szkolenie*, *Polityka kolumnowa* i *Użyto nadpisań żądań*. Wybierz **Zastosuj wynik do tego dokumentu**, aby go przejąć (a następnie zapisz dokument), albo **Wyrzucać**, aby go odrzucić. Jeśli po teście zmienisz prompt, wynik jest oznaczany jako nieaktualny i musisz przetestować ponownie.
 
 Po **Zapisz jako szkolenie** DocBits informuje, że szkolenie zostanie użyte przy następnym ponownym przetwarzaniu; bieżące uruchomienie jeszcze go nie użyło. Sprawdź przy następnym dokumencie o tym układzie, czy chip pokazuje **Szkolenie zastosowane**.

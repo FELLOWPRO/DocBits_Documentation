@@ -8,9 +8,9 @@
 
 | 看到的内容 | 路径 |
 |---|---|
-| **Extracted table** 选项卡中的行 | 基于规则的路径。该供应商已有经过训练的表格；这些行来自已保存的坐标规则，未使用 AI（标记为 *Use AI* 的列除外）。 |
-| **AI Extracted table** 选项卡中的行，以及下方的 *Tags* 字段 | AI 路径。没有匹配的已保存规则；AI 表格提取生成了这些行，使用的是组织的 AI 层级，或在 *More settings* → *Supplier-Based AI Model* 中为该供应商Settings的层级。 |
-| **AI提取表**选项卡显示为灰色，提示为 *表 AI 已停用：自定义训练表正在使用中。* | 此文档没有 AI 表格。表格由已保存的规则生成，或者 AI 没有返回表格。两种情况下提示相同；请检查另一个选项卡中的行。 |
+| **提取表** 选项卡中的行 | 基于规则的路径。该供应商已有经过训练的表格；这些行来自已保存的坐标规则，未使用 AI（标记为 *利用人工智能* 的列除外）。 |
+| **AI提取表** 选项卡中的行，以及下方的 *标签* 字段 | AI 路径。没有匹配的已保存规则；AI 表格提取生成了这些行，使用的是组织的 AI 层级，或在 *更多设置* → *Supplier-Based AI Model* 中为该供应商设置的层级。 |
+| **AI提取表**选项卡显示为灰色，提示为 *表 AI 已停用：自定义训练表正在使用中。* | 此文档没有 AI 表格。可能是已保存的规则生成了表格，也可能是 AI 没有返回表格。两种情况下提示相同；请检查另一个选项卡中的行。 |
 | 没有任何表格选项卡 | 组织已关闭两项表格设置，因此没有任何内容提取表格。 |
 | *No line items yet* | 路径已运行，但未找到行（没有可读取的文本、页面上没有表格，或规则与此版式不匹配）。 |
 
@@ -29,8 +29,8 @@
 ## 2. 检查供应商的配置
 
 * **Settings → Document Processing → Classification and Extraction → AI Model**：选择器下方的表格会列出所有已保存模型或训练数据的供应商。列表中带有 *training data* 的供应商已有已保存的规则；*reset the training data* 会移除这些规则。
-* **Settings → Document Processing → OCR Settings**：*Use E-Text if available* 和 *Use AI data for tables* 会改变提取过程所读取的文本。供应商可以在验证界面的 *More settings* 中覆盖 E-Text Settings。
-* **Settings → Document Processing → Document Types → Table Columns**：此处设有隐藏、必填和 *Use AI* 标记。隐藏列永远不会填充；即使供应商已有规则，标记为 *Use AI* 的列也会由 AI 填充。
+* **Settings → Document Processing → OCR Settings**：*Use E-Text if available* 和 *Use AI data for tables* 会改变提取过程所读取的文本。供应商可以在验证界面的 *更多设置* 中覆盖 E-Text 设置。
+* **Settings → Document Processing → Document Types → Table Columns**：此处设有隐藏、必填和 *利用人工智能* 标记。隐藏列永远不会填充；即使供应商已有规则，标记为 *利用人工智能* 的列也会由 AI 填充。
 
 ## 3. 不使用界面进行复现（API / MCP）
 
@@ -66,14 +66,14 @@ DocBits MCP 工具的说明见 [DocBits MCP](../../../advanced-functions-and-too
 | 从某个日期起，所有供应商的表格都出错 | 组织设置已更改（AI 层级、结构化提取、视觉识别、表格列） | 将设置与更改日期进行对比；重启一个文档以确认。 |
 | 同一文档：规则路径为空，AI 路径正确 | 规则与此版式变体不匹配 | 使用此文档重新训练，或删除这些规则。 |
 | 同一文档：两种路径都为空 | 没有可读取的文本（扫描件没有 OCR 文本，或 PDF 仅包含图像） | 查看验证界面上的 OCR 视图；如果 PDF 有文本层，则启用 E-Text；尝试其他 OCR 版本。 |
-| 每一行都只有一个列出错，其余列正常 | 列映射或 *Use AI* 标记 | 检查 Table Columns 设置；在表格训练中重新映射。 |
+| 每一行都只有一个列出错，其余列正常 | 列映射或 *利用人工智能* 标记 | 检查 Table Columns 设置；在表格训练中重新映射。 |
 | 在分页处或小计行之后缺少行 | AI 或规则未能正确处理该版式 | 使用多页文档训练表格；添加类似 *"table continues on page 2"* 的标签。 |
 | 日志中缺少提取步骤，文档停留在 *running* 状态 | 基础设施问题（工作进程积压），而非配置问题 | 检查待处理任务（通过 MCP 调用 `get_pending_tasks_detail`），并向支持人员提供文档 ID。 |
 
 ## 需要发送给支持人员的信息
 
 * 文档 ID 和组织
-* 哪个选项卡中有这些行（Extracted table / AI Extracted table / 无），以及正在使用的 AI 层级
+* 哪个选项卡中有这些行（提取表 / AI提取表 / 无），以及正在使用的 AI 层级
 * 供应商是否有已保存的规则，以及这些规则上次保存的时间
 * 如果有，请提供一个正常工作的文档示例和一个无法正常工作的文档示例
 

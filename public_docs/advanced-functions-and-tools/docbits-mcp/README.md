@@ -73,7 +73,7 @@ DocBits MCP 将一百多个工具分为以下类别（具体数量会随着每�
 | 工具 | 描述 | 作用 | 主要参数 |
 | --- | --- | --- | --- |
 | `list_tables` | 组织的所有行项目表格，包括继承的默认表格 | 读取 | – |
-| `get_table_config` | 文档类型的列，以及 Required / Read Only / Hidden / Use AI 标记 | 读取 | `doc_type`\* |
+| `get_table_config` | 文档类型的列，以及“是必须的”/“只读”/“隐”/“利用人工智能”标记 | 读取 | `doc_type`\* |
 | `create_table` | 为文档类型添加第二个行项目表格 | 写入 | `doc_type_name`\*, `table_name`\* |
 | `delete_table` | 从文档类型中移除行项目表格及其列；默认表格无法删除 | 写入 | `table_id`\* |
 | `add_table_column` | 向表格添加列 | 写入 | `table_name`\*, `column_name`\*, `title`\*, `column_type`, `is_required`, `is_hidden` |
@@ -140,8 +140,8 @@ DocBits MCP 将一百多个工具分为以下类别（具体数量会随着每�
 | `touchless_diagnose_supplier` | 诊断某个供应商的文档为何会停止处理并等待人工介入 | 读取 | `supplier_key`\*, `period`, `window` |
 | `touchless_get_issue_cluster` | 查看一个重复出现的问题及其影响的文档 | 读取 | `issue_signature`\*, `window`, `limit`, `offset` |
 | `touchless_get_document_trace` | 查看一份文档的完整无人干预处理历史 | 读取 | `doc_id`\* |
-| `touchless_explain_pipeline` | 查看文档或问题集群在处理流水线的哪个环节停止 | 读取 | 以下参数中恰好一个：`doc_id`, `issue_signature`; `window` |
-| `touchless_explain_po_match`<br>`touchless_get_po_match_evidence` | 查看采购订单匹配成功或失败的原因，以及规则集和容差计算 | 读取<br>读取 | 以下参数中恰好一个：`doc_id`, `issue_signature`; `window`<br>`issue_signature`\*, `window` |
+| `touchless_explain_pipeline` | 查看文档或问题集群在处理流水线的哪个环节停止 | 读取 | `doc_id` 和 `issue_signature` 中恰好一个；另有 `window` |
+| `touchless_explain_po_match`<br>`touchless_get_po_match_evidence` | 查看采购订单匹配成功或失败的原因，以及规则集和容差计算 | 读取<br>读取 | `doc_id` 和 `issue_signature` 中恰好一个；另有 `window`<br>`issue_signature`\*, `window` |
 | `touchless_get_recommendations` | 查看建议的更改内容，而不只是已发现的问题 | 读取 | `supplier_key`, `window` |
 | `touchless_list_change_proposals` | 查看能够提高无人干预率的设置更改及其预期提升幅度 | 读取 | `issue_signature`, `window`, `min_lift_pp` |
 | `touchless_preview_change` | 对一项建议进行试运行：不会写入任何内容 | 读取 | `proposal_id`\*, `issue_signature`\*, `overrides`, `window` |
@@ -173,7 +173,7 @@ DocBits MCP 将一百多个工具分为以下类别（具体数量会随着每�
 
 | 工具 | 描述 | 作用 | 主要参数 |
 | --- | --- | --- | --- |
-| `get_supplier_invoice` | 按发票、供应商或文档读取已持久化的供应商发票（BOD）数据 | 读取 | 以下参数中恰好一个：`invoice_id`, `supplier_id`, `document_id` |
+| `get_supplier_invoice` | 按发票、供应商或文档读取已持久化的供应商发票（BOD）数据 | 读取 | `invoice_id`、`supplier_id`、`document_id` 中恰好一个 |
 
 ### 配置、管理与运行状况
 

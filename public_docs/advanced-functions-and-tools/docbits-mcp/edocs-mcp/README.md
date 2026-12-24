@@ -39,7 +39,7 @@ Default rule   ──► built-in, immutable via MCP
 | `test_electronic_document` | 对完整 eDoc 管道进行试运行，包括分类、提取和预览；不会保存文档 | 读取 | `file_content_base64`, `file_name`, `doc_type` |
 | `list_electronic_document_types` | 列出所有受支持的 eDoc 类型及其配置状态 | 读取 | – |
 | `get_extraction_rules` | 显示用于为指定文档类型提取字段的 XPath 规则 | 读取 | `electronic_document_type`\*, `doc_type_key` |
-| `get_extracted_fields` | 获取从已处理文档中提取的表头字段 | 读取 | `doc_id`\* |
+| `get_extracted_fields` | 获取从已处理文档中提取的抬头字段 | 读取 | `doc_id`\* |
 | `get_extracted_tables` | 获取从已处理文档中提取的行项目 | 读取 | `doc_id`\*, `table_name` |
 | `get_preview_pdf` | 获取通过 XSLT 渲染的文档预览 PDF | 读取 | `doc_id`\* |
 | `get_preview_image` | 获取已处理文档的渲染页面图像 | 读取 | `doc_id`\*, `page` |

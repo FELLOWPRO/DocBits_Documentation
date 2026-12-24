@@ -166,4 +166,4 @@ Al ensamblar estos tres componentes —Disparador, Condición y Acción—, DocB
 
 [Ruta de aprendizaje de principiante a experto](workflow-learning-path/README.md). Recorra los niveles en orden. Leer solo no basta: complete cada nivel con una configuración propia, una expectativa verificable y evidencia. P0 evita errores básicos de ejecución; P1 desarrolla el manejo de datos, las decisiones de negocio y las integraciones.
 
-**¿Cuándo se inicia el Workflow?** · [Aprobación y Workflow](../../practice/50-cases.md#set-5) · [Validar un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=short-workflow-validate)
+**¿Cuándo se inicia el Workflow?** · [Aprobación y Workflow](../../practice/50-cases.md#set-5) · [Validar un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=short-workflow-validate)

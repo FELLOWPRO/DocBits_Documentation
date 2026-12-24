@@ -45,7 +45,7 @@ Wenn die Rechnungsnummer nicht richtig gelesen wurde:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-de-2026.png" alt="Die im Original ausgewählte Rechnungsnummer mit ihrer Zuordnung zum Feld. Bestätigen Sie die Zuordnung, bevor Sie die Regel speichern."><figcaption><p>Die im Original ausgewählte Rechnungsnummer mit ihrer Zuordnung zum Feld. Bestätigen Sie die Zuordnung, bevor Sie die Regel speichern.</p></figcaption></figure>
 
 {% hint style="info" %}
-Eine eingetippte Korrektur ändert den Wert dieses Dokuments; sie erzeugt nicht die für dieses Extraktionstraining nötige Zuordnung zur Belegstelle. Wählen Sie den Wert im Original, bestätigen Sie die Zuordnung und speichern Sie die Regel, damit DocBits sie bei passenden Dokumenten dieses Lieferanten wiederverwenden kann. Bei direkt aus E-Rechnungsdaten gelesenen Dokumenten steht dieses bildbasierte Training nicht zur Verfügung.
+Eine eingetippte Korrektur ändert den Wert dieses Dokuments; sie erzeugt nicht die für dieses Extraktionstraining nötige Zuordnung zur Belegstelle. Wählen Sie den Wert im Original, bestätigen Sie die Zuordnung und speichern Sie die Regel, damit DocBits sie bei Dokumenten wiederverwenden kann, die es demselben Layout zuordnet. Meist stammen sie vom selben Lieferanten. Bei direkt aus E-Rechnungsdaten gelesenen Dokumenten steht dieses bildbasierte Training nicht zur Verfügung.
 {% endhint %}
 
 ### Die Schaltflächen im Popup für den Feldwert
@@ -86,13 +86,63 @@ Felder mit einer eingerichteten Stammdatensuche können Lieferanten, Bestellunge
 
 Ein schreibgeschütztes Feld bietet die Suchfunktion nicht an. Schreibgeschützt kann von einem gesperrten Dokument, von Ihren Feldberechtigungen oder von der Feldkonfiguration selbst kommen. Ein solches Feld behält den Wert, den eine Regel oder das Layout hineinschreibt; prüfen Sie diesen Wert, statt ihn erneut zu suchen.
 
-## Rechnungspositionen prüfen
+<a id="review-line-items"></a>
 
-Enthält das Layout Tabellen, vergleichen Sie die gelesenen Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Beleg. **Extracted table** und **AI Extracted table** sind verschiedene Extraktionsansichten. Ihre Verfügbarkeit hängt von den aktivierten Verfahren und dem Layout ab. Ein leerer oder fehlender Reiter erklärt allein noch nicht die Ursache eines Extraktionsproblems.
+## Rechnungspositionen in der extrahierten Tabelle prüfen
 
-Korrigieren Sie einzelne Zellen und fehlende oder doppelte Zeilen mit den verfügbaren Tabellenfunktionen. Diese Änderungen betreffen das aktuelle Dokument. Wiederverwendbares Tabellentraining, KI-Tags und das Training von Kopffeldern sind getrennte Vorgänge. Siehe [KI-Tabellen-Tags](../ai-table/ai-table-tags.md) und [Tabellentraining](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+Die Tabelle im Validierungsbildschirm zeigt die Positionen, die DocBits aus dem Dokument gelesen hat. Vergleichen Sie Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Original.
 
-Lesen Sie die Tabellenmeldungen zu Pflichtspalten, Positionsberechnungen und Summen. Beachten Sie vor einer neuen KI-Extraktion oder erneuten Tabellenextraktion den Bestätigungsdialog: Bestehende Bestellzuordnungen müssen gegebenenfalls entfernt und neu erstellt werden.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-de.png" alt="Tabellenbereich mit den Reitern KI Extrahierte Tabelle und Extrahierte Tabelle, einem Bestellungsreiter und vier Positionen"><figcaption><p>Der Tabellenbereich: oben die Reiter, darunter die Spaltenüberschriften und eine Zeile je Position.</p></figcaption></figure>
+
+### Reiter über der Tabelle
+
+* **KI Extrahierte Tabelle:** die Tabelle, die die KI gelesen hat. Dieser Reiter öffnet sich zuerst, wenn das Dokument eine KI-Tabelle hat. Ist er ausgegraut und zeigt den Tooltip *Tabelle AI Deaktiviert: Es wird eine benutzerdefinierte Tabelle verwendet.*, hat dieses Dokument keine KI-Tabelle: Entweder haben gespeicherte Regeln die Tabelle erzeugt oder die KI hat keine geliefert.
+* **Extrahierte Tabelle:** die klassische Tabelle aus trainierten Tabellenregeln.
+* **Bestellnummer:** die Zeilen einer Bestellung, sofern das Layout die Bestelltabelle enthält.
+
+Welche Reiter erscheinen, hängt von den aktivierten Verfahren und dem Layout ab. Ein leerer oder fehlender Reiter erklärt allein noch kein Extraktionsproblem; siehe [Welcher Extraktionspfad wurde verwendet?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Die Tabelle mit der Werkzeugleiste korrigieren
+
+Klicken Sie in eine Zelle, um ihren Wert zu ändern. In der KI-Tabelle entfernt das **x** am Zeilenanfang die Zeile. Die Tabellensymbole befinden sich in der Leiste am unteren Bildschirmrand; fahren Sie mit der Maus über ein Symbol, um seinen Namen zu lesen.
+
+| Symbol (Tooltip) | Zweck | Verfügbar |
+| --- | --- | --- |
+| **Zur Ansicht der Tabellenextraktion wechseln** | Tabellentraining für dieses Dokument öffnen. | Immer |
+| **Leere gemappte Spalten hinzufügen** | Konfigurierte Spalten hinzufügen, die die KI nicht gefüllt hat, um die Werte einzutippen. | KI-Tabelle |
+| **Nicht zugeordnete Spalten anzeigen** / **Nicht zugeordnete Felder ausblenden** | Spalten ein- oder ausblenden, die keiner konfigurierten Spalte zugeordnet sind. | Jede Tabelle |
+| **Tabelle für diesen Lieferanten blockieren** | Tabellenextraktion für das Layout dieses Dokuments ausschalten. Dabei wird auch seine Tabelle geleert. | Immer |
+| **Tabelle löschen** | Tabelle im Editor leeren. | KI-Tabelle |
+| **Neue Tabellenspalte hinzufügen** | Eigene Spalte hinzufügen. | KI-Tabelle, nur Administratoren |
+| **Neue Tabellenzeile hinzufügen** | Leere Zeile hinzufügen. | KI-Tabelle |
+| **Tabellenvalidierung ignorieren** | Tabellenprüfungen für dieses Dokument ignorieren. | Immer |
+| **Tabellenspalte wiederherstellen** | Gelöschte Spalten zurückholen. | KI-Tabelle |
+
+Ist die Tabellenextraktion für das Layout ausgeschaltet, zeigt die Leiste statt dieser Symbole *Tabellenextraktion ist deaktiviert* und das Symbol **Lieferant entsperren**.
+
+Diese Änderungen betreffen das aktuelle Dokument; speichern Sie es, um sie zu behalten. Wiederverwendbares Tabellentraining, KI-Tags und das Training von Kopffeldern sind getrennte Vorgänge. Siehe [Spalten und Korrekturen](../ai-table/columns-and-corrections.md), [KI-Tabellen-Tags](../ai-table/ai-table-tags.md) und [Tabellentraining](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Wie die KI die Tabelle erneut liest, steht unter [AI Table erneut extrahieren](../ai-table/README.md#re-extract-the-ai-table).
+
+### Symbole in der Tabelle
+
+* **Rotes Ausrufezeichen in einer Zelle:** Der Wert besteht eine Prüfung nicht. Fahren Sie mit der Maus darüber, um die Meldung zu lesen.
+* **Grüner Haken oder Warndreieck in einer Zelle:** Die Stammdatensuche hat einen passenden Datensatz gefunden oder nicht gefunden.
+* **Kleines Symbol neben einem Spaltennamen der KI-Tabelle:** zeigt, wie die KI die Spalte zugeordnet hat. Sie sehen es nur, wenn Sie Zugriff auf die Analysen haben.
+* **Training angewendet** oder **Kein Training angewendet** unter der KI-Tabelle: zeigt, ob der letzte Lauf ein gespeichertes Training verwendet hat.
+
+### Was die Freigabe blockiert
+
+Die Tabelle hält das Dokument in diesen Fällen zurück:
+
+* Eine Pflichtspalte ist in einer Zeile leer oder eine Zelle, die bestätigt werden muss, wurde nicht bestätigt.
+* Ein Datum, eine Zahl oder ein Betrag lässt sich nicht als solcher Wert lesen.
+* Die Positionssumme passt nicht zu Menge, Einzelpreis, Zuschlägen und Rabatt.
+* Eine gefüllte Spalte ist nicht zugeordnet, während nicht zugeordnete Spalten eingeblendet sind. Ordnen Sie die Spalte zu oder blenden Sie die nicht zugeordneten Spalten aus.
+
+Weicht die Summe der Positionssummen vom Nettobetrag im Kopf ab, kann eine Warnung das Dokument zurückhalten, bis Sie **Zur Kenntnis genommen** wählen.
+
+**Tabellenvalidierung ignorieren** lässt dieses eine Dokument ohne die Tabellenprüfungen passieren. Für einen ganzen Dokumenttyp erreicht ein Administrator dasselbe mit **Tabellenvalidierung überspringen** in den Einstellungen des Dokumenttyps. Meldungen können weiterhin in den Zeilen erscheinen, und die Kopfprüfungen gelten weiter. Die Meldungen und ihre Behebung erklärt [Fehlerbehebung bei der Tabellenextraktion](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Lesen Sie vor einer neuen KI-Extraktion den Bestätigungsdialog: Bestehende Bestellzuordnungen werden gegebenenfalls entfernt und müssen neu erstellt werden.
 
 ## Belegansicht und Zusammenarbeit
 

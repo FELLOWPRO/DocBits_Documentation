@@ -31,9 +31,9 @@ Hat Ihre Organisation den KI-Berater ausgeschaltet, teilt DocBits Ihnen das mit,
 | Schaltfläche | Was passiert | Für die nächsten Dokumente gespeichert? |
 | --- | --- | --- |
 | **Änderung testen** | Führt Ihre Änderung aus und zeigt einen Vergleich. **Es wird nichts geschrieben**, weder in das Dokument noch als Regel. | Nein |
-| **Anwenden** | Liest die Tabelle mit Ihren Änderungen erneut und übernimmt das Ergebnis in dieses Dokument im Editor. Dauerhaft wird es erst, wenn Sie das Dokument speichern. | Nein |
+| **Anwenden** | Baut die Tabelle mit Ihren Änderungen neu auf und übernimmt das Ergebnis in dieses Dokument im Editor. Die KI liest die Tabelle nur dann erneut, wenn sich der Prompt oder die zusätzlichen Spalten geändert haben; sonst verwendet DocBits das gespeicherte KI-Ergebnis. Dauerhaft wird das Ergebnis erst, wenn Sie das Dokument speichern. | Nein |
 | **Als Training speichern** (Tooltip *Regeln speichern*) | Speichert Prompt, zusätzliche Spalten, Spaltenzuordnung, ausgeblendete Spalten, Betragsformate und **Extract From**-Einstellungen für dieses Lieferantenlayout. Die nächsten Dokumente dieses Layouts werden auf dieselbe Weise gelesen. | Ja |
-| **Löschen** (Tooltip *Regeln löschen*) | Löscht die gespeicherten Tabellenregeln dieses Lieferantenlayouts ohne zusätzliche Bestätigung und führt die KI erneut ohne sie aus. Entfernt auch klassisches Tabellentraining, das für dasselbe Layout gespeichert wurde. | Entfernt sie |
+| **Löschen** (Tooltip *Regeln löschen*) | Löscht die gespeicherten Tabellenregeln dieses Lieferantenlayouts ohne zusätzliche Bestätigung und extrahiert die Tabelle erneut ohne sie. Entfernt auch klassisches Tabellentraining, das für dasselbe Layout gespeichert wurde. Speichern Sie das Dokument, um die neue Tabelle zu behalten. | Entfernt sie |
 | **Exportieren** | Lädt die Tabelle als CSV-Datei herunter. | Nein |
 
 {% hint style="info" %}
@@ -47,3 +47,14 @@ Hat das Dokument bereits Zeilen, die einer Bestellung zugeordnet sind, warnen An
 Der Dialog **Änderung testen** zählt, was sich ändern würde: geänderte Zellen, hinzugefügte Spalten, fehlende Spalten und neu zugeordnete Spalten. Jede Zelle ist als **Hinzugefügt**, **Geändert**, **Fehlend**, **Neu zugeordnet** oder **Unverändert** markiert. Unten listet der Dialog die Nachweise für den Lauf auf: *Wirksame Hinweise*, *Ausgewähltes Training*, *Spaltenrichtlinie* und *Überschreibungen aus der Anfrage verwendet*. Wählen Sie **Ergebnis auf dieses Dokument anwenden**, um es zu übernehmen (speichern Sie dann das Dokument), oder **Verwerfen**, um es zu verwerfen. Ändern Sie den Prompt nach dem Testen, gilt das Ergebnis als veraltet, und Sie müssen erneut testen.
 
 Nach **Als Training speichern** meldet DocBits, dass das Training bei der nächsten Neuverarbeitung verwendet wird; der aktuelle Lauf hat es noch nicht verwendet. Prüfen Sie beim nächsten Dokument des Lieferanten, dass der Chip **Training angewendet** anzeigt.
+
+### AI Table Schritt für Schritt erneut extrahieren <a id="re-extract-the-ai-table-step-by-step"></a>
+
+1. Öffnen Sie das Dokument im Validierungsbildschirm und wählen Sie den Tab **KI Extrahierte Tabelle**. Das Dokument muss bearbeitbar sein.
+2. Ändern Sie unter der Tabelle **Prompt für die KI** oder **Zusätzliche Spalten für die KI**. Ohne eine Änderung an dieser Stelle liest die KI die Tabelle nicht erneut.
+3. Wählen Sie **Änderung testen**, um zuerst zu vergleichen, und dann **Ergebnis auf dieses Dokument anwenden**. Oder wählen Sie direkt **Anwenden**.
+4. Ist das Dokument einer Bestellung zugeordnet, erscheint eine Warnung. **Fertig** fährt fort und entfernt die Zuordnungen; gleichen Sie die Zeilen danach erneut ab.
+5. Prüfen Sie die ganze Tabelle und speichern Sie dann das Dokument. Ohne Speichern geht die neue Tabelle verloren.
+6. Sollen die nächsten Dokumente dieses Layouts genauso gelesen werden, wählen Sie **Als Training speichern**.
+
+Weitere Wege, die Tabelle erneut zu extrahieren, zum Beispiel nach einem Wechsel des KI-Modells: [AI Table erneut extrahieren](README.md#re-extract-the-ai-table).

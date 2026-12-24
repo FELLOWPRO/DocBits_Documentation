@@ -31,9 +31,9 @@ Estas explicaciones pertenecen al módulo **Panel de análisis**. Sin la licenci
 | Un precio debe dividirse o redondearse | Escribe la regla en el prompt, por ejemplo *El precio unitario es el importe neto dividido por la cantidad*. |
 | Los importes se leen con separadores incorrectos (1.234,50 frente a 1,234.50) | Abre el menú de tres puntos de la columna, elige **Formato de cantidad** y selecciona el formato correcto. |
 | La etiqueta está debajo del valor | Menú de tres puntos → **Extract From** → **Below**. |
-| Una columna no se necesita para este proveedor | Menú de tres puntos → **Eliminar columna**. **Guardar como entrenamiento** la mantiene oculta para el proveedor. |
+| Una columna no se necesita para este proveedor | Menú de tres puntos → **Eliminar columna**. **Guardar como entrenamiento** la mantiene oculta para este diseño. |
 | Una fila es incorrecta o falta | Elimínala con la **x** o añade una con **Añadir nueva fila de tabla** y escribe los valores. |
-| Se necesitan las mismas correcciones una y otra vez | Usa **Guardar como entrenamiento** para que los siguientes documentos de este proveedor salgan bien. Para diseños complejos, [entrena la tabla](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
+| Se necesitan las mismas correcciones una y otra vez | Usa **Guardar como entrenamiento** para que los siguientes documentos con este diseño salgan bien. Para diseños complejos, [entrena la tabla](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
 
 {% hint style="info" %}
 No todas las líneas de descripción que continúan en la línea siguiente se pueden reparar con una instrucción. Si las líneas de un mismo artículo se dividen en varias filas, edita las filas o usa el entrenamiento de tabla clásico.

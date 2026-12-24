@@ -68,7 +68,7 @@ Para una pregunta sobre tablas:
 
 | Síntoma | Causa más probable | Siguiente paso |
 |---|---|---|
-| Tabla correcta para el proveedor A, incorrecta para el proveedor B, mismo tipo de documento | Por proveedor: B no tiene reglas, o tiene reglas antiguas que ya no coinciden con el diseño de B | Entrena la tabla de B una vez (o elimina las reglas de B para que la IA tome el relevo). |
+| Tabla correcta para el proveedor A, incorrecta para el proveedor B, mismo tipo de documento | Específico del diseño: el diseño de B no tiene reglas, o tiene reglas antiguas que ya no coinciden con él | Entrena la tabla de B una vez (o elimina las reglas de B para que la IA tome el relevo). |
 | Tabla incorrecta para todos los proveedores desde una fecha concreta | Cambió un ajuste de la organización (nivel de IA, extracción estructurada, vision, columnas de tabla) | Compara los ajustes con la fecha del cambio; reinicia un documento para confirmarlo. |
 | Mismo documento: ruta de reglas vacía, ruta de IA correcta | Las reglas no coinciden con esta variante del diseño | Vuelve a entrenar con este documento o elimina las reglas. |
 | Mismo documento: ambas rutas vacías | Sin texto legible (escaneo sin texto OCR, PDF solo imagen) | Vista OCR en la pantalla de validación; activa E-Text si el PDF tiene capa de texto; prueba otra versión de OCR. |

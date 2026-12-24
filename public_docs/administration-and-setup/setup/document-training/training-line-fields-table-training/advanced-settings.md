@@ -91,6 +91,6 @@ Utiliza la _Configuración Avanzada_ para enseñar a DocBits cómo manejar con p
 * Elementos de línea agrupados
 * Orden inverso de datos agrupados
 
-Habilitar estas opciones durante el entrenamiento asegura que DocBits recuerde el diseño correcto para futuros documentos del mismo proveedor.
+Habilitar estas opciones durante el entrenamiento asegura que DocBits recuerde la estructura de tabla correcta para futuros documentos con el mismo diseño.
 
 **Guías relacionadas** · [Entrenamiento de campos de línea y tablas](README.md) · [Entrenamiento de documentos](../README.md)

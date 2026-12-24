@@ -1,6 +1,6 @@
 # Guardar y Eliminar Reglas
 
-Una vez que hayas completado el entrenamiento o la corrección de una tabla, es importante **guardar tus reglas** para que DocBits pueda aplicarlas automáticamente a futuros documentos del mismo proveedor.
+Una vez que hayas completado el entrenamiento o la corrección de una tabla, es importante **guardar tus reglas** para que DocBits pueda aplicarlas automáticamente a futuros documentos con el mismo diseño.
 
 ### Guardar Reglas
 
@@ -19,7 +19,7 @@ Para crear y asignar las columnas antes de guardar, consulte [Definición de tab
 
 Puedes eliminar reglas guardadas utilizando el botón **ELIMINAR REGLAS** si fueron configuradas incorrectamente o si el diseño del documento ha cambiado significativamente.
 
-<mark style="color:red;">**Advertencia**</mark>: Eliminar reglas afecta a todos los documentos del mismo proveedor con el mismo diseño. Necesitarás **reentrenar la extracción de la tabla desde cero**.
+<mark style="color:red;">**Advertencia**</mark>: Eliminar reglas afecta a todos los documentos con el mismo diseño, incluidos los de otros proveedores que DocBits asigne a ese diseño. Necesitarás **reentrenar la extracción de la tabla desde cero**.
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-es-20261009.png" alt="Diálogo de confirmación que aparece después de hacer clic en Eliminar reglas."><figcaption><p>La eliminación de reglas debe confirmarse.</p></figcaption></figure>
 

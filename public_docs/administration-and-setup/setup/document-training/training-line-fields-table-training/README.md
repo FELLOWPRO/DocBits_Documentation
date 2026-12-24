@@ -4,10 +4,10 @@
 
 DocBits utiliza la extracción de tablas basada en AI de forma predeterminada, que funciona con todos los proveedores. Sin embargo, cuando necesite más control sobre cómo se extraen las líneas de pedido para un proveedor específico, puede usar **entrenamiento de tablas** para definir la estructura manualmente.
 
-#### &#x20;**Importante: entrenamiento específico del proveedor**
+#### &#x20;**Importante: el entrenamiento se aplica al diseño**
 
-El entrenamiento de tablas es **específica de cada proveedor**. Si entrena un diseño de tabla para un proveedor, las reglas se aplican solo a los documentos de ese proveedor.\
-Otros proveedores seguirán utilizando la extracción de tablas basada en AI a menos que reciban capacitación por separado.
+El entrenamiento de tablas se guarda para el **diseño de documento que DocBits reconoce**, no para el nombre del proveedor. Las reglas se aplican a todos los documentos del mismo tipo de documento de su organización que DocBits asigna a ese diseño. Normalmente son documentos del mismo proveedor, pero un documento de otro proveedor con un diseño muy similar puede recibir las mismas reglas.\
+Los documentos con un diseño distinto seguirán utilizando la extracción de tablas basada en AI, a menos que se entrenen por separado.
 
 #### ¿Cuándo debe utilizar el entrenamiento de tablas?
 
@@ -38,14 +38,14 @@ Cuando estás en el modo de entrenamiento, defines:
 * **Dónde está ubicada la tabla** en el documento.
 * **Qué áreas corresponden a cada columna** (p. ej., Cantidad, Descripción, Precio unitario).
 
-Este modo crea una **plantilla de extracción reutilizable** para ese proveedor, por lo que los documentos futuros con el mismo diseño se procesarán automáticamente, sin necesidad de volver a entrenar el modelo.
+Este modo crea una **plantilla de extracción reutilizable** para ese diseño, por lo que los documentos futuros con el mismo diseño se procesarán automáticamente, sin necesidad de volver a entrenar el modelo.
 
 **Key Characteristics:**
 
 * **Las columnas asignadas son de solo lectura**: no puedes cambiar el texto manualmente.
 * Usted **no puede agregar ni eliminar filas**.
 * La atención se centra en **mapear posiciones**, no en corregir valores.
-* Una vez que haya terminado de mapear la tabla y sus columnas, haga clic en **“Save Rules”** para que DocBits aprenda y aplique este entrenamiento a documentos similares del mismo proveedor.
+* Una vez que haya terminado de mapear la tabla y sus columnas, haga clic en **“Save Rules”** para que DocBits aprenda y aplique este entrenamiento a documentos con el mismo diseño.
 
 
 

@@ -74,6 +74,6 @@ Se è disponibile la delega, prova prima, durante e dopo l’assenza. [Delega de
 
 Per due livelli verifica i destinatari per centro di costo e il loro ordine. Se manca un’assegnazione, segnala il problema al responsabile e blocca l’esportazione. [Configurare e testare le approvazioni delle fatture](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Approvazione in due passi con tabelle decisionali](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/d6b72f78d768a04b/index.html?v=short-workflow-two-step)
+[Approvazione in due passi con tabelle decisionali](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/it/index.html?v=short-workflow-two-step)
 
 Nessun risultato? Indica nel ticket termine cercato, pagina, lingua e risultato atteso. Rimuovi dati dei clienti e credenziali dalle schermate. [Crea un ticket](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

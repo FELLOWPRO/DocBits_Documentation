@@ -91,6 +91,6 @@ Utilizza le _Impostazioni Avanzate_ per insegnare a DocBits come gestire con pre
 * Articoli di linea raggruppati
 * Ordine inverso dei dati raggruppati
 
-Abilitare queste opzioni durante l'addestramento garantisce che DocBits ricordi il layout corretto per i documenti futuri dello stesso fornitore.
+Abilitare queste opzioni durante l'addestramento garantisce che DocBits ricordi la struttura corretta della tabella per i documenti futuri con lo stesso layout.
 
 **Guide correlate** · [Addestramento dei campi di riga e delle tabelle](README.md) · [Addestramento dei documenti](../README.md)

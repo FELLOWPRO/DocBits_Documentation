@@ -31,9 +31,9 @@ Queste spiegazioni appartengono al modulo **Dashboard di analisi**. Senza la lic
 | Un prezzo deve essere diviso o arrotondato | Scrivi la regola nel prompt, ad esempio *Il prezzo unitario è l'importo netto diviso per la quantità*. |
 | Gli importi vengono letti con separatori errati (1.234,50 anziché 1,234.50) | Apri il menu con i tre puntini della colonna, scegli **Formattazione degli importi** e seleziona il formato giusto. |
 | L'etichetta si trova sotto il valore | Menu con i tre puntini → **Estrai da** → **Sotto**. |
-| Una colonna non serve per questo fornitore | Menu con i tre puntini → **Cancellare la colonna**. **Salva come addestramento** la mantiene nascosta per il fornitore. |
+| Una colonna non serve per questo fornitore | Menu con i tre puntini → **Cancellare la colonna**. **Salva come addestramento** la mantiene nascosta per questo layout. |
 | Una riga è errata o mancante | Rimuovila con la **x**, oppure aggiungine una con **Aggiungere una nuova riga di tabella** e digita i valori. |
-| Le stesse correzioni servono ripetutamente | Usa **Salva come addestramento** così i documenti successivi di questo fornitore vengono estratti correttamente. Per i layout complessi [addestra invece la tabella](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
+| Le stesse correzioni servono ripetutamente | Usa **Salva come addestramento** così i documenti successivi con questo layout vengono estratti correttamente. Per i layout complessi [addestra invece la tabella](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). |
 
 {% hint style="info" %}
 Non ogni riga di descrizione andata a capo può essere riparata con un'istruzione. Se le righe di un articolo sono suddivise in più righe di tabella, modifica le righe oppure usa l'addestramento classico della tabella.

@@ -57,7 +57,7 @@ L'estrazione può sembrare corretta e il documento rifiutare comunque l'approvaz
 | **Line items add up to … but the net total is …** (avviso) | La somma di tutte le celle `TOTAL_AMOUNT` differisce dall'importo netto nell'intestazione. | Cerca una riga mancante, una riga duplicata o un importo netto dell'intestazione letto male. Un avviso non blocca l'approvazione. |
 | **Total does not add up: expected …, got …** (intestazione) | Netto + imposta (+ spedizione nei layout USA) differisce dal totale dell'intestazione. | Controllo dell'intestazione, non un problema della tabella: correggi gli importi dell'intestazione. |
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | Il PO matching richiede queste quattro colonne predefinite e una di esse è nascosta o sostituita da una colonna personalizzata. | Amministratore: rendi di nuovo visibile la colonna predefinita in Colonne della Tabella, oppure mappa il valore su di essa nell'addestramento della tabella. |
-| **Table is already extracted by AI. Do you want to train manually?** | Hai aperto l'addestramento della tabella per un fornitore la cui tabella proviene dall'AI. | Conferma per addestrare; le regole salvate sostituiscono quindi la tabella AI per questo fornitore. Annulla per mantenere la tabella AI. |
+| **Table is already extracted by AI. Do you want to train manually?** | Hai aperto l'addestramento della tabella per un fornitore la cui tabella proviene dall'AI. | Conferma per addestrare; le regole salvate sostituiscono quindi la tabella AI per questo layout. Annulla per mantenere la tabella AI. |
 | **AI Table will display here. Enable in …** | L'estrazione AI delle tabelle è disattivata per l'organizzazione. | Amministratore: Impostazioni → Elaborazione del documento → Classificazione ed estrazione → *Estrazione AI delle tabelle*. |
 | **No line items yet** | Non è stato estratto nulla: nessuna regola per questo fornitore e l'AI non ha trovato alcuna tabella, oppure il documento non ha testo leggibile. | Segui i Passaggi 1–4 qui sopra (vista OCR, E-Text). Poi addestra la tabella una volta, oppure aggiungi le righe manualmente con *Aggiungi nuova riga della tabella*. |
 
@@ -67,7 +67,7 @@ Esempio riscontrato nella pratica: l'AI scrive il totale della riga in `CHARGES`
 
 1. Se il fornitore ha regole salvate, togli la spunta a *Usa AI* su quella colonna (Impostazioni → Tipi di Documento → Colonne della Tabella) in modo che siano le regole a compilarla.
 2. Se il fornitore non ha regole, addestra la tabella una volta in modo che la colonna sia legata alla sua posizione sulla pagina, oppure nascondi la colonna se il fornitore non stampa mai quel valore.
-3. Aggiungi un [tag della tabella AI](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) come *"la colonna degli oneri è vuota per questo fornitore"*; i tag vengono salvati per fornitore.
+3. Aggiungi un [tag della tabella AI](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) come *"la colonna degli oneri è vuota per questo fornitore"*; i tag vengono salvati per layout.
 
 ### Disattivare i controlli sulla tabella
 

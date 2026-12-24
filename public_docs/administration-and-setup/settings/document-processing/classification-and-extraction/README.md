@@ -160,6 +160,8 @@ O processamento da tabela depende das regras guardadas e das configurações no 
 
 Assim, o fornecedor A com regras guardadas mostra uma tabela determinística no separador *Extracted table* do ecrã de validação, enquanto o fornecedor B sem regras recebe a *AI Extracted table*. Para que o fornecedor B se comporte como o A, treine a tabela de B uma vez. Para repor um fornecedor, elimine as suas regras no ecrã de validação ou reponha os seus dados de treino na tabela do AI Model.
 
+<a id="preference-keys"></a>
+
 #### Chaves de preferência
 
 Cada interruptor desta secção é guardado como uma preferência da organização. Use a chave quando definir o valor através da API (`/preferences/set_preference`), de um script ou do DocBits MCP (`get_preference` / `set_preference`).

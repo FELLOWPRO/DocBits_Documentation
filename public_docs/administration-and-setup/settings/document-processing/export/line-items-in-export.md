@@ -31,9 +31,9 @@ Antes de um documento poder ser aprovado, o DocBits verifica a tabela:
 
 1. Todas as colunas marcadas como **Is Required** (**Settings → Document Types → Table Columns**) têm de ter um valor em todas as linhas.
 2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantity × unit price + charges − discount`, com uma tolerância de 0,02. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
-3. A **soma dos totais das linhas** é comparada com o valor líquido no cabeçalho. Uma diferença é um aviso e não bloqueia a aprovação.
+3. A **soma dos totais das linhas** é comparada com o valor líquido no cabeçalho. Uma diferença gera um aviso, que retém o documento até selecionar **Reconhecer**.
 
-A caixa de diálogo de aprovação lista o que ainda falta. Um administrador pode desativar todas as verificações de tabela por tipo de documento com **Skip table validation** (Document Types → More Settings); os totais das linhas e as colunas obrigatórias deixam então de ser verificados, mas as verificações do cabeçalho mantêm-se.
+A caixa de diálogo de aprovação lista o que ainda falta. Com **Pular validação de tabela** (Tipos de Documento → Mais configurações), um administrador pode fazer com que a tabela de um tipo de documento seja tratada como válida; os totais das linhas e as colunas obrigatórias deixam então de bloquear o documento, embora as mensagens possam continuar a aparecer nas linhas. As verificações do cabeçalho mantêm-se.
 
 Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensagens-na-tabela).
 
@@ -45,9 +45,18 @@ Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../.
 
 ## Verificar antes de aprovar
 
-Se o ERP comunicar linhas em falta, peça ao suporte ou ao seu parceiro DocBits que verifique o payload de exportação do documento antes de este ser enviado. Mostra exatamente o que a exportação envia: `receipt_lines`, `cost_lines` e `tax_lines` para exportações Infor, `tables` para exportações JSON. Se `receipt_lines` estiver vazio, a fatura não teve correspondência de PO; se `cost_lines` estiver vazio, não existe registo contabilístico.
+Se o ERP comunicar linhas em falta, verifique primeiro os dois dados de entrada: a linha da fatura teve correspondência com uma linha da encomenda ou existe para ela um registo contabilístico? O suporte ou o seu parceiro DocBits também pode ler a pré-visualização da exportação do documento.
 
-_Para parceiros com acesso à API ou ao MCP: a ferramenta MCP `get_export_preview(doc_id)` devolve este payload._
+Para parceiros com acesso à API ou ao MCP: a ferramenta MCP `get_export_preview(doc_id)` devolve um resumo. Não é o ficheiro enviado ao ERP.
+
+| Parte da pré-visualização | Conteúdo |
+| --- | --- |
+| `fields` | Os campos de cabeçalho com valor e valor formatado |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Preenchidos apenas a partir de linhas de fatura com correspondência a uma encomenda. Sem correspondência, os três estão vazios. |
+| `invoice_data` → `cost_lines` | Não é preenchido na pré-visualização. O DocBits cria as linhas de custo a partir do registo contabilístico durante a exportação. |
+| `debit_note_data`, `credit_note_data` | A mesma estrutura para notas de débito e de crédito |
+
+Por isso, `cost_lines` ou `tax_lines` vazios na pré-visualização não provam que essas linhas faltem na exportação. A pré-visualização não tem uma entrada `tables`. Para exportações JSON ou XML, leia a tabela com `get_extracted_tables(doc_id)`.
 
 ## Páginas relacionadas
 

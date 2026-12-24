@@ -149,7 +149,7 @@ This setting is explained in detail [here](ai-model.md).
 Table processing depends on saved rules and settings in the relevant supplier or template context:
 
 * **Saved rules** (table training): position of the table and mapping of its columns on that supplier's layout.
-* **AI table tags and formatting rules**: hints the user saved for that supplier's AI table.
+* **AI table tags and formatting rules**: hints the user saved for the AI table of that layout.
 * **Template-specific AI model:** The selection made on the validation screen is saved per organization and current extraction template. It does not automatically change every template of the same supplier. Without an override, the applicable organization setting is used.
 
 So supplier A with saved rules shows a deterministic table in the *Extracted table* tab of the validation screen, while supplier B without rules gets the *AI Extracted table*. To make supplier B behave like A, train B's table once. To reset a supplier, delete its rules on the validation screen or reset its training data in the AI Model table. This assumes that DocBits assigns A and B to different layouts: if both share a layout, they also share the saved rules, and deleting the rules affects both.

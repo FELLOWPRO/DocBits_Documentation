@@ -40,7 +40,7 @@ Default rule   ──► built-in, immutable via MCP
 | `list_electronic_document_types` | Alle ondersteunde eDoc-typen weergeven met de configuratiestatus | Lezen | – |
 | `get_extraction_rules` | De XPath-regels tonen waarmee velden voor een bepaald documenttype worden geëxtraheerd | Lezen | `electronic_document_type`\*, `doc_type_key` |
 | `get_extracted_fields` | De headervelden ophalen die uit een verwerkt document zijn geëxtraheerd | Lezen | `doc_id`\* |
-| `get_extracted_tables` | De factuurregels ophalen die uit een verwerkt document zijn geëxtraheerd | Lezen | `doc_id`\*, `table_name` |
+| `get_extracted_tables` | De regelitems ophalen die uit een verwerkt document zijn geëxtraheerd | Lezen | `doc_id`\*, `table_name` |
 | `get_preview_pdf` | De met XSLT gerenderde voorvertoning-pdf van een document ophalen | Lezen | `doc_id`\* |
 | `get_preview_image` | Een gerenderd paginabeeld van een verwerkt document ophalen | Lezen | `doc_id`\*, `page` |
 | `extract_edoc_table` | Een XML/EDI-bestand dat u aanlevert extraheren en de velden teruggeven als platte tabel, samen met de regel die elk veld heeft opgeleverd | Lezen | `file_content_base64`\*, `file_name`, `doc_type` |

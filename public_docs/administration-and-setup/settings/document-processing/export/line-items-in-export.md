@@ -45,7 +45,7 @@ Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../../overvi
 
 ## Controleren voordat u goedkeurt
 
-Meldt het ERP ontbrekende regels, controleer dan eerst de twee bronnen: is de factuurregel aan een orderregel gekoppeld, of bestaat er een boekingsrecord voor? Support of uw DocBits-partner kan ook de exportvoorvertoning van het document lezen.
+Meldt het ERP ontbrekende regels, controleer dan eerst de twee bronnen: is de factuurregel aan een inkooporderregel gekoppeld, of bestaat er een boekingsrecord voor? Support of uw DocBits-partner kan ook de exportvoorvertoning van het document lezen.
 
 Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)` geeft een samenvatting terug. Dit is niet het bestand dat naar het ERP wordt verzonden.
 

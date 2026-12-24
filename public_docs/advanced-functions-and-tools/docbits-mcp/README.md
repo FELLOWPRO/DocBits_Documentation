@@ -66,16 +66,16 @@ DocBits MCP groepeert ruim honderd tools in de onderstaande categorieën (het ex
 
 ### Tabelextractie
 
-Alles wat het validatiescherm en de instellingen voor tabelkolommen met tabellen met factuurregels kunnen doen. Configuratietools wijzigen de documenttypen van de organisatie; extractie- en correctietools werken op één document; regeltools slaan op wat DocBits voor een leverancier heeft geleerd.
+Alles wat het validatiescherm en de instellingen voor tabelkolommen met regelitemtabellen kunnen doen. Configuratietools wijzigen de documenttypen van de organisatie; extractie- en correctietools werken op één document; regeltools slaan op wat DocBits voor een leverancier heeft geleerd.
 
 #### Configuratie
 
 | Tool | Beschrijving | Effect | Belangrijkste parameters |
 | --- | --- | --- | --- |
-| `list_tables` | Alle tabellen met factuurregels van de organisatie, inclusief de overgenomen standaardtabellen | Lezen | – |
-| `get_table_config` | Kolommen van een documenttype, met de vlaggen Required / Read Only / Hidden / Use AI | Lezen | `doc_type`\* |
-| `create_table` | Een tweede tabel met factuurregels aan een documenttype toevoegen | Schrijven | `doc_type_name`\*, `table_name`\* |
-| `delete_table` | Een tabel met factuurregels en de bijbehorende kolommen uit een documenttype verwijderen; standaardtabellen kunnen niet worden verwijderd | Schrijven | `table_id`\* |
+| `list_tables` | Alle regelitemtabellen van de organisatie, inclusief de overgenomen standaardtabellen | Lezen | – |
+| `get_table_config` | Kolommen van een documenttype, met de vlaggen Is vereist / Alleen lezen / Verborgen / Gebruik AI | Lezen | `doc_type`\* |
+| `create_table` | Een tweede regelitemtabel aan een documenttype toevoegen | Schrijven | `doc_type_name`\*, `table_name`\* |
+| `delete_table` | Een regelitemtabel en de bijbehorende kolommen uit een documenttype verwijderen; standaardtabellen kunnen niet worden verwijderd | Schrijven | `table_id`\* |
 | `add_table_column` | Een kolom aan een tabel toevoegen | Schrijven | `table_name`\*, `column_name`\*, `title`\*, `column_type`, `is_required`, `is_hidden` |
 | `delete_table_column` | Een kolom uit een tabel verwijderen | Schrijven | `column_id`\* |
 | `set_ai_table_config` | Tabelextractie en AI-tabelextractie voor de organisatie in- of uitschakelen en de visionmodus instellen (`off`, `vision`, `hybrid`, `auto`) | Schrijven | `enabled`, `use_vision`, `vision_mode` |
@@ -87,7 +87,7 @@ Alles wat het validatiescherm en de instellingen voor tabelkolommen met tabellen
 | `extract_table_ai` | De AI-tabelextractie op een document uitvoeren (tekst of vision) | Schrijven | `doc_id`\*, `table_name` |
 | `extract_table_only` | De tabel extraheren zonder de headervelden aan te raken (regels of AI) | Schrijven | `doc_id`\*, `mode`, `table_name` |
 | `extract_table_nonai` | Regelgebaseerde extractie op basis van coördinaten die u opgeeft, de eerste stap van een tabeltraining via de API | Schrijven | `doc_id`\*, `table_extraction_data`\*, `table_name` |
-| `get_extracted_tables` | Geëxtraheerde tabellen met factuurregels lezen | Lezen | `doc_id`\*, `table_name` |
+| `get_extracted_tables` | Geëxtraheerde regelitemtabellen lezen | Lezen | `doc_id`\*, `table_name` |
 
 #### Correctie
 
@@ -114,7 +114,7 @@ Alles wat het validatiescherm en de instellingen voor tabelkolommen met tabellen
 | `get_table_extraction_report` | Hoe de tabel van één document, of de tabellen van één leverancier, zijn geëxtraheerd (regels, AI, model), met een voorvertoning | Lezen | `doc_id`, `supplier_number`, `scope`, `mode`, `start_date` |
 | `list_table_report_suppliers` | Leveranciers waarvoor u het rapport kunt uitvoeren | Lezen | `limit`, `include_configuration` |
 | `explain_table_extraction` | Uitleggen hoe de AI-tabel van een document aan de waarden komt: configuratie, uitvoering, kolomtoewijzing en aanbevelingen | Lezen | `doc_id`\*, `table_name`, `language` |
-| `compare_table_extraction_models` | Eén document van een leverancier met de niveaus Full, Fast en Nexus extraheren en de tabellen vergelijken; er wordt niets opgeslagen, de AI-aanroepen zijn betaald | Lezen | `supplier_number`\*, `doc_id`, `table_name`, `page` |
+| `compare_table_extraction_models` | Eén document van een leverancier met de niveaus Full, Fast en Nexus extraheren en de tabellen vergelijken; er wordt niets opgeslagen, de AI-aanroepen worden in rekening gebracht | Lezen | `supplier_number`\*, `doc_id`, `table_name`, `page` |
 
 ### Zoeken en dashboard
 

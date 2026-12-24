@@ -65,7 +65,7 @@ De extractie kan er goed uitzien en toch weigert het document om goedgekeurd te 
 
 Voorbeeld uit de praktijk: de AI schrijft het regeltotaal in `CHARGES`. Elke rij haalt dan de regeltotaalcontrole niet, omdat kosten worden opgeteld bij hoeveelheid × eenheidsprijs.
 
-1. Als de leverancier opgeslagen regels heeft, schakel dan *AI gebruiken* voor die kolom uit (Instellingen → Documenttypen → Tabelkolommen), zodat de regels de kolom vullen.
+1. Als de leverancier opgeslagen regels heeft, schakel dan *Gebruik AI* voor die kolom uit (Instellingen → Documenttypen → Tabelkolommen), zodat de regels de kolom vullen.
 2. Als de leverancier geen regels heeft, train de tabel dan eenmalig zodat de kolom aan de positie op de pagina is gebonden, of verberg de kolom als de leverancier die waarde nooit afdrukt.
 3. Voeg een [AI-tabeltag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) toe zoals *"charges column is empty on this supplier"*; tags worden per leverancier opgeslagen.
 

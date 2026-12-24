@@ -34,7 +34,7 @@ DocBits od razu formatuje tabelę na nowo, tylko dla tego dokumentu. Jeśli wybr
 | --- | --- |
 | **Przejdź do widoku ekstrakcji tabeli** | Otwiera klasyczne szkolenie tabeli. Jeśli dokument ma tabelę AI, DocBits ostrzega: *Tabela jest już wyodrębniona przez AI. Czy chcesz trenować ręcznie? W przyszłości tabela AI nie będzie wyodrębniana dla tego dostawcy*. |
 | **Dodaj puste kolumny mapowane** | Otwiera **Ustawienia kolumn**, aby dodać skonfigurowane kolumny, których AI nie wypełniła, i wpisać wartości ręcznie. |
-| **Pokaż kolumny niemapowane** / **Ukryj kolumny niemapowane** | Pokazuje lub ukrywa kolumny zwrócone przez AI, które nie są zmapowane na skonfigurowaną kolumnę. Domyślnie są ukryte. Zmienia to tylko widok tego dokumentu. |
+| **Pokaż kolumny niemapowane** / **Ukryj kolumny niemapowane** | Pokazuje lub ukrywa kolumny zwrócone przez AI, które nie są zmapowane na skonfigurowaną kolumnę. Domyślnie są ukryte. Wybór jest zapisywany z dokumentem. Dopóki te kolumny są pokazane, niezmapowana kolumna zawierająca wartości może wstrzymać dokument. Zmapuj kolumnę, ponownie ukryj kolumny niemapowane albo użyj opcji **Ignoruj walidację tabeli**. Puste kolumny i kolumny usunięte przez Ciebie nie blokują dokumentu. |
 | **Ekstrakcja tabeli bloków dla tego dostawcy** | Wyłącza ekstrakcję tabeli dla tego układu, a nie dla nazwy dostawcy. Blokada obowiązuje dla wszystkich dokumentów tego samego typu w Twojej organizacji, które DocBits przypisuje do tego układu, także dla dokumentów innych dostawców. |
 | **Usuń tabelę** | Czyści tabelę w edytorze. |
 | **Dodaj nową kolumnę tabeli** | Dodaje własną kolumnę. Tylko dla administratorów. |

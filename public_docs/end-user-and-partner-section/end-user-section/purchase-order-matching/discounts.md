@@ -10,11 +10,13 @@ Gli sconti non verranno applicati automaticamente quando viene utilizzata la fun
 
 ## Calcolo dello Sconto
 
-Quando è presente uno **Sconto**, il prezzo unitario scontato viene calcolato sottraendo l'importo dello sconto dal prezzo unitario:
+Lo **Sconto** è un importo per l'intera riga. DocBits lo divide per la quantità e sottrae il risultato dal prezzo unitario:
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+Esempio: quantità 10, prezzo unitario 100, sconto 100. Il prezzo unitario scontato è 100 - 100 / 10 = 90.
 
 ## Calcolo della Percentuale di Sconto
 
@@ -22,6 +24,14 @@ Quando è presente una **Percentuale di sconto**, il prezzo unitario scontato vi
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## Calcolo dello Sconto per unità
+
+Quando è presente uno **Sconto per unità**, DocBits lo sottrae direttamente dal prezzo unitario:
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## Arrotondamento

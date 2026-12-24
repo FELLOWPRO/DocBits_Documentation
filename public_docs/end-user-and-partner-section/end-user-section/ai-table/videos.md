@@ -26,7 +26,16 @@ Cómo elegir la columna correcta, dar instrucciones a la IA, probar un cambio y 
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-Una columna rellena tres campos, un precio unitario incorrecto y filas adicionales de flete y recargo. Qué ve, qué escribir, cómo comprobarlo. Unos 1,7 minutos.
+{% hint style="warning" %}
+**No siga el consejo de este vídeo sobre el problema 2 (descuento).** Haga esto en su lugar:
+
+* **La factura muestra un precio de lista y un descuento:** ponga el precio de lista en **Precio unitario**. Ponga el descuento en **Descuento Porcentual**, o en **Descuento** si es un importe para toda la línea.
+* **La factura solo muestra el precio neto, o usted quiere usar el precio neto:** ponga el precio neto en **Precio unitario** y deje vacías las columnas de descuento.
+
+Nunca use a la vez el precio neto y el descuento: DocBits restaría el descuento dos veces. Ejemplo: 10 unidades, precio de lista 100, descuento del 10 %, importe de línea 900. Con el precio neto 90 y el 10 %, DocBits espera 810 y muestra un error.
+{% endhint %}
+
+Una columna rellena tres campos, un descuento que no se lee y filas adicionales de flete y recargo. Qué ve, qué escribir, cómo comprobarlo. Unos 1,7 minutos.
 
 ### 4. Descuento, impuestos y líneas con cantidad cero
 

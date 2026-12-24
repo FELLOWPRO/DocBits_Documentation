@@ -163,35 +163,37 @@ Leverancier A met opgeslagen regels toont dus een deterministische tabel in het 
 
 Elke schakelaar in deze sectie wordt opgeslagen als organisatievoorkeur. Gebruik de sleutel wanneer je de waarde instelt via de API (`/preferences/set_preference`), een script of de DocBits MCP (`get_preference` / `set_preference`).
 
-| Instelling (UI-label) | Voorkeurssleutel | Waarden |
-|---|---|---|
-| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` |
-| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | lijst met namen van barcodetypen |
-| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | regex-string |
-| Pages to process | `RESTRICT_TO_PAGES` | getal; leeg of `0` = alle pagina's |
-| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` |
-| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` |
-| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` |
-| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` |
-| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; zonder waarde bepaalt de oude voorkeur de modus |
-| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; betekent in de praktijk `vision` |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` |
-| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` |
-| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
-| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
-| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | niveaunaam: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (ingesteld via de selector AI Model; de opgeslagen technische waarden worden door DocBits beheerd) |
-| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | versiestring |
-| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
-| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
+| Instelling (UI-label) | Voorkeurssleutel | Waarden | Standaard | Bereik |
+|---|---|---|---|---|
+| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` | `false` | Organisatie |
+| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | lijst met namen van barcodetypen | leeg | Organisatie |
+| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | regex-string | leeg | Organisatie |
+| Pages to process | `RESTRICT_TO_PAGES` | getal; leeg of `0` = alle pagina's | `150` (zie opmerkingen) | Organisatie |
+| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` | `false` | Organisatie |
+| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` | `false` | Organisatie |
+| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` | `false` | Organisatie |
+| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | Organisatie |
+| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; zonder waarde bepaalt de oude voorkeur de modus | leeg, wordt `off` (zie opmerkingen) | Organisatie |
+| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; betekent in de praktijk `vision` | `false` | Organisatie |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | standaard van de omgeving (zie opmerkingen) | Organisatie; afwijking per lay-out mogelijk |
+| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | Organisatie |
+| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | Organisatie |
+| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | Organisatie |
+| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | Organisatie |
+| AI Model | `AI_MODEL` | niveaunaam: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (ingesteld via de selector AI Model; de opgeslagen technische waarden worden door DocBits beheerd) | standaard van de omgeving (zie opmerkingen) | Organisatie; afwijking per lay-out mogelijk |
+| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | versiestring | – | Organisatie |
+| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | Organisatie |
+| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | Organisatie; afwijking per lay-out mogelijk |
 
 Opmerkingen:
 
-* Booleaanse voorkeuren worden als de strings `true` / `false` opgeslagen. Een sleutel die niet is ingesteld, gebruikt de standaard van die instelling; de UI toont **Extract hidden fields** als aan zolang de sleutel niet is ingesteld. Ga er niet van uit dat elke ontbrekende sleutel false betekent. Stuur je `1` of `0`, dan slaat DocBits `true` / `false` op.
-* Een niet-ingestelde `AI_MODEL` betekent **Fast**.
+* Booleaanse voorkeuren worden als de strings `true` / `false` opgeslagen. Een sleutel die niet is ingesteld, gebruikt de standaard van die instelling; de UI toont **Extract hidden fields** als aan zolang de sleutel niet is ingesteld. Ga er niet van uit dat elke ontbrekende sleutel false betekent. Bij de meeste van deze sleutels zet DocBits `1` of `0` om in `true` / `false`. Dat gebeurt niet bij elke sleutel: `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` en `CHARGES_TABLE_EXTRACTION` bijvoorbeeld worden precies opgeslagen zoals je ze verstuurt. Stuur altijd `true` of `false`.
+* `RESTRICT_TO_PAGES`: zolang je organisatie geen eigen waarde heeft opgeslagen, geldt de standaard van `150` pagina's. Een opgeslagen lege waarde of `0` betekent alle pagina's.
+* `AI_MODEL` en `USE_STRUCTURED_EXTRACTION` hebben geen vaste standaard: zolang je organisatie geen eigen waarde heeft opgeslagen, geldt de standaard van je DocBits-omgeving. De instellingenpagina toont de waarde die geldt. Bij een nieuwe lay-out zonder opgeslagen tabelregels kan DocBits gestructureerde extractie automatisch inschakelen en dat voor de lay-out opslaan, zie [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Een niet-ingestelde `TABLE_EXTRACTION_VISION_MODE` wordt afgeleid van de oude schakelaar `TABLE_EXTRACTION_USE_VISION`: `true` wordt `vision`, al het andere `off`.
 * Een gewijzigde sleutel geldt voor documenten die daarna worden verwerkt. Start een document opnieuw om het met de nieuwe instelling opnieuw te extraheren.
-* Sjabloonafwijkingen verschillen van organisatievoorkeuren. De AI Model-handleiding legt de exacte reikwijdte uit.
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` en `USE_ETEXT_IF_AVAILABLE` kun je voor één lay-out laten afwijken: een beheerder opent een document met deze lay-out op het validatiescherm en wijzigt de instelling onder **Meer opties**. De afwijking krijgt dan voorrang op de organisatievoorkeur en het document start opnieuw. Zie [Leveranciersspecifiek AI-model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) en [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* Via de [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md) leest `get_preference` een sleutel en schrijft `set_preference` die. Voor schrijven zijn beheerdersrechten van de organisatie nodig.
 
 ### Electronic Document
 

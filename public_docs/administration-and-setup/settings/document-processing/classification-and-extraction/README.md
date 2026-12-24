@@ -155,7 +155,7 @@ Ce paramètre est expliqué en détail [ici](ai-model.md).
 Le traitement des tableaux dépend des règles et paramètres enregistrés dans le contexte du fournisseur ou du modèle concerné :
 
 * **Règles enregistrées** (entraînement de tableau) : position du tableau et mappage de ses colonnes sur la mise en page de ce fournisseur.
-* **Étiquettes de tableau IA et règles de formatage** : indications que l'utilisateur a enregistrées pour le tableau IA de ce fournisseur.
+* **Étiquettes de tableau IA et règles de formatage** : indications que l'utilisateur a enregistrées pour le tableau IA de cette mise en page.
 * **Modèle d'IA spécifique au modèle :** la sélection effectuée sur l'écran de validation est enregistrée par organisation et par modèle d'extraction courant. Elle ne modifie pas automatiquement tous les modèles du même fournisseur. Sans dérogation, le paramètre d'organisation applicable est utilisé.
 
 Ainsi, le fournisseur A, qui dispose de règles enregistrées, affiche un tableau déterministe dans l'onglet *Extracted table* de l'écran de validation, tandis que le fournisseur B, sans règles, obtient le *AI Extracted table*. Pour que le fournisseur B se comporte comme A, entraînez une fois le tableau de B. Pour réinitialiser un fournisseur, supprimez ses règles sur l'écran de validation ou réinitialisez ses données d'entraînement dans le tableau AI Model. Cela suppose que DocBits associe A et B à des mises en page différentes : si les deux partagent une mise en page, ils partagent aussi les règles enregistrées, et la suppression des règles concerne les deux.

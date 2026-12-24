@@ -13,8 +13,6 @@ Four buttons under the table explain the extraction.
 * **Processing pipeline** lists the processing steps of the document and where it stopped.
 * **AI advice** asks Nexus how the extraction can get better and lists concrete recommendations, for example _Enable structured output_ or _Add an instruction tag for Net Amount_. It is advice only; you decide.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-en.png" alt="Explain extraction dialog with four steps"><figcaption><p>Explain extraction: four steps from document to result.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-en.png" alt="AI advice dialog with two recommendations"><figcaption><p>AI advice proposes the next steps.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-en.png" alt="Processing pipeline dialog"><figcaption><p>The processing pipeline shows where a document stopped, here at field validation.</p></figcaption></figure>

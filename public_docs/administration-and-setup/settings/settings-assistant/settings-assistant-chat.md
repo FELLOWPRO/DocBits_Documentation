@@ -162,6 +162,16 @@ Bitten Sie um eine **Transformationsregel**, zeigt der Assistent zuerst eine **R
 
 Mit **Create rule** speichern Sie sie. Die Regel wird **inaktiv** angelegt: Sie aktivieren sie selbst, nachdem Sie sie geprüft haben. Das Anlegen können Sie 15 Minuten lang rückgängig machen; danach löschen Sie die Regel in der Regelliste.
 
+## Schritt-für-Schritt-Anleitungen
+
+Für größere Aufgaben führt Sie der Assistent Schritt für Schritt:
+
+* [Fehlgeschlagene Exporte retten](rescue-failed-exports.md): `/export`
+* [Schritt für Schritt live gehen](go-live-step-by-step.md): `/golive`
+* [Einen Lieferanten verbessern](improve-a-supplier.md): `/suppliers`
+* [Einstellungen in eine andere Organisation übertragen](bring-settings-to-another-organisation.md): `/transport`
+* [Warum kann ich einen Beleg nicht sehen oder ändern?](ask-for-document-access.md): für alle Benutzer, im Dashboard und im Beleg
+
 ## Videoerklärungen
 
 Auf ausgewählten Seiten (derzeit **Layouts**, **Users** und **Sub-Organizations**) bietet der Assistent **Watch video explanation** an. Das Video wird im Panel abgespielt, hat Untertitel und ein Transkript (**Show transcript**) und verwendet Ihre Sprache, wenn eine Version dafür existiert.

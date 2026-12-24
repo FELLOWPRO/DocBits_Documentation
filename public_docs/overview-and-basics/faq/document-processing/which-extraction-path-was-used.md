@@ -52,10 +52,15 @@ Las herramientas del DocBits MCP se describen en [DocBits MCP](../../../advanced
 
 ## 4. Lee los registros
 
-**Ajustes → Sistema y administración → Registro de actividad** muestra los eventos de los servicios de DocBits. Para una pregunta sobre tablas:
+La página que ves depende de tu versión de DocBits:
 
-* Filtra por el nombre de archivo o el ID del documento en *Buscar registros*.
-* Usa el filtro *Servicio*. Los pasos del documento se ejecutan en `api-celery`, la extracción de tablas en `extraction-service` y el reconocimiento de texto en los servicios cuyo nombre empieza por `ocr`. Si solo miras el servicio `api`, no los verás. El filtro solo muestra los servicios que registraron algo para tu organización en los últimos 30 días.
+* **Ajustes → Sistema y administración → Registro de actividad** muestra los eventos de los servicios de DocBits. Filtra por el nombre de archivo o el ID del documento en *Buscar registros* y usa el filtro *Servicio*.
+* **Ajustes → Sistema y administración → Actividad y auditoría** sustituye a esa página en las versiones más recientes. En la pestaña *Sistema*, *Problemas con los documentos* muestra qué falló y en qué documento. Esta página no tiene búsqueda de registros ni filtro de servicio.
+* Con acceso MCP, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` devuelve las líneas de registro de estos servicios en ambas versiones. Sin `hours`, solo busca en la última hora; el máximo son 168 horas.
+
+Para una pregunta sobre tablas:
+
+* Los pasos del documento se ejecutan en `api-celery`, la extracción de tablas en `extraction-service` y el reconocimiento de texto en los servicios cuyo nombre empieza por `ocr`. Si solo miras el servicio `api`, no los verás. El filtro *Servicio* solo muestra los servicios que registraron algo para tu organización en los últimos 30 días.
 * Una ejecución normal registra, en este orden: documento recibido → OCR / E-Text → clasificación → extracción de campos → extracción de tablas (búsqueda de reglas y, si ninguna coincide, IA) → validación → cambio de estado. El paso que falta o que informa de un error es el que hay que revisar.
 
 ## 5. Decide: configuración, datos o error

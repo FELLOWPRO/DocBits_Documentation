@@ -92,9 +92,9 @@ Utiliza `get_export_preview` y, una vez que usted lo confirma, `validate_and_exp
 
 ## Corregir una extracción de tabla
 
-> *"A la tabla de líneas de este albarán de entrega le faltan dos filas; vuelve a extraerla con IA, oculta la columna *Charges* y conserva esto para este proveedor."*
+> *"A la tabla de líneas de este albarán de entrega le faltan dos filas; vuelve a extraerla con IA, oculta la columna *Charges* y conserva esto para los próximos albaranes con este diseño."*
 
-Utiliza `extract_table_ai` para volver a ejecutar la tabla de IA en el documento, `apply_ai_table_formatting` para ocultar la columna y `save_table_training_rules` para guardar el resultado para el proveedor; el siguiente albarán de entrega de ese proveedor se extrae de la misma manera. `get_extracted_tables` muestra la tabla final. Resulta útil en documentos en los que la extracción basada en reglas omitió filas.
+Utiliza `extract_table_ai` para volver a ejecutar la tabla de IA en el documento, `apply_ai_table_formatting` para ocultar la columna y `save_table_training_rules` para guardar el resultado para el diseño reconocido; el siguiente albarán de entrega con ese diseño se extrae de la misma manera. `get_extracted_tables` muestra la tabla final. Resulta útil en documentos en los que la extracción basada en reglas omitió filas.
 
 ## Analítica e informes
 
@@ -185,6 +185,6 @@ Utiliza `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Consejos
 
 - **Sea específico con el documento**: un ID o un nombre de archivo exacto es lo más rápido; de lo contrario, el asistente buscará primero.
-- **Pida una vista previa antes de exportar**: `get_export_preview` le permite confirmar los datos que se enviarán al ERP antes de que `validate_and_export` los envíe.
+- **Pida una vista previa antes de exportar**: `get_export_preview` muestra un resumen de los campos de cabecera y las líneas emparejadas antes de que `validate_and_export` inicie la exportación. No es el archivo que se envía al ERP.
 - **Se aplican los permisos**: el asistente solo puede hacer lo que su usuario de DocBits o su clave de API tengan permitido. Las aprobaciones y las exportaciones respetan su rol y sus ACL.
 - **Precaución en producción**: el MCP actúa sobre datos reales. En entornos de cliente o de producción, prefiera las acciones de lectura y vista previa y confirme antes de aprobar, exportar o eliminar.

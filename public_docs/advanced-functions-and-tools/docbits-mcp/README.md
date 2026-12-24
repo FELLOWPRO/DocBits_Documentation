@@ -62,11 +62,11 @@ DocBits MCP agrupa bastante más de un centenar de herramientas en las categorí
 | `validate_document` | Ejecuta las reglas de validación de campos | Escritura | `doc_id`\* |
 | `approve_document` | Aprueba un documento validado | Escritura | `doc_id`\*, `notes` |
 | `validate_and_export` | Valida y después exporta al ERP | Escritura | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Vista previa de la carga útil de exportación antes de enviarla | Lectura | `doc_id`\* |
+| `get_export_preview` | Resumen de los campos de cabecera y las líneas emparejadas antes de la exportación; no es el archivo que se envía al ERP | Lectura | `doc_id`\* |
 
 ### Extracción de tablas
 
-Todo lo que la pantalla de validación y los ajustes de columnas de tabla pueden hacer con las tablas de líneas. Las herramientas de configuración modifican los tipos de documento de la organización; las herramientas de extracción y corrección trabajan sobre un documento; las herramientas de reglas almacenan lo que DocBits aprendió de un proveedor.
+Todo lo que la pantalla de validación y los ajustes de columnas de tabla pueden hacer con las tablas de líneas. Las herramientas de configuración modifican los tipos de documento de la organización; las herramientas de extracción y corrección trabajan sobre un documento; las herramientas de reglas almacenan lo que DocBits aprendió para un diseño reconocido.
 
 #### Configuración
 
@@ -103,9 +103,9 @@ Todo lo que la pantalla de validación y los ajustes de columnas de tabla pueden
 | Herramienta | Descripción | Efecto | Parámetros principales |
 | --- | --- | --- | --- |
 | `list_table_rules` | Todas las reglas de tabla guardadas que se aplican a un documento | Lectura | `doc_id`\* |
-| `save_table_rules` | Guarda las reglas de coordenadas de `extract_table_nonai` para el diseño del proveedor | Escritura | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Guarda las reglas de coordenadas de `extract_table_nonai` para el diseño reconocido | Escritura | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Guarda la tabla final corregida como regla, para que el siguiente documento de este diseño se extraiga de la misma manera | Escritura | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Elimina las reglas guardadas de un proveedor; el siguiente documento vuelve a usar la IA | Escritura | `doc_id`\* |
+| `delete_table_training_rules` | Elimina las reglas guardadas para el diseño del documento; el siguiente documento con ese diseño vuelve a usar la IA | Escritura | `doc_id`\* |
 
 #### Informe
 

@@ -34,6 +34,8 @@ Wenn ein **Rabatt pro Einheit** vorhanden ist, zieht DocBits ihn direkt vom Einz
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+Die Beispiele auf dieser Seite gehen von der Preiseinheit 1 aus. Der Rabatt pro Einheit bezieht sich auf dieselbe Preiseinheit wie der Einzelpreis.
+
 ## Rundung
 
 Alle rabattierten Einzelpreise werden auf vier Dezimalstellen gerundet, um Konsistenz in der nachgelagerten Verarbeitung zu gewährleisten.

@@ -65,7 +65,7 @@ A extração pode parecer correta e, ainda assim, o documento recusar-se a ser a
 | **Line items add up to … but the net total is …** (aviso) | A soma de todas as células `TOTAL_AMOUNT` difere do valor líquido no cabeçalho. | Procure uma linha em falta, uma linha duplicada ou um valor líquido do cabeçalho lido incorretamente. Um aviso não bloqueia a aprovação. |
 | **Total does not add up: expected …, got …** (cabeçalho) | Líquido + imposto (+ portes nos layouts dos EUA) difere do total do cabeçalho. | Verificação do cabeçalho, não é um problema da tabela: corrija os valores do cabeçalho. |
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | A correspondência de PO precisa dessas quatro colunas predefinidas e uma delas está oculta ou foi substituída por uma coluna personalizada. | Administrador: torne a coluna predefinida visível em Colunas da Tabela, ou mapeie o valor para ela no treino de tabelas. |
-| **Table is already extracted by AI. Do you want to train manually?** | Abriu o treino de tabelas para um fornecedor cuja tabela vem da IA. | Confirme para treinar; as regras guardadas substituem então a tabela de IA para este fornecedor. Cancele para manter a tabela de IA. |
+| **Table is already extracted by AI. Do you want to train manually?** | Abriu o treino de tabelas para um fornecedor cuja tabela vem da IA. | Confirme para treinar; as regras guardadas substituem então a tabela de IA para este layout. Cancele para manter a tabela de IA. |
 | **AI Table will display here. Enable in …** | A extração de tabelas por IA está desativada para a organização. | Administrador: Definições → Processamento de Documentos → Classificação e Extração → *Extração de tabelas por IA*. |
 | **No line items yet** | Nada foi extraído: não há regras para este fornecedor e a IA não encontrou tabela, ou o documento não tem texto legível. | Siga os Passos 1 a 4 acima (Visualização OCR, E-Text). Depois, treine a tabela uma vez ou adicione linhas manualmente com *Adicionar nova linha à tabela*. |
 
@@ -75,7 +75,7 @@ Exemplo visto na prática: a IA escreve o total da linha em `CHARGES`. Todas as 
 
 1. Se o fornecedor tiver regras guardadas, desmarque *Usar IA* nessa coluna (Definições → Tipos de Documento → Colunas da Tabela) para que sejam as regras a preenchê-la.
 2. Se o fornecedor não tiver regras, treine a tabela uma vez para que a coluna fique associada à sua posição na página, ou oculte a coluna se o fornecedor nunca imprimir esse valor.
-3. Adicione uma [tag da tabela de IA](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) como *"a coluna de encargos está vazia neste fornecedor"*; as tags são guardadas por fornecedor.
+3. Adicione uma [tag da tabela de IA](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) como *"a coluna de encargos está vazia neste fornecedor"*; as tags são guardadas por layout.
 
 ### Desativar as verificações da tabela
 

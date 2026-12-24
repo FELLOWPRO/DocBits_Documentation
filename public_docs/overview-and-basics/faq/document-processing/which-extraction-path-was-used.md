@@ -49,7 +49,7 @@ As ferramentas do DocBits MCP estão descritas na secção *DocBits MCP* da docu
 
 | Sintoma | Mais provável | Próximo passo |
 |---|---|---|
-| Tabela correta para o fornecedor A, errada para o fornecedor B, mesmo tipo de documento | Por fornecedor: B não tem regras, ou tem regras antigas que já não correspondem ao layout de B | Treine a tabela de B uma vez (ou elimine as regras de B para que a IA assuma). |
+| Tabela correta para o fornecedor A, errada para o fornecedor B, mesmo tipo de documento | Específico do layout: o layout de B não tem regras, ou tem regras antigas que já não lhe correspondem | Treine a tabela de B uma vez (ou elimine as regras de B para que a IA assuma). |
 | Tabela errada para todos os fornecedores desde uma certa data | Uma definição da organização foi alterada (nível de IA, extração estruturada, vision, colunas da tabela) | Compare as definições com a data da alteração; reinicie um documento para confirmar. |
 | Mesmo documento: caminho de regras vazio, caminho de IA correto | As regras não correspondem a esta variante de layout | Volte a treinar com este documento ou elimine as regras. |
 | Mesmo documento: ambos os caminhos vazios | Sem texto legível (digitalização sem texto OCR, PDF apenas com imagem) | Visualização OCR no ecrã de validação; ative o E-Text se o PDF tiver camada de texto; experimente outra versão de OCR. |

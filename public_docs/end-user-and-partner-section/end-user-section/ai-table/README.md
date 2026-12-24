@@ -19,7 +19,7 @@ Con AI Table puede revisar las posiciones extraídas, corregir columnas y guarda
 * Compruebe el texto legible o la entrada Vision seleccionada. Las reglas de tabla clásicas guardadas todavía pueden determinar la ruta efectiva de la tabla; verifique [qué ruta de extracción se usó realmente](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Cada columna tiene su propia selección Use AI de tres estados. Compruebe también el origen efectivo y las reglas del proveedor; activar Structured Output no sustituye todas las tablas basadas en reglas.
 
-El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización y puede sobrescribirse por proveedor; consulte [Modelo de IA específico del proveedor](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización y puede sobrescribirse por layout; consulte [Modelo de IA específico del proveedor](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## La tabla AI de un vistazo
 

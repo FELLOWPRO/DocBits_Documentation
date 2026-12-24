@@ -86,9 +86,7 @@ Los campos con una búsqueda configurada pueden consultar proveedores, pedidos u
 
 Un campo de solo lectura no ofrece el control de búsqueda. El modo de solo lectura puede deberse a un documento bloqueado, a tus permisos de campo o a la propia configuración del campo. Ese campo conserva el valor que le escribe una regla o el diseño; comprueba ese valor en lugar de volver a buscarlo.
 
-<a id="review-line-items"></a>
-
-## Revisar las líneas de factura en la tabla extraída
+## Revisar las líneas de factura en la tabla extraída <a id="review-line-items"></a>
 
 La tabla de la pantalla de validación muestra las líneas que DocBits ha leído del documento. Compara filas, descripciones, cantidades, precios e importes con el original.
 
@@ -124,7 +122,7 @@ Estos cambios afectan al documento actual; guárdalo para conservarlos. El entre
 
 ### Símbolos de la tabla
 
-* **Signo de exclamación rojo en una celda:** el valor no supera una comprobación. Pasa el cursor por encima para leer el mensaje.
+* **Signo de exclamación rojo en una celda o al inicio de una fila:** un valor o la fila no supera una comprobación. Pasa el cursor por encima para leer el mensaje.
 * **Marca verde o triángulo de advertencia en una celda:** la búsqueda ha encontrado o no un registro coincidente en los datos maestros.
 * **Símbolo pequeño junto al nombre de una columna en la tabla de IA:** indica cómo ha asignado la IA la columna. Solo lo ves si tienes acceso a los análisis.
 * **Entrenamiento aplicado** o **Ningún entrenamiento aplicado** debajo de la tabla de IA: indica si la última ejecución usó un entrenamiento guardado.
@@ -164,9 +162,9 @@ Pasa el cursor sobre un icono para leer su nombre. Algunas herramientas dependen
 
 ## Más opciones y ajustes de administración
 
-En las facturas, **More options → Document Flow** abre el recorrido de procesamiento. Según permisos y configuración, el menú también puede incluir división de documentos, acceso a la plantilla de diseño y preferencias de extracción del proveedor.
+En las facturas, **More options → Document Flow** abre el recorrido de procesamiento. Según permisos y configuración, el menú también puede incluir división de documentos, acceso a la plantilla de diseño y ajustes de extracción para el layout de este documento.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** y **AI Model** son ajustes de extracción del proveedor, no correcciones normales de campos. Solo los administradores autorizados pueden modificarlos. Sigue la confirmación de reinicio cuando sea necesario volver a procesar el documento. Una plantilla de diseño configura el formulario de validación; no modifica el diseño impreso de la factura. Consulta [Modelo IA por proveedor](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** y **AI Model** son ajustes de extracción para el layout que DocBits ha reconocido en este documento, no correcciones normales de campos. Solo los administradores autorizados pueden modificarlos. Sigue la confirmación de reinicio cuando sea necesario volver a procesar el documento. Una plantilla de diseño configura el formulario de validación; no modifica el diseño impreso de la factura. Consulta [Modelo IA por proveedor](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Si no puedes editar o continuar
 

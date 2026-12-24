@@ -62,11 +62,11 @@ DocBits MCP 将一百多个工具分为以下类别（具体数量会随着每�
 | `validate_document` | 运行字段验证规则 | 写入 | `doc_id`\* |
 | `approve_document` | 审批已验证的文档 | 写入 | `doc_id`\*, `notes` |
 | `validate_and_export` | 验证文档，然后导出到 ERP | 写入 | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | 发送前预览导出载荷 | 读取 | `doc_id`\* |
+| `get_export_preview` | 导出前抬头字段和已匹配行的摘要；并非发送到 ERP 的文件 | 读取 | `doc_id`\* |
 
 ### 表格提取
 
-验证屏幕和表格列设置中针对行项目表格的所有功能。配置工具会更改组织的文档类型；提取和更正工具针对单份文档操作；规则工具则保存 DocBits 为某个供应商学习到的内容。
+验证屏幕和表格列设置中针对行项目表格的所有功能。配置工具会更改组织的文档类型；提取和更正工具针对单份文档操作；规则工具则保存 DocBits 为已识别版式学习到的内容。
 
 #### 配置
 
@@ -103,9 +103,9 @@ DocBits MCP 将一百多个工具分为以下类别（具体数量会随着每�
 | 工具 | 描述 | 作用 | 主要参数 |
 | --- | --- | --- | --- |
 | `list_table_rules` | 适用于某份文档的所有已保存表格规则 | 读取 | `doc_id`\* |
-| `save_table_rules` | 为供应商版式保存来自 `extract_table_nonai` 的坐标规则 | 写入 | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | 为已识别的版式保存来自 `extract_table_nonai` 的坐标规则 | 写入 | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | 将最终更正后的表格保存为规则，使该版式的下一份文档以相同方式提取 | 写入 | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | 删除供应商已保存的规则；下一份文档将回退到 AI | 写入 | `doc_id`\* |
+| `delete_table_training_rules` | 删除该文档版式的已保存规则；下一份采用此版式的文档将回退到 AI | 写入 | `doc_id`\* |
 
 #### 报告
 

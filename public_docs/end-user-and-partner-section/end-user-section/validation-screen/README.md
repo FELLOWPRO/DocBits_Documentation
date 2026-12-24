@@ -90,8 +90,6 @@ Un champ en lecture seule ne propose pas la commande de recherche. La lecture se
 
 Le tableau de l’écran de validation affiche les lignes que DocBits a lues dans le document. Comparez lignes, descriptions, quantités, prix et montants avec l’original.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-fr.png" alt="Zone du tableau avec les onglets TABLEAU EXTRAIT IA et TABLEAU EXTRAIT, un onglet de commande et quatre lignes"><figcaption><p>La zone du tableau : les onglets en haut, puis les en-têtes de colonne et une ligne par poste.</p></figcaption></figure>
-
 ### Onglets au-dessus du tableau
 
 * **TABLEAU EXTRAIT IA :** le tableau que l’IA a lu. Cet onglet s’ouvre en premier lorsque le document possède un tableau IA. S’il est grisé avec l’info-bulle *IA de Table Désactivée : Une table personnalisée est en cours d'utilisation.*, ce document n’a pas de tableau IA : soit des règles enregistrées ont produit le tableau, soit l’IA n’en a renvoyé aucun.

@@ -13,8 +13,6 @@ Quatre boutons sous le tableau expliquent l'extraction.
 * **pipeline de traitement** liste les étapes de traitement du document et l'endroit où il s'est arrêté.
 * **Conseils en IA** demande à Nexus comment l'extraction peut s'améliorer et liste des recommandations concrètes, par exemple *Enable structured output* ou *Add an instruction tag*. Ce ne sont que des conseils ; c'est vous qui décidez.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-fr.png" alt="Boîte de dialogue Expliquer l'extraction en quatre étapes"><figcaption><p>Expliquer l'extraction : quatre étapes, du document au résultat.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-fr.png" alt="Boîte de dialogue Conseils en IA avec deux recommandations"><figcaption><p>Conseils en IA propose les prochaines étapes.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-fr.png" alt="Boîte de dialogue pipeline de traitement"><figcaption><p>Le pipeline de traitement montre où un document s'est arrêté, ici à la validation des champs.</p></figcaption></figure>

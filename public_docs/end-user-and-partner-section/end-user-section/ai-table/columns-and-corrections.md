@@ -11,13 +11,9 @@ Utilisez cette option lorsqu'une valeur se trouve dans la mauvaise colonne, par 
 1. Cliquez sur le **nom de la colonne** dans l'en-tête.
 2. Choisissez la colonne de tableau configurée à laquelle les valeurs appartiennent réellement.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-fr.png" alt="La liste des noms de colonnes ouverte au-dessus de l'en-tête du tableau"><figcaption><p>Cliquez sur le nom de la colonne et choisissez la colonne qu'elle doit être. La liste affiche toutes les colonnes de tableau configurées.</p></figcaption></figure>
-
 DocBits reformate aussitôt le tableau, pour ce document uniquement. Si la colonne choisie est déjà utilisée par une autre colonne, une boîte de dialogue *Remapper "…" ?* avertit que l'autre colonne ne sera plus mappée. Confirmez pour continuer ; l'autre colonne affiche alors l'icône d'erreur *Sélectionnez une colonne à mapper dans la liste déroulante.* afin que vous puissiez aussi lui choisir une colonne.
 
 ### Le menu trois points
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-fr.png" alt="Menu trois points avec Supprimer la colonne et Extract From"><figcaption><p>Le menu trois points d'une colonne.</p></figcaption></figure>
 
 | Entrée | Ce qu'elle fait |
 | --- | --- |

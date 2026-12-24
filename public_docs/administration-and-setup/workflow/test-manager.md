@@ -4,7 +4,7 @@ El **Gestión de pruebas** te permite guardar **escenarios de prueba** reutiliza
 
 Ábrelo desde **Panel de flujos de trabajo → Lista de pruebas**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Lista del Test Manager con escenarios de prueba, estado y Run All Tests"><figcaption><p>La Test Manager List: cada escenario guardado muestra un resultado de aprobado/fallido.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Lista del Test Manager con escenarios de prueba, estado y Run All Tests"><figcaption><p>La Test Manager List: cada escenario guardado muestra un resultado de aprobado/fallido.</p></figcaption></figure>
 
 ## Qué es un escenario de prueba
 

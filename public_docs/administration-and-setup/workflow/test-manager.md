@@ -4,7 +4,7 @@ O **Gestão de testes** permite-lhe guardar **cenários de teste** reutilizávei
 
 Abra-o a partir de **Painel de fluxos → Lista de testes**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Test Manager List com cenários de teste, estado e Run All Tests"><figcaption><p>A Test Manager List — cada cenário guardado mostra um resultado de aprovação/reprovação.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Test Manager List com cenários de teste, estado e Run All Tests"><figcaption><p>A Test Manager List — cada cenário guardado mostra um resultado de aprovação/reprovação.</p></figcaption></figure>
 
 ## O que é um cenário de teste
 

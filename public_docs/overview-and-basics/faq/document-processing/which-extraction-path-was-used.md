@@ -12,7 +12,7 @@ Abre el documento y mira las pestañas encima de la tabla de líneas de detalle:
 | Filas en la pestaña **Tabla extraída por IA** (*AI Extracted table*), campo *Etiquetas* debajo | Ruta de IA. Ninguna regla guardada coincidió; la extracción de tablas por IA generó las filas, usando el nivel de IA de la organización o el nivel establecido para este proveedor en *More Settings* → *Modelo de IA basado en proveedor*. |
 | La pestaña **TABLA AI EXTRAÍDA** aparece atenuada, tooltip *IA de Tabla Desactivada: Se está utilizando una tabla entrenada personalizada.* | Este documento no tiene tabla de IA. O bien las reglas guardadas generaron la tabla, o bien la IA no devolvió ninguna. El tooltip es el mismo en ambos casos; comprueba las filas de la otra pestaña. |
 | Ninguna pestaña de tabla | Ambos ajustes de tabla están desactivados para la organización; nada extrajo la tabla. |
-| *No line items yet* | La ruta se ejecutó pero no encontró filas (sin texto legible, sin tabla en la página, o las reglas no coincidieron con este diseño). |
+| *No se encuentran líneas de pedido* | La ruta se ejecutó pero no encontró filas (sin texto legible, sin tabla en la página, o las reglas no coincidieron con este diseño). |
 
 Los campos de cabecera llevan su propio icono de origen junto al valor. El texto aparece al pasar el ratón por encima. Describe el campo de cabecera, no la tabla.
 

@@ -184,11 +184,11 @@ Para ver la estructura del mapeo, la configuración y la verificación, consulta
 
 ## Videotutorial: Configurar y probar una exportación de ERP
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/es.mp4" %}
 Configurar y probar una exportación de ERP
 {% endembed %}
 
-[Ver con subtítulos y navegación por capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
+[Ver con subtítulos y navegación por capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/es.html)
 
 El vídeo utiliza una configuración de prueba específica con facturas sintéticas y un receptor de pruebas que no realiza ninguna contabilización en un ERP de producción. Algunas etiquetas nativas del producto pueden permanecer en otro idioma; se conservan los identificadores técnicos de los campos.
 

@@ -54,7 +54,7 @@ Para aceder aos registos do Workflow:
    * <mark style="color:red;">**Note**</mark>: O recurso Workflow tem de estar ativado para aceder a esta opção.
 4.  Um **side panel** abre-se a mostrar um resumo dos Workflows executados.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Painel lateral dos registos do fluxo de trabalho com contadores resumidos e uma tabela de fluxos de trabalho executados com ícones de resultado" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_panel.png" alt="Registos do fluxo de trabalho de uma fatura de exemplo com contadores resumidos e uma tabela de fluxos de trabalho executados com ícones de resultado" width="563"><figcaption></figcaption></figure></div>
 
 ## **Abrir um registo como página própria**
 
@@ -91,7 +91,7 @@ Cada linha da tabela representa uma execução de Workflow e inclui:
 
 Clicar na **seta** à esquerda de cada linha expande a **vista de detalhe do Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-pt.png" alt="Linha de registo de Workflow expandida com o cartão Quando… com uma marca de verificação, um cartão Então… a cinzento que não foi executado e os registos de cartões" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_detail.png" alt="Linha de registo de Workflow expandida com o cartão Quando… com uma marca de verificação, um cartão Então… a cinzento que não foi executado e os registos de cartões" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vista de Detalhe do Workflow**
 

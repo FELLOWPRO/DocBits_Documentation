@@ -159,7 +159,7 @@ Abra o **Painel de fluxos → Lista de fluxos** e clique em **Novo fluxo de trab
 
 ## O modelo When / And / Then
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Tela do Standard Workflow com cartões When, And e Then"><figcaption><p>A tela do Standard Workflow. Este exemplo é acionado por faturas numa sub-organização e atribui-as a um utilizador.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_routing.png" alt="Tela do Standard Workflow com cartões When, And e Then"><figcaption><p>A tela do Standard Workflow. Este exemplo é acionado por faturas numa sub-organização e atribui-as a um utilizador.</p></figcaption></figure>
 
 - **Quando** — o gatilho que inicia o fluxo de trabalho (por exemplo, *o tipo de documento é Fatura*).
 - **E** — condições adicionais que também têm de ser verdadeiras (por exemplo, *o documento faz parte de uma sub-organização*). Deixe vazio para executar em todas as correspondências do cartão When.

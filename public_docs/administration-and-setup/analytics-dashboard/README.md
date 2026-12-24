@@ -80,10 +80,10 @@ Wählen Sie bestimmte Schritte aus, um Ihre Analyse zu fokussieren. Das Ein- und
 
 Vergleichen Sie die Leistung über:
 
-* **Sub-Organization** – verschiedene Geschäftsbereiche oder Mandanten
-* **Document Type** – Rechnungen, Bestellungen, Lieferscheine usw.
-* **Supplier** – um zu identifizieren, welche Lieferanten die längsten Verarbeitungszeiten verursachen
-* **Group** – um die Leistung über zugewiesene Benutzergruppen zu vergleichen (verfügbar für die Flow-Typen **Status** und **User Interaction**)
+* **Sub-Organizations** – verschiedene Geschäftsbereiche oder Mandanten
+* **Document Types** – Rechnungen, Bestellaufträge, Lieferscheine usw.
+* **Suppliers** – um zu identifizieren, welche Lieferanten die längsten Verarbeitungszeiten verursachen
+* **Groups** – um die Leistung über zugewiesene Benutzergruppen zu vergleichen (verfügbar für die Flow-Typen **Status** und **User Interaction**)
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_filter_dimensions-de.png" alt="Analysefilter für Flow Steps, Sub-Organization, Document Type und Supplier."><figcaption><p>Analysefilter für Flow Steps, Sub-Organization, Document Type und Supplier.</p></figcaption></figure>
 

@@ -30,40 +30,42 @@ Default rule   ──► built-in, immutable via MCP
 
 ## Przegląd narzędzi
 
+**Działanie** pokazuje, czy narzędzie tylko odczytuje dane (*Odczyt*), czy może coś zmienić (*Zapis*). Narzędzia zapisujące zmieniają dokumenty, ustawienia lub reguły organizacji albo uruchamiają przetwarzanie. **Główne parametry** zawiera najważniejsze parametry; `*` oznacza parametr wymagany.
+
 ### Sprawdzanie (tylko do odczytu)
 
-| Narzędzie | Opis |
-|------|-------------|
-| `test_electronic_document` | Próbne uruchomienie pełnego potoku eDoc — klasyfikacja, ekstrakcja, podgląd — bez zapisu |
-| `list_electronic_document_types` | Wyświetla wszystkie obsługiwane typy eDoc wraz ze statusem konfiguracji |
-| `get_extraction_rules` | Pokazuje reguły XPath używane do wyodrębniania pól dla danego typu dokumentu |
-| `get_extracted_fields` | Pobiera pola nagłówka wyodrębnione z przetworzonego dokumentu |
-| `get_extracted_tables` | Pobiera pozycje wyodrębnione z przetworzonego dokumentu |
-| `get_preview_pdf` | Pobiera podgląd PDF wyrenderowany przez XSLT dla dokumentu |
-| `get_preview_image` | Pobiera wyrenderowany obraz strony przetworzonego dokumentu |
-| `extract_edoc_table` | Wyodrębnia przekazany plik XML/EDI i zwraca pola jako płaską tabelę wraz z regułą, która wytworzyła każde z nich |
-| `compare_edoc_extraction` | Porównuje ekstrakcję domyślną i Twoją niestandardową (oraz opcjonalnie regułę kandydującą) na jednym dokumencie |
+| Narzędzie | Opis | Działanie | Główne parametry |
+| --- | --- | --- | --- |
+| `test_electronic_document` | Próbne uruchomienie pełnego potoku eDoc — klasyfikacja, ekstrakcja, podgląd — bez zapisu | Odczyt | `file_content_base64`, `file_name`, `doc_type` |
+| `list_electronic_document_types` | Wyświetla wszystkie obsługiwane typy eDoc wraz ze statusem konfiguracji | Odczyt | – |
+| `get_extraction_rules` | Pokazuje reguły XPath używane do wyodrębniania pól dla danego typu dokumentu | Odczyt | `electronic_document_type`\*, `doc_type_key` |
+| `get_extracted_fields` | Pobiera pola nagłówka wyodrębnione z przetworzonego dokumentu | Odczyt | `doc_id`\* |
+| `get_extracted_tables` | Pobiera pozycje wyodrębnione z przetworzonego dokumentu | Odczyt | `doc_id`\*, `table_name` |
+| `get_preview_pdf` | Pobiera podgląd PDF wyrenderowany przez XSLT dla dokumentu | Odczyt | `doc_id`\* |
+| `get_preview_image` | Pobiera wyrenderowany obraz strony przetworzonego dokumentu | Odczyt | `doc_id`\*, `page` |
+| `extract_edoc_table` | Wyodrębnia przekazany plik XML/EDI i zwraca pola jako płaską tabelę wraz z regułą, która wytworzyła każde z nich | Odczyt | `file_content_base64`\*, `file_name`, `doc_type` |
+| `compare_edoc_extraction` | Porównuje ekstrakcję domyślną i Twoją niestandardową (oraz opcjonalnie regułę kandydującą) na jednym dokumencie | Odczyt | `electronic_document_type`\*, `doc_id`\*, `candidate_value`, `doc_type_key` |
 
 ### Dostosowywanie (w zakresie organizacji, organizacja domyślna zablokowana)
 
-| Narzędzie | Opis |
-|------|-------------|
-| `list_edoc_custom_attributes` | Wyświetla niestandardowe nadpisania Twojej organizacji w porównaniu z wbudowanymi wartościami domyślnymi dla typu dokumentu |
-| `create_edoc_custom_attribute` | Tworzy nową regułę niestandardową (EXTRACTION_PATHS, TRANSFORMATION lub PREVIEW) |
-| `update_edoc_custom_attribute` | Dodaje nową wersję reguły niestandardowej, opcjonalnie od razu ją aktywując |
-| `delete_edoc_custom_attribute` | Usuwa regułę niestandardową — system automatycznie wraca do wartości domyślnej |
-| `preview_edoc_custom_xslt` | Próbne uruchomienie transformacji XSLT na dokumencie XML przed aktywacją |
-| `get_edoc_attribute_source` | Pobiera edytowalne źródło atrybutu (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION), aby go zmienić |
-| `list_edoc_attribute_versions` | Historia wersji atrybutu niestandardowego: wersje robocze i aktywna wersja |
-| `activate_edoc_attribute_version` | Aktywuje konkretną wersję lub wersję roboczą (w ten sposób wykonujesz wycofanie) |
-| `delete_edoc_attribute_draft` | Usuwa wersję roboczą, która nigdy nie została aktywowana |
+| Narzędzie | Opis | Działanie | Główne parametry |
+| --- | --- | --- | --- |
+| `list_edoc_custom_attributes` | Wyświetla niestandardowe nadpisania Twojej organizacji w porównaniu z wbudowanymi wartościami domyślnymi dla typu dokumentu | Odczyt | `electronic_document_type`\*, `doc_type_key` |
+| `create_edoc_custom_attribute` | Tworzy nową regułę niestandardową (EXTRACTION_PATHS, TRANSFORMATION lub PREVIEW) | Zapis | `electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
+| `update_edoc_custom_attribute` | Dodaje nową wersję reguły niestandardowej, opcjonalnie od razu ją aktywując | Zapis | `attribute_id`\*, `new_value`\*, `activate` |
+| `delete_edoc_custom_attribute` | Usuwa regułę niestandardową — system automatycznie wraca do wartości domyślnej | Zapis | `attribute_id`\* |
+| `preview_edoc_custom_xslt` | Próbne uruchomienie transformacji XSLT na dokumencie XML przed aktywacją | Odczyt | `attribute_id`\*, `candidate_value`\*, `doc_id`\* |
+| `get_edoc_attribute_source` | Pobiera edytowalne źródło atrybutu (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION), aby go zmienić | Odczyt | `electronic_document_type`\*, `attribute_name`\*, `doc_type_key`, `source` |
+| `list_edoc_attribute_versions` | Historia wersji atrybutu niestandardowego: wersje robocze i aktywna wersja | Odczyt | `attribute_id`\*, `include_values` |
+| `activate_edoc_attribute_version` | Aktywuje konkretną wersję lub wersję roboczą (w ten sposób wykonujesz wycofanie) | Zapis | `attribute_id`\*, `draft_id`\* |
+| `delete_edoc_attribute_draft` | Usuwa wersję roboczą, która nigdy nie została aktywowana | Zapis | `attribute_id`\*, `draft_id`\* |
 
 ### Weryfikacja
 
-| Narzędzie | Opis |
-|------|-------------|
-| `verify_electronic_documents` | Przesyła próbki i weryfikuje klasyfikację, ekstrakcję i podgląd od początku do końca |
-| `validate_all_edocs` | Uruchamia wszystkie próbki eDoc w potoku próbnym i zgłasza problemy |
+| Narzędzie | Opis | Działanie | Główne parametry |
+| --- | --- | --- | --- |
+| `verify_electronic_documents` | Przesyła próbki i weryfikuje klasyfikację, ekstrakcję i podgląd od początku do końca | Zapis | `limit`, `fixture_filter`, `pdf_only` |
+| `validate_all_edocs` | Uruchamia wszystkie próbki eDoc w potoku próbnym i zgłasza problemy | Odczyt | `fixture_filter`, `limit` |
 
 ## Typy atrybutów
 

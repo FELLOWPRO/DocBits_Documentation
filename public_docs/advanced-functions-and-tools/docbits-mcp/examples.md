@@ -108,17 +108,11 @@ Używa `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_t
 
 Używa `list_electronic_document_types` oraz `test_electronic_document`, a następnie `verify_electronic_documents`, aby potwierdzić wyodrębnione pola.
 
-## Dane podstawowe i wzbogacanie danych dostawców
-
-> *"Dodaj nowego dostawcę (nazwa, VAT, IBAN) do danych podstawowych, a potem ponownie uruchom Lookup dostawcy dla dokumentu 84500."*
-
-Używa `upsert_vendor_master_data` oraz `trigger_supplier_lookup`.
-
 ## Zmiany konfiguracji
 
 > *"Włącz ekstrakcję kodów QR dla naszej organizacji i potwierdź, że preferencja jest ustawiona."*
 
-Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz `get_preference` do potwierdzenia.
+Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz `get_preference` do potwierdzenia. Klucze ekstrakcji dokumentów są wymienione w sekcji [Klucze preferencji](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"Wyświetl nasze typy dokumentów i pokaż ustawienia pól dla 'Invoice'."*
 

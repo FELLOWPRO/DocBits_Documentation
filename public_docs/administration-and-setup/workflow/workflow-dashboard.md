@@ -2,7 +2,7 @@
 
 **Panel przepływu pracy** to strona główna obszaru przepływów pracy. Pokazuje, jak działają Twoje przepływy pracy — łączne liczby uruchomień, wskaźniki sukcesu i niepowodzeń, wykres uruchomień w czasie oraz ostatnią aktywność — i daje dostęp do listy przepływów pracy, menedżera testów oraz Card SDK.
 
-<figure><img src="../../.gitbook/assets/workflow_dashboard.png" alt="Workflow Dashboard z łącznymi liczbami uruchomień, wskaźnikami sukcesu i niepowodzeń, wykresem uruchomień i ostatnią aktywnością"><figcaption><p>Workflow Dashboard — łączne liczby uruchomień, wskaźniki sukcesu/niepowodzeń i ostatnia aktywność dla każdego przepływu pracy.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_dashboard.png" alt="Workflow Dashboard z łącznymi liczbami uruchomień, wskaźnikami sukcesu i niepowodzeń, wykresem uruchomień i ostatnią aktywnością"><figcaption><p>Workflow Dashboard — łączne liczby uruchomień, wskaźniki sukcesu/niepowodzeń i ostatnia aktywność dla każdego przepływu pracy.</p></figcaption></figure>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-list/v1/pl.mp4" %}
 

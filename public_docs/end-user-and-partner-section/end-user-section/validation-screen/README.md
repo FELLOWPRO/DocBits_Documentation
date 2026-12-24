@@ -90,8 +90,6 @@ Um campo só de leitura não oferece o controlo de pesquisa. O modo só de leitu
 
 A tabela no ecrã de validação mostra as linhas que o DocBits leu do documento. Compare linhas, descrições, quantidades, preços e montantes com o original.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-pt.png" alt="Área da tabela com os separadores Tabela extraída de IA e Tabela extraída, um separador de encomenda e quatro linhas"><figcaption><p>A área da tabela: em cima os separadores, por baixo os cabeçalhos das colunas e uma linha por item.</p></figcaption></figure>
-
 ### Separadores por cima da tabela
 
 * **Tabela extraída de IA:** a tabela que a IA leu. Abre em primeiro lugar quando o documento tem uma tabela de IA. Se o separador estiver esbatido com a dica *Tabela AI desativada: uma tabela personalizada está em uso.*, este documento não tem tabela de IA: ou as regras guardadas produziram a tabela, ou a IA não devolveu nenhuma.

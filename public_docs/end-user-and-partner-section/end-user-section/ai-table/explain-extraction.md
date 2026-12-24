@@ -13,8 +13,6 @@ Quatro botões abaixo da tabela explicam a extração.
 * **Pipeline de processamento** lista as etapas de processamento do documento e onde ele parou.
 * **conselhos de IA** pergunta ao Nexus como a extração pode melhorar e lista recomendações concretas, por exemplo *Enable structured output* ou *Add an instruction tag → Net Amount*. É apenas um conselho; a decisão é sua.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-pt.png" alt="Caixa de diálogo Explique a extração. com quatro etapas"><figcaption><p>Explique a extração.: quatro etapas, do documento ao resultado.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-pt.png" alt="Caixa de diálogo conselhos de IA com recomendações"><figcaption><p>Os conselhos de IA propõem os próximos passos.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-pt.png" alt="Caixa de diálogo Pipeline de processamento"><figcaption><p>O pipeline de processamento mostra onde um documento parou, aqui na etapa Field Validation.</p></figcaption></figure>

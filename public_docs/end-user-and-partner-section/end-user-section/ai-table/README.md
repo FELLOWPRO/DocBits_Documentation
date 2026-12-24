@@ -23,8 +23,6 @@ Qual nível de IA lê a tabela (Fast, Full, Nexus) é definido por organização
 
 ## A tabela de IA em resumo
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-pt.png" alt="Tabela extraída por IA com os seus cabeçalhos de coluna e quatro linhas"><figcaption><p>As duas abas, a tabela AI Extracted e os seus cabeçalhos de coluna.</p></figcaption></figure>
-
 * **Abas.** _AI Extracted table_ é o que a IA leu. _Extracted table_ é a tabela clássica, vinda de regras treinadas. A aba de IA abre por padrão quando o documento tem uma tabela de IA.
 * **Cabeçalho da coluna.** Cada coluna mostra o seu nome, um pequeno símbolo de **origem** (passe o mouse sobre ele: _AI · mapping_, _AI · synonym_ e assim por diante indicam como a IA correspondeu a coluna), um menu de **três pontos** e, para uma coluna mapeada, um **botão de nome** em que você pode clicar para mudar qual coluna é.
 * **Botões de linha.** O **x** no início de uma linha remove essa linha. Clique com o botão direito em uma linha para _Select as additional cost_ / _Remove as additional cost_.

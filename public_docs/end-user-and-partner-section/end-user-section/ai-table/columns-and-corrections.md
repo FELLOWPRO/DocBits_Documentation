@@ -11,13 +11,9 @@ Use esta opção quando um valor está na coluna errada, por exemplo, o valor l�
 1. Clique no **nome da coluna** no cabeçalho.
 2. Escolha a coluna da tabela configurada à qual os valores realmente pertencem.
 
-<figure><img src="../../../.gitbook/assets/ai-table-map-column-pt.png" alt="A lista de nomes de colunas aberta acima do cabeçalho da tabela"><figcaption><p>Clique no nome da coluna e escolha qual coluna ela deve ser. A lista mostra todas as colunas de tabela configuradas.</p></figcaption></figure>
-
 O DocBits reformata a tabela imediatamente, somente para este documento. Se a coluna escolhida já for usada por outra coluna, uma caixa de diálogo *Remapear "…"?* avisa que a outra coluna ficará sem mapeamento. Confirme para continuar; a outra coluna passa então a mostrar o ícone de erro *Selecione uma coluna para mapear no menu suspenso*, para que você também escolha uma coluna para ela.
 
 ### O menu de três pontos
-
-<figure><img src="../../../.gitbook/assets/ai-table-column-menu-pt.png" alt="Menu de três pontos com Excluir coluna e Extract From"><figcaption><p>O menu de três pontos de uma coluna.</p></figcaption></figure>
 
 | Entrada | O que faz |
 | --- | --- |

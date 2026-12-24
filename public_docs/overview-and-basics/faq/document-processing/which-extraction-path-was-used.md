@@ -12,7 +12,7 @@ Open the document and look at the tabs above the line-item table:
 | Rows in the **AI Extracted table** tab, *Tags* field below | AI path. No saved rules matched; the AI table extraction produced the rows, using the organization's AI tier or the tier set for this supplier under *More settings* → *Supplier-Based AI Model*. |
 | The **AI Extracted table** tab is greyed out, tooltip *Table AI Deactivated: A custom-trained table is in use.* | This document has no AI table. Either saved rules produced the table, or the AI returned none. The tooltip is the same in both cases; check the rows in the other tab. |
 | No table tabs at all | Both table settings are off for the organization, nothing extracted the table. |
-| *No line items yet* | The path ran but found no rows (no readable text, no table on the page, or the rules did not match this layout). |
+| *No Line items found* | The path ran but found no rows (no readable text, no table on the page, or the rules did not match this layout). |
 
 Header fields carry their own source icon next to the value. The text appears when you hover over the icon. It describes the header field, not the table.
 

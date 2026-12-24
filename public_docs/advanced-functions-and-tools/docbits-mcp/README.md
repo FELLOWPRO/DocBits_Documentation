@@ -186,7 +186,7 @@ Den ganzen Ablauf, vom Finden eines Problems bis zur Prüfung einer angewendeten
 | `check_api_health`<br>`check_celery_health` | Service-Health | Lesen<br>Lesen | –<br>– |
 | `get_current_user`<br>`get_api_info` | Identität und API-Metadaten | Lesen<br>Lesen | –<br>– |
 
-Die Schlüssel für die Dokumentextraktion stehen unter [Preference-Schlüssel](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Die Schlüssel für die Dokumentextraktion stehen unter [Preference-Schlüssel](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-schlussel).
 
 ## Nächste Schritte
 

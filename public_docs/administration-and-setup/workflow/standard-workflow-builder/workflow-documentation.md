@@ -24,7 +24,7 @@ Y: **El tipo de documento es:** Factura
 
 Then: **Assign document to:** Revisor de facturas
 
-![](<../../../.gitbook/assets/3 (1).png>)
+![Fila de documento de una factura de ejemplo con estado «Ready for validation», asignada a un usuario de prueba](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Prueba 2: Tarjeta Lógica**
 
@@ -34,7 +34,7 @@ Y: **El tipo de documento es:** Albarán
 
 Then: **Assign document to:** Revisor de albaranes
 
-![](<../../../.gitbook/assets/4 (1).png>)
+![Fila de documento de un albarán de ejemplo con estado «Ready for validation», asignada a un usuario de prueba](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Prueba 3: Tarjeta Lógica**
 
@@ -44,7 +44,7 @@ Then: **Assign document to:** Revisor de albaranes
 
 **Then:** **Assign document to:** Revisor de pedidos
 
-![](<../../../.gitbook/assets/5 (1).png>)
+![Fila de documento de una confirmación de pedido de ejemplo con estado «Ready for validation», asignada a un usuario de prueba](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 También es posible, si el documento no está asignado a una sola persona, asignarlo a un empleado concreto desde el principio.
 
@@ -62,7 +62,7 @@ Para tener una visión más sencilla de lo que debe ocurrir con un documento, pu
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-es.png" alt="Borrador de flujo para cambiar el estado de un documento."><figcaption><p>Borrador de flujo para cambiar el estado de un documento.</p></figcaption></figure>
 
-![](<../../../.gitbook/assets/8 (1).png>)
+![Fila de documento de un albarán de ejemplo con estado «Pending Approval», asignada a un usuario de prueba](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Prueba 5: Tarjeta Lógica**
 
@@ -74,7 +74,7 @@ Luego: **Cambiar estado a:** Pendiente de segunda aprobación
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Estado de aprobación de factura del Test 5 del flujo de trabajo"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/10 (1).png>)
+![Fila de documento de una factura de ejemplo con estado «Pending second approval», asignada a un usuario de prueba](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 Si una factura u otro documento supera un determinado importe total que requiere revisión y aprobación previas, estos documentos pueden asignarse de inmediato a la persona adecuada.
 
@@ -90,7 +90,7 @@ Then: **Assign document to:** Responsable de aprobación
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Asignación por importe total del Test 6 del flujo de trabajo"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/13 (1).png>)
+![Lista de documentos: una factura de ejemplo con estado «Ready for validation», asignada a un usuario de prueba, encima de una segunda factura con estado «Pending Approval»](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 También es posible introducir el estado en el flujo de trabajo, de modo que la persona asignada pueda ver de inmediato en qué estado se encuentra el documento y qué debe ocurrir a continuación con él.
 
@@ -106,7 +106,7 @@ También es posible introducir el estado en el flujo de trabajo, de modo que la 
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-es.png" alt="Acción de cambio de estado en un flujo sin guardar."><figcaption><p>Acción de cambio de estado en un flujo sin guardar.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Fila de documento de una factura de ejemplo con estado «Pending Approval», asignada a un usuario de prueba"><figcaption></figcaption></figure>
 
 Por ejemplo, si a un documento le falta información concreta o importante, pero esta es relevante y debe incluirse para su procesamiento posterior, puede configurar el flujo de trabajo de modo que estos documentos se reenvíen de inmediato al comprador y a un sustituto (suplente).
 

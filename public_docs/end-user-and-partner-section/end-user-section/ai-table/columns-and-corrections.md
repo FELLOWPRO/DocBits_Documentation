@@ -35,7 +35,7 @@ O DocBits reformata a tabela imediatamente, somente para este documento. Se a co
 | **Ir para a visualização de extração da tabela** | Abre o treinamento clássico de tabela. Se o documento tiver uma tabela de IA, o DocBits avisa: *A tabela já foi extraída pela IA. Deseja treinar manualmente? No futuro, a tabela da IA não será extraída para este fornecedor.* |
 | **Adicionar colunas mapeadas vazias** | Abre **Configurações de colunas** para adicionar colunas configuradas que a IA não preencheu, para que você digite os valores manualmente. |
 | **Mostrar colunas não mapeadas** / **Ocultar colunas não mapeadas** | Mostra ou oculta as colunas que a IA retornou e que não estão mapeadas para uma coluna configurada. Por padrão, elas ficam ocultas. Isso só altera a exibição deste documento. |
-| **Extração de tabela de blocos para este fornecedor** | Desativa a extração de tabela para o fornecedor. |
+| **Extração de tabela de blocos para este fornecedor** | Desativa a extração de tabela para este layout, não para o nome do fornecedor. O bloqueio vale para todos os documentos do mesmo tipo de documento da sua organização que o DocBits atribui a este layout, incluindo os de outros fornecedores. |
 | **Excluir tabela** | Limpa a tabela no editor. |
 | **Adicionar nova coluna de tabela** | Adiciona uma coluna personalizada. Somente administradores. |
 | **Adicionar nova linha de tabela** | Adiciona uma linha vazia. |

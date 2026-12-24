@@ -155,7 +155,7 @@ Esta configuração é explicada em detalhe [aqui](ai-model.md).
 O processamento da tabela depende das regras guardadas e das configurações no contexto do fornecedor ou do modelo em causa:
 
 * **Regras guardadas** (treino de tabelas): posição da tabela e mapeamento das suas colunas no layout desse fornecedor.
-* **Etiquetas e regras de formatação da tabela de IA**: indicações que o utilizador guardou para a tabela de IA desse fornecedor.
+* **Etiquetas e regras de formatação da tabela de IA**: indicações que o utilizador guardou para a tabela de IA desse layout.
 * **Modelo de IA específico do modelo:** A seleção feita no ecrã de validação é guardada por organização e modelo de extração atual. Não altera automaticamente todos os modelos do mesmo fornecedor. Sem uma substituição, usa-se a configuração aplicável da organização.
 
 Assim, o fornecedor A com regras guardadas mostra uma tabela determinística no separador *Extracted table* do ecrã de validação, enquanto o fornecedor B sem regras recebe a *AI Extracted table*. Para que o fornecedor B se comporte como o A, treine a tabela de B uma vez. Para repor um fornecedor, elimine as suas regras no ecrã de validação ou reponha os seus dados de treino na tabela do AI Model. Isto pressupõe que o DocBits atribui A e B a layouts diferentes: se ambos partilharem um layout, partilham também as regras guardadas, e eliminá-las afeta os dois.

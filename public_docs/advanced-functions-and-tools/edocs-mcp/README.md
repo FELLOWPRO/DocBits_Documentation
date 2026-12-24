@@ -30,40 +30,42 @@ Default rule   ──► built-in, immutable via MCP
 
 ## Tools-Übersicht
 
+**Wirkung** zeigt, ob ein Tool nur Daten liest (*Lesen*) oder etwas ändern kann (*Schreiben*). Schreibende Tools ändern Dokumente, Einstellungen oder Regeln Ihrer Organisation oder starten eine Verarbeitung. **Wichtige Parameter** nennt die wichtigsten Parameter; `*` kennzeichnet einen Pflichtparameter.
+
 ### Einsicht (schreibgeschützt)
 
-| Tool | Beschreibung |
-|------|-------------|
-| `test_electronic_document` | Trockenlauf der gesamten eDoc-Pipeline – Klassifizierung, Extraktion, Vorschau – ohne zu speichern |
-| `list_electronic_document_types` | Alle unterstützten eDoc-Typen mit Konfigurationsstatus auflisten |
-| `get_extraction_rules` | Die XPath-Regeln anzeigen, die zum Extrahieren der Felder eines bestimmten Dokumenttyps verwendet werden |
-| `get_extracted_fields` | Aus einem verarbeiteten Dokument extrahierte Kopffelder abrufen |
-| `get_extracted_tables` | Aus einem verarbeiteten Dokument extrahierte Positionen abrufen |
-| `get_preview_pdf` | Das per XSLT gerenderte Vorschau-PDF eines Dokuments abrufen |
-| `get_preview_image` | Ein gerendertes Seitenbild eines verarbeiteten Dokuments abrufen |
-| `extract_edoc_table` | Eine übergebene XML-/EDI-Datei extrahieren und die Felder als flache Tabelle zusammen mit der Regel zurückgeben, die jedes Feld erzeugt hat |
-| `compare_edoc_extraction` | Die Standard- und Ihre benutzerdefinierte Extraktion (und optional eine Kandidatenregel) an einem Dokument vergleichen |
+| Tool | Beschreibung | Wirkung | Wichtige Parameter |
+| --- | --- | --- | --- |
+| `test_electronic_document` | Trockenlauf der gesamten eDoc-Pipeline – Klassifizierung, Extraktion, Vorschau – ohne zu speichern | Lesen | `file_content_base64`, `file_name`, `doc_type` |
+| `list_electronic_document_types` | Alle unterstützten eDoc-Typen mit Konfigurationsstatus auflisten | Lesen | – |
+| `get_extraction_rules` | Die XPath-Regeln anzeigen, die zum Extrahieren der Felder eines bestimmten Dokumenttyps verwendet werden | Lesen | `electronic_document_type`\*, `doc_type_key` |
+| `get_extracted_fields` | Aus einem verarbeiteten Dokument extrahierte Kopffelder abrufen | Lesen | `doc_id`\* |
+| `get_extracted_tables` | Aus einem verarbeiteten Dokument extrahierte Positionen abrufen | Lesen | `doc_id`\*, `table_name` |
+| `get_preview_pdf` | Das per XSLT gerenderte Vorschau-PDF eines Dokuments abrufen | Lesen | `doc_id`\* |
+| `get_preview_image` | Ein gerendertes Seitenbild eines verarbeiteten Dokuments abrufen | Lesen | `doc_id`\*, `page` |
+| `extract_edoc_table` | Eine übergebene XML-/EDI-Datei extrahieren und die Felder als flache Tabelle zusammen mit der Regel zurückgeben, die jedes Feld erzeugt hat | Lesen | `file_content_base64`\*, `file_name`, `doc_type` |
+| `compare_edoc_extraction` | Die Standard- und Ihre benutzerdefinierte Extraktion (und optional eine Kandidatenregel) an einem Dokument vergleichen | Lesen | `electronic_document_type`\*, `doc_id`\*, `candidate_value`, `doc_type_key` |
 
 ### Anpassung (auf die Organisation beschränkt, Standardorganisation gesperrt)
 
-| Tool | Beschreibung |
-|------|-------------|
-| `list_edoc_custom_attributes` | Die benutzerdefinierten Überschreibungen Ihrer Organisation im Vergleich zu den integrierten Standards für einen Dokumenttyp auflisten |
-| `create_edoc_custom_attribute` | Eine neue benutzerdefinierte Regel erstellen (EXTRACTION_PATHS, TRANSFORMATION oder PREVIEW) |
-| `update_edoc_custom_attribute` | Eine neue Version einer benutzerdefinierten Regel hinzufügen, optional mit sofortiger Aktivierung |
-| `delete_edoc_custom_attribute` | Eine benutzerdefinierte Regel löschen – das System fällt automatisch auf den Standard zurück |
-| `preview_edoc_custom_xslt` | Eine XSLT-Transformation vor der Aktivierung im Trockenlauf gegen ein XML-Dokument prüfen |
-| `get_edoc_attribute_source` | Den bearbeitbaren Quelltext eines Attributs (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) abrufen, um ihn zu ändern |
-| `list_edoc_attribute_versions` | Versionsverlauf eines benutzerdefinierten Attributs: Entwürfe und die aktive Version |
-| `activate_edoc_attribute_version` | Eine bestimmte Version oder einen Entwurf aktivieren (so führen Sie einen Rollback durch) |
-| `delete_edoc_attribute_draft` | Einen Entwurf löschen, der nie aktiviert wurde |
+| Tool | Beschreibung | Wirkung | Wichtige Parameter |
+| --- | --- | --- | --- |
+| `list_edoc_custom_attributes` | Die benutzerdefinierten Überschreibungen Ihrer Organisation im Vergleich zu den integrierten Standards für einen Dokumenttyp auflisten | Lesen | `electronic_document_type`\*, `doc_type_key` |
+| `create_edoc_custom_attribute` | Eine neue benutzerdefinierte Regel erstellen (EXTRACTION_PATHS, TRANSFORMATION oder PREVIEW) | Schreiben | `electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
+| `update_edoc_custom_attribute` | Eine neue Version einer benutzerdefinierten Regel hinzufügen, optional mit sofortiger Aktivierung | Schreiben | `attribute_id`\*, `new_value`\*, `activate` |
+| `delete_edoc_custom_attribute` | Eine benutzerdefinierte Regel löschen – das System fällt automatisch auf den Standard zurück | Schreiben | `attribute_id`\* |
+| `preview_edoc_custom_xslt` | Eine XSLT-Transformation vor der Aktivierung im Trockenlauf gegen ein XML-Dokument prüfen | Lesen | `attribute_id`\*, `candidate_value`\*, `doc_id`\* |
+| `get_edoc_attribute_source` | Den bearbeitbaren Quelltext eines Attributs (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) abrufen, um ihn zu ändern | Lesen | `electronic_document_type`\*, `attribute_name`\*, `doc_type_key`, `source` |
+| `list_edoc_attribute_versions` | Versionsverlauf eines benutzerdefinierten Attributs: Entwürfe und die aktive Version | Lesen | `attribute_id`\*, `include_values` |
+| `activate_edoc_attribute_version` | Eine bestimmte Version oder einen Entwurf aktivieren (so führen Sie einen Rollback durch) | Schreiben | `attribute_id`\*, `draft_id`\* |
+| `delete_edoc_attribute_draft` | Einen Entwurf löschen, der nie aktiviert wurde | Schreiben | `attribute_id`\*, `draft_id`\* |
 
 ### Verifizierung
 
-| Tool | Beschreibung |
-|------|-------------|
-| `verify_electronic_documents` | Fixtures hochladen und Klassifizierung, Extraktion und Vorschau durchgängig verifizieren |
-| `validate_all_edocs` | Alle eDoc-Fixtures im Trockenlauf durch die Pipeline schicken und Probleme melden |
+| Tool | Beschreibung | Wirkung | Wichtige Parameter |
+| --- | --- | --- | --- |
+| `verify_electronic_documents` | Fixtures hochladen und Klassifizierung, Extraktion und Vorschau durchgängig verifizieren | Schreiben | `limit`, `fixture_filter`, `pdf_only` |
+| `validate_all_edocs` | Alle eDoc-Fixtures im Trockenlauf durch die Pipeline schicken und Probleme melden | Lesen | `fixture_filter`, `limit` |
 
 ## Attributtypen
 

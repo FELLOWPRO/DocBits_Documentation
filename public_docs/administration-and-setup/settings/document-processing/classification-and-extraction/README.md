@@ -157,6 +157,8 @@ Die Tabellenverarbeitung hängt von gespeicherten Regeln und Einstellungen im je
 
 Lieferant A mit gespeicherten Regeln zeigt daher im Tab *Extracted table* des Validierungsbildschirms eine deterministische Tabelle, während Lieferant B ohne Regeln die *AI Extracted table* erhält. Damit Lieferant B sich wie A verhält, trainieren Sie die Tabelle von B einmal. Um einen Lieferanten zurückzusetzen, löschen Sie seine Regeln im Validierungsbildschirm oder setzen Sie seine Trainingsdaten in der Tabelle AI Model zurück.
 
+<a id="preference-keys"></a>
+
 #### Preference-Schlüssel
 
 Jeder Schalter in diesem Abschnitt wird als Organisations-Preference gespeichert. Verwenden Sie den Schlüssel, wenn Sie den Wert über die API (`/preferences/set_preference`), ein Skript oder über das DocBits MCP (`get_preference` / `set_preference`) setzen.

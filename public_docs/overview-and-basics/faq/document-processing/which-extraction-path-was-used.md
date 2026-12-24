@@ -10,11 +10,21 @@
 |---|---|
 | Zeilen im Tab **Extracted table** | Regelbasierter Pfad. Der Lieferant hat eine trainierte Tabelle; die Zeilen stammen aus den gespeicherten Koordinatenregeln, und die KI war nicht beteiligt (außer bei Spalten mit *KI nutzen*). |
 | Zeilen im Tab **AI Extracted table**, Feld *Tags* darunter | KI-Pfad. Keine gespeicherten Regeln haben gepasst; die KI-Tabellenextraktion hat die Zeilen erzeugt, mit der KI-Stufe der Organisation oder der Stufe, die für diesen Lieferanten unter *More Settings* → *Lieferantenbasiertes KI-Modell* festgelegt ist. |
-| Tooltip *AI table not found* am KI-Tab | Der KI-Pfad ist gelaufen und hat für dieses Dokument nichts geliefert. |
+| Der Tab **KI Extrahierte Tabelle** ist ausgegraut, Tooltip *Tabelle AI Deaktiviert: Es wird eine benutzerdefinierte Tabelle verwendet.* | Dieses Dokument hat keine KI-Tabelle. Entweder haben gespeicherte Regeln die Tabelle erzeugt oder die KI hat keine geliefert. Der Tooltip ist in beiden Fällen gleich; prüfen Sie die Zeilen im anderen Tab. |
 | Gar keine Tabellen-Tabs | Beide Tabelleneinstellungen sind für die Organisation ausgeschaltet; nichts hat die Tabelle extrahiert. |
 | *No line items yet* (Noch keine Einzelposten) | Der Pfad ist gelaufen, hat aber keine Zeilen gefunden (kein lesbarer Text, keine Tabelle auf der Seite, oder die Regeln haben auf dieses Layout nicht gepasst). |
 
-Kopffelder tragen neben dem Wert ein eigenes Quellen-Kennzeichen: *Extracted using AI*, *Learned from validated AI extraction*, *Extracted using saved rules (FELLOW_KV2)* (Mit gespeicherten Regeln extrahiert), *Extracted from electronic document*, *Calculated from vendor master data* (Berechnet aus Kreditorenstammdaten). Diese Kennzeichen beschreiben das Kopffeld, nicht die Tabelle.
+Kopffelder tragen neben dem Wert ein eigenes Quellensymbol. Der Text erscheint, wenn Sie mit der Maus darauf zeigen. Er beschreibt das Kopffeld, nicht die Tabelle.
+
+| Text am Symbol | Woher der Wert kommt |
+|---|---|
+| *Von der KI erkannt* | Die KI hat den Wert aus dem Dokument gelesen. |
+| *Von einer trainierten Regel gefunden* | DocBits hat den Wert aus einem früheren Dokument oder einer früheren Auswahl gelernt. |
+| *Trainierte Regel* | Eine gespeicherte Extraktionsregel hat den Wert an der trainierten Position gelesen. |
+| *Aus der elektronischen Rechnung übernommen* | Der Wert stammt aus den XML- oder EDI-Daten des Dokuments und wurde nicht von der Seite gelesen. |
+| *Aus anderen Feldern berechnet* | DocBits hat den Wert berechnet. |
+| *Aus Stammdaten übernommen* | Der Wert kommt aus den Stammdaten. Ein genauerer Text kann die Stammdatentabelle nennen oder angeben, dass der Wert aus der Bestellung übernommen wurde. |
+| *Nicht hinterlegt* | Für diesen Wert wurde keine Quelle gespeichert. |
 
 ## 2. Die Konfiguration des Lieferanten prüfen
 
@@ -28,21 +38,24 @@ Mit API- oder MCP-Zugang können Sie dieselben Fragen programmatisch stellen:
 
 | Frage | Tool |
 |---|---|
+| Was hat DocBits insgesamt extrahiert? | `get_document(doc_id)`: Status und die vollständigen `extracted_data` mit Kopffeldern und Tabellen. |
 | Wurde diese Tabelle von der KI erzeugt? | `get_extracted_tables(doc_id)`: Jede Tabelle trägt `is_ai_table: true/false`. |
 | Was liefern die Regeln, was liefert die KI? | `get_table_extraction_report(doc_id, mode="nonai")` und noch einmal mit `mode="ai"`; der Bericht zeigt die konfigurierte Struktur, die extrahierten Zeilen und die Seitenvorschau für jeden Pfad. Vergleichen Sie beide. |
+| Welcher Lauf hat die Tabelle mit welchen Einstellungen erzeugt? | `extraction_evidence` in der Antwort von `get_table_extraction_report(doc_id)`: `saved_document_runs` enthält die mit dem Dokument gespeicherten Nachweise, `report_runs` die Läufe für diesen Bericht, `current_organization_policy` die heutige Einstellung. Bei älteren Dokumenten kann `historic_evidence_available` `false` sein; der gespeicherte Lauf ist dann unbekannt. |
+| Wie werden die Tabellen dieses Lieferanten allgemein extrahiert? | `get_table_extraction_report(supplier_number="…", scope="supplier")`, ohne `doc_id`: Übersicht über die Dokumente des Lieferanten, optional eingegrenzt mit `start_date`, `end_date` und `limit`. |
 | Welche Spalten sind konfiguriert, mit welchen Kennzeichen? | `get_table_config(doc_type)` |
-| Spielt die KI-Stufe eine Rolle? | `compare_table_extraction_models(doc_id)` führt zwei Stufen auf demselben Dokument aus (benötigt ein Dokument mit Lieferantennummer). |
+| Spielt die KI-Stufe eine Rolle? | `compare_table_extraction_models(supplier_number, doc_id)` führt Full, Fast und Nexus auf demselben Dokument des Lieferanten aus. Nichts wird gespeichert; die KI-Aufrufe sind kostenpflichtig. |
 | Die Extraktion auf diesem Dokument wiederholen | `extract_table_ai(doc_id)` (KI) oder `restart_document(doc_id)` (gesamte Pipeline). |
 | Was hat die Pipeline für dieses Dokument protokolliert? | `get_document_logs(doc_id)` |
 
-Die DocBits-MCP-Tools sind auf der Seite *DocBits MCP* der englischen Dokumentation beschrieben.
+Die DocBits-MCP-Tools sind unter [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md) beschrieben.
 
 ## 4. Die Protokolle lesen
 
-**Settings → Log Settings** (Aktivitätsprotokollierung) zeigt die Ereignisse aller Dienste. Für eine Tabellenfrage:
+**Einstellungen → System & Administration → Aktivitätsprotokollierung** zeigt die Ereignisse der DocBits-Dienste. Für eine Tabellenfrage:
 
 * Filtern Sie unter *Protokolle durchsuchen* nach dem Dateinamen oder der ID des Dokuments.
-* Verwenden Sie den Filter *Dienst*: Die Extraktion selbst läuft im Extraktionsdienst und in den Celery-Workern, nicht im Dienst `api`. Sehen Sie nur `api`-Zeilen, erweitern Sie den Filter.
+* Verwenden Sie den Filter *Dienst*. Die Dokumentschritte laufen in `api-celery`, die Tabellenextraktion in `extraction-service` und die Texterkennung in den Diensten, deren Name mit `ocr` beginnt. Wenn Sie nur den Dienst `api` ansehen, fehlen diese Zeilen. Der Filter zeigt nur Dienste, die in den letzten 30 Tagen etwas für Ihre Organisation protokolliert haben.
 * Ein normaler Lauf protokolliert der Reihe nach: Dokument empfangen → OCR / E-Text → Klassifizierung → Feldextraktion → Tabellenextraktion (Regelsuche, dann KI, wenn keine Regeln passen) → Validierung → Statuswechsel. Der Schritt, der fehlt oder einen Fehler meldet, ist der, den Sie sich ansehen müssen.
 
 ## 5. Entscheiden: Konfiguration, Daten oder Fehler
@@ -69,6 +82,6 @@ Die DocBits-MCP-Tools sind auf der Seite *DocBits MCP* der englischen Dokumentat
 * [Tabellenauszug Fehlerbehebung](table-extraction-troubleshoot.md): Extraktionsqualität, OCR, E-Text, Meldungen an der Tabelle
 * [Positionsfelder und Tabellen trainieren](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [KI-Tabelle](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
-* [Log-Einstellungen](../../../administration-and-setup/settings/log-settings/README.md)
+* [Aktivitätsprotokollierung](../../../administration-and-setup/settings/log-settings/README.md)
 
 **Welches Verfahren hat den Wert erkannt?** · [Fehleranalyse](../../../practice/50-cases.md#set-6)

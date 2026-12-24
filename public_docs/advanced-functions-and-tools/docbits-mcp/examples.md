@@ -108,17 +108,11 @@ Verwendet `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `ge
 
 Verwendet `list_electronic_document_types` + `test_electronic_document`, anschließend `verify_electronic_documents`, um die extrahierten Felder zu bestätigen.
 
-## Stammdaten & Lieferantenanreicherung
-
-> *„Lege einen neuen Lieferanten (Name, USt-ID, IBAN) in den Stammdaten an und führe anschließend die Lieferantensuche für Dokument 84500 erneut aus."*
-
-Verwendet `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Konfigurationsänderungen
 
 > *„Aktiviere die QR-Code-Extraktion für unsere Organisation und bestätige, dass die Einstellung gesetzt ist."*
 
-Verwendet `set_preference` (der den Cache automatisch leert) + `get_preference` zur Bestätigung.
+Verwendet `set_preference` (der den Cache automatisch leert) + `get_preference` zur Bestätigung. Die Schlüssel für die Dokumentextraktion stehen unter [Preference-Schlüssel](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *„Liste unsere Dokumenttypen auf und zeige die Feldeinstellungen für ‚Invoice'."*
 

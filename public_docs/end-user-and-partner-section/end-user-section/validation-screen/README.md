@@ -1,6 +1,6 @@
 # 验证界面
 
-[视频库](../../../video-library.md) · 用户 · 1:28 · [章节和字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.html) · [文字稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.txt)
+[视频库](../../../video-library.md) · 用户 · 1:28 · [章节和字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v2/zh.html) · [文字稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v2/zh.txt)
 
 将 OCR 文本与原件对照，再查找标记该字段的规则。
 
@@ -10,9 +10,9 @@
 
 将发票原件与字段和三条行项目进行比较，更正发票号码，保存后重新加载以确认存储的值。录屏使用合成电子发票和普通审核账户。保存本次更正与提取训练、审批和导出是不同操作。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v2/zh.mp4" %}
 
-[观看带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.html)
+[观看带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v2/zh.html)
 
 ## 核对发票并完成审核
 

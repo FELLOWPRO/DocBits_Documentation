@@ -1,6 +1,6 @@
 import unittest
 
-from audit_docs import SHARED, compare, inspect, links
+from audit_docs import compare, inspect, links
 
 
 class DocsQuality(unittest.TestCase):
@@ -46,17 +46,20 @@ class DocsQuality(unittest.TestCase):
         _, issues, _ = inspect("en", pages, set(pages))
         self.assertEqual(issues, [])
 
-    def test_external_main_assets_checked_against_main_only(self):
-        shared = []
-        pages = {"SUMMARY.md": "* [A](a.md)",
-                 "a.md": f"# A\n\n![A]({SHARED}.gitbook/assets/old%20image.png?raw=1)"}
-        inspect("de", pages, {*pages, ".gitbook/assets/old image.png"}, shared)
-        base = {"topics": [], "videos": [], "issues": []}
-        data = {"de": dict(base, shared=shared), "en": dict(base, assets=[])}
-        self.assertEqual(compare(data), [["de", "missing-shared-asset", "a.md",
-                                          ".gitbook/assets/old image.png"]])
-        data["en"]["assets"].append(".gitbook/assets/old image.png")
-        self.assertEqual(compare(data), [])
+    def test_links_into_this_repository_are_reported(self):
+        repo = "FELLOWPRO/DocBits_Documentation"
+        bad = [f"https://raw.githubusercontent.com/{repo}/refs/heads/main/public_docs/a.png",
+               f"https://github.com/{repo}/blob/main/public_docs/a.md",
+               f"https://github.com/{repo.lower()}",
+               f"//github.com/{repo}/raw/main/a.pdf"]
+        good = [f"https://github.com/{repo}-examples/blob/main/a.md",
+                "https://github.com/FELLOWPRO/other/blob/main/a.md",
+                f"https://example.org/?from=https://github.com/{repo}/"]
+        body = "# A\n\n" + "\n\n".join(f'<img src="{u}">' if u.endswith(".png") else f"[x]({u})" for u in bad + good)
+        body += f"\n\n```\nhttps://github.com/{repo}/blob/main/example.md\n```\n"
+        pages = {"SUMMARY.md": "* [A](a.md)", "a.md": body}
+        _, issues, _ = inspect("de", pages, set(pages))
+        self.assertCountEqual([row[3] for row in issues if row[1] == "repository-link"], bad)
 
     def test_published_directory_wins_over_stale_sibling(self):
         pages = {"SUMMARY.md": "* [A](foo/README.md)\n* [B](foo/b.md)",

@@ -2,7 +2,7 @@
 
 La **Dashboard del flusso di lavoro** è la home dell'area workflow. Mostra come stanno andando i tuoi workflow — totali delle esecuzioni, tassi di successo e di fallimento, un grafico delle esecuzioni nel tempo e l'attività recente — e ti dà accesso all'elenco dei workflow, al test manager e al Card SDK.
 
-<figure><img src="../../.gitbook/assets/workflow_dashboard.png" alt="Workflow Dashboard con totali delle esecuzioni, tassi di successo e fallimento, il grafico delle esecuzioni e l'attività recente"><figcaption><p>La Workflow Dashboard — totali delle esecuzioni, tassi di successo/fallimento e attività recente per ogni workflow.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_dashboard.png" alt="Workflow Dashboard con totali delle esecuzioni, tassi di successo e fallimento, il grafico delle esecuzioni e l'attività recente"><figcaption><p>La Workflow Dashboard — totali delle esecuzioni, tassi di successo/fallimento e attività recente per ogni workflow.</p></figcaption></figure>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-list/v1/it.mp4" %}
 

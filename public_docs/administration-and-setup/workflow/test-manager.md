@@ -4,7 +4,7 @@ Il **Gestione dei test** ti consente di salvare **scenari di test** riutilizzabi
 
 Aprilo da **Dashboard dei flussi → Elenco dei test**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Test Manager List con scenari di test, stato e Run All Tests"><figcaption><p>La Test Manager List: ogni scenario salvato mostra un esito superato/fallito.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Test Manager List con scenari di test, stato e Run All Tests"><figcaption><p>La Test Manager List: ogni scenario salvato mostra un esito superato/fallito.</p></figcaption></figure>
 
 ## Che cos'è uno scenario di test
 

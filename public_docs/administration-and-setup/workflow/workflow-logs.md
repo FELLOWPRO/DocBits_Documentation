@@ -54,7 +54,7 @@ Per accedere ai Workflow Logs:
    * <mark style="color:red;">**Note**</mark>: La funzione Workflow deve essere abilitata per accedere a questa opzione.
 4.  Si apre un **pannello laterale** che mostra un riepilogo dei Workflow eseguiti.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Pannello laterale dei registri del workflow con i contatori riepilogativi e una tabella dei workflow eseguiti con le icone del risultato" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_panel.png" alt="Registri del workflow di una fattura di esempio con i contatori riepilogativi e una tabella dei workflow eseguiti con le icone del risultato" width="563"><figcaption></figcaption></figure></div>
 
 ## **Aprire un registro come pagina dedicata**
 
@@ -91,7 +91,7 @@ Ogni riga della tabella rappresenta un'esecuzione di un Workflow e include:
 
 Facendo clic sulla **freccia** a sinistra di ogni riga si espande la **vista di dettaglio del Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-it.png" alt="Riga di registro del Workflow espansa con la scheda Quando… contrassegnata da un segno di spunta verde, una scheda Poi… in grigio che non è stata eseguita e i registri delle schede" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_detail.png" alt="Riga di registro del Workflow espansa con la scheda Quando… contrassegnata da un segno di spunta verde, una scheda Poi… in grigio che non è stata eseguita e i registri delle schede" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vista di dettaglio del Workflow**
 

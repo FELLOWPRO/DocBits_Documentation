@@ -10,11 +10,13 @@
 
 ## 折扣计算
 
-存在 **折扣** 时，折后单价的计算方式为从单价中减去折扣金额：
+**折扣**是整行的金额。DocBits 会将其除以数量，再从单价中减去所得结果：
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+示例：数量 10，单价 100，折扣 100。折后单价为 100 - 100 / 10 = 90。
 
 ## 折扣百分比计算
 
@@ -22,6 +24,14 @@ UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## 单位折扣计算
+
+存在**单位折扣**时，DocBits 会直接从单价中减去该金额：
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## 舍入

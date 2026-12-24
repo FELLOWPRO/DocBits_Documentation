@@ -106,18 +106,18 @@
 * 文档类型具有**表格列**（Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)）。没有列就没有可提取的目标。
 * 下文中为整个组织启用了 **Table Extraction** 或 **AI Table Extraction**。
 * 文档具有可读文本：已运行 OCR，或对原生数字 PDF 使用 E-Text（[OCR Settings](../ocr-settings.md)）。
-* 训练和 AI 模型是**按供应商**的。已训练的表格仅适用于其训练时所基于的供应商的文档。
+* 训练和 AI 模型覆盖设置**按版式**生效，而不是按供应商名称。已训练的表格适用于 DocBits 归入该版式的所有文档。这些文档通常来自同一供应商，但也可能来自版式非常相似的其他供应商。
 {% endhint %}
 
-您可以通过启用 **Table Extraction** 或 **AI Table Extraction** 来从文档中提取表格。已训练的表格（无论基于 AI 还是手动训练）始终与特定供应商绑定。
+您可以通过启用 **Table Extraction** 或 **AI Table Extraction** 来从文档中提取表格。已训练的表格（无论基于 AI 还是手动训练）始终与识别出的版式绑定。
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="规则表格提取和 AI 表格提取的提取控件、vision 模式、结构化提取、隐藏字段以及 AI 模型选择器"><figcaption><p><em>图示语言 · 英语</em> — 提取层级选择器位于 General → Extraction 内。</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
-**Table Extraction:** 启用基于规则的表格提取。表格在验证界面（*Go to table extraction view*）按供应商训练。\
+**Table Extraction:** 启用基于规则的表格提取。表格在验证界面（*Go to table extraction view*）按版式训练。\
 在此了解有关训练的更多信息： [here](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md)。
 
-**AI Table Extraction:** 使用 AI 提取任何供应商的表格，无需训练。如果某个供应商的结果不够准确，请训练该供应商的表格；此后已保存的规则对该供应商优先于 AI。
+**AI Table Extraction:** 使用 AI 提取任何供应商的表格，无需训练。如果某个版式的结果不够准确，请使用该版式的文档训练表格；此后已保存的规则对该版式优先于 AI。
 
 **Use Table Extraction Vision (AI):** 通过四模式下拉列表选择 AI 表格提取的输入。这是模式选择，而不是单独的开关。更改所选模式会立即保存该设置：
 
@@ -156,10 +156,10 @@
 表格处理取决于相关供应商或模板上下文中已保存的规则和设置：
 
 * **已保存的规则**（表格训练）：表格位置及其列在该供应商版式上的映射。
-* **AI 表格标签和格式规则**：用户为该供应商 AI 表格保存的提示。
+* **AI 表格标签和格式规则**：用户为该版式的 AI 表格保存的提示。
 * **模板专属 AI 模型:** 在验证界面上做出的选择按组织和当前提取模板保存。它不会自动更改同一供应商的所有模板。没有覆盖时，使用适用的组织设置。
 
-因此，具有已保存规则的供应商 A 会在验证界面的 *Extracted table* 选项卡中显示确定性表格，而没有规则的供应商 B 会得到 *AI Extracted table*。要让供应商 B 表现得像 A，请训练一次 B 的表格。要重置某个供应商，请在验证界面上删除其规则，或在 AI Model 表中重置其训练数据。
+因此，具有已保存规则的供应商 A 会在验证界面的 *Extracted table* 选项卡中显示确定性表格，而没有规则的供应商 B 会得到 *AI Extracted table*。要让供应商 B 表现得像 A，请训练一次 B 的表格。要重置某个供应商，请在验证界面上删除其规则，或在 AI Model 表中重置其训练数据。前提是 DocBits 将 A 和 B 归入不同的版式：如果两者共用一个版式，也会共用已保存的规则，删除规则会同时影响两者。
 
 <a id="preference-keys"></a>
 

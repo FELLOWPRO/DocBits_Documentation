@@ -57,7 +57,7 @@
 | **Line items add up to … but the net total is …**（行项目总和与净额不一致；警告） | 所有 `TOTAL_AMOUNT` 单元格的总和与抬头中的净额不一致。 | 检查是否缺少行、存在重复行，或抬头净额读取错误。文档会被拦截，直到您选择 **承认**；之后如果更改该值，警告会再次出现。 |
 | **Total does not add up: expected …, got …**（抬头） | 净额 + 税额（美国版式中还包括运费）与抬头总额不一致。 | 这是抬头检查，不是表格问题：请更正抬头金额。 |
 | **行项目表缺少 PO 所需的必填列（如 Item Number、Unit Price、Quantity 和 Total amount）** | PO 匹配需要这四个默认列，其中某一列被隐藏或替换为自定义列。 | 管理员：在 Table Columns（表格列）中取消隐藏默认列，或在表格训练中将值映射到该列。 |
-| **AI 已提取表格。是否要手动训练？** | 你为使用 AI 提取表格的供应商打开了表格训练。 | 确认以进行训练；保存的规则随后会替代此供应商的 AI 表格。取消则保留 AI 表格。 |
+| **AI 已提取表格。是否要手动训练？** | 你为使用 AI 提取表格的供应商打开了表格训练。 | 确认以进行训练；保存的规则随后会替代此版式的 AI 表格。取消则保留 AI 表格。 |
 | **AI 表格将在此处显示。请在 … 中启用** | 组织已关闭 AI 表格提取。 | 管理员：Settings → Document Processing → Classification and Extraction（设置 → 文档处理 → 分类与提取）> *AI Table extraction*（AI 表格提取）。 |
 | **尚无行项目** | 未提取到任何内容：此供应商没有规则，且 AI 未找到表格；或者文档中没有可读取的文本。 | 按照上面的步骤 1–4 操作（OCR 视图、电子文本）。然后训练一次表格，或使用 *Add new table row*（添加新表格行）手动添加行。 |
 
@@ -67,7 +67,7 @@
 
 1. 如果该供应商已保存规则，请取消勾选该列的 *利用人工智能*（Settings → Document Types → Table Columns），以便由规则填充该列。
 2. 如果该供应商没有规则，请训练一次表格，让该列与页面上的位置绑定；如果供应商从不打印此值，也可以隐藏该列。
-3. 添加一个 [AI 表格标签](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md)，例如 *"该供应商的费用列为空"*；标签会按供应商保存。
+3. 添加一个 [AI 表格标签](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md)，例如 *"该供应商的费用列为空"*；标签会按版式保存。
 
 ### 关闭表格检查
 

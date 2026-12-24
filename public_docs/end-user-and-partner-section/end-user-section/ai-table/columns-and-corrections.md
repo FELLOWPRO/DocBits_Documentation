@@ -35,7 +35,7 @@ DocBits 会立即重新排列表格，此更改仅适用于当前文档。如果
 | **Go to table extraction view**                           | 打开传统表格训练。如果文档包含 AI 表格，DocBits 会发出警告：_Table is already extracted by AI. Do you want to train manually? In future AI table will not extracted for this supplier_。 |
 | **Add empty mapped columns**                              | 打开 **Columns settings**，以添加 AI 未填充的已配置列，方便你手动输入值。 |
 | **Show non mapped columns**（显示未映射列）/ **Hide non mapped columns**（隐藏未映射列） | 显示或隐藏 AI 返回但未映射到已配置列的列。默认情况下，这些列处于隐藏状态。此操作只会更改当前文档的视图。 |
-| **Block table extraction for this supplier**（禁止对此供应商执行表格提取）              | 关闭该供应商的表格提取。 |
+| **Block table extraction for this supplier**（禁止对此供应商执行表格提取）              | 关闭此版式的表格提取，而不是针对供应商名称。该禁用设置适用于你的组织中被 DocBits 归入此版式的所有同类型文档，包括其他供应商的文档。 |
 | **Delete table**                                          | 清空编辑器中的表格。 |
 | **Add new table column**（添加新的表格列）                                  | 添加自定义列。仅限管理员使用。 |
 | **Add new table row**                                     | 添加空行。 |

@@ -90,8 +90,6 @@ Ein schreibgeschütztes Feld bietet die Suchfunktion nicht an. Schreibgeschützt
 
 Die Tabelle im Validierungsbildschirm zeigt die Positionen, die DocBits aus dem Dokument gelesen hat. Vergleichen Sie Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Original.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-de.png" alt="Tabellenbereich mit den Reitern KI Extrahierte Tabelle und Extrahierte Tabelle, einem Bestellungsreiter und vier Positionen"><figcaption><p>Der Tabellenbereich: oben die Reiter, darunter die Spaltenüberschriften und eine Zeile je Position.</p></figcaption></figure>
-
 ### Reiter über der Tabelle
 
 * **KI Extrahierte Tabelle:** die Tabelle, die die KI gelesen hat. Dieser Reiter öffnet sich zuerst, wenn das Dokument eine KI-Tabelle hat. Ist er ausgegraut und zeigt den Tooltip *Tabelle AI Deaktiviert: Es wird eine benutzerdefinierte Tabelle verwendet.*, hat dieses Dokument keine KI-Tabelle: Entweder haben gespeicherte Regeln die Tabelle erzeugt oder die KI hat keine geliefert.

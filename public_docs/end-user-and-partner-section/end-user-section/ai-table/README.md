@@ -23,8 +23,6 @@ Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation fes
 
 ## Die AI Table im Überblick
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-de.png" alt="AI Extracted table mit ihren Spaltenüberschriften und vier Zeilen"><figcaption><p>Die zwei Tabs, die AI Extracted table und ihre Spaltenüberschriften.</p></figcaption></figure>
-
 * **Tabs.** _AI Extracted table_ zeigt, was die KI gelesen hat. _Extracted table_ ist die klassische Tabelle aus trainierten Regeln. Der AI-Tab öffnet sich standardmäßig, wenn das Dokument eine AI Table hat.
 * **Spaltenüberschrift.** Jede Spalte zeigt ihren Namen, ein kleines **origin**-Symbol (beim Darüberfahren zeigen _AI · mapping_, _AI · synonym_ und so weiter, wie die KI die Spalte zugeordnet hat), ein **three-dots**-Menü und, bei einer zugeordneten Spalte, eine **name button**, mit der Sie ändern können, um welche Spalte es sich handelt.
 * **Zeilenschaltflächen.** Das **x** am Zeilenanfang entfernt die Zeile. Ein Rechtsklick auf eine Zeile öffnet _Select as additional cost_ / _Remove as additional cost_.

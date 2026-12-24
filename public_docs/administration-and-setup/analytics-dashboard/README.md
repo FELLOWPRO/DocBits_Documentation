@@ -24,9 +24,9 @@ El Analytics Dashboard se controla mediante un ajuste del módulo. Una vez activ
 1. Vaya a **Settings → Document Processing → Module → Dashboard and Analytics**.
 2. Active la opción **Analytics Dashboard**.
 
-<mark style="color:red;">**Note**</mark>: El Analytics Dashboard requiere una **AI Dashboard Subscription**.
+<mark style="color:red;">**Nota**</mark>: El Analytics Dashboard requiere una **AI Dashboard Subscription**.
 
-<mark style="color:red;">**Note**</mark>: El acceso al Analytics Dashboard está limitado a usuarios con derechos de **administrator**.
+<mark style="color:red;">**Nota**</mark>: El acceso al Analytics Dashboard está limitado a usuarios con derechos de **administrator**.
 
 ## Tipos de flujo
 
@@ -87,13 +87,13 @@ Compare el rendimiento entre:
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_filter_dimensions-es.png" alt="Filtros de análisis para pasos de flujo, suborganización, tipo de documento y proveedor."><figcaption><p>Filtros de análisis para pasos de flujo, suborganización, tipo de documento y proveedor.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: El filtro **Group** solo se aplica a los documentos que están **asignados directamente a un grupo**. Los documentos asignados a un usuario individual — incluso si ese usuario es miembro de un grupo — **no** se incluyen en los resultados del filtro de grupo.
+<mark style="color:red;">**Nota**</mark>: El filtro **Group** solo se aplica a los documentos que están **asignados directamente a un grupo**. Los documentos asignados a un usuario individual — incluso si ese usuario es miembro de un grupo — **no** se incluyen en los resultados del filtro de grupo.
 
 ### Solo documentos exportados
 
 Activado de forma predeterminada — solo los documentos que han completado la exportación se tienen en cuenta en las métricas del panel.
 
-<mark style="color:red;">**Note**</mark>: Desactivar esta opción puede dar lugar a valores promedio inexactos, ya que también se incluyen en los cálculos los documentos que aún no se han completado.
+<mark style="color:red;">**Nota**</mark>: Desactivar esta opción puede dar lugar a valores promedio inexactos, ya que también se incluyen en los cálculos los documentos que aún no se han completado.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_only_exported_toggle-es.png" alt="Conmutador de solo documentos exportados en el análisis."><figcaption><p>Conmutador de solo documentos exportados en el análisis.</p></figcaption></figure>
 

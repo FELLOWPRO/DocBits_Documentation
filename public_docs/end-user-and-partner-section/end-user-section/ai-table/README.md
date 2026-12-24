@@ -35,6 +35,25 @@ Welke AI-tier de tabel leest (Fast, Full, Nexus) wordt per organisatie ingesteld
 De kolombediening werkt alleen wanneer u het document kunt bewerken. Zijn de bedieningselementen grijs, dan is het document alleen-lezen of in een andere sessie vergrendeld. Meldt de rode banner dat het document door uw eigen gebruiker in een andere sessie is vergrendeld, dan neemt **Unlock** de vergrendeling over.
 {% endhint %}
 
+## De AI-tabel opnieuw extraheren <a id="re-extract-the-ai-table"></a>
+
+Er is geen aparte knop voor een nieuwe AI-run. Wat er gebeurt, hangt af van wat u wijzigt:
+
+| U wilt | Gebruik | Wat er gebeurt |
+| --- | --- | --- |
+| De AI de tabel anders laten lezen | **Prompt voor de AI** of **Extra kolommen voor de AI**, daarna **Toepassen** | De AI leest de tabel van dit document opnieuw. |
+| De kolomkoppeling, verborgen kolommen of **Extract From** wijzigen | De kolomfuncties | DocBits bouwt de tabel opnieuw op uit het opgeslagen AI-resultaat. Geen nieuwe AI-run. |
+| Eerst het resultaat zien | **Test wijziging** (verschijnt na een wijziging) | Toont een vergelijking. Er wordt niets geschreven. |
+| Zonder de opgeslagen regels extraheren | **Verwijderen** in de kaart met AI-instructies | Verwijdert de opgeslagen tabelregels van deze lay-out, ook voor de volgende documenten, en extraheert de tabel opnieuw. |
+| Een ander AI-model, gestructureerde extractie of E-Text gebruiken | **Meer opties** (alleen beheerders) | Slaat de instelling op voor deze lay-out en start het document opnieuw. |
+| Het hele document opnieuw verwerken | [Het document opnieuw starten](../dashboard/row-actions.md) | Leest alle velden en de tabel opnieuw met de huidige instellingen en de opgeslagen training. |
+
+{% hint style="info" %}
+**Toepassen** start geen nieuwe AI-run als de prompt en de extra kolommen ongewijzigd zijn. Ook na **Verwijderen** of een herstart kan DocBits een opgeslagen AI-antwoord voor dit document hergebruiken als inhoud, instructies en instellingen gelijk zijn. De tabel kan er dan hetzelfde uitzien als voorheen.
+{% endhint %}
+
+Stappen: [De AI-tabel stap voor stap opnieuw extraheren](ai-instructions.md#re-extract-the-ai-table-step-by-step).
+
 
 ## Instellingen voor beheerders <a id="settings-for-admins"></a>
 

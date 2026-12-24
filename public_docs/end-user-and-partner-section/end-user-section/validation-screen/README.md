@@ -45,7 +45,7 @@ Als het factuurnummer verkeerd is uitgelezen:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-nl-2026.png" alt="Het nummer geselecteerd op het origineel en gekoppeld aan het veld. Bevestig de koppeling voordat je de regel opslaat."><figcaption><p>Het nummer geselecteerd op het origineel en gekoppeld aan het veld. Bevestig de koppeling voordat je de regel opslaat.</p></figcaption></figure>
 
 {% hint style="info" %}
-Een vervangende waarde intypen corrigeert dit document, maar maakt niet de koppeling met het brongebied die voor deze extractietraining nodig is. Selecteer de waarde op het origineel, bevestig de koppeling en sla de regel op voor hergebruik bij passende documenten van deze leverancier. Training op basis van de afbeelding is niet beschikbaar voor documenten die rechtstreeks als elektronische factuurgegevens zijn gelezen.
+Een vervangende waarde intypen corrigeert dit document, maar maakt niet de koppeling met het brongebied die voor deze extractietraining nodig is. Selecteer de waarde op het origineel, bevestig de koppeling en sla de regel op voor hergebruik bij documenten die DocBits aan dezelfde lay-out toewijst. Meestal komen die van dezelfde leverancier. Training op basis van de afbeelding is niet beschikbaar voor documenten die rechtstreeks als elektronische factuurgegevens zijn gelezen.
 {% endhint %}
 
 ### De knoppen in de pop-up met de veldwaarde
@@ -86,13 +86,63 @@ Velden met een ingestelde zoekfunctie kunnen leveranciers, inkooporders of ander
 
 Een alleen-lezen veld biedt de zoekfunctie niet aan. Alleen-lezen kan komen door een vergrendeld document, je veldrechten of de veldconfiguratie zelf. Zo'n veld behoudt de waarde die een regel of de lay-out erin schrijft; controleer die waarde in plaats van haar opnieuw op te zoeken.
 
-## Factuurregels controleren
+<a id="review-line-items"></a>
 
-Als de lay-out tabellen bevat, vergelijk je regels, omschrijvingen, aantallen, prijzen en bedragen met het document. **Extracted table** en **AI Extracted table** zijn verschillende extractieweergaven. Hun beschikbaarheid hangt af van de ingeschakelde methoden en de lay-out. Een leeg of ontbrekend tabblad verklaart op zichzelf geen extractieprobleem.
+## Factuurregels controleren in de geëxtraheerde tabel
 
-Corrigeer cellen en ontbrekende of dubbele regels met de beschikbare bediening. Deze wijzigingen betreffen het huidige document. Herbruikbare tabeltraining, AI-tags en de training van kopvelden zijn afzonderlijke handelingen. Zie [AI-tabeltags](../ai-table/ai-table-tags.md) en [Tabeltraining](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+De tabel op het validatiescherm toont de regels die DocBits uit het document heeft gelezen. Vergelijk regels, omschrijvingen, aantallen, prijzen en bedragen met het origineel.
 
-Lees meldingen over verplichte kolommen, regelberekeningen en totalen. Lees de bevestiging voordat je een nieuwe AI-extractie toepast of een tabel opnieuw laat uitlezen: bestaande koppelingen met inkooporders moeten mogelijk worden verwijderd en opnieuw gemaakt.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-nl.png" alt="Tabelgebied met de tabbladen AI-geëxtraheerde tabel en Geëxtraheerde tabel, een inkoopordertabblad en vier regels"><figcaption><p>Het tabelgebied: bovenaan de tabbladen, daaronder de kolomkoppen en één rij per regel.</p></figcaption></figure>
+
+### Tabbladen boven de tabel
+
+* **AI-geëxtraheerde tabel:** de tabel die de AI heeft gelezen. Dit tabblad opent als eerste wanneer het document een AI-tabel heeft. Is het grijs met de tooltip *Tabel AI gedeactiveerd: Er is een op maat getrainde tabel in gebruik.*, dan heeft dit document geen AI-tabel: opgeslagen regels hebben de tabel gemaakt, of de AI heeft er geen teruggegeven.
+* **Geëxtraheerde tabel:** de klassieke tabel uit getrainde tabelregels.
+* **Inkoopordernummer:** de regels van een inkooporder, als de lay-out de inkoopordertabel bevat.
+
+Welke tabbladen verschijnen, hangt af van de ingeschakelde extractiemethoden en de lay-out. Een leeg of ontbrekend tabblad verklaart op zichzelf geen extractieprobleem; zie [Welk extractiepad is gebruikt?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### De tabel corrigeren met de werkbalk
+
+Klik op een cel om de waarde te wijzigen. In de AI-tabel verwijdert de **x** aan het begin van een rij die rij. De tabelpictogrammen staan in de balk onderaan het scherm; houd de muisaanwijzer op een pictogram om de naam te lezen.
+
+| Pictogram (tooltip) | Gebruik | Beschikbaar |
+| --- | --- | --- |
+| **Ga naar tabel-extractieweergave** | Tabeltraining voor dit document openen. | Altijd |
+| **Lege toegewezen kolommen toevoegen** | Geconfigureerde kolommen toevoegen die de AI niet heeft gevuld, zodat je de waarden kunt typen. | AI-tabel |
+| **Niet-toegewezen kolommen weergeven** / **Niet-toegewezen kolommen verbergen** | Kolommen tonen of verbergen die niet aan een geconfigureerde kolom zijn gekoppeld. | Elke tabel |
+| **Bloktabelextractie voor deze leverancier** | Tabelextractie uitschakelen voor de lay-out van dit document. De tabel van het document wordt daarbij geleegd. | Altijd |
+| **Tabel verwijderen** | De tabel in de editor leegmaken. | AI-tabel |
+| **Nieuwe tabelkolom toevoegen** | Een eigen kolom toevoegen. | AI-tabel, alleen beheerders |
+| **Nieuwe tabelrij toevoegen** | Een lege rij toevoegen. | AI-tabel |
+| **Negeer tabelvalidatie** | De tabelcontroles voor dit document negeren. | Altijd |
+| **Tabelkolom herstellen** | Verwijderde kolommen terughalen. | AI-tabel |
+
+Is tabelextractie voor de lay-out uitgeschakeld, dan toont de balk *Tabelextractie is uitgeschakeld* en het pictogram **Leverancier deblokkeren** in plaats van deze pictogrammen.
+
+Deze wijzigingen betreffen het huidige document; sla het op om ze te bewaren. Herbruikbare tabeltraining, AI-tags en de training van kopvelden zijn afzonderlijke handelingen. Zie [Kolommen en correcties](../ai-table/columns-and-corrections.md), [AI-tabeltags](../ai-table/ai-table-tags.md) en [Tabeltraining](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). Hoe je de AI de tabel opnieuw laat lezen, staat bij [De AI-tabel opnieuw extraheren](../ai-table/README.md#re-extract-the-ai-table).
+
+### Symbolen in de tabel
+
+* **Rood uitroepteken in een cel:** de waarde doorstaat een controle niet. Houd de muisaanwijzer erop om de melding te lezen.
+* **Groen vinkje of waarschuwingsdriehoek in een cel:** de zoekactie heeft wel of geen passend stamgegevensrecord gevonden.
+* **Klein symbool naast een kolomnaam in de AI-tabel:** toont hoe de AI de kolom heeft gekoppeld. Je ziet het alleen als je toegang hebt tot de analyses.
+* **Training toegepast** of **Geen training toegepast** onder de AI-tabel: geeft aan of de laatste run een opgeslagen training heeft gebruikt.
+
+### Wat de goedkeuring blokkeert
+
+De tabel houdt het document in deze gevallen tegen:
+
+* Een verplichte kolom is leeg in een rij, of een cel die bevestigd moet worden is niet bevestigd.
+* Een datum, getal of bedrag kan niet als zodanig worden gelezen.
+* Het regeltotaal klopt niet met aantal, eenheidsprijs, toeslagen en korting.
+* Een gevulde kolom is niet gekoppeld terwijl niet-gekoppelde kolommen worden getoond. Koppel de kolom of verberg de niet-gekoppelde kolommen.
+
+Wijkt de som van de regeltotalen af van het nettobedrag in de kop, dan kan een waarschuwing het document tegenhouden totdat je **Erkennen** kiest.
+
+**Negeer tabelvalidatie** laat dit ene document zonder de tabelcontroles door. Een beheerder kan hetzelfde voor een heel documenttype doen met **Tabelvalidatie overslaan** in de instellingen van het documenttype. Meldingen kunnen nog in de rijen verschijnen en de kopcontroles blijven gelden. De meldingen en oplossingen staan in [Problemen met tabelextractie oplossen](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md).
+
+Lees de bevestiging voordat je een nieuwe AI-extractie toepast: bestaande koppelingen met inkooporders kunnen worden verwijderd en moeten dan opnieuw worden gemaakt.
 
 ## Documentweergave en samenwerking
 

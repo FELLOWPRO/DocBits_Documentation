@@ -31,9 +31,9 @@ Als uw organisatie de AI-adviseur heeft uitgeschakeld, meldt DocBits dat in plaa
 | Knop | Wat er gebeurt | Opgeslagen voor volgende documenten? |
 | --- | --- | --- |
 | **Test wijziging** | Voert uw wijziging uit en toont een vergelijking. **Er wordt niets geschreven**, niet naar het document en niet als regel. | Nee |
-| **Toepassen** | Leest de tabel opnieuw met uw wijzigingen en zet het resultaat in dit document in de editor. Het wordt pas permanent wanneer u het document opslaat. | Nee |
+| **Toepassen** | Bouwt de tabel met uw wijzigingen opnieuw op en zet het resultaat in dit document in de editor. De AI leest de tabel alleen opnieuw als de prompt of de extra kolommen zijn gewijzigd; anders hergebruikt DocBits het opgeslagen AI-resultaat. Het resultaat wordt pas permanent wanneer u het document opslaat. | Nee |
 | **Opslaan als training** (tooltip *Regels opslaan*) | Slaat de prompt, extra kolommen, kolomkoppeling, verborgen kolommen, bedragnotaties en **Extract From**-instellingen op voor deze leveranciersindeling. De volgende documenten met deze indeling worden op dezelfde manier gelezen. | Ja |
-| **Verwijderen** (tooltip *Regels verwijderen*) | Verwijdert de opgeslagen tabelregels van deze leveranciersindeling, zonder extra bevestiging, en voert de AI opnieuw uit zonder die regels. Ook klassieke tabeltraining die voor dezelfde indeling is opgeslagen, wordt verwijderd. | Verwijdert ze |
+| **Verwijderen** (tooltip *Regels verwijderen*) | Verwijdert de opgeslagen tabelregels van deze leveranciersindeling, zonder extra bevestiging, en extraheert de tabel opnieuw zonder die regels. Ook klassieke tabeltraining die voor dezelfde indeling is opgeslagen, wordt verwijderd. Sla het document op om de nieuwe tabel te bewaren. | Verwijdert ze |
 | **Exporteren** | Downloadt de tabel als CSV-bestand. | Nee |
 
 {% hint style="info" %}
@@ -47,3 +47,14 @@ Als het document al regels heeft die aan een inkooporder zijn gekoppeld, waarsch
 Het dialoogvenster **Test wijziging** telt wat er zou veranderen: gewijzigde cellen, toegevoegde kolommen, ontbrekende kolommen en opnieuw toegewezen kolommen. Elke cel is gemarkeerd als **Toegevoegd**, **Gewijzigd**, **Vermist**, **Herplaatst** of **Onveranderd**. Onderaan toont het dialoogvenster het bewijs voor de run: *Effectieve tips*, *Geselecteerde training*, *Kolombeleid* en *Verzoekoverrides gebruikt*. Kies **Pas het resultaat toe op dit document.** om het over te nemen (sla daarna het document op) of **Weggooien** om het te verwerpen. Als u de prompt na het testen wijzigt, wordt het resultaat als verouderd gemarkeerd en moet u opnieuw testen.
 
 Na **Opslaan als training** meldt DocBits dat de training bij de volgende verwerking wordt gebruikt; de huidige run heeft die nog niet gebruikt. Controleer bij het volgende document van de leverancier of de chip **Training toegepast** toont.
+
+### De AI-tabel stap voor stap opnieuw extraheren <a id="re-extract-the-ai-table-step-by-step"></a>
+
+1. Open het document op het validatiescherm en kies het tabblad **AI-geëxtraheerde tabel**. U moet het document kunnen bewerken.
+2. Wijzig onder de tabel **Prompt voor de AI** of **Extra kolommen voor de AI**. Zonder wijziging hier leest de AI de tabel niet opnieuw.
+3. Kies **Test wijziging** om eerst te vergelijken en daarna **Pas het resultaat toe op dit document.**. Of kies direct **Toepassen**.
+4. Is het document aan een inkooporder gekoppeld, dan verschijnt een waarschuwing. **Klaar** gaat door en verwijdert de koppelingen; koppel de regels daarna opnieuw.
+5. Controleer de hele tabel en sla het document op. Als u niet opslaat, gaat de nieuwe tabel verloren.
+6. Moeten de volgende documenten met deze lay-out op dezelfde manier worden gelezen, kies dan **Opslaan als training**.
+
+Andere manieren om de tabel opnieuw te extraheren, bijvoorbeeld na een wijziging van het AI-model: [De AI-tabel opnieuw extraheren](README.md#re-extract-the-ai-table).

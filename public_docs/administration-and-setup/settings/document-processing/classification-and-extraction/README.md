@@ -106,7 +106,7 @@ Tylko jeden z dwóch przełączników może być aktywny jednocześnie; włącze
 * Typ dokumentu ma **kolumny tabeli** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Bez kolumn nie ma do czego wyodrębniać.
 * Poniżej włączona jest opcja **Table Extraction** lub **AI Table Extraction**, dla całej organizacji.
 * Dokument ma czytelny tekst: wykonano OCR albo dla plików PDF utworzonych cyfrowo używany jest E-Text ([OCR Settings](../ocr-settings.md)).
-* Szkolenie i nadpisania modelu AI działają **dla każdego układu osobno**, a nie według nazwy dostawcy. Wytrenowana tabela dotyczy wszystkich dokumentów, które DocBits przypisuje do tego układu. Zwykle pochodzą one od jednego dostawcy, ale mogą też pochodzić od innego dostawcy o bardzo podobnym układzie.
+* Szkolenie i nadpisania modelu AI działają **dla każdego układu osobno**, a nie według nazwy dostawcy. Wytrenowana tabela dotyczy wszystkich dokumentów, które DocBits przypisuje do tego układu. Zwykle pochodzą one od jednego dostawcy, ale mogą też pochodzić od innego dostawcy, który używa bardzo podobnego układu.
 {% endhint %}
 
 Tabele z dokumentów możesz wyodrębniać, włączając opcję **Table Extraction** lub **AI Table Extraction**. Wytrenowana tabela (oparta na AI lub ręczna) jest zawsze powiązana z rozpoznanym układem.
@@ -157,7 +157,7 @@ To ustawienie jest szczegółowo opisane [tutaj](ai-model.md).
 Przetwarzanie tabeli zależy od zapisanych reguł i ustawień w kontekście odpowiedniego dostawcy lub szablonu:
 
 * **Zapisane reguły** (szkolenie tabeli): położenie tabeli i mapowanie jej kolumn w układzie tego dostawcy.
-* **Tagi tabeli AI i reguły formatowania**: wskazówki zapisane przez użytkownika dla tabeli AI tego dostawcy.
+* **Tagi tabeli AI i reguły formatowania**: wskazówki zapisane przez użytkownika dla tabeli AI tego układu.
 * **Model AI właściwy dla szablonu:** Wybór dokonany na ekranie walidacji jest zapisywany dla organizacji i bieżącego szablonu ekstrakcji. Nie zmienia automatycznie każdego szablonu tego samego dostawcy. Bez nadpisania używane jest obowiązujące ustawienie organizacji.
 
 Dlatego dostawca A z zapisanymi regułami pokazuje deterministyczną tabelę w zakładce *Extracted table* na ekranie walidacji, a dostawca B bez reguł otrzymuje *AI Extracted table*. Aby dostawca B zachowywał się jak A, wytrenuj raz tabelę dostawcy B. Aby zresetować dostawcę, usuń jego reguły na ekranie walidacji albo zresetuj jego dane szkoleniowe w tabeli AI Model. Zakłada to, że DocBits przypisuje A i B do różnych układów: jeśli obaj mają wspólny układ, mają też wspólne zapisane reguły, a ich usunięcie dotyczy obu.

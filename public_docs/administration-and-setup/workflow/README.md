@@ -165,4 +165,4 @@ Door deze drie componenten, Trigger, Voorwaarde en Actie, te combineren, kunnen 
 
 [Leerpad van beginner tot expert](workflow-learning-path/README.md). Werk de niveaus op volgorde af. Alleen lezen volstaat niet: elk niveau eindigt met een eigen configuratie, toetsbare verwachting en bewijs. P0 voorkomt fundamentele uitvoeringsfouten; P1 verdiept gegevensverwerking, zakelijke besluiten en integraties.
 
-**Wanneer start de workflow?** · [Goedkeuring en workflow](../../practice/50-cases.md#set-5) · [Een Workflow valideren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/36815467f9d6d7ef/index.html?v=short-workflow-validate)
+**Wanneer start de workflow?** · [Goedkeuring en workflow](../../practice/50-cases.md#set-5) · [Een Workflow valideren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/nl/index.html?v=short-workflow-validate)

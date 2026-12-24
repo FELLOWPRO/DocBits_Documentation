@@ -86,9 +86,7 @@ Pola ze skonfigurowanym wyszukiwaniem mogą korzystać z danych dostawców, zam�
 
 Pole tylko do odczytu nie udostępnia kontrolki wyszukiwania. Tryb tylko do odczytu może wynikać z zablokowanego dokumentu, uprawnień do pól lub samej konfiguracji pola. Takie pole zachowuje wartość zapisaną przez regułę lub układ, więc sprawdź tę wartość, zamiast szukać jej ponownie.
 
-<a id="review-line-items"></a>
-
-## Sprawdzanie pozycji faktury w wyodrębnionej tabeli
+## Sprawdzanie pozycji faktury w wyodrębnionej tabeli <a id="review-line-items"></a>
 
 Tabela na ekranie walidacji pokazuje pozycje, które DocBits odczytał z dokumentu. Porównaj wiersze, opisy, ilości, ceny i kwoty z oryginałem.
 
@@ -124,7 +122,7 @@ Te zmiany dotyczą bieżącego dokumentu; zapisz go, aby je zachować. Wielokrot
 
 ### Symbole w tabeli
 
-* **Czerwony wykrzyknik w komórce:** wartość nie przechodzi kontroli. Najedź na niego kursorem, aby przeczytać komunikat.
+* **Czerwony wykrzyknik w komórce lub na początku wiersza:** wartość lub wiersz nie przechodzi kontroli. Najedź na niego kursorem, aby przeczytać komunikat.
 * **Zielony znacznik lub trójkąt ostrzegawczy w komórce:** wyszukiwanie znalazło lub nie znalazło pasującego rekordu danych podstawowych.
 * **Mały symbol obok nazwy kolumny w tabeli AI:** pokazuje, jak AI dopasowała kolumnę. Widzisz go tylko wtedy, gdy masz dostęp do analiz.
 * **Szkolenie zastosowane** lub **Brak zastosowanego szkolenia** pod tabelą AI: informuje, czy ostatnie uruchomienie użyło zapisanego treningu.
@@ -164,9 +162,9 @@ Najedź na ikonę, aby odczytać jej nazwę. Niektóre narzędzia zależą od mo
 
 ## Więcej opcji i ustawienia administratora
 
-Dla faktur **More options → Document Flow** otwiera przebieg przetwarzania. Zależnie od dostępu i konfiguracji menu może zawierać także dzielenie dokumentów, skrót do szablonu układu oraz preferencje ekstrakcji dostawcy.
+Dla faktur **More options → Document Flow** otwiera przebieg przetwarzania. Zależnie od dostępu i konfiguracji menu może zawierać także dzielenie dokumentów, skrót do szablonu układu oraz ustawienia ekstrakcji dla układu tego dokumentu.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** i **AI Model** są ustawieniami ekstrakcji dostawcy, a nie zwykłymi poprawkami pól. Zmieniać je mogą tylko uprawnieni administratorzy. Jeśli zmiana wymaga ponownego przetworzenia, postępuj zgodnie z potwierdzeniem restartu. Szablon układu konfiguruje formularz walidacji; nie zmienia wyglądu wydrukowanej faktury. Zobacz [Model AI dla dostawcy](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** i **AI Model** są ustawieniami ekstrakcji dla układu, który DocBits rozpoznał w tym dokumencie, a nie zwykłymi poprawkami pól. Zmieniać je mogą tylko uprawnieni administratorzy. Jeśli zmiana wymaga ponownego przetworzenia, postępuj zgodnie z potwierdzeniem restartu. Szablon układu konfiguruje formularz walidacji; nie zmienia wyglądu wydrukowanej faktury. Zobacz [Model AI dla dostawcy](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Gdy nie można edytować lub kontynuować
 

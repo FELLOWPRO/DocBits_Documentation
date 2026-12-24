@@ -19,7 +19,7 @@ Używaj AI Table do przeglądania odczytanych pozycji, poprawiania kolumn i zapi
 * Sprawdź czytelny tekst lub wybrane wejście Vision. Zapisane klasyczne reguły tabel mogą nadal określać efektywną ścieżkę odczytu tabeli; sprawdź [która ścieżka odczytu została faktycznie użyta](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Poszczególne kolumny mają własny, trójstanowy wybór Use AI. Sprawdź efektywne reguły źródła i dostawcy oraz ten wybór; włączenie Structured Output nie zastępuje każdej tabeli opartej na regułach.
 
-Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organizacji i można go nadpisać dla dostawcy, patrz [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organizacji i można go nadpisać dla układu, patrz [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Tabela AI w skrócie
 

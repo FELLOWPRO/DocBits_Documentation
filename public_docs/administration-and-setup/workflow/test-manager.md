@@ -4,7 +4,7 @@ Le **Gestion des tests** vous permet d'enregistrer des **scénarios de test** r�
 
 Ouvrez-le depuis **Tableau de bord des flux → Liste des tests**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Test Manager List avec les scénarios de test, leur statut et Run All Tests"><figcaption><p>La Test Manager List — chaque scénario enregistré affiche un résultat réussite/échec.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Test Manager List avec les scénarios de test, leur statut et Run All Tests"><figcaption><p>La Test Manager List — chaque scénario enregistré affiche un résultat réussite/échec.</p></figcaption></figure>
 
 ## Ce qu'est un scénario de test
 

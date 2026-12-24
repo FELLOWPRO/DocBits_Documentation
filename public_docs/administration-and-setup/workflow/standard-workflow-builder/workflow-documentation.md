@@ -60,7 +60,7 @@ For an easier overview of what should happen to a document, you can set the stat
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status.png" alt="Unsaved workflow draft for changing a document status."><figcaption><p>Unsaved workflow draft for changing a document status.</p></figcaption></figure>
 
-![Document row for a delivery note with status Pending approval, assigned to Amier Haider](<../../../.gitbook/assets/8 (2).png>)
+![Document row for a delivery note with status Pending approval, assigned to a user](<../../../.gitbook/assets/8 (2).png>)
 
 **Test 5: Logic Card**
 

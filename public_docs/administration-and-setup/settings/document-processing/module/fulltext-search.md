@@ -96,7 +96,7 @@ Vector indexing is toggled separately from the Fulltext text index on the Fullte
 AI search accepts natural-language queries and uses an LLM to extract structured filters, which are then run through the Fulltext index. Prefix the query with `ai:`.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 AI search and Vector search are not interchangeable: Vector matches similar content, AI translates language into filters. AI search has no separate switch — it routes through the existing Fulltext and Vector indexes.

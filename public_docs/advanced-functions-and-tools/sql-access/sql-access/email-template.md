@@ -91,7 +91,7 @@ The `public.email_template` table is designed to store email templates used with
 ### subject
 - **Meaning**: The subject line of the email template.
 - **Role**: Content field.
-- **Typical Contents**: Text like `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Typical Contents**: Text like `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Note**: Used as the email subject when the template is sent.
 
 ### last_modified_by

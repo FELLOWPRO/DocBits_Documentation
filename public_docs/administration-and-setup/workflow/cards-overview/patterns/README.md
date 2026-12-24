@@ -284,12 +284,9 @@ Cada patrón incluye estas secciones estandarizadas:
 * [Índice completo de la guía de flujo de trabajo](../..)
 * [Guías de tarjetas individuales](../then/action)
 * [Referencia de tarjetas de condición](../condition-cards-complete-guide.md)
-* [Mapa de vinculación de flujo de trabajo](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **Recursos adicionales:**
 
-* [Guía de referencia rápida](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [Notas de la versión de octubre de 2025](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [Referencia de versiones de tarjetas](../po-comparison-versions-guide.md)
 
 **Contacto:**
@@ -380,7 +377,6 @@ Cada patrón incluye estas secciones estandarizadas:
 **¿Necesita más ayuda?**
 
 * Revisar [Descripción general de la documentación del flujo de trabajo](../..)
-* Consulte la [Guía de referencia rápida](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * Contactar al equipo de soporte
 
 ***

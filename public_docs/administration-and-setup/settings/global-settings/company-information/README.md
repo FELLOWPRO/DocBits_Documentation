@@ -1,13 +1,5 @@
 # Informazioni sulla società
 
-## Video tutorial: Società, abbonamento e controllo
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/it.mp4" %}
-Informazioni sulla società, piano di abbonamento e registri di controllo in DocBits
-{% endembed %}
-
-Il video mostra le informazioni e le preferenze della società, il piano di abbonamento, l'attività di accesso e i registri di controllo.
-
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207-it.png" alt="Pagina Informazioni sulla società con le sezioni Informazioni sulla società, Preferenze aziendali, Domini di posta elettronica, Canale di rilascio, Autenticazione a due fattori e Assistenti"><figcaption><p>Impostazioni → Organizzazione e accesso → Informazioni sulla società. Al caricamento della pagina è aperta solo la prima sezione.</p></figcaption></figure>
 
 **Informazioni sulla società** contiene i dati anagrafici della tua organizzazione e alcuni interruttori validi per tutta l'organizzazione: come DocBits ti viene fornito, se è richiesto un secondo fattore di accesso e se gli assistenti sono disponibili. Apri la pagina in **Impostazioni → Organizzazione e accesso → Informazioni sulla società**. Seleziona il titolo di una sezione per espanderla o comprimerla; al caricamento della pagina è aperta solo la prima sezione, e un'icona con il collegamento alla documentazione nell'intestazione di ogni sezione rimanda a questa pagina. Le prime due sezioni sono disponibili a tutti gli utenti che possono aprire la pagina; Domini di posta elettronica, Canale di rilascio, Autenticazione a due fattori e Assistenti sono visibili solo agli amministratori dell'organizzazione. Le sezioni con un modulo (Informazioni sulla società, Preferenze aziendali, Canale di rilascio, Autenticazione a due fattori) hanno un proprio pulsante **Salva**; Domini di posta elettronica e Assistenti salvano ogni azione immediatamente.

@@ -42,7 +42,7 @@
 
 [使用了哪条提取路径？](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) 这份诊断指南解释了选项卡、来源标识和协议。页面 [AI 模型](ai-model.md) 说明了组织标准以及与模板相关的覆盖设置。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="分类与提取，包含 General、Classification Rules 和 AI Models，以及 Document Splitting 和 Document Processing"><figcaption><p><em>图示语言 · 英语</em> — General 包含处理设置。此处能看到 AI Models，是因为该模块已启用；它的自定义分类模型与提取层级选择器是相互独立的。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="分类与提取，包含 General、Classification Rules 和 AI Models，以及 Document Splitting 和 Document Processing"><figcaption><p><em>图示语言 · 英语</em> — General 包含处理设置。此处能看到 AI Models，是因为该模块已启用；它的自定义分类模型与提取层级选择器是相互独立的。</p></figcaption></figure>
 <!-- English source image: dbdc-193-general-overview-en-20261030.png -->
 
 
@@ -61,7 +61,7 @@
 * **Do not split uploaded documents** – 默认值；文档作为一个文件处理。
 * **Split by Barcode/QR-Code** – 在每个检测到的条形码处拆分文档。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting，包含条形码和二维码拆分、所选的条形码类型以及被遮盖的 Barcode Pattern 字段"><figcaption><p><em>图示语言 · 英语</em> — 更改拆分方式和条形码类型前请先核对。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting，包含条形码和二维码拆分、所选的条形码类型以及被遮盖的 Barcode Pattern 字段"><figcaption><p><em>图示语言 · 英语</em> — 更改拆分方式和条形码类型前请先核对。</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 选择 **Split by Barcode/QR-Code** 时，会再出现两个字段：
@@ -77,7 +77,7 @@
 
 **Pages to process** 限制每份文档被 OCR、分类和提取的页数。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing，其中 Pages to process 设为 10，并说明了之后的页面仍会保存且为只读"><figcaption><p><em>图示语言 · 英语</em> — 此示例的限制为处理 10 页。该字段说明留空或填 0 表示所有页面；显示的值未被更改。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing，其中 Pages to process 设为 10，并说明了之后的页面仍会保存且为只读"><figcaption><p><em>图示语言 · 英语</em> — 此示例的限制为处理 10 页。该字段说明留空或填 0 表示所有页面；显示的值未被更改。</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-processing-en-20261030.png -->
 
 * 留空或填 **0** 表示处理所有页面。
@@ -87,7 +87,7 @@
 
 两个开关控制金额如何与主数据和采购订单进行比较。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting，包含 Allow Rounding During Amount Comparison 和 Require Exact Match for Amount Comparison"><figcaption><p><em>图示语言 · 英语</em> — 此示例中两个金额比较开关均为关闭状态。更改任一开关前请先核对预期的策略。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting，包含 Allow Rounding During Amount Comparison 和 Require Exact Match for Amount Comparison"><figcaption><p><em>图示语言 · 英语</em> — 此示例中两个金额比较开关均为关闭状态。更改任一开关前请先核对预期的策略。</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
 | Allow Rounding | Require Exact Match | 比较金额时允许的差异 |
@@ -111,7 +111,7 @@
 
 您可以通过启用 **Table Extraction** 或 **AI Table Extraction** 来从文档中提取表格。已训练的表格（无论基于 AI 还是手动训练）始终与识别出的版式绑定。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="规则表格提取和 AI 表格提取的提取控件、vision 模式、结构化提取、隐藏字段以及 AI 模型选择器"><figcaption><p><em>图示语言 · 英语</em> — 提取层级选择器位于 General → Extraction 内。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="规则表格提取和 AI 表格提取的提取控件、vision 模式、结构化提取、隐藏字段以及 AI 模型选择器"><figcaption><p><em>图示语言 · 英语</em> — 提取层级选择器位于 General → Extraction 内。</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** 启用基于规则的表格提取。表格在验证界面（*Go to table extraction view*）按版式训练。\
@@ -126,7 +126,7 @@
 * **Hybrid (text and images)** – 在同一请求中组合文本层和页面图像。
 * **Auto (decided per document)** – DocBits 为每份文档选择仅文本或混合输入。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="当前英文 Vision 下拉列表，显示 Off (text only)、Images only、Hybrid (text and images) 和 Auto (decided per document)"><figcaption><p><em>图示语言 · 英语</em> — 四种输入模式。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="当前英文 Vision 下拉列表，显示 Off (text only)、Images only、Hybrid (text and images) 和 Auto (decided per document)"><figcaption><p><em>图示语言 · 英语</em> — 四种输入模式。</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** 该开关设置组织的结构化输出默认值。请求的列取决于三态 Use AI 选择；模板覆盖和供应商训练也有影响。请阅读完整的 [Structured Output for Tables 配置、预览与示例指南](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
@@ -205,7 +205,7 @@
 
 受支持的 **ZUGFeRD** 版本列表见 [here](../../global-settings/document-types/edi/zugferd/README.md)。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document，包含 Process Unsupported ZUGFeRD PDF 开关"><figcaption><p><em>图示语言 · 英语</em> — Electronic Document 包含针对不受支持 ZUGFeRD PDF 的选项。其显示状态是现存的设置；本次截图未执行任何文档处理。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document，包含 Process Unsupported ZUGFeRD PDF 开关"><figcaption><p><em>图示语言 · 英语</em> — Electronic Document 包含针对不受支持 ZUGFeRD PDF 的选项。其显示状态是现存的设置；本次截图未执行任何文档处理。</p></figcaption></figure>
 <!-- English source image: dbdc-193-electronic-document-en-20261030.png -->
 
 ## Classification Rules
@@ -214,7 +214,7 @@
 
 点击页面顶部的 **Classification Rules** 切换到该选项卡。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules，包含 Search by column、Add 以及规则表的列标题"><figcaption><p><em>图示语言 · 英语</em> — 搜索现有规则，或选择 Add 准备创建规则。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules，包含 Search by column、Add 以及规则表的列标题"><figcaption><p><em>图示语言 · 英语</em> — 搜索现有规则，或选择 Add 准备创建规则。</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 表格每条规则一行，包含以下列：
@@ -232,7 +232,7 @@
 
 1.  点击表格上方的 **Add**。
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="空白的 Configure classification Rule 对话框，包含 Pattern、Show help、Type、组织、文档类型、Cancel 和 Save"><figcaption><p><em>图示语言 · 英语</em> — Add 会打开这个空白的规则表单。</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="空白的 Configure classification Rule 对话框，包含 Pattern、Show help、Type、组织、文档类型、Cancel 和 Save"><figcaption><p><em>图示语言 · 英语</em> — Add 会打开这个空白的规则表单。</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. 填写各字段：
    * **Pattern**（必填）– 规则要查找的正则表达式。
@@ -251,7 +251,7 @@
 * **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
 * **Gmail** – `Email + Folder › Folder › Email › Id`
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Pattern help，显示 O365 和 Gmail 来源名称格式、正则表达式示例和匹配提示"><figcaption><p><em>图示语言 · 英语</em> — Show help 说明该正则会匹配哪个来源名称。参考内容和示例仅作展示，未输入或保存任何规则。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Pattern help，显示 O365 和 Gmail 来源名称格式、正则表达式示例和匹配提示"><figcaption><p><em>图示语言 · 英语</em> — Show help 说明该正则会匹配哪个来源名称。参考内容和示例仅作展示，未输入或保存任何规则。</p></figcaption></figure>
 <!-- English source image: dbdc-193-rule-pattern-help-en-20261030.png -->
 
 面板中给出的示例：
@@ -283,7 +283,7 @@
 
 **AI Models** 选项卡显示可用于文档分类的自定义训练模型及其标签。只有当您的组织启用了模型与标签模块时才会显示。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="已选择 AI Models 选项卡，当前组织显示 No Record Found"><figcaption><p><em>图示语言 · 英语</em> — AI Models 是用于自定义分类模型和标签的可选选项卡。在本组织中，其成功的列表读取未返回任何模型；这并不描述提取层级设置。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="已选择 AI Models 选项卡，当前组织显示 No Record Found"><figcaption><p><em>图示语言 · 英语</em> — AI Models 是用于自定义分类模型和标签的可选选项卡。在本组织中，其成功的列表读取未返回任何模型；这并不描述提取层级设置。</p></figcaption></figure>
 <!-- English source image: dbdc-193-ai-models-empty-en-20261030.png -->
 
 如果该组织没有可用的自定义模型，选项卡会显示 *No Record Found!*。

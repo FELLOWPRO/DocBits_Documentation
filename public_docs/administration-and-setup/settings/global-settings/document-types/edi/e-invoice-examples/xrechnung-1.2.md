@@ -1,6 +1,10 @@
 # XRechnung 1.2
 
-本页面展示 XRechnung 1.2 发票在 DocBits 导出后的样子。源文件为 [XRechnung UBL 1.2 示例文件](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml)。XRechnung 1.2 是旧版本；请检查您的接收方和安装所支持的版本。这些截图是来自外部系统的历史示例。这些系统的语言和布局与 DocBits 界面无关。
+本页面展示 XRechnung 1.2 发票在 DocBits 导出后的样子。源文件为 XRechnung UBL 1.2 示例文件。XRechnung 1.2 是旧版本；请检查您的接收方和安装所支持的版本。这些截图是来自外部系统的历史示例。这些系统的语言和布局与 DocBits 界面无关。
+
+{% file src="../../../../../../.gitbook/assets/Xrechung_1-2_example.xml" %}
+XRechnung UBL 1.2 示例文件
+{% endfile %}
 
 ## 导出到文档管理系统（IDM）
 

@@ -13,7 +13,7 @@
 
 打开组织提供的 DocBits 网址 — 例如 `https://app.docbits.com` — 并在登录屏幕上登录。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/getting-access-login-en-20261107.png" alt="英文 DocBits 登录屏幕，E-Mail 和 Password 字段为空，包含 Remember me、设置为 Europe 的 Auth region 选择器、Log In、Sign in with a passkey、Sign in with Google 和 Sign in with Microsoft"><figcaption><p><em>图示语言 · 英语</em> — 登录屏幕：电子邮件和密码、Remember me、Auth region 选择器、Log In、passkey 以及 Google 和 Microsoft 登录按钮。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/getting-access-login-en-20261107.png" alt="英文 DocBits 登录屏幕，E-Mail 和 Password 字段为空，包含 Remember me、设置为 Europe 的 Auth region 选择器、Log In、Sign in with a passkey、Sign in with Google 和 Sign in with Microsoft"><figcaption><p><em>图示语言 · 英语</em> — 登录屏幕：电子邮件和密码、Remember me、Auth region 选择器、Log In、passkey 以及 Google 和 Microsoft 登录按钮。</p></figcaption></figure>
 
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/getting-access-login-en-20261107.png -->
 

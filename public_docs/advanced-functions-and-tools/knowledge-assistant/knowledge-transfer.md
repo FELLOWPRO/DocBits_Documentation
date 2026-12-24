@@ -12,7 +12,9 @@ DocBits 可以从发票中读取物料编号和价格。这位客户想知道何
 
 只存在于某个人头脑中的经验无法被检索。请在交接前记录一个真实的例外案例。要问：您是如何发现这个问题的？哪条规则在此不适用？您问过谁？凭证在哪里？请让业务专家在归档前核对记录。
 
-[下载练习包 · 四个文件夹中的十二份虚构 PDF](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-12-zh.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-zh.zip" %}
+下载练习包 · 四个文件夹中的十二份虚构 PDF
+{% endfile %}
 
 打开下载文件夹。在 Windows 中右键点击 ZIP 并选择“全部解压缩”，在 Mac 上双击 ZIP。第一次练习只需文件夹 01 中的三份 PDF。请勿使用真实客户档案。
 

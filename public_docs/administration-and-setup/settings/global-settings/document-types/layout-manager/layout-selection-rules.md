@@ -42,7 +42,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 * 来源地为 **DEFAULT** 的布局成为**默认布局**（回退布局）。
 * 每个特定来源地的布局都会转换为一条名为 **“Layout for XX”** 的规则，条件为 _Document Origin is XX_，并指向该布局。这些规则的优先级按 10 递增（例如 2000、2010、2020……），因此您可以在它们之前、之间或之后放置自己的规则。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="选择规则列表的末尾：最后两条来源地规则 Layout for UY 和 Layout for VN，随后是标有 is_default 的 FALLBACK 行 Default layout，当上方没有规则匹配时使用该布局。"><figcaption><p><em>图示语言 · 英语</em> — 启用时创建的来源地规则，随后是默认布局（FALLBACK）</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="选择规则列表的末尾：最后两条来源地规则 Layout for UY 和 Layout for VN，随后是标有 is_default 的 FALLBACK 行 Default layout，当上方没有规则匹配时使用该布局。"><figcaption><p><em>图示语言 · 英语</em> — 启用时创建的来源地规则，随后是默认布局（FALLBACK）</p></figcaption></figure>
 <!-- English source image: lsr-default-layout-row-en-20261102.png -->
 
 布局本身不会被删除或更改。因此启用后，每份文档获得的布局与启用前完全相同。只有当您添加或更改规则时，行为才会改变。
@@ -51,7 +51,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ## “Layouts & Selection Rules”界面
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="INVOICE 文档类型下 Layouts & Selection Rules 的 Layouts 选项卡：界面选项卡 Field Validation、Approval、Reject 和 Review，All、My layouts 和 System 筛选器，New layout 按钮以及带 Edit、Clone 和 Delete 的布局卡片。"><figcaption><p><em>图示语言 · 英语</em> — Layouts 选项卡：该文档类型的每个布局以卡片形式显示</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="INVOICE 文档类型下 Layouts & Selection Rules 的 Layouts 选项卡：界面选项卡 Field Validation、Approval、Reject 和 Review，All、My layouts 和 System 筛选器，New layout 按钮以及带 Edit、Clone 和 Delete 的布局卡片。"><figcaption><p><em>图示语言 · 英语</em> — Layouts 选项卡：该文档类型的每个布局以卡片形式显示</p></figcaption></figure>
 <!-- English source image: lsr-layouts-overview-en-20261102.png -->
 
 * 页面标题中的 **Layouts / Selection rules** 用于在布局列表和规则列表之间切换。数字表示相应项目的数量。
@@ -100,7 +100,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ## 管理选择规则
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Field Validation 界面的 Selection rules 选项卡：表格包含 Priority、Rule 及其条件、Target layout、Source 和 Active 列，第一行标有 FIRST，左侧有拖动手柄，每行都有一个三点菜单。"><figcaption><p><em>图示语言 · 英语</em> — Field Validation 界面的 Selection rules 选项卡</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Field Validation 界面的 Selection rules 选项卡：表格包含 Priority、Rule 及其条件、Target layout、Source 和 Active 列，第一行标有 FIRST，左侧有拖动手柄，每行都有一个三点菜单。"><figcaption><p><em>图示语言 · 英语</em> — Field Validation 界面的 Selection rules 选项卡</p></figcaption></figure>
 <!-- English source image: lsr-rules-list-en-20261102.png -->
 
 每行都会显示**优先级**（第一行标有 **FIRST**）、包含条件的**规则名称和键**、**目标布局**、**来源**徽标以及 **Active** 开关。
@@ -134,7 +134,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 在要更改的界面的 Selection rules 选项卡中点击 **New rule**。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="针对一张发票的布局选择规则编辑器：顶部是概括语句，然后是 Step 1 Scope and priority，包含 Rule Name、Rule key、Document Type、Layout Type、Priority 和一个 Log execution 复选框；Step 2 Applies when，条件为 Document Origin is AR，以及按钮 Add Condition 和 Add nested group；Step 3 Target layout，已选定 Field Validation Layout (AR)；右侧是实时预览面板，包含 Sample document、matched_by、Resolved layout、Priority hit 和 watched_fields。"><figcaption><p><em>图示语言 · 英语</em> — 规则编辑器：作用范围与优先级、条件、目标布局，以及该规则实际效果的实时预览。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="针对一张发票的布局选择规则编辑器：顶部是概括语句，然后是 Step 1 Scope and priority，包含 Rule Name、Rule key、Document Type、Layout Type、Priority 和一个 Log execution 复选框；Step 2 Applies when，条件为 Document Origin is AR，以及按钮 Add Condition 和 Add nested group；Step 3 Target layout，已选定 Field Validation Layout (AR)；右侧是实时预览面板，包含 Sample document、matched_by、Resolved layout、Priority hit 和 watched_fields。"><figcaption><p><em>图示语言 · 英语</em> — 规则编辑器：作用范围与优先级、条件、目标布局，以及该规则实际效果的实时预览。</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-en-20261104.png -->
 
 顶部的语句会在您构建规则时概括规则内容——“When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins.”
@@ -201,7 +201,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 界面 **Approval** · 优先级 **5** · _Document Status is Pending second approval_ · 目标布局 _Second Approval Layout_。处于首次审批阶段的文档不匹配此规则，会获得 Approval 的默认布局。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="编辑器中的一条 Approval 选择规则：Rule name 为 Layout for DE，优先级 2000，条件为 Document Status is Pending second approval 和 Document Origin is Deutsch，目标布局为 Second Approval Layout (DE)，实时预览显示示例文档、matched_by rule、已解析布局以及优先级命中 2000。"><figcaption><p><em>图示语言 · 英语</em> — 用于第二个审批步骤的 Approval 规则——右侧的实时预览已显示该规则在优先级 2000 时胜出。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="编辑器中的一条 Approval 选择规则：Rule name 为 Layout for DE，优先级 2000，条件为 Document Status is Pending second approval 和 Document Origin is Deutsch，目标布局为 Second Approval Layout (DE)，实时预览显示示例文档、matched_by rule、已解析布局以及优先级命中 2000。"><figcaption><p><em>图示语言 · 英语</em> — 用于第二个审批步骤的 Approval 规则——右侧的实时预览已显示该规则在优先级 2000 时胜出。</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
 
 ### 为部分供应商设置专用驳回界面

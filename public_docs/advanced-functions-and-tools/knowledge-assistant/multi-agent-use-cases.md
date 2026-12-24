@@ -21,7 +21,11 @@
 | [质量](multi-agent-use-cases/quality-check.md) | 下一批次是否核查了纠正措施? | 未做复核记录的纠正措施 |
 | [客户关怀](multi-agent-use-cases/customer-promises.md) | 上次沟通中哪些承诺尚未落实? | 状态未明确的承诺 |
 
-[全部十二个练习包 (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/zh/public_docs/.gitbook/assets/Company-Brain-zh-144.zip) · [时间投入与试点项目](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-zh-144.zip" %}
+全部十二个练习包 (ZIP)
+{% endfile %}
+
+[时间投入与试点项目](multi-agent-use-cases/pilot.md)
 
 ## 用两个智能体开始
 

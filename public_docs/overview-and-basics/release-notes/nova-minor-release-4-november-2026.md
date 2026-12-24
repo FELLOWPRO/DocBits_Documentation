@@ -65,7 +65,7 @@ These videos are in English. Watch the full series or choose the topic you need.
 
 1. [Read the AI table](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
 2. [Fix a column and teach DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Three typical problems](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
+3. [Three typical problems](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-three-typical-problems)
 4. [Discount, tax and zero-quantity lines](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [What the AI already reads correctly](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
 6. [The Assistant and who can change what](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)

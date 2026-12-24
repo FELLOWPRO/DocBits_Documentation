@@ -49,7 +49,7 @@ Search by keyword or filter by topic and audience. Use **Previous** and **Next**
 * [Release Notes — 14 October 2026](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=release-notes-2026-10-14)
 * [AI Table, Part 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part1)
 * [AI Table, Part 2](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part2)
-* [AI Table, Part 3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part3)
+* [AI Table, Part 3](end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-three-typical-problems)
 * [AI Table, Part 4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part4)
 * [AI Table, Part 5](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part5)
 * [AI Table, Part 6](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/en/ccfc1fa61109a56c/index.html?v=ai-table-part6)

@@ -54,7 +54,7 @@ Aby uzyskać dostęp do dzienników przepływów pracy:
    * <mark style="color:red;">**Uwaga**</mark>: Funkcja Workflow musi być włączona, aby uzyskać dostęp do tej opcji.
 4.  Otwiera się **panel boczny** z podsumowaniem wykonanych przepływów pracy.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Panel z panelem bocznym dzienników przepływu pracy, z licznikami podsumowania i tabelą wykonanych przepływów pracy z ikonami wyniku" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_panel.png" alt="Dzienniki przepływu pracy przykładowej faktury z licznikami podsumowania i tabelą wykonanych przepływów pracy z ikonami wyniku" width="563"><figcaption></figcaption></figure></div>
 
 ## **Otwórz dziennik jako osobną stronę**
 
@@ -91,7 +91,7 @@ Każdy wiersz tabeli reprezentuje jedno wykonanie przepływu pracy i zawiera:
 
 Kliknięcie **strzałki** po lewej stronie każdego wiersza rozwija **widok szczegółów przepływu pracy**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-pl.png" alt="Rozwinięty wiersz dziennika przepływu pracy z kartą Gdy… ze znacznikiem potwierdzenia, szarą kartą Następnie… która nie została wykonana oraz dziennikami kart" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow_example_logs_detail.png" alt="Rozwinięty wiersz dziennika przepływu pracy z kartą Gdy… ze znacznikiem potwierdzenia, szarą kartą Następnie… która nie została wykonana oraz dziennikami kart" width="563"><figcaption></figcaption></figure></div>
 
 ### **Widok szczegółów przepływu pracy**
 

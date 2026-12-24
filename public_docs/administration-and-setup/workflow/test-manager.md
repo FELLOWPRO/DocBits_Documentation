@@ -4,7 +4,7 @@
 
 Otwórz go z poziomu **Panel przepływów → Lista testów**.
 
-<figure><img src="../../.gitbook/assets/workflow_test_manager.png" alt="Lista Test Manager ze scenariuszami testowymi, statusem i Run All Tests"><figcaption><p>Test Manager List — każdy zapisany scenariusz pokazuje wynik zaliczono/niezaliczono.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_test_manager.png" alt="Lista Test Manager ze scenariuszami testowymi, statusem i Run All Tests"><figcaption><p>Test Manager List — każdy zapisany scenariusz pokazuje wynik zaliczono/niezaliczono.</p></figcaption></figure>
 
 ## Czym jest scenariusz testowy
 

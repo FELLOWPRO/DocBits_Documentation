@@ -2,17 +2,17 @@
 
 Aby zachować przejrzystość, możesz nadać przepływom pracy różne nagłówki, dzięki czemu od razu będziesz wiedzieć, czego dotyczy dany przepływ pracy.
 
-Utwórz nowy przepływ pracy: Kliknij + ADD WORKFLOW
+Utwórz nowy przepływ pracy: Kliknij **+ Nowy przepływ pracy**.
 
-![](<../../../.gitbook/assets/workflow_add_button.png>)
+![Lista przepływów pracy z przyciskami Nowy przepływ pracy, Szablony i Importuj przepływ pracy](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Możesz użyć tych przepływów pracy (Test 1,2,3), aby automatycznie przypisywać różne dokumenty do właściwego pracownika w firmie.
+Możesz użyć tych przepływów pracy, aby automatycznie przypisywać różne dokumenty do właściwego pracownika w firmie.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Lista przepływów pracy z trzema przykładowymi przepływami](../../../.gitbook/assets/workflow_example_list.png)
 
 Jeśli faktura lub inny dokument przekracza określoną kwotę całkowitą, która wymaga wcześniejszego przeglądu i zatwierdzenia, dokumenty te mogą zostać natychmiast przypisane do właściwej osoby.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Workflow Amount Check"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Przykładowy przepływ pracy: faktury o kwocie całkowitej powyżej 1000 są przypisywane do użytkownika testowego"><figcaption></figcaption></figure>
 
 **Test 1: Karta logiczna**
 

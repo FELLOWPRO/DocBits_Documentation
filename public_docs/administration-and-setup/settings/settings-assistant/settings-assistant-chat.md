@@ -162,6 +162,16 @@ Als u om een **transformatieregel** vraagt, toont de assistent eerst een **Rule 
 
 Met **Create rule** slaat u haar op. De regel wordt **inactief** aangemaakt: u activeert haar zelf na controle. U kunt het aanmaken 15 minuten lang ongedaan maken; daarna verwijdert u de regel in de regellijst.
 
+## Stapsgewijze handleidingen
+
+Bij grotere taken begeleidt de assistent u stap voor stap:
+
+* [Mislukte exports redden](rescue-failed-exports.md): `/export`
+* [Stap voor stap live gaan](go-live-step-by-step.md): `/golive`
+* [Een leverancier verbeteren](improve-a-supplier.md): `/suppliers`
+* [Instellingen naar een andere organisatie overdragen](bring-settings-to-another-organisation.md): `/transport`
+* [Waarom kan ik een document niet zien of wijzigen?](ask-for-document-access.md): voor alle gebruikers, in het dashboard en in het document
+
 ## Uitlegvideo's
 
 Op bepaalde pagina's (momenteel **Layouts**, **Users** en **Sub-Organizations**) biedt de assistent **Watch video explanation**. De video wordt in het paneel afgespeeld, heeft ondertitels en een transcript (**Show transcript**) en gebruikt uw taal wanneer er een versie bestaat.

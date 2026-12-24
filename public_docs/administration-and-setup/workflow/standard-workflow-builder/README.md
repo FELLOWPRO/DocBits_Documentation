@@ -157,7 +157,7 @@ Otwórz **Panel przepływów → Lista przepływów**, a następnie kliknij **Do
 
 ## Model When / And / Then
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Standard Workflow canvas with When, And and Then cards"><figcaption><p>Obszar roboczy Standard Workflow. Ten przykład wyzwala się dla faktur w sub-organizacji i przypisuje je do użytkownika.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_routing.png" alt="Standard Workflow canvas with When, And and Then cards"><figcaption><p>Obszar roboczy Standard Workflow. Ten przykład wyzwala się dla faktur w sub-organizacji i przypisuje je do użytkownika.</p></figcaption></figure>
 
 - **Gdy** — wyzwalacz, który uruchamia przepływ pracy (np. *Document type is Invoice*).
 - **I** — dodatkowe warunki, które również muszą być spełnione (np. *Document is part of sub-organization*). Pozostaw puste, aby uruchamiać przy każdym dopasowaniu karty When.

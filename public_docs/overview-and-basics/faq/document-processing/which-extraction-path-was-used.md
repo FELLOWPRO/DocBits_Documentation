@@ -52,11 +52,12 @@ Las herramientas del DocBits MCP se describen en [DocBits MCP](../../../advanced
 
 ## 4. Lee los registros
 
-La página que ves depende de tu versión de DocBits:
+Abre **Ajustes → Sistema y administración**. Según tu DocBits, el menú muestra una de estas dos páginas:
 
-* **Ajustes → Sistema y administración → Registro de actividad** muestra los eventos de los servicios de DocBits. Filtra por el nombre de archivo o el ID del documento en *Buscar registros* y usa el filtro *Servicio*.
-* **Ajustes → Sistema y administración → Actividad y auditoría** sustituye a esa página en las versiones más recientes. En la pestaña *Sistema*, *Problemas con los documentos* muestra qué falló y en qué documento. Esta página no tiene búsqueda de registros ni filtro de servicio.
-* Con acceso MCP, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` devuelve las líneas de registro de estos servicios en ambas versiones. Sin `hours`, solo busca en la última hora; el máximo son 168 horas.
+* **Registro de actividad** muestra los eventos de los servicios de DocBits. Filtra por el nombre de archivo o el ID del documento en *Buscar registros* y usa el filtro *Servicio*.
+* **Actividad y auditoría** sustituye a Registro de actividad. En la pestaña *Sistema*, *Problemas con los documentos* muestra qué falló y en qué documento. Esta página no tiene búsqueda de registros ni filtro de servicio.
+
+Si has configurado una conexión DocBits MCP, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` devuelve las líneas de registro de estos servicios, sea cual sea la página que muestre tu menú. Sin `hours`, solo busca en la última hora; el máximo son 168 horas.
 
 Para una pregunta sobre tablas:
 

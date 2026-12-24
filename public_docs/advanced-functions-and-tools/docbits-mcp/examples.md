@@ -92,9 +92,9 @@ Usa `get_export_preview` e poi `validate_and_export` una volta confermato.
 
 ## Correggere un’estrazione di tabella
 
-> *"Alla tabella delle righe di questa bolla di consegna mancano due righe: riestrai con l’AI, nascondi la colonna *Charges* e mantieni questa impostazione per questo fornitore."*
+> *"Alla tabella delle righe di questa bolla di consegna mancano due righe: riestrai con l’AI, nascondi la colonna *Charges* e mantieni questa impostazione per le prossime bolle di consegna con questo layout."*
 
-Usa `extract_table_ai` per rieseguire la tabella AI sul documento, `apply_ai_table_formatting` per nascondere la colonna e `save_table_training_rules` per memorizzare il risultato per il fornitore; la bolla di consegna successiva dello stesso fornitore viene estratta allo stesso modo. `get_extracted_tables` mostra la tabella finale. Utile per i documenti in cui l’estrazione basata su regole ha perso delle righe.
+Usa `extract_table_ai` per rieseguire la tabella AI sul documento, `apply_ai_table_formatting` per nascondere la colonna e `save_table_training_rules` per memorizzare il risultato per il layout riconosciuto; la bolla di consegna successiva con questo layout viene estratta allo stesso modo. `get_extracted_tables` mostra la tabella finale. Utile per i documenti in cui l’estrazione basata su regole ha perso delle righe.
 
 ## Analisi e reportistica
 
@@ -185,6 +185,6 @@ Usa `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Suggerimenti
 
 - **Sii specifico sul documento**: un ID o un nome file esatto è la via più rapida; altrimenti l’assistente cercherà prima.
-- **Chiedi un’anteprima prima di esportare**: `get_export_preview` ti permette di confermare il payload ERP prima che `validate_and_export` lo invii.
+- **Chiedi un’anteprima prima di esportare**: `get_export_preview` mostra un riepilogo dei campi di intestazione e delle righe abbinate prima che `validate_and_export` avvii l’esportazione. Non è il file inviato all’ERP.
 - **Si applicano le autorizzazioni**: l’assistente può fare solo ciò che il tuo utente DocBits o la tua chiave API è autorizzato a fare. Approvazioni ed esportazioni rispettano il tuo ruolo e le tue ACL.
 - **Attenzione agli ambienti di produzione**: l’MCP agisce su dati reali. Negli ambienti cliente o di produzione preferisci azioni di lettura e anteprima e conferma prima di approvare, esportare o eliminare.

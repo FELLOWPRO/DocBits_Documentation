@@ -62,11 +62,11 @@ DocBits MCP raggruppa ben oltre cento strumenti nelle categorie riportate di seg
 | `validate_document` | Esegue le regole di validazione dei campi | Scrittura | `doc_id`\* |
 | `approve_document` | Approva un documento validato | Scrittura | `doc_id`\*, `notes` |
 | `validate_and_export` | Valida e poi esporta nell'ERP | Scrittura | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Anteprima del payload di esportazione prima dell'invio | Lettura | `doc_id`\* |
+| `get_export_preview` | Riepilogo dei campi di intestazione e delle righe abbinate prima dell'esportazione; non è il file inviato all'ERP | Lettura | `doc_id`\* |
 
 ### Estrazione delle tabelle
 
-Tutto ciò che la schermata di validazione e le impostazioni delle colonne di tabella possono fare con le tabelle delle voci di riga. Gli strumenti di configurazione modificano i tipi di documento dell'organizzazione; gli strumenti di estrazione e correzione lavorano su un singolo documento; gli strumenti per le regole memorizzano ciò che DocBits ha appreso per un fornitore.
+Tutto ciò che la schermata di validazione e le impostazioni delle colonne di tabella possono fare con le tabelle delle voci di riga. Gli strumenti di configurazione modificano i tipi di documento dell'organizzazione; gli strumenti di estrazione e correzione lavorano su un singolo documento; gli strumenti per le regole memorizzano ciò che DocBits ha appreso per un layout riconosciuto.
 
 #### Configurazione
 
@@ -103,9 +103,9 @@ Tutto ciò che la schermata di validazione e le impostazioni delle colonne di ta
 | Strumento | Descrizione | Effetto | Parametri principali |
 | --- | --- | --- | --- |
 | `list_table_rules` | Tutte le regole di tabella salvate che si applicano a un documento | Lettura | `doc_id`\* |
-| `save_table_rules` | Salva le regole di coordinate di `extract_table_nonai` per il layout del fornitore | Scrittura | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Salva le regole di coordinate di `extract_table_nonai` per il layout riconosciuto | Scrittura | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Salva la tabella finale corretta come regola, così il documento successivo con questo layout viene estratto allo stesso modo | Scrittura | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Rimuove le regole salvate di un fornitore; per il documento successivo si usa di nuovo l'AI | Scrittura | `doc_id`\* |
+| `delete_table_training_rules` | Rimuove le regole salvate del layout del documento; per il documento successivo con questo layout si usa di nuovo l'AI | Scrittura | `doc_id`\* |
 
 #### Report
 

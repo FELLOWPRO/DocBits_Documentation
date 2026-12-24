@@ -52,10 +52,16 @@ Gli strumenti del DocBits MCP sono descritti in [DocBits MCP](../../../advanced-
 
 ## 4. Leggi i log
 
-**Impostazioni → Sistema e amministrazione → Registrazione delle attività** mostra gli eventi dei servizi DocBits. Per una domanda sulla tabella:
+Apri **Impostazioni → Sistema e amministrazione**. A seconda del tuo DocBits, il menu mostra una di queste due pagine:
 
-* Filtra per nome file o ID del documento in *Cerca nei log*.
-* Usa il filtro *Servizio*. I passaggi del documento vengono eseguiti in `api-celery`, l'estrazione della tabella in `extraction-service` e il riconoscimento del testo nei servizi il cui nome inizia con `ocr`. Se guardi solo il servizio `api`, non li vedi. Il filtro elenca solo i servizi che hanno registrato qualcosa per la tua organizzazione negli ultimi 30 giorni.
+* **Registrazione delle attività** mostra gli eventi dei servizi DocBits. Filtra per nome file o ID del documento in *Cerca nei registri* e usa il filtro *Servizio*.
+* **Attività e audit** sostituisce Registrazione delle attività. Nella scheda *Sistema*, *Problemi con i documenti* elenca che cosa è andato storto e con quale documento. Questa pagina non ha né una ricerca nei log né un filtro per servizio.
+
+Se hai configurato una connessione MCP di DocBits, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` restituisce le righe di log di questi servizi, qualunque sia la pagina mostrata dal tuo menu. Senza `hours` considera solo l'ultima ora; il massimo è 168.
+
+Per una domanda sulla tabella:
+
+* I passaggi del documento vengono eseguiti in `api-celery`, l'estrazione della tabella in `extraction-service` e il riconoscimento del testo nei servizi il cui nome inizia con `ocr`. Se guardi solo il servizio `api`, non li vedi. Il filtro *Servizio* elenca solo i servizi che hanno registrato qualcosa per la tua organizzazione negli ultimi 30 giorni.
 * Un'esecuzione normale registra, nell'ordine: documento ricevuto → OCR / E-Text → classificazione → estrazione dei campi → estrazione della tabella (ricerca delle regole, poi AI quando nessuna regola corrisponde) → validazione → cambio di stato. Il passaggio mancante o che segnala un errore è quello da esaminare.
 
 ## 5. Decidi: configurazione, dati o bug

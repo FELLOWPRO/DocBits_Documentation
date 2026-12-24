@@ -2,7 +2,9 @@
 
 ## Oefening voor advocaten
 
-[Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-12-nl.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-nl.zip" %}
+Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen
+{% endfile %}
 
 Bereid de terugbel bij de cliënten voor. Open map 04 met drie fictieve bestanden. A is de vordering, B het aanbod van Studio Westbogen en C een interne telephoneerinnering.
 

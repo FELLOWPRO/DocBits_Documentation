@@ -13,7 +13,7 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 3. Selecteer **Edit** bij een lay-out, of **New layout** om een nieuwe te beginnen. Een **System default**-lay-out opent alleen-lezen (**View**).
 4. Controleer de kop. Deze toont de naam van de lay-out met een potlood om haar te hernoemen, gevolgd door **Document Type** (bijvoorbeeld **Invoice**) en **Layout type** (bijvoorbeeld **Field Validation**). Elke selector opent een lijst; een andere vermelding kiezen laadt een lay-out van dat type, of biedt aan er een te maken. Wanneer **Manage Layouts** is uitgeschakeld, is de linkerselector in plaats van de naam van de lay-out de **origin**, zie [Lay-outs per oorsprong](origin-layouts.md). Is de Layout Builder niet beschikbaar, dan moet een beheerder de module mogelijk voor uw organisatie inschakelen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="De Layout Builder voor een factuur in DocBits, met de selectors in de kop, de tabbladen Structure, Fields en Elements, het canvas en het paneel Properties rechts"><figcaption><p>De Layout Builder: de kop, de elementlijsten links, het canvas in het midden en het paneel Properties rechts.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-overview.png" alt="De Layout Builder voor een factuur in DocBits, met de selectors in de kop, de tabbladen Structure, Fields en Elements, het canvas en het paneel Properties rechts"><figcaption><p>De Layout Builder: de kop, de elementlijsten links, het canvas in het midden en het paneel Properties rechts.</p></figcaption></figure>
 
 ## Werken met de kop
 
@@ -35,7 +35,7 @@ De linkerkant heeft drie tabbladen:
 | **Fields** | Alle velden die voor het documenttype zijn geconfigureerd, gegroepeerd per veldgroep en standaard ingeklapt. De filter wisselt tussen **All**, **Unused** en **Hidden** velden, en de technische veldnaam staat in grijs naast het veldlabel. |
 | **Elements** | Presentatie- en interactiebesturingselementen zoals Text, Label, Check Box, scheidingslijnen, tabellen, knoppen en subgroepen. Approval-, Reject- en Review-lay-outs hebben een eigen set, bijvoorbeeld Document Approver, Second Approver en Notes. |
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="Het tabblad Structure van de Layout Builder met de groepen Invoice details, Payment details, Purchase Order en Delivery Details uitgeklapt naar hun velden"><figcaption><p>Het tabblad Structure toont de opgebouwde lay-out als een boom van groepen en velden.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/layout-builder-structure.png" alt="Het tabblad Structure van de Layout Builder met de groepen Invoice details, Payment details, Purchase Order en Delivery Details uitgeklapt naar hun velden"><figcaption><p>Het tabblad Structure toont de opgebouwde lay-out als een boom van groepen en velden.</p></figcaption></figure>
 
 Selecteer een item om het toe te voegen, of sleep het naar het canvas. Een groepstitel vertelt de persoon die het document valideert wat in die sectie thuishoort. Maak of hernoem herbruikbare documentvelden eerst in [Document Types](README.md).
 

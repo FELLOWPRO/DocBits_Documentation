@@ -10,7 +10,9 @@ Op vrijdag gaat het hoofd van de servicedienst met pensioen. Maandag vraagt een 
 
 [Leerpad · Kennis overdragen](knowledge-transfer.md) · [Kantoor en contractcontrole](industry-templates/legal-and-contracts.md)
 
-[Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-12-nl.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-nl.zip" %}
+Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen
+{% endfile %}
 
 **Vind het antwoord en laat kennis voor u werken.**
 

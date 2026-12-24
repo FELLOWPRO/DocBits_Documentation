@@ -21,7 +21,11 @@ Kies hieronder uw vakgebied. De korte gevallen werken direct in de chat. Op de g
 | [Kwaliteit](multi-agent-use-cases/quality-check.md) | Is de corrigerende actie bij de volgende lot gecontroleerd? | Maatregelen zonder gedocumenteerde navraag |
 | [Klantendienst](multi-agent-use-cases/customer-promises.md) | Welke toezeggingen uit het laatste gesprek zijn nog open? | Toezeggingen met onduidelijke status |
 
-[Alle twaalf oefenpakketten (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/Company-Brain-nl-144.zip) · [Tijdsbesteding en pilotproject](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-nl-144.zip" %}
+Alle twaalf oefenpakketten (ZIP)
+{% endfile %}
+
+[Tijdsbesteding en pilotproject](multi-agent-use-cases/pilot.md)
 
 ## Start met twee agenten
 

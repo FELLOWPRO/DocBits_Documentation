@@ -28,7 +28,7 @@ Deze pagina beschrijft de op oorsprong gebaseerde builder. Hij wordt gebruikt vo
 * Velden aanpassen: Pas de lay-out aan door velden toe te voegen of te verwijderen. Neem bijvoorbeeld 'City Tax' op voor een VS-lay-out.
 * Toepassen en testen: Pas na aanpassing de lay-out toe op uw documenten en test om nauwkeurigheid te garanderen.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/origin_layout_2.svg)
+![](../../../.gitbook/assets/origin_layout_2.svg)
 
 ## **Tips voor effectieve aanpassing**
 

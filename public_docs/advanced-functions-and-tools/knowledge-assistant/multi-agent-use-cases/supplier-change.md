@@ -20,7 +20,9 @@ Wat geldt er als twee documenten elkaar tegenspreken? Vergelijk de versies en no
 
 ## 2. Bestanden downloaden
 
-[Oefenpakket met twaalf documenten](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/nl/public_docs/.gitbook/assets/CB01-nl.zip)
+{% file src="../../../.gitbook/assets/CB01-nl.zip" %}
+Oefenpakket met twaalf documenten
+{% endfile %}
 
 Pak het ZIP uit. Gebruik alleen het pakket van deze pagina. De eerste drie bestanden vormen de kernzaak. In 04 tot en met 10 vindt u context en verantwoordelijkheden. 11 en 12 bevatten een open vraag en een mogelijk tegenspraak.
 

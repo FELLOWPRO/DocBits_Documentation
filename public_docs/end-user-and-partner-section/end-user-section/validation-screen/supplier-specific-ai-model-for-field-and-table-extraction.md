@@ -24,9 +24,9 @@ Het menu biedt momenteel **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto*
 
 Een ander model kiezen kan een bevestiging vereisen en de extractie opnieuw starten. Controleer het document en het bereik voordat u bevestigt. Alleen het menu openen verandert de instelling niet; voor deze afbeeldingen is geen model geselecteerd of bevestigd.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Optiemenu voor de getoonde context van het extractiesjabloon, met een synthetische voorbeeldfactuur."><figcaption><p>Optiemenu voor de getoonde context van het extractiesjabloon, met een synthetische voorbeeldfactuur.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Optiemenu voor de getoonde context van het extractiesjabloon, met een synthetische voorbeeldfactuur."><figcaption><p>Optiemenu voor de getoonde context van het extractiesjabloon, met een synthetische voorbeeldfactuur.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="De dropdown AI Model met zes opties en een synthetische voorbeeldfactuur; er is geen modelwijziging te zien."><figcaption><p>De dropdown AI Model met zes opties en een synthetische voorbeeldfactuur; er is geen modelwijziging te zien.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="De dropdown AI Model met zes opties en een synthetische voorbeeldfactuur; er is geen modelwijziging te zien."><figcaption><p>De dropdown AI Model met zes opties en een synthetische voorbeeldfactuur; er is geen modelwijziging te zien.</p></figcaption></figure>
 
 Zijn de extractieresultaten onbevredigend, vergelijk dan andere beschikbare modellen met goedgekeurde testdocumenten en controleer de geëxtraheerde waarden, de verwerkingstijd en de kosten. Een wissel kan een document opnieuw verwerken en garandeert geen verbetering.
 

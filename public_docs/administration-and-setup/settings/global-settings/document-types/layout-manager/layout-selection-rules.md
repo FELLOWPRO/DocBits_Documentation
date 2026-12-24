@@ -30,7 +30,7 @@ Op regels gebaseerde layouts worden **per documenttype** ingeschakeld door een *
 2. Klik op het **settings**-pictogram (tandwiel) op de kaart van het documenttype.
 3. Open **Manage Layouts** en zet de schakelaar aan.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="De sectie Manage Layouts in de aanvullende instellingen van een documenttype, met de ondertitel Enable Layout Management en de schakelaar Manage Layouts aan"><figcaption><p><em>Afbeelding · Engels</em> — De schakelaar Manage Layouts in de aanvullende instellingen van een documenttype</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="De sectie Manage Layouts in de aanvullende instellingen van een documenttype, met de ondertitel Enable Layout Management en de schakelaar Manage Layouts aan"><figcaption><p><em>Afbeelding · Engels</em> — De schakelaar Manage Layouts in de aanvullende instellingen van een documenttype</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
 De link **Layouts** op de kaart van het documenttype opent altijd **Layouts & Selection Rules**. Wat de schakelaar wijzigt, is hoe de layout wordt gekozen en hoe hij opent: met **Manage Layouts** ingeschakeld kiezen [selectieregels](#hoe-een-layout-wordt-gekozen) de layout en openen de layouts in de op regels gebaseerde builder; uitgeschakeld toont de pagina alleen de layouts, openen ze in de op herkomst gebaseerde builder ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)) en kiest de herkomst van het document de layout. Het tabblad **Selection rules** blijft in beide gevallen zichtbaar.
@@ -42,7 +42,7 @@ DocBits zet je bestaande layouts op basis van herkomst eenmalig om in regels —
 * De layout van de herkomst **DEFAULT** wordt de **default layout** (de terugvaloptie).
 * Elke layout van een specifieke herkomst wordt een regel **"Layout for XX"** met de voorwaarde _Document Origin is XX_, die naar die layout verwijst. Deze regels krijgen prioriteiten in stappen van 10 (bijvoorbeeld 2000, 2010, 2020 …), zodat je je eigen regels ervoor, ertussen of erna kunt plaatsen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="De onderkant van de lijst met selectieregels: de laatste herkomstregels Layout for UY en Layout for VN, gevolgd door de FALLBACK-rij Default layout met de markering is_default, die wordt gebruikt wanneer geen enkele regel erboven overeenkomt."><figcaption><p><em>Afbeelding · Engels</em> — De herkomstregels die bij de activering worden aangemaakt, gevolgd door de default layout (FALLBACK)</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="De onderkant van de lijst met selectieregels: de laatste herkomstregels Layout for UY en Layout for VN, gevolgd door de FALLBACK-rij Default layout met de markering is_default, die wordt gebruikt wanneer geen enkele regel erboven overeenkomt."><figcaption><p><em>Afbeelding · Engels</em> — De herkomstregels die bij de activering worden aangemaakt, gevolgd door de default layout (FALLBACK)</p></figcaption></figure>
 <!-- English source image: lsr-default-layout-row-en-20261102.png -->
 
 Er wordt niets verwijderd of gewijzigd aan de layouts zelf. Direct na de activering krijgt elk document daarom precies de layout die het ervoor ook kreeg. Pas wanneer je regels toevoegt of wijzigt, verandert het gedrag.
@@ -51,7 +51,7 @@ Er wordt niets verwijderd of gewijzigd aan de layouts zelf. Direct na de activer
 
 ## Het scherm Layouts & Selection Rules
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Het tabblad Layouts van Layouts and Selection Rules voor het documenttype INVOICE: de schermtabbladen Field Validation, Approval, Reject en Review, het filter All, My layouts en System, de knop New layout en layoutkaarten met Edit, Clone en Delete."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Layouts: elke layout van het documenttype als kaart</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Het tabblad Layouts van Layouts and Selection Rules voor het documenttype INVOICE: de schermtabbladen Field Validation, Approval, Reject en Review, het filter All, My layouts en System, de knop New layout en layoutkaarten met Edit, Clone en Delete."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Layouts: elke layout van het documenttype als kaart</p></figcaption></figure>
 <!-- English source image: lsr-layouts-overview-en-20261102.png -->
 
 * **Layouts / Selection rules** (in de paginakop) schakelen tussen de lijst met layouts en de lijst met regels. De getallen tonen hoeveel er zijn.
@@ -100,7 +100,7 @@ De layout wordt altijd gekozen op basis van de **huidige** waarden van het docum
 
 ## Selectieregels beheren
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Het tabblad Selection rules van het scherm Field Validation: een tabel met de kolommen Priority, Rule en voorwaarden, Target layout, Source en Active, de eerste rij gemarkeerd met FIRST, sleepgrepen links en een menu met drie puntjes op elke rij."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Selection rules van het scherm Field Validation</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Het tabblad Selection rules van het scherm Field Validation: een tabel met de kolommen Priority, Rule en voorwaarden, Target layout, Source en Active, de eerste rij gemarkeerd met FIRST, sleepgrepen links en een menu met drie puntjes op elke rij."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Selection rules van het scherm Field Validation</p></figcaption></figure>
 <!-- English source image: lsr-rules-list-en-20261102.png -->
 
 Elke rij toont de **prioriteit** (de eerste rij is gemarkeerd met **FIRST**), de **regelnaam en -sleutel** met de bijbehorende **voorwaarden**, de **target layout**, de **source**-badge en een **Active**-schakelaar.
@@ -134,7 +134,7 @@ Om een andere terugvallayout te gebruiken, maak je een regel **zonder enige voor
 
 Klik op **New rule** op het tabblad Selection rules van het scherm dat je wilt wijzigen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="De editor voor een layoutselectieregel voor een factuur: bovenaan de samenvattende zin, dan Step 1 Scope and priority met Rule name, Rule key, Document Type, Layout Type, Priority en een selectievakje Log execution, Step 2 Applies when met de voorwaarde Document Origin is AR en de knoppen Add Condition en Add nested group, Step 3 Target layout met de geselecteerde Field Validation Layout (AR), en rechts het live voorvertoningspaneel met Sample document, matched_by, Resolved layout, Priority hit en watched_fields."><figcaption><p><em>Afbeelding · Engels</em> — De recordeditor: reikwijdte en prioriteit, de voorwaarden, de target layout en de live voorvertoning van wat de regel zou doen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="De editor voor een layoutselectieregel voor een factuur: bovenaan de samenvattende zin, dan Step 1 Scope and priority met Rule name, Rule key, Document Type, Layout Type, Priority en een selectievakje Log execution, Step 2 Applies when met de voorwaarde Document Origin is AR en de knoppen Add Condition en Add nested group, Step 3 Target layout met de geselecteerde Field Validation Layout (AR), en rechts het live voorvertoningspaneel met Sample document, matched_by, Resolved layout, Priority hit en watched_fields."><figcaption><p><em>Afbeelding · Engels</em> — De recordeditor: reikwijdte en prioriteit, de voorwaarden, de target layout en de live voorvertoning van wat de regel zou doen.</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-en-20261104.png -->
 
 De zin bovenaan vat de regel samen terwijl je hem opbouwt — "When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins."
@@ -201,7 +201,7 @@ Scherm **Approval** · prioriteit **10** · _Total Amount greater than 10000_ ·
 
 Scherm **Approval** · prioriteit **5** · _Document Status is Pending second approval_ · target _Second Approval Layout_. Documenten in de eerste goedkeuringsstap komen niet overeen en krijgen de default layout van Approval.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Een Approval-selectieregel in de editor: Rule name Layout for DE, prioriteit 2000, de voorwaarden Document Status is Pending second approval en Document Origin is Deutsch, de target layout Second Approval Layout (DE), en de live voorvertoning met het voorbeelddocument, matched_by rule, de opgeloste layout en priority hit 2000."><figcaption><p><em>Afbeelding · Engels</em> — Een Approval-regel voor de tweede goedkeuringsstap — de live voorvertoning rechts laat al zien dat deze regel wint bij prioriteit 2000.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Een Approval-selectieregel in de editor: Rule name Layout for DE, prioriteit 2000, de voorwaarden Document Status is Pending second approval en Document Origin is Deutsch, de target layout Second Approval Layout (DE), en de live voorvertoning met het voorbeelddocument, matched_by rule, de opgeloste layout en priority hit 2000."><figcaption><p><em>Afbeelding · Engels</em> — Een Approval-regel voor de tweede goedkeuringsstap — de live voorvertoning rechts laat al zien dat deze regel wint bij prioriteit 2000.</p></figcaption></figure>
 <!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
 
 ### Een speciaal afwijzingsscherm voor sommige leveranciers

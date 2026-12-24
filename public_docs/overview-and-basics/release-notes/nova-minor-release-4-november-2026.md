@@ -65,7 +65,7 @@ Estes vídeos estão em inglês. Veja a série completa ou escolha o tópico que
 
 1. [Ler a tabela AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/b2c9338ea687/pt.mp4)
 2. [Corrigir uma coluna e ensinar o DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Três problemas típicos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
+3. [Três problemas típicos](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tres-problemas-tipicos)
 4. [Linhas de desconto, imposto e quantidade zero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [O que a IA já lê corretamente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.mp4)
 6. [O Assistente e quem pode alterar o quê](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4)

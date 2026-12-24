@@ -4,11 +4,11 @@ Die neuen Abbildungen zeigen ungespeicherte Entwürfe der jeweiligen Aktion. Rol
 
 Um den Überblick zu behalten, können Sie den Workflows verschiedene Überschriften geben, damit Sie sofort erkennen, worum es bei diesem Workflow geht.
 
-Erstellen Sie einen neuen Workflow: Klicken Sie auf + ADD WORKFLOW
+Erstellen Sie einen neuen Workflow: Klicken Sie auf **+ Neuer Workflow**.
 
-![Workflow-Liste mit Suchfeld und Schaltfläche zum Hinzufügen eines Workflows](../../../.gitbook/assets/workflow_example_add_workflow.png)
+![Workflow-Liste mit den Schaltflächen Neuer Workflow, Vorlagen und Workflow importieren](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
-Sie können diese Workflows (Test 1, 2, 3) verwenden, um verschiedene Dokumente automatisch dem richtigen Mitarbeiter im Unternehmen zuzuweisen.
+Sie können diese Workflows verwenden, um verschiedene Dokumente automatisch dem richtigen Mitarbeiter im Unternehmen zuzuweisen.
 
 ![Workflow-Liste mit drei Beispiel-Workflows](../../../.gitbook/assets/workflow_example_list.png)
 

@@ -127,7 +127,7 @@ De schakelaar **Compare with Global Average** bepaalt of de DocBits Global Avera
 * **Orange** — uw Avg Time is tot **+25%** boven de Global Average
 * **Red** — uw Avg Time is **+25%** of meer boven de Global Average
 
-<figure><img src="../../.gitbook/assets/s150-analytics_dashboard_global_average_comparison-nl.png" alt="Gemiddelde verwerkingstijd vergeleken met het wereldwijde gemiddelde."><figcaption><p>Gemiddelde verwerkingstijd vergeleken met het wereldwijde gemiddelde.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/s150-analytics_dashboard_global_average_comparison-nl.png" alt="Gemiddelde verwerkingstijd vergeleken met de DocBits Global Average."><figcaption><p>Gemiddelde verwerkingstijd vergeleken met de DocBits Global Average.</p></figcaption></figure>
 
 ## Average Time Chart
 

@@ -2,7 +2,7 @@
 
 **工作流仪表板**是工作流区域的主页。它展示工作流的运行情况，包括运行总数、成功率和失败率、随时间变化的运行次数图表以及近期活动，并提供访问工作流列表、测试管理器和 Card SDK 的入口。
 
-<figure><img src="../../.gitbook/assets/workflow_dashboard.png" alt="工作流仪表板，显示运行总数、成功率和失败率、运行次数图表以及近期活动"><figcaption><p>工作流仪表板 — 每个工作流的运行总数、成功率和失败率以及近期活动。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow_example_dashboard.png" alt="工作流仪表板，显示运行总数、成功率和失败率、运行次数图表以及近期活动"><figcaption><p>工作流仪表板 — 每个工作流的运行总数、成功率和失败率以及近期活动。</p></figcaption></figure>
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-list/v1/zh.mp4" %}
 

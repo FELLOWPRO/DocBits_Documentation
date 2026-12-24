@@ -17,7 +17,7 @@ Con AI Table puede revisar las posiciones extraídas, corregir columnas y guarda
 
 * Un administrador ha activado **AI Table extraction** (Settings → Document Processing → Classification and Extraction; consulte [Ajustes para administradores](.#settings-for-admins)). Si está desactivada, el área de la tabla muestra _AI Table will display here. Enable in …_.
 * Compruebe el texto legible o la entrada Vision seleccionada. Las reglas de tabla clásicas guardadas todavía pueden determinar la ruta efectiva de la tabla; verifique [qué ruta de extracción se usó realmente](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Cada columna tiene su propia selección Use AI de tres estados. Compruebe también el origen efectivo y las reglas del proveedor; activar Structured Output no sustituye todas las tablas basadas en reglas.
+* Cada columna tiene su propia selección Use AI de tres estados. Compruebe también el origen efectivo y las reglas guardadas para el diseño; activar Structured Output no sustituye todas las tablas basadas en reglas.
 
 El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización y puede sobrescribirse por layout; consulte [Modelo de IA específico del proveedor](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
@@ -28,7 +28,7 @@ El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización 
 * **Pestañas.** _AI Extracted table_ es lo que ha leído la IA. _Extracted table_ es la tabla clásica de las reglas entrenadas. La pestaña AI se abre por defecto cuando el documento tiene una tabla AI.
 * **Encabezado de columna.** Cada columna muestra su nombre, un pequeño símbolo de **origen** (pase el cursor por encima: _AI · mapping_, _AI · synonym_, etc. indican cómo ha emparejado la IA la columna), un menú de **tres puntos** y, en una columna asignada, un **botón con el nombre** en el que puede hacer clic para cambiar de qué columna se trata.
 * **Botones de fila.** La **x** al inicio de una fila elimina esa fila. Haga clic con el botón derecho en una fila para _Select as additional cost_ / _Remove as additional cost_.
-* **Barra de herramientas del pie.** Los iconos de la parte inferior de la pantalla añaden u ocultan columnas y filas; consulte [Barra de herramientas del pie](.#footer-toolbar).
+* **Barra de herramientas del pie.** Los iconos de la parte inferior de la pantalla añaden u ocultan columnas y filas; consulte [Barra de herramientas del pie](columns-and-corrections.md#barra-de-herramientas-del-pie).
 * **Tarjeta de instrucciones de IA** debajo de la tabla: prompt, columnas adicionales, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**; consulte [Dar instrucciones a la IA](.#give-the-ai-instructions).
 
 {% hint style="info" %}

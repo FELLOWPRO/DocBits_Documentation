@@ -12,7 +12,7 @@ Open het document en kijk naar de tabbladen boven de regelitemtabel:
 | Rijen in het tabblad **AI-geëxtraheerde tabel**, veld *Labels* eronder | AI-pad. Geen opgeslagen regels kwamen overeen; de AI-tabelextractie heeft de rijen geproduceerd, met de AI-tier van de organisatie of de tier die voor deze leverancier is ingesteld onder *Meer instellingen* → *Leverancierspecifiek AI-model*. |
 | Het tabblad **AI-geëxtraheerde tabel** is grijs weergegeven, tooltip *Tabel AI gedeactiveerd: Er is een op maat getrainde tabel in gebruik.* | Dit document heeft geen AI-tabel. Opgeslagen regels hebben de tabel geproduceerd, of de AI heeft er geen teruggegeven. De tooltip is in beide gevallen gelijk; controleer de rijen in het andere tabblad. |
 | Helemaal geen tabeltabbladen | Beide tabelinstellingen zijn voor de organisatie uitgeschakeld; niets heeft de tabel geëxtraheerd. |
-| *No line items yet* | Het pad is uitgevoerd, maar heeft geen rijen gevonden (geen leesbare tekst, geen tabel op de pagina, of de regels kwamen niet overeen met deze lay-out). |
+| *Geen regelposten gevonden* | Het pad is uitgevoerd, maar heeft geen rijen gevonden (geen leesbare tekst, geen tabel op de pagina, of de regels kwamen niet overeen met deze lay-out). |
 
 Koptekstvelden hebben hun eigen bronpictogram naast de waarde. De tekst verschijnt wanneer u het pictogram aanwijst. Deze beschrijft het koptekstveld, niet de tabel.
 

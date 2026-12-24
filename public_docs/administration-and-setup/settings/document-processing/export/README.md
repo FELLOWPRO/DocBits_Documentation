@@ -184,11 +184,11 @@ Voor de mappingstructuur, instellingen en verificatie, zie [M3-export met een TO
 
 ## Videohandleiding: ERP-export instellen en testen
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/nl.mp4" %}
 ERP-export instellen en testen
 {% endembed %}
 
-[Bekijken met ondertiteling en hoofdstukken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
+[Bekijken met ondertiteling en hoofdstukken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/nl.html)
 
 De video gebruikt een eigen testconfiguratie met fictieve facturen en een testontvanger die niets boekt in een ERP-productieomgeving. Sommige oorspronkelijke productlabels kunnen in een andere taal staan; technische veld-ID's blijven behouden.
 

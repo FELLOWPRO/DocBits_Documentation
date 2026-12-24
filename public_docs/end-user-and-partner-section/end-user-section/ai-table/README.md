@@ -17,7 +17,7 @@ Use AI Table to review extracted line items, correct columns and save suitable i
 
 * An admin has switched on **AI Table extraction** (Settings → Document Processing → Classification and Extraction, see [Settings for admins](./#settings-for-admins)). If it is off, the table area shows _AI Table will display here. Enable in …_.
 * Check readable text or the selected Vision input. Saved classic table rules can still determine the effective table path; check [which extraction path was actually used](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Individual columns have their own three-state Use AI selection. Check the effective source and supplier rules as well as this selection; enabling Structured Output does not replace every rule-based table.
+* Individual columns have their own three-state Use AI selection. Check the effective source and the rules saved for the layout as well as this selection; enabling Structured Output does not replace every rule-based table.
 
 Which AI tier reads the table (Fast, Full, Nexus) is set per organization and can be overridden per layout, see [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
@@ -28,7 +28,7 @@ Which AI tier reads the table (Fast, Full, Nexus) is set per organization and ca
 * **Tabs.** _AI Extracted table_ is what the AI read. _Extracted table_ is the classic table from trained rules. The AI tab opens by default when the document has an AI table.
 * **Column header.** Each column shows its name, a small **origin** symbol (hover it: _AI · mapping_, _AI · synonym_ and so on tell you how the AI matched the column), a **three-dots** menu and, for a mapped column, a **name button** you can click to change which column it is.
 * **Row buttons.** The **x** at the start of a row removes that row. Right-click a row for _Select as additional cost_ / _Remove as additional cost_.
-* **Footer toolbar.** The icons at the bottom of the screen add or hide columns and rows, see [Footer toolbar](./#footer-toolbar).
+* **Footer toolbar.** The icons at the bottom of the screen add or hide columns and rows, see [Footer toolbar](columns-and-corrections.md#footer-toolbar).
 * **AI instructions card** below the table: prompt, extra columns, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, see [Give the AI instructions](./#give-the-ai-instructions).
 
 {% hint style="info" %}

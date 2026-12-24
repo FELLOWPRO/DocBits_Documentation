@@ -24,7 +24,7 @@ Und: **Dokumenttyp ist:** Invoice
 
 Dann: **Dokument zuweisen an:** Rechnungsprüfung
 
-![](<../../../.gitbook/assets/3 (1).png>)
+![Dokumentzeile einer Beispielrechnung mit Status „Ready for validation“, einem Testbenutzer zugewiesen](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2: Logikkarte**
 
@@ -34,7 +34,7 @@ Und: **Dokumenttyp ist:** Delivery Note
 
 Dann: **Dokument zuweisen an:** Lieferscheinprüfung
 
-![](<../../../.gitbook/assets/4 (1).png>)
+![Dokumentzeile eines Beispiel-Lieferscheins mit Status „Ready for validation“, einem Testbenutzer zugewiesen](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3: Logikkarte**
 
@@ -44,7 +44,7 @@ Dann: **Dokument zuweisen an:** Lieferscheinprüfung
 
 **Dann:** **Dokument zuweisen an:** Auftragsprüfung
 
-![](<../../../.gitbook/assets/5 (1).png>)
+![Dokumentzeile einer Beispiel-Auftragsbestätigung mit Status „Ready for validation“, einem Testbenutzer zugewiesen](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 Es ist auch möglich, ein Dokument von Anfang an einem bestimmten Mitarbeiter zuzuweisen, wenn es nicht einer einzelnen Person zugeordnet ist.
 
@@ -62,7 +62,7 @@ Für eine einfachere Übersicht darüber, was mit einem Dokument geschehen soll,
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-de.png" alt="Ungespeicherter Workflow-Entwurf zum Ändern eines Dokumentstatus."><figcaption><p>Ungespeicherter Workflow-Entwurf zum Ändern eines Dokumentstatus.</p></figcaption></figure>
 
-![](<../../../.gitbook/assets/8 (1).png>)
+![Dokumentzeile eines Beispiel-Lieferscheins mit Status „Pending Approval“, einem Testbenutzer zugewiesen](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5: Logikkarte**
 
@@ -74,7 +74,7 @@ Dann: **Status ändern in:** Zweite Genehmigung ausstehend
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Workflow-Test 5: Genehmigungsstatus der Rechnung"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/10 (1).png>)
+![Dokumentzeile einer Beispielrechnung mit Status „Pending second approval“, einem Testbenutzer zugewiesen](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 Wenn eine Rechnung oder ein anderes Dokument einen bestimmten Gesamtbetrag überschreitet, der eine vorherige Prüfung und Genehmigung erfordert, können diese Dokumente sofort der richtigen Person zugewiesen werden.
 
@@ -90,7 +90,7 @@ Dann: **Dokument zuweisen an:** Freigabeverantwortliche
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Workflow-Test 6: Dokument anhand des Gesamtbetrags zuweisen"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/13 (1).png>)
+![Dokumentliste: Eine Beispielrechnung mit Status „Ready for validation“ ist einem Testbenutzer zugewiesen, darunter steht eine zweite Rechnung mit Status „Pending Approval“](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 Es ist auch möglich, den Status in den Workflow einzutragen, sodass die zugewiesene Person sofort erkennen kann, welchen Status dieses Dokument hat und was als Nächstes damit geschehen soll.
 

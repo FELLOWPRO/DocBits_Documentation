@@ -34,6 +34,8 @@ Gdy obecny jest **Rabat za jednostkę**, DocBits odejmuje go bezpośrednio od ce
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+Przykłady na tej stronie zakładają jednostkę ceny równą 1. Rabat za jednostkę odnosi się do tej samej jednostki ceny co cena jednostkowa.
+
 ## Zaokrąglanie
 
 Wszystkie wyniki ceny jednostkowej po rabacie są zaokrąglane do czterech miejsc po przecinku dla zachowania spójności w dalszym przetwarzaniu.

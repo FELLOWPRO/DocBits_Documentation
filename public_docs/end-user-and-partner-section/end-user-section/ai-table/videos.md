@@ -22,7 +22,16 @@ How to pick the right column, give the AI instructions, test a change, and keep 
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-One column fills three fields, a wrong unit price, and extra rows for freight and surcharge. What you see, what to write, how to check. About 1.7 minutes.
+{% hint style="warning" %}
+**Do not follow this video's advice on problem 2 (discount).** Do this instead:
+
+* **The invoice shows a list price and a discount:** put the list price in **Unit price**. Put the discount in **Discount Percentage**, or in **Discount Amount** if it is an amount for the whole line.
+* **The invoice shows only a net price, or you want to use the net price:** put the net price in **Unit price** and leave the discount columns empty.
+
+Never use the net price and the discount together, or DocBits deducts the discount twice. Example: 10 pieces, list price 100, discount 10%, line amount 900. With net price 90 and 10%, DocBits expects 810 and reports an error.
+{% endhint %}
+
+One column fills three fields, a discount that is not read, and extra rows for freight and surcharge. What you see, what to write, how to check. About 1.7 minutes.
 
 ### 4. Discount, tax and zero-quantity lines
 

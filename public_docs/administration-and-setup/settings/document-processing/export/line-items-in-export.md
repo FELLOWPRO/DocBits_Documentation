@@ -30,24 +30,34 @@ Para que la coincidencia de PO funcione, la tabla debe tener las columnas predet
 Antes de que un documento pueda aprobarse, DocBits comprueba la tabla:
 
 1. Toda columna marcada como **Is Required** (**Settings → Document Types → Table Columns**) debe tener un valor en todas las filas.
-2. Toda fila debe superar la **comprobación del total de línea**: `total = quantity × unit price + charges − discount` con una tolerancia de 0,02. Las filas que fallan se marcan; el mensaje indica el valor esperado y el real.
-3. La **suma de los totales de línea** se compara con el importe neto de la cabecera. Una diferencia es una advertencia y no bloquea la aprobación.
+2. Toda fila debe superar la **comprobación del total de línea**: `total = quantity × unit price + charges − discount` dentro de la tolerancia permitida. Las reglas de validación incluidas permiten 0,02; la comprobación integrada, que se usa cuando las reglas de validación están desactivadas, permite 0,05 de forma predeterminada. Las filas que fallan se marcan; el mensaje indica el valor esperado y el real.
+3. La **suma de los totales de línea** se compara con el importe neto de la cabecera. Una diferencia genera una advertencia, que retiene el documento hasta que seleccione **Reconocer**.
 
-El cuadro de diálogo de aprobación lista lo que todavía falta. Un administrador puede desactivar todas las comprobaciones de tabla por tipo de documento con **Skip table validation** (Document Types → More Settings); los totales de línea y las columnas obligatorias dejan entonces de comprobarse, mientras que las comprobaciones de cabecera se mantienen.
+El cuadro de diálogo de aprobación lista lo que todavía falta. Con **Saltar validación de tabla** (Tipos de documentos → Más ajustes), un administrador puede hacer que la tabla de un tipo de documento se trate como válida; los totales de línea y las columnas obligatorias dejan entonces de bloquear el documento, aunque sus mensajes pueden seguir apareciendo en las filas. Las comprobaciones de cabecera se mantienen.
 
 Detalles de los mensajes: [Solución de problemas de extracción de tablas](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#mensajes-en-la-tabla).
 
 ## Tabla vacía
 
-* Las **exportaciones JSON / XML** envían el documento con `tables: []` (o la tabla con cero filas). El sistema receptor debe saber manejar una tabla vacía.
+* Las **exportaciones JSON / XML** omiten una tabla sin filas. Si el documento no tiene otra tabla, el JSON estándar contiene `tables: []`. El sistema receptor debe saber manejar la ausencia de una tabla.
 * Las **exportaciones a Infor** sin líneas de recepción ni líneas de coste envían solo la cabecera y las líneas de impuestos. La mayoría de los ERP rechazan una factura sin líneas; configura Auto Accounting o una línea de coste predeterminada para esos tipos de documento, o dirígelos a otra exportación.
 * Un tipo de documento **sin tabla** (ninguna tabla configurada) nunca envía datos de líneas; es lo esperado en tipos de documento como las confirmaciones de pedido, que se emparejan a nivel de cabecera.
 
 ## Comprobar antes de aprobar
 
-Si el ERP informa de líneas que faltan, pida al soporte o a su partner de DocBits que compruebe la carga útil de la exportación del documento antes de enviarla. Muestra exactamente lo que la exportación va a enviar: `receipt_lines`, `cost_lines` y `tax_lines` en las exportaciones a Infor, `tables` en las exportaciones JSON. Si `receipt_lines` está vacío, la factura no se emparejó con una PO; si `cost_lines` está vacío, no existe registro contable.
+Si el ERP informa de líneas que faltan, compruebe primero los dos datos de partida: ¿se emparejó la línea de la factura con una línea de pedido o existe para ella un registro contable? El soporte o su partner de DocBits también puede leer la vista previa de exportación del documento.
 
-_Para partners con acceso a la API o al MCP: la herramienta MCP `get_export_preview(doc_id)` devuelve esta carga útil._
+Para partners con acceso a la API o al MCP: la herramienta MCP `get_export_preview(doc_id)` devuelve un resumen. No es el archivo que se envía al ERP.
+
+| Parte de la vista previa | Contenido |
+| --- | --- |
+| `fields` | Los campos de cabecera con valor y valor formateado |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Solo se rellenan con líneas de factura emparejadas con un pedido. Sin emparejamiento, las tres están vacías. |
+| `invoice_data` → `header_charges` | Cargos a nivel de cabecera que resultan del emparejamiento con el pedido |
+| `invoice_data` → `cost_lines` | La clave está presente, pero siempre vacía para la factura. DocBits crea las líneas de coste a partir del registro contable durante la exportación. |
+| `debit_note_data`, `credit_note_data` | La misma estructura para notas de débito y de crédito. Aquí `cost_lines` puede contener diferencias del emparejamiento con el pedido. |
+
+Por tanto, unas `cost_lines` vacías en la vista previa no demuestran que falte el registro contable, y unas `tax_lines` vacías no demuestran que la exportación no tenga líneas de impuestos. La vista previa no tiene ninguna entrada `tables`. Para las exportaciones JSON o XML, lea la tabla con `get_extracted_tables(doc_id)`.
 
 ## Páginas relacionadas
 

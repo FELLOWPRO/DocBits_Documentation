@@ -21,7 +21,11 @@ Select your area below. The short cases work directly in the chat. On the linked
 | [Quality](multi-agent-use-cases/quality-check.md) | Was the corrective action checked on the next batch? | Actions without documented follow-up check |
 | [Customer care](multi-agent-use-cases/customer-promises.md) | Which promises from the last conversation are still open? | Promises with unclear status |
 
-[All twelve exercise packages (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-en-144.zip) · [Time required and pilot project](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-en-144.zip" %}
+All twelve exercise packages (ZIP)
+{% endfile %}
+
+[Time required and pilot project](multi-agent-use-cases/pilot.md)
 
 ## Start with two agents
 

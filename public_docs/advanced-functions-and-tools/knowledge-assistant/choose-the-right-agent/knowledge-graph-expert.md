@@ -4,7 +4,9 @@ A supplier can deliver multiple products. For production planning, what matters 
 
 ## How to prepare the exercise
 
-[Download exercise package (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/P7-V57-en.zip)
+{% file src="../../../.gitbook/assets/P7-V57-en.zip" %}
+Download exercise package (ZIP)
+{% endfile %}
 
 The ZIP contains six fictional PDFs and one CSV file. Unzip it. For the first attempt, K57.pdf is sufficient. To compare all five agents, you need your own exercise knowledge base.
 

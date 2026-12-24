@@ -2,7 +2,9 @@
 
 ## Exercise for lawyers
 
-[Download exercise package · twelve fictitious PDFs in four folders](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-12-en.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-en.zip" %}
+Download exercise package · twelve fictitious PDFs in four folders
+{% endfile %}
 
 Prepare the call back with the client. Open folder 04 with three fictitious files. A is the demand letter, B is the offer from Studio Westbogen and C is an internal telephone memo.
 

@@ -186,7 +186,7 @@ Le cycle complet, de la détection d'un problème à la vérification d'une modi
 | `check_api_health`<br>`check_celery_health` | Santé des services | Lecture<br>Lecture | –<br>– |
 | `get_current_user`<br>`get_api_info` | Identité et métadonnées de l'API | Lecture<br>Lecture | –<br>– |
 
-Les clés pour l'extraction de documents figurent sous [Clés de préférence](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Les clés pour l'extraction de documents figurent sous [Clés de préférence](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#cles-de-preference).
 
 ## Étapes suivantes
 

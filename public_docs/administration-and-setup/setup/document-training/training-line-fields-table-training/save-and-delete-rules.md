@@ -1,6 +1,6 @@
 # 保存和删除规则
 
-完成表格的训练或更正后，保存规则非常重要，这样 DocBits 才能将其自动应用于来自同一供应商的后续文档。
+完成表格的训练或更正后，保存规则非常重要，这样 DocBits 才能将其自动应用于布局相同的后续文档。
 
 ### 保存规则
 
@@ -17,7 +17,7 @@
 
 如果已保存的规则配置不正确，或者文档布局发生了重大变化，可以使用 **DELETE RULES** 按钮删除规则。
 
-<mark style="color:red;">**警告**</mark>：删除规则会影响来自同一供应商且布局相同的所有文档。您需要**从头重新训练表格提取**。
+<mark style="color:red;">**警告**</mark>：删除规则会影响布局相同的所有文档，包括被 DocBits 归入该布局的其他供应商的文档。您需要**从头重新训练表格提取**。
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-en-20261006.png" alt="点击 Delete Rules 后显示的确认对话框。"><figcaption><p><em>图示语言 · 英语</em> — 删除规则前必须确认。</p></figcaption></figure>
 

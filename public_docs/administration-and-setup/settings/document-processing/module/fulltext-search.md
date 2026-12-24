@@ -95,7 +95,7 @@ Vectorindexering wordt op de pagina **Instellingen volledige tekstzoekopdracht**
 De AI-zoekopdracht accepteert query's in natuurlijke taal en gebruikt een LLM om er gestructureerde filters uit te halen, die vervolgens tegen de volledige-tekstindex worden uitgevoerd. Plaats `ai:` voor de query.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 AI-zoekopdracht en vectorzoeken zijn niet uitwisselbaar: vectorzoeken vindt vergelijkbare inhoud, AI-zoekopdracht vertaalt taal naar filters. De AI-zoekopdracht heeft geen eigen schakelaar — zij maakt gebruik van de bestaande volledige-tekst- en vectorindexen.

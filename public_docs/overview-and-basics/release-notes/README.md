@@ -1082,7 +1082,7 @@ In de komende release zal een belangrijke verbetering aan de classificatie- en e
 
 #### Verbeteringen:
 
-▪ Ruiz Workflow Verbeteringen: Bugs opgelost met betrekking tot workflownavigatie, vooral met betrekking tot verborgen stappen.
+▪ Workflow Verbeteringen: Bugs opgelost met betrekking tot workflownavigatie, vooral met betrekking tot verborgen stappen.
 
 ▪ Gebruikersinterface Aanpassingen: Gebruikersinterface-elementen verbeterd zoals contante kortingstermijnen onder betalingstermijnen voor betere duidelijkheid en gebruikerservaring.
 

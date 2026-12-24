@@ -95,7 +95,7 @@ A indexação vetorial é controlada separadamente do índice de texto na págin
 A pesquisa com IA aceita consultas em linguagem natural e utiliza um LLM para extrair filtros estruturados, que são depois executados contra o índice de texto completo. Preceda a consulta com `ai:`.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 A pesquisa com IA e a pesquisa vetorial não são intercambiáveis: a vetorial encontra conteúdo semelhante, a pesquisa com IA traduz linguagem em filtros. A pesquisa com IA não tem um interruptor próprio — apoia-se nos índices de texto completo e vetorial existentes.

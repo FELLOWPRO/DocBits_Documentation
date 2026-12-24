@@ -4,15 +4,15 @@ Om het overzicht te bewaren, kunt u de workflows verschillende koppen geven, zod
 
 Maak een nieuwe Workflow aan: Klik op + WORKFLOW TOEVOEGEN
 
-![](<../../../.gitbook/assets/workflow_add_button.png>)
+![Workflowlijst met zoekveld en knop om een workflow toe te voegen](../../../.gitbook/assets/workflow_example_add_workflow.png)
 
 U kunt deze workflows (Test 1, 2, 3) gebruiken om verschillende documenten automatisch toe te wijzen aan de juiste medewerker in het bedrijf.
 
-![](<../../../.gitbook/assets/workflow_list_overview.png>)
+![Workflowlijst met drie voorbeeldworkflows](../../../.gitbook/assets/workflow_example_list.png)
 
 Als een factuur of ander document een bepaald totaalbedrag overschrijdt dat voorafgaande beoordeling en goedkeuring vereist, kunnen deze documenten onmiddellijk aan de juiste persoon worden toegewezen.
 
-<figure><img src="../../../.gitbook/assets/workflow_amount_check.png" alt="Workflow Amount Check"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_amount_check.png" alt="Voorbeeldworkflow: facturen met een totaalbedrag boven 1000 worden toegewezen aan een testgebruiker"><figcaption></figcaption></figure>
 
 **Test 1: Logicakaart**
 
@@ -32,7 +32,7 @@ En: **Documenttype is:** Leveringsbon
 
 Then: **Assign document to:** Leveringscontroleur
 
-![](<../../../.gitbook/assets/4 (1).png>)
+![Documentregel van een voorbeeldleveringsbon met status ‘Ready for validation’, toegewezen aan een testgebruiker](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3: Logicakaart**
 
@@ -60,7 +60,7 @@ Voor een eenvoudiger overzicht van wat er met een document moet gebeuren, kunt u
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-nl.png" alt="Niet-opgeslagen workflowconcept voor een statuswijziging."><figcaption><p>Niet-opgeslagen workflowconcept voor een statuswijziging.</p></figcaption></figure>
 
-![](<../../../.gitbook/assets/8 (1).png>)
+![Documentregel van een voorbeeldleveringsbon met status ‘Pending Approval’, toegewezen aan een testgebruiker](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5: Logicakaart**
 
@@ -72,11 +72,11 @@ Vervolgens: **Status wijzigen in:** In afwachting van tweede goedkeuring
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Workflow Test 5 Invoice Approval Status"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/10 (1).png>)
+![Documentregel van een voorbeeldfactuur met status ‘Pending second approval’, toegewezen aan een testgebruiker](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 Als een factuur of ander document een bepaald totaalbedrag overschrijdt dat voorafgaande beoordeling en goedkeuring vereist, kunnen deze documenten onmiddellijk aan de juiste persoon worden toegewezen.
 
-![](<../../../.gitbook/assets/11 (1).png>)
+![Totalen van een voorbeeldfactuur: netto 860,00 EUR, 16% btw 137,60 EUR en totaal 997,60 EUR](../../../.gitbook/assets/workflow_example_invoice_totals.png)
 
 **Test 6: Logicakaart**
 

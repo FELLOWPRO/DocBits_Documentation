@@ -112,7 +112,7 @@ Gebruikt `list_electronic_document_types` + `test_electronic_document` en daarna
 
 > *"Schakel QR-code-extractie in voor onze organisatie en bevestig dat de voorkeur is ingesteld."*
 
-Gebruikt `set_preference` (waardoor de cache automatisch wordt gewist) + `get_preference` om te bevestigen. De sleutels voor documentextractie staan onder [Voorkeurssleutels](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Gebruikt `set_preference` (waardoor de cache automatisch wordt gewist) + `get_preference` om te bevestigen. De sleutels voor documentextractie staan onder [Voorkeurssleutels](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#voorkeurssleutels).
 
 > *"Toon onze documenttypen en de veldinstellingen voor 'Invoice'."*
 

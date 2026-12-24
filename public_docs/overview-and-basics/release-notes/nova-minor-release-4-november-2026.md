@@ -65,7 +65,7 @@ Te filmy są w języku angielskim. Obejrzyj całą serię lub wybierz interesuj�
 
 1. [Odczyt tabeli AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/034cc96cfa6f/pl.mp4)
 2. [Popraw kolumnę i naucz DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Trzy typowe problemy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
+3. [Trzy typowe problemy](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trzy-typowe-problemy)
 4. [Linie rabatowe, podatkowe i z zerową ilością](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
 6. [Asystent i zakres możliwości zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)

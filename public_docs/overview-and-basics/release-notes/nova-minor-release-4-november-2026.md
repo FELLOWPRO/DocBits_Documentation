@@ -59,16 +59,15 @@ Use these walkthroughs alongside the release notes to understand the related fea
 * [Users and administrator access](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/en.mp4)
 * [Sub-organisations](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/sub_organizations/v1/en.mp4)
 
-### AI Table: six short videos
+### AI Table: five short videos
 
 These videos are in English. Watch the full series or choose the topic you need.
 
-1. [Read the AI table](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
-2. [Fix a column and teach DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Three typical problems](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-three-typical-problems)
-4. [Discount, tax and zero-quantity lines](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-5. [What the AI already reads correctly](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
-6. [The Assistant and who can change what](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+1. [Fix a column and teach DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
+2. [Three typical problems](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-three-typical-problems)
+3. [Discount, tax and zero-quantity lines](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+4. [What the AI already reads correctly](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
+5. [The Assistant and who can change what](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
 
 For screenshots and detailed instructions, see the [AI Table guide](../../end-user-and-partner-section/end-user-section/ai-table/).
 

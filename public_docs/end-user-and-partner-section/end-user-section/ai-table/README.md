@@ -19,7 +19,7 @@ Usa AI Table per verificare le righe estratte, correggere le colonne e salvare i
 * Controlla il testo leggibile o l'input Vision selezionato. Le regole classiche di tabella salvate possono ancora determinare il percorso effettivo della tabella; controlla [quale percorso di estrazione è stato realmente usato](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Le singole colonne hanno una propria selezione Use AI a tre stati. Controlla anche la fonte effettiva e le regole del fornitore, oltre a questa selezione; attivare Structured Output non sostituisce ogni tabella basata su regole.
 
-Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizzazione e può essere sovrascritto per fornitore, vedi [Modello AI specifico per fornitore](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizzazione e può essere sovrascritto per layout, vedi [Modello AI specifico per fornitore](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## La tabella AI a colpo d'occhio
 
@@ -34,6 +34,25 @@ Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizza
 {% hint style="info" %}
 I controlli delle colonne funzionano solo se puoi modificare il documento. Se sono disattivati, il documento è in sola lettura o bloccato in un'altra sessione. Quando il banner rosso indica che il documento è bloccato dal tuo stesso utente in un'altra sessione, **Unlock** assume il blocco.
 {% endhint %}
+
+## Estrarre di nuovo la tabella AI <a id="re-extract-the-ai-table"></a>
+
+Non esiste un unico pulsante per una nuova esecuzione dell'AI. Ciò che accade dipende da che cosa modifichi:
+
+| Vuoi | Usa | Che cosa succede |
+| --- | --- | --- |
+| Far leggere la tabella all'AI in modo diverso | **Prompt per l'IA** o **Colonne aggiuntive per l'IA**, poi **Applicare** | L'AI rilegge la tabella di questo documento. |
+| Modificare la mappatura delle colonne, le colonne nascoste o **Extract From** | I comandi delle colonne | DocBits ricostruisce la tabella dal risultato AI salvato. Nessuna nuova esecuzione dell'AI. |
+| Vedere prima il risultato | **Modifica del test** (compare dopo una modifica) | Mostra un confronto. Non viene scritto nulla. |
+| Estrarre senza le regole salvate | **Cancellare** nella scheda delle istruzioni AI | Elimina le regole di tabella salvate di questo layout, anche per i documenti successivi, ed estrae di nuovo la tabella. |
+| Usare un altro modello AI, l'estrazione strutturata o E-Text | **Altre opzioni** (solo amministratori) | Salva l'impostazione per questo layout e riavvia il documento. |
+| Rielaborare l'intero documento | [Riavviare il documento](../dashboard/row-actions.md) | Rilegge tutti i campi e la tabella con le impostazioni attuali e l'addestramento salvato. |
+
+{% hint style="info" %}
+**Applicare** non avvia una nuova esecuzione dell'AI se il prompt e le colonne aggiuntive sono invariati. Anche dopo **Cancellare** o un riavvio DocBits può riutilizzare una risposta AI salvata per questo documento, se contenuto, istruzioni e impostazioni sono uguali. La tabella può quindi restare identica.
+{% endhint %}
+
+Passaggi: [Estrarre di nuovo la tabella AI passo per passo](ai-instructions.md#re-extract-the-ai-table-step-by-step).
 
 
 ## Impostazioni per gli amministratori <a id="settings-for-admins"></a>

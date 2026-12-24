@@ -52,10 +52,10 @@
 | 消息 | 原因 | 解决方法 |
 |---|---|---|
 | **必填列为空**（单元格标记为红色，工具提示中显示列名） | 此行中，表格列设置里标记为 *Is Required*（必填）的列没有值。 | 填写该单元格。如果此类文档中始终不存在该值，管理员可以在 Settings → Document Types → Table Columns（设置 → 文档类型 → 表格列）中取消勾选 *Is Required*，然后重新启动文档。 |
-| **行总额与数量 × 单价不匹配（预期 …，实际 …）** | DocBits 会检查每一行：`TOTAL_AMOUNT = QUANTITY × UNIT_PRICE + CHARGES`，再减去 `DISCOUNT`；或者乘以 (100 − `DISCOUNT_PERCENT`) / 100；或者减去 `DISCOUNT_PER_UNIT × QUANTITY`，具体取决于哪个折扣列已填写。差额超过 0.02 时会显示此消息。只有在数量、单价和总额均已填写时才会执行此检查。 | 将这四个值与文档进行对比。通常是某个值被读取到了错误的列中；最常见的情况是费用或折扣值被读入了错误的单元格。更正单元格后，保存时此消息会消失。 |
-| **行总额与数量 × 单价减折扣／减百分比折扣／减单件折扣不匹配** | 同一项检查，具体取决于已填写的折扣列。 | 同上；请先检查折扣单元格。 |
-| **行项目总和为 …，但净额为 …**（警告） | 所有 `TOTAL_AMOUNT` 单元格的总和与页眉中的净额不一致。 | 检查是否缺少行、存在重复行，或页眉净额读取错误。警告不会阻止审批。 |
-| **总额不匹配：预期 …，实际 …**（页眉） | 净额 + 税额（美国版式中还包括运费）与页眉总额不一致。 | 这是页眉检查，不是表格问题：请更正页眉金额。 |
+| **Line total does not match quantity x unit price (expected …, got …)**（行总额与数量 × 单价不匹配） | DocBits 会检查每一行：`TOTAL_AMOUNT = QUANTITY × UNIT_PRICE + CHARGES`，再减去 `DISCOUNT`；或者乘以 (100 − `DISCOUNT_PERCENT`) / 100；或者减去 `DISCOUNT_PER_UNIT × QUANTITY`，具体取决于哪个折扣列已填写。差额超过 0.02 时会显示此消息。只有在数量、单价和总额均已填写时才会执行此检查。 | 将这四个值与文档进行对比。通常是某个值被读取到了错误的列中；最常见的情况是费用或折扣值被读入了错误的单元格。更正单元格后，保存时此消息会消失。 |
+| **Line total does not match quantity x unit price minus discount / minus percentage discount / minus per-unit discount**（行总额与扣除折扣后的金额不匹配） | 同一项检查，具体取决于已填写的折扣列。 | 同上；请先检查折扣单元格。 |
+| **Line items add up to … but the net total is …**（行项目总和与净额不一致；警告） | 所有 `TOTAL_AMOUNT` 单元格的总和与抬头中的净额不一致。 | 检查是否缺少行、存在重复行，或抬头净额读取错误。文档会被拦截，直到您选择 **承认**；之后如果更改该值，警告会再次出现。 |
+| **Total does not add up: expected …, got …**（抬头） | 净额 + 税额（美国版式中还包括运费）与抬头总额不一致。 | 这是抬头检查，不是表格问题：请更正抬头金额。 |
 | **行项目表缺少 PO 所需的必填列（如 Item Number、Unit Price、Quantity 和 Total amount）** | PO 匹配需要这四个默认列，其中某一列被隐藏或替换为自定义列。 | 管理员：在 Table Columns（表格列）中取消隐藏默认列，或在表格训练中将值映射到该列。 |
 | **AI 已提取表格。是否要手动训练？** | 你为使用 AI 提取表格的供应商打开了表格训练。 | 确认以进行训练；保存的规则随后会替代此供应商的 AI 表格。取消则保留 AI 表格。 |
 | **AI 表格将在此处显示。请在 … 中启用** | 组织已关闭 AI 表格提取。 | 管理员：Settings → Document Processing → Classification and Extraction（设置 → 文档处理 → 分类与提取）> *AI Table extraction*（AI 表格提取）。 |
@@ -65,12 +65,12 @@
 
 实际案例：AI 将行总额写入 `CHARGES`。这样每一行都会未通过行总额检查，因为费用会加到数量 × 单价的结果上。
 
-1. 如果该供应商已保存规则，请取消勾选该列的 *Use AI*（使用 AI）（Settings → Document Types → Table Columns），以便由规则填充该列。
+1. 如果该供应商已保存规则，请取消勾选该列的 *利用人工智能*（Settings → Document Types → Table Columns），以便由规则填充该列。
 2. 如果该供应商没有规则，请训练一次表格，让该列与页面上的位置绑定；如果供应商从不打印此值，也可以隐藏该列。
 3. 添加一个 [AI 表格标签](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md)，例如 *"该供应商的费用列为空"*；标签会按供应商保存。
 
 ### 关闭表格检查
 
-Settings → Document Types → *your type* → More Settings → **Skip table validation**（跳过表格验证）会将该类型每份文档的表格标记为有效：系统不再报告行总额不匹配和必填列为空的问题。页眉检查（总额 = 净额 + 税额）仍会执行。此设置仅适用于表格仅供参考且不会导出到 ERP 的文档类型。
+设置 → 文档类型 → *您的类型* → 更多设置 → **跳过表验证** 会将该类型每份文档的表格标记为有效：行总额不匹配和必填列为空不再阻止文档继续处理。相关消息仍可能显示在行中。抬头检查（总额 = 净额 + 税额）仍会执行。此设置仅适用于表格仅供参考且不会导出到 ERP 的文档类型。
 
 **为什么第二页缺少明细行？** · [排查故障](../../../practice/50-cases.md#set-6)

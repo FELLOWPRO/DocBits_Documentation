@@ -23,8 +23,6 @@ Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizza
 
 ## La tabella AI a colpo d'occhio
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-it.png" alt="Tabella AI estratta con le intestazioni delle colonne e quattro righe"><figcaption><p>Le due schede, la tabella AI estratta e le intestazioni delle sue colonne.</p></figcaption></figure>
-
 * **Schede.** _AI Extracted table_ è ciò che l'AI ha letto. _Extracted table_ è la tabella classica ottenuta dalle regole addestrate. La scheda AI si apre per impostazione predefinita quando il documento ha una tabella AI.
 * **Intestazione di colonna.** Ogni colonna mostra il proprio nome, un piccolo simbolo di **origine** (passa il mouse: _AI · mapping_, _AI · synonym_ e così via indicano come l'AI ha abbinato la colonna), un menu con i **tre puntini** e, per una colonna mappata, un **pulsante con il nome** su cui puoi fare clic per cambiare quale colonna è.
 * **Pulsanti di riga.** La **x** all'inizio di una riga rimuove quella riga. Fai clic con il pulsante destro su una riga per _Select as additional cost_ / _Remove as additional cost_.

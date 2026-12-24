@@ -13,8 +13,6 @@ Quattro pulsanti sotto la tabella spiegano l'estrazione.
 * **Pipeline di elaborazione** elenca i passaggi di elaborazione del documento e dove si è fermato.
 * **Consigli basati sull'IA** chiede a Nexus come migliorare l'estrazione ed elenca raccomandazioni concrete, ad esempio *Enable structured output* o *Add an instruction tag → Net Amount*. Sono solo consigli; decidi tu.
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-it.png" alt="Finestra Spiegazione dell'estrazione con quattro passaggi"><figcaption><p>Spiegazione dell'estrazione: quattro passaggi dal documento al risultato.</p></figcaption></figure>
-
 <figure><img src="../../../.gitbook/assets/ai-table-advice-it.png" alt="Finestra Consigli basati sull'IA con due raccomandazioni"><figcaption><p>I consigli basati sull'IA propongono i passi successivi.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-it.png" alt="Finestra Pipeline di elaborazione"><figcaption><p>La pipeline di elaborazione mostra dove si è fermato un documento, qui alla validazione dei campi.</p></figcaption></figure>

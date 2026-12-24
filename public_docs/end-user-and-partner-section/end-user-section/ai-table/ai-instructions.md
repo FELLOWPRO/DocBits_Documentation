@@ -42,8 +42,6 @@ Le rimappature dell'intestazione, **Cancellare la colonna**, **Formattazione deg
 
 Se il documento ha già righe abbinate a un ordine di acquisto, Applicare e Salva avvisano che **potresti perdere le connessioni all'Ordine di acquisto**. Scegli **Fatto** per continuare e abbinare di nuovo in seguito.
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-it.png" alt="Finestra Modifica del test che confronta la tabella attuale con il nuovo risultato"><figcaption><p>La finestra <strong>Modifica del test</strong> confronta il nuovo risultato con la tabella che vedi ora.</p></figcaption></figure>
-
 La finestra **Modifica del test** conta cosa cambierebbe: celle modificate, colonne aggiunte, colonne mancanti e colonne riassegnate. Ogni cella è contrassegnata come **Aggiunto**, **Modificato**, **Mancante**, **Riassegnato** o **Invariato**. In fondo, la finestra elenca le evidenze dell'esecuzione: *Suggerimenti efficaci*, *Formazione selezionata*, *Politica della rubrica* e *Sovrascritture della richiesta utilizzate*. Scegli **Applica il risultato a questo documento** per recepirlo (poi salva il documento) oppure **Scartare** per eliminarlo. Se modifichi il prompt dopo il test, il risultato viene contrassegnato come obsoleto e devi testare di nuovo.
 
 Dopo **Salva come addestramento** DocBits ti informa che l'addestramento verrà usato alla successiva rielaborazione; l'esecuzione corrente non lo ha ancora usato. Verifica sul documento successivo con questo layout che il chip indichi **Addestramento applicato**.

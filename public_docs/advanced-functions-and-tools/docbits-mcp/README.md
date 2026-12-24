@@ -186,7 +186,7 @@ L'intero ciclo, dall'individuazione di un problema alla verifica di una modifica
 | `check_api_health`<br>`check_celery_health` | Stato di salute dei servizi | Lettura<br>Lettura | –<br>– |
 | `get_current_user`<br>`get_api_info` | Identità e metadati dell'API | Lettura<br>Lettura | –<br>– |
 
-Le chiavi per l'estrazione dei documenti sono elencate in [Chiavi delle preferenze](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Le chiavi per l'estrazione dei documenti sono elencate in [Chiavi delle preferenze](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#chiavi-delle-preferenze).
 
 ## Prossimi passi
 

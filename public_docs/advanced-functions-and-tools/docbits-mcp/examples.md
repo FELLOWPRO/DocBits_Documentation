@@ -112,7 +112,7 @@ Usa `list_electronic_document_types` + `test_electronic_document`, poi `verify_e
 
 > *"Abilita l’estrazione dei codici QR per la nostra organizzazione e conferma che la preferenza sia impostata."*
 
-Usa `set_preference` (che svuota automaticamente la cache) + `get_preference` per confermare. Le chiavi per l'estrazione dei documenti sono elencate in [Chiavi delle preferenze](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
+Usa `set_preference` (che svuota automaticamente la cache) + `get_preference` per confermare. Le chiavi per l'estrazione dei documenti sono elencate in [Chiavi delle preferenze](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#chiavi-delle-preferenze).
 
 > *"Elenca i nostri tipi di documento e mostra le impostazioni dei campi di 'Invoice'."*
 

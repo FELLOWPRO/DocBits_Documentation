@@ -91,7 +91,7 @@ La tabella `public.email_template` è progettata per memorizzare i modelli e-mai
 ### subject
 - **Significato**: la riga dell'oggetto del modello e-mail.
 - **Ruolo**: campo di contenuto.
-- **Contenuto tipico**: testo come `Welcome to Testing Ruiz Foods Supplier Portal. Let's help you get set up`.
+- **Contenuto tipico**: testo come `Welcome to Testing Example Foods Supplier Portal. Let's help you get set up`.
 - **Nota**: utilizzato come oggetto dell'e-mail quando il modello viene inviato.
 
 ### last_modified_by

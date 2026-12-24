@@ -1039,7 +1039,7 @@ Nella prossima release verrà introdotto un importante miglioramento delle capac
 
 #### Miglioramenti:
 
-▪ Miglioramenti al workflow Ruiz: corretti i bug relativi alla navigazione del workflow, in particolare riguardo ai passaggi nascosti.
+▪ Miglioramenti al workflow: corretti i bug relativi alla navigazione del workflow, in particolare riguardo ai passaggi nascosti.
 
 ▪ Adeguamenti dell'interfaccia utente: migliorati elementi dell'interfaccia come le condizioni di sconto cassa nelle condizioni di pagamento per maggiore chiarezza ed esperienza utente.
 

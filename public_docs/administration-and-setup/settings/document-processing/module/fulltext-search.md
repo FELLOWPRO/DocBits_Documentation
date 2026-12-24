@@ -95,7 +95,7 @@ L'indicizzazione vettoriale si gestisce separatamente dall'indice di testo dalla
 La ricerca IA accetta query in linguaggio naturale e usa un LLM per estrarre filtri strutturati, eseguiti poi contro l'indice di testo completo. Anteporre `ai:` alla query.
 
 ```
-ai: invoices from Ruiz over 1000 last quarter
+ai: invoices from Example over 1000 last quarter
 ```
 
 Ricerca IA e ricerca vettoriale non sono intercambiabili: la vettoriale trova contenuti simili, la ricerca IA traduce il linguaggio in filtri. La ricerca IA non ha un interruttore dedicato — si appoggia agli indici esistenti, testo completo e vettoriale.

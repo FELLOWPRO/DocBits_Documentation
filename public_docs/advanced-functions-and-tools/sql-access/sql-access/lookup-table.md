@@ -45,7 +45,7 @@ La tabella `public.lookup_table` è progettata per memorizzare i metadati di var
 
 * **Significato**: una chiave che rappresenta un dataset o un contesto specifico all'interno dell'organizzazione.
 * **Ruolo**: identificatore contestuale per raggruppare proprietà correlate.
-* **Contenuto tipico**: stringa alfanumerica che indica una categoria, ad esempio `customer_amier`.
+* **Contenuto tipico**: stringa alfanumerica che indica una categoria, ad esempio `customer_example`.
 
 #### `rec_id`
 

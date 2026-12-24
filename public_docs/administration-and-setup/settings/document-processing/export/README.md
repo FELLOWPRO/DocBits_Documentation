@@ -184,11 +184,11 @@ Pour la structure du mappage, la configuration et la vérification, voir [Export
 
 ## Tutoriel vidéo : configurer et tester un export ERP
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/fr.mp4" %}
 Configurer et tester un export ERP
 {% endembed %}
 
-[Voir avec sous-titres et chapitres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
+[Voir avec sous-titres et chapitres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/fr.html)
 
 La vidéo utilise une configuration de test dédiée avec des factures synthétiques et un récepteur de test qui n'effectue aucune comptabilisation dans un ERP de production. Certains libellés natifs peuvent rester dans une autre langue ; les identifiants techniques des champs sont conservés.
 

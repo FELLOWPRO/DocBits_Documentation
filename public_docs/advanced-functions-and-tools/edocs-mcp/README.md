@@ -40,7 +40,7 @@ Default rule   ──► built-in, immutable via MCP
 | `list_electronic_document_types` | Elenca tutti i tipi di eDoc supportati con lo stato di configurazione | Lettura | – |
 | `get_extraction_rules` | Mostra le regole XPath utilizzate per estrarre i campi di un dato tipo di documento | Lettura | `electronic_document_type`\*, `doc_type_key` |
 | `get_extracted_fields` | Ottiene i campi di intestazione estratti da un documento elaborato | Lettura | `doc_id`\* |
-| `get_extracted_tables` | Ottiene le righe estratte da un documento elaborato | Lettura | `doc_id`\*, `table_name` |
+| `get_extracted_tables` | Ottiene le voci di riga estratte da un documento elaborato | Lettura | `doc_id`\*, `table_name` |
 | `get_preview_pdf` | Recupera il PDF di anteprima generato con XSLT per un documento | Lettura | `doc_id`\* |
 | `get_preview_image` | Recupera l'immagine di una pagina renderizzata di un documento elaborato | Lettura | `doc_id`\*, `page` |
 | `extract_edoc_table` | Estrae un file XML/EDI che passi e restituisce i campi come tabella piatta insieme alla regola che ha prodotto ciascuno di essi | Lettura | `file_content_base64`\*, `file_name`, `doc_type` |

@@ -66,16 +66,16 @@ DocBits MCP raggruppa ben oltre cento strumenti nelle categorie riportate di seg
 
 ### Estrazione delle tabelle
 
-Tutto ciò che la schermata di validazione e le impostazioni delle colonne di tabella possono fare con le tabelle delle righe. Gli strumenti di configurazione modificano i tipi di documento dell'organizzazione; gli strumenti di estrazione e correzione lavorano su un singolo documento; gli strumenti per le regole memorizzano ciò che DocBits ha appreso per un fornitore.
+Tutto ciò che la schermata di validazione e le impostazioni delle colonne di tabella possono fare con le tabelle delle voci di riga. Gli strumenti di configurazione modificano i tipi di documento dell'organizzazione; gli strumenti di estrazione e correzione lavorano su un singolo documento; gli strumenti per le regole memorizzano ciò che DocBits ha appreso per un fornitore.
 
 #### Configurazione
 
 | Strumento | Descrizione | Effetto | Parametri principali |
 | --- | --- | --- | --- |
-| `list_tables` | Tutte le tabelle delle righe dell'organizzazione, comprese le tabelle predefinite ereditate | Lettura | – |
-| `get_table_config` | Colonne di un tipo di documento, con i flag Required / Read Only / Hidden / Use AI | Lettura | `doc_type`\* |
-| `create_table` | Aggiunge una seconda tabella di righe a un tipo di documento | Scrittura | `doc_type_name`\*, `table_name`\* |
-| `delete_table` | Rimuove una tabella delle righe e le sue colonne da un tipo di documento; le tabelle predefinite non possono essere eliminate | Scrittura | `table_id`\* |
+| `list_tables` | Tutte le tabelle delle voci di riga dell'organizzazione, comprese le tabelle predefinite ereditate | Lettura | – |
+| `get_table_config` | Colonne di un tipo di documento, con i flag È necessario / Solo lettura / Nascosto / Utilizzare l'IA | Lettura | `doc_type`\* |
+| `create_table` | Aggiunge una seconda tabella delle voci di riga a un tipo di documento | Scrittura | `doc_type_name`\*, `table_name`\* |
+| `delete_table` | Rimuove una tabella delle voci di riga e le sue colonne da un tipo di documento; le tabelle predefinite non possono essere eliminate | Scrittura | `table_id`\* |
 | `add_table_column` | Aggiunge una colonna a una tabella | Scrittura | `table_name`\*, `column_name`\*, `title`\*, `column_type`, `is_required`, `is_hidden` |
 | `delete_table_column` | Rimuove una colonna da una tabella | Scrittura | `column_id`\* |
 | `set_ai_table_config` | Attiva o disattiva l'estrazione delle tabelle e l'estrazione AI delle tabelle per l'organizzazione e imposta la modalità di visione (`off`, `vision`, `hybrid`, `auto`) | Scrittura | `enabled`, `use_vision`, `vision_mode` |
@@ -87,7 +87,7 @@ Tutto ciò che la schermata di validazione e le impostazioni delle colonne di ta
 | `extract_table_ai` | Esegue l'estrazione AI della tabella su un documento (testo o visione) | Scrittura | `doc_id`\*, `table_name` |
 | `extract_table_only` | Estrae la tabella senza toccare i campi di intestazione (regole o AI) | Scrittura | `doc_id`\*, `mode`, `table_name` |
 | `extract_table_nonai` | Estrazione basata su regole a partire dalle coordinate che fornisci, il primo passo di un addestramento delle tabelle tramite API | Scrittura | `doc_id`\*, `table_extraction_data`\*, `table_name` |
-| `get_extracted_tables` | Legge le tabelle delle righe estratte | Lettura | `doc_id`\*, `table_name` |
+| `get_extracted_tables` | Legge le tabelle delle voci di riga estratte | Lettura | `doc_id`\*, `table_name` |
 
 #### Correzione
 
@@ -105,7 +105,7 @@ Tutto ciò che la schermata di validazione e le impostazioni delle colonne di ta
 | `list_table_rules` | Tutte le regole di tabella salvate che si applicano a un documento | Lettura | `doc_id`\* |
 | `save_table_rules` | Salva le regole di coordinate di `extract_table_nonai` per il layout del fornitore | Scrittura | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Salva la tabella finale corretta come regola, così il documento successivo con questo layout viene estratto allo stesso modo | Scrittura | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Rimuove le regole salvate di un fornitore; il documento successivo ricade sull'AI | Scrittura | `doc_id`\* |
+| `delete_table_training_rules` | Rimuove le regole salvate di un fornitore; per il documento successivo si usa di nuovo l'AI | Scrittura | `doc_id`\* |
 
 #### Report
 
@@ -120,7 +120,7 @@ Tutto ciò che la schermata di validazione e le impostazioni delle colonne di ta
 
 | Strumento | Descrizione | Effetto | Parametri principali |
 | --- | --- | --- | --- |
-| `search_documents`<br>`search_documents_by_name` | Ricerca full-text e file per nome | Lettura<br>Lettura | `keyword`, `limit`, `raw_query`, `is_fulltext`<br>`name`\*, `limit` |
+| `search_documents`<br>`search_documents_by_name` | Ricerca full-text e per nome file | Lettura<br>Lettura | `keyword`, `limit`, `raw_query`, `is_fulltext`<br>`name`\*, `limit` |
 | `query_document_dashboard` | Query della dashboard in linguaggio naturale | Lettura | `order_by_field`, `search`, `doc_type`, `limit` |
 | `explain_document_dashboard_query` | Mostra come è stata interpretata una query | Lettura | `order_by_field`, `search`, `doc_type` |
 | `get_search_capabilities` | Quali funzionalità di ricerca sono abilitate per l'organizzazione | Lettura | – |
@@ -155,7 +155,7 @@ L'intero ciclo, dall'individuazione di un problema alla verifica di una modifica
 | Strumento | Descrizione | Effetto | Parametri principali |
 | --- | --- | --- | --- |
 | `get_executive_summary` | KPI di alto livello dell'organizzazione | Lettura | `period` |
-| `get_success_rates` | Tassi senza contatto/diretto | Lettura | `period` |
+| `get_success_rates` | Tassi touchless / straight-through | Lettura | `period` |
 | `get_volume_trends` | Volume dei documenti nel tempo | Lettura | `period`, `step` |
 | `get_top_document_types` | Tipi di documento più frequenti | Lettura | `period` |
 | `get_pending_tasks_detail` | Dettaglio del lavoro in sospeso | Lettura | `max_age_hours` |

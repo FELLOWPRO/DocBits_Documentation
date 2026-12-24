@@ -8,9 +8,9 @@ Apri il documento e osserva le schede sopra la tabella delle voci di riga:
 
 | Cosa vedi | Percorso |
 |---|---|
-| Righe nella scheda **Tabella estratta** | Percorso basato su regole. Il fornitore ha una tabella addestrata; le righe provengono dalle regole di coordinate salvate e l'AI non è intervenuta (tranne che per le colonne contrassegnate *Usa AI*). |
-| Righe nella scheda **Tabella estratta dall'AI**, campo *Tag* sotto | Percorso AI. Nessuna regola salvata ha trovato corrispondenza; l'estrazione AI della tabella ha prodotto le righe, usando il livello AI dell'organizzazione oppure il livello impostato per questo fornitore in *More Settings* → *Modello AI basato sul fornitore*. |
-| La scheda **AI Tabella estratta** è disattivata, tooltip *Tabella AI disattivata: È in uso una tabella addestrata su misura.* | Questo documento non ha una tabella AI. O le regole salvate hanno prodotto la tabella, o l'AI non ne ha restituita nessuna. Il tooltip è lo stesso in entrambi i casi; controlla le righe nell'altra scheda. |
+| Righe nella scheda **Tabella estratta** | Percorso basato su regole. Il fornitore ha una tabella addestrata; le righe provengono dalle regole di coordinate salvate e l'AI non è intervenuta (tranne che per le colonne contrassegnate *Utilizzare l'IA*). |
+| Righe nella scheda **AI Tabella estratta**, campo *Tag* sotto | Percorso AI. Nessuna regola salvata ha trovato corrispondenza; l'estrazione AI della tabella ha prodotto le righe, usando il livello AI dell'organizzazione oppure il livello impostato per questo fornitore in *Altre impostazioni* → *Modello AI basato sul fornitore*. |
+| La scheda **AI Tabella estratta** è in grigio, tooltip *Tabella AI disattivata: È in uso una tabella addestrata su misura.* | Questo documento non ha una tabella AI. O le regole salvate hanno prodotto la tabella, o l'AI non ne ha restituita nessuna. Il tooltip è lo stesso in entrambi i casi; controlla le righe nell'altra scheda. |
 | Nessuna scheda della tabella | Entrambe le impostazioni delle tabelle sono disattivate per l'organizzazione: nulla ha estratto la tabella. |
 | *No line items yet* | Il percorso è stato eseguito ma non ha trovato righe (nessun testo leggibile, nessuna tabella sulla pagina, oppure le regole non corrispondono a questo layout). |
 
@@ -29,8 +29,8 @@ I campi di intestazione hanno una propria icona di origine accanto al valore. Il
 ## 2. Controlla la configurazione del fornitore
 
 * **Settings → Elaborazione del documento → Classification and Extraction → Modello AI**: la tabella sotto il selettore elenca ogni fornitore con un modello memorizzato o un addestramento. Un fornitore in questo elenco con *dati di addestramento* ha regole salvate; *reimposta i dati di addestramento* le rimuove.
-* **Settings → Elaborazione del documento → OCR Settings**: *Usa E-Text se disponibile* e *Usa i dati AI per le tabelle* cambiano il testo che l'estrazione vede. Un fornitore può sovrascrivere l'E-Text in *More Settings* nella schermata di validazione.
-* **Settings → Document Processing → Document Types → Colonne della Tabella**: flag nascosta, obbligatoria e *Usa AI*. Una colonna nascosta non viene mai compilata; una colonna *Usa AI* viene compilata dall'AI anche per i fornitori con regole.
+* **Settings → Elaborazione del documento → OCR Settings**: *Usa E-Text se disponibile* e *Usa i dati AI per le tabelle* cambiano il testo che l'estrazione vede. Un fornitore può sovrascrivere l'E-Text in *Altre impostazioni* nella schermata di validazione.
+* **Settings → Document Processing → Document Types → Colonne della Tabella**: flag nascosta, obbligatoria e *Utilizzare l'IA*. Una colonna nascosta non viene mai compilata; una colonna *Utilizzare l'IA* viene compilata dall'AI anche per i fornitori con regole.
 
 ## 3. Riproduci senza l'interfaccia (API / MCP)
 
@@ -66,14 +66,14 @@ Gli strumenti del DocBits MCP sono descritti in [DocBits MCP](../../../advanced-
 | Tabella sbagliata per tutti i fornitori a partire da una certa data | Impostazione dell'organizzazione modificata (livello AI, estrazione strutturata, vision, colonne della tabella) | Confronta le impostazioni con la data della modifica; riavvia un documento per conferma. |
 | Stesso documento: percorso regole vuoto, percorso AI corretto | Le regole non corrispondono a questa variante di layout | Addestra di nuovo con questo documento, oppure elimina le regole. |
 | Stesso documento: entrambi i percorsi vuoti | Nessun testo leggibile (scansione senza testo OCR, PDF solo immagine) | Vista OCR nella schermata di validazione; abilita l'E-Text se il PDF ha un livello di testo; prova un'altra versione OCR. |
-| Una colonna sbagliata su ogni riga, il resto corretto | Mappatura delle colonne o flag *Usa AI* | Impostazioni Colonne della Tabella; rimappa nell'addestramento della tabella. |
+| Una colonna sbagliata su ogni riga, il resto corretto | Mappatura delle colonne o flag *Utilizzare l'IA* | Impostazioni Colonne della Tabella; rimappa nell'addestramento della tabella. |
 | Righe mancanti alle interruzioni di pagina o dopo un subtotale | Layout che l'AI o le regole non hanno seguito | Addestra la tabella con un documento di più pagine; aggiungi un tag come *"la tabella continua a pagina 2"*. |
 | Passaggio di estrazione assente nei log, documento bloccato in *running* | Infrastruttura (coda dei worker), non configurazione | Controlla le attività in sospeso (`get_pending_tasks_detail` tramite MCP) e contatta il supporto con l'ID del documento. |
 
 ## Cosa inviare al supporto
 
 * ID del documento e organizzazione
-* Quale scheda contiene le righe (Tabella estratta / Tabella estratta dall'AI / nessuna) e il livello AI in uso
+* Quale scheda contiene le righe (Tabella estratta / AI Tabella estratta / nessuna) e il livello AI in uso
 * Se il fornitore ha regole salvate e quando sono state salvate l'ultima volta
 * Un documento di esempio in cui funziona e uno in cui non funziona, se li hai entrambi
 

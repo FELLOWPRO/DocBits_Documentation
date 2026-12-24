@@ -65,12 +65,12 @@ L'estrazione può sembrare corretta e il documento rifiutare comunque l'approvaz
 
 Esempio riscontrato nella pratica: l'AI scrive il totale della riga in `CHARGES`. Ogni riga fallisce quindi il controllo del totale riga, perché gli oneri vengono sommati a quantità × prezzo unitario.
 
-1. Se il fornitore ha regole salvate, togli la spunta a *Usa AI* su quella colonna (Impostazioni → Tipi di Documento → Colonne della Tabella) in modo che siano le regole a compilarla.
+1. Se il fornitore ha regole salvate, togli la spunta a *Utilizzare l'IA* su quella colonna (Impostazioni → Tipi di Documento → Colonne della Tabella) in modo che siano le regole a compilarla.
 2. Se il fornitore non ha regole, addestra la tabella una volta in modo che la colonna sia legata alla sua posizione sulla pagina, oppure nascondi la colonna se il fornitore non stampa mai quel valore.
 3. Aggiungi un [tag della tabella AI](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) come *"la colonna degli oneri è vuota per questo fornitore"*; i tag vengono salvati per fornitore.
 
 ### Disattivare i controlli sulla tabella
 
-Impostazioni → Tipi di Documento → *il tuo tipo* → Altre impostazioni → **Salta la validazione della tabella** contrassegna come valida la tabella di ogni documento di quel tipo: le discrepanze del totale riga e le colonne obbligatorie vuote non bloccano più il documento. I messaggi possono comunque comparire nelle righe. I controlli dell'intestazione (totale = netto + imposta) restano attivi. Usala solo per i tipi di documento le cui tabelle sono puramente informative e non vengono esportate nell'ERP.
+Impostazioni → Tipi di Documento → *il tuo tipo* → Altre impostazioni → **Saltare la convalida della tabella** contrassegna come valida la tabella di ogni documento di quel tipo: le discrepanze del totale riga e le colonne obbligatorie vuote non bloccano più il documento. I messaggi possono comunque comparire nelle righe. I controlli dell'intestazione (totale = netto + imposta) restano attivi. Usala solo per i tipi di documento le cui tabelle sono puramente informative e non vengono esportate nell'ERP.
 
 **Perché mancano righe nella seconda pagina?** · [Diagnosi](../../../practice/50-cases.md#set-6)

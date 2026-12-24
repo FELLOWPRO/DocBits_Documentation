@@ -45,14 +45,14 @@ Dettagli sui messaggi: [Risoluzione dei Problemi di Estrazione delle Tabelle](..
 
 ## Verificare prima di approvare
 
-Se l'ERP segnala righe mancanti, controlla prima i due dati di partenza: la riga della fattura è stata abbinata a una riga d'ordine, oppure esiste per essa una registrazione contabile? Il supporto o il tuo partner DocBits può anche leggere l'anteprima di esportazione del documento.
+Se l'ERP segnala righe mancanti, controlla prima i due dati di partenza: la riga della fattura è stata abbinata a una riga dell'ordine di acquisto, oppure esiste per essa una registrazione contabile? Il supporto o il tuo partner DocBits può anche leggere l'anteprima di esportazione del documento.
 
 Per i partner con accesso all'API o all'MCP: lo strumento MCP `get_export_preview(doc_id)` restituisce un riepilogo. Non è il file inviato all'ERP.
 
 | Parte dell'anteprima | Contenuto |
 | --- | --- |
 | `fields` | I campi di intestazione con valore e valore formattato |
-| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Compilati solo dalle righe di fattura abbinate a un ordine di acquisto. Senza abbinamento sono tutti e tre vuoti. |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Compilati solo a partire dalle righe di fattura abbinate a un ordine di acquisto. Senza abbinamento sono tutti e tre vuoti. |
 | `invoice_data` → `cost_lines` | Non viene compilato nell'anteprima. DocBits crea le righe di costo dalla registrazione contabile durante l'esportazione. |
 | `debit_note_data`, `credit_note_data` | La stessa struttura per note di debito e di credito |
 

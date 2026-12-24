@@ -10,11 +10,13 @@ Rabatte werden nicht automatisch angewendet, wenn die Mehrfachabgleiche-Funktion
 
 ## Rabattberechnung
 
-Wenn ein **Rabatt** vorhanden ist, wird der rabattierte Einzelpreis berechnet, indem der Rabattbetrag vom Einzelpreis subtrahiert wird:
+Der **Rabatt** ist ein Betrag für die ganze Zeile. DocBits teilt ihn durch die Menge und zieht das Ergebnis vom Einzelpreis ab:
 
 ```
-UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT / QUANTITY
 ```
+
+Beispiel: Menge 10, Einzelpreis 100, Rabatt 100. Der rabattierte Einzelpreis ist 100 - 100 / 10 = 90.
 
 ## Rabattprozentsatzberechnung
 
@@ -22,6 +24,14 @@ Wenn ein **Rabattprozentsatz** vorhanden ist, wird der rabattierte Einzelpreis m
 
 ```
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE * (1 - DISCOUNT_PERCENT / 100)
+```
+
+## Berechnung des Rabatts pro Einheit
+
+Wenn ein **Rabatt pro Einheit** vorhanden ist, zieht DocBits ihn direkt vom Einzelpreis ab:
+
+```
+UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
 ## Rundung

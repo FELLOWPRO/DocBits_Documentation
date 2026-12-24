@@ -46,7 +46,7 @@ Hat das Dokument bereits Zeilen, die einer Bestellung zugeordnet sind, warnen An
 
 Der Dialog **Änderung testen** zählt, was sich ändern würde: geänderte Zellen, hinzugefügte Spalten, fehlende Spalten und neu zugeordnete Spalten. Jede Zelle ist als **Hinzugefügt**, **Geändert**, **Fehlend**, **Neu zugeordnet** oder **Unverändert** markiert. Unten listet der Dialog die Nachweise für den Lauf auf: *Wirksame Hinweise*, *Ausgewähltes Training*, *Spaltenrichtlinie* und *Überschreibungen aus der Anfrage verwendet*. Wählen Sie **Ergebnis auf dieses Dokument anwenden**, um es zu übernehmen (speichern Sie dann das Dokument), oder **Verwerfen**, um es zu verwerfen. Ändern Sie den Prompt nach dem Testen, gilt das Ergebnis als veraltet, und Sie müssen erneut testen.
 
-Nach **Als Training speichern** meldet DocBits, dass das Training bei der nächsten Neuverarbeitung verwendet wird; der aktuelle Lauf hat es noch nicht verwendet. Prüfen Sie beim nächsten Dokument des Lieferanten, dass der Chip **Training angewendet** anzeigt.
+Nach **Als Training speichern** meldet DocBits, dass das Training bei der nächsten Neuverarbeitung verwendet wird; der aktuelle Lauf hat es noch nicht verwendet. Prüfen Sie beim nächsten Dokument mit diesem Layout, dass der Chip **Training angewendet** anzeigt.
 
 ### AI Table Schritt für Schritt erneut extrahieren <a id="re-extract-the-ai-table-step-by-step"></a>
 

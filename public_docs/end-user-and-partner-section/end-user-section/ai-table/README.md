@@ -19,7 +19,7 @@ Mit AI Table prüfen Sie extrahierte Positionen, korrigieren Spalten und speiche
 * Prüfen Sie lesbaren Text beziehungsweise die gewählte Vision-Eingabe. Gespeicherte klassische Tabellenregeln können weiterhin den wirksamen Tabellenpfad bestimmen; prüfen Sie [welcher Extraktionspfad tatsächlich verwendet wurde](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Einzelne Spalten haben ihre eigene dreistufige Use AI-Auswahl. Prüfen Sie neben dieser Auswahl auch die wirksame Quelle und die Lieferantenregeln; das Aktivieren von Structured Output ersetzt nicht jede regelbasierte Tabelle.
 
-Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation festgelegt und kann pro Lieferant überschrieben werden, siehe [Lieferantenspezifisches KI-Modell](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation festgelegt und kann pro Layout überschrieben werden, siehe [Lieferantenspezifisches KI-Modell](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Die AI Table im Überblick
 

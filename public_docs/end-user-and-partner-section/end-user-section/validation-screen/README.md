@@ -86,9 +86,7 @@ Felder mit einer eingerichteten Stammdatensuche können Lieferanten, Bestellunge
 
 Ein schreibgeschütztes Feld bietet die Suchfunktion nicht an. Schreibgeschützt kann von einem gesperrten Dokument, von Ihren Feldberechtigungen oder von der Feldkonfiguration selbst kommen. Ein solches Feld behält den Wert, den eine Regel oder das Layout hineinschreibt; prüfen Sie diesen Wert, statt ihn erneut zu suchen.
 
-<a id="review-line-items"></a>
-
-## Rechnungspositionen in der extrahierten Tabelle prüfen
+## Rechnungspositionen in der extrahierten Tabelle prüfen <a id="review-line-items"></a>
 
 Die Tabelle im Validierungsbildschirm zeigt die Positionen, die DocBits aus dem Dokument gelesen hat. Vergleichen Sie Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Original.
 
@@ -124,7 +122,7 @@ Diese Änderungen betreffen das aktuelle Dokument; speichern Sie es, um sie zu b
 
 ### Symbole in der Tabelle
 
-* **Rotes Ausrufezeichen in einer Zelle:** Der Wert besteht eine Prüfung nicht. Fahren Sie mit der Maus darüber, um die Meldung zu lesen.
+* **Rotes Ausrufezeichen in einer Zelle oder am Zeilenanfang:** Ein Wert oder die Zeile besteht eine Prüfung nicht. Fahren Sie mit der Maus darüber, um die Meldung zu lesen.
 * **Grüner Haken oder Warndreieck in einer Zelle:** Die Stammdatensuche hat einen passenden Datensatz gefunden oder nicht gefunden.
 * **Kleines Symbol neben einem Spaltennamen der KI-Tabelle:** zeigt, wie die KI die Spalte zugeordnet hat. Sie sehen es nur, wenn Sie Zugriff auf die Analysen haben.
 * **Training angewendet** oder **Kein Training angewendet** unter der KI-Tabelle: zeigt, ob der letzte Lauf ein gespeichertes Training verwendet hat.
@@ -164,9 +162,9 @@ Bewegen Sie den Mauszeiger über ein Symbol, um seine Bezeichnung zu lesen. Manc
 
 ## Weitere Optionen und Administratoreinstellungen
 
-Bei Rechnungen öffnet **More options → Document Flow** den Verarbeitungsablauf. Je nach Berechtigung und Einrichtung kann das Menü auch das Aufteilen von Dokumenten, einen Zugang zur Layoutvorlage und Extraktionseinstellungen für den Lieferanten enthalten.
+Bei Rechnungen öffnet **More options → Document Flow** den Verarbeitungsablauf. Je nach Berechtigung und Einrichtung kann das Menü auch das Aufteilen von Dokumenten, einen Zugang zur Layoutvorlage und Extraktionseinstellungen für das Layout dieses Dokuments enthalten.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** und **AI Model** sind Lieferanteneinstellungen für die Extraktion und keine gewöhnlichen Feldkorrekturen. Nur berechtigte Administratoren können sie ändern. Beachten Sie den Neustartdialog, wenn eine Änderung eine erneute Verarbeitung verlangt. Eine Layoutvorlage konfiguriert die Validierungsmaske; sie verändert nicht das gedruckte Rechnungslayout. Siehe [Lieferantenspezifisches KI-Modell](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** und **AI Model** sind Extraktionseinstellungen für das Layout, das DocBits für dieses Dokument erkannt hat, und keine gewöhnlichen Feldkorrekturen. Nur berechtigte Administratoren können sie ändern. Beachten Sie den Neustartdialog, wenn eine Änderung eine erneute Verarbeitung verlangt. Eine Layoutvorlage konfiguriert die Validierungsmaske; sie verändert nicht das gedruckte Rechnungslayout. Siehe [Lieferantenspezifisches KI-Modell](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Wenn Bearbeiten oder Weitergeben nicht möglich ist
 

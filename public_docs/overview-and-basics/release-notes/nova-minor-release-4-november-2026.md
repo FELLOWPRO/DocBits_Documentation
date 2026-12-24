@@ -65,7 +65,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 1. [阅读 AI 表格](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4)
 2. [修正列并教导 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [三个典型问题](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4)
+3. [三个典型问题](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-san-ge-dian-xing-wen-ti)
 4. [折扣、税和零数量行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [AI 已正确识别的内容](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4)
 6. [助手及权限说明](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)

@@ -19,7 +19,7 @@ Met AI Table controleert u geëxtraheerde regelitems, corrigeert u kolommen en b
 * Controleer leesbare tekst of de gekozen Vision-invoer. Opgeslagen klassieke tabelregels kunnen nog steeds het effectieve tabelpad bepalen; controleer [welk extractiepad werkelijk is gebruikt](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Afzonderlijke kolommen hebben een eigen Use AI-keuze met drie standen. Controleer ook de effectieve bron- en leveranciersregels naast deze keuze; het inschakelen van Structured Output vervangt niet elke tabel op basis van regels.
 
-Welke AI-tier de tabel leest (Fast, Full, Nexus) wordt per organisatie ingesteld en kan per leverancier worden overschreven, zie [Leverancierspecifiek AI-model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Welke AI-tier de tabel leest (Fast, Full, Nexus) wordt per organisatie ingesteld en kan per lay-out worden overschreven, zie [Leverancierspecifiek AI-model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## De AI-tabel in één oogopslag
 

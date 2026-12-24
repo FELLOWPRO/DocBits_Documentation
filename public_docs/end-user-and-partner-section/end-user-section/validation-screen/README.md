@@ -86,9 +86,7 @@ Velden met een ingestelde zoekfunctie kunnen leveranciers, inkooporders of ander
 
 Een alleen-lezen veld biedt de zoekfunctie niet aan. Alleen-lezen kan komen door een vergrendeld document, je veldrechten of de veldconfiguratie zelf. Zo'n veld behoudt de waarde die een regel of de lay-out erin schrijft; controleer die waarde in plaats van haar opnieuw op te zoeken.
 
-<a id="review-line-items"></a>
-
-## Factuurregels controleren in de geëxtraheerde tabel
+## Factuurregels controleren in de geëxtraheerde tabel <a id="review-line-items"></a>
 
 De tabel op het validatiescherm toont de regels die DocBits uit het document heeft gelezen. Vergelijk regels, omschrijvingen, aantallen, prijzen en bedragen met het origineel.
 
@@ -124,7 +122,7 @@ Deze wijzigingen betreffen het huidige document; sla het op om ze te bewaren. He
 
 ### Symbolen in de tabel
 
-* **Rood uitroepteken in een cel:** de waarde doorstaat een controle niet. Houd de muisaanwijzer erop om de melding te lezen.
+* **Rood uitroepteken in een cel of aan het begin van een rij:** een waarde of de rij doorstaat een controle niet. Houd de muisaanwijzer erop om de melding te lezen.
 * **Groen vinkje of waarschuwingsdriehoek in een cel:** de zoekactie heeft wel of geen passend stamgegevensrecord gevonden.
 * **Klein symbool naast een kolomnaam in de AI-tabel:** toont hoe de AI de kolom heeft gekoppeld. Je ziet het alleen als je toegang hebt tot de analyses.
 * **Training toegepast** of **Geen training toegepast** onder de AI-tabel: geeft aan of de laatste run een opgeslagen training heeft gebruikt.
@@ -164,9 +162,9 @@ Beweeg de aanwijzer over een pictogram om de naam te lezen. Sommige hulpmiddelen
 
 ## Meer opties en beheerinstellingen
 
-Bij facturen opent **More options → Document Flow** het verwerkingsverloop. Afhankelijk van toegang en inrichting kan het menu ook documentsplitsing, een koppeling naar de lay-outsjabloon en extractievoorkeuren voor de leverancier bevatten.
+Bij facturen opent **More options → Document Flow** het verwerkingsverloop. Afhankelijk van toegang en inrichting kan het menu ook documentsplitsing, een koppeling naar de lay-outsjabloon en extractie-instellingen voor de lay-out van dit document bevatten.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** en **AI Model** zijn extractie-instellingen voor de leverancier, geen gewone veldcorrecties. Alleen bevoegde beheerders kunnen ze wijzigen. Volg de herstartbevestiging als nieuwe verwerking nodig is. Een lay-outsjabloon stelt het validatieformulier in en wijzigt niet de gedrukte vormgeving van de factuur. Zie [AI-model per leverancier](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** en **AI Model** zijn extractie-instellingen voor de lay-out die DocBits voor dit document heeft herkend, geen gewone veldcorrecties. Alleen bevoegde beheerders kunnen ze wijzigen. Volg de herstartbevestiging als nieuwe verwerking nodig is. Een lay-outsjabloon stelt het validatieformulier in en wijzigt niet de gedrukte vormgeving van de factuur. Zie [AI-model per leverancier](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Als je niet kunt bewerken of doorgaan
 

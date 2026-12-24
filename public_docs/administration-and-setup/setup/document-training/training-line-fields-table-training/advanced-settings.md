@@ -93,6 +93,6 @@ Utilisez les _Paramètres avancés_ pour apprendre à DocBits comment gérer ave
 * Éléments de ligne regroupés
 * Ordre inverse des données regroupées
 
-Activer ces options pendant l'entraînement garantit que DocBits se souvienne de la mise en page correcte pour les futurs documents du même fournisseur.
+Activer ces options pendant l'entraînement garantit que DocBits se souvienne de la structure de tableau correcte pour les futurs documents ayant la même mise en page.
 
 **Guides associés** · [Entraînement des champs de ligne et des tableaux](README.md) · [Entraînement des documents](../README.md)

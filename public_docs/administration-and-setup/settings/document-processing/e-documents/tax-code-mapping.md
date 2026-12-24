@@ -63,4 +63,4 @@ Les entrées ne peuvent pas être modifiées. Pour en changer une, supprimez-la 
 
 En cas d'erreur de correspondance absente, comparez le pays, la catégorie, le taux et la sous-organisation de la facture avec vos entrées. Vérifiez la réponse de l'intégration avant de répéter un export dont le résultat côté destination est incertain.
 
-Voir [Validation des factures électroniques](validation-rules/README.md) et [Exportation](../export.md).
+Voir [Validation des factures électroniques](validation-rules/README.md) et [Exportation](../export/README.md).

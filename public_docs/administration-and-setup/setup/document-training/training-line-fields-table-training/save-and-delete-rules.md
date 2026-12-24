@@ -1,6 +1,6 @@
 # Enregistrer et Supprimer les Règles
 
-Une fois que vous avez terminé la formation ou la correction d'un tableau, il est important de **sauvegarder vos règles** afin que DocBits puisse les appliquer automatiquement aux futurs documents du même fournisseur.
+Une fois que vous avez terminé la formation ou la correction d'un tableau, il est important de **sauvegarder vos règles** afin que DocBits puisse les appliquer automatiquement aux futurs documents ayant la même mise en page.
 
 ### Enregistrer les Règles
 
@@ -19,7 +19,7 @@ Comment créer et mapper les colonnes au préalable est décrit dans [Définitio
 
 Vous pouvez supprimer les règles enregistrées à l'aide du bouton **Supprimer les règles** si elles ont été configurées de manière incorrecte ou si la mise en page du document a changé de manière significative.
 
-<mark style="color:red;">**Attention**</mark> : Supprimer les règles affecte tous les documents du même fournisseur avec la même mise en page. Vous devrez **reformer l'extraction du tableau à partir de zéro**.
+<mark style="color:red;">**Attention**</mark> : Supprimer les règles affecte tous les documents ayant la même mise en page, y compris ceux d'autres fournisseurs que DocBits associe à cette mise en page. Vous devrez **reformer l'extraction du tableau à partir de zéro**.
 
 <figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-save-and-delete-rules-delete-rules-fr-20261009.png" alt="Boîte de dialogue de confirmation affichée après avoir cliqué sur Supprimer les règles."><figcaption><p>La suppression des règles doit être confirmée.</p></figcaption></figure>
 

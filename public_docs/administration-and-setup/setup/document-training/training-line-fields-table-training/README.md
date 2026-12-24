@@ -4,10 +4,10 @@
 
 DocBits utilise par défaut l'extraction de table basée sur AI, qui fonctionne entre les fournisseurs. Cependant, lorsque vous avez besoin de plus de contrôle sur la façon dont les lignes de détail sont extraits pour un fournisseur spécifique, vous pouvez utiliser **entraînement des tableaux** pour définir la structure manuellement.
 
-#### &#x20;**Important : entraînement propre au fournisseur**
+#### &#x20;**Important : l’entraînement s’applique à la mise en page**
 
-L’entraînement des tableaux est **spécifique à chaque fournisseur**. Si vous entraînez une mise en page de tableau pour un fournisseur, les règles s'appliquent uniquement aux documents de ce fournisseur.\
-D'autres fournisseurs continueront à utiliser l'extraction de table basée sur AI à moins d'être formés séparément.
+L’entraînement des tableaux est enregistré pour la **mise en page de document reconnue par DocBits**, et non pour le nom du fournisseur. Les règles s'appliquent à tous les documents du même type de document de votre organisation que DocBits associe à cette mise en page. Il s'agit généralement de documents du même fournisseur, mais un document d'un autre fournisseur avec une mise en page très similaire peut recevoir les mêmes règles.\
+Les documents ayant une autre mise en page continuent à utiliser l'extraction de table basée sur AI, à moins d'être entraînés séparément.
 
 #### Quand utiliser l’entraînement des tableaux ?
 
@@ -38,14 +38,14 @@ Lorsque vous êtes en mode Entraînement, vous définissez :
 * **Où se trouve le tableau** sur le document.
 * **Quelles zones correspondent à chaque colonne** (par exemple, Quantité, Description, Prix unitaire).
 
-Ce mode crée un **modèle d'extraction réutilisable** pour ce fournisseur, de sorte que les futurs documents avec la même mise en page seront traités automatiquement — pas besoin de nouvel entraînement.
+Ce mode crée un **modèle d'extraction réutilisable** pour cette mise en page, de sorte que les futurs documents avec la même mise en page seront traités automatiquement — pas besoin de nouvel entraînement.
 
 **Key Characteristics:**
 
 * **Les colonnes mappées sont en lecture seule** — vous ne pouvez pas modifier manuellement le texte.
 * Vous **ne pouvez pas ajouter ou supprimer des lignes**.
 * L'accent est mis sur la cartographie des positions , et non sur la correction des valeurs.
-* Une fois que vous avez fini de mapper le tableau et ses colonnes, cliquez sur **“Save Rules”** pour que DocBits apprenne et applique cet entraînement à des documents similaires provenant du même fournisseur.
+* Une fois que vous avez fini de mapper le tableau et ses colonnes, cliquez sur **“Save Rules”** pour que DocBits apprenne et applique cet entraînement aux documents ayant la même mise en page.
 
 
 

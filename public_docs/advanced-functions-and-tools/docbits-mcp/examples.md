@@ -92,9 +92,9 @@ Utilise `get_export_preview`, puis `validate_and_export` une fois que vous avez 
 
 ## Corriger une extraction de tableau
 
-> *« Le tableau des lignes de ce bon de livraison comporte deux lignes manquantes : réextrais-le avec l’IA, masque la colonne *Charges* et conserve cela pour ce fournisseur. »*
+> *« Le tableau des lignes de ce bon de livraison comporte deux lignes manquantes : réextrais-le avec l’IA, masque la colonne *Charges* et conserve cela pour les prochains bons de livraison ayant cette mise en page. »*
 
-Utilise `extract_table_ai` pour relancer le tableau IA sur le document, `apply_ai_table_formatting` pour masquer la colonne, et `save_table_training_rules` pour enregistrer le résultat pour le fournisseur ; le prochain bon de livraison de ce fournisseur sera extrait de la même manière. `get_extracted_tables` affiche le tableau final. Utile pour les documents où l’extraction par règles a manqué des lignes.
+Utilise `extract_table_ai` pour relancer le tableau IA sur le document, `apply_ai_table_formatting` pour masquer la colonne, et `save_table_training_rules` pour enregistrer le résultat pour la mise en page reconnue ; le prochain bon de livraison ayant cette mise en page sera extrait de la même manière. `get_extracted_tables` affiche le tableau final. Utile pour les documents où l’extraction par règles a manqué des lignes.
 
 ## Analyses et rapports
 
@@ -108,17 +108,11 @@ Utilise `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_
 
 Utilise `list_electronic_document_types` + `test_electronic_document`, puis `verify_electronic_documents` pour confirmer les champs extraits.
 
-## Données de référence et enrichissement des fournisseurs
-
-> *« Ajoute un nouveau fournisseur (nom, TVA, IBAN) aux données de référence, puis relance le Lookup fournisseur sur le document 84500. »*
-
-Utilise `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Modifications de configuration
 
 > *« Active l’extraction des QR codes pour notre organisation et confirme que la préférence est bien définie. »*
 
-Utilise `set_preference` (qui vide automatiquement le cache) + `get_preference` pour confirmer.
+Utilise `set_preference` (qui vide automatiquement le cache) + `get_preference` pour confirmer. Les clés pour l'extraction de documents figurent sous [Clés de préférence](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#cles-de-preference).
 
 > *« Liste nos types de documents et montre les paramètres de champs de “Invoice”. »*
 
@@ -191,6 +185,6 @@ Utilise `check_api_health`, `check_celery_health`, `get_current_user`.
 ## Conseils
 
 - **Soyez précis sur le document** — un ID ou un nom de fichier exact est le plus rapide ; sinon, l’assistant commencera par une recherche.
-- **Demandez un aperçu avant d’exporter** — `get_export_preview` vous permet de confirmer la charge utile ERP avant que `validate_and_export` ne l’envoie.
+- **Demandez un aperçu avant d’exporter** — `get_export_preview` affiche un résumé des champs d’en-tête et des lignes rapprochées avant que `validate_and_export` ne lance l’exportation. Ce n’est pas le fichier envoyé à l’ERP.
 - **Les autorisations s’appliquent** — l’assistant ne peut faire que ce que votre utilisateur ou clé d’API DocBits est autorisé à faire. Les approbations et les exports respectent votre rôle et vos ACL.
 - **Prudence en production** — le MCP agit sur des données réelles. Sur les environnements client/production, privilégiez les actions de lecture et d’aperçu et confirmez avant d’approuver, d’exporter ou de supprimer.

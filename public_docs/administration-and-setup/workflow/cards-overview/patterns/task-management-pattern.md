@@ -8,7 +8,7 @@
 
 **Périmètre vérifié :** Ce modèle est une conception d’orchestration, pas une configuration de workflow importable. Dans la bibliothèque vérifiée, `tasks_create` appartient à **Tâche**, `doc_user_assign` à **Responsable** et `action_send_email_to_groups` à **Courriel**.
 
-Les anciens noms `ACTION_ASSIGN_TO_USER` et `CONDITION_TASK_STATUS` sont des désignations illustratives, pas des cartes enregistrées sélectionnables dans cette bibliothèque. Le JSON ci-dessous est schématique. La création d’une tâche ne suspend pas à elle seule un workflow et ne configure pas sa reprise automatique. Le routage après achèvement, l’attente et l’escalade nécessitent une configuration et une vérification distinctes.
+Les noms `ACTION_ASSIGN_TO_USER`, `ACTION_ASSIGN_TO_GROUP`, `ACTION_ASSIGN_SEQUENTIALLY_TO_USER`, `CONDITION_DOC_FIELD_AMOUNT`, `CONDITION_TASK_STATUS`, `ACTION_APPROVE_DOCUMENT` et `ACTION_REJECT_DOCUMENT` sont des désignations illustratives, pas des cartes enregistrées sélectionnables dans cette bibliothèque. `ACTION_SEND_EMAIL_TO_GROUPS`, `ACTION_SET_FIELD_TO_TEXT` et `CONDITION_USER_IS_ISNOT` sont des graphies en majuscules de types de cartes enregistrés ; les identifiants enregistrés s’écrivent en minuscules. Tous les blocs JSON et de code ci-dessous sont schématiques. La création d’une tâche ne suspend pas à elle seule un workflow et ne configure pas sa reprise automatique. Le routage après achèvement, l’attente et l’escalade nécessitent une configuration et une vérification distinctes.
 
 [Cartes de tâches actuelles](../then/task/README.md) · [Protections d’export et tâches en attente](../export-cards-guide.md).
 
@@ -67,12 +67,12 @@ Utilisez ce modèle lorsque vous devez :
 
 **Cartes de workflow utilisées :**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT – Vérifier le montant de la facture
-2. tasks\_create – Créer une tâche d'approbation
-3. ACTION\_ASSIGN\_TO\_USER – Affecter la tâche à l'approbateur
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS – Envoyer une notification
-5. CONDITION\_TASK\_STATUS – Vérifier si la tâche est terminée
-6. ACTION\_APPROVE\_DOCUMENT – Approuver après l'achèvement de la tâche
+1. condition\_docfield\_operator\_value (**Champ de document**) – Vérifier le montant de la facture
+2. tasks\_create (**Tâche**) – Créer une tâche d'approbation
+3. doc\_user\_assign (**Responsable**) – Affecter le document à l'approbateur
+4. action\_send\_email\_to\_groups (**Courriel**) – Envoyer une notification
+5. Aucune carte enregistrée (désignation illustrative : `CONDITION_TASK_STATUS`) – Vérifier si la tâche est terminée
+6. approve (**Document**) – Approuver après l'achèvement de la tâche
 
 ***
 
@@ -80,9 +80,11 @@ Utilisez ce modèle lorsque vous devez :
 
 ### Étape 1 : Vérifier le seuil de montant
 
-**Carte :** CONDITION\_DOC\_FIELD\_AMOUNT ou une condition de champ similaire
+**Carte :** condition\_docfield\_operator\_value (**Champ de document**) ou une condition de champ similaire
 
 **Configuration pour le chemin 1 (< 1 000 €) :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 Field: Total_Amount
@@ -93,6 +95,8 @@ Currency: EUR
 
 **Configuration pour le chemin 2 (1 000-10 000 €) :**
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 Field: Total_Amount
 Operator: IS BETWEEN
@@ -102,6 +106,8 @@ Currency: EUR
 ```
 
 **Configuration pour le chemin 3 (> 10 000 €) :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 Field: Total_Amount
@@ -120,10 +126,10 @@ Currency: EUR
 
 **Cartes :**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text (**Champ de document**)
   * Définir « Approval\_Type » = « AUTO »
   * Définir « Approval\_Reason » = « Amount below threshold »
-* ACTION\_APPROVE\_DOCUMENT
+* approve (**Document**)
 
 **Résultat :** Document approuvé automatiquement, aucune tâche créée
 
@@ -131,7 +137,7 @@ Currency: EUR
 
 ### Étape 2B : Créer une tâche d'approbation pour le responsable (1 000-10 000 €)
 
-**Carte :** tasks\_create (v4 recommandée)
+**Carte :** tasks\_create (**Tâche** ; v4 recommandée)
 
 **Configuration :**
 
@@ -205,9 +211,13 @@ Currency: EUR
 
 ### Étape 3 : Affecter la tâche à un utilisateur/un groupe
 
-**Carte :** ACTION\_ASSIGN\_TO\_USER ou ACTION\_ASSIGN\_TO\_GROUP
+**Carte :** doc\_user\_assign (**Responsable**) ou doc\_group\_assign (**Responsable**)
+
+Ces deux cartes affectent le document. Le destinataire de la tâche elle-même se définit dans la carte de tâche.
 
 **Option 1 : Affecter à un utilisateur spécifique**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 User: John.Smith@company.com
@@ -216,6 +226,8 @@ User Field: {{DOCUMENT_FIELD:Approving_Manager}}
 ```
 
 **Option 2 : Affecter à un groupe**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 Group: Finance Managers
@@ -228,8 +240,10 @@ Assignment Mode: All (everyone in group gets task)
 
 **Option 3 : Affectation séquentielle**
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
-Card: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+Card: action_assign_doc_to_user_sequential (Responsable)
 
 User 1: Finance_Manager
 User 2: Finance_Director (only if User 1 approves)
@@ -242,7 +256,7 @@ User 3: CFO (only if User 2 approves)
 
 ### Étape 4 : Envoyer une notification par e-mail
 
-**Carte :** ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**Carte :** action\_send\_email\_to\_groups (**Courriel**)
 
 **Configuration :**
 
@@ -274,9 +288,13 @@ User 3: CFO (only if User 2 approves)
 
 ### Étape 5 : Suivre le statut de la tâche
 
-**Carte :** CONDITION\_TASK\_STATUS ou un vérificateur de statut de tâche similaire
+**Carte :** Aucune. Il n’existe pas de carte de condition enregistrée pour le statut d’une tâche ; `CONDITION_TASK_STATUS` est une désignation illustrative. Le routage qui dépend de l’achèvement de la tâche doit être configuré et vérifié séparément.
+
+La configuration, les valeurs de statut et la logique ci-dessous illustrent uniquement le comportement visé. Ce ne sont pas les paramètres d’une carte sélectionnable.
 
 **Configuration :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 Task ID: {{CREATED_TASK_ID}}
@@ -295,6 +313,8 @@ Status Check: IS COMPLETED
 * OVERDUE – Tâche en retard
 
 **Logique :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 IF TASK_STATUS = COMPLETED AND TASK_RESULT = APPROVED:
@@ -321,26 +341,32 @@ IF TASK_STATUS = OVERDUE:
 
 **Scénario A : Tâche approuvée**
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 1. Set field "Approval_Status" = "APPROVED"
 2. Set field "Approved_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Approval_Date" = {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (Document)
 5. Export document (if configured)
 ```
 
 **Scénario B : Tâche rejetée**
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 1. Set field "Approval_Status" = "REJECTED"
 2. Set field "Rejected_By" = {{TASK_COMPLETED_BY}}
 3. Set field "Rejection_Reason" = {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (Document)
 5. Send rejection notification to supplier
 6. Create "Correction Needed" task
 ```
 
 **Scénario C : Tâche en retard**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 1. Set field "Task_Status" = "OVERDUE"
@@ -353,6 +379,8 @@ IF TASK_STATUS = OVERDUE:
 ***
 
 ## Schéma de workflow complet
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 INVOICE ARRIVES
@@ -520,6 +548,8 @@ INVOICE ARRIVES
 
 **Utilisation :** Les factures doivent passer par plusieurs approbateurs successivement
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 Level 1: Accounts Clerk (verify data)
   → IF APPROVED:
@@ -531,6 +561,8 @@ Level 1: Accounts Clerk (verify data)
 ```
 
 **Mise en œuvre :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 1. Create Task 1 for Clerk
@@ -551,6 +583,8 @@ Level 1: Accounts Clerk (verify data)
 
 **Utilisation :** Plusieurs personnes doivent approuver simultanément
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 Send to ALL approvers at once:
 - Finance Manager
@@ -561,6 +595,8 @@ Document approved only when ALL approve
 ```
 
 **Mise en œuvre :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 1. Create 3 tasks simultaneously
@@ -578,6 +614,8 @@ Document approved only when ALL approve
 
 **Utilisation :** Créer différentes tâches en fonction de conditions
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 IF Supplier = "New":
   → Create "New Supplier Review" task
@@ -594,6 +632,8 @@ ELSE:
 ### Modèle 4 : Escalade basée sur l'échéance
 
 **Utilisation :** Escalader automatiquement si la tâche n'est pas terminée à temps
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 Day 0: Create task for User A (3-day deadline)
@@ -617,6 +657,8 @@ Day 5: IF still not completed:
 
 **Solution :**
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 1. Check user status with CONDITION_USER_IS_ISNOT
 2. IF User = INACTIVE:
@@ -634,6 +676,8 @@ Day 5: IF still not completed:
 
 **Solution :**
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 1. Check task creation status
 2. IF Failed:
@@ -650,6 +694,8 @@ Day 5: IF still not completed:
 **Problème :** L'utilisateur ne termine pas la tâche dans les délais
 
 **Solution :**
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 1. Monitor task deadline
@@ -689,6 +735,8 @@ Day 5: IF still not completed:
 
 **Scénario :** La facture ne correspond pas à la commande, une révision est nécessaire
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 1. PO Matching fails (price variance > 5%)
 2. Create Task: "Review PO Mismatch"
@@ -707,6 +755,8 @@ Day 5: IF still not completed:
 
 **Scénario :** La facture d'un nouveau fournisseur nécessite une approbation particulière
 
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
+
 ```
 1. Check if supplier is new (< 6 months old)
 2. IF New:
@@ -724,6 +774,8 @@ Day 5: IF still not completed:
 ### Exemple 3 : Traitement de fin de mois
 
 **Scénario :** Les factures de fin de mois nécessitent un traitement urgent
+
+**Schéma :** Structure illustrative uniquement ; ne pas l’importer comme workflow exécutable.
 
 ```
 1. Check if document date in last 3 days of month
@@ -786,9 +838,9 @@ Day 5: IF still not completed:
 ### Cartes connexes
 
 * **tasks\_create** – [Guide d'affectation des tâches](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** – [Guide d'affectation](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** – [Guide e-mail](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** – [Guide des cartes de condition](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** – [Guide d'affectation](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** – [Guide e-mail](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** – [Guide des cartes de condition](../condition-cards-complete-guide.md)
 
 ### Prochaines étapes
 

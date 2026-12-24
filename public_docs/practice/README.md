@@ -74,6 +74,6 @@ Si se admite la delegación, pruebe antes, durante y después de la ausencia. [D
 
 En dos fases, verifique los destinatarios por centro de coste y su orden. Si falta una asignación, registre la incidencia, escálela y detenga la exportación. [Configurar y probar aprobaciones de facturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
 
-[Aprobación en dos pasos con tablas de decisión](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=short-workflow-two-step)
+[Aprobación en dos pasos con tablas de decisión](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=short-workflow-two-step)
 
 ¿Sin resultados? Indique en el ticket el término buscado, la página, el idioma y el resultado esperado. Quite los datos de clientes y credenciales de las capturas. [Crear un ticket](../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)

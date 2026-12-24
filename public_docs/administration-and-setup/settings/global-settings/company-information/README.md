@@ -1,13 +1,5 @@
 # Unternehmensinformationen
 
-## Video-Tutorial: Unternehmen, Abonnement und Audit
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/de.mp4" %}
-Unternehmensinformationen, Abonnement-Plan und Audit-Protokoll in DocBits
-{% endembed %}
-
-Das Video zeigt die Unternehmensinformationen und -präferenzen, den Abonnement-Plan, die Anmeldeaktivität und das Audit-Protokoll.
-
 <figure><img src="../../../../.gitbook/assets/company_information-de.png" alt="Seite „Unternehmensinformationen“ mit Unternehmensidentität, Adresse, rechtlichen Informationen und Kontaktfeldern"><figcaption><p>Einstellungen → Organisation & Zugang → Unternehmensinformationen.</p></figcaption></figure>
 
 **Unternehmensinformationen** enthält die Stammdaten Ihrer Organisation und einige organisationsweite Schalter: wie DocBits Ihnen bereitgestellt wird, ob ein zweiter Anmeldefaktor erforderlich ist und ob die Assistenten verfügbar sind. Sie finden die Seite unter **Einstellungen → Organisation & Zugang → Unternehmensinformationen**. Klicken Sie auf eine Abschnittsüberschrift, um den Abschnitt ein- oder auszuklappen; beim Laden der Seite ist nur der erste Abschnitt geöffnet, und ein Dokumentations-Link-Symbol in jeder Abschnittskopfzeile führt zu dieser Seite. Die ersten beiden Abschnitte sind für alle sichtbar, die die Seite öffnen können; E-Mail-Domains, Release-Kanal, Zwei-Faktor-Authentifizierung und Assistenten werden nur Organisationsadministratoren angezeigt. Abschnitte mit einem Formular (Unternehmensinformationen, Unternehmenspräferenzen, Release-Kanal, Zwei-Faktor-Authentifizierung) haben eine eigene Schaltfläche **Speichern**; E-Mail-Domains und Assistenten speichern jede Aktion sofort.

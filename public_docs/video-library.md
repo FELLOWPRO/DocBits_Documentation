@@ -286,7 +286,7 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <details>
 
-<summary>Administration (24)</summary>
+<summary>Administration (21)</summary>
 
 * [Benutzer](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=users)
 * [Unterorganisationen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=sub-organizations)
@@ -294,7 +294,6 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 * [Dokumenttypen und Felder](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=document-types-fields-admin)
 * [Skripte verwalten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=doc-config-manage-scripts)
 * [Die wichtigsten Skript-Funktionen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=doc-config-script-functions)
-* [DocBits per MCP administrieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=docbits-mcp-admin)
 * [Einstellungen für Bestellung und Finanzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=order-finance)
 * [Einstellungen zur Rechnungsberechnung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=invoice-calculation)
 * [Dokumentablauf](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=document-expiry)
@@ -307,11 +306,9 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 * [ERP-Exportfehler prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=erp-export-admin)
 * [Rechnungsfreigabe einrichten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=invoice-approval-admin)
 * [Lieferung per Artikelnummer finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=shipment-order-search-admin)
-* [Unternehmen, Abonnement und Audit](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=company-subscription-audit-admin)
 * [Einstellungsübersicht und Module](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=settings-hub-modules-admin)
 * [Stammdaten und Wertelisten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=master-data-lists-admin)
 * [Testing-Modul: erster Browsertest (Review)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=testing-module-overview-preview-admin)
-* [DocBits MCP einrichten · ausführliches Beispiel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/203409bd3436a3fe/index.html?v=docs-docbits-mcp-admin)
 
 </details>
 

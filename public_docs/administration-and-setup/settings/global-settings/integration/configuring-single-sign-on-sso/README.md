@@ -8,6 +8,10 @@ Servono l'accesso amministrativo a DocBits e al tuo identity provider. Solo gli 
 Mantieni disponibile un accesso amministrativo esistente finché un utente di prova non ha effettuato correttamente l'accesso tramite SSO. Una configurazione errata può impedire agli utenti di accedere.
 {% endhint %}
 
+{% hint style="success" %}
+**Consigliato:** lasciati guidare dall'assistente. Mostra ogni valore, controlla il file del provider, attende un accesso di prova e ti aiuta a rendere più sicuro l'accesso: [Configurare l’SSO con il Settings Assistant](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Scegliere il proprio identity provider
 
 | Il tuo identity provider | Guida |
@@ -36,6 +40,7 @@ Accedi a DocBits come amministratore e apri **Impostazioni → Sistema e amminis
 ## Raccomandazioni
 
 * **Mantieni un accesso amministrativo funzionante** mentre configuri e provi l'SSO, e prova con un utente assegnato prima di passare tutti.
+* **Limita gli utenti all'SSO** quando funziona, se non devono più usare una password DocBits. Vedi [Accesso solo tramite SSO](../../company-information/sso-only-sign-in.md).
 * **Controlla la scadenza di certificato e metadati** presso il tuo identity provider. Quando il certificato viene rinnovato, esporta i nuovi metadati e importali di nuovo in Impostazioni del fornitore di servizi di identità.
 * **Tratta certificati e metadati come riservati** e conservali dove possono accedervi solo gli amministratori.
 * **Annota le modifiche** alle impostazioni SSO (chi, quando, quale file di metadati), così da poter tornare alla configurazione precedente se necessario.

@@ -16,6 +16,7 @@ Usa questa pagina per modificare i dati o i diritti di un utente, per disattivar
    | **Posta elettronica** | Di sola lettura. L'indirizzo e-mail non può essere modificato. |
    | **Password** e **Conferma password** | Facoltative. Compilale solo se vuoi impostare una nuova password per l'utente. La password richiede almeno 8 caratteri con una lettera minuscola, una maiuscola, una cifra e un carattere speciale; la finestra mostra quali regole sono soddisfatte e avvisa se le due voci non coincidono. Una nuova password impostata qui termina le sessioni attuali dell'utente. |
    | **Account attivo** | Disattivalo per impedire all'utente di accedere senza eliminare l'account. |
+   | **È possibile accedere solo tramite SSO** | Limita l'utente al tuo identity provider e disattiva l'accesso con password. Vedi [Accesso solo tramite SSO](../../company-information/sso-only-sign-in.md). |
    | **Admin** | Concede i diritti di amministratore: accesso a tutte le impostazioni e alla gestione degli utenti. Selezionando **Amministratore di sistema** viene impostato automaticamente. |
    | **Amministratore di sistema** | L'unico account che DocBits usa per le azioni automatiche. Se l'organizzazione ne ha già uno, DocBits rifiuta un secondo account. Non puoi modificarlo per il tuo account. Vedi [Privilegi di amministratore](admin-privileges.md#amministratore-e-amministratore-di-sistema). |
 

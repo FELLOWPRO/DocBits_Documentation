@@ -162,6 +162,16 @@ If you ask for a **transformation rule**, the assistant shows a **Rule preview**
 
 With **Create rule** you save it. The rule is created **inactive**: you activate it yourself after checking it. You can undo the creation for 15 minutes; after that, delete the rule in the rule list.
 
+## Step-by-step guides
+
+For larger tasks, the assistant guides you step by step:
+
+* [Rescue failed exports](rescue-failed-exports.md): `/export`
+* [Go live step by step](go-live-step-by-step.md): `/golive`
+* [Improve a supplier](improve-a-supplier.md): `/suppliers`
+* [Bring settings to another organisation](bring-settings-to-another-organisation.md): `/transport`
+* [Why can't I see or change a document?](ask-for-document-access.md): for all users, in the dashboard and in the document
+
 ## Video explanations
 
 On selected pages (currently **Layouts**, **Users** and **Sub-Organizations**) the assistant offers **Watch video explanation**. The video plays in the panel, has captions and a transcript (**Show transcript**), and uses your language when a version exists.

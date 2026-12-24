@@ -8,9 +8,11 @@
 
 **Geverifieerd bereik:** Dit is een conceptueel procesontwerp, geen importeerbare workflowconfiguratie. In de gecontroleerde bibliotheek staat `tasks_create` onder **Taak**, `doc_user_assign` onder **Toewijzing** en `action_send_email_to_groups` onder **E-mail**.
 
-De eerdere namen `ACTION_ASSIGN_TO_USER` en `CONDITION_TASK_STATUS` zijn illustratieve aanduidingen, geen geregistreerde kaarten die in deze bibliotheek kunnen worden geselecteerd. De onderstaande JSON is schematisch. Alleen een taak aanmaken pauzeert een workflow niet en stelt geen automatische hervatting in. Routering na voltooiing, wachten en escalatie moeten afzonderlijk worden geconfigureerd en gecontroleerd.
+De namen `ACTION_ASSIGN_TO_USER`, `ACTION_ASSIGN_TO_GROUP`, `ACTION_ASSIGN_SEQUENTIALLY_TO_USER`, `CONDITION_DOC_FIELD_AMOUNT`, `CONDITION_TASK_STATUS`, `ACTION_APPROVE_DOCUMENT` en `ACTION_REJECT_DOCUMENT` zijn illustratieve aanduidingen, geen geregistreerde kaarten die in deze bibliotheek kunnen worden geselecteerd. `ACTION_SEND_EMAIL_TO_GROUPS`, `ACTION_SET_FIELD_TO_TEXT` en `CONDITION_USER_IS_ISNOT` zijn schrijfwijzen in hoofdletters van geregistreerde kaarttypen; de geregistreerde ID's zijn in kleine letters. Alle onderstaande JSON- en codeblokken zijn schematisch. Alleen een taak aanmaken pauzeert een workflow niet en stelt geen automatische hervatting in. Routering na voltooiing, wachten en escalatie moeten afzonderlijk worden geconfigureerd en gecontroleerd.
 
 [Huidige taakkaarten](../then/task/README.md) · [Exportbeveiliging en openstaande taken](../export-cards-guide.md).
+
+<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-category-9a74b1360332-nl.png" alt="Weergave van de kaartenbibliotheek. Taken aanmaken, documenten toewijzen en e-mail naar groepen staan in verschillende categorieën; kies de versie die in uw organisatie beschikbaar is. Sommige labels van deze versie zijn in de interface nog niet of onjuist vertaald. De uitleg op deze pagina gebruikt de juiste termen; de afbeelding toont de werkelijke interface."><figcaption><p>Weergave van de kaartenbibliotheek. Taken aanmaken, documenten toewijzen en e-mail naar groepen staan in verschillende categorieën; kies de versie die in uw organisatie beschikbaar is. Sommige labels van deze versie zijn in de interface nog niet of onjuist vertaald. De uitleg op deze pagina gebruikt de juiste termen; de afbeelding toont de werkelijke interface.</p></figcaption></figure>
 
 ***
 
@@ -63,12 +65,12 @@ Gebruik dit patroon wanneer u het volgende moet doen:
 
 **Gebruikte Workflowkaarten:**
 
-1. CONDITION\_DOC\_FIELD\_AMOUNT - Controleer factuurbedrag
-2. tasks\_create - Maak goedkeuringstaak
-3. ACTION\_ASSIGN\_TO\_USER - Wijs taak toe aan goedkeurder
-4. ACTION\_SEND\_EMAIL\_TO\_GROUPS - Stuur melding
-5. CONDITION\_TASK\_STATUS - Controleer of taak voltooid is
-6. ACTION\_APPROVE\_DOCUMENT - Keur goed na taakvoltooiing
+1. condition\_docfield\_operator\_value (**Documentveld**) - Controleer factuurbedrag
+2. tasks\_create (**Taak**) - Maak goedkeuringstaak
+3. doc\_user\_assign (**Toewijzing**) - Wijs het document toe aan de goedkeurder
+4. action\_send\_email\_to\_groups (**E-mail**) - Stuur melding
+5. Geen geregistreerde kaart (illustratieve aanduiding: `CONDITION_TASK_STATUS`) - Controleer of taak voltooid is
+6. approve (**Document**) - Keur goed na taakvoltooiing
 
 ***
 
@@ -76,9 +78,11 @@ Gebruik dit patroon wanneer u het volgende moet doen:
 
 ### Stap 1: Controleer Bedragdrempel
 
-**Kaart:** CONDITION\_DOC\_FIELD\_AMOUNT of vergelijkbare veldconditie
+**Kaart:** condition\_docfield\_operator\_value (**Documentveld**) of vergelijkbare veldconditie
 
 **Configuratie voor Pad 1 (< €1.000):**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 Veld: Total_Amount
@@ -89,6 +93,8 @@ Valuta: EUR
 
 **Configuratie voor Pad 2 (€1.000-€10.000):**
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 Veld: Total_Amount
 Operator: IS BETWEEN
@@ -98,6 +104,8 @@ Valuta: EUR
 ```
 
 **Configuratie voor Pad 3 (> €10.000):**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 Veld: Total_Amount
@@ -116,10 +124,10 @@ Valuta: EUR
 
 **Kaarten:**
 
-* ACTION\_SET\_FIELD\_TO\_TEXT
+* action\_set\_field\_to\_text (**Documentveld**)
   * Stel "Approval\_Type" in op "AUTO"
   * Stel "Approval\_Reason" in op "Bedrag onder drempel"
-* ACTION\_APPROVE\_DOCUMENT
+* approve (**Document**)
 
 **Resultaat:** Document automatisch goedgekeurd, geen taak aangemaakt
 
@@ -127,7 +135,7 @@ Valuta: EUR
 
 ### Stap 2B: Maak Manager Goedkeuringstaak (€1.000-€10.000)
 
-**Kaart:** tasks\_create (v4 aanbevolen)
+**Kaart:** tasks\_create (**Taak**; v4 aanbevolen)
 
 **Configuratie:**
 
@@ -201,9 +209,13 @@ Valuta: EUR
 
 ### Stap 3: Wijs Taak Toe aan Gebruiker/Groep
 
-**Kaart:** ACTION\_ASSIGN\_TO\_USER of ACTION\_ASSIGN\_TO\_GROUP
+**Kaart:** doc\_user\_assign (**Toewijzing**) of doc\_group\_assign (**Toewijzing**)
+
+Beide kaarten wijzen het document toe. De ontvanger van de taak zelf stelt u in op de taakkaart.
 
 **Optie 1: Toewijzen aan Specifieke Gebruiker**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 Gebruiker: John.Smith@company.com
@@ -212,6 +224,8 @@ Gebruikersveld: {{DOCUMENT_FIELD:Approving_Manager}}
 ```
 
 **Optie 2: Toewijzen aan Groep**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 Groep: Finance Managers
@@ -224,8 +238,10 @@ Toewijzingsmodus: Alle (iedereen in groep krijgt taak)
 
 **Optie 3: Sequentiële Toewijzing**
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
-Kaart: ACTION_ASSIGN_SEQUENTIALLY_TO_USER
+Kaart: action_assign_doc_to_user_sequential (Toewijzing)
 
 Gebruiker 1: Finance_Manager
 Gebruiker 2: Finance_Director (alleen als Gebruiker 1 goedkeurt)
@@ -238,7 +254,7 @@ Gebruiker 3: CFO (alleen als Gebruiker 2 goedkeurt)
 
 ### Stap 4: Stuur E-mailmelding
 
-**Kaart:** ACTION\_SEND\_EMAIL\_TO\_GROUPS
+**Kaart:** action\_send\_email\_to\_groups (**E-mail**)
 
 **Configuratie:**
 
@@ -270,9 +286,13 @@ Gebruiker 3: CFO (alleen als Gebruiker 2 goedkeurt)
 
 ### Stap 5: Volg Taakstatus
 
-**Kaart:** CONDITION\_TASK\_STATUS of vergelijkbare taakstatuscontrole
+**Kaart:** Geen. Er is geen geregistreerde conditiekaart voor de taakstatus; `CONDITION_TASK_STATUS` is een illustratieve aanduiding. Routering die afhangt van de voltooiing van de taak moet afzonderlijk worden geconfigureerd en gecontroleerd.
+
+De onderstaande configuratie, statuswaarden en logica illustreren alleen het beoogde gedrag. Het zijn geen instellingen van een selecteerbare kaart.
 
 **Configuratie:**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 Taak-ID: {{CREATED_TASK_ID}}
@@ -291,6 +311,8 @@ Statuscontrole: IS VOLTOOID
 * OVERDUE - Taak over datum
 
 **Logica:**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 ALS TASK_STATUS = VOLTOOID EN TASK_RESULT = GOEDGEKEURD:
@@ -317,26 +339,32 @@ ALS TASK_STATUS = OVERDUE:
 
 **Scenario A: Taak Goedgekeurd**
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 1. Stel veld "Approval_Status" in op "APPROVED"
 2. Stel veld "Approved_By" in op {{TASK_COMPLETED_BY}}
 3. Stel veld "Approval_Date" in op {{TASK_COMPLETED_DATE}}
-4. ACTION_APPROVE_DOCUMENT
+4. approve (Document)
 5. Exporteer document (indien geconfigureerd)
 ```
 
 **Scenario B: Taak Afgewezen**
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 1. Stel veld "Approval_Status" in op "REJECTED"
 2. Stel veld "Rejected_By" in op {{TASK_COMPLETED_BY}}
 3. Stel veld "Rejection_Reason" in op {{TASK_REJECTION_REASON}}
-4. ACTION_REJECT_DOCUMENT
+4. reject (Document)
 5. Stuur afwijzingsmelding naar leverancier
 6. Maak "Correctie Nodig" taak
 ```
 
 **Scenario C: Taak Over Datum**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 1. Stel veld "Task_Status" in op "OVERDUE"
@@ -349,6 +377,8 @@ ALS TASK_STATUS = OVERDUE:
 ***
 
 ## Compleet workflowdiagram
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 FACTUUR KOMT AAN
@@ -516,6 +546,8 @@ FACTUUR KOMT AAN
 
 **Gebruik:** Facturen moeten door meerdere goedkeurders in volgorde
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 Niveau 1: Accounts Clerk (gegevens verifiëren)
   → INDIEN GOEDGEKEURD:
@@ -527,6 +559,8 @@ Niveau 1: Accounts Clerk (gegevens verifiëren)
 ```
 
 **Implementatie:**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 1. Maak Taak 1 voor Clerk
@@ -547,6 +581,8 @@ Niveau 1: Accounts Clerk (gegevens verifiëren)
 
 **Gebruik:** Meerdere mensen moeten tegelijkertijd goedkeuren
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 Stuur naar ALLE goedkeurders tegelijk:
 - Financieel Manager
@@ -557,6 +593,8 @@ Document alleen goedgekeurd wanneer ALLEN goedkeuren
 ```
 
 **Implementatie:**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 1. Maak 3 taken tegelijkertijd
@@ -574,6 +612,8 @@ Document alleen goedgekeurd wanneer ALLEN goedkeuren
 
 **Gebruik:** Maak verschillende taken op basis van voorwaarden
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 ALS Leverancier = "Nieuw":
   → Maak "Nieuwe Leverancier Beoordeling" taak
@@ -590,6 +630,8 @@ ANDERS:
 ### Patroon 4: Op Deadline Gebaseerde Escalatie
 
 **Gebruik:** Automatisch escaleren als taak niet op tijd voltooid is
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 Dag 0: Maak taak voor Gebruiker A (3-daagse deadline)
@@ -613,6 +655,8 @@ Dag 5: ALS nog steeds niet voltooid:
 
 **Oplossend:**
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 1. Controleer gebruikersstatus met CONDITION_USER_IS_ISNOT
 2. ALS Gebruiker = INACTIEF:
@@ -630,6 +674,8 @@ Dag 5: ALS nog steeds niet voltooid:
 
 **Oplossend:**
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 1. Controleer status taakcreatie
 2. ALS Mislukt:
@@ -646,6 +692,8 @@ Dag 5: ALS nog steeds niet voltooid:
 **Probleem:** Gebruiker voltooit taak niet voor deadline
 
 **Oplossend:**
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 1. Monitor taakdeadline
@@ -685,6 +733,8 @@ Dag 5: ALS nog steeds niet voltooid:
 
 **Scenario:** Factuur komt niet overeen met PO, beoordeling nodig
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 1. PO Matching mislukt (prijsvariantie > 5%)
 2. Maak Taak: "Beoordeel PO Mismatch"
@@ -703,6 +753,8 @@ Dag 5: ALS nog steeds niet voltooid:
 
 **Scenario:** Nieuwe leveranciersfactuur vereist speciale goedkeuring
 
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
+
 ```
 1. Controleer of leverancier nieuw is (< 6 maanden oud)
 2. INDIEN Nieuw:
@@ -720,6 +772,8 @@ Dag 5: ALS nog steeds niet voltooid:
 ### Voorbeeld 3: Maandeindverwerking
 
 **Scenario:** Maandeindfacturen vereisen urgente verwerking
+
+**Schematisch:** Alleen ter illustratie; importeer dit niet als uitvoerbare workflow.
 
 ```
 1. Controleer of documentdatum in laatste 3 dagen van de maand valt
@@ -782,9 +836,9 @@ Dag 5: ALS nog steeds niet voltooid:
 ### Gerelateerde Kaarten
 
 * **tasks\_create** - [Taaktoewijzingsgids](../task-assignment-guide.md)
-* **ACTION\_ASSIGN\_TO\_USER** - [Toewijzingsgids](../assignment-user-guide.md)
-* **ACTION\_SEND\_EMAIL\_TO\_GROUPS** - [E-mailgids](../send-email-groups-guide.md)
-* **CONDITION\_TASK\_STATUS** - [Gids Conditiekaarten](../condition-cards-complete-guide.md)
+* **doc\_user\_assign** - [Toewijzingsgids](../assignment-user-guide.md)
+* **action\_send\_email\_to\_groups** - [E-mailgids](../send-email-groups-guide.md)
+* **condition\_docfield\_operator\_value** - [Gids Conditiekaarten](../condition-cards-complete-guide.md)
 
 ### Volgende Stappen
 

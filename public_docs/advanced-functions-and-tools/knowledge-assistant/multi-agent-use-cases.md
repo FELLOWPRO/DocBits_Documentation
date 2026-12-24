@@ -21,7 +21,11 @@ Wybierz poniżej swój obszar. Krótkie przypadki działają bezpośrednio na cz
 | [Jakość](multi-agent-use-cases/quality-check.md) | Czy działanie zapobiegające zostało sprawdzone przy następnym partii? | Działania bez udokumentowanej ponownej weryfikacji |
 | [Obsługa klienta](multi-agent-use-cases/customer-promises.md) | Które zobowiązania z ostatniej rozmowy są wciąż otwarte? | Zobowiązania z niejasnym statusem |
 
-[Wszystkie dwanaście pakietów ćwiczeniowych (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-pl-144.zip) · [Czasochłonność i projekt pilotażowy](multi-agent-use-cases/pilot.md)
+{% file src="../../.gitbook/assets/Company-Brain-pl-144.zip" %}
+Wszystkie dwanaście pakietów ćwiczeniowych (ZIP)
+{% endfile %}
+
+[Czasochłonność i projekt pilotażowy](multi-agent-use-cases/pilot.md)
 
 ## Start z dwoma agentami
 

@@ -2,7 +2,9 @@
 
 ## Ćwiczenie dla prawników
 
-[Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-12-pl.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-pl.zip" %}
+Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach
+{% endfile %}
 
 Przygotuj się do rozmowy zwrotnej z klientem. Otwórz folder 04 z trzema fikcyjnymi plikami. A to wezwanie do zapłaty, B oferta Studio Westbogen, a C wewnętrzna notatka telefoniczna.
 

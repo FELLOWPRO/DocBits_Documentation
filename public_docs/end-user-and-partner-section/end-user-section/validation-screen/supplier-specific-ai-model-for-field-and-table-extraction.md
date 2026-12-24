@@ -24,9 +24,9 @@ Menu oferuje obecnie **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** i 
 
 Wybór innego modelu może wymagać potwierdzenia i ponownie uruchomić ekstrakcję. Przed potwierdzeniem sprawdź dokument i zakres. Samo otwarcie menu nie zmienia ustawienia; w tych ilustracjach nie wybrano ani nie potwierdzono żadnego modelu.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu opcji dla zilustrowanego kontekstu szablonu ekstrakcji, z syntetyczną fakturą przykładową."><figcaption><p>Menu opcji dla zilustrowanego kontekstu szablonu ekstrakcji, z syntetyczną fakturą przykładową.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu opcji dla zilustrowanego kontekstu szablonu ekstrakcji, z syntetyczną fakturą przykładową."><figcaption><p>Menu opcji dla zilustrowanego kontekstu szablonu ekstrakcji, z syntetyczną fakturą przykładową.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Menu rozwijane AI Model z sześcioma opcjami i syntetyczną fakturą przykładową; nie pokazano zmiany modelu."><figcaption><p>Menu rozwijane AI Model z sześcioma opcjami i syntetyczną fakturą przykładową; nie pokazano zmiany modelu.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Menu rozwijane AI Model z sześcioma opcjami i syntetyczną fakturą przykładową; nie pokazano zmiany modelu."><figcaption><p>Menu rozwijane AI Model z sześcioma opcjami i syntetyczną fakturą przykładową; nie pokazano zmiany modelu.</p></figcaption></figure>
 
 Jeśli wyniki ekstrakcji są niezadowalające, porównaj inne dostępne modele na zatwierdzonych dokumentach testowych i sprawdź wyodrębnione wartości, czas przetwarzania i koszty. Zmiana może ponownie przetworzyć dokument i nie gwarantuje poprawy.
 

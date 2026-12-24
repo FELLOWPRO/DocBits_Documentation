@@ -27,7 +27,9 @@ Użyj do porównania dwóch grup spraw o równie dużym stopniu trudności. Pozw
 
 ### Interaktywny kalkulator
 
-[Pobierz narzędzie do obliczania czasu (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/pilot-pl.zip)
+{% file src="../../../.gitbook/assets/pilot-pl.zip" %}
+Pobierz narzędzie do obliczania czasu (ZIP)
+{% endfile %}
 
 ZIP → pilot-pl.html
 
@@ -57,6 +59,8 @@ Poproś osobę doświadczoną o głośne omówienie trudnej sprawy. Pytaj o pseu
 
 Na sześć miesięcy przed zmianą rejestruj powtarzalne decyzje. Trzy miesiące wcześniej zastępstwo samodzielnie prowadzi sprawę. W ostatnim miesiącu zespół zamyka luki w wiedzy, sprawdza uprawnienia i wyznacza odpowiedzialną osobę dla każdej instrukcji.
 
-[Wszystkie dwanaście pakietów ćwiczeniowych](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-pl-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-pl-144.zip" %}
+Wszystkie dwanaście pakietów ćwiczeniowych
+{% endfile %}
 
 [Wszystkie przypadki praktyczne](../multi-agent-use-cases.md)

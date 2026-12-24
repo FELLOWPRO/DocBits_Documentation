@@ -13,7 +13,7 @@ Uwierzytelnianie dwuskładnikowe, passkeys i drugi krok logowania są opisane na
 
 Otwórz adres internetowy DocBits podany Twojej organizacji — na przykład `https://app.docbits.com` — i zaloguj się na ekranie logowania.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/getting-access-login-en-20261107.png" alt="Angielski ekran logowania DocBits z pustymi polami E-Mail i Password, Remember me, selektorem Auth region ustawionym na Europe, Log In, Sign in with a passkey, Sign in with Google i Sign in with Microsoft"><figcaption><p><em>Ilustracja · angielski</em> — Ekran logowania: e-mail i hasło, Remember me, selektor Auth region, Log In, passkey oraz przyciski logowania Google i Microsoft.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/getting-access-login-en-20261107.png" alt="Angielski ekran logowania DocBits z pustymi polami E-Mail i Password, Remember me, selektorem Auth region ustawionym na Europe, Log In, Sign in with a passkey, Sign in with Google i Sign in with Microsoft"><figcaption><p><em>Ilustracja · angielski</em> — Ekran logowania: e-mail i hasło, Remember me, selektor Auth region, Log In, passkey oraz przyciski logowania Google i Microsoft.</p></figcaption></figure>
 
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/getting-access-login-en-20261107.png -->
 

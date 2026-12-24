@@ -4,7 +4,9 @@ Nowa koleżanka przejmuje dział zakupów. Nie zna jeszcze nazw plików i chce z
 
 ## Jak przygotować ćwiczenie
 
-[Pobierz pakiet ćwiczeniowy (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/P7-V57-pl.zip)
+{% file src="../../../.gitbook/assets/P7-V57-pl.zip" %}
+Pobierz pakiet ćwiczeniowy (ZIP)
+{% endfile %}
 
 Plik ZIP zawiera sześć fikcyjnych plików PDF i jeden plik CSV. Rozpakuj go. Na pierwszą próbę wystarczy K57.pdf. Do porównania wszystkich pięciu agentów potrzebna jest własna baza wiedzy ćwiczebnej.
 

@@ -10,7 +10,9 @@ W piątek kierownik serwisu przechodzi na emeryturę. W poniedziałek klient pyt
 
 [Ścieżka nauki · Przekazywanie wiedzy](knowledge-transfer.md) · [Kancelaria i weryfikacja umów](industry-templates/legal-and-contracts.md)
 
-[Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-12-pl.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-pl.zip" %}
+Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach
+{% endfile %}
 
 **Znajdź odpowiedź i wykorzystaj wiedzę w działaniu.**
 

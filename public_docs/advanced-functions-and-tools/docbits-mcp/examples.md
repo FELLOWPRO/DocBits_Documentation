@@ -108,17 +108,11 @@ Gebruikt `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get
 
 Gebruikt `list_electronic_document_types` + `test_electronic_document` en daarna `verify_electronic_documents` om de geëxtraheerde velden te bevestigen.
 
-## Stamgegevens en leveranciersverrijking
-
-> *"Voeg een nieuwe leverancier (naam, btw, IBAN) toe aan de stamgegevens en voer daarna de leveranciersopzoeking opnieuw uit op document 84500."*
-
-Gebruikt `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Configuratiewijzigingen
 
 > *"Schakel QR-code-extractie in voor onze organisatie en bevestig dat de voorkeur is ingesteld."*
 
-Gebruikt `set_preference` (waardoor de cache automatisch wordt gewist) + `get_preference` om te bevestigen.
+Gebruikt `set_preference` (waardoor de cache automatisch wordt gewist) + `get_preference` om te bevestigen. De sleutels voor documentextractie staan onder [Voorkeurssleutels](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"Toon onze documenttypen en de veldinstellingen voor 'Invoice'."*
 

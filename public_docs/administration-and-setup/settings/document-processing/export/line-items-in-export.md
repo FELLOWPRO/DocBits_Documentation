@@ -31,9 +31,9 @@ Voordat een document kan worden goedgekeurd, controleert DocBits de tabel:
 
 1. Elke kolom met de markering **Is Required** (**Settings → Document Types → Table Columns**) moet in elke rij een waarde hebben.
 2. Elke rij moet de **regeltotaalcontrole** doorstaan: `total = quantity × unit price + charges − discount` binnen 0,02. Rijen die niet slagen, worden gemarkeerd; de melding noemt de verwachte en de werkelijke waarde.
-3. De **som van de regeltotalen** wordt vergeleken met het nettobedrag in de koptekst. Een verschil is een waarschuwing en blokkeert de goedkeuring niet.
+3. De **som van de regeltotalen** wordt vergeleken met het nettobedrag in de koptekst. Een verschil geeft een waarschuwing. Die houdt het document tegen totdat u **Erkennen** kiest.
 
-Het goedkeuringsdialoogvenster toont wat er nog ontbreekt. Een beheerder kan alle tabelcontroles per documenttype uitschakelen met **Skip table validation** (Document Types → More Settings); regeltotalen en verplichte kolommen worden dan niet meer gecontroleerd, de koptekstcontroles blijven.
+Het goedkeuringsdialoogvenster toont wat er nog ontbreekt. Met **Tabelvalidatie overslaan** (Documenttypen → Meer instellingen) kan een beheerder de tabel van een documenttype als geldig laten behandelen; regeltotalen en verplichte kolommen blokkeren het document dan niet meer, maar hun meldingen kunnen nog in de rijen verschijnen. De koptekstcontroles blijven.
 
 Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#meldingen-op-de-tabel).
 
@@ -45,9 +45,18 @@ Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../../overvi
 
 ## Controleren voordat u goedkeurt
 
-Meldt het ERP ontbrekende regels, vraag dan support of uw DocBits-partner de exportpayload van het document te controleren voordat deze wordt verzonden. Die toont precies wat de export verzendt: `receipt_lines`, `cost_lines` en `tax_lines` voor Infor-exports, `tables` voor JSON-exports. Als `receipt_lines` leeg is, is de factuur niet PO-gematcht; als `cost_lines` leeg is, bestaat er geen boekingsrecord.
+Meldt het ERP ontbrekende regels, controleer dan eerst de twee bronnen: is de factuurregel aan een orderregel gekoppeld, of bestaat er een boekingsrecord voor? Support of uw DocBits-partner kan ook de exportvoorvertoning van het document lezen.
 
-_Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)` geeft deze payload terug._
+Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)` geeft een samenvatting terug. Dit is niet het bestand dat naar het ERP wordt verzonden.
+
+| Onderdeel van de voorvertoning | Inhoud |
+| --- | --- |
+| `fields` | De koptekstvelden met waarde en opgemaakte waarde |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Worden alleen gevuld uit factuurregels die aan een inkooporder zijn gekoppeld. Zonder PO-match zijn alle drie leeg. |
+| `invoice_data` → `cost_lines` | Wordt in de voorvertoning niet gevuld. DocBits maakt de kostenregels tijdens de export op basis van het boekingsrecord. |
+| `debit_note_data`, `credit_note_data` | Dezelfde structuur voor debet- en creditnota's |
+
+Lege `cost_lines` of `tax_lines` in de voorvertoning bewijzen dus niet dat deze regels in de export ontbreken. De voorvertoning heeft geen onderdeel `tables`. Lees de tabel voor JSON- of XML-exports met `get_extracted_tables(doc_id)`.
 
 ## Gerelateerde pagina's
 

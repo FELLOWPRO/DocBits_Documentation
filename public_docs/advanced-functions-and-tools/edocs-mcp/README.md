@@ -30,40 +30,42 @@ Default rule   ──► built-in, immutable via MCP
 
 ## Overzicht van tools
 
+**Effect** geeft aan of een tool alleen gegevens leest (*Lezen*) of iets kan wijzigen (*Schrijven*). Schrijvende tools wijzigen documenten, instellingen of regels van uw organisatie, of starten een verwerking. **Belangrijkste parameters** noemt de belangrijkste parameters; `*` markeert een verplichte parameter.
+
 ### Inspectie (alleen-lezen)
 
-| Tool | Beschrijving |
-|------|-------------|
-| `test_electronic_document` | De volledige eDoc-pipeline als proefrun uitvoeren — classificatie, extractie, voorvertoning — zonder op te slaan |
-| `list_electronic_document_types` | Alle ondersteunde eDoc-typen weergeven met de configuratiestatus |
-| `get_extraction_rules` | De XPath-regels tonen waarmee velden voor een bepaald documenttype worden geëxtraheerd |
-| `get_extracted_fields` | De headervelden ophalen die uit een verwerkt document zijn geëxtraheerd |
-| `get_extracted_tables` | De factuurregels ophalen die uit een verwerkt document zijn geëxtraheerd |
-| `get_preview_pdf` | De met XSLT gerenderde voorvertoning-pdf van een document ophalen |
-| `get_preview_image` | Een gerenderd paginabeeld van een verwerkt document ophalen |
-| `extract_edoc_table` | Een XML/EDI-bestand dat u aanlevert extraheren en de velden teruggeven als platte tabel, samen met de regel die elk veld heeft opgeleverd |
-| `compare_edoc_extraction` | De standaardextractie en uw aangepaste extractie (en optioneel een kandidaatregel) op één document vergelijken |
+| Tool | Beschrijving | Effect | Belangrijkste parameters |
+| --- | --- | --- | --- |
+| `test_electronic_document` | De volledige eDoc-pipeline als proefrun uitvoeren — classificatie, extractie, voorvertoning — zonder op te slaan | Lezen | `file_content_base64`, `file_name`, `doc_type` |
+| `list_electronic_document_types` | Alle ondersteunde eDoc-typen weergeven met de configuratiestatus | Lezen | – |
+| `get_extraction_rules` | De XPath-regels tonen waarmee velden voor een bepaald documenttype worden geëxtraheerd | Lezen | `electronic_document_type`\*, `doc_type_key` |
+| `get_extracted_fields` | De headervelden ophalen die uit een verwerkt document zijn geëxtraheerd | Lezen | `doc_id`\* |
+| `get_extracted_tables` | De factuurregels ophalen die uit een verwerkt document zijn geëxtraheerd | Lezen | `doc_id`\*, `table_name` |
+| `get_preview_pdf` | De met XSLT gerenderde voorvertoning-pdf van een document ophalen | Lezen | `doc_id`\* |
+| `get_preview_image` | Een gerenderd paginabeeld van een verwerkt document ophalen | Lezen | `doc_id`\*, `page` |
+| `extract_edoc_table` | Een XML/EDI-bestand dat u aanlevert extraheren en de velden teruggeven als platte tabel, samen met de regel die elk veld heeft opgeleverd | Lezen | `file_content_base64`\*, `file_name`, `doc_type` |
+| `compare_edoc_extraction` | De standaardextractie en uw aangepaste extractie (en optioneel een kandidaatregel) op één document vergelijken | Lezen | `electronic_document_type`\*, `doc_id`\*, `candidate_value`, `doc_type_key` |
 
 ### Aanpassing (per organisatie, standaardorganisatie geblokkeerd)
 
-| Tool | Beschrijving |
-|------|-------------|
-| `list_edoc_custom_attributes` | De aangepaste overschrijvingen van uw organisatie en de ingebouwde standaarden voor een documenttype weergeven |
-| `create_edoc_custom_attribute` | Een nieuwe aangepaste regel aanmaken (EXTRACTION_PATHS, TRANSFORMATION of PREVIEW) |
-| `update_edoc_custom_attribute` | Een nieuwe versie van een aangepaste regel toevoegen, optioneel direct geactiveerd |
-| `delete_edoc_custom_attribute` | Een aangepaste regel verwijderen — het systeem valt automatisch terug op de standaard |
-| `preview_edoc_custom_xslt` | Een XSLT-transformatie als proefrun op een XML-document uitvoeren vóór activering |
-| `get_edoc_attribute_source` | De bewerkbare bron van een attribuut (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) ophalen om het te wijzigen |
-| `list_edoc_attribute_versions` | Versiegeschiedenis van een aangepast attribuut: concepten en de actieve versie |
-| `activate_edoc_attribute_version` | Een specifieke versie of een concept activeren (zo draait u terug) |
-| `delete_edoc_attribute_draft` | Een concept verwijderen dat nooit is geactiveerd |
+| Tool | Beschrijving | Effect | Belangrijkste parameters |
+| --- | --- | --- | --- |
+| `list_edoc_custom_attributes` | De aangepaste overschrijvingen van uw organisatie en de ingebouwde standaarden voor een documenttype weergeven | Lezen | `electronic_document_type`\*, `doc_type_key` |
+| `create_edoc_custom_attribute` | Een nieuwe aangepaste regel aanmaken (EXTRACTION_PATHS, TRANSFORMATION of PREVIEW) | Schrijven | `electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
+| `update_edoc_custom_attribute` | Een nieuwe versie van een aangepaste regel toevoegen, optioneel direct geactiveerd | Schrijven | `attribute_id`\*, `new_value`\*, `activate` |
+| `delete_edoc_custom_attribute` | Een aangepaste regel verwijderen — het systeem valt automatisch terug op de standaard | Schrijven | `attribute_id`\* |
+| `preview_edoc_custom_xslt` | Een XSLT-transformatie als proefrun op een XML-document uitvoeren vóór activering | Lezen | `attribute_id`\*, `candidate_value`\*, `doc_id`\* |
+| `get_edoc_attribute_source` | De bewerkbare bron van een attribuut (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) ophalen om het te wijzigen | Lezen | `electronic_document_type`\*, `attribute_name`\*, `doc_type_key`, `source` |
+| `list_edoc_attribute_versions` | Versiegeschiedenis van een aangepast attribuut: concepten en de actieve versie | Lezen | `attribute_id`\*, `include_values` |
+| `activate_edoc_attribute_version` | Een specifieke versie of een concept activeren (zo draait u terug) | Schrijven | `attribute_id`\*, `draft_id`\* |
+| `delete_edoc_attribute_draft` | Een concept verwijderen dat nooit is geactiveerd | Schrijven | `attribute_id`\*, `draft_id`\* |
 
 ### Verificatie
 
-| Tool | Beschrijving |
-|------|-------------|
-| `verify_electronic_documents` | Fixtures uploaden en classificatie, extractie en voorvertoning end-to-end verifiëren |
-| `validate_all_edocs` | Alle eDoc-fixtures als proefrun door de pipeline halen en problemen rapporteren |
+| Tool | Beschrijving | Effect | Belangrijkste parameters |
+| --- | --- | --- | --- |
+| `verify_electronic_documents` | Fixtures uploaden en classificatie, extractie en voorvertoning end-to-end verifiëren | Schrijven | `limit`, `fixture_filter`, `pdf_only` |
+| `validate_all_edocs` | Alle eDoc-fixtures als proefrun door de pipeline halen en problemen rapporteren | Lezen | `fixture_filter`, `limit` |
 
 ## Attribuuttypen
 

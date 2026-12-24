@@ -20,13 +20,13 @@ Przed skonfigurowaniem karty Monitu Operatora upewnij się, że twój przepływ 
 3. Zdefiniuj **warunki wyzwalające** - określają one, kiedy przepływ pracy zostanie uruchomiony (np. typ dokumentu, status, obecność pola itp.).
 4. Dodaj niezbędne **kroki akcji** do swojego przepływu pracy, w miarę potrzeb.
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fd3qJJhFDHTXDUfUedjaF%252Fimage.png%3Falt%3Dmedia%26token%3D310f9e9c-9e79-4987-af01-2d914f1abbe7&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=873cf566&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><img src="../../../.gitbook/assets/workflow_setup_example.png" alt="" width="375"></div>
 
 ## Krok 3: Skonfiguruj kartę Monitu Operatora w przepływie pracy
 
 W Kreatorze przepływów pracy użyj karty **Monit Operatora**, aby skonfigurować monit, który powinien zostać wykonany, gdy warunki przepływu pracy zostaną spełnione.
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fg11jtpdL4j3mJveYvWSX%252Fimage.png%3Falt%3Dmedia%26token%3Db208669e-b6a8-4879-b08b-d9ba353e908d&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=974876f7&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><img src="../../../.gitbook/assets/operator_prompt_card_configuration.png" alt="" width="375"></div>
 
 ### Kluczowe opcje konfiguracji
 

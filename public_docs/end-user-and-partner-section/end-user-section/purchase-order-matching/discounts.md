@@ -34,6 +34,8 @@ Wanneer er een **Korting per eenheid** aanwezig is, trekt DocBits deze rechtstre
 UNIT_PRICE_DISCOUNTED = UNIT_PRICE - DISCOUNT_PER_UNIT
 ```
 
+De voorbeelden op deze pagina gaan uit van prijseenheid 1. De korting per eenheid heeft betrekking op dezelfde prijseenheid als de eenheidsprijs.
+
 ## Afronding
 
 Alle verlaagde eenheidsprijsresultaten worden afgerond op vier decimalen voor consistentie in downstream verwerking.

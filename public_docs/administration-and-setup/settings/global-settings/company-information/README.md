@@ -21,6 +21,7 @@ Kolor interfejsu (App-Color) oraz plan subskrypcji **nie** są już częścią t
 | Domeny e-mail | Które logowania są automatycznie przypisywane do tej organizacji | poniżej |
 | Kanał wydań | Tylko poprawki (Vesta) lub nowe funkcje po każdym wydaniu (Nova) | poniżej |
 | Uwierzytelnianie dwuskładnikowe | Wymóg drugiego składnika logowania dla wszystkich członków | [Uwierzytelnianie dwuskładnikowe (administrator)](two-factor-authentication.md) |
+| Logowanie tylko za pomocą logowania jednokrotnego (SSO) | Ograniczenie nowych użytkowników SSO do jednokrotnego logowania | [Logowanie tylko przez SSO](sso-only-sign-in.md) |
 | Asystenci | Przełączniki asystenta ustawień, asystenta walidacji i narracji głosowej wyjaśnień | [Asystent ustawień](../../settings-assistant/README.md) |
 
 ## Informacje o firmie

@@ -12,7 +12,9 @@ DocBits peut lire la référence et le prix sur une facture. Ici, le client veut
 
 Une expérience qui ne se trouve que dans la tête d'une personne n'est pas consultable. Consignez un cas dérogatoire réel avant le départ. Posez ces questions : Comment avez-vous détecté le problème ? Quelle règle ne s'applique pas ici ? À qui avez-vous demandé ? Où se trouve la preuve ? Demandez au spécialiste de vérifier le protocole avant son classement.
 
-[Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-12-fr.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-fr.zip" %}
+Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers
+{% endfile %}
 
 Ouvrez le dossier de téléchargement. Sous Windows, faites un clic droit sur le fichier ZIP et choisissez « Tout extraire » ; sur Mac, double-cliquez dessus. Pour la première tentative, les trois PDF du dossier 01 suffisent. N'utilisez pas de dossiers clients réels pour l'exercice.
 

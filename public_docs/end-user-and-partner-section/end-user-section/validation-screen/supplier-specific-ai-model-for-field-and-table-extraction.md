@@ -24,9 +24,9 @@ Le menu propose actuellement **Full**, **Fast**, **Nexus**, **Nexus Flash**, **A
 
 Sélectionner un autre modèle peut demander une confirmation et redémarrer l'extraction. Vérifiez le document et le périmètre avant de confirmer. Ouvrir le menu seul ne modifie pas le paramètre ; aucun modèle n'a été sélectionné ni confirmé pour ces illustrations.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu d'options pour le contexte de modèle d'extraction illustré, avec une facture d'exemple synthétique."><figcaption><p>Menu d'options pour le contexte de modèle d'extraction illustré, avec une facture d'exemple synthétique.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_1.png" alt="Menu d'options pour le contexte de modèle d'extraction illustré, avec une facture d'exemple synthétique."><figcaption><p>Menu d'options pour le contexte de modèle d'extraction illustré, avec une facture d'exemple synthétique.</p></figcaption></figure>
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Le menu déroulant AI Model avec six options et une facture d'exemple synthétique ; aucun changement de modèle n'est montré."><figcaption><p>Le menu déroulant AI Model avec six options et une facture d'exemple synthétique ; aucun changement de modèle n'est montré.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/selecting_a_supplier_specific_ai_model_2.png" alt="Le menu déroulant AI Model avec six options et une facture d'exemple synthétique ; aucun changement de modèle n'est montré."><figcaption><p>Le menu déroulant AI Model avec six options et une facture d'exemple synthétique ; aucun changement de modèle n'est montré.</p></figcaption></figure>
 
 Si les résultats d'extraction ne sont pas satisfaisants, comparez d'autres modèles disponibles avec des documents de test approuvés et vérifiez les valeurs extraites, le temps de traitement et les coûts. Un changement peut retraiter un document et ne garantit pas une amélioration.
 

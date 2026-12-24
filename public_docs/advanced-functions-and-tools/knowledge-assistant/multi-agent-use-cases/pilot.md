@@ -27,7 +27,9 @@ Utilisez pour la comparaison deux groupes de dossiers de difficulté équivalent
 
 ### Calculateur interactif
 
-[Télécharger l'outil de calcul du temps (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/pilot-fr.zip)
+{% file src="../../../.gitbook/assets/pilot-fr.zip" %}
+Télécharger l'outil de calcul du temps (ZIP)
+{% endfile %}
 
 ZIP → pilot-fr.html
 
@@ -57,6 +59,8 @@ Demandez à une personne expérimentée de parcourir à voix haute un cas diffic
 
 Six mois avant le départ, vous relevez les décisions récurrentes. Trois mois avant, l'intérimaire mène seule un dossier. Le dernier mois, l'équipe comble les lacunes de savoir, vérifie les droits et désigne une personne responsable pour chaque consigne.
 
-[Les douze paquets d'exercice](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-fr-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-fr-144.zip" %}
+Les douze paquets d'exercice
+{% endfile %}
 
 [Tous les cas pratiques](../multi-agent-use-cases.md)

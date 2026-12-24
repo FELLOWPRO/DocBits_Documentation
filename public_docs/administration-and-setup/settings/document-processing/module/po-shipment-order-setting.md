@@ -20,7 +20,7 @@ L'interrupteur ajoute uniquement le panneau **PO Ordre d'expédition** à l'écr
 
 Une fois activée, la section PO Ordre d'expédition devient visible dans l'interface de Correspondance de commande d'achat.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/PO-Shipment-Order-1.jpg" alt="Tableau PO Ordre d'expédition avec quantité expédiée, facturée et ouverte, une barre de progression de 76 pour cent et la date de livraison"><figcaption><p>Le tableau PO Ordre d'expédition dans l'écran de Correspondance de commande d'achat.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/PO-Shipment-Order-1.jpg" alt="Tableau PO Ordre d'expédition avec quantité expédiée, facturée et ouverte, une barre de progression de 76 pour cent et la date de livraison"><figcaption><p>Le tableau PO Ordre d'expédition dans l'écran de Correspondance de commande d'achat.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/PO-Shipment-Order-1.jpg -->
 
 ### **PO Ordre d'expédition - Descriptions des champs**

@@ -2,7 +2,9 @@
 
 ## Exercice destiné aux avocats
 
-[Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-12-fr.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-12-fr.zip" %}
+Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers
+{% endfile %}
 
 Préparez le rappel auprès du client. Ouvrez le dossier 04 contenant trois fichiers fictifs. A est la lettre de réclamation, B l'offre de Studio Westbogen et C une note interne d'appel téléphonique.
 

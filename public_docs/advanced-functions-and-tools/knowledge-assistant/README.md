@@ -10,7 +10,9 @@ Vendredi, la responsable du service part à la retraite. Lundi, un client demand
 
 [Parcours d'apprentissage · Transmettre le savoir](knowledge-transfer.md) · [Cabinet et examen des contrats](industry-templates/legal-and-contracts.md)
 
-[Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/fr/public_docs/.gitbook/assets/Company-Brain-12-fr.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-fr.zip" %}
+Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers
+{% endfile %}
 
 **Trouver la réponse. Mettre le savoir au travail.**
 

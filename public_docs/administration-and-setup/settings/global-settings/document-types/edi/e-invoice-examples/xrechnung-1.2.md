@@ -1,6 +1,10 @@
 # XRechnung 1.2
 
-Cette page montre l’aspect d’une facture XRechnung 1.2 après son export par DocBits. Le fichier source est le [fichier d’exemple XRechnung UBL 1.2](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml). XRechnung 1.2 est une ancienne version ; vérifiez les versions prises en charge par votre destinataire et votre installation. Les captures d’écran sont des exemples historiques issus de systèmes externes. La langue et la mise en page de ces systèmes sont indépendantes de l’interface de DocBits.
+Cette page montre l’aspect d’une facture XRechnung 1.2 après son export par DocBits. Le fichier source est le fichier d’exemple XRechnung UBL 1.2. XRechnung 1.2 est une ancienne version ; vérifiez les versions prises en charge par votre destinataire et votre installation. Les captures d’écran sont des exemples historiques issus de systèmes externes. La langue et la mise en page de ces systèmes sont indépendantes de l’interface de DocBits.
+
+{% file src="../../../../../../.gitbook/assets/Xrechung_1-2_example.xml" %}
+fichier d’exemple XRechnung UBL 1.2
+{% endfile %}
 
 ## Export vers le système de gestion documentaire (IDM)
 

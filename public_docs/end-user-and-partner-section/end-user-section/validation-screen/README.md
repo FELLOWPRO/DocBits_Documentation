@@ -68,9 +68,9 @@ Un bordo rosso o un’icona di avviso richiama l’attenzione su un campo. Leggi
 
 Confronta fornitore, numero, date, importi e valuta con l’originale. Per i totali controlla i campi di intestazione interessati e le eventuali righe. Correggi la causa indicata prima di proseguire.
 
-Alcuni messaggi provengono da una regola con la gravità **Warning**. Non scompaiono da soli: seleziona **Acknowledge** sotto il campo per confermare il valore; il messaggio viene sostituito dalla nota **Acknowledged. Changing the value asks again.** Se in seguito modifichi il valore, l’avviso ritorna e occorre riconoscerlo di nuovo. Un campo che mostra un errore bloccante va invece corretto: per esso non esiste alcun pulsante.
+Alcuni messaggi provengono da una regola con la gravità **Warning**. Non scompaiono da soli: seleziona **Riconoscere** sotto il campo per confermare il valore; il messaggio viene sostituito dalla nota **Ricevuto. La modifica del valore richiede nuovamente l'operazione.** Se in seguito modifichi il valore, l’avviso ritorna e occorre riconoscerlo di nuovo. Un campo che mostra un errore bloccante va invece corretto: per esso non esiste alcun pulsante.
 
-Se solo gli avvisi impediscono un salvataggio o un’esportazione, la schermata mostra il testo di avviso del campo in un riquadro color ambra con il pulsante **Acknowledge** e scorre fino a quel campo. Lo stesso pulsante conferma in una sola volta tutti i campi con avvisi, come il link sotto un campo. Un errore reale produce comunque il messaggio rosso **One or more fields needs validation.**
+Se solo gli avvisi impediscono un salvataggio o un’esportazione, la schermata mostra il testo di avviso del campo in un riquadro color ambra con il pulsante **Riconoscere** e scorre fino a quel campo. Lo stesso pulsante conferma in una sola volta tutti i campi con avvisi, come il link sotto un campo. Un errore reale produce comunque il messaggio rosso **One or more fields needs validation.**
 
 I controlli dipendono dal tipo di documento e dalla configurazione dell’organizzazione; vedi [Controlli automatici](automatic-checks-on-the-validation-screen.md).
 

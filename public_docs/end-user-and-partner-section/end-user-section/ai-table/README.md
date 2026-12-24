@@ -17,7 +17,7 @@ Używaj AI Table do przeglądania odczytanych pozycji, poprawiania kolumn i zapi
 
 * Administrator włączył **AI Table extraction** (Settings → Document Processing → Classification and Extraction, patrz [Settings for admins](.#settings-for-admins)). Jeśli jest wyłączona, w obszarze tabeli wyświetla się _AI Table will display here. Enable in …_.
 * Sprawdź czytelny tekst lub wybrane wejście Vision. Zapisane klasyczne reguły tabel mogą nadal określać efektywną ścieżkę odczytu tabeli; sprawdź [która ścieżka odczytu została faktycznie użyta](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Poszczególne kolumny mają własny, trójstanowy wybór Use AI. Sprawdź efektywne reguły źródła i dostawcy oraz ten wybór; włączenie Structured Output nie zastępuje każdej tabeli opartej na regułach.
+* Poszczególne kolumny mają własny, trójstanowy wybór Use AI. Oprócz tego wyboru sprawdź też faktyczne źródło i reguły zapisane dla układu; włączenie Structured Output nie zastępuje każdej tabeli opartej na regułach.
 
 Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organizacji i można go nadpisać dla układu, patrz [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
@@ -28,7 +28,7 @@ Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organi
 * **Zakładki.** _AI Extracted table_ to to, co odczytała AI. _Extracted table_ to klasyczna tabela z wytrenowanych reguł. Zakładka AI otwiera się domyślnie, gdy dokument ma tabelę AI.
 * **Nagłówek kolumny.** Każda kolumna pokazuje swoją nazwę, mały symbol **origin** (najedź na niego kursorem: _AI · mapping_, _AI · synonym_ itd. informują, jak AI dopasowała kolumnę), menu **three-dots** oraz, dla kolumny zmapowanej, **name button**, który możesz kliknąć, aby zmienić, którą kolumną jest.
 * **Przyciski wierszy.** **x** na początku wiersza usuwa ten wiersz. Kliknij wiersz prawym przyciskiem myszy, aby wybrać _Select as additional cost_ / _Remove as additional cost_.
-* **Pasek narzędzi w stopce.** Ikony na dole ekranu dodają lub ukrywają kolumny i wiersze, patrz [Footer toolbar](.#footer-toolbar).
+* **Pasek narzędzi w stopce.** Ikony na dole ekranu dodają lub ukrywają kolumny i wiersze, patrz [Footer toolbar](columns-and-corrections.md#pasek-narzedzi-w-stopce).
 * **Karta AI instructions** pod tabelą: prompt, dodatkowe kolumny, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, patrz [Give the AI instructions](.#give-the-ai-instructions).
 
 {% hint style="info" %}

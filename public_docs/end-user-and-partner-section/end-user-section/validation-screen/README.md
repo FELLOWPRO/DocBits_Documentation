@@ -68,9 +68,9 @@ Een rode rand of waarschuwingspictogram vraagt aandacht voor een veld. Lees de i
 
 Vergelijk leverancier, nummer, datums, bedragen en valuta met het origineel. Controleer bij totalen de betreffende kopvelden en eventuele regels. Verhelp de aangegeven oorzaak voordat je verdergaat.
 
-Sommige meldingen komen van een regel met de ernst **Warning**. Ze verdwijnen niet vanzelf: selecteer **Acknowledge** onder het veld om de waarde te bevestigen, waarna de melding wordt vervangen door **Acknowledged. Changing the value asks again.** Wijzig je de waarde daarna, dan komt de waarschuwing terug en moet je haar opnieuw bevestigen. Een veld met een harde fout moet je in plaats daarvan corrigeren — daarvoor is er geen knop.
+Sommige meldingen komen van een regel met de ernst **Warning**. Ze verdwijnen niet vanzelf: selecteer **Erkennen** onder het veld om de waarde te bevestigen, waarna de melding wordt vervangen door **Bevestigd. Als de waarde wordt gewijzigd, wordt er opnieuw om gevraagd.** Wijzig je de waarde daarna, dan komt de waarschuwing terug en moet je haar opnieuw bevestigen. Een veld met een harde fout moet je in plaats daarvan corrigeren — daarvoor is er geen knop.
 
-Als alleen waarschuwingen een opslag of een export tegenhouden, toont het scherm de waarschuwingstekst van het veld in een amberkleurige melding met de knop **Acknowledge**, en scrolt het naar dat veld. Dezelfde knop bevestigt alle gewaarschuwde velden in één keer, net als de link onder een veld. Een echte fout levert nog steeds de rode melding **One or more fields needs validation.** op.
+Als alleen waarschuwingen een opslag of een export tegenhouden, toont het scherm de waarschuwingstekst van het veld in een amberkleurige melding met de knop **Erkennen**, en scrolt het naar dat veld. Dezelfde knop bevestigt alle gewaarschuwde velden in één keer, net als de link onder een veld. Een echte fout levert nog steeds de rode melding **One or more fields needs validation.** op.
 
 De controles hangen af van het documenttype en de organisatie-instellingen; zie [Automatische controles](automatic-checks-on-the-validation-screen.md).
 

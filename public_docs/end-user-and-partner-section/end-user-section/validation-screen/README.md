@@ -68,9 +68,9 @@ Une bordure rouge ou une icône d’avertissement attire l’attention sur un ch
 
 Comparez fournisseur, numéro, dates, montants et devise avec l’original. Pour les totaux, vérifiez les champs d’en-tête concernés et les lignes éventuelles. Corrigez la cause indiquée avant de poursuivre.
 
-Certains messages proviennent d’une règle **Warning**. Ils ne disparaissent pas d’eux-mêmes : sélectionnez **Acknowledge** sous le champ pour confirmer la valeur, et le message est remplacé par la note **Acknowledged. Changing the value asks again.** Si vous modifiez la valeur par la suite, l’avertissement réapparaît et vous devez le confirmer de nouveau. Un champ qui affiche une erreur bloquante doit être corrigé à la place : aucun bouton ne s’y trouve.
+Certains messages proviennent d’une règle **Warning**. Ils ne disparaissent pas d’eux-mêmes : sélectionnez **Reconnaître** sous le champ pour confirmer la valeur, et le message est remplacé par la note **Compris. La modification de la valeur demande à nouveau confirmation.** Si vous modifiez la valeur par la suite, l’avertissement réapparaît et vous devez le confirmer de nouveau. Un champ qui affiche une erreur bloquante doit être corrigé à la place : aucun bouton ne s’y trouve.
 
-Si seuls des avertissements bloquent un enregistrement ou un export, l’écran affiche le texte d’avertissement du champ dans un encart orange avec le bouton **Acknowledge**, et fait défiler jusqu’à ce champ. Le même bouton confirme tous les champs signalés en une seule fois, comme le lien sous un champ. Une véritable erreur produit toujours le message rouge **One or more fields needs validation.**
+Si seuls des avertissements bloquent un enregistrement ou un export, l’écran affiche le texte d’avertissement du champ dans un encart orange avec le bouton **Reconnaître**, et fait défiler jusqu’à ce champ. Le même bouton confirme tous les champs signalés en une seule fois, comme le lien sous un champ. Une véritable erreur produit toujours le message rouge **One or more fields needs validation.**
 
 Les contrôles dépendent du type de document et de la configuration de l’organisation ; voir [Contrôles automatiques](automatic-checks-on-the-validation-screen.md).
 

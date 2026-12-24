@@ -91,7 +91,7 @@ De tabel `public.email_template` is ontworpen om e-mailtemplates op te slaan die
 ### subject
 - **Betekenis**: De onderwerpregel van de e-mailtemplate.
 - **Rol**: Inhoudsveld.
-- **Typische Inhoud**: Tekst zoals `Welkom bij het Testing Ruiz Foods Supplier Portal. We helpen u graag bij het instellen`.
+- **Typische Inhoud**: Tekst zoals `Welkom bij het Testing Example Foods Supplier Portal. We helpen u graag bij het instellen`.
 - **Opmerking**: Wordt gebruikt als e-mailonderwerp wanneer de template wordt verzonden.
 
 ### last_modified_by

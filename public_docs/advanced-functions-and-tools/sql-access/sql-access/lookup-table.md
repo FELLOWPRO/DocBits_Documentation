@@ -45,7 +45,7 @@ De tabel `public.lookup_table` is bedoeld om metagegevens op te slaan over diver
 
 * **Betekenis**: Een sleutel die een specifieke dataset of context binnen de organisatie vertegenwoordigt.
 * **Rol**: Contextuele identifier voor het groeperen van gerelateerde eigenschappen.
-* **Typische inhoud**: Alfanumerieke tekenreeks die een categorie aangeeft, zoals `customer_amier`.
+* **Typische inhoud**: Alfanumerieke tekenreeks die een categorie aangeeft, zoals `customer_example`.
 
 #### `rec_id`
 

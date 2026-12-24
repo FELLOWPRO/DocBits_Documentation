@@ -24,21 +24,21 @@ Panel Analityczny jest sterowany ustawieniem modułu. Po włączeniu w lewym pas
 1. Przejdź do **Settings → Document Processing → Module → Dashboard and Analytics**.
 2. Włącz opcję **Analytics Dashboard**.
 
-<mark style="color:red;">**Note**</mark>: Panel Analityczny wymaga **AI Dashboard Subscription**.
+<mark style="color:red;">**Notatka**</mark>: Panel Analityczny wymaga **AI Dashboard Subscription**.
 
-<mark style="color:red;">**Note**</mark>: Dostęp do Panelu Analitycznego jest ograniczony do użytkowników z uprawnieniami **administrator**.
+<mark style="color:red;">**Notatka**</mark>: Dostęp do Panelu Analitycznego jest ograniczony do użytkowników z uprawnieniami **administrator**.
 
 ## Typy przepływu
 
 Wybierz właściwą perspektywę dla swojej analizy. Każdy typ przepływu daje inną perspektywę na te same dane.
 
-| Flow Type            | Cel                                            | Kluczowe pytanie                                                    |
+| Typ przepływu        | Cel                                            | Kluczowe pytanie                                                    |
 | -------------------- | ---------------------------------------------- | ------------------------------------------------------------------- |
 | **Status**           | Śledzenie cyklu życia dokumentu od importu do eksportu | _"Jaki jest łączny czas moich dokumentów od importu do eksportu?"_ |
 | **Processing**       | Analiza wydajności modułów technicznych        | _"Które kroki przetwarzania są wąskimi gardłami?"_                   |
 | **User Interaction** | Punkty kontaktu z człowiekiem i czasy oczekiwania | _"Jak długo dokumenty oczekują na użytkowników?"_                |
 
-Użyj przełącznika **Flow Type** u góry Dashboardu, aby przełączać się między perspektywami.
+Użyj przełącznika **Flow Type** u góry dashboardu, aby przełączać się między perspektywami.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_flow_types-pl.png" alt="Widoki przetwarzania, interakcji użytkownika i statusów analizy."><figcaption><p>Widoki przetwarzania, interakcji użytkownika i statusów analizy.</p></figcaption></figure>
 
@@ -72,7 +72,7 @@ Natychmiast zlokalizuj dowolny dokument według **nazwy** lub **unikalnego ident
 
 ### Flow Steps
 
-Wybierz konkretne kroki, aby zawęzić swoją analizę. Włączanie i wyłączanie kroków przelicza również metryki czasowe na pozostałych komponentach Dashboardu.
+Wybierz konkretne kroki, aby zawęzić swoją analizę. Włączanie i wyłączanie kroków przelicza również metryki czasowe na pozostałych komponentach dashboardu.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_filter_flow_steps-pl.png" alt="Filtr kroków przepływu nad panelem analitycznym."><figcaption><p>Filtr kroków przepływu nad panelem analitycznym.</p></figcaption></figure>
 
@@ -87,13 +87,13 @@ Porównaj wydajność między:
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_filter_dimensions-pl.png" alt="Filtry analityczne dla kroków przepływu, sub-organizacji, typu dokumentu i dostawcy."><figcaption><p>Filtry analityczne dla kroków przepływu, sub-organizacji, typu dokumentu i dostawcy.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Filtr **Group** dotyczy tylko dokumentów, które są **przypisane bezpośrednio do grupy**. Dokumenty przypisane do pojedynczego użytkownika — nawet jeśli ten użytkownik jest członkiem grupy — **nie są** uwzględniane w wynikach filtra grupy.
+<mark style="color:red;">**Notatka**</mark>: Filtr **Group** dotyczy tylko dokumentów, które są **przypisane bezpośrednio do grupy**. Dokumenty przypisane do pojedynczego użytkownika — nawet jeśli ten użytkownik jest członkiem grupy — **nie są** uwzględniane w wynikach filtra grupy.
 
-### Tylko eksportowane dokumenty
+### Only Exported Documents
 
-Domyślnie włączone — w metrykach Dashboardu uwzględniane są tylko dokumenty, które zakończyły eksport.
+Domyślnie włączone — w metrykach dashboardu uwzględniane są tylko dokumenty, które zakończyły eksport.
 
-<mark style="color:red;">**Note**</mark>: Wyłączenie tej opcji może skutkować niedokładnymi wartościami średnimi, ponieważ w obliczeniach uwzględniane są również dokumenty, które nie zostały jeszcze zakończone.
+<mark style="color:red;">**Notatka**</mark>: Wyłączenie tej opcji może skutkować niedokładnymi wartościami średnimi, ponieważ w obliczeniach uwzględniane są również dokumenty, które nie zostały jeszcze zakończone.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_only_exported_toggle-pl.png" alt="Przełącznik tylko eksportowanych dokumentów w analizie."><figcaption><p>Przełącznik tylko eksportowanych dokumentów w analizie.</p></figcaption></figure>
 

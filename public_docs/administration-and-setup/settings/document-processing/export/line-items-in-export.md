@@ -31,9 +31,9 @@ Prima che un documento possa essere approvato, DocBits controlla la tabella:
 
 1. Ogni colonna contrassegnata **Is Required** (**Settings → Document Types → Table Columns**) deve avere un valore in ogni riga.
 2. Ogni riga deve superare il **controllo del totale riga**: `total = quantity × unit price + charges − discount` con una tolleranza di 0,02. Le righe che non lo superano vengono evidenziate; il messaggio indica il valore atteso e quello effettivo.
-3. La **somma dei totali di riga** viene confrontata con l'importo netto nell'intestazione. Una differenza genera un avviso e non blocca l'approvazione.
+3. La **somma dei totali di riga** viene confrontata con l'importo netto nell'intestazione. Una differenza genera un avviso, che trattiene il documento finché non selezioni **Riconoscere**.
 
-La finestra di approvazione elenca ciò che manca ancora. Un amministratore può disattivare tutti i controlli sulla tabella per tipo di documento con **Skip table validation** (Document Types → More Settings): totali di riga e colonne obbligatorie non vengono più controllati; i controlli dell'intestazione restano attivi.
+La finestra di approvazione elenca ciò che manca ancora. Con **Saltare la convalida della tabella** (Tipi di documento → Altre impostazioni) un amministratore può far trattare come valida la tabella di un tipo di documento; totali di riga e colonne obbligatorie non bloccano più il documento, ma i relativi messaggi possono comunque comparire nelle righe. I controlli dell'intestazione restano attivi.
 
 Dettagli sui messaggi: [Risoluzione dei Problemi di Estrazione delle Tabelle](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#messaggi-sulla-tabella).
 
@@ -45,9 +45,18 @@ Dettagli sui messaggi: [Risoluzione dei Problemi di Estrazione delle Tabelle](..
 
 ## Verificare prima di approvare
 
-Se l'ERP segnala righe mancanti, chiedi al supporto o al tuo partner DocBits di controllare il payload di esportazione del documento prima che venga inviato. Mostra esattamente ciò che l'esportazione invia: `receipt_lines`, `cost_lines` e `tax_lines` per le esportazioni Infor, `tables` per le esportazioni JSON. Se `receipt_lines` è vuoto, la fattura non è stata abbinata a un PO; se `cost_lines` è vuoto, non esiste alcuna registrazione contabile.
+Se l'ERP segnala righe mancanti, controlla prima i due dati di partenza: la riga della fattura è stata abbinata a una riga d'ordine, oppure esiste per essa una registrazione contabile? Il supporto o il tuo partner DocBits può anche leggere l'anteprima di esportazione del documento.
 
-_Per i partner con accesso all'API o all'MCP: lo strumento MCP `get_export_preview(doc_id)` restituisce questo payload._
+Per i partner con accesso all'API o all'MCP: lo strumento MCP `get_export_preview(doc_id)` restituisce un riepilogo. Non è il file inviato all'ERP.
+
+| Parte dell'anteprima | Contenuto |
+| --- | --- |
+| `fields` | I campi di intestazione con valore e valore formattato |
+| `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Compilati solo dalle righe di fattura abbinate a un ordine di acquisto. Senza abbinamento sono tutti e tre vuoti. |
+| `invoice_data` → `cost_lines` | Non viene compilato nell'anteprima. DocBits crea le righe di costo dalla registrazione contabile durante l'esportazione. |
+| `debit_note_data`, `credit_note_data` | La stessa struttura per note di debito e di credito |
+
+Quindi `cost_lines` o `tax_lines` vuoti nell'anteprima non dimostrano che queste righe manchino nell'esportazione. L'anteprima non ha una voce `tables`. Per le esportazioni JSON o XML, leggi la tabella con `get_extracted_tables(doc_id)`.
 
 ## Pagine correlate
 

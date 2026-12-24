@@ -160,6 +160,8 @@ L'elaborazione della tabella dipende dalle regole e dalle impostazioni salvate n
 
 Quindi il fornitore A con regole salvate mostra una tabella deterministica nella scheda *Extracted table* della schermata di convalida, mentre il fornitore B senza regole riceve la *AI Extracted table*. Per far comportare il fornitore B come A, addestra una volta la tabella di B. Per reimpostare un fornitore, elimina le sue regole nella schermata di convalida oppure reimposta i suoi dati di addestramento nella tabella di AI Model.
 
+<a id="preference-keys"></a>
+
 #### Chiavi delle preferenze
 
 Ogni interruttore di questa sezione viene memorizzato come preferenza dell'organizzazione. Usa la chiave quando imposti il valore tramite l'API (`/preferences/set_preference`), uno script o il DocBits MCP (`get_preference` / `set_preference`).

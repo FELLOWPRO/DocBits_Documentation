@@ -108,17 +108,11 @@ Usa `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_top_
 
 Usa `list_electronic_document_types` + `test_electronic_document`, poi `verify_electronic_documents` per confermare i campi estratti.
 
-## Dati anagrafici e arricchimento dei fornitori
-
-> *"Aggiungi un nuovo fornitore (nome, partita IVA, IBAN) ai dati anagrafici, poi riesegui il Lookup del fornitore sul documento 84500."*
-
-Usa `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Modifiche alla configurazione
 
 > *"Abilita l’estrazione dei codici QR per la nostra organizzazione e conferma che la preferenza sia impostata."*
 
-Usa `set_preference` (che svuota automaticamente la cache) + `get_preference` per confermare.
+Usa `set_preference` (che svuota automaticamente la cache) + `get_preference` per confermare. Le chiavi per l'estrazione dei documenti sono elencate in [Chiavi delle preferenze](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"Elenca i nostri tipi di documento e mostra le impostazioni dei campi di 'Invoice'."*
 

@@ -30,40 +30,42 @@ Default rule   ──► built-in, immutable via MCP
 
 ## Panoramica degli strumenti
 
+**Effetto** indica se uno strumento legge soltanto dati (*Lettura*) o può modificare qualcosa (*Scrittura*). Gli strumenti di scrittura modificano documenti, impostazioni o regole della tua organizzazione, oppure avviano un'elaborazione. **Parametri principali** elenca i parametri più importanti; `*` indica un parametro obbligatorio.
+
 ### Ispezione (sola lettura)
 
-| Strumento | Descrizione |
-|------|-------------|
-| `test_electronic_document` | Prova a vuoto l'intera pipeline eDoc (classificazione, estrazione, anteprima) senza salvare |
-| `list_electronic_document_types` | Elenca tutti i tipi di eDoc supportati con lo stato di configurazione |
-| `get_extraction_rules` | Mostra le regole XPath utilizzate per estrarre i campi di un dato tipo di documento |
-| `get_extracted_fields` | Ottiene i campi di intestazione estratti da un documento elaborato |
-| `get_extracted_tables` | Ottiene le righe estratte da un documento elaborato |
-| `get_preview_pdf` | Recupera il PDF di anteprima generato con XSLT per un documento |
-| `get_preview_image` | Recupera l'immagine di una pagina renderizzata di un documento elaborato |
-| `extract_edoc_table` | Estrae un file XML/EDI che passi e restituisce i campi come tabella piatta insieme alla regola che ha prodotto ciascuno di essi |
-| `compare_edoc_extraction` | Confronta l'estrazione predefinita e quella personalizzata (e, facoltativamente, una regola candidata) su un documento |
+| Strumento | Descrizione | Effetto | Parametri principali |
+| --- | --- | --- | --- |
+| `test_electronic_document` | Prova a vuoto l'intera pipeline eDoc (classificazione, estrazione, anteprima) senza salvare | Lettura | `file_content_base64`, `file_name`, `doc_type` |
+| `list_electronic_document_types` | Elenca tutti i tipi di eDoc supportati con lo stato di configurazione | Lettura | – |
+| `get_extraction_rules` | Mostra le regole XPath utilizzate per estrarre i campi di un dato tipo di documento | Lettura | `electronic_document_type`\*, `doc_type_key` |
+| `get_extracted_fields` | Ottiene i campi di intestazione estratti da un documento elaborato | Lettura | `doc_id`\* |
+| `get_extracted_tables` | Ottiene le righe estratte da un documento elaborato | Lettura | `doc_id`\*, `table_name` |
+| `get_preview_pdf` | Recupera il PDF di anteprima generato con XSLT per un documento | Lettura | `doc_id`\* |
+| `get_preview_image` | Recupera l'immagine di una pagina renderizzata di un documento elaborato | Lettura | `doc_id`\*, `page` |
+| `extract_edoc_table` | Estrae un file XML/EDI che passi e restituisce i campi come tabella piatta insieme alla regola che ha prodotto ciascuno di essi | Lettura | `file_content_base64`\*, `file_name`, `doc_type` |
+| `compare_edoc_extraction` | Confronta l'estrazione predefinita e quella personalizzata (e, facoltativamente, una regola candidata) su un documento | Lettura | `electronic_document_type`\*, `doc_id`\*, `candidate_value`, `doc_type_key` |
 
 ### Personalizzazione (a livello di organizzazione, organizzazione predefinita bloccata)
 
-| Strumento | Descrizione |
-|------|-------------|
-| `list_edoc_custom_attributes` | Elenca le sostituzioni personalizzate della tua organizzazione rispetto ai valori predefiniti integrati per un tipo di documento |
-| `create_edoc_custom_attribute` | Crea una nuova regola personalizzata (EXTRACTION_PATHS, TRANSFORMATION o PREVIEW) |
-| `update_edoc_custom_attribute` | Aggiunge una nuova versione di una regola personalizzata, con attivazione immediata facoltativa |
-| `delete_edoc_custom_attribute` | Elimina una regola personalizzata: il sistema torna automaticamente a quella predefinita |
-| `preview_edoc_custom_xslt` | Prova a vuoto una trasformazione XSLT su un documento XML prima di attivarla |
-| `get_edoc_attribute_source` | Recupera il sorgente modificabile di un attributo (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) per modificarlo |
-| `list_edoc_attribute_versions` | Cronologia delle versioni di un attributo personalizzato: bozze e versione attiva |
-| `activate_edoc_attribute_version` | Attiva una versione o una bozza specifica (è così che si torna indietro) |
-| `delete_edoc_attribute_draft` | Elimina una bozza che non è mai stata attivata |
+| Strumento | Descrizione | Effetto | Parametri principali |
+| --- | --- | --- | --- |
+| `list_edoc_custom_attributes` | Elenca le sostituzioni personalizzate della tua organizzazione rispetto ai valori predefiniti integrati per un tipo di documento | Lettura | `electronic_document_type`\*, `doc_type_key` |
+| `create_edoc_custom_attribute` | Crea una nuova regola personalizzata (EXTRACTION_PATHS, TRANSFORMATION o PREVIEW) | Scrittura | `electronic_document_type`\*, `attribute_name`\*, `attribute_value`\*, `doc_type_key` |
+| `update_edoc_custom_attribute` | Aggiunge una nuova versione di una regola personalizzata, con attivazione immediata facoltativa | Scrittura | `attribute_id`\*, `new_value`\*, `activate` |
+| `delete_edoc_custom_attribute` | Elimina una regola personalizzata: il sistema torna automaticamente a quella predefinita | Scrittura | `attribute_id`\* |
+| `preview_edoc_custom_xslt` | Prova a vuoto una trasformazione XSLT su un documento XML prima di attivarla | Lettura | `attribute_id`\*, `candidate_value`\*, `doc_id`\* |
+| `get_edoc_attribute_source` | Recupera il sorgente modificabile di un attributo (PREVIEW, EXTRACTION_PATHS, TRANSFORMATION) per modificarlo | Lettura | `electronic_document_type`\*, `attribute_name`\*, `doc_type_key`, `source` |
+| `list_edoc_attribute_versions` | Cronologia delle versioni di un attributo personalizzato: bozze e versione attiva | Lettura | `attribute_id`\*, `include_values` |
+| `activate_edoc_attribute_version` | Attiva una versione o una bozza specifica (è così che si torna indietro) | Scrittura | `attribute_id`\*, `draft_id`\* |
+| `delete_edoc_attribute_draft` | Elimina una bozza che non è mai stata attivata | Scrittura | `attribute_id`\*, `draft_id`\* |
 
 ### Verifica
 
-| Strumento | Descrizione |
-|------|-------------|
-| `verify_electronic_documents` | Carica le fixture e verifica end-to-end classificazione, estrazione e anteprima |
-| `validate_all_edocs` | Esegue tutte le fixture eDoc in una pipeline di prova a vuoto e segnala i problemi |
+| Strumento | Descrizione | Effetto | Parametri principali |
+| --- | --- | --- | --- |
+| `verify_electronic_documents` | Carica le fixture e verifica end-to-end classificazione, estrazione e anteprima | Scrittura | `limit`, `fixture_filter`, `pdf_only` |
+| `validate_all_edocs` | Esegue tutte le fixture eDoc in una pipeline di prova a vuoto e segnala i problemi | Lettura | `fixture_filter`, `limit` |
 
 ## Tipi di attributo
 

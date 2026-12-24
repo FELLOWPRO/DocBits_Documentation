@@ -86,9 +86,7 @@ Os campos com uma pesquisa configurada podem consultar fornecedores, encomendas 
 
 Um campo só de leitura não oferece o controlo de pesquisa. O modo só de leitura pode dever-se a um documento bloqueado, às suas permissões de campo ou à própria configuração do campo. Esse campo mantém o valor que uma regra ou o esquema lhe escreve; confira esse valor em vez de o procurar novamente.
 
-<a id="review-line-items"></a>
-
-## Conferir as linhas da fatura na tabela extraída
+## Conferir as linhas da fatura na tabela extraída <a id="review-line-items"></a>
 
 A tabela no ecrã de validação mostra as linhas que o DocBits leu do documento. Compare linhas, descrições, quantidades, preços e montantes com o original.
 
@@ -124,7 +122,7 @@ Estas alterações dizem respeito ao documento atual; guarde-o para as conservar
 
 ### Símbolos na tabela
 
-* **Ponto de exclamação vermelho numa célula:** o valor falha uma verificação. Passe o rato por cima para ler a mensagem.
+* **Ponto de exclamação vermelho numa célula ou no início de uma linha:** um valor ou a linha falha uma verificação. Passe o rato por cima para ler a mensagem.
 * **Visto verde ou triângulo de aviso numa célula:** a pesquisa encontrou ou não um registo correspondente nos dados mestre.
 * **Pequeno símbolo junto ao nome de uma coluna na tabela de IA:** indica como a IA associou a coluna. Só o vê se tiver acesso às análises.
 * **Treinamento aplicado** ou **Nenhum treinamento aplicado** por baixo da tabela de IA: indica se a última execução utilizou um treino guardado.
@@ -164,9 +162,9 @@ Passe o ponteiro sobre um ícone para ler o nome. Algumas ferramentas dependem d
 
 ## Mais opções e definições de administração
 
-Nas faturas, **More options → Document Flow** abre o percurso de processamento. Consoante as permissões e a configuração, o menu também pode incluir divisão de documentos, acesso ao modelo de esquema e preferências de extração do fornecedor.
+Nas faturas, **More options → Document Flow** abre o percurso de processamento. Consoante as permissões e a configuração, o menu também pode incluir divisão de documentos, acesso ao modelo de esquema e definições de extração para o layout deste documento.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** e **AI Model** são definições de extração do fornecedor, não correções normais de campos. Apenas administradores autorizados as podem alterar. Siga a confirmação de reinício quando for necessário voltar a processar o documento. Um modelo de esquema configura o formulário de validação; não altera a apresentação impressa da fatura. Consulte [Modelo IA por fornecedor](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** e **AI Model** são definições de extração para o layout que o DocBits reconheceu neste documento, não correções normais de campos. Apenas administradores autorizados as podem alterar. Siga a confirmação de reinício quando for necessário voltar a processar o documento. Um modelo de esquema configura o formulário de validação; não altera a apresentação impressa da fatura. Consulte [Modelo IA por fornecedor](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Se não conseguir editar ou prosseguir
 

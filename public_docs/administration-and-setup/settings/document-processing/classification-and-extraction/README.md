@@ -178,21 +178,21 @@ Cada interruptor desta secção é guardado como uma preferência da organizaç�
 | AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | Organização |
 | Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; quando não definida, a preferência antiga determina o modo | vazio, equivale a `off` (ver notas) | Organização |
 | Use Table Extraction Vision (AI) – interruptor antigo | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; significa, na prática, `vision` | `false` | Organização |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | `false` | Organização; substituível por layout |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | predefinição do ambiente (ver notas) | Organização; substituível por layout |
 | Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | Organização |
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | Organização |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | Organização |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | Organização |
-| AI Model | `AI_MODEL` | nome do nível: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (definido através do seletor AI Model; os valores técnicos guardados são geridos pelo DocBits) | Fast | Organização; substituível por layout |
+| AI Model | `AI_MODEL` | nome do nível: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (definido através do seletor AI Model; os valores técnicos guardados são geridos pelo DocBits) | predefinição do ambiente (ver notas) | Organização; substituível por layout |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | cadeia de versão | – | Organização |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | Organização |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | Organização; substituível por layout |
 
 Notas:
 
-* As preferências booleanas são guardadas como as cadeias `true` / `false`. Uma chave não definida usa o valor predefinido dessa configuração; a interface mostra **Extract hidden fields** como ligada quando não está definida. Não assuma que toda a chave ausente significa false. Na maioria destas chaves, o DocBits converte `1` ou `0` em `true` / `false`. Não o faz com `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` e `CHARGES_TABLE_EXTRACTION`: estas três são guardadas exatamente como são enviadas. Envie sempre `true` ou `false`.
+* As preferências booleanas são guardadas como as cadeias `true` / `false`. Uma chave não definida usa o valor predefinido dessa configuração; a interface mostra **Extract hidden fields** como ligada quando não está definida. Não assuma que toda a chave ausente significa false. Na maioria destas chaves, o DocBits converte `1` ou `0` em `true` / `false`. Não o faz com todas: `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` e `CHARGES_TABLE_EXTRACTION`, por exemplo, são guardadas exatamente como são enviadas. Envie sempre `true` ou `false`.
 * `RESTRICT_TO_PAGES`: enquanto a sua organização não tiver guardado um valor próprio, aplica-se a predefinição de `150` páginas. Um valor vazio guardado ou `0` significa todas as páginas.
-* `AI_MODEL` não definido significa **Fast**.
+* `AI_MODEL` e `USE_STRUCTURED_EXTRACTION` não têm uma predefinição fixa: enquanto a sua organização não tiver guardado um valor próprio, aplica-se a predefinição do seu ambiente DocBits. A página de definições mostra o valor em vigor. Num layout novo sem regras de tabela guardadas, o DocBits pode ativar automaticamente a extração estruturada e guardar essa definição para o layout, consulte [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Um `TABLE_EXTRACTION_VISION_MODE` não definido é resolvido a partir do interruptor antigo `TABLE_EXTRACTION_USE_VISION`: `true` resolve para `vision`, qualquer outro valor para `off`.
 * Alterar uma chave produz efeito nos documentos processados posteriormente. Reinicie um documento para o extrair novamente com a nova configuração.
 * `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` e `USE_ETEXT_IF_AVAILABLE` podem ser substituídas para um único layout: um administrador abre um documento com esse layout no ecrã de validação e altera a definição em **Mais opções**. A substituição passa então a ter precedência sobre a preferência da organização e o documento é reiniciado. Consulte [Modelo de IA específico do fornecedor](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) e [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

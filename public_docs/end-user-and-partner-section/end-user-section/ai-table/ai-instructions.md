@@ -31,9 +31,9 @@ Se a sua organização desativou o consultor de IA, o DocBits informa isso em ve
 | Botão | O que acontece | Armazenado para os próximos documentos? |
 | --- | --- | --- |
 | **Alteração de teste** | Executa a sua alteração e mostra uma comparação. **Nada é gravado**, nem no documento nem como regra. | Não |
-| **Aplicar** | Reconstrói a tabela com as suas alterações e coloca o resultado neste documento no editor. A IA só lê a tabela novamente se o prompt ou as colunas adicionais tiverem mudado; caso contrário, o DocBits reutiliza o resultado de IA armazenado. O resultado só se torna permanente quando você salva o documento. | Não |
+| **Aplicar** | Reconstrói a tabela com as suas alterações e coloca o resultado neste documento no editor. A IA só volta a ler a tabela se o prompt ou as colunas adicionais tiverem mudado; caso contrário, o DocBits reutiliza o resultado de IA guardado. O resultado só se torna permanente quando guardar o documento. | Não |
 | **Salvar como treinamento** (dica *Salvar regras*) | Armazena o prompt, as colunas adicionais, o mapeamento de colunas, as colunas ocultas, os formatos de valores e as configurações de **Extract From** para este layout de fornecedor. Os próximos documentos desse layout são lidos da mesma forma. | Sim |
-| **Excluir** (dica *Excluir regras*) | Exclui as regras de tabela salvas deste layout de fornecedor, sem confirmação adicional, e extrai a tabela novamente sem elas. Também remove o treinamento clássico de tabela salvo para o mesmo layout. Salve o documento para manter a nova tabela. | Remove-as |
+| **Excluir** (dica *Excluir regras*) | Elimina as regras de tabela guardadas deste layout de fornecedor, sem confirmação adicional, e volta a extrair a tabela sem elas. Também remove o treino clássico de tabela guardado para o mesmo layout. Guarde o documento para manter a nova tabela. | Remove-as |
 | **Exportar** | Baixa a tabela como um arquivo CSV. | Não |
 
 {% hint style="info" %}
@@ -46,15 +46,15 @@ Se o documento já tiver linhas associadas a um pedido de compra, Aplicar e Salv
 
 A caixa de diálogo **Alteração de teste** conta o que mudaria: células alteradas, colunas adicionadas, colunas ausentes e colunas reatribuídas. Cada célula é marcada como **Adicionado**, **Mudado**, **Ausente**, **Reatribuído** ou **Inalterado**. Na parte inferior, a caixa de diálogo lista as evidências da execução: *Dicas eficazes*, *Treinamento selecionado*, *Política de colunas* e *Substituições de solicitações usadas*. Escolha **Aplique o resultado a este documento.** para assumi-lo (e depois salve o documento) ou **Descartar** para descartá-lo. Se você alterar o prompt depois de testar, o resultado é marcado como desatualizado e você precisa testar novamente.
 
-Depois de **Salvar como treinamento**, o DocBits informa que o treinamento será usado no próximo reprocessamento; a execução atual ainda não o utilizou. Verifique, no próximo documento do fornecedor, se o chip indica **Treinamento aplicado**.
+Depois de **Salvar como treinamento**, o DocBits informa que o treinamento será usado no próximo reprocessamento; a execução atual ainda não o utilizou. Verifique, no próximo documento com este layout, se o chip indica **Treinamento aplicado**.
 
 ### Extrair novamente a tabela de IA passo a passo <a id="re-extract-the-ai-table-step-by-step"></a>
 
-1. Abra o documento na tela de validação e selecione a aba **Tabela extraída de IA**. Você precisa poder editar o documento.
-2. Abaixo da tabela, altere **Prompt para a IA** ou **Colunas adicionais para a IA**. Sem uma alteração aqui, a IA não lê a tabela novamente.
-3. Escolha **Alteração de teste** para comparar primeiro e, depois, **Aplique o resultado a este documento.**. Ou escolha **Aplicar** diretamente.
-4. Se o documento estiver associado a um pedido de compra, aparece um aviso. **Feito** continua e remove as associações; associe as linhas novamente depois.
-5. Confira a tabela inteira e salve o documento. Se você não salvar, a nova tabela será perdida.
-6. Se os próximos documentos deste layout devem ser lidos da mesma forma, escolha **Salvar como treinamento**.
+1. Abra o documento no ecrã de validação e selecione o separador **Tabela extraída de IA**. Tem de poder editar o documento.
+2. Por baixo da tabela, altere **Prompt para a IA** ou **Colunas adicionais para a IA**. Sem uma alteração aqui, a IA não volta a ler a tabela.
+3. Escolha **Alteração de teste** para comparar primeiro e, depois, **Aplique o resultado a este documento**. Ou escolha diretamente **Aplicar**.
+4. Se o documento estiver associado a uma encomenda, aparece um aviso. **Feito** continua e remove as associações; depois, volte a associar as linhas.
+5. Verifique toda a tabela e guarde o documento. Se não o guardar, a nova tabela perde-se.
+6. Se os próximos documentos com este layout devem ser lidos da mesma forma, escolha **Salvar como treinamento**.
 
-Outras formas de extrair a tabela novamente, por exemplo após mudar o modelo de IA: [Extrair novamente a tabela de IA](README.md#re-extract-the-ai-table).
+Outras formas de voltar a extrair a tabela, por exemplo depois de mudar o modelo de IA: [Extrair novamente a tabela de IA](README.md#re-extract-the-ai-table).

@@ -20,7 +20,9 @@ Without a shared repository, the team compares documents individually. An outdat
 
 ## 2. Download files
 
-[Exercise package with twelve documents](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/CB07-en.zip)
+{% file src="../../../.gitbook/assets/CB07-en.zip" %}
+Exercise package with twelve documents
+{% endfile %}
 
 Unzip the ZIP. Use only the package from this page. The first three files form the core case. In 04 to 10 you will find context and responsibilities. 11 and 12 contain an open question and a possible contradiction.
 

@@ -27,7 +27,9 @@ Use two equally difficult groups of cases for the comparison. Have a second pers
 
 ### Interactive calculator
 
-[Download the time calculation tool (ZIP)](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/pilot-en.zip)
+{% file src="../../../.gitbook/assets/pilot-en.zip" %}
+Download the time calculation tool (ZIP)
+{% endfile %}
 
 ZIP → pilot-en.html
 
@@ -57,6 +59,8 @@ Ask an experienced person to talk through a difficult case aloud. Ask about nick
 
 Six months before the handover, record recurring decisions. Three months before, the deputy handles a case independently. In the last month, the team closes knowledge gaps, checks the permissions and assigns a responsible person for each guide.
 
-[All twelve exercise packages](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-en-144.zip)
+{% file src="../../../.gitbook/assets/Company-Brain-en-144.zip" %}
+All twelve exercise packages
+{% endfile %}
 
 [All practice cases](../multi-agent-use-cases.md)

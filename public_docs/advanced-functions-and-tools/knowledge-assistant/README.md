@@ -10,7 +10,9 @@ On Friday, the service manager retires. On Monday, a customer asks when they can
 
 [Learning Path · Passing On Knowledge](knowledge-transfer.md) · [Law firm and contract review](industry-templates/legal-and-contracts.md)
 
-[Download exercise package · twelve fictitious PDFs in four folders](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-12-en.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-en.zip" %}
+Download exercise package · twelve fictitious PDFs in four folders
+{% endfile %}
 
 **Will we have both certificates for Pump 7 in May?**
 

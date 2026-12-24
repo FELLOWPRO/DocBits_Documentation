@@ -1,6 +1,10 @@
 # XRechnung 1.2
 
-This page shows what an XRechnung 1.2 invoice looks like after DocBits has exported it. The source file is the [XRechnung UBL 1.2 example file](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml). XRechnung 1.2 is an old version; check the versions supported by your recipient and installation. The screenshots are historical examples from external systems. The language and layout of those systems are separate from the DocBits interface.
+This page shows what an XRechnung 1.2 invoice looks like after DocBits has exported it. The source file is the XRechnung UBL 1.2 example file. XRechnung 1.2 is an old version; check the versions supported by your recipient and installation. The screenshots are historical examples from external systems. The language and layout of those systems are separate from the DocBits interface.
+
+{% file src="../../../../../../.gitbook/assets/Xrechung_1-2_example.xml" %}
+XRechnung UBL 1.2 example file
+{% endfile %}
 
 ## Export to the document management system (IDM)
 

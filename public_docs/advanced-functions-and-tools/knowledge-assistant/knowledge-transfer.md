@@ -12,7 +12,9 @@ DocBits can read a part number and a price from an invoice. This customer wants 
 
 Experience that exists only in one person's head cannot be searched. Before the handover, document a real exception case. Ask: How did you recognise the problem? Which rule does not apply here? Who did you ask? Where is the evidence? Have the specialist review the protocol before filing it.
 
-[Download exercise package · twelve fictitious PDFs in four folders](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/main/public_docs/.gitbook/assets/Company-Brain-12-en.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-en.zip" %}
+Download exercise package · twelve fictitious PDFs in four folders
+{% endfile %}
 
 Open the download folder. On Windows, right-click the ZIP and choose "Extract All"; on a Mac, double-click it. For the first attempt, the three PDFs in folder 01 are enough. Do not use real customer records for the exercise.
 

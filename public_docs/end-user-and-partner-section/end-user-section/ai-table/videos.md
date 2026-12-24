@@ -30,7 +30,16 @@ Comment choisir la bonne colonne, donner des instructions à l'IA, tester un cha
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-Une colonne qui remplit trois champs, un prix unitaire erroné et des lignes supplémentaires pour le fret et la surcharge. Ce que vous voyez, ce que vous écrivez, comment vérifier. Environ 1,7 minute.
+{% hint style="warning" %}
+**Ne suivez pas le conseil de cette vidéo sur le problème 2 (remise).** Procédez plutôt ainsi :
+
+* **La facture indique un prix catalogue et une remise :** mettez le prix catalogue dans **Prix unitaire**. Mettez la remise dans **Pourcentage de remise**, ou dans **Remise** s'il s'agit d'un montant pour toute la ligne.
+* **La facture n'indique que le prix net, ou vous voulez utiliser le prix net :** mettez le prix net dans **Prix unitaire** et laissez les colonnes de remise vides.
+
+N'utilisez jamais le prix net et la remise ensemble, sinon DocBits déduit la remise deux fois. Exemple : 10 pièces, prix catalogue 100, remise de 10 %, montant de la ligne 900. Avec le prix net 90 et 10 %, DocBits attend 810 et signale une erreur.
+{% endhint %}
+
+Une colonne qui remplit trois champs, une remise qui n'est pas lue et des lignes supplémentaires pour le fret et la surcharge. Ce que vous voyez, ce que vous écrivez, comment vérifier. Environ 1,7 minute.
 
 ### 4. Remise, taxes et lignes à quantité nulle
 

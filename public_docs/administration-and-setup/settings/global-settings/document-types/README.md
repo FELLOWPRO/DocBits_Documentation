@@ -68,11 +68,11 @@ Pour copier une règle au lieu de la recréer, suivez [Dupliquer une règle de v
 
 Le lien **Champs** d’une carte ouvre la configuration des champs du type de document : groupe, nom technique du champ, libellé d’affichage, obligatoire, lecture seule, masqué, et seuils OCR et Match Score. Un libellé d’affichage lisible est un réglage distinct du nom technique du champ ; le modifier ne crée pas de nouveau champ. Marquer un champ comme obligatoire signifie qu’une valeur doit être fournie. Cela n’invente pas une valeur manquante et ne garantit pas une extraction correcte. Voir [Champs](fields/README.md) et [Ajout et édition de champs](fields/adding-and-editing-fields.md).
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v1/fr.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v2/fr.mp4" %}
 Configurer les champs d’un type de document
 {% endembed %}
 
-[Regarder avec des sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v1/fr.html)
+[Regarder avec des sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v2/fr.html)
 
 Avant d’utiliser en production une configuration modifiée, testez-la avec des documents représentatifs.
 

@@ -22,7 +22,7 @@ Oraz: **Typ dokumentu to:** Faktura
 
 Then: **Assign document to:** Osoba sprawdzająca fakturę
 
-![](<../../../.gitbook/assets/3 (1).png>)
+![Wiersz dokumentu: przykładowa faktura ze statusem „Ready for validation”, dokument przypisany do użytkownika testowego](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2: Karta logiczna**
 
@@ -32,7 +32,7 @@ Oraz: **Typ dokumentu to:** Dowód dostawy
 
 Then: **Assign document to:** Osoba sprawdzająca dostawę
 
-![](<../../../.gitbook/assets/4 (1).png>)
+![Wiersz dokumentu: przykładowy dowód dostawy ze statusem „Ready for validation”, dokument przypisany do użytkownika testowego](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3: Karta logiczna**
 
@@ -42,7 +42,7 @@ Then: **Assign document to:** Osoba sprawdzająca dostawę
 
 **Then:** **Assign document to:** Osoba sprawdzająca zamówienie
 
-![](<../../../.gitbook/assets/5 (1).png>)
+![Wiersz dokumentu: przykładowe potwierdzenie zamówienia ze statusem „Ready for validation”, dokument przypisany do użytkownika testowego](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 Możliwe jest również, jeśli dokument nie jest przypisany do pojedynczej osoby, przypisanie go do konkretnego pracownika od samego początku.
 
@@ -60,7 +60,7 @@ Aby ułatwić przegląd tego, co powinno stać się z dokumentem, możesz ustawi
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-pl.png" alt="Niezapisany projekt przepływu zmieniającego status."><figcaption><p>Niezapisany projekt przepływu zmieniającego status.</p></figcaption></figure>
 
-![](<../../../.gitbook/assets/8 (1).png>)
+![Wiersz dokumentu: przykładowy dowód dostawy ze statusem „Pending Approval”, dokument przypisany do użytkownika testowego](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5: Karta logiczna**
 
@@ -72,7 +72,7 @@ Następnie: **Zmień status na:** Oczekuje na drugie zatwierdzenie
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Workflow Test 5 Invoice Approval Status"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/10 (1).png>)
+![Wiersz dokumentu: przykładowa faktura ze statusem „Pending second approval”, dokument przypisany do użytkownika testowego](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 Jeśli faktura lub inny dokument przekracza określoną kwotę całkowitą, która wymaga wcześniejszego przeglądu i zatwierdzenia, dokumenty te mogą zostać natychmiast przypisane do właściwej osoby.
 
@@ -88,7 +88,7 @@ Then: **Assign document to:** Osoba odpowiedzialna za zatwierdzenie
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Workflow Test 6 Total Amount Assign"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/13 (1).png>)
+![Lista dokumentów: przykładowa faktura ze statusem „Ready for validation”, przypisana do użytkownika testowego, a pod nią druga faktura ze statusem „Pending Approval”](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 Możliwe jest również wprowadzenie statusu do przepływu pracy, dzięki czemu przypisana osoba może natychmiast zobaczyć, jaki status ma ten dokument i co powinno z nim dalej nastąpić.
 
@@ -104,7 +104,7 @@ Możliwe jest również wprowadzenie statusu do przepływu pracy, dzięki czemu 
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-pl.png" alt="Działanie zmiany statusu w projekcie przepływu."><figcaption><p>Działanie zmiany statusu w projekcie przepływu.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Wiersz dokumentu: przykładowa faktura ze statusem „Pending Approval”, dokument przypisany do użytkownika testowego"><figcaption></figcaption></figure>
 
 Na przykład, jeśli w dokumencie brakuje pewnych lub ważnych informacji, które są jednak istotne i muszą zostać uwzględnione do dalszego przetwarzania, możesz skonfigurować przepływ pracy tak, aby dokumenty te były natychmiast przekazywane do kupującego oraz osoby zastępującej (zastępcy).
 

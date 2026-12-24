@@ -90,8 +90,6 @@
 
 验证界面上的表格显示 DocBits 从文档中读取的明细行。请对照原件检查各行、描述、数量、价格和金额。
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="表格区域：AI Extracted table 选项卡、Extracted table 选项卡、一个采购订单选项卡和四行明细（英文界面）"><figcaption><p>表格区域（截图为英文界面）：上方是选项卡，下方是列标题，每个明细占一行。</p></figcaption></figure>
-
 ### 表格上方的选项卡
 
 * **AI提取表**（AI Extracted table）：AI 读取的表格。文档有 AI 表格时，首先打开此选项卡。如果该选项卡为灰色并提示 *表 AI 已停用：自定义训练表正在使用中。*，则此文档没有 AI 表格：表格由已保存的规则生成，或者 AI 没有返回表格。

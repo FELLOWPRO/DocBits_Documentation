@@ -158,35 +158,37 @@ So supplier A with saved rules shows a deterministic table in the *Extracted tab
 
 Every toggle in this section is stored as an organization preference. Use the key when you set the value through the API (`/preferences/set_preference`), a script, or the DocBits MCP (`set_preference`).
 
-| Setting (UI label) | Preference key | Values |
-|---|---|---|
-| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` |
-| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | list of barcode type names |
-| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | regex string |
-| Pages to process | `RESTRICT_TO_PAGES` | number; empty or `0` = all pages |
-| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` |
-| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` |
-| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` |
-| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` |
-| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; when unset, the legacy preference determines the mode |
-| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; effectively means `vision` |
-| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` |
-| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` |
-| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
-| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
-| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | tier name: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (set through the AI Model selector; the stored technical values are managed by DocBits) |
-| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | version string |
-| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
-| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
+| Setting (UI label) | Preference key | Values | Default | Scope |
+|---|---|---|---|---|
+| Split | `SPLIT_DOCUMENT_ON_BARCODE` | `true` / `false` | `false` | Organization |
+| Barcode Type | `SPLIT_DOCUMENT_BARCODE_TYPE` | list of barcode type names | empty | Organization |
+| Barcode Pattern | `SPLIT_DOCUMENT_BARCODE_PATTERN` | regex string | empty | Organization |
+| Pages to process | `RESTRICT_TO_PAGES` | number; empty or `0` = all pages | `150` (see notes) | Organization |
+| Allow Rounding During Amount Comparison | `AMOUNTS_ROUNDING` | `true` / `false` | `false` | Organization |
+| Require Exact Match for Amount Comparison | `AMOUNTS_NO_ROUNDING` | `true` / `false` | `false` | Organization |
+| Table Extraction | `TABLE_EXTRACTION_SETTING` | `true` / `false` | `false` | Organization |
+| AI Table extraction | `USE_AI_TABLE_EXTRACTION` | `true` / `false` | `false` | Organization |
+| Use Table Extraction Vision (AI) | `TABLE_EXTRACTION_VISION_MODE` | `off`, `vision`, `hybrid`, `auto`; when unset, the legacy preference determines the mode | empty, resolves to `off` (see notes) | Organization |
+| Use Table Extraction Vision (AI) – legacy switch | `TABLE_EXTRACTION_USE_VISION` | `true` / `false`; effectively means `vision` | `false` | Organization |
+| Use Structured Extraction (AI) | `USE_STRUCTURED_EXTRACTION` | `true` / `false` | `false` | Organization; override per layout |
+| Table extraction for costing element | `CHARGES_TABLE_EXTRACTION` | `true` / `false` | `false` | Organization |
+| Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` | `false` | Organization |
+| Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` | `false` | Organization |
+| Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` | `true` | Organization |
+| AI Model | `AI_MODEL` | tier name: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (set through the AI Model selector; the stored technical values are managed by DocBits) | Fast | Organization; override per layout |
+| Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | version string | – | Organization |
+| OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` | `true` | Organization |
+| OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` | `true` | Organization; override per layout |
 
 Notes:
 
-* Boolean preferences are stored as the strings `true` / `false`. An unset key uses the default for that setting; the UI shows **Extract hidden fields** as on when unset. Do not assume every absent key means false. If you send `1` or `0`, DocBits stores `true` / `false`.
+* Boolean preferences are stored as the strings `true` / `false`. An unset key uses the default for that setting; the UI shows **Extract hidden fields** as on when unset. Do not assume every absent key means false. For most of these keys, DocBits converts `1` or `0` to `true` / `false`. It does not do this for `USE_STRUCTURED_EXTRACTION`, `EXTRACT_HIDDEN_FIELDS` and `CHARGES_TABLE_EXTRACTION`: these three are stored exactly as sent. Always send `true` or `false`.
+* `RESTRICT_TO_PAGES`: as long as your organization has not saved its own value, the default of `150` pages applies. A saved empty value or `0` means all pages.
 * `AI_MODEL` unset means **Fast**.
 * `TABLE_EXTRACTION_VISION_MODE` unset is resolved from the legacy `TABLE_EXTRACTION_USE_VISION` switch: `true` resolves to `vision`, anything else to `off`.
 * Changing a key takes effect for documents processed afterwards. Restart a document to re-extract it with the new setting.
-* Template overrides differ from organization preferences. The AI Model guide explains the exact scope.
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` and `USE_ETEXT_IF_AVAILABLE` can be overridden for a single layout: an admin opens a document with this layout on the validation screen and changes the setting under **More options**. The override then takes precedence over the organization preference, and the document restarts. See [Supplier-Specific AI Model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) and [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* Through the [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md), `get_preference` reads one key and `set_preference` writes it. Writing requires an organization administrator.
 
 ### Electronic Document
 

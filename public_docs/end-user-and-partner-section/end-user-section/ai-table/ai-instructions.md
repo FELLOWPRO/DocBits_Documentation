@@ -31,9 +31,9 @@ If your organization has switched the AI advisor off, DocBits tells you so inste
 | Button                                      | What happens                                                                                                                                                                                      | Stored for the next documents? |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | **Test change**                             | Runs your change and shows a comparison. **Nothing is written**, not to the document and not as a rule.                                                                                           | No                             |
-| **Apply**                                   | Re-reads the table with your changes and puts the result into this document in the editor. It becomes permanent only when you save the document.                                                  | No                             |
+| **Apply**                                   | Rebuilds the table with your changes and puts the result into this document in the editor. The AI reads the table again only if the prompt or the extra columns changed; otherwise DocBits reuses the stored AI result. The result becomes permanent only when you save the document. | No                             |
 | **Save as training** (tooltip _Save Rules_) | Stores the prompt, extra columns, column mapping, hidden columns, amount formats and **Extract From** settings for this supplier layout. The next documents of this layout are read the same way. | Yes                            |
-| **Delete** (tooltip _Delete Rules_)         | Deletes the saved table rules of this supplier layout, with no extra confirmation, and runs the AI again without them. It also removes classic table training saved for the same layout.          | Removes them                   |
+| **Delete** (tooltip _Delete Rules_)         | Deletes the saved table rules of this supplier layout, with no extra confirmation, and extracts the table again without them. It also removes classic table training saved for the same layout. Save the document to keep the new table. | Removes them                   |
 | **Export**                                  | Downloads the table as a CSV file.                                                                                                                                                                | No                             |
 
 {% hint style="info" %}
@@ -47,3 +47,14 @@ If the document already has lines matched to a purchase order, Apply and Save wa
 The **Test change** dialog counts what would change: changed cells, added columns, missing columns and reassigned columns. Each cell is marked **Added**, **Changed**, **Missing**, **Reassigned** or **Unchanged**. At the bottom the dialog lists the evidence for the run: _Effective hints_, _Selected training_, _Column policy_ and _Request overrides used_. Choose **Apply result to this document** to take it over (then save the document), or **Discard** to throw it away. If you change the prompt after testing, the result is marked stale and you must test again.
 
 After **Save as training** DocBits tells you the training is used on the next reprocessing; the current run did not use it yet. Check on the next document of the supplier that the chip says **Training applied**.
+
+### Re-extract the AI table step by step
+
+1. Open the document on the validation screen and select the tab **AI Extracted table**. You must be able to edit the document.
+2. Below the table, change **Prompt for the AI** or **Extra columns for the AI**. Without a change here, the AI does not read the table again.
+3. Choose **Test change** to compare first, then **Apply result to this document**. Or choose **Apply** directly.
+4. If the document is matched to a purchase order, a warning appears. **Done** continues and removes the matches; match the lines again afterwards.
+5. Check the whole table, then save the document. If you do not save, the new table is lost.
+6. If the next documents of this layout should be read the same way, choose **Save as training**.
+
+Other ways to extract the table again, for example after a change of the AI model: [Re-extract the AI table](README.md#re-extract-the-ai-table).

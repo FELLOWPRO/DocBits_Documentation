@@ -30,7 +30,7 @@ Aby dopasowanie PO działało, tabela musi mieć kolumny domyślne **item number
 Zanim dokument będzie można zatwierdzić, DocBits sprawdza tabelę:
 
 1. Każda kolumna oznaczona **Is Required** (**Settings → Document Types → Table Columns**) musi mieć wartość w każdym wierszu.
-2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `total = quantity × unit price + charges − discount` z tolerancją 0,02. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
+2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `total = quantity × unit price + charges − discount` w granicach dozwolonej tolerancji. Dostarczone reguły walidacji dopuszczają 0,02; wbudowana kontrola, która działa, gdy reguły walidacji są wyłączone, domyślnie dopuszcza 0,05. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
 3. **Suma wartości wszystkich pozycji** jest porównywana z kwotą netto w nagłówku. Różnica powoduje ostrzeżenie, które wstrzymuje dokument, dopóki nie wybierzesz **Uznawać**.
 
 Okno zatwierdzania wymienia, czego jeszcze brakuje. Za pomocą opcji **Pomiń walidację tabeli** (Typy dokumentów → Więcej ustawień) administrator może sprawić, że tabela danego typu dokumentu będzie traktowana jako poprawna; sumy pozycji i wymagane kolumny nie blokują wtedy dokumentu, choć ich komunikaty mogą nadal pojawiać się w wierszach. Kontrole nagłówka pozostają.
@@ -39,7 +39,7 @@ Szczegóły komunikatów: [Rozwiązywanie problemów z ekstrakcją tabeli](../..
 
 ## Pusta tabela
 
-* **Eksporty JSON / XML** wysyłają dokument z `tables: []` (albo tabelę z zerową liczbą wierszy). System odbierający musi obsłużyć pustą tabelę.
+* **Eksporty JSON / XML** pomijają tabelę, która nie ma wierszy. Jeśli dokument nie ma innej tabeli, standardowy JSON zawiera `tables: []`. System odbierający musi obsłużyć brak tabeli.
 * **Eksporty Infor** bez pozycji przyjęcia i bez pozycji kosztowych wysyłają tylko nagłówek i pozycje podatkowe. Większość systemów ERP odrzuca fakturę bez pozycji; skonfiguruj Auto Accounting lub domyślną pozycję kosztową dla takich typów dokumentów albo kieruj je do innego eksportu.
 * Typ dokumentu **bez tabeli** (brak skonfigurowanej tabeli) nigdy nie wysyła danych pozycji; jest to oczekiwane dla typów dokumentów, takich jak potwierdzenia zamówień, które są dopasowywane na poziomie nagłówka.
 
@@ -53,10 +53,11 @@ Dla partnerów z dostępem do API lub MCP: narzędzie MCP `get_export_preview(do
 | --- | --- |
 | `fields` | Pola nagłówka z wartością i wartością sformatowaną |
 | `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Wypełniane tylko z pozycji faktury dopasowanych do zamówienia zakupu. Bez dopasowania PO wszystkie trzy są puste. |
-| `invoice_data` → `cost_lines` | Nie jest wypełniane w podglądzie. DocBits tworzy pozycje kosztowe z rekordu księgowego podczas eksportu. |
-| `debit_note_data`, `credit_note_data` | Ta sama struktura dla not obciążeniowych i kredytowych |
+| `invoice_data` → `header_charges` | Opłaty na poziomie nagłówka wynikające z dopasowania do zamówienia zakupu |
+| `invoice_data` → `cost_lines` | Klucz jest obecny, ale dla faktury zawsze pusty. DocBits tworzy pozycje kosztowe z rekordu księgowego podczas eksportu. |
+| `debit_note_data`, `credit_note_data` | Ta sama struktura dla not obciążeniowych i kredytowych. Tutaj `cost_lines` może być wypełnione różnicami z dopasowania do zamówienia zakupu. |
 
-Puste `cost_lines` lub `tax_lines` w podglądzie nie dowodzą więc, że tych pozycji brakuje w eksporcie. Podgląd nie ma wpisu `tables`. W przypadku eksportów JSON lub XML odczytaj tabelę za pomocą `get_extracted_tables(doc_id)`.
+Puste `cost_lines` w podglądzie nie dowodzi więc, że brakuje rekordu księgowego, a puste `tax_lines` nie dowodzi, że eksport nie ma pozycji podatkowych. Podgląd nie ma wpisu `tables`. W przypadku eksportów JSON lub XML odczytaj tabelę za pomocą `get_extracted_tables(doc_id)`.
 
 ## Powiązane strony
 

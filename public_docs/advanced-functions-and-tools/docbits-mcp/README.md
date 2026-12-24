@@ -62,11 +62,11 @@ DocBits MCP grupuje znacznie ponad sto narzędzi w poniższych kategoriach (dok�
 | `validate_document` | Uruchamia reguły walidacji pól | Zapis | `doc_id`\* |
 | `approve_document` | Zatwierdza zwalidowany dokument | Zapis | `doc_id`\*, `notes` |
 | `validate_and_export` | Waliduje, a następnie eksportuje do ERP | Zapis | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Podgląd ładunku eksportu przed wysłaniem | Odczyt | `doc_id`\* |
+| `get_export_preview` | Podsumowanie pól nagłówka i dopasowanych pozycji przed eksportem; to nie jest plik wysyłany do ERP | Odczyt | `doc_id`\* |
 
 ### Ekstrakcja tabel
 
-Wszystko, co ekran walidacji i ustawienia kolumn tabeli potrafią zrobić z tabelami pozycji. Narzędzia konfiguracyjne zmieniają typy dokumentów organizacji; narzędzia ekstrakcji i korekty działają na jednym dokumencie; narzędzia reguł zapisują to, czego DocBits nauczył się o danym dostawcy.
+Wszystko, co ekran walidacji i ustawienia kolumn tabeli potrafią zrobić z tabelami pozycji. Narzędzia konfiguracyjne zmieniają typy dokumentów organizacji; narzędzia ekstrakcji i korekty działają na jednym dokumencie; narzędzia reguł zapisują to, czego DocBits nauczył się dla rozpoznanego układu.
 
 #### Konfiguracja
 
@@ -103,9 +103,9 @@ Wszystko, co ekran walidacji i ustawienia kolumn tabeli potrafią zrobić z tabe
 | Narzędzie | Opis | Działanie | Główne parametry |
 | --- | --- | --- | --- |
 | `list_table_rules` | Wszystkie zapisane reguły tabeli, które dotyczą dokumentu | Odczyt | `doc_id`\* |
-| `save_table_rules` | Zapisuje reguły współrzędnych z `extract_table_nonai` dla układu dostawcy | Zapis | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Zapisuje reguły współrzędnych z `extract_table_nonai` dla rozpoznanego układu | Zapis | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Zapisuje końcową, poprawioną tabelę jako regułę, aby kolejny dokument o tym układzie był wyodrębniany tak samo | Zapis | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Usuwa zapisane reguły dostawcy; dla kolejnego dokumentu ponownie używane jest AI | Zapis | `doc_id`\* |
+| `delete_table_training_rules` | Usuwa zapisane reguły układu dokumentu; dla kolejnego dokumentu z tym układem ponownie używane jest AI | Zapis | `doc_id`\* |
 
 #### Raport
 

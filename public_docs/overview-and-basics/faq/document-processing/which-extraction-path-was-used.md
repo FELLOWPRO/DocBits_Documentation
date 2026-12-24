@@ -52,10 +52,16 @@ Narzędzia DocBits MCP są opisane na stronie [DocBits MCP](../../../advanced-fu
 
 ## 4. Przeczytaj logi
 
-**Ustawienia → System i administracja → Rejestrowanie aktywności** pokazuje zdarzenia usług DocBits. W przypadku pytania o tabelę:
+Otwórz **Ustawienia → System i administracja**. W zależności od Twojego DocBits menu pokazuje jedną z dwóch stron:
 
-* Filtruj po nazwie pliku lub ID dokumentu w polu *Search logs*.
-* Użyj filtra *Praca*. Kroki dokumentu działają w `api-celery`, ekstrakcja tabeli w `extraction-service`, a rozpoznawanie tekstu w usługach, których nazwa zaczyna się od `ocr`. Jeśli patrzysz tylko na usługę `api`, nie zobaczysz ich. Filtr pokazuje tylko usługi, które w ciągu ostatnich 30 dni zapisały coś dla Twojej organizacji.
+* **Rejestrowanie aktywności** pokazuje zdarzenia usług DocBits. Filtruj po nazwie pliku lub ID dokumentu w polu *Przeszukaj dzienniki* i użyj filtra *Praca*.
+* **Aktywność i audyt** zastępuje Rejestrowanie aktywności. Na karcie *System* sekcja *Problemy z dokumentami* pokazuje, co poszło nie tak i z którym dokumentem. Ta strona nie ma wyszukiwania w logach ani filtra usług.
+
+Jeśli masz skonfigurowane połączenie DocBits MCP, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` zwraca wiersze logów tych usług, niezależnie od tego, którą stronę pokazuje Twoje menu. Bez `hours` sięga tylko godzinę wstecz; maksimum to 168.
+
+W przypadku pytania o tabelę:
+
+* Kroki dokumentu działają w `api-celery`, ekstrakcja tabeli w `extraction-service`, a rozpoznawanie tekstu w usługach, których nazwa zaczyna się od `ocr`. Jeśli patrzysz tylko na usługę `api`, nie zobaczysz ich. Filtr *Praca* pokazuje tylko usługi, które w ciągu ostatnich 30 dni zapisały coś dla Twojej organizacji.
 * Normalny przebieg zapisuje kolejno: dokument odebrany → OCR / E-Text → klasyfikacja → ekstrakcja pól → ekstrakcja tabeli (wyszukanie reguł, a gdy żadne nie pasują, AI) → walidacja → zmiana statusu. Krok, którego brakuje lub który zgłasza błąd, to ten, któremu trzeba się przyjrzeć.
 
 ## 5. Zdecyduj: konfiguracja, dane czy błąd

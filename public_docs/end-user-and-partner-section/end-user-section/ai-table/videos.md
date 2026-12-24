@@ -28,7 +28,16 @@ Come scegliere la colonna giusta, dare istruzioni all'AI, provare una modifica e
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-Una colonna che riempie tre campi, un prezzo unitario errato e righe aggiuntive per trasporto e supplemento. Cosa vedi, cosa scrivere, come verificare. Circa 1,7 minuti.
+{% hint style="warning" %}
+**Non seguire il consiglio di questo video sul problema 2 (sconto).** Procedi invece così:
+
+* **La fattura riporta un prezzo di listino e uno sconto:** inserisci il prezzo di listino in **Prezzo unitario**. Inserisci lo sconto in **Percentuale di sconto**, oppure in **Importo dello sconto** se è un importo per l'intera riga.
+* **La fattura riporta solo il prezzo netto, o vuoi usare il prezzo netto:** inserisci il prezzo netto in **Prezzo unitario** e lascia vuote le colonne dello sconto.
+
+Non usare mai insieme il prezzo netto e lo sconto, altrimenti DocBits detrae lo sconto due volte. Esempio: 10 pezzi, prezzo di listino 100, sconto 10%, importo della riga 900. Con il prezzo netto 90 e il 10%, DocBits si aspetta 810 e segnala un errore.
+{% endhint %}
+
+Una colonna che riempie tre campi, uno sconto che non viene letto e righe aggiuntive per trasporto e supplemento. Cosa vedi, cosa scrivere, come verificare. Circa 1,7 minuti.
 
 ### 4. Sconto, imposte e righe con quantità zero
 

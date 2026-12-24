@@ -157,6 +157,8 @@ Tabelverwerking hangt af van de opgeslagen regels en instellingen in de context 
 
 Leverancier A met opgeslagen regels toont dus een deterministische tabel in het tabblad *Extracted table* van het validatiescherm, terwijl leverancier B zonder regels de *AI Extracted table* krijgt. Om leverancier B zich als A te laten gedragen, train je de tabel van B één keer. Om een leverancier te resetten, verwijder je de regels op het validatiescherm of reset je de trainingsgegevens in de tabel van AI Model.
 
+<a id="preference-keys"></a>
+
 #### Voorkeurssleutels
 
 Elke schakelaar in deze sectie wordt opgeslagen als organisatievoorkeur. Gebruik de sleutel wanneer je de waarde instelt via de API (`/preferences/set_preference`), een script of de DocBits MCP (`get_preference` / `set_preference`).

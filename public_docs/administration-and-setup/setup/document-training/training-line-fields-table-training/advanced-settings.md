@@ -93,6 +93,6 @@ Gebruik de _Geavanceerde instellingen_ om DocBits te leren hoe om te gaan met me
 * Gegroepeerde regelitems
 * Omgekeerde volgorde van gegroepeerde gegevens
 
-Door deze opties in te schakelen tijdens de training, zorgt u ervoor dat DocBits de juiste lay-out onthoudt voor toekomstige documenten van dezelfde leverancier.
+Door deze opties in te schakelen tijdens de training, zorgt u ervoor dat DocBits de juiste tabelstructuur onthoudt voor toekomstige documenten met dezelfde lay-out.
 
 **Gerelateerde handleidingen** · [Regelvelden trainen/Tabel Training](README.md) · [Documenttraining](../README.md)

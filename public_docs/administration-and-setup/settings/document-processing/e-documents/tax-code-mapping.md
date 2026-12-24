@@ -65,4 +65,4 @@ Regels kunnen niet worden bewerkt. Om er een te wijzigen, verwijdert u die met h
 
 Vergelijk bij een fout over een ontbrekende toewijzing het land, de categorie, het tarief en de suborganisatie van de factuur met uw regels. Controleer het integratieantwoord voordat u een export met een onzeker resultaat bij het doelsysteem herhaalt.
 
-Zie [Validatie van elektronische facturen](validation-rules/README.md) en [Export](../export.md).
+Zie [Validatie van elektronische facturen](validation-rules/README.md) en [Export](../export/README.md).

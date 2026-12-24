@@ -40,6 +40,6 @@ Vergelijk de uitgelezen regels met de factuur. De volgende afbeelding toont rege
 
 <figure><img src="../../../../.gitbook/assets/s150-define_tables_and_columns_10-nl.png" alt="Automatisch uitgelezen factuurregels van de fictieve factuur in de validatie."><figcaption><p>Automatisch uitgelezen factuurregels van de fictieve factuur in de validatie.</p></figcaption></figure>
 
-Test na het bedoelde opslaan andere documenten van dezelfde leverancier. Eén factuur bewijst geen betrouwbare extractie voor alle lay-outs.
+Test na het bedoelde opslaan andere documenten van dezelfde leverancier. Eén factuur bewijst geen betrouwbare extractie voor alle lay-outs. De regels gelden voor de herkende lay-out, niet voor de naam van de leverancier. Gebruikt een andere leverancier een sterk gelijkende lay-out, controleer dan ook een van diens documenten.
 
 **Gerelateerde handleidingen** · [Regelvelden trainen/Tabel Training](README.md) · [Documenttraining](../README.md)

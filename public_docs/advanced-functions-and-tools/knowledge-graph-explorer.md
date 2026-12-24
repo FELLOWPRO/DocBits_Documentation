@@ -22,4 +22,4 @@ De **Kennisgrafiekverkenner** helpt u verbindingen te zien tussen leveranciers, 
 | **Grafiek opnieuw opbouwen** | Start een nieuwe grafiekberekening. Wacht tot de berekening is voltooid voordat u opnieuw zoekt. |
 | **Grafiekverkenner / Analyse** | Schakelt tussen de interactieve grafiek en overzichtsdiagrammen. **Analyse** toont aantallen en diagrammen wanneer grafiekgegevens bestaan; een lege grafiek laat ook **Analyse** leeg. |
 
-Als u een verschil tussen een factuur en de bijbehorende order wilt oplossen, gaat u verder met het [Scherm voor het vergelijken van inkooporders](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Voor bredere statistieken buiten de grafiek zie het [Analytics Dashboard](../administration-and-setup/analytics-dashboard.md).
+Als u een verschil tussen een factuur en de bijbehorende order wilt oplossen, gaat u verder met het [Scherm voor het vergelijken van inkooporders](../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md). Voor bredere statistieken buiten de grafiek zie het [Analytics Dashboard](../administration-and-setup/analytics-dashboard/README.md).

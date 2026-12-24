@@ -758,7 +758,7 @@
     * [Configuração do WatchDog](administration-and-setup/setup/watchdog/watchdog-v2-configuration.md)
     * [FAQ do Administrador do WatchDog e Solução de Problemas](administration-and-setup/setup/watchdog/watchdog-admin-faq.md)
 * [Página de Relatórios](administration-and-setup/report-page.md)
-* [Painel de Análises](administration-and-setup/analytics-dashboard.md)
+* [Painel de Análises](administration-and-setup/analytics-dashboard/README.md)
   * [Touchless Intelligence](administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)
     * [Métricas e cálculo](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-metrics.md)
     * [Usar o painel](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md)

@@ -2,14 +2,13 @@
 
 Small update for Order Conformation
 
-{% hint style="info" %}
-Link to the [File](https://github.com/Fellow-Consulting-AG/docbits/tree/main/BOD-Mapping%20\(OrderConfirmation\).properties)
-{% endhint %}
+{% file src="../../.gitbook/assets/bod-mapping-order-confirmation.properties" %}
+BOD mapping for order confirmations
+{% endfile %}
 
 ```
 # BOD Mapping Order Confirmation Docbits
 # Version: 1.0.1
-# last edited by: Daniel Jordan
 # edited: 7.06.2024
 # Update Subline 
 

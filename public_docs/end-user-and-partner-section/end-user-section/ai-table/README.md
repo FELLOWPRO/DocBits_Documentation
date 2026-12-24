@@ -17,7 +17,7 @@ Use o AI Table para revisar itens de linha extraídos, corrigir colunas e salvar
 
 * Um administrador ativou a **AI Table extraction** (Settings → Document Processing → Classification and Extraction, veja [Configurações para administradores](.#settings-for-admins)). Se estiver desativada, a área da tabela mostra _AI Table will display here. Enable in …_.
 * Verifique o texto legível ou a entrada Vision selecionada. Regras de tabela clássicas salvas ainda podem determinar o caminho efetivo da tabela; verifique [qual caminho de extração foi realmente usado](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* As colunas individuais têm a sua própria seleção Use AI de três estados. Verifique a origem efetiva e as regras do fornecedor, além desta seleção; ativar o Structured Output não substitui todas as tabelas baseadas em regras.
+* As colunas individuais têm a sua própria seleção Use AI de três estados. Verifique a origem efetiva e as regras guardadas para o layout, além desta seleção; ativar o Structured Output não substitui todas as tabelas baseadas em regras.
 
 Qual nível de IA lê a tabela (Fast, Full, Nexus) é definido por organização e pode ser substituído por layout, veja [Modelo de IA específico do fornecedor para extração de campos e tabelas](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
@@ -28,7 +28,7 @@ Qual nível de IA lê a tabela (Fast, Full, Nexus) é definido por organização
 * **Abas.** _AI Extracted table_ é o que a IA leu. _Extracted table_ é a tabela clássica, vinda de regras treinadas. A aba de IA abre por padrão quando o documento tem uma tabela de IA.
 * **Cabeçalho da coluna.** Cada coluna mostra o seu nome, um pequeno símbolo de **origem** (passe o mouse sobre ele: _AI · mapping_, _AI · synonym_ e assim por diante indicam como a IA correspondeu a coluna), um menu de **três pontos** e, para uma coluna mapeada, um **botão de nome** em que você pode clicar para mudar qual coluna é.
 * **Botões de linha.** O **x** no início de uma linha remove essa linha. Clique com o botão direito em uma linha para _Select as additional cost_ / _Remove as additional cost_.
-* **Barra de ferramentas do rodapé.** Os ícones na parte inferior da tela adicionam ou ocultam colunas e linhas, veja [Barra de ferramentas do rodapé](.#footer-toolbar).
+* **Barra de ferramentas do rodapé.** Os ícones na parte inferior da tela adicionam ou ocultam colunas e linhas, veja [Barra de ferramentas do rodapé](columns-and-corrections.md#barra-de-ferramentas-do-rodape).
 * **Cartão de instruções de IA** abaixo da tabela: prompt, colunas adicionais, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, veja [Dar instruções à IA](.#give-the-ai-instructions).
 
 {% hint style="info" %}

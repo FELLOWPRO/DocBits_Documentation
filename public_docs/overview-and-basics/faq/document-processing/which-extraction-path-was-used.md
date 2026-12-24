@@ -10,11 +10,21 @@ Abre el documento y mira las pestañas encima de la tabla de líneas de detalle:
 |---|---|
 | Filas en la pestaña **Tabla extraída** (*Extracted table*) | Ruta basada en reglas. El proveedor tiene una tabla entrenada; las filas proceden de las reglas de coordenadas guardadas y la IA no ha intervenido (salvo en las columnas marcadas como *Usar IA*). |
 | Filas en la pestaña **Tabla extraída por IA** (*AI Extracted table*), campo *Etiquetas* debajo | Ruta de IA. Ninguna regla guardada coincidió; la extracción de tablas por IA generó las filas, usando el nivel de IA de la organización o el nivel establecido para este proveedor en *More Settings* → *Modelo de IA basado en proveedor*. |
-| Tooltip *AI table not found* en la pestaña de IA | La ruta de IA se ejecutó y no devolvió nada para este documento. |
+| La pestaña **TABLA AI EXTRAÍDA** aparece atenuada, tooltip *IA de Tabla Desactivada: Se está utilizando una tabla entrenada personalizada.* | Este documento no tiene tabla de IA. O bien las reglas guardadas generaron la tabla, o bien la IA no devolvió ninguna. El tooltip es el mismo en ambos casos; comprueba las filas de la otra pestaña. |
 | Ninguna pestaña de tabla | Ambos ajustes de tabla están desactivados para la organización; nada extrajo la tabla. |
 | *No line items yet* | La ruta se ejecutó pero no encontró filas (sin texto legible, sin tabla en la página, o las reglas no coincidieron con este diseño). |
 
-Los campos de cabecera llevan su propia insignia de origen junto al valor: *Extracted using AI*, *Learned from validated AI extraction*, *Extracted using saved rules (FELLOW_KV2)*, *Extracted from electronic document*, *Calculated from vendor master data*. Estas insignias describen el campo de cabecera, no la tabla.
+Los campos de cabecera llevan su propio icono de origen junto al valor. El texto aparece al pasar el ratón por encima. Describe el campo de cabecera, no la tabla.
+
+| Texto del icono | De dónde procede el valor |
+|---|---|
+| *Reconocido por la IA* | La IA leyó el valor en el documento. |
+| *Encontrado por una regla entrenada* | DocBits aprendió el valor de un documento o una selección anterior. |
+| *Regla entrenada* | Una regla de extracción guardada leyó el valor en su posición entrenada. |
+| *Tomado de la factura electrónica* | El valor procede de los datos XML o EDI del documento, no se leyó en la página. |
+| *Calculado a partir de otros campos* | DocBits calculó el valor. |
+| *Rellenado a partir de los datos maestros* | El valor procede de los datos maestros. Un texto más concreto puede indicar la tabla de datos maestros o que el valor se tomó del pedido. |
+| *No registrado* | No se guardó ningún origen para este valor. |
 
 ## 2. Comprueba la configuración del proveedor
 
@@ -28,21 +38,24 @@ Con acceso a la API o al MCP puedes hacer las mismas preguntas de forma program�
 
 | Pregunta | Herramienta |
 |---|---|
+| ¿Qué extrajo DocBits en total? | `get_document(doc_id)`: estado y los `extracted_data` completos con campos de cabecera y tablas. |
 | ¿Esta tabla la generó la IA? | `get_extracted_tables(doc_id)`: cada tabla lleva `is_ai_table: true/false`. |
 | ¿Qué dan las reglas y qué da la IA? | `get_table_extraction_report(doc_id, mode="nonai")` y de nuevo con `mode="ai"`; el informe muestra la estructura configurada, las filas extraídas y la vista previa de la página para cada ruta. Compara ambos. |
+| ¿Qué ejecución generó la tabla y con qué ajustes? | `extraction_evidence` en la respuesta de `get_table_extraction_report(doc_id)`: `saved_document_runs` contiene los datos guardados con el documento, `report_runs` las ejecuciones hechas para este informe y `current_organization_policy` el ajuste actual. En documentos antiguos, `historic_evidence_available` puede ser `false`; en ese caso se desconoce la ejecución guardada. |
+| ¿Cómo se extraen en general las tablas de este proveedor? | `get_table_extraction_report(supplier_number="…", scope="supplier")`, sin `doc_id`: resumen de los documentos del proveedor, que se puede limitar con `start_date`, `end_date` y `limit`. |
 | ¿Qué columnas están configuradas y con qué indicadores? | `get_table_config(doc_type)` |
-| ¿Influye el nivel de IA? | `compare_table_extraction_models(doc_id)`, ejecuta dos niveles sobre el mismo documento (necesita un documento con número de proveedor). |
+| ¿Influye el nivel de IA? | `compare_table_extraction_models(supplier_number, doc_id)` ejecuta Full, Fast y Nexus sobre el mismo documento del proveedor. No se guarda nada; las llamadas de IA son facturables. |
 | Repetir la extracción en este documento | `extract_table_ai(doc_id)` (IA) o `restart_document(doc_id)` (todo el pipeline). |
 | ¿Qué registró el pipeline para este documento? | `get_document_logs(doc_id)` |
 
-Las herramientas del DocBits MCP se describen en la documentación de [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md) (en inglés).
+Las herramientas del DocBits MCP se describen en [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md).
 
 ## 4. Lee los registros
 
-**Settings → Settings de Registros** (registro de actividad) muestra los eventos de todos los servicios. Para una pregunta sobre tablas:
+**Ajustes → Sistema y administración → Registro de actividad** muestra los eventos de los servicios de DocBits. Para una pregunta sobre tablas:
 
 * Filtra por el nombre de archivo o el ID del documento en *Buscar registros*.
-* Usa el filtro *Servicio*: la extracción en sí se ejecuta en el servicio de extracción y en los workers de Celery, no en el servicio `api`. Si solo ves líneas de `api`, amplía el filtro.
+* Usa el filtro *Servicio*. Los pasos del documento se ejecutan en `api-celery`, la extracción de tablas en `extraction-service` y el reconocimiento de texto en los servicios cuyo nombre empieza por `ocr`. Si solo miras el servicio `api`, no los verás. El filtro solo muestra los servicios que registraron algo para tu organización en los últimos 30 días.
 * Una ejecución normal registra, en este orden: documento recibido → OCR / E-Text → clasificación → extracción de campos → extracción de tablas (búsqueda de reglas y, si ninguna coincide, IA) → validación → cambio de estado. El paso que falta o que informa de un error es el que hay que revisar.
 
 ## 5. Decide: configuración, datos o error
@@ -69,6 +82,6 @@ Las herramientas del DocBits MCP se describen en la documentación de [DocBits M
 * [Solución de problemas de extracción de tablas](table-extraction-troubleshoot.md): calidad de extracción, OCR, E-Text, mensajes de la tabla
 * [Entrenamiento de Campos de Línea / Tabla de Entrenamiento](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [Tabla AI](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
-* [Configuración de Registros](../../../administration-and-setup/settings/log-settings/README.md)
+* [Registro de actividad](../../../administration-and-setup/settings/log-settings/README.md)
 
 **¿Qué método extrajo el valor?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

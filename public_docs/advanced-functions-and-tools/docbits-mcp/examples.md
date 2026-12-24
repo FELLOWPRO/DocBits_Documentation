@@ -108,17 +108,11 @@ Utiliza `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_
 
 Utiliza `list_electronic_document_types` + `test_electronic_document` y, después, `verify_electronic_documents` para confirmar los campos extraídos.
 
-## Datos maestros y enriquecimiento de proveedores
-
-> *"Añade un nuevo proveedor (nombre, NIF-IVA, IBAN) a los datos maestros y vuelve a ejecutar la búsqueda de proveedor en el documento 84500."*
-
-Utiliza `upsert_vendor_master_data` + `trigger_supplier_lookup`.
-
 ## Cambios de configuración
 
 > *"Activa la extracción de códigos QR para nuestra organización y confirma que la preferencia está establecida."*
 
-Utiliza `set_preference` (que borra la caché automáticamente) + `get_preference` para confirmar.
+Utiliza `set_preference` (que borra la caché automáticamente) + `get_preference` para confirmar. Las claves para la extracción de documentos figuran en [Claves de preferencia](../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md#preference-keys).
 
 > *"Enumera nuestros tipos de documento y muestra los ajustes de campo de 'Invoice'."*
 

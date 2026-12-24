@@ -57,7 +57,7 @@ The extraction can look right and the document still refuses to be approved. The
 | **Line items add up to … but the net total is …** (warning) | The sum of all `TOTAL_AMOUNT` cells differs from the net amount in the header. | Look for a missing row, a duplicated row, or a header net amount that was read wrongly. A warning does not block approval. |
 | **Total does not add up: expected …, got …** (header) | Net + tax (+ shipping in US layouts) differs from the header total. | Header check, not a table problem: correct the header amounts. |
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | PO matching needs those four default columns and one of them is hidden or replaced by a custom column. | Admin: unhide the default column under Table Columns, or map the value to it in table training. |
-| **Table is already extracted by AI. Do you want to train manually?** | You opened table training for a supplier whose table comes from the AI. | Confirm to train; the saved rules then replace the AI table for this supplier. Cancel to keep the AI table. |
+| **Table is already extracted by AI. Do you want to train manually?** | You opened table training for a supplier whose table comes from the AI. | Confirm to train; the saved rules then replace the AI table for this layout. Cancel to keep the AI table. |
 | **AI Table will display here. Enable in …** | AI table extraction is switched off for the organization. | Admin: Settings → Document Processing → Classification and Extraction → *AI Table extraction*. |
 | **No line items yet** | Nothing was extracted: no rules for this supplier and the AI found no table, or the document has no readable text. | Follow Steps 1–4 above (OCR view, E-Text). Then train the table once, or add rows manually with *Add new table row*. |
 
@@ -67,7 +67,7 @@ Example seen in practice: the AI writes the line total into `CHARGES`. Every row
 
 1. If the supplier has saved rules, untick *Use AI* on that column (Settings → Document Types → Table Columns) so the rules fill it.
 2. If the supplier has no rules, train the table once so the column is bound to its position on the page, or hide the column if the supplier never prints that value.
-3. Add an [AI table tag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) such as *"charges column is empty on this supplier"*, tags are saved per supplier.
+3. Add an [AI table tag](../../../end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md) such as *"charges column is empty on this supplier"*, tags are saved per layout.
 
 ### Switching the table checks off
 

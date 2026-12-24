@@ -28,7 +28,16 @@ Como escolher a coluna certa, dar instruções à IA, testar uma alteração e m
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
-Uma coluna preenche três campos, um preço unitário errado e linhas adicionais de frete e sobretaxa. O que vê, o que escrever, como verificar. Cerca de 1,7 minutos.
+{% hint style="warning" %}
+**Não siga o conselho deste vídeo sobre o problema 2 (desconto).** Em vez disso, faça o seguinte:
+
+* **A fatura mostra um preço de tabela e um desconto:** coloque o preço de tabela em **Preço unitário**. Coloque o desconto em **Porcentagem de desconto**, ou em **Valor do desconto** se for um valor para a linha inteira.
+* **A fatura mostra apenas o preço líquido, ou quer usar o preço líquido:** coloque o preço líquido em **Preço unitário** e deixe vazias as colunas de desconto.
+
+Nunca use o preço líquido e o desconto em conjunto, senão o DocBits deduz o desconto duas vezes. Exemplo: 10 unidades, preço de tabela 100, desconto de 10%, valor da linha 900. Com o preço líquido 90 e 10%, o DocBits espera 810 e indica um erro.
+{% endhint %}
+
+Uma coluna preenche três campos, um desconto que não é lido e linhas adicionais de frete e sobretaxa. O que vê, o que escrever, como verificar. Cerca de 1,7 minutos.
 
 ### 4. Desconto, imposto e linhas com quantidade zero
 

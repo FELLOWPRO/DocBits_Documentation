@@ -48,7 +48,7 @@ DocBits 工作流引擎为所有工作流卡片实现了稳健的版本控制：
 
 **版本：** v1、v2（当前：v2）
 
-📖 **指南：** [调用外部 API 指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/then/action/call-api-guide.md)
+📖 **指南：** [调用外部 API 指南](cards-overview/call-api-guide.md)
 
 | 版本 | 翻译 | 状态 | 主要变更 |
 | ------- | ----------- | --------- | -------------------------------------------------- |
@@ -111,7 +111,7 @@ trnsl_%call_api trnsl_be_% Call Api: [endpoint] with method: [method], params: [
 
 **版本：** v2、v3（已弃用）、v4（当前）
 
-📖 **指南：**[任务分配指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/then/task/task-assignment-guide.md)
+📖 **指南：**[任务分配指南](cards-overview/task-assignment-guide.md)
 
 | 版本 | 变更 | 状态 | 类型参数 |
 | ------- | ------------------------------- | ------------ | ----------------------- |
@@ -175,7 +175,7 @@ After (v4):  "Create a new [param] with the title: [param] ... "
 
 **版本：**v2、v3、v4、v5（当前）
 
-📖 **指南：**[采购订单匹配完整指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/and/compare-with-purchase-order/po-matching-complete-guide.md#2-unit-price-comparison-document-vs-po)
+📖 **指南：**[采购订单匹配完整指南](cards-overview/po-matching-complete-guide.md#id-2.-dan-jia-bi-jiao-dan-ju-yu-po)
 
 | 版本 | 变更 | 状态 | 容差 | 比较 |
 | ------- | ------------------------ | --------- | --------------------- | ---------- |
@@ -370,7 +370,7 @@ After:  "[document] unit price is [operator] to purchase order, with tolerance o
 
 **版本：**v1（已弃用）、v2（已弃用）、v3（已弃用）、v4（当前）
 
-📖 **指南：**[任务分配指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/then/task/task-assignment-guide.md#card-tasks_create--create-task-and-assign-to-user)
+📖 **指南：**[任务分配指南](cards-overview/task-assignment-guide.md#ka-taskscreate-chuang-jian-ren-wu-bing-fen-pei-ji-yong-hu)
 
 | 版本 | 翻译 | 决策树 | 工作项类型 | 状态 |
 | ------- | ----------- | ------------- | ---------------- | ------------ |
@@ -683,10 +683,10 @@ v4: + "Compare as [param1] [param2]"
 
 ## 相关文档
 
-* 📖 [卡片版本参考](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/changelog/card-versioning.md) - 版本信息详情
-* 📚 [工作流指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/README.md) - 卡片使用分步指南
-* 🔄 [卡片版本数据库](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/docs/card_version.md) - 完整版本历史
-* 📋 [工作流日志](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow-logs/README.md) - 执行与调试
+* 📖 [卡片版本参考](cards-overview/card-versions-guide.md) - 版本信息详情
+* 📚 [工作流指南](README.md) - 卡片使用分步指南
+* 🔄 卡片版本数据库 - 完整版本历史
+* 📋 [工作流日志](workflow-logs.md) - 执行与调试
 
 ***
 

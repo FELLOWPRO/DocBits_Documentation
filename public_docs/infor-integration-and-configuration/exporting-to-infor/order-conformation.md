@@ -2,14 +2,13 @@
 
 订单确认小更新
 
-{% hint style="info" %}
-链接到[文件](https://github.com/Fellow-Consulting-AG/docbits/tree/main/BOD-Mapping%20\(OrderConfirmation\).properties)
-{% endhint %}
+{% file src="../../.gitbook/assets/bod-mapping-order-confirmation.properties" %}
+订单确认的 BOD 映射
+{% endfile %}
 
 ```
 # BOD Mapping Order Confirmation Docbits
 # Version: 1.0.1
-# last edited by: Daniel Jordan
 # edited: 7.06.2024
 # Update Subline 
 

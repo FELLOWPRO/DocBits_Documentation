@@ -42,8 +42,6 @@ Remapeamentos de cabeçalho, **Excluir coluna**, **Formatação de Quantidade**,
 
 Se o documento já tiver linhas associadas a um pedido de compra, Aplicar e Salvar avisam que **você pode ter perdido conexões de PO**. Escolha **Feito** para continuar e faça a correspondência novamente depois.
 
-<figure><img src="../../../.gitbook/assets/ai-table-test-change-pt.png" alt="Caixa de diálogo Alteração de teste comparando a tabela atual com o novo resultado"><figcaption><p>A caixa de diálogo <strong>Alteração de teste</strong> compara o novo resultado com a tabela que você vê agora.</p></figcaption></figure>
-
 A caixa de diálogo **Alteração de teste** conta o que mudaria: células alteradas, colunas adicionadas, colunas ausentes e colunas reatribuídas. Cada célula é marcada como **Adicionado**, **Mudado**, **Ausente**, **Reatribuído** ou **Inalterado**. Na parte inferior, a caixa de diálogo lista as evidências da execução: *Dicas eficazes*, *Treinamento selecionado*, *Política de colunas* e *Substituições de solicitações usadas*. Escolha **Aplique o resultado a este documento.** para assumi-lo (e depois salve o documento) ou **Descartar** para descartá-lo. Se você alterar o prompt depois de testar, o resultado é marcado como desatualizado e você precisa testar novamente.
 
 Depois de **Salvar como treinamento**, o DocBits informa que o treinamento será usado no próximo reprocessamento; a execução atual ainda não o utilizou. Verifique, no próximo documento com este layout, se o chip indica **Treinamento aplicado**.

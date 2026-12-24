@@ -284,12 +284,9 @@
 * 【完整工作流程指南索引](../..)
 * [个人卡牌攻略](../then/action)
 * [条件卡参考](../condition-cards-complete-guide.md)
-* [工作流程链接图](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_MAP.md)
 
 **其他资源：**
 
-* [快速参考指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
-* [2025 年 10 月发行说明](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/workflow/changelog/2025-10-october.md)
 * [卡版本控制参考](../po-comparison-versions-guide.md)
 
 **联系人：**
@@ -380,7 +377,6 @@
 **需要更多帮助吗？**
 
 * 查看[工作流程文档概述](../..)
-* 查看【快速参考指南](https://github.com/Fellow-Consulting-AG/docbits/tree/main/WORKFLOW_LINKING_QUICK_REFERENCE.md)
 * 联系支持团队
 
 ***

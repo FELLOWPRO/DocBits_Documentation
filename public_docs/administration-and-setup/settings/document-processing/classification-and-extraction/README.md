@@ -155,7 +155,7 @@ Questa impostazione è spiegata in dettaglio [qui](ai-model.md).
 L'elaborazione della tabella dipende dalle regole e dalle impostazioni salvate nel contesto del fornitore o del template pertinente:
 
 * **Regole salvate** (addestramento della tabella): posizione della tabella e mappatura delle sue colonne sul layout di quel fornitore.
-* **Tag della tabella AI e regole di formattazione**: i suggerimenti che l'utente ha salvato per la tabella AI di quel fornitore.
+* **Tag della tabella AI e regole di formattazione**: i suggerimenti che l'utente ha salvato per la tabella AI di quel layout.
 * **Modello AI specifico del template:** la selezione effettuata nella schermata di convalida viene salvata per organizzazione e template di estrazione corrente. Non cambia automaticamente ogni template dello stesso fornitore. Senza una sostituzione si usa l'impostazione dell'organizzazione applicabile.
 
 Quindi il fornitore A con regole salvate mostra una tabella deterministica nella scheda *Extracted table* della schermata di convalida, mentre il fornitore B senza regole riceve la *AI Extracted table*. Per far comportare il fornitore B come A, addestra una volta la tabella di B. Per reimpostare un fornitore, elimina le sue regole nella schermata di convalida oppure reimposta i suoi dati di addestramento nella tabella di AI Model. Questo presuppone che DocBits assegni A e B a layout diversi: se entrambi condividono un layout, condividono anche le regole salvate e la loro eliminazione riguarda entrambi.

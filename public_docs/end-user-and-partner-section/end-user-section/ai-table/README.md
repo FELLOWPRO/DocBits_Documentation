@@ -23,8 +23,6 @@ Which AI tier reads the table (Fast, Full, Nexus) is set per organization and ca
 
 ## The AI table at a glance
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="AI Extracted table with its column headers and four rows"><figcaption><p>The two tabs, the AI Extracted table and its column headers.</p></figcaption></figure>
-
 * **Tabs.** _AI Extracted table_ is what the AI read. _Extracted table_ is the classic table from trained rules. The AI tab opens by default when the document has an AI table.
 * **Column header.** Each column shows its name, a small **origin** symbol (hover it: _AI · mapping_, _AI · synonym_ and so on tell you how the AI matched the column), a **three-dots** menu and, for a mapped column, a **name button** you can click to change which column it is.
 * **Row buttons.** The **x** at the start of a row removes that row. Right-click a row for _Select as additional cost_ / _Remove as additional cost_.

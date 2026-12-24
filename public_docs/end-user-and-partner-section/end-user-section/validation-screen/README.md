@@ -90,8 +90,6 @@ A read-only field does not offer the lookup control. Read-only can come from a l
 
 The table on the validation screen shows the line items that DocBits read from the document. Compare rows, descriptions, quantities, prices and amounts with the original.
 
-<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="Table area with the AI Extracted table tab, the Extracted table tab, a purchase-order tab and four line items"><figcaption><p>The table area: the tabs above, the column headers and one row per line item.</p></figcaption></figure>
-
 ### Tabs above the table
 
 * **AI Extracted table:** the table that the AI read. It opens first when the document has an AI table. If the tab is greyed out with the tooltip *Table AI Deactivated: A custom-trained table is in use.*, this document has no AI table: either saved rules produced the table, or the AI returned none.

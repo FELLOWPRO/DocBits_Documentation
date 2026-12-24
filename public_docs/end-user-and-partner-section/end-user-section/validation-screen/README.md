@@ -45,7 +45,7 @@ For an invoice number that was not read correctly:
 <figure><img src="../../../.gitbook/assets/validation-source-selection-en-2026.png" alt="The invoice number selected on the original, with its assignment to the Invoice number field. Confirm the assignment before saving the rule."><figcaption><p>The invoice number selected on the original, with its assignment to the Invoice number field. Confirm the assignment before saving the rule.</p></figcaption></figure>
 
 {% hint style="info" %}
-Typing a replacement value corrects this document; it does not create the source-area assignment needed for this extraction training. Select the value on the original, confirm the assignment and save the rule so DocBits can reuse it for matching documents from that supplier. Image-based training is unavailable for documents read directly as electronic-invoice data.
+Typing a replacement value corrects this document; it does not create the source-area assignment needed for this extraction training. Select the value on the original, confirm the assignment and save the rule so DocBits can reuse it for documents that it assigns to the same layout. These usually come from the same supplier. Image-based training is unavailable for documents read directly as electronic-invoice data.
 {% endhint %}
 
 ### The buttons in the field-value popup
@@ -86,13 +86,61 @@ Fields with a configured lookup can search supplier, purchase-order or other mas
 
 A read-only field does not offer the lookup control. Read-only can come from a locked document, your field permissions, or the field configuration itself. Such a field keeps the value that a rule or the layout writes to it, so check that value instead of looking it up again.
 
-## Review line items
+## Review line items in the extracted table <a id="review-line-items"></a>
 
-If the layout includes tables, compare the extracted rows, descriptions, quantities, prices and amounts with the document. **Extracted table** and **AI Extracted table** are different extraction views; which are available depends on the enabled extraction methods and the layout. An empty or missing tab does not by itself identify the cause of an extraction problem.
+The table on the validation screen shows the line items that DocBits read from the document. Compare rows, descriptions, quantities, prices and amounts with the original.
 
-Correct individual cells and missing or duplicated rows using the available table controls. These edits correct the current document. Reusable table training, AI tags and header-field training are separate operations. See [AI Table Tags](../ai-table/ai-table-tags.md) and [Table Training](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md).
+<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="Table area with the AI Extracted table tab, the Extracted table tab, a purchase-order tab and four line items"><figcaption><p>The table area: the tabs above, the column headers and one row per line item.</p></figcaption></figure>
 
-Read table warnings for required columns, line calculations and totals. Before applying a new AI extraction or re-extracting a table, read the confirmation: existing purchase-order matches may need to be removed and recreated.
+### Tabs above the table
+
+* **AI Extracted table:** the table that the AI read. It opens first when the document has an AI table. If the tab is greyed out with the tooltip *Table AI Deactivated: A custom-trained table is in use.*, this document has no AI table: either saved rules produced the table, or the AI returned none.
+* **Extracted table:** the classic table from trained table rules.
+* **Purchase-order number:** the lines of a purchase order, if the layout includes the purchase-order table.
+
+Which tabs appear depends on the enabled extraction methods and the layout. An empty or missing tab does not by itself explain an extraction problem; see [Which Extraction Path Was Used?](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
+
+### Correct the table with the toolbar
+
+Click a cell to change its value. In the AI table, the **x** at the start of a row removes the row. The table icons are in the bar at the bottom of the screen; hover over an icon to read its name.
+
+| Icon (tooltip) | Use | Available |
+| --- | --- | --- |
+| **Go to table extraction view** | Open table training for this document. | Always |
+| **Add empty mapped columns** | Add configured columns that the AI did not fill, so you can type the values. | AI table |
+| **Show non mapped columns** / **Hide non mapped columns** | Show or hide columns that are not mapped to a configured column. | Any table |
+| **Block table extraction for this supplier** | Switch table extraction off for the layout of this document. This also clears its table. | Always |
+| **Delete table** | Clear the table in the editor. | AI table |
+| **Add new table column** | Add a custom column. | AI table, admins only |
+| **Add new table row** | Add an empty row. | AI table |
+| **Ignore table validation** | Ignore the table checks for this document. | Always |
+| **Restore Table Column** | Bring deleted columns back. | AI table |
+
+If table extraction is switched off for the layout, the bar shows *Table extraction is disabled* and the icon **Unblock supplier** instead of these icons.
+
+These edits correct the current document; save it to keep them. Reusable table training, AI tags and header-field training are separate operations. See [Columns and corrections](../ai-table/columns-and-corrections.md), [AI Table Tags](../ai-table/ai-table-tags.md) and [Table Training](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md). To have the AI read the table again, see [Re-extract the AI table](../ai-table/README.md#re-extract-the-ai-table).
+
+### Symbols in the table
+
+* **Red exclamation mark in a cell or at the start of a row:** a value or the row fails a check. Hover over it to read the message.
+* **Green check mark or warning triangle in a cell:** the lookup did or did not find a matching master-data record.
+* **Small symbol next to a column name in the AI table:** shows how the AI matched the column. You only see it if you have access to analytics.
+* **Training applied** or **No training applied** below the AI table: tells you whether the last run used a saved training.
+
+### What blocks approval
+
+The table holds the document back in these cases:
+
+* A required column is empty in a row, or a cell that needs confirmation has not been confirmed.
+* A date, number or amount cannot be read as such.
+* The line total does not match quantity, unit price, charges and discount.
+* A filled column is not mapped while non-mapped columns are shown. Map the column or hide the non-mapped columns.
+
+If the sum of the line totals differs from the net amount in the header, a warning can hold the document back until you select **Acknowledge**.
+
+**Ignore table validation** lets this one document pass without the table checks. An admin can do the same for a whole document type with **Skip table validation** in the settings of the document type. Messages can still appear in the rows, and the header checks still apply. See [Table Extraction Troubleshoot](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md) for the messages and how to fix them.
+
+Before you apply a new AI extraction, read the confirmation: existing purchase-order matches may be removed and have to be created again.
 
 ## Document viewer and collaboration tools
 
@@ -114,9 +162,9 @@ Hover over a toolbar icon to read its label. Some tools are available only for c
 
 ## More options and administrator settings
 
-For invoices, **More options → Document Flow** opens the processing flow. Depending on access and configuration, the menu can also contain document splitting, a layout-template shortcut and supplier extraction preferences.
+For invoices, **More options → Document Flow** opens the processing flow. Depending on access and configuration, the menu can also contain document splitting, a layout-template shortcut and extraction settings for the layout of this document.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** and **AI Model** are supplier extraction settings, not ordinary field corrections. Only authorized administrators can change them. Follow the restart confirmation when a change requires reprocessing. A layout template configures the validation form; it does not edit the invoice's printed layout. See [Supplier-Specific AI Model](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**Use E-Text if available**, **Use Structured Extraction (AI)** and **AI Model** are extraction settings for the layout that DocBits recognized for this document, not ordinary field corrections. Only authorized administrators can change them. Follow the restart confirmation when a change requires reprocessing. A layout template configures the validation form; it does not edit the invoice's printed layout. See [Supplier-Specific AI Model](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## If you cannot edit or continue
 

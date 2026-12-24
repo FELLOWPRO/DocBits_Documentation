@@ -19,7 +19,7 @@ Use AI Table to review extracted line items, correct columns and save suitable i
 * Check readable text or the selected Vision input. Saved classic table rules can still determine the effective table path; check [which extraction path was actually used](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
 * Individual columns have their own three-state Use AI selection. Check the effective source and supplier rules as well as this selection; enabling Structured Output does not replace every rule-based table.
 
-Which AI tier reads the table (Fast, Full, Nexus) is set per organization and can be overridden per supplier, see [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
+Which AI tier reads the table (Fast, Full, Nexus) is set per organization and can be overridden per layout, see [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## The AI table at a glance
 
@@ -34,6 +34,25 @@ Which AI tier reads the table (Fast, Full, Nexus) is set per organization and ca
 {% hint style="info" %}
 The column controls only work when you can edit the document. If they are greyed out, the document is read-only or locked in another session. When the red banner says the document is locked by your own user in another session, **Unlock** takes the lock over.
 {% endhint %}
+
+## Re-extract the AI table
+
+There is no single button for a new AI run. What happens depends on what you change:
+
+| You want to | Use | What happens |
+| --- | --- | --- |
+| Have the AI read the table differently | **Prompt for the AI** or **Extra columns for the AI**, then **Apply** | The AI reads the table of this document again. |
+| Change the column mapping, hidden columns or **Extract From** | The column controls | DocBits rebuilds the table from the stored AI result. No new AI run. |
+| See the result first | **Test change** (appears after a change) | Shows a comparison. Nothing is written. |
+| Extract without the saved rules | **Delete** in the AI instructions card | Deletes the saved table rules of this layout, also for the next documents, and extracts the table again. |
+| Use another AI model, structured extraction or E-Text | **More options** (admins only) | Saves the setting for this layout and restarts the document. |
+| Process the whole document again | [Restart the document](../dashboard/row-actions.md) | Reads all fields and the table again with the current settings and the saved training. |
+
+{% hint style="info" %}
+**Apply** does not start a new AI run if the prompt and the extra columns are unchanged. After **Delete** or a restart, too, DocBits can reuse a stored AI answer for this document if its content, instructions and settings are the same. The table can then look the same as before.
+{% endhint %}
+
+Steps: [Re-extract the AI table step by step](ai-instructions.md#re-extract-the-ai-table-step-by-step).
 
 
 ## Settings for admins

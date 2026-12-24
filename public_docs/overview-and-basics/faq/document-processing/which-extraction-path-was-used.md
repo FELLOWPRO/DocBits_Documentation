@@ -12,7 +12,7 @@ Apri il documento e osserva le schede sopra la tabella delle voci di riga:
 | Righe nella scheda **AI Tabella estratta**, campo *Tag* sotto | Percorso AI. Nessuna regola salvata ha trovato corrispondenza; l'estrazione AI della tabella ha prodotto le righe, usando il livello AI dell'organizzazione oppure il livello impostato per questo fornitore in *Altre impostazioni* → *Modello AI basato sul fornitore*. |
 | La scheda **AI Tabella estratta** è in grigio, tooltip *Tabella AI disattivata: È in uso una tabella addestrata su misura.* | Questo documento non ha una tabella AI. O le regole salvate hanno prodotto la tabella, o l'AI non ne ha restituita nessuna. Il tooltip è lo stesso in entrambi i casi; controlla le righe nell'altra scheda. |
 | Nessuna scheda della tabella | Entrambe le impostazioni delle tabelle sono disattivate per l'organizzazione: nulla ha estratto la tabella. |
-| *No line items yet* | Il percorso è stato eseguito ma non ha trovato righe (nessun testo leggibile, nessuna tabella sulla pagina, oppure le regole non corrispondono a questo layout). |
+| *Nessuna voce di linea trovata* | Il percorso è stato eseguito ma non ha trovato righe (nessun testo leggibile, nessuna tabella sulla pagina, oppure le regole non corrispondono a questo layout). |
 
 I campi di intestazione hanno una propria icona di origine accanto al valore. Il testo appare passando il mouse sull'icona. Descrive il campo di intestazione, non la tabella.
 

@@ -184,11 +184,11 @@ Per la struttura di mappatura, la configurazione e la verifica, vedi [Esportazio
 
 ## Video tutorial: configurare e testare un'esportazione ERP
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/it.mp4" %}
 Configura e testa un'esportazione ERP
 {% endembed %}
 
-[Guarda con sottotitoli e navigazione per capitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
+[Guarda con sottotitoli e navigazione per capitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/it.html)
 
 Il video utilizza una configurazione di test dedicata con fatture sintetiche e un destinatario di prova che non effettua registrazioni in un ERP di produzione. Alcune etichette native del prodotto possono rimanere in un'altra lingua; gli ID tecnici dei campi sono conservati.
 

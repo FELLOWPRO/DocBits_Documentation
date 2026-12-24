@@ -6,15 +6,7 @@
 
 Video brevi per l'uso quotidiano. Guardali in ordine o passa a quello che ti serve.
 
-### 1. Leggere la tabella AI
-
-[▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/a7283e312877/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part1/a7283e312877/it.vtt) · *Lingua del video · inglese*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/en.mp4" %}
-
-Cosa vedi nella schermata di validazione e cosa fa ogni icona, colonna e pulsante. Circa 1,5 minuti.
-
-### 2. Correggere una colonna e insegnare a DocBits
+### Correggere una colonna e insegnare a DocBits <a href="#id-2.-correggere-una-colonna-e-insegnare-a-docbits" id="id-2.-correggere-una-colonna-e-insegnare-a-docbits"></a>
 
 *Lingua del video · inglese*
 
@@ -22,7 +14,7 @@ Cosa vedi nella schermata di validazione e cosa fa ogni icona, colonna e pulsant
 
 Come scegliere la colonna giusta, dare istruzioni all'AI, provare una modifica e conservarla per le fatture successive. Circa 1,7 minuti.
 
-### 3. Tre problemi tipici
+### Tre problemi tipici <a href="#id-3.-tre-problemi-tipici" id="id-3.-tre-problemi-tipici"></a>
 
 *Lingua del video · inglese*
 
@@ -39,7 +31,7 @@ Non usare mai insieme il prezzo netto e lo sconto, altrimenti DocBits detrae lo 
 
 Una colonna che riempie tre campi, uno sconto che non viene letto e righe aggiuntive per trasporto e supplemento. Cosa vedi, cosa scrivere, come verificare. Circa 1,7 minuti.
 
-### 4. Sconto, imposte e righe con quantità zero
+### Sconto, imposte e righe con quantità zero <a href="#id-4.-sconto-imposte-e-righe-con-quantita-zero" id="id-4.-sconto-imposte-e-righe-con-quantita-zero"></a>
 
 *Lingua del video · inglese*
 
@@ -47,7 +39,7 @@ Una colonna che riempie tre campi, uno sconto che non viene letto e righe aggiun
 
 Sconto e imposte mancanti su fatture canadesi e britanniche, e righe non spedite. Circa 1,4 minuti.
 
-### 5. Cosa l'AI legge già correttamente
+### Cosa l'AI legge già correttamente <a href="#id-5.-cosa-lai-legge-gia-correttamente" id="id-5.-cosa-lai-legge-gia-correttamente"></a>
 
 [▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.vtt) · *Lingua del video · inglese*
 
@@ -55,7 +47,7 @@ Sconto e imposte mancanti su fatture canadesi e britanniche, e righe non spedite
 
 Cinque layout di fattura insoliti che DocBits legge correttamente senza alcun aiuto, e cosa fare per primo.
 
-### 6. L'Assistente e chi può cambiare cosa
+### L'Assistente e chi può cambiare cosa <a href="#id-6.-lassistente-e-chi-puo-cambiare-cosa" id="id-6.-lassistente-e-chi-puo-cambiare-cosa"></a>
 
 [▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.vtt) · *Lingua del video · inglese*
 

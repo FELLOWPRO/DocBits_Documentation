@@ -59,7 +59,7 @@ The extraction can look right and the document still refuses to be approved. The
 | **Line Item Table is missing Mandatory column for PO like (Item Number, Unit Price, Quantity and Total amount)** | PO matching needs those four default columns and one of them is hidden or replaced by a custom column. | Admin: unhide the default column under Table Columns, or map the value to it in table training. |
 | **Table is already extracted by AI. Do you want to train manually?** | You opened table training for a supplier whose table comes from the AI. | Confirm to train; the saved rules then replace the AI table for this layout. Cancel to keep the AI table. |
 | **AI Table will display here. Enable in …** | AI table extraction is switched off for the organization. | Admin: Settings → Document Processing → Classification and Extraction → *AI Table extraction*. |
-| **No line items yet** | Nothing was extracted: no rules for this supplier and the AI found no table, or the document has no readable text. | Follow Steps 1–4 above (OCR view, E-Text). Then train the table once, or add rows manually with *Add new table row*. |
+| **No Line items found** | Nothing was extracted: no rules for this layout and the AI found no table, or the document has no readable text. | Follow Steps 1–4 above (OCR view, E-Text). Then train the table once, or add rows manually with *Add new table row*. |
 
 ### The AI keeps filling a column with the wrong value
 

@@ -157,7 +157,7 @@ Apri **Dashboard dei flussi → Elenco dei flussi**, quindi clicca su **Aggiungi
 
 ## Il modello When / And / Then
 
-<figure><img src="../../../.gitbook/assets/workflow_designer_cards.png" alt="Canvas Standard Workflow con schede When, And e Then"><figcaption><p>Il canvas Standard Workflow. Questo esempio si attiva sulle fatture in una sotto-organizzazione e le assegna a un utente.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_routing.png" alt="Canvas Standard Workflow con schede When, And e Then"><figcaption><p>Il canvas Standard Workflow. Questo esempio si attiva sulle fatture in una sotto-organizzazione e le assegna a un utente.</p></figcaption></figure>
 
 - **Quando** — il trigger che avvia il workflow (es. *Il tipo di documento è Fattura*).
 - **E** — condizioni aggiuntive che devono essere anch'esse vere (es. *Il documento fa parte di una sotto-organizzazione*). Lascia vuoto per eseguire a ogni corrispondenza della scheda When.

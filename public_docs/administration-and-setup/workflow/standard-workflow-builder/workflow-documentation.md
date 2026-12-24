@@ -8,7 +8,7 @@
 
 您可以使用这些 Workflow（Test 1,2,3）将各类文档自动分配给公司中对应的员工。
 
-![Document list with three documents in Ready for validation status: an invoice, an order confirmation and a delivery note](<../../../.gitbook/assets/1 (3).png>)
+![文档列表：订单确认、交货单和发票均处于“Ready for validation”状态，分别分配给不同的测试用户](../../../.gitbook/assets/workflow_example_documents_ready_for_validation.png)
 
 如果某张发票或其他文档的总额超过需要事先审核与批准的特定金额，这些文档可以立即分配给正确的人员。
 
@@ -22,7 +22,7 @@ And: **Document type is:** Invoice
 
 Then: **Assign document to:** Invoice reviewer
 
-![Document row for Banana\_invoice\_de (1).pdf, type Invoice, status Ready for validation, assigned to Stefan Reppermund](<../../../.gitbook/assets/3 (2).png>)
+![示例发票的文档行，状态为“Ready for validation”，已分配给测试用户](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2: Logic Card**
 
@@ -32,7 +32,7 @@ And: **Document type is:** Delivery Note
 
 Then: **Assign document to:** Delivery-note reviewer
 
-![Document row for Lieferschein\_Dum (1) (1).pdf, type Delivery Note, status Ready for validation, assigned to James Edwards](<../../../.gitbook/assets/4 (2).png>)
+![示例交货单的文档行，状态为“Ready for validation”，已分配给测试用户](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3: Logic Card**
 
@@ -42,7 +42,7 @@ Then: **Assign document to:** Delivery-note reviewer
 
 **Then:** **Assign document to:** Order reviewer
 
-![Document row for Order\_Confirmation\_444.pdf, type Order Confirmation, status Ready for validation, assigned to Anian Sollinger](<../../../.gitbook/assets/5 (2).png>)
+![示例订单确认的文档行，状态为“Ready for validation”，已分配给测试用户](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 如果文档不是分配给单个人员，也可以从一开始就将其分配给特定的员工。
 
@@ -60,7 +60,7 @@ Then: **Assign document to:** Delivery-note reviewer
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-zh.png" alt="示例草稿中的“然后”卡片把状态设置为待批准。触发条件和筛选条件尚未配置。"><figcaption><p>示例草稿中的“然后”卡片把状态设置为待批准。触发条件和筛选条件尚未配置。</p></figcaption></figure>
 
-![Document row for a delivery note with status Pending approval, assigned to a user](<../../../.gitbook/assets/8 (2).png>)
+![示例交货单的文档行，状态为“Pending Approval”，已分配给测试用户](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5: Logic Card**
 
@@ -72,7 +72,7 @@ Then: **Change Status to:** Pending Second Approval
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Workflow Test 5 Invoice Approval Status"><figcaption></figcaption></figure>
 
-![Document list row for Banana\_invoice\_de (1).pdf, type Invoice, status Pending second approval, assigned to Stefan Reppermund](<../../../.gitbook/assets/10 (2).png>)
+![示例发票的文档行，状态为“Pending second approval”，已分配给测试用户](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 如果某张发票或其他文档的总额超过需要事先审核与批准的特定金额，这些文档可以立即分配给正确的人员。
 
@@ -88,7 +88,7 @@ Then: **Assign document to:** Approval owner
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Workflow Test 6 Total Amount Assign"><figcaption></figcaption></figure>
 
-![Document list with Banana\_invoice\_de (1).pdf in Ready for validation, assigned to Asad Usman Khan, above a second invoice in Pending approval](<../../../.gitbook/assets/13 (1).png>)
+![文档列表：一张示例发票处于“Ready for validation”状态并已分配给测试用户，其下方的第二张发票处于“Pending Approval”状态](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 也可以将状态写入 Workflow，这样被分配的人员就能立即看到该文档处于什么状态，以及接下来应如何处理。
 
@@ -104,7 +104,7 @@ Then: **Assign document to:** Approval owner
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-zh.png" alt="更改状态卡片的目标状态为待批准。请另外检查是否触发工作流。"><figcaption><p>更改状态卡片的目标状态为待批准。请另外检查是否触发工作流。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt="Document row for Banana_invoice_de (1).pdf with status Pending approval, assigned to Asad Usman Khan"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="示例发票的文档行，状态为“Pending Approval”，已分配给测试用户"><figcaption></figcaption></figure>
 
 例如，如果文档缺少某些信息或重要信息，而这些信息对后续处理很重要且必须包含，您可以设置 Workflow，使这些文档立即转发给采购员和一名替补人员（替代者）。
 

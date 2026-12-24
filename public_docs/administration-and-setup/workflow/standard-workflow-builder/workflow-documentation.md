@@ -22,7 +22,7 @@ And : **Document type is:** Invoice
 
 Then : **Assign document to:** Réviseur des factures
 
-![](<../../../.gitbook/assets/3 (1).png>)
+![Ligne de document d’une facture d’exemple au statut « Ready for validation », attribuée à un utilisateur de test](../../../.gitbook/assets/workflow_example_invoice_assigned.png)
 
 **Test 2 : Logic Card**
 
@@ -32,7 +32,7 @@ Et : **Le type de document est :** Bon de livraison
 
 Then : **Assign document to:** Réviseur des livraisons
 
-![](<../../../.gitbook/assets/4 (1).png>)
+![Ligne de document d’un bon de livraison d’exemple au statut « Ready for validation », attribuée à un utilisateur de test](../../../.gitbook/assets/workflow_example_delivery_note_assigned.png)
 
 **Test 3 : Logic Card**
 
@@ -42,7 +42,7 @@ Then : **Assign document to:** Réviseur des livraisons
 
 **Then :** **Assign document to:** Réviseur des commandes
 
-![](<../../../.gitbook/assets/5 (1).png>)
+![Ligne de document d’une confirmation de commande d’exemple au statut « Ready for validation », attribuée à un utilisateur de test](../../../.gitbook/assets/workflow_example_order_confirmation_assigned.png)
 
 Il est également possible, si le document n'est pas assigné à une seule personne, de l'assigner dès le départ à un employé spécifique.
 
@@ -60,7 +60,7 @@ Pour avoir une vue d'ensemble plus facile de ce qui doit arriver à un document,
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test4_delivery_note_status-fr.png" alt="Brouillon non enregistré d’un workflow de changement de statut."><figcaption><p>Brouillon non enregistré d’un workflow de changement de statut.</p></figcaption></figure>
 
-![](<../../../.gitbook/assets/8 (1).png>)
+![Ligne de document d’un bon de livraison d’exemple au statut « Pending Approval », attribuée à un utilisateur de test](../../../.gitbook/assets/workflow_example_delivery_note_pending_approval.png)
 
 **Test 5 : Logic Card**
 
@@ -72,7 +72,7 @@ Ensuite : **Changer le statut en :** En attente de la deuxième approbation
 
 <figure><img src="../../../.gitbook/assets/workflow_test5_invoice_approval_status.png" alt="Statut d'approbation de la facture du test 5 du flux de travail"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/10 (1).png>)
+![Ligne de document d’une facture d’exemple au statut « Pending second approval », attribuée à un utilisateur de test](../../../.gitbook/assets/workflow_example_invoice_pending_second_approval.png)
 
 Si une facture ou un autre document dépasse un certain montant total qui nécessite un examen et une approbation préalables, ces documents peuvent être immédiatement assignés à la bonne personne.
 
@@ -88,7 +88,7 @@ Then : **Assign document to:** Responsable des approbations
 
 <figure><img src="../../../.gitbook/assets/workflow_test6_total_amount_assign.png" alt="Assignation par montant total du test 6 du flux de travail"><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/13 (1).png>)
+![Liste de documents : une facture d’exemple au statut « Ready for validation », attribuée à un utilisateur de test, au-dessus d’une deuxième facture au statut « Pending Approval »](../../../.gitbook/assets/workflow_example_invoice_list_approval_owner.png)
 
 Il est également possible de saisir le statut dans le flux de travail, afin que la personne assignée puisse voir immédiatement quel est le statut de ce document et ce qui doit lui arriver ensuite.
 
@@ -104,7 +104,7 @@ Il est également possible de saisir le statut dans le flux de travail, afin que
 
 <figure><img src="../../../.gitbook/assets/s150-workflow_test7_status_update-fr.png" alt="Action de changement de statut dans un brouillon de workflow."><figcaption><p>Action de changement de statut dans un brouillon de workflow.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow_example_invoice_pending_approval.png" alt="Ligne de document d’une facture d’exemple au statut « Pending Approval », attribuée à un utilisateur de test"><figcaption></figcaption></figure>
 
 Par exemple, si certaines informations ou des informations importantes manquent dans un document, mais qu'elles sont importantes et doivent être incluses pour un traitement ultérieur, vous pouvez configurer le flux de travail de sorte que ces documents soient immédiatement transmis à l'acheteur et à un remplaçant (substitut).
 

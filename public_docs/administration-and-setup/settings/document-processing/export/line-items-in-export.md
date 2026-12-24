@@ -30,7 +30,7 @@ Pour que la correspondance de bon de commande fonctionne, le tableau doit compor
 Avant qu'un document puisse être approuvé, DocBits contrôle le tableau :
 
 1. Chaque colonne marquée **Is Required** (**Settings → Document Types → Table Columns**) doit avoir une valeur dans chaque ligne.
-2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantity × unit price + charges − discount`, à 0,02 près. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
+2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantity × unit price + charges − discount`, dans la tolérance autorisée. Les règles de validation fournies autorisent un écart de 0,02 ; le contrôle intégré, utilisé lorsque les règles de validation sont désactivées, autorise 0,05 par défaut. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
 3. La **somme des totaux de ligne** est comparée au montant net de l'en-tête. Un écart déclenche un avertissement, qui retient le document jusqu'à ce que vous sélectionniez **Reconnaître**.
 
 La boîte de dialogue d'approbation liste ce qui manque encore. Avec **Ignorer la validation du tableau** (Types de documents → Plus de paramètres), un administrateur peut faire traiter le tableau d'un type de document comme valide ; les totaux de ligne et les colonnes obligatoires ne bloquent alors plus le document, mais leurs messages peuvent toujours apparaître dans les lignes. Les contrôles d'en-tête restent actifs.
@@ -39,7 +39,7 @@ Détail des messages : [Dépannage de l'extraction de table](../../../../overvie
 
 ## Tableau vide
 
-* Les **exportations JSON / XML** envoient le document avec `tables: []` (ou le tableau avec zéro ligne). Le système destinataire doit savoir traiter un tableau vide.
+* Les **exportations JSON / XML** omettent un tableau sans lignes. Si le document n'a pas d'autre tableau, le JSON standard contient `tables: []`. Le système destinataire doit savoir traiter l'absence de tableau.
 * Les **exportations Infor** sans lignes de réception ni lignes de coût n'envoient que l'en-tête et les lignes de taxe. La plupart des ERP rejettent une facture sans lignes : configurez la comptabilité automatique ou une ligne de coût par défaut pour ces types de document, ou dirigez-les vers une autre exportation.
 * Un type de document **sans tableau** (aucun tableau configuré) n'envoie jamais de données de lignes ; c'est le comportement attendu pour des types de document tels que les confirmations de commande, rapprochées au niveau de l'en-tête.
 
@@ -53,10 +53,11 @@ Pour les partenaires disposant d'un accès API ou MCP : l'outil MCP `get_export_
 | --- | --- |
 | `fields` | Les champs d'en-tête avec valeur et valeur formatée |
 | `invoice_data` → `receipt_lines`, `line_charges`, `tax_lines` | Remplis uniquement à partir des lignes de facture rapprochées d'un bon de commande. Sans rapprochement, les trois sont vides. |
-| `invoice_data` → `cost_lines` | N'est pas rempli dans l'aperçu. DocBits construit les lignes de coût à partir de l'enregistrement comptable pendant l'exportation. |
-| `debit_note_data`, `credit_note_data` | La même structure pour les notes de débit et les avoirs |
+| `invoice_data` → `header_charges` | Les frais au niveau de l'en-tête issus du rapprochement avec le bon de commande |
+| `invoice_data` → `cost_lines` | La clé est présente, mais toujours vide pour la facture. DocBits construit les lignes de coût à partir de l'enregistrement comptable pendant l'exportation. |
+| `debit_note_data`, `credit_note_data` | La même structure pour les notes de débit et les avoirs. Ici, `cost_lines` peut être rempli avec les écarts issus du rapprochement. |
 
-Des `cost_lines` ou `tax_lines` vides dans l'aperçu ne prouvent donc pas que ces lignes manquent dans l'exportation. L'aperçu n'a pas d'entrée `tables`. Pour les exportations JSON ou XML, lisez le tableau avec `get_extracted_tables(doc_id)`.
+Des `cost_lines` vides dans l'aperçu ne prouvent donc pas que l'enregistrement comptable manque, et des `tax_lines` vides ne prouvent pas que l'exportation ne contient aucune ligne de taxe. L'aperçu n'a pas d'entrée `tables`. Pour les exportations JSON ou XML, lisez le tableau avec `get_extracted_tables(doc_id)`.
 
 ## Pages associées
 

@@ -62,11 +62,11 @@ DocBits MCP regroupe bien plus d'une centaine d'outils dans les catégories ci-d
 | `validate_document` | Exécuter les règles de validation des champs | Écriture | `doc_id`\* |
 | `approve_document` | Approuver un document validé | Écriture | `doc_id`\*, `notes` |
 | `validate_and_export` | Valider puis exporter vers l'ERP | Écriture | `doc_id`\*, `ignore_field_validation_errors`, `status_after_export` |
-| `get_export_preview` | Prévisualiser la charge utile de l'export avant l'envoi | Lecture | `doc_id`\* |
+| `get_export_preview` | Résumé des champs d'en-tête et des lignes rapprochées avant l'exportation ; ce n'est pas le fichier envoyé à l'ERP | Lecture | `doc_id`\* |
 
 ### Extraction de tableaux
 
-Tout ce que l'écran de validation et les paramètres des colonnes de tableau permettent de faire avec les tableaux de lignes. Les outils de configuration modifient les types de documents de l'organisation ; les outils d'extraction et de correction travaillent sur un seul document ; les outils de règles enregistrent ce que DocBits a appris pour un fournisseur.
+Tout ce que l'écran de validation et les paramètres des colonnes de tableau permettent de faire avec les tableaux de lignes. Les outils de configuration modifient les types de documents de l'organisation ; les outils d'extraction et de correction travaillent sur un seul document ; les outils de règles enregistrent ce que DocBits a appris pour une mise en page reconnue.
 
 #### Configuration
 
@@ -103,9 +103,9 @@ Tout ce que l'écran de validation et les paramètres des colonnes de tableau pe
 | Outil | Description | Effet | Paramètres principaux |
 | --- | --- | --- | --- |
 | `list_table_rules` | Toutes les règles de tableau enregistrées qui s'appliquent à un document | Lecture | `doc_id`\* |
-| `save_table_rules` | Enregistrer les règles de coordonnées issues de `extract_table_nonai` pour la mise en page du fournisseur | Écriture | `doc_id`\*, `tables`\*, `doc_type`\* |
+| `save_table_rules` | Enregistrer les règles de coordonnées issues de `extract_table_nonai` pour la mise en page reconnue | Écriture | `doc_id`\*, `tables`\*, `doc_type`\* |
 | `save_table_training_rules` | Enregistrer le tableau final corrigé comme règle, afin que le document suivant de cette mise en page soit extrait de la même manière | Écriture | `doc_id`\*, `table`\*, `doc_type` |
-| `delete_table_training_rules` | Supprimer les règles enregistrées d'un fournisseur ; le document suivant revient à l'IA | Écriture | `doc_id`\* |
+| `delete_table_training_rules` | Supprimer les règles enregistrées pour la mise en page du document ; le document suivant de cette mise en page est de nouveau extrait par l'IA | Écriture | `doc_id`\* |
 
 #### Rapport
 

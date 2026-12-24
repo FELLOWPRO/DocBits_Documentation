@@ -52,10 +52,15 @@ Les outils du DocBits MCP sont décrits sous [DocBits MCP](../../../advanced-fun
 
 ## 4. Lisez les journaux
 
-**Paramètres → Système et administration → Journalisation des activités** affiche les événements des services DocBits. Pour une question de tableau :
+La page affichée dépend de votre version de DocBits :
 
-* Filtrez par nom de fichier ou ID du document dans *Rechercher dans les journaux*.
-* Utilisez le filtre *Service*. Les étapes du document s'exécutent dans `api-celery`, l'extraction de tableau dans `extraction-service` et la reconnaissance de texte dans les services dont le nom commence par `ocr`. Si vous ne regardez que le service `api`, elles vous échappent. Le filtre ne propose que les services qui ont consigné quelque chose pour votre organisation au cours des 30 derniers jours.
+* **Paramètres → Système et administration → Journalisation des activités** affiche les événements des services DocBits. Filtrez par nom de fichier ou ID du document dans *Rechercher dans les journaux* et utilisez le filtre *Service*.
+* **Paramètres → Système et administration → Activité et audit** remplace cette page dans les versions plus récentes. Dans l'onglet *Système*, *Problèmes avec les documents* indique ce qui a échoué et pour quel document. Cette page n'a ni recherche dans les journaux ni filtre par service.
+* Avec un accès MCP, `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` renvoie les lignes de journal de ces services dans les deux versions. Sans `hours`, la recherche ne remonte qu'à une heure ; le maximum est de 168 heures.
+
+Pour une question de tableau :
+
+* Les étapes du document s'exécutent dans `api-celery`, l'extraction de tableau dans `extraction-service` et la reconnaissance de texte dans les services dont le nom commence par `ocr`. Si vous ne regardez que le service `api`, elles vous échappent. Le filtre *Service* ne propose que les services qui ont consigné quelque chose pour votre organisation au cours des 30 derniers jours.
 * Une exécution normale consigne, dans l'ordre : document reçu → OCR / E-Text → classification → extraction des champs → extraction du tableau (recherche des règles, puis IA si aucune règle ne correspond) → validation → changement de statut. L'étape qui manque ou qui signale une erreur est celle à examiner.
 
 ## 5. Trancher : configuration, données ou bug

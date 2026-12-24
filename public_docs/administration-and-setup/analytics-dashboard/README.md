@@ -72,7 +72,7 @@ Individua immediatamente qualsiasi documento tramite **nome** o **ID univoco**.
 
 ### Flow Steps
 
-Seleziona fasi specifiche per concentrare la tua analisi. L'attivazione/disattivazione delle fasi ricalcola anche le metriche temporali sugli altri componenti della dashboard.
+Seleziona i Flow Steps specifici per concentrare la tua analisi. L'attivazione/disattivazione delle fasi ricalcola anche le metriche temporali sugli altri componenti della dashboard.
 
 <figure><img src="../../.gitbook/assets/s150-analytics_dashboard_filter_flow_steps-it.png" alt="Filtro delle fasi del flusso sopra la dashboard di analisi."><figcaption><p>Filtro delle fasi del flusso sopra la dashboard di analisi.</p></figcaption></figure>
 
@@ -95,7 +95,7 @@ Attivo per impostazione predefinita — nelle metriche della dashboard vengono c
 
 <mark style="color:red;">**Note**</mark>: La disattivazione di questa opzione può comportare valori medi imprecisi, poiché nei calcoli vengono inclusi anche i documenti non ancora completati.
 
-<figure><img src="../../.gitbook/assets/s150-analytics_dashboard_only_exported_toggle-it.png" alt="Interruttore Solo documenti esportati nell'analisi."><figcaption><p>Interruttore Solo documenti esportati nell'analisi.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/s150-analytics_dashboard_only_exported_toggle-it.png" alt="Only exported documents toggle in analytics."><figcaption><p>Only exported documents toggle in analytics.</p></figcaption></figure>
 
 ### Intervallo di tempo
 

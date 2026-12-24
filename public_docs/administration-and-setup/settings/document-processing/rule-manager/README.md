@@ -2,7 +2,7 @@
 
 Rule Management określa, co robi DocBits, gdy faktura nie zgadza się ze swoim zamówieniem zakupu (PO): na przykład gdy różnią się ilość, cena jednostkowa, dodatkowe opłaty lub podatek. Zestaw reguł opisuje dla każdego rodzaju różnicy, czy wartości z faktury są akceptowane, czy zamiast nich używa się wartości z PO, oraz jak pozostała różnica jest przekazywana w eksporcie (na przykład jako opłata pozycji albo nota obciążeniowa/uznaniowa).
 
-Używaj go przy eksporcie do ERP, gdy proces wymaga zdefiniowanej obsługi odchyleń od PO. Zestawy reguł edytują administratorzy, zwykle razem z osobą odpowiedzialną za mapowanie eksportu do ERP. Zestaw reguł jest plikiem TOML: można go wybrać jako plik mapowania eksportu M3 (zobacz [Eksport](../export.md), opcja **Select TOML**), więc steruje też tym, co jest wysyłane do ERP.
+Używaj go przy eksporcie do ERP, gdy proces wymaga zdefiniowanej obsługi odchyleń od PO. Zestawy reguł edytują administratorzy, zwykle razem z osobą odpowiedzialną za mapowanie eksportu do ERP. Zestaw reguł jest plikiem TOML: można go wybrać jako plik mapowania eksportu M3 (zobacz [Eksport](../export/README.md), opcja **Select TOML**), więc steruje też tym, co jest wysyłane do ERP.
 
 ## Gdzie to znaleźć
 

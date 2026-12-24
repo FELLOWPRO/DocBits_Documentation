@@ -52,11 +52,12 @@ Die DocBits-MCP-Tools sind unter [DocBits MCP](../../../advanced-functions-and-t
 
 ## 4. Die Protokolle lesen
 
-Welche Seite Sie sehen, hängt von Ihrer DocBits-Version ab:
+Öffnen Sie **Einstellungen → System & Administration**. Je nach DocBits zeigt das Menü eine von zwei Seiten:
 
-* **Einstellungen → System & Administration → Aktivitätsprotokollierung** zeigt die Ereignisse der DocBits-Dienste. Filtern Sie unter *Protokolle durchsuchen* nach dem Dateinamen oder der ID des Dokuments und verwenden Sie den Filter *Dienst*.
-* **Einstellungen → System & Administration → Aktivität & Audit** ersetzt diese Seite in neueren Versionen. Im Tab *System* zeigt *Probleme mit Dokumenten*, was bei welchem Dokument schiefgelaufen ist. Diese Seite hat keine Protokollsuche und keinen Dienstfilter.
-* Mit MCP-Zugang liefert `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` in beiden Versionen die Protokollzeilen dieser Dienste. Ohne `hours` reicht die Suche nur eine Stunde zurück; höchstens sind 168 Stunden möglich.
+* **Aktivitätsprotokollierung** zeigt die Ereignisse der DocBits-Dienste. Filtern Sie unter *Protokolle durchsuchen* nach dem Dateinamen oder der ID des Dokuments und verwenden Sie den Filter *Dienst*.
+* **Aktivität & Audit** ersetzt die Aktivitätsprotokollierung. Im Tab *System* zeigt *Probleme mit Dokumenten*, was bei welchem Dokument schiefgelaufen ist. Diese Seite hat keine Protokollsuche und keinen Dienstfilter.
+
+Wenn Sie eine DocBits-MCP-Verbindung eingerichtet haben, liefert `get_document_logs(doc_id, hours=24, services="api-celery,extraction-service")` die Protokollzeilen dieser Dienste, unabhängig davon, welche Seite Ihr Menü zeigt. Ohne `hours` reicht die Suche nur eine Stunde zurück; höchstens sind 168 Stunden möglich.
 
 Für eine Tabellenfrage:
 

@@ -9,7 +9,7 @@ Wybór modelu wpływa na jakość ekstrakcji, czas przetwarzania i koszt tokenó
 
 1.  Przejdź do **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Sekcja Extraction w ustawieniach Classification and Extraction z otwartym menu AI Model"><figcaption><p><em>Ilustracja · angielski</em> — Menu <strong>AI Model</strong> w ustawieniach Extraction.</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Sekcja Extraction w ustawieniach Classification and Extraction z otwartym menu AI Model"><figcaption><p><em>Ilustracja · angielski</em> — Menu <strong>AI Model</strong> w ustawieniach Extraction.</p></figcaption></figure>
 2.  Rozwiń **Extraction** i znajdź ustawienie **AI Model**.
 
 

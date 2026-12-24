@@ -15,7 +15,7 @@ _Pełny przykład ze szczegółami segmentów znajdziesz w_ [_Przykład Structur
 
 1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i otwórz **E-dokument** dla typu dokumentu, który chcesz skonfigurować (na przykład _Zamówienie zakupu_). Te pliki zwykle utrzymują administratorzy.
 
-    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Starszy widok strony E-Doc z rozwiniętym formatem EDI i wierszem STRUCTURE DESCRIPTOR (JSON) widocznym nad TRANSFORMATION, PREVIEW i EXTRACTION PATHS"><figcaption><em>Ilustracja · angielski</em> — Otwórz E-Doc dla swojego typu dokumentu; format EDI zawiera listę plików konfiguracyjnych.</figcaption></figure>
+    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Starszy widok strony E-Doc z rozwiniętym formatem EDI i wierszem STRUCTURE DESCRIPTOR (JSON) widocznym nad TRANSFORMATION, PREVIEW i EXTRACTION PATHS"><figcaption><em>Ilustracja · angielski</em> — Otwórz E-Doc dla swojego typu dokumentu; format EDI zawiera listę plików konfiguracyjnych.</figcaption></figure>
 
 2. Rozwiń format **EDI**. Jego kroki są pokazane jako karty potoku, a Structure Descriptor jest wymieniony razem z pozostałymi atrybutami formatu.
 3. Wybierz **Structure Descriptor** (typ JSON), aby go otworzyć.
@@ -30,7 +30,7 @@ Rozwijana lista **Wersja** w nagłówku wymienia wersje pliku. Wersja oznaczona 
 * **Aktywowanie zmian**: kliknij ikonę znacznika wyboru ✅ na wersji roboczej, aby zatwierdzić i opublikować zmiany.
   * <mark style="color:red;">**Uwaga**</mark>: aktywacja nowej wersji **automatycznie dezaktywuje** poprzednią.
 
-<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Starszy widok edytora JSON Structure Descriptor z listą wersji po lewej stronie, wersją 1 oznaczoną jako Active i ikoną ołówka do utworzenia wersji roboczej"><figcaption><em>Ilustracja · angielski</em> — Plik Structure Descriptor z listą wersji; ikona ołówka tworzy wersję roboczą, którą można edytować.</figcaption></figure>
+<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Starszy widok edytora JSON Structure Descriptor z listą wersji po lewej stronie, wersją 1 oznaczoną jako Active i ikoną ołówka do utworzenia wersji roboczej"><figcaption><em>Ilustracja · angielski</em> — Plik Structure Descriptor z listą wersji; ikona ołówka tworzy wersję roboczą, którą można edytować.</figcaption></figure>
 
 ## 3. Test z dokumentem przykładowym (wynik parsowania)
 
@@ -42,7 +42,7 @@ Selektor **Dokument przykładowy** i **Uruchom wszystkie kroki** pozwalają spra
 * Otwórz plik **Structure Descriptor** w sposób opisany powyżej.
 * W **Dokument przykładowy** wybierz przesłany plik z listy najnowszych dokumentów albo wklej jego identyfikator lub adres URL.
 
-    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Starszy widok strony Structure Descriptor z otwartym panelem testowym, pokazującym pole Document Id i przycisk Test" width="560"><figcaption><em>Ilustracja · angielski</em> — Panel testowy w starszym widoku; obecnie wybierasz Dokument przykładowy i klikasz Uruchom wszystkie kroki.</figcaption></figure></div>
+    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Starszy widok strony Structure Descriptor z otwartym panelem testowym, pokazującym pole Document Id i przycisk Test" width="560"><figcaption><em>Ilustracja · angielski</em> — Panel testowy w starszym widoku; obecnie wybierasz Dokument przykładowy i klikasz Uruchom wszystkie kroki.</figcaption></figure></div>
 
 * Kliknij **Uruchom wszystkie kroki**.
 * Wynikowe **strukturyzowane dane wyjściowe** są wyświetlane obok edytora.

@@ -26,7 +26,9 @@ Na sześć miesięcy przed zmianą rejestruj powtarzalne decyzje. Trzy miesiące
 
 ## 2. Pobierz pliki
 
-[Pakiet ćwiczeniowy z dwunastoma dokumentami](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/CB02-pl.zip)
+{% file src="../../../.gitbook/assets/CB02-pl.zip" %}
+Pakiet ćwiczeniowy z dwunastoma dokumentami
+{% endfile %}
 
 Rozpakuj ZIP. Używaj wyłącznie pakietu z tej strony. Pierwsze trzy pliki tworzą przypadek podstawowy. W plikach 04 do 10 znajdziesz kontekst i odpowiedzialności. 11 i 12 zawierają otwarte pytanie oraz możliwą sprzeczność.
 

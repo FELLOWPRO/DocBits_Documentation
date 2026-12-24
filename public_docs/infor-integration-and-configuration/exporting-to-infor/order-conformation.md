@@ -205,7 +205,11 @@ TNV_InvoiceTable_name=InvoiceRows
 
 
 {% hint style="info" %}
-Zobacz tutaj [przykład](../../.gitbook/assets/M3_CaptureDocumentToProcessPurchaseOrder2.xml) przepływu pracy Infor OS - aktualizacja z 11 czerwca 2024
+Zobacz tutaj przykład przepływu pracy Infor OS - aktualizacja z 11 czerwca 2024
 {% endhint %}
+
+{% file src="../../.gitbook/assets/M3_CaptureDocumentToProcessPurchaseOrder2.xml" %}
+Przepływ pracy Infor OS
+{% endfile %}
 
 **Powiązane instrukcje** · [Eksport do Infor](README.md)

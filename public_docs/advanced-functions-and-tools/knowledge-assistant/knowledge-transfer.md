@@ -12,7 +12,9 @@ DocBits odczytuje z faktury numer artykułu i cenę. Ten klient pyta, kiedy otrz
 
 Doświadczenia, które są wyłącznie w głowie jednej osoby, nie podlegają wyszukiwaniu. Zanim nastąpi zmiana, utrwal jeden prawdziwy przypadek wyjątkowy. Zadaj pytania: Jak rozpozniono ten problem? Która reguła tu nie obowiązuje? Kogo zapytano? Gdzie znajduje się dowód? Niech specjalista sprawdzi protokół przed jego zapisaniem.
 
-[Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/pl/public_docs/.gitbook/assets/Company-Brain-12-pl.zip)
+{% file src="../../.gitbook/assets/Company-Brain-12-pl.zip" %}
+Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach
+{% endfile %}
 
 Otwórz folder z pobranym plikiem. W systemie Windows wybierz w menu prawego przycisku myszy opcję „Wypakuj wszystko”, na Macu kliknij go dwukrotnie. Na pierwsze ćwiczenie wystarczą trzy pliki PDF z folderu 01. Nie używaj do ćwiczenia prawdziwych akt klientów.
 

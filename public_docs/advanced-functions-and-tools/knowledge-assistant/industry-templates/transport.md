@@ -1,6 +1,24 @@
 # Company Brain per trasporti, dogana e ricambi aeronautici
 
-Quando arriva una richiesta di risarcimento o un'ispezione, raccogli rapidamente i documenti di una spedizione, anche da una scansione, e vedi le differenze tra le carte prima che le prove vadano perse.
+Il trasportatore chiede quando qualcuno ha notato il danno. Chiedi la nota sulla spedizione CMR-2602-1062. Apri la lettera di vettura e trova «pallet tipped». La registrazione documenta il danno. La responsabilità è ancora aperta.
+
+[Dalla chat a una lista di controllo settimanale con RAG, wiki, graph e un agente personalizzato – video e tre file di esercizio](../README.md)
+
+## Due parole sulla lettera di vettura
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Guarda con sottotitoli in inglese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Scarica il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Crea una base di conoscenza](../set-up-a-knowledge-base.md) · [Configura un agente](../agents.md) · [Tutti e nove i video di settore](README.md)
+
+## Altri esempi dai documenti demo
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
+
+_Demo con dati inventati · Inglese · 1:32 min · Full HD_
+
+[Video con sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.html) · [Scarica il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4)
 
 {% hint style="info" %}
 Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fittizi per questo settore. Nomi di aziende, numeri di documento e valori sono inventati.
@@ -8,7 +26,7 @@ Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fit
 
 ## Cosa offre il modello
 
-Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
+Un amministratore attiva il modello per questo settore in **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
 
 **Basi di conoscenza** (in cui carichi i tuoi documenti):
 

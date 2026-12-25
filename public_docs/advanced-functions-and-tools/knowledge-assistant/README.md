@@ -2,9 +2,9 @@
 
 [12 casi pratici con più agenti](multi-agent-use-cases.md)
 
-[Come far collaborare più agenti](multi-agent.md)
+[Come lavorare con più agenti](multi-agent.md)
 
-**Quando se licenzia la collega più esperta**
+**Quando la collega più esperta se ne va**
 
 Venerdì la responsabile del servizio va in pensione. Lunedì un cliente chiede quando può aspettarsi una risposta riguardo alla «Sette Blu». La nuova collega non conosce né il soprannome né la clausola di eccezione nel contratto di servizio.
 
@@ -14,13 +14,52 @@ Venerdì la responsabile del servizio va in pensione. Lunedì un cliente chiede 
 Scarica il pacchetto di esercizio · dodici PDF fittizi in quattro cartelle
 {% endfile %}
 
-**Trova la risposta e metti la conoscenza al lavoro.**
+**Avremo entrambi i certificati per la pompa 7 a maggio?**
 
-Company Brain è la parte di DocBits che lavora con i tuoi documenti: contratti, certificati, rapporti, manuali, verbali e scansioni. Fai domande con frasi normali e ottieni la risposta insieme al passaggio dell'originale. Ogni risposta indica il documento da cui proviene e un clic apre il documento accanto alla risposta. Non devi fidarti alla cieca: apri la fonte e verificala.
+L'ufficio acquisti trova un certificato che scade il 30 aprile. Cercando solo le date di scadenza si perderebbe un secondo requisito. La scheda tecnica del prodotto elenca anche un certificato del materiale, e quel certificato non ha una data di fine. L'acquirente deve **richiedere un rinnovo e chiarire una data mancante**.
 
-Poi la conoscenza si mette al lavoro. Un agente si occupa di una domanda ricorrente, un'automazione la consegna ogni lunedì e il grafo della conoscenza mostra che cosa è collegato tra i documenti.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*Lingua del video · inglese*
+[Guarda con sottotitoli in inglese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Esplora nove video di settore](industry-templates/README.md)
+
+## Provalo con tre documenti
+
+Usa **1° aprile 2027** come data di test. Scarica questi documenti fittizi e inserisci tutti e tre nella stessa base di conoscenza.
+
+* [Scheda tecnica P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) indica Demo Nord come fornitore ed elenca entrambi i certificati richiesti.
+* [Certificato di collaudo Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) contiene una data di scadenza.
+* [Certificato del materiale Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) elenca il materiale e non indica alcuna data di scadenza.
+
+### Come la base di conoscenza ti aiuta a rispondere alla domanda
+
+In **Knowledge Base**, [crea una base di conoscenza basata su documenti](set-up-a-knowledge-base.md) chiamata «Suppliers». In **Advanced**, scegli **RAG Search** e **Wiki** insieme mentre la base di conoscenza è ancora vuota. Per questo esempio, attiva anche il [grafo della conoscenza](knowledge-graph.md) per la tua organizzazione e l'estrazione delle relazioni per questa base di conoscenza. Carica i file e attendi l'elaborazione.
+
+| Domanda del team | Come ti aiuta Company Brain | Cosa verificare |
+| --- | --- | --- |
+| «Quando scade Z17?» | **RAG** significa *retrieval-augmented generation*. La ricerca estrae i passaggi pertinenti e li fornisce al modello linguistico per rispondere alla tua domanda in [chat](chat-with-sources.md). | Apri Z17 a pagina 1 e leggi «Valid through». |
+| «Che cosa fornisce Demo Nord?» | Il **wiki** crea pagine tematiche collegate. Una nuova collega può informarsi sul fornitore e sul prodotto e seguire i collegamenti ai documenti. | Conferma i dettagli nelle fonti originali. |
+| «Che altro ci serve per questa pompa?» | Il **graph** può collegare Demo Nord a P7 e P7 a Z17 e Z18. Puoi scoprire il secondo certificato anche se conoscevi solo Z17. | Confronta i collegamenti con la scheda tecnica del prodotto. Il grafo può non rilevare un collegamento. |
+
+### Salva il controllo perché tutto il team possa ripeterlo
+
+La chat gestisce una singola domanda. Per assicurarti che tutti controllino le date mancanti sulla prossima pompa, seleziona **Agents → Create Agent**. Chiama l'[agente](agents.md) «Certificate reviewer», seleziona la base di conoscenza Suppliers e salva questa istruzione in **Prompts**.
+
+> Usa solo la base di conoscenza Suppliers. Trova ogni certificato che la scheda tecnica richiede per il prodotto indicato. Controlla ogni certificato alla data fornita. Elenca separatamente le scadenze nei prossimi 30 giorni e le date mancanti. Indica prodotto, ID del certificato, risultato, file di origine e pagina. Segnala i documenti mancanti. Non inventare mai una data.
+
+Scegli **Certificate reviewer** nella chat e chiedi «Controlla P7 al 1° aprile 2027». Confronta la risposta con questa **lista di controllo prevista**.
+
+| Risultato | Prova | Passo successivo |
+| --- | --- | --- |
+| Z17 scade entro 30 giorni | Z17.pdf, pagina 1, valido fino al 30 aprile 2027 | Richiedi un rinnovo per maggio |
+| Z18 non ha data di fine | Z18.pdf, pagina 1, nessun periodo di validità | Conferma la validità con il fornitore. Una data mancante non dimostra la scadenza. |
+
+### Esegui la stessa verifica ogni lunedì
+
+Seleziona **Automations → New automation**. Inserisci «Ogni lunedì alle 7, chiedi a Certificate reviewer di controllare P7 alla data di esecuzione. Mostra i problemi aperti con le fonti». Scegli il fuso orario del team e **Read only**. Usa **Run now** per provare e rivedere il risultato nella cronologia prima di attivare la [pianificazione](automations.md).
+
+L'ufficio acquisti può iniziare ogni settimana con i problemi aperti. Quando arriva un nuovo certificato, il team aggiorna la base di conoscenza. L'agente mantiene le stesse regole di verifica. Il team decide chi contatta il fornitore e se la pompa può essere approvata.
+
+## Altri video introduttivi
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -28,15 +67,21 @@ _Demo con dati inventati · Inglese · 1:23 min · Full HD_
 
 [Video inglese con sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Scarica il video inglese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/it.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
-_Company Brain: dalla conoscenza condivisa all'automazione con gli agenti · Italiano · 2:26 min_
+_Company Brain: dalla conoscenza condivisa all'automazione con gli agenti · Inglese · 2:22 min_
 
-[Scarica il video Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/it.mp4)
+[Scarica il video Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-it.png" alt="Company Brain con le schede Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space e Settings e una chat vuota con il campo di input"><figcaption><p>Company Brain nel client DocBits: le schede in alto, sotto una chat vuota.</p></figcaption></figure>
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-it.png" alt="Risposta italiana nella chat con la fonte aperta a destra e l'indicazione Trovato sulla pagina 1"><figcaption><p>Una risposta con la sua fonte: il documento si apre accanto alla chat.</p></figcaption></figure>
+_DocBits Company Brain in 78 secondi: da documenti sparsi a risposte con le fonti · Demo con dati inventati · Inglese · 1:18 min · Full HD_
+
+[Scarica il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
+
+<figure><img src="../../.gitbook/assets/cb-chat-start-it.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain nel client DocBits: le schede in alto, sotto una chat vuota.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/ka-source-preview-it.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Una risposta con la sua fonte: il documento si apre accanto alla chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende fittizie, numeri di documento, importi e valori. Servono solo a mostrare come funziona l'assistente. Non sono dati dei clienti né una promessa di risultati con i tuoi documenti.
@@ -46,13 +91,13 @@ Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende f
 
 | Componente | Cos'è | Dove lo trovi |
 | --- | --- | --- |
-| **Base di conoscenza** | Uno scaffale per i tuoi documenti. DocBits li legge, anche scansioni e foto, e li rende consultabili. | Scheda **Knowledge Base**, vedi [Configurare una base di conoscenza](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Uno scaffale per i tuoi documenti. DocBits li legge, anche scansioni e foto, e li rende consultabili. | Scheda **Knowledge Base**, vedi [Configurare una base di conoscenza](set-up-a-knowledge-base.md) |
 | **Chat** | La conversazione. Fai una domanda, l'agente cerca e mostra la fonte di ogni risposta. | Scheda **Chat**, vedi [Chat con le fonti](chat-with-sources.md) |
-| **Agente** | Uno specialista con istruzioni fisse e basi di conoscenza fisse. Esistono agenti integrati e puoi crearne di tuoi, anche da una sola frase. | Scheda **Agents**, vedi [Agenti](agents.md) |
-| **Automazione** | Un compito che torna da solo, per esempio un rapporto ogni lunedì alle 07:00. | Scheda **Automations**, vedi [Automazioni](automations.md) |
-| **Approvazione** | L'assistente chiede prima di cambiare qualcosa. Scegli tu fin dove può spingersi. | **Settings** → **Assistant**, vedi [Approvazioni e livelli di accesso](approvals.md) |
-| **Grafo della conoscenza** | Una mappa di parti, contratti e date che sono collegati tra i documenti. Facoltativo. | Scheda **Graph** di una base di conoscenza, vedi [Grafo della conoscenza](knowledge-graph.md) |
-| **Modello settoriale** | Tre basi di conoscenza e tre agenti già pronti per il tuo settore. Sono disponibili nove settori. | **Settings** → **Organisation**, vedi [Modelli settoriali](industry-templates/README.md) |
+| **Agent** | Uno specialista con istruzioni fisse e basi di conoscenza fisse. Esistono agenti integrati e puoi crearne di tuoi, anche da una sola frase. | Scheda **Agents**, vedi [Agenti](agents.md) |
+| **Automation** | Un compito che torna da solo, per esempio un rapporto ogni lunedì alle 07:00. | Scheda **Automations**, vedi [Automazioni](automations.md) |
+| **Approval** | L'assistente chiede prima di cambiare qualcosa. Scegli tu fin dove può spingersi. | **Settings** → **Assistant**, vedi [Approvazioni e livelli di accesso](approvals.md) |
+| **Knowledge graph** | Una mappa di parti, contratti e date che sono collegati tra i documenti. Facoltativo. | Scheda **Graph** di una base di conoscenza, vedi [Grafo della conoscenza](knowledge-graph.md) |
+| **Industry template** | Tre basi di conoscenza e tre agenti già pronti per il tuo settore. Sono disponibili nove settori. | **Settings** → **Organisation**, vedi [Modelli settoriali](industry-templates/README.md) |
 
 ## Cosa puoi fare
 
@@ -115,5 +160,5 @@ Leggi [Cosa può e cosa non può fare](what-it-can-and-cannot-do.md) prima di af
 | [Attivare e controllare la ricerca web](web-search-admin.md) | Amministratori: attivare la ricerca web opzionale e comprendere protezione dei dati e limiti |
 
 {% hint style="warning" %}
-I documenti demo utilizzati nei nostri test sono brevi e puliti. Solo un progetto pilota con i tuoi documenti può mostrare come funzionerà l'assistente, per esempio con contratti lunghi, scrittura a mano o copie di scarsa qualità.
+I documenti demo che abbiamo testato sono brevi e puliti. Prova un progetto pilota con alcuni dei tuoi documenti, soprattutto contratti lunghi, appunti scritti a mano o copie di scarsa qualità. Confronta le risposte con gli originali.
 {% endhint %}

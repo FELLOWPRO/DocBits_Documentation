@@ -1,6 +1,6 @@
 # AI Table
 
-Używaj AI Table do przeglądania odczytanych pozycji, poprawiania kolumn i zapisywania odpowiednich instrukcji dla układu dostawcy. Wybierz poniżej przewodnik dla swojego zadania. Structured Output ma własny przewodnik konfiguracji, z opcjami Default/Yes/No, nadpisaniami, podglądem i pełnym przykładem.
+Używaj AI Table do przeglądania odczytanych pozycji, poprawiania kolumn i zapisywania odpowiednich instrukcji dla układu dostawcy. Wybierz poniżej przewodnik dla swojego zadania. Structured Output ma własny przewodnik konfiguracji, z opcjami Domyślne/Tak/Nie, nadpisaniami, podglądem i pełnym przykładem.
 
 * [Ustawienia i nadpisania](configuration.md)
 * [Structured Output dla tabel](structured-output.md)
@@ -11,26 +11,28 @@ Używaj AI Table do przeglądania odczytanych pozycji, poprawiania kolumn i zapi
 * [Asystent i uprawnienia](assistant-and-permissions.md)
 * [Filmy](videos.md)
 
-<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Izometryczna ilustracja czytnika tabel: głowica czytająca z kasetą instrukcji skanuje tabelę dokumentu, panel krosowy podłącza każdą zwróconą kolumnę do skonfigurowanej kolumny, a skonfigurowane kolumny stoją jako pojemniki, każdy z trzypozycyjnym pokrętłem Use AI."><figcaption><p>AI czyta tabelę i zwraca kolumny. Każda zwrócona kolumna jest mapowana na skonfigurowaną kolumnę tabeli (zwrócona kolumna bez mapowania pozostaje ukryta), każda skonfigurowana kolumna ma własne ustawienie Use AI (Default, Yes lub No), a instrukcje AI i <strong>Save as training</strong> kształtują sposób odczytu kolejnych dokumentów o układzie tego dostawcy.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Izometryczna ilustracja czytnika tabel: głowica czytająca z kasetą instrukcji skanuje tabelę dokumentu, panel krosowy podłącza każdą zwróconą kolumnę do skonfigurowanej kolumny, a skonfigurowane kolumny stoją jako pojemniki, każdy z trzypozycyjnym pokrętłem Use AI."><figcaption><p>AI czyta tabelę i zwraca kolumny. Każda zwrócona kolumna jest mapowana na skonfigurowaną kolumnę tabeli (zwrócona kolumna bez mapowania pozostaje ukryta), każda skonfigurowana kolumna ma własne ustawienie „Użyj sztucznej inteligencji” (Domyślne, Tak lub Nie), a instrukcje AI i <strong>Zapisz jako szkolenie</strong> kształtują sposób odczytu kolejnych dokumentów o układzie tego dostawcy.</p></figcaption></figure>
 
 ## Kiedy otrzymujesz tabelę AI
 
-* Administrator włączył **AI Table extraction** (Settings → Document Processing → Classification and Extraction, patrz [Settings for admins](.#settings-for-admins)). Jeśli jest wyłączona, w obszarze tabeli wyświetla się _AI Table will display here. Enable in …_.
+* Administrator włączył **Ekstrakcja tabeli AI** (Ustawienia → Przetwarzanie dokumentów → Klasyfikacja i ekstrakcja, patrz [Ustawienia dla administratorów](.#settings-for-admins)). Jeśli jest wyłączona, w obszarze tabeli wyświetla się _Tutaj wyświetli się tabela AI. Włącz w …_.
 * Sprawdź czytelny tekst lub wybrane wejście Vision. Zapisane klasyczne reguły tabel mogą nadal określać efektywną ścieżkę odczytu tabeli; sprawdź [która ścieżka odczytu została faktycznie użyta](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Poszczególne kolumny mają własny, trójstanowy wybór Use AI. Oprócz tego wyboru sprawdź też faktyczne źródło i reguły zapisane dla układu; włączenie Structured Output nie zastępuje każdej tabeli opartej na regułach.
+* Poszczególne kolumny mają własny, trójstanowy wybór „Użyj sztucznej inteligencji”. Oprócz tego wyboru sprawdź też faktyczne źródło i reguły zapisane dla układu; włączenie Structured Output nie zastępuje każdej tabeli opartej na regułach.
 
 Który poziom AI odczytuje tabelę (Fast, Full, Nexus) jest ustawiany dla organizacji i można go nadpisać dla układu, patrz [Supplier-Specific AI Model](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Tabela AI w skrócie
 
-* **Zakładki.** _AI Extracted table_ to to, co odczytała AI. _Extracted table_ to klasyczna tabela z wytrenowanych reguł. Zakładka AI otwiera się domyślnie, gdy dokument ma tabelę AI.
-* **Nagłówek kolumny.** Każda kolumna pokazuje swoją nazwę, mały symbol **origin** (najedź na niego kursorem: _AI · mapping_, _AI · synonym_ itd. informują, jak AI dopasowała kolumnę), menu **three-dots** oraz, dla kolumny zmapowanej, **name button**, który możesz kliknąć, aby zmienić, którą kolumną jest.
-* **Przyciski wierszy.** **x** na początku wiersza usuwa ten wiersz. Kliknij wiersz prawym przyciskiem myszy, aby wybrać _Select as additional cost_ / _Remove as additional cost_.
-* **Pasek narzędzi w stopce.** Ikony na dole ekranu dodają lub ukrywają kolumny i wiersze, patrz [Footer toolbar](columns-and-corrections.md#pasek-narzedzi-w-stopce).
-* **Karta AI instructions** pod tabelą: prompt, dodatkowe kolumny, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, patrz [Give the AI instructions](.#give-the-ai-instructions).
+<figure><img src="../../../.gitbook/assets/ai-table-overview-pl.png" alt="Wyodrębniona tabela AI z nagłówkami kolumn i czterema wierszami"><figcaption><p>Dwie zakładki, wyodrębniona tabela AI i jej nagłówki kolumn.</p></figcaption></figure>
+
+* **Zakładki.** _Wyodrębniona tabela AI_ to to, co odczytała AI. _Wyodrębniona tabela_ to klasyczna tabela z wytrenowanych reguł. Zakładka AI otwiera się domyślnie, gdy dokument ma tabelę AI.
+* **Nagłówek kolumny.** Każda kolumna pokazuje swoją nazwę, mały symbol **pochodzenia** (najedź na niego kursorem: _AI · mapowanie_, _AI · synonim_ itd. informują, jak AI dopasowała kolumnę), menu **trzech kropek** oraz, dla kolumny zmapowanej, **przycisk z nazwą**, który możesz kliknąć, aby zmienić, którą kolumną jest.
+* **Przyciski wierszy.** **x** na początku wiersza usuwa ten wiersz. Kliknij wiersz prawym przyciskiem myszy, aby wybrać _Wybierz jako koszt dodatkowy_ / _Usuń jako dodatkowy koszt_.
+* **Pasek narzędzi w stopce.** Ikony na dole ekranu dodają lub ukrywają kolumny i wiersze, patrz [Pasek narzędzi w stopce](columns-and-corrections.md#pasek-narzedzi-w-stopce).
+* **Karta Instrukcje dla sztucznej inteligencji** pod tabelą: prompt, dodatkowe kolumny, **Zmiana testu**, **Zastosuj**, **Zapisz jako szkolenie**, **Usuwać**, **Eksport**, patrz [Podaj instrukcje dla AI](.#give-the-ai-instructions).
 
 {% hint style="info" %}
-Elementy sterowania kolumnami działają tylko wtedy, gdy możesz edytować dokument. Jeśli są wyszarzone, dokument jest tylko do odczytu lub zablokowany w innej sesji. Gdy czerwony baner informuje, że dokument jest zablokowany przez Twojego użytkownika w innej sesji, **Unlock** przejmuje blokadę.
+Elementy sterowania kolumnami działają tylko wtedy, gdy możesz edytować dokument. Jeśli są wyszarzone, dokument jest tylko do odczytu lub zablokowany w innej sesji. Gdy czerwony baner informuje, że dokument jest zablokowany przez Twojego użytkownika w innej sesji, **Odblokować** przejmuje blokadę.
 {% endhint %}
 
 ## Ponowne wyodrębnianie tabeli AI <a id="re-extract-the-ai-table"></a>

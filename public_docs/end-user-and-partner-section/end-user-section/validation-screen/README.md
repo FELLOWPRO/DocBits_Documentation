@@ -86,9 +86,9 @@ Los campos con una búsqueda configurada pueden consultar proveedores, pedidos u
 
 Un campo de solo lectura no ofrece el control de búsqueda. El modo de solo lectura puede deberse a un documento bloqueado, a tus permisos de campo o a la propia configuración del campo. Ese campo conserva el valor que le escribe una regla o el diseño; comprueba ese valor en lugar de volver a buscarlo.
 
-## Revisar las líneas de factura en la tabla extraída <a id="review-line-items"></a>
+## Líneas de factura en la pantalla de validación: revisar la tabla extraída <a id="review-line-items"></a>
 
-La tabla de la pantalla de validación muestra las líneas que DocBits ha leído del documento. Compara filas, descripciones, cantidades, precios e importes con el original.
+La tabla de la pantalla de validación muestra las líneas de factura que DocBits ha leído del documento. Compara filas, descripciones, cantidades, precios e importes con el original.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-es.png" alt="Área de la tabla con las pestañas TABLA AI EXTRAÍDA y TABLA EXTRAÍDA y cuatro líneas"><figcaption><p>El área de la tabla: arriba las pestañas, debajo los encabezados de columna y una fila por línea.</p></figcaption></figure>
 

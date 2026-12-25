@@ -79,9 +79,9 @@ _DocBits Company Brain in 78 Sekunden: von verstreuten Dokumenten zu Antworten m
 
 [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/de.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-de.png" alt="Company Brain mit den Reitern Chat, Wissensdatenbank, Agenten, Automatisierungen, Werkzeuge, Gemeinsamer Bereich und Einstellungen und einem leeren Chat mit dem Eingabefeld"><figcaption><p>Company Brain im DocBits-Client: oben die Reiter, darunter ein leerer Chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-de.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain im DocBits-Client: oben die Reiter, darunter ein leerer Chat.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-de.png" alt="Chat-Antwort zu einem Nachtrag mit der Quellenvorschau rechts, die das gescannte Dokument und den Hinweis Auf Seite 1 gefunden zeigt"><figcaption><p>Eine Antwort mit ihrer Quelle: Das Dokument öffnet sich neben dem Chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-de.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Eine Antwort mit ihrer Quelle: Das Dokument öffnet sich neben dem Chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Alle Beispiele in diesem Bereich verwenden **erfundene Demo-Daten**: fiktive Firmen, Dokumentnummern, Beträge und Werte. Sie zeigen nur, wie der Assistent arbeitet. Es sind keine Kundendaten und keine Zusage für Ergebnisse mit Ihren Dokumenten.
@@ -91,13 +91,13 @@ Alle Beispiele in diesem Bereich verwenden **erfundene Demo-Daten**: fiktive Fir
 
 | Baustein | Was es ist | Wo Sie es finden |
 | --- | --- | --- |
-| **Wissensbasis** | Ein Regal für Ihre Dokumente. DocBits liest sie, auch Scans und Fotos, und macht sie durchsuchbar. | Reiter **Wissensdatenbank**, siehe [Eine Wissensdatenbank einrichten](set-up-a-knowledge-base.md) |
+| Wissensbasis | Ein Regal für Ihre Dokumente. DocBits liest sie, auch Scans und Fotos, und macht sie durchsuchbar. | Reiter **Knowledge base**, siehe [Eine Wissensdatenbank einrichten](set-up-a-knowledge-base.md) |
 | **Chat** | Das Gespräch. Sie fragen, der Agent schlägt nach und zeigt die Quelle jeder Antwort. | Reiter **Chat**, siehe [Chat mit Quellen](chat-with-sources.md) |
-| **Agent** | Ein Spezialist mit festen Anweisungen und festen Wissensbasen. Es gibt integrierte Agenten, und Sie können eigene anlegen, auch aus einem Satz. | Reiter **Agenten**, siehe [Agenten](agents.md) |
-| **Automatisierung** | Eine Aufgabe, die von selbst wiederkehrt, zum Beispiel ein Bericht jeden Montag um 07:00. | Reiter **Automatisierungen**, siehe [Automatisierungen](automations.md) |
-| **Freigabe** | Der Assistent fragt, bevor er etwas ändert. Sie legen fest, wie weit er handeln darf. | **Einstellungen** → **Assistent**, siehe [Freigaben und Zugriffsstufen](approvals.md) |
-| **Wissensgraph** | Eine Karte der Parteien, Verträge und Termine, die über Dokumente hinweg zusammengehören. Optional. | Reiter **Graph** einer Wissensbasis, siehe [Wissensgraph](knowledge-graph.md) |
-| **Branchenvorlage** | Drei fertige Wissensbasen und drei Agenten für Ihre Branche. Es gibt neun Branchen. | **Einstellungen** → **Organisation**, siehe [Branchenvorlagen](industry-templates/README.md) |
+| **Agent** | Ein Spezialist mit festen Anweisungen und festen Wissensbasen. Es gibt integrierte Agenten, und Sie können eigene anlegen, auch aus einem Satz. | Reiter **Agents**, siehe [Agenten](agents.md) |
+| **Automation** | Eine Aufgabe, die von selbst wiederkehrt, zum Beispiel ein Bericht jeden Montag um 07:00. | Reiter **Automations**, siehe [Automatisierungen](automations.md) |
+| **Approval** | Der Assistent fragt, bevor er etwas ändert. Sie legen fest, wie weit er handeln darf. | **Settings** → **Assistant**, siehe [Freigaben und Zugriffsstufen](approvals.md) |
+| **Knowledge graph** | Eine Karte der Parteien, Verträge und Termine, die über Dokumente hinweg zusammengehören. Optional. | Reiter **Graph** einer Wissensbasis, siehe [Wissensgraph](knowledge-graph.md) |
+| **Industry template** | Drei fertige Wissensbasen und drei Agenten für Ihre Branche. Es gibt neun Branchen. | **Settings** → **Organisation**, siehe [Branchenvorlagen](industry-templates/README.md) |
 
 ## Was Sie damit tun können
 

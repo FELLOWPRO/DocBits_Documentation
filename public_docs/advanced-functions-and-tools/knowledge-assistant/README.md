@@ -14,13 +14,52 @@ Op vrijdag gaat het hoofd van de servicedienst met pensioen. Maandag vraagt een 
 Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen
 {% endfile %}
 
-**Vind het antwoord en laat kennis voor u werken.**
+**Krijgen we in mei beide certificaten voor pomp 7?**
 
-Company Brain is het deel van DocBits dat met uw eigen documenten werkt: contracten, certificaten, rapporten, handleidingen, protocollen en scans. U stelt vragen in gewone zinnen en krijgt het antwoord samen met de passage in het origineel. Elk antwoord noemt het document waaruit het komt, en met één klik opent dat document naast het antwoord. U hoeft het antwoord niet blind te vertrouwen. U opent de bron en controleert het.
+Inkoop vindt een certificaat dat op 30 april verloopt. Alleen op vervaldata zoeken zou een tweede eis missen. Het productblad noemt ook een materiaalcertificaat, en dat certificaat heeft geen einddatum. De inkoper moet **één verlenging aanvragen en één ontbrekende datum verduidelijken**.
 
-Daarna gaat de kennis aan het werk. Een agent neemt een terugkerende vraag over, een automatisering levert haar elke maandag af, en de kennisgrafiek toont wat er over documenten heen bij elkaar hoort.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*Videotaal · Engels*
+[Bekijken met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Negen branchevideo's ontdekken](industry-templates/README.md)
+
+## Uitproberen met drie documenten
+
+Gebruik **1 april 2027** als testdatum. Download deze fictieve documenten en zet ze alle drie in dezelfde kennisbank.
+
+* [Productblad P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) noemt Demo Nord als leverancier en vermeldt beide vereiste certificaten.
+* [Inspectiecertificaat Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) bevat een vervaldatum.
+* [Materiaalcertificaat Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) vermeldt het materiaal en geeft geen vervaldatum.
+
+### Hoe de kennisbank u helpt de vraag te beantwoorden
+
+Onder **Knowledge Base** [maakt u een kennisbank op basis van documenten](set-up-a-knowledge-base.md) met de naam “Leveranciers”. Onder **Advanced** kiest u **RAG Search** en **Wiki** samen terwijl de kennisbank nog leeg is. Voor dit voorbeeld schakelt u ook de [knowledge graph](knowledge-graph.md) voor uw organisatie in en relatie-extractie voor deze kennisbank. Upload de bestanden en wacht tot ze zijn verwerkt.
+
+| Vraag van het team | Hoe Company Brain helpt | Wat u controleert |
+| --- | --- | --- |
+| “Wanneer verloopt Z17?” | **RAG** staat voor *retrieval-augmented generation*. Het zoeken haalt relevante passages op en geeft ze aan het taalmodel om uw vraag in de [chat](chat-with-sources.md) te beantwoorden. | Open Z17 op pagina 1 en lees “Valid through”. |
+| “Wat levert Demo Nord?” | De **wiki** maakt onderling gelinkte onderwerppagina's. Een nieuwe collega kan over de leverancier en het product leren en links naar de documenten volgen. | Controleer de gegevens in de originele bronnen. |
+| “Wat hebben we nog meer nodig voor deze pomp?” | De **graph** kan Demo Nord aan P7 koppelen en P7 aan Z17 en Z18. Zo ontdekt u het tweede certificaat, ook als u alleen van Z17 wist. | Vergelijk de verbanden met het productblad. De graph kan een link missen. |
+
+### Bewaar de controle zodat het hele team die kan herhalen
+
+Chat behandelt één vraag. Om ervoor te zorgen dat iedereen bij de volgende pomp op ontbrekende data controleert, kiest u **Agents → Create Agent**. Noem de [agent](agents.md) “Certificaatcontroleur”, kies de kennisbank Leveranciers en sla deze instructie op onder **Prompts**.
+
+> Gebruik alleen de kennisbank Leveranciers. Zoek elk certificaat dat het productblad voor het gevraagde product vereist. Controleer elk certificaat op de opgegeven datum. Zet vervaldata in de komende 30 dagen apart van ontbrekende data. Vermeld product, certificaat-ID, bevinding, bronbestand en pagina. Markeer ontbrekende documenten. Verzin nooit een datum.
+
+Kies **Certificaatcontroleur** in de chat en vraag “Controleer P7 op 1 april 2027.” Vergelijk het antwoord met deze **verwachte checklist**.
+
+| Bevinding | Bewijs | Volgende stap |
+| --- | --- | --- |
+| Z17 verloopt binnen 30 dagen | Z17.pdf, pagina 1, geldig tot 30 april 2027 | Vraag een verlenging voor mei aan |
+| Z18 heeft geen einddatum | Z18.pdf, pagina 1, geen geldigheidsperiode | Bevestig de geldigheid bij de leverancier. Een ontbrekende datum stelt geen verval vast. |
+
+### Voer dezelfde controle elke maandag uit
+
+Kies **Automations → New automation**. Voer in: “Vraag elke maandag om 7 uur aan de Certificaatcontroleur om P7 op de datum van de run te controleren. Toon openstaande kwesties met bronnen.” Kies de tijdzone van het team en **Read only**. Gebruik **Run now** om te testen en bekijk het resultaat in de geschiedenis voordat u de [planning](automations.md) inschakelt.
+
+Inkoop kan elke week beginnen met de openstaande kwesties. Komt er een nieuw certificaat binnen, dan werkt het team de kennisbank bij. De agent houdt dezelfde controleregels. Het team bepaalt wie contact opneemt met de leverancier en of de pomp kan worden goedgekeurd.
+
+## Meer inleidende video's
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -28,13 +67,17 @@ _Demo met verzonnen gegevens · Engels · 1:23 min · FullHD_
 
 [Video met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
 
-[▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/057cdfc62477/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/057cdfc62477/nl.vtt) · *Videotaal · Engels*
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
 _Company Brain: van gedeelde kennis naar agentautomatisering · Engels · 2:22 min_
 
 [Company Brain-video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
+
+_DocBits Company Brain in 78 seconden: van verspreide documenten naar antwoorden met bronnen · Demo met verzonnen gegevens · Engels · 1:18 min · FullHD_
+
+[Video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-nl.png" alt="Company Brain met de tabbladen Chat, Kennisbank, Agenten, Automatiseringen, Gereedschapskist, Gedeelde ruimte en Instellingen, en een lege chat met het invoerveld"><figcaption><p>Company Brain in de DocBits-client: bovenaan de tabbladen, daaronder een lege chat.</p></figcaption></figure>
 
@@ -48,13 +91,13 @@ Alle voorbeelden in dit gedeelte gebruiken **verzonnen demogegevens**: fictieve 
 
 | Bouwsteen | Wat het is | Waar u het vindt |
 | --- | --- | --- |
-| **Kennisbank** | Een plank voor uw documenten. DocBits leest ze, ook scans en foto's, en maakt ze doorzoekbaar. | Tabblad **Kennisbank**, zie [Een kennisbank inrichten](set-up-a-knowledge-base.md) |
+| **Kennisbank** | Een plank voor uw documenten. DocBits leest ze, ook scans en foto's, en maakt ze doorzoekbaar. | Tabblad **Knowledge Base**, zie [Een kennisbank inrichten](set-up-a-knowledge-base.md) |
 | **Chat** | Het gesprek. U vraagt, de agent zoekt op en toont de bron van elk antwoord. | Tabblad **Chat**, zie [Chatten met bronnen](chat-with-sources.md) |
-| **Agent** | Een specialist met vaste instructies en vaste kennisbanken. Er zijn ingebouwde agents, en u kunt er zelf aanmaken, zelfs uit één zin. | Tabblad **Agenten**, zie [Agents](agents.md) |
-| **Automatisering** | Een taak die vanzelf terugkomt, bijvoorbeeld een rapport elke maandag om 07:00. | Tabblad **Automatiseringen**, zie [Automatiseringen](automations.md) |
-| **Goedkeuring** | De assistent vraagt het u voordat hij iets wijzigt. U kiest hoe ver hij mag gaan. | **Instellingen** → **Assistant**, zie [Goedkeuringen en toegangsniveaus](approvals.md) |
-| **Kennisgrafiek** | Een kaart van de partijen, contracten en data die over documenten heen bij elkaar horen. Optioneel. | Tabblad **Graph** van een kennisbank, zie [Kennisgrafiek](knowledge-graph.md) |
-| **Brancheprofiel** | Drie kant-en-klare kennisbanken en drie agents voor uw branche. Negen branches zijn beschikbaar. | **Instellingen** → **Organisation**, zie [Brancheprofielen](industry-templates/README.md) |
+| **Agent** | Een specialist met vaste instructies en vaste kennisbanken. Er zijn ingebouwde agents, en u kunt er zelf aanmaken, zelfs uit één zin. | Tabblad **Agents**, zie [Agents](agents.md) |
+| **Automatisering** | Een taak die vanzelf terugkomt, bijvoorbeeld een rapport elke maandag om 07:00. | Tabblad **Automations**, zie [Automatiseringen](automations.md) |
+| **Goedkeuring** | De assistent vraagt het u voordat hij iets wijzigt. U kiest hoe ver hij mag gaan. | **Settings** → **Assistant**, zie [Goedkeuringen en toegangsniveaus](approvals.md) |
+| **Knowledge graph** | Een kaart van de partijen, contracten en data die over documenten heen bij elkaar horen. Optioneel. | Tabblad **Graph** van een kennisbank, zie [Kennisgrafiek](knowledge-graph.md) |
+| **Brancheprofiel** | Drie kant-en-klare kennisbanken en drie agents voor uw branche. Negen branches zijn beschikbaar. | **Settings** → **Organisation**, zie [Brancheprofielen](industry-templates/README.md) |
 
 ## Wat u ermee kunt doen
 

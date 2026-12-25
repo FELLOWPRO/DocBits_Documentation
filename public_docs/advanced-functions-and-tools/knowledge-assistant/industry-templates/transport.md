@@ -1,8 +1,18 @@
 # Company Brain voor Transport, douane en vliegtuigonderdelen
 
-Komt er een schadeclaim of een inspectie binnen, dan hebt u de documenten van een zending snel bij elkaar, ook uit een scan, en ziet u verschillen tussen de papieren voordat bewijs verloren gaat.
+De vervoerder vraagt wanneer iemand de schade heeft opgemerkt. Vraag naar de opmerking op zending CMR-2602-1062. Open de vrachtbrief en zoek op “pallet tipped”. De vermelding legt de schade vast. De aansprakelijkheid staat nog open.
 
-*Videotaal · Engels*
+[Van chat naar een wekelijkse checklist met RAG, wiki, graph en een eigen agent – video en drie oefenbestanden](../README.md)
+
+## Twee woorden over een vrachtbrief
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Bekijken met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [De video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Een kennisbank aanmaken](../set-up-a-knowledge-base.md) · [Een agent instellen](../agents.md) · [Alle negen branchevideo's](README.md)
+
+## Meer voorbeelden uit de demodocumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 

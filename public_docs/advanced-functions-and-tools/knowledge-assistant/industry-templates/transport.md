@@ -1,8 +1,18 @@
 # Company Brain para transporte, alfândega e peças de aviação
 
-Quando chega uma reclamação por danos ou uma inspeção, reúne rapidamente os documentos de uma expedição, mesmo a partir de uma digitalização, e vê as diferenças entre os documentos antes de se perderem provas.
+A transportadora pergunta quando é que alguém notou os danos. Peça a observação registada na expedição CMR-2602-1062. Abra a guia de remessa e encontra «pallet tipped». O registo documenta os danos. A responsabilidade continua em aberto.
 
-*Idioma do vídeo · inglês*
+[Do chat à lista de verificação semanal com RAG, wiki, grafo e um agente personalizado – vídeo e três ficheiros de exercícios](../README.md)
+
+## Duas palavras sobre uma guia de remessa
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Ver com legendas em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Descarregar o vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Criar uma base de conhecimento](../set-up-a-knowledge-base.md) · [Configurar um agente](../agents.md) · [Todos os nove vídeos setoriais](README.md)
+
+## Mais exemplos dos documentos de demonstração
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 

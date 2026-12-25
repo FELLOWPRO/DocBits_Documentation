@@ -14,13 +14,52 @@ Na sexta-feira a chefe de serviço reforma-se. Na segunda-feira, um cliente perg
 Descarregar pacote de exercícios · doze PDFs fictícios em quatro pastas
 {% endfile %}
 
-**Encontrar a resposta. Pôr o conhecimento a trabalhar.**
+**Vamos ter os dois certificados para a bomba P7 em maio?**
 
-O Company Brain é a parte do DocBits que trabalha com os seus próprios documentos: contratos, certificados, relatórios, manuais, protocolos e digitalizações. Pergunta em frases simples e recebe a resposta juntamente com a passagem do original. Cada resposta indica o documento de origem e um clique abre esse documento ao lado da resposta. Não tem de confiar cegamente na resposta. Abra a fonte e verifique-a.
+As compras encontram um certificado que expira a 30 de abril. Procurar apenas por datas de validade deixaria escapar um segundo requisito. A ficha do produto indica também um certificado de material, e esse certificado não tem data de fim. O comprador tem de **pedir uma renovação e esclarecer uma data em falta**.
 
-Depois, o conhecimento põe-se a trabalhar. Um agente assume uma pergunta recorrente, uma automação entrega-a todas as segundas-feiras e o grafo de conhecimento mostra o que se relaciona entre documentos.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*Idioma do vídeo · inglês*
+[Ver com legendas em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Explorar os nove vídeos setoriais](industry-templates/README.md)
+
+## Experimente com três documentos
+
+Use **1 de abril de 2027** como data de teste. Descarregue estes documentos fictícios e coloque os três na mesma base de conhecimento.
+
+* [Ficha do produto P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) indica a Demo Nord como fornecedor e enumera os dois certificados exigidos.
+* [Certificado de inspeção Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) inclui uma data de validade.
+* [Certificado de material Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) indica o material e não apresenta data de validade.
+
+### Como a base de conhecimento o ajuda a responder à pergunta
+
+Em **Knowledge Base**, [crie uma base de conhecimento baseada em documentos](set-up-a-knowledge-base.md) chamada «Suppliers». Em **Advanced**, escolha **RAG Search** e **Wiki** em conjunto enquanto a base de conhecimento ainda está vazia. Para este exemplo, ative também o [grafo de conhecimento](knowledge-graph.md) para a sua organização e a extração de relações para esta base de conhecimento. Carregue os ficheiros e aguarde pelo processamento.
+
+| Pergunta da equipa | Como o Company Brain ajuda | O que verificar |
+| --- | --- | --- |
+| «Quando expira o Z17?» | **RAG** significa *retrieval-augmented generation*. A pesquisa obtém passagens relevantes e entrega-as ao modelo de linguagem para responder à sua pergunta no [chat](chat-with-sources.md). | Abra o Z17 na página 1 e leia «Valid through». |
+| «O que fornece a Demo Nord?» | O **wiki** cria páginas de tópicos ligadas entre si. Um novo colega pode ficar a conhecer o fornecedor e o produto e seguir as ligações para os documentos. | Confirme os detalhes nas fontes originais. |
+| «O que mais precisamos para esta bomba?» | O **graph** pode ligar a Demo Nord ao P7 e o P7 ao Z17 e ao Z18. Pode descobrir o segundo certificado mesmo que só conhecesse o Z17. | Compare as ligações com a ficha do produto. O grafo pode falhar uma ligação. |
+
+### Guarde a verificação para que toda a equipa a possa repetir
+
+O Chat trata de uma única pergunta. Para garantir que todos verificam as datas em falta na próxima bomba, selecione **Agents → Create Agent**. Dê ao [agente](agents.md) o nome «Certificate reviewer», selecione a base de conhecimento Suppliers e guarde esta instrução em **Prompts**.
+
+> Utilize apenas a base de conhecimento Suppliers. Encontre todos os certificados que a ficha do produto exige para o produto pedido. Verifique cada certificado à data indicada. Indique separadamente as datas de validade nos próximos 30 dias e as datas em falta. Inclua o produto, o ID do certificado, a conclusão, o ficheiro de origem e a página. Assinale os documentos em falta. Nunca invente uma data.
+
+Escolha **Certificate reviewer** no chat e pergunte «Verifique o P7 em 1 de abril de 2027». Compare a resposta com esta **lista de verificação esperada**.
+
+| Constatação | Prova | Próximo passo |
+| --- | --- | --- |
+| O Z17 expira dentro de 30 dias | Z17.pdf, página 1, válido até 30 de abril de 2027 | Pedir uma renovação para maio |
+| O Z18 não tem data de fim | Z18.pdf, página 1, sem período de validade | Confirmar a validade com o fornecedor. Uma data em falta não estabelece a expiração. |
+
+### Execute a mesma revisão todas as segundas-feiras
+
+Selecione **Automations → New automation**. Introduza «Todas as segundas-feiras às 7 horas, peça ao Certificate reviewer para verificar o P7 na data de execução. Mostre os problemas pendentes com as fontes.» Escolha o fuso horário da equipa e **Read only**. Use **Run now** para testar e rever o resultado no histórico antes de ativar a [agenda](automations.md).
+
+As compras podem começar cada semana com os problemas pendentes. Quando chega um novo certificado, a equipa atualiza a base de conhecimento. O agente mantém as mesmas regras de revisão. A equipa decide quem contacta o fornecedor e se a bomba pode ser aprovada.
+
+## Mais vídeos introdutórios
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -28,15 +67,21 @@ _Demonstração com dados inventados · Inglês · 1:23 min · Full HD_
 
 [Vídeo em inglês com legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Descarregar o vídeo em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/pt.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
-_Company Brain: do conhecimento partilhado à automatização com agentes · Português · 2:17 min_
+_Company Brain: do conhecimento partilhado à automatização com agentes · Inglês · 2:22 min_
 
-[Descarregar o vídeo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/pt.mp4)
+[Descarregar o vídeo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-pt.png" alt="Company Brain com os separadores Chat, Base de conhecimento, Agentes, Automações, Ferramentas, Espaço Compartilhado e Configurações, e um chat vazio com o campo de introdução"><figcaption><p>O Company Brain no cliente DocBits: os separadores no topo, um chat vazio por baixo.</p></figcaption></figure>
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-pt.png" alt="Resposta portuguesa no chat com a fonte aberta à direita e a indicação Encontrado na página 1"><figcaption><p>Uma resposta com a respetiva fonte: o documento abre-se ao lado do chat.</p></figcaption></figure>
+_O DocBits Company Brain em 78 segundos: de documentos dispersos a respostas com fontes · Demonstração com dados inventados · Inglês · 1:18 min · Full HD_
+
+[Descarregar o vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
+
+<figure><img src="../../.gitbook/assets/cb-chat-start-pt.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>O Company Brain no cliente DocBits: os separadores no topo, um chat vazio por baixo.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/ka-source-preview-pt.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Uma resposta com a respetiva fonte: o documento abre-se ao lado do chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Todos os exemplos nesta secção utilizam **dados de demonstração inventados**: empresas fictícias, números de documentos, montantes e valores. Servem apenas para mostrar como o assistente funciona. Não são dados de clientes nem uma promessa de resultados com os seus documentos.
@@ -46,13 +91,13 @@ Todos os exemplos nesta secção utilizam **dados de demonstração inventados**
 
 | Bloco | O que é | Onde o encontra |
 | --- | --- | --- |
-| **Base de conhecimento** | Uma prateleira para os seus documentos. O DocBits lê-os, também digitalizações e fotografias, e torna-os pesquisáveis. | Separador **Base de conhecimento**, consulte [Configurar uma base de conhecimento](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Uma prateleira para os seus documentos. O DocBits lê-os, também digitalizações e fotografias, e torna-os pesquisáveis. | Separador **Knowledge Base**, consulte [Configurar uma base de conhecimento](set-up-a-knowledge-base.md) |
 | **Chat** | A conversa. Pergunta, o agente procura e mostra a fonte de cada resposta. | Separador **Chat**, consulte [Chat com fontes](chat-with-sources.md) |
-| **Agente** | Um especialista com instruções fixas e bases de conhecimento fixas. Existem agentes integrados e pode criar os seus, até a partir de uma frase. | Separador **Agentes**, consulte [Agentes](agents.md) |
-| **Automação** | Uma tarefa que volta por si, por exemplo um relatório todas as segundas-feiras às 07:00. | Separador **Automações**, consulte [Automações](automations.md) |
-| **Aprovação** | O assistente pergunta antes de alterar seja o que for. Escolhe até onde ele pode agir. | **Configurações** → **Assistant**, consulte [Aprovações e níveis de acesso](approvals.md) |
-| **Grafo de conhecimento** | Um mapa das partes, contratos e datas que se relacionam entre documentos. Opcional. | Separador **Graph** de uma base de conhecimento, consulte [Grafo de conhecimento](knowledge-graph.md) |
-| **Modelo setorial** | Três bases de conhecimento e três agentes prontos para o seu setor. Estão disponíveis nove setores. | **Configurações** → **Organisation**, consulte [Modelos setoriais](industry-templates/README.md) |
+| **Agent** | Um especialista com instruções fixas e bases de conhecimento fixas. Existem agentes integrados e pode criar os seus, até a partir de uma frase. | Separador **Agents**, consulte [Agentes](agents.md) |
+| **Automation** | Uma tarefa que volta por si, por exemplo um relatório todas as segundas-feiras às 07:00. | Separador **Automations**, consulte [Automações](automations.md) |
+| **Approval** | O assistente pergunta antes de alterar seja o que for. Escolhe até onde ele pode agir. | **Settings** → **Assistant**, consulte [Aprovações e níveis de acesso](approvals.md) |
+| **Knowledge graph** | Um mapa das partes, contratos e datas que se relacionam entre documentos. Opcional. | Separador **Graph** de uma base de conhecimento, consulte [Grafo de conhecimento](knowledge-graph.md) |
+| **Industry template** | Três bases de conhecimento e três agentes prontos para o seu setor. Estão disponíveis nove setores. | **Settings** → **Organisation**, consulte [Modelos setoriais](industry-templates/README.md) |
 
 ## O que pode fazer
 

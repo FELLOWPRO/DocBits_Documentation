@@ -8,10 +8,12 @@ Four buttons under the table explain the extraction.
 
 <figure><img src="../../../.gitbook/assets/ai-table-explain-buttons-en.png" alt="Explain extraction, Open as page, Processing pipeline and AI advice buttons"><figcaption><p>The explain buttons.</p></figcaption></figure>
 
-* **Explain extraction** opens _How the AI table arrived at its values_: the document, the AI extraction (tier, number of raw columns and rows), the mapping to your structure and the result per column with the origin of each column.
+* **Explain extraction** opens _How the AI table arrived at its values_: the document, the AI extraction (tier, number of recognised columns and rows), the mapping to your structure and the result per column with the origin of each column.
 * **Open as page** shows the same explanation in its own window.
 * **Processing pipeline** lists the processing steps of the document and where it stopped.
 * **AI advice** asks Nexus how the extraction can get better and lists concrete recommendations, for example _Enable structured output_ or _Add an instruction tag for Net Amount_. It is advice only; you decide.
+
+<figure><img src="../../../.gitbook/assets/ai-table-explain-en.png" alt="Explain extraction dialog with four steps"><figcaption><p>Explain extraction: four steps from document to result.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-advice-en.png" alt="AI advice dialog with two recommendations"><figcaption><p>AI advice proposes the next steps.</p></figcaption></figure>
 

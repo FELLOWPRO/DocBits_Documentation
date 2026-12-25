@@ -42,6 +42,8 @@ Header remaps, **Delete column**, **Amount Formatting**, **Extract From** and **
 
 If the document already has lines matched to a purchase order, Apply and Save warn that **you may lose PO connections**. Choose **Done** to continue and match again afterwards.
 
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-en.png" alt="Test change dialog with four changed cells in the DESCRIPTION column"><figcaption><p>The <strong>Test change</strong> dialog compares the new result with the table you see now. Here an instruction changed the four descriptions to capital letters.</p></figcaption></figure>
+
 The **Test change** dialog counts what would change: changed cells, added columns, missing columns and reassigned columns. Each cell is marked **Added**, **Changed**, **Missing**, **Reassigned** or **Unchanged**. At the bottom the dialog lists the evidence for the run: _Effective hints_, _Selected training_, _Column policy_ and _Request overrides used_. Choose **Apply result to this document** to take it over (then save the document), or **Discard** to throw it away. If you change the prompt after testing, the result is marked stale and you must test again.
 
 After **Save as training** DocBits tells you the training is used on the next reprocessing; the current run did not use it yet. Check on the next document with this layout that the chip says **Training applied**.

@@ -11,9 +11,13 @@ Use this when a value sits in the wrong column, for example the net amount is in
 1. Click the **column name** in the header.
 2. Pick the configured table column the values really belong to.
 
+<figure><img src="../../../.gitbook/assets/ai-table-map-column-en.png" alt="The column name list opened above the Description column"><figcaption><p>Click the column name and pick the column it should be. Scroll through the list to see every configured table column.</p></figcaption></figure>
+
 DocBits reformats the table at once, for this document only. If the column you picked is already used by another column, a dialog _Remap "…"?_ warns that the other column will become unmapped. Confirm to continue; the other column then shows the error icon _Select a column to map from dropdown_ so you can pick a column for it too.
 
 ### The three-dots menu
+
+<figure><img src="../../../.gitbook/assets/ai-table-column-menu-en.png" alt="Three-dots menu with Delete column and Extract From"><figcaption><p>The three-dots menu of a column, here Description. It opens to the left, below the column's three dots.</p></figcaption></figure>
 
 | Entry                 | What it does                                                                                                                                                                                                        |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

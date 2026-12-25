@@ -51,7 +51,7 @@ Cinque layout di fattura insoliti che DocBits legge correttamente senza alcun ai
 
 [▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.vtt) · *Lingua del video · inglese*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Come l'Assistente aiuta con la tabella AI, come proporre un miglioramento e cosa possono cambiare solo gli amministratori.
 

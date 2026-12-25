@@ -25,7 +25,7 @@ In this section, you can adjust the following preferences:
 * **Date Pattern:** Customize how dates are displayed.
 * **Amount Formatting:** Set your preferred format for numerical values.
 * **Name:** Update your name.
-* **Password:** Change your password for account security.
+* **Password:** Change your password for account security. If your account already has a password, enter it in **Current password** before you set the new one.
 * **Font Size:** Adjust the text size for better readability.
 * **Dual Monitor Mode:** Enable this feature if you’re using two monitors.
 

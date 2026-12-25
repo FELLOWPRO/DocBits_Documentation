@@ -14,13 +14,52 @@ El viernes la jefa de servicio se jubila. El lunes un cliente pregunta cuándo p
 Descargar el paquete de ejercicios · doce PDF ficticios en cuatro carpetas
 {% endfile %}
 
-**Encuentra la respuesta y pon el conocimiento a trabajar.**
+**¿Tendremos los dos certificados de la bomba 7 en mayo?**
 
-Company Brain es la parte de DocBits que trabaja con tus propios documentos: contratos, certificados, informes, manuales, protocolos y escaneos. Preguntas con frases normales y recibes la respuesta junto con el pasaje del original. Cada respuesta indica el documento del que procede y un clic abre ese documento junto a la respuesta. No tienes que confiar ciegamente en la respuesta: abre la fuente y compruébala.
+Compras encuentra un certificado que caduca el 30 de abril. Buscar solo fechas de caducidad pasaría por alto un segundo requisito. La ficha del producto también enumera un certificado de material, y ese certificado no tiene fecha de fin. El comprador tiene que **solicitar una renovación y aclarar una fecha que falta**.
 
-Después el conocimiento se pone a trabajar. Un agente se encarga de una pregunta recurrente, una automatización la entrega cada lunes y el grafo de conocimiento muestra qué documentos están relacionados entre sí.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*Idioma del vídeo · inglés*
+[Ver con subtítulos en inglés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Explorar nueve vídeos del sector](industry-templates/README.md)
+
+## Pruébalo con tres documentos
+
+Usa el **1 de abril de 2027** como fecha de prueba. Descarga estos documentos ficticios y carga los tres en la misma base de conocimiento.
+
+* [Ficha del producto P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) indica Demo Nord como proveedor y enumera los dos certificados necesarios.
+* [Certificado de inspección Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) incluye una fecha de caducidad.
+* [Certificado de material Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) indica el material y no da ninguna fecha de caducidad.
+
+### Cómo te ayuda la base de conocimiento a responder la pregunta
+
+En **Knowledge Base**, [crea una base de conocimiento basada en documentos](set-up-a-knowledge-base.md) llamada «Proveedores». En **Advanced**, elige **RAG Search** y **Wiki** juntos mientras la base de conocimiento aún está vacía. Para este ejemplo, activa también el [grafo de conocimiento](knowledge-graph.md) para tu organización y la extracción de relaciones para esta base de conocimiento. Carga los archivos y espera al procesamiento.
+
+| Pregunta del equipo | Cómo ayuda Company Brain | Qué comprobar |
+| --- | --- | --- |
+| «¿Cuándo caduca el Z17?» | **RAG** significa *retrieval-augmented generation*. La búsqueda recupera pasajes relevantes y se los entrega al modelo de lenguaje para responder a tu pregunta en el [chat](chat-with-sources.md). | Abre el Z17 en la página 1 y lee «Valid through». |
+| «¿Qué suministra Demo Nord?» | El **wiki** crea páginas de temas enlazadas entre sí. Un nuevo compañero puede informarse sobre el proveedor y el producto y seguir los enlaces a los documentos. | Confirma los detalles en las fuentes originales. |
+| «¿Qué más necesitamos para esta bomba?» | El **graph** puede enlazar Demo Nord con el P7 y el P7 con el Z17 y el Z18. Puedes descubrir el segundo certificado aunque solo conocieras el Z17. | Compara las conexiones con la ficha del producto. Es posible que el grafo pase por alto un enlace. |
+
+### Guarda la comprobación para que todo el equipo pueda repetirla
+
+El chat resuelve una sola pregunta. Para asegurarte de que todo el mundo comprueba las fechas que faltan en la próxima bomba, selecciona **Agents → Create Agent**. Pon al [agente](agents.md) el nombre «Certificate reviewer», selecciona la base de conocimiento Suppliers y guarda esta instrucción en **Prompts**.
+
+> Usa solo la base de conocimiento Suppliers. Encuentra todos los certificados que la ficha del producto exige para el producto solicitado. Comprueba cada certificado a la fecha indicada. Enumera las caducidades de los próximos 30 días por separado de las fechas que faltan. Indica producto, ID del certificado, hallazgo, archivo de origen y página. Marca los documentos que faltan. No inventes nunca una fecha.
+
+Elige **Certificate reviewer** en el chat y pregunta «Comprueba el P7 a 1 de abril de 2027.» Compara la respuesta con esta **lista de comprobación esperada**.
+
+| Hallazgo | Prueba | Siguiente paso |
+| --- | --- | --- |
+| El Z17 caduca en un plazo de 30 días | Z17.pdf, página 1, válido hasta el 30 de abril de 2027 | Solicitar una renovación para mayo |
+| El Z18 no tiene fecha de fin | Z18.pdf, página 1, sin período de validez | Confirmar la validez con el proveedor. Una fecha que falta no acredita una caducidad. |
+
+### Ejecuta la misma revisión todos los lunes
+
+Selecciona **Automations → New automation**. Introduce «Cada lunes a las 7 de la mañana, pide al Certificate reviewer que compruebe el P7 a la fecha de la ejecución. Muestra los asuntos pendientes con sus fuentes.» Elige la zona horaria del equipo y **Read only**. Usa **Run now** para probar y revisar el resultado en el historial antes de activar la [programación](automations.md).
+
+Compras puede empezar cada semana con los asuntos pendientes. Cuando llega un certificado nuevo, el equipo actualiza la base de conocimiento. El agente mantiene las mismas reglas de revisión. El equipo decide quién contacta con el proveedor y si la bomba puede aprobarse.
+
+## Más vídeos introductorios
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -33,6 +72,12 @@ _Demostración con datos inventados · Inglés · 1:23 min · Full HD_
 _Company Brain: del conocimiento compartido a la automatización con agentes · Español · 2:11 min_
 
 [Descargar el vídeo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/es.mp4)
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
+
+_DocBits Company Brain en 78 segundos: de documentos dispersos a respuestas con fuentes · Demostración con datos inventados · Inglés · 1:18 min · Full HD_
+
+[Descargar el vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-es.png" alt="Company Brain con las pestañas Chat, Base de conocimientos, Agentes, Automatizaciones, Herramientas, Espacio compartido y Ajustes, y un chat vacío con el campo de entrada"><figcaption><p>Company Brain en el cliente DocBits: las pestañas arriba y un chat vacío debajo.</p></figcaption></figure>
 
@@ -54,7 +99,7 @@ Todos los ejemplos de esta sección utilizan **datos de demostración inventados
 | **Grafo de conocimiento** | Un mapa de las partes, contratos y fechas que se relacionan entre documentos. Opcional. | Pestaña **Graph** de una base de conocimiento, consulta [Grafo de conocimiento](knowledge-graph.md) |
 | **Plantilla sectorial** | Tres bases de conocimiento y tres agentes listos para tu sector. Hay nueve sectores disponibles. | **Ajustes** → **Organisation**, consulta [Plantillas sectoriales](industry-templates/README.md) |
 
-## Qué puedes hacer
+## Qué puedes hacer con él
 
 * **Preguntar con frases completas.** Por ejemplo: «¿Qué plazo de pago y qué período de preaviso se aplican al contrato de suministro LV-2607-9239?» Obtienes el valor y el documento del que se leyó.
 * **Trabajar con la versión vigente.** Si un documento existe en dos versiones, el asistente proporciona el valor de la más reciente e indica qué versión sustituye. Si dos documentos se contradicen, muestra ambos valores con sus fuentes en lugar de elegir uno.
@@ -115,5 +160,5 @@ Lee [Qué puede y qué no puede hacer](what-it-can-and-cannot-do.md) antes de co
 | [Activar y controlar la búsqueda web](web-search-admin.md) | Administradores: activar la búsqueda web opcional y comprender la protección de datos y los límites |
 
 {% hint style="warning" %}
-Los documentos de demostración con los que realizamos las pruebas son breves y están limpios. Solo una prueba piloto con tus propios documentos mostrará cómo funciona el asistente, por ejemplo con contratos largos, escritura a mano o copias de mala calidad.
+Los documentos de demostración con los que realizamos las pruebas son breves y están limpios. Prueba un piloto con algunos de tus propios documentos, sobre todo contratos largos, notas manuscritas o copias de mala calidad. Contrasta las respuestas con los originales.
 {% endhint %}

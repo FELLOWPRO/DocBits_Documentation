@@ -1,8 +1,18 @@
 # Company Brain para transporte, aduanas y piezas de aviación
 
-Cuando llega una reclamación por daños o una inspección, reúnes rápidamente los documentos de un envío, incluso a partir de un escaneo, y ves las diferencias entre los papeles antes de que se pierdan pruebas.
+El transportista pregunta cuándo notó alguien el daño. Pide la observación del envío CMR-2602-1062. Abre la carta de porte y encuentra «pallet tipped». La anotación documenta el daño. La responsabilidad sigue abierta.
 
-*Idioma del vídeo · inglés*
+[Del chat a una lista de comprobación semanal con RAG, wiki, graph y un agente propio: vídeo y tres archivos de práctica](../README.md)
+
+## Dos palabras sobre una carta de porte
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Ver con subtítulos en inglés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Descargar el vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Crear una base de conocimiento](../set-up-a-knowledge-base.md) · [Configurar un agente](../agents.md) · [Los nueve vídeos del sector](README.md)
+
+## Más ejemplos de los documentos de demostración
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 

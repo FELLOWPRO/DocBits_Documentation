@@ -79,9 +79,9 @@ _DocBits Company Brain in 78 seconden: van verspreide documenten naar antwoorden
 
 [Video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-nl.png" alt="Company Brain met de tabbladen Chat, Kennisbank, Agenten, Automatiseringen, Gereedschapskist, Gedeelde ruimte en Instellingen, en een lege chat met het invoerveld"><figcaption><p>Company Brain in de DocBits-client: bovenaan de tabbladen, daaronder een lege chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-nl.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain in de DocBits-client: bovenaan de tabbladen, daaronder een lege chat.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chatantwoord over een wijzigingsopdracht met rechts het bronvoorbeeld met het gescande document en de aantekening Found on page 1"><figcaption><p><em>Afbeelding · Engels</em> — Een antwoord met zijn bron: het document opent naast de chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p><em>Afbeelding · Engels</em> — Een antwoord met zijn bron: het document opent naast de chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Alle voorbeelden in dit gedeelte gebruiken **verzonnen demogegevens**: fictieve bedrijven, documentnummers, bedragen en waarden. Ze laten alleen zien hoe de assistent werkt. Het zijn geen klantgegevens en geen belofte van resultaten met uw documenten.
@@ -91,13 +91,13 @@ Alle voorbeelden in dit gedeelte gebruiken **verzonnen demogegevens**: fictieve 
 
 | Bouwsteen | Wat het is | Waar u het vindt |
 | --- | --- | --- |
-| **Kennisbank** | Een plank voor uw documenten. DocBits leest ze, ook scans en foto's, en maakt ze doorzoekbaar. | Tabblad **Knowledge Base**, zie [Een kennisbank inrichten](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Een plank voor uw documenten. DocBits leest ze, ook scans en foto's, en maakt ze doorzoekbaar. | Tabblad **Knowledge Base**, zie [Een kennisbank inrichten](set-up-a-knowledge-base.md) |
 | **Chat** | Het gesprek. U vraagt, de agent zoekt op en toont de bron van elk antwoord. | Tabblad **Chat**, zie [Chatten met bronnen](chat-with-sources.md) |
 | **Agent** | Een specialist met vaste instructies en vaste kennisbanken. Er zijn ingebouwde agents, en u kunt er zelf aanmaken, zelfs uit één zin. | Tabblad **Agents**, zie [Agents](agents.md) |
-| **Automatisering** | Een taak die vanzelf terugkomt, bijvoorbeeld een rapport elke maandag om 07:00. | Tabblad **Automations**, zie [Automatiseringen](automations.md) |
-| **Goedkeuring** | De assistent vraagt het u voordat hij iets wijzigt. U kiest hoe ver hij mag gaan. | **Settings** → **Assistant**, zie [Goedkeuringen en toegangsniveaus](approvals.md) |
+| **Automation** | Een taak die vanzelf terugkomt, bijvoorbeeld een rapport elke maandag om 07:00. | Tabblad **Automations**, zie [Automatiseringen](automations.md) |
+| **Approval** | De assistent vraagt het u voordat hij iets wijzigt. U kiest hoe ver hij mag gaan. | **Settings** → **Assistant**, zie [Goedkeuringen en toegangsniveaus](approvals.md) |
 | **Knowledge graph** | Een kaart van de partijen, contracten en data die over documenten heen bij elkaar horen. Optioneel. | Tabblad **Graph** van een kennisbank, zie [Kennisgrafiek](knowledge-graph.md) |
-| **Brancheprofiel** | Drie kant-en-klare kennisbanken en drie agents voor uw branche. Negen branches zijn beschikbaar. | **Settings** → **Organisation**, zie [Brancheprofielen](industry-templates/README.md) |
+| **Industry template** | Drie kant-en-klare kennisbanken en drie agents voor uw branche. Negen branches zijn beschikbaar. | **Settings** → **Organisation**, zie [Brancheprofielen](industry-templates/README.md) |
 
 ## Wat u ermee kunt doen
 

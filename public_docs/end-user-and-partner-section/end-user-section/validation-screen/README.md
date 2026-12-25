@@ -86,9 +86,9 @@ Felder mit einer eingerichteten Stammdatensuche können Lieferanten, Bestellunge
 
 Ein schreibgeschütztes Feld bietet die Suchfunktion nicht an. Schreibgeschützt kann von einem gesperrten Dokument, von Ihren Feldberechtigungen oder von der Feldkonfiguration selbst kommen. Ein solches Feld behält den Wert, den eine Regel oder das Layout hineinschreibt; prüfen Sie diesen Wert, statt ihn erneut zu suchen.
 
-## Rechnungspositionen in der extrahierten Tabelle prüfen <a id="review-line-items"></a>
+## Rechnungspositionen im Validierungsbildschirm: extrahierte Tabelle prüfen <a id="review-line-items"></a>
 
-Die Tabelle im Validierungsbildschirm zeigt die Positionen, die DocBits aus dem Dokument gelesen hat. Vergleichen Sie Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Original.
+Die Tabelle im Validierungsbildschirm zeigt die Rechnungspositionen, die DocBits aus dem Dokument gelesen hat. Vergleichen Sie Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Original.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-de.png" alt="Tabellenbereich mit den Reitern KI Extrahierte Tabelle und Extrahierte Tabelle und vier Positionen"><figcaption><p>Der Tabellenbereich: oben die Reiter, darunter die Spaltenüberschriften und eine Zeile je Position.</p></figcaption></figure>
 

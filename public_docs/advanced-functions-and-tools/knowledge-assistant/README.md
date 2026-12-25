@@ -79,9 +79,9 @@ _DocBits Company Brain en 78 segundos: de documentos dispersos a respuestas con 
 
 [Descargar el vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-es.png" alt="Company Brain con las pestañas Chat, Base de conocimientos, Agentes, Automatizaciones, Herramientas, Espacio compartido y Ajustes, y un chat vacío con el campo de entrada"><figcaption><p>Company Brain en el cliente DocBits: las pestañas arriba y un chat vacío debajo.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-es.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain en el cliente DocBits: las pestañas arriba y un chat vacío debajo.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-es.png" alt="Respuesta española en el chat con la fuente abierta a la derecha y la indicación Encontrado en la página 1"><figcaption><p>Una respuesta con su fuente: el documento se abre junto al chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-es.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Una respuesta con su fuente: el documento se abre junto al chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Todos los ejemplos de esta sección utilizan **datos de demostración inventados**: empresas ficticias, números de documentos, importes y valores. Solo muestran cómo funciona el asistente. No son datos de clientes ni una promesa de resultados con tus documentos.
@@ -91,13 +91,13 @@ Todos los ejemplos de esta sección utilizan **datos de demostración inventados
 
 | Componente | Qué es | Dónde lo encuentras |
 | --- | --- | --- |
-| **Base de conocimiento** | Una estantería para tus documentos. DocBits los lee, también escaneos y fotos, y los hace consultables. | Pestaña **Base de conocimientos**, consulta [Configurar una base de conocimiento](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Una estantería para tus documentos. DocBits los lee, también escaneos y fotos, y los hace consultables. | Pestaña **Knowledge Base**, consulta [Configurar una base de conocimiento](set-up-a-knowledge-base.md) |
 | **Chat** | La conversación. Preguntas, el agente consulta y muestra la fuente de cada respuesta. | Pestaña **Chat**, consulta [Chat con fuentes](chat-with-sources.md) |
-| **Agente** | Un especialista con instrucciones fijas y bases de conocimiento fijas. Hay agentes integrados y puedes crear los tuyos, incluso a partir de una frase. | Pestaña **Agentes**, consulta [Agentes](agents.md) |
-| **Automatización** | Una tarea que vuelve por sí sola, por ejemplo un informe cada lunes a las 07:00. | Pestaña **Automatizaciones**, consulta [Automatizaciones](automations.md) |
-| **Aprobación** | El asistente pregunta antes de cambiar nada. Tú eliges hasta dónde puede actuar. | **Ajustes** → **Assistant**, consulta [Aprobaciones y niveles de acceso](approvals.md) |
-| **Grafo de conocimiento** | Un mapa de las partes, contratos y fechas que se relacionan entre documentos. Opcional. | Pestaña **Graph** de una base de conocimiento, consulta [Grafo de conocimiento](knowledge-graph.md) |
-| **Plantilla sectorial** | Tres bases de conocimiento y tres agentes listos para tu sector. Hay nueve sectores disponibles. | **Ajustes** → **Organisation**, consulta [Plantillas sectoriales](industry-templates/README.md) |
+| **Agent** | Un especialista con instrucciones fijas y bases de conocimiento fijas. Hay agentes integrados y puedes crear los tuyos, incluso a partir de una frase. | Pestaña **Agents**, consulta [Agentes](agents.md) |
+| **Automation** | Una tarea que vuelve por sí sola, por ejemplo un informe cada lunes a las 07:00. | Pestaña **Automations**, consulta [Automatizaciones](automations.md) |
+| **Approval** | El asistente pregunta antes de cambiar nada. Tú eliges hasta dónde puede actuar. | **Settings** → **Assistant**, consulta [Aprobaciones y niveles de acceso](approvals.md) |
+| **Knowledge graph** | Un mapa de las partes, contratos y fechas que se relacionan entre documentos. Opcional. | Pestaña **Graph** de una base de conocimiento, consulta [Grafo de conocimiento](knowledge-graph.md) |
+| **Industry template** | Tres bases de conocimiento y tres agentes listos para tu sector. Hay nueve sectores disponibles. | **Settings** → **Organisation**, consulta [Plantillas sectoriales](industry-templates/README.md) |
 
 ## Qué puedes hacer con él
 

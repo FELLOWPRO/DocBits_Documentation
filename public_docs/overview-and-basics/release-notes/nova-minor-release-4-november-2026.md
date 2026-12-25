@@ -68,7 +68,7 @@ Los capítulos 1 y 5 están en español y los demás en inglés. Vea la serie co
 3. [Tres problemas típicos](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tres-problemas-tipicos)
 4. [Líneas de descuento, impuesto y cantidad cero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [Lo que la IA ya lee correctamente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/es.mp4)
-6. [El asistente y quién puede cambiar qué](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
+6. [El asistente y quién puede cambiar qué](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4) · [Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
 
 Para capturas de pantalla e instrucciones detalladas, consulte la [guía de AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 

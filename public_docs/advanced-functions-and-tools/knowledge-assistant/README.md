@@ -38,7 +38,7 @@ Sous **Knowledge Base**, [créez une base de connaissances basée sur des docume
 | --- | --- | --- |
 | « Quand Z17 expire-t-il ? » | **RAG** signifie *retrieval-augmented generation*. La recherche extrait les passages pertinents et les transmet au modèle de langage pour répondre à votre question dans le [chat](chat-with-sources.md). | Ouvrez Z17 à la page 1 et lisez « Valid through ». |
 | « Qu'est-ce que Demo Nord fournit ? » | Le **wiki** crée des pages thématiques liées. Un nouveau collègue peut en apprendre sur le fournisseur et le produit et suivre les liens vers les documents. | Confirmez les détails dans les sources originales. |
-| « De quoi d'autre avons-nous besoin pour cette pompe ? » | Le **graphe** peut relier Demo Nord à P7 et P7 à Z17 et Z18. Vous pouvez découvrir le second certificat même si vous ne connaissiez que Z17. | Comparez les connexions avec la fiche produit. Le graphe peut manquer un lien. |
+| « De quoi d'autre avons-nous besoin pour cette pompe ? » | Le **graph** peut relier Demo Nord à P7 et P7 à Z17 et Z18. Vous pouvez découvrir le second certificat même si vous ne connaissiez que Z17. | Comparez les connexions avec la fiche produit. Le graphe peut manquer un lien. |
 
 ### Enregistrer le contrôle pour que toute l'équipe puisse le répéter
 
@@ -79,9 +79,9 @@ _DocBits Company Brain en 78 secondes : des documents dispersés aux réponses a
 
 [Télécharger la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-fr.png" alt="Company Brain avec les onglets Chat, Base de connaissances, Agents, Automatisations, Boîte à outils, Espace partagé et Paramètres, et un chat vide avec le champ de saisie"><figcaption><p>Company Brain dans le client DocBits : les onglets en haut, un chat vide en dessous.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-fr.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain dans le client DocBits : les onglets en haut, un chat vide en dessous.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-fr.png" alt="Réponse française dans le chat avec la source ouverte à droite et l'indication Trouvé sur la page 1"><figcaption><p>Une réponse avec sa source : le document s'ouvre à côté du chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-fr.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Une réponse avec sa source : le document s'ouvre à côté du chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Tous les exemples de cette section utilisent des **données de démonstration inventées** : entreprises fictives, numéros de documents, montants et valeurs. Ils montrent uniquement le fonctionnement de l'assistant. Il ne s'agit ni de données clients ni d'une promesse de résultats avec vos documents.
@@ -91,13 +91,13 @@ Tous les exemples de cette section utilisent des **données de démonstration in
 
 | Élément | Ce que c'est | Où le trouver |
 | --- | --- | --- |
-| **Base de connaissances** | Une étagère pour vos documents. DocBits les lit, y compris les numérisations et les photos, et les rend consultables. | Onglet **Base de connaissances**, voir [Configurer une base de connaissances](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Une étagère pour vos documents. DocBits les lit, y compris les numérisations et les photos, et les rend consultables. | Onglet **Knowledge base**, voir [Configurer une base de connaissances](set-up-a-knowledge-base.md) |
 | **Chat** | La conversation. Vous posez la question, l'agent cherche et montre la source de chaque réponse. | Onglet **Chat**, voir [Chat avec sources](chat-with-sources.md) |
 | **Agent** | Un spécialiste doté d'instructions fixes et de bases de connaissances fixes. Des agents intégrés existent, et vous pouvez créer les vôtres, même à partir d'une phrase. | Onglet **Agents**, voir [Agents](agents.md) |
-| **Automatisation** | Une tâche qui revient d'elle-même, par exemple un rapport chaque lundi à 07:00. | Onglet **Automatisations**, voir [Automatisations](automations.md) |
-| **Approbation** | L'assistant demande avant de modifier quoi que ce soit. Vous choisissez jusqu'où il peut agir. | **Paramètres** → **Assistant**, voir [Approbations et niveaux d'accès](approvals.md) |
-| **Graphe de connaissances** | Une carte des parties, des contrats et des dates qui vont ensemble d'un document à l'autre. Facultatif. | Onglet **Graph** d'une base de connaissances, voir [Graphe de connaissances](knowledge-graph.md) |
-| **Modèle sectoriel** | Trois bases de connaissances et trois agents prêts à l'emploi pour votre secteur. Neuf secteurs sont disponibles. | **Paramètres** → **Organisation**, voir [Modèles sectoriels](industry-templates/README.md) |
+| **Automation** | Une tâche qui revient d'elle-même, par exemple un rapport chaque lundi à 07:00. | Onglet **Automations**, voir [Automatisations](automations.md) |
+| **Approval** | L'assistant demande avant de modifier quoi que ce soit. Vous choisissez jusqu'où il peut agir. | **Settings** → **Assistant**, voir [Approbations et niveaux d'accès](approvals.md) |
+| **Knowledge graph** | Une carte des parties, des contrats et des dates qui vont ensemble d'un document à l'autre. Facultatif. | Onglet **Graph** d'une base de connaissances, voir [Graphe de connaissances](knowledge-graph.md) |
+| **Industry template** | Trois bases de connaissances et trois agents prêts à l'emploi pour votre secteur. Neuf secteurs sont disponibles. | **Settings** → **Organisation**, voir [Modèles sectoriels](industry-templates/README.md) |
 
 ## Ce que vous pouvez faire
 

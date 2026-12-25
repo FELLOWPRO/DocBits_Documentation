@@ -4,7 +4,7 @@
 
 Comprendiamo l'importanza del trasferimento sicuro dei dati. Ecco perché utilizziamo la porta 443 aperta, la porta standard per HTTPS, garantendo che tutti i dati trasferiti siano crittografati e sicuri. Le nostre connessioni protette da SSL garantiscono che i tuoi dati siano al sicuro durante ogni fase del processo.
 
-<figure><img src="../.gitbook/assets/inforInfratructure1.svg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/inforInfratructure1.svg" alt="Open Port 443 & Secure Communication - DocBits"><figcaption></figcaption></figure>
 
 ### Comunicazione Con Il Database
 
@@ -20,12 +20,12 @@ Le connessioni ai nostri server utilizzano esclusivamente HTTPS. I dati vengono 
 
 ### Infor Cloud
 
-<figure><img src="../.gitbook/assets/inforInrastructure2.webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/inforInrastructure2.webp" alt="Cloud architecture diagram: browser and Infor LN or M3 connect through a firewall on port 443 to a Kubernetes cluster with S3 storage and PostgreSQL"><figcaption></figcaption></figure>
 
 ### Infor On-Prem
 
 La flessibilità è fondamentale e offriamo sia soluzioni cloud che on-premise. Con la nostra opzione on-premise, non è necessario aprire alcuna porta, garantendo che la sicurezza della tua rete rimanga intatta. Che tu sia nel cloud o stia mantenendo tutto in casa, abbiamo tutto ciò di cui hai bisogno.
 
-<figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt="On-premise architecture diagram: local file storage, watchdog, scanner and local Infor connect through a cloud firewall on port 443 and Kubernetes"><figcaption></figcaption></figure>
 
 **Guide correlate** · [Collegare DocBits a Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastruttura](../administration-and-setup/settings/infrastructure.md)

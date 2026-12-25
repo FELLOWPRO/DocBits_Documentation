@@ -10,7 +10,7 @@ Pod tabelą karta **Instrukcje dla sztucznej inteligencji** mówi AI, co ma zrob
 
 * **Prompt dla sztucznej inteligencji.** Napisz po jednej instrukcji w wierszu, zwykłym językiem. Wpisz **@**, aby wstawić nazwę kolumny, dzięki czemu AI dokładnie wie, o którą kolumnę chodzi.
 * **Dodatkowe kolumny dla sztucznej inteligencji.** Wybierz kolumny, które AI ma zwrócić oprócz zwykłych.
-* **Status szkolenia.** Chip pokazuje **Szkolenie zastosowane**, gdy w ostatnim uruchomieniu użyto zapisanego szkolenia, albo informację, że żadne szkolenie nie zostało zastosowane.
+* **Status szkolenia.** Chip pokazuje **Szkolenie zastosowane**, gdy w ostatnim uruchomieniu użyto zapisanego szkolenia, albo **Brak zastosowanego szkolenia**.
 
 <figure><img src="../../../.gitbook/assets/ai-table-prompt-mention-pl.png" alt="Wpisanie @ otwiera listę kolumn tabeli"><figcaption><p>Wpisz <strong>@</strong> w prompcie, aby wybrać kolumnę. Gdy tylko coś się zmieni, obok przycisku <strong>Zastosuj</strong> pojawia się <strong>Zmiana testu</strong>.</p></figcaption></figure>
 
@@ -41,6 +41,8 @@ Zmiany mapowania nagłówków, **Usuń kolumnę**, **Formatowanie kwoty**, **Ext
 {% endhint %}
 
 Jeśli dokument ma już pozycje dopasowane do zamówienia zakupu, Zastosuj i zapis ostrzegają, że **możesz utracić połączenia z zamówieniem**. Wybierz **Zrobione**, aby kontynuować, i dopasuj ponownie później.
+
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-pl.png" alt="Okno Zmiana testu z czterema zmienionymi komórkami w kolumnie DESCRIPTION"><figcaption><p>Okno <strong>Zmiana testu</strong> porównuje nowy wynik z tabelą, którą widzisz teraz. Tutaj instrukcja zmieniła cztery opisy na wielkie litery.</p></figcaption></figure>
 
 Okno **Zmiana testu** zlicza, co by się zmieniło: zmienione komórki, dodane kolumny, brakujące kolumny i ponownie przypisane kolumny. Każda komórka jest oznaczona jako **W dodatku**, **Zmieniono**, **Zaginiony**, **Ponownie przypisany** lub **Bez zmian**. Na dole okno wymienia dowody dla uruchomienia: *Skuteczne wskazówki*, *Wybrane szkolenie*, *Polityka kolumnowa* i *Użyto nadpisań żądań*. Wybierz **Zastosuj wynik do tego dokumentu**, aby go przejąć (a następnie zapisz dokument), albo **Wyrzucać**, aby go odrzucić. Jeśli po teście zmienisz prompt, wynik jest oznaczany jako nieaktualny i musisz przetestować ponownie.
 

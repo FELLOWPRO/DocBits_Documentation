@@ -67,7 +67,7 @@ Deze video's zijn in het Engels. Bekijk de volledige serie of kies het onderwerp
 2. [Drie typische problemen](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-drie-typische-problemen)
 3. [Kortings-, belasting- en nulhoeveelheidsregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 4. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4)
-5. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4)
+5. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4)
 
 Raadpleeg de [AI Table-handleiding](../../end-user-and-partner-section/end-user-section/ai-table/README.md) voor screenshots en gedetailleerde instructies.
 

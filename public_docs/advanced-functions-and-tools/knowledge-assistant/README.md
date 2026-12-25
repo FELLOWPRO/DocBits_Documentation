@@ -91,7 +91,7 @@ Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne
 
 | Element | Czym jest | Gdzie go znajdziesz |
 | --- | --- | --- |
-| **Knowledge base** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Knowledge base**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Knowledge Base**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
 | **Chat** | Rozmowa. Pytasz, agent wyszukuje i pokazuje źródło każdej odpowiedzi. | Karta **Chat**, zobacz [Czat ze źródłami](chat-with-sources.md) |
 | **Agent** | Specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Są agenci wbudowani, a własnych możesz tworzyć, nawet z jednego zdania. | Karta **Agents**, zobacz [Agenci](agents.md) |
 | **Automation** | Zadanie, które wraca samo, na przykład raport w każdy poniedziałek o 07:00. | Karta **Automations**, zobacz [Automatyzacje](automations.md) |

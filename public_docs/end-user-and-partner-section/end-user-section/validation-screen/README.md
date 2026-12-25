@@ -86,9 +86,9 @@
 
 只读字段不提供查询控件。只读状态可能来自被锁定的文档、字段权限或字段配置本身。此类字段保留规则或布局写入的值，因此请直接检查该值，而不是重新查询。
 
-## 在提取的表格中核对发票明细 <a id="review-line-items"></a>
+## 验证界面上的表格：核对发票明细 <a id="review-line-items"></a>
 
-验证界面上的表格显示 DocBits 从文档中读取的明细行。请对照原件检查各行、描述、数量、价格和金额。
+验证界面上的提取表格显示 DocBits 从文档中读取的发票明细。请对照原件检查各行、描述、数量、价格和金额。
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-zh.png" alt="表格区域：AI提取表选项卡、提取表选项卡和四行明细"><figcaption><p>表格区域：上方是选项卡 AI提取表（AI Extracted table）和提取表（Extracted table），下方是列标题，每个明细占一行。</p></figcaption></figure>
 

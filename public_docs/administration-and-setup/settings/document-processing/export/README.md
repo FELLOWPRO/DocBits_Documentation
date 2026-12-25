@@ -184,11 +184,11 @@ For the mapping structure, setup and verification, see [M3 export with a TOML ma
 
 ## Video tutorial: Configure and test an ERP export
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v2/en.mp4" %}
 Configure and test an ERP export
 {% endembed %}
 
-[Watch with subtitles and chapter navigation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/en.html)
+[Watch with subtitles and chapter navigation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v2/en.html)
 
 The video uses a dedicated test configuration with synthetic invoices and a test receiver that makes no postings in a production ERP. Some native product labels may remain in another language; technical field IDs are preserved.
 

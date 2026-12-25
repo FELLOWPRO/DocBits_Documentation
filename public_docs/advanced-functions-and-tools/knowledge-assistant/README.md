@@ -79,9 +79,9 @@ _DocBits Company Brain w 78 sekund: od rozproszonych dokumentów do odpowiedzi z
 
 [Pobierz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Company Brain z kartami Czat, Baza wiedzy, Agenty, Automatyzacje, Narzędzia, Przestrzeń współdzielona i Ustawienia oraz pusty czat z polem wprowadzania"><figcaption><p>Company Brain w kliencie DocBits: karty u góry, pod nimi pusty czat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain w kliencie DocBits: karty u góry, pod nimi pusty czat.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-pl.png" alt="Polska odpowiedź na czacie ze źródłem otwartym po prawej stronie i informacją Znaleziono na stronie 1"><figcaption><p>Odpowiedź ze źródłem: dokument otwiera się obok czatu.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-pl.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Odpowiedź ze źródłem: dokument otwiera się obok czatu.</p></figcaption></figure>
 
 {% hint style="info" %}
 Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne**: fikcyjne firmy, numery dokumentów, kwoty i wartości. Pokazują jedynie sposób działania asystenta. Nie są to dane klientów ani obietnica rezultatów z Twoimi dokumentami.
@@ -91,13 +91,13 @@ Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne
 
 | Element | Czym jest | Gdzie go znajdziesz |
 | --- | --- | --- |
-| **Baza wiedzy** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Baza wiedzy**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
-| **Czat** | Rozmowa. Pytasz, agent wyszukuje i pokazuje źródło każdej odpowiedzi. | Karta **Czat**, zobacz [Czat ze źródłami](chat-with-sources.md) |
-| **Agent** | Specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Są agenci wbudowani, a własnych możesz tworzyć, nawet z jednego zdania. | Karta **Agenty**, zobacz [Agenci](agents.md) |
-| **Automatyzacja** | Zadanie, które wraca samo, na przykład raport w każdy poniedziałek o 07:00. | Karta **Automatyzacje**, zobacz [Automatyzacje](automations.md) |
-| **Zatwierdzenie** | Asystent pyta, zanim cokolwiek zmieni. Ty wybierasz, jak daleko może się posunąć. | **Ustawienia** → **Assistant**, zobacz [Zatwierdzenia i poziomy dostępu](approvals.md) |
-| **Graf wiedzy** | Mapa stron, umów i terminów, które łączą się ze sobą w różnych dokumentach. Opcjonalny. | Karta **Graph** bazy wiedzy, zobacz [Graf wiedzy](knowledge-graph.md) |
-| **Szablon branżowy** | Trzy gotowe bazy wiedzy i trzech agentów dla Twojej branży. Dostępnych jest dziewięć branż. | **Ustawienia** → **Organisation**, zobacz [Szablony branżowe](industry-templates/README.md) |
+| **Knowledge base** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Knowledge base**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
+| **Chat** | Rozmowa. Pytasz, agent wyszukuje i pokazuje źródło każdej odpowiedzi. | Karta **Chat**, zobacz [Czat ze źródłami](chat-with-sources.md) |
+| **Agent** | Specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Są agenci wbudowani, a własnych możesz tworzyć, nawet z jednego zdania. | Karta **Agents**, zobacz [Agenci](agents.md) |
+| **Automation** | Zadanie, które wraca samo, na przykład raport w każdy poniedziałek o 07:00. | Karta **Automations**, zobacz [Automatyzacje](automations.md) |
+| **Approval** | Asystent pyta, zanim cokolwiek zmieni. Ty wybierasz, jak daleko może się posunąć. | **Settings** → **Assistant**, zobacz [Zatwierdzenia i poziomy dostępu](approvals.md) |
+| **Knowledge graph** | Mapa stron, umów i terminów, które łączą się ze sobą w różnych dokumentach. Opcjonalny. | Karta **Graph** bazy wiedzy, zobacz [Graf wiedzy](knowledge-graph.md) |
+| **Industry template** | Trzy gotowe bazy wiedzy i trzech agentów dla Twojej branży. Dostępnych jest dziewięć branż. | **Settings** → **Organisation**, zobacz [Szablony branżowe](industry-templates/README.md) |
 
 ## Co możesz zrobić
 

@@ -10,9 +10,9 @@ Die Spedition fragt, wann der Schaden aufgefallen ist. Fragen Sie nach dem Verme
 
 [Film mit deutschen Untertiteln · 1:31 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/de.mp4)
 
-[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+[Wissensdatenbank erstellen](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
 
-## Weitere Demo mit Beispieldokumenten
+## Weitere Beispiele aus den Demodokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/de.mp4" %}
 

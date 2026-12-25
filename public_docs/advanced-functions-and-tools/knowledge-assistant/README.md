@@ -37,8 +37,8 @@ Em **Knowledge Base**, [crie uma base de conhecimento baseada em documentos](set
 | Pergunta da equipa | Como o Company Brain ajuda | O que verificar |
 | --- | --- | --- |
 | «Quando expira o Z17?» | **RAG** significa *retrieval-augmented generation*. A pesquisa obtém passagens relevantes e entrega-as ao modelo de linguagem para responder à sua pergunta no [chat](chat-with-sources.md). | Abra o Z17 na página 1 e leia «Valid through». |
-| «O que fornece a Demo Nord?» | O **Wiki** cria páginas de tópicos ligadas entre si. Um novo colega pode ficar a conhecer o fornecedor e o produto e seguir as ligações para os documentos. | Confirme os detalhes nas fontes originais. |
-| «O que mais precisamos para esta bomba?» | O **Graph** pode ligar a Demo Nord ao P7 e o P7 ao Z17 e ao Z18. Pode descobrir o segundo certificado mesmo que só conhecesse o Z17. | Compare as ligações com a ficha do produto. O grafo pode falhar uma ligação. |
+| «O que fornece a Demo Nord?» | O **wiki** cria páginas de tópicos ligadas entre si. Um novo colega pode ficar a conhecer o fornecedor e o produto e seguir as ligações para os documentos. | Confirme os detalhes nas fontes originais. |
+| «O que mais precisamos para esta bomba?» | O **graph** pode ligar a Demo Nord ao P7 e o P7 ao Z17 e ao Z18. Pode descobrir o segundo certificado mesmo que só conhecesse o Z17. | Compare as ligações com a ficha do produto. O grafo pode falhar uma ligação. |
 
 ### Guarde a verificação para que toda a equipa a possa repetir
 

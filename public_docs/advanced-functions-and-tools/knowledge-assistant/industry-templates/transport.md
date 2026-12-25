@@ -1,6 +1,6 @@
 # Company Brain per trasporti, dogana e ricambi aeronautici
 
-Il trasportatore chiede quando qualcuno ha notato il danno. Chiedi quale nota è registrata sulla spedizione CMR-2602-1062. Apri la lettera di vettura e trova «pallet tipped». La registrazione documenta il danno. La responsabilità è ancora aperta.
+Il trasportatore chiede quando qualcuno ha notato il danno. Chiedi la nota sulla spedizione CMR-2602-1062. Apri la lettera di vettura e trova «pallet tipped». La registrazione documenta il danno. La responsabilità è ancora aperta.
 
 [Dalla chat a una lista di controllo settimanale con RAG, wiki, graph e un agente personalizzato – video e tre file di esercizio](../README.md)
 

@@ -10,7 +10,7 @@ Debajo de la tabla, la tarjeta **Instrucciones para la IA** indica a la IA qué 
 
 * **Prompt para la IA.** Escribe una instrucción por línea, en lenguaje sencillo. Escribe **@** para insertar el nombre de una columna, de modo que la IA sepa exactamente a qué columna te refieres.
 * **Columnas adicionales para la IA.** Elige las columnas que la IA debe devolver además de las habituales.
-* **Estado del entrenamiento.** El chip muestra **Entrenamiento aplicado** cuando se usó un entrenamiento guardado en la última ejecución, o el estado sin entrenamiento aplicado.
+* **Estado del entrenamiento.** El chip muestra **Entrenamiento aplicado** cuando se usó un entrenamiento guardado en la última ejecución, o **Ningún entrenamiento aplicado** en caso contrario.
 
 <figure><img src="../../../.gitbook/assets/ai-table-prompt-mention-es.png" alt="Al escribir @ se abre la lista de columnas de la tabla"><figcaption><p>Escribe <strong>@</strong> en el prompt para elegir una columna. En cuanto algo cambia, <strong>Cambio de prueba</strong> aparece junto a <strong>Aplicar</strong>.</p></figcaption></figure>
 
@@ -20,7 +20,7 @@ Un prompt modificado hace que la IA lea la tabla de nuevo y puede cambiar todas 
 
 ### Sugerir con Nexus
 
-¿No sabes qué escribir? Haz clic en **Sugerir con Nexus**. DocBits analiza la extracción de este documento y propone instrucciones o columnas adicionales. No se aplica nada hasta que hagas clic en **Insertar** (añade la línea a tu prompt) o en **Add column**.
+¿No sabes qué escribir? Haz clic en **Sugerir con Nexus**. DocBits analiza la extracción de este documento y propone instrucciones o columnas adicionales. No se aplica nada hasta que hagas clic en **Insertar** (añade la línea a tu prompt) o en **Añadir columna**.
 
 <figure><img src="../../../.gitbook/assets/ai-table-nexus-suggest-es.png" alt="Una sugerencia de Nexus con un botón Insertar"><figcaption><p>Una sugerencia de Nexus. <strong>Insertar</strong> la copia en el prompt.</p></figcaption></figure>
 
@@ -41,6 +41,8 @@ Las reasignaciones de encabezado, **Eliminar columna**, **Formato de cantidad**,
 {% endhint %}
 
 Si el documento ya tiene líneas emparejadas con una orden de compra, Aplicar y Guardar avisan de que **podrías perder las conexiones con la OC**. Elige **Hecho** para continuar y vuelve a emparejar después.
+
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-es.png" alt="Diálogo Cambio de prueba con cuatro celdas modificadas en la columna DESCRIPTION"><figcaption><p>El diálogo <strong>Cambio de prueba</strong> compara el nuevo resultado con la tabla que ves ahora. Aquí, una instrucción ha pasado las cuatro descripciones a mayúsculas.</p></figcaption></figure>
 
 El diálogo **Cambio de prueba** cuenta lo que cambiaría: celdas modificadas, columnas añadidas, columnas faltantes y columnas reasignadas. Cada celda se marca como **Agregado**, **Cambió**, **Desaparecido**, **Reasignado** o **Sin alterar**. En la parte inferior, el diálogo enumera las pruebas de la ejecución: *Consejos efectivos*, *Formación seleccionada*, *Política de columnas* y *Anulaciones de solicitud utilizadas*. Elige **Aplicar el resultado a este documento** para adoptarlo (guarda después el documento) o **Desechar** para descartarlo. Si cambias el prompt después de probar, el resultado se marca como obsoleto y debes volver a probar.
 

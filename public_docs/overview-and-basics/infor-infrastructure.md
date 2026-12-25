@@ -4,7 +4,7 @@
 
 Wir verstehen, wie wichtig eine sichere Datenübertragung ist. Deshalb verwenden wir den offenen Port 443, den Standardport für HTTPS, um sicherzustellen, dass alle übertragenen Daten verschlüsselt und sicher sind. Unsere SSL-gesicherten Verbindungen garantieren, dass Ihre Daten bei jedem Schritt des Prozesses geschützt sind.
 
-<figure><img src="../.gitbook/assets/secure.svg" alt="Port 443 öffnen und sichere Kommunikation mit DocBits"><figcaption><p>Sichere Datenübertragung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/secure.svg" alt="Open Port 443 & Secure Communication - DocBits"><figcaption><p>Sichere Datenübertragung</p></figcaption></figure>
 
 ### Kommunikation mit der Datenbank
 
@@ -20,12 +20,12 @@ Die Verbindung zu unseren Servern erfolgt ausschließlich über HTTPS. Die über
 
 ### Infor Cloud
 
-<figure><img src="../.gitbook/assets/DocBits_II_infra_cloud.webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DocBits_II_infra_cloud.webp" alt="Cloud architecture diagram: browser and Infor LN or M3 connect through a firewall on port 443 to a Kubernetes cluster with S3 storage and PostgreSQL"><figcaption></figcaption></figure>
 
 ### Infor On-Prem
 
 Flexibilität ist entscheidend, und wir bieten sowohl Cloud- als auch On-Premise-Lösungen an. Mit unserer On-Premise-Option müssen keine Ports geöffnet werden, sodass die Sicherheit Ihres Netzwerks uneingeschränkt erhalten bleibt. Ob in der Cloud oder im eigenen Haus – wir haben für Sie die passende Lösung.
 
-<figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt="On-premise architecture diagram: local file storage, watchdog, scanner and local Infor connect through a cloud firewall on port 443 and Kubernetes"><figcaption></figcaption></figure>
 
 **Passende Anleitungen** · [Verbinden Sie DocBits mit Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastruktur](../administration-and-setup/settings/infrastructure.md)

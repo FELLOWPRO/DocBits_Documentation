@@ -11,15 +11,19 @@ Verwenden Sie dies, wenn ein Wert in der falschen Spalte steht, zum Beispiel der
 1. Klicken Sie in der Überschrift auf den **Spaltennamen**.
 2. Wählen Sie die konfigurierte Tabellenspalte, zu der die Werte tatsächlich gehören.
 
+<figure><img src="../../../.gitbook/assets/ai-table-map-column-de.png" alt="Die Liste der Spaltennamen, geöffnet über der Spalte Beschreibung"><figcaption><p>Klicken Sie auf den Spaltennamen und wählen Sie die gewünschte Spalte. Scrollen Sie in der Liste, um jede konfigurierte Tabellenspalte zu sehen.</p></figcaption></figure>
+
 DocBits formatiert die Tabelle sofort neu, nur für dieses Dokument. Wird die gewählte Spalte bereits von einer anderen Spalte verwendet, warnt ein Dialog, dass die andere Spalte danach nicht mehr zugeordnet ist. Bestätigen Sie, um fortzufahren. Die andere Spalte zeigt dann das Fehlersymbol *Wählen Sie aus der Dropdown-Liste eine Spalte aus, die Sie zuordnen möchten.*, damit Sie auch für sie eine Spalte wählen können.
 
 ### Das Drei-Punkte-Menü
+
+<figure><img src="../../../.gitbook/assets/ai-table-column-menu-de.png" alt="Drei-Punkte-Menü mit Spalte löschen und Extract From"><figcaption><p>Das Drei-Punkte-Menü einer Spalte, hier Beschreibung. Es öffnet sich nach links, unterhalb der drei Punkte dieser Spalte.</p></figcaption></figure>
 
 | Eintrag | Was er bewirkt |
 | --- | --- |
 | **Spalte löschen** | Blendet die Spalte aus. Eine Bestätigung meldet *Änderungen werden verworfen*; wählen Sie **Fertig**. Die Tabelle wird ohne die Spalte neu aufgebaut. Mit **Tabellenspalte wiederherstellen** in der Symbolleiste im Fußbereich holen Sie ausgeblendete Spalten zurück. |
 | **Spalte deaktivieren** | Für eine Spalte, die Sie selbst hinzugefügt haben: blendet sie aus, ohne die KI erneut auszuführen. |
-| **Betragsformatierung** | Nur für Betragsspalten. Legen Sie fest, wie Zahlen gelesen werden (Dezimal- und Tausendertrennzeichen). **Auto** lässt DocBits entscheiden. |
+| **Betragsformatierung** | Nur für Betragsspalten. Legen Sie fest, wie Zahlen gelesen werden (Dezimal- und Tausendertrennzeichen). **Automatisch** lässt DocBits entscheiden. |
 | **Extract From** | Weist die KI an, den Wert aus der Zeile **Above** (darüber) oder **Below** (darunter) der Spaltenbezeichnung zu übernehmen. Lassen Sie das Feld leer, wenn der Wert an der üblichen Stelle steht. |
 
 ### Symbolleiste im Fußbereich
@@ -30,7 +34,7 @@ DocBits formatiert die Tabelle sofort neu, nur für dieses Dokument. Wird die ge
 | --- | --- |
 | **Zur Ansicht der Tabellenextraktion wechseln** | Öffnet das klassische Tabellentraining. Hat das Dokument eine KI-Tabelle, warnt DocBits: *Die Tabelle wurde bereits von der KI extrahiert. Möchten Sie manuell trainieren? In Zukunft wird die KI-Tabelle für diesen Lieferanten nicht mehr extrahiert* |
 | **Leere gemappte Spalten hinzufügen** | Öffnet **Einstellungen für Spalten**, um konfigurierte Spalten hinzuzufügen, die die KI nicht gefüllt hat, damit Sie die Werte von Hand eintragen können. |
-| **Nicht zugeordnete Spalten anzeigen** / **Nicht zugeordnete Spalten ausblenden** | Zeigt oder verbirgt die Spalten, die die KI geliefert hat und die keiner konfigurierten Spalte zugeordnet sind. Standardmäßig sind sie ausgeblendet. Die Auswahl wird mit dem Dokument gespeichert. Solange diese Spalten angezeigt werden, kann eine nicht zugeordnete Spalte mit Werten das Dokument zurückhalten. Ordnen Sie die Spalte zu, blenden Sie die nicht zugeordneten Spalten wieder aus oder nutzen Sie **Tabellenvalidierung ignorieren**. Leere und von Ihnen gelöschte Spalten blockieren nicht. |
+| **Nicht zugeordnete Spalten anzeigen** / **Nicht zugeordnete Felder ausblenden** | Zeigt oder verbirgt die Spalten, die die KI geliefert hat und die keiner konfigurierten Spalte zugeordnet sind. Standardmäßig sind sie ausgeblendet. Die Auswahl wird mit dem Dokument gespeichert. Solange diese Spalten angezeigt werden, kann eine nicht zugeordnete Spalte mit Werten das Dokument zurückhalten. Ordnen Sie die Spalte zu, blenden Sie die nicht zugeordneten Spalten wieder aus oder nutzen Sie **Tabellenvalidierung ignorieren**. Leere und von Ihnen gelöschte Spalten blockieren nicht. |
 | **Tabelle für diesen Lieferanten blockieren** | Schaltet die Tabellenextraktion für dieses Layout aus, nicht für den Lieferantennamen. Die Sperre gilt für alle Dokumente desselben Dokumenttyps in Ihrer Organisation, die DocBits diesem Layout zuordnet, auch für Dokumente anderer Lieferanten. |
 | **Tabelle löschen** | Leert die Tabelle im Editor. |
 | **Neue Tabellenspalte hinzufügen** | Fügt eine benutzerdefinierte Spalte hinzu. Nur für Administratoren. |

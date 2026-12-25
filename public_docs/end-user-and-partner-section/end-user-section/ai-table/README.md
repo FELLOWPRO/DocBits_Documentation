@@ -1,6 +1,6 @@
 # AI Table
 
-Mit AI Table prüfen Sie extrahierte Positionen, korrigieren Spalten und speichern passende Anweisungen für ein Lieferantenlayout. Wählen Sie unten die Anleitung für Ihre Aufgabe. Structured Output hat eine eigene Konfigurationsanleitung mit Default/Yes/No, Überschreibungen, der Vorschau und einem durchgängigen Beispiel.
+Mit AI Table prüfen Sie extrahierte Positionen, korrigieren Spalten und speichern passende Anweisungen für ein Lieferantenlayout. Wählen Sie unten die Anleitung für Ihre Aufgabe. Structured Output hat eine eigene Konfigurationsanleitung mit Standard/Ja/Nein, Überschreibungen, der Vorschau und einem durchgängigen Beispiel.
 
 * [Einstellungen und Überschreibungen](configuration.md)
 * [Structured Output für Tabellen](structured-output.md)
@@ -11,26 +11,28 @@ Mit AI Table prüfen Sie extrahierte Positionen, korrigieren Spalten und speiche
 * [Assistent und Berechtigungen](assistant-and-permissions.md)
 * [Videos](videos.md)
 
-<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Isometrische Darstellung eines Tabellenlesers: Ein Lesekopf mit einer Anweisungskassette tastet eine Dokumenttabelle ab, ein Patchfeld steckt jede zurückgegebene Spalte in eine konfigurierte Spalte, und die konfigurierten Spalten stehen als Behälter mit je einem Drehschalter für Use AI mit drei Stellungen da."><figcaption><p>Die KI liest die Tabelle und liefert Spalten zurück. Jede zurückgegebene Spalte wird einer konfigurierten Tabellenspalte zugeordnet (eine zurückgegebene Spalte ohne Zuordnung bleibt ausgeblendet), jede konfigurierte Spalte hat ihre eigene Use AI-Einstellung (Default, Yes oder No), und die KI-Anweisungen sowie <strong>Save as training</strong> bestimmen, wie die nächsten Dokumente desselben Lieferantenlayouts gelesen werden.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Isometrische Darstellung eines Tabellenlesers: Ein Lesekopf mit einer Anweisungskassette tastet eine Dokumenttabelle ab, ein Patchfeld steckt jede zurückgegebene Spalte in eine konfigurierte Spalte, und die konfigurierten Spalten stehen als Behälter mit je einem Drehschalter für Use AI mit drei Stellungen da."><figcaption><p>Die KI liest die Tabelle und liefert Spalten zurück. Jede zurückgegebene Spalte wird einer konfigurierten Tabellenspalte zugeordnet (eine zurückgegebene Spalte ohne Zuordnung bleibt ausgeblendet), jede konfigurierte Spalte hat ihre eigene Einstellung „KI nutzen“ (Standard, Ja oder Nein), und die KI-Anweisungen sowie <strong>Als Training speichern</strong> bestimmen, wie die nächsten Dokumente desselben Lieferantenlayouts gelesen werden.</p></figcaption></figure>
 
 ## Wann Sie die AI Table erhalten
 
-* Ein Administrator hat **AI Table extraction** eingeschaltet (Settings → Document Processing → Classification and Extraction, siehe [Einstellungen für Administratoren](.#settings-for-admins)). Ist sie ausgeschaltet, zeigt der Tabellenbereich _AI Table will display here. Enable in …_.
+* Ein Administrator hat **AI-Tabellen-Extraktion** eingeschaltet (Einstellungen → Verarbeitung von Dokumenten → Klassifizierung und Extraktion, siehe [Einstellungen für Administratoren](.#settings-for-admins)). Ist sie ausgeschaltet, zeigt der Tabellenbereich _Hier wird die KI-Tabelle angezeigt. Aktivieren in …_.
 * Prüfen Sie lesbaren Text beziehungsweise die gewählte Vision-Eingabe. Gespeicherte klassische Tabellenregeln können weiterhin den wirksamen Tabellenpfad bestimmen; prüfen Sie [welcher Extraktionspfad tatsächlich verwendet wurde](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Einzelne Spalten haben ihre eigene dreistufige Use AI-Auswahl. Prüfen Sie neben dieser Auswahl auch die wirksame Quelle und die für das Layout gespeicherten Regeln; das Aktivieren von Structured Output ersetzt nicht jede regelbasierte Tabelle.
+* Einzelne Spalten haben ihre eigene dreistufige Auswahl „KI nutzen“. Prüfen Sie neben dieser Auswahl auch die wirksame Quelle und die für das Layout gespeicherten Regeln; das Aktivieren von Structured Output ersetzt nicht jede regelbasierte Tabelle.
 
 Welche KI-Stufe die Tabelle liest (Fast, Full, Nexus), wird pro Organisation festgelegt und kann pro Layout überschrieben werden, siehe [Lieferantenspezifisches KI-Modell](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Die AI Table im Überblick
 
-* **Tabs.** _AI Extracted table_ zeigt, was die KI gelesen hat. _Extracted table_ ist die klassische Tabelle aus trainierten Regeln. Der AI-Tab öffnet sich standardmäßig, wenn das Dokument eine AI Table hat.
-* **Spaltenüberschrift.** Jede Spalte zeigt ihren Namen, ein kleines **origin**-Symbol (beim Darüberfahren zeigen _AI · mapping_, _AI · synonym_ und so weiter, wie die KI die Spalte zugeordnet hat), ein **three-dots**-Menü und, bei einer zugeordneten Spalte, eine **name button**, mit der Sie ändern können, um welche Spalte es sich handelt.
-* **Zeilenschaltflächen.** Das **x** am Zeilenanfang entfernt die Zeile. Ein Rechtsklick auf eine Zeile öffnet _Select as additional cost_ / _Remove as additional cost_.
-* **Footer toolbar.** Die Symbole am unteren Bildschirmrand fügen Spalten und Zeilen hinzu oder blenden sie aus, siehe [Footer toolbar](columns-and-corrections.md#symbolleiste-im-fussbereich).
-* **KI-Anweisungskarte** unter der Tabelle: Prompt, zusätzliche Spalten, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, siehe [KI-Anweisungen geben](.#give-the-ai-instructions).
+<figure><img src="../../../.gitbook/assets/ai-table-overview-de.png" alt="KI Extrahierte Tabelle mit ihren Spaltenüberschriften und vier Zeilen"><figcaption><p>Die zwei Reiter, die KI Extrahierte Tabelle und ihre Spaltenüberschriften.</p></figcaption></figure>
+
+* **Reiter.** _KI Extrahierte Tabelle_ zeigt, was die KI gelesen hat. _Extrahierte Tabelle_ ist die klassische Tabelle aus trainierten Regeln. Der KI-Reiter öffnet sich standardmäßig, wenn das Dokument eine AI Table hat.
+* **Spaltenüberschrift.** Jede Spalte zeigt ihren Namen, ein kleines **Herkunft**-Symbol (beim Darüberfahren zeigen _KI · Zuordnung_, _KI · Synonym_ und so weiter, wie die KI die Spalte zugeordnet hat), ein **Drei-Punkte-Menü** und, bei einer zugeordneten Spalte, eine **Namensschaltfläche**, mit der Sie ändern können, um welche Spalte es sich handelt.
+* **Zeilenschaltflächen.** Das **x** am Zeilenanfang entfernt die Zeile. Ein Rechtsklick auf eine Zeile öffnet _Als Zusatzkosten auswählen_ / _Als zusätzliche Kosten entfernen_.
+* **Symbolleiste im Fußbereich.** Die Symbole am unteren Bildschirmrand fügen Spalten und Zeilen hinzu oder blenden sie aus, siehe [Symbolleiste im Fußbereich](columns-and-corrections.md#symbolleiste-im-fussbereich).
+* **KI-Anweisungskarte** unter der Tabelle: Prompt, zusätzliche Spalten, **Änderung testen**, **Anwenden**, **Als Training speichern**, **Löschen**, **Exportieren**, siehe [KI-Anweisungen geben](.#give-the-ai-instructions).
 
 {% hint style="info" %}
-Die Spaltenfunktionen arbeiten nur, wenn Sie das Dokument bearbeiten können. Sind sie ausgegraut, ist das Dokument schreibgeschützt oder in einer anderen Sitzung gesperrt. Meldet das rote Banner, dass das Dokument von Ihrem eigenen Benutzer in einer anderen Sitzung gesperrt ist, übernimmt **Unlock** die Sperre.
+Die Spaltenfunktionen arbeiten nur, wenn Sie das Dokument bearbeiten können. Sind sie ausgegraut, ist das Dokument schreibgeschützt oder in einer anderen Sitzung gesperrt. Meldet das rote Banner, dass das Dokument von Ihrem eigenen Benutzer in einer anderen Sitzung gesperrt ist, übernimmt **freischalten** die Sperre.
 {% endhint %}
 
 ## AI Table erneut extrahieren <a id="re-extract-the-ai-table"></a>
@@ -57,7 +59,7 @@ Schritte: [AI Table Schritt für Schritt erneut extrahieren](ai-instructions.md#
 
 Hier weiterlesen: [Einstellungen und Überschreibungen](configuration.md).
 
-### Use AI pro Spalte
+### KI nutzen pro Spalte
 
 Hier weiterlesen: [Structured Output für Tabellen](structured-output.md).
 

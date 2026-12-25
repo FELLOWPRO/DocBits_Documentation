@@ -79,9 +79,9 @@ _DocBits Company Brain 78 秒：从零散的文档到带来源的答案 · 使�
 
 [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-zh.png" alt="Company Brain 的选项卡聊天、知识库、智能体、自动化、工具箱、共享空间和设置，以及带有输入框的空聊天"><figcaption><p>DocBits 客户端中的 Company Brain：顶部是选项卡，下方是空聊天。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-zh.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>DocBits 客户端中的 Company Brain：顶部是选项卡，下方是空聊天。</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="关于变更订单的聊天答案，右侧的来源预览显示扫描文档和提示“Found on page 1”"><figcaption><p><em>图示语言 · 英语</em> — 带来源的答案：文档在聊天旁边打开。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p><em>图示语言 · 英语</em> — 带来源的答案：文档在聊天旁边打开。</p></figcaption></figure>
 
 {% hint style="info" %}
 本部分的所有示例均使用**虚构的演示数据**：虚构的公司、文档编号、金额和数值。它们仅用于说明助手的工作方式，并非客户数据，也不是对您的文档会得到何种结果的承诺。

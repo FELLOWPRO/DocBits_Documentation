@@ -1,6 +1,6 @@
 # AI Table
 
-Usa AI Table per verificare le righe estratte, correggere le colonne e salvare istruzioni adatte al layout di un fornitore. Scegli qui sotto la guida per la tua attività. Structured Output ha una propria guida di configurazione, con Default/Yes/No, override, l'anteprima e un esempio pratico.
+Usa AI Table per verificare le righe estratte, correggere le colonne e salvare istruzioni adatte al layout di un fornitore. Scegli qui sotto la guida per la tua attività. Structured Output ha una propria guida di configurazione, con Predefinito/Sì/No, override, l'anteprima e un esempio pratico.
 
 * [Impostazioni e override](configuration.md)
 * [Structured Output per le tabelle](structured-output.md)
@@ -11,26 +11,28 @@ Usa AI Table per verificare le righe estratte, correggere le colonne e salvare i
 * [Assistente e permessi](assistant-and-permissions.md)
 * [Video](videos.md)
 
-<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Illustrazione isometrica di un lettore di tabelle: una testina di lettura con una cartuccia di istruzioni scansiona la tabella di un documento, un pannello di connessione collega ogni colonna restituita a una colonna configurata, e le colonne configurate stanno come contenitori con una manopola Use AI a tre posizioni ciascuna."><figcaption><p>L'AI legge la tabella e restituisce le colonne. Ogni colonna restituita viene mappata a una colonna di tabella configurata (una colonna restituita senza mappatura resta nascosta), ogni colonna configurata ha la propria impostazione Use AI (Default, Yes o No), e le istruzioni AI e <strong>Save as training</strong> determinano il modo in cui vengono letti i documenti successivi con lo stesso layout del fornitore.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Illustrazione isometrica di un lettore di tabelle: una testina di lettura con una cartuccia di istruzioni scansiona la tabella di un documento, un pannello di connessione collega ogni colonna restituita a una colonna configurata, e le colonne configurate stanno come contenitori con una manopola Use AI a tre posizioni ciascuna."><figcaption><p>L'AI legge la tabella e restituisce le colonne. Ogni colonna restituita viene mappata a una colonna di tabella configurata (una colonna restituita senza mappatura resta nascosta), ogni colonna configurata ha la propria impostazione "Utilizzare l'IA" (Predefinito, Sì o No), e le istruzioni AI e <strong>Salva come addestramento</strong> determinano il modo in cui vengono letti i documenti successivi con lo stesso layout del fornitore.</p></figcaption></figure>
 
 ## Quando ottieni la tabella AI
 
-* **AI Table extraction** attivata da un amministratore (**Settings → Document Processing → Classification and Extraction**, vedi [Impostazioni per gli amministratori](.#settings-for-admins)). Se è disattivata, l'area della tabella mostra _AI Table will display here. Enable in …_.
+* **Estrazione della tabella AI** attivata da un amministratore (**Impostazioni → Elaborazione dei documenti → Classificazione ed estrazione**, vedi [Impostazioni per gli amministratori](.#settings-for-admins)). Se è disattivata, l'area della tabella mostra _La tabella AI verrà visualizzata qui. Abilitazione in …_.
 * Controlla il testo leggibile o l'input Vision selezionato. Le regole classiche di tabella salvate possono ancora determinare il percorso effettivo della tabella; controlla [quale percorso di estrazione è stato realmente usato](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Le singole colonne hanno una propria selezione Use AI a tre stati. Controlla anche la fonte effettiva e le regole salvate per il layout, oltre a questa selezione; attivare Structured Output non sostituisce ogni tabella basata su regole.
+* Le singole colonne hanno una propria selezione "Utilizzare l'IA" a tre stati. Controlla anche la fonte effettiva e le regole salvate per il layout, oltre a questa selezione; attivare Structured Output non sostituisce ogni tabella basata su regole.
 
 Quale livello AI legge la tabella (Fast, Full, Nexus) è impostato per organizzazione e può essere sovrascritto per layout, vedi [Modello AI specifico per fornitore](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## La tabella AI a colpo d'occhio
 
-* **Schede.** _AI Extracted table_ è ciò che l'AI ha letto. _Extracted table_ è la tabella classica ottenuta dalle regole addestrate. La scheda AI si apre per impostazione predefinita quando il documento ha una tabella AI.
-* **Intestazione di colonna.** Ogni colonna mostra il proprio nome, un piccolo simbolo di **origine** (passa il mouse: _AI · mapping_, _AI · synonym_ e così via indicano come l'AI ha abbinato la colonna), un menu con i **tre puntini** e, per una colonna mappata, un **pulsante con il nome** su cui puoi fare clic per cambiare quale colonna è.
-* **Pulsanti di riga.** La **x** all'inizio di una riga rimuove quella riga. Fai clic con il pulsante destro su una riga per _Select as additional cost_ / _Remove as additional cost_.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-it.png" alt="Tabella AI estratta con le intestazioni delle colonne e quattro righe"><figcaption><p>Le due schede, la tabella AI estratta e le intestazioni delle sue colonne.</p></figcaption></figure>
+
+* **Schede.** _AI Tabella estratta_ è ciò che l'AI ha letto. _Tabella estratta_ è la tabella classica ottenuta dalle regole addestrate. La scheda AI si apre per impostazione predefinita quando il documento ha una tabella AI.
+* **Intestazione di colonna.** Ogni colonna mostra il proprio nome, un piccolo simbolo di **origine** (passa il mouse: _IA · mappatura_, _IA · sinonimo_ e così via indicano come l'AI ha abbinato la colonna), un menu con i **tre puntini** e, per una colonna mappata, un **pulsante con il nome** su cui puoi fare clic per cambiare quale colonna è.
+* **Pulsanti di riga.** La **x** all'inizio di una riga rimuove quella riga. Fai clic con il pulsante destro su una riga per _Selezionare come costo aggiuntivo_ / _Rimuovere come costo aggiuntivo_.
 * **Barra degli strumenti in basso.** Le icone in fondo alla schermata aggiungono o nascondono colonne e righe, vedi [Barra degli strumenti in basso](columns-and-corrections.md#barra-degli-strumenti-a-pie-di-pagina).
-* **Scheda delle istruzioni AI** sotto la tabella: prompt, colonne aggiuntive, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, vedi [Dare le istruzioni all'AI](.#give-the-ai-instructions).
+* **Scheda delle istruzioni AI** sotto la tabella: prompt, colonne aggiuntive, **Modifica del test**, **Applicare**, **Salva come addestramento**, **Cancellare**, **Esportazione**, vedi [Dare le istruzioni all'AI](.#give-the-ai-instructions).
 
 {% hint style="info" %}
-I controlli delle colonne funzionano solo se puoi modificare il documento. Se sono disattivati, il documento è in sola lettura o bloccato in un'altra sessione. Quando il banner rosso indica che il documento è bloccato dal tuo stesso utente in un'altra sessione, **Unlock** assume il blocco.
+I controlli delle colonne funzionano solo se puoi modificare il documento. Se sono disattivati, il documento è in sola lettura o bloccato in un'altra sessione. Quando il banner rosso indica che il documento è bloccato dal tuo stesso utente in un'altra sessione, **Sbloccare** assume il blocco.
 {% endhint %}
 
 ## Estrarre di nuovo la tabella AI <a id="re-extract-the-ai-table"></a>

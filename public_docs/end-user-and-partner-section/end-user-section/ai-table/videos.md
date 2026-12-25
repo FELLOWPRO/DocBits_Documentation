@@ -41,7 +41,7 @@ Five unusual invoice layouts that DocBits reads right without any help, and what
 
 ### The Assistant and who can change what <a href="#id-6.-the-assistant-and-who-can-change-what" id="id-6.-the-assistant-and-who-can-change-what"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 How the Assistant helps with the AI table, how to suggest an improvement, and what only admins can change.
 

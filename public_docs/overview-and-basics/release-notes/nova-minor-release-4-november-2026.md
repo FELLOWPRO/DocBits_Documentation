@@ -67,7 +67,7 @@ These videos are in English. Watch the full series or choose the topic you need.
 2. [Three typical problems](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-three-typical-problems)
 3. [Discount, tax and zero-quantity lines](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 4. [What the AI already reads correctly](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4)
-5. [The Assistant and who can change what](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4)
+5. [The Assistant and who can change what](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4)
 
 For screenshots and detailed instructions, see the [AI Table guide](../../end-user-and-partner-section/end-user-section/ai-table/).
 

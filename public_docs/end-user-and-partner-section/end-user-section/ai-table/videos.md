@@ -51,7 +51,7 @@
 
 *视频语言 · 英语*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 助手如何协助处理 AI 表格、如何提出改进建议，以及只有管理员才能更改的内容。
 

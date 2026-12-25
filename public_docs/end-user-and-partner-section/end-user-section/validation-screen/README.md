@@ -86,9 +86,9 @@ Les champs disposant d’une recherche configurée peuvent consulter les fournis
 
 Un champ en lecture seule ne propose pas la commande de recherche. La lecture seule peut provenir d'un document verrouillé, de vos droits sur les champs ou de la configuration du champ elle-même. Un tel champ conserve la valeur qu'une règle ou la mise en page y écrit ; contrôlez cette valeur au lieu de la rechercher à nouveau.
 
-## Vérifier les lignes de facture dans le tableau extrait <a id="review-line-items"></a>
+## Lignes de facture sur l’écran de validation : vérifier le tableau extrait <a id="review-line-items"></a>
 
-Le tableau de l’écran de validation affiche les lignes que DocBits a lues dans le document. Comparez lignes, descriptions, quantités, prix et montants avec l’original.
+Le tableau de l’écran de validation affiche les lignes de facture que DocBits a lues dans le document. Comparez lignes, descriptions, quantités, prix et montants avec l’original.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-fr.png" alt="Zone du tableau avec les onglets TABLEAU EXTRAIT IA et TABLEAU EXTRAIT et quatre lignes"><figcaption><p>La zone du tableau : les onglets en haut, puis les en-têtes de colonne et une ligne par poste.</p></figcaption></figure>
 

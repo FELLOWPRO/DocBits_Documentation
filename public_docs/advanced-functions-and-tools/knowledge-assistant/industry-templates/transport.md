@@ -1,8 +1,8 @@
 # Company Brain für Transport, Zoll und Luftfahrtteile
 
-Die Spedition fragt, wann der Schaden aufgefallen ist. Suchen Sie im Chat nach Sendung CMR-2602-1062 und öffnen Sie den englischen Frachtbrief. Der Eintrag „pallet tipped“ belegt, dass eine gekippte Palette vermerkt wurde. Wer dafür verantwortlich ist, bleibt zu klären.
+Die Spedition fragt, wann der Schaden aufgefallen ist. Fragen Sie nach dem Vermerk zu Sendung CMR-2602-1062. Öffnen Sie den Frachtbrief und suchen Sie „pallet tipped“. Der Eintrag belegt den Schaden. Wer dafür verantwortlich ist, bleibt offen.
 
-[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+[Vom Chat zur Wochen-Checkliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
 
 ## Zwei Wörter im Frachtbrief
 
@@ -26,7 +26,7 @@ Die Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: 30 fiktive Do
 
 ## Was die Vorlage bietet
 
-Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** → **Einstellungen** → **Organisation** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
+Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** → **Settings** → **Organisation** → **Industry templates** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „On · 3 agents · 3 knowledge bases“.
 
 **Wissensdatenbanken** (in sie laden Sie Ihre Dokumente hoch):
 
@@ -34,13 +34,13 @@ Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** �
 * Zoll und Gefahrgut
 * Luftfahrt: Teile und Freigaben
 
-**Agenten** (Sie wählen einen unter **Eigene Agenten** im Chat):
+**Agenten** (Sie wählen einen im Chat):
 
 * Frachtschaden-Assistent CMR
 * Nachweis-Wächter
 * Teile-Herkunftsprüfer
 
-Die Namen und Beschreibungen kommen mit der Vorlage. Sie werden in der Sprache der Person angelegt, die die Vorlage einschaltet; hier stehen die deutschen Namen. Dieselben Namen erscheinen unter **Wissensdatenbank** und in der Agentenauswahl im Chat.
+Die Namen und Beschreibungen kommen mit der Vorlage. Sie werden in der Sprache der Person angelegt, die die Vorlage einschaltet; hier stehen die deutschen Namen. Dieselben Namen erscheinen unter **Knowledge Base** und in der Agentenauswahl im Chat.
 
 ## Beispielfragen aus dem Demo-Satz
 
@@ -48,7 +48,7 @@ Die Namen und Beschreibungen kommen mit der Vorlage. Sie werden in der Sprache d
 | --- | --- |
 | Welches Kennzeichen und welcher Schadenvermerk sind zu Sendung CMR-2602-1062 vermerkt? | Kennzeichen XX-NR 4471, Schadenvermerk „Palette gekippt“, mit dem Frachtbrief als Quelle. |
 | Gibt es widersprüchliche Angaben zur Rohmasse bei Zollanmeldung ZA-2609-9833? | Ja: 17.478 kg im Original und 8.194 kg in der Kopie. Der Assistent nennt beide Dateien und sagt, dass sie einander widersprechen. |
-| Ist Freigabebescheinigung PN-2607-5726 heute (23.11.2026) noch gültig? | Das Dokument nennt „gültig bis 8. Juni 2025“. Der Assistent nennt das Datum, weist auf den Widerspruch zum Status hin und überlässt Ihnen die Entscheidung. |
+| Ist Freigabebescheinigung PN-2607-5726 heute (23. November 2026) noch gültig? | Das Dokument nennt „gültig bis 8. Juni 2025“. Der Assistent nennt das Datum, weist auf den Widerspruch zum Status hin und überlässt Ihnen die Entscheidung. |
 
 Sie können auf Deutsch, Englisch oder Französisch fragen. In unseren Tests folgte die Antwort der Sprache der Frage, gleich in welcher Sprache das Dokument geschrieben war.
 

@@ -55,7 +55,7 @@ Cinco diseños de factura poco habituales que DocBits lee bien sin ayuda, y qué
 
 [▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.vtt) · *Idioma del vídeo · inglés*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Cómo ayuda el asistente con la tabla de IA, cómo proponer una mejora y qué solo pueden cambiar los administradores.
 

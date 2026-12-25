@@ -1,8 +1,8 @@
 # AI Table
 
-Use o AI Table para revisar itens de linha extraídos, corrigir colunas e salvar instruções adequadas para um layout de fornecedor. Escolha abaixo o guia para a sua tarefa. O Structured Output tem o seu próprio guia de configuração, com Default/Yes/No, substituições, a pré-visualização e um exemplo prático.
+Use o AI Table para revisar itens de linha extraídos, corrigir colunas e salvar instruções adequadas para um layout de fornecedor. Escolha abaixo o guia para a sua tarefa. O Structured Output tem o seu próprio guia de configuração, com Padrão/Sim/Não, substituições, a pré-visualização e um exemplo prático.
 
-* [Settings e substituições](configuration.md)
+* [Configurações e substituições](configuration.md)
 * [Structured Output para tabelas](structured-output.md)
 * [Colunas e correções](columns-and-corrections.md)
 * [Instruções de IA](ai-instructions.md)
@@ -11,26 +11,28 @@ Use o AI Table para revisar itens de linha extraídos, corrigir colunas e salvar
 * [Assistente e permissões](assistant-and-permissions.md)
 * [Vídeos](videos.md)
 
-<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Ilustração isométrica de um leitor de tabelas: uma cabeça de leitura com um cartucho de instruções varre a tabela de um documento, um painel de conexões liga cada coluna retornada a uma coluna configurada, e as colunas configuradas ficam como compartimentos, cada um com um botão Use AI de três posições."><figcaption><p>A IA lê a tabela e retorna colunas. Cada coluna retornada é mapeada para uma coluna de tabela configurada (uma coluna retornada sem mapeamento permanece oculta), cada coluna configurada tem a sua própria configuração Use AI (Default, Yes ou No), e as instruções de IA e <strong>Save as training</strong> definem como os próximos documentos do layout do fornecedor são lidos.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Ilustração isométrica de um leitor de tabelas: uma cabeça de leitura com um cartucho de instruções varre a tabela de um documento, um painel de conexões liga cada coluna retornada a uma coluna configurada, e as colunas configuradas ficam como compartimentos, cada um com um botão Use AI de três posições."><figcaption><p>A IA lê a tabela e retorna colunas. Cada coluna retornada é mapeada para uma coluna de tabela configurada (uma coluna retornada sem mapeamento permanece oculta), cada coluna configurada tem a sua própria configuração "Usar IA" (Padrão, Sim ou Não), e as instruções de IA e <strong>Salvar como treinamento</strong> definem como os próximos documentos do layout do fornecedor são lidos.</p></figcaption></figure>
 
 ## Quando você obtém a tabela de IA
 
-* Um administrador ativou a **AI Table extraction** (Settings → Document Processing → Classification and Extraction, veja [Configurações para administradores](.#settings-for-admins)). Se estiver desativada, a área da tabela mostra _AI Table will display here. Enable in …_.
+* Um administrador ativou a **Extração de tabela de IA** (Configurações → Processamento de documentos → Classificação e Extração, veja [Configurações para administradores](.#settings-for-admins)). Se estiver desativada, a área da tabela mostra _A tabela AI será exibida aqui. Habilite em …_.
 * Verifique o texto legível ou a entrada Vision selecionada. Regras de tabela clássicas salvas ainda podem determinar o caminho efetivo da tabela; verifique [qual caminho de extração foi realmente usado](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* As colunas individuais têm a sua própria seleção Use AI de três estados. Verifique a origem efetiva e as regras guardadas para o layout, além desta seleção; ativar o Structured Output não substitui todas as tabelas baseadas em regras.
+* As colunas individuais têm a sua própria seleção "Usar IA" de três estados. Verifique a origem efetiva e as regras guardadas para o layout, além desta seleção; ativar o Structured Output não substitui todas as tabelas baseadas em regras.
 
 Qual nível de IA lê a tabela (Fast, Full, Nexus) é definido por organização e pode ser substituído por layout, veja [Modelo de IA específico do fornecedor para extração de campos e tabelas](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## A tabela de IA em resumo
 
-* **Abas.** _AI Extracted table_ é o que a IA leu. _Extracted table_ é a tabela clássica, vinda de regras treinadas. A aba de IA abre por padrão quando o documento tem uma tabela de IA.
-* **Cabeçalho da coluna.** Cada coluna mostra o seu nome, um pequeno símbolo de **origem** (passe o mouse sobre ele: _AI · mapping_, _AI · synonym_ e assim por diante indicam como a IA correspondeu a coluna), um menu de **três pontos** e, para uma coluna mapeada, um **botão de nome** em que você pode clicar para mudar qual coluna é.
-* **Botões de linha.** O **x** no início de uma linha remove essa linha. Clique com o botão direito em uma linha para _Select as additional cost_ / _Remove as additional cost_.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-pt.png" alt="Tabela extraída por IA com os seus cabeçalhos de coluna e quatro linhas"><figcaption><p>As duas abas, a tabela extraída por IA e os seus cabeçalhos de coluna.</p></figcaption></figure>
+
+* **Abas.** _Tabela extraída de IA_ é o que a IA leu. _Tabela extraída_ é a tabela clássica, vinda de regras treinadas. A aba de IA abre por padrão quando o documento tem uma tabela de IA.
+* **Cabeçalho da coluna.** Cada coluna mostra o seu nome, um pequeno símbolo de **origem** (passe o mouse sobre ele: _IA · mapeamento_, _IA · sinônimo_ e assim por diante indicam como a IA correspondeu a coluna), um menu de **três pontos** e, para uma coluna mapeada, um **botão de nome** em que você pode clicar para mudar qual coluna é.
+* **Botões de linha.** O **x** no início de uma linha remove essa linha. Clique com o botão direito em uma linha para _Selecione como custo adicional_ / _Remover como custo adicional_.
 * **Barra de ferramentas do rodapé.** Os ícones na parte inferior da tela adicionam ou ocultam colunas e linhas, veja [Barra de ferramentas do rodapé](columns-and-corrections.md#barra-de-ferramentas-do-rodape).
-* **Cartão de instruções de IA** abaixo da tabela: prompt, colunas adicionais, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**, veja [Dar instruções à IA](.#give-the-ai-instructions).
+* **Cartão de instruções de IA** abaixo da tabela: prompt, colunas adicionais, **Alteração de teste**, **Aplicar**, **Salvar como treinamento**, **Excluir**, **Exportar**, veja [Dar instruções à IA](.#give-the-ai-instructions).
 
 {% hint style="info" %}
-Os controles de coluna só funcionam quando você pode editar o documento. Se estiverem acinzentados, o documento é somente leitura ou está bloqueado em outra sessão. Quando o banner vermelho informa que o documento está bloqueado pelo seu próprio usuário em outra sessão, **Unlock** assume o bloqueio.
+Os controles de coluna só funcionam quando você pode editar o documento. Se estiverem acinzentados, o documento é somente leitura ou está bloqueado em outra sessão. Quando o banner vermelho informa que o documento está bloqueado pelo seu próprio usuário em outra sessão, **Desbloquear** assume o bloqueio.
 {% endhint %}
 
 ## Extrair novamente a tabela de IA <a id="re-extract-the-ai-table"></a>
@@ -55,7 +57,7 @@ Passos: [Extrair novamente a tabela de IA passo a passo](ai-instructions.md#re-e
 
 ## Configurações para administradores <a id="settings-for-admins"></a>
 
-Continue aqui: [Settings e substituições](configuration.md).
+Continue aqui: [Configurações e substituições](configuration.md).
 
 ### Usar IA por coluna
 

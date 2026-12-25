@@ -20,7 +20,7 @@ Um prompt alterado faz a IA ler a tabela novamente, e isso pode mudar todas as c
 
 ### Sugerir com o Nexus
 
-Não sabe o que escrever? Clique em **Sugerir com o Nexus**. O DocBits analisa a extração deste documento e propõe instruções ou colunas adicionais. Nada é aplicado até você clicar em **Inserir** (adiciona a linha ao seu prompt) ou **Add column**.
+Não sabe o que escrever? Clique em **Sugerir com o Nexus**. O DocBits analisa a extração deste documento e propõe instruções ou colunas adicionais. Nada é aplicado até você clicar em **Inserir** (adiciona a linha ao seu prompt) ou **Adicionar coluna**.
 
 <figure><img src="../../../.gitbook/assets/ai-table-nexus-suggest-pt.png" alt="Uma sugestão do Nexus com um botão Inserir"><figcaption><p>Uma sugestão do Nexus. <strong>Inserir</strong> a copia para o prompt.</p></figcaption></figure>
 
@@ -41,6 +41,8 @@ Remapeamentos de cabeçalho, **Excluir coluna**, **Formatação de Quantidade**,
 {% endhint %}
 
 Se o documento já tiver linhas associadas a um pedido de compra, Aplicar e Salvar avisam que **você pode ter perdido conexões de PO**. Escolha **Feito** para continuar e faça a correspondência novamente depois.
+
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-pt.png" alt="Caixa de diálogo Alteração de teste com quatro células alteradas na coluna DESCRIPTION"><figcaption><p>A caixa de diálogo <strong>Alteração de teste</strong> compara o novo resultado com a tabela que você vê agora. Aqui, uma instrução passou as quatro descrições para maiúsculas.</p></figcaption></figure>
 
 A caixa de diálogo **Alteração de teste** conta o que mudaria: células alteradas, colunas adicionadas, colunas ausentes e colunas reatribuídas. Cada célula é marcada como **Adicionado**, **Mudado**, **Ausente**, **Reatribuído** ou **Inalterado**. Na parte inferior, a caixa de diálogo lista as evidências da execução: *Dicas eficazes*, *Treinamento selecionado*, *Política de colunas* e *Substituições de solicitações usadas*. Escolha **Aplique o resultado a este documento.** para assumi-lo (e depois salve o documento) ou **Descartar** para descartá-lo. Se você alterar o prompt depois de testar, o resultado é marcado como desatualizado e você precisa testar novamente.
 

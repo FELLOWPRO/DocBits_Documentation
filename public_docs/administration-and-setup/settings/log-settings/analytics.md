@@ -1,5 +1,7 @@
 # Analytics
 
+> **This page describes a screen that DocBits no longer shows.** DocBits replaced the **Analytics** page with **Activity & Audit**, and `/settings/analytics` now opens the **Sign-ins** tab there. See [Sign-ins (Activity & Audit)](../global-settings/groups-users-and-permissions/users/login-analytics.md). The sections below describe the old screen.
+
 Open **Settings → Activity Logging → Analytics** with an organization administrator account. The page brings together log activity, authentication events, API usage, and an executive overview. Start with **Logs Analytics**. Choose **View Event Logs** to open the underlying event list when you need to investigate an individual entry.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-en-20261030-final.png" alt="English Dev Analytics showing four tabs, Time Range, Severity and Service filters, and four summary cards"><figcaption><p>Current English Dev view. The counts belong to the test environment and will differ in your organization.</p></figcaption></figure>

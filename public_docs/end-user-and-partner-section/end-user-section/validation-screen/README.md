@@ -86,9 +86,9 @@ Fields with a configured lookup can search supplier, purchase-order or other mas
 
 A read-only field does not offer the lookup control. Read-only can come from a locked document, your field permissions, or the field configuration itself. Such a field keeps the value that a rule or the layout writes to it, so check that value instead of looking it up again.
 
-## Review line items in the extracted table <a id="review-line-items"></a>
+## Table validation screen: review line items in the extracted table <a id="review-line-items"></a>
 
-The table on the validation screen shows the line items that DocBits read from the document. Compare rows, descriptions, quantities, prices and amounts with the original.
+The table validation screen is the table area of the validation screen. It shows the line items that DocBits read from the document. Compare rows, descriptions, quantities, prices and amounts with the original.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="Table area with the AI Extracted table tab, the Extracted table tab and four line items"><figcaption><p>The table area: the tabs above, the column headers and one row per line item.</p></figcaption></figure>
 

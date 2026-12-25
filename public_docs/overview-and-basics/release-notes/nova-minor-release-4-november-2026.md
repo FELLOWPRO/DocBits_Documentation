@@ -68,7 +68,7 @@ Die Teile 1, 2, 3 und 5 sind auf Deutsch, die Teile 4 und 6 auf Englisch. Sehen 
 3. [Zwei typische Probleme](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/de.mp4)
 4. [Rabatt-, Steuer- und Nullmengenzeilen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [Was die AI bereits korrekt liest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/de.mp4)
-6. [Der Assistent und wer was ändern kann](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Deutsch](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
+6. [Der Assistent und wer was ändern kann](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4) · [Deutsch](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
 
 Screenshots und detaillierte Anweisungen finden Sie im [AI-Table-Handbuch](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 

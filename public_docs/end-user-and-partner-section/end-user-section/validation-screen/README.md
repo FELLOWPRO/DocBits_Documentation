@@ -86,9 +86,9 @@ Pola ze skonfigurowanym wyszukiwaniem mogą korzystać z danych dostawców, zam�
 
 Pole tylko do odczytu nie udostępnia kontrolki wyszukiwania. Tryb tylko do odczytu może wynikać z zablokowanego dokumentu, uprawnień do pól lub samej konfiguracji pola. Takie pole zachowuje wartość zapisaną przez regułę lub układ, więc sprawdź tę wartość, zamiast szukać jej ponownie.
 
-## Sprawdzanie pozycji faktury w wyodrębnionej tabeli <a id="review-line-items"></a>
+## Pozycje faktury na ekranie walidacji: sprawdzanie wyodrębnionej tabeli <a id="review-line-items"></a>
 
-Tabela na ekranie walidacji pokazuje pozycje, które DocBits odczytał z dokumentu. Porównaj wiersze, opisy, ilości, ceny i kwoty z oryginałem.
+Tabela na ekranie walidacji pokazuje pozycje faktury, które DocBits odczytał z dokumentu. Porównaj wiersze, opisy, ilości, ceny i kwoty z oryginałem.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-pl.png" alt="Obszar tabeli z kartami Wyodrębniona tabela AI i Wyodrębniona tabela oraz czterema pozycjami"><figcaption><p>Obszar tabeli: u góry karty, poniżej nagłówki kolumn i jeden wiersz na pozycję.</p></figcaption></figure>
 

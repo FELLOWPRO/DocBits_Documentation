@@ -11,16 +11,20 @@ Use esta opção quando um valor está na coluna errada, por exemplo, o valor l�
 1. Clique no **nome da coluna** no cabeçalho.
 2. Escolha a coluna da tabela configurada à qual os valores realmente pertencem.
 
+<figure><img src="../../../.gitbook/assets/ai-table-map-column-pt.png" alt="A lista de nomes de colunas aberta acima da coluna Descrição"><figcaption><p>Clique no nome da coluna e escolha qual coluna ela deve ser. Percorra a lista para ver todas as colunas de tabela configuradas.</p></figcaption></figure>
+
 O DocBits reformata a tabela imediatamente, somente para este documento. Se a coluna escolhida já for usada por outra coluna, uma caixa de diálogo *Remapear "…"?* avisa que a outra coluna ficará sem mapeamento. Confirme para continuar; a outra coluna passa então a mostrar o ícone de erro *Selecione uma coluna para mapear no menu suspenso*, para que você também escolha uma coluna para ela.
 
 ### O menu de três pontos
+
+<figure><img src="../../../.gitbook/assets/ai-table-column-menu-pt.png" alt="Menu de três pontos com Excluir coluna e Extract From"><figcaption><p>O menu de três pontos de uma coluna, aqui Descrição. Ele se abre para a esquerda, abaixo dos três pontos dessa coluna.</p></figcaption></figure>
 
 | Entrada | O que faz |
 | --- | --- |
 | **Excluir coluna** | Oculta a coluna. Uma confirmação diz *As modificações serão descartadas*; escolha **Feito**. A tabela é reconstruída sem a coluna. Use **Restaurar coluna da tabela** na barra de ferramentas do rodapé para trazer de volta as colunas ocultas. |
 | **Desativar coluna** | Para uma coluna que você mesmo adicionou: oculta-a sem executar a IA novamente. |
 | **Formatação de Quantidade** | Somente para colunas de valores. Escolha como os números são lidos (separadores decimais e de milhares). **Auto** deixa o DocBits decidir. |
-| **Extract From** | Diz à IA para pegar o valor da linha **Acima** ou **Abaixo** do rótulo da coluna. Deixe vazio se o valor estiver no lugar normal. |
+| **Extract From** | Diz à IA para pegar o valor da linha **Above** (acima) ou **Below** (abaixo) do rótulo da coluna. Deixe vazio se o valor estiver no lugar normal. |
 
 ### Barra de ferramentas do rodapé
 

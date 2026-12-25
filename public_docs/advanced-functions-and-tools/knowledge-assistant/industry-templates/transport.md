@@ -1,8 +1,18 @@
 # Company Brain pour le transport, la douane et les pièces aéronautiques
 
-Lorsqu'une réclamation pour dommage ou un contrôle arrive, vous réunissez rapidement les documents d'un envoi, même à partir d'une numérisation, et vous voyez les différences entre les pièces avant que des preuves ne soient perdues.
+Le transporteur demande quand quelqu'un a constaté le dommage. Demandez la remarque sur l'envoi CMR-2602-1062. Ouvrez la lettre de voiture et trouvez « pallet tipped ». Cette entrée documente le dommage. La responsabilité reste ouverte.
 
-*Langue de la vidéo · anglais*
+[Du chat à une liste de contrôle hebdomadaire avec RAG, wiki, graphe et un agent personnalisé – vidéo et trois fichiers d'exercice](../README.md)
+
+## Deux mots sur la lettre de voiture
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Regarder avec les sous-titres anglais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Télécharger la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Créer une base de connaissances](../set-up-a-knowledge-base.md) · [Configurer un agent](../agents.md) · [Les neuf vidéos sectorielles](README.md)
+
+## Autres exemples issus des documents de démonstration
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 

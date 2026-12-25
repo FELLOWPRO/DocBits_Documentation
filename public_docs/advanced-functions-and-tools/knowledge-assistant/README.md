@@ -14,13 +14,52 @@ Vendredi, la responsable du service part à la retraite. Lundi, un client demand
 Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre dossiers
 {% endfile %}
 
-**Trouver la réponse. Mettre le savoir au travail.**
+**Aurons-nous les deux certificats pour la pompe 7 en mai ?**
 
-Company Brain est la partie de DocBits qui travaille avec vos propres documents : contrats, certificats, rapports, manuels, protocoles et numérisations. Vous posez vos questions en phrases complètes et obtenez la réponse avec le passage de l'original. Chaque réponse indique le document dont elle est issue, et un clic ouvre ce document à côté de la réponse. Vous n'avez pas à faire confiance aveuglément à la réponse : vous ouvrez la source et vous vérifiez.
+Les achats trouvent un certificat qui expire le 30 avril. Une recherche sur les seules dates d'expiration manquerait une seconde exigence. La fiche produit mentionne aussi un certificat de matière, et ce certificat n'a pas de date de fin. L'acheteur doit **demander un renouvellement et clarifier une date manquante**.
 
-Ensuite, le savoir se met au travail. Un agent prend en charge une question récurrente, une automatisation la livre chaque lundi, et le graphe de connaissances montre ce qui va ensemble d'un document à l'autre.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*Langue de la vidéo · anglais*
+[Regarder avec les sous-titres anglais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Découvrir neuf vidéos sectorielles](industry-templates/README.md)
+
+## Essayer avec trois documents
+
+Utilisez le **1er avril 2027** comme date de test. Téléchargez ces documents fictifs et placez-les tous les trois dans la même base de connaissances.
+
+* [Fiche produit P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) désigne Demo Nord comme fournisseur et répertorie les deux certificats requis.
+* [Certificat d'inspection Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) comporte une date d'expiration.
+* [Certificat de matière Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) indique le matériau et ne donne aucune date d'expiration.
+
+### Comment la base de connaissances vous aide à répondre à la question
+
+Sous **Knowledge Base**, [créez une base de connaissances basée sur des documents](set-up-a-knowledge-base.md) nommée « Suppliers ». Sous **Advanced**, choisissez **RAG Search** et **Wiki** ensemble tant que la base de connaissances est encore vide. Pour cet exemple, activez aussi le [graphe de connaissances](knowledge-graph.md) pour votre organisation et l'extraction de relations pour cette base de connaissances. Téléversez les fichiers et attendez le traitement.
+
+| Question de l'équipe | Comment Company Brain vous aide | Que vérifier |
+| --- | --- | --- |
+| « Quand Z17 expire-t-il ? » | **RAG** signifie *retrieval-augmented generation*. La recherche extrait les passages pertinents et les transmet au modèle de langage pour répondre à votre question dans le [chat](chat-with-sources.md). | Ouvrez Z17 à la page 1 et lisez « Valid through ». |
+| « Qu'est-ce que Demo Nord fournit ? » | Le **wiki** crée des pages thématiques liées. Un nouveau collègue peut en apprendre sur le fournisseur et le produit et suivre les liens vers les documents. | Confirmez les détails dans les sources originales. |
+| « De quoi d'autre avons-nous besoin pour cette pompe ? » | Le **graphe** peut relier Demo Nord à P7 et P7 à Z17 et Z18. Vous pouvez découvrir le second certificat même si vous ne connaissiez que Z17. | Comparez les connexions avec la fiche produit. Le graphe peut manquer un lien. |
+
+### Enregistrer le contrôle pour que toute l'équipe puisse le répéter
+
+Chat traite une question à la fois. Pour que chacun vérifie les dates manquantes sur la prochaine pompe, sélectionnez **Agents → Create Agent**. Nommez l'[agent](agents.md) « Certificate reviewer », sélectionnez la base de connaissances Suppliers et enregistrez cette instruction sous **Prompts**.
+
+> Utilisez uniquement la base de connaissances Suppliers. Trouvez tous les certificats que la fiche produit exige pour le produit demandé. Vérifiez chaque certificat à la date indiquée. Listez séparément les expirations dans les 30 prochains jours et les dates manquantes. Indiquez le produit, l'identifiant du certificat, le constat, le fichier source et la page. Signalez les documents manquants. N'inventez jamais de date.
+
+Choisissez **Certificate reviewer** dans le chat et demandez « Vérifiez P7 au 1er avril 2027. » Comparez la réponse avec cette **liste de contrôle attendue**.
+
+| Constat | Preuve | Étape suivante |
+| --- | --- | --- |
+| Z17 expire dans les 30 jours | Z17.pdf, page 1, valide jusqu'au 30 avril 2027 | Demander un renouvellement pour mai |
+| Z18 n'a pas de date de fin | Z18.pdf, page 1, aucune période de validité | Confirmez la validité auprès du fournisseur. Une date manquante n'établit pas l'expiration. |
+
+### Exécuter la même vérification chaque lundi
+
+Sélectionnez **Automations → New automation**. Saisissez « Chaque lundi à 7 h, demandez au Certificate reviewer de vérifier P7 à la date d'exécution. Affichez les problèmes en attente avec leurs sources. » Choisissez le fuseau horaire de l'équipe et **Read only**. Utilisez **Run now** pour tester et vérifiez le résultat dans l'historique avant d'activer la [planification](automations.md).
+
+Les achats peuvent commencer chaque semaine avec les problèmes en attente. Lorsqu'un nouveau certificat arrive, l'équipe met à jour la base de connaissances. L'agent conserve les mêmes règles de vérification. L'équipe décide qui contacte le fournisseur et si la pompe peut être approuvée.
+
+## Plus de vidéos de présentation
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -33,6 +72,12 @@ _Démonstration avec des données inventées · Anglais · 1:23 min · Full HD_
 _Company Brain : des connaissances partagées à l'automatisation par les agents · Français · 2:35 min_
 
 [Télécharger la vidéo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/fr.mp4)
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
+
+_DocBits Company Brain en 78 secondes : des documents dispersés aux réponses avec sources · Démonstration avec des données inventées · Anglais · 1:18 min · Full HD_
+
+[Télécharger la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-fr.png" alt="Company Brain avec les onglets Chat, Base de connaissances, Agents, Automatisations, Boîte à outils, Espace partagé et Paramètres, et un chat vide avec le champ de saisie"><figcaption><p>Company Brain dans le client DocBits : les onglets en haut, un chat vide en dessous.</p></figcaption></figure>
 

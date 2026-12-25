@@ -1,8 +1,18 @@
 # Company Brain dla transportu, cła i części lotniczych
 
-Gdy wpływa roszczenie z tytułu szkody lub kontrola, szybko zbierasz dokumenty dotyczące przesyłki, nawet ze skanu, i widzisz różnice między dokumentami, zanim utracone zostaną dowody.
+Przewoźnik pyta, kiedy ktoś zauważył szkodę. Zapytaj o adnotację do przesyłki CMR-2602-1062. Otwórz list przewozowy i znajdź „pallet tipped”. Wpis dokumentuje szkodę. Odpowiedzialność pozostaje otwarta.
 
-*Język filmu · angielski*
+[Od czatu do cotygodniowej listy kontrolnej z RAG, wiki, grafem i własnym agentem – film i trzy pliki do ćwiczeń](../README.md)
+
+## Dwa słowa o liście przewozowym
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Obejrzyj z angielskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Pobierz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Utwórz bazę wiedzy](../set-up-a-knowledge-base.md) · [Skonfiguruj agenta](../agents.md) · [Wszystkie dziewięć filmów branżowych](README.md)
+
+## Więcej przykładów z dokumentów demonstracyjnych
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
@@ -16,21 +26,21 @@ Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 f
 
 ## Co zapewnia szablon
 
-Administrator włącza szablon dla tej branży w **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
 
-**Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
+**Knowledge bases** (przesyłasz do nich swoje dokumenty):
 
 * Freight contracts and damage claims (niem. Frachtverträge und Schadensfälle)
 * Customs and dangerous goods (niem. Zoll und Gefahrgut)
 * Aviation: parts and releases (niem. Luftfahrt: Teile und Freigaben)
 
-**Agenci** (jednego wybierasz w Czacie):
+**Agents** (jednego wybierasz w Chat):
 
 * Freight damage assistant CMR (niem. Frachtschaden-Assistent CMR)
 * Evidence watch (niem. Nachweis-Wächter)
 * Parts provenance checker (niem. Teile-Herkunftsprüfer)
 
-Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Baza wiedzy** i w wyborze agenta w Czacie.
+Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Knowledge Base** i w wyborze agenta w Chat.
 
 ## Przykładowe pytania ze zbioru demonstracyjnego
 

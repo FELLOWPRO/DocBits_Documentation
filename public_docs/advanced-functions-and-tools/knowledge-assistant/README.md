@@ -14,13 +14,52 @@ W piątek kierownik serwisu przechodzi na emeryturę. W poniedziałek klient pyt
 Pobierz pakiet ćwiczeń · dwanaście fikcyjnych plików PDF w czterech folderach
 {% endfile %}
 
-**Znajdź odpowiedź i wykorzystaj wiedzę w działaniu.**
+**Czy w maju będziemy mieć oba certyfikaty dla pompy P7?**
 
-Company Brain to ta część DocBits, która pracuje z Twoimi własnymi dokumentami: umowami, certyfikatami, raportami, instrukcjami, protokołami i skanami. Pytasz pełnymi zdaniami i dostajesz odpowiedź razem z fragmentem oryginału. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi. Nie musisz ufać odpowiedzi bez sprawdzenia: otwierasz źródło i weryfikujesz ją.
+Dział zakupów znajduje certyfikat, który wygasa 30 kwietnia. Wyszukiwanie wyłącznie po datach ważności pominęłoby drugie wymaganie. Karta produktu wymienia także certyfikat materiałowy, a ten certyfikat nie ma daty końcowej. Kupujący musi **poprosić o jedno przedłużenie i wyjaśnić brakującą datę**.
 
-Potem wiedza zaczyna pracować. Agent przejmuje powtarzające się pytanie, automatyzacja dostarcza je w każdy poniedziałek, a graf wiedzy pokazuje, co łączy się ze sobą w różnych dokumentach.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*Język filmu · angielski*
+[Obejrzyj z angielskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Poznaj dziewięć filmów branżowych](industry-templates/README.md)
+
+## Wypróbuj z trzema dokumentami
+
+Użyj daty **1 kwietnia 2027** jako daty testowej. Pobierz te fikcyjne dokumenty i umieść wszystkie trzy w tej samej bazie wiedzy.
+
+* [Karta produktu P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) wskazuje Demo Nord jako dostawcę i wymienia oba wymagane certyfikaty.
+* [Świadectwo kontroli Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) zawiera datę ważności.
+* [Certyfikat materiałowy Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) wymienia materiał i nie podaje daty ważności.
+
+### Jak baza wiedzy pomaga odpowiedzieć na pytanie
+
+W **Knowledge Base** [utwórz bazę wiedzy opartą na dokumentach](set-up-a-knowledge-base.md) o nazwie „Suppliers”. W sekcji **Advanced** wybierz jednocześnie **RAG Search** i **Wiki**, gdy baza wiedzy jest jeszcze pusta. W tym przykładzie włącz także [graf wiedzy](knowledge-graph.md) dla swojej organizacji oraz ekstrakcję relacji dla tej bazy wiedzy. Prześlij pliki i poczekaj na przetworzenie.
+
+| Pytanie zespołu | Jak Company Brain pomaga | Co sprawdzić |
+| --- | --- | --- |
+| „Kiedy wygasa Z17?” | **RAG** oznacza *retrieval-augmented generation*. Wyszukiwanie pobiera odpowiednie fragmenty i przekazuje je modelowi językowemu, aby odpowiedział na Twoje pytanie na [czacie](chat-with-sources.md). | Otwórz Z17 na stronie 1 i odczytaj „Valid through”. |
+| „Co dostarcza Demo Nord?” | **wiki** tworzy połączone strony tematyczne. Nowa koleżanka może poznać dostawcę i produkt oraz przejść do dokumentów za pomocą linków. | Potwierdź szczegóły w oryginalnych źródłach. |
+| „Czego jeszcze potrzebujemy do tej pompy?” | **graph** może połączyć Demo Nord z P7, a P7 z Z17 i Z18. Możesz odkryć drugi certyfikat, nawet jeśli znałeś tylko Z17. | Porównaj połączenia z kartą produktu. Graf może pomijać powiązanie. |
+
+### Zapisz sprawdzenie, aby cały zespół mógł je powtórzyć
+
+Czat obsługuje jedno pytanie. Aby każdy sprawdzał brakujące daty przy następnej pompie, wybierz **Agents → Create Agent**. Nazwij [agenta](agents.md) „Certificate reviewer”, wybierz bazę wiedzy Suppliers i zapisz tę instrukcję w **Prompts**.
+
+> Używaj wyłącznie bazy wiedzy Suppliers. Znajdź każdy certyfikat, którego karta produktu wymaga dla wskazanego produktu. Sprawdź każdy certyfikat na podaną datę. Oddzielnie wypisz terminy wygasania w ciągu najbliższych 30 dni i brakujące daty. Podaj produkt, identyfikator certyfikatu, ustalenie, plik źródłowy i stronę. Oznacz brakujące dokumenty. Nigdy nie wymyślaj daty.
+
+Wybierz w czacie **Certificate reviewer** i zapytaj „Sprawdź P7 na dzień 1 kwietnia 2027 r.” Porównaj odpowiedź z tą **oczekiwaną listą kontrolną**.
+
+| Ustalenie | Dowód | Następny krok |
+| --- | --- | --- |
+| Z17 wygasa w ciągu 30 dni | Z17.pdf, strona 1, ważny do 30 kwietnia 2027 r. | Poproś o przedłużenie na maj |
+| Z18 nie ma daty końcowej | Z18.pdf, strona 1, brak okresu ważności | Potwierdź ważność u dostawcy. Brak daty nie oznacza wygaśnięcia. |
+
+### Uruchamiaj to samo sprawdzenie w każdy poniedziałek
+
+Wybierz **Automations → New automation**. Wpisz „W każdy poniedziałek o 7 rano poproś Certificate reviewer o sprawdzenie P7 na dzień uruchomienia. Pokaż nierozwiązane problemy wraz ze źródłami.” Wybierz strefę czasową zespołu i **Read only**. Użyj **Run now**, aby przetestować i przejrzeć wynik w historii, zanim włączysz [harmonogram](automations.md).
+
+Dział zakupów może zaczynać każdy tydzień od listy nierozwiązanych problemów. Gdy przyjdzie nowy certyfikat, zespół aktualizuje bazę wiedzy. Agent zachowuje te same zasady sprawdzania. Zespół decyduje, kto skontaktuje się z dostawcą i czy pompa może zostać zatwierdzona.
+
+## Więcej filmów wprowadzających
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -28,15 +67,21 @@ _Demonstracja z wymyślonymi danymi · Angielski · 1:23 min · Full HD_
 
 [Angielski film z napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Pobierz angielski film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/pl.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
-_Company Brain: od wspólnej wiedzy do automatyzacji przez agentów · Polski · 2:24 min_
+_Company Brain: od wspólnej wiedzy do automatyzacji przez agentów · Angielski · 2:22 min_
 
-[Pobierz film Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/pl.mp4)
+[Pobierz film Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Company Brain z kartami Czat, Baza wiedzy, Agenty, Automatyzacje, Narzędzia, Przestrzeń współdzielona i Ustawienia oraz pusty czat z polem wprowadzania"><figcaption><p>Company Brain w kliencie DocBits: karty u góry, pod nimi pusty czat.</p></figcaption></figure>
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-pl.png" alt="Polska odpowiedź na czacie ze źródłem otwartym po prawej stronie i informacją Znaleziono na stronie 1"><figcaption><p>Odpowiedź ze źródłem: dokument otwiera się obok czatu.</p></figcaption></figure>
+_DocBits Company Brain w 78 sekund: od rozproszonych dokumentów do odpowiedzi ze źródłami · Demonstracja z wymyślonymi danymi · Angielski · 1:18 min · Full HD_
+
+[Pobierz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
+
+<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain w kliencie DocBits: karty u góry, pod nimi pusty czat.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/ka-source-preview-pl.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Odpowiedź ze źródłem: dokument otwiera się obok czatu.</p></figcaption></figure>
 
 {% hint style="info" %}
 Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne**: fikcyjne firmy, numery dokumentów, kwoty i wartości. Pokazują jedynie sposób działania asystenta. Nie są to dane klientów ani obietnica rezultatów z Twoimi dokumentami.
@@ -46,13 +91,13 @@ Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne
 
 | Element | Czym jest | Gdzie go znajdziesz |
 | --- | --- | --- |
-| **Baza wiedzy** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Baza wiedzy**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
-| **Czat** | Rozmowa. Pytasz, agent wyszukuje i pokazuje źródło każdej odpowiedzi. | Karta **Czat**, zobacz [Czat ze źródłami](chat-with-sources.md) |
-| **Agent** | Specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Są agenci wbudowani, a własnych możesz tworzyć, nawet z jednego zdania. | Karta **Agenty**, zobacz [Agenci](agents.md) |
-| **Automatyzacja** | Zadanie, które wraca samo, na przykład raport w każdy poniedziałek o 07:00. | Karta **Automatyzacje**, zobacz [Automatyzacje](automations.md) |
-| **Zatwierdzenie** | Asystent pyta, zanim cokolwiek zmieni. Ty wybierasz, jak daleko może się posunąć. | **Ustawienia** → **Assistant**, zobacz [Zatwierdzenia i poziomy dostępu](approvals.md) |
-| **Graf wiedzy** | Mapa stron, umów i terminów, które łączą się ze sobą w różnych dokumentach. Opcjonalny. | Karta **Graph** bazy wiedzy, zobacz [Graf wiedzy](knowledge-graph.md) |
-| **Szablon branżowy** | Trzy gotowe bazy wiedzy i trzech agentów dla Twojej branży. Dostępnych jest dziewięć branż. | **Ustawienia** → **Organisation**, zobacz [Szablony branżowe](industry-templates/README.md) |
+| **Knowledge base** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Knowledge Base**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
+| **Chat** | Rozmowa. Pytasz, agent wyszukuje i pokazuje źródło każdej odpowiedzi. | Karta **Chat**, zobacz [Czat ze źródłami](chat-with-sources.md) |
+| **Agent** | Specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Są agenci wbudowani, a własnych możesz tworzyć, nawet z jednego zdania. | Karta **Agents**, zobacz [Agenci](agents.md) |
+| **Automation** | Zadanie, które wraca samo, na przykład raport w każdy poniedziałek o 07:00. | Karta **Automations**, zobacz [Automatyzacje](automations.md) |
+| **Approval** | Asystent pyta, zanim cokolwiek zmieni. Ty wybierasz, jak daleko może się posunąć. | **Settings** → **Assistant**, zobacz [Zatwierdzenia i poziomy dostępu](approvals.md) |
+| **Knowledge graph** | Mapa stron, umów i terminów, które łączą się ze sobą w różnych dokumentach. Opcjonalny. | Karta **Graph** bazy wiedzy, zobacz [Graf wiedzy](knowledge-graph.md) |
+| **Industry template** | Trzy gotowe bazy wiedzy i trzech agentów dla Twojej branży. Dostępnych jest dziewięć branż. | **Settings** → **Organisation**, zobacz [Szablony branżowe](industry-templates/README.md) |
 
 ## Co możesz zrobić
 
@@ -115,5 +160,5 @@ Przeczytaj [Co potrafi, a czego nie](what-it-can-and-cannot-do.md), zanim wykorz
 | [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md) | Administratorzy: włączenie opcjonalnego wyszukiwania internetowego oraz zrozumienie ochrony danych i ograniczeń |
 
 {% hint style="warning" %}
-Dokumenty demonstracyjne użyte w naszych testach są krótkie i czytelne. Dopiero pilotaż z własnymi dokumentami pokaże, jak asystent poradzi sobie na przykład z długimi umowami, pismem odręcznym lub kopiami o słabej jakości.
+Dokumenty demonstracyjne, na których testowaliśmy, są krótkie i czytelne. Wypróbuj pilotaż z kilkoma własnymi dokumentami, zwłaszcza z długimi umowami, pismem odręcznym lub kopiami o słabej jakości. Sprawdź odpowiedzi z oryginałami.
 {% endhint %}

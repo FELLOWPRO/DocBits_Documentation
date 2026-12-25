@@ -26,21 +26,21 @@ Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 f
 
 ## Co zapewnia szablon
 
-Administrator włącza szablon dla tej branży w **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
 
-**Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
+**Knowledge bases** (przesyłasz do nich swoje dokumenty):
 
 * Freight contracts and damage claims (niem. Frachtverträge und Schadensfälle)
 * Customs and dangerous goods (niem. Zoll und Gefahrgut)
 * Aviation: parts and releases (niem. Luftfahrt: Teile und Freigaben)
 
-**Agenci** (jednego wybierasz w Czacie):
+**Agents** (jednego wybierasz w Chat):
 
 * Freight damage assistant CMR (niem. Frachtschaden-Assistent CMR)
 * Evidence watch (niem. Nachweis-Wächter)
 * Parts provenance checker (niem. Teile-Herkunftsprüfer)
 
-Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Baza wiedzy** i w wyborze agenta w Czacie.
+Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Knowledge Base** i w wyborze agenta w Chat.
 
 ## Przykładowe pytania ze zbioru demonstracyjnego
 

@@ -54,7 +54,7 @@ Verwenden Sie diese Walkthroughs ergänzend zu den Versionshinweisen, um die zug
 * [Transformationsregeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/de.mp4)
 * [Benutzerdefinierte Validierungsregeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/de.mp4)
 * [Layouts und Auswahlregeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/de.mp4)
-* [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v1/de.mp4)
+* [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v2/de.mp4)
 * [E-Rechnungs-Validierung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/de.mp4)
 * [Benutzer und Administratorzugriff](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/de.mp4)
 * [Unterorganisationen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/sub_organizations/v1/de.mp4)

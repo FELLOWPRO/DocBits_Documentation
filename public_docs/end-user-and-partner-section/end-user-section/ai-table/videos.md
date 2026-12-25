@@ -44,7 +44,7 @@ Fünf ungewöhnliche Rechnungslayouts, die DocBits ohne jede Hilfe richtig liest
 
 [▶ Deutsch](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Wie der Assistent bei der KI-Tabelle hilft, wie Sie eine Verbesserung vorschlagen und was nur Administratoren ändern können.
 

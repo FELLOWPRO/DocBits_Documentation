@@ -1,6 +1,6 @@
 # AI Table
 
-Con AI Table puede revisar las posiciones extraídas, corregir columnas y guardar instrucciones adecuadas para el diseño de un proveedor. Elija la guía para su tarea. Structured Output tiene su propia guía de configuración, con Default/Yes/No, anulaciones, la vista previa y un ejemplo completo.
+Con AI Table puede revisar las posiciones extraídas, corregir columnas y guardar instrucciones adecuadas para el diseño de un proveedor. Elija la guía para su tarea. Structured Output tiene su propia guía de configuración, con Predeterminado/Sí/No, anulaciones, la vista previa y un ejemplo completo.
 
 * [Ajustes y anulaciones](configuration.md)
 * [Structured Output para tablas](structured-output.md)
@@ -11,26 +11,28 @@ Con AI Table puede revisar las posiciones extraídas, corregir columnas y guarda
 * [Asistente y permisos](assistant-and-permissions.md)
 * [Vídeos](videos.md)
 
-<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Ilustración isométrica de un lector de tablas: un cabezal lector con un cartucho de instrucciones escanea la tabla de un documento, un panel de conexiones enchufa cada columna devuelta en una columna configurada, y las columnas configuradas se alzan como contenedores con un mando Use AI de tres posiciones cada una."><figcaption><p>La IA lee la tabla y devuelve columnas. Cada columna devuelta se asigna a una columna de tabla configurada (una columna devuelta sin asignación permanece oculta), cada columna configurada tiene su propio ajuste Use AI (Default, Yes o No), y las instrucciones de IA y <strong>Save as training</strong> determinan cómo se leen los siguientes documentos del diseño del proveedor.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/anatomy-ai-table.svg" alt="Ilustración isométrica de un lector de tablas: un cabezal lector con un cartucho de instrucciones escanea la tabla de un documento, un panel de conexiones enchufa cada columna devuelta en una columna configurada, y las columnas configuradas se alzan como contenedores con un mando Use AI de tres posiciones cada una."><figcaption><p>La IA lee la tabla y devuelve columnas. Cada columna devuelta se asigna a una columna de tabla configurada (una columna devuelta sin asignación permanece oculta), cada columna configurada tiene su propio ajuste "Utilizar IA" (Predeterminado, Sí o No), y las instrucciones de IA y <strong>Guardar como entrenamiento</strong> determinan cómo se leen los siguientes documentos del diseño del proveedor.</p></figcaption></figure>
 
 ## Cuándo aparece la tabla AI
 
-* Un administrador ha activado **AI Table extraction** (Settings → Document Processing → Classification and Extraction; consulte [Ajustes para administradores](.#settings-for-admins)). Si está desactivada, el área de la tabla muestra _AI Table will display here. Enable in …_.
+* Un administrador ha activado **Extracción de tabla de IA** (Ajustes → Procesamiento de documentos → Clasificación y extracción; consulte [Ajustes para administradores](.#settings-for-admins)). Si está desactivada, el área de la tabla muestra _La tabla AI se mostrará aquí. Habilitar en …_.
 * Compruebe el texto legible o la entrada Vision seleccionada. Las reglas de tabla clásicas guardadas todavía pueden determinar la ruta efectiva de la tabla; verifique [qué ruta de extracción se usó realmente](../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md).
-* Cada columna tiene su propia selección Use AI de tres estados. Compruebe también el origen efectivo y las reglas guardadas para el diseño; activar Structured Output no sustituye todas las tablas basadas en reglas.
+* Cada columna tiene su propia selección "Utilizar IA" de tres estados. Compruebe también el origen efectivo y las reglas guardadas para el diseño; activar Structured Output no sustituye todas las tablas basadas en reglas.
 
 El nivel de IA que lee la tabla (Fast, Full, Nexus) se define por organización y puede sobrescribirse por layout; consulte [Modelo de IA específico del proveedor](../validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## La tabla AI de un vistazo
 
-* **Pestañas.** _AI Extracted table_ es lo que ha leído la IA. _Extracted table_ es la tabla clásica de las reglas entrenadas. La pestaña AI se abre por defecto cuando el documento tiene una tabla AI.
-* **Encabezado de columna.** Cada columna muestra su nombre, un pequeño símbolo de **origen** (pase el cursor por encima: _AI · mapping_, _AI · synonym_, etc. indican cómo ha emparejado la IA la columna), un menú de **tres puntos** y, en una columna asignada, un **botón con el nombre** en el que puede hacer clic para cambiar de qué columna se trata.
-* **Botones de fila.** La **x** al inicio de una fila elimina esa fila. Haga clic con el botón derecho en una fila para _Select as additional cost_ / _Remove as additional cost_.
+<figure><img src="../../../.gitbook/assets/ai-table-overview-es.png" alt="Tabla AI extraída con sus encabezados de columna y cuatro filas"><figcaption><p>Las dos pestañas, la tabla AI extraída y sus encabezados de columna.</p></figcaption></figure>
+
+* **Pestañas.** _TABLA AI EXTRAÍDA_ es lo que ha leído la IA. _TABLA EXTRAÍDA_ es la tabla clásica de las reglas entrenadas. La pestaña AI se abre por defecto cuando el documento tiene una tabla AI.
+* **Encabezado de columna.** Cada columna muestra su nombre, un pequeño símbolo de **origen** (pase el cursor por encima: _IA · cartografía_, _IA · sinónimo_, etc. indican cómo ha emparejado la IA la columna), un menú de **tres puntos** y, en una columna asignada, un **botón con el nombre** en el que puede hacer clic para cambiar de qué columna se trata.
+* **Botones de fila.** La **x** al inicio de una fila elimina esa fila. Haga clic con el botón derecho en una fila para _Seleccionar como costo adicional_ / _Remove as additional cost_.
 * **Barra de herramientas del pie.** Los iconos de la parte inferior de la pantalla añaden u ocultan columnas y filas; consulte [Barra de herramientas del pie](columns-and-corrections.md#barra-de-herramientas-del-pie).
-* **Tarjeta de instrucciones de IA** debajo de la tabla: prompt, columnas adicionales, **Test change**, **Apply**, **Save as training**, **Delete**, **Export**; consulte [Dar instrucciones a la IA](.#give-the-ai-instructions).
+* **Tarjeta de instrucciones de IA** debajo de la tabla: prompt, columnas adicionales, **Cambio de prueba**, **Aplicar**, **Guardar como entrenamiento**, **Borrar**, **Exportar**; consulte [Dar instrucciones a la IA](.#give-the-ai-instructions).
 
 {% hint style="info" %}
-Los controles de columna solo funcionan cuando puede editar el documento. Si aparecen en gris, el documento es de solo lectura o está bloqueado en otra sesión. Cuando el banner rojo indica que el documento está bloqueado por su propio usuario en otra sesión, **Unlock** toma el bloqueo.
+Los controles de columna solo funcionan cuando puede editar el documento. Si aparecen en gris, el documento es de solo lectura o está bloqueado en otra sesión. Cuando el banner rojo indica que el documento está bloqueado por su propio usuario en otra sesión, **Desbloquear** toma el bloqueo.
 {% endhint %}
 
 ## Volver a extraer la tabla AI <a id="re-extract-the-ai-table"></a>

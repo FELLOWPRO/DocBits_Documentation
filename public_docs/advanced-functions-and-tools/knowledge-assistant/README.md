@@ -79,9 +79,9 @@ _DocBits Company Brain in 78 secondi: da documenti sparsi a risposte con le font
 
 [Scarica il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
-<figure><img src="../../.gitbook/assets/cb-chat-start-it.png" alt="Company Brain con le schede Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space e Settings e una chat vuota con il campo di input"><figcaption><p>Company Brain nel client DocBits: le schede in alto, sotto una chat vuota.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-it.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain nel client DocBits: le schede in alto, sotto una chat vuota.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-source-preview-it.png" alt="Risposta italiana nella chat con la fonte aperta a destra e l'indicazione Trovato sulla pagina 1"><figcaption><p>Una risposta con la sua fonte: il documento si apre accanto alla chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-source-preview-it.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>Una risposta con la sua fonte: il documento si apre accanto alla chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende fittizie, numeri di documento, importi e valori. Servono solo a mostrare come funziona l'assistente. Non sono dati dei clienti né una promessa di risultati con i tuoi documenti.
@@ -91,13 +91,13 @@ Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende f
 
 | Componente | Cos'è | Dove lo trovi |
 | --- | --- | --- |
-| **Base di conoscenza** | Uno scaffale per i tuoi documenti. DocBits li legge, anche scansioni e foto, e li rende consultabili. | Scheda **Knowledge Base**, vedi [Configurare una base di conoscenza](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Uno scaffale per i tuoi documenti. DocBits li legge, anche scansioni e foto, e li rende consultabili. | Scheda **Knowledge Base**, vedi [Configurare una base di conoscenza](set-up-a-knowledge-base.md) |
 | **Chat** | La conversazione. Fai una domanda, l'agente cerca e mostra la fonte di ogni risposta. | Scheda **Chat**, vedi [Chat con le fonti](chat-with-sources.md) |
-| **Agente** | Uno specialista con istruzioni fisse e basi di conoscenza fisse. Esistono agenti integrati e puoi crearne di tuoi, anche da una sola frase. | Scheda **Agents**, vedi [Agenti](agents.md) |
-| **Automazione** | Un compito che torna da solo, per esempio un rapporto ogni lunedì alle 07:00. | Scheda **Automations**, vedi [Automazioni](automations.md) |
-| **Approvazione** | L'assistente chiede prima di cambiare qualcosa. Scegli tu fin dove può spingersi. | **Settings** → **Assistant**, vedi [Approvazioni e livelli di accesso](approvals.md) |
-| **Grafo della conoscenza** | Una mappa di parti, contratti e date che sono collegati tra i documenti. Facoltativo. | Scheda **Graph** di una base di conoscenza, vedi [Grafo della conoscenza](knowledge-graph.md) |
-| **Modello settoriale** | Tre basi di conoscenza e tre agenti già pronti per il tuo settore. Sono disponibili nove settori. | **Settings** → **Organisation**, vedi [Modelli settoriali](industry-templates/README.md) |
+| **Agent** | Uno specialista con istruzioni fisse e basi di conoscenza fisse. Esistono agenti integrati e puoi crearne di tuoi, anche da una sola frase. | Scheda **Agents**, vedi [Agenti](agents.md) |
+| **Automation** | Un compito che torna da solo, per esempio un rapporto ogni lunedì alle 07:00. | Scheda **Automations**, vedi [Automazioni](automations.md) |
+| **Approval** | L'assistente chiede prima di cambiare qualcosa. Scegli tu fin dove può spingersi. | **Settings** → **Assistant**, vedi [Approvazioni e livelli di accesso](approvals.md) |
+| **Knowledge graph** | Una mappa di parti, contratti e date che sono collegati tra i documenti. Facoltativo. | Scheda **Graph** di una base di conoscenza, vedi [Grafo della conoscenza](knowledge-graph.md) |
+| **Industry template** | Tre basi di conoscenza e tre agenti già pronti per il tuo settore. Sono disponibili nove settori. | **Settings** → **Organisation**, vedi [Modelli settoriali](industry-templates/README.md) |
 
 ## Cosa puoi fare
 

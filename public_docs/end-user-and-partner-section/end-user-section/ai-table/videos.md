@@ -51,7 +51,7 @@ Cinco layouts de fatura invulgares que o DocBits lê corretamente sem qualquer a
 
 [▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.vtt) · *Idioma do vídeo · inglês*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Como o Assistente ajuda com a tabela de IA, como sugerir uma melhoria e o que só os administradores podem alterar.
 

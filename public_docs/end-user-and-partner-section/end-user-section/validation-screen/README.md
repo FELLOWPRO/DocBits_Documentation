@@ -16,19 +16,19 @@ Vergleichen Sie die Originalrechnung mit den Feldern und drei Positionen, korrig
 
 ## Eine Rechnung prüfen und abschließen
 
-Prüfen Sie eine Rechnung vom Dashboard bis zur Übergabe: Vergleichen Sie Lieferant, Datum, Rechnungsnummer, Beträge und Währung mit dem Original und lesen Sie einen Pflichtfeldhinweis. Übernehmen Sie die Rechnungsnummer direkt aus dem Beleg, bestätigen Sie die Zuordnung und speichern Sie die Extraktionsregel mit **Save Rules**. Im Beispiel wird die geprüfte Rechnung anschließend zur Freigabe weitergegeben. Die verfügbaren Aktionen hängen von Ihren Berechtigungen und Ihrem Ablauf ab.
+Prüfen Sie eine Rechnung vom Dashboard bis zur Übergabe: Vergleichen Sie Lieferant, Datum, Rechnungsnummer, Beträge und Währung mit dem Original und lesen Sie einen Pflichtfeldhinweis. Übernehmen Sie die Rechnungsnummer direkt aus dem Beleg, bestätigen Sie die Zuordnung und speichern Sie die Extraktionsregel mit **Regeln speichern**. Im Beispiel wird die geprüfte Rechnung anschließend zur Freigabe weitergegeben. Die verfügbaren Aktionen hängen von Ihren Berechtigungen und Ihrem Ablauf ab.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-review-customer/v2/de.mp4" %}
 
 ## Validierungsansicht öffnen und bedienen
 
-Öffnen Sie ein Dokument im Dashboard. In der **Field Validation** vergleichen Sie die bearbeitbaren Felder mit dem Originalbeleg daneben. Dokumenttyp und konfiguriertes Layout bestimmen, welche Felder, Tabellen und Aktionsschaltflächen erscheinen. Verschieben Sie die Trennlinie, um den Feldern oder dem Beleg mehr Platz zu geben.
+Öffnen Sie ein Dokument im Dashboard. In der **Feldvalidierung** vergleichen Sie die bearbeitbaren Felder mit dem Originalbeleg daneben. Dokumenttyp und konfiguriertes Layout bestimmen, welche Felder, Tabellen und Aktionsschaltflächen erscheinen. Verschieben Sie die Trennlinie, um den Feldern oder dem Beleg mehr Platz zu geben.
 
 Bei mehrseitigen Belegen nutzen Sie die Seitensteuerung; mit dem Zoom lesen Sie kleine Schrift. Die Pfeile am unteren Rand wechseln zwischen Dokumenten und sind von der Seitensteuerung getrennt.
 
 ### Dokumentursprung
 
-Prüfen Sie den **Document Origin**, bevor Sie Datumsangaben und Beträge kontrollieren. Er bestimmt, wie DocBits Datums- und Zahlenformate interpretiert; er übersetzt den Beleg nicht und ändert nicht die Sprache der Oberfläche. Wählen Sie den zum Beleg passenden Ursprung und vergleichen Sie die angezeigten Werte mit dem Original.
+Prüfen Sie den **Dokumentursprung**, bevor Sie Datumsangaben und Beträge kontrollieren. Er bestimmt, wie DocBits Datums- und Zahlenformate interpretiert; er übersetzt den Beleg nicht und ändert nicht die Sprache der Oberfläche. Wählen Sie den zum Beleg passenden Ursprung und vergleichen Sie die angezeigten Werte mit dem Original.
 
 Eine Änderung des Ursprungs öffnet einen Bestätigungsdialog. Wenn Sie fortfahren, startet die Dokumentverarbeitung erneut. Prüfen Sie danach die neu gelesenen Werte.
 
@@ -36,11 +36,11 @@ Eine Änderung des Ursprungs öffnet einen Bestätigungsdialog. Wenn Sie fortfah
 
 Wenn die Rechnungsnummer nicht richtig gelesen wurde:
 
-1. Wählen Sie das Feld **Invoice number**.
+1. Wählen Sie das Feld **Rechnungsnummer**.
 2. Klicken Sie doppelt auf die vollständige Nummer im Originalbeleg oder markieren Sie den Bereich, der sie enthält.
 3. Prüfen Sie die vorgeschlagene Feldzuordnung und bestätigen Sie sie gegebenenfalls mit dem Häkchen.
 4. Kontrollieren Sie den Feldwert und die markierte Belegstelle. Wählen Sie den Bereich erneut, wenn die Nummer unvollständig ist oder zu einem anderen Feld gehört.
-5. Speichern Sie das Dokument. Um die Extraktionsregel zu behalten, wählen Sie zusätzlich **Save Rules** und bestätigen Sie den Dialog.
+5. Speichern Sie das Dokument. Um die Extraktionsregel zu behalten, wählen Sie zusätzlich **Regeln speichern** und bestätigen Sie den Dialog.
 
 <figure><img src="../../../.gitbook/assets/validation-source-selection-de-2026.png" alt="Die im Original ausgewählte Rechnungsnummer mit ihrer Zuordnung zum Feld. Bestätigen Sie die Zuordnung, bevor Sie die Regel speichern."><figcaption><p>Die im Original ausgewählte Rechnungsnummer mit ihrer Zuordnung zum Feld. Bestätigen Sie die Zuordnung, bevor Sie die Regel speichern.</p></figcaption></figure>
 
@@ -56,11 +56,11 @@ Wenn Sie auf dem Beleg einen Bereich auswählen, öffnet sich über der Auswahl 
 
 | Aktion | Wirkung |
 | --- | --- |
-| **Save** — Diskettensymbol über den Feldern | Speichert Änderungen am aktuellen Dokument. Es wird dadurch allein weder freigegeben noch exportiert. |
-| **Save Rules** | Speichert Extraktionsregeln anhand des Dokuments und seiner Belegzuordnungen. Das ist vom Speichern der Feldwerte zu unterscheiden. |
-| **Export**, Freigabe oder eine andere konfigurierte Aktion | Übergibt das Dokument nach den entsprechenden Prüfungen an den nächsten konfigurierten Verarbeitungsschritt. Aktion und Zielstatus hängen vom Ablauf und Ihren Berechtigungen ab. |
+| **Speichern** — Diskettensymbol über den Feldern | Speichert Änderungen am aktuellen Dokument. Es wird dadurch allein weder freigegeben noch exportiert. |
+| **Regeln speichern** | Speichert Extraktionsregeln anhand des Dokuments und seiner Belegzuordnungen. Das ist vom Speichern der Feldwerte zu unterscheiden. |
+| **Exportieren**, Freigabe oder eine andere konfigurierte Aktion | Übergibt das Dokument nach den entsprechenden Prüfungen an den nächsten konfigurierten Verarbeitungsschritt. Aktion und Zielstatus hängen vom Ablauf und Ihren Berechtigungen ab. |
 
-Im Video wird die geprüfte Rechnung zur Freigabe eingereicht. Eine Schaltfläche mit der Beschriftung **Export** bedeutet nicht automatisch, dass die Rechnung bereits im Ziel-ERP angekommen ist. Prüfen Sie den neuen Status im Dashboard und mögliche Verarbeitungsfehler.
+Im Video wird die geprüfte Rechnung zur Freigabe eingereicht. Eine Schaltfläche mit der Beschriftung **Exportieren** bedeutet nicht automatisch, dass die Rechnung bereits im Ziel-ERP angekommen ist. Prüfen Sie den neuen Status im Dashboard und mögliche Verarbeitungsfehler.
 
 ## Pflichtfelder und Prüfmeldungen
 
@@ -68,15 +68,15 @@ Ein roter Rahmen oder ein Warnsymbol weist auf ein Feld hin. Lesen Sie die Infom
 
 Vergleichen Sie Lieferant, Rechnungsnummer, Datumsangaben, Beträge und Währung mit dem Original. Prüfen Sie bei Summen die betroffenen Kopffelder und gegebenenfalls die Positionen. Beheben Sie vor dem Weitergeben die in der Meldung genannte Ursache.
 
-Manche Meldungen stammen aus einer Regel mit der Schwere **Warning**. Sie verschwinden nicht von selbst: Wählen Sie unter dem Feld **Zur Kenntnis genommen**, um den Wert zu bestätigen; die Meldung wird dann durch **Zur Kenntnis genommen. Die Änderung des Wertes erfordert eine erneute Anfrage.** ersetzt. Bearbeiten Sie den Wert danach, kommt die Warnung zurück und Sie müssen sie erneut bestätigen. Ein Feld mit einem harten Fehler muss stattdessen korrigiert werden — dafür gibt es keine Schaltfläche.
+Manche Meldungen stammen aus einer Regel mit der Schwere **Warnung**. Sie verschwinden nicht von selbst: Wählen Sie unter dem Feld **Zur Kenntnis genommen**, um den Wert zu bestätigen; die Meldung wird dann durch **Zur Kenntnis genommen. Die Änderung des Wertes erfordert eine erneute Anfrage.** ersetzt. Bearbeiten Sie den Wert danach, kommt die Warnung zurück und Sie müssen sie erneut bestätigen. Ein Feld mit einem harten Fehler muss stattdessen korrigiert werden — dafür gibt es keine Schaltfläche.
 
-Halten nur Warnungen ein Speichern oder einen Export zurück, zeigt der Bildschirm den Warntext des Felds in einem gelben Hinweis mit der Schaltfläche **Zur Kenntnis genommen** an und scrollt zu diesem Feld. Dieselbe Schaltfläche bestätigt alle gewarnten Felder auf einmal, wie der Link unter einem Feld. Ein echter Fehler erzeugt weiterhin die rote Meldung **One or more fields needs validation.**
+Halten nur Warnungen ein Speichern oder einen Export zurück, zeigt der Bildschirm den Warntext des Felds in einem gelben Hinweis mit der Schaltfläche **Zur Kenntnis genommen** an und scrollt zu diesem Feld. Dieselbe Schaltfläche bestätigt alle gewarnten Felder auf einmal, wie der Link unter einem Feld. Ein echter Fehler erzeugt weiterhin die rote Meldung **Ein oder mehrere Felder müssen validiert werden.**
 
 Die Prüfungen hängen vom Dokumenttyp und der Einrichtung Ihrer Organisation ab; siehe [Automatische Prüfungen](automatic-checks-on-the-validation-screen.md).
 
 ## Den Assistenten nutzen
 
-Die Schaltfläche **Assistant** über den Feldern zeigt offene Prüfhinweise. Öffnen Sie sie und wählen Sie **Go to field**, um das betroffene Feld zu prüfen. KI-Fragen und Vorschläge hängen von der Aktivierung für Ihre Organisation und Ihren Berechtigungen ab. Sind sie nicht verfügbar, lesen Sie den Hinweis im Bereich. Vorschläge ändern das Formular; prüfen Sie sie und speichern Sie das Dokument, um die Änderungen zu behalten.
+Die Schaltfläche **Assistent** über den Feldern zeigt offene Prüfhinweise. Öffnen Sie sie und wählen Sie **Zum Feld**, um das betroffene Feld zu prüfen. KI-Fragen und Vorschläge hängen von der Aktivierung für Ihre Organisation und Ihren Berechtigungen ab. Sind sie nicht verfügbar, lesen Sie den Hinweis im Bereich. Vorschläge ändern das Formular; prüfen Sie sie und speichern Sie das Dokument, um die Änderungen zu behalten.
 
 ## Stammdaten über eine Suche auswählen
 
@@ -89,6 +89,8 @@ Ein schreibgeschütztes Feld bietet die Suchfunktion nicht an. Schreibgeschützt
 ## Rechnungspositionen in der extrahierten Tabelle prüfen <a id="review-line-items"></a>
 
 Die Tabelle im Validierungsbildschirm zeigt die Positionen, die DocBits aus dem Dokument gelesen hat. Vergleichen Sie Zeilen, Beschreibungen, Mengen, Preise und Beträge mit dem Original.
+
+<figure><img src="../../../.gitbook/assets/ai-table-overview-de.png" alt="Tabellenbereich mit den Reitern KI Extrahierte Tabelle und Extrahierte Tabelle und vier Positionen"><figcaption><p>Der Tabellenbereich: oben die Reiter, darunter die Spaltenüberschriften und eine Zeile je Position.</p></figcaption></figure>
 
 ### Reiter über der Tabelle
 
@@ -146,23 +148,23 @@ Bewegen Sie den Mauszeiger über ein Symbol, um seine Bezeichnung zu lesen. Manc
 
 | Werkzeug | Verwendung |
 | --- | --- |
-| **Magnify Glass** und Zoom | Kleine Details im Original lesen. |
-| **Open image in new window** | Dasselbe Belegbild in einem eigenen Fenster anzeigen, etwa auf einem zweiten Monitor. Die Oberfläche kennzeichnet dies als Chrome-Funktion. |
-| **Keyboard shortcuts** | Hilfe zu Kurzbefehlen öffnen; siehe [Tastenkombinationen](keyboard-shortcuts.md). |
-| **Tasks** | Interne Arbeiten für eine Person oder Gruppe anlegen und verfolgen. |
-| **Activity Stream** | Aufgezeichnete Aktivitäten am Dokument ansehen. |
-| **Approval History** | Freigaben und Ablehnungen ansehen, wenn die Funktion aktiviert ist. |
-| **Annotation mode** | Notizen auf dem Beleg ergänzen, wenn Anmerkungen aktiviert sind. |
+| **Vergrößerungsglas** und Zoom | Kleine Details im Original lesen. |
+| **Dokument in einem neuen Fenster öffnen** | Dasselbe Belegbild in einem eigenen Fenster anzeigen, etwa auf einem zweiten Monitor. Die Oberfläche kennzeichnet dies als Chrome-Funktion. |
+| **Tastaturkurzbefehle** | Hilfe zu Kurzbefehlen öffnen; siehe [Tastenkombinationen](keyboard-shortcuts.md). |
+| **Aufgaben** | Interne Arbeiten für eine Person oder Gruppe anlegen und verfolgen. |
+| **Aktivitäts-Stream** | Aufgezeichnete Aktivitäten am Dokument ansehen. |
+| **Genehmigungsverlauf** | Freigaben und Ablehnungen ansehen, wenn die Funktion aktiviert ist. |
+| **Anmerkungsmodus** | Notizen auf dem Beleg ergänzen, wenn Anmerkungen aktiviert sind. |
 | **Merge / add pages** | Dokumente oder fehlende Seiten über den angebotenen Dialog zusammenführen. Prüfen Sie vor dem Bestätigen die ausgewählten Seiten. |
-| **OCR view** | Bereits erkannten Text ansehen. Das Öffnen startet keine neue OCR-Extraktion. Bei bestimmten elektronischen Dokumenten ist die Funktion nicht verfügbar. |
-| **Create ticket** | Eine Supportanfrage mit Dokumentbezug und Fehlerbeschreibung vorbereiten. Interne Aufgaben werden getrennt bearbeitet. |
-| **Script Logs** | Meldungen von Dokumentskripten ansehen, wenn das Skriptmodul aktiv ist. Die Ansicht zeigt Protokolle und ist kein Skripteditor. |
+| **OCR-Ansicht** | Bereits erkannten Text ansehen. Das Öffnen startet keine neue OCR-Extraktion. Bei bestimmten elektronischen Dokumenten ist die Funktion nicht verfügbar. |
+| **Ticket erstellen** | Eine Supportanfrage mit Dokumentbezug und Fehlerbeschreibung vorbereiten. Interne Aufgaben werden getrennt bearbeitet. |
+| **Skript-Logs** | Meldungen von Dokumentskripten ansehen, wenn das Skriptmodul aktiv ist. Die Ansicht zeigt Protokolle und ist kein Skripteditor. |
 
 ## Weitere Optionen und Administratoreinstellungen
 
-Bei Rechnungen öffnet **More options → Document Flow** den Verarbeitungsablauf. Je nach Berechtigung und Einrichtung kann das Menü auch das Aufteilen von Dokumenten, einen Zugang zur Layoutvorlage und Extraktionseinstellungen für das Layout dieses Dokuments enthalten.
+Bei Rechnungen öffnet **Mehr Optionen → Dokumentenfluss** den Verarbeitungsablauf. Je nach Berechtigung und Einrichtung kann das Menü auch das Aufteilen von Dokumenten, einen Zugang zur Layoutvorlage und Extraktionseinstellungen für das Layout dieses Dokuments enthalten.
 
-**Use E-Text if available**, **Use Structured Extraction (AI)** und **AI Model** sind Extraktionseinstellungen für das Layout, das DocBits für dieses Dokument erkannt hat, und keine gewöhnlichen Feldkorrekturen. Nur berechtigte Administratoren können sie ändern. Beachten Sie den Neustartdialog, wenn eine Änderung eine erneute Verarbeitung verlangt. Eine Layoutvorlage konfiguriert die Validierungsmaske; sie verändert nicht das gedruckte Rechnungslayout. Siehe [Lieferantenspezifisches KI-Modell](supplier-specific-ai-model-for-field-and-table-extraction.md).
+**E-Text verwenden, falls verfügbar**, **Strukturierte Extraktion nutzen (KI)** und **KI-Modell** sind Extraktionseinstellungen für das Layout, das DocBits für dieses Dokument erkannt hat, und keine gewöhnlichen Feldkorrekturen. Nur berechtigte Administratoren können sie ändern. Beachten Sie den Neustartdialog, wenn eine Änderung eine erneute Verarbeitung verlangt. Eine Layoutvorlage konfiguriert die Validierungsmaske; sie verändert nicht das gedruckte Rechnungslayout. Siehe [Lieferantenspezifisches KI-Modell](supplier-specific-ai-model-for-field-and-table-extraction.md).
 
 ## Wenn Bearbeiten oder Weitergeben nicht möglich ist
 

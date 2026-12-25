@@ -20,7 +20,7 @@ Ein geänderter Prompt lässt die KI die Tabelle erneut lesen, und das kann jede
 
 ### Mit Nexus vorschlagen
 
-Sie wissen nicht, was Sie schreiben sollen? Klicken Sie auf **Mit Nexus vorschlagen**. DocBits sieht sich die Extraktion dieses Dokuments an und schlägt Anweisungen oder zusätzliche Spalten vor. Nichts wird angewendet, bis Sie auf **Einfügen** (fügt die Zeile Ihrem Prompt hinzu) oder **Add column** klicken.
+Sie wissen nicht, was Sie schreiben sollen? Klicken Sie auf **Mit Nexus vorschlagen**. DocBits sieht sich die Extraktion dieses Dokuments an und schlägt Anweisungen oder zusätzliche Spalten vor. Nichts wird angewendet, bis Sie auf **Einfügen** (fügt die Zeile Ihrem Prompt hinzu) oder **Spalte hinzufügen** klicken.
 
 <figure><img src="../../../.gitbook/assets/ai-table-nexus-suggest-de.png" alt="Ein Nexus-Vorschlag mit der Schaltfläche Einfügen"><figcaption><p>Ein Vorschlag von Nexus. <strong>Einfügen</strong> kopiert ihn in den Prompt.</p></figcaption></figure>
 
@@ -41,6 +41,8 @@ Hat Ihre Organisation den KI-Berater ausgeschaltet, teilt DocBits Ihnen das mit,
 {% endhint %}
 
 Hat das Dokument bereits Zeilen, die einer Bestellung zugeordnet sind, warnen Anwenden und Speichern, dass **Bestellzuordnungen verloren gehen können**. Wählen Sie **Fertig**, um fortzufahren, und gleichen Sie anschließend erneut ab.
+
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-de.png" alt="Dialog Änderung testen mit vier geänderten Zellen in der Spalte DESCRIPTION"><figcaption><p>Der Dialog <strong>Änderung testen</strong> vergleicht das neue Ergebnis mit der Tabelle, die Sie gerade sehen. Hier hat eine Anweisung die vier Beschreibungen in Großbuchstaben geändert.</p></figcaption></figure>
 
 Der Dialog **Änderung testen** zählt, was sich ändern würde: geänderte Zellen, hinzugefügte Spalten, fehlende Spalten und neu zugeordnete Spalten. Jede Zelle ist als **Hinzugefügt**, **Geändert**, **Fehlend**, **Neu zugeordnet** oder **Unverändert** markiert. Unten listet der Dialog die Nachweise für den Lauf auf: *Wirksame Hinweise*, *Ausgewähltes Training*, *Spaltenrichtlinie* und *Überschreibungen aus der Anfrage verwendet*. Wählen Sie **Ergebnis auf dieses Dokument anwenden**, um es zu übernehmen (speichern Sie dann das Dokument), oder **Verwerfen**, um es zu verwerfen. Ändern Sie den Prompt nach dem Testen, gilt das Ergebnis als veraltet, und Sie müssen erneut testen.
 

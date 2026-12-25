@@ -51,7 +51,7 @@ Vijf ongebruikelijke factuurlay-outs die DocBits zonder enige hulp goed leest, e
 
 [▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.vtt) · *Videotaal · Engels*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Hoe de Assistent helpt bij de AI-tabel, hoe u een verbetering voorstelt en wat alleen beheerders kunnen wijzigen.
 

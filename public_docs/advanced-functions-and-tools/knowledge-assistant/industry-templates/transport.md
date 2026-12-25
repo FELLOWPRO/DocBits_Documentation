@@ -1,8 +1,18 @@
 # Company Brain dla transportu, cła i części lotniczych
 
-Gdy wpływa roszczenie z tytułu szkody lub kontrola, szybko zbierasz dokumenty dotyczące przesyłki, nawet ze skanu, i widzisz różnice między dokumentami, zanim utracone zostaną dowody.
+Przewoźnik pyta, kiedy ktoś zauważył szkodę. Zapytaj o adnotację do przesyłki CMR-2602-1062. Otwórz list przewozowy i znajdź „pallet tipped”. Wpis dokumentuje szkodę. Odpowiedzialność pozostaje otwarta.
 
-*Język filmu · angielski*
+[Od czatu do cotygodniowej listy kontrolnej z RAG, wiki, grafem i własnym agentem – film i trzy pliki do ćwiczeń](../README.md)
+
+## Dwa słowa o liście przewozowym
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Obejrzyj z angielskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Pobierz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Utwórz bazę wiedzy](../set-up-a-knowledge-base.md) · [Skonfiguruj agenta](../agents.md) · [Wszystkie dziewięć filmów branżowych](README.md)
+
+## Więcej przykładów z dokumentów demonstracyjnych
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 

@@ -197,11 +197,11 @@ Diese Felder gibt es in jedem Exporttyp:
 
 ## Videoanleitung: ERP-Export einrichten und testen
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/de.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v2/de.mp4" %}
 ERP-Export einrichten und testen
 {% endembed %}
 
-[Mit Untertiteln und Kapiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/de.html)
+[Mit Untertiteln und Kapiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v2/de.html)
 
 Das Video verwendet eine eigene Testkonfiguration mit synthetischen Rechnungen und einen Testempfänger, der in einem produktiven ERP nichts bucht. Einzelne native Produktbeschriftungen können in einer anderen Sprache bleiben; technische Feld-IDs bleiben erhalten.
 

@@ -16,7 +16,7 @@ Compare the original invoice with its fields and three line items, correct the i
 
 ## Review and finish processing an invoice
 
-Follow an invoice from the dashboard to handoff: compare the supplier, dates, invoice number, amounts and currency with the original and read a required-field warning. Select the invoice number directly on the document, confirm its mapping and store the extraction rule with Save Rules. In this example, the checked invoice is then submitted for approval. The available actions depend on your permissions and workflow.
+Follow an invoice from the dashboard to handoff: compare the supplier, dates, invoice number, amounts and currency with the original and read a required-field warning. Select the invoice number directly on the document, confirm its mapping and store the extraction rule with **Save Rules**. In this example, the checked invoice is then submitted for approval. The available actions depend on your permissions and workflow.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-review-customer/v2/en.mp4" %}
 
@@ -89,6 +89,8 @@ A read-only field does not offer the lookup control. Read-only can come from a l
 ## Review line items in the extracted table <a id="review-line-items"></a>
 
 The table on the validation screen shows the line items that DocBits read from the document. Compare rows, descriptions, quantities, prices and amounts with the original.
+
+<figure><img src="../../../.gitbook/assets/ai-table-overview-en.png" alt="Table area with the AI Extracted table tab, the Extracted table tab and four line items"><figcaption><p>The table area: the tabs above, the column headers and one row per line item.</p></figcaption></figure>
 
 ### Tabs above the table
 

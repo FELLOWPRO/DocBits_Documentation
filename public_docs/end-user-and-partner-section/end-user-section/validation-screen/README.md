@@ -86,9 +86,9 @@ Velden met een ingestelde zoekfunctie kunnen leveranciers, inkooporders of ander
 
 Een alleen-lezen veld biedt de zoekfunctie niet aan. Alleen-lezen kan komen door een vergrendeld document, je veldrechten of de veldconfiguratie zelf. Zo'n veld behoudt de waarde die een regel of de lay-out erin schrijft; controleer die waarde in plaats van haar opnieuw op te zoeken.
 
-## Factuurregels controleren in de geëxtraheerde tabel <a id="review-line-items"></a>
+## Factuurregels op het validatiescherm: de geëxtraheerde tabel controleren <a id="review-line-items"></a>
 
-De tabel op het validatiescherm toont de regels die DocBits uit het document heeft gelezen. Vergelijk regels, omschrijvingen, aantallen, prijzen en bedragen met het origineel.
+De tabel op het validatiescherm toont de factuurregels die DocBits uit het document heeft gelezen. Vergelijk regels, omschrijvingen, aantallen, prijzen en bedragen met het origineel.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-nl.png" alt="Tabelgebied met de tabbladen AI-geëxtraheerde tabel en Geëxtraheerde tabel en vier regels"><figcaption><p>Het tabelgebied: bovenaan de tabbladen, daaronder de kolomkoppen en één rij per regel.</p></figcaption></figure>
 

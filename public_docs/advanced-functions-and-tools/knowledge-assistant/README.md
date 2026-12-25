@@ -91,7 +91,7 @@ Tous les exemples de cette section utilisent des **données de démonstration in
 
 | Élément | Ce que c'est | Où le trouver |
 | --- | --- | --- |
-| **Knowledge base** | Une étagère pour vos documents. DocBits les lit, y compris les numérisations et les photos, et les rend consultables. | Onglet **Knowledge base**, voir [Configurer une base de connaissances](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Une étagère pour vos documents. DocBits les lit, y compris les numérisations et les photos, et les rend consultables. | Onglet **Knowledge Base**, voir [Configurer une base de connaissances](set-up-a-knowledge-base.md) |
 | **Chat** | La conversation. Vous posez la question, l'agent cherche et montre la source de chaque réponse. | Onglet **Chat**, voir [Chat avec sources](chat-with-sources.md) |
 | **Agent** | Un spécialiste doté d'instructions fixes et de bases de connaissances fixes. Des agents intégrés existent, et vous pouvez créer les vôtres, même à partir d'une phrase. | Onglet **Agents**, voir [Agents](agents.md) |
 | **Automation** | Une tâche qui revient d'elle-même, par exemple un rapport chaque lundi à 07:00. | Onglet **Automations**, voir [Automatisations](automations.md) |

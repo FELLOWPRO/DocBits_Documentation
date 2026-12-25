@@ -86,9 +86,9 @@ Os campos com uma pesquisa configurada podem consultar fornecedores, encomendas 
 
 Um campo só de leitura não oferece o controlo de pesquisa. O modo só de leitura pode dever-se a um documento bloqueado, às suas permissões de campo ou à própria configuração do campo. Esse campo mantém o valor que uma regra ou o esquema lhe escreve; confira esse valor em vez de o procurar novamente.
 
-## Conferir as linhas da fatura na tabela extraída <a id="review-line-items"></a>
+## Linhas da fatura no ecrã de validação: conferir a tabela extraída <a id="review-line-items"></a>
 
-A tabela no ecrã de validação mostra as linhas que o DocBits leu do documento. Compare linhas, descrições, quantidades, preços e montantes com o original.
+A tabela no ecrã de validação mostra as linhas da fatura que o DocBits leu do documento. Compare linhas, descrições, quantidades, preços e montantes com o original.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-pt.png" alt="Área da tabela com os separadores Tabela extraída de IA e Tabela extraída e quatro linhas"><figcaption><p>A área da tabela: em cima os separadores, por baixo os cabeçalhos das colunas e uma linha por item.</p></figcaption></figure>
 

@@ -51,7 +51,7 @@ Pięć nietypowych układów faktur, które DocBits odczytuje poprawnie bez żad
 
 *Język filmu · angielski*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Jak Asystent pomaga w tabeli AI, jak zaproponować usprawnienie i co mogą zmieniać tylko administratorzy.
 

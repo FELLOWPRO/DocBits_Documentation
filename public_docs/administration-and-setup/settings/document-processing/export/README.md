@@ -184,11 +184,11 @@ Para a estrutura de mapeamento, configuração e verificação, consulte [M3 exp
 
 ## Tutorial em vídeo: Configurar e testar a exportação para o ERP
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/pt.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v2/pt.mp4" %}
 Configurar e testar a exportação para o ERP
 {% endembed %}
 
-[Ver com legendas e capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/pt.html)
+[Ver com legendas e capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v2/pt.html)
 
 O vídeo usa uma configuração de teste dedicada com faturas sintéticas e um recetor de teste que não efetua lançamentos num ERP de produção. Alguns rótulos nativos do produto podem permanecer noutro idioma; os identificadores técnicos dos campos são preservados.
 

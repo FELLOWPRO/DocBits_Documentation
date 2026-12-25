@@ -10,7 +10,7 @@ Sotto la tabella, la scheda **Istruzioni per l'IA** indica all'AI cosa fare in m
 
 * **Prompt per l'IA.** Scrivi un'istruzione per riga, in linguaggio semplice. Digita **@** per inserire il nome di una colonna, così l'AI sa esattamente a quale colonna ti riferisci.
 * **Colonne aggiuntive per l'IA.** Scegli le colonne che l'AI deve restituire in aggiunta a quelle consuete.
-* **Stato dell'addestramento.** Il chip mostra **Addestramento applicato** quando nell'ultima esecuzione è stato usato un addestramento salvato, oppure *Nessun addestramento selezionato*.
+* **Stato dell'addestramento.** Il chip mostra **Addestramento applicato** quando nell'ultima esecuzione è stato usato un addestramento salvato, oppure *Nessun addestramento applicato*.
 
 <figure><img src="../../../.gitbook/assets/ai-table-prompt-mention-it.png" alt="Digitando @ si apre l'elenco delle colonne della tabella"><figcaption><p>Digita <strong>@</strong> nel prompt per scegliere una colonna. Non appena qualcosa è cambiato, <strong>Modifica del test</strong> compare accanto a <strong>Applicare</strong>.</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ Se la tua organizzazione ha disattivato il consulente AI, DocBits te lo comunica
 | --- | --- | --- |
 | **Modifica del test** | Esegue la tua modifica e mostra un confronto. **Non viene scritto nulla**, né nel documento né come regola. | No |
 | **Applicare** | Ricostruisce la tabella con le tue modifiche e inserisce il risultato in questo documento nell'editor. L'AI rilegge la tabella solo se il prompt o le colonne aggiuntive sono cambiati; altrimenti DocBits riutilizza il risultato AI salvato. Il risultato diventa permanente solo quando salvi il documento. | No |
-| **Salva come addestramento** (tooltip *Salva regole*) | Memorizza il prompt, le colonne aggiuntive, la mappatura delle colonne, le colonne nascoste, i formati degli importi e le impostazioni **Extract From** per questo layout del fornitore. I documenti successivi con questo layout vengono letti allo stesso modo. | Sì |
+| **Salva come addestramento** (tooltip *Salva le regole*) | Memorizza il prompt, le colonne aggiuntive, la mappatura delle colonne, le colonne nascoste, i formati degli importi e le impostazioni **Extract From** per questo layout del fornitore. I documenti successivi con questo layout vengono letti allo stesso modo. | Sì |
 | **Cancellare** (tooltip *Eliminare le regole*) | Elimina le regole di tabella salvate di questo layout del fornitore, senza ulteriore conferma, ed estrae di nuovo la tabella senza di esse. Rimuove anche l'addestramento classico della tabella salvato per lo stesso layout. Salva il documento per conservare la nuova tabella. | Le rimuove |
 | **Esportazione** | Scarica la tabella come file CSV. | No |
 
@@ -41,6 +41,8 @@ Le rimappature dell'intestazione, **Cancellare la colonna**, **Formattazione deg
 {% endhint %}
 
 Se il documento ha già righe abbinate a un ordine di acquisto, Applicare e Salva avvisano che **potresti perdere le connessioni all'Ordine di acquisto**. Scegli **Fatto** per continuare e abbinare di nuovo in seguito.
+
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-it.png" alt="Finestra Modifica del test con quattro celle modificate nella colonna DESCRIPTION"><figcaption><p>La finestra <strong>Modifica del test</strong> confronta il nuovo risultato con la tabella che vedi ora. Qui un'istruzione ha trasformato le quattro descrizioni in maiuscolo.</p></figcaption></figure>
 
 La finestra **Modifica del test** conta cosa cambierebbe: celle modificate, colonne aggiunte, colonne mancanti e colonne riassegnate. Ogni cella è contrassegnata come **Aggiunto**, **Modificato**, **Mancante**, **Riassegnato** o **Invariato**. In fondo, la finestra elenca le evidenze dell'esecuzione: *Suggerimenti efficaci*, *Formazione selezionata*, *Politica della rubrica* e *Sovrascritture della richiesta utilizzate*. Scegli **Applica il risultato a questo documento** per recepirlo (poi salva il documento) oppure **Scartare** per eliminarlo. Se modifichi il prompt dopo il test, il risultato viene contrassegnato come obsoleto e devi testare di nuovo.
 

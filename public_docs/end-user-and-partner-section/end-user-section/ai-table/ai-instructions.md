@@ -20,7 +20,7 @@ Een gewijzigde prompt laat de AI de tabel opnieuw lezen en kan elke kolom verand
 
 ### Voorstellen met Nexus
 
-Weet u niet wat u moet schrijven? Klik op **Voorstellen met Nexus**. DocBits bekijkt de extractie van dit document en stelt instructies of extra kolommen voor. Er wordt niets toegepast totdat u op **Invoegen** klikt (voegt de regel toe aan uw prompt) of op **Add column** (kolom toevoegen).
+Weet u niet wat u moet schrijven? Klik op **Voorstellen met Nexus**. DocBits bekijkt de extractie van dit document en stelt instructies of extra kolommen voor. Er wordt niets toegepast totdat u op **Invoegen** klikt (voegt de regel toe aan uw prompt) of op **Kolom toevoegen**.
 
 <figure><img src="../../../.gitbook/assets/ai-table-nexus-suggest-nl.png" alt="Een voorstel van Nexus met een knop Invoegen"><figcaption><p>Een voorstel van Nexus. <strong>Invoegen</strong> kopieert het naar de prompt.</p></figcaption></figure>
 
@@ -41,6 +41,8 @@ Koptekst-herkoppelingen, **Kolom verwijderen**, **Bedrag opmaak**, **Extract Fro
 {% endhint %}
 
 Als het document al regels heeft die aan een inkooporder zijn gekoppeld, waarschuwen Toepassen en Opslaan dat **u PO-verbindingen kunt verliezen**. Kies **Klaar** om door te gaan en koppel daarna opnieuw.
+
+<figure><img src="../../../.gitbook/assets/ai-table-test-change-nl.png" alt="Dialoogvenster Test wijziging met vier gewijzigde cellen in de kolom DESCRIPTION"><figcaption><p>Het dialoogvenster <strong>Test wijziging</strong> vergelijkt het nieuwe resultaat met de tabel die u nu ziet. Hier heeft een instructie de vier waarden in de kolom Beschrijving in hoofdletters gezet.</p></figcaption></figure>
 
 Het dialoogvenster **Test wijziging** telt wat er zou veranderen: gewijzigde cellen, toegevoegde kolommen, ontbrekende kolommen en opnieuw toegewezen kolommen. Elke cel is gemarkeerd als **Toegevoegd**, **Gewijzigd**, **Vermist**, **Herplaatst** of **Onveranderd**. Onderaan toont het dialoogvenster het bewijs voor de run: *Effectieve tips*, *Geselecteerde training*, *Kolombeleid* en *Verzoekoverrides gebruikt*. Kies **Pas het resultaat toe op dit document.** om het over te nemen (sla daarna het document op) of **Weggooien** om het te verwerpen. Als u de prompt na het testen wijzigt, wordt het resultaat als verouderd gemarkeerd en moet u opnieuw testen.
 

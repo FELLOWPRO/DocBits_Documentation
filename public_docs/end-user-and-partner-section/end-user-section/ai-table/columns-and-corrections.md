@@ -11,13 +11,17 @@ Gebruik dit wanneer een waarde in de verkeerde kolom staat, bijvoorbeeld wanneer
 1. Klik op de **kolomnaam** in de kop.
 2. Kies de geconfigureerde tabelkolom waartoe de waarden werkelijk behoren.
 
-DocBits maakt de tabel direct opnieuw op, alleen voor dit document. Als de gekozen kolom al door een andere kolom wordt gebruikt, waarschuwt een dialoogvenster *"…" opnieuw toewijzen?* dat de andere kolom niet meer gekoppeld zal zijn. Bevestig om door te gaan; de andere kolom toont dan het foutpictogram *Select a column to map from dropdown*, zodat u ook daarvoor een kolom kunt kiezen.
+<figure><img src="../../../.gitbook/assets/ai-table-map-column-nl.png" alt="De lijst met kolomnamen, geopend boven de kolom Beschrijving"><figcaption><p>Klik op de kolomnaam en kies de kolom die het moet zijn. Scrol door de lijst om elke geconfigureerde tabelkolom te zien.</p></figcaption></figure>
+
+DocBits maakt de tabel direct opnieuw op, alleen voor dit document. Als de gekozen kolom al door een andere kolom wordt gebruikt, waarschuwt een dialoogvenster *"…" opnieuw toewijzen?* dat de andere kolom niet meer gekoppeld zal zijn. Bevestig om door te gaan; de andere kolom toont dan het foutpictogram *Selecteer een kolom om in kaart te brengen uit de vervolgkeuzelijst*, zodat u ook daarvoor een kolom kunt kiezen.
 
 ### Het menu met drie puntjes
 
+<figure><img src="../../../.gitbook/assets/ai-table-column-menu-nl.png" alt="Menu met drie puntjes met Kolom verwijderen en Extract From"><figcaption><p>Het menu met drie puntjes van een kolom, hier Beschrijving. Het opent naar links, onder de drie puntjes van die kolom.</p></figcaption></figure>
+
 | Optie | Wat het doet |
 | --- | --- |
-| **Kolom verwijderen** | Verbergt de kolom. Een bevestiging meldt *Modifications will be discarded*; kies **Klaar**. De tabel wordt zonder de kolom opnieuw opgebouwd. Gebruik **Tabelkolom herstellen** in de werkbalk onderaan om verborgen kolommen terug te halen. |
+| **Kolom verwijderen** | Verbergt de kolom. Een bevestiging meldt *Wijzigingen worden verwijderd*; kies **Klaar**. De tabel wordt zonder de kolom opnieuw opgebouwd. Gebruik **Tabelkolom herstellen** in de werkbalk onderaan om verborgen kolommen terug te halen. |
 | **Kolom uitschakelen** | Voor een kolom die u zelf hebt toegevoegd: verbergt deze zonder de AI opnieuw uit te voeren. |
 | **Bedrag opmaak** | Alleen voor bedragkolommen. Kies hoe getallen worden gelezen (decimaal- en duizendtalscheidingsteken). **Auto** laat DocBits beslissen. |
 | **Extract From** | Vertelt de AI de waarde te nemen uit de regel **Above** (boven) of **Below** (onder) het kolomlabel. Laat het leeg als de waarde op de normale plek staat. |

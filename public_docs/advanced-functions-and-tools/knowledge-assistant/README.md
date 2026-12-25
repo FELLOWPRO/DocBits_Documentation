@@ -91,7 +91,7 @@ Todos os exemplos nesta secção utilizam **dados de demonstração inventados**
 
 | Bloco | O que é | Onde o encontra |
 | --- | --- | --- |
-| **Knowledge base** | Uma prateleira para os seus documentos. O DocBits lê-os, também digitalizações e fotografias, e torna-os pesquisáveis. | Separador **Knowledge base**, consulte [Configurar uma base de conhecimento](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Uma prateleira para os seus documentos. O DocBits lê-os, também digitalizações e fotografias, e torna-os pesquisáveis. | Separador **Knowledge Base**, consulte [Configurar uma base de conhecimento](set-up-a-knowledge-base.md) |
 | **Chat** | A conversa. Pergunta, o agente procura e mostra a fonte de cada resposta. | Separador **Chat**, consulte [Chat com fontes](chat-with-sources.md) |
 | **Agent** | Um especialista com instruções fixas e bases de conhecimento fixas. Existem agentes integrados e pode criar os seus, até a partir de uma frase. | Separador **Agents**, consulte [Agentes](agents.md) |
 | **Automation** | Uma tarefa que volta por si, por exemplo um relatório todas as segundas-feiras às 07:00. | Separador **Automations**, consulte [Automações](automations.md) |

@@ -14,13 +14,52 @@
 下载练习包 · 四个文件夹中的十二份虚构 PDF
 {% endfile %}
 
-**找到答案，让知识发挥作用。**
+**五月份我们能拿到泵 7 的两份证书吗？**
 
-Company Brain 是 DocBits 中处理您自有文档的部分：合同、证书、报告、手册、记录和扫描件。您用日常语句提问，得到答案，并附上原文中的相应段落。每个答案都会注明所依据的文档，点击一下即可在答案旁边打开该文档。您无需盲目相信答案：打开来源，自行核对即可。
+采购部门找到一份在四月 30 日到期的证书。只搜索到期日期会漏掉第二项要求。产品数据表还列出了一种材料证书，而这种证书没有截止日期。采购员需要**申请一次续期，并澄清一个缺失的日期**。
 
-接下来，知识就开始工作了。智能体接手反复出现的问题，自动化在每周一把结果送到您面前，知识图谱则展示各文档之间哪些内容相互关联。
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
 
-*视频语言 · 英语*
+[观看带英文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [探索九个行业视频](industry-templates/README.md)
+
+## 用三份文档试一试
+
+使用 **2027 年四月 1 日** 作为测试日期。下载这些虚构文档，并将三份文档都放入同一个知识库。
+
+* [产品数据表 P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) 将 Demo Nord 列为供应商，并列出了两份所需的证书。
+* [检验证书 Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) 包含一个到期日期。
+* [材料证书 Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) 列出了材料，且未给出到期日期。
+
+### 知识库如何帮助您回答这个问题
+
+在 **Knowledge Base** 下，[创建一个基于文档的知识库](set-up-a-knowledge-base.md)，名称为“Suppliers”。在 **Advanced** 下，趁知识库仍为空时同时选择 **RAG Search** 和 **Wiki**。在本示例中，还请为您的组织启用[知识图谱](knowledge-graph.md)，并为该知识库启用关系提取。上传这些文件并等待处理完成。
+
+| 团队问题 | Company Brain 如何提供帮助 | 需要核对什么 |
+| --- | --- | --- |
+| “Z17 什么时候到期？” | **RAG** 指*检索增强生成*。搜索会检索相关段落，并将它们交给语言模型，以便在[聊天](chat-with-sources.md)中回答您的问题。 | 打开 Z17 的第 1 页，读取“Valid through”。 |
+| “Demo Nord 供应什么？” | **wiki** 会创建相互链接的主题页面。新同事可以了解该供应商和产品，并沿着链接找到相关文档。 | 在原始来源中确认细节。 |
+| “这台泵还需要什么？” | **graph** 可以把 Demo Nord 与 P7 关联起来，也可以把 P7 与 Z17 和 Z18 关联起来。即使您只知道 Z17，也能发现第二份证书。 | 将这些关联与产品数据表进行比较。图谱可能会遗漏某个关联。 |
+
+### 保存这项检查，让整个团队都能重复执行
+
+聊天只能处理单个问题。为确保每个人在下一台泵上都会检查缺失的日期，请选择 **Agents → Create Agent**。将[智能体](agents.md)命名为“Certificate reviewer”，选择 Suppliers 知识库，并将这条指令保存在 **Prompts** 下。
+
+> 仅使用 Suppliers 知识库。找出产品数据表对所需产品要求的每一份证书。按所提供的日期检查每份证书。将未来 30 天内到期的证书与缺失日期的证书分开列出。包括产品、证书编号、发现、来源文件和页码。标记缺失的文档。切勿编造日期。
+
+在聊天中选择 **Certificate reviewer**，并提问“检查 P7 在 2027 年四月 1 日的情况”。将回答与此**预期核对清单**进行比较。
+
+| 发现 | 依据 | 下一步 |
+| --- | --- | --- |
+| Z17 将在 30 天内到期 | Z17.pdf，第 1 页，有效期至 2027 年四月 30 日 | 申请五月份的续期 |
+| Z18 没有截止日期 | Z18.pdf，第 1 页，无有效期 | 向供应商确认有效性。缺少日期并不代表已经过期。 |
+
+### 每周一执行相同的审查
+
+选择 **Automations → New automation**。输入“每周一上午 7 点，让 Certificate reviewer 按运行当天的日期检查 P7。显示带有来源的未结问题。”选择团队的时区以及 **Read only**。先使用 **Run now** 进行测试，并在历史记录中查看结果，然后再启用[计划](automations.md)。
+
+采购部门每周都可以从这些未结问题入手。当新证书到达时，团队会更新知识库。智能体始终沿用同样的审查规则。由团队决定由谁联系供应商，以及该泵是否可以批准。
+
+## 更多入门视频
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -28,13 +67,17 @@ _使用虚构数据的演示 · 英文 · 1:23 分钟 · FullHD_
 
 [带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
 
-[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/7464d773891d/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/7464d773891d/zh.vtt) · *视频语言 · 英语*
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
 
 _Company Brain：从共享知识到智能体自动化 · 英文 · 2:22 分钟_
 
 [下载 Company Brain 视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
+
+_DocBits Company Brain 78 秒：从零散的文档到带来源的答案 · 使用虚构数据的演示 · 英文 · 1:18 分钟 · FullHD_
+
+[下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4)
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-zh.png" alt="Company Brain 的选项卡聊天、知识库、智能体、自动化、工具箱、共享空间和设置，以及带有输入框的空聊天"><figcaption><p>DocBits 客户端中的 Company Brain：顶部是选项卡，下方是空聊天。</p></figcaption></figure>
 
@@ -48,13 +91,13 @@ _Company Brain：从共享知识到智能体自动化 · 英文 · 2:22 分钟_
 
 | 构件 | 它是什么 | 在哪里找到 |
 | --- | --- | --- |
-| **知识库** | 存放您文档的书架。DocBits 读取这些文档（包括扫描件和照片）并使其可被搜索。 | **知识库**选项卡，请参阅[设置知识库](set-up-a-knowledge-base.md) |
-| **聊天** | 对话。您提问，智能体查找并显示每个答案的来源。 | **聊天**选项卡，请参阅[带来源的聊天](chat-with-sources.md) |
-| **智能体** | 带有固定指令和固定知识库的专家。有内置智能体，您也可以创建自己的，甚至只需一句话。 | **智能体**选项卡，请参阅[智能体](agents.md) |
-| **自动化** | 自行重复运行的任务，例如每周一 07:00 的报告。 | **自动化**选项卡，请参阅[自动化](automations.md) |
-| **审批** | 助手在修改任何内容之前先询问。由您决定它可以行动到什么程度。 | **设置** → **Assistant**，请参阅[审批与权限等级](approvals.md) |
-| **知识图谱** | 一幅跨文档关联在一起的当事方、合同和日期的地图。可选。 | 知识库的 **Graph** 选项卡，请参阅[知识图谱](knowledge-graph.md) |
-| **行业模板** | 为您的行业预先准备的三个知识库和三个智能体。提供九个行业。 | **设置** → **Organisation**，请参阅[行业模板](industry-templates/README.md) |
+| **Knowledge base** | 存放您文档的书架。DocBits 读取这些文档（包括扫描件和照片）并使其可被搜索。 | **Knowledge Base** 选项卡，请参阅[设置知识库](set-up-a-knowledge-base.md) |
+| **Chat** | 对话。您提问，智能体查找并显示每个答案的来源。 | **Chat** 选项卡，请参阅[带来源的聊天](chat-with-sources.md) |
+| **Agent** | 带有固定指令和固定知识库的专家。有内置智能体，您也可以创建自己的，甚至只需一句话。 | **Agents** 选项卡，请参阅[智能体](agents.md) |
+| **Automation** | 自行重复运行的任务，例如每周一 07:00 的报告。 | **Automations** 选项卡，请参阅[自动化](automations.md) |
+| **Approval** | 助手在修改任何内容之前先询问。由您决定它可以行动到什么程度。 | **Settings** → **Assistant**，请参阅[审批与权限等级](approvals.md) |
+| **Knowledge graph** | 一幅跨文档关联在一起的当事方、合同和日期的地图。可选。 | 知识库的 **Graph** 选项卡，请参阅[知识图谱](knowledge-graph.md) |
+| **Industry template** | 为您的行业预先准备的三个知识库和三个智能体。提供九个行业。 | **Settings** → **Organisation**，请参阅[行业模板](industry-templates/README.md) |
 
 ## 您可以用它做什么
 
@@ -117,5 +160,5 @@ Company Brain 是**带来源的研究辅助工具**。它不能取代对原件�
 | [启用并控制网络搜索](web-search-admin.md) | 管理员：启用可选的网络搜索并了解数据保护和限制 |
 
 {% hint style="warning" %}
-我们用于测试的演示文档简短而清晰。助手处理您的文档（例如冗长的合同、手写件或质量较差的复印件）时效果如何，只有使用您自己文档的试点才能说明。
+我们用于测试的演示文档简短而清晰。请用少量您自己的文档开展试点，尤其是冗长的合同、手写笔记或质量较差的复印件。请将答案与原件核对。
 {% endhint %}

@@ -1,8 +1,18 @@
 # 面向运输、海关与航空零部件行业的 Company Brain
 
-当收到损失索赔或检查时，您可以快速汇集一票货物的文档，即使是扫描件也可以，并且在证据丢失之前就能看到各文件之间的差异。
+承运人询问究竟是谁在什么时候发现了损坏。请查询货物 CMR-2602-1062 的备注。打开运单，找到“pallet tipped”。这条记录证明了损坏。责任仍未确定。
 
-*视频语言 · 英语*
+[从聊天到每周清单：借助 RAG、wiki、图谱和自定义智能体——视频与三份练习文件](../README.md)
+
+## 关于运单的两点说明
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[观看带英文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[创建知识库](../set-up-a-knowledge-base.md) · [设置智能体](../agents.md) · [全部九个行业视频](README.md)
+
+## 演示文档中的更多示例
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 
@@ -16,7 +26,7 @@ _使用虚构数据的演示 · 英文 · 1:32 分钟 · Full HD_
 
 ## 模板提供什么
 
-管理员在 **Company Brain** → **设置** → **Organisation** → **行业模板** 下为该行业启用模板。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。随后卡片显示“3 代理 · 3 知识库”。
+管理员在 **Company Brain** → **Settings** → **Organisation** → **Industry templates** 下为该行业启用模板。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator)。随后卡片显示“On · 3 agents · 3 knowledge bases”。
 
 **知识库**（您将文档上传到其中）：
 
@@ -30,7 +40,7 @@ _使用虚构数据的演示 · 英文 · 1:32 分钟 · Full HD_
 * Evidence watch（德语：Nachweis-Wächter）
 * Parts provenance checker（德语：Teile-Herkunftsprüfer）
 
-名称和说明随模板提供。它们以开启该模板的人所用的语言创建；此处括号中给出德语名称。相同的名称会出现在 **Knowledge Base** 下和 聊天的智能体选择中。
+名称和说明随模板提供。它们以开启该模板的人所用的语言创建；此处括号中给出德语名称。相同的名称会出现在 **Knowledge Base** 下以及聊天中的智能体选择里。
 
 ## 演示集中的示例问题
 
@@ -38,7 +48,7 @@ _使用虚构数据的演示 · 英文 · 1:32 分钟 · Full HD_
 | --- | --- |
 | 货物 CMR-2602-1062 记录的车牌和损坏备注是什么？ | 车牌 XX-NR 4471，损坏备注“pallet tipped”，来源为运单。 |
 | 报关单 ZA-2609-9833 的毛重是否存在相互矛盾的说明？ | 是：原件中为 17,478 kg，副本中为 8,194 kg。助手列出两个文件，并指出它们相互矛盾。 |
-| 放行证书 PN-2607-5726 今天（2026 年 11 月 23 日）是否仍然有效？ | 文档写明有效期至 2025 年 6 月 8 日。助手说明该日期，指出其与状态相冲突，并将决定留给您。 |
+| 放行证书 PN-2607-5726 今天（2026 年十一月 23 日）是否仍然有效？ | 文档写明有效期至 2025 年六月 8 日。助手说明该日期，指出其与状态相冲突，并将决定留给您。 |
 
 您可以用德语、英语或法语提问。在我们的测试中，无论文档使用哪种语言，答案都使用提问的语言。
 

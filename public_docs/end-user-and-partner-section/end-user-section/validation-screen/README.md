@@ -86,9 +86,9 @@ I campi con una ricerca configurata possono consultare fornitori, ordini d’acq
 
 Un campo di sola lettura non offre il controllo di ricerca. La sola lettura può derivare da un documento bloccato, dai permessi sui campi o dalla configurazione del campo stesso. Un campo di questo tipo conserva il valore scritto da una regola o dal layout; controlla quel valore invece di cercarlo di nuovo.
 
-## Verificare le righe della fattura nella tabella estratta <a id="review-line-items"></a>
+## Righe della fattura nella schermata di validazione: verificare la tabella estratta <a id="review-line-items"></a>
 
-La tabella nella schermata di validazione mostra le righe che DocBits ha letto dal documento. Confronta righe, descrizioni, quantità, prezzi e importi con l’originale.
+La tabella nella schermata di validazione mostra le righe della fattura che DocBits ha letto dal documento. Confronta righe, descrizioni, quantità, prezzi e importi con l’originale.
 
 <figure><img src="../../../.gitbook/assets/ai-table-overview-it.png" alt="Area della tabella con le schede AI Tabella estratta e Tabella estratta e quattro righe"><figcaption><p>L’area della tabella: in alto le schede, sotto le intestazioni di colonna e una riga per ogni posizione.</p></figcaption></figure>
 

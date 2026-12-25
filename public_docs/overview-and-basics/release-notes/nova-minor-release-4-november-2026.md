@@ -67,7 +67,7 @@ Ces vidéos sont en anglais. Regardez la série complète ou choisissez le sujet
 2. [Trois problèmes typiques](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trois-problemes-typiques)
 3. [Lignes de remise, de taxe et de quantité nulle](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 4. [Ce que l'IA lit déjà correctement](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.mp4)
-5. [L'Assistant et qui peut modifier quoi](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4) · [Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.mp4)
+5. [L'Assistant et qui peut modifier quoi](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4) · [Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.mp4)
 
 Pour des captures d'écran et des instructions détaillées, consultez le [guide AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 

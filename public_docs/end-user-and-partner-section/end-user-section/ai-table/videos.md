@@ -55,7 +55,7 @@ Cinq mises en page de facture inhabituelles que DocBits lit correctement sans au
 
 *Langue de la vidéo intégrée · anglais*
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
 
 Comment l'Assistant aide avec le tableau IA, comment suggérer une amélioration et ce que seuls les administrateurs peuvent modifier.
 

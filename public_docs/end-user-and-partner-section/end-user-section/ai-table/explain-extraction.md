@@ -8,16 +8,18 @@ Vier knoppen onder de tabel verklaren de extractie.
 
 <figure><img src="../../../.gitbook/assets/ai-table-explain-buttons-nl.png" alt="Knoppen Leg extractie uit, Openen als pagina, Verwerkingspijplijn en AI-advies"><figcaption><p>De uitlegknoppen.</p></figcaption></figure>
 
-* **Leg extractie uit** opent *Hoe de AI-tabel tot zijn waarden is gekomen*: het document, de AI-extractie (tier, aantal onbewerkte kolommen en rijen), de afbeelding op uw structuur en het resultaat per kolom met de oorsprong van elke kolom.
+* **Leg extractie uit** opent *Hoe de AI-tabel tot zijn waarden is gekomen*: het document, de AI-extractie (tier, aantal herkende kolommen en rijen), de afbeelding op uw structuur en het resultaat per kolom met de oorsprong van elke kolom.
 * **Openen als pagina** toont dezelfde uitleg in een eigen venster.
 * **Verwerkingspijplijn** toont de verwerkingsstappen van het document en waar het is gestopt.
 * **AI-advies** vraagt Nexus hoe de extractie beter kan en toont concrete aanbevelingen, bijvoorbeeld *Enable structured output* of *Add an instruction tag → Net Amount*. Het is alleen advies; u beslist.
+
+<figure><img src="../../../.gitbook/assets/ai-table-explain-nl.png" alt="Dialoogvenster Leg extractie uit met vier stappen"><figcaption><p>Leg extractie uit: vier stappen van document tot resultaat.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-advice-nl.png" alt="Dialoogvenster AI-advies met twee aanbevelingen"><figcaption><p>AI-advies stelt de volgende stappen voor.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/ai-table-pipeline-nl.png" alt="Dialoogvenster Verwerkingspijplijn"><figcaption><p>De verwerkingspijplijn toont waar een document is gestopt, hier bij de veldvalidatie.</p></figcaption></figure>
 
-Deze uitleg hoort bij de module **Analytics Dashboard**. Zonder modulelicentie, of wanneer uw rol geen toegang heeft tot het tabblad Analytics, vertelt DocBits wat u aan uw beheerder moet vragen (activeer de module onder Instellingen → Modules, of geef uw rol toegang tot het tabblad onder Instellingen → Rollen).
+Deze uitleg hoort bij de module **Analyse-dashboard**. Zonder modulelicentie, of wanneer uw rol geen toegang heeft tot het tabblad Analyse, vertelt DocBits wat u aan uw beheerder moet vragen (activeer de module onder Instellingen → Modules, of geef uw rol toegang tot het tabblad onder Instellingen → Rollen).
 
 ## Praktische voorbeelden
 

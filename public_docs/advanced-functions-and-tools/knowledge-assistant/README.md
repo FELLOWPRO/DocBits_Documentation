@@ -91,7 +91,7 @@ Alle Beispiele in diesem Bereich verwenden **erfundene Demo-Daten**: fiktive Fir
 
 | Baustein | Was es ist | Wo Sie es finden |
 | --- | --- | --- |
-| Wissensbasis | Ein Regal für Ihre Dokumente. DocBits liest sie, auch Scans und Fotos, und macht sie durchsuchbar. | Reiter **Knowledge base**, siehe [Eine Wissensdatenbank einrichten](set-up-a-knowledge-base.md) |
+| **Knowledge base** | Ein Regal für Ihre Dokumente. DocBits liest sie, auch Scans und Fotos, und macht sie durchsuchbar. | Reiter **Knowledge Base**, siehe [Eine Wissensdatenbank einrichten](set-up-a-knowledge-base.md) |
 | **Chat** | Das Gespräch. Sie fragen, der Agent schlägt nach und zeigt die Quelle jeder Antwort. | Reiter **Chat**, siehe [Chat mit Quellen](chat-with-sources.md) |
 | **Agent** | Ein Spezialist mit festen Anweisungen und festen Wissensbasen. Es gibt integrierte Agenten, und Sie können eigene anlegen, auch aus einem Satz. | Reiter **Agents**, siehe [Agenten](agents.md) |
 | **Automation** | Eine Aufgabe, die von selbst wiederkehrt, zum Beispiel ein Bericht jeden Montag um 07:00. | Reiter **Automations**, siehe [Automatisierungen](automations.md) |

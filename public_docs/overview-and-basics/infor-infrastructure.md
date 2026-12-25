@@ -4,7 +4,7 @@
 
 We begrijpen het belang van veilige gegevensoverdracht. Daarom gebruiken we open poort 443, de standaardpoort voor HTTPS, wat ervoor zorgt dat alle overgedragen gegevens versleuteld en veilig zijn. Onze SSL-beveiligde verbindingen garanderen dat uw gegevens veilig zijn tijdens elke stap van het proces.
 
-<figure><img src="../.gitbook/assets/secure.svg" alt="Open Port 443 &#x26; Secure Communication - DocBits"><figcaption><p>Veilige gegevensoverdracht</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/secure.svg" alt="Open Port 443 & Secure Communication - DocBits"><figcaption><p>Veilige gegevensoverdracht</p></figcaption></figure>
 
 ### Communicatie Met De Database
 
@@ -20,12 +20,12 @@ Verbindingen met onze servers gebruiken uitsluitend HTTPS. De gegevens worden ti
 
 ### Infor Cloud
 
-<figure><img src="../.gitbook/assets/DocBits_II_infra_cloud.webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DocBits_II_infra_cloud.webp" alt="Cloud architecture diagram: browser and Infor LN or M3 connect through a firewall on port 443 to a Kubernetes cluster with S3 storage and PostgreSQL"><figcaption></figcaption></figure>
 
 ### Infor On-Prem
 
 Flexibiliteit is de sleutel, en we bieden zowel cloud- als on-premise oplossingen. Met onze on-premise optie is er geen behoefte om poorten te openen, waardoor de netwerkbeveiliging intact blijft. Of je nu in de cloud bent of alles intern houdt, wij hebben je gedekt.
 
-<figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DocBits_II_infra-on-prem-1024x355.webp" alt="On-premise architecture diagram: local file storage, watchdog, scanner and local Infor connect through a cloud firewall on port 443 and Kubernetes"><figcaption></figcaption></figure>
 
 **Gerelateerde handleidingen** · [DocBits met Infor-SSO verbinden](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infrastructuur](../administration-and-setup/settings/infrastructure.md)

@@ -54,7 +54,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 * [转换规则（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4)
 * [自定义验证规则（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4)
 * [布局和选择规则（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/6966ee1e3ebd/zh.mp4)
-* [无接触智能（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v1/en.mp4)
+* [无接触智能（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v2/en.mp4)
 * [电子发票验证（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/en.mp4)
 * [用户和管理员访问（简体中文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/zh.mp4)
 * [子组织（简体中文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/sub_organizations/v1/zh.mp4)

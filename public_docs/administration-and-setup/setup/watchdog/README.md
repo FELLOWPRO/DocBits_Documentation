@@ -1,5 +1,17 @@
 # WatchDog
 
+**1. Wat WatchDog is en waar het draait**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/en.mp4" %}
+
+**2. Hoe het werkt en hoe het verschilt van de cloud**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/en.mp4" %}
+
+**3. Het traject van een document door het systeem**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/en.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-overview-nl.svg" alt="WatchDog: mapbewaking, verwerking in DocBits en exportbestemmingen."><figcaption><p>WatchDog: mapbewaking, verwerking in DocBits en exportbestemmingen.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infographic over WatchDog"><figcaption><em>Afbeelding · Engels</em> — </figcaption></figure>
@@ -16,7 +28,7 @@
 
 ## Snelstart
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Tabblad General van WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Tabblad General van WatchDog"><figcaption></figcaption></figure>
 
 ### 1. WatchDog downloaden
 

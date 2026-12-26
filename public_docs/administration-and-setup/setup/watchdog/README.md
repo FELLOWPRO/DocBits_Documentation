@@ -32,11 +32,11 @@
 
 ### 1. 下载 WatchDog
 
-在 DocBits 应用的 **设置 → System & Administration → Watchdog → 常规选项卡** 中下载 `WatchDog.exe`。
+在 DocBits 应用的 **Settings → System & Administration → Watchdog → General Tab** 中下载 `WatchDog.exe`。
 
 ### 2. 使用 API 密钥进行配置
 
-以管理员身份打开 **命令提示符** 并运行：
+以管理员身份打开 **Command Prompt as Administrator** 并运行：
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
@@ -55,10 +55,10 @@ WatchDog.exe start
 
 所有导入和导出配置都直接在 **DocBits 应用** 中创建：
 
-**设置 → System & Administration → Watchdog → 配置选项卡**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
-* **导入配置** — 定义监控文件夹和文档类型
-* **导出配置** — 定义导出目标、XSLT 模板和导出方式
+* **Import Configurations** — 定义监控文件夹和文档类型
+* **Export Configurations** — 定义导出目标、XSLT 模板和导出方式
 
 > **重要：** 导出配置必须指定**文档类型**（`doc_type`）。未指定文档类型的配置将被拒绝。
 
@@ -66,9 +66,9 @@ WatchDog.exe start
 
 如需在启动时自动启动 WatchDog：
 
-1. 打开 **服务**（`Win + R` → `services.msc`）
+1. 打开 **Services**（`Win + R` → `services.msc`）
 2. 在列表中找到 **WatchDog**
-3. 将**启动类型**设为**自动（延迟启动）**
+3. 将**Startup Type**设为**Automatic (Delayed Start)**
 
 ## 命令参考
 

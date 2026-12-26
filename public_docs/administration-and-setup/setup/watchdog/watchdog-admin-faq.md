@@ -26,7 +26,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 * **Bulk Copy:** Konfigurationen auf Unterorganisationen kopieren
 * **Import/Export:** Konfigurationen als JSON importieren/exportieren
 
-> **Important:** Export-Konfigurationen **require a document type** (`doc_type`). Konfigurationen ohne gültigen Dokumenttyp werden abgelehnt.
+> **Wichtig:** Export-Konfigurationen **erfordern jetzt einen Dokumenttyp** (`doc_type`). Konfigurationen ohne gültigen Dokumenttyp werden abgelehnt.
 
 ### 1.3 Registerkarte „Status“
 
@@ -104,7 +104,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 | `creation_failed` | Ordner konnte nicht erstellt werden | Berechtigungen des übergeordneten Ordners prüfen |
 | `no_config_match` | Keine passende Export-Konfiguration | Export-Konfiguration mit dem richtigen Dokumenttyp anlegen |
 
-> **Note:** Export-Konfigurationen erfordern einen `doc_type`. Wenn Sie `no_config_match` sehen, prüfen Sie, ob für den Typ des Dokuments eine aktive Export-Konfiguration existiert.
+> **Hinweis:** Export-Konfigurationen erfordern einen `doc_type`. Wenn Sie `no_config_match` sehen, prüfen Sie, ob für den Typ des Dokuments eine aktive Export-Konfiguration existiert.
 
 ---
 
@@ -266,4 +266,4 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Remote Logs:** WatchDog sendet Protokolle auch an DocBits (einsehbar auf der Registerkarte „Logs“) und optional an das Cloud-Logging Logtail.
 
-**Related guides** · [WatchDog](README.md)
+**Passende Anleitungen** · [WatchDog](README.md)

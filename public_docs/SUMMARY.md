@@ -106,7 +106,7 @@
   * [Scopo e Utilizzo](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Schermata di Abbinamento Ordini di Acquisto](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
     * [Strumenti di Abbinamento Ordine di Acquisto](end-user-and-partner-section/end-user-section/purchase-order-matching/purchase-order-matching-tools.md)
-    * [Sconti](end-user-and-partner-section/end-user-section/purchase-order-matching/discounts.md)
+    * [Sconti](end-user-and-partner-section/end-user-section/review-quote-details/discounts.md)
     * [Abbinamento Automatico dei Dati degli Ordini di Acquisto](end-user-and-partner-section/end-user-section/purchase-order-matching/automatic-purchase-order-data-matching.md)
     * [Mappa Numero Articolo Fornitore](end-user-and-partner-section/end-user-section/purchase-order-matching/supplier-item-number-map.md)
     * [Scorciatoie da Tastiera](end-user-and-partner-section/end-user-section/purchase-order-matching/keyboard-shortcuts.md)

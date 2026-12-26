@@ -14,6 +14,6 @@ Se l'importo totale è **1500**, le regole valutate saranno:
 * **Regola 4**: Total Amount <= 4000 (corrisponde)
 * **Regola 5**: Total Amount <= 5000 (corrisponde)
 
-Poiché la priorità viene applicata nell'ordine **5, 4, 3, 2, 1**, la regola corrispondente con priorità più alta sarà la **Regola 5** (**GROUP_5**). L'albero decisionale restituirà **GROUP_5** perché la **Regola 5** ha la priorità più alta (priorità 1).
+Più regole corrispondono a questo importo e DocBits applica la regola corrispondente con la priorità più alta. La **Regola 5** ha priorità 1, quindi l'albero decisionale restituisce **GROUP_5**.
 
 **Guide correlate** · [Alberi decisionali](README.md) · [P1: seguire la tabella decisionale fino all’assegnazione](../../../workflow/workflow-learning-path/decision-table-routing.md)

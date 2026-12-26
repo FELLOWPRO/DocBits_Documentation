@@ -1,5 +1,21 @@
 # WatchDog 安装
 
+**开始之前：前提条件与文件夹**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part1/v1/en.mp4" %}
+
+**下载、链接并安装服务**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part2/v1/en.mp4" %}
+
+**启动、验证、停止与移除**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part3/v1/en.mp4" %}
+
+**命令行选项与身份验证**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part4/v1/en.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-installation-zh.svg" alt="WatchDog 安装流程与主要要求。"><figcaption><p>WatchDog 安装流程与主要要求。</p></figcaption></figure>
 
 > **推荐：** 使用下文介绍的现代设置方式。现在可以直接在 DocBits 应用中创建 WatchDog 配置，无需本地配置文件。
@@ -116,22 +132,22 @@ WatchDog.exe start
 2. **文件夹设置**
    * 定义路径：`C:/WatchDog/Read` 和 `C:/WatchDog/Processed`
 
-   <!-- Obsolete illustration retired: Retire obsolete English V1 configuration illustration. The complete explicitly deprecated V1 instructions remain in their historical section, without substituting an unrelated modern screen. -->
+   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="WatchDog 文件夹设置"><figcaption><p>WatchDog 文件夹设置</p></figcaption></figure>
 
 3. **常规设置**
    * 选择文档类型，配置导出目标位置
 
-   <!-- Obsolete illustration retired: Retire obsolete English V1 configuration illustration. The complete explicitly deprecated V1 instructions remain in their historical section, without substituting an unrelated modern screen. -->
+   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="WatchDog 常规设置"><figcaption><p>WatchDog 常规设置</p></figcaption></figure>
 
 4. **导出配置**
    * 显示为本地部署处理配置的导出项
 
-   <!-- Obsolete illustration retired: Retire obsolete English V1 configuration illustration. The complete explicitly deprecated V1 instructions remain in their historical section, without substituting an unrelated modern screen. -->
+   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="WatchDog 导出配置"><figcaption><p>WatchDog 导出配置</p></figcaption></figure>
 
 5. **下载配置**
    * 下载 `watchdog-config.json` 并将其放在 `C:\WatchDog\` 中
 
-   <!-- Obsolete illustration retired: Retire obsolete English V1 configuration illustration. The complete explicitly deprecated V1 instructions remain in their historical section, without substituting an unrelated modern screen. -->
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="下载配置"><figcaption><p>下载配置</p></figcaption></figure>
 
 </details>
 

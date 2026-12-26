@@ -1,8 +1,20 @@
 # WatchDog
 
+**1. WatchDog 是什么以及在哪里运行**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/en.mp4" %}
+
+**2. 工作原理以及与云端的区别**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/en.mp4" %}
+
+**3. 文档在系统中的流转路径**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/en.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-overview-zh.svg" alt="WatchDog 的文件夹监控、DocBits 处理流程及导出目标。"><figcaption><p>WatchDog 的文件夹监控、DocBits 处理流程及导出目标。</p></figcaption></figure>
 
-<!-- Obsolete illustration retired: Retire redundant English architecture illustration; the individually reviewed Chinese WatchDog overview SVG above remains. -->
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="WatchDog 信息图"><figcaption></figcaption></figure>
 
 **WatchDog** 是一项基于 Windows 的本地部署服务，可监控本地文件夹中的新文档，将其上传到 DocBits Cloud 进行处理，并将处理完成的文档导出到本地文件夹或 ERP 系统。
 
@@ -46,7 +58,7 @@ WatchDog.exe start
 **设置 → System & Administration → Watchdog → 配置选项卡**
 
 * **导入配置** — 定义监控文件夹和文档类型
-* **导出配置** — 从“新建导出配置”进入通用导出向导，选择文档类型、导出方式及其所需的目标和模板。
+* **导出配置** — 定义导出目标、XSLT 模板和导出方式
 
 > **重要：** 导出配置必须指定**文档类型**（`doc_type`）。未指定文档类型的配置将被拒绝。
 

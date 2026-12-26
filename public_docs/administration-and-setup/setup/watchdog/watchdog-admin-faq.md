@@ -30,7 +30,7 @@
 
 ### 1.3 常规页面中的服务状态
 
-
+<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog 服务状态"><figcaption><p>WatchDog 服务状态</p></figcaption></figure>
 
 * 当前界面在**一般的**页面顶部显示 WatchDog 服务状态，没有独立的状态选项卡。
 * **新增字段：** `last_restart`、`version_first_seen`、`latest_version_checked_at`

@@ -14,6 +14,6 @@ Wenn der Gesamtbetrag **1500** ist, werden die Regeln wie folgt ausgewertet:
 * **Regel 4**: Total Amount <= 4000 (trifft zu)
 * **Regel 5**: Total Amount <= 5000 (trifft zu)
 
-Da die Priorität in der Reihenfolge **5, 4, 3, 2, 1** angewendet wird, ist die zutreffende Regel mit der höchsten Priorität **Regel 5** (**GROUP_5**). Der Entscheidungsbaum gibt **GROUP_5** zurück, weil **Regel 5** die höchste Priorität hat (Priorität 1).
+Mehrere Regeln treffen auf diesen Betrag zu, und DocBits wendet die zutreffende Regel mit der höchsten Priorität an. **Regel 5** hat Priorität 1, daher gibt der Entscheidungsbaum **GROUP_5** zurück.
 
 **Passende Anleitungen** · [Entscheidungsbäume](README.md) · [P1: Entscheidungstabelle bis zur Zuweisung nachvollziehen](../../../workflow/workflow-learning-path/decision-table-routing.md)

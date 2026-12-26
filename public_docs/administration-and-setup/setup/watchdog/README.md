@@ -36,7 +36,7 @@ Baixe o `WatchDog.exe` em **Settings → System & Administration → Watchdog �
 
 ### 2. Configure com a API Key
 
-Abra o **Prompt de Comando como Administrador** e execute:
+Abra o **Command Prompt as Administrator** e execute:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
@@ -66,9 +66,9 @@ Todas as configurações de importação e exportação são criadas diretamente
 
 Para iniciar o WatchDog automaticamente na inicialização:
 
-1. Abra **Serviços** (`Win + R` → `services.msc`)
+1. Abra **Services** (`Win + R` → `services.msc`)
 2. Encontre **WatchDog** na lista
-3. Defina **Tipo de Inicialização** como **Automático (Início Atrasado)**
+3. Defina **Startup Type** como **Automatic (Delayed Start)**
 
 ## Referência de Comandos
 

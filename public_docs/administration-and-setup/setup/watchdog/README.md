@@ -42,7 +42,7 @@ Otwórz **Command Prompt as Administrator** i uruchom:
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Uwaga:** Klucz API jest dostępny w ustawieniach DocBits w zakładce **General Tab** WatchDog. To łączy WatchDog z Twoją organizacją DocBits.
+> **Uwaga:** Klucz API jest dostępny w ustawieniach DocBits w zakładce General Tab WatchDog. To łączy WatchDog z Twoją organizacją DocBits.
 
 ### 3. Zainstaluj jako usługę Windows
 

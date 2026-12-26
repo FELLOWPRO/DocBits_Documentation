@@ -117,8 +117,37 @@ Compruebe que el servicio de Windows está iniciado y que DocBits recibe sus lat
 
 ---
 
-## Configuraciones heredadas
+## Heredado: Configuración V1 (obsoleta)
 
 Si mantiene una instalación V1 basada en un archivo local, revise su versión y el procedimiento de migración antes de cambiarla. Las capturas antiguas de esa interfaz ya no describen los formularios actuales. Para una instalación nueva, siga la configuración mediante API de esta página y gestione las importaciones y exportaciones desde **Configuraciones**.
+
+<details>
+<summary>Configuración V1 (haga clic para expandir)</summary>
+
+### Configuración de WatchDog en DocBits (V1)
+
+1. **Acceder a los ajustes de WatchDog**
+   * Vaya a **Settings → System & Administration → Watchdog**
+2. **Ajustes de carpetas**
+   * Defina las rutas: `C:/WatchDog/Read` y `C:/WatchDog/Processed`
+
+   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="Ajustes de carpetas de WatchDog"><figcaption></figcaption></figure>
+
+3. **Ajustes generales**
+   * Seleccione los tipos de documento y configure el destino de exportación
+
+   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="Ajustes generales de WatchDog"><figcaption></figcaption></figure>
+
+4. **Configuraciones de exportación**
+   * Muestra las exportaciones configuradas para el procesamiento on-premise
+
+   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="Configuraciones de exportación de WatchDog"><figcaption></figcaption></figure>
+
+5. **Descargar la configuración**
+   * Descargue `watchdog-config.json` y colóquelo en `C:\WatchDog\`
+
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Descargar la configuración"><figcaption></figcaption></figure>
+
+</details>
 
 **Guías relacionadas** · [WatchDog](README.md)

@@ -1,18 +1,20 @@
 # WatchDog
 
-**Qué es WatchDog y dónde se ejecuta**
+**1. Qué es WatchDog y dónde se ejecuta**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/es.mp4" %}
 
-**Cómo funciona y en qué se diferencia de la nube**
+**2. Cómo funciona y en qué se diferencia de la nube**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/es.mp4" %}
 
-**El recorrido de un documento por el sistema**
+**3. El recorrido de un documento por el sistema**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/es.mp4" %}
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-es.svg" alt="WatchDog: supervisión de carpetas, procesamiento en DocBits y destinos de exportación."><figcaption><p>WatchDog: supervisión de carpetas, procesamiento en DocBits y destinos de exportación.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infografía de WatchDog como puente on-premise con DocBits: importación desde carpetas locales, heartbeat y gestión remota, y exportación a carpetas de Windows, Infor ERP y REST APIs"><figcaption><p><em>Imagen · inglés</em> — WatchDog como puente entre el entorno local y DocBits Cloud: importación, heartbeat, gestión remota y exportación.</p></figcaption></figure>
 
 **WatchDog** es un servicio local basado en Windows que supervisa carpetas locales en busca de documentos entrantes, los carga en la nube de DocBits para su procesamiento y exporta los documentos terminados de vuelta a carpetas locales o a sistemas ERP.
 
@@ -20,7 +22,7 @@
 
 * **Supervisión automática de carpetas** — vigila rutas locales y rutas de red UNC en busca de nuevos PDF
 * **Compatibilidad con varias configuraciones** — varias configuraciones de importación y exportación por instancia
-* **Ejemplos de métodos de exportación** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
+* **6 métodos de exportación** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
 * **Actualización automática** — actualizaciones automáticas de versión con reversión en caso de fallo
 * **Gestión remota** — reinicio, actualización y configuración desde la interfaz de DocBits
 
@@ -40,7 +42,7 @@ Abra el **Símbolo del sistema como administrador** y ejecute:
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Nota:** Utilice la clave de API autorizada para su organización y entorno. Si la interfaz ofrece un comando de configuración, trate su contenido como un secreto. `YOUR_API_KEY` es un marcador de posición; no copie una clave de otro entorno ni la publique.
+> **Nota:** La clave de API está disponible en sus ajustes de DocBits, en la pestaña General de WatchDog. Esto conecta WatchDog con su organización de DocBits.
 
 ### 3. Instale como servicio de Windows
 

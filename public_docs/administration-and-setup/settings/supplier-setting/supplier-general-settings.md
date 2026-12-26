@@ -28,13 +28,13 @@ Domyślnie dostawcy rejestrują się ze standardowymi polami układu dostawcy. T
 
 Sekcja **Status** definiuje przepływ, przez który przechodzi rejestracja dostawcy. Lewy panel wymienia wszystkie statusy w kolejności; prawy panel konfiguruje wybrany status. O różnicach między stanami aktywacji, zaproszenia, rejestracji i zatwierdzenia przeczytasz w [Portal dostawców — Zrozum dostęp i status](../../setup/supplier-portal/README.md#understand-access-and-status).
 
-* **Zmiana kolejności statusów**: przeciągnij status za uchwyt po jego lewej stronie. Nowa kolejność jest zapisywana automatycznie.
-* **Wybór statusu**: kliknij status na liście, aby załadować go do panelu **Configure Status**. Statusy wbudowane są zablokowane: nie można zmienić ich nazwy ani ustawień zatwierdzania i nie można ich usunąć.
+* **Reorder statuses**: przeciągnij status za uchwyt po jego lewej stronie. Nowa kolejność jest zapisywana automatycznie.
+* **Select a status**: kliknij status na liście, aby załadować go do panelu **Configure Status**. Statusy wbudowane są zablokowane: nie można zmienić ich nazwy ani ustawień zatwierdzania i nie można ich usunąć.
 * **Status Name**: wpisz nazwę, aby utworzyć nowy status niestandardowy (gdy nic nie jest wybrane), lub zmień nazwę wybranego statusu niestandardowego.
 * **Approval Status**: włącz **Mark this as a status that requires approval**, jeśli dostawca może opuścić ten status dopiero po wyraźnym zatwierdzeniu. Status ma wtedy na liście plakietkę *Approval*.
 * **Who Can Approve**: gdy status wymaga zatwierdzenia, wybierz, które role mogą go zatwierdzać — **Admin User**, **Referrer** (użytkownik, który zaprosił dostawcę), **Assignee** oraz dowolną liczbę **User Groups**.
 * **Save Changes** zapisuje wybrany status; **Reset** czyści formularz.
-* **Usuwanie statusu niestandardowego**: kliknij ikonę kosza obok niego i potwierdź. Statusów wbudowanych nie można usunąć.
+* **Delete a custom status**: kliknij ikonę kosza obok niego i potwierdź. Statusów wbudowanych nie można usunąć.
 
 ### Vendor ID Grouping
 
@@ -43,8 +43,8 @@ Użyj **Vendor ID Grouping**, gdy ten sam dostawca występuje w Twoim systemie p
 1. W polu wejściowym wpisz identyfikatory dostawców oddzielone przecinkami (na przykład `1001, 1002`).
 2. Kliknij **Create new group**. Każda grupa wymaga co najmniej dwóch identyfikatorów; w przeciwnym razie wyświetlane jest ostrzeżenie i grupa nie jest tworzona.
 3. Każda grupa pojawia się jako wiersz plakietek identyfikatorów oznaczony **GROUP 1**, **GROUP 2** itd. Zmiany są zapisywane automatycznie.
-4. **Edycja grupy**: kliknij jej wiersz, zmień listę rozdzieloną przecinkami, a następnie kliknij **Save** (lub **Cancel**, aby odrzucić).
-5. **Usuwanie grupy**: kliknij ikonę kosza na końcu wiersza.
+4. **Edit a group**: kliknij jej wiersz, zmień listę rozdzieloną przecinkami, a następnie kliknij **Save** (lub **Cancel**, aby odrzucić).
+5. **Delete a group**: kliknij ikonę kosza na końcu wiersza.
 
 ### Upload Logo
 

@@ -10,13 +10,15 @@ Panel **Properties** po prawej stronie kreatora jest zawsze otwarty i podąża z
 2. Wybierz **Edit** przy układzie, który chcesz zmienić. Layout Builder otworzy się na karcie **Fields**.
 3. Zaznacz pole na obszarze roboczym albo wiersz na karcie **Structure** lub **Fields**. Pole zostanie podświetlone na obszarze roboczym, a panel **Properties** je pokaże: etykietę, a bezpośrednio pod nagłówkiem nazwę techniczną pola z ikoną kopiowania.
 
-<figure><img src="../../../../../.gitbook/assets/s150-image-146-pl.png" alt="Właściwości pola w kreatorze układów."><figcaption><p>Panel Properties pokazuje wybrane pole wraz z jego nazwą techniczną.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-image-146-pl.png" alt="Pole Rechnungsnummer jest wybrane. Po prawej panel Eigenschaften pokazuje nazwę techniczną pola oraz sekcje Darstellung, Verhalten, Werte und Listen i Automatisierung; w sekcji Darstellung opcja Element Width in Percentage ma wartość 50 z ustawieniami wstępnymi 25, 33, 50, 66, 75 i 100."><figcaption><p>Panel Properties pokazuje wybrane pole wraz z jego nazwą techniczną.</p></figcaption></figure>
 
 Przeczytaj nazwę techniczną pola, zanim zmienisz opcję. Dwa pola mogą mieć tę samą etykietę, na przykład dwa pola o nazwie **Delivery date**, i odróżnia je tylko nazwa techniczna.
 
 ## Sekcje panelu Properties
 
 Panel grupuje opcje w zwijane sekcje. Wyświetlane są tylko sekcje, które dotyczą zaznaczonego elementu — element tekstowy nie ma na przykład sekcji **Behaviour**. Wybierz nagłówek sekcji, aby ją otworzyć lub zamknąć.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Panel Properties pola Invoice number z otwartą sekcją Display, w której widać Label, Field Name, Display Label On Left, Element Width in Percentage z ustawieniami wstępnymi od 25 do 100 oraz Is Textarea, a także z otwartą sekcją Behaviour, w której widać Readonly, Hidden i Tab index"><figcaption><p><strong>Display</strong> i <strong>Behaviour</strong> zaznaczonego pola.</p></figcaption></figure>
 
 | Sekcja | Opcje | Co zmienia |
 | --- | --- | --- |
@@ -26,6 +28,8 @@ Panel grupuje opcje w zwijane sekcje. Wyświetlane są tylko sekcje, które doty
 | **Automation** | **Run workflow on change**, **Run script on Change** | Uruchamiają workflow lub skrypt, gdy tylko zmieni się wartość pola. Najpierw skonfiguruj workflow lub skrypt. |
 
 **Element Width in Percentage** przyjmuje liczbę; ustawienia wstępne **25**, **33**, **50**, **66**, **75** i **100** obok niej ustawiają ją jednym kliknięciem. Pole o wartości **50** wypełnia połowę swojego wiersza; dwa pola o wartości **50** mieszczą się obok siebie.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Panel Properties przewinięty do sekcji Behaviour, Values & lists i Automation: Readonly, Hidden i Tab index, następnie Select AI modeltype, Select list of values, Field length i Banned keywords, a potem Run workflow on change i Run script on Change"><figcaption><p><strong>Values & lists</strong> i <strong>Automation</strong> dla tego samego pola.</p></figcaption></figure>
 
 **Banned keywords** przyjmuje listę rozdzieloną przecinkami, na przykład `_, *`. **Field length** ogranicza liczbę znaków, które przyjmuje pole.
 
@@ -49,6 +53,15 @@ Niektóre opcje pojawiają się tylko dla określonych elementów:
 | Button | **Translation Key** | Tłumaczenie etykiety, zob. [Layout Builder](../../../../setup/document-types/layout-builder.md). |
 
 Jeśli pole jest oznaczone jako ukryte w [ustawieniach pól](../fields/configuring-field-properties-1.md), użytkownicy go nie widzą, nawet gdy jest częścią układu; panel **Properties** informuje o tym i oferuje przycisk **Make visible**.
+
+
+## Ukrywanie grupy
+
+Całą grupę, na przykład **Invoice Details**, można ukryć na ekranie walidacji. Zaznacz grupę na obszarze roboczym lub na karcie **Structure** i włącz **Is Hidden Group** w panelu **Properties**. Nowe grupy są domyślnie widoczne.
+
+Ukryta grupa jest pomijana tylko na ekranie walidacji. Jej pola zachowują wartości i są nadal walidowane oraz eksportowane.
+
+Aby zamiast tego ukryć lub pokazać grupę dla pojedynczego dokumentu, użyj funkcji skryptu [`set_group_is_hidden()`](../script/scripting-in-docbits/field-functions.md#set_group_is_hidden). Ustawienie w skrypcie nadpisuje przełącznik dla tego dokumentu: skrypt może pokazać grupę ukrytą w układzie albo ukryć grupę widoczną w układzie.
 
 ## Zapisz zmianę
 

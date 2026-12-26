@@ -1,8 +1,20 @@
 # WatchDog
 
-<figure><img src="../../../.gitbook/assets/watchdog-infographic-pl.png" alt="WatchDog Infographic"><figcaption></figcaption></figure>
+**1. Czym jest WatchDog i gdzie działa**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/en.mp4" %}
+
+**2. Jak działa i czym różni się od chmury**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/en.mp4" %}
+
+**3. Ścieżka dokumentu przez system**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/en.mp4" %}
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-pl.svg" alt="WatchDog: monitorowanie folderów, przetwarzanie w DocBits i cele eksportu."><figcaption><p>WatchDog: monitorowanie folderów, przetwarzanie w DocBits i cele eksportu.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-pl.png" alt="WatchDog Infographic"><figcaption></figcaption></figure>
 
 **WatchDog** to lokalna usługa oparta na systemie Windows, która monitoruje lokalne foldery pod kątem przychodzących dokumentów, przesyła je do chmury DocBits w celu przetworzenia i eksportuje gotowe dokumenty z powrotem do folderów lokalnych lub systemów ERP.
 
@@ -16,19 +28,21 @@
 
 ## Szybki start
 
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
+
 ### 1. Pobierz WatchDog
 
 Pobierz `WatchDog.exe` z **Settings → System & Administration → Watchdog → General Tab** w aplikacji DocBits.
 
 ### 2. Skonfiguruj za pomocą klawisza API
 
-Otwórz **Wiersz poleceń jako Administrator** i uruchom:
+Otwórz **Command Prompt as Administrator** i uruchom:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Uwaga:** Klucz API jest dostępny w ustawieniach DocBits w zakładce Ogólne WatchDog. To łączy WatchDog z Twoją organizacją DocBits.
+> **Uwaga:** Klucz API jest dostępny w ustawieniach DocBits w zakładce **General Tab** WatchDog. To łączy WatchDog z Twoją organizacją DocBits.
 
 ### 3. Zainstaluj jako usługę Windows
 
@@ -43,8 +57,8 @@ Wszystkie konfiguracje importu i eksportu tworzone są bezpośrednio w aplikacji
 
 **Settings → System & Administration → Watchdog → Configurations Tab**
 
-* **Importuj konfiguracje** — zdefiniuj foldery obserwowane i typy dokumentów
-* **Konfiguracje eksportu** — zdefiniuj miejsca docelowe eksportu, szablony XSLT i metody eksportu
+* **Import Configurations** — zdefiniuj foldery obserwowane i typy dokumentów
+* **Export Configurations** — zdefiniuj miejsca docelowe eksportu, szablony XSLT i metody eksportu
 
 > **Ważne:** Konfiguracje eksportu wymagają **typu dokumentu** (`doc_type`). Konfiguracje bez typu dokumentu zostaną odrzucone.
 
@@ -54,7 +68,7 @@ Aby automatycznie uruchomić WatchDog podczas rozruchu:
 
 1. Open **Services** (`Win + R` → `services.msc`)
 2. Znajdź **WatchDog** na liście
-3. Ustaw **Typ uruchomienia** na **Automatyczny (opóźniony start)**
+3. Ustaw **Startup Type** na **Automatic (Delayed Start)**
 
 ## Dokumentacja poleceń
 

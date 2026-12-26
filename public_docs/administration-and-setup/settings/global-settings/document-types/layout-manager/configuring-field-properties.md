@@ -10,11 +10,11 @@ Der Bereich **Properties** auf der rechten Seite des Builders ist immer geöffne
 2. Wählen Sie **Edit**, um ein eigenes Layout zu ändern. Mit **View** öffnen Sie ein Systemlayout schreibgeschützt. Der Layout Builder öffnet sich auf dem Tab **Fields**.
 3. Wählen Sie das Feld auf der Arbeitsfläche oder eine Zeile im Tab **Structure** oder **Fields**. Das Feld wird auf der Arbeitsfläche hervorgehoben, und der Bereich **Properties** zeigt es: die Bezeichnung und direkt unter der Überschrift den technischen Feldnamen mit einem Kopiersymbol.
 
-<figure><img src="../../../../../.gitbook/assets/settings-layout-field-properties-20261208-de.png" alt="Das Feld Invoice number ist ausgewählt. Rechts zeigt Properties den technischen Feldnamen und die Bereiche Display, Behaviour, Values & lists sowie Automation; im Abschnitt Display steht Element Width in Percentage auf 50 mit den Voreinstellungen 25, 33, 50, 66, 75 und 100."><figcaption><p>Wählen Sie das Feld in der Arbeitsfläche. Der technische Name steht im Bereich Eigenschaften direkt unter der Feldüberschrift.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-layout-field-properties-20261208-de.png" alt="Das Feld Invoice number ist ausgewählt. Rechts zeigt Properties den technischen Feldnamen und die Bereiche Display, Behaviour, Values & lists sowie Automation; im Abschnitt Display steht Element Width in Percentage auf 50 mit den Voreinstellungen 25, 33, 50, 66, 75 und 100."><figcaption><p>Wählen Sie das Feld in der Arbeitsfläche. Der technische Name steht im Bereich Properties direkt unter der Feldüberschrift.</p></figcaption></figure>
 
 Lesen Sie den technischen Feldnamen, bevor Sie eine Option ändern. Zwei Felder können dieselbe Bezeichnung tragen, zum Beispiel zwei Felder namens **Delivery date**, und nur der technische Name unterscheidet sie.
 
-## Die Abschnitte des Bereichs Eigenschaften
+## Die Abschnitte des Bereichs Properties
 
 Der Bereich gliedert seine Optionen in einklappbare Abschnitte. Es werden nur die Abschnitte angezeigt, die für das ausgewählte Element gelten – ein Textelement hat zum Beispiel keinen Abschnitt **Behaviour**. Wählen Sie eine Abschnittsüberschrift, um ihn zu öffnen oder zu schließen.
 
@@ -52,7 +52,7 @@ Einige Optionen erscheinen nur für bestimmte Elemente:
 | Table Of Checkboxes, Extracted Table | Abschnitt **Table** | Einstellungen der ausgewählten Tabelle, Zeile oder Spalte. |
 | Button | **Translation Key** | Übersetzung der Bezeichnung, siehe [Layout Builder](../../../../setup/document-types/layout-builder.md). |
 
-Ist ein Feld in den [Feldeinstellungen](../fields/configuring-field-properties-1.md) als ausgeblendet markiert, sehen Benutzer es nicht, auch wenn es Teil des Layouts ist; der Bereich **Eigenschaften** weist darauf hin und bietet einen Button **Make visible** an.
+Ist ein Feld in den [Feldeinstellungen](../fields/configuring-field-properties-1.md) als ausgeblendet markiert, sehen Benutzer es nicht, auch wenn es Teil des Layouts ist; der Bereich **Properties** weist darauf hin und bietet einen Button **Make visible** an.
 
 ## Eine Gruppe ausblenden
 

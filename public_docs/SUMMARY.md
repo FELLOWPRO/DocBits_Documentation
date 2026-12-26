@@ -106,7 +106,7 @@
   * [Propósito e Uso](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Tela de Correspondência de Ordem de Compra](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
     * [Ferramentas de Correspondência de Pedidos de Compra](end-user-and-partner-section/end-user-section/purchase-order-matching/purchase-order-matching-tools.md)
-    * [Descontos](end-user-and-partner-section/end-user-section/purchase-order-matching/discounts.md)
+    * [Descontos](end-user-and-partner-section/end-user-section/review-quote-details/discounts.md)
     * [Correspondência Automática de Dados de Pedido de Compra](end-user-and-partner-section/end-user-section/purchase-order-matching/automatic-purchase-order-data-matching.md)
     * [Mapa de Número de Item do Fornecedor](end-user-and-partner-section/end-user-section/purchase-order-matching/supplier-item-number-map.md)
     * [Atalhos de Teclado](end-user-and-partner-section/end-user-section/purchase-order-matching/keyboard-shortcuts.md)

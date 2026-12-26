@@ -2,7 +2,7 @@
 
 ## **Panoramica**
 
-Se la tua tabella estratta contiene la colonna **Discount** o **Discount Percentage**, **DocBits** applicherà automaticamente lo sconto corrispondente al Unit Price durante l'elaborazione nella [**schermata Purchase Order Matching**](../purchase-order-matching/README.md).
+Se la tua tabella estratta contiene la colonna **Discount** o **Discount Percentage**, **DocBits** applicherà automaticamente lo sconto corrispondente al Unit Price durante l'elaborazione nella [**Purchase Order Matching screen**](../purchase-order-matching/README.md).
 
 ## Eccezioni
 

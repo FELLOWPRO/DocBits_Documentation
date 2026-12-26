@@ -2,7 +2,7 @@
 
 ## **Aperçu**
 
-Si votre tableau extrait contient la colonne **Discount** ou **Discount Percentage**, **DocBits** appliquera automatiquement la remise correspondante au Unit Price lors du traitement dans l’écran [**Purchase Order Matching**](../purchase-order-matching/README.md).
+Si votre tableau extrait contient la colonne **Discount** ou **Discount Percentage**, **DocBits** appliquera automatiquement la remise correspondante au Unit Price lors du traitement dans l’écran [**Purchase Order Matching screen**](../purchase-order-matching/README.md).
 
 ## Exceptions
 

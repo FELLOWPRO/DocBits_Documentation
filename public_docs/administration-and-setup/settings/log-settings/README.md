@@ -31,8 +31,6 @@ Na parte superior da página, um banner leva ao **Painel de Análise**, com grá
 
 ## Tabela de Logs
 
-<figure><img src="../../../.gitbook/assets/dbdc-815-activity-logs-service-pt-20261031.png" alt="Registo de atividade na interface portuguesa: a coluna Serviço identifica o serviço que gerou o registo e corresponde ao filtro Serviço. As entradas e os metadados de exportação ficam fora desta vista."><figcaption><p>Registo de atividade na interface portuguesa: a coluna Serviço identifica o serviço que gerou o registo e corresponde ao filtro Serviço. As entradas e os metadados de exportação ficam fora desta vista.</p></figcaption></figure>
-
 | Coluna | Descrição |
 |--------|-------------|
 | **Carimbo de data e hora** | Data e hora em que o evento ocorreu. Ordenável. |

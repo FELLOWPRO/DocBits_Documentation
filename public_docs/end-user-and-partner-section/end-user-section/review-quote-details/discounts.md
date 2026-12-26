@@ -2,7 +2,7 @@
 
 ## **Overzicht**
 
-Als uw geëxtraheerde tabel de **Discount** of **Discount Percentage** kolom bevat, zal **DocBits** automatisch de bijbehorende korting toepassen op de Unit Price tijdens de verwerking in het [**Purchase Order Matching scherm**](../purchase-order-matching/README.md).
+Als uw geëxtraheerde tabel de **Discount** of **Discount Percentage** kolom bevat, zal **DocBits** automatisch de bijbehorende korting toepassen op de Unit Price tijdens de verwerking in het [**Purchase Order Matching screen**](../purchase-order-matching/README.md).
 
 ## Uitzonderingen
 

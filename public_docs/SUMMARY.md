@@ -111,7 +111,7 @@
   * [用途与使用方法](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [采购订单匹配界面](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
     * [采购订单匹配工具](end-user-and-partner-section/end-user-section/purchase-order-matching/purchase-order-matching-tools.md)
-    * [折扣](end-user-and-partner-section/end-user-section/purchase-order-matching/discounts.md)
+    * [折扣](end-user-and-partner-section/end-user-section/review-quote-details/discounts.md)
     * [采购订单数据自动匹配](end-user-and-partner-section/end-user-section/purchase-order-matching/automatic-purchase-order-data-matching.md)
     * [供应商物料编号映射](end-user-and-partner-section/end-user-section/purchase-order-matching/supplier-item-number-map.md)
     * [键盘快捷键](end-user-and-partner-section/end-user-section/purchase-order-matching/keyboard-shortcuts.md)

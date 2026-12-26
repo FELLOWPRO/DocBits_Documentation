@@ -4,7 +4,7 @@
 
 Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen und Probleme zu beheben.
 
-**Ort in der Oberfläche:** Settings → System & Administration → Watchdog
+**UI Location:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -26,15 +26,15 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 * **Bulk Copy:** Konfigurationen auf Unterorganisationen kopieren
 * **Import/Export:** Konfigurationen als JSON importieren/exportieren
 
-> **Wichtig:** Export-Konfigurationen **erfordern jetzt einen Dokumenttyp** (`doc_type`). Konfigurationen ohne gültigen Dokumenttyp werden abgelehnt.
+> **Important:** Export-Konfigurationen **require a document type** (`doc_type`). Konfigurationen ohne gültigen Dokumenttyp werden abgelehnt.
 
 ### 1.3 Registerkarte „Status“
 
 <figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog-Dienststatus"><figcaption></figcaption></figure>
 
 * Zeigt den Verbindungsstatus von WatchDog in Echtzeit an
-* **Neue Felder:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
-* **Systeminformationen:** Installationspfad, freier Arbeitsspeicher, freier Festplattenspeicher
+* **New fields:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
+* **System info:** Installationspfad, freier Arbeitsspeicher, freier Festplattenspeicher
 
 ### 1.4 Registerkarte „Logs“
 
@@ -42,7 +42,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 
 * Zeigt alle WatchDog-Ereignisse aus OpenSearch an
 * Filterbar nach Ereignistyp, Zeitraum usw.
-* **Ereignistypen:**
+* **Event Types:**
   * `FILE_IMPORT_STARTED`: Dateiimport gestartet
   * `FILE_IMPORT_COMPLETED`: Import erfolgreich
   * `FILE_IMPORT_FAILED`: Import fehlgeschlagen
@@ -73,7 +73,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 | `no_write_access` | Keine Schreibberechtigung | Dem Dienstkonto Schreibrechte erteilen |
 | `not_configured` | Ordnerpfad nicht konfiguriert | Pfad in der Konfiguration eintragen |
 
-**Betroffene Ordner:**
+**Affected Folders:**
 
 * **Watch Folder (Import):** Hier sucht WatchDog nach neuen Dateien
 * **Success Folder:** Hierhin werden erfolgreich importierte Dateien verschoben
@@ -104,7 +104,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 | `creation_failed` | Ordner konnte nicht erstellt werden | Berechtigungen des übergeordneten Ordners prüfen |
 | `no_config_match` | Keine passende Export-Konfiguration | Export-Konfiguration mit dem richtigen Dokumenttyp anlegen |
 
-> **Hinweis:** Export-Konfigurationen erfordern einen `doc_type`. Wenn Sie `no_config_match` sehen, prüfen Sie, ob für den Typ des Dokuments eine aktive Export-Konfiguration existiert.
+> **Note:** Export-Konfigurationen erfordern einen `doc_type`. Wenn Sie `no_config_match` sehen, prüfen Sie, ob für den Typ des Dokuments eine aktive Export-Konfiguration existiert.
 
 ---
 
@@ -121,7 +121,7 @@ Wenn eine Konfiguration deaktiviert ist, wird einer dieser Gründe angezeigt:
 | `Success folder: not_found` | Success-Ordner existiert nicht |
 | `Success folder: no_write_access` | Success-Ordner nicht beschreibbar |
 
-**Automatische Reaktivierung:** WatchDog prüft die Ordner regelmäßig (alle 60 Sekunden). Sobald der Ordner wieder erreichbar ist, wird die Konfiguration automatisch reaktiviert.
+**Automatic Reactivation:** WatchDog prüft die Ordner regelmäßig (alle 60 Sekunden). Sobald der Ordner wieder erreichbar ist, wird die Konfiguration automatisch reaktiviert.
 
 ---
 
@@ -129,11 +129,11 @@ Wenn eine Konfiguration deaktiviert ist, wird einer dieser Gründe angezeigt:
 
 Fehlgeschlagene Dateien werden in den Ordner `_error` verschoben:
 
-**Speicherort:** `{import_folder}/_error/{error_type}/`
+**Location:** `{import_folder}/_error/{error_type}/`
 
-**Dateiformat:** `{original_name}_{YYYYMMDD_HHMMSS}.pdf`
+**File Format:** `{original_name}_{YYYYMMDD_HHMMSS}.pdf`
 
-**Sidecar-Datei:** Zu jeder fehlgeschlagenen Datei gibt es eine zugehörige `.error`-Datei mit:
+**Sidecar File:** Zu jeder fehlgeschlagenen Datei gibt es eine zugehörige `.error`-Datei mit:
 
 ```
 Error Type: transformation_error
@@ -167,7 +167,7 @@ WatchDog sendet etwa alle 10 Sekunden einen Heartbeat mit Systeminformationen an
 | ⚠️ **Offline** | Seit mehr als 30 Sekunden kein Heartbeat |
 | ❌ **Not Installed** | WatchDog hat sich noch nie verbunden |
 
-**Heartbeat-Fehler:**
+**Heartbeat Errors:**
 
 * `Heartbeat failed - invalid API key` → API-Schlüssel ist ungültig
 * `Heartbeat failed: 401` → Authentifizierung fehlgeschlagen
@@ -255,15 +255,15 @@ sc query WatchDog
 
 ## 10. Protokolldateien
 
-**Speicherort:** `C:\WatchDog\logs\{module}\`
+**Location:** `C:\WatchDog\logs\{module}\`
 
-**Protokollformat:**
+**Log Format:**
 ```
 INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=42
 ```
 
-**Protokollebene:** DEBUG, INFO, WARNING, ERROR
+**Log Level:** DEBUG, INFO, WARNING, ERROR
 
-**Remote-Protokolle:** WatchDog sendet Protokolle auch an DocBits (einsehbar auf der Registerkarte „Logs“) und optional an das Cloud-Logging Logtail.
+**Remote Logs:** WatchDog sendet Protokolle auch an DocBits (einsehbar auf der Registerkarte „Logs“) und optional an das Cloud-Logging Logtail.
 
-**Passende Anleitungen** · [WatchDog](README.md)
+**Related guides** · [WatchDog](README.md)

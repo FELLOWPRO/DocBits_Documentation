@@ -32,11 +32,11 @@
 
 ### 1. WatchDog downloaden
 
-Download `WatchDog.exe` via **Settings → System & Administration → Watchdog → Tabblad Algemeen** in de DocBits-applicatie.
+Download `WatchDog.exe` via **Settings → System & Administration → Watchdog → General Tab** in de DocBits-applicatie.
 
 ### 2. Configureren met API Key
 
-Open de **opdrachtprompt als beheerder** en voer uit:
+Open de **Command Prompt as Administrator** en voer uit:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
@@ -55,10 +55,10 @@ WatchDog.exe start
 
 Alle import- en exportconfiguraties worden rechtstreeks in de **DocBits-applicatie** gemaakt:
 
-**Settings → System & Administration → Watchdog → Tabblad Configuraties**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
 * **Import Configurations** — definieer bewaakte mappen en documenttypen
-* **Exportconfiguraties** — definieer exportbestemmingen, XSLT-templates en exportmethoden
+* **Export Configurations** — definieer exportbestemmingen, XSLT-templates en exportmethoden
 
 > **Belangrijk:** Voor exportconfiguraties is een **documenttype** (`doc_type`) vereist. Configuraties zonder documenttype worden geweigerd.
 

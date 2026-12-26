@@ -20,11 +20,11 @@
 
 ## Funciones principales
 
-* **Supervisión automática de carpetas** — vigila rutas locales y rutas de red UNC en busca de nuevos PDF
-* **Compatibilidad con varias configuraciones** — varias configuraciones de importación y exportación por instancia
-* **6 métodos de exportación** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
+* **Automatic folder monitoring** — vigila rutas locales y rutas de red UNC en busca de nuevos PDF
+* **Multi-config support** — varias configuraciones de importación y exportación por instancia
+* **6 export methods** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
 * **Actualización automática** — actualizaciones automáticas de versión con reversión en caso de fallo
-* **Gestión remota** — reinicio, actualización y configuración desde la interfaz de DocBits
+* **Remote management** — reinicio, actualización y configuración desde la interfaz de DocBits
 
 ## Inicio rápido
 
@@ -32,17 +32,17 @@
 
 ### 1. Descargue WatchDog
 
-Descargue `WatchDog.exe` desde **Ajustes → Sistema y administración → Watchdog → General** en la aplicación DocBits.
+Descargue `WatchDog.exe` desde **Settings → System & Administration → Watchdog → General Tab** en la aplicación DocBits.
 
 ### 2. Configure con la clave de API
 
-Abra el **Símbolo del sistema como administrador** y ejecute:
+Abra el **Command Prompt as Administrator** y ejecute:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Nota:** La clave de API está disponible en sus ajustes de DocBits, en la pestaña General de WatchDog. Esto conecta WatchDog con su organización de DocBits.
+> **Nota:** La clave de API está disponible en sus ajustes de DocBits, en la pestaña WatchDog General Tab. Esto conecta WatchDog con su organización de DocBits.
 
 ### 3. Instale como servicio de Windows
 
@@ -55,22 +55,22 @@ WatchDog.exe start
 
 Todas las configuraciones de importación y exportación se crean directamente en la **aplicación DocBits**:
 
-**Ajustes → Sistema y administración → Watchdog → Configuraciones**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
-* **Configuraciones de importación** — definen las carpetas vigiladas y los tipos de documento
-* **Configuraciones de exportación** — definen los destinos de exportación, las plantillas XSLT y los métodos de exportación
+* **Import Configurations** — definen las carpetas vigiladas y los tipos de documento
+* **Export Configurations** — definen los destinos de exportación, las plantillas XSLT y los métodos de exportación
 
 > **Importante:** Las configuraciones de exportación requieren un **tipo de documento** (`doc_type`). Las configuraciones sin tipo de documento serán rechazadas.
 
-La vista actual tiene cuatro pestañas: **General**, **Configuraciones**, **Registros** y **Plantillas XSLT**. El estado del servicio se consulta en **General**; las exportaciones se gestionan en **Configuraciones**.
+La vista actual tiene cuatro pestañas: **General**, **Configurations**, **Logs** y **XSLT Templates**. El estado del servicio se consulta en **General**; las exportaciones se gestionan en **Configurations**.
 
 ### 5. Inicio automático (opcional)
 
 Para iniciar WatchDog automáticamente al arrancar el sistema:
 
-1. Abra **Servicios** (`Win + R` → `services.msc`)
+1. Abra **Services** (`Win + R` → `services.msc`)
 2. Busque **WatchDog** en la lista
-3. Establezca **Tipo de inicio** en **Automático (inicio retrasado)**
+3. Establezca **Startup Type** en **Automatic (Delayed Start)**
 
 ## Referencia de comandos
 

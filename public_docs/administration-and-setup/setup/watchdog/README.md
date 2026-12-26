@@ -36,7 +36,7 @@ Laden Sie `WatchDog.exe` in der DocBits-Anwendung unter **Settings → System & 
 
 ### 2. Über den API-Schlüssel konfigurieren
 
-Öffnen Sie die **Eingabeaufforderung als Administrator** und führen Sie Folgendes aus:
+Öffnen Sie die **Command Prompt as Administrator** und führen Sie Folgendes aus:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
@@ -66,9 +66,9 @@ Alle Import- und Export-Konfigurationen werden direkt in der **DocBits-Anwendung
 
 So starten Sie WatchDog beim Systemstart automatisch:
 
-1. Öffnen Sie die **Dienste** (`Win + R` → `services.msc`)
+1. Öffnen Sie die **Services** (`Win + R` → `services.msc`)
 2. Suchen Sie **WatchDog** in der Liste
-3. Setzen Sie den **Starttyp** auf **Automatisch (Verzögerter Start)**
+3. Setzen Sie den **Startup Type** auf **Automatic (Delayed Start)**
 
 ## Befehlsreferenz
 

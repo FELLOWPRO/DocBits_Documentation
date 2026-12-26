@@ -2,7 +2,7 @@
 
 ## **Visão geral**
 
-Se a sua tabela extraída contiver a coluna **Discount** ou **Discount Percentage**, o **DocBits** aplicará automaticamente o desconto correspondente ao Unit Price durante o processamento no [**ecrã de Correspondência de Ordem de Compra**](../purchase-order-matching/README.md).
+Se a sua tabela extraída contiver a coluna **Discount** ou **Discount Percentage**, o **DocBits** aplicará automaticamente o desconto correspondente ao Unit Price durante o processamento no [**Purchase Order Matching screen**](../purchase-order-matching/README.md).
 
 ## Exceções
 

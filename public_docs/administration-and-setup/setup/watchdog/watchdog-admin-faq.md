@@ -30,19 +30,27 @@ Esta documentación ayuda a los administradores a entender los mensajes de error
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-es.png" alt="Vista General de WatchDog con las cuatro pestañas actuales y el estado Desconectado del entorno de prueba. Los comandos con la clave de API y la ruta de instalación están ocultos. Esta imagen no acredita una instalación ni una conexión correcta."><figcaption><p>Vista General de WatchDog con las cuatro pestañas actuales y el estado Desconectado del entorno de prueba. Los comandos con la clave de API y la ruta de instalación están ocultos. Esta imagen no acredita una instalación ni una conexión correcta.</p></figcaption></figure>
 
-General reúne el estado de conexión, la información de versión, la descarga y las instrucciones del entorno actual. Utilice una clave de API de su organización y no comparta comandos que contengan secretos. No existe una pestaña independiente de estado.
+General reúne el estado de conexión, la información de versión, la descarga y las instrucciones del entorno actual. Utilice una clave de API de su organización y no comparta comandos que contengan secretos.
 
 ### 1.2 Configuraciones
 
 Las importaciones definen las carpetas vigiladas y el ámbito de los documentos. Las exportaciones definen el método y el destino; requieren un tipo de documento válido (`doc_type`). **Nueva configuración de exportación** abre el asistente de exportación, cuyos campos dependen del método elegido. Las acciones de copia e importación/exportación de configuraciones tienen su propio alcance: revise sus destinos antes de ejecutarlas.
 
-### 1.3 Registros
+### 1.3 Estado
+
+<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="Estado del servicio de WatchDog"><figcaption></figcaption></figure>
+
+* Muestra el estado de conexión de WatchDog en tiempo real
+* **Campos nuevos:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
+* **Información del sistema:** ruta de instalación, RAM libre y espacio libre en disco
+
+### 1.4 Registros
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-logs-es.png" alt="Pestaña Registros con Nivel de registro, Intervalo de tiempo y búsqueda. El intervalo visible pertenece a esta consulta; los datos de los registros están ocultos y no acreditan una conexión correcta del servicio."><figcaption><p>Pestaña Registros con Nivel de registro, Intervalo de tiempo y búsqueda. El intervalo visible pertenece a esta consulta; los datos de los registros están ocultos y no acreditan una conexión correcta del servicio.</p></figcaption></figure>
 
 Acote la consulta mediante **Nivel de registro**, **Intervalo de tiempo** y búsqueda de texto. Los eventos pueden incluir `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED` y `SERVICE_RESTART_COMPLETED`.
 
-### 1.4 Plantillas XSLT
+### 1.5 Plantillas XSLT
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-templates-es.png" alt="Pestaña Plantillas XSLT con Nueva plantilla y una lista existente cuyos nombres están ocultos. No se abrió ningún menú de fila ni se ejecutó una transformación."><figcaption><p>Pestaña Plantillas XSLT con Nueva plantilla y una lista existente cuyos nombres están ocultos. No se abrió ningún menú de fila ni se ejecutó una transformación.</p></figcaption></figure>
 
@@ -107,7 +115,7 @@ Cuando se desactiva una configuración, aparece uno de estos motivos:
 | `Success folder: not_found` | La carpeta de éxito no existe |
 | `Success folder: no_write_access` | La carpeta de éxito no admite escritura |
 
-**Reactivación automática:** WatchDog vuelve a comprobar las carpetas. El intervalo y la reactivación dependen de la versión y del estado del servicio; después de reparar la ruta o los permisos, confirme en los registros que la configuración vuelve a estar activa.
+**Reactivación automática:** WatchDog vuelve a comprobar las carpetas aproximadamente cada 60 segundos. El intervalo y la reactivación dependen de la versión y del estado del servicio; después de reparar la ruta o los permisos, confirme en los registros que la configuración vuelve a estar activa.
 
 ---
 
@@ -133,7 +141,7 @@ Original Path: C:\WatchDog\Import\invoice_001.pdf
 
 ## 7. Heartbeat y estado de la conexión
 
-WatchDog comunica su estado a DocBits mediante latidos (heartbeats). Según la versión, la información comunicada puede incluir:
+WatchDog comunica su estado a DocBits mediante latidos (heartbeats) aproximadamente cada 10 segundos. Según la versión, la información comunicada puede incluir:
 
 | Datos enviados | Descripción |
 | :--- | :--- |
@@ -150,7 +158,7 @@ WatchDog comunica su estado a DocBits mediante latidos (heartbeats). Según la v
 | Estado | Significado |
 | :--- | :--- |
 | ✅ **Online** | WatchDog está conectado y activo |
-| ⚠️ **Offline** | No se ha recibido una comunicación reciente del servicio; revise la antigüedad y los registros |
+| ⚠️ **Offline** | No se ha recibido ninguna comunicación del servicio en los últimos 30 segundos o más; revise la antigüedad y los registros |
 | ❌ **Not Installed** | WatchDog nunca se ha conectado |
 
 **Errores de heartbeat:**

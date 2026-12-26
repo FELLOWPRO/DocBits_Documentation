@@ -1,53 +1,74 @@
 # WatchDog
 
-**Ce qu’est WatchDog et où il s’exécute**
+**1. Ce qu’est WatchDog et où il s’exécute**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/fr.mp4" %}
 
-**Comment il fonctionne et en quoi il diffère du cloud**
+**2. Comment il fonctionne et en quoi il diffère du cloud**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/fr.mp4" %}
 
-**Le parcours d’un document dans le système**
+**3. Le parcours d’un document dans le système**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/fr.mp4" %}
 
-WatchDog est un service Windows qui surveille des dossiers, transmet les documents à DocBits et prend en charge les destinations d’exportation configurées. Les connexions, autorisations et méthodes doivent correspondre à votre environnement.
-
 <figure><img src="../../../.gitbook/assets/watchdog-overview-fr.svg" alt="WatchDog : surveillance des dossiers, traitement dans DocBits et destinations d’export."><figcaption><p>WatchDog : surveillance des dossiers, traitement dans DocBits et destinations d’export.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infographie WatchDog"><figcaption></figcaption></figure>
+
+**WatchDog** est un service on-premise basé sur Windows qui surveille des dossiers locaux pour détecter les documents entrants, les transmet au DocBits Cloud pour traitement et exporte les documents traités vers des dossiers locaux ou des systèmes ERP.
+
+## Fonctionnalités clés
+
+* **Surveillance automatique des dossiers** — surveille les chemins locaux et les chemins réseau UNC pour détecter les nouveaux PDF
+* **Prise en charge de plusieurs configurations** — plusieurs configurations d’importation et d’exportation par instance
+* **6 méthodes d’exportation** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
+* **Mise à jour automatique** — mises à jour automatiques de version avec retour arrière en cas d’échec
+* **Gestion à distance** — redémarrer, mettre à jour et configurer via l’interface DocBits
 
 ## Démarrage rapide
 
-### 1. Télécharger et préparer
-
-Ouvrez **Paramètres → Système et administration → Watchdog → Général**. Utilisez le téléchargement et les instructions adaptés à votre environnement. Une version Dev illustrée n’est pas une recommandation de déploiement pour tous les environnements.
-
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
 
-### 2. Configurer la clé API
+### 1. Télécharger WatchDog
 
-Dans un terminal administrateur, utilisez la clé autorisée de votre organisation et de votre environnement. Remplacez le marqueur d’exemple ; ne publiez pas une commande contenant une véritable clé.
+Téléchargez `WatchDog.exe` depuis **Settings → System & Administration → Watchdog → General Tab** dans l’application DocBits.
+
+### 2. Configurer via API Key
+
+Ouvrez une **Command Prompt as Administrator** et exécutez :
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-### 3. Installer et démarrer le service Windows
+> **Remarque :** l’API Key est disponible dans vos Settings DocBits, sous l’onglet General de WatchDog. Cela connecte WatchDog à votre organisation DocBits.
+
+### 3. Installer en tant que Windows Service
 
 ```powershell
 WatchDog.exe install
 WatchDog.exe start
 ```
 
-### 4. Créer les configurations
+### 4. Créer les configurations dans DocBits
 
-Dans **Configurations**, préparez les importations et les exportations. Les importations définissent les dossiers et le périmètre des documents ; les exportations définissent leur méthode et leur destination. Le type de document (`doc_type`) est obligatoire pour une configuration d’exportation.
+Toutes les configurations d’importation et d’exportation sont créées directement dans l’**application DocBits** :
 
-La vue actuelle comprend **Général**, **Configurations**, **Journaux** et **Modèles XSLT**. Le statut du service figure dans Général ; les exportations ne constituent pas un onglet supplémentaire.
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
-### 5. Définir le démarrage automatique
+* **Import Configurations** — définissent les dossiers surveillés et les types de documents
+* **Export Configurations** — définissent les destinations d’exportation, les modèles XSLT et les méthodes d’exportation
 
-Si votre installation doit démarrer avec Windows, ouvrez `services.msc`, sélectionnez le service WatchDog et configurez le type de démarrage adapté. Vérifiez ensuite l’état, la communication récente et les journaux. La capture Hors ligne ne prouve pas une installation réussie.
+> **Important :** les configurations d’exportation exigent un **document type** (`doc_type`). Les configurations sans type de document seront rejetées.
+
+### 5. Démarrage automatique (facultatif)
+
+Pour démarrer WatchDog automatiquement au démarrage :
+
+1. Ouvrez **Services** (`Win + R` → `services.msc`)
+2. Recherchez **WatchDog** dans la liste
+3. Définissez **Startup Type** sur **Automatic (Delayed Start)**
 
 ## Référence des commandes
 
@@ -61,8 +82,6 @@ Si votre installation doit démarrer avec Windows, ouvrez `services.msc`, sélec
 | `WatchDog.exe --version` | Affiche la version actuelle |
 | `WatchDog.exe --list-folders` | Liste les dossiers surveillés configurés |
 | `WatchDog.exe remove` | Désinstalle le service |
-
-
 
 ## Ressources complémentaires
 

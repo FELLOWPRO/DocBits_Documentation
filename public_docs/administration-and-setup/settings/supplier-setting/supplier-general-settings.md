@@ -1,6 +1,6 @@
 # Configurações Gerais do Fornecedor
 
-<figure><img src="../../../.gitbook/assets/supplier_general_settings_dbdc838.png" alt="Supplier General Settings page with all six sections"><figcaption><p>Página Configurações Gerais do Fornecedor. De cima para baixo: General (campos de convite adicionais, Status, Agrupamento de IDs de fornecedores), Carregar logotipo, Declaração de Política e Privacidade e Documentos de referência para cadastro de fornecedores.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/supplier_general_settings_dbdc838.png" alt="Supplier General Settings page with all six sections"><figcaption><p>Página Configurações Gerais do Fornecedor. De cima para baixo: General (additional invitation fields, Status, Vendor ID Grouping), Upload Logo, Policy and Privacy Statement and Supplier Registration Reference Documents.</p></figcaption></figure>
 
 ### Visão Geral
 
@@ -16,7 +16,7 @@ A página **Supplier General Settings** configura o aspeto e o comportamento do 
 
 As seções só fazem sentido depois de o módulo **Supplier Portal** estar ativado; consulte [Portal de fornecedores](../../setup/supplier-portal/README.md) para saber como o ativar.
 
-### Campos de convite adicionais do portal do fornecedor
+### Supplier Portal Additional Invitation Fields
 
 Por padrão, os fornecedores registam-se com os campos padrão do layout de fornecedor. Esta seção permite pedir adicionalmente campos dos seus dados mestres de fornecedor (por exemplo **VAT ID**, **Website**, **IBAN** ou **Contact Person**) durante o registo.
 
@@ -26,7 +26,7 @@ Por padrão, os fornecedores registam-se com os campos padrão do layout de forn
 
 ### Status
 
-A seção **Status** define o fluxo por que passa o registo de um fornecedor. O painel da esquerda lista todos os estados por ordem; o painel da direita configura o estado que você seleciona. Para saber como diferem os estados de ativação, convite, registo e aprovação, consulte [Portal do Fornecedor — Compreender acesso e estados](../../setup/supplier-portal/README.md#compreender-acesso-e-estados).
+A seção **Status** define o fluxo por que passa o registo de um fornecedor. O painel da esquerda lista todos os estados por ordem; o painel da direita configura o estado que você seleciona. Para saber como diferem os estados de ativação, convite, registo e aprovação, consulte [Portal do Fornecedor — Compreender acesso e estados](../../setup/supplier-portal/README.md#understand-access-and-status).
 
 * **Reorder statuses**: arraste um estado pela pega à sua esquerda. A nova ordem é salva automaticamente.
 * **Select a status**: clique num estado da lista para o carregar no painel **Configure Status**. Os estados integrados estão bloqueados: o seu nome e as definições de aprovação não podem ser alterados e não podem ser excluídos.
@@ -36,7 +36,7 @@ A seção **Status** define o fluxo por que passa o registo de um fornecedor. O 
 * **Save Changes** guarda o estado selecionado; **Reset** limpa o formulário.
 * **Delete a custom status**: clique no ícone do caixote do lixo junto a ele e confirme. Os estados integrados não podem ser excluídos.
 
-### Agrupamento de IDs de fornecedores
+### Vendor ID Grouping
 
 Use o **Vendor ID Grouping** quando o mesmo fornecedor aparece no seu sistema com vários IDs de fornecedor (por exemplo, após uma fusão ou entre fábricas). Todos os IDs de um grupo são tratados como um único fornecedor no portal de fornecedores.
 
@@ -46,7 +46,7 @@ Use o **Vendor ID Grouping** quando o mesmo fornecedor aparece no seu sistema co
 4. **Edit a group**: clique na sua linha, ajuste a lista separada por vírgulas e clique em **Save** (ou **Cancel** para descartar).
 5. **Delete a group**: clique no ícone do caixote do lixo no fim da linha.
 
-### Carregar logotipo
+### Upload Logo
 
 O logotipo identifica a sua empresa no portal de fornecedores e nos e-mails de convite, para que os fornecedores reconheçam que o portal é seu.
 
@@ -56,7 +56,7 @@ O logotipo identifica a sua empresa no portal de fornecedores e nos e-mails de c
 
 Use uma imagem com fundo transparente ou branco e legível em tamanho pequeno, e verifique o resultado no portal de fornecedores depois de salvar. A página não indica um tamanho de imagem nem um tamanho de arquivo obrigatórios; se um logotipo for rejeitado ou tiver mau aspeto, tente um arquivo mais pequeno num formato de imagem comum, como PNG ou JPEG.
 
-### Declaração de Política e Privacidade
+### Policy and Privacy Statement
 
 Esta seção mostra a declaração de política e privacidade que pertence ao seu portal de fornecedores, para que os fornecedores possam ver como os seus dados são tratados. O documento é apresentado como pré-visualização em PDF. Se ainda não foi carregada nenhuma declaração, a seção indica-o.
 
@@ -65,7 +65,7 @@ Esta seção mostra a declaração de política e privacidade que pertence ao se
 
 Peça ao seu departamento jurídico que reveja o documento antes de o carregar e mantenha-o atualizado quando as suas políticas mudarem.
 
-### Documentos de referência para cadastro de fornecedores
+### Supplier Registration Reference Documents
 
 Esta seção contém documentos que apoiam os fornecedores durante o registo — por exemplo, um formulário de registo de IVA ou um modelo de licença comercial. Os documentos carregados são listados numa tabela com as colunas **Name** e **File Type**.
 

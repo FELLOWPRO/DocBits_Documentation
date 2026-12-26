@@ -21,7 +21,7 @@ Cette page régit tout ce qui concerne les bons de commande, la comptabilisation
 | **Vertex Tax Integration** | Simple avis : Vertex se configure sous **Settings → Third-party integrations** |
 | **Order Intake** | Commandes clients par e-mail ou texte collé. Affichée uniquement si votre organisation dispose d'AI Workforce (DocNet). Voir [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-fr.png" alt="La page Order & Finance de Settings → Module avec la carte Purchase Order ouverte ; les cartes Auto accounting, Vertex Tax Integration et Order Intake sont repliées en dessous."><figcaption><p>La page Commande et financement : la carte Bon de commande est ouverte, les trois autres cartes sont repliées.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-fr.png" alt="La page Order & Finance de Settings → Module avec la carte Purchase Order ouverte ; les cartes Auto accounting, Vertex Tax Integration et Order Intake sont repliées en dessous."><figcaption><p>La page Order &amp; Finance : la carte Purchase Order est ouverte, les trois autres cartes sont repliées.</p></figcaption></figure>
 
 ### Purchase Order
 
@@ -45,18 +45,18 @@ Auto accounting propose des affectations de comptes et de dimensions pour les fa
 
 | Paramètre | Par défaut | Ce qu'il fait |
 |---------|---------|--------------|
-| **Auto accounting** (*Auto accounting*) | Désactivé | Met l'action **Auto Accounting** à disposition sur les factures. |
+| **Auto accounting** | Désactivé | Met l'action **Auto Accounting** à disposition sur les factures. |
 | **Type** | LN | Votre modèle comptable, **LN** ou **M3**. Il détermine les champs qui s'affichent en dessous. Si le type n'a jamais été enregistré, **LN** est affiché ; vérifiez donc le type avant d'activer Auto accounting, car un type erroné fausse l'affectation des comptes. |
 | **Accounts** | Vide | La liste de données de base qui contient vos comptes, par exemple *chartofaccounts*. S'affiche lorsque Auto accounting est activé. |
 | **Dimension Range Dropdown** | Vide | La liste de données de base avec les plages de dimensions. Affichée pour les deux types ; peut être effacée avec le x. |
 | **Dimension List Name** (LN uniquement) | Vide | La liste de données de base avec les dimensions. |
 | **General Dropdown** (M3 uniquement) | Vide | La liste de données de base avec les dimensions générales. Peut être effacée. |
 | **PO Account List Name** (M3 uniquement) | Vide | La liste de données de base avec les comptes utilisés pour les écritures basées sur les bons de commande. |
-| **Clear accounting lines when tax data is edited** (*Clear accounting lines when tax data is edited*) | Désactivé | Activé : si une facture comporte déjà des lignes comptables et qu'un utilisateur modifie **Net Amount**, **Tax Code** ou **Tax Country** d'une ligne de taxe, DocBits demande confirmation puis supprime les lignes comptables, afin qu'aucune ligne obsolète ne soit exportée. **Cancel** conserve la valeur d'origine. Désactivé : ces modifications laissent les lignes inchangées. La modification du **Invoice Sub Type** efface toujours les lignes. Les utilisateurs perdent leur travail de comptabilisation manuel lorsqu'ils confirment. |
+| **Clear accounting lines when tax data is edited** | Désactivé | Activé : si une facture comporte déjà des lignes comptables et qu'un utilisateur modifie **Net Amount**, **Tax Code** ou **Tax Country** d'une ligne de taxe, DocBits demande confirmation puis supprime les lignes comptables, afin qu'aucune ligne obsolète ne soit exportée. **Cancel** conserve la valeur d'origine. Désactivé : ces modifications laissent les lignes inchangées. La modification du **Invoice Sub Type** efface toujours les lignes. Les utilisateurs perdent leur travail de comptabilisation manuel lorsqu'ils confirment. |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-fr.png" alt="La carte Auto accounting ouverte avec l'interrupteur Auto accounting activé, le type M3, les listes Accounts, Dimension Range Dropdown, General Dropdown et PO Account List Name, et l'interrupteur Clear accounting lines when tax data is edited."><figcaption><p>La carte Comptabilité automatique avec le type <strong>M3</strong> : les listes de données de base et l'interrupteur pour effacer les lignes comptables.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-fr.png" alt="La carte Auto accounting ouverte avec l'interrupteur Auto accounting activé, le type M3, les listes Accounts, Dimension Range Dropdown, General Dropdown et PO Account List Name, et l'interrupteur Clear accounting lines when tax data is edited."><figcaption><p>La carte Auto accounting avec le type <strong>M3</strong> : les listes de données de base et l'interrupteur pour effacer les lignes comptables.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-fr.png" alt="L'infobulle de l'interrupteur Clear accounting lines when tax data is edited, qui explique ce qui se passe lorsqu'il est activé et lorsqu'il est off."><figcaption><p>L'icône d'information à côté de <strong>Clear accounting lines when tax data is edited</strong> explique les deux états.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-fr.png" alt="L'infobulle de l'interrupteur Clear accounting lines when tax data is edited, qui explique ce qui se passe lorsqu'il est activé et lorsqu'il est désactivé."><figcaption><p>L'icône d'information à côté de <strong>Clear accounting lines when tax data is edited</strong> explique les deux états.</p></figcaption></figure>
 
 Les listes que vous pouvez choisir proviennent des données de base que vous importez sous **Settings → Lookup Master Data**. Voir les guides pour [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) et [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), ainsi que le [guide de test](../../../setup/testing/auto-accounting/README.md).
 
@@ -64,13 +64,13 @@ Les listes que vous pouvez choisir proviennent des données de base que vous imp
 
 La carte **Vertex Tax Integration** de cette page ne contient plus aucun champ. Elle affiche la note *Vertex Tax is now configured under Third-party integrations* et le bouton **Open Vertex Tax**, qui vous mène à **Settings → Third-party integrations → Vertex Tax** (groupe **System & Administration** de la barre latérale). Les données de connexion, la tolérance et le déclencheur sont décrits dans [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-fr.png" alt="La carte Vertex Tax Integration ouverte avec la note indiquant que Vertex Tax est désormais configuré dans la section Intégrations tierces et le bouton Open Vertex Tax."><figcaption><p>La carte Intégration fiscale Vertex renvoie uniquement vers Intégrations tierces.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-fr.png" alt="La carte Vertex Tax Integration ouverte avec la note indiquant que Vertex Tax est désormais configuré dans la section Intégrations tierces et le bouton Open Vertex Tax."><figcaption><p>La carte Vertex Tax Integration renvoie uniquement vers Third-party integrations.</p></figcaption></figure>
 
 ### Order Intake
 
 La carte **Order Intake** commande l'agent qui transforme les commandes clients en commandes de vente contrôlées : activation, écarts sur lesquels l'agent peut interroger le client, ce qu'il peut envoyer ou exporter seul, données de commande requises, seuils de rapprochement, contrôle des prix et export vers l'ERP. Chaque élément est expliqué dans [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#activation).
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-fr.png" alt="La carte Order Intake ouverte avec l'interrupteur Activate Order Intake dashboard, les interrupteurs Automatisation, Exigences de commande, Seuils d'association avec Cancel et Save, et la section Export ERP."><figcaption><p>La carte Prise de commandes, de l'interrupteur d'activation jusqu'à l'export ERP.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-fr.png" alt="La carte Order Intake ouverte avec l'interrupteur Activate Order Intake dashboard, les interrupteurs Automatisation, Exigences de commande, Seuils d'association avec Cancel et Save, et la section Export ERP."><figcaption><p>La carte Order Intake, de l'interrupteur d'activation jusqu'à l'export ERP.</p></figcaption></figure>
 
 ## Dashboards
 

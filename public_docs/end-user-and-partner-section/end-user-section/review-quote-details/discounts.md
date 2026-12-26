@@ -2,7 +2,7 @@
 
 ## **Übersicht**
 
-Wenn Ihre extrahierte Tabelle die Spalte **Discount** oder **Discount Percentage** enthält, wendet **DocBits** während der Verarbeitung im [**Purchase Order Matching-Bildschirm**](../purchase-order-matching/README.md) automatisch den entsprechenden Rabatt auf den Unit Price an.
+Wenn Ihre extrahierte Tabelle die Spalte **Discount** oder **Discount Percentage** enthält, wendet **DocBits** während der Verarbeitung im [**Purchase Order Matching screen**](../purchase-order-matching/README.md) automatisch den entsprechenden Rabatt auf den Unit Price an.
 
 ## Ausnahmen
 

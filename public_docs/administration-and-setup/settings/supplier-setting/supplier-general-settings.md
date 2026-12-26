@@ -1,6 +1,6 @@
 # Leverancier Algemene Instellingen
 
-<figure><img src="../../../.gitbook/assets/prior-t012-nl.png" alt="Pagina Supplier General Settings"><figcaption><p>Pagina Supplier General Settings. Van boven naar beneden: General (extra uitnodigingsvelden, Status, Vendor ID Grouping), Upload Logo, Policy and Privacy Statement en Supplier Registration Reference Documents.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/prior-t012-nl.png" alt="Supplier General Settings page with all six sections"><figcaption><p>Pagina Supplier General Settings. Van boven naar beneden: General (extra uitnodigingsvelden, Status, Vendor ID Grouping), Upload Logo, Policy and Privacy Statement en Supplier Registration Reference Documents.</p></figcaption></figure>
 
 ### Overzicht
 
@@ -28,13 +28,13 @@ Standaard registreren leveranciers zich met de standaardvelden van de leverancie
 
 De sectie **Status** definieert de workflow die een leveranciersregistratie doorloopt. Het linkerpaneel toont alle statussen op volgorde; het rechterpaneel configureert de status die u selecteert. Voor het verschil tussen activerings-, uitnodigings-, registratie- en goedkeuringsstatussen, zie [Leveranciersportaal — Toegang en status begrijpen](../../setup/supplier-portal/README.md#toegang-en-status-begrijpen).
 
-* **Statussen herschikken**: sleep een status aan de greep links ervan. De nieuwe volgorde wordt automatisch opgeslagen.
-* **Een status selecteren**: klik op een status in de lijst om die in het paneel **Configure Status** te laden. Ingebouwde statussen zijn vergrendeld: hun naam en goedkeuringsinstellingen kunnen niet worden gewijzigd en ze kunnen niet worden verwijderd.
+* **Reorder statuses**: sleep een status aan de greep links ervan. De nieuwe volgorde wordt automatisch opgeslagen.
+* **Select a status**: klik op een status in de lijst om die in het paneel **Configure Status** te laden. Ingebouwde statussen zijn vergrendeld: hun naam en goedkeuringsinstellingen kunnen niet worden gewijzigd en ze kunnen niet worden verwijderd.
 * **Status Name**: typ een naam om een nieuwe aangepaste status te maken (wanneer er geen is geselecteerd), of hernoem de geselecteerde aangepaste status.
 * **Approval Status**: schakel **Mark this as a status that requires approval** in als een leverancier deze status pas na een expliciete goedkeuring mag verlaten. De status krijgt dan een badge *Approval* in de lijst.
 * **Who Can Approve**: zodra een status goedkeuring vereist, kiest u welke rollen deze mogen goedkeuren — **Admin User**, de **Referrer** (de gebruiker die de leverancier heeft uitgenodigd), de **Assignee** en een willekeurig aantal **User Groups**.
 * **Save Changes** slaat de geselecteerde status op; **Reset** wist het formulier.
-* **Een aangepaste status verwijderen**: klik op het prullenbakpictogram ernaast en bevestig. Ingebouwde statussen kunnen niet worden verwijderd.
+* **Delete a custom status**: klik op het prullenbakpictogram ernaast en bevestig. Ingebouwde statussen kunnen niet worden verwijderd.
 
 ### Vendor ID Grouping
 
@@ -43,8 +43,8 @@ Gebruik **Vendor ID Grouping** wanneer dezelfde leverancier in uw systeem onder 
 1. Voer in het invoerveld de leveranciers-ID's in, gescheiden door komma's (bijvoorbeeld `1001, 1002`).
 2. Klik op **Create new group**. Elke groep heeft minimaal twee ID's nodig; anders wordt een waarschuwing getoond en wordt er geen groep gemaakt.
 3. Elke groep verschijnt als een rij met ID-chips met het label **GROUP 1**, **GROUP 2**, enzovoort. Wijzigingen worden automatisch opgeslagen.
-4. **Een groep bewerken**: klik op de rij, pas de door komma's gescheiden lijst aan en klik op **Save** (of **Cancel** om te verwerpen).
-5. **Een groep verwijderen**: klik op het prullenbakpictogram aan het einde van de rij.
+4. **Edit a group**: klik op de rij, pas de door komma's gescheiden lijst aan en klik op **Save** (of **Cancel** om te verwerpen).
+5. **Delete a group**: klik op het prullenbakpictogram aan het einde van de rij.
 
 ### Upload Logo
 

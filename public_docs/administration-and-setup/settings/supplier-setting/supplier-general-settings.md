@@ -31,7 +31,7 @@ Der Abschnitt **Status** legt den Workflow fest, den eine Lieferantenregistrieru
 * **Reorder statuses**: Ziehen Sie einen Status am Griff links. Die neue Reihenfolge wird automatisch gespeichert.
 * **Select a status**: Klicken Sie in der Liste auf einen Status, um ihn in das Panel **Configure Status** zu laden. Eingebaute Status sind gesperrt: Ihr Name und ihre Genehmigungseinstellungen können nicht geändert werden, und sie können nicht gelöscht werden.
 * **Status Name**: Geben Sie einen Namen ein, um einen neuen benutzerdefinierten Status anzulegen (wenn keiner ausgewählt ist) oder den ausgewählten benutzerdefinierten Status umzubenennen.
-* **Approval Status**: Schalten Sie **Mark this as a status that requires approval** ein, wenn ein Lieferant diesen Status nur nach ausdrücklicher Genehmigung verlassen darf. Der Status trägt dann in der Liste ein Kennzeichen *Genehmigung*.
+* **Approval Status**: Schalten Sie **Mark this as a status that requires approval** ein, wenn ein Lieferant diesen Status nur nach ausdrücklicher Genehmigung verlassen darf. Der Status trägt dann in der Liste ein Kennzeichen *Approval*.
 * **Who Can Approve**: Sobald ein Status eine Genehmigung erfordert, wählen Sie, welche Rollen sie erteilen dürfen: **Admin User**, den **Referrer** (den Benutzer, der den Lieferanten eingeladen hat), den **Assignee** und beliebig viele **User Groups**.
 * **Save Changes** speichert den ausgewählten Status; **Reset** leert das Formular.
 * **Delete a custom status**: Klicken Sie auf das Papierkorb-Symbol daneben und bestätigen Sie. Eingebaute Status können nicht gelöscht werden.

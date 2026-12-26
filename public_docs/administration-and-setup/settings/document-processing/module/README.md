@@ -16,12 +16,12 @@ Diese Seite steuert alles rund um Bestellungen, Kontierung und Kundenaufträge. 
 
 | Karte | Wofür sie gedacht ist |
 |------|----------------|
-| **Purchase Order** (*PO-Abgleich & Validierung*) | Automatischer Export nach dem Bestellabgleich, die Bestell- und Lieferdashboards, das Lieferpanel im Bestellabgleich |
+| **Purchase Order** (*PO Matching & Validation*) | Automatischer Export nach dem Bestellabgleich, die Bestell- und Lieferdashboards, das Lieferpanel im Bestellabgleich |
 | **Auto accounting** | Automatische Kontenzuordnung für Rechnungen |
 | **Vertex Tax Integration** | Nur ein Hinweis: Vertex wird unter **Settings → Third-party integrations** konfiguriert |
 | **Order Intake** | Kundenaufträge per E-Mail oder eingefügtem Text. Nur sichtbar, wenn Ihre Organisation AI Workforce (DocNet) hat. Siehe [Auftragseingang](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-de.png" alt="Die Seite Bestellung &amp; Finanzen unter Einstellungen → Module: Die Karte Bestellung ist geöffnet, darunter die eingeklappten Karten Auto Accounting, Vertex Tax Integration und Auftragseingang."><figcaption><p>Die Seite Bestellung &amp; Finanzen: Die Karte Bestellung ist geöffnet, die anderen drei Karten sind eingeklappt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-de.png" alt="Die Seite Order &amp; Finance unter Settings → Module: Die Karte Purchase Order ist geöffnet, darunter die eingeklappten Karten Auto accounting, Vertex Tax Integration und Order Intake."><figcaption><p>Die Seite Bestellung &amp; Finanzen: Die Karte Bestellung ist geöffnet, die anderen drei Karten sind eingeklappt.</p></figcaption></figure>
 
 ### Bestellung
 
@@ -37,7 +37,7 @@ Mit dieser Karte legen Sie fest, wie weit der Bestellabgleich selbstständig han
 
 Neben **Auto Export if PO matched 100%** hat jeder Dokumenttyp eine eigene Berechtigung **Auto Match and Export permission** (Dokumenttyp **More settings → Purchase Order**). Prüfen Sie beide, wenn der automatische Export nicht wie erwartet funktioniert.
 
-<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-de.png" alt="Die Karte Bestellung mit geöffnetem Kalender-Popup des Feldes Bestelldatumslimit; das Popup hat die Schaltflächen Speichern und Schließen."><figcaption><p>Ein Klick auf den Kalender von <strong>PO Date Limit</strong> öffnet eine Datumsauswahl; <strong>Save</strong> übernimmt das Datum, <strong>Close</strong> verlässt sie ohne Speichern.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-de.png" alt="Die Karte Purchase Order mit geöffnetem Kalender-Popup des Feldes PO Date Limit; das Popup hat die Schaltflächen Save und Close."><figcaption><p>Ein Klick auf den Kalender von <strong>PO Date Limit</strong> öffnet eine Datumsauswahl; <strong>Save</strong> übernimmt das Datum, <strong>Close</strong> verlässt sie ohne Speichern.</p></figcaption></figure>
 
 ### Auto Accounting
 
@@ -54,23 +54,23 @@ Die automatische Kontierung schlägt Konto- und Dimensionszuordnungen für Rechn
 | **PO Account List Name** (nur M3) | Leer | Die Stammdatenliste mit den Konten für bestellbasierte Buchungen. |
 | **Clear accounting lines when tax data is edited** | Aus | Ein: Hat eine Rechnung bereits Kontierungszeilen und ändert ein Benutzer **Net Amount**, **Tax Code** oder **Tax Country** einer Steuerzeile, fragt DocBits nach einer Bestätigung und entfernt dann die Kontierungszeilen, damit keine veralteten Zeilen exportiert werden. Mit **Cancel** bleibt der ursprüngliche Wert erhalten. Aus: Solche Änderungen lassen die Zeilen unverändert. Eine Änderung des **Invoice Sub Type** löscht die Zeilen immer. Benutzer verlieren manuelle Kontierungsarbeit, wenn sie bestätigen. |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-de.png" alt="Die geöffnete Karte Auto Accounting mit eingeschaltetem Schalter Auto Accounting, Typ M3, den Listen Konten, Abmessungsbereich Dropdown, Allgemeines Dropdown und PO Kontoliste Name sowie dem Schalter Kontierungszeilen bei Änderung der Steuerdaten löschen."><figcaption><p>Die Karte Auto Accounting mit dem Typ <strong>M3</strong>: die Stammdatenlisten und der Schalter zum Löschen der Kontierungszeilen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-de.png" alt="Die geöffnete Karte Auto accounting mit eingeschaltetem Schalter Auto accounting, Type M3, den Listen Accounts, Dimension Range Dropdown, General Dropdown und PO Account List Name sowie dem Schalter Clear accounting lines when tax data is edited."><figcaption><p>Die Karte Auto Accounting mit dem Typ <strong>M3</strong>: die Stammdatenlisten und der Schalter zum Löschen der Kontierungszeilen.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-de.png" alt="Der Info-Tooltip des Schalters Kontierungszeilen bei Änderung der Steuerdaten löschen, der erklärt, was bei eingeschaltetem und bei ausgeschaltetem Schalter geschieht."><figcaption><p>Das Info-Symbol neben <strong>Clear accounting lines when tax data is edited</strong> erklärt beide Zustände.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-de.png" alt="Der Info-Tooltip des Schalters Clear accounting lines when tax data is edited, der erklärt, was bei eingeschaltetem und bei offgeschaltetem Schalter geschieht."><figcaption><p>Das Info-Symbol neben <strong>Clear accounting lines when tax data is edited</strong> erklärt beide Zustände.</p></figcaption></figure>
 
 Die wählbaren Listen stammen aus den Stammdaten, die Sie unter **Settings → Lookup Master Data** importieren. Siehe die Anleitungen für [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) und [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md) sowie die [Testanleitung](../../../setup/testing/auto-accounting/README.md).
 
 ### Vertex Tax Integration
 
-Die Karte **Vertex Tax Integration** auf dieser Seite enthält keine Felder mehr. Sie zeigt den Hinweis *Vertex Tax wird jetzt unter „Drittanbieter-Integrationen“ konfiguriert* und die Schaltfläche **Open Vertex Tax**, die Sie zu **Settings → Third-party integrations → Vertex Tax** (Seitenleistengruppe **System & Administration**) führt. Verbindungsdaten, Toleranz und Auslöser sind unter [Vertex Tax Verifizierung](../../global-settings/document-types/more-settings/vertex-tax-verification.md) beschrieben.
+Die Karte **Vertex Tax Integration** auf dieser Seite enthält keine Felder mehr. Sie zeigt den Hinweis *Vertex Tax is now configured under Third-party integrations* und die Schaltfläche **Open Vertex Tax**, die Sie zu **Settings → Third-party integrations → Vertex Tax** (Seitenleistengruppe **System & Administration**) führt. Verbindungsdaten, Toleranz und Auslöser sind unter [Vertex Tax Verifizierung](../../global-settings/document-types/more-settings/vertex-tax-verification.md) beschrieben.
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-de.png" alt="Die geöffnete Karte Vertex Tax Integration mit dem Hinweis, dass Vertex Tax jetzt unter Drittanbieter-Integrationen konfiguriert wird, und der Schaltfläche Vertex Tax öffnen."><figcaption><p>Die Karte Vertex Tax Integration verweist nur auf die Drittanbieter-Integrationen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-de.png" alt="Die geöffnete Karte Vertex Tax Integration mit dem Hinweis, dass Vertex Tax jetzt unter Drittanbieter-Integrationen konfiguriert wird, und der Schaltfläche Open Vertex Tax."><figcaption><p>Die Karte Vertex Tax Integration verweist nur auf die Drittanbieter-Integrationen.</p></figcaption></figure>
 
 ### Auftragseingang
 
 Die Karte **Order Intake** steuert den Agenten, der Kundenaufträge in geprüfte Verkaufsaufträge umwandelt: Aktivierung, bei welchen Abweichungen der Agent den Kunden zurückfragen darf, was er selbstständig senden oder exportieren darf, erforderliche Auftragsdaten, Abgleichschwellen, die Preisprüfung und der ERP-Export. Jeder Punkt ist unter [Auftragseingang](../../../../end-user-and-partner-section/end-user-section/order-intake.md#aktivieren) erklärt.
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-de.png" alt="Die geöffnete Karte Auftragseingang mit dem Schalter Auftragseingang-Dashboard aktivieren, den Schaltern der Automatisierung, den Anforderungen an den Auftrag, den Schwellenwerten der Zuordnung mit Abbrechen und Speichern sowie dem Abschnitt ERP-Export."><figcaption><p>Die Karte Auftragseingang vom Aktivierungsschalter bis zum ERP-Export.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-de.png" alt="Die geöffnete Karte Order Intake mit dem Schalter Activate Order Intake dashboard, den Schaltern der Automatisierung, den Anforderungen an den Auftrag, den Schwellenwerten der Zuordnung mit Cancel und Save sowie dem Abschnitt ERP-Export."><figcaption><p>Die Karte Auftragseingang vom Aktivierungsschalter bis zum ERP-Export.</p></figcaption></figure>
 
 ## Dashboards
 
@@ -78,7 +78,7 @@ Die Seite **Dashboards & Analytics** hat vier Karten in dieser Reihenfolge: **Da
 
 Die Karte **Dashboards** schaltet die Dashboards und Suchfunktionen ein, die Benutzer in der Anwendung sehen.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-de.png" alt="Die geöffnete Karte Dashboards mit den Schaltern Versand-Dashboard, Dashboard für Rechnungen mit dem Feld Rechnungsdatumsgrenze, Merkblatt PDF, Rechnungsdokument, Volltextsuche, Analyse-Dashboard, Änderungsprotokoll und Touchless Intelligence sowie darunter den vier Feldern des Touchless-Berichts."><figcaption><p>Die Karte Dashboards. <strong>Analytics dashboard</strong> und <strong>Change log</strong> sind ohne AI Document Warehouse ausgegraut.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-de.png" alt="Die geöffnete Karte Dashboards mit den Schaltern Advance Shipment Dashboard, Invoice Dashboard mit dem Feld Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log und Touchless Intelligence sowie darunter den vier Feldern des Touchless-Berichts."><figcaption><p>Die Karte Dashboards. <strong>Analytics dashboard</strong> und <strong>Change log</strong> sind ohne AI Document Warehouse ausgegraut.</p></figcaption></figure>
 
 | Einstellung | Standard | Was sie bewirkt | Gut zu wissen |
 |---------|---------|--------------|--------------|
@@ -123,7 +123,7 @@ Die Karte **AI Dashboard** enthält das Analyse-Warehouse. Sie ist geschlossen, 
 
 Die Karte **Database Access** ist geschlossen, wenn Sie die Seite aufrufen.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-de.png" alt="Die geöffnete Karte Datenbank-Zugang mit eingeschaltetem DB-Zugriff und den schreibgeschützten Zugangsdaten Benutzername, Passwort, Datenbank, Host und Port mit Kopiersymbolen, darunter die Liste Verfügbare Tabellen für den Bericht. Die gezeigten Werte sind Platzhalter."><figcaption><p>Die Karte Datenbank-Zugang mit eingeschaltetem <strong>DB Access</strong>. Die Zugangswerte in diesem Screenshot sind Platzhalter.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-de.png" alt="Die geöffnete Karte Database Access mit eingeschaltetem DB Access und den schreibgeschützten Zugangsdaten Username, Password, Database, Host und Port mit Kopiersymbolen, darunter die Liste Available tables for report. Die gezeigten Werte sind Platzhalter."><figcaption><p>Die Karte Datenbank-Zugang mit eingeschaltetem <strong>DB Access</strong>. Die Zugangswerte in diesem Screenshot sind Platzhalter.</p></figcaption></figure>
 
 | Einstellung | Standard | Was sie bewirkt | Gut zu wissen |
 |---------|---------|--------------|--------------|
@@ -143,7 +143,7 @@ Diese Karte befindet sich auf der Seite **Document Integration**. Sie ist standa
 
 Diese Karte befindet sich auf der Seite **Document Integration** und ist standardmäßig geöffnet. Die Einstellungen erscheinen in der Reihenfolge der Tabelle. Sofern eine Zeile nichts anderes sagt, ist ein Schalter **off**, bis ein Administrator ihn einschaltet, und er wird sofort gespeichert.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-de.png" alt="Der obere Teil der Karte Dokumenttyp auf der Seite Dokumentenintegration mit den Schaltern Workflow Builder, Anmerkungsmodus, Bericht anzeigen, Eingehende E-Mails, Modelle und Etiketten, Skripte, Scannen von Dokumenten, Barcode-/QR-Code-Extraktion mit dem Feld Wählen Sie und Benutzerdefinierte Stammdaten."><figcaption><p>Die ersten Zeilen der Karte Dokumenttyp von <strong>Workflow Builder</strong> bis <strong>Custom Master Data</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-de.png" alt="Der obere Teil der Karte Document Type auf der Seite Document Integration mit den Schaltern Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models & Labels, Document script, Document scan, Bar-Code/QR Code extraction mit dem Feld Select und Custom Master Data."><figcaption><p>Die ersten Zeilen der Karte Dokumenttyp von <strong>Workflow Builder</strong> bis <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Einstellung | Was sie bewirkt und wann Sie sie ändern | Abhängigkeiten, Wirkung und Risiko |
 |---------|------------------------------------|-------------------------------|
@@ -165,9 +165,9 @@ Diese Karte befindet sich auf der Seite **Document Integration** und ist standar
 | **Set Negative Sign For Credit Notes** | Bei Rechnungen mit dem Rechnungstyp **credit note** werden die Beträge negativ gemacht; wird der Typ wieder auf **invoice** geändert, sind sie wieder positiv. Schalten Sie ihn nur aus, wenn Ihr Folgesystem das Vorzeichen selbst behandelt. | Hängt von einem korrekten Rechnungstyp ab. Mittleres Risiko: Er ändert die gebuchten Beträge. Wurde die Einstellung nie gespeichert, behandelt die Verarbeitung sie als eingeschaltet, obwohl der Schalter möglicherweise als ausgeschaltet angezeigt wird. Siehe [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
 | **Skip Hybrid PDF XML Extraction** | Verarbeitet ZUGFeRD/Factur-X-PDFs per OCR und ignoriert die eingebettete XML-Rechnung. Das ursprüngliche PDF mit seinem XML bleibt gespeichert. Gedacht für Organisationen ohne E-Rechnungspflicht, etwa US-Organisationen. | Lassen Sie ihn in der EU und in Deutschland **off**, wo die strukturierte E-Rechnung die rechtlich maßgebliche Rechnung ist. Siehe [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-de.png" alt="Die Karte Dokumenttyp mit eingeschaltetem Schalter Aufgaben und Benachrichtigungen und seinen vier Unterzeilen Aufgabenanzahl im Dashboard, „Alle“-Filter für Nicht-Admins erlauben, Aufgabenlöschung durch Nicht-Administratoren und Erledigung von Aufgaben ohne Administratorrechte, darunter DocBits Operator, AI Workforce und Company Brain."><figcaption><p><strong>Tasks &amp; Notifications</strong> mit den vier Unterzeilen, darunter <strong>DocBits Operator</strong>, <strong>AI Workforce</strong> und <strong>Company Brain</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-de.png" alt="Die Karte Document Type mit eingeschaltetem Schalter Tasks & Notifications und seinen vier Unterzeilen Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion und Non-admin task completion, darunter DocBits Operator, AI Workforce und Company Brain."><figcaption><p><strong>Tasks &amp; Notifications</strong> mit den vier Unterzeilen, darunter <strong>DocBits Operator</strong>, <strong>AI Workforce</strong> und <strong>Company Brain</strong>.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-de.png" alt="Der untere Teil der Karte Dokumenttyp mit IDM ACL Updater (Feld ION-Mapping-Datei und Tabelle Infor-Doctype, Old-ACL, New-ACL, Aktionen), Barcode-Zuordnung, Negatives Zeichen für Gutschriften und Hybrid-PDF-XML-Extraktion überspringen."><figcaption><p><strong>IDM ACL Updater</strong>, <strong>Barcode Assignment</strong>, <strong>Set Negative Sign For Credit Notes</strong> und <strong>Skip Hybrid PDF XML Extraction</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-de.png" alt="Der untere Teil der Karte Document Type mit IDM ACL Updater (Feld ION-Mapping File und Tabelle Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes und Skip Hybrid PDF XML Extraction."><figcaption><p><strong>IDM ACL Updater</strong>, <strong>Barcode Assignment</strong>, <strong>Set Negative Sign For Credit Notes</strong> und <strong>Skip Hybrid PDF XML Extraction</strong>.</p></figcaption></figure>
 
 ### Funktionen von Company Brain
 
@@ -197,13 +197,13 @@ Diese Karte befindet sich auf der Seite **Document Integration** und ist standar
 | **BOD Connection Stream** | Aktiviert die BOD-Integration (Business Object Document). **Effect:** Das Einschalten öffnet einen Bestätigungsdialog; nach Ihrer Bestätigung wird die Verbindung als Abonnement angelegt, und DocBits erzeugt den **Stream Name**. Das Ausschalten kündigt das Stream-Abonnement. **Default:** aus. |
 | **Stream Name** | Erscheint, solange der Schalter eingeschaltet ist. Das Feld ist schreibgeschützt; kopieren Sie den Namen mit dem Kopiersymbol und tragen Sie ihn in Infor OS unter **ION → Data Flows** ein. Siehe [Stream für Cloud-Kunden](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
-<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-de.png" alt="Die Seite Dokumentenintegration mit der Karte Versand &amp; Lieferant und dem Schalter Lieferanten-Portal sowie der Karte BOD Stream mit dem Schalter und dem schreibgeschützten Feld Name des Stroms mit Kopiersymbol. Der Stream-Name ist ein Platzhalter."><figcaption><p>Die Karten <strong>Shipping &amp; Supplier</strong> und <strong>BOD Connection Stream</strong>. Der Stream-Name ist ein Platzhalter.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-de.png" alt="Die Seite Document Integration mit der Karte Shipping &amp; Supplier und dem Schalter Supplier Portal sowie der Karte BOD Connection Stream mit dem Schalter und dem schreibgeschützten Feld Stream Name mit Kopiersymbol. Der Stream-Name ist ein Platzhalter."><figcaption><p>Die Karten <strong>Shipping &amp; Supplier</strong> und <strong>BOD Connection Stream</strong>. Der Stream-Name ist ein Platzhalter.</p></figcaption></figure>
 
 ## Analytik
 
 Die Karte **Analytics** hat einen Schalter, **Use PostgreSQL for Quality Analytics**. Er legt fest, woher die Qualitätsanalysen ihre Daten lesen. Die Änderung wird sofort gespeichert, und es erscheint keine Bestätigungsmeldung. Die Texte dieser Karte werden in jeder Oberflächensprache auf Englisch angezeigt.
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-de.png" alt="Die geöffnete Karte Analytik mit dem Schalter Use PostgreSQL for Quality Analytics und der Tabelle Feature Comparison von Prometheus und PostgreSQL."><figcaption><p>Die Karte Analytik mit dem Schalter und dem Funktionsvergleich.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-de.png" alt="Die geöffnete Karte Analytics mit dem Schalter Use PostgreSQL for Quality Analytics und der Tabelle Feature Comparison von Prometheus und PostgreSQL."><figcaption><p>Die Karte Analytik mit dem Schalter und dem Funktionsvergleich.</p></figcaption></figure>
 
 | | Prometheus (Schalter aus) | PostgreSQL (Schalter ein) |
 |---|---|---|

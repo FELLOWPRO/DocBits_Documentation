@@ -14,6 +14,6 @@ Als het totaalbedrag **1500** is, worden de volgende regels geëvalueerd:
 * **Regel 4**: Total Amount <= 4000 (komt overeen)
 * **Regel 5**: Total Amount <= 5000 (komt overeen)
 
-Aangezien de prioriteit wordt toegepast in de volgorde **5, 4, 3, 2, 1**, is de overeenkomende regel met de hoogste prioriteit **Regel 5** (**GROUP_5**). De beslissingsboom retourneert **GROUP_5** omdat **Regel 5** de hoogste prioriteit heeft (prioriteit 1).
+Meerdere regels komen met dit bedrag overeen en DocBits past de overeenkomende regel met de hoogste prioriteit toe. **Regel 5** heeft prioriteit 1, dus de beslissingsboom retourneert **GROUP_5**.
 
 **Gerelateerde handleidingen** · [Beslissingsbomen](README.md) · [P1: Een beslissingstabel tot de toewijzing volgen](../../../workflow/workflow-learning-path/decision-table-routing.md)

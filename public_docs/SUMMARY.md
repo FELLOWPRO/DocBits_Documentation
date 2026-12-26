@@ -106,7 +106,7 @@
   * [Doel en Gebruik](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Inkooporder Matching Scherm](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
     * [Inkooporder Matching Tools](end-user-and-partner-section/end-user-section/purchase-order-matching/purchase-order-matching-tools.md)
-    * [Korting](end-user-and-partner-section/end-user-section/purchase-order-matching/discounts.md)
+    * [Korting](end-user-and-partner-section/end-user-section/review-quote-details/discounts.md)
     * [Automatische Afstemming van Inkoopordergegevens](end-user-and-partner-section/end-user-section/purchase-order-matching/automatic-purchase-order-data-matching.md)
     * [Leverancier Artikelnummer Map](end-user-and-partner-section/end-user-section/purchase-order-matching/supplier-item-number-map.md)
     * [Toetsenbord Sneltoetsen](end-user-and-partner-section/end-user-section/purchase-order-matching/keyboard-shortcuts.md)

@@ -20,17 +20,67 @@
 
 Questa documentazione aiuta gli amministratori a comprendere i messaggi di errore di WatchDog e a risolvere i problemi.
 
-**Posizione nell’interfaccia:** Impostazioni → Sistema e amministrazione → Watchdog.
+**Posizione nell’interfaccia:** Settings → System & Administration → Watchdog
 
-## 1. Viste per la diagnosi
+---
 
-Le schede effettive sono **Generale**, **Configurazioni**, **Registri** e **Modelli XSLT**. Generale contiene anche lo stato e l’ultimo contatto; Registri consente di esaminare gli eventi disponibili. Le configurazioni di importazione ed esportazione appartengono a Configurazioni.
+## 1. Pagine delle Impostazioni di WatchDog (interfaccia)
 
-<figure><img src="../../../.gitbook/assets/native-watchdog-general-safe-it-20261023.png" alt="Scheda Generale di WatchDog nello stato esistente FUORI LINEA. Chiave API, comandi specifici dell’account e percorso di installazione sono nascosti. La versione proposta per il download non dimostra la versione installata o in esecuzione. Nessun comando o servizio è stato avviato."><figcaption><p>Scheda Generale di WatchDog nello stato esistente FUORI LINEA. Chiave API, comandi specifici dell’account e percorso di installazione sono nascosti. La versione proposta per il download non dimostra la versione installata o in esecuzione. Nessun comando o servizio è stato avviato.</p></figcaption></figure>
+### 1.1 Scheda General
 
-<figure><img src="../../../.gitbook/assets/native-watchdog-logs-it-20261023.png" alt="Scheda Registri con il periodo selezionato Ultime 48 ore. È un filtro della vista, non una promessa sulla conservazione o sulla frequenza universale degli eventi. Nessun risultato dimostra da solo lo stato del servizio."><figcaption><p>Scheda Registri con il periodo selezionato Ultime 48 ore. È un filtro della vista, non una promessa sulla conservazione o sulla frequenza universale degli eventi. Nessun risultato dimostra da solo lo stato del servizio.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Scheda General di WatchDog"><figcaption></figcaption></figure>
 
-Confronta versione installata, ora del problema, identità dell’account di servizio e configurazione interessata. Non applicare una soglia di heartbeat o un intervallo di scansione di un’altra versione come regola universale.
+* **Download:** scarica la versione più recente di WatchDog.exe
+* **API Key:** copia il comando di configurazione
+* **Auto-Update Schedule:** configura la frequenza degli aggiornamenti
+* **Installation Guide:** istruzioni passo a passo per la configurazione
+
+### 1.2 Scheda Configurations
+
+* **Import Configurations:** definisci cartelle di monitoraggio e tipi di documento
+* **Export Configurations:** definisci destinazioni e metodi di esportazione
+* **Bulk Copy:** copia le configurazioni tra sotto-organizzazioni
+* **Import/Export:** importa/esporta configurazioni come JSON
+
+> **Importante:** le configurazioni di esportazione ora **richiedono un tipo di documento** (`doc_type`). Le configurazioni senza un tipo di documento valido vengono rifiutate.
+
+### 1.3 Scheda Status
+
+<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="Stato del servizio WatchDog"><figcaption></figcaption></figure>
+
+* Mostra lo stato della connessione di WatchDog in tempo reale
+* **New fields:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
+* **System info:** percorso di installazione, RAM libera, spazio su disco libero
+
+### 1.4 Scheda Logs
+
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Registri di WatchDog"><figcaption></figcaption></figure>
+
+* Mostra tutti gli eventi di WatchDog da OpenSearch
+* Filtrabile per tipo di evento, periodo di tempo, ecc.
+* **Event Types:**
+  * `FILE_IMPORT_STARTED`: importazione del file avviata
+  * `FILE_IMPORT_COMPLETED`: importazione riuscita
+  * `FILE_IMPORT_FAILED`: importazione non riuscita
+  * `EXPORT_STARTED`: esportazione avviata
+  * `EXPORT_COMPLETED`: esportazione riuscita
+  * `EXPORT_FAILED`: esportazione non riuscita
+  * `FOLDER_VALIDATION_FAILED`: cartella non raggiungibile
+  * `CONFIG_LOADED`: configurazione caricata
+  * `SERVICE_RESTART_INITIATED`: riavvio del servizio richiesto
+  * `SERVICE_RESTART_COMPLETED`: servizio riavviato
+
+### 1.5 Scheda XSLT Templates
+
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Elenco dei template XSLT"><figcaption></figcaption></figure>
+
+* Carica e gestisci i template di trasformazione XSLT
+* Validazione in tempo reale con analisi dei campi
+* Collega i template alle configurazioni di esportazione
+
+Le schede effettive sono **General**, **Configurations**, **Logs** e **XSLT Templates**: General contiene anche lo stato e l’ultimo contatto, mentre Logs consente di esaminare gli eventi disponibili. Confronta versione installata, ora del problema, identità dell’account di servizio e configurazione interessata; non applicare una soglia di heartbeat o un intervallo di scansione di un’altra versione come regola universale.
+
+---
 
 ## 2. Messaggi di Errore di Validazione delle Cartelle
 
@@ -54,7 +104,7 @@ Confronta versione installata, ora del problema, identità dell’account di ser
 | Errore | Significato | Soluzione |
 | :--- | :--- | :--- |
 | `file_not_found` | Il file è stato eliminato prima dell'importazione | Fornisci di nuovo il file |
-| `invalid_file_type` | Formato non accettato dal percorso di importazione | Verifica i formati ammessi dal pacchetto e dalla configurazione |
+| `invalid_file_type` | Sono supportati solo file PDF | Rimuovi gli altri tipi di file |
 | `api_not_accessible` | API di DocBits non raggiungibile | Controlla rete/firewall, verifica l'URL dell'API |
 | `api_check_failed` | Controllo di integrità dell'API non riuscito | Controlla l'API Key e la connessione |
 | `upload_failed` | Caricamento verso l'API non riuscito | Controlla API Key, rete, stato del server |
@@ -89,7 +139,7 @@ Quando una configurazione viene disabilitata, compare uno di questi motivi:
 | `Success folder: not_found` | La cartella dei successi non esiste |
 | `Success folder: no_write_access` | La cartella dei successi non è scrivibile |
 
-**Ricontrollo delle cartelle:** intervallo e riattivazione dipendono dal pacchetto e dalla configurazione. Dopo aver risolto accesso e permessi, verifica nei registri che la configurazione sia stata effettivamente riattivata e che un nuovo tentativo riesca.
+**Riattivazione automatica:** WatchDog controlla le cartelle regolarmente (ogni 60 secondi). Non appena la cartella è nuovamente raggiungibile, la configurazione viene riattivata automaticamente. Dopo aver risolto accesso e permessi, verifica nei registri che la configurazione sia stata effettivamente riattivata e che un nuovo tentativo riesca.
 
 ---
 
@@ -115,7 +165,7 @@ Original Path: C:\WatchDog\Import\invoice_001.pdf
 
 ## 7. Heartbeat e Stato della Connessione
 
-WatchDog comunica il proprio stato a DocBits. Frequenza e campi dipendono dalla versione; i dati possono comprendere:
+WatchDog invia un heartbeat a DocBits ogni ~10 secondi con informazioni di sistema:
 
 | Dati inviati | Descrizione |
 | :--- | :--- |
@@ -132,7 +182,7 @@ WatchDog comunica il proprio stato a DocBits. Frequenza e campi dipendono dalla 
 | Stato | Significato |
 | :--- | :--- |
 | ✅ **Online** | WatchDog è connesso e attivo |
-| ⚠️ **Offline** | Contatto non recente secondo la logica della versione in uso |
+| ⚠️ **Offline** | Nessun heartbeat per 30+ secondi |
 | ❌ **Not Installed** | WatchDog non si è mai connesso |
 
 **Errori di heartbeat:**
@@ -148,7 +198,7 @@ WatchDog comunica il proprio stato a DocBits. Frequenza e campi dipendono dalla 
 ### Problema: WatchDog non importa i file
 
 1. Controlla se il servizio è in esecuzione: `services.msc` → WatchDog
-2. Controlla i log: Impostazioni → Sistema e amministrazione → Watchdog → scheda Registri
+2. Controlla i log: Settings → WatchDog → Logs Tab
 3. Controlla i permessi delle cartelle per l'account di servizio di WatchDog
 4. Testa la connessione API: `WatchDog.exe debug` nel CMD
 5. Verifica che il tipo di file sia PDF
@@ -166,14 +216,14 @@ WatchDog comunica il proprio stato a DocBits. Frequenza e campi dipendono dalla 
 1. Il percorso della cartella esiste?
 2. Permessi per `NT AUTHORITY\LOCAL SERVICE` o per l'account di servizio?
 3. L'unità di rete è raggiungibile? (Controlla i percorsi UNC)
-4. Dopo il ripristino verifica la riattivazione effettiva nei registri
+4. WatchDog si riattiverà automaticamente quando le cartelle saranno nuovamente disponibili
 
 ### Problema: La trasformazione XSLT non riesce
 
-1. Il template XSLT è valido? (usa la validazione disponibile in Modelli XSLT)
+1. Il template XSLT è valido? (usa XSLT Templates Tab → Validate)
 2. Il template è adatto al tipo di documento?
 3. Controlla la struttura XML del documento
-4. Se il percorso della tua versione usa una trasformazione lato server, controlla la connettività API
+4. V3 Folder Export usa una trasformazione lato server — controlla la connettività API
 
 ### Problema: L'esportazione REST API non riesce
 
@@ -244,8 +294,8 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Livello di log:** DEBUG, INFO, WARNING, ERROR
 
-**Log remoti:** WatchDog invia i log anche a DocBits (visualizzabili nella scheda Registri) e, facoltativamente, al servizio di logging cloud Logtail.
+**Log remoti:** WatchDog invia i log anche a DocBits (visualizzabili nella scheda Logs) e, facoltativamente, al servizio di logging cloud Logtail.
 
-I codici, i comandi e i percorsi sono riferimenti tecnici da confrontare con il pacchetto effettivo. Le immagini mostrano uno stato FUORI LINEA esistente: questa verifica non ha risolto o riprodotto un guasto del servizio, né eseguito comandi o modifiche.
+I codici, i comandi e i percorsi sono riferimenti tecnici da confrontare con il pacchetto effettivo.
 
 **Guide correlate** · [WatchDog](README.md)

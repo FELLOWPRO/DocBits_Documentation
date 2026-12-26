@@ -1,14 +1,14 @@
 # WatchDog
 
-**O que é o WatchDog e onde ele é executado**
+**1. O que é o WatchDog e onde ele é executado**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/pt.mp4" %}
 
-**Como funciona e como se diferencia da nuvem**
+**2. Como funciona e como se diferencia da nuvem**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/pt.mp4" %}
 
-**O caminho de um documento pelo sistema**
+**3. O caminho de um documento pelo sistema**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/pt.mp4" %}
 

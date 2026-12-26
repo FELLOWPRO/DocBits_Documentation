@@ -1,6 +1,6 @@
 # Leverancier Algemene Instellingen
 
-<figure><img src="../../../.gitbook/assets/prior-t012-nl.png" alt="Pagina Supplier General Settings"><figcaption><p>Pagina Supplier General Settings. Van boven naar beneden: General (extra uitnodigingsvelden, Status, Vendor ID Grouping), Upload Logo, Policy and Privacy Statement en Supplier Registration Reference Documents.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/prior-t012-nl.png" alt="Supplier General Settings page with all six sections"><figcaption><p>Pagina Supplier General Settings. Van boven naar beneden: General (extra uitnodigingsvelden, Status, Vendor ID Grouping), Upload Logo, Policy and Privacy Statement en Supplier Registration Reference Documents.</p></figcaption></figure>
 
 ### Overzicht
 

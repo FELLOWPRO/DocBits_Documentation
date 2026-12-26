@@ -1,18 +1,20 @@
 # WatchDog
 
-**Cos’è WatchDog e dove viene eseguito**
+**1. Cos’è WatchDog e dove viene eseguito**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/it.mp4" %}
 
-**Come funziona e in cosa si differenzia dal cloud**
+**2. Come funziona e in cosa si differenzia dal cloud**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/it.mp4" %}
 
-**Il percorso di un documento nel sistema**
+**3. Il percorso di un documento nel sistema**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/it.mp4" %}
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-it.svg" alt="Schema di WatchDog: importazione, elaborazione in DocBits e destinazioni di esportazione secondo la configurazione. Diagramma esplicativo, non prova di un servizio in esecuzione."><figcaption><p>Schema di WatchDog: importazione, elaborazione in DocBits e destinazioni di esportazione secondo la configurazione. Diagramma esplicativo, non prova di un servizio in esecuzione.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infografica di WatchDog"><figcaption></figcaption></figure>
 
 **WatchDog** è un servizio on-premise basato su Windows che monitora le cartelle locali alla ricerca di documenti in arrivo, li carica nel DocBits Cloud per l'elaborazione ed esporta i documenti completati in cartelle locali o sistemi ERP.
 
@@ -20,8 +22,8 @@
 
 * **Monitoraggio automatico delle cartelle** — controlla percorsi locali e percorsi di rete UNC alla ricerca di nuovi PDF
 * **Supporto multi-configurazione** — più configurazioni di importazione/esportazione per istanza
-* **Metodi di esportazione secondo la versione** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
-* **Aggiornamenti** — opzioni disponibili secondo versione e pacchetto; verificare il comportamento e l’eventuale ripristino prima dell’uso
+* **6 metodi di esportazione** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
+* **Auto-Update** — aggiornamenti automatici della versione con rollback in caso di errore
 * **Gestione remota** — riavvio, aggiornamento e configurazione tramite l'interfaccia di DocBits
 
 ## Avvio Rapido
@@ -30,11 +32,11 @@
 
 ### 1. Scarica WatchDog
 
-Scarica `WatchDog.exe` da **Impostazioni → Sistema e amministrazione → Watchdog → Generale** nell'applicazione DocBits.
+Scarica `WatchDog.exe` da **Settings → System & Administration → Watchdog → General Tab** nell'applicazione DocBits.
 
 ### 2. Configura tramite API Key
 
-Apri il **Prompt dei comandi come amministratore** ed esegui:
+Apri il **Command Prompt as Administrator** ed esegui:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
@@ -42,32 +44,31 @@ WatchDog.exe -api YOUR_API_KEY
 
 > **Nota:** L'API Key è disponibile nelle impostazioni di DocBits, nella scheda Generale di WatchDog. Collega WatchDog alla tua organizzazione DocBits.
 
-### 3. Crea le Configurazioni in DocBits
-
-Tutte le configurazioni di importazione ed esportazione vengono create direttamente nell'**applicazione DocBits**:
-
-**Impostazioni → Sistema e amministrazione → Watchdog → Scheda Configurazioni**
-
-* **Configurazioni di importazione** — definiscono le cartelle da monitorare e i tipi di documento
-* **Configurazioni di esportazione** — definiscono le destinazioni di esportazione, i template XSLT e i metodi di esportazione
-
-> **Importante:** Le configurazioni di esportazione richiedono un **tipo di documento** (`doc_type`). Le configurazioni senza tipo di documento verranno rifiutate.
-
-
-### 4. Installa come Servizio Windows
+### 3. Installa come Servizio Windows
 
 ```powershell
 WatchDog.exe install
 WatchDog.exe start
 ```
 
+### 4. Crea le Configurazioni in DocBits
+
+Tutte le configurazioni di importazione ed esportazione vengono create direttamente nell'**applicazione DocBits**:
+
+**Settings → System & Administration → Watchdog → Configurations Tab**
+
+* **Import Configurations** — definiscono le cartelle da monitorare e i tipi di documento
+* **Export Configurations** — definiscono le destinazioni di esportazione, i template XSLT e i metodi di esportazione
+
+> **Importante:** Le configurazioni di esportazione richiedono un **tipo di documento** (`doc_type`). Le configurazioni senza tipo di documento verranno rifiutate.
+
 ### 5. Avvio Automatico (Facoltativo)
 
 Per avviare WatchDog automaticamente all'avvio del sistema:
 
-1. Apri **Servizi** (`Win + R` → `services.msc`)
+1. Apri **Services** (`Win + R` → `services.msc`)
 2. Trova **WatchDog** nell'elenco
-3. Imposta **Tipo di avvio** su **Automatico (avvio ritardato)**
+3. Imposta **Startup Type** su **Automatic (Delayed Start)**
 
 ## Riferimento dei Comandi
 

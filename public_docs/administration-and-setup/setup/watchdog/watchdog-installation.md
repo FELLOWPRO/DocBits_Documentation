@@ -36,7 +36,7 @@ Legen Sie die heruntergeladene Datei `WatchDog.exe` in `C:\WatchDog\` ab.
 
 ### 3. API-Verbindung konfigurieren
 
-Öffnen Sie die **Eingabeaufforderung (CMD)** als **Administrator** und führen Sie Folgendes aus:
+Öffnen Sie die **Command Prompt (CMD)** als **Administrator** und führen Sie Folgendes aus:
 
 ```powershell
 cd C:\WatchDog
@@ -68,10 +68,10 @@ Navigieren Sie in DocBits zu **Settings → System & Administration → Watchdog
 
 ### 7. Automatischen Start einrichten
 
-1. Öffnen Sie die **Dienste** (`Win + R` → `services.msc`)
+1. Öffnen Sie die **Services** (`Win + R` → `services.msc`)
 2. Suchen Sie **WatchDog** in der Dienstliste
 3. Doppelklicken Sie, um die Eigenschaften zu öffnen
-4. Setzen Sie den **Starttyp** auf **Automatisch (Verzögerter Start)**
+4. Setzen Sie den **Startup Type** auf **Automatic (Delayed Start)**
 5. Klicken Sie auf **OK**
 
 ## Installation überprüfen
@@ -111,27 +111,27 @@ Die folgende V1-Einrichtungsmethode mit lokalen Konfigurationsdateien ist **vera
 
 ### WatchDog in DocBits konfigurieren (V1)
 
-1. **Auf die WatchDog-Einstellungen zugreifen**
+1. **Access WatchDog Settings**
    * Navigieren Sie zu **Settings → System & Administration → Watchdog**
-2. **Ordnereinstellungen**
+2. **Folder Settings**
    * Definieren Sie die Pfade: `C:/WatchDog/Read` und `C:/WatchDog/Processed`
 
    <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="WatchDog-Ordnereinstellungen"><figcaption></figcaption></figure>
 
-3. **Allgemeine Einstellungen**
+3. **General Settings**
    * Wählen Sie Dokumenttypen aus und konfigurieren Sie das Exportziel
 
    <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="Allgemeine WatchDog-Einstellungen"><figcaption></figcaption></figure>
 
-4. **Export-Konfigurationen**
+4. **Export Configurations**
    * Zeigt die konfigurierten Exporte für die On-Premise-Verarbeitung an
 
    <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="WatchDog-Export-Konfigurationen"><figcaption></figcaption></figure>
 
-5. **Konfiguration herunterladen**
+5. **Download Configuration**
    * Laden Sie `watchdog-config.json` herunter und legen Sie die Datei in `C:\WatchDog\` ab
 
-   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Konfiguration herunterladen"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Download Configuration"><figcaption></figcaption></figure>
 
 </details>
 

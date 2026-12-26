@@ -21,9 +21,9 @@ Diese Seite steuert alles rund um Bestellungen, Kontierung und Kundenaufträge. 
 | **Vertex Tax Integration** | Nur ein Hinweis: Vertex wird unter **Settings → Third-party integrations** konfiguriert |
 | **Order Intake** | Kundenaufträge per E-Mail oder eingefügtem Text. Nur sichtbar, wenn Ihre Organisation AI Workforce (DocNet) hat. Siehe [Auftragseingang](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-de.png" alt="Die Seite Order &amp; Finance unter Settings → Module: Die Karte Purchase Order ist geöffnet, darunter die eingeklappten Karten Auto accounting, Vertex Tax Integration und Order Intake."><figcaption><p>Die Seite Bestellung &amp; Finanzen: Die Karte Bestellung ist geöffnet, die anderen drei Karten sind eingeklappt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-de.png" alt="Die Seite Order &amp; Finance unter Settings → Module: Die Karte Purchase Order ist geöffnet, darunter die eingeklappten Karten Auto accounting, Vertex Tax Integration und Order Intake."><figcaption><p>Die Seite Order &amp; Finance: Die Karte Purchase Order ist geöffnet, die anderen drei Karten sind eingeklappt.</p></figcaption></figure>
 
-### Bestellung
+### Purchase Order
 
 Mit dieser Karte legen Sie fest, wie weit der Bestellabgleich selbstständig handeln darf und welche Bestelldashboards Ihre Benutzer sehen. Alle Schalter sind ausgeschaltet, bis Sie sie einschalten.
 
@@ -39,7 +39,7 @@ Neben **Auto Export if PO matched 100%** hat jeder Dokumenttyp eine eigene Berec
 
 <figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-de.png" alt="Die Karte Purchase Order mit geöffnetem Kalender-Popup des Feldes PO Date Limit; das Popup hat die Schaltflächen Save und Close."><figcaption><p>Ein Klick auf den Kalender von <strong>PO Date Limit</strong> öffnet eine Datumsauswahl; <strong>Save</strong> übernimmt das Datum, <strong>Close</strong> verlässt sie ohne Speichern.</p></figcaption></figure>
 
-### Auto Accounting
+### Auto accounting
 
 Die automatische Kontierung schlägt Konto- und Dimensionszuordnungen für Rechnungen vor. Schalten Sie sie nur ein, wenn die Stammdaten für Ihr ERP vorliegen. Das Info-Symbol neben dem Schalter erinnert daran, dass sie nur für **Rechnungen** funktioniert.
 
@@ -54,9 +54,9 @@ Die automatische Kontierung schlägt Konto- und Dimensionszuordnungen für Rechn
 | **PO Account List Name** (nur M3) | Leer | Die Stammdatenliste mit den Konten für bestellbasierte Buchungen. |
 | **Clear accounting lines when tax data is edited** | Aus | Ein: Hat eine Rechnung bereits Kontierungszeilen und ändert ein Benutzer **Net Amount**, **Tax Code** oder **Tax Country** einer Steuerzeile, fragt DocBits nach einer Bestätigung und entfernt dann die Kontierungszeilen, damit keine veralteten Zeilen exportiert werden. Mit **Cancel** bleibt der ursprüngliche Wert erhalten. Aus: Solche Änderungen lassen die Zeilen unverändert. Eine Änderung des **Invoice Sub Type** löscht die Zeilen immer. Benutzer verlieren manuelle Kontierungsarbeit, wenn sie bestätigen. |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-de.png" alt="Die geöffnete Karte Auto accounting mit eingeschaltetem Schalter Auto accounting, Type M3, den Listen Accounts, Dimension Range Dropdown, General Dropdown und PO Account List Name sowie dem Schalter Clear accounting lines when tax data is edited."><figcaption><p>Die Karte Auto Accounting mit dem Typ <strong>M3</strong>: die Stammdatenlisten und der Schalter zum Löschen der Kontierungszeilen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-de.png" alt="Die geöffnete Karte Auto accounting mit eingeschaltetem Schalter Auto accounting, Type M3, den Listen Accounts, Dimension Range Dropdown, General Dropdown und PO Account List Name sowie dem Schalter Clear accounting lines when tax data is edited."><figcaption><p>Die Karte Auto accounting mit dem Typ <strong>M3</strong>: die Stammdatenlisten und der Schalter zum Löschen der Kontierungszeilen.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-de.png" alt="Der Info-Tooltip des Schalters Clear accounting lines when tax data is edited, der erklärt, was bei eingeschaltetem und bei offgeschaltetem Schalter geschieht."><figcaption><p>Das Info-Symbol neben <strong>Clear accounting lines when tax data is edited</strong> erklärt beide Zustände.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-de.png" alt="Der Info-Tooltip des Schalters Clear accounting lines when tax data is edited, der erklärt, was bei eingeschaltetem und bei ausgeschaltetem Schalter geschieht."><figcaption><p>Das Info-Symbol neben <strong>Clear accounting lines when tax data is edited</strong> erklärt beide Zustände.</p></figcaption></figure>
 
 Die wählbaren Listen stammen aus den Stammdaten, die Sie unter **Settings → Lookup Master Data** importieren. Siehe die Anleitungen für [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) und [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md) sowie die [Testanleitung](../../../setup/testing/auto-accounting/README.md).
 
@@ -66,7 +66,7 @@ Die Karte **Vertex Tax Integration** auf dieser Seite enthält keine Felder mehr
 
 <figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-de.png" alt="Die geöffnete Karte Vertex Tax Integration mit dem Hinweis, dass Vertex Tax jetzt unter Drittanbieter-Integrationen konfiguriert wird, und der Schaltfläche Open Vertex Tax."><figcaption><p>Die Karte Vertex Tax Integration verweist nur auf die Drittanbieter-Integrationen.</p></figcaption></figure>
 
-### Auftragseingang
+### Order Intake
 
 Die Karte **Order Intake** steuert den Agenten, der Kundenaufträge in geprüfte Verkaufsaufträge umwandelt: Aktivierung, bei welchen Abweichungen der Agent den Kunden zurückfragen darf, was er selbstständig senden oder exportieren darf, erforderliche Auftragsdaten, Abgleichschwellen, die Preisprüfung und der ERP-Export. Jeder Punkt ist unter [Auftragseingang](../../../../end-user-and-partner-section/end-user-section/order-intake.md#aktivieren) erklärt.
 

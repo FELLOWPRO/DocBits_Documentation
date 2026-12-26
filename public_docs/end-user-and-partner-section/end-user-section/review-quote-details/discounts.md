@@ -2,7 +2,7 @@
 
 ## **Przegląd**
 
-Jeśli twoja wyodrębniona tabela zawiera kolumnę **Discount** lub **Discount Percentage**, **DocBits** automatycznie zastosuje odpowiedni rabat do pola Unit Price podczas przetwarzania w [**ekranie Purchase Order Matching**](../purchase-order-matching/README.md).
+Jeśli twoja wyodrębniona tabela zawiera kolumnę **Discount** lub **Discount Percentage**, **DocBits** automatycznie zastosuje odpowiedni rabat do pola Unit Price podczas przetwarzania w [**Purchase Order Matching screen**](../purchase-order-matching/README.md).
 
 ## Wyjątki
 

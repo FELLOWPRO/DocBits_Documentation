@@ -42,7 +42,7 @@
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **注意：** API 密钥可在 DocBits 的 WatchDog 常规选项卡下的设置中找到。此密钥用于将 WatchDog 连接到您的 DocBits 组织。
+> **注意：** API 密钥可在 DocBits 的 WatchDog General Tab 设置中找到。此密钥用于将 WatchDog 连接到您的 DocBits 组织。
 
 ### 3. 安装为 Windows 服务
 

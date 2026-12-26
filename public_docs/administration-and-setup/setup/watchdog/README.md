@@ -42,7 +42,7 @@ Abra el **Command Prompt as Administrator** y ejecute:
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Nota:** La clave de API está disponible en sus ajustes de DocBits, en la pestaña General de WatchDog. Esto conecta WatchDog con su organización de DocBits.
+> **Nota:** La clave de API está disponible en sus ajustes de DocBits, en la pestaña WatchDog General Tab. Esto conecta WatchDog con su organización de DocBits.
 
 ### 3. Instale como servicio de Windows
 
@@ -62,7 +62,7 @@ Todas las configuraciones de importación y exportación se crean directamente e
 
 > **Importante:** Las configuraciones de exportación requieren un **tipo de documento** (`doc_type`). Las configuraciones sin tipo de documento serán rechazadas.
 
-La vista actual tiene cuatro pestañas: **General**, **Configuraciones**, **Registros** y **Plantillas XSLT**. El estado del servicio se consulta en **General**; las exportaciones se gestionan en **Configuraciones**.
+La vista actual tiene cuatro pestañas: **General**, **Configurations**, **Logs** y **XSLT Templates**. El estado del servicio se consulta en **General**; las exportaciones se gestionan en **Configurations**.
 
 ### 5. Inicio automático (opcional)
 

@@ -20,7 +20,7 @@
 
 Cette documentation aide les administrateurs à comprendre les messages d'erreur de WatchDog et à résoudre les problèmes.
 
-**Emplacement dans l'interface :** Paramètres → Système et administration → Watchdog
+**Emplacement dans l'interface :** Settings → System & Administration → Watchdog
 
 ---
 
@@ -28,21 +28,41 @@ Cette documentation aide les administrateurs à comprendre les messages d'erreur
 
 ### 1.1 Général
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
 
-Général réunit l’état, la version, le téléchargement et les instructions de l’environnement. Utilisez une clé API autorisée et ne partagez pas les commandes contenant des secrets. Il n’y a pas d’onglet de statut distinct.
+* **Download:** Téléchargez le dernier WatchDog.exe
+* **API Key:** Copiez la commande de configuration
+* **Auto-Update Schedule:** Configurez la fréquence des mises à jour
+* **Installation Guide:** Instructions d’installation pas à pas
+
+Général réunit l’état, la version, le téléchargement et les instructions de l’environnement. Utilisez une clé API autorisée et ne partagez pas les commandes contenant des secrets.
 
 ### 1.2 Configurations
 
-Les importations définissent les dossiers et le périmètre des documents ; les exportations définissent la méthode et la destination. Une exportation nécessite un type de document valide (`doc_type`). Les champs de l’assistant dépendent de la méthode. Examinez séparément la portée des actions de copie ou d’importation/exportation des configurations.
+* **Import Configurations:** Définissez les dossiers surveillés et les types de documents
+* **Export Configurations:** Définissez les destinations et les méthodes d’exportation
+* **Bulk Copy:** Copiez les configurations entre sous-organisations
+* **Import/Export:** Importez et exportez des configurations au format JSON
 
-### 1.3 Journaux
+> **Important :** les configurations d’exportation **exigent désormais un type de document** (`doc_type`). Les configurations sans type de document valide sont rejetées.
+
+Les importations définissent les dossiers et le périmètre des documents ; les exportations définissent la méthode et la destination. Les champs de l’assistant dépendent de la méthode. Examinez séparément la portée des actions de copie ou d’importation/exportation des configurations.
+
+### 1.3 Statut
+
+<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog Service Status"><figcaption></figcaption></figure>
+
+* Affiche en temps réel l’état de la connexion de WatchDog
+* **Nouveaux champs :** `last_restart`, `version_first_seen`, `latest_version_checked_at`
+* **Informations système :** Installation path, free RAM, free disk space
+
+### 1.4 Journaux
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-logs-fr.png" alt="Onglet Journaux avec Niveau de journalisation, Période et recherche. Les valeurs des événements sont masquées ; la période illustrée ne définit pas une règle universelle de conservation et ne prouve pas la santé du service."><figcaption><p>Onglet Journaux avec Niveau de journalisation, Période et recherche. Les valeurs des événements sont masquées ; la période illustrée ne définit pas une règle universelle de conservation et ne prouve pas la santé du service.</p></figcaption></figure>
 
 Limitez la consultation avec **Niveau de journalisation**, **Période** et recherche de texte. Les événements peuvent inclure `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED` et `SERVICE_RESTART_COMPLETED`.
 
-### 1.4 Modèles XSLT
+### 1.5 Modèles XSLT
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-templates-fr.png" alt="Onglet Modèles XSLT avec Nouveau modèle et des modèles existants dont les noms sont masqués. Aucun menu de ligne n’a été ouvert et aucune transformation n’a été exécutée."><figcaption><p>Onglet Modèles XSLT avec Nouveau modèle et des modèles existants dont les noms sont masqués. Aucun menu de ligne n’a été ouvert et aucune transformation n’a été exécutée.</p></figcaption></figure>
 
@@ -107,7 +127,7 @@ Lorsqu'une configuration est désactivée, l'un de ces motifs apparaît :
 | `Success folder: not_found` | Le dossier de succès n'existe pas |
 | `Success folder: no_write_access` | Le dossier de succès n'est pas accessible en écriture |
 
-**Réactivation automatique :** WatchDog vérifie de nouveau les dossiers. La fréquence et la reprise dépendent de la version et de l’état du service. Après correction des chemins ou autorisations, confirmez dans les journaux que la configuration reprend son activité.
+**Réactivation automatique :** WatchDog vérifie régulièrement les dossiers (toutes les 60 secondes). Dès qu'un dossier redevient accessible, la configuration est réactivée automatiquement. Après correction des chemins ou des autorisations, confirmez dans les journaux que la configuration reprend son activité.
 
 ---
 
@@ -133,7 +153,7 @@ Original Path: C:\WatchDog\Import\invoice_001.pdf
 
 ## 7. Heartbeat et état de la connexion
 
-WatchDog communique son état à DocBits par des signaux de présence (heartbeats). Selon la version, les informations peuvent comprendre :
+WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes les 10 secondes. Les informations transmises peuvent comprendre :
 
 | Données envoyées | Description |
 | :--- | :--- |
@@ -150,7 +170,7 @@ WatchDog communique son état à DocBits par des signaux de présence (heartbeat
 | État | Signification |
 | :--- | :--- |
 | ✅ **Online** | WatchDog est connecté et actif |
-| ⚠️ **Offline** | Aucune communication récente : examinez sa date et les journaux |
+| ⚠️ **Offline** | Aucun heartbeat depuis plus de 30 secondes : examinez sa date et les journaux |
 | ❌ **Not Installed** | WatchDog ne s'est jamais connecté |
 
 **Erreurs de heartbeat :**
@@ -184,7 +204,7 @@ WatchDog communique son état à DocBits par des signaux de présence (heartbeat
 1. Le chemin du dossier existe-t-il ?
 2. Les autorisations sont-elles définies pour `NT AUTHORITY\LOCAL SERVICE` ou le compte de service ?
 3. Le lecteur réseau est-il accessible ? (vérifiez les chemins UNC)
-4. Après rétablissement des accès, vérifiez que la configuration reprend son activité
+4. WatchDog réactive automatiquement la configuration dès que les dossiers redeviennent disponibles ; confirmez la reprise dans les journaux
 
 ### Problème : la transformation XSLT échoue
 

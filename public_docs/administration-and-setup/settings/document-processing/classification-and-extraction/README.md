@@ -111,7 +111,7 @@ You can extract tables from documents by enabling either **Table Extraction** or
 **Table Extraction:** Activates rule-based table extraction. Tables are trained per layout on the validation screen (*Go to table extraction view*).\
 Learn more about training [here](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Uses AI to extract the table of any supplier without training. If the results for one layout are not accurate enough, train the table on a document with this layout; the saved rules then take precedence over the AI for this layout.
+**AI Table Extraction:** Uses AI to extract tables from any supplier without training. If the results for one layout are not accurate enough, train the table on a document with this layout; the saved rules then take precedence over the AI for this layout.
 
 **Use Table Extraction Vision (AI):** Choose the input for AI table extraction from a four-mode dropdown. This is a mode selection, rather than a separate on/off switch. Changing the selected mode saves the setting immediately:
 

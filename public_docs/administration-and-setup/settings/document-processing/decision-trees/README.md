@@ -70,7 +70,7 @@ The Decision Tree Designer allows you to configure rules that govern how decisio
 
 ### Example of a Decision Tree Configuration
 
-This decision tree evaluates the **Total Amount** field and assigns it to different groups based on predefined conditions. Each rule compares the total amount against a specific value, and based on which condition is true, the corresponding **Group** is returned.
+This decision tree evaluates the **Total Amount** field and assigns the document to different groups based on predefined conditions. Each rule compares the total amount against a specific value, and based on which condition is true, the corresponding **Group** is returned.
 
 | Rule | Condition | Return Group |
 | ---- | --------- | ------------ |

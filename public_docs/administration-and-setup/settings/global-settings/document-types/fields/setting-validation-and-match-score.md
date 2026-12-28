@@ -24,7 +24,7 @@ The **Match Score** value is the minimum match score (0 to 100) a value needs. I
 
 ## Default values and per-field values
 
-* Every field row carries its own **OCR** and **MATCH SCORE** value, 50 unless changed. The sliders at the top write their value into all rows at once and replace per-field values.
+* Every field row carries its own **OCR** and **MATCH SCORE** value, set to 50 unless changed. The sliders at the top write their value into all rows at once and replace per-field values.
 * A value in a field row applies to that field only; there is no inheritance from the sliders.
 * A higher threshold produces more warnings and more manual checks; a lower threshold produces fewer. Start with the defaults and change a threshold only for fields that regularly cause wrong values or unnecessary warnings.
 * **Restore defaults** resets all field settings of the document type (not only the thresholds), immediately and without a confirmation. Use it only if you want to discard all your own settings.

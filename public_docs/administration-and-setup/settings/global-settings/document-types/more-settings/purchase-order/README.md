@@ -2,7 +2,7 @@
 
 The **Purchase Order** card in a document type's **More Settings** controls how documents of that type are matched against purchase orders. Settings apply to one document type at a time, so open the document type you want to change under **Settings → Document Processing → Document Types** first.
 
-To find the settings for an invoice:
+To find the settings for an invoice, for example:
 
 1. Open **Settings → Document Processing → Document Types**.
 2. Find the **Invoice** card and select its gear icon (**More Settings**).

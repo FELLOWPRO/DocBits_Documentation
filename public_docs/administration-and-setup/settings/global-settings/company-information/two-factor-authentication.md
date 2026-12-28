@@ -2,7 +2,7 @@
 
 ## Overview
 
-As an organisation administrator you can **require every member to use two-factor authentication (2FA)** when they log in with a password. When the requirement is on, a member who has not yet set up a second factor is guided through enrollment before they can finish signing in.
+As an organisation administrator you can **require every member to use two-factor authentication (2FA)** when they log in with a password. When the requirement is on, a member who has not yet set up a second factor is guided through enrolment before they can finish signing in.
 
 Single sign-on (SSO) logins — Google, Microsoft, SAML — are **exempt**: their identity provider already enforces its own MFA, so the requirement only affects password logins.
 
@@ -29,7 +29,7 @@ Once saved, the requirement applies to every password login. From then on:
 * SSO / social logins are unaffected.
 
 {% hint style="warning" %}
-Turning this on blocks password logins for members who have no second factor until they finish enrollment. Communicate the change to your team, and consider enabling it outside peak hours.
+Turning this on blocks password logins for members who have no second factor until they finish enrolment. Communicate the change to your team, and consider enabling it outside peak hours.
 {% endhint %}
 
 ## MFA adoption report
@@ -42,7 +42,7 @@ Below the toggle, the **MFA adoption** panel shows how widely 2FA is used in you
 
 <figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="The MFA adoption report"><figcaption><p>The MFA adoption report: overall percentage, enrolled members, and a per-factor breakdown.</p></figcaption></figure>
 
-Use it to gauge readiness: drive adoption up first, then switch the requirement on with fewer members blocked at the enrollment step.
+Use it to gauge readiness: drive adoption up first, then switch the requirement on with fewer members blocked at the enrolment step.
 
 ## What members see
 

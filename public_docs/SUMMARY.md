@@ -200,7 +200,7 @@
       * [Activation](administration-and-setup/settings/global-settings/document-types/activation.md)
       * [Troubleshooting](administration-and-setup/settings/global-settings/document-types/troubleshooting.md)
       * [Layout Manager](administration-and-setup/settings/global-settings/document-types/layout-manager/README.md)
-        * [Navigating the Layout Manager](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
+        * [Navigating the Layout Builder](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
         * [Configuring Field Properties](administration-and-setup/settings/global-settings/document-types/layout-manager/configuring-field-properties.md)
         * [Using the Template Preview](administration-and-setup/settings/global-settings/document-types/layout-manager/using-the-template-preview.md)
         * [Save and apply changes](administration-and-setup/settings/global-settings/document-types/layout-manager/save-and-apply-changes.md)

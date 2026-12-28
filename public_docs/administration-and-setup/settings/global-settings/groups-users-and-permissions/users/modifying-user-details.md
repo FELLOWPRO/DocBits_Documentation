@@ -16,6 +16,7 @@ Use this page to change a user's data or rights, to switch an account off when s
    | **E-Mail** | Read-only. The e-mail address cannot be changed. |
    | **Password** and **Confirm Password** | Optional. Fill them in only if you want to set a new password for the user. The password needs at least 8 characters with a lowercase letter, an uppercase letter, a digit and a special character; the dialog shows which rules are met and warns if the two entries do not match. A new password set here ends the user's current sessions. |
    | **Account Active** | Switch it off to block the user from logging in without deleting the account. |
+   | **May only sign in through SSO** | Restricts the user to your identity provider and turns the password sign-in off. See [SSO-Only Sign-In](../../company-information/sso-only-sign-in.md). |
    | **Admin** | Gives administrator rights: access to all settings and user management. Ticking **System Admin** sets it automatically. |
    | **System Admin** | The single account DocBits uses for automatic actions. If the organization already has one, DocBits refuses a second. You cannot change this for your own account. See [Admin Privileges](admin-privileges.md#admin-vs-system-admin). |
 

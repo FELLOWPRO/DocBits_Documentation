@@ -1,6 +1,6 @@
 ---
 description: >-
-  XRechnung has thirteen versions from 1.0 to 3.0.2, each in CII and UBL (26 labels).
+  XRechnung has thirteen versions from 1.0 to 3.0.2, each in CII and UBL (26 version and syntax labels), plus separate CII credit-note entries for the last three versions.
   ZUGFeRD includes legacy profiles and 2.5 CII and UBL entries.
 ---
 
@@ -24,7 +24,7 @@ Every format in the table has all four components (Recognition, Transformation, 
 
 ### XRechnung
 
-XRechnung is the German standard for electronic invoices to public bodies and their suppliers. It is based on EN 16931 and is available in two syntaxes, **CII** and **UBL**. DocBits has a format label for every version below in both syntaxes (26 labels). For versions 3.0, 3.0.1 and 3.0.2 the CII format also has a separate credit-note entry.
+XRechnung is the German standard for electronic invoices to public bodies and their suppliers. It is based on EN 16931 and is available in two syntaxes, **CII** and **UBL**. DocBits has a format label for every version below in both syntaxes (26 labels). For versions 3.0, 3.0.1 and 3.0.2 the CII format also has a separate credit-note entry, so the total is 29 labels.
 
 | Version | What it is | CII | UBL | CII credit note | Practical note |
 | --- | --- | --- | --- | --- | --- |

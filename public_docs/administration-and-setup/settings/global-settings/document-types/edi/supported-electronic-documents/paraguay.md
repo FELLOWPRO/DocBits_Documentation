@@ -20,7 +20,7 @@ PARAGUAY DTE, PARAGUAY SIFEN and PARAGUAY SIFEN 150 are configured labels.
 
 **Syntax:** XML
 
-Credit-note classification entries lack dedicated extraction bundles in the inspected status. Verify the effective mapping and do not treat the labels as interchangeable.
+Credit-note classification entries lack dedicated extraction bundles in the inspected configuration. Verify the effective mapping and do not treat the labels as interchangeable.
 
 The tables reflect a configuration check from October 2026. They list available rules and configuration components, not a certification of every file, legal requirement or production rollout. See [how to read the component matrix](README.md#read-the-component-matrix-on-country-pages).
 

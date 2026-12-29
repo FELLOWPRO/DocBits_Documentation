@@ -80,7 +80,7 @@ Vai a **Settings → System & Administration → Watchdog → Configurations Tab
 * Fai clic su **New Import Configuration** per impostare le cartelle da monitorare
 * Fai clic su **New Export Configuration** per impostare le destinazioni di esportazione
 
-> **Importante:** Le configurazioni di esportazione richiedono un **tipo di documento**. Tutte le configurazioni sono gestite centralmente in DocBits, non in file di configurazione locali.
+> **Importante:** Le configurazioni di esportazione richiedono un **document type**. Tutte le configurazioni sono gestite centralmente in DocBits, non in file di configurazione locali.
 
 ### 7. Imposta l'Avvio Automatico
 
@@ -129,22 +129,22 @@ Il seguente metodo di configurazione V1 con file di configurazione locali è **o
 
 1. **Accedi alle impostazioni di WatchDog**
    * Vai a **Settings → System & Administration → Watchdog**
-2. **Impostazioni delle cartelle**
+2. **Folder Settings**
    * Definisci i percorsi: `C:/WatchDog/Read` e `C:/WatchDog/Processed`
 
    <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="Impostazioni delle cartelle di WatchDog"><figcaption></figcaption></figure>
 
-3. **Impostazioni generali**
+3. **General Settings**
    * Seleziona i tipi di documento, configura la destinazione di esportazione
 
    <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="Impostazioni generali di WatchDog"><figcaption></figcaption></figure>
 
-4. **Configurazioni di esportazione**
+4. **Export Configurations**
    * Mostra le esportazioni configurate per l'elaborazione on-premise
 
    <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="Configurazioni di esportazione di WatchDog"><figcaption></figcaption></figure>
 
-5. **Scarica la configurazione**
+5. **Download Configuration**
    * Scarica `watchdog-config.json` e inseriscilo in `C:\WatchDog\`
 
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Scarica la configurazione"><figcaption></figcaption></figure>

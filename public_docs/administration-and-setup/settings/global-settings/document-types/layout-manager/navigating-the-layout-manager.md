@@ -1,4 +1,4 @@
-# Navegando el Administrador de Diseño
+# Navegando el Layout Builder
 
 Utilice el **Administrador de Diseño** para organizar los grupos y campos que las personas ven en un documento. Los ejemplos utilizan el tipo de documento **Factura**.
 

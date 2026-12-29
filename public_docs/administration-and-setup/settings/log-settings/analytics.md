@@ -60,4 +60,4 @@ Quando questo riquadro è disponibile, l’etichetta dell’ambiente indica l’
 
 Per una voce disponibile, fate clic sul messaggio per espandere la traccia dello stack. Le azioni della riga copiano quella voce come JSON o ne copiano la traccia dello stack. Il collegamento a una traccia compare solo se la voce ha un ID di traccia.
 
-**Guide correlate** · [Registro attività](README.md)
+**Guide correlate** · [Activity Logging](README.md)

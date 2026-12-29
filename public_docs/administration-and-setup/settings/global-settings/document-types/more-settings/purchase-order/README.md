@@ -2,7 +2,7 @@
 
 O cartão **Purchase Order** nas **More Settings** de um tipo de documento controla como documentos desse tipo são correspondidos com ordens de compra. As configurações valem para um tipo de documento por vez, então abra primeiro o tipo de documento que deseja alterar em **Settings → Document Processing → Document Types**.
 
-Para encontrar as configurações de uma fatura:
+Para encontrar, por exemplo, as configurações de uma fatura:
 
 1. Abra **Settings → Document Processing → Document Types**.
 2. Localize o cartão **Invoice** e selecione o ícone de engrenagem (**More Settings**).

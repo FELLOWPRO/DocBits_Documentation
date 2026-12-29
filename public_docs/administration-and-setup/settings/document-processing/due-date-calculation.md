@@ -53,7 +53,7 @@ Se alterar o campo, certifique-se de que os dados mestres do fornecedor contêm 
 
 ## Substituições das condições de desconto
 
-Use as **Substituições das condições de desconto** para definir o seu próprio significado para um código de desconto. Introduza o código de desconto completo tal como aparece na fatura (por exemplo `143`). A associação define a percentagem e o número de dias exatamente para este código. Deixe **Percentagem** ou **Dias** vazio para manter a leitura padrão dessa parte (veja Formatos suportados).
+Use as **Substituições das condições de desconto** para definir o seu próprio significado para um código de desconto. Introduza o código de desconto tal como aparece na fatura, ou um prefixo do mesmo (por exemplo `143`). A associação define a percentagem e o número de dias para a entrada correspondente mais longa, pelo que uma entrada para o código completo prevalece sobre uma entrada para um prefixo mais curto. Deixe **Percentagem** ou **Dias** vazio para manter a leitura padrão dessa parte (veja Formatos suportados).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-pt.png" alt="Cartão de sobrescrita de prazos de desconto com uma tabela de prefixos, percentagens e dias"><figcaption><p>O cartão de sobrescrita de prazos de desconto</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ Use as **Substituições de condições de pagamento** para definir o seu própr
 
 | Tipo de termo | Significado |
 |-----------|-------------|
-| **Net (Standard)** | Vence o número indicado de dias após a data da fatura. |
+| **Net (Standard)** | Vence após o número indicado de dias a contar da data da fatura. |
 | **Receipt (Immediate)** | Vence na data da fatura. |
 | **DOM (Day of Month)** | Vence num dia fixo do mês (1 a 31). |
 | **EOM (End of Month)** | Vence no fim do mês mais o número indicado de dias. |

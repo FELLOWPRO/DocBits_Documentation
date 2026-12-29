@@ -33,6 +33,30 @@ Sign in to DocBits as an administrator and open **Settings → System & Administ
 4. **Upload your IdP metadata to DocBits.** Export the SAML XML metadata of the configured application from your IdP. In **Identity Service Provider Settings**, enter the **Tenant ID**, select the XML file under **Upload file** and click **Configure**. Do not upload the downloaded DocBits SP metadata in its place.
 5. **Test.** Check that a test user can sign in to DocBits through the IdP. Test single logout only if both your IdP and DocBits support it and it is configured on both sides. Logging out of DocBits does not by itself log the user out of every other connected application.
 
+## Restrict members to SSO-only sign-in
+
+After SAML is configured you can stop members from signing in with a DocBits password, either for all new SSO users at once or for single members. Only organisation administrators see these options.
+
+### Default for new SSO users
+
+1. Open **Settings → Organization & Access → Company Information**.
+2. Expand the **SSO-only sign-in** section. Its description reads: "Members restricted to SSO can only sign in through your identity provider. You restrict individual members in the user settings."
+3. Switch **New users who sign in through SSO may only use SSO** on or off and click **Save**.
+
+While your organisation has no SAML configuration, the switch is disabled and the section shows "Configure SAML for your organisation first."
+
+### Restrict a single member
+
+1. Open **Settings → Organization & Access → Users** and open the member for editing.
+2. Tick **May only sign in through SSO** and click **Save**. The option only appears when SAML is configured for your organisation, and never for your own account, so you cannot lock yourself out.
+3. While the option is ticked, the **Password** and **Confirm Password** fields are hidden and the dialog shows "This user signs in through SSO only and has no password sign-in."
+
+In the user list such a member carries the **SSO only** badge next to the name. Clear the option first if you want to give the member a DocBits password again.
+
+### What the member sees at sign-in
+
+When a restricted member tries to sign in with an e-mail address and password, DocBits refuses the attempt and shows "Your account can only sign in through SSO." together with a **Sign in with SSO** button that starts the sign-in at your identity provider.
+
 ## Recommendations
 
 * **Keep a working administrator sign-in** while you configure and test SSO, and test with one assigned user before switching everybody.

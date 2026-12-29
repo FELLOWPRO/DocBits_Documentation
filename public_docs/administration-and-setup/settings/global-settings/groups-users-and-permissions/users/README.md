@@ -22,6 +22,8 @@ The user table displays the following columns:
 
 Use the **Search** bar at the top to find users by first name, last name or e-mail address (not by ID). The list updates after a short pause in typing, or at once when you press Enter. The other columns can be sorted by clicking the heading and reordered by dragging; DocBits remembers the order in your browser. The list has no paging.
 
+A member who may sign in only through single sign-on carries the **SSO only** badge next to the name in the **Name** column. You set this per member in the edit dialog; see [Restrict members to SSO-only sign-in](../integration/configuring-single-sign-on-sso/README.md#restrict-members-to-sso-only-sign-in). Such a member has no password sign-in, and DocBits refuses a password attempt.
+
 ## Sign-in history
 
 The Users page itself shows only the date of the last login. For the full history of successful and failed sign-ins, open **Settings → System & Administration → Activity & Audit** and choose the **Sign-ins** tab. See [Sign-ins (Activity & Audit)](login-analytics.md).

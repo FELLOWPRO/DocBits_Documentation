@@ -53,7 +53,7 @@ Wijzigt u het veld, zorg dan dat de leveranciersstamgegevens de routeringswaarde
 
 ## Kortingstermijn wordt overschreven
 
-Gebruik **Kortingstermijn wordt overschreven** om uw eigen betekenis voor een kortingscode te definiëren. Voer de volledige kortingscode in zoals die op de factuur staat (bijvoorbeeld `143`). De koppeling bepaalt het percentage en het aantal dagen voor precies deze code. Laat **Percentage** of **DAGEN** leeg om voor dat onderdeel de standaardlezing te behouden (zie Ondersteunde formaten).
+Gebruik **Kortingstermijn wordt overschreven** om uw eigen betekenis voor een kortingscode te definiëren. Voer de kortingscode in zoals die op de factuur staat, of een voorvoegsel ervan (bijvoorbeeld `143`). De koppeling bepaalt het percentage en het aantal dagen voor de langste overeenkomende vermelding, zodat een vermelding voor de volledige code voorrang heeft op een vermelding voor een korter voorvoegsel. Laat **Percentage** of **DAGEN** leeg om voor dat onderdeel de standaardlezing te behouden (zie Ondersteunde formaten).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-nl.png" alt="Kaart Kortingstermijn wordt overschreven met een tabel van voorvoegsels, percentages en dagen"><figcaption><p>De kaart Kortingstermijn wordt overschreven</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ Gebruik **Betalingstermijn wordt overschreven** om uw eigen betekenis voor een b
 
 | Termtype | Betekenis |
 |-------------|-----------|
-| **Net (Standard)** | Betaalbaar het opgegeven aantal dagen na de factuurdatum. |
+| **Net (Standard)** | Betaalbaar na het opgegeven aantal dagen vanaf de factuurdatum. |
 | **Receipt (Immediate)** | Betaalbaar op de factuurdatum. |
 | **DOM (Day of Month)** | Betaalbaar op een vaste dag van de maand (1 tot 31). |
 | **EOM (End of Month)** | Betaalbaar aan het einde van de maand plus het opgegeven aantal dagen. |

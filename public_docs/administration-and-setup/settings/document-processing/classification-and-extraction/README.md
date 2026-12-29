@@ -113,7 +113,7 @@ Je kunt tabellen uit documenten extraheren door **Table Extraction** of **AI Tab
 **Table Extraction:** Activeert regelgebaseerde tabelextractie. Tabellen worden per lay-out getraind op het validatiescherm (*Go to table extraction view*).\
 Meer informatie over trainen vind je [hier](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Gebruikt AI om de tabel van elke leverancier zonder training te extraheren. Zijn de resultaten voor één lay-out niet nauwkeurig genoeg, train de tabel dan met een document met deze lay-out; de opgeslagen regels krijgen voor deze lay-out dan voorrang op de AI.
+**AI Table Extraction:** Gebruikt AI om tabellen van elke leverancier zonder training te extraheren. Zijn de resultaten voor één lay-out niet nauwkeurig genoeg, train de tabel dan met een document met deze lay-out; de opgeslagen regels krijgen voor deze lay-out dan voorrang op de AI.
 
 **Use Table Extraction Vision (AI):** Kies de invoer voor AI-tabelextractie uit een keuzelijst met vier modi. Dit is een moduskeuze en geen aparte aan/uit-schakelaar. Het wijzigen van de geselecteerde modus slaat de instelling direct op:
 

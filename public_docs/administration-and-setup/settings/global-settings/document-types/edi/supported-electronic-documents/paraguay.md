@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN en SIFEN 150 zijn geconfigureerde labels.
 
 **Syntaxis:** XML
 
-Classificatievermeldingen voor creditnota’s hebben in de onderzochte status geen eigen extractiebundels. Controleer de daadwerkelijk gebruikte toewijzing en beschouw de labels niet als onderling uitwisselbaar.
+Classificatievermeldingen voor creditnota’s hebben in de onderzochte configuratie geen eigen extractiebundels. Controleer de daadwerkelijk gebruikte toewijzing en beschouw de labels niet als onderling uitwisselbaar.
 
 De tabellen weerspiegelen een configuratiecontrole van oktober 2026. Ze tonen de beschikbare regels en configuratiecomponenten; ze vormen geen certificering van elk bestand, elke wettelijke vereiste of een productie-uitrol. Zie [hoe u de componentenmatrix leest](README.md#de-componentenmatrix-in-de-landengidsen-lezen).
 

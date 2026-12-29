@@ -1,4 +1,4 @@
-# Navigeren in de Lay-outbeheerder
+# Navigeren in de Layout Builder
 
 Gebruik de **Lay-outbeheerder** om de groepen en velden te rangschikken die gebruikers op een document zien. De voorbeelden gebruiken het documenttype **Factuur**. De schermafbeeldingen tonen de Nederlandse interface.
 

@@ -1,5 +1,7 @@
 # Analityka
 
+> **Ta strona opisuje ekran, którego DocBits już nie wyświetla.** DocBits zastąpił stronę **Analytics** stroną **Activity & Audit**, a `/settings/analytics` otwiera teraz kartę **Sign-ins**. Zobacz [Logowania (aktywność i audyt)](../global-settings/groups-users-and-permissions/users/login-analytics.md). Poniższe sekcje opisują stary ekran.
+
 Otwórz **Ustawienia → Rejestrowanie aktywności → Analityka** za pomocą konta administratora organizacji. Strona łączy aktywność dzienników, zdarzenia uwierzytelniania, użycie API i przegląd dla kierownictwa. Zacznij od **Analityka logów**. Wybierz **Wyświetl dzienniki zdarzeń**, aby otworzyć listę zdarzeń i zbadać konkretny wpis.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-pl-20261030-final.png" alt="Aktualny polski widok Analityki w Dev z czterema zakładkami, filtrami czasu, poziomu i usługi oraz czterema kartami podsumowania"><figcaption><p>Aktualny polski widok Dev. Liczniki pochodzą ze środowiska testowego i będą inne w Twojej organizacji.</p></figcaption></figure>

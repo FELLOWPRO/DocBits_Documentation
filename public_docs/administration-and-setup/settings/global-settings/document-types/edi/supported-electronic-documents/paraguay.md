@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN i SIFEN 150 to skonfigurowane oznaczenia.
 
 **Składnia:** XML
 
-Wpisy klasyfikacji not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonym stanie. Zweryfikuj faktycznie używane mapowanie i nie traktuj tych oznaczeń jako zamiennych.
+Wpisy klasyfikacji not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonej konfiguracji. Zweryfikuj faktycznie używane mapowanie i nie traktuj tych oznaczeń jako zamiennych.
 
 Tabele odzwierciedlają kontrolę konfiguracji z października 2026. Wymieniają dostępne reguły i komponenty konfiguracji, a nie certyfikację każdego pliku, wymogu prawnego czy wdrożenia produkcyjnego. Zobacz [jak odczytywać macierz komponentów](README.md#odczyt-macierzy-komponentów-na-stronach-krajów).
 

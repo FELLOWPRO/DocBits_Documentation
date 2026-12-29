@@ -53,7 +53,7 @@ Jeśli zmienisz pole, upewnij się, że dane podstawowe dostawcy zawierają w ty
 
 ## Nadpisania terminu rabatowego
 
-Użyj **Nadpisań terminu rabatowego**, aby zdefiniować własne znaczenie kodu rabatu. Wpisz pełny kod rabatu, tak jak występuje na fakturze (na przykład `143`). Mapowanie ustawia procent i liczbę dni dokładnie dla tego kodu. Pozostaw **Procent** lub **DNI** puste, aby zachować standardowy odczyt tej części (zobacz Obsługiwane formaty).
+Użyj **Nadpisań terminu rabatowego**, aby zdefiniować własne znaczenie kodu rabatu. Wpisz kod rabatu, tak jak występuje na fakturze, lub jego prefiks (na przykład `143`). Mapowanie ustawia procent i liczbę dni dla najdłuższego pasującego wpisu, więc wpis dla pełnego kodu ma pierwszeństwo przed wpisem dla krótszego prefiksu. Pozostaw **Procent** lub **DNI** puste, aby zachować standardowy odczyt tej części (zobacz Obsługiwane formaty).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-pl.png" alt="Karta Nadpisania terminu rabatowego z tabelą prefiksów, procentów i dni"><figcaption><p>Karta Nadpisania terminu rabatowego</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ Użyj **Nadpisania terminu płatności**, aby zdefiniować własne znaczenie kod
 
 | Typ terminu | Znaczenie |
 |-------------|-----------|
-| **Net (Standard)** | Płatne po podanej liczbie dni od daty faktury. |
+| **Net (Standard)** | Płatne po podanej liczbie dni liczonej od daty faktury. |
 | **Receipt (Immediate)** | Płatne w dniu daty faktury. |
 | **DOM (Day of Month)** | Płatne w ustalonym dniu miesiąca (1 do 31). |
 | **EOM (End of Month)** | Płatne na koniec miesiąca plus podana liczba dni. |

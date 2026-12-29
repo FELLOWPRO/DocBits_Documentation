@@ -2,7 +2,7 @@
 
 Karta **Purchase Order** w **More Settings** typu dokumentu określa, jak dokumenty tego typu są dopasowywane do zamówień zakupu. Ustawienia dotyczą jednego typu dokumentu naraz, więc najpierw otwórz typ dokumentu, który chcesz zmienić, w **Settings → Document Processing → Document Types**.
 
-Aby znaleźć ustawienia faktury:
+Aby znaleźć na przykład ustawienia faktury:
 
 1. Otwórz **Settings → Document Processing → Document Types**.
 2. Znajdź kartę **Invoice** i wybierz jej ikonę koła zębatego (**More Settings**).

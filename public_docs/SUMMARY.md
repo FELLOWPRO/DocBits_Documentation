@@ -189,7 +189,7 @@
       * [Aktywacja](administration-and-setup/settings/global-settings/document-types/activation.md)
       * [Rozwiązywanie problemów](administration-and-setup/settings/global-settings/document-types/troubleshooting.md)
       * [Menedżer układu](administration-and-setup/settings/global-settings/document-types/layout-manager/README.md)
-        * [Nawigacja w Menedżerze Układów](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
+        * [Nawigacja w Layout Builder](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
         * [Konfigurowanie właściwości pól](administration-and-setup/settings/global-settings/document-types/layout-manager/configuring-field-properties.md)
         * [Korzystanie z podglądu szablonu](administration-and-setup/settings/global-settings/document-types/layout-manager/using-the-template-preview.md)
         * [Zapisywanie i stosowanie zmian](administration-and-setup/settings/global-settings/document-types/layout-manager/save-and-apply-changes.md)

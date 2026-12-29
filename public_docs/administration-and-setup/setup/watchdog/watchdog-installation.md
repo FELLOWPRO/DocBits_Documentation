@@ -43,7 +43,7 @@ Les chemins réseau UNC, comme `\\server\share`, nécessitent l’accès de la v
 
 ### 2. Télécharger WatchDog
 
-Dans **Paramètres → Système et administration → Watchdog → Général**, téléchargez `WatchDog.exe` adapté à l’environnement et placez le fichier `WatchDog.exe` téléchargé dans `C:\WatchDog\`.
+Dans **Settings → System & Administration → Watchdog → General Tab**, téléchargez `WatchDog.exe` adapté à l’environnement et placez le fichier `WatchDog.exe` téléchargé dans `C:\WatchDog\`.
 
 ### 3. Configurer la connexion à l’API
 
@@ -70,7 +70,7 @@ WatchDog.exe start
 
 ### 6. Définir les importations et exportations
 
-Ouvrez **Paramètres → Système et administration → Watchdog → Configurations**. **Nouvelle configuration d’importation** définit notamment les dossiers et le périmètre ; **Nouvelle configuration d’exportation** ouvre l’assistant d’exportation. Choisissez un type de document pour l’exportation et vérifiez les paramètres propres à la méthode sélectionnée.
+Ouvrez **Settings → System & Administration → Watchdog → Configurations Tab**. **New Import Configuration** définit notamment les dossiers et le périmètre ; **New Export Configuration** ouvre l’assistant d’exportation. Choisissez un type de document pour l’exportation et vérifiez les paramètres propres à la méthode sélectionnée.
 
 > **Important :** les configurations d’exportation exigent un **document type**. Toutes les configurations sont gérées de manière centralisée dans DocBits, et non dans des fichiers de configuration locaux.
 
@@ -84,11 +84,16 @@ Ouvrez **Paramètres → Système et administration → Watchdog → Configurati
 
 ## Vérifier l’installation
 
-Dans **Général**, examinez l’état, l’âge de la dernière communication et les informations de version disponibles. Consultez aussi les journaux et réalisez un test autorisé avec des fichiers de démonstration avant de vous fier au fonctionnement.
+Après l’installation, vérifiez l’état de WatchDog dans DocBits :
+
+**Settings → WatchDog → General Tab**
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
 
 Cette vue montre Hors ligne dans l’environnement de test ; elle ne constitue pas la preuve d’une installation ou d’une connexion réussie.
+
+* ✅ **Online** — WatchDog est connecté et envoie des heartbeats
+* La version, le dernier redémarrage et les informations système doivent être visibles
 
 ## Référence des commandes
 

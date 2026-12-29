@@ -111,7 +111,7 @@ Puede extraer tablas de los documentos activando **Table Extraction** o **AI Tab
 **Table Extraction:** activa la extracción de tablas basada en reglas. Las tablas se entrenan por layout en la pantalla de validación (*Go to table extraction view*).\
 Más información sobre el entrenamiento [aquí](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** usa IA para extraer la tabla de cualquier proveedor sin entrenamiento. Si los resultados de un layout no son lo bastante precisos, entrene la tabla con un documento de ese layout; las reglas guardadas tienen entonces prioridad sobre la IA para ese layout.
+**AI Table Extraction:** usa IA para extraer tablas de cualquier proveedor sin entrenamiento. Si los resultados de un layout no son lo bastante precisos, entrene la tabla con un documento de ese layout; las reglas guardadas tienen entonces prioridad sobre la IA para ese layout.
 
 **Use Table Extraction Vision (AI):** elija la entrada para la extracción de tablas por IA en un desplegable de cuatro modos. Se trata de una selección de modo, no de un interruptor de encendido/apagado aparte. Cambiar el modo seleccionado guarda el ajuste de inmediato:
 

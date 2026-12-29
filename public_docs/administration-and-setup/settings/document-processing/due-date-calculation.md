@@ -51,7 +51,7 @@ Si cambia el campo, asegúrese de que los datos maestros del proveedor contengan
 
 ## Anulaciones de condiciones de descuento
 
-Use las **El plazo de descuento anula las suscripciones** para definir su propio significado de un código de descuento. Introduzca el código de descuento completo tal como aparece en la factura (por ejemplo, `143`). La asignación fija el porcentaje y el número de días exactamente para ese código. Deje **Porcentaje** o **Días** vacío para mantener la lectura estándar de esa parte (véase Formatos admitidos).
+Use las **El plazo de descuento anula las suscripciones** para definir su propio significado de un código de descuento. Introduzca el código de descuento tal como aparece en la factura, o un prefijo del mismo (por ejemplo, `143`). La asignación fija el porcentaje y el número de días para la entrada coincidente más larga, de modo que una entrada del código completo prevalece sobre una entrada de un prefijo más corto. Deje **Porcentaje** o **Días** vacío para mantener la lectura estándar de esa parte (véase Formatos admitidos).
 
 Haga clic en **Agregar mapeo** para agregar una fila con estos campos:
 
@@ -84,7 +84,7 @@ Use las **Modificaciones de plazos de pago** para definir su propio significado 
 
 | Tipo de plazo | Significado |
 |---------------|-------------|
-| **Net (Standard)** | Vence el número de días indicado después de la fecha de la factura. |
+| **Net (Standard)** | Vence tras el número de días indicado a partir de la fecha de la factura. |
 | **Receipt (Immediate)** | Vence en la fecha de la factura. |
 | **DOM (Day of Month)** | Vence en un día fijo del mes (de 1 a 31). |
 | **EOM (End of Month)** | Vence a fin de mes más el número de días indicado. |

@@ -1,5 +1,7 @@
 # Analítica
 
+> **Esta página describe una pantalla que DocBits ya no muestra.** DocBits sustituyó la página **Analytics** por **Activity & Audit**, y `/settings/analytics` abre ahora el tab **Sign-ins** en ella. Consulte [Análisis de inicios de sesión](../global-settings/groups-users-and-permissions/users/login-analytics.md). Las secciones siguientes describen la pantalla anterior.
+
 Abra **Ajustes → Registro de Actividad → Analítica** con una cuenta de administrador de la organización. Esta página reúne la actividad de los registros, los eventos de autenticación, el uso de la API y una vista ejecutiva. Empiece por **Análisis de registros**. Seleccione **Ver registros de eventos** para abrir la lista de eventos e investigar una entrada concreta.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-es-20261030-final.png" alt="Vista actual de Analítica en Dev en español con cuatro pestañas, filtros de tiempo, gravedad y servicio, y cuatro tarjetas de resumen"><figcaption><p>Vista actual de Dev en español. Los contadores pertenecen al entorno de pruebas y serán distintos en su organización.</p></figcaption></figure>

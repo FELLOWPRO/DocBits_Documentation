@@ -24,7 +24,7 @@ El valor de **Puntuación de coincidencia** es la puntuación de coincidencia m�
 
 ## Valores predeterminados y valores por campo
 
-* Cada fila de campo lleva su propio valor de **OCR** y **Puntuación de coincidencia**, 50 salvo que se cambie. Los controles deslizantes de la parte superior escriben su valor en todas las filas a la vez y sustituyen los valores por campo.
+* Cada fila de campo lleva su propio valor de **OCR** y **Puntuación de coincidencia**, fijado en 50 salvo que se cambie. Los controles deslizantes de la parte superior escriben su valor en todas las filas a la vez y sustituyen los valores por campo.
 * Un valor en una fila de campo se aplica solo a ese campo; no hay herencia desde los controles deslizantes.
 * Un umbral más alto genera más advertencias y más comprobaciones manuales; uno más bajo, menos. Empiece con los valores predeterminados y cambie un umbral solo para los campos que causen con regularidad valores erróneos o advertencias innecesarias.
 * **Restaurar los valores predeterminados** restablece toda la configuración de campos del tipo de documento (no solo los umbrales), de inmediato y sin confirmación. Utilícelo solo si quiere descartar toda su configuración propia.

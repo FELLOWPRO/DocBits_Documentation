@@ -24,7 +24,7 @@ En esta sección, puedes ajustar las siguientes preferencias:
 * **Patrón de Fecha:** Personaliza cómo se muestran las fechas.
 * **Formato de Cantidad:** Establece tu formato preferido para valores numéricos.
 * **Nombre:** Actualiza tu nombre.
-* **Contraseña:** Cambia tu contraseña para la seguridad de la cuenta.
+* **Contraseña:** Cambia tu contraseña para la seguridad de la cuenta. Si tu cuenta ya tiene una contraseña, escríbela en **Current password** antes de establecer la nueva.
 * **Tamaño de Letra:** Ajusta el tamaño del texto para una mejor legibilidad.
 * **Dual Monitor Mode:** Habilita esta función si estás utilizando dos monitores.
 

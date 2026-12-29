@@ -70,7 +70,7 @@ El Diseñador de árboles de decisión te permite configurar las reglas que rige
 
 ### Ejemplo de configuración de un árbol de decisión
 
-Este árbol de decisión evalúa el campo **Total Amount** y lo asigna a distintos grupos según condiciones predefinidas. Cada regla compara el importe total con un valor específico y, según qué condición sea verdadera, se devuelve el **Group** correspondiente.
+Este árbol de decisión evalúa el campo **Total Amount** y asigna el documento a distintos grupos según condiciones predefinidas. Cada regla compara el importe total con un valor específico y, según qué condición sea verdadera, se devuelve el **Group** correspondiente.
 
 | Regla | Condición | Return Group |
 | ---- | --------- | ------------ |

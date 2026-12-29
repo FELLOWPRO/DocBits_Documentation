@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN y SIFEN 150 son etiquetas configuradas.
 
 **Sintaxis:** XML
 
-Las entradas de clasificación de notas de crédito carecen de paquetes de extracción dedicados en el estado inspeccionado. Verifique la asignación utilizada y no trate las etiquetas como intercambiables.
+Las entradas de clasificación de notas de crédito carecen de paquetes de extracción dedicados en la configuración inspeccionada. Verifique la asignación utilizada y no trate las etiquetas como intercambiables.
 
 Las tablas reflejan una comprobación de la configuración de octubre de 2026. Enumeran las reglas y los componentes de configuración disponibles; no certifican todos los archivos, los requisitos legales ni el despliegue en producción. Consulte [cómo leer la matriz de componentes](README.md#lea-la-matriz-de-componentes-de-las-paginas-por-pais).
 

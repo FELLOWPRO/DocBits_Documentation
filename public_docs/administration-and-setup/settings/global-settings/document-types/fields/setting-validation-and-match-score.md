@@ -33,4 +33,4 @@ Un campo viene controllato in quest’ordine: **Required** (valore mancante), po
 
 Per le altre colonne vedi [Campi](README.md) e [Configurazione delle proprietà dei campi](configuring-field-properties-1.md).
 
-**Quando è affidabile una corrispondenza?** · [Diagnosi](../../../../../practice/50-cases.md#set-6)
+**Quando è affidabile una corrispondenza?** · [Troubleshooting](../../../../../practice/50-cases.md#set-6)

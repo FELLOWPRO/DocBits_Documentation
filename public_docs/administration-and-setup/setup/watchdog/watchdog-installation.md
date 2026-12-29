@@ -46,13 +46,13 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 从 DocBits 应用中下载 `WatchDog.exe`：
 
-**设置 → System & Administration → Watchdog → 常规选项卡 → 下载**
+**Settings → System & Administration → Watchdog → General Tab → Download**
 
 将下载的 `WatchDog.exe` 文件放在 `C:\WatchDog\` 中。
 
 ### 3. 配置 API 连接
 
-以**管理员**身份打开**命令提示符（CMD）**并运行：
+以**Administrator**身份打开 **Command Prompt (CMD)** 并运行：
 
 ```powershell
 cd C:\WatchDog
@@ -75,30 +75,30 @@ WatchDog.exe start
 
 ### 6. 在 DocBits 中创建配置
 
-在 DocBits 中导航至**设置 → System & Administration → Watchdog → 配置**选项卡：
+在 DocBits 中导航至**Settings → System & Administration → Watchdog → Configurations Tab**选项卡：
 
-* 点击**新建导入配置**以设置监视文件夹
-* 点击**新建导出配置**进入通用导出向导，选择文档类型和导出类型，再设置对应目标。
+* 点击**New Import Configuration**以设置监视文件夹
+* 点击**New Export Configuration**进入通用导出向导，选择文档类型和导出类型，再设置对应目标。
 
-> **重要：** 导出配置需要指定**文档类型**。所有配置都在 DocBits 中集中管理，而不是保存在本地配置文件中。
+> **重要：** 导出配置需要指定**document type**。所有配置都在 DocBits 中集中管理，而不是保存在本地配置文件中。
 
 ### 7. 设置自动启动
 
-1. 打开**服务**（`Win + R` → `services.msc`）
+1. 打开**Services**（`Win + R` → `services.msc`）
 2. 在服务列表中找到 **WatchDog**
 3. 双击打开属性
-4. 将**启动类型**设为**自动（延迟启动）**
-5. 点击**确定**
+4. 将**Startup Type**设为**Automatic (Delayed Start)**
+5. 点击**OK**
 
 ## 验证安装
 
 安装完成后，请在 DocBits 中查看 WatchDog 状态：
 
-**设置 → WatchDog → 常规选项卡**
+**Settings → WatchDog → General Tab**
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-zh.png" alt="当前中文 WatchDog“一般的”页面，同时展示服务状态和安装入口。图中的离线状态只是测试环境的当前值；命令和安装路径已隐藏，未重启或配置服务。"><figcaption><p>当前中文 WatchDog“一般的”页面，同时展示服务状态和安装入口。图中的离线状态只是测试环境的当前值；命令和安装路径已隐藏，未重启或配置服务。</p></figcaption></figure>
 
-* ✅ **在线** — WatchDog 已连接并正在发送心跳信号
+* ✅ **Online** — WatchDog 已连接并正在发送心跳信号
 * 应显示版本、上次重启时间和系统信息
 
 ## 命令参考
@@ -128,23 +128,23 @@ WatchDog.exe start
 ### 在 DocBits 中配置 WatchDog（V1）
 
 1. **访问 WatchDog 设置**
-   * 导航至**设置 → System & Administration → Watchdog**
-2. **文件夹设置**
+   * 导航至**Settings → System & Administration → Watchdog**
+2. **Folder Settings**
    * 定义路径：`C:/WatchDog/Read` 和 `C:/WatchDog/Processed`
 
    <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="WatchDog 文件夹设置"><figcaption><p>WatchDog 文件夹设置</p></figcaption></figure>
 
-3. **常规设置**
+3. **General Settings**
    * 选择文档类型，配置导出目标位置
 
    <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="WatchDog 常规设置"><figcaption><p>WatchDog 常规设置</p></figcaption></figure>
 
-4. **导出配置**
+4. **Export Configurations**
    * 显示为本地部署处理配置的导出项
 
    <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="WatchDog 导出配置"><figcaption><p>WatchDog 导出配置</p></figcaption></figure>
 
-5. **下载配置**
+5. **Download Configuration**
    * 下载 `watchdog-config.json` 并将其放在 `C:\WatchDog\` 中
 
    <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="下载配置"><figcaption><p>下载配置</p></figcaption></figure>

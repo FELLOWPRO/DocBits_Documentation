@@ -6,11 +6,11 @@ Panel **Properties** po prawej stronie kreatora jest zawsze otwarty i podąża z
 
 ## Wybierz pole, które chcesz zmienić
 
-1. Przejdź do **Ustawienia → Typy dokumentów** i wybierz **Layouts** na karcie typu dokumentu.
+1. Przejdź do **Settings → Document Types** i wybierz **Layouts** na karcie typu dokumentu.
 2. Wybierz **Edit** przy układzie, który chcesz zmienić. Layout Builder otworzy się na karcie **Fields**.
 3. Zaznacz pole na obszarze roboczym albo wiersz na karcie **Structure** lub **Fields**. Pole zostanie podświetlone na obszarze roboczym, a panel **Properties** je pokaże: etykietę, a bezpośrednio pod nagłówkiem nazwę techniczną pola z ikoną kopiowania.
 
-<figure><img src="../../../../../.gitbook/assets/s150-image-146-pl.png" alt="Pole Rechnungsnummer jest wybrane. Po prawej panel Eigenschaften pokazuje nazwę techniczną pola oraz sekcje Darstellung, Verhalten, Werte und Listen i Automatisierung; w sekcji Darstellung opcja Element Width in Percentage ma wartość 50 z ustawieniami wstępnymi 25, 33, 50, 66, 75 i 100."><figcaption><p>Panel Properties pokazuje wybrane pole wraz z jego nazwą techniczną.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-image-146-pl.png" alt="Pole Invoice number jest wybrane. Po prawej panel Properties pokazuje nazwę techniczną pola oraz sekcje Display, Behaviour, Values & lists i Automation; w sekcji Display opcja Element Width in Percentage ma wartość 50 z ustawieniami wstępnymi 25, 33, 50, 66, 75 i 100."><figcaption><p>Panel Properties pokazuje wybrane pole wraz z jego nazwą techniczną.</p></figcaption></figure>
 
 Przeczytaj nazwę techniczną pola, zanim zmienisz opcję. Dwa pola mogą mieć tę samą etykietę, na przykład dwa pola o nazwie **Delivery date**, i odróżnia je tylko nazwa techniczna.
 

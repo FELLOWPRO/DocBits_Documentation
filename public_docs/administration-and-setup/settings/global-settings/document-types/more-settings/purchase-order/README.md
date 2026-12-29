@@ -2,7 +2,7 @@
 
 De kaart **Purchase Order** in de **More Settings** van een documenttype bepaalt hoe documenten van dat type tegen inkooporders worden gematcht. Instellingen gelden telkens voor één documenttype; open daarom eerst het documenttype dat u wilt wijzigen onder **Instellingen → Documentverwerking → Documenttypen**.
 
-Zo vindt u de instellingen voor een factuur:
+Zo vindt u bijvoorbeeld de instellingen voor een factuur:
 
 1. Open **Instellingen → Documentverwerking → Documenttypen**.
 2. Zoek de kaart **Invoice** en selecteer het tandwielpictogram (**More Settings**).

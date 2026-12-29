@@ -1,5 +1,7 @@
 # Analyse
 
+> **Deze pagina beschrijft een scherm dat DocBits niet meer toont.** DocBits heeft de pagina **Analytics** vervangen door **Activity & Audit**, en `/settings/analytics` opent nu het tabblad **Sign-ins**. Zie [Aanmeldingsanalyses](../global-settings/groups-users-and-permissions/users/login-analytics.md). De onderstaande secties beschrijven het oude scherm.
+
 Open **Instellingen → Activiteitenlogboek → Analyse** met een account van een organisatiebeheerder. Deze pagina bundelt logactiviteit, authenticatiegebeurtenissen, API-gebruik en een managementoverzicht. Begin met **Logboekanalyse**. Kies **Bekijk gebeurtenislogboeken** om de gebeurtenissenlijst te openen en een afzonderlijke vermelding te onderzoeken.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-nl-20261030-final.png" alt="Huidige Nederlandse Analyse-weergave in Dev met vier tabbladen, tijdsbereik-, ernst- en dienstfilters en vier samenvattingskaarten"><figcaption><p>Huidige Nederlandse Dev-weergave. De aantallen horen bij de testomgeving en zullen in uw organisatie anders zijn.</p></figcaption></figure>

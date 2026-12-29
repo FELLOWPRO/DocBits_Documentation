@@ -189,7 +189,7 @@
       * [Activation](administration-and-setup/settings/global-settings/document-types/activation.md)
       * [Problemen oplossen](administration-and-setup/settings/global-settings/document-types/troubleshooting.md)
       * [Lay-outbeheer](administration-and-setup/settings/global-settings/document-types/layout-manager/README.md)
-        * [Navigeren in de Lay-outbeheerder](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
+        * [Navigeren in de Layout Builder](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
         * [Veldeigenschappen configureren](administration-and-setup/settings/global-settings/document-types/layout-manager/configuring-field-properties.md)
         * [Het sjabloonvoorbeeld gebruiken](administration-and-setup/settings/global-settings/document-types/layout-manager/using-the-template-preview.md)
         * [Wijzigingen opslaan en toepassen](administration-and-setup/settings/global-settings/document-types/layout-manager/save-and-apply-changes.md)

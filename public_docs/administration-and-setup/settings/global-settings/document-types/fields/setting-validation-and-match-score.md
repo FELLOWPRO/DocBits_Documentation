@@ -24,7 +24,7 @@ De waarde **Overeenkomstscore** is de minimale matchscore (0 tot 100) die een wa
 
 ## Standaardwaarden en waarden per veld
 
-* Elke veldrij heeft een eigen waarde voor **OCR** en **OVEREENKOMSTSCORE**, 50 tenzij gewijzigd. De schuifregelaars bovenaan schrijven hun waarde in één keer naar alle rijen en vervangen waarden per veld.
+* Elke veldrij heeft een eigen waarde voor **OCR** en **OVEREENKOMSTSCORE**, ingesteld op 50 tenzij gewijzigd. De schuifregelaars bovenaan schrijven hun waarde in één keer naar alle rijen en vervangen waarden per veld.
 * Een waarde in een veldrij geldt alleen voor dat veld; er is geen overerving vanaf de schuifregelaars.
 * Een hogere drempel geeft meer waarschuwingen en meer handmatige controles; een lagere drempel geeft er minder. Begin met de standaardwaarden en wijzig een drempel alleen voor velden die regelmatig onjuiste waarden of onnodige waarschuwingen veroorzaken.
 * **Standaardinstellingen herstellen** zet alle veldinstellingen van het documenttype terug (niet alleen de drempels), onmiddellijk en zonder bevestiging. Gebruik het alleen als u al uw eigen instellingen wilt verwerpen.

@@ -70,7 +70,7 @@ Met de Beslissingsboom-ontwerper kunt u regels configureren die bepalen hoe besl
 
 ### Voorbeeld van een beslissingsboomconfiguratie
 
-Deze beslissingsboom evalueert het veld **Total Amount** en wijst het toe aan verschillende groepen op basis van vooraf gedefinieerde voorwaarden. Elke regel vergelijkt het totaalbedrag met een specifieke waarde, en op basis van welke voorwaarde waar is, wordt de bijbehorende **Group** geretourneerd.
+Deze beslissingsboom evalueert het veld **Total Amount** en wijst het document toe aan verschillende groepen op basis van vooraf gedefinieerde voorwaarden. Elke regel vergelijkt het totaalbedrag met een specifieke waarde, en op basis van welke voorwaarde waar is, wordt de bijbehorende **Group** geretourneerd.
 
 | Regel | Voorwaarde | Return Group |
 | ---- | --------- | ------------ |

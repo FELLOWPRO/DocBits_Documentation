@@ -23,7 +23,7 @@ In dit gedeelte kunt u de volgende voorkeuren aanpassen:
 * **Datum Patroon:** Pas aan hoe datums worden weergegeven.
 * **Bedrag Opmaak:** Stel uw voorkeur in voor numerieke waarden.
 * **Naam:** Werk uw naam bij.
-* **Wachtwoord:** Wijzig uw wachtwoord voor de beveiliging van uw account.
+* **Wachtwoord:** Wijzig uw wachtwoord voor de beveiliging van uw account. Heeft uw account al een wachtwoord, voer het dan in bij **Current password** voordat u het nieuwe instelt.
 * **Lettergrootte:** Pas de tekstgrootte aan voor betere leesbaarheid.
 * **Dual Monitor Modus:** Schakel deze functie in als u twee monitoren gebruikt.
 

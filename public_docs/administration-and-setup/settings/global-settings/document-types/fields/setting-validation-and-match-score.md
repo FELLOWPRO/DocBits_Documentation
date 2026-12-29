@@ -24,7 +24,7 @@ O valor de **Pontuação de correspondência** é a pontuação mínima de corre
 
 ## Valores padrão e valores por campo
 
-* Cada linha de campo tem o seu próprio valor de **OCR** e de **PONTUAÇÃO DE CORRESPONDÊNCIA**, 50 salvo alteração. Os controles deslizantes no topo gravam o seu valor em todas as linhas de uma só vez e substituem os valores por campo.
+* Cada linha de campo tem o seu próprio valor de **OCR** e de **PONTUAÇÃO DE CORRESPONDÊNCIA**, definido como 50 salvo alteração. Os controles deslizantes no topo gravam o seu valor em todas as linhas de uma só vez e substituem os valores por campo.
 * Um valor em uma linha de campo vale apenas para esse campo; não há herança a partir dos controles deslizantes.
 * Um limite mais alto produz mais avisos e mais verificações manuais; um limite mais baixo produz menos. Comece com os valores padrão e altere um limite apenas para campos que causam regularmente valores errados ou avisos desnecessários.
 * **Restaurar padrões** redefine todas as configurações de campos do tipo de documento (não apenas os limites), imediatamente e sem confirmação. Use-o somente se quiser descartar todas as suas configurações.

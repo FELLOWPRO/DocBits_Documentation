@@ -23,7 +23,7 @@ Nesta seção, você pode ajustar as seguintes preferências:
 * **Padrão de Data:** Personalize como as datas são exibidas.
 * **Formatação de Valores:** Defina seu formato preferido para valores numéricos.
 * **Nome:** Atualize seu nome.
-* **Senha:** Altere sua senha para segurança da conta.
+* **Senha:** Altere sua senha para segurança da conta. Se a conta já tiver uma senha, introduza-a em **Current password** antes de definir a nova.
 * **Tamanho da Fonte:** Ajuste o tamanho do texto para melhor legibilidade.
 * **Modo de Duplo Monitor:** Ative este recurso se você estiver usando dois monitores.
 

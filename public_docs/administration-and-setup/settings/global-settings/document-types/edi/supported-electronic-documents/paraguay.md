@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN e SIFEN 150 são designações configuradas.
 
 **Sintaxe:** XML
 
-As entradas de classificação de notas de crédito não têm conjuntos de extração dedicados no estado examinado. Verifique o mapeamento efetivo e não trate as designações como equivalentes.
+As entradas de classificação de notas de crédito não têm conjuntos de extração dedicados na configuração examinada. Verifique o mapeamento efetivo e não trate as designações como equivalentes.
 
 As tabelas refletem uma verificação da configuração de outubro de 2026. Listam as regras e os componentes de configuração disponíveis, não uma certificação de cada ficheiro, requisito legal ou implementação em produção. Consulte [como ler a matriz de componentes](README.md#ler-a-matriz-de-componentes-nas-paginas-de-pais).
 

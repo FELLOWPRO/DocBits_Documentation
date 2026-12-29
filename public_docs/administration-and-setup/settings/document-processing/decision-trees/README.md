@@ -70,7 +70,7 @@ O Editor de Árvores de Decisão permite-lhe configurar regras que regem a forma
 
 ### Exemplo de configuração de uma Árvore de Decisão
 
-Esta árvore de decisão avalia o campo **Total Amount** e atribui-o a diferentes grupos com base em condições predefinidas. Cada regra compara o montante total com um valor específico e, com base na condição que é verdadeira, é devolvido o **Group** correspondente.
+Esta árvore de decisão avalia o campo **Total Amount** e atribui o documento a diferentes grupos com base em condições predefinidas. Cada regra compara o montante total com um valor específico e, com base na condição que é verdadeira, é devolvido o **Group** correspondente.
 
 | Regra | Condição | Return Group |
 | ---- | --------- | ------------ |

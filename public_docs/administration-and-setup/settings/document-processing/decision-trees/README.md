@@ -70,7 +70,7 @@ Der Entscheidungsbaum-Designer ermöglicht es Ihnen, Regeln zu konfigurieren, di
 
 ### Beispiel für eine Entscheidungsbaum-Konfiguration
 
-Dieser Entscheidungsbaum wertet das Feld **Total Amount** aus und ordnet es auf Basis vordefinierter Bedingungen verschiedenen Gruppen zu. Jede Regel vergleicht den Gesamtbetrag mit einem bestimmten Wert, und je nachdem, welche Bedingung wahr ist, wird die entsprechende **Group** zurückgegeben.
+Dieser Entscheidungsbaum wertet das Feld **Total Amount** aus und ordnet das Dokument auf Basis vordefinierter Bedingungen verschiedenen Gruppen zu. Jede Regel vergleicht den Gesamtbetrag mit einem bestimmten Wert, und je nachdem, welche Bedingung wahr ist, wird die entsprechende **Group** zurückgegeben.
 
 | Regel | Bedingung | Return Group |
 | ---- | --------- | ------------ |

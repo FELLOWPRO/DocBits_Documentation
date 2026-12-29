@@ -24,7 +24,7 @@ Der Wert **MATCH SCORE** ist der minimale MATCH SCORE (0 bis 100), den ein Wert 
 
 ## Standardwerte und feldspezifische Werte
 
-* Jede Feldzeile trägt ihren eigenen Wert für **OCR** und **MATCH SCORE**, 50, sofern nicht geändert. Die Regler oben schreiben ihren Wert auf einmal in alle Zeilen und ersetzen feldspezifische Werte.
+* Jede Feldzeile trägt ihren eigenen Wert für **OCR** und **MATCH SCORE**, auf 50 gesetzt, sofern nicht geändert. Die Regler oben schreiben ihren Wert auf einmal in alle Zeilen und ersetzen feldspezifische Werte.
 * Ein Wert in einer Feldzeile gilt nur für dieses Feld; es gibt keine Vererbung von den Reglern.
 * Ein höherer Schwellenwert erzeugt mehr Warnungen und mehr manuelle Prüfungen, ein niedrigerer weniger. Beginnen Sie mit den Standardwerten und ändern Sie einen Schwellenwert nur für Felder, die regelmäßig falsche Werte oder unnötige Warnungen verursachen.
 * **Standardeinstellungen wiederherstellen** setzt alle Feldeinstellungen des Dokumenttyps zurück (nicht nur die Schwellenwerte), sofort und ohne Bestätigung. Verwenden Sie es nur, wenn Sie alle Ihre eigenen Einstellungen verwerfen möchten.

@@ -1,5 +1,5 @@
 ---
-description: "XRechnung hat dreizehn Versionsbezeichnungen von 1.0 bis 3.0.2, jeweils in CII und UBL. ZUGFeRD umfasst ältere Profile sowie Einträge für 2.5 in CII und UBL."
+description: "XRechnung hat dreizehn Versionen von 1.0 bis 3.0.2, jeweils in CII und UBL (26 Versions- und Syntaxbezeichnungen), plus separate CII-Gutschrifteinträge für die letzten drei Versionen. ZUGFeRD umfasst ältere Profile sowie Einträge für 2.5 in CII und UBL."
 ---
 
 # Deutschland
@@ -22,7 +22,7 @@ Jedes Format in der Tabelle hat alle vier Komponenten (Erkennung, Transformation
 
 ### XRechnung
 
-XRechnung ist der deutsche Standard für elektronische Rechnungen an öffentliche Auftraggeber und deren Lieferanten. Er basiert auf EN 16931 und ist in zwei Syntaxen verfügbar, **CII** und **UBL**. DocBits hat für jede der folgenden Versionen in beiden Syntaxen eine Formatbezeichnung (26 Bezeichnungen). Für die Versionen 3.0, 3.0.1 und 3.0.2 hat das CII-Format zusätzlich einen eigenen Gutschrifteintrag.
+XRechnung ist der deutsche Standard für elektronische Rechnungen an öffentliche Auftraggeber und deren Lieferanten. Er basiert auf EN 16931 und ist in zwei Syntaxen verfügbar, **CII** und **UBL**. DocBits hat für jede der folgenden Versionen in beiden Syntaxen eine Formatbezeichnung (26 Bezeichnungen). Für die Versionen 3.0, 3.0.1 und 3.0.2 hat das CII-Format zusätzlich einen eigenen Gutschrifteintrag, insgesamt also 29 Bezeichnungen.
 
 | Version | Was sie ist | CII | UBL | CII-Gutschrift | Praxishinweis |
 | --- | --- | --- | --- | --- | --- |

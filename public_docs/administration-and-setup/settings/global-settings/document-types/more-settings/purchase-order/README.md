@@ -2,7 +2,7 @@
 
 Die Karte **Bestellung** in den **Weiteren Einstellungen** eines Dokumenttyps steuert, wie Dokumente dieses Typs mit Bestellungen abgeglichen werden. Einstellungen gelten jeweils für einen Dokumenttyp; öffnen Sie daher zuerst den Dokumenttyp, den Sie ändern möchten, unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
 
-So finden Sie die Einstellungen für eine Rechnung:
+So finden Sie zum Beispiel die Einstellungen für eine Rechnung:
 
 1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
 2. Suchen Sie die Karte **Rechnung** und wählen Sie ihr Zahnradsymbol (**Weitere Einstellungen**).

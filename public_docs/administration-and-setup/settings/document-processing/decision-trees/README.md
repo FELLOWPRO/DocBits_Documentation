@@ -70,7 +70,7 @@ Il Designer dell'albero decisionale consente di configurare le regole che govern
 
 ### Esempio di configurazione di un albero decisionale
 
-Questo albero decisionale valuta il campo **Total Amount** e lo assegna a gruppi diversi in base a condizioni predefinite. Ogni regola confronta l'importo totale con un valore specifico e, in base a quale condizione è vera, viene restituito il corrispondente **Group**.
+Questo albero decisionale valuta il campo **Total Amount** e assegna il documento a gruppi diversi in base a condizioni predefinite. Ogni regola confronta l'importo totale con un valore specifico e, in base a quale condizione è vera, viene restituito il corrispondente **Group**.
 
 | Regola | Condizione | Return Group |
 | ---- | --------- | ------------ |

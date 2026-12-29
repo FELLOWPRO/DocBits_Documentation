@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN e SIFEN 150 sono etichette configurate.
 
 **Sintassi:** XML
 
-Le voci di classificazione delle note di credito non hanno insiemi di componenti di estrazione dedicati nello stato esaminato. Verificate la mappatura effettivamente utilizzata e non considerate le etichette intercambiabili.
+Le voci di classificazione delle note di credito non hanno insiemi di componenti di estrazione dedicati nella configurazione esaminata. Verificate la mappatura effettivamente utilizzata e non considerate le etichette intercambiabili.
 
 Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencano le regole e i componenti di configurazione disponibili, senza certificare ogni file, requisito legale o distribuzione in produzione. Vedere [come leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
 

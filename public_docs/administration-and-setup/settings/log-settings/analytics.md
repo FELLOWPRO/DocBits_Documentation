@@ -1,5 +1,7 @@
 # Analisi
 
+> **Questa pagina descrive una schermata che DocBits non mostra più.** DocBits ha sostituito la pagina **Analytics** con **Activity & Audit** e `/settings/analytics` ora apre la scheda **Sign-ins**. Vedere [Analisi degli accessi](../global-settings/groups-users-and-permissions/users/login-analytics.md). Le sezioni seguenti descrivono la schermata precedente.
+
 Aprite **Impostazioni → Registro Attività → Analisi** con un account amministratore dell’organizzazione. La pagina riunisce attività dei log, eventi di autenticazione, utilizzo delle API e una panoramica direzionale. Iniziate da **Analisi dei log**. Selezionate **Visualizza i registri degli eventi** per aprire l’elenco degli eventi e analizzare una voce specifica.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-it-20261030-final.png" alt="Vista attuale di Analisi in Dev in italiano con quattro schede, filtri temporali, gravità e servizio e quattro riepiloghi"><figcaption><p>Vista attuale di Dev in italiano. I conteggi appartengono all’ambiente di test e saranno diversi nella vostra organizzazione.</p></figcaption></figure>

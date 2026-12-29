@@ -1,5 +1,5 @@
 ---
-description: "XRechnung ha tredici etichette di versione da 1.0 a 3.0.2, ciascuna in CII e UBL. ZUGFeRD comprende profili precedenti e voci 2.5 CII e UBL."
+description: "XRechnung ha tredici versioni da 1.0 a 3.0.2, ciascuna in CII e UBL (26 etichette di versione e sintassi), più voci separate di nota di credito CII per le ultime tre versioni. ZUGFeRD comprende profili precedenti e voci 2.5 CII e UBL."
 ---
 
 # Germania
@@ -22,7 +22,7 @@ Ogni formato della tabella ha configurati tutti e quattro i componenti (riconosc
 
 ### XRechnung
 
-XRechnung è lo standard tedesco per le fatture elettroniche destinate agli enti pubblici e ai loro fornitori. Si basa sulla EN 16931 ed è disponibile in due sintassi, **CII** e **UBL**. DocBits dispone di un’etichetta di formato per ogni versione elencata di seguito in entrambe le sintassi (26 etichette). Per le versioni 3.0, 3.0.1 e 3.0.2 il formato CII ha anche una voce separata per le note di credito.
+XRechnung è lo standard tedesco per le fatture elettroniche destinate agli enti pubblici e ai loro fornitori. Si basa sulla EN 16931 ed è disponibile in due sintassi, **CII** e **UBL**. DocBits dispone di un’etichetta di formato per ogni versione elencata di seguito in entrambe le sintassi (26 etichette). Per le versioni 3.0, 3.0.1 e 3.0.2 il formato CII ha anche una voce separata per le note di credito, quindi in totale 29 etichette.
 
 | Versione | Che cos’è | CII | UBL | Nota di credito CII | Nota pratica |
 | --- | --- | --- | --- | --- | --- |

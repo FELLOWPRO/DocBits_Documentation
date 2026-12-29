@@ -53,7 +53,7 @@ Se cambi il campo, assicurati che i dati anagrafici del fornitore contengano in 
 
 ## Sostituzioni delle condizioni di sconto
 
-Usa la scheda **Le condizioni di sconto sovrascrivono** per definire un significato tuo per un codice di sconto. Inserisci il codice di sconto completo così come compare sulla fattura (ad esempio `143`). L'associazione imposta la percentuale e il numero di giorni esattamente per questo codice. Lascia vuoto **Percentuale** o **Giorni** per mantenere la lettura standard di quella parte (vedi Formati supportati).
+Usa la scheda **Le condizioni di sconto sovrascrivono** per definire un significato tuo per un codice di sconto. Inserisci il codice di sconto così come compare sulla fattura, o un suo prefisso (ad esempio `143`). L'associazione imposta la percentuale e il numero di giorni per la voce corrispondente più lunga, così una voce per il codice completo prevale su una voce per un prefisso più corto. Lascia vuoto **Percentuale** o **Giorni** per mantenere la lettura standard di quella parte (vedi Formati supportati).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-it.png" alt="Scheda Le condizioni di sconto sovrascrivono con una tabella di prefissi, percentuali e giorni"><figcaption><p>La scheda Le condizioni di sconto sovrascrivono</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ Usa la scheda **Sovrascrittura dei termini di pagamento** per definire un signif
 
 | Term Type | Significato |
 |-----------|-------------|
-| **Net (Standard)** | Scadenza dopo il numero di giorni indicato dalla data della fattura. |
+| **Net (Standard)** | Scadenza trascorso il numero di giorni indicato dalla data della fattura. |
 | **Receipt (Immediate)** | Scadenza alla data della fattura. |
 | **DOM (Day of Month)** | Scadenza in un giorno fisso del mese (da 1 a 31). |
 | **EOM (End of Month)** | Scadenza a fine mese più i giorni indicati. |

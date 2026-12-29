@@ -23,7 +23,7 @@ In questa sezione, puoi regolare le seguenti preferenze:
 * **Formato Data:** Personalizza come vengono visualizzate le date.
 * **Formattazione Importo:** Imposta il tuo formato preferito per i valori numerici.
 * **Nome:** Aggiorna il tuo nome.
-* **Password:** Cambia la tua password per la sicurezza dell'account.
+* **Password:** Cambia la tua password per la sicurezza dell'account. Se l'account ha già una password, inseriscila in **Current password** prima di impostare quella nuova.
 * **Dimensione del Carattere:** Regola la dimensione del testo per una migliore leggibilità.
 * **Modalità Doppio Monitor:** Abilita questa funzione se stai utilizzando due monitor.
 

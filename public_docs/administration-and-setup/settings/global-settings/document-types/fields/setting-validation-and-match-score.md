@@ -24,7 +24,7 @@ Il valore **Punteggio di corrispondenza** è il punteggio minimo di corrisponden
 
 ## Valori predefiniti e valori per campo
 
-* Ogni riga di campo ha propri valori **OCR** e **PUNTEGGIO DI CORRISPONDENZA**, 50 se non modificati. I cursori in alto scrivono il loro valore in tutte le righe contemporaneamente e sostituiscono i valori per campo.
+* Ogni riga di campo ha propri valori **OCR** e **PUNTEGGIO DI CORRISPONDENZA**, impostato a 50 se non modificato. I cursori in alto scrivono il loro valore in tutte le righe contemporaneamente e sostituiscono i valori per campo.
 * Un valore in una riga di campo vale solo per quel campo; non esiste ereditarietà dai cursori.
 * Una soglia più alta produce più avvisi e più controlli manuali; una soglia più bassa ne produce meno. Parti dai valori predefiniti e modifica una soglia solo per i campi che causano regolarmente valori errati o avvisi superflui.
 * **Ripristinare le impostazioni predefinite** reimposta tutte le impostazioni dei campi del tipo di documento (non solo le soglie), subito e senza conferma. Usalo solo se vuoi scartare tutte le tue impostazioni.

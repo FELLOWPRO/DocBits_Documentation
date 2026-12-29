@@ -116,7 +116,7 @@ Puoi estrarre tabelle dai documenti abilitando **Table Extraction** oppure **AI 
 **Table Extraction:** attiva l'estrazione delle tabelle basata su regole. Le tabelle vengono addestrate per layout nella schermata di convalida (*Go to table extraction view*).\
 Maggiori informazioni sull'addestramento [qui](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** usa l'AI per estrarre la tabella di qualsiasi fornitore senza addestramento. Se i risultati per un layout non sono abbastanza accurati, addestra la tabella su un documento con questo layout; le regole salvate hanno quindi la precedenza sull'AI per questo layout.
+**AI Table Extraction:** usa l'AI per estrarre tabelle da qualsiasi fornitore senza addestramento. Se i risultati per un layout non sono abbastanza accurati, addestra la tabella su un documento con questo layout; le regole salvate hanno quindi la precedenza sull'AI per questo layout.
 
 **Use Table Extraction Vision (AI):** scegli l'input per l'estrazione delle tabelle con AI da un menu a discesa a quattro modalità. È una selezione di modalità, non un interruttore separato acceso/spento. La modifica della modalità selezionata salva subito l'impostazione:
 

@@ -49,7 +49,7 @@ Algumas opções só aparecem para determinados elementos:
 | Group | **Is Sticky Group**, **Is Hidden Group**, atalho do grupo | Um grupo fixo é marcado como área fixa do ecrã de validação. Um grupo oculto é omitido, ver abaixo. Com o atalho define uma combinação de teclas para o grupo; se já estiver em uso, o construtor indica-o e **Shift+K** mostra os atalhos existentes. |
 | Group | **Borders & spacing**: **Active Right Border**, **Active Bottom Border** | Que contornos do grupo são desenhados. |
 | Horizontal Separator | **Borders & spacing**: **Space From Top**, **Space From Bottom** | O espaço acima e abaixo da linha. |
-| Table Of Checkboxes, Extracted Table | Secção **Table** | Definições da tabela, linha ou coluna selecionada. |
+| Table Of Checkboxes, Extracted Table | **Table** secção | Definições da tabela, linha ou coluna selecionada. |
 | Button | **Translation Key** | Tradução do rótulo, ver [Layout Builder](../../../../setup/document-types/layout-builder.md). |
 
 Se um campo estiver marcado como oculto nas [Configurações de Campos](../fields/configuring-field-properties-1.md), os utilizadores não o veem mesmo que faça parte do layout; o painel **Properties** informa-o disso e oferece um botão **Make visible**.

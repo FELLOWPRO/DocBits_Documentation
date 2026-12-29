@@ -60,4 +60,4 @@ Als deze kaart beschikbaar is, geeft het omgevingslabel aan op welke omgeving de
 
 Klik bij een beschikbare vermelding op het bericht om de stacktrace uit te klappen. Met de rijacties kopieert u die vermelding als JSON of kopieert u de stacktrace. Een tracelink verschijnt alleen als de vermelding een trace-ID heeft.
 
-**Gerelateerde handleidingen** · [Loginstellingen](README.md)
+**Gerelateerde handleidingen** · [Activity Logging](README.md)

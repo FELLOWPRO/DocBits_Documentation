@@ -117,7 +117,7 @@
 **Table Extraction:** 启用基于规则的表格提取。表格在验证界面（*Go to table extraction view*）按版式训练。\
 在此了解有关训练的更多信息： [here](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md)。
 
-**AI Table Extraction:** 使用 AI 提取任何供应商的表格，无需训练。如果某个版式的结果不够准确，请使用该版式的文档训练表格；此后已保存的规则对该版式优先于 AI。
+**AI Table Extraction:** 使用 AI 从任何供应商提取表格，无需训练。如果某个版式的结果不够准确，请使用该版式的文档训练表格；此后已保存的规则对该版式优先于 AI。
 
 **Use Table Extraction Vision (AI):** 通过四模式下拉列表选择 AI 表格提取的输入。这是模式选择，而不是单独的开关。更改所选模式会立即保存该设置：
 

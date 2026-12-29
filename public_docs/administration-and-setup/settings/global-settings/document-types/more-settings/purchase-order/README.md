@@ -2,7 +2,7 @@
 
 文档类型 **More Settings** 中的 **Purchase Order** 卡片决定该类型的文档如何与采购订单匹配。设置一次只对一个文档类型生效，因此请先在 **Settings → Document Processing → Document Types** 中打开要更改的文档类型。
 
-查找发票的设置：
+例如，要查找发票的设置：
 
 1. 打开 **Settings → Document Processing → Document Types**。
 2. 找到 **Invoice** 卡片并选择其齿轮图标（**More Settings**）。

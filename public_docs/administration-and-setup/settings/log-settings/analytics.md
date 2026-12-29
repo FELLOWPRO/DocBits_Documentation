@@ -1,5 +1,7 @@
 # 分析
 
+> **本页面描述的屏幕 DocBits 已不再显示。** DocBits 已用 **Activity & Audit** 替换 **Analytics** 页面，`/settings/analytics` 现在会打开其中的 **Sign-ins** 选项卡。请参阅[登录记录（活动与审计）](../global-settings/groups-users-and-permissions/users/login-analytics.md)。以下各节描述旧屏幕。
+
 使用组织管理员账户打开 **设置 → 活动记录 → 分析**。此页面汇总日志活动、身份验证事件、API 使用情况和管理概览。请先查看 **日志分析**。需要调查某条记录时，选择 **查看事件日志** 打开事件列表。
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-zh-20261030-final.png" alt="当前 Dev 环境的中文分析页面，显示四个选项卡、时间范围、严重程度和服务筛选器以及四张汇总卡片"><figcaption><p>当前 Dev 环境的中文界面。计数来自测试环境，与您的组织不同。</p></figcaption></figure>

@@ -40,7 +40,7 @@
 * **Auto update PO data**：有新数据时自动更新采购订单数据。此开关属于 **Auto check for PO updates**。
 * [**Consumed PO line status**](purchase-order/consumed-po-line-status.md)：在匹配屏幕中为采购订单行应用颜色标记。
 * [**Calculate PO unit price**](purchase-order/calculate-po-unit-price.md)：使用净金额和数量计算采购订单单价，而不是提取单价。
-* [**Matchable PO lines only**](purchase-order/purchase-order.md)：仅加载仍可匹配的采购订单行。用户可以在 PO 匹配屏幕上显示全部行。当 **Purchase Order** 和 **PO match server side** 开启时会显示该开关；当 **Export non-matched PO lines** 或 **Allow pre-payment before goods receipt** 开启时它不起作用，因为这两项需要所有采购订单行。
+* [**Matchable PO lines only**](purchase-order/purchase-order.md)：仅加载仍可匹配的采购订单行。用户可以在 PO 匹配屏幕上显示全部行。当 **Purchase Order** 和 **PO match server side** 开启时会显示该开关；当 **Export not matched PO lines** 或 **Allow pre-payment before goods receipt** 开启时它不起作用，因为这两项需要所有采购订单行。
 * [**Allow pre-payment before goods receipt**](purchase-order/purchase-order.md#pre-payment-before-goods-receipt)：按订购数量而不是收货数量将发票与采购订单匹配。它仅适用于 Invoice，并且要在 **Purchase Order** 开启且匹配数量为 **Received Quantity** 时才会出现。
 * [**Export quantity in base unit of measure**](purchase-order/export-quantity-in-base-unit-of-measure.md)：将已匹配行的导出数量和单价换算为采购订单行的基本计量单位。
 * [**Export not matched PO lines**](purchase-order/export-not-matched-po-lines.md)：关闭时仅导出已匹配的行。开启时导出所有采购订单行，即使它们尚未匹配。

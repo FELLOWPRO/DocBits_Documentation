@@ -9,29 +9,29 @@ Um Ihre Einstellungen zu konfigurieren, klicken Sie auf das Benutzer-Icon in der
 
 <figure><img src="../../.gitbook/assets/s50-user_config_options_2-de.png" alt="Deutsches Benutzermenü mit Sprache, Dunkelmodus, Einstellungen und Abmelden. Kontoname und Initialen sind ausgeblendet." width="308"><figcaption><p>Deutsches Benutzermenü mit Sprache, Dunkelmodus, Einstellungen und Abmelden. Kontoname und Initialen sind ausgeblendet.</p></figcaption></figure>
 
-**Sprache**
+**Language**
 
-* **Bevorzugte Sprache auswählen:** Wählen Sie Ihre gewünschte Sprache aus den verfügbaren Optionen.
+* **Select Preferred Language:** Wählen Sie Ihre gewünschte Sprache aus den verfügbaren Optionen.
 
-**Dunkelmodus**
+**Dark Mode**
 
-* **Zum Dunkelmodus wechseln:** Aktivieren oder deaktivieren Sie den Dunkelmodus für ein angenehmeres Seherlebnis.
+* **Switch to Dark Mode:** Aktivieren oder deaktivieren Sie den Dunkelmodus für ein angenehmeres Seherlebnis.
 
-**Benutzereinstellungen**
+**User Settings**
 
 In diesem Abschnitt können Sie die folgenden Präferenzen anpassen:
 
-* **Datumsformat:** Passen Sie an, wie Daten angezeigt werden.
-* **Betragsformatierung:** Legen Sie Ihr bevorzugtes Format für numerische Werte fest.
+* **Date Pattern:** Passen Sie an, wie Daten angezeigt werden.
+* **Amount Formatting:** Legen Sie Ihr bevorzugtes Format für numerische Werte fest.
 * **Name:** Aktualisieren Sie Ihren Namen.
-* **Passwort:** Ändern Sie Ihr Passwort zur Sicherheit Ihres Kontos. Wenn Ihr Konto bereits ein Passwort hat, geben Sie es in **Current password** ein, bevor Sie das neue festlegen.
-* **Schriftgröße:** Passen Sie die Textgröße für bessere Lesbarkeit an.
+* **Password:** Ändern Sie Ihr Passwort zur Sicherheit Ihres Kontos. Wenn Ihr Konto bereits ein Passwort hat, geben Sie es in **Current password** ein, bevor Sie das neue festlegen.
+* **Font Size:** Passen Sie die Textgröße für bessere Lesbarkeit an.
 * **Dual Monitor Mode:** Aktivieren Sie diese Funktion, wenn Sie zwei Monitore verwenden.
 
 <figure><img src="../../.gitbook/assets/user-config3-de.png" alt=""><figcaption></figcaption></figure>
 
-**Abmelden**
+**Logout**
 
-* **Abmelden:** Klicken Sie hier, um sich sicher von Ihrem Konto auszuloggen .
+* **Logout:** Klicken Sie hier, um sich sicher von Ihrem Konto auszuloggen .
 
 **Passende Anleitungen** · [Erste Schritte und Anmeldung](getting-access-and-signing-in.md)

@@ -20,7 +20,7 @@
 
 Esta documentación ayuda a los administradores a entender los mensajes de error de WatchDog y a resolver problemas.
 
-**Ubicación en la interfaz:** Ajustes → Sistema y administración → Watchdog
+**Ubicación en la interfaz:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -174,7 +174,7 @@ WatchDog comunica su estado a DocBits mediante latidos (heartbeats) aproximadame
 ### Problema: WatchDog no importa archivos
 
 1. Compruebe si el servicio se está ejecutando: `services.msc` → WatchDog
-2. Revisar los registros: Ajustes → Sistema y administración → Watchdog → Registros
+2. Revisar los registros: Settings → WatchDog → Logs Tab
 3. Revise los permisos de carpeta de la cuenta de servicio de WatchDog
 4. Pruebe la conexión con la API: `WatchDog.exe debug` en CMD
 5. Verifique que el tipo de archivo sea PDF
@@ -196,7 +196,7 @@ WatchDog comunica su estado a DocBits mediante latidos (heartbeats) aproximadame
 
 ### Problema: falla la transformación XSLT
 
-1. ¿Es válida la plantilla XSLT? (use la pestaña Plantillas XSLT → administrador → Validar XSLT)
+1. ¿Es válida la plantilla XSLT? (use XSLT Templates Tab → Validate)
 2. ¿Corresponde la plantilla al tipo de documento?
 3. Revise la estructura XML del documento
 4. La exportación a carpeta V3 utiliza transformación en el servidor: compruebe la conectividad con la API
@@ -270,6 +270,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Nivel de registro:** DEBUG, INFO, WARNING, ERROR
 
-**Registros remotos:** WatchDog también envía registros a DocBits (visibles en la pestaña Registros) y, opcionalmente, al registro en la nube de Logtail.
+**Registros remotos:** WatchDog también envía registros a DocBits (visibles en Logs Tab) y, opcionalmente, al registro en la nube de Logtail.
 
 **Guías relacionadas** · [WatchDog](README.md)

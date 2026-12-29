@@ -8,9 +8,9 @@ So finden Sie zum Beispiel die Einstellungen für eine Rechnung:
 2. Suchen Sie die Karte **Invoice** und wählen Sie ihr Zahnradsymbol (**More Settings**).
 3. Öffnen Sie den Abschnitt **Purchase Order**, um die Optionen für Abgleich und Validierung zu prüfen.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Abbildung · Englisch</em> — Die Karte Rechnung. Über das Zahnradsymbol öffnen Sie die Weiteren Einstellungen; die übrigen Bedienelemente gelten für den Dokumenttyp.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Abbildung · Englisch</em> — Die Karte Rechnung. Über das Zahnradsymbol öffnen Sie die More Settings; die übrigen Bedienelemente gelten für den Dokumenttyp.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Abbildung · Englisch</em> — Der Abschnitt Bestellung in den Weiteren Einstellungen, geschlossen dargestellt. Klappen Sie die Kopfzeile auf, um die Optionen zu sehen.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Abbildung · Englisch</em> — Der Abschnitt Purchase Order in More Settings, geschlossen dargestellt. Klappen Sie die Kopfzeile auf, um die Optionen zu sehen.</p></figcaption></figure>
 
 Beginnen Sie mit den Abgleichregeln und Toleranzen und passen Sie dann das Verhalten rund um Abgleich und Export an:
 

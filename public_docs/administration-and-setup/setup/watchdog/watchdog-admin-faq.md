@@ -4,7 +4,7 @@
 
 本文档帮助管理员了解 WatchDog 错误消息并排查问题。
 
-**UI 位置：** 设置 → System & Administration → Watchdog
+**UI 位置：** Settings → System & Administration → Watchdog
 
 ---
 
@@ -180,7 +180,7 @@ WatchDog 每隔约 10 秒向 DocBits 发送一次心跳，并附带系统信息�
 ### 问题：WatchDog 不导入文件
 
 1. 检查服务是否正在运行：`services.msc` → WatchDog
-2. 检查日志：设置 → WatchDog → 日志选项卡
+2. 检查日志：Settings → WatchDog → Logs Tab
 3. 检查 WatchDog 服务账户的文件夹权限
 4. 测试 API 连接：在 CMD 中运行 `WatchDog.exe debug`
 5. 确认文件类型为 PDF
@@ -264,6 +264,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **日志级别：** DEBUG、INFO、WARNING、ERROR
 
-**远程日志：** WatchDog 也会将日志发送到 DocBits（可在日志选项卡中查看），并可选择发送到 Logtail 云日志服务。
+**远程日志：** WatchDog 也会将日志发送到 DocBits（可在 Logs Tab 中查看），并可选择发送到 Logtail 云日志服务。
 
 **相关指南** · [WatchDog](README.md)

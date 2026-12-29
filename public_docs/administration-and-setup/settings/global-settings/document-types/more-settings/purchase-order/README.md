@@ -2,7 +2,7 @@
 
 La scheda **Purchase Order** nei **More Settings** di un tipo di documento controlla come i documenti di quel tipo vengono abbinati agli ordini di acquisto. Le impostazioni valgono per un tipo di documento alla volta, quindi apri prima il tipo di documento che vuoi modificare in **Settings → Document Processing → Document Types**.
 
-Per trovare le impostazioni di una fattura:
+Per trovare, ad esempio, le impostazioni di una fattura:
 
 1. Apri **Settings → Document Processing → Document Types**.
 2. Trova la scheda **Invoice** e seleziona l'icona a ingranaggio (**More Settings**).

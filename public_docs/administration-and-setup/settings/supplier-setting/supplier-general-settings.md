@@ -31,7 +31,7 @@ La sezione **Status** definisce il flusso che una registrazione fornitore attrav
 * **Reorder statuses**: trascina uno stato con la maniglia a sinistra. Il nuovo ordine viene salvato automaticamente.
 * **Select a status**: fai clic su uno stato nell'elenco per caricarlo nel pannello **Configure Status**. Gli stati predefiniti sono bloccati: il nome e le impostazioni di approvazione non possono essere modificati e gli stati non possono essere eliminati.
 * **Status Name**: digita un nome per creare un nuovo stato personalizzato (quando nessuno stato è selezionato) oppure per rinominare lo stato personalizzato selezionato.
-* **Approval Status**: attiva **Mark this as a status that requires approval** se un fornitore può lasciare questo stato solo dopo un'approvazione esplicita. Lo stato mostra allora nell'elenco il badge *Approvazione*.
+* **Approval Status**: attiva **Mark this as a status that requires approval** se un fornitore può lasciare questo stato solo dopo un'approvazione esplicita. Lo stato mostra allora nell'elenco il badge *Approval*.
 * **Who Can Approve**: quando uno stato richiede approvazione, scegli quali ruoli possono approvarlo: **Admin User**, il **Referrer** (l'utente che ha invitato il fornitore), l'**Assignee** e un numero qualsiasi di **User Groups**.
 * **Save Changes** memorizza lo stato selezionato; **Reset** svuota il modulo.
 * **Delete a custom status**: fai clic sull'icona del cestino accanto allo stato e conferma. Gli stati predefiniti non possono essere eliminati.

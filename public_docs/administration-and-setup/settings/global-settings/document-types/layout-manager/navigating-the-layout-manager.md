@@ -1,4 +1,4 @@
-# Navigation dans le Gestionnaire de Mise en Page
+# Navigation dans le Layout Builder
 
 Le **Gestionnaire de mise en page** sert à organiser les groupes et les champs que les utilisateurs voient sur un document. Les exemples utilisent le type de document **Facture**.
 

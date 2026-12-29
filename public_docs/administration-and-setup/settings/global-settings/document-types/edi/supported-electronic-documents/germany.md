@@ -1,5 +1,5 @@
 ---
-description: "XRechnung possède treize libellés de version de 1.0 à 3.0.2, chacun en CII et en UBL. ZUGFeRD comprend des profils historiques et des entrées 2.5 CII et UBL."
+description: "XRechnung possède treize versions de 1.0 à 3.0.2, chacune en CII et en UBL (26 libellés de version et de syntaxe), plus des entrées d’avoir CII distinctes pour les trois dernières versions. ZUGFeRD comprend des profils historiques et des entrées 2.5 CII et UBL."
 ---
 
 # Allemagne
@@ -22,7 +22,7 @@ Chaque format du tableau dispose des quatre composants configurés (reconnaissan
 
 ### XRechnung
 
-XRechnung est la norme allemande de facturation électronique pour les organismes publics et leurs fournisseurs. Elle repose sur EN 16931 et existe en deux syntaxes, **CII** et **UBL**. DocBits dispose d’un libellé de format pour chaque version ci-dessous dans les deux syntaxes (26 libellés). Pour les versions 3.0, 3.0.1 et 3.0.2, le format CII dispose en outre d’une entrée distincte pour les avoirs.
+XRechnung est la norme allemande de facturation électronique pour les organismes publics et leurs fournisseurs. Elle repose sur EN 16931 et existe en deux syntaxes, **CII** et **UBL**. DocBits dispose d’un libellé de format pour chaque version ci-dessous dans les deux syntaxes (26 libellés). Pour les versions 3.0, 3.0.1 et 3.0.2, le format CII dispose en outre d’une entrée distincte pour les avoirs, soit 29 libellés au total.
 
 | Version | Description | CII | UBL | Avoir CII | Remarque pratique |
 | --- | --- | --- | --- | --- | --- |

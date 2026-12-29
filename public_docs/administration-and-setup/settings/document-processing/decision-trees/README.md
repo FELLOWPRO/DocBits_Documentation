@@ -70,7 +70,7 @@ Le concepteur d'arbre de décision vous permet de configurer les règles qui ré
 
 ### Exemple de configuration d'un arbre de décision
 
-Cet arbre de décision évalue le champ **Total Amount** et l'attribue à différents groupes selon des conditions prédéfinies. Chaque règle compare le montant total à une valeur spécifique et, selon la condition qui est vraie, le **Group** correspondant est renvoyé.
+Cet arbre de décision évalue le champ **Total Amount** et attribue le document à différents groupes selon des conditions prédéfinies. Chaque règle compare le montant total à une valeur spécifique et, selon la condition qui est vraie, le **Group** correspondant est renvoyé.
 
 | Règle | Condition | Return Group |
 | ---- | --------- | ------------ |

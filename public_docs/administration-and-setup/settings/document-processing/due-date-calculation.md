@@ -53,7 +53,7 @@ Si vous modifiez le champ, assurez-vous que les données de référence fourniss
 
 ## Remise sur les remplacements de terme
 
-Utilisez **Remise sur les remplacements de terme** pour définir votre propre signification d'un code d'escompte. Saisissez le code d'escompte complet tel qu'il apparaît sur la facture (par exemple `143`). L'association définit le pourcentage et le nombre de jours pour ce code précis. Laissez **Pourcentage** ou **JOURS** vide pour conserver la lecture standard de cette partie (voir Formats pris en charge).
+Utilisez **Remise sur les remplacements de terme** pour définir votre propre signification d'un code d'escompte. Saisissez le code d'escompte tel qu'il apparaît sur la facture, ou un préfixe de celui-ci (par exemple `143`). L'association définit le pourcentage et le nombre de jours pour l'entrée correspondante la plus longue, de sorte qu'une entrée pour le code complet l'emporte sur une entrée pour un préfixe plus court. Laissez **Pourcentage** ou **JOURS** vide pour conserver la lecture standard de cette partie (voir Formats pris en charge).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-fr.png" alt="Carte Remise sur les remplacements de terme avec un tableau de préfixes, pourcentages et jours"><figcaption><p>La carte Remise sur les remplacements de terme</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ Utilisez **Remplacement des conditions de paiement** pour définir votre propre 
 
 | Type de terme | Signification |
 |---------------|---------------|
-| **Net (Standard)** | Payable le nombre de jours indiqué après la date de la facture. |
+| **Net (Standard)** | Payable après le nombre de jours indiqué à compter de la date de la facture. |
 | **Receipt (Immediate)** | Payable à la date de la facture. |
 | **DOM (Day of Month)** | Payable à un jour fixe du mois (1 à 31). |
 | **EOM (End of Month)** | Payable à la fin du mois plus le nombre de jours indiqué. |

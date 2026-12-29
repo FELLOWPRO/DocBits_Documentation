@@ -116,7 +116,7 @@ Vous pouvez extraire des tableaux des documents en activant soit **Table Extract
 **Table Extraction :** active l'extraction de tableaux basée sur des règles. Les tableaux sont entraînés par mise en page sur l'écran de validation (*Go to table extraction view*).\
 En savoir plus sur l'entraînement [ici](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction :** utilise l'IA pour extraire le tableau de n'importe quel fournisseur sans entraînement. Si les résultats pour une mise en page ne sont pas assez précis, entraînez le tableau sur un document ayant cette mise en page ; les règles enregistrées prennent alors le pas sur l'IA pour cette mise en page.
+**AI Table Extraction :** utilise l'IA pour extraire les tableaux de n'importe quel fournisseur sans entraînement. Si les résultats pour une mise en page ne sont pas assez précis, entraînez le tableau sur un document ayant cette mise en page ; les règles enregistrées prennent alors le pas sur l'IA pour cette mise en page.
 
 **Use Table Extraction Vision (AI) :** choisissez l'entrée de l'extraction de tableaux par IA dans une liste déroulante à quatre modes. Il s'agit d'une sélection de mode, et non d'un interrupteur marche/arrêt distinct. Changer le mode sélectionné enregistre immédiatement le paramètre :
 

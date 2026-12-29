@@ -2,7 +2,7 @@
 
 <figure><img src="../../../../.gitbook/assets/company-information-page-20261207.png" alt="Company Information page with the sections Company Information, Company Preferences, E-mail domains, Release Channel, Two-factor authentication and Assistants"><figcaption><p>Settings → Organization & Access → Company Information. Only the first section is open when the page loads.</p></figcaption></figure>
 
-**Company Information** holds the master data of your organisation and a few organisation-wide switches: how DocBits is delivered to you, whether a second sign-in factor is required, and whether the assistants are available. Open it under **Settings → Organization & Access → Company Information**. Select a section heading to expand or collapse it; only the first section is open when the page loads, and a documentation link icon in each section header leads to this page. The first two sections are available to everyone who can open the page; E-mail domains, Release Channel, Two-factor authentication and Assistants are shown to organisation administrators only. Sections with a form (Company Information, Company Preferences, Release Channel, Two-factor authentication) have their own **Save** button; E-mail domains and Assistants save each action immediately.
+**Company Information** holds the master data of your organisation and a few organisation-wide switches: how DocBits is delivered to you, whether a second sign-in factor is required, and whether the assistants are available. Open it under **Settings → Organization & Access → Company Information**. Select a section heading to expand or collapse it; only the first section is open when the page loads, and a documentation link icon in each section header leads to this page. The first two sections are available to everyone who can open the page; E-mail domains, Release Channel, Two-factor authentication, SSO-only sign-in and Assistants are shown to organisation administrators only. Sections with a form (Company Information, Company Preferences, Release Channel, Two-factor authentication) have their own **Save** button; E-mail domains and Assistants save each action immediately.
 
 The colour of the interface (App-Color) and the subscription plan are **not** part of this page any more: see [Related settings](#related-settings).
 
@@ -13,6 +13,7 @@ The colour of the interface (App-Color) and the subscription plan are **not** pa
 | E-mail domains | Which sign-ins are assigned to this organisation automatically | below |
 | Release Channel | Hotfixes only (Vesta) or new features after every release (Nova) | below |
 | Two-factor authentication | Require a second sign-in factor for all members | [Two-Factor Authentication (Admin)](two-factor-authentication.md) |
+| SSO-only sign-in | Whether new SSO users may sign in only through single sign-on | [Configuring Single Sign-On (SSO)](../integration/configuring-single-sign-on-sso/README.md#restrict-members-to-sso-only-sign-in) |
 | Assistants | Switches for the Settings assistant, the Validation assistant and the explainer voice-over | [Settings Assistant](../../settings-assistant/README.md) |
 
 ## Company information

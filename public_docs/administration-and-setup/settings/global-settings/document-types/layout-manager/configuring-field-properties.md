@@ -10,7 +10,7 @@ El panel **Properties** situado a la derecha del creador está siempre abierto y
 2. Seleccione **Edit** en el diseño que quiere cambiar. El Creador de diseño se abre en la pestaña **Fields**.
 3. Seleccione el campo en el lienzo o una fila de la pestaña **Structure** o **Fields**. El campo se resalta en el lienzo y el panel **Properties** lo muestra: la etiqueta y, justo debajo del encabezado, el nombre técnico del campo con un icono de copiar.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder with the Invoice number field selected on the Invoice canvas; the Properties panel on the right shows the label Invoice number, the technical name invoice_id with a copy icon and the Display section with Element Width in Percentage 50 and the presets 25, 33, 50, 66, 75 and 100"><figcaption><p><em>Imagen · inglés</em> — El panel Propiedades muestra el campo seleccionado, aquí <strong>Número de factura</strong> con el nombre técnico <code>invoice_id</code>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder with the Invoice number field selected on the Invoice canvas; the Properties panel on the right shows the label Invoice number, the technical name invoice_id with a copy icon and the Display section with Element Width in Percentage 50 and the presets 25, 33, 50, 66, 75 and 100"><figcaption><p><em>Imagen · inglés</em> — El panel Propiedades muestra el campo seleccionado, aquí <strong>Invoice number</strong> con el nombre técnico <code>invoice_id</code>.</p></figcaption></figure>
 
 Lea el nombre técnico del campo antes de cambiar una opción. Dos campos pueden llevar la misma etiqueta, por ejemplo dos campos llamados **Delivery date**, y solo el nombre técnico los distingue.
 
@@ -18,7 +18,7 @@ Lea el nombre técnico del campo antes de cambiar una opción. Dos campos pueden
 
 El panel agrupa sus opciones en secciones plegables. Solo se muestran las secciones que se aplican al elemento seleccionado; un elemento de texto, por ejemplo, no tiene sección **Behaviour**. Seleccione el encabezado de una sección para abrirla o cerrarla.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Properties panel of the Invoice number field with the Display section open showing Label, Field Name, Display Label On Left, Element Width in Percentage with the presets 25 to 100 and Is Textarea, and the Behaviour section open showing Readonly, Hidden and Tab index"><figcaption><p><em>Imagen · inglés</em> — <strong>Visualización</strong> y <strong>Comportamiento</strong> del campo seleccionado.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Properties panel of the Invoice number field with the Display section open showing Label, Field Name, Display Label On Left, Element Width in Percentage with the presets 25 to 100 and Is Textarea, and the Behaviour section open showing Readonly, Hidden and Tab index"><figcaption><p><em>Imagen · inglés</em> — <strong>Display</strong> y <strong>Behaviour</strong> del campo seleccionado.</p></figcaption></figure>
 
 | Sección | Opciones | Qué cambia |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ El panel agrupa sus opciones en secciones plegables. Solo se muestran las seccio
 
 **Element Width in Percentage** admite un número; los valores predefinidos **25**, **33**, **50**, **66**, **75** y **100** situados junto a él lo establecen con un clic. Un campo con **50** ocupa la mitad de su fila; dos campos con **50** caben uno junto a otro.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties panel scrolled to the Behaviour, Values & lists and Automation sections: Readonly, Hidden and Tab index, then Select AI modeltype, Select list of values, Field length and Banned keywords, then Run workflow on change and Run script on Change"><figcaption><p><em>Imagen · inglés</em> — <strong>Valores y listas</strong> y <strong>Automatización</strong> del mismo campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties panel scrolled to the Behaviour, Values & lists and Automation sections: Readonly, Hidden and Tab index, then Select AI modeltype, Select list of values, Field length and Banned keywords, then Run workflow on change and Run script on Change"><figcaption><p><em>Imagen · inglés</em> — <strong>Values & lists</strong> y <strong>Automation</strong> del mismo campo.</p></figcaption></figure>
 
 **Banned keywords** admite una lista separada por comas, por ejemplo `_, *`. **Field length** limita cuántos caracteres acepta el campo.
 

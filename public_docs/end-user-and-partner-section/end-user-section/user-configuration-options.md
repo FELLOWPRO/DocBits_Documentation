@@ -24,7 +24,7 @@ In diesem Abschnitt können Sie die folgenden Präferenzen anpassen:
 * **Datumsformat:** Passen Sie an, wie Daten angezeigt werden.
 * **Betragsformatierung:** Legen Sie Ihr bevorzugtes Format für numerische Werte fest.
 * **Name:** Aktualisieren Sie Ihren Namen.
-* **Passwort:** Ändern Sie Ihr Passwort zur Sicherheit Ihres Kontos.
+* **Passwort:** Ändern Sie Ihr Passwort zur Sicherheit Ihres Kontos. Wenn Ihr Konto bereits ein Passwort hat, geben Sie es in **Current password** ein, bevor Sie das neue festlegen.
 * **Schriftgröße:** Passen Sie die Textgröße für bessere Lesbarkeit an.
 * **Dual Monitor Mode:** Aktivieren Sie diese Funktion, wenn Sie zwei Monitore verwenden.
 

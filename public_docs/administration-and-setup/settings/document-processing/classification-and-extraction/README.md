@@ -113,7 +113,7 @@ Sie können Tabellen aus Dokumenten extrahieren, indem Sie entweder **Table Extr
 **Table Extraction:** Aktiviert die regelbasierte Tabellenextraktion. Tabellen werden pro Layout im Validierungsbildschirm trainiert (*Go to table extraction view*).\
 Mehr zum Training erfahren Sie [hier](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Nutzt KI, um die Tabelle jedes Lieferanten ohne Training zu extrahieren. Sind die Ergebnisse für ein Layout nicht genau genug, trainieren Sie die Tabelle an einem Dokument mit diesem Layout; die gespeicherten Regeln haben dann für dieses Layout Vorrang vor der KI.
+**AI Table Extraction:** Nutzt KI, um Tabellen beliebiger Lieferanten ohne Training zu extrahieren. Sind die Ergebnisse für ein Layout nicht genau genug, trainieren Sie die Tabelle an einem Dokument mit diesem Layout; die gespeicherten Regeln haben dann für dieses Layout Vorrang vor der KI.
 
 **Use Table Extraction Vision (AI):** Wählen Sie die Eingabe für die KI-Tabellenextraktion aus einem Dropdown mit vier Modi. Das ist eine Modusauswahl und kein eigener Ein-/Aus-Schalter. Ein Wechsel des gewählten Modus speichert die Einstellung sofort:
 

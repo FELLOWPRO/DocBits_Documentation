@@ -53,7 +53,7 @@ Wenn Sie das Feld ändern, stellen Sie sicher, dass die Lieferantenstammdaten de
 
 ## Skonto-Überschreibungen
 
-Verwenden Sie **Skonto-Überschreibungen**, um einem Skonto-Code eine eigene Bedeutung zu geben. Tragen Sie den vollständigen Skonto-Code so ein, wie er auf der Rechnung steht (zum Beispiel `143`). Die Zuordnung legt den Prozentsatz und die Anzahl der Tage für genau diesen Code fest. Lassen Sie **Prozentsatz** oder **TAGE** leer, um für diesen Teil die Standardauslegung beizubehalten (siehe Unterstützte Formate).
+Verwenden Sie **Skonto-Überschreibungen**, um einem Skonto-Code eine eigene Bedeutung zu geben. Tragen Sie den Skonto-Code so ein, wie er auf der Rechnung steht, oder ein Präfix davon (zum Beispiel `143`). Die Zuordnung legt den Prozentsatz und die Anzahl der Tage für den längsten passenden Eintrag fest, sodass ein Eintrag für den vollständigen Code Vorrang vor einem Eintrag für ein kürzeres Präfix hat. Lassen Sie **Prozentsatz** oder **TAGE** leer, um für diesen Teil die Standardauslegung beizubehalten (siehe Unterstützte Formate).
 
 <figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-de.png" alt="Karte Skonto-Überschreibungen mit einer Tabelle aus Präfix, Prozentsatz und Tagen"><figcaption><p>Die Karte Skonto-Überschreibungen</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ Verwenden Sie **Zahlungsbedingung-Überschreibungen**, um einem Zahlungsbedingun
 
 | Fristtyp | Bedeutung |
 |---------------|-----------|
-| **Net (Standard)** | Fällig die angegebene Anzahl Tage nach dem Rechnungsdatum. |
+| **Net (Standard)** | Fällig nach der angegebenen Anzahl Tage ab dem Rechnungsdatum. |
 | **Receipt (Immediate)** | Fällig am Rechnungsdatum. |
 | **DOM (Day of Month)** | Fällig an einem festen Tag des Monats (1 bis 31). |
 | **EOM (End of Month)** | Fällig am Monatsende plus die angegebenen Tage. |

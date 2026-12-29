@@ -1,5 +1,7 @@
 # Analytik
 
+> **Diese Seite beschreibt einen Bildschirm, den DocBits nicht mehr zeigt.** DocBits hat die Seite **Analytics** durch **Activity & Audit** ersetzt, und `/settings/analytics` öffnet dort jetzt den Tab **Sign-ins**. Siehe [Anmelde-Analyse](../global-settings/groups-users-and-permissions/users/login-analytics.md). Die Abschnitte unten beschreiben den alten Bildschirm.
+
 Öffnen Sie als Organisationsadministrator **Einstellungen → Aktivitätsprotokollierung → Analytik**. Die Seite bündelt Protokollaktivität, Authentifizierungsereignisse, API-Nutzung und eine Übersicht für die Leitung. Beginnen Sie mit **Protokoll-Analyse**. Über **Ereignisprotokolle anzeigen** öffnen Sie die Ereignisliste, um einen einzelnen Eintrag zu untersuchen.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-de-20261030-final.png" alt="Aktuelle deutsche Dev-Ansicht der Analytik mit vier Reitern, Zeitbereich, Schweregrad- und Service-Filtern sowie vier Zusammenfassungskarten"><figcaption><p>Aktuelle deutsche Dev-Ansicht. Die Zahlen stammen aus der Testumgebung und weichen in Ihrer Organisation ab.</p></figcaption></figure>

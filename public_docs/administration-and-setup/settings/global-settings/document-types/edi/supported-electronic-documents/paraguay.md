@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN und SIFEN 150 sind konfigurierte Bezeichnungen.
 
 **Syntax:** XML
 
-Für die Gutschrift-Klassifizierungseinträge sind im geprüften Status keine eigenen Extraktionspakete ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und betrachten Sie die Bezeichnungen nicht als austauschbar.
+Für die Gutschrift-Klassifizierungseinträge sind in der geprüften Konfiguration keine eigenen Extraktionspakete ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und betrachten Sie die Bezeichnungen nicht als austauschbar.
 
 Die Tabellen geben eine Konfigurationsprüfung vom Oktober 2026 wieder. Sie nennen verfügbare Regeln und Konfigurationskomponenten, bestätigen jedoch nicht jede Datei, jede gesetzliche Anforderung oder die Einführung in Produktion. Siehe [So lesen Sie die Komponentenmatrix](README.md#die-komponentenmatrix-auf-länderseiten-lesen).
 

@@ -23,7 +23,7 @@ W tej sekcji możesz dostosować następujące preferencje:
 * **Wzór Daty:** Dostosuj sposób wyświetlania dat.
 * **Formatowanie Kwot:** Ustaw preferowany format dla wartości liczbowych.
 * **Imię:** Zaktualizuj swoje imię.
-* **Hasło:** Zmień swoje hasło dla bezpieczeństwa konta.
+* **Hasło:** Zmień swoje hasło dla bezpieczeństwa konta. Jeśli konto ma już hasło, wprowadź je w polu **Current password**, zanim ustawisz nowe.
 * **Rozmiar Czcionki:** Dostosuj rozmiar tekstu dla lepszej czytelności.
 * **Tryb Podwójnego Monitora:** Włącz tę funkcję, jeśli używasz dwóch monitorów.
 

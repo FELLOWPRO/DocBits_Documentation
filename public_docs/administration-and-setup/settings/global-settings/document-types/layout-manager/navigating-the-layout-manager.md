@@ -1,4 +1,4 @@
-# Nawigacja w Menedżerze Układów
+# Nawigacja w Layout Builder
 
 Użyj **Menedżera układów**, aby porządkować grupy i pola, które użytkownicy widzą na dokumencie. Przykłady dotyczą typu dokumentu **Faktura**.
 

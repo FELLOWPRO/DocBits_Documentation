@@ -70,7 +70,7 @@ Projektant drzewa decyzyjnego umożliwia konfigurowanie reguł, które określaj
 
 ### Przykład konfiguracji drzewa decyzyjnego
 
-To drzewo decyzyjne ocenia pole **Total Amount** i przypisuje je do różnych grup na podstawie zdefiniowanych wcześniej warunków. Każda reguła porównuje kwotę całkowitą z określoną wartością, a w zależności od tego, który warunek jest spełniony, zwracana jest odpowiednia **Group**.
+To drzewo decyzyjne ocenia pole **Total Amount** i przypisuje dokument do różnych grup na podstawie zdefiniowanych wcześniej warunków. Każda reguła porównuje kwotę całkowitą z określoną wartością, a w zależności od tego, który warunek jest spełniony, zwracana jest odpowiednia **Group**.
 
 | Reguła | Warunek | Return Group |
 | ---- | --------- | ------------ |

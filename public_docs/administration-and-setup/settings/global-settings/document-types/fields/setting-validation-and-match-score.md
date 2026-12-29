@@ -24,7 +24,7 @@ Wartość **Wynik dopasowania** to minimalny wynik dopasowania (od 0 do 100), ja
 
 ## Wartości domyślne i wartości dla pojedynczych pól
 
-* Każdy wiersz pola ma własną wartość **OCR** i **WYNIK DOPASOWANIA**, 50, o ile nie zmieniono. Suwaki u góry zapisują swoją wartość we wszystkich wierszach naraz i zastępują wartości pojedynczych pól.
+* Każdy wiersz pola ma własną wartość **OCR** i **WYNIK DOPASOWANIA**, ustawioną na 50, o ile nie zmieniono. Suwaki u góry zapisują swoją wartość we wszystkich wierszach naraz i zastępują wartości pojedynczych pól.
 * Wartość w wierszu pola dotyczy tylko tego pola; nie ma dziedziczenia z suwaków.
 * Wyższy próg powoduje więcej ostrzeżeń i więcej ręcznych kontroli; niższy próg powoduje ich mniej. Zacznij od wartości domyślnych i zmieniaj próg tylko dla pól, które regularnie powodują błędne wartości lub zbędne ostrzeżenia.
 * **Przywróć ustawienia domyślne** resetuje wszystkie ustawienia pól typu dokumentu (nie tylko progi), natychmiast i bez potwierdzenia. Używaj go tylko wtedy, gdy chcesz odrzucić wszystkie własne ustawienia.

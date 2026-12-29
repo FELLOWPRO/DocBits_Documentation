@@ -117,7 +117,7 @@ Tabele z dokumentów możesz wyodrębniać, włączając opcję **Table Extracti
 **Table Extraction:** Włącza ekstrakcję tabeli opartą na regułach. Tabele trenuje się dla każdego układu na ekranie walidacji (*Go to table extraction view*).\
 Więcej o szkoleniu [tutaj](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction:** Wykorzystuje AI do wyodrębnienia tabeli dowolnego dostawcy bez szkolenia. Jeśli wyniki dla jednego układu nie są wystarczająco dokładne, wytrenuj tabelę na dokumencie o tym układzie; zapisane reguły mają wtedy pierwszeństwo przed AI dla tego układu.
+**AI Table Extraction:** Wykorzystuje AI do wyodrębniania tabel dowolnego dostawcy bez szkolenia. Jeśli wyniki dla jednego układu nie są wystarczająco dokładne, wytrenuj tabelę na dokumencie o tym układzie; zapisane reguły mają wtedy pierwszeństwo przed AI dla tego układu.
 
 **Use Table Extraction Vision (AI):** Wybierz dane wejściowe dla ekstrakcji tabeli AI z listy z czterema trybami. To wybór trybu, a nie osobny przełącznik włącz/wyłącz. Zmiana wybranego trybu zapisuje ustawienie natychmiast:
 

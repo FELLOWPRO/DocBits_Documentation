@@ -186,7 +186,7 @@ WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes
 ### Problème : WatchDog n'importe pas les fichiers
 
 1. Vérifiez que le service est en cours d'exécution : `services.msc` → WatchDog
-2. Consultez les journaux : Paramètres → Système et administration → Watchdog → onglet Journaux
+2. Consultez les journaux : Settings → WatchDog → Logs Tab
 3. Vérifiez les autorisations des dossiers pour le compte de service WatchDog
 4. Testez la connexion à l'API : `WatchDog.exe debug` dans CMD
 5. Vérifiez que le type de fichier est PDF
@@ -208,7 +208,7 @@ WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes
 
 ### Problème : la transformation XSLT échoue
 
-1. Le modèle XSLT est-il valide ? (utilisez l'onglet Modèles XSLT → gestionnaire → Valider XSLT)
+1. Le modèle XSLT est-il valide ? (utilisez XSLT Templates Tab → Validate)
 2. Le modèle correspond-il au type de document ?
 3. Vérifiez la structure XML du document
 4. L'exportation vers un dossier V3 utilise une transformation côté serveur — vérifiez la connectivité à l'API
@@ -282,6 +282,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Niveau de journalisation :** DEBUG, INFO, WARNING, ERROR
 
-**Journaux distants :** WatchDog envoie également ses journaux à DocBits (consultables dans l'onglet Journaux) et, en option, au service de journalisation cloud Logtail.
+**Journaux distants :** WatchDog envoie également ses journaux à DocBits (consultables dans Logs Tab) et, en option, au service de journalisation cloud Logtail.
 
 **Guides associés** · [WatchDog](README.md)

@@ -29,7 +29,7 @@ Il valore **Match Score** è il punteggio minimo di corrispondenza (da 0 a 100) 
 * Una soglia più alta produce più avvisi e più controlli manuali; una soglia più bassa ne produce meno. Parti dai valori predefiniti e modifica una soglia solo per i campi che causano regolarmente valori errati o avvisi superflui.
 * **Restore defaults** reimposta tutte le impostazioni dei campi del tipo di documento (non solo le soglie), subito e senza conferma. Usalo solo se vuoi scartare tutte le tue impostazioni.
 
-Un campo viene controllato in quest’ordine: **Required** (valore mancante), poi **Force Validation**, poi le soglie OCR e Punteggio di corrispondenza.
+Un campo viene controllato in quest’ordine: **Required** (valore mancante), poi **Force Validation**, poi le soglie OCR e Match Score.
 
 Per le altre colonne vedi [Campi](README.md) e [Configurazione delle proprietà dei campi](configuring-field-properties-1.md).
 

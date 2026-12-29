@@ -29,7 +29,7 @@ Wartość **Match Score** to minimalny wynik dopasowania (od 0 do 100), jakiego 
 * Wyższy próg powoduje więcej ostrzeżeń i więcej ręcznych kontroli; niższy próg powoduje ich mniej. Zacznij od wartości domyślnych i zmieniaj próg tylko dla pól, które regularnie powodują błędne wartości lub zbędne ostrzeżenia.
 * **Restore defaults** resetuje wszystkie ustawienia pól typu dokumentu (nie tylko progi), natychmiast i bez potwierdzenia. Używaj go tylko wtedy, gdy chcesz odrzucić wszystkie własne ustawienia.
 
-Pole jest sprawdzane w tej kolejności: **Required** (brak wartości), następnie **Force Validation**, a potem progi OCR i Wyniku dopasowania.
+Pole jest sprawdzane w tej kolejności: **Required** (brak wartości), następnie **Force Validation**, a potem progi OCR i Match Score.
 
 Informacje o pozostałych kolumnach znajdziesz w [Pola](README.md) i [Konfigurowanie właściwości pól](configuring-field-properties-1.md).
 

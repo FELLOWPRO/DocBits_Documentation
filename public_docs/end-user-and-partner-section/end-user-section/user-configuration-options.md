@@ -8,29 +8,29 @@ Aby skonfigurować swoje ustawienia, kliknij ikonę Użytkownika znajdującą si
 
 <figure><img src="../../.gitbook/assets/prior-u031-pl.png" alt="Menu użytkownika i wybór języka."><figcaption><p>Menu użytkownika i wybór języka.</p></figcaption></figure>
 
-**Język**
+**Language**
 
-* **Wybierz Preferowany Język:** Wybierz swój preferowany język z dostępnych opcji.
+* **Select Preferred Language:** Wybierz swój preferowany język z dostępnych opcji.
 
-**Tryb ciemny**
+**Dark Mode**
 
-* **Przełącz na Dark Mode:** Włącz lub wyłącz Dark Mode dla bardziej komfortowego doświadczenia podczas przeglądania.
+* **Switch to Dark Mode:** Włącz lub wyłącz Dark Mode dla bardziej komfortowego doświadczenia podczas przeglądania.
 
-**Ustawienia Użytkownika**
+**User Settings**
 
 W tej sekcji możesz dostosować następujące preferencje:
 
-* **Wzór Daty:** Dostosuj sposób wyświetlania dat.
-* **Formatowanie Kwot:** Ustaw preferowany format dla wartości liczbowych.
-* **Imię:** Zaktualizuj swoje imię.
-* **Hasło:** Zmień swoje hasło dla bezpieczeństwa konta. Jeśli konto ma już hasło, wprowadź je w polu **Current password**, zanim ustawisz nowe.
-* **Rozmiar Czcionki:** Dostosuj rozmiar tekstu dla lepszej czytelności.
-* **Tryb Podwójnego Monitora:** Włącz tę funkcję, jeśli używasz dwóch monitorów.
+* **Date Pattern:** Dostosuj sposób wyświetlania dat.
+* **Amount Formatting:** Ustaw preferowany format dla wartości liczbowych.
+* **Name:** Zaktualizuj swoje imię.
+* **Password:** Zmień swoje hasło dla bezpieczeństwa konta. Jeśli konto ma już hasło, wprowadź je w polu **Current password**, zanim ustawisz nowe.
+* **Font Size:** Dostosuj rozmiar tekstu dla lepszej czytelności.
+* **Dual Monitor Mode:** Włącz tę funkcję, jeśli używasz dwóch monitorów.
 
 <figure><img src="../../.gitbook/assets/user-config3.png" alt=""><figcaption></figcaption></figure>
 
-**Wyloguj się**
+**Logout**
 
-* **Wyloguj się:** Kliknij tutaj, aby bezpiecznie wylogować się ze swojego konta.
+* **Logout:** Kliknij tutaj, aby bezpiecznie wylogować się ze swojego konta.
 
 **Powiązane instrukcje** · [Uzyskiwanie dostępu i logowanie](getting-access-and-signing-in.md)

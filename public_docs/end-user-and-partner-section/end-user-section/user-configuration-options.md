@@ -23,7 +23,7 @@ Dans cette section, vous pouvez ajuster les préférences suivantes :
 * **Modèle de date :** Personnalisez la façon dont les dates sont affichées.
 * **Format des Montants :** Définissez votre format préféré pour les valeurs numériques.
 * **Nom :** Mettez à jour votre nom.
-* **Mot de Passe :** Changez votre mot de passe pour la sécurité de votre compte.
+* **Mot de Passe :** Changez votre mot de passe pour la sécurité de votre compte. Si votre compte dispose déjà d’un mot de passe, saisissez-le dans **Current password** avant de définir le nouveau.
 * **Taille de  la Police :** Ajustez la taille du texte pour une meilleure lisibilité.
 * **Mode Double Écran :** Activez cette fonctionnalité si vous utilisez deux moniteurs.
 

@@ -1,5 +1,7 @@
 # Analytique
 
+> **Cette page décrit un écran que DocBits n’affiche plus.** DocBits a remplacé la page **Analytics** par **Activity & Audit**, et `/settings/analytics` ouvre désormais l’onglet **Sign-ins** dans cette page. Voir [Statistiques de connexion](../global-settings/groups-users-and-permissions/users/login-analytics.md). Les sections ci-dessous décrivent l’ancien écran.
+
 Ouvrez **Paramètres → Journal d'Activité → Analytique** avec un compte administrateur de l’organisation. Cette page réunit l’activité des journaux, les événements d’authentification, l’utilisation de l’API et une vue d’ensemble pour la direction. Commencez par **Analyse des journaux**. Sélectionnez **Consulter les journaux d'événements** pour ouvrir la liste des événements et examiner une entrée précise.
 
 <figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-fr-20261030-final.png" alt="Vue actuelle d’Analytique en français dans Dev avec quatre onglets, les filtres de période, gravité et service, et quatre cartes de synthèse"><figcaption><p>Vue actuelle de Dev en français. Les compteurs appartiennent à l’environnement de test et seront différents dans votre organisation.</p></figcaption></figure>

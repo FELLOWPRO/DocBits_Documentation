@@ -189,7 +189,7 @@
       * [Activation](administration-and-setup/settings/global-settings/document-types/activation.md)
       * [Dépannage](administration-and-setup/settings/global-settings/document-types/troubleshooting.md)
       * [Gestionnaire de mise en page](administration-and-setup/settings/global-settings/document-types/layout-manager/README.md)
-        * [Navigation dans le Gestionnaire de Mise en Page](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
+        * [Navigation dans le Layout Builder](administration-and-setup/settings/global-settings/document-types/layout-manager/navigating-the-layout-manager.md)
         * [Configurer les propriétés d’un champ](administration-and-setup/settings/global-settings/document-types/layout-manager/configuring-field-properties.md)
         * [Utiliser l’aperçu d’un modèle](administration-and-setup/settings/global-settings/document-types/layout-manager/using-the-template-preview.md)
         * [Enregistrer et appliquer les modifications](administration-and-setup/settings/global-settings/document-types/layout-manager/save-and-apply-changes.md)

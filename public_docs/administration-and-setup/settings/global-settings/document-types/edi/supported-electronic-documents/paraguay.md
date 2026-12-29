@@ -20,7 +20,7 @@ Paraguay DTE, SIFEN et SIFEN 150 sont des libellés configurés.
 
 **Syntaxe:** XML
 
-Les entrées de classification des avoirs n’ont pas d’ensembles d’extraction dédiés dans l’état examiné. Vérifiez la correspondance effectivement utilisée et ne considérez pas ces libellés comme interchangeables.
+Les entrées de classification des avoirs n’ont pas d’ensembles d’extraction dédiés dans la configuration examinée. Vérifiez la correspondance effectivement utilisée et ne considérez pas ces libellés comme interchangeables.
 
 Les tableaux reflètent une vérification de la configuration d’octobre 2026. Ils répertorient les règles et composants de configuration disponibles, sans certifier chaque fichier, exigence légale ou déploiement en production. Voir [comment lire la matrice des composants](README.md#lire-la-matrice-des-composants-sur-les-pages-par-pays).
 

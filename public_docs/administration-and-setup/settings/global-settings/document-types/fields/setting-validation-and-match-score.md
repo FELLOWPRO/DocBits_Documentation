@@ -24,7 +24,7 @@ La valeur **Score de correspondance** est le score de correspondance minimal (0 
 
 ## Valeurs par défaut et valeurs par champ
 
-* Chaque ligne de champ porte ses propres valeurs **OCR** et **Score de correspondance**, 50 sauf modification. Les curseurs du haut inscrivent leur valeur dans toutes les lignes à la fois et remplacent les valeurs propres aux champs.
+* Chaque ligne de champ porte ses propres valeurs **OCR** et **Score de correspondance**, fixé à 50 sauf modification. Les curseurs du haut inscrivent leur valeur dans toutes les lignes à la fois et remplacent les valeurs propres aux champs.
 * Une valeur dans une ligne de champ s’applique à ce champ uniquement ; il n’y a pas d’héritage depuis les curseurs.
 * Un seuil plus élevé produit plus d’avertissements et plus de contrôles manuels ; un seuil plus bas en produit moins. Commencez par les valeurs par défaut et ne modifiez un seuil que pour les champs qui provoquent régulièrement des valeurs erronées ou des avertissements inutiles.
 * **Restaurer les valeurs par défaut** réinitialise tous les paramètres de champs du type de document (et pas seulement les seuils), immédiatement et sans confirmation. N’y recourez que si vous souhaitez abandonner tous vos paramètres personnalisés.

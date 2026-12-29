@@ -2,7 +2,7 @@
 
 La carte **Purchase Order** des **More Settings** d'un type de document contrôle la manière dont les documents de ce type sont appariés aux commandes d'achat. Les paramètres s'appliquent à un seul type de document à la fois : ouvrez donc d'abord le type de document que vous voulez modifier sous **Settings → Document Processing → Document Types**.
 
-Pour trouver les paramètres d'une facture :
+Pour trouver les paramètres d'une facture, par exemple :
 
 1. Ouvrez **Settings → Document Processing → Document Types**.
 2. Trouvez la carte **Invoice** et sélectionnez son icône d'engrenage (**More Settings**).

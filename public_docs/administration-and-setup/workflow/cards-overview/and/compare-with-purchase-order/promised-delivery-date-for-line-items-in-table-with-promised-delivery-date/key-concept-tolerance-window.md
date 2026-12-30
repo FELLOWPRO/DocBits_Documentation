@@ -8,13 +8,15 @@ En [Date Tolerances](../../../date-tolerances.md) se explica cómo se calcula la
 
 La ventana de tolerancia define un rango de fechas aceptables en torno a la fecha de entrega prometida de la orden de compra.
 
-**Ejemplo:**
+**Ejemplo (todos los días de la semana permitidos, por lo que cuenta cada día natural):**
 
 * Fecha de la orden de compra: **9 de enero**
 * Días de tolerancia: **3**
 * Ventana de tolerancia: **6 de enero → 12 de enero**
 
-> <mark style="color:red;">Solo los</mark> <mark style="color:red;"></mark><mark style="color:red;">**Días de tolerancia permitidos**</mark> <mark style="color:red;"></mark><mark style="color:red;">seleccionados (días de la semana) se cuentan al calcular esta ventana.</mark>
+Si selecciona solo algunos días de la semana en **Allowed Tolerance Days**, los días omitidos no cuentan y la ventana crece. El ejemplo al final de esta página muestra la misma configuración con lunes a viernes seleccionados.
+
+> <mark style="color:red;">Solo los</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">seleccionados (días de la semana) se cuentan al calcular esta ventana.</mark>
 
 ### Ejemplo de línea de tiempo visual
 

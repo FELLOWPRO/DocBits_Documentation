@@ -53,4 +53,14 @@ Seleccione un campo real configurado en su organización. La opción `field_not_
 
 Son ejemplos de resultados esperados. Añada una condición de contenido adecuada para validar el propio número; esta tarjeta comprueba el estado del campo. En la versión 2, los espacios iniciales y finales del texto se eliminan antes de comprobar si el campo está vacío.
 
+## Vídeo de ejemplo del administrador
+
+El vídeo muestra dónde encontrar la tarjeta en el Workflow Builder y cómo identifica los documentos a los que les falta el número de factura. Los ejemplos muestran resultados esperados.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/en.mp4" %}
+
+[Ver vídeo con subtítulos en inglés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/en-theme-v4.html)
+
+[Leer la transcripción](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/en.txt)
+
 **Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../../workflow-learning-path/card-reference-standard.md)

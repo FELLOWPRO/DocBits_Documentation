@@ -45,7 +45,7 @@ Diese Workflow-Karte wertet den Gesamtpreis einer Mengendifferenz aus und vergle
 
 ## **Beispielszenario**:
 
-* Auf einer Rechnung sind 50 Einheiten eines Produkts zu je 100 US-Dollar ausgewiesen, also insgesamt 5.000 US-Dollar. Die zugehörige Bestellung genehmigte einen Kauf von 4500 US-Dollar für 45 Einheiten. Der Mengenunterschied beträgt 5 Einheiten und der Gesamtpreis der Differenz beträgt 500 $. Die Karte vergleicht die Bestellmenge (45 Einheiten) mit der erhaltenen Menge (50 Einheiten) und prüft, ob der Gesamtpreis mehr als 400 $ (der angegebene Wert) beträgt. Mithilfe des Operators **Größer als (>)** identifiziert die Karte die Diskrepanz und markiert sie zur Überprüfung durch das Finanzteam.
+* Auf einer Rechnung sind 50 Einheiten eines Produkts zu je 100 US-Dollar ausgewiesen, also insgesamt 5000 US-Dollar. Die zugehörige Bestellung genehmigte einen Kauf von 4500 US-Dollar für 45 Einheiten. Der Mengenunterschied beträgt 5 Einheiten und der Gesamtpreis der Differenz beträgt 500 $. Die Karte vergleicht die Bestellmenge (45 Einheiten) mit der erhaltenen Menge (50 Einheiten) und prüft, ob der Gesamtpreis mehr als 400 $ (der angegebene Wert) beträgt. Mithilfe des Operators **Größer als (>)** identifiziert die Karte die Diskrepanz und markiert sie zur Überprüfung durch das Finanzteam.
 
 ## **Fazit**:
 

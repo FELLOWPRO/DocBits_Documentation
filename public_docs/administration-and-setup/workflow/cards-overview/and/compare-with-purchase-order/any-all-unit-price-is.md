@@ -57,7 +57,7 @@ Deze workflowkaart wordt gebruikt om de eenheidsprijs in een document te vergeli
 
     Op een factuur staat een eenheidsprijs van $ 50. De gerelateerde inkooporder heeft een eenheidsprijs van $ 45. De kaart vergelijkt de twee eenheidsprijzen met behulp van de operator "Groter dan". Omdat de eenheidsprijs in het document ($50) groter is dan de eenheidsprijs in de inkooporder ($45), zal de workflow de werkelijke voorwaarde activeren (bijvoorbeeld het document ter beoordeling verzenden).
 * **Versie 4 Voorbeeld:**\
-  Op een factuur wordt een eenheidsprijs van $ 50 weergegeven, en de bijbehorende inkooporder autoriseert een eenheidsprijs van $ 45. Bovendien bedraagt ​​de ontvangen hoeveelheid 60 eenheden. De kaart vergelijkt de ontvangen hoeveelheid met de eenheidsprijs van het document met behulp van de operator 'Groter dan'. Omdat de ontvangen hoeveelheid (60) groter is dan de eenheidsprijs ($50), activeert de workflow de werkelijke toestand en wordt het document gemarkeerd voor verdere beoordeling.
+  Op een factuur staat een eenheidsprijs van $ 50 en de bijbehorende inkooporder autoriseert een eenheidsprijs van $ 45. Bovendien bedraagt de ontvangen hoeveelheid 60 eenheden. Met **Comparison Type** *Purchase Order to Document* en de operator "Greater Than" vergelijkt de kaart de eenheidsprijs in het document ($50) met de eenheidsprijs in de inkooporder ($45). Omdat $50 groter is dan $45, activeert de workflow de werkelijke voorwaarde en wordt het document gemarkeerd voor verdere beoordeling.
 
 ## **Conclusie:**
 

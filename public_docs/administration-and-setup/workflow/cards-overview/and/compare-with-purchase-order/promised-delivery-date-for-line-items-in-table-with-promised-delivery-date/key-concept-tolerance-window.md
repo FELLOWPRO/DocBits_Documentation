@@ -8,11 +8,13 @@ Hoe het tolerantievenster wordt berekend, met voorbeelden zoals "vandaag of morg
 
 Het tolerantievenster definieert een bereik van acceptabele datums rond de beloofde leverdatum van de inkooporder.
 
-**Voorbeeld:**
+**Voorbeeld (alle weekdagen toegestaan, dus elke kalenderdag telt mee):**
 
 * Inkooporderdatum: **9 januari**
 * Tolerantiedagen: **3**
 * Tolerantievenster: **6 januari → 12 januari**
+
+Als u onder **Allowed Tolerance Days** slechts enkele weekdagen selecteert, tellen de overgeslagen dagen niet mee en groeit het venster. Het voorbeeld aan het einde van deze pagina toont dezelfde configuratie met maandag tot en met vrijdag geselecteerd.
 
 > <mark style="color:red;">Alleen de geselecteerde</mark> <mark style="color:red;"></mark><mark style="color:red;">**Toegestane Tolerantiedagen**</mark> <mark style="color:red;"></mark><mark style="color:red;">(weekdagen) worden meegeteld bij het berekenen van dit venster.</mark>
 

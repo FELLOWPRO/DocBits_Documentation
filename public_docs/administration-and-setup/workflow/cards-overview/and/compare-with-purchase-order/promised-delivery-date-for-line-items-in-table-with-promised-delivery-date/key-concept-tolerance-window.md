@@ -16,7 +16,7 @@ Het tolerantievenster definieert een bereik van acceptabele datums rond de beloo
 
 Als u onder **Allowed Tolerance Days** slechts enkele weekdagen selecteert, tellen de overgeslagen dagen niet mee en groeit het venster. Het voorbeeld aan het einde van deze pagina toont dezelfde configuratie met maandag tot en met vrijdag geselecteerd.
 
-> <mark style="color:red;">Alleen de geselecteerde</mark> <mark style="color:red;"></mark><mark style="color:red;">**Toegestane Tolerantiedagen**</mark> <mark style="color:red;"></mark><mark style="color:red;">(weekdagen) worden meegeteld bij het berekenen van dit venster.</mark>
+> <mark style="color:red;">Alleen de geselecteerde</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">(weekdagen) worden meegeteld bij het berekenen van dit venster.</mark>
 
 ### Visueel Tijdlijnvoorbeeld
 

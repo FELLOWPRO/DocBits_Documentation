@@ -22,7 +22,7 @@ Questa pagina controlla tutto ciò che riguarda ordini d'acquisto, contabilità 
 | **Order Intake** | Ordini dei clienti per e-mail o testo incollato. Visibile solo se la tua organizzazione dispone di AI Workforce (DocNet). Vedi [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-it.png" alt="La pagina Order &amp; Finance di Settings → Module con la card Purchase Order aperta e, sotto, le card Auto accounting, Vertex Tax Integration e Order Intake chiuse."><figcaption><p>La pagina Ordini e finanziamenti: la scheda Ordine di acquisto è aperta, le altre tre schede sono chiuse.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-it.png" alt="La pagina Order &amp; Finance di Settings → Module con la card Purchase Order aperta e, sotto, le card Auto accounting, Vertex Tax Integration e Order Intake chiuse."><figcaption><p>La pagina Order &amp; Finance: la scheda Purchase Order è aperta, le altre tre schede sono chiuse.</p></figcaption></figure>
 ### Purchase Order
 
 Usa questa scheda per decidere fino a che punto il PO Matching può agire da solo e quali dashboard degli ordini d'acquisto vedono i tuoi utenti. Tutti gli interruttori sono disattivati finché non li attivi.
@@ -54,7 +54,7 @@ Auto accounting propone assegnazioni di conti e dimensioni per le fatture. Attiv
 | **PO Account List Name** (solo M3) | Vuoto | L'elenco di dati anagrafici con i conti usati per le registrazioni basate sugli ordini d'acquisto. |
 | **Clear accounting lines when tax data is edited** | Off | On: se una fattura ha già righe contabili e un utente modifica **Net Amount**, **Tax Code** o **Tax Country** di una riga fiscale, DocBits chiede conferma e poi rimuove le righe contabili, in modo che non vengano esportate righe obsolete. **Cancel** mantiene il valore originale. Off: tali modifiche lasciano le righe invariate. La modifica di **Invoice Sub Type** cancella sempre le righe. Alla conferma gli utenti perdono il lavoro contabile manuale. |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-it.png" alt="La card Auto accounting aperta con l'interruttore Auto accounting attivo, Type M3, gli elenchi Accounts, Dimension Range Dropdown, General Dropdown e PO Account List Name, e l'interruttore Clear accounting lines when tax data is edited."><figcaption><p>La scheda Contabilità auto con il tipo <strong>M3</strong>: gli elenchi di dati anagrafici e l'interruttore per cancellare le righe contabili.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-it.png" alt="La card Auto accounting aperta con l'interruttore Auto accounting attivo, Type M3, gli elenchi Accounts, Dimension Range Dropdown, General Dropdown e PO Account List Name, e l'interruttore Clear accounting lines when tax data is edited."><figcaption><p>La scheda Auto accounting con il tipo <strong>M3</strong>: gli elenchi di dati anagrafici e l'interruttore per cancellare le righe contabili.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-it.png" alt="Il tooltip informativo dell'interruttore Clear accounting lines when tax data is edited, che spiega cosa succede quando è attivo e quando è disattivato."><figcaption><p>L'icona info accanto a <strong>Clear accounting lines when tax data is edited</strong> spiega entrambi gli stati.</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ Gli elenchi selezionabili provengono dai dati anagrafici che importi in **Settin
 
 La scheda **Vertex Tax Integration** di questa pagina non contiene più campi. Mostra l'avviso *Vertex Tax è ora configurato nella sezione Integrazioni di terze parti.* e il pulsante **Open Vertex Tax**, che porta a **Settings → Third-party integrations → Vertex Tax** (gruppo **System & Administration** della barra laterale). Dati di connessione, tolleranza e trigger sono descritti in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-it.png" alt="La card Vertex Tax Integration aperta con la nota che Vertex Tax è ora configurato in Third-party integrations e il pulsante Open Vertex Tax."><figcaption><p>La scheda Integrazione fiscale Vertex rimanda soltanto a Integrazioni di terze parti.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-it.png" alt="La card Vertex Tax Integration aperta con la nota che Vertex Tax è ora configurato in Third-party integrations e il pulsante Open Vertex Tax."><figcaption><p>La scheda Vertex Tax Integration rimanda soltanto a Third-party integrations.</p></figcaption></figure>
 
 ### Order Intake
 
 La scheda **Order Intake** controlla l'agente che trasforma gli ordini dei clienti in ordini di vendita verificati: attivazione, quali discrepanze l'agente può chiedere al cliente, cosa può inviare o esportare da solo, dati d'ordine obbligatori, soglie di abbinamento, controllo dei prezzi ed esportazione verso l'ERP. Ogni voce è spiegata in [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate).
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-it.png" alt="La card Order Intake aperta con l'interruttore Activate Order Intake dashboard, gli interruttori di Automation, Order requirements, Matching thresholds con Save e Cancel e la sezione di esportazione ERP."><figcaption><p>La scheda Acquisizione ordini dall'interruttore di attivazione fino all'esportazione ERP.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-it.png" alt="La card Order Intake aperta con l'interruttore Activate Order Intake dashboard, gli interruttori di Automation, Order requirements, Matching thresholds con Save e Cancel e la sezione di esportazione ERP."><figcaption><p>La scheda Order Intake dall'interruttore di attivazione fino all'esportazione ERP.</p></figcaption></figure>
 
 ## Dashboards
 
@@ -78,7 +78,7 @@ La pagina **Dashboards & Analytics** ha quattro schede in quest'ordine: **Dashbo
 
 La scheda **Dashboards** attiva i dashboard e le funzioni di ricerca che gli utenti vedono nell'applicazione.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-it.png" alt="La card Dashboards aperta con gli interruttori Advance Shipment Dashboard, Invoice Dashboard con il suo campo Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log e Touchless Intelligence e, sotto, i quattro campi del report Touchless."><figcaption><p>La scheda Cruscotti. <strong>Analytics dashboard</strong> e <strong>Change log</strong> sono in grigio con un'icona info arancione finché l'AI Document Warehouse è disattivato.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-it.png" alt="La card Dashboards aperta con gli interruttori Advance Shipment Dashboard, Invoice Dashboard con il suo campo Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log e Touchless Intelligence e, sotto, i quattro campi del report Touchless."><figcaption><p>La scheda Dashboards. <strong>Analytics dashboard</strong> e <strong>Change log</strong> sono in grigio con un'icona info arancione finché l'AI Document Warehouse è disattivato.</p></figcaption></figure>
 
 | Impostazione | Predefinito | Cosa fa | Da sapere |
 |---------|---------|--------------|--------------|
@@ -125,7 +125,7 @@ La scheda **AI Dashboard** contiene il warehouse analitico. È chiusa all'ingres
 La scheda **Database Access** è chiusa all'ingresso.
 
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-it.png" alt="La card Database Access aperta con l'interruttore DB Access attivo e le credenziali di sola lettura Username, Password, Database, Host e Port con icone di copia, seguite dall'elenco Available tables for report. I valori mostrati sono segnaposto."><figcaption><p>La scheda Accesso al database con <strong>DB Access</strong> attivo. I valori delle credenziali in questa schermata sono segnaposto.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-it.png" alt="La card Database Access aperta con l'interruttore DB Access attivo e le credenziali di sola lettura Username, Password, Database, Host e Port con icone di copia, seguite dall'elenco Available tables for report. I valori mostrati sono segnaposto."><figcaption><p>La scheda Database Access con <strong>DB Access</strong> attivo. I valori delle credenziali in questa schermata sono segnaposto.</p></figcaption></figure>
 | Impostazione | Predefinito | Cosa fa | Da sapere |
 |---------|---------|--------------|--------------|
 | **DB Access** | Off | Mette a disposizione della tua organizzazione un utente di database in sola lettura per strumenti SQL e BI. | L'attivazione apre una finestra di abbonamento. Dopo la conferma compaiono **Username**, **Password**, **Database**, **Host**, **Port** e l'elenco **Available tables for report**, ciascuno con un'icona di copia. Disattivandolo si rimuovono le credenziali. Vedi [Accesso diretto al database](how-to-create-database-access-for-a-specific-organization-user/README.md). |
@@ -145,7 +145,7 @@ Questa scheda si trova nella pagina **Document Integration**. È chiusa per impo
 Questa scheda si trova nella pagina **Document Integration** ed è aperta per impostazione predefinita. Le impostazioni compaiono nell'ordine della tabella. Salvo diversa indicazione nella riga, un interruttore è **off** finché un amministratore non lo attiva e viene salvato subito.
 
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-it.png" alt="La parte superiore della card Document Type nella pagina Document Integration con gli interruttori Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction con il suo campo Select e Custom Master Data."><figcaption><p>Le prime righe della scheda Tipo di documento, da <strong>Workflow Builder</strong> a <strong>Custom Master Data</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-it.png" alt="La parte superiore della card Document Type nella pagina Document Integration con gli interruttori Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction con il suo campo Select e Custom Master Data."><figcaption><p>Le prime righe della scheda Document Type, da <strong>Workflow Builder</strong> a <strong>Custom Master Data</strong>.</p></figcaption></figure>
 | Impostazione | Cosa fa e quando modificarla | Dipendenze, effetto e rischio |
 |---------|------------------------------------|-------------------------------|
 | **Workflow Builder** | L'interruttore principale di DocFlow, il motore di workflow per instradamento, passaggi di approvazione, condizioni e azioni successive. Attivalo quando i documenti devono seguire passaggi definiti. Una finestra chiede il piano (DocFlow Standard, facoltativamente DocFlow Advanced). | L'attivazione avvia un abbonamento; l'impostazione viene attivata solo dopo la conferma. **La disattivazione annulla l'abbonamento e ferma tutti i workflow dell'organizzazione.** Concordala prima con i responsabili dei workflow e con il contratto. Vedi [Workflow Builder](workflow-builder.md). |
@@ -205,7 +205,7 @@ Questa scheda si trova nella pagina **Document Integration** ed è chiusa per im
 La scheda **Analytics** ha un solo interruttore, **Use PostgreSQL for Quality Analytics**. Sceglie da dove le analisi della qualità leggono i dati. La modifica viene salvata subito e non compare alcun messaggio di conferma. I testi di questa scheda sono mostrati in inglese in ogni lingua dell'interfaccia.
 
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-it.png" alt="La card Analytics aperta con l'interruttore Use PostgreSQL for Quality Analytics e la tabella Feature Comparison di Prometheus e PostgreSQL."><figcaption><p>La scheda Analisi con l'interruttore e il confronto delle funzioni.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-it.png" alt="La card Analytics aperta con l'interruttore Use PostgreSQL for Quality Analytics e la tabella Feature Comparison di Prometheus e PostgreSQL."><figcaption><p>La scheda Analytics con l'interruttore e il confronto delle funzioni.</p></figcaption></figure>
 | | Prometheus (interruttore off) | PostgreSQL (interruttore on) |
 |---|---|---|
 | Persistenza dei dati | Si azzera a ogni deploy | Conservati per 90 giorni |

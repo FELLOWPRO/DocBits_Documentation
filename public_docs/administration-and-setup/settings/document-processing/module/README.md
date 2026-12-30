@@ -12,7 +12,7 @@ Gli interruttori che avviano una funzione a pagamento (**Workflow Builder**, **D
 
 ## Order & Finance
 
-Questa pagina controlla tutto ciò che riguarda ordini d'acquisto, contabilità e ordini dei clienti. Ha quattro schede. **Purchase Order** è aperta all'ingresso; le altre sono chiuse finché non le apri con un clic:
+Questa pagina controlla tutto ciò che riguarda ordini d'acquisto, contabilità e ordini dei clienti. Ha quattro schede. **Purchase Order** è aperta all'ingresso; le altre sono ripiegate finché non le apri con un clic:
 
 | Scheda | A cosa serve |
 |------|----------------|
@@ -138,7 +138,7 @@ Questa scheda si trova nella pagina **Document Integration**. È chiusa per impo
 
 | Impostazione | Descrizione |
 |---------|-------------|
-| **Supplier Portal** | Attiva il portale fornitori per la collaborazione con i fornitori. **Effect:** l'interruttore rende il portale disponibile solo alla tua organizzazione; non invita né registra alcun fornitore. **Dependencies:** l'attivazione apre una finestra di abbonamento e l'impostazione viene salvata solo dopo la conferma; la disattivazione viene salvata direttamente. **Default:** off. Vedi la [guida al Supplier Portal](../../../setup/supplier-portal/README.md) per la configurazione del portale e gli inviti. |
+| **Supplier Portal** | Attiva il portale fornitori per la collaborazione con i fornitori. **Effetto:** l'interruttore rende il portale disponibile solo alla tua organizzazione; non invita né registra alcun fornitore. **Dipendenze:** l'attivazione apre una finestra di abbonamento e l'impostazione viene salvata solo dopo la conferma; la disattivazione viene salvata direttamente. **Predefinito:** off. Vedi la [guida al Supplier Portal](../../../setup/supplier-portal/README.md) per la configurazione del portale e gli inviti. |
 
 ## Document Type
 
@@ -195,7 +195,7 @@ Questa scheda si trova nella pagina **Document Integration** ed è chiusa per im
 
 | Impostazione | Descrizione |
 |---------|-------------|
-| **BOD Connection Stream** | Attiva l'integrazione BOD (Business Object Document). **Effect:** l'attivazione apre una finestra di conferma; dopo la conferma la connessione viene creata come abbonamento e DocBits genera lo **Stream Name**. La disattivazione annulla l'abbonamento allo stream. **Default:** off. |
+| **BOD Connection Stream** | Attiva l'integrazione BOD (Business Object Document). **Effetto:** l'attivazione apre una finestra di conferma; dopo la conferma la connessione viene creata come abbonamento e DocBits genera lo **Stream Name**. La disattivazione annulla l'abbonamento allo stream. **Predefinito:** off. |
 | **Stream Name** | Compare finché l'interruttore è attivo. Il campo è di sola lettura; usa l'icona di copia per copiare il nome e inseriscilo in Infor OS sotto **ION → Data Flows**. Vedi [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
 

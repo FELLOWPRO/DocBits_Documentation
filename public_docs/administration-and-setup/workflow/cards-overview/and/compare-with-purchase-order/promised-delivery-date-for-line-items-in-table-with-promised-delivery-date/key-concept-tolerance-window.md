@@ -16,7 +16,7 @@
 
 如果在 **Allowed Tolerance Days** 下只选择部分星期，被跳过的日期不计入，窗口会相应扩大。本页末尾的示例展示了选择周一至周五的相同配置。
 
-> <mark style="color:red;">计算此窗口时，只统计所选的</mark> <mark style="color:red;"></mark><mark style="color:red;">**允许的容差日**</mark> <mark style="color:red;"></mark><mark style="color:red;">（工作日）。</mark>
+> <mark style="color:red;">计算此窗口时，只统计所选的</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">（工作日）。</mark>
 
 ### 时间轴示例
 

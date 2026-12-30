@@ -164,6 +164,16 @@ Si vous demandez une **règle de transformation**, l'assistant affiche d'abord u
 
 Avec **Create rule**, vous l'enregistrez. La règle est créée **inactive** : vous l'activez vous-même après l'avoir vérifiée. Vous pouvez annuler la création pendant 15 minutes ; passé ce délai, supprimez la règle dans la liste des règles.
 
+## Guides étape par étape
+
+Pour les tâches plus importantes, l’assistant vous guide étape par étape :
+
+* [Récupérer les exports échoués](rescue-failed-exports.md) : `/export`
+* [Go-live étape par étape](go-live-step-by-step.md) : `/golive`
+* [Améliorer un fournisseur](improve-a-supplier.md) : `/suppliers`
+* [Transférer les paramètres vers une autre organisation](bring-settings-to-another-organisation.md) : `/transport`
+* [Pourquoi ne puis-je pas voir ou modifier un document ?](ask-for-document-access.md) : pour tous les utilisateurs, dans le tableau de bord et dans le document
+
 ## Explications en vidéo
 
 Sur certaines pages (actuellement **Layouts**, **Users** et **Sub-Organizations**), l'assistant propose **Watch video explanation**. La vidéo se lit dans le panneau, dispose de sous-titres et d'une transcription (**Show transcript**), et utilise votre langue lorsqu'une version existe.

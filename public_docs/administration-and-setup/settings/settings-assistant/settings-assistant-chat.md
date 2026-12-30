@@ -162,6 +162,16 @@ Se você pedir uma **regra de transformação**, o assistente mostra primeiro um
 
 Com **Create rule** você salva-a. A regra é criada **inativa**: você ativa-a depois de a verificar. Pode desfazer a criação durante 15 minutos; depois disso, exclua a regra na lista de regras.
 
+## Guias passo a passo
+
+Para tarefas maiores, o assistente orienta-o passo a passo:
+
+* [Recuperar exportações falhadas](rescue-failed-exports.md): `/export`
+* [Go-live passo a passo](go-live-step-by-step.md): `/golive`
+* [Melhorar um fornecedor](improve-a-supplier.md): `/suppliers`
+* [Transferir as definições para outra organização](bring-settings-to-another-organisation.md): `/transport`
+* [Por que não consigo ver ou alterar um documento?](ask-for-document-access.md): para todos os utilizadores, no painel e no documento
+
 ## Explicações em vídeo
 
 Em páginas selecionadas (atualmente **Layouts**, **Users** e **Sub-Organizations**), o assistente oferece **Watch video explanation**. O vídeo é reproduzido no painel, tem legendas e uma transcrição (**Show transcript**) e usa o seu idioma quando existe uma versão.

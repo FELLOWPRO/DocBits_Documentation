@@ -21,10 +21,10 @@ Se selecionar apenas alguns dias da semana em **Allowed Tolerance Days**, os dia
 ### Exemplo de cronologia visual
 
 ```
-← Passado                         Futuro →
+← Past                           Future →
 |-----|-----|-----|-----|-----|-----|-----|
      6 Jan      9 Jan      12 Jan
-   (Início)   (Data PO)     (Fim)
+   (Start)    (PO Date)     (End)
 ```
 
 ### Comportamento dos operadores explicado com exemplos

@@ -5,7 +5,7 @@
 在**Settings → Module**（侧边栏分组**Document Processing**）下打开它们。这些模块分布在三个页面上：**Order & Finance**、**Dashboards & Analytics** 和 **Document Integration**。只有管理员可以打开这些页面。如果某个模块有自己的指南，表格中会提供链接。
 
 {% hint style="info" %}
-**更改会立即保存。** 这些页面上的每个开关和列表在您更改的那一刻即被保存，并显示一条简短的确认信息。页面上没有整页的 **Save** 按钮，表格中注明的例外情况除外。设置适用于整个组织，而不是单个文档类型。使用 **Search Settings** 查找设置：没有匹配项的卡片会变暗。
+**Changes are saved at once.** 这些页面上的每个开关和列表在您更改的那一刻即被保存，并显示一条简短的确认信息。页面上没有整页的 **Save** 按钮，表格中注明的例外情况除外。设置适用于整个组织，而不是单个文档类型。使用 **Search Settings** 查找设置：没有匹配项的卡片会变暗。
 {% endhint %}
 
 启动付费功能的开关（**Workflow Builder**、**Document scan**、**DocBits Operator**、**AI Workforce**、**Supplier Portal** 和 **BOD Connection Stream**）会先显示确认或套餐对话框。在您确认之前，开关保持关闭。请在对话框中核对套餐和合同条款。
@@ -41,7 +41,7 @@
 
 ### Auto accounting
 
-Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的主数据可用时才开启。开关旁边的信息图标提示：它仅适用于**发票**。
+Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的主数据可用时才开启。开关旁边的信息图标提示：它仅适用于**invoices**。
 
 | 设置 | 默认值 | 作用 |
 |------|--------|------|
@@ -87,7 +87,7 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 | **Invoice Date Limit** | 空（显示为“-”） | 将仪表板限制为在您所选日期之后创建的发票。 | 点击日历图标，选择日期，然后在弹出窗口中点击 **Save**。**Close** 保持已存储的值不变。日期按您自己的日期格式显示。字段旁的 (i) 图标提示：“If date is set, suppliers will be shown invoices created after this date.”日期过晚会对供应商隐藏发票。 |
 | **Fact Sheet PDF** | 关闭 | 将每张发票显示为生成的 Fact Sheet PDF，作为发票预览。 | **Fact Sheet PDF** 和 **Invoice Document** 只能开启其中一个。开启其中一个会关闭另一个，并重置已存储的发票预览。 |
 | **Invoice Document** | 关闭 | 将原始发票文档显示为发票预览。 | 参见 **Fact Sheet PDF**。如果供应商应当看到文档的原始样子，请选择此项。 |
-| **Full text search** | 关闭 | 开启对文档内容的搜索。 | 开启时会弹出订阅对话框；确认后才会创建搜索索引。关闭会立即保存，**删除搜索索引**，同时关闭 Fulltext Search 设置中的向量搜索选项。再次开启不会重新开启向量选项，且索引需要重建。请与管理员一起规划关闭操作。请参阅 [Fulltext Search](fulltext-search.md)。 |
+| **Full text search** | 关闭 | 开启对文档内容的搜索。 | 开启时会弹出订阅对话框；确认后才会创建搜索索引。关闭会立即保存，**deletes the search index**，同时关闭 Fulltext Search 设置中的向量搜索选项。再次开启不会重新开启向量选项，且索引需要重建。请与管理员一起规划关闭操作。请参阅 [Fulltext Search](fulltext-search.md)。 |
 | **Analytics dashboard** | 关闭 | 开启分析区域和 Touchless Intelligence 报告。 | 需要 **AI Document Warehouse** 卡片中的 **AI Dashboard**。该项关闭时，此开关为灰色，橙色信息图标显示“Requires AI Document Warehouse subscription”。只有管理员或其角色已被授予 Analytics Dashboard 权限的用户才能打开分析。 |
 | **Change log** | 关闭 | 开启 Change Log，即对象更改的历史记录。 | 同样需要 **AI Document Warehouse**，并以同样方式变灰。如果之后关闭了仓库，**Analytics dashboard** 和 **Change log** 会保留其最后的值，但在重新开启仓库之前无法更改。 |
 | **Touchless Intelligence** | 关闭 | 在应用程序中显示 Touchless Intelligence 页面。 | 与 **Analytics dashboard** 配合使用：只有当 **Analytics dashboard** 开启且用户有权限时，报告才会打开。与上面两个开关不同，仓库关闭时此开关不会变灰。 |
@@ -147,7 +147,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 | 设置 | 作用及何时更改 | 依赖、影响和风险 |
 |------|----------------|------------------|
-| **Workflow Builder** | DocFlow 的总开关。DocFlow 是用于路由、审批步骤、条件和后续操作的工作流引擎。当文档必须遵循既定步骤时开启。对话框会询问套餐（DocFlow Standard，可选 DocFlow Advanced）。 | 开启会启动订阅；只有在您确认后才会激活该设置。**关闭会取消订阅，并停止该组织的所有工作流。** 请先与工作流负责人和合同方面达成一致。请参阅 [Workflow Builder](workflow-builder.md)。 |
+| **Workflow Builder** | DocFlow 的总开关。DocFlow 是用于路由、审批步骤、条件和后续操作的工作流引擎。当文档必须遵循既定步骤时开启。对话框会询问套餐（DocFlow Standard，可选 DocFlow Advanced）。 | 开启会启动订阅；只有在您确认后才会激活该设置。**Switching off cancels the subscription and stops all workflows of the organisation.** 请先与工作流负责人和合同方面达成一致。请参阅 [Workflow Builder](workflow-builder.md)。 |
 | **Annotation Mode** | 用户可以在验证和审批中为文档添加批注。文档导出到 Infor IDM 时会包含这些批注。如果审阅人需要直接在文档上评论，请开启。 | 无依赖。风险低。请参阅 [Annotation Mode](annotation-mode.md)。 |
 | **Show report** | 在主菜单中添加 **Report**，以便用户打开报告页面。关闭它可从菜单中移除该入口。 | 无依赖。风险低。请参阅 [Show Report](show-report.md)。 |
 | **Inbound Emails** | 在**Inbound Emails** 下显示 **Settings → Document Processing → Import** 部分，其中包含导入地址、允许的发件人列表和失败回复。在您向导入地址转发文档之前开启。 | 该开关本身只显示该部分；导入地址和允许的发件人在那里配置。风险中等：它会开放一个邮箱，文档通过它进入您的组织，因此请保持允许发件人列表为最新。请参阅 [Inbound Emails](inbound-emails.md)。 |

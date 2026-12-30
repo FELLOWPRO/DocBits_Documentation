@@ -35,7 +35,7 @@
 
 * [**Purchase Order**](purchase-order/purchase-order.md)：切换是否在“Purchase Order Matching”屏幕中处理该文档。你也可以指定匹配所依据的数量。
 * [**PO match server side**](purchase-order/purchase-order-matching-rules.md)：使用可配置的规则集进行匹配。点击 **Configure PO Matching Rules** 可打开[规则页面](purchase-order/purchase-order-matching-rules.md)。
-* [**PO table in layout builder**](purchase-order/po-table-in-layout-builder.md)：允许在布局生成器中加入采购订单表格，以自定义文档布局。
+* [**PO table in layout builder**](purchase-order/po-table-in-layout-builder.md)：允许在 Layout Builder 中加入采购订单表格，以自定义文档布局。
 * [**Auto check for PO updates**](purchase-order/auto-check-for-po-updates.md)：当采购订单已更新时，在“Purchase Order Matching”屏幕中显示视觉提示，提醒用户刷新。
 * **Auto update PO data**：有新数据时自动更新采购订单数据。此开关属于 **Auto check for PO updates**。
 * [**Consumed PO line status**](purchase-order/consumed-po-line-status.md)：在匹配屏幕中为采购订单行应用颜色标记。

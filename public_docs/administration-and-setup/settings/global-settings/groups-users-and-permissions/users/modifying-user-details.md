@@ -16,6 +16,7 @@ Utilisez cette page pour modifier les données ou les droits d'un utilisateur, d
    | **E-mail** | En lecture seule. L'adresse e-mail ne peut pas être modifiée. |
    | **Mot de passe** et **Confirmer le mot de passe** | Facultatifs. Ne les remplissez que si vous souhaitez définir un nouveau mot de passe pour l'utilisateur. Le mot de passe doit comporter au moins 8 caractères avec une minuscule, une majuscule, un chiffre et un caractère spécial ; la boîte de dialogue indique quelles règles sont respectées et avertit si les deux saisies ne correspondent pas. Un nouveau mot de passe défini ici met fin aux sessions en cours de l'utilisateur. |
    | **Account Active** | Désactivez-le pour empêcher l'utilisateur de se connecter sans supprimer le compte. |
+   | **Connexion uniquement possible via l'authentification unique (SSO).** | Limite l'utilisateur à votre fournisseur d'identité et désactive la connexion par mot de passe. Voir [Connexion SSO uniquement](../../company-information/sso-only-sign-in.md). |
    | **Administrateur** | Accorde des droits d'administrateur : accès à tous les paramètres et à la gestion des utilisateurs. Cocher **Administrateur système** le définit automatiquement. |
    | **Administrateur système** | L'unique compte que DocBits utilise pour les actions automatiques. Si l'organisation en a déjà un, DocBits refuse un second. Vous ne pouvez pas modifier cela pour votre propre compte. Voir [Privilèges d'administration](admin-privileges.md#admin-vs-system-admin). |
 

@@ -8,9 +8,7 @@ Vídeos cortos para el día a día. Véalos en orden o salte al que necesite.
 
 ### 1. Leer la tabla de IA
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/es.mp4" %}
-
-Qué ve en la pantalla de validación y qué hace cada icono, columna y botón. Unos 1,5 minutos.
+El vídeo de este capítulo se está grabando de nuevo y volverá a esta página cuando esté listo.
 
 ### 2. Corregir una columna y enseñar a DocBits
 

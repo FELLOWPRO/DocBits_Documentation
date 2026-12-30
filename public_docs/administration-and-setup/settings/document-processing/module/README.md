@@ -21,7 +21,7 @@ Deze pagina regelt alles rond inkooporders, boekhouding en klantorders. Ze heeft
 | **Vertex Tax Integration** | Alleen een melding: Vertex wordt geconfigureerd onder **Settings → Third-party integrations** |
 | **Order Intake** | Klantorders per e-mail of geplakte tekst. Alleen zichtbaar als uw organisatie AI Workforce (DocNet) heeft. Zie [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-nl.png" alt="De pagina Order &amp; Finance van Settings → Module met de kaart Purchase Order open en daaronder de dichtgeklapte kaarten Auto accounting, Vertex Tax Integration en Order Intake."><figcaption><p>De pagina Bestellen &amp; Financiering: de kaart Inkooporder is open, de andere drie kaarten zijn ingeklapt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-nl.png" alt="De pagina Order &amp; Finance van Settings → Module met de kaart Purchase Order open en daaronder de dichtgeklapte kaarten Auto accounting, Vertex Tax Integration en Order Intake."><figcaption><p>De pagina Order &amp; Finance: de kaart Purchase Order is open, de andere drie kaarten zijn ingeklapt.</p></figcaption></figure>
 
 ### Purchase Order
 
@@ -56,7 +56,7 @@ Auto accounting stelt rekening- en dimensietoewijzingen voor facturen voor. Scha
 
 De lijsten waaruit u kunt kiezen komen uit de stamgegevens die u importeert onder **Tax Code**. Zie de handleidingen voor [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) en [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), en de [testhandleiding](../../../setup/testing/auto-accounting/README.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-nl.png" alt="De geopende kaart Auto accounting met de schakelaar Auto accounting aan, Type M3, de lijsten Accounts, Dimension Range Dropdown, General Dropdown en PO Account List Name, en de schakelaar Clear accounting lines when tax data is edited."><figcaption><p>De kaart Automatische boekhouding met type <strong>M3</strong>: de stamgegevenslijsten en de schakelaar om boekhoudregels te wissen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-nl.png" alt="De geopende kaart Auto accounting met de schakelaar Auto accounting aan, Type M3, de lijsten Accounts, Dimension Range Dropdown, General Dropdown en PO Account List Name, en de schakelaar Clear accounting lines when tax data is edited."><figcaption><p>De kaart Auto accounting met type <strong>M3</strong>: de stamgegevenslijsten en de schakelaar om boekhoudregels te wissen.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-nl.png" alt="De infotooltip van de schakelaar Clear accounting lines when tax data is edited, die uitlegt wat er gebeurt als hij aan en als hij uit staat."><figcaption><p>Het info-pictogram naast <strong>Clear accounting lines when tax data is edited</strong> legt beide standen uit.</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ De lijsten waaruit u kunt kiezen komen uit de stamgegevens die u importeert onde
 
 De kaart **Tax Country** op deze pagina bevat geen velden meer. Ze toont de melding *Vertex Tax is nu geconfigureerd onder Integraties met derden.* en de knop **Cancel**, die u naar **Invoice Sub Type** brengt (zijbalkgroep **Settings → Lookup Master Data**). Verbindingsgegevens, tolerantie en trigger worden beschreven in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-nl.png" alt="De geopende kaart Vertex Tax Integration met de mededeling dat Vertex Tax nu onder Third-party integrations wordt geconfigureerd en de knop Open Vertex Tax."><figcaption><p>De kaart Vertex Belastingintegratie verwijst alleen door naar Integraties met externe partijen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-nl.png" alt="De geopende kaart Vertex Tax Integration met de mededeling dat Vertex Tax nu onder Third-party integrations wordt geconfigureerd en de knop Open Vertex Tax."><figcaption><p>De kaart Vertex Tax Integration verwijst alleen door naar Third-party integrations.</p></figcaption></figure>
 
 ### Order Intake
 
 De kaart **Vertex Tax Integration** stuurt de agent die klantorders omzet in gecontroleerde verkooporders: activering, over welke afwijkingen de agent de klant mag benaderen, wat hij zelfstandig mag verzenden of exporteren, vereiste ordergegevens, matchingdrempels, de prijscontrole en de ERP-export. Elk onderdeel wordt uitgelegd in [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#activeren).
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-nl.png" alt="De geopende kaart Order Intake met de schakelaar Activate Order Intake dashboard, de schakelaars van Automation, Order requirements, Matching thresholds met Save en Cancel, en het gedeelte ERP-export."><figcaption><p>De kaart Orderverwerking van de activeringsschakelaar tot en met de ERP-export. De naam van de ERP-export in deze schermafbeelding is een neutrale aanduiding.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-nl.png" alt="De geopende kaart Order Intake met de schakelaar Activate Order Intake dashboard, de schakelaars van Automation, Order requirements, Matching thresholds met Save en Cancel, en het gedeelte ERP-export."><figcaption><p>De kaart Order Intake van de activeringsschakelaar tot en met de ERP-export.</p></figcaption></figure>
 
 ## Dashboards
 
@@ -123,7 +123,7 @@ De kaart **Minutes per AP intervention** bevat het analytics-warehouse. Ze is ge
 
 De kaart **Port** is gesloten zodra u de pagina opent.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-nl.png" alt="De geopende kaart Database Access met de schakelaar DB Access aan en de alleen-lezen inloggegevens Username, Password, Database, Host en Port met kopieerpictogrammen, gevolgd door de lijst Available tables for report. De getoonde waarden zijn voorbeelden."><figcaption><p>De kaart Databasetoegang met <strong>DB Access</strong> aan. De toegangsgegevens in deze schermafbeelding zijn plaatsvervangers.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-nl.png" alt="De geopende kaart Database Access met de schakelaar DB Access aan en de alleen-lezen inloggegevens Username, Password, Database, Host en Port met kopieerpictogrammen, gevolgd door de lijst Available tables for report. De getoonde waarden zijn voorbeelden."><figcaption><p>De kaart Database Access met <strong>DB Access</strong> aan. De toegangsgegevens in deze schermafbeelding zijn plaatsvervangers.</p></figcaption></figure>
 
 | Instelling | Standaard | Wat het doet | Goed om te weten |
 |---------|---------|--------------|--------------|
@@ -143,7 +143,7 @@ De kaart **Available tables for report** staat op de pagina **Reporting Engine**
 
 De kaart **Dependencies:** staat op de pagina **Default:** en is standaard open. De instellingen staan in de volgorde van de tabel. Tenzij een rij anders zegt, staat een schakelaar **Document Integration** tot een beheerder hem inschakelt, en wordt hij direct opgeslagen.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-nl.png" alt="De bovenkant van de kaart Document Type op de pagina Document Integration met de schakelaars Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction met het veld Select, en Custom Master Data."><figcaption><p>De eerste rijen van de kaart Documenttype, van <strong>Workflow Builder</strong> tot <strong>Custom Master Data</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-nl.png" alt="De bovenkant van de kaart Document Type op de pagina Document Integration met de schakelaars Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction met het veld Select, en Custom Master Data."><figcaption><p>De eerste rijen van de kaart Document Type, van <strong>Workflow Builder</strong> tot <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Instelling | Wat het doet en wanneer u het wijzigt | Afhankelijkheden, effect en risico |
 |---------|------------------------------------|-------------------------------|
@@ -203,7 +203,7 @@ De kaart **Images and multimodal** staat op de pagina **Document Integration** e
 
 De kaart **Analytics** heeft één schakelaar, **Use PostgreSQL for Quality Analytics**. Daarmee kiest u waar de kwaliteitsanalyses hun gegevens lezen. De wijziging wordt direct opgeslagen en er verschijnt geen bevestigingsmelding. De teksten op deze kaart worden in elke interfacetaal in het Engels getoond.
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-nl.png" alt="De geopende kaart Analytics met de schakelaar Use PostgreSQL for Quality Analytics en de tabel Feature Comparison van Prometheus en PostgreSQL."><figcaption><p>De kaart Analyse met de schakelaar en de functievergelijking (deze teksten worden in elke interfacetaal in het Engels getoond).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-nl.png" alt="De geopende kaart Analytics met de schakelaar Use PostgreSQL for Quality Analytics en de tabel Feature Comparison van Prometheus en PostgreSQL."><figcaption><p>De kaart Analytics met de schakelaar en de functievergelijking (deze teksten worden in elke interfacetaal in het Engels getoond).</p></figcaption></figure>
 
 | | Prometheus (schakelaar uit) | PostgreSQL (schakelaar aan) |
 |---|---|---|

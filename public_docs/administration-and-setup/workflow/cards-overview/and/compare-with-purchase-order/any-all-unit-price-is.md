@@ -14,30 +14,30 @@ Cette carte de workflow est utilisée pour comparer le prix unitaire d'un docume
 
 ## **Composants de la carte :**
 
-1. **Tous/Tous :**
+1. **Any / All:**
    * **Descriptif** : Définit si la condition s'applique à tout ou partie des instances où le prix unitaire est comparé.
    * **Possibilités** :
      * **Any** : La condition est remplie si un prix unitaire répond à la condition de comparaison spécifiée.
-     * **Tous** : La condition n'est remplie que si tous les prix unitaires répondent à la condition de comparaison spécifiée.
-2. **Opérateur :**
+     * **All** : La condition n'est remplie que si tous les prix unitaires répondent à la condition de comparaison spécifiée.
+2. **Operator:**
    * **Descriptif** : Définit la condition de comparaison du prix unitaire avec la valeur spécifiée.
    * **Possibilités** :
-     * **Égal à (=)** : Vérifie si le prix unitaire correspond à la valeur spécifiée.
-     * **Pas égal à (≠)** : garantit que le prix unitaire est différent de la valeur spécifiée.
-     * **Supérieur à (>)** : Vérifie si le prix unitaire est supérieur à la valeur spécifiée.
-     * **Supérieur ou égal à (≥)** : Vérifie si le prix unitaire est supérieur ou égal à la valeur spécifiée.
-     * **Inférieur à (<)** : Vérifie si le prix unitaire est inférieur à la valeur spécifiée.
-     * **Inférieur ou égal à (≤)** : Vérifie si le prix unitaire est inférieur ou égal à la valeur spécifiée.
+     * **Equals (=)** : Vérifie si le prix unitaire correspond à la valeur spécifiée.
+     * **Not Equals (≠)** : garantit que le prix unitaire est différent de la valeur spécifiée.
+     * **Greater Than (>)** : Vérifie si le prix unitaire est supérieur à la valeur spécifiée.
+     * **Greater or Equals (≥)** : Vérifie si le prix unitaire est supérieur ou égal à la valeur spécifiée.
+     * **Less Than (<)** : Vérifie si le prix unitaire est inférieur à la valeur spécifiée.
+     * **Less or Equals (≤)** : Vérifie si le prix unitaire est inférieur ou égal à la valeur spécifiée.
 
 ## **Composants supplémentaires dans la version 4 :**
 
-**Type de comparaison :**
+**Comparison Type:**
 
 * **Descriptif** : Permet aux utilisateurs de choisir quelles entités seront comparées en plus du prix unitaire.
 * **Possibilités** :
-  * **Bon de commande au document** : Compare le prix unitaire du bon de commande avec le prix unitaire du document.
-  * **Reçu dans le document** : Compare le montant côté réception dérivé du bon de commande rapproché avec le montant côté document.
-  * **Bon de commande à reçu** : Compare le côté bon de commande avec le montant dérivé côté reçu.
+  * **Purchase Order to Document** : Compare le prix unitaire du bon de commande avec le prix unitaire du document.
+  * **Received to Document** : Compare le montant côté réception dérivé du bon de commande rapproché avec le montant côté document.
+  * **Purchase Order to Received** : Compare le côté bon de commande avec le montant dérivé côté reçu.
 
 ## **Fonctionnalité :**
 
@@ -55,9 +55,9 @@ Cette carte de workflow est utilisée pour comparer le prix unitaire d'un docume
 
 *   **Version 3 Exemple :**
 
-    Une facture indique un prix unitaire de 50 $. Le bon de commande connexe a un prix unitaire de 45 $. La carte compare les deux prix unitaires à l'aide de l'opérateur « Supérieur à ». Étant donné que le prix unitaire dans le document (50 $) est supérieur au prix unitaire dans le bon de commande (45 $), le flux de travail déclenchera la véritable condition (par exemple, envoyer le document pour révision).
+    Une facture indique un prix unitaire de 50 $. Le bon de commande connexe a un prix unitaire de 45 $. La carte compare les deux prix unitaires à l'aide de l'opérateur "Greater Than". Étant donné que le prix unitaire dans le document (50 $) est supérieur au prix unitaire dans le bon de commande (45 $), le flux de travail déclenchera la véritable condition (par exemple, envoyer le document pour révision).
 * **Version 4 Exemple :**\
-  Une facture indique un prix unitaire de 50 $ et le bon de commande connexe autorise un prix unitaire de 45 $. De plus, la quantité reçue est de 60 unités. La fiche compare la quantité reçue au prix unitaire du document à l'aide de l'opérateur « Supérieur à ». Étant donné que la quantité reçue (60) est supérieure au prix unitaire (50 $), le flux de travail déclenche la condition réelle et le document est marqué pour un examen plus approfondi.
+  Une facture indique un prix unitaire de 50 $ et le bon de commande connexe autorise un prix unitaire de 45 $. De plus, la quantité reçue est de 60 unités. Avec **Comparison Type** *Purchase Order to Document* et l'opérateur « Greater Than », la carte compare le prix unitaire du document (50 $) avec le prix unitaire du bon de commande (45 $). Comme 50 $ est supérieur à 45 $, le workflow déclenche la condition vraie et le document est signalé pour un examen plus approfondi.
 
 ## **Conclusion :**
 

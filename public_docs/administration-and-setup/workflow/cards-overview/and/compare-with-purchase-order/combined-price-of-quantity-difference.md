@@ -45,7 +45,7 @@ Cette carte de workflow évalue le prix combiné d'une différence de quantité,
 
 ## **Exemple de scénario** :
 
-* Une facture indique 50 unités d’un produit à 100 $ chacune, pour un total de 5 000 $. Le bon de commande connexe autorisait un achat de 4 500 $ pour 45 unités. La différence de quantité est de 5 unités et le prix combiné de la différence est de 500 $. La carte compare la quantité commandée (45 unités) à la quantité reçue (50 unités) et vérifie si le prix combiné est supérieur à 400 $ (la valeur spécifiée). À l'aide de l'opérateur **Supérieur à (>)**, la carte identifie l'écart et le signale pour examen par l'équipe financière.
+* Une facture indique 50 unités d’un produit à 100 $ chacune, pour un total de 5000 $. Le bon de commande connexe autorisait un achat de 4500 $ pour 45 unités. La différence de quantité est de 5 unités et le prix combiné de la différence est de 500 $. La carte compare la quantité commandée (45 unités) à la quantité reçue (50 unités) et vérifie si le prix combiné est supérieur à 400 $ (la valeur spécifiée). À l'aide de l'opérateur **Supérieur à (>)**, la carte identifie l'écart et le signale pour examen par l'équipe financière.
 
 ## **Conclusion** :
 

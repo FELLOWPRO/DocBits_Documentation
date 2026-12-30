@@ -1,96 +1,96 @@
 # Calcolo della data di scadenza
 
-<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-it.png" alt="Pagina Calcolo della data di scadenza con la scheda Calcolo della data di scadenza della fattura, la convenzione per i fine settimana, il campo del codice di assegnazione AP e le due schede di sostituzione"><figcaption><p>La pagina delle impostazioni Calcolo della data di scadenza</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-it.png" alt="Pagina Due Date Calculation con la scheda Invoice Due Date Calculation, la convenzione Weekend convention, il campo del codice di assegnazione AP e le due schede di sostituzione"><figcaption><p>La pagina delle impostazioni Due Date Calculation</p></figcaption></figure>
 
-La pagina **Calcolo della data di scadenza** (**Impostazioni → Elaborazione Documenti → Calcolo della data di scadenza**) controlla come DocBits determina la data di scadenza di una fattura, la data di scadenza del relativo sconto per pagamento anticipato (*Skonto*, una riduzione del prezzo per chi paga in anticipo) e il codice di assegnazione AP.
+La pagina **Due Date Calculation** (**Settings → Document Processing → Due Date Calculation**) controlla come DocBits determina la data di scadenza di una fattura, la data di scadenza del relativo sconto per pagamento anticipato (*Skonto*, una riduzione del prezzo per chi paga in anticipo) e il codice di assegnazione AP.
 
-**Come funziona il calcolo**
+**How the calculation works**
 
-* DocBits calcola la **data di scadenza della fattura** a partire dalla data della fattura e dalla condizione di pagamento memorizzata per il fornitore abbinato nei tuoi dati anagrafici dei fornitori. La condizione di pagamento non viene letta dalla fattura stessa. Ad esempio, se il fornitore ha la condizione `N30` (netto 30 giorni), la scadenza è 30 giorni dopo la data della fattura.
-* La **data di scadenza dello sconto** viene calcolata a partire dalla data della fattura e dalla condizione di sconto riportata sulla fattura. Se la fattura non ne riporta alcuna, DocBits ricorre alla condizione del fornitore.
-* Il **codice di assegnazione AP** viene preso da un campo personalizzato del record anagrafico del fornitore (vedi sotto).
+* DocBits calcola la **invoice due date** a partire dalla data della fattura e dalla condizione di pagamento memorizzata per il fornitore abbinato nei tuoi dati anagrafici dei fornitori. La condizione di pagamento non viene letta dalla fattura stessa. Ad esempio, se il fornitore ha la condizione `N30` (netto 30 giorni), la scadenza è 30 giorni dopo la data della fattura.
+* La **discount due date** viene calcolata a partire dalla data della fattura e dalla condizione di sconto riportata sulla fattura. Se la fattura non ne riporta alcuna, DocBits ricorre alla condizione del fornitore.
+* Il **AP assignment code** viene preso da un campo personalizzato del record anagrafico del fornitore (vedi sotto).
 * Il calcolo viene eseguito solo dopo che DocBits ha abbinato un fornitore e quando la fattura ha una data di fattura. Senza abbinamento del fornitore o senza data di fattura non viene calcolato nulla.
 * Se uno di questi campi contiene già un valore, un (nuovo) calcolo lo sovrascrive.
 * L'impostazione dei fine settimana descritta sotto viene applicata per ultima, sia alla data di scadenza della fattura sia a quella dello sconto.
 
-La pagina è composta dalla scheda **Calcolo della data di scadenza della fattura**, dalle due schede di associazione **Le condizioni di sconto sovrascrivono** e **Sovrascrittura dei termini di pagamento** e da un riferimento dei formati supportati. Fai clic sull'intestazione di una colonna in una tabella per ordinarla. Ogni scheda può essere compressa con la sua freccia.
+La pagina è composta dalla scheda **Invoice Due Date Calculation**, dalle due schede di associazione **Discount Term Overwrites** e **Payment Term Overwrites** e da un riferimento dei formati supportati. Fai clic sull'intestazione di una colonna in una tabella per ordinarla. Ogni scheda può essere compressa con la sua freccia.
 
 {% hint style="info" %}
-Non tutto in questa pagina viene salvato con il pulsante **Salva**. **Salva** memorizza la convenzione per i fine settimana e il campo del codice di assegnazione AP. **Mostra i campi calcolati** e le tabelle di associazione vengono salvati immediatamente quando le usi.
+Non tutto in questa pagina viene salvato con il pulsante **Save**. **Save** memorizza la convenzione per i fine settimana e il campo del codice di assegnazione AP. **Show Calculated Fields** e le tabelle di associazione vengono salvati immediatamente quando le usi.
 {% endhint %}
 
 ## Calcolo della data di scadenza della fattura
 
 ### Mostra i campi calcolati
 
-Attiva **Mostra i campi calcolati** affinché i campi della fattura calcolati (data di scadenza, data di scadenza dello sconto, condizioni di pagamento e codice di assegnazione AP) compaiano nelle Impostazioni dei campi e come variabili nella Ricerca rapida e nei modelli di e-mail. I tipi di documento personalizzati non sono mai interessati.
+Attiva **Show Calculated Fields** affinché i campi della fattura calcolati (data di scadenza, data di scadenza dello sconto, condizioni di pagamento e codice di assegnazione AP) compaiano nelle Impostazioni dei campi e come variabili nella Ricerca rapida e nei modelli di e-mail. I tipi di documento personalizzati non sono mai interessati.
 
-* **Predefinito:** disattivato.
-* **Effetto:** l'interruttore viene salvato immediatamente, senza **Salva**. Controlla solo la visibilità. DocBits calcola comunque i campi, quindi disattivarlo non interrompe il calcolo.
-* **Quando attivarlo:** quando vuoi mostrare questi campi sul documento, cercarli o usarli nei modelli di e-mail.
+* **Default:** disattivato.
+* **Effect:** l'interruttore viene salvato immediatamente, senza **Save**. Controlla solo la visibilità. DocBits calcola comunque i campi, quindi disattivarlo non interrompe il calcolo.
+* **When to switch it on:** quando vuoi mostrare questi campi sul documento, cercarli o usarli nei modelli di e-mail.
 
 ### Gestione dei fine settimana
 
-Scegli la **Convention del fine settimana** (sezione **Gestione del fine settimana**) per controllare come viene rettificata una data di scadenza che cade di sabato o di domenica. Questo vale **sia** per la data di scadenza della fattura sia per quella dello sconto. Il valore predefinito è **Nessuna modifica**. Usa **Salva** per memorizzare la scelta.
+Scegli la **Weekend convention** per controllare come viene rettificata una data di scadenza che cade di sabato o di domenica. Questo vale **both** per la data di scadenza della fattura sia per quella dello sconto. Il valore predefinito è **None**. Usa **Save** per memorizzare la scelta.
 
 | Convenzione | Effetto |
 |-------------|---------|
-| **Nessuna modifica** (predefinita) | Mantieni la data di calendario (nessuna rettifica). |
-| **Di seguito** | Sposta sabato/domenica al lunedì successivo. |
-| **Precedente** | Sposta sabato/domenica al venerdì precedente. |
-| **Più vicino** | Sabato → venerdì, domenica → lunedì. |
-| **Modificato in seguito** | Lunedì successivo, a meno che non passi al mese successivo; in tal caso, venerdì precedente. |
+| **None** (predefinita) | Mantieni la data di calendario (nessuna rettifica). |
+| **Following** | Sposta sabato/domenica al lunedì successivo. |
+| **Preceding** | Sposta sabato/domenica al venerdì precedente. |
+| **Nearest** | Sabato → venerdì, domenica → lunedì. |
+| **Modified Following** | Lunedì successivo, a meno che non passi al mese successivo; in tal caso, venerdì precedente. |
 
-<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-it.png" alt="Elenco delle convenzioni per i fine settimana con le cinque opzioni"><figcaption><p>Le opzioni della convenzione per i fine settimana</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-it.png" alt="Elenco Weekend convention con le cinque opzioni None, Following, Preceding, Nearest e Modified Following"><figcaption><p>Le opzioni di Weekend convention</p></figcaption></figure>
 
-Scegli la convenzione che corrisponde al tuo ciclo di pagamento o ai tuoi contratti. Anticipare una data (**Precedente**) significa pagare prima della data contrattuale, mentre posticiparla (**Di seguito**) può significare pagare dopo di essa e perdere la scadenza dello sconto.
+Scegli la convenzione che corrisponde al tuo ciclo di pagamento o ai tuoi contratti. Anticipare una data (**Preceding**) significa pagare prima della data contrattuale, mentre posticiparla (**Following**) può significare pagare dopo di essa e perdere la scadenza dello sconto.
 
 ### Codice di assegnazione contabilità fornitori (AP)
 
-Seleziona il **Campo del codice di assegnazione AP** (da Custom Field 1 a 10, predefinito **Custom Field 2**). DocBits copia il valore di questo campo personalizzato dal record anagrafico del fornitore abbinato, invariato, nel codice di assegnazione AP della fattura. Il codice può poi essere usato per instradare automaticamente le fatture, ad esempio verso approvatori o gruppi di contabilità fornitori diversi. Usa **Salva** per memorizzare la scelta.
+Seleziona il **AP Assignment Code Field** (da Custom Field 1 a 10, predefinito **Custom Field 2**). DocBits copia il valore di questo campo personalizzato dal record anagrafico del fornitore abbinato, invariato, nel codice di assegnazione AP della fattura. Il codice può poi essere usato per instradare automaticamente le fatture, ad esempio verso approvatori o gruppi di contabilità fornitori diversi. Usa **Save** per memorizzare la scelta.
 
 Se cambi il campo, assicurati che i dati anagrafici del fornitore contengano in quel campo il valore di instradamento; altrimenti il codice resta vuoto o assume un valore errato.
 
 ## Sostituzioni delle condizioni di sconto
 
-Usa la scheda **Le condizioni di sconto sovrascrivono** per definire un significato tuo per un codice di sconto. Inserisci il codice di sconto così come compare sulla fattura, o un suo prefisso (ad esempio `143`). L'associazione imposta la percentuale e il numero di giorni per la voce corrispondente più lunga, così una voce per il codice completo prevale su una voce per un prefisso più corto. Lascia vuoto **Percentuale** o **Giorni** per mantenere la lettura standard di quella parte (vedi Formati supportati).
+Usa la scheda **Discount Term Overwrites** per definire un significato tuo per un codice di sconto. Inserisci il codice di sconto così come compare sulla fattura, o un suo prefisso (ad esempio `143`). L'associazione imposta la percentuale e il numero di giorni per la voce corrispondente più lunga, così una voce per il codice completo prevale su una voce per un prefisso più corto. Lascia vuoto **Percentage** o **Days** per mantenere la lettura standard di quella parte (vedi Formati supportati).
 
-<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-it.png" alt="Scheda Le condizioni di sconto sovrascrivono con una tabella di prefissi, percentuali e giorni"><figcaption><p>La scheda Le condizioni di sconto sovrascrivono</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-it.png" alt="Scheda Discount Term Overwrites con una tabella di prefissi, percentuali e giorni"><figcaption><p>La scheda Discount Term Overwrites</p></figcaption></figure>
 
-Fai clic su **Aggiungi mappatura** per aggiungere una riga con questi campi:
+Fai clic su **Add Mapping** per aggiungere una riga con questi campi:
 
 | Campo | Regola |
 |-------|--------|
-| **Prefisso** | Obbligatorio, fino a 10 caratteri. |
-| **Percentuale** | Da 0 a 100. |
-| **Giorni** | Da 0 a 365. |
+| **Prefix** | Obbligatorio, fino a 10 caratteri. |
+| **Percentage** | Da 0 a 100. |
+| **Days** | Da 0 a 365. |
 
-La tabella mostra le colonne **Prefisso**, **Percentuale**, **Giorni** e **Azioni**. Una percentuale o un numero di giorni pari o inferiore a 0 significa nessuno sconto.
+La tabella mostra le colonne **Prefix**, **Percentage**, **Days** e **Actions**. Una percentuale o un numero di giorni pari o inferiore a 0 significa nessuno sconto.
 
-<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-it.png" alt="Finestra Aggiungi sconto Sovrascrivi con i campi Prefisso, Percentuale e GIORNI"><figcaption><p>La finestra Aggiungi sconto Sovrascrivi</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-it.png" alt="Finestra Add Discount Overwrite con i campi Prefix, Percentage e GIORNI"><figcaption><p>La finestra Add Discount Overwrite</p></figcaption></figure>
 
-* **Aggiungere:** l'aggiunta di un'associazione ha effetto immediato.
-* **Modificare:** non c'è un'azione di modifica. Fai clic su **Aggiungi mappatura** e inserisci di nuovo lo stesso prefisso: la riga esistente viene sovrascritta.
-* **Rimuovere:** apri il menu della riga (⋮) e scegli **Cancellare**, poi conferma.
+* **Add:** l'aggiunta di un'associazione ha effetto immediato.
+* **Change:** non c'è un'azione di modifica. Fai clic su **Add Mapping** e inserisci di nuovo lo stesso prefisso: la riga esistente viene sovrascritta.
+* **Remove:** apri il menu della riga (⋮) e scegli **Delete**, poi conferma.
 
-<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-it.png" alt="Menu della riga di un'associazione di sconto che contiene solo la voce Cancellare"><figcaption><p>Il menu della riga contiene solo Cancellare</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-it.png" alt="Menu della riga di un'associazione di sconto che contiene solo la voce Delete"><figcaption><p>Il menu della riga contiene solo Delete</p></figcaption></figure>
 
 Le associazioni valgono solo per la tua organizzazione.
 
 ## Sostituzioni dei termini di pagamento
 
-<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-it.png" alt="Scheda Sovrascrittura dei termini di pagamento con una tabella di codici, tipi di termine, giorni e descrizioni"><figcaption><p>La scheda Sovrascrittura dei termini di pagamento</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-it.png" alt="Scheda Payment Term Overwrites con una tabella di codici, tipi di termine, giorni e descrizioni"><figcaption><p>La scheda Payment Term Overwrites</p></figcaption></figure>
 
-Usa la scheda **Sovrascrittura dei termini di pagamento** per definire un significato tuo per un codice di condizione di pagamento, ad esempio un codice specifico di un fornitore o del tuo ERP. DocBits controlla prima queste associazioni, prima della lettura standard di un codice. Fai clic su **Aggiungi mappatura** per aggiungere una riga con questi campi:
+Usa la scheda **Payment Term Overwrites** per definire un significato tuo per un codice di condizione di pagamento, ad esempio un codice specifico di un fornitore o del tuo ERP. DocBits controlla prima queste associazioni, prima della lettura standard di un codice. Fai clic su **Add Mapping** per aggiungere una riga con questi campi:
 
 | Campo | Regola |
 |-------|--------|
-| **Codice ERP** (colonna **Codice**) | Obbligatorio, fino a 20 caratteri, memorizzato in maiuscolo. |
-| **Tipo di termine** | Vedi la tabella sotto. Predefinito: Net (Standard). |
-| **Giorni** | Da 0 a 365 (per Day of Month: da 1 a 31). |
+| **ERP Code** (colonna **Code**) | Obbligatorio, fino a 20 caratteri, memorizzato in maiuscolo. |
+| **Term Type** | Vedi la tabella sotto. Predefinito: Net (Standard). |
+| **Days** | Da 0 a 365 (per Day of Month: da 1 a 31). |
 | **Description** | Fino a 100 caratteri. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-it.png" alt="Finestra Aggiungi la mappatura dei termini di pagamento con l'elenco Tipo di termine aperto"><figcaption><p>La finestra Aggiungi la mappatura dei termini di pagamento con l'elenco Tipo di termine</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-it.png" alt="Finestra Add Payment Term Mapping con l'elenco Term Type aperto"><figcaption><p>La finestra Add Payment Term Mapping con l'elenco Term Type</p></figcaption></figure>
 
 | Term Type | Significato |
 |-----------|-------------|
@@ -99,15 +99,15 @@ Usa la scheda **Sovrascrittura dei termini di pagamento** per definire un signif
 | **DOM (Day of Month)** | Scadenza in un giorno fisso del mese (da 1 a 31). |
 | **EOM (End of Month)** | Scadenza a fine mese più i giorni indicati. |
 
-* **Aggiungere:** l'aggiunta di un'associazione ha effetto immediato.
-* **Modificare:** non c'è un'azione di modifica. Fai clic su **Aggiungi mappatura** e inserisci di nuovo lo stesso codice: la riga esistente viene sovrascritta.
-* **Rimuovere:** apri il menu della riga (⋮) e scegli **Cancellare**, poi conferma.
+* **Add:** l'aggiunta di un'associazione ha effetto immediato.
+* **Change:** non c'è un'azione di modifica. Fai clic su **Add Mapping** e inserisci di nuovo lo stesso codice: la riga esistente viene sovrascritta.
+* **Remove:** apri il menu della riga (⋮) e scegli **Delete**, poi conferma.
 
 ## Formati supportati
 
 DocBits riconosce i seguenti codici di condizioni di pagamento e di sconto.
 
-**Formati di condizioni di pagamento supportati**
+**Supported Payment Term Formats**
 
 | Formato | Esempio | Significato |
 |---------|---------|-------------|
@@ -121,7 +121,7 @@ DocBits riconosce i seguenti codici di condizioni di pagamento e di sconto.
 
 Valori segnaposto come `-`, `XXX`, `ZZZ`, `TBD` e `PND` vengono ignorati.
 
-**Formato delle condizioni di sconto**
+**Discount Term Format**
 
 Le cifre prima delle ultime due sono la percentuale di sconto, le ultime due cifre sono i giorni entro cui pagare. I prefissi speciali integrati sono `5` = 0,5%, `8` = 10% e `9` = nessuno sconto.
 
@@ -133,4 +133,4 @@ Le cifre prima delle ultime due sono la percentuale di sconto, le ultime due cif
 | `545` | 0,5% di sconto se pagato entro 45 giorni |
 | `0` | Nessuno sconto |
 
-**Guide correlate** · [Elaborazione Documenti](README.md)
+**Related guides** · [Elaborazione Documenti](README.md)

@@ -209,6 +209,7 @@
       * [Document Sub Types](administration-and-setup/settings/global-settings/document-types/document-sub-types.md)
       * [Configure subtypes](administration-and-setup/settings/global-settings/document-types/configure-subtypes.md)
       * [Using Actions](administration-and-setup/settings/global-settings/document-types/using-actions.md)
+      * [Add a new edition of a form](administration-and-setup/settings/global-settings/document-types/new-form-edition.md)
       * [Table Columns](administration-and-setup/settings/global-settings/document-types/table-columns/README.md)
         * [Purpose and Use](administration-and-setup/settings/global-settings/document-types/table-columns/purpose-and-use.md)
         * [Adding a new Column](administration-and-setup/settings/global-settings/document-types/table-columns/adding-a-new-column.md)

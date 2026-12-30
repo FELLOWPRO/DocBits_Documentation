@@ -14,30 +14,30 @@ Deze workflowkaart wordt gebruikt om de eenheidsprijs in een document te vergeli
 
 ## **Componenten van de kaart:**
 
-1. **Elk / Alles:**
+1. **Any / All:**
    * **Beschrijving**: definieert of de voorwaarde van toepassing is op een of alle gevallen waarin de eenheidsprijs wordt vergeleken.
    * **Opties**:
      * **Any**: Aan de voorwaarde wordt voldaan als een eenheidsprijs voldoet aan de opgegeven vergelijkingsvoorwaarde.
      * **All**: Aan de voorwaarde wordt alleen voldaan als alle eenheidsprijzen voldoen aan de opgegeven vergelijkingsvoorwaarde.
-2. **Exploitant:**
+2. **Operator:**
    * **Beschrijving**: Definieert de voorwaarde voor het vergelijken van de eenheidsprijs met de opgegeven waarde.
    * **Opties**:
-     * **Is gelijk aan (=)**: Controleert of de eenheidsprijs overeenkomt met de opgegeven waarde.
-     * **Niet gelijk aan (≠)**: Zorgt ervoor dat de eenheidsprijs afwijkt van de opgegeven waarde.
-     * **Groter dan (>)**: Controleert of de eenheidsprijs groter is dan de opgegeven waarde.
-     * **Groter of gelijk aan (≥)**: Controleert of de eenheidsprijs groter is dan of gelijk is aan de opgegeven waarde.
-     * **Kleiner dan (<)**: Controleert of de eenheidsprijs lager is dan de opgegeven waarde.
-     * **Kleiner of gelijk aan (≤)**: Controleert of de eenheidsprijs lager is dan of gelijk is aan de opgegeven waarde.
+     * **Equals (=)**: Controleert of de eenheidsprijs overeenkomt met de opgegeven waarde.
+     * **Not Equals (≠)**: Zorgt ervoor dat de eenheidsprijs afwijkt van de opgegeven waarde.
+     * **Greater Than (>)**: Controleert of de eenheidsprijs groter is dan de opgegeven waarde.
+     * **Greater or Equals (≥)**: Controleert of de eenheidsprijs groter is dan of gelijk is aan de opgegeven waarde.
+     * **Less Than (<)**: Controleert of de eenheidsprijs lager is dan de opgegeven waarde.
+     * **Less or Equals (≤)**: Controleert of de eenheidsprijs lager is dan of gelijk is aan de opgegeven waarde.
 
 ## **Extra componenten in versie 4:**
 
-**Vergelijkingstype:**
+**Comparison Type:**
 
 * **Beschrijving**: Hiermee kunnen gebruikers kiezen welke entiteiten naast de eenheidsprijs worden vergeleken.
 * **Opties**:
-  * **Inkooporder naar document**: Vergelijkt de eenheidsprijs in de inkooporder met de eenheidsprijs in het document.
-  * **Ontvangen op document**: vergelijkt het bedrag aan de ontvangen zijde dat is afgeleid van de gekoppelde inkooporder met het bedrag aan de documentzijde.
-  * **Inkooporder naar ontvangen**: vergelijkt de inkooporderzijde met het afgeleide bedrag aan de ontvangen zijde.
+  * **Purchase Order to Document**: Vergelijkt de eenheidsprijs in de inkooporder met de eenheidsprijs in het document.
+  * **Received to Document**: vergelijkt het bedrag aan de ontvangen zijde dat is afgeleid van de gekoppelde inkooporder met het bedrag aan de documentzijde.
+  * **Purchase Order to Received**: vergelijkt de inkooporderzijde met het afgeleide bedrag aan de ontvangen zijde.
 
 ## **Functionaliteit:**
 
@@ -55,9 +55,9 @@ Deze workflowkaart wordt gebruikt om de eenheidsprijs in een document te vergeli
 
 *   **Versie 3 Voorbeeld:**
 
-    Op een factuur staat een eenheidsprijs van $ 50. De gerelateerde inkooporder heeft een eenheidsprijs van $ 45. De kaart vergelijkt de twee eenheidsprijzen met behulp van de operator "Groter dan". Omdat de eenheidsprijs in het document ($50) groter is dan de eenheidsprijs in de inkooporder ($45), zal de workflow de werkelijke voorwaarde activeren (bijvoorbeeld het document ter beoordeling verzenden).
+    Op een factuur staat een eenheidsprijs van $ 50. De gerelateerde inkooporder heeft een eenheidsprijs van $ 45. De kaart vergelijkt de twee eenheidsprijzen met behulp van de operator "Greater Than". Omdat de eenheidsprijs in het document ($50) groter is dan de eenheidsprijs in de inkooporder ($45), zal de workflow de werkelijke voorwaarde activeren (bijvoorbeeld het document ter beoordeling verzenden).
 * **Versie 4 Voorbeeld:**\
-  Op een factuur wordt een eenheidsprijs van $ 50 weergegeven, en de bijbehorende inkooporder autoriseert een eenheidsprijs van $ 45. Bovendien bedraagt ​​de ontvangen hoeveelheid 60 eenheden. De kaart vergelijkt de ontvangen hoeveelheid met de eenheidsprijs van het document met behulp van de operator 'Groter dan'. Omdat de ontvangen hoeveelheid (60) groter is dan de eenheidsprijs ($50), activeert de workflow de werkelijke toestand en wordt het document gemarkeerd voor verdere beoordeling.
+  Op een factuur staat een eenheidsprijs van $ 50 en de bijbehorende inkooporder autoriseert een eenheidsprijs van $ 45. Bovendien bedraagt de ontvangen hoeveelheid 60 eenheden. Met **Comparison Type** *Purchase Order to Document* en de operator "Greater Than" vergelijkt de kaart de eenheidsprijs in het document ($50) met de eenheidsprijs in de inkooporder ($45). Omdat $50 groter is dan $45, activeert de workflow de werkelijke voorwaarde en wordt het document gemarkeerd voor verdere beoordeling.
 
 ## **Conclusie:**
 

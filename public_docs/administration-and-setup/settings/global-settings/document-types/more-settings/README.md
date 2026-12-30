@@ -2,14 +2,14 @@
 
 ## 概述
 
-**更多设置**包含属于某一种文档类型的选项，例如发票。在此处启用的设置仅适用于该文档类型。本页面由多个可折叠卡片组成，每张卡片对应一个主题。展开卡片即可查看其中的设置。
+**More Settings**包含属于某一种文档类型的选项，例如发票。在此处启用的设置仅适用于该文档类型。本页面由多个可折叠卡片组成，每张卡片对应一个主题。展开卡片即可查看其中的设置。
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-zh.png" alt="发票文档类型的“更多设置”页面，带有十一张已折叠的卡片：采购订单、管理布局、自定义验证规则、转换规则、批准与拒绝、Vertex 税核实、电子发票验证、表格提取、总金额验证、导出设置和重复检测"><figcaption><p>发票的“更多设置”页面中的卡片，当前均已折叠。</p></figcaption></figure>
 
 ## 如何访问
 
 1. 前往 **Settings** → **Document Processing** → **Document Types**。
-2. 在文档类型的卡片上，选择**齿轮图标**（**More Settings**）。
+2. 在文档类型的卡片上，选择**gear icon**（**More Settings**）。
 
 页面顶部的面包屑显示通往 **More Settings** 的路径。您看到哪些卡片取决于文档类型：**Vertex Tax Verification** 和 **E-Invoice Validation** 仅适用于 Invoice，**Total Amount Validation** 适用于 Invoice、Order Confirmation、Credit Note 和 Customer Orders，**Duplicate Detection** 的额外开关仅适用于 Invoice。**Manage Validation Rules** 和 **Manage Transformation Rules** 链接只有在相应开关开启时才会出现。页面右侧的设置助手会说明当前展开卡片中的设置。
 
@@ -35,7 +35,7 @@
 
 * [**Purchase Order**](purchase-order/purchase-order.md)：切换是否在“Purchase Order Matching”屏幕中处理该文档。你也可以指定匹配所依据的数量。
 * [**PO match server side**](purchase-order/purchase-order-matching-rules.md)：使用可配置的规则集进行匹配。点击 **Configure PO Matching Rules** 可打开[规则页面](purchase-order/purchase-order-matching-rules.md)。
-* [**PO table in layout builder**](purchase-order/po-table-in-layout-builder.md)：允许在布局生成器中加入采购订单表格，以自定义文档布局。
+* [**PO table in layout builder**](purchase-order/po-table-in-layout-builder.md)：允许在 Layout Builder 中加入采购订单表格，以自定义文档布局。
 * [**Auto check for PO updates**](purchase-order/auto-check-for-po-updates.md)：当采购订单已更新时，在“Purchase Order Matching”屏幕中显示视觉提示，提醒用户刷新。
 * **Auto update PO data**：有新数据时自动更新采购订单数据。此开关属于 **Auto check for PO updates**。
 * [**Consumed PO line status**](purchase-order/consumed-po-line-status.md)：在匹配屏幕中为采购订单行应用颜色标记。
@@ -56,7 +56,7 @@ DocBits 可以将当前启用的 PO 匹配规则集绘制成流程图，让您�
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="PO Tolerance Setting 区块，包含数量和单价容差"><figcaption><p>数量和单价的容差。</p></figcaption></figure>
 
-[**PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) 是一个开关。开启后，你可以为数量和单价设置容差级别，以免较小的差异被标记为不匹配。你可以为每个值选择金额和单位，单位可以是绝对**数值**（**Value**）或百分比（**%**）。百分比必须在 1 到 100 之间。此区块还包含用于运费、费用和税款的[**Additional PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#setting-to-configure-additional-purchase-order-tolerance-settings)，以及 [**PO disable statuses**](purchase-order/purchase-order-disable-statuses.md)。
+[**PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) 是一个开关。开启后，你可以为数量和单价设置容差级别，以免较小的差异被标记为不匹配。你可以为每个值选择金额和单位，单位可以是绝对值（**Value**）或百分比（**%**）。百分比必须在 1 到 100 之间。此区块还包含用于运费、费用和税款的[**Additional PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#setting-to-configure-additional-purchase-order-tolerance-settings)，以及 [**PO disable statuses**](purchase-order/purchase-order-disable-statuses.md)。
 
 {% hint style="info" %}
 当开关 **PO Tolerance Setting** 开启时，单价和数量容差取自这些文档类型设置，而非规则集。如果是这种情况，[PO 匹配规则页面](purchase-order/purchase-order-matching-rules.md)上的规则图表会显示提示。
@@ -96,7 +96,7 @@ Purchase Order 卡片下方紧接着有三张卡片：
 
 ## Vertex 税务验证
 
-**Vertex Tax Verification** 卡片包含 **Design Vertex Tax Verification**。点击后会打开 Layout Builder，用于设计 DocBits 比较供应商税额和 Vertex 计算税额时用户看到的表单。**Vertex Tax Integration** 开关位于**设置 → Third-party integrations → Vertex Tax**（**设置 → 模块 → Order & Finance** 下的 **Vertex Tax Integration** 卡片只提供指向它的链接）。有关集成设置、触发条件 **Before Export** 或 **Before Approval**、容差设置和验证结果界面，请参阅 [Vertex 税额校验](vertex-tax-verification.md)。
+**Vertex Tax Verification** 卡片包含 **Design Vertex Tax Verification**。点击后会打开 Layout Builder，用于设计 DocBits 比较供应商税额和 Vertex 计算税额时用户看到的表单。**Vertex Tax Integration** 开关位于**Settings → Third-party integrations → Vertex Tax**（**Settings → Module → Order & Finance** 下的 **Vertex Tax Integration** 卡片只提供指向它的链接）。有关集成设置、触发条件 **Before Export** 或 **Before Approval**、容差设置和验证结果界面，请参阅 [Vertex 税额校验](vertex-tax-verification.md)。
 
 ## 电子发票验证 <a id="e-invoice-validation"></a>
 

@@ -21,7 +21,7 @@ Ta strona steruje wszystkim, co dotyczy zamówień zakupu, księgowania i zamów
 | **Vertex Tax Integration** | Tylko informacja: Vertex konfiguruje się w **Settings → Third-party integrations** |
 | **Order Intake** | Zamówienia klientów z e-maila lub wklejonego tekstu. Widoczna tylko wtedy, gdy Twoja organizacja ma AI Workforce (DocNet). Zobacz [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pl.png" alt="Strona Order &amp; Finance w Settings → Module z otwartą kartą Purchase Order i zwiniętymi kartami Auto accounting, Vertex Tax Integration i Order Intake."><figcaption><p>Strona Zamówienia i finanse: karta Zamówienie zakupu jest otwarta, pozostałe trzy karty są zwinięte.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pl.png" alt="Strona Order &amp; Finance w Settings → Module z otwartą kartą Purchase Order i zwiniętymi kartami Auto accounting, Vertex Tax Integration i Order Intake."><figcaption><p>Strona Order &amp; Finance: karta Purchase Order jest otwarta, pozostałe trzy karty są zwinięte.</p></figcaption></figure>
 
 ### Purchase Order
 
@@ -54,7 +54,7 @@ Auto accounting proponuje przypisania kont i wymiarów dla faktur. Włącz go do
 | **PO Account List Name** (tylko M3) | Puste | Lista danych podstawowych z kontami używanymi do księgowań opartych na PO. |
 | **Clear accounting lines when tax data is edited** | Wył. | Włączone: jeśli faktura ma już linie księgowe, a użytkownik zmieni **Net Amount**, **Tax Code** lub **Tax Country** w linii podatkowej, DocBits prosi o potwierdzenie, a potem usuwa linie księgowe, aby nie wyeksportować nieaktualnych linii. **Cancel** zachowuje pierwotną wartość. Wyłączone: takie zmiany nie ruszają linii. Zmiana **Invoice Sub Type** zawsze czyści linie. Po potwierdzeniu użytkownicy tracą ręcznie wykonaną pracę księgową. |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-pl.png" alt="Otwarta karta Auto accounting z włączonym przełącznikiem Auto accounting, Type M3, listami Accounts, Dimension Range Dropdown, General Dropdown i PO Account List Name oraz przełącznikiem Clear accounting lines when tax data is edited."><figcaption><p>Karta Automatyczne rozliczanie z typem <strong>M3</strong>: listy danych podstawowych i przełącznik czyszczenia linii księgowych.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-pl.png" alt="Otwarta karta Auto accounting z włączonym przełącznikiem Auto accounting, Type M3, listami Accounts, Dimension Range Dropdown, General Dropdown i PO Account List Name oraz przełącznikiem Clear accounting lines when tax data is edited."><figcaption><p>Karta Auto accounting z typem <strong>M3</strong>: listy danych podstawowych i przełącznik czyszczenia linii księgowych.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-pl.png" alt="Etykieta informacyjna przełącznika Clear accounting lines when tax data is edited, wyjaśniająca, co się dzieje, gdy jest włączony, a co, gdy jest wyłączony."><figcaption><p>Ikona informacji przy <strong>Clear accounting lines when tax data is edited</strong> opisuje oba stany.</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ Listy, które możesz wybrać, pochodzą z danych podstawowych importowanych w *
 
 Karta **Vertex Tax Integration** na tej stronie nie zawiera już żadnych pól. Pokazuje informację *Konfigurację Vertex Tax można teraz przeprowadzić w obszarze Integracje z rozwiązaniami innych firm.* oraz przycisk **Open Vertex Tax**, który prowadzi do **Settings → Third-party integrations → Vertex Tax** (grupa na pasku bocznym **System & Administration**). Dane połączenia, tolerancję i wyzwalacz opisano w [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-pl.png" alt="Otwarta karta Vertex Tax Integration z informacją, że Vertex Tax jest teraz konfigurowany w Third-party integrations, oraz przyciskiem Open Vertex Tax."><figcaption><p>Karta Integracja podatkowa Vertex tylko wskazuje Integracje z rozwiązaniami innych firm.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-pl.png" alt="Otwarta karta Vertex Tax Integration z informacją, że Vertex Tax jest teraz konfigurowany w Third-party integrations, oraz przyciskiem Open Vertex Tax."><figcaption><p>Karta Vertex Tax Integration tylko wskazuje Third-party integrations.</p></figcaption></figure>
 
 ### Order Intake
 
 Karta **Order Intake** steruje agentem, który zamienia zamówienia klientów w sprawdzone zamówienia sprzedaży: aktywacją, tym, o jakie niezgodności agent może pytać klienta, co może samodzielnie wysłać lub wyeksportować, wymaganymi danymi zamówienia, progami dopasowania, kontrolą cen i eksportem do ERP. Każdą pozycję opisano w [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#jak-aktywować).
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-pl.png" alt="Otwarta karta Order Intake z przełącznikiem Activate Order Intake dashboard, przełącznikami Automation, Order requirements, Matching thresholds z Save i Cancel oraz sekcją eksportu do ERP."><figcaption><p>Karta Przyjmowanie zamówień od przełącznika aktywacji aż do eksportu do ERP.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-pl.png" alt="Otwarta karta Order Intake z przełącznikiem Activate Order Intake dashboard, przełącznikami Automation, Order requirements, Matching thresholds z Save i Cancel oraz sekcją eksportu do ERP."><figcaption><p>Karta Order Intake od przełącznika aktywacji aż do eksportu do ERP.</p></figcaption></figure>
 
 ## Dashboards
 
@@ -78,7 +78,7 @@ Strona **Dashboards & Analytics** ma cztery karty w tej kolejności: **Dashboard
 
 Karta **Dashboards** włącza dashboardy i funkcje wyszukiwania widoczne dla użytkowników w aplikacji.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-pl.png" alt="Otwarta karta Dashboards z przełącznikami Advance Shipment Dashboard, Invoice Dashboard z polem Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log i Touchless Intelligence, a pod nimi cztery pola raportu Touchless."><figcaption><p>Karta Tablice rozdzielcze. <strong>Analytics dashboard</strong> i <strong>Change log</strong> są wyszarzone z pomarańczową ikoną informacji, dopóki AI Document Warehouse jest wyłączony.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-pl.png" alt="Otwarta karta Dashboards z przełącznikami Advance Shipment Dashboard, Invoice Dashboard z polem Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log i Touchless Intelligence, a pod nimi cztery pola raportu Touchless."><figcaption><p>Karta Dashboards. <strong>Analytics dashboard</strong> i <strong>Change log</strong> są wyszarzone z pomarańczową ikoną informacji, dopóki AI Document Warehouse jest wyłączony.</p></figcaption></figure>
 
 | Ustawienie | Domyślnie | Co robi | Warto wiedzieć |
 |------------|-----------|---------|----------------|
@@ -123,7 +123,7 @@ Karta **AI Dashboard** zawiera magazyn analityczny. Po wejściu na stronę jest 
 
 Karta **Database Access** po wejściu na stronę jest zwinięta.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-pl.png" alt="Otwarta karta Database Access z włączonym przełącznikiem DB Access i poświadczeniami tylko do odczytu Username, Password, Database, Host i Port z ikonami kopiowania, a następnie lista Available tables for report. Wyświetlone wartości są przykładowe."><figcaption><p>Karta Dostęp do bazy danych z włączonym przełącznikiem <strong>DB Access</strong>. Wartości danych dostępowych na tym zrzucie są wartościami zastępczymi.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-pl.png" alt="Otwarta karta Database Access z włączonym przełącznikiem DB Access i poświadczeniami tylko do odczytu Username, Password, Database, Host i Port z ikonami kopiowania, a następnie lista Available tables for report. Wyświetlone wartości są przykładowe."><figcaption><p>Karta Database Access z włączonym przełącznikiem <strong>DB Access</strong>. Wartości danych dostępowych na tym zrzucie są wartościami zastępczymi.</p></figcaption></figure>
 
 | Ustawienie | Domyślnie | Co robi | Warto wiedzieć |
 |------------|-----------|---------|----------------|
@@ -143,7 +143,7 @@ Ta karta znajduje się na stronie **Document Integration**. Domyślnie jest zwin
 
 Ta karta znajduje się na stronie **Document Integration** i jest domyślnie otwarta. Ustawienia występują w kolejności tabeli. O ile wiersz nie mówi inaczej, przełącznik jest **off**, dopóki administrator go nie włączy, i zapisuje się natychmiast.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-pl.png" alt="Górna część karty Document Type na stronie Document Integration z przełącznikami Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction z polem Select oraz Custom Master Data."><figcaption><p>Pierwsze wiersze karty Typ dokumentu, od <strong>Workflow Builder</strong> do <strong>Custom Master Data</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-pl.png" alt="Górna część karty Document Type na stronie Document Integration z przełącznikami Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction z polem Select oraz Custom Master Data."><figcaption><p>Pierwsze wiersze karty Document Type, od <strong>Workflow Builder</strong> do <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Ustawienie | Co robi i kiedy je zmieniać | Zależności, skutek i ryzyko |
 |------------|-----------------------------|-----------------------------|
@@ -203,7 +203,7 @@ Ta karta znajduje się na stronie **Document Integration** i jest domyślnie zwi
 
 Karta **Analytics** ma jeden przełącznik, **Use PostgreSQL for Quality Analytics**. Wybiera on, skąd analizy jakości czytają dane. Zmiana zapisuje się od razu i nie pojawia się żaden komunikat potwierdzenia. Teksty na tej karcie są pokazywane po angielsku w każdym języku interfejsu.
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-pl.png" alt="Otwarta karta Analytics z przełącznikiem Use PostgreSQL for Quality Analytics i tabelą Feature Comparison dla Prometheus i PostgreSQL."><figcaption><p>Karta Analityka z przełącznikiem i porównaniem funkcji.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-pl.png" alt="Otwarta karta Analytics z przełącznikiem Use PostgreSQL for Quality Analytics i tabelą Feature Comparison dla Prometheus i PostgreSQL."><figcaption><p>Karta Analytics z przełącznikiem i porównaniem funkcji.</p></figcaption></figure>
 
 | | Prometheus (przełącznik wyłączony) | PostgreSQL (przełącznik włączony) |
 |---|---|---|

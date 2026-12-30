@@ -27,7 +27,7 @@ Read the tooltip for an icon before selecting it. The toolbar can show:
 | **Sync Data** | Available only for the corresponding PO quantity setting; refreshes selected PO data from the connected system. Use the displayed PO number and available sync options. |
 | **Export** | Exports the document after matching. If your organization offers multiple export targets, use the arrow beside **Export** to select one. |
 
-The PO tab also has a refresh icon for reloading that purchase order. The column settings icon at the right of the table header controls which PO columns are visible. These change the view of the PO table, not the invoice's extracted values.
+The PO tab also has a refresh icon for reloading that purchase order. The column settings icon at the right of the table header controls which PO columns are visible. Each PO line column also has a filter icon in its header: select it and type a value to narrow the lines of that tab to matching rows. An active filter shows a filled icon and a badge above the table; select the badge's close icon to remove it. Each PO tab keeps its own column filters. These change the view of the PO table, not the invoice's extracted values.
 
 ## Keyboard shortcuts
 

@@ -62,7 +62,7 @@ De lijsten waaruit u kunt kiezen komen uit de stamgegevens die u importeert onde
 
 ### Vertex Tax Integration
 
-De kaart **Vertex Tax Integration** op deze pagina bevat geen velden meer. Ze toont de melding *Vertex Tax is nu geconfigureerd onder Integraties met derden.* en de knop **Open Vertex Tax**, die u naar **Settings → Third-party integrations → Vertex Tax** brengt (zijbalkgroep **System & Administration**). Verbindingsgegevens, tolerantie en trigger worden beschreven in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
+De kaart **Vertex Tax Integration** op deze pagina bevat geen velden meer. Ze toont de melding *Vertex Tax is now configured under Third-party integrations* en de knop **Open Vertex Tax**, die u naar **Settings → Third-party integrations → Vertex Tax** brengt (zijbalkgroep **System & Administration**). Verbindingsgegevens, tolerantie en trigger worden beschreven in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
 <figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-nl.png" alt="De geopende kaart Vertex Tax Integration met de mededeling dat Vertex Tax nu onder Third-party integrations wordt geconfigureerd en de knop Open Vertex Tax."><figcaption><p>De kaart Vertex Tax Integration verwijst alleen door naar Third-party integrations.</p></figcaption></figure>
 

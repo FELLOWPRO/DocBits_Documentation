@@ -57,7 +57,7 @@ Cette carte de workflow est utilisée pour comparer le prix unitaire d'un docume
 
     Une facture indique un prix unitaire de 50 $. Le bon de commande connexe a un prix unitaire de 45 $. La carte compare les deux prix unitaires à l'aide de l'opérateur « Supérieur à ». Étant donné que le prix unitaire dans le document (50 $) est supérieur au prix unitaire dans le bon de commande (45 $), le flux de travail déclenchera la véritable condition (par exemple, envoyer le document pour révision).
 * **Version 4 Exemple :**\
-  Une facture indique un prix unitaire de 50 $ et le bon de commande connexe autorise un prix unitaire de 45 $. De plus, la quantité reçue est de 60 unités. La fiche compare la quantité reçue au prix unitaire du document à l'aide de l'opérateur « Supérieur à ». Étant donné que la quantité reçue (60) est supérieure au prix unitaire (50 $), le flux de travail déclenche la condition réelle et le document est marqué pour un examen plus approfondi.
+  Une facture indique un prix unitaire de 50 $ et le bon de commande connexe autorise un prix unitaire de 45 $. De plus, la quantité reçue est de 60 unités. Avec **Comparison Type** *Purchase Order to Document* et l'opérateur « Greater Than », la carte compare le prix unitaire du document (50 $) avec le prix unitaire du bon de commande (45 $). Comme 50 $ est supérieur à 45 $, le workflow déclenche la condition vraie et le document est signalé pour un examen plus approfondi.
 
 ## **Conclusion :**
 

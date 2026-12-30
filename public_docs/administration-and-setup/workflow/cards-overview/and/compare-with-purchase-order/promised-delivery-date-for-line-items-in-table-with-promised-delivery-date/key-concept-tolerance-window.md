@@ -16,7 +16,7 @@ La fenêtre de tolérance définit une plage de dates acceptables autour de la d
 
 Si vous sélectionnez seulement certains jours de la semaine sous **Allowed Tolerance Days**, les jours ignorés ne comptent pas et la fenêtre s'élargit. L'exemple à la fin de cette page montre la même configuration avec lundi à vendredi sélectionnés.
 
-> <mark style="color:red;">Seuls les</mark> <mark style="color:red;"></mark><mark style="color:red;">**Jours de tolérance autorisés**</mark> <mark style="color:red;"></mark><mark style="color:red;">sélectionnés (jours de la semaine) sont comptabilisés lors du calcul de cette fenêtre.</mark>
+> <mark style="color:red;">Seuls les</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">sélectionnés (jours de la semaine) sont comptabilisés lors du calcul de cette fenêtre.</mark>
 
 ### Exemple de chronologie visuelle
 

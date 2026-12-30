@@ -8,11 +8,13 @@ Sposób obliczania okna tolerancji, wraz z przykładami takimi jak „dziś lub 
 
 Okno tolerancji definiuje zakres akceptowalnych dat wokół przyrzeczonej daty dostawy w zamówieniu zakupu.
 
-**Przykład:**
+**Przykład (wszystkie dni tygodnia dozwolone, więc każdy dzień kalendarzowy jest liczony):**
 
 * Data zamówienia zakupu: **9 stycznia**
 * Dni Tolerancji: **3**
 * Okno tolerancji: **6 stycznia → 12 stycznia**
+
+Jeśli w polu **Allowed Tolerance Days** wybierzesz tylko niektóre dni tygodnia, pominięte dni nie są liczone, a okno się powiększa. Przykład na końcu tej strony pokazuje tę samą konfigurację z wybranymi dniami od poniedziałku do piątku.
 
 > <mark style="color:red;">Tylko wybrane</mark> <mark style="color:red;"></mark><mark style="color:red;">**Dozwolone Dni Tolerancji**</mark> <mark style="color:red;"></mark><mark style="color:red;">(dni tygodnia) są liczone przy obliczaniu tego okna.</mark>
 

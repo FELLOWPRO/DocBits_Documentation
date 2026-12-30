@@ -57,7 +57,7 @@ Ta karta przepływu pracy służy do porównywania ceny jednostkowej w dokumenci
 
     Na fakturze widnieje cena jednostkowa wynosząca 50 dolarów. Powiązane zamówienie ma cenę jednostkową wynoszącą 45 USD. Karta porównuje dwie ceny jednostkowe za pomocą operatora „Większe niż”. Ponieważ cena jednostkowa w dokumencie (50 USD) jest wyższa niż cena jednostkowa w zamówieniu (45 USD), przepływ pracy uruchomi warunek prawdziwy (np. wyślij dokument do przeglądu).
 * **Wersja 4 Przykład:**\
-  Na fakturze widnieje cena jednostkowa wynosząca 50 USD, a w powiązanym zamówieniu autoryzowana jest cena jednostkowa wynosząca 45 USD. Dodatkowo otrzymana ilość to 60 sztuk. Karta porównuje otrzymaną ilość z ceną jednostkową dokumentu za pomocą operatora „Większe niż”. Ponieważ otrzymana ilość (60) jest większa niż cena jednostkowa (50 USD), przepływ pracy wyzwala warunek prawdziwy, a dokument zostaje oznaczony do dalszej analizy.
+  Faktura pokazuje cenę jednostkową 50 $, a powiązane zamówienie zakupu autoryzowało cenę jednostkową 45 $. Ponadto otrzymana ilość wynosi 60 jednostek. Z **Comparison Type** *Purchase Order to Document* i operatorem „Greater Than” karta porównuje cenę jednostkową w dokumencie (50 $) z ceną jednostkową w zamówieniu zakupu (45 $). Ponieważ 50 $ jest większe niż 45 $, przepływ pracy uruchamia warunek prawdziwy, a dokument zostaje oznaczony do dalszej weryfikacji.
 
 ## **Konkluzja:**
 

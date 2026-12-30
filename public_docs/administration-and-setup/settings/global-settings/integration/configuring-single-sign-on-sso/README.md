@@ -8,6 +8,10 @@ Sie benötigen Administratorzugriff auf DocBits und auf Ihren Identitätsanbiete
 Halten Sie eine vorhandene Administrator-Anmeldung bereit, bis ein Testbenutzer sich erfolgreich über SSO angemeldet hat. Eine falsche Konfiguration kann verhindern, dass sich Benutzer anmelden.
 {% endhint %}
 
+{% hint style="success" %}
+**Empfohlen:** Lassen Sie sich vom Assistenten führen. Er zeigt jeden Wert, prüft die Datei des Anbieters, wartet auf eine Test-Anmeldung und hilft Ihnen, die Anmeldung abzusichern: [SSO mit dem Einstellungs-Assistenten einrichten](set-up-sso-with-the-assistant.md).
+{% endhint %}
+
 ## Ihren Identitätsanbieter wählen
 
 | Ihr Identitätsanbieter | Anleitung |
@@ -36,6 +40,7 @@ Melden Sie sich als Administrator bei DocBits an und öffnen Sie **Einstellungen
 ## Empfehlungen
 
 * **Halten Sie eine funktionierende Administrator-Anmeldung bereit**, während Sie SSO konfigurieren und testen, und testen Sie mit einem zugewiesenen Benutzer, bevor Sie alle umstellen.
+* **Beschränken Sie Benutzer auf SSO**, sobald es funktioniert, wenn sie kein DocBits-Passwort mehr verwenden sollen. Siehe [Anmeldung nur per SSO](../../company-information/sso-only-sign-in.md).
 * **Beachten Sie den Ablauf von Zertifikat und Metadaten** bei Ihrem Identitätsanbieter. Wird das Zertifikat erneuert, exportieren Sie die neuen Metadaten und importieren Sie sie erneut unter „Einstellungen des Identitätsdienstanbieters“.
 * **Behandeln Sie Zertifikate und Metadaten vertraulich** und bewahren Sie sie dort auf, wo nur Administratoren sie erreichen.
 * **Dokumentieren Sie Änderungen** an den SSO-Einstellungen (wer, wann, welche Metadatendatei), damit Sie bei Bedarf zur vorherigen Konfiguration zurückkehren können.

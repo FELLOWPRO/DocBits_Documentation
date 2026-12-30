@@ -153,6 +153,7 @@ Hat sich der Wert geändert, seit Sie den Dialog geöffnet haben, sehen Sie *Die
 | Eine inaktive Validierungsregel aus einem Katalog anlegen | Öffnen Sie **Custom Validation Rules** und beschreiben Sie die Prüfung |
 | Eine inaktive Transformationsregel anlegen | „Eine Regel anlegen, die Bindestriche aus der USt-IdNr. des Lieferanten entfernt“ |
 | Eine Importverbindung ausschalten oder löschen | Nutzen Sie die Schaltflächen in der Befund-Karte |
+| SSO einrichten und die Anmeldung absichern, Schritt für Schritt | „SSO einrichten“. Siehe [SSO mit dem Einstellungs-Assistenten einrichten](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Das Ausschalten eines Dokumenttyps, das Löschen eines Felds und das Löschen einer Importverbindung wirken sich auf die laufende Verarbeitung aus. Prüfen Sie die Vorschau doppelt. Das Löschen einer Importverbindung kann nicht rückgängig gemacht werden, und bei den anderen Änderungen sollten Sie nicht davon ausgehen, dass **Undo** angeboten wird.
 

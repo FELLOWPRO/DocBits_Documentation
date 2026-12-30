@@ -41,7 +41,9 @@
 
 ### AI 已经能正确读取的内容 <a href="#id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong" id="id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong"></a>
 
-[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt) · *视频语言 · 英语*
+[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt)
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
 
@@ -58,6 +60,8 @@
 ## 管理员视频：更改一列
 
 **审核版本 2 · 英语 · 3 分 11 秒。** 该管理员视频可供审核；最终批准尚未完成。
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-change-column-review-preview-admin/v1/en.mp4" %}
 

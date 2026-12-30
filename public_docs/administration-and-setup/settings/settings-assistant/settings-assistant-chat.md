@@ -153,6 +153,7 @@ Se il valore è cambiato da quando hai aperto la finestra, vedi _This setting ch
 | Creare da un catalogo una regola di validazione inattiva | Apri **Custom Validation Rules** e descrivi il controllo |
 | Creare una regola di trasformazione inattiva | "Crea una regola che rimuove i trattini dalla partita IVA del fornitore" |
 | Disattivare o eliminare una connessione di importazione | Usa i pulsanti nella scheda di segnalazione |
+| Configurare l'SSO e rendere più sicuro l'accesso, passo dopo passo | "Configurare SSO". Vedi [Configurare l’SSO con il Settings Assistant](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Disattivare un tipo di documento, eliminare un campo ed eliminare una connessione di importazione incidono sull'elaborazione in corso. Controlla due volte l'anteprima. L'eliminazione di una connessione di importazione non può essere annullata e, per le altre modifiche, non dare per scontato che **Undo** sia disponibile.
 

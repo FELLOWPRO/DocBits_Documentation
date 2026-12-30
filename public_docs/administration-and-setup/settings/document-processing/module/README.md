@@ -137,7 +137,7 @@ Este cartão está na página **Document Integration**. Ele fica fechado por pad
 
 | Configuração | Descrição |
 |---------|-------------|
-| **Supplier Portal** | Liga o portal do fornecedor para a colaboração com fornecedores. **Effect:** o interruptor apenas disponibiliza o portal para a sua organização; ele não convida nem cadastra nenhum fornecedor. **Dependencies:** ligar abre um diálogo de assinatura, e a configuração só é salva depois que você confirma; desligar salva diretamente. **Default:** desligado. Consulte o [guia do Supplier Portal](../../../setup/supplier-portal/README.md) para a configuração do portal e os convites. |
+| **Supplier Portal** | Liga o portal do fornecedor para a colaboração com fornecedores. **Efeito:** o interruptor apenas disponibiliza o portal para a sua organização; ele não convida nem cadastra nenhum fornecedor. **Dependências:** ligar abre um diálogo de assinatura, e a configuração só é salva depois que você confirma; desligar salva diretamente. **Predefinição:** desligado. Consulte o [guia do Supplier Portal](../../../setup/supplier-portal/README.md) para a configuração do portal e os convites. |
 
 ## Tipo de documento
 
@@ -194,7 +194,7 @@ Este cartão está na página **Document Integration** e fica fechado por padrã
 
 | Configuração | Descrição |
 |---------|-------------|
-| **BOD Connection Stream** | Ativa a integração de BOD (Business Object Document). **Effect:** ligar abre um diálogo de confirmação; depois que você confirma, a conexão é criada como uma assinatura e o DocBits gera o **Stream Name**. Desligar cancela a assinatura do stream. **Default:** desligado. |
+| **BOD Connection Stream** | Ativa a integração de BOD (Business Object Document). **Efeito:** ligar abre um diálogo de confirmação; depois que você confirma, a conexão é criada como uma assinatura e o DocBits gera o **Stream Name**. Desligar cancela a assinatura do stream. **Predefinição:** desligado. |
 | **Stream Name** | Aparece enquanto o interruptor está ligado. O campo é somente leitura; use o ícone de copiar para copiar o nome e informá-lo no Infor OS em **ION → Data Flows**. Consulte [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
 <figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-pt.png" alt="A página Document Integration com o cartão Shipping &amp; Supplier a mostrar o interruptor Supplier Portal e o cartão BOD Connection Stream a mostrar o interruptor, o campo só de leitura Stream Name e um ícone de cópia. O nome do fluxo é um exemplo."><figcaption><p>Os cartões <strong>Shipping &amp; Supplier</strong> e <strong>BOD Connection Stream</strong> (o nome do fluxo é um valor fictício).</p></figcaption></figure>

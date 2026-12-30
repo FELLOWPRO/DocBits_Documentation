@@ -21,7 +21,7 @@
 | **Vertex Tax Integration** | 仅为提示：Vertex 在**Settings → Third-party integrations** 下配置 |
 | **Order Intake** | 通过电子邮件或粘贴文本接收的客户订单。仅当您的组织拥有 AI Workforce（DocNet）时才显示。请参阅 [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-zh.png" alt="Settings → Module 页面中的 Order &amp; Finance 页面，Purchase Order 卡片已展开，下方是折叠的 Auto accounting、Vertex Tax Integration 和 Order Intake 卡片。"><figcaption><p>订单与财务页面：采购订单卡片展开，其余三张卡片折叠。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-zh.png" alt="Settings → Module 页面中的 Order &amp; Finance 页面，Purchase Order 卡片已展开，下方是折叠的 Auto accounting、Vertex Tax Integration 和 Order Intake 卡片。"><figcaption><p>Order &amp; Finance 页面：Purchase Order 卡片展开，其余三张卡片折叠。</p></figcaption></figure>
 
 ### Purchase Order
 
@@ -54,7 +54,7 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 | **PO Account List Name**（仅 M3） | 空 | 包含用于基于采购订单过账的科目的主数据列表。 |
 | **Clear accounting lines when tax data is edited** | 关闭 | 开启：如果发票已有记账行，而用户更改了税行的 **Net Amount**、**Tax Code** 或 **Tax Country**，DocBits 会请求确认，然后删除这些记账行，以免导出过时的行。**Cancel** 保留原值。关闭：此类编辑不会改动记账行。更改 **Invoice Sub Type** 始终会清除记账行。用户确认后会丢失手工记账的工作成果。 |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-zh.png" alt="已展开的 Auto accounting 卡片，Auto accounting 开关已打开，Type M3，列表 Accounts、Dimension Range Dropdown、General Dropdown 和 PO Account List Name，以及开关 Clear accounting lines when tax data is edited。"><figcaption><p>类型为 <strong>M3</strong> 的自动会计卡片：主数据列表和清除会计行的开关。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-zh.png" alt="已展开的 Auto accounting 卡片，Auto accounting 开关已打开，Type M3，列表 Accounts、Dimension Range Dropdown、General Dropdown 和 PO Account List Name，以及开关 Clear accounting lines when tax data is edited。"><figcaption><p>类型为 <strong>M3</strong> 的 Auto accounting 卡片：主数据列表和清除会计行的开关。</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-zh.png" alt="开关 Clear accounting lines when tax data is edited 的信息提示，说明开关打开和关闭时分别会发生什么。"><figcaption><p><strong>Clear accounting lines when tax data is edited</strong>旁的信息图标说明了两种状态。</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 
 此页面上的 **Vertex Tax Integration** 卡片不再包含任何字段。它显示提示 *Vertex Tax is now configured under Third-party integrations* 和按钮 **Open Vertex Tax**，后者会带您进入**Settings → Third-party integrations → Vertex Tax**（侧边栏分组**System & Administration**）。连接数据、容差和触发条件请参阅 [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md)。
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-zh.png" alt="已展开的 Vertex Tax Integration 卡片，提示 Vertex Tax 现在在 Third-party integrations 下配置，以及按钮 Open Vertex Tax。"><figcaption><p>Vertex税务整合卡片只指向第三方集成。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-zh.png" alt="已展开的 Vertex Tax Integration 卡片，提示 Vertex Tax 现在在 Third-party integrations 下配置，以及按钮 Open Vertex Tax。"><figcaption><p>Vertex Tax Integration 卡片只指向 Third-party integrations。</p></figcaption></figure>
 
 ### Order Intake
 
 **Order Intake** 卡片控制将客户订单转为已检查销售订单的代理：激活、代理可以就哪些不一致向客户询问、它可以自行发送或导出什么、必填订单数据、匹配阈值、价格检查以及 ERP 导出。每一项都在 [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate) 中说明。
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-zh.png" alt="已展开的 Order Intake 卡片，包含开关 Activate Order Intake dashboard、Automation 开关、Order requirements、带 Save 和 Cancel 的 Matching thresholds，以及 ERP 导出部分。"><figcaption><p>订单接收卡片，从激活开关一直到 ERP 导出。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-zh.png" alt="已展开的 Order Intake 卡片，包含开关 Activate Order Intake dashboard、Automation 开关、Order requirements、带 Save 和 Cancel 的 Matching thresholds，以及 ERP 导出部分。"><figcaption><p>Order Intake 卡片，从激活开关一直到 ERP 导出。</p></figcaption></figure>
 
 ## Dashboards
 
@@ -78,7 +78,7 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 
 **Dashboards** 卡片用于开启用户在应用程序中看到的仪表板和搜索功能。
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-zh.png" alt="已展开的 Dashboards 卡片，包含开关 Advance Shipment Dashboard、Invoice Dashboard 及其字段 Invoice Date Limit、Fact Sheet PDF、Invoice Document、Full text search、Analytics dashboard、Change log 和 Touchless Intelligence，下方是四个 Touchless 报告字段。"><figcaption><p>仪表板卡片。仓库关闭期间，<strong>Analytics dashboard</strong>和<strong>Change log</strong>为灰色，并带有橙色信息图标。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-zh.png" alt="已展开的 Dashboards 卡片，包含开关 Advance Shipment Dashboard、Invoice Dashboard 及其字段 Invoice Date Limit、Fact Sheet PDF、Invoice Document、Full text search、Analytics dashboard、Change log 和 Touchless Intelligence，下方是四个 Touchless 报告字段。"><figcaption><p>Dashboards 卡片。在 AI Document Warehouse 关闭期间，<strong>Analytics dashboard</strong> 和 <strong>Change log</strong> 为灰色，并带有橙色信息图标。</p></figcaption></figure>
 
 | 设置 | 默认值 | 作用 | 须知 |
 |------|--------|------|------|
@@ -123,7 +123,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 **Database Access** 卡片在进入页面时处于折叠状态。
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-zh.png" alt="已展开的 Database Access 卡片，DB Access 开关已打开，以及只读凭据 Username、Password、Database、Host 和 Port（带复制图标），后面是列表 Available tables for report。显示的值是占位符。"><figcaption><p>数据库访问卡片，<strong>DB Access</strong> 开关已开启。此截图中的凭据值为占位符。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-zh.png" alt="已展开的 Database Access 卡片，DB Access 开关已打开，以及只读凭据 Username、Password、Database、Host 和 Port（带复制图标），后面是列表 Available tables for report。显示的值是占位符。"><figcaption><p>Database Access 卡片，<strong>DB Access</strong> 开关已开启。此截图中的凭据值为占位符。</p></figcaption></figure>
 
 | 设置 | 默认值 | 作用 | 须知 |
 |------|--------|------|------|
@@ -143,7 +143,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 此卡片位于 **Document Integration** 页面，默认展开。设置按表格顺序显示。除非某一行另有说明，开关在管理员开启之前均为**off**，并且立即保存。
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-zh.png" alt="Document Integration 页面中 Document Type 卡片的上半部分，包含开关 Workflow Builder、Annotation Mode、Show report、Inbound Emails、Models &amp; Labels、Document script、Document scan、Bar-Code/QR Code extraction 及其字段 Select，以及 Custom Master Data。"><figcaption><p>文档类型卡片的前几行，从<strong>Workflow Builder</strong>到<strong>Custom Master Data</strong>。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-zh.png" alt="Document Integration 页面中 Document Type 卡片的上半部分，包含开关 Workflow Builder、Annotation Mode、Show report、Inbound Emails、Models &amp; Labels、Document script、Document scan、Bar-Code/QR Code extraction 及其字段 Select，以及 Custom Master Data。"><figcaption><p>Document Type 卡片的前几行，从 <strong>Workflow Builder</strong> 到 <strong>Custom Master Data</strong>。</p></figcaption></figure>
 
 | 设置 | 作用及何时更改 | 依赖、影响和风险 |
 |------|----------------|------------------|
@@ -203,7 +203,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 **Analytics** 卡片只有一个开关 **Use PostgreSQL for Quality Analytics**。它决定质量分析从何处读取数据。更改会立即保存，不会出现确认信息。此卡片上的文本在所有界面语言中均显示为英文。
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-zh.png" alt="已展开的 Analytics 卡片，包含开关 Use PostgreSQL for Quality Analytics 以及 Prometheus 和 PostgreSQL 的 Feature Comparison 表格。"><figcaption><p>分析卡片：开关和功能对比。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-zh.png" alt="已展开的 Analytics 卡片，包含开关 Use PostgreSQL for Quality Analytics 以及 Prometheus 和 PostgreSQL 的 Feature Comparison 表格。"><figcaption><p>Analytics 卡片：开关和功能对比。</p></figcaption></figure>
 
 | | Prometheus（开关关闭） | PostgreSQL（开关开启） |
 |---|---|---|

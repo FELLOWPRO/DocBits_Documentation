@@ -16,6 +16,7 @@
    | **E-Mail** | 只读。电子邮件地址无法更改。 |
    | **Password** 和 **Confirm Password** | 可选。仅当您想为用户设置新密码时才填写。密码至少需要 8 个字符，并包含小写字母、大写字母、数字和特殊字符；对话框会显示已满足哪些规则，并在两次输入不一致时给出警告。在此设置的新密码会终止该用户当前的会话。 |
    | **Account Active** | 关闭后会阻止该用户登录，但不会删除账户。 |
+   | **只能通过 SSO 登录** | 将用户限制为只能通过您的身份提供商登录，并关闭密码登录。参见[仅限单点登录](../../company-information/sso-only-sign-in.md)。 |
    | **Admin** | 授予管理员权限：可访问所有设置和用户管理。勾选 **System Admin** 会自动设置它。 |
    | **System Admin** | DocBits 用于自动操作的唯一账户。如果组织已有一个，DocBits 会拒绝设置第二个。您不能对自己的账户更改此项。参见[管理员权限](admin-privileges.md#admin-vs-system-admin)。 |
 

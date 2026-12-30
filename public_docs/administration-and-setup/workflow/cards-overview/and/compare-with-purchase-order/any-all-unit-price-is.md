@@ -19,7 +19,7 @@ Cette carte de workflow est utilisée pour comparer le prix unitaire d'un docume
    * **Possibilités** :
      * **Any** : La condition est remplie si un prix unitaire répond à la condition de comparaison spécifiée.
      * **All** : La condition n'est remplie que si tous les prix unitaires répondent à la condition de comparaison spécifiée.
-2. **Opérateur :**
+2. **Operator:**
    * **Descriptif** : Définit la condition de comparaison du prix unitaire avec la valeur spécifiée.
    * **Possibilités** :
      * **Equals (=)** : Vérifie si le prix unitaire correspond à la valeur spécifiée.

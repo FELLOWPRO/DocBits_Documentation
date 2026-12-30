@@ -21,10 +21,10 @@ Si vous sélectionnez seulement certains jours de la semaine sous **Allowed Tole
 ### Exemple de chronologie visuelle
 
 ```
-← Passé                          Futur →
+← Past                           Future →
 |-----|-----|-----|-----|-----|-----|-----|
      6 Jan      9 Jan      12 Jan
-   (Début)    (Date BC)    (Fin)
+   (Start)    (PO Date)     (End)
 ```
 
 ### Comportement des opérateurs expliqué par l'exemple

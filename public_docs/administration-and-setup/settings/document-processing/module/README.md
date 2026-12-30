@@ -54,11 +54,11 @@ O Auto accounting propõe atribuições de contas e de dimensões para faturas. 
 | **PO Account List Name** (somente M3) | Vazio | A lista de dados mestres com as contas usadas para lançamentos baseados em PO. |
 | **Clear accounting lines when tax data is edited** | Desligado | Ligado: se uma fatura já tem linhas contábeis e um usuário altera **Net Amount**, **Tax Code** ou **Tax Country** de uma linha de imposto, o DocBits pede confirmação e depois remove as linhas contábeis, para que nenhuma linha desatualizada seja exportada. **Cancel** mantém o valor original. Desligado: essas edições deixam as linhas inalteradas. A alteração do **Invoice Sub Type** sempre limpa as linhas. Os usuários perdem o trabalho contábil manual quando confirmam. |
 
-As listas que você pode escolher vêm dos dados mestres que você importa em **Settings → Lookup Master Data**. Consulte os guias para [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) e [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), e o [guia de teste](../../../setup/testing/auto-accounting/README.md).
-
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-pt.png" alt="O cartão Auto accounting aberto com o interruptor Auto accounting ativado, Type M3, as listas Accounts, Dimension Range Dropdown, General Dropdown e PO Account List Name, e o interruptor Clear accounting lines when tax data is edited."><figcaption><p>O cartão Auto accounting com o tipo <strong>M3</strong>: as listas de dados mestres e o interruptor para limpar linhas contábeis.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-pt.png" alt="A dica informativa do interruptor Clear accounting lines when tax data is edited, que explica o que acontece quando está ativado e quando está desativado."><figcaption><p>O ícone de informação ao lado de <strong>Clear accounting lines when tax data is edited</strong> explica os dois estados.</p></figcaption></figure>
+
+As listas que você pode escolher vêm dos dados mestres que você importa em **Settings → Lookup Master Data**. Consulte os guias para [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) e [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), e o [guia de teste](../../../setup/testing/auto-accounting/README.md).
 
 ### Integração de Impostos Vertex
 

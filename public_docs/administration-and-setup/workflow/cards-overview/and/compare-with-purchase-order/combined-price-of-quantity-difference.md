@@ -45,7 +45,7 @@ Este cartão de fluxo de trabalho avalia o preço combinado de uma diferença de
 
 ## **Exemplo de cenário**:
 
-* Uma fatura mostra 50 unidades de um produto a US$ 100 cada, totalizando US$ 5.000. O pedido de compra relacionado autorizou uma compra de US$ 4.500 por 45 unidades. A diferença de quantidade é de 5 unidades e o preço combinado da diferença é de US$ 500. O cartão compara a quantidade do pedido de compra (45 unidades) com a quantidade recebida (50 unidades) e verifica se o preço combinado é superior a US$ 400 (o valor especificado). Usando o operador **Maior que (>)**, o cartão identifica a discrepância e a sinaliza para revisão pela equipe financeira.
+* Uma fatura mostra 50 unidades de um produto a US$ 100 cada, totalizando US$ 5000. O pedido de compra relacionado autorizou uma compra de US$ 4500 por 45 unidades. A diferença de quantidade é de 5 unidades e o preço combinado da diferença é de US$ 500. O cartão compara a quantidade do pedido de compra (45 unidades) com a quantidade recebida (50 unidades) e verifica se o preço combinado é superior a US$ 400 (o valor especificado). Usando o operador **Maior que (>)**, o cartão identifica a discrepância e a sinaliza para revisão pela equipe financeira.
 
 ## **Conclusão**:
 

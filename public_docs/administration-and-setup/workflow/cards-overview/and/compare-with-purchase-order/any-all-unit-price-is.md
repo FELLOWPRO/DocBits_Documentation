@@ -57,7 +57,7 @@ Este cartão de fluxo de trabalho é usado para comparar o preço unitário de u
 
     Uma fatura mostra um preço unitário de $ 50. O pedido de compra relacionado tem um preço unitário de US$ 45. O cartão compara os dois preços unitários usando o operador “Maior que”. Como o preço unitário no documento (US$ 50) é maior que o preço unitário no pedido de compra (US$ 45), o fluxo de trabalho acionará a condição verdadeira (por exemplo, enviar o documento para revisão).
 * **Exemplo da versão 4:**\
-  Uma fatura mostra um preço unitário de US$ 50 e o pedido de compra relacionado autorizou um preço unitário de US$ 45. Além disso, a quantidade recebida é de 60 unidades. O cartão compara a quantidade recebida com o preço unitário do documento através do operador “Maior que”. Como a quantidade recebida (60) é maior que o preço unitário (US$ 50), o fluxo de trabalho aciona a condição verdadeira e o documento é sinalizado para revisão adicional.
+  Uma fatura mostra um preço unitário de $ 50 e o pedido de compra relacionado autorizou um preço unitário de $ 45. Além disso, a quantidade recebida é de 60 unidades. Com **Comparison Type** *Purchase Order to Document* e o operador "Greater Than", o cartão compara o preço unitário do documento ($ 50) com o preço unitário do pedido de compra ($ 45). Como $ 50 é maior que $ 45, o fluxo de trabalho ativa a condição verdadeira e o documento é sinalizado para revisão adicional.
 
 ## **Conclusão:**
 

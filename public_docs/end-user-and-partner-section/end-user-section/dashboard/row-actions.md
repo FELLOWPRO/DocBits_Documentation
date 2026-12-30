@@ -199,7 +199,7 @@ These entries appear only in special situations.
 | **Unarchive** | The document is archived and you may update it. | Restores the document from the archive. |
 | **Export history** | The status is **Export error**, **Finished** or **Exported**. | Shows the export attempts of the document. |
 
-Before you repeat an export several times, read the export error first; the cause is usually in the mapping or in the receiving system.
+Before you repeat an export several times, read the export error first; the cause is usually in the mapping or in the receiving system. If the export history cannot be loaded, the dialog shows a load error with a retry button; an empty list means the document has no export attempts.
 
 ## Related pages
 

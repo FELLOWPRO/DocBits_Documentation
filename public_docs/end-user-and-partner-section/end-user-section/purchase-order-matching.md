@@ -52,6 +52,10 @@ Common messages and next steps:
 | No invoice line items                    | Check [table extraction](../../administration-and-setup/settings/document-processing/classification-and-extraction/) before trying to match.                                              |
 | No open order lines                      | Check the [consumed-line statuses](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) and excluded statuses. |
 
+### See which purchase orders have matchable lines
+
+A document can hold several purchase orders. Each PO tab shows a file icon that is colored when that order has lines that can be matched to the invoice, and grey when it has none. While no line is matched, the message above the purchase order area states how many purchase orders have matchable lines, names them and gives their line count; select a name to open that tab. It also states how many purchase orders have no matchable lines. A return line with a negative quantity counts as matchable.
+
 {% hint style="warning" %}
 Saving can trigger matching again after a changed or newly detected PO number. Check the displayed result after saving. If a match cannot be saved, read the error shown on the screen and ask an administrator to check the [transformation](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) and [matching rules](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
 {% endhint %}

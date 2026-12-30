@@ -37,7 +37,7 @@
 
 除了 **Auto Export if PO matched 100%**，每个文档类型还有自己的权限 **Auto Match and Export permission**（文档类型 **More settings → Purchase Order**）。如果自动导出的行为与预期不符，请同时检查这两处。
 
-<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-zh.png" alt="Purchase Order 卡片，PO Date Limit 字段的日历弹窗已打开；弹窗中有 Save 和 Close 按钮。"><figcaption><p>点击<strong>采购订单日期限制</strong>旁的日历会打开日期选择器；<strong>保存</strong>存储日期，<strong>关闭</strong>则不保存并离开。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-zh.png" alt="Purchase Order 卡片，PO Date Limit 字段的日历弹窗已打开；弹窗中有 Save 和 Close 按钮。"><figcaption><p>点击<strong>PO Date Limit</strong>旁的日历会打开日期选择器；<strong>Save</strong>存储日期，<strong>Close</strong>则不保存并离开。</p></figcaption></figure>
 
 ### Auto accounting
 
@@ -56,7 +56,7 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-zh.png" alt="已展开的 Auto accounting 卡片，Auto accounting 开关已打开，Type M3，列表 Accounts、Dimension Range Dropdown、General Dropdown 和 PO Account List Name，以及开关 Clear accounting lines when tax data is edited。"><figcaption><p>类型为 <strong>M3</strong> 的自动会计卡片：主数据列表和清除会计行的开关。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-zh.png" alt="开关 Clear accounting lines when tax data is edited 的信息提示，说明开关打开和关闭时分别会发生什么。"><figcaption><p><strong>编辑税务数据时清除会计科目记录</strong>旁的信息图标说明了两种状态。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-zh.png" alt="开关 Clear accounting lines when tax data is edited 的信息提示，说明开关打开和关闭时分别会发生什么。"><figcaption><p><strong>Clear accounting lines when tax data is edited</strong>旁的信息图标说明了两种状态。</p></figcaption></figure>
 
 可选择的列表来自您在**Settings → Lookup Master Data** 下导入的主数据。请参阅 [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) 和 [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md) 的指南，以及[测试指南](../../../setup/testing/auto-accounting/README.md)。
 
@@ -78,7 +78,7 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 
 **Dashboards** 卡片用于开启用户在应用程序中看到的仪表板和搜索功能。
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-zh.png" alt="已展开的 Dashboards 卡片，包含开关 Advance Shipment Dashboard、Invoice Dashboard 及其字段 Invoice Date Limit、Fact Sheet PDF、Invoice Document、Full text search、Analytics dashboard、Change log 和 Touchless Intelligence，下方是四个 Touchless 报告字段。"><figcaption><p>仪表板卡片。仓库关闭期间，<strong>分析仪表板</strong>和<strong>变更日志</strong>为灰色，并带有橙色信息图标。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-zh.png" alt="已展开的 Dashboards 卡片，包含开关 Advance Shipment Dashboard、Invoice Dashboard 及其字段 Invoice Date Limit、Fact Sheet PDF、Invoice Document、Full text search、Analytics dashboard、Change log 和 Touchless Intelligence，下方是四个 Touchless 报告字段。"><figcaption><p>仪表板卡片。仓库关闭期间，<strong>Analytics dashboard</strong>和<strong>Change log</strong>为灰色，并带有橙色信息图标。</p></figcaption></figure>
 
 | 设置 | 默认值 | 作用 | 须知 |
 |------|--------|------|------|
@@ -123,7 +123,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 **Database Access** 卡片在进入页面时处于折叠状态。
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-zh.png" alt="已展开的 Database Access 卡片，DB Access 开关已打开，以及只读凭据 Username、Password、Database、Host 和 Port（带复制图标），后面是列表 Available tables for report。显示的值是占位符。"><figcaption><p>数据库访问卡片，数据库访问开关已开启。此截图中的凭据值为占位符。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-zh.png" alt="已展开的 Database Access 卡片，DB Access 开关已打开，以及只读凭据 Username、Password、Database、Host 和 Port（带复制图标），后面是列表 Available tables for report。显示的值是占位符。"><figcaption><p>数据库访问卡片，<strong>DB Access</strong> 开关已开启。此截图中的凭据值为占位符。</p></figcaption></figure>
 
 | 设置 | 默认值 | 作用 | 须知 |
 |------|--------|------|------|
@@ -143,7 +143,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 此卡片位于 **Document Integration** 页面，默认展开。设置按表格顺序显示。除非某一行另有说明，开关在管理员开启之前均为**off**，并且立即保存。
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-zh.png" alt="Document Integration 页面中 Document Type 卡片的上半部分，包含开关 Workflow Builder、Annotation Mode、Show report、Inbound Emails、Models &amp; Labels、Document script、Document scan、Bar-Code/QR Code extraction 及其字段 Select，以及 Custom Master Data。"><figcaption><p>文档类型卡片的前几行，从<strong>工作流程生成器</strong>到<strong>自定义主数据</strong>。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-zh.png" alt="Document Integration 页面中 Document Type 卡片的上半部分，包含开关 Workflow Builder、Annotation Mode、Show report、Inbound Emails、Models &amp; Labels、Document script、Document scan、Bar-Code/QR Code extraction 及其字段 Select，以及 Custom Master Data。"><figcaption><p>文档类型卡片的前几行，从<strong>Workflow Builder</strong>到<strong>Custom Master Data</strong>。</p></figcaption></figure>
 
 | 设置 | 作用及何时更改 | 依赖、影响和风险 |
 |------|----------------|------------------|
@@ -165,9 +165,9 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 | **Set Negative Sign For Credit Notes** | 对于发票类型为**credit note**的发票，金额会变为负数；如果类型改回**invoice**，金额则再次为正数。仅当您的下游系统自行处理符号时才关闭。 | 取决于正确的发票类型。风险中等：它会改变过账的金额。如果该设置从未保存过，则处理时将其视为开启，尽管开关可能显示为关闭。请参阅 [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md)。 |
 | **Skip Hybrid PDF XML Extraction** | 通过 OCR 处理 ZUGFeRD/Factur-X PDF，并忽略内嵌的 XML 发票。带有 XML 的原始 PDF 仍会保存。适用于没有电子发票强制要求的组织，例如美国的组织。 | 在欧盟和德国请保持**off**，因为在那里结构化电子发票才是具有法律效力的发票。请参阅 [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md)。 |
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-zh.png" alt="Document Type 卡片，Tasks &amp; Notifications 已打开，包含四个子行 Dashboard Tasks Count、Allow All filter for non-admins、Non-admin task deletion 和 Non-admin task completion，后面是 DocBits Operator、AI Workforce 和 Company Brain。"><figcaption><p><strong>任务和通知</strong>及其四个子行，然后是 <strong>DocBits 操作员</strong>、<strong>AI Workforce</strong> 和 <strong>Company Brain</strong>。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-zh.png" alt="Document Type 卡片，Tasks &amp; Notifications 已打开，包含四个子行 Dashboard Tasks Count、Allow All filter for non-admins、Non-admin task deletion 和 Non-admin task completion，后面是 DocBits Operator、AI Workforce 和 Company Brain。"><figcaption><p><strong>Tasks &amp; Notifications</strong>及其四个子行，然后是 <strong>DocBits Operator</strong>、<strong>AI Workforce</strong> 和 <strong>Company Brain</strong>。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-zh.png" alt="Document Type 卡片的下半部分，包含 IDM ACL Updater（字段 ION-Mapping File 和表格 Infor-Doctype、Old-ACL、New-ACL、Actions）、Barcode Assignment、Set Negative Sign For Credit Notes 和 Skip Hybrid PDF XML Extraction。"><figcaption><p><strong>IDM ACL更新程序</strong>、<strong>条形码分配</strong>、<strong>为信用票据设置负号</strong>和<strong>跳过混合 PDF XML 提取</strong>。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-zh.png" alt="Document Type 卡片的下半部分，包含 IDM ACL Updater（字段 ION-Mapping File 和表格 Infor-Doctype、Old-ACL、New-ACL、Actions）、Barcode Assignment、Set Negative Sign For Credit Notes 和 Skip Hybrid PDF XML Extraction。"><figcaption><p><strong>IDM ACL Updater</strong>、<strong>Barcode Assignment</strong>、<strong>Set Negative Sign For Credit Notes</strong>和<strong>Skip Hybrid PDF XML Extraction</strong>。</p></figcaption></figure>
 
 ### Company Brain 功能
 
@@ -197,7 +197,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 | **BOD Connection Stream** | 启用 BOD（Business Object Document）集成。**Effect:**开启时会弹出确认对话框；确认后，连接会作为订阅创建，DocBits 会生成 **Stream Name**。关闭会取消该流订阅。**Default:**关闭。 |
 | **Stream Name** | 开关开启期间出现。该字段为只读；使用复制图标复制名称，并在 Infor OS 的 **ION → Data Flows** 下输入。请参阅 [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md)。 |
 
-<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-zh.png" alt="Document Integration 页面，Shipping &amp; Supplier 卡片显示开关 Supplier Portal，BOD Connection Stream 卡片显示开关、只读字段 Stream Name 和复制图标。流名称是占位符。"><figcaption><p><strong>运输和供应商</strong>与 <strong>BOD连接流</strong>卡片（流名称为占位符）。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-zh.png" alt="Document Integration 页面，Shipping &amp; Supplier 卡片显示开关 Supplier Portal，BOD Connection Stream 卡片显示开关、只读字段 Stream Name 和复制图标。流名称是占位符。"><figcaption><p><strong>Shipping &amp; Supplier</strong>与 <strong>BOD Connection Stream</strong>卡片（流名称为占位符）。</p></figcaption></figure>
 
 ## Analytics
 

@@ -41,7 +41,7 @@
 
 ### AI 已经能正确读取的内容 <a href="#id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong" id="id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong"></a>
 
-[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt) · *视频语言 · 英语*
+[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt)
 
 *视频语言 · 英语*
 

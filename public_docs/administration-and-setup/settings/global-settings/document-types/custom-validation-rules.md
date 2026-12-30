@@ -1,6 +1,6 @@
 # 自定义验证规则
 
-[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/89621cb7bac9/zh.mp4)
+[▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/89621cb7bac9/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/89621cb7bac9/zh.vtt)
 
 *视频语言 · 英语*
 

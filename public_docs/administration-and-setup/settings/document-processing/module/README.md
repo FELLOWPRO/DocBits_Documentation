@@ -37,7 +37,7 @@ Ta karta określa, jak samodzielnie może działać dopasowywanie zamówień zak
 
 Oprócz **Auto Export if PO matched 100%** każdy typ dokumentu ma własne uprawnienie **Auto Match and Export permission** (typ dokumentu **More settings → Purchase Order**). Jeśli automatyczny eksport nie działa zgodnie z oczekiwaniami, sprawdź oba.
 
-<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-pl.png" alt="Karta Purchase Order z otwartym okienkiem kalendarza pola PO Date Limit; okienko ma przyciski Save i Close."><figcaption><p>Kliknięcie kalendarza przy polu <strong>Limit daty zamówienia</strong> otwiera okno wyboru daty; <strong>Zapisz</strong> zapisuje datę, <strong>Zamknąć</strong> zamyka okno bez zapisu.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-pl.png" alt="Karta Purchase Order z otwartym okienkiem kalendarza pola PO Date Limit; okienko ma przyciski Save i Close."><figcaption><p>Kliknięcie kalendarza przy polu <strong>PO Date Limit</strong> otwiera okno wyboru daty; <strong>Save</strong> zapisuje datę, <strong>Close</strong> zamyka okno bez zapisu.</p></figcaption></figure>
 
 ### Auto accounting
 
@@ -56,7 +56,7 @@ Auto accounting proponuje przypisania kont i wymiarów dla faktur. Włącz go do
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-pl.png" alt="Otwarta karta Auto accounting z włączonym przełącznikiem Auto accounting, Type M3, listami Accounts, Dimension Range Dropdown, General Dropdown i PO Account List Name oraz przełącznikiem Clear accounting lines when tax data is edited."><figcaption><p>Karta Automatyczne rozliczanie z typem <strong>M3</strong>: listy danych podstawowych i przełącznik czyszczenia linii księgowych.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-pl.png" alt="Etykieta informacyjna przełącznika Clear accounting lines when tax data is edited, wyjaśniająca, co się dzieje, gdy jest włączony, a co, gdy jest wyłączony."><figcaption><p>Ikona informacji przy <strong>Wyczyść linie księgowe podczas edycji danych podatkowych</strong> opisuje oba stany.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-pl.png" alt="Etykieta informacyjna przełącznika Clear accounting lines when tax data is edited, wyjaśniająca, co się dzieje, gdy jest włączony, a co, gdy jest wyłączony."><figcaption><p>Ikona informacji przy <strong>Clear accounting lines when tax data is edited</strong> opisuje oba stany.</p></figcaption></figure>
 
 Listy, które możesz wybrać, pochodzą z danych podstawowych importowanych w **Settings → Lookup Master Data**. Zobacz przewodniki dla [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) i [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md) oraz [przewodnik testowania](../../../setup/testing/auto-accounting/README.md).
 
@@ -78,7 +78,7 @@ Strona **Dashboards & Analytics** ma cztery karty w tej kolejności: **Dashboard
 
 Karta **Dashboards** włącza dashboardy i funkcje wyszukiwania widoczne dla użytkowników w aplikacji.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-pl.png" alt="Otwarta karta Dashboards z przełącznikami Advance Shipment Dashboard, Invoice Dashboard z polem Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log i Touchless Intelligence, a pod nimi cztery pola raportu Touchless."><figcaption><p>Karta Tablice rozdzielcze. <strong>Panel analityczny</strong> i <strong>Dziennik zmian</strong> są wyszarzone z pomarańczową ikoną informacji, dopóki AI Document Warehouse jest wyłączony.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-pl.png" alt="Otwarta karta Dashboards z przełącznikami Advance Shipment Dashboard, Invoice Dashboard z polem Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log i Touchless Intelligence, a pod nimi cztery pola raportu Touchless."><figcaption><p>Karta Tablice rozdzielcze. <strong>Analytics dashboard</strong> i <strong>Change log</strong> są wyszarzone z pomarańczową ikoną informacji, dopóki AI Document Warehouse jest wyłączony.</p></figcaption></figure>
 
 | Ustawienie | Domyślnie | Co robi | Warto wiedzieć |
 |------------|-----------|---------|----------------|
@@ -123,7 +123,7 @@ Karta **AI Dashboard** zawiera magazyn analityczny. Po wejściu na stronę jest 
 
 Karta **Database Access** po wejściu na stronę jest zwinięta.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-pl.png" alt="Otwarta karta Database Access z włączonym przełącznikiem DB Access i poświadczeniami tylko do odczytu Username, Password, Database, Host i Port z ikonami kopiowania, a następnie lista Available tables for report. Wyświetlone wartości są przykładowe."><figcaption><p>Karta Dostęp do bazy danych z włączonym przełącznikiem <strong>Dostęp do bazy danych</strong>. Wartości danych dostępowych na tym zrzucie są wartościami zastępczymi.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-pl.png" alt="Otwarta karta Database Access z włączonym przełącznikiem DB Access i poświadczeniami tylko do odczytu Username, Password, Database, Host i Port z ikonami kopiowania, a następnie lista Available tables for report. Wyświetlone wartości są przykładowe."><figcaption><p>Karta Dostęp do bazy danych z włączonym przełącznikiem <strong>DB Access</strong>. Wartości danych dostępowych na tym zrzucie są wartościami zastępczymi.</p></figcaption></figure>
 
 | Ustawienie | Domyślnie | Co robi | Warto wiedzieć |
 |------------|-----------|---------|----------------|
@@ -143,7 +143,7 @@ Ta karta znajduje się na stronie **Document Integration**. Domyślnie jest zwin
 
 Ta karta znajduje się na stronie **Document Integration** i jest domyślnie otwarta. Ustawienia występują w kolejności tabeli. O ile wiersz nie mówi inaczej, przełącznik jest **off**, dopóki administrator go nie włączy, i zapisuje się natychmiast.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-pl.png" alt="Górna część karty Document Type na stronie Document Integration z przełącznikami Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction z polem Select oraz Custom Master Data."><figcaption><p>Pierwsze wiersze karty Typ dokumentu, od <strong>Konstruktor przepływu pracy</strong> do <strong>Niestandardowe dane główne</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-pl.png" alt="Górna część karty Document Type na stronie Document Integration z przełącznikami Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction z polem Select oraz Custom Master Data."><figcaption><p>Pierwsze wiersze karty Typ dokumentu, od <strong>Workflow Builder</strong> do <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Ustawienie | Co robi i kiedy je zmieniać | Zależności, skutek i ryzyko |
 |------------|-----------------------------|-----------------------------|
@@ -165,9 +165,9 @@ Ta karta znajduje się na stronie **Document Integration** i jest domyślnie otw
 | **Set Negative Sign For Credit Notes** | Dla faktur, których typem jest **credit note**, kwoty są zamieniane na ujemne; po zmianie typu z powrotem na **invoice** są znów dodatnie. Wyłącz tylko wtedy, gdy Twój system docelowy sam obsługuje znak. | Zależy od poprawnego typu faktury. Średnie ryzyko: zmienia księgowane kwoty. Jeśli ustawienie nigdy nie zostało zapisane, przetwarzanie traktuje je jako włączone, choć przełącznik może być pokazany jako wyłączony. Zobacz [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
 | **Skip Hybrid PDF XML Extraction** | Przetwarza PDF-y ZUGFeRD/Factur-X przez OCR i ignoruje osadzoną fakturę XML. Oryginalny PDF z XML pozostaje zapisany. Przeznaczone dla organizacji bez obowiązku e-fakturowania, na przykład organizacji amerykańskich. | W UE i w Niemczech pozostaw **off**, ponieważ prawnie wiążącą fakturą jest e-faktura ustrukturyzowana. Zobacz [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-pl.png" alt="Karta Document Type z włączonym Tasks &amp; Notifications i czterema podrzędnymi wierszami Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion i Non-admin task completion, a następnie DocBits Operator, AI Workforce i Company Brain."><figcaption><p><strong>Zadania i powiadomienia</strong> z czterema podwierszami, a dalej <strong>Operator DocBits</strong>, <strong>Siła robocza AI</strong> i <strong>Company Brain</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-pl.png" alt="Karta Document Type z włączonym Tasks &amp; Notifications i czterema podrzędnymi wierszami Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion i Non-admin task completion, a następnie DocBits Operator, AI Workforce i Company Brain."><figcaption><p><strong>Tasks &amp; Notifications</strong> z czterema podwierszami, a dalej <strong>DocBits Operator</strong>, <strong>AI Workforce</strong> i <strong>Company Brain</strong>.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-pl.png" alt="Dolna część karty Document Type z IDM ACL Updater (pole ION-Mapping File i tabela Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes i Skip Hybrid PDF XML Extraction."><figcaption><p><strong>Aktualizator listy kontroli dostępu IDM</strong>, <strong>Przypisanie kodu kreskowego</strong>, <strong>Ustaw znak ujemny dla not kredytowych</strong> i <strong>Pomiń hybrydową ekstrakcję PDF-XML</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-pl.png" alt="Dolna część karty Document Type z IDM ACL Updater (pole ION-Mapping File i tabela Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes i Skip Hybrid PDF XML Extraction."><figcaption><p><strong>IDM ACL Updater</strong>, <strong>Barcode Assignment</strong>, <strong>Set Negative Sign For Credit Notes</strong> i <strong>Skip Hybrid PDF XML Extraction</strong>.</p></figcaption></figure>
 
 ### Company Brain functions
 
@@ -197,7 +197,7 @@ Ta karta znajduje się na stronie **Document Integration** i jest domyślnie zwi
 | **BOD Connection Stream** | Włącza integrację BOD (Business Object Document). **Effect:** włączenie otwiera okno potwierdzenia; po potwierdzeniu połączenie jest tworzone jako subskrypcja, a DocBits generuje **Stream Name**. Wyłączenie anuluje subskrypcję strumienia. **Default:** wyłączone. |
 | **Stream Name** | Pojawia się, gdy przełącznik jest włączony. Pole jest tylko do odczytu; skopiuj nazwę ikoną kopiowania i wprowadź ją w Infor OS w **ION → Data Flows**. Zobacz [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
-<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-pl.png" alt="Strona Document Integration z kartą Shipping &amp; Supplier pokazującą przełącznik Supplier Portal oraz kartą BOD Connection Stream pokazującą przełącznik, pole tylko do odczytu Stream Name i ikonę kopiowania. Nazwa strumienia jest wartością przykładową."><figcaption><p>Karty <strong>Wysyłka i dostawca</strong> i <strong>Strumień połączenia BOD</strong> (nazwa strumienia jest wartością zastępczą).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-pl.png" alt="Strona Document Integration z kartą Shipping &amp; Supplier pokazującą przełącznik Supplier Portal oraz kartą BOD Connection Stream pokazującą przełącznik, pole tylko do odczytu Stream Name i ikonę kopiowania. Nazwa strumienia jest wartością przykładową."><figcaption><p>Karty <strong>Shipping &amp; Supplier</strong> i <strong>BOD Connection Stream</strong> (nazwa strumienia jest wartością zastępczą).</p></figcaption></figure>
 
 ## Analytics
 

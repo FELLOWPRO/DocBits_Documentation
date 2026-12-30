@@ -16,7 +16,7 @@ La finestra di tolleranza definisce un intervallo di date accettabili attorno al
 
 Se si selezionano solo alcuni giorni della settimana in **Allowed Tolerance Days**, i giorni saltati non contano e la finestra si amplia. Esempio in fondo alla pagina: stessa configurazione con lunedì a venerdì selezionati.
 
-> <mark style="color:red;">Solo gli</mark> <mark style="color:red;"></mark><mark style="color:red;">**Giorni di tolleranza consentiti**</mark> <mark style="color:red;"></mark><mark style="color:red;">selezionati (giorni della settimana) vengono conteggiati nel calcolo di questa finestra.</mark>
+> <mark style="color:red;">Solo gli</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">selezionati (giorni della settimana) vengono conteggiati nel calcolo di questa finestra.</mark>
 
 ### Esempio di timeline visiva
 

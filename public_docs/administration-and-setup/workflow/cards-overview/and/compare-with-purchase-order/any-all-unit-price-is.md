@@ -14,7 +14,7 @@ Questa scheda del flusso di lavoro viene utilizzata per confrontare il prezzo un
 
 ## **Componenti della Carta:**
 
-1. **Qualsiasi / Tutti:**
+1. **Any / All:**
    * **Descrizione**: Definisce se la condizione si applica a una o tutte le istanze in cui viene confrontato il prezzo unitario.
    * **Opzioni**:
      * **Any**: la condizione è soddisfatta se un prezzo unitario soddisfa la condizione di confronto specificata.
@@ -22,22 +22,22 @@ Questa scheda del flusso di lavoro viene utilizzata per confrontare il prezzo un
 2. **Operatore:**
    * **Descrizione**: Definisce la condizione per confrontare il prezzo unitario con il valore specificato.
    * **Opzioni**:
-     * **Uguale (=)**: verifica se il prezzo unitario corrisponde al valore specificato.
-     * **Non uguale a (≠)**: garantisce che il prezzo unitario sia diverso dal valore specificato.
-     * **Maggiore di (>)**: Verifica se il prezzo unitario è maggiore del valore specificato.
-     * **Maggiore o Uguale (≥)**: Verifica se il prezzo unitario è maggiore o uguale al valore specificato.
-     * **Inferiore a (<)**: verifica se il prezzo unitario è inferiore al valore specificato.
-     * **Inferiore o uguale (≤)**: verifica se il prezzo unitario è inferiore o uguale al valore specificato.
+     * **Equals (=)**: verifica se il prezzo unitario corrisponde al valore specificato.
+     * **Not Equals (≠)**: garantisce che il prezzo unitario sia diverso dal valore specificato.
+     * **Greater Than (>)**: Verifica se il prezzo unitario è maggiore del valore specificato.
+     * **Greater or Equals (≥)**: Verifica se il prezzo unitario è maggiore o uguale al valore specificato.
+     * **Less Than (<)**: verifica se il prezzo unitario è inferiore al valore specificato.
+     * **Less or Equals (≤)**: verifica se il prezzo unitario è inferiore o uguale al valore specificato.
 
 ## **Componenti aggiuntivi nella versione 4:**
 
-**Tipo di confronto:**
+**Comparison Type:**
 
 * **Descrizione**: consente agli utenti di scegliere quali entità verranno confrontate oltre al prezzo unitario.
 * **Opzioni**:
-  * **Ordine di acquisto su documento**: confronta il prezzo unitario nell'ordine di acquisto con il prezzo unitario nel documento.
-  * **Ricevuto nel documento**: confronta l'importo sul lato ricevuto derivato dall'ordine di acquisto abbinato con l'importo sul lato del documento.
-  * **Ordine di acquisto da ricevere**: confronta il lato dell'ordine di acquisto con l'importo derivato dal lato ricevuto.
+  * **Purchase Order to Document**: confronta il prezzo unitario nell'ordine di acquisto con il prezzo unitario nel documento.
+  * **Received to Document**: confronta l'importo sul lato ricevuto derivato dall'ordine di acquisto abbinato con l'importo sul lato del documento.
+  * **Purchase Order to Received**: confronta il lato dell'ordine di acquisto con l'importo derivato dal lato ricevuto.
 
 ## **Funzionalità:**
 
@@ -55,7 +55,7 @@ Questa scheda del flusso di lavoro viene utilizzata per confrontare il prezzo un
 
 *   **Versione 3 Esempio:**
 
-    Una fattura mostra un prezzo unitario di $ 50. Il relativo ordine di acquisto ha un prezzo unitario di $ 45. La carta confronta i due prezzi unitari utilizzando l'operatore "Maggiore di". Poiché il prezzo unitario nel documento ($ 50) è maggiore del prezzo unitario nell'ordine di acquisto ($ 45), il flusso di lavoro attiverà la condizione vera (ad esempio, invio del documento per la revisione).
+    Una fattura mostra un prezzo unitario di $ 50. Il relativo ordine di acquisto ha un prezzo unitario di $ 45. La carta confronta i due prezzi unitari utilizzando l'operatore "Greater Than". Poiché il prezzo unitario nel documento ($ 50) è maggiore del prezzo unitario nell'ordine di acquisto ($ 45), il flusso di lavoro attiverà la condizione vera (ad esempio, invio del documento per la revisione).
 * **Versione 4 Esempio:**\
   Una fattura mostra un prezzo unitario di $ 50 e il relativo ordine d'acquisto ha autorizzato un prezzo unitario di $ 45. Inoltre, la quantità ricevuta è di 60 unità. Con **Comparison Type** *Purchase Order to Document* e l'operatore "Greater Than", la carta confronta il prezzo unitario del documento ($ 50) con il prezzo unitario dell'ordine d'acquisto ($ 45). Poiché $ 50 è maggiore di $ 45, il flusso di lavoro attiva la condizione vera e il documento viene contrassegnato per un'ulteriore revisione.
 

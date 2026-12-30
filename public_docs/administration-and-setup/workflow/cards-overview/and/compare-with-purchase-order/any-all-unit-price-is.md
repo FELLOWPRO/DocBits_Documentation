@@ -19,7 +19,7 @@ Deze workflowkaart wordt gebruikt om de eenheidsprijs in een document te vergeli
    * **Opties**:
      * **Any**: Aan de voorwaarde wordt voldaan als een eenheidsprijs voldoet aan de opgegeven vergelijkingsvoorwaarde.
      * **All**: Aan de voorwaarde wordt alleen voldaan als alle eenheidsprijzen voldoen aan de opgegeven vergelijkingsvoorwaarde.
-2. **Exploitant:**
+2. **Operator:**
    * **Beschrijving**: Definieert de voorwaarde voor het vergelijken van de eenheidsprijs met de opgegeven waarde.
    * **Opties**:
      * **Equals (=)**: Controleert of de eenheidsprijs overeenkomt met de opgegeven waarde.

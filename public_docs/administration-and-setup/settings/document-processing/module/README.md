@@ -37,7 +37,7 @@ Met deze kaart bepaalt u hoe ver de matching van inkooporders zelfstandig mag ga
 
 Naast **Auto Export if PO matched 100%** heeft elk documenttype een eigen recht **Auto Match and Export permission** (documenttype **More settings → Purchase Order**). Controleer beide als de automatische export zich niet gedraagt zoals verwacht.
 
-<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-nl.png" alt="De kaart Purchase Order met de open kalender-popup van het veld PO Date Limit; de popup heeft de knoppen Save en Close."><figcaption><p>Een klik op de kalender van <strong>PO-datumlimiet</strong> opent een datumkiezer; <strong>Opslaan</strong> bewaart de datum, <strong>Dichtbij</strong> sluit zonder op te slaan.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207-nl.png" alt="De kaart Purchase Order met de open kalender-popup van het veld PO Date Limit; de popup heeft de knoppen Save en Close."><figcaption><p>Een klik op de kalender van <strong>PO Date Limit</strong> opent een datumkiezer; <strong>Save</strong> bewaart de datum, <strong>Close</strong> sluit zonder op te slaan.</p></figcaption></figure>
 
 ### Auto accounting
 
@@ -58,7 +58,7 @@ De lijsten waaruit u kunt kiezen komen uit de stamgegevens die u importeert onde
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-nl.png" alt="De geopende kaart Auto accounting met de schakelaar Auto accounting aan, Type M3, de lijsten Accounts, Dimension Range Dropdown, General Dropdown en PO Account List Name, en de schakelaar Clear accounting lines when tax data is edited."><figcaption><p>De kaart Automatische boekhouding met type <strong>M3</strong>: de stamgegevenslijsten en de schakelaar om boekhoudregels te wissen.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-nl.png" alt="De infotooltip van de schakelaar Clear accounting lines when tax data is edited, die uitlegt wat er gebeurt als hij aan en als hij uit staat."><figcaption><p>Het info-pictogram naast <strong>Maak de boekhoudkundige regels duidelijk wanneer belastinggegevens worden bewerkt.</strong> legt beide standen uit.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-nl.png" alt="De infotooltip van de schakelaar Clear accounting lines when tax data is edited, die uitlegt wat er gebeurt als hij aan en als hij uit staat."><figcaption><p>Het info-pictogram naast <strong>Clear accounting lines when tax data is edited</strong> legt beide standen uit.</p></figcaption></figure>
 
 ### Vertex Tax Integration
 
@@ -78,7 +78,7 @@ De pagina **Open Vertex Tax** heeft vier kaarten in deze volgorde: **Settings �
 
 De kaart **Database Access** schakelt de dashboards en zoekfuncties in die gebruikers in de toepassing zien.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-nl.png" alt="De geopende kaart Dashboards met de schakelaars Advance Shipment Dashboard, Invoice Dashboard met het veld Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log en Touchless Intelligence en daaronder de vier velden van het Touchless-rapport."><figcaption><p>De kaart Dashboards. <strong>Analyse-dashboard</strong> en <strong>Wijzigingslogboek</strong> zijn grijs met een oranje info-pictogram zolang het AI Document Warehouse uit staat.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-nl.png" alt="De geopende kaart Dashboards met de schakelaars Advance Shipment Dashboard, Invoice Dashboard met het veld Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log en Touchless Intelligence en daaronder de vier velden van het Touchless-rapport."><figcaption><p>De kaart Dashboards. <strong>Analytics dashboard</strong> en <strong>Change log</strong> zijn grijs met een oranje info-pictogram zolang het AI Document Warehouse uit staat.</p></figcaption></figure>
 
 | Instelling | Standaard | Wat het doet | Goed om te weten |
 |---------|---------|--------------|--------------|
@@ -123,7 +123,7 @@ De kaart **Minutes per AP intervention** bevat het analytics-warehouse. Ze is ge
 
 De kaart **Port** is gesloten zodra u de pagina opent.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-nl.png" alt="De geopende kaart Database Access met de schakelaar DB Access aan en de alleen-lezen inloggegevens Username, Password, Database, Host en Port met kopieerpictogrammen, gevolgd door de lijst Available tables for report. De getoonde waarden zijn voorbeelden."><figcaption><p>De kaart Databasetoegang met <strong>DB-toegang</strong> aan. De toegangsgegevens in deze schermafbeelding zijn plaatsvervangers.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-nl.png" alt="De geopende kaart Database Access met de schakelaar DB Access aan en de alleen-lezen inloggegevens Username, Password, Database, Host en Port met kopieerpictogrammen, gevolgd door de lijst Available tables for report. De getoonde waarden zijn voorbeelden."><figcaption><p>De kaart Databasetoegang met <strong>DB Access</strong> aan. De toegangsgegevens in deze schermafbeelding zijn plaatsvervangers.</p></figcaption></figure>
 
 | Instelling | Standaard | Wat het doet | Goed om te weten |
 |---------|---------|--------------|--------------|
@@ -143,7 +143,7 @@ De kaart **Available tables for report** staat op de pagina **Reporting Engine**
 
 De kaart **Dependencies:** staat op de pagina **Default:** en is standaard open. De instellingen staan in de volgorde van de tabel. Tenzij een rij anders zegt, staat een schakelaar **Document Integration** tot een beheerder hem inschakelt, en wordt hij direct opgeslagen.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-nl.png" alt="De bovenkant van de kaart Document Type op de pagina Document Integration met de schakelaars Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction met het veld Select, en Custom Master Data."><figcaption><p>De eerste rijen van de kaart Documenttype, van <strong>Workflow Builder</strong> tot <strong>Aangepaste stamgegevens</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-nl.png" alt="De bovenkant van de kaart Document Type op de pagina Document Integration met de schakelaars Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction met het veld Select, en Custom Master Data."><figcaption><p>De eerste rijen van de kaart Documenttype, van <strong>Workflow Builder</strong> tot <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Instelling | Wat het doet en wanneer u het wijzigt | Afhankelijkheden, effect en risico |
 |---------|------------------------------------|-------------------------------|
@@ -165,9 +165,9 @@ De kaart **Dependencies:** staat op de pagina **Default:** en is standaard open.
 | **Bar-Code/QR Code extraction** | Bij facturen met factuurtype **Set Negative Sign For Credit Notes** worden bedragen negatief gemaakt; wordt het type teruggezet naar **credit note**, dan zijn ze weer positief. Schakel het alleen uit als uw volgende systeem het teken zelf afhandelt. | Hangt af van een juist factuurtype. Gemiddeld risico: het wijzigt de bedragen die worden geboekt. Als de instelling nooit is opgeslagen, behandelt de verwerking haar als aan, ook al kan de schakelaar als uit worden getoond. Zie [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
 | **invoice** | Verwerkt ZUGFeRD/Factur-X-PDF's via OCR en negeert de ingebedde XML-factuur. De originele PDF met zijn XML blijft opgeslagen. Bedoeld voor organisaties zonder verplichte e-facturering, zoals Amerikaanse organisaties. | Laat het **Skip Hybrid PDF XML Extraction** in de EU en in Duitsland, waar de gestructureerde e-factuur de juridisch relevante factuur is. Zie [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-nl.png" alt="De kaart Document Type met Tasks &amp; Notifications aan en de vier subrijen Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion en Non-admin task completion, gevolgd door DocBits Operator, AI Workforce en Company Brain."Alles" in voor niet-beheerders, Taken verwijderen door niet-beheerders en Taken voltooien door niet-beheerders, gevolgd door DocBits-operator, AI Workforce en Company Brain."><figcaption><p><strong>Taken en meldingen</strong> met de vier onderliggende rijen, daarna <strong>DocBits-operator</strong>, <strong>AI Workforce</strong> en <strong>Company Brain</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-nl.png" alt="De kaart Document Type met Tasks &amp; Notifications aan en de vier subrijen Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion en Non-admin task completion, gevolgd door DocBits Operator, AI Workforce en Company Brain."Alles" in voor niet-beheerders, Taken verwijderen door niet-beheerders en Taken voltooien door niet-beheerders, gevolgd door DocBits-operator, AI Workforce en Company Brain."><figcaption><p><strong>Tasks &amp; Notifications</strong> met de vier onderliggende rijen, daarna <strong>DocBits Operator</strong>, <strong>AI Workforce</strong> en <strong>Company Brain</strong>.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-nl.png" alt="De onderkant van de kaart Document Type met IDM ACL Updater (veld ION-Mapping File en de tabel Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes en Skip Hybrid PDF XML Extraction."><figcaption><p><strong>IDM ACL-updater</strong>, <strong>Barcodetoewijzing</strong>, <strong>Stel een negatief teken in voor creditnota's</strong> en <strong>Hybride PDF XML-extractie overslaan</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-nl.png" alt="De onderkant van de kaart Document Type met IDM ACL Updater (veld ION-Mapping File en de tabel Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes en Skip Hybrid PDF XML Extraction."><figcaption><p><strong>IDM ACL Updater</strong>, <strong>Barcode Assignment</strong>, <strong>Set Negative Sign For Credit Notes</strong> en <strong>Skip Hybrid PDF XML Extraction</strong>.</p></figcaption></figure>
 
 ### Company Brain-functies
 
@@ -197,7 +197,7 @@ De kaart **Images and multimodal** staat op de pagina **Document Integration** e
 | **BOD Connection Stream** | Schakelt de BOD-integratie (Business Object Document) in. **Effect:** inschakelen opent een bevestigingsdialoog; nadat u bevestigt, wordt de verbinding als abonnement aangemaakt en genereert DocBits de **Stream Name**. Uitschakelen zegt het streamabonnement op. **Default:** uit. |
 | **Stream Name** | Verschijnt zolang de schakelaar aan staat. Het veld is alleen-lezen; kopieer de naam met het kopieerpictogram en voer hem in Infor OS in onder **ION → Data Flows**. Zie [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
-<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-nl.png" alt="De pagina Document Integration met de kaart Shipping &amp; Supplier met de schakelaar Supplier Portal en de kaart BOD Connection Stream met de schakelaar, het alleen-lezen veld Stream Name en een kopieerpictogram. De streamnaam is een voorbeeldwaarde."><figcaption><p>De kaarten <strong>Verzending &amp; Leverancier</strong> en <strong>BOD-verbindingsstroom</strong> (de streamnaam is een plaatsvervanger).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-nl.png" alt="De pagina Document Integration met de kaart Shipping &amp; Supplier met de schakelaar Supplier Portal en de kaart BOD Connection Stream met de schakelaar, het alleen-lezen veld Stream Name en een kopieerpictogram. De streamnaam is een voorbeeldwaarde."><figcaption><p>De kaarten <strong>Shipping &amp; Supplier</strong> en <strong>BOD Connection Stream</strong> (de streamnaam is een plaatsvervanger).</p></figcaption></figure>
 
 ## Analytics
 

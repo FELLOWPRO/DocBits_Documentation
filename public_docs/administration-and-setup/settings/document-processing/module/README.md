@@ -62,7 +62,7 @@ Listy, które możesz wybrać, pochodzą z danych podstawowych importowanych w *
 
 ### Vertex Tax Integration
 
-Karta **Vertex Tax Integration** na tej stronie nie zawiera już żadnych pól. Pokazuje informację *Konfigurację Vertex Tax można teraz przeprowadzić w obszarze Integracje z rozwiązaniami innych firm.* oraz przycisk **Open Vertex Tax**, który prowadzi do **Settings → Third-party integrations → Vertex Tax** (grupa na pasku bocznym **System & Administration**). Dane połączenia, tolerancję i wyzwalacz opisano w [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
+Karta **Vertex Tax Integration** na tej stronie nie zawiera już żadnych pól. Pokazuje informację *Vertex Tax is now configured under Third-party integrations* oraz przycisk **Open Vertex Tax**, który prowadzi do **Settings → Third-party integrations → Vertex Tax** (grupa na pasku bocznym **System & Administration**). Dane połączenia, tolerancję i wyzwalacz opisano w [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
 <figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-pl.png" alt="Otwarta karta Vertex Tax Integration z informacją, że Vertex Tax jest teraz konfigurowany w Third-party integrations, oraz przyciskiem Open Vertex Tax."><figcaption><p>Karta Vertex Tax Integration tylko wskazuje Third-party integrations.</p></figcaption></figure>
 

@@ -46,7 +46,7 @@ Auto accounting propone assegnazioni di conti e dimensioni per le fatture. Attiv
 | Impostazione | Predefinito | Cosa fa |
 |---------|---------|--------------|
 | **Auto accounting** | Off | Rende disponibile l'azione **Auto Accounting** sulle fatture. |
-| **Type** | LN | Il tuo modello contabile, **LN** o **M3**. Determina quali campi compaiono sotto. Se il tipo non è mai stato salvato, viene mostrato **LN**: controlla quindi il tipo prima di attivare Contabilità auto; un tipo errato compromette l'assegnazione dei conti. |
+| **Type** | LN | Il tuo modello contabile, **LN** o **M3**. Determina quali campi compaiono sotto. Se il tipo non è mai stato salvato, viene mostrato **LN**: controlla quindi il tipo prima di attivare Auto accounting; un tipo errato compromette l'assegnazione dei conti. |
 | **Accounts** | Vuoto | L'elenco di dati anagrafici che contiene i tuoi conti, ad esempio *chartofaccounts*. Compare quando Auto accounting è attivo. |
 | **Dimension Range Dropdown** | Vuoto | L'elenco di dati anagrafici con gli intervalli di dimensioni. Mostrato per entrambi i tipi; si può svuotare con la x. |
 | **Dimension List Name** (solo LN) | Vuoto | L'elenco di dati anagrafici con le dimensioni. |
@@ -62,7 +62,7 @@ Gli elenchi selezionabili provengono dai dati anagrafici che importi in **Settin
 
 ### Vertex Tax Integration
 
-La scheda **Vertex Tax Integration** di questa pagina non contiene più campi. Mostra l'avviso *Vertex Tax è ora configurato nella sezione Integrazioni di terze parti.* e il pulsante **Open Vertex Tax**, che porta a **Settings → Third-party integrations → Vertex Tax** (gruppo **System & Administration** della barra laterale). Dati di connessione, tolleranza e trigger sono descritti in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
+La scheda **Vertex Tax Integration** di questa pagina non contiene più campi. Mostra l'avviso *Vertex Tax is now configured under Third-party integrations* e il pulsante **Open Vertex Tax**, che porta a **Settings → Third-party integrations → Vertex Tax** (gruppo **System & Administration** della barra laterale). Dati di connessione, tolleranza e trigger sono descritti in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
 <figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-it.png" alt="La card Vertex Tax Integration aperta con la nota che Vertex Tax è ora configurato in Third-party integrations e il pulsante Open Vertex Tax."><figcaption><p>La scheda Vertex Tax Integration rimanda soltanto a Third-party integrations.</p></figcaption></figure>
 

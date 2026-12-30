@@ -8,11 +8,13 @@ Il modo in cui viene calcolata la finestra di tolleranza, con esempi come "oggi 
 
 La finestra di tolleranza definisce un intervallo di date accettabili attorno alla data di consegna promessa dell'ordine d'acquisto.
 
-**Esempio:**
+**Esempio (tutti i giorni della settimana consentiti, quindi conta ogni giorno di calendario):**
 
 * Data dell'ordine d'acquisto: **9 gennaio**
 * Giorni di tolleranza: **3**
 * Finestra di tolleranza: **6 gennaio → 12 gennaio**
+
+Se si selezionano solo alcuni giorni della settimana in **Allowed Tolerance Days**, i giorni saltati non contano e la finestra si amplia. Esempio in fondo alla pagina: stessa configurazione con lunedì a venerdì selezionati.
 
 > <mark style="color:red;">Solo gli</mark> <mark style="color:red;"></mark><mark style="color:red;">**Giorni di tolleranza consentiti**</mark> <mark style="color:red;"></mark><mark style="color:red;">selezionati (giorni della settimana) vengono conteggiati nel calcolo di questa finestra.</mark>
 

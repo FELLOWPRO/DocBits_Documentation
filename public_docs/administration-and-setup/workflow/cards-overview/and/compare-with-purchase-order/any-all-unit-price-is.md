@@ -57,7 +57,7 @@ Questa scheda del flusso di lavoro viene utilizzata per confrontare il prezzo un
 
     Una fattura mostra un prezzo unitario di $ 50. Il relativo ordine di acquisto ha un prezzo unitario di $ 45. La carta confronta i due prezzi unitari utilizzando l'operatore "Maggiore di". Poiché il prezzo unitario nel documento ($ 50) è maggiore del prezzo unitario nell'ordine di acquisto ($ 45), il flusso di lavoro attiverà la condizione vera (ad esempio, invio del documento per la revisione).
 * **Versione 4 Esempio:**\
-  Una fattura mostra un prezzo unitario di $ 50 e il relativo ordine di acquisto ha autorizzato un prezzo unitario di $ 45. Inoltre, la quantità ricevuta è di 60 unità. La carta confronta la quantità ricevuta con il prezzo unitario del documento utilizzando l'operatore "Maggiore di". Poiché la quantità ricevuta (60) è maggiore del prezzo unitario ($ 50), il flusso di lavoro attiva la condizione vera e il documento viene contrassegnato per un'ulteriore revisione.
+  Una fattura mostra un prezzo unitario di $ 50 e il relativo ordine d'acquisto ha autorizzato un prezzo unitario di $ 45. Inoltre, la quantità ricevuta è di 60 unità. Con **Comparison Type** *Purchase Order to Document* e l'operatore "Greater Than", la carta confronta il prezzo unitario del documento ($ 50) con il prezzo unitario dell'ordine d'acquisto ($ 45). Poiché $ 50 è maggiore di $ 45, il flusso di lavoro attiva la condizione vera e il documento viene contrassegnato per un'ulteriore revisione.
 
 ## **Conclusione:**
 

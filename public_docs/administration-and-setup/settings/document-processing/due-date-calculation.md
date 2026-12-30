@@ -1,6 +1,6 @@
 # Calcul de la date d'échéance
 
-<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-fr.png" alt="Page de paramètres Calcul de la date d'échéance avec la carte Calcul de la date d'échéance des factures, la convention du week-end, le champ de code d'affectation AP et les deux cartes de remplacement"><figcaption><p>La page de paramètres Calcul de la date d'échéance</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-fr.png" alt="Page de paramètres Due Date Calculation avec la carte Invoice Due Date Calculation, la convention du week-end, le champ de code d'affectation AP et les deux cartes de remplacement"><figcaption><p>La page de paramètres Due Date Calculation</p></figcaption></figure>
 
 La page **Due Date Calculation** (**Settings → Document Processing → Due Date Calculation**) détermine comment DocBits calcule la date d'échéance d'une facture, la date d'échéance de son escompte pour paiement anticipé (*Skonto*, une réduction de prix en cas de paiement anticipé) et le code d'affectation comptable (AP).
 
@@ -41,7 +41,7 @@ Choisissez la **Weekend convention** pour déterminer comment une date d'échéa
 | **Nearest** | Samedi → vendredi, dimanche → lundi. |
 | **Modified Following** | Lundi suivant, sauf s'il passe au mois suivant ; dans ce cas, le vendredi précédent. |
 
-<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-fr.png" alt="Liste de la convention du week-end avec les cinq options Aucun, Suite, Précédant, Plus proche et Modification : à suivre"><figcaption><p>Les options de la Convention du week-end</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-fr.png" alt="Liste de Weekend convention avec les cinq options None, Following, Preceding, Nearest et Modified Following"><figcaption><p>Les options de Weekend convention</p></figcaption></figure>
 
 Choisissez la convention qui correspond à votre cycle de paiement ou à vos contrats. Avancer une date (**Preceding**) revient à payer avant la date contractuelle, tandis que la reculer (**Following**) peut revenir à payer après celle-ci et à manquer un délai d'escompte.
 
@@ -55,7 +55,7 @@ Si vous modifiez le champ, assurez-vous que les données de référence fourniss
 
 Utilisez **Discount Term Overwrites** pour définir votre propre signification d'un code d'escompte. Saisissez le code d'escompte tel qu'il apparaît sur la facture, ou un préfixe de celui-ci (par exemple `143`). L'association définit le pourcentage et le nombre de jours pour l'entrée correspondante la plus longue, de sorte qu'une entrée pour le code complet l'emporte sur une entrée pour un préfixe plus court. Laissez **Percentage** ou **Days** vide pour conserver la lecture standard de cette partie (voir Formats pris en charge).
 
-<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-fr.png" alt="Carte Remise sur les remplacements de terme avec un tableau de préfixes, pourcentages et jours"><figcaption><p>La carte Remise sur les remplacements de terme</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-fr.png" alt="Carte Discount Term Overwrites avec un tableau de préfixes, pourcentages et jours"><figcaption><p>La carte Discount Term Overwrites</p></figcaption></figure>
 
 Cliquez sur **Add Mapping** pour ajouter une ligne avec ces champs :
 
@@ -65,7 +65,7 @@ Cliquez sur **Add Mapping** pour ajouter une ligne avec ces champs :
 | **Percentage** | 0 à 100. |
 | **Days** | 0 à 365. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-fr.png" alt="Boîte de dialogue Ajouter une remise Remplacer avec les champs Préfixe, Pourcentage et JOURS"><figcaption><p>La boîte de dialogue Ajouter une remise Remplacer</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-fr.png" alt="Boîte de dialogue Add Discount Overwrite avec les champs Prefix, Percentage et DAYS"><figcaption><p>La boîte de dialogue Add Discount Overwrite</p></figcaption></figure>
 
 Le tableau affiche les colonnes **Prefix**, **Percentage**, **Days** et **Actions**. Un pourcentage ou un nombre de jours égal ou inférieur à 0 signifie qu'il n'y a pas d'escompte.
 
@@ -73,13 +73,13 @@ Le tableau affiche les colonnes **Prefix**, **Percentage**, **Days** et **Action
 * **Change:** il n'existe pas d'action de modification. Cliquez sur **Add Mapping** et saisissez de nouveau le même préfixe : la ligne existante est écrasée.
 * **Remove:** ouvrez le menu de la ligne (⋮), choisissez **Delete**, puis confirmez.
 
-<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-fr.png" alt="Menu de ligne d'une association d'escompte ne contenant que l'entrée Supprimer"><figcaption><p>Le menu de ligne ne contient que Supprimer</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-fr.png" alt="Menu de ligne d'une association d'escompte ne contenant que l'entrée Delete"><figcaption><p>Le menu de ligne ne contient que Delete</p></figcaption></figure>
 
 Les associations s'appliquent uniquement à votre organisation.
 
 ## Remplacement des conditions de paiement
 
-<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-fr.png" alt="Carte Remplacement des conditions de paiement avec un tableau de codes, types de terme, jours et descriptions"><figcaption><p>La carte Remplacement des conditions de paiement</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-fr.png" alt="Carte Payment Term Overwrites avec un tableau de codes, types de terme, jours et descriptions"><figcaption><p>La carte Payment Term Overwrites</p></figcaption></figure>
 
 Utilisez **Payment Term Overwrites** pour définir votre propre signification d'un code de conditions de paiement, par exemple un code propre à un fournisseur ou à votre ERP. DocBits contrôle d'abord ces associations, avant la lecture standard d'un code. Cliquez sur **Add Mapping** pour ajouter une ligne avec ces champs :
 
@@ -90,7 +90,7 @@ Utilisez **Payment Term Overwrites** pour définir votre propre signification d'
 | **Days** | 0 à 365 (pour Day of Month : 1 à 31). |
 | **Description** | 100 caractères au maximum. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-fr.png" alt="Boîte de dialogue Ajouter un mappage des conditions de paiement avec la liste Type de terme ouverte (Net, Receipt, DOM et EOM)"><figcaption><p>La boîte de dialogue Ajouter un mappage des conditions de paiement avec la liste Type de terme</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-fr.png" alt="Boîte de dialogue Add Payment Term Mapping avec la liste Term Type ouverte (Net, Receipt, DOM et EOM)"><figcaption><p>La boîte de dialogue Add Payment Term Mapping avec la liste Term Type</p></figcaption></figure>
 
 | Type de terme | Signification |
 |---------------|---------------|

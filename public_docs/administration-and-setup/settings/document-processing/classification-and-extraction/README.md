@@ -6,11 +6,11 @@
 
 Dans ces paramètres, vous pouvez :
 
-* Contrôler comment les documents téléversés sont **divisés** et combien de pages sont traitées
-* Configurer le **formatage des montants** pour la comparaison des montants
-* Configurer l'**extraction de tableaux**, y compris le modèle d'IA utilisé par fournisseur
+* Contrôler comment les documents téléversés sont **split** et combien de pages sont traitées
+* Configurer le **amount formatting** pour la comparaison des montants
+* Configurer l'**table extraction**, y compris le modèle d'IA utilisé par fournisseur
 * Activer ou désactiver le traitement des fichiers **ZUGFeRD** non pris en charge
-* Définir des **règles de classification** qui attribuent automatiquement un type de document
+* Définir des **classification rules** qui attribuent automatiquement un type de document
 * Consulter les **AI Models** et leurs libellés entraînés
 
 La page comporte **General** et **Classification Rules**, plus **AI Models** lorsque le module des modèles et libellés est activé pour votre organisation. Les modèles de classification personnalisés et les libellés dans **AI Models** sont distincts du sélecteur de niveau d'extraction sous **General → Extraction**.
@@ -29,12 +29,12 @@ Allez dans **Settings** → **Document Processing** → **Classification and Ext
 
 <figure><img src="../../../../.gitbook/assets/process-extraction-fr-20261028.png" alt="Processus du fichier aux données reconnues : entrée, type de document, valeurs extraites et résultat"><figcaption><p>La classification et l'extraction à chaque étape du processus. Le schéma est schématique ; les paramètres actifs de votre organisation déterminent le comportement réel.</p></figcaption></figure>
 
-La classification répond à la question **« De quel type de document s'agit-il ? »**. L'extraction répond à la question **« Quelles valeurs contient-il ? »**. Les paramètres de cette page agissent à différents points du traitement et ne doivent pas être compris comme un seul interrupteur IA.
+La classification répond à la question **“What kind of document is this?”**. L'extraction répond à la question **“What values does it contain?”**. Les paramètres de cette page agissent à différents points du traitement et ne doivent pas être compris comme un seul interrupteur IA.
 
-1. **Préparer l'entrée :** pour les PDF, le texte existant ou l'OCR peut être utilisé ; les documents électroniques pris en charge peuvent fournir des valeurs structurées. Une division activée peut séparer un document entrant selon le code-barres ou les critères QR configurés.
-2. **Déterminer le type de document :** les règles de classification et les modèles attribuent aux documents un type et, si nécessaire, un sous-type. Cette affectation doit être distinguée de l'extraction ultérieure des champs et des tableaux.
-3. **Extraire les valeurs :** les tableaux peuvent suivre différents chemins selon la configuration et les règles enregistrées applicables. Les champs d'en-tête ont leurs propres indicateurs de source. Le modèle d'IA sélectionné n'explique donc pas à lui seul chaque ligne ni chaque valeur de champ.
-4. **Suivre le résultat :** dans l'écran de validation, vérifiez quel onglet de tableau contient les lignes et quel indicateur de source possède un champ d'en-tête. Si une étape de traitement manque, lisez les journaux du document avant de modifier des paramètres.
+1. **Prepare input:** pour les PDF, le texte existant ou l'OCR peut être utilisé ; les documents électroniques pris en charge peuvent fournir des valeurs structurées. Une division activée peut séparer un document entrant selon le code-barres ou les critères QR configurés.
+2. **Determine document type:** les règles de classification et les modèles attribuent aux documents un type et, si nécessaire, un sous-type. Cette affectation doit être distinguée de l'extraction ultérieure des champs et des tableaux.
+3. **Extract values:** les tableaux peuvent suivre différents chemins selon la configuration et les règles enregistrées applicables. Les champs d'en-tête ont leurs propres indicateurs de source. Le modèle d'IA sélectionné n'explique donc pas à lui seul chaque ligne ni chaque valeur de champ.
+4. **Trace the result:** dans l'écran de validation, vérifiez quel onglet de tableau contient les lignes et quel indicateur de source possède un champ d'en-tête. Si une étape de traitement manque, lisez les journaux du document avant de modifier des paramètres.
 
 ### Distinguer le chemin des règles et le chemin de l'IA
 
@@ -100,12 +100,12 @@ Un seul des deux interrupteurs peut être actif à la fois ; activer l'un désac
 ### Table Extraction
 
 {% hint style="info" %}
-**Prérequis pour une extraction de tableaux fonctionnelle**
+**Prerequisites for a working table extraction**
 
-* Le type de document dispose de **colonnes de tableau** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sans colonnes, il n'y a rien dans quoi extraire.
+* Le type de document dispose de **table columns** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sans colonnes, il n'y a rien dans quoi extraire.
 * **Table Extraction** ou **AI Table Extraction** est activé ci-dessous, pour toute l'organisation.
 * Le document contient du texte lisible : l'OCR a été exécuté, ou l'E-Text est utilisé pour les PDF nativement numériques ([OCR Settings](../ocr-settings.md)).
-* L'entraînement et les dérogations de modèle d'IA s'appliquent **par mise en page**, et non par nom de fournisseur. Un tableau entraîné s'applique à tous les documents que DocBits associe à cette mise en page. Ils proviennent généralement d'un seul fournisseur, mais peuvent aussi provenir d'un autre fournisseur avec une mise en page très similaire.
+* L'entraînement et les dérogations de modèle d'IA s'appliquent **per layout**, et non par nom de fournisseur. Un tableau entraîné s'applique à tous les documents que DocBits associe à cette mise en page. Ils proviennent généralement d'un seul fournisseur, mais peuvent aussi provenir d'un autre fournisseur avec une mise en page très similaire.
 {% endhint %}
 
 Vous pouvez extraire des tableaux des documents en activant soit **Table Extraction**, soit **AI Table Extraction**. Un tableau entraîné (qu'il soit basé sur l'IA ou manuel) est toujours lié à une mise en page reconnue.
@@ -113,12 +113,12 @@ Vous pouvez extraire des tableaux des documents en activant soit **Table Extract
 <figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Contrôles d'extraction pour l'extraction de tableaux par règles et par IA, le mode vision, l'extraction structurée, les champs masqués et le sélecteur de modèle d'IA"><figcaption><p><em>Illustration · anglais</em> — Le sélecteur de niveau d'extraction se trouve dans General → Extraction.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png -->
 
-**Table Extraction :** active l'extraction de tableaux basée sur des règles. Les tableaux sont entraînés par mise en page sur l'écran de validation (*Go to table extraction view*).\
+**Table Extraction:** active l'extraction de tableaux basée sur des règles. Les tableaux sont entraînés par mise en page sur l'écran de validation (*Go to table extraction view*).\
 En savoir plus sur l'entraînement [ici](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 
-**AI Table Extraction :** utilise l'IA pour extraire les tableaux de n'importe quel fournisseur sans entraînement. Si les résultats pour une mise en page ne sont pas assez précis, entraînez le tableau sur un document ayant cette mise en page ; les règles enregistrées prennent alors le pas sur l'IA pour cette mise en page.
+**AI Table Extraction:** utilise l'IA pour extraire les tableaux de n'importe quel fournisseur sans entraînement. Si les résultats pour une mise en page ne sont pas assez précis, entraînez le tableau sur un document ayant cette mise en page ; les règles enregistrées prennent alors le pas sur l'IA pour cette mise en page.
 
-**Use Table Extraction Vision (AI) :** choisissez l'entrée de l'extraction de tableaux par IA dans une liste déroulante à quatre modes. Il s'agit d'une sélection de mode, et non d'un interrupteur marche/arrêt distinct. Changer le mode sélectionné enregistre immédiatement le paramètre :
+**Use Table Extraction Vision (AI):** choisissez l'entrée de l'extraction de tableaux par IA dans une liste déroulante à quatre modes. Il s'agit d'une sélection de mode, et non d'un interrupteur marche/arrêt distinct. Changer le mode sélectionné enregistre immédiatement le paramètre :
 
 * **Off (text only)** – Seul le texte OCR est utilisé.
 * **Images only** – Seule l'image de la page est lue.
@@ -128,23 +128,23 @@ En savoir plus sur l'entraînement [ici](../../../setup/document-training/traini
 <figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Liste déroulante Vision actuelle en anglais montrant Off (text only), Images only, Hybrid (text and images) et Auto (decided per document)"><figcaption><p><em>Illustration · anglais</em> — Les quatre modes d'entrée.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png -->
 
-**Use Structured Extraction (AI) :** l'interrupteur définit la valeur par défaut de l'organisation pour la sortie structurée. Les colonnes demandées dépendent de la sélection Use AI à trois états ; les dérogations de modèle et l'entraînement fournisseur comptent aussi. Lisez le [guide complet de configuration, d'aperçu et d'exemple](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) pour Structured Output for Tables.
+**Use Structured Extraction (AI):** l'interrupteur définit la valeur par défaut de l'organisation pour la sortie structurée. Les colonnes demandées dépendent de la sélection Use AI à trois états ; les dérogations de modèle et l'entraînement fournisseur comptent aussi. Lisez le [guide complet de configuration, d'aperçu et d'exemple](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) pour Structured Output for Tables.
 
 <figure><img src="../../../../.gitbook/assets/structured-output-settings-fr-20261104.png" alt="Contrôles actuels d'extraction. Structured Output est désactivé dans cette configuration existante, aucun aperçu de schéma n'est donc affiché."><figcaption><p>Contrôles actuels d'extraction. Structured Output est désactivé dans cette configuration existante, aucun aperçu de schéma n'est donc affiché.</p></figcaption></figure>
 
-**Table Extraction for Costing Element :** lorsque cette option est activée, DocBits peut extraire les éléments de coût des tableaux au niveau des lignes et les classer en conséquence.\
+**Table Extraction for Costing Element:** lorsque cette option est activée, DocBits peut extraire les éléments de coût des tableaux au niveau des lignes et les classer en conséquence.\
 Explication détaillée disponible [ici](table-extraction-for-costing-element.md).
 
-**Auto Extract Tax Code :** lorsque cette option est activée, le système remplit automatiquement le champ **Tax Code** sur l'écran de validation, à condition qu'un champ de code fiscal soit configuré.\
+**Auto Extract Tax Code:** lorsque cette option est activée, le système remplit automatiquement le champ **Tax Code** sur l'écran de validation, à condition qu'un champ de code fiscal soit configuré.\
 Plus d'informations sur ce paramètre [ici](auto-extract-tax-code.md).
 
-**Save extraction rules (Admin only) :** seuls les administrateurs peuvent cliquer sur *Save Rules* dans l'entraînement de tableau. Activez cette option lorsque des utilisateurs enregistrent régulièrement des règles qui cassent l'extraction d'un fournisseur.
+**Save extraction rules (Admin only):** seuls les administrateurs peuvent cliquer sur *Save Rules* dans l'entraînement de tableau. Activez cette option lorsque des utilisateurs enregistrent régulièrement des règles qui cassent l'extraction d'un fournisseur.
 
-**Extract hidden fields :** les champs marqués comme masqués dans les paramètres de champ sont également extraits. Utilisez cette option lorsqu'une valeur est nécessaire à une règle ou à un export mais ne doit pas être affichée sur l'écran de validation.
+**Extract hidden fields:** les champs marqués comme masqués dans les paramètres de champ sont également extraits. Utilisez cette option lorsqu'une valeur est nécessaire à une règle ou à un export mais ne doit pas être affichée sur l'écran de validation.
 
-**AI Model :** définit le modèle de l'organisation pour l'extraction des champs et des tableaux. Le menu propose Full, Fast, Nexus, Nexus Flash, Auto et Auto Nexus. Vérifiez la disponibilité, la qualité, la durée d'exécution et le coût avec des documents représentatifs. Un niveau n'est pas toujours le plus précis ou le plus rapide pour chaque document. Les dérogations de modèle peuvent remplacer le paramètre de l'organisation. Le tableau sous le sélecteur montre :
+**AI Model:** définit le modèle de l'organisation pour l'extraction des champs et des tableaux. Le menu propose Full, Fast, Nexus, Nexus Flash, Auto et Auto Nexus. Vérifiez la disponibilité, la qualité, la durée d'exécution et le coût avec des documents représentatifs. Un niveau n'est pas toujours le plus précis ou le plus rapide pour chaque document. Les dérogations de modèle peuvent remplacer le paramètre de l'organisation. Le tableau sous le sélecteur montre :
 
-* Quels **fournisseurs** utilisent quel modèle d'IA
+* Quels **suppliers** utilisent quel modèle d'IA
 * S'ils utilisent l'extraction structurée (IA) et l'E-Text
 * Des options pour supprimer une entrée et ainsi réinitialiser le fournisseur au réglage par défaut
 
@@ -154,9 +154,9 @@ Ce paramètre est expliqué en détail [ici](ai-model.md).
 
 Le traitement des tableaux dépend des règles et paramètres enregistrés dans le contexte du fournisseur ou du modèle concerné :
 
-* **Règles enregistrées** (entraînement de tableau) : position du tableau et mappage de ses colonnes sur la mise en page de ce fournisseur.
-* **Étiquettes de tableau IA et règles de formatage** : indications que l'utilisateur a enregistrées pour le tableau IA de cette mise en page.
-* **Modèle d'IA spécifique au modèle :** la sélection effectuée sur l'écran de validation est enregistrée par organisation et par modèle d'extraction courant. Elle ne modifie pas automatiquement tous les modèles du même fournisseur. Sans dérogation, le paramètre d'organisation applicable est utilisé.
+* **Saved rules** (entraînement de tableau) : position du tableau et mappage de ses colonnes sur la mise en page de ce fournisseur.
+* **AI table tags and formatting rules** : indications que l'utilisateur a enregistrées pour le tableau IA de cette mise en page.
+* **Template-specific AI model:** la sélection effectuée sur l'écran de validation est enregistrée par organisation et par modèle d'extraction courant. Elle ne modifie pas automatiquement tous les modèles du même fournisseur. Sans dérogation, le paramètre d'organisation applicable est utilisé.
 
 Ainsi, le fournisseur A, qui dispose de règles enregistrées, affiche un tableau déterministe dans l'onglet *Extracted table* de l'écran de validation, tandis que le fournisseur B, sans règles, obtient le *AI Extracted table*. Pour que le fournisseur B se comporte comme A, entraînez une fois le tableau de B. Pour réinitialiser un fournisseur, supprimez ses règles sur l'écran de validation ou réinitialisez ses données d'entraînement dans le tableau AI Model. Cela suppose que DocBits associe A et B à des mises en page différentes : si les deux partagent une mise en page, ils partagent aussi les règles enregistrées, et la suppression des règles concerne les deux.
 
@@ -195,12 +195,12 @@ Remarques :
 * `AI_MODEL` et `USE_STRUCTURED_EXTRACTION` n'ont pas de valeur par défaut fixe : tant que votre organisation n'a pas enregistré sa propre valeur, la valeur par défaut de votre environnement DocBits s'applique. La page des paramètres affiche la valeur en vigueur. Pour une nouvelle mise en page sans règles de tableau enregistrées, DocBits peut activer automatiquement l'extraction structurée et l'enregistrer pour cette mise en page, voir [Structured Output pour les tableaux](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * `TABLE_EXTRACTION_VISION_MODE` non défini est résolu à partir de l'ancien interrupteur `TABLE_EXTRACTION_USE_VISION` : `true` donne `vision`, toute autre valeur donne `off`.
 * La modification d'une clé prend effet pour les documents traités ensuite. Redémarrez un document pour le réextraire avec le nouveau paramètre.
-* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` et `USE_ETEXT_IF_AVAILABLE` peuvent faire l'objet d'une dérogation pour une seule mise en page : un administrateur ouvre un document ayant cette mise en page sur l'écran de validation et modifie le réglage sous **Plus d'options**. La dérogation prend alors le pas sur la préférence de l'organisation et le document redémarre. Voir [Modèle d'IA propre au fournisseur](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) et [Structured Output pour les tableaux](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` et `USE_ETEXT_IF_AVAILABLE` peuvent faire l'objet d'une dérogation pour une seule mise en page : un administrateur ouvre un document ayant cette mise en page sur l'écran de validation et modifie le réglage sous **More options**. La dérogation prend alors le pas sur la préférence de l'organisation et le document redémarre. Voir [Modèle d'IA propre au fournisseur](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) et [Structured Output pour les tableaux](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Avec le [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md), `get_preference` lit une clé et `set_preference` l'écrit. L'écriture exige des droits d'administrateur de l'organisation.
 
 ### Electronic Document
 
-**Process Unsupported ZUGFeRD PDF :** si cette option est activée, les versions **ZUGFeRD** non prises en charge sont traitées comme des PDF standard et le XML intégré est ignoré.
+**Process Unsupported ZUGFeRD PDF:** si cette option est activée, les versions **ZUGFeRD** non prises en charge sont traitées comme des PDF standard et le XML intégré est ignoré.
 
 La liste des versions **ZUGFeRD** prises en charge se trouve [ici](../../global-settings/document-types/edi/zugferd/README.md).
 
@@ -209,7 +209,7 @@ La liste des versions **ZUGFeRD** prises en charge se trouve [ici](../../global-
 
 ## Classification Rules
 
-L'onglet **Classification Rules** liste les règles qui attribuent automatiquement un type de document pendant le traitement. Chaque règle compare un **motif regex** au nom de source du document et, en cas de correspondance, définit le type de document et éventuellement un sous-type de document.
+L'onglet **Classification Rules** liste les règles qui attribuent automatiquement un type de document pendant le traitement. Chaque règle compare un **regex pattern** au nom de source du document et, en cas de correspondance, définit le type de document et éventuellement un sous-type de document.
 
 Basculez vers cet onglet en cliquant sur **Classification Rules** en haut de la page.
 
@@ -291,8 +291,8 @@ Si aucun modèle personnalisé n'est disponible pour l'organisation, l'onglet af
 
 Chaque modèle est une entrée dépliable avec :
 
-* Le **nom du modèle** et un badge **Default** sur le modèle utilisé lorsque rien d'autre ne s'applique.
-* Le nombre de **libellés** entraînés pour ce modèle.
+* Le **model name** et un badge **Default** sur le modèle utilisé lorsque rien d'autre ne s'applique.
+* Le nombre de **labels** entraînés pour ce modèle.
 * Par modèle, une fois déplié : **Type**, **First page only** et **Version**.
 
 Sous ces informations sont listés les libellés du modèle.

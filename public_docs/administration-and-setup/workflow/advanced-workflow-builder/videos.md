@@ -1,28 +1,30 @@
 ---
-description: "Cinco capítulos em português sobre workflows avançados e registos, com legendas e transcrições."
+description: "Cinco capítulos narrados em português sobre Advanced Workflows e Workflow Logs, com ficheiros de legendas e transcrições."
 ---
 
 # Vídeos do Advanced Workflow
 
-Os cinco capítulos têm narração em português, um ficheiro de legendas e uma transcrição. O primeiro mostra a criação do workflow de exemplo passo a passo; os restantes aprofundam cada tema.
+Aprenda a criar, testar e diagnosticar um Advanced Workflow. Todos os capítulos têm narração em português; as durações estão indicadas abaixo.
 
-Os três primeiros capítulos mostram o verdadeiro designer do DocBits com rascunhos de demonstração. A pré-visualização da pesquisa mostra o processamento real de documentos e os controlos dos registos com resultados vazios. O capítulo de diagnóstico mantém os diagramas didáticos identificados como ilustrações.
+O primeiro capítulo apresenta o João e mostra depois as suas ações no verdadeiro designer do DocBits. Os dois capítulos seguintes também utilizam rascunhos de demonstração genuínos do DocBits. A pré-visualização da pesquisa de execuções mostra o processamento real de documentos e os controlos dos registos com resultados vazios. O capítulo de diagnóstico continua a utilizar diagramas didáticos identificados. Para descrições completas dos controlos, consulte o [guia Advanced Workflows](README.md), [Barra de ferramentas e canvas](toolbar-and-canvas.md), [Nós](nodes.md), [Variáveis](variables.md) e [Validação e testes](validation-and-testing.md).
 
-Cada vídeo inclui legendas WebVTT e uma transcrição expansível.
+Os ficheiros de legendas estão disponíveis em formato WebVTT abaixo de cada vídeo. Abra a transcrição expansível para ler a explicação sem reproduzir o vídeo.
 
-1. [Construtor e canvas](#builder-and-canvas) · 3:15
-2. [Nós e percursos](#nodes-and-routes) · 2:00
-3. [Variáveis, testes e ativação](#variables-tests-and-activation) · 1:56
-4. [Encontrar a execução relevante](#find-the-relevant-execution) · 1:58
-5. [Seguir nós e diagnosticar](#trace-nodes-and-diagnose) · 1:55
+| Capítulo | Duração |
+| --- | --- |
+| [1. Construtor e canvas](#builder-and-canvas) | 3:14 |
+| [2. Nós e percursos](#nodes-and-routes) | 2:00 |
+| [3. Variáveis, testes e ativação](#variables-tests-and-activation) | 1:56 |
+| [4. Encontrar a execução relevante](#find-the-relevant-execution) | 1:52 |
+| [5. Seguir nós e diagnosticar](#trace-nodes-and-diagnose) | 1:55 |
 
 ## Construtor e canvas {#builder-and-canvas}
 
-Conheça o João e acompanhe a sua explicação na interface real do DocBits em português. Verifica o painel, a lista de workflows e a licença antes de abrir um rascunho não guardado no designer. Passo a passo, dá um nome ao workflow, configura a verificação do montante e duas ações, organiza os cartões e liga os dois percursos. Depois mostra como preparar testes com um documento ou dados personalizados. A conta de demonstração não tem uma subscrição Advanced Workflow e bloqueia a validação; o rascunho permanece não guardado e inativo.
+Conheça o João e acompanhe a sua explicação diretamente na interface real do DocBits em português. Siga o Workflow Dashboard, o Workflow List e o License antes de ele abrir uma pré-visualização não guardada no designer. Veja-o dar um nome a um rascunho, configurar uma verificação do montante de uma fatura e duas ações, organizar os cartões, ligar ambos os percursos e inspecionar as opções de teste com documento e Custom Data. A conta de demonstração bloqueia a validação porque não tem uma subscrição Advanced Workflow; o workflow permanece não guardado e inativo.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.mp4" %}
 
-[Abrir vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.vtt) · [Transcrição (texto)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.txt) · 3:15
+[Abrir vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.vtt) · [Transcrição (texto)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/pt.txt) · 3:14
 
 | Neste vídeo | Início |
 | --- | --- |
@@ -42,47 +44,49 @@ Conheça o João e acompanhe a sua explicação na interface real do DocBits em 
 
 **Conheça o administrador**
 
-Administro o DocBits. Criamos uma verificação de faturas.
+Cuido do DocBits aqui. Deixe-me mostrar-lhe como crio uma verificação de faturas e ligo os seus dois percursos.
 
 **Verificar o acesso**
 
-Começo no painel de workflows e abro a lista. Depois verifico a licença. Workflow e Advanced Workflow precisam ambos de acesso ativo. Com os dois acessos ativos, Novo workflow apresenta Advanced Workflow. Esta conta de documentação não tem uma licença de workflow ativa. Por isso, continuo com uma pré-visualização não guardada no editor.
+Começo no Workflow Dashboard e abro o Workflow List. Depois verifico o License. Workflow e Advanced Workflow precisam ambos de acesso ativo. Com esses acessos ativos, New Workflow oferece Advanced Workflow. Esta conta de documentação não tem uma subscrição de workflow ativa, por isso este vídeo continua com uma pré-visualização não guardada no designer.
 
 **Dar um nome ao workflow**
 
-Estou no verdadeiro editor do DocBits. Primeiro, dou um nome claro ao rascunho. Vamos verificar o montante de uma fatura e usar duas ações simples para mostrar os percursos possíveis. Esta demonstração fica por guardar.
+Estou a trabalhar no verdadeiro designer do DocBits. Primeiro, dou um nome claro a este rascunho. Vamos verificar o montante de uma fatura e depois usar duas ações simples para mostrar os percursos possíveis. Esta demonstração permanece não guardada.
 
 **Configurar a condição de montante**
 
-Abro o menu para adicionar e escolho um cartão de condição. Na categoria Campo do documento, seleciono a condição Docfield. Introduzo o campo total_amount. Depois escolho a comparação maior que. E introduzo mil. Utilize a chave do seu próprio campo de documento. Um montante exatamente igual a mil não satisfaz esta comparação.
+Abro Add e escolho And. Em Document Field, seleciono a condição Docfield. Defino o campo como total amount. Depois escolho Greater Than. E introduzo mil. Utilize a chave do seu próprio campo de documento. Exatamente mil não passa esta comparação.
 
 **Adicionar a ação Approval**
 
-Agora adiciono um cartão de ação da categoria Campo do documento. A ação define um campo do documento. Uso a chave de demonstração approval_route. E introduzo o valor Approval. Isto identifica o percurso. Um processo de aprovação real precisa das suas próprias ações de negócio.
+Agora adiciono um cartão Then a partir de Document Field. A ação define um campo do documento. Uso a chave de demonstração approval route e introduzo Approval. Isto identifica o percurso. Um processo de aprovação real precisa das suas próprias ações de negócio.
 
 **Adicionar a ação Standard**
 
-Adiciono um segundo cartão com a mesma ação. A ação define um campo do documento. Uso a chave de demonstração approval_route. Desta vez, o campo de demonstração recebe o valor Standard. Os dois cartões estão configurados. Ainda precisam de ligações para determinar qual a ação executada.
+Adiciono um segundo cartão Then com a mesma ação. A ação define um campo do documento. Uso a chave de demonstração approval route. Desta vez, o campo de demonstração recebe o valor Standard. Ambos os cartões estão configurados. Ainda precisam de ligações para definir qual a ação executada.
 
 **Organizar os cartões**
 
-Arrasto os cartões para uma disposição legível. As duas ações ficam à direita. A condição fica ao centro e Start à esquerda. Mover um cartão altera a posição. Não cria uma ligação.
+Arrasto os cartões para uma disposição legível. As duas ações ficam à direita. A condição fica ao centro e Start à esquerda. Mover os cartões altera a posição. Não cria uma ligação.
 
 **Ligar os percursos**
 
-Arrasto da saída de Start para a entrada da condição. O percurso de sucesso segue uma ligação azul até Approval. O percurso laranja de condição não satisfeita segue para Standard. A saída vermelha de erro é distinta e destina-se a erros de avaliação. Aqui fica sem ligação. Num workflow de produção, defina como tratar estes erros.
+Arrasto da saída de Start para a entrada da condição. O percurso de sucesso segue uma ligação azul até Approval. O percurso laranja de condição não satisfeita segue para Standard. A saída vermelha de erro é uma saída separada para falhas de avaliação. Aqui permanece sem ligação. Num workflow de produção, decida como tratar essas falhas.
 
 **Preparar os testes**
 
-O botão de teste na barra de ferramentas abre a seleção do documento de teste. Posso escolher um documento de demonstração ou preparar dados personalizados completos. Teste montantes superiores, inferiores e iguais a mil. Verifique também um montante em falta. Esta conta não tem licença Advanced Workflow. Mostro a preparação do teste, não um resultado executado.
+O botão de teste da barra de ferramentas abre Select Test Document. Posso selecionar um documento de demonstração ou preparar Custom Data completo. Teste montantes acima, abaixo e exatamente em mil. Verifique também um montante em falta. Esta conta não tem uma subscrição Advanced Workflow. Mostro a preparação do teste, não um resultado executado.
 
 **Validar, guardar e ativar**
 
-A validação verifica ligações e configurações dos cartões. Nesta conta, a falta de licença impede a validação. Com uma conta autorizada, guardaria explicitamente no servidor. Depois verificaria a ativação em separado. Antes de guardar pela primeira vez, o interruptor está desativado. O indicador de rascunho automático refere-se a uma cópia local no navegador. Não significa que o workflow esteja guardado ou ativado.
+Localizo Validate para verificar ligações e configurações dos cartões. Esta conta bloqueia a validação porque a subscrição não está disponível. Numa conta com acesso, guardaria explicitamente no servidor. Depois verificaria a ativação em separado. O interruptor está desativado antes da primeira gravação. O indicador de rascunho automático refere-se a uma cópia local no navegador. Não significa que este workflow esteja guardado ou ativado.
 
 </details>
 
 ## Nós e percursos {#nodes-and-routes}
+
+Acompanhe um rascunho de demonstração ligado no verdadeiro designer do DocBits. Veja os percursos de sucesso, condição falsa e erro e depois ligue dois nós de origem a Wait ALL, Wait ANY e OR. As ações de exemplo escrevem valores de demonstração para identificar os percursos.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/pt.mp4" %}
 
@@ -91,73 +95,49 @@ A validação verifica ligações e configurações dos cartões. Nesta conta, a
 <details>
 <summary>Transcrição</summary>
 
-**A função de cada nó**
+Start é a entrada manual. When define um acionador de evento. Nenhum deles aceita ligações de entrada. And verifica uma condição. Then executa uma ação. Ambos os construtores partilham o catálogo de cartões. As notas explicam o desenho sem executar.
 
-Start inicia manualmente. When define um evento. Nenhum aceita ligações de entrada. And verifica uma condição. Then executa uma ação. Ambos os construtores partilham o catálogo de cartões. As notas explicam o desenho sem serem executadas.
+Arraste uma saída para a entrada seguinte. No designer, azul significa sucesso, laranja condição falsa e vermelho erro. And tem três resultados. Then tem sucesso e erro. As vistas de execução mostram o sucesso a verde.
 
-**Três resultados diferentes**
+Verifique se uma fatura ultrapassa um limiar. Ligue azul à aprovação, laranja ao processamento normal e vermelho ao tratamento de erros. Uma condição falsa pode continuar pelo percurso ligado. Não interrompe todos os ramos.
 
-Arraste uma saída para a entrada seguinte. No editor, azul significa sucesso, laranja condição falsa e vermelho erro. And tem três resultados; Then, sucesso e erro. As vistas de execução mostram o sucesso a verde.
+Wait ALL reúne ramos. Cada origem tem de ter seguido um percurso ligado à junção. Ligue ambas as verificações necessárias e a ação seguinte. Um percurso não selecionado não pode fornecer um resultado obrigatório.
 
-**Crie uma alternativa**
+Wait ANY e OR reúnem ramos quando pelo menos uma origem seguiu um percurso ligado. OR exige dois nós de origem diferentes. Estas junções não criam escolhas exclusivas nem cancelam outras ações. Teste o grafo completo.
 
-Verifique se uma fatura ultrapassa o limiar. Ligue azul à aprovação, laranja ao processamento normal e vermelho à gestão de erros. Uma condição falsa pode continuar pelo percurso ligado; não interrompe todos os ramos.
-
-**Unir com Wait ALL**
-
-Wait ALL reúne ramos. Cada nó de origem deve ter seguido um percurso ligado à junção. Ligue ambas as verificações necessárias e a ação seguinte. Um percurso não selecionado não fornece o resultado obrigatório.
-
-**Alternativas com ANY e OR**
-
-Wait ANY e OR reúnem ramos se pelo menos uma origem seguir um percurso ligado. OR exige dois nós de origem diferentes. Estas junções não criam escolhas exclusivas nem cancelam outras ações. Teste o grafo completo.
-
-**Mantenha o grafo executável**
-
-Os nós devem ser acessíveis a partir de uma entrada. Evite ciclos e ligações de entrada para Start ou When. Inclua uma ação Then e valide os percursos. Nós Delay importados exigem duração positiva; Adicionar não oferece Delay.
+Mantenha os nós de processamento acessíveis a partir de uma entrada. Evite ciclos e ligações de entrada para nós de entrada. Inclua uma ação Then. Valide os percursos alterados. Nós Delay importados precisam de uma duração positiva. O menu Add atual não oferece Delay.
 
 </details>
 
 ## Variáveis, testes e ativação {#variables-tests-and-activation}
 
-Acompanha o workflow de faturas ligado no verdadeiro designer DocBits. Abre Variáveis, compara os tipos e a referência de documento, localiza Validar, prepara testes com documentos ou dados personalizados e identifica Guardar e ativação. As cenas de teste mostram a configuração de dados de exemplo; não mostram um resultado executado.
+Acompanhe o workflow de faturas ligado no verdadeiro designer do DocBits. Abra Variables, compare os tipos e o formulário de referência de documento, localize Validate, prepare testes com documento ou Custom Data e identifique Save e a ativação. As cenas de teste mostram a configuração de exemplo dos dados; não mostram um resultado executado.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/pt.mp4" %}
 
-[Abrir vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/pt.vtt) · 1:57
+[Abrir vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/pt.vtt) · 1:56
 
 <details>
 <summary>Transcrição</summary>
 
-**Escolha o tipo**
+Abra Variables com o ícone de chavetas. Escolha texto, número, sim ou não, ou documento. A pesquisa encontra nomes de variáveis. Uma variável Document guarda uma referência definida por uma ação de workflow dedicada. Este formulário não aceita valores de documento.
 
-Abra Variáveis pelas chavetas. Escolha texto, número, sim ou não, ou documento. Pesquise nomes. Document guarda uma referência definida por uma ação específica; o formulário não aceita valores de documento.
+Escolha um nome único, um tipo e um valor inicial. Criar, editar e eliminar variáveis fica imediatamente guardado para a organização. Outros workflows podem partilhar estes valores. Guardar ou descartar o canvas não pode anular alterações às variáveis.
 
-**Variáveis da organização**
+Selecione Validate. Reveja erros e avisos acima do canvas. Clique numa mensagem para focar o respetivo nó. Verifique ações, ligações de entrada, saídas, ciclos e junções. A validação estrutural não prova que os dados de execução estão corretos.
 
-Escolha nome único, tipo e valor inicial. Criar, editar ou eliminar guarda imediatamente na organização. Outros workflows partilham estes valores. Guardar ou descartar o canvas não anula alterações às variáveis.
+O botão de reprodução da barra de ferramentas abre Select Test Document. Escolha um documento, Custom Data ou Test Without Document para cartões independentes. Start inicia diretamente a reprodução. Os testes usam o canvas atual, incluindo alterações não guardadas, e simulam ações destrutivas.
 
-**Valide a estrutura**
+Prepare testes separados acima, abaixo e exatamente em mil, além de dados em falta. Após a execução, verifique as mensagens dos nós e as durações: verde sucesso, laranja falso, vermelho erro, cinzento ignorado. Volte a testar as correções; use o Test Manager para cenários repetíveis.
 
-Clique em Validar. Examine erros e avisos acima do canvas. Uma mensagem foca o nó. Verifique ações, entradas, saídas, ciclos e junções. Uma estrutura válida não garante dados corretos.
-
-**Escolha o contexto**
-
-Reproduzir na barra abre a escolha do documento. Escolha documento, dados personalizados ou teste sem documento para cartões independentes. Start executa diretamente. Os testes incluem alterações não guardadas e simulam ações destrutivas.
-
-**Preparar e rever cenários de teste**
-
-Prepara testes separados acima, abaixo e exatamente em mil, além de dados em falta. Após a execução, verifica mensagens e durações: verde indica sucesso, laranja falso, vermelho erro e cinzento ignorado. Volta a testar as correções. Usa o gestor de testes para cenários repetíveis.
-
-**Guarde antes de ativar**
-
-A gravação automática conserva um rascunho local cerca de trinta segundos após alterações. Guarde explicitamente no servidor. Ative após a primeira gravação. Verifique o estado na lista antes de esperar execução automática.
+A gravação automática conserva um rascunho local no navegador cerca de trinta segundos após as alterações. Guarde explicitamente no servidor. O interruptor de ativação não está disponível antes da primeira gravação. Verifique o estado ativado no Workflow List antes de esperar execução automática.
 
 </details>
 
 ## Encontrar a execução relevante {#find-the-relevant-execution}
 
 {% hint style="info" %}
-Pré-visualização para teste: ecrãs reais do DocBits com ações do documento, fluxo de documentos, tempos dos passos, registos vazios e filtros de estado e data. O documento não tem uma execução Advanced Workflow guardada. Esta pré-visualização ainda não inclui linhas de execução, paginação ou diagnóstico dos nós.
+Pré-visualização para teste: ações reais de documentos do DocBits, Document Flow, tempos dos passos, Workflow Logs vazios e filtros de estado e data. O documento de demonstração não tem uma execução Advanced Workflow guardada. As linhas de execução, a paginação e o diagnóstico dos nós não estão incluídos nesta pré-visualização.
 {% endhint %}
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/pt.mp4" %}
@@ -169,31 +149,33 @@ Pré-visualização para teste: ecrãs reais do DocBits com ações do documento
 
 **Começar pelo documento**
 
-No painel de documentos, abra o menu de ações e escolha Fluxo de documentos. O histórico real mostra a importação e o OCR. Abra um passo para verificar os tempos de espera e processamento. Estes passos são distintos dos nós de Advanced Workflow.
+No Dashboard do documento, abra o menu de ações e escolha Document flow. O histórico real de processamento mostra a importação e o OCR. Abra um passo para inspecionar o tempo de espera e o tempo de processamento. Estes passos de processamento são distintos dos nós de Advanced Workflow.
 
 **Ler os contadores reais**
 
-Aqui estão os registos de workflow do mesmo documento. Azul indica o total, vermelho os erros, amarelo as condições não cumpridas e verde os sucessos. Este documento de demonstração não tem execuções registadas. Por isso, os quatro contadores mostram zero.
+Aqui estão os Workflow Logs do mesmo documento. Azul é o total, vermelho os erros, amarelo as condições não cumpridas e verde os sucessos. Este documento de demonstração não tem execuções de workflow registadas. Por isso, os quatro contadores mostram zero.
 
 **Verificar as colunas de execução**
 
-As colunas mostram o nome do workflow, a data de criação, a duração e o resultado. Distinga execuções repetidas pela data e hora. Este documento não tem uma linha para abrir.
+A tabela tem colunas para o nome do workflow, a hora de criação, a duração e o resultado. Use o carimbo temporal para distinguir execuções repetidas. Esta pré-visualização não tem nenhuma linha de execução para abrir. Uma lista vazia não prova, por si só, um erro de execução.
 
 **Abrir os filtros de estado**
 
-O ícone de filtros abre o menu real. Ordene por nome ou data de criação, de forma ascendente ou descendente. O estado oferece sucesso, condição não cumprida e erro.
+O ícone de afinação abre o menu de filtros real. Escolha a ordenação por nome ou por hora de criação e selecione a ordem ascendente ou descendente. O estado oferece sucesso, condição não cumprida e erro. A interface mostrada aqui é o ecrã real do DocBits.
 
 **Escolher datas e limpar filtros**
 
-Escolha um período com as datas de início e fim ou o calendário. O formato é ano, mês e dia. Aplicar pede os resultados. Limpar filtros repõe a seleção. Limpe a pesquisa separadamente.
+Escolha um período com os campos de início e fim ou com o calendário. As datas usam ano, mês e dia. Aplicar pede os resultados. Limpar filtros repõe as seleções. Limpe a pesquisa em separado. O calendário mostra os nomes dos meses em português nesta versão.
 
 **Pré-visualização: falta uma execução guardada**
 
-Esta pré-visualização permite verificar o acesso ao documento, os detalhes do processamento e os controlos dos registos. Falta uma execução Advanced Workflow guardada para mostrar linhas reais, paginação, percursos e mensagens dos nós. Estes resultados não são simulados no vídeo.
+Esta pré-visualização permite verificar a navegação pelos documentos, os detalhes do processamento e os controlos dos registos. Uma execução Advanced Workflow guardada continua a ser necessária para demonstrar linhas reais, paginação, percursos e mensagens dos nós. Esses resultados não são simulados neste vídeo.
 
 </details>
 
 ## Seguir nós e diagnosticar {#trace-nodes-and-diagnose}
+
+Expanda uma execução avançada, selecione nós, distinga condições falsas, erros e nós ignorados, inspecione os resultados das junções e depois corrija, teste e verifique o workflow.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v2/pt.mp4" %}
 
@@ -202,30 +184,18 @@ Esta pré-visualização permite verificar o acesso ao documento, os detalhes do
 <details>
 <summary>Transcrição</summary>
 
-**Expanda uma execução**
+Expanda a linha do workflow. Uma execução avançada mostra o grafo à esquerda e as mensagens à direita. Os workflows Standard mostram uma sequência de cartões. Os dados de execução disponíveis descrevem essa execução, que pode diferir do designer atual.
 
-Expanda a linha do workflow. Uma execução avançada mostra o grafo à esquerda e mensagens à direita; um workflow padrão mostra cartões em sequência. Os dados descrevem aquela execução e podem diferir do editor atual.
+Desloque ou amplie o grafo e depois clique num nó. Card Logs mostra as suas mensagens. Os nós de controlo, incluindo Wait ALL e Wait ANY, podem mostrar mensagens ao nível do nó. Leia a mensagem juntamente com o nó selecionado e o carimbo temporal da execução.
 
-**Selecione um nó**
+Verde significa sucesso, laranja condição falsa, vermelho erro e cinzento ignorado. Um nó ignorado não foi executado. Verifique se foi selecionado outro ramo ou se faltava uma entrada obrigatória na junção antes de alterar esse nó.
 
-Desloque ou amplie o grafo e selecione um nó. Card Logs mostra as mensagens. Wait ALL e Wait ANY também podem ter mensagens de nó. Relacione a mensagem com o nó selecionado e o horário da execução.
+Siga o percurso real desde a entrada. Numa verificação de montante falsa, inspecione o laranja. Num erro, leia a mensagem e inspecione o vermelho. Um tratamento de erros pode ter sucesso enquanto a execução global continua a reportar o erro original.
 
-**Distinga os resultados**
+Em Wait ALL, verifique cada origem e cada resultado ligado. Em ANY ou OR, procure uma origem correspondente. Duas saídas da mesma origem não são aprovações independentes. Um resultado laranja de condição pode ser intencional.
 
-Verde indica sucesso; laranja, condição falsa; vermelho, erro; cinzento, ignorado. Um nó ignorado não executou. Antes de o alterar, verifique se foi escolhido outro ramo ou falta uma entrada na junção.
-
-**Siga o primeiro desvio**
-
-Siga o percurso real desde a entrada. Numa condição de montante falsa, examine laranja; num erro, leia a mensagem e siga vermelho. O tratamento de erros pode funcionar enquanto a execução mantém o erro original.
-
-**Verifique as junções**
-
-Em Wait ALL, verifique cada origem e resultado ligado. Em ANY ou OR, procure uma origem correspondente. Duas saídas do mesmo nó não são aprovações independentes. Uma condição laranja pode ser intencional.
-
-**Corrija e verifique**
-
-Registe workflow, referência do documento, horário, nó e mensagem exata. Corrija configuração ou dados e teste um cenário repetível. Guarde e verifique a ativação. Compare uma execução nova com a anterior; registos antigos conservam o comportamento anterior.
+Registe o nome do workflow, a referência do documento, o carimbo temporal, o nó e a mensagem exata. Corrija a configuração ou os dados e teste um cenário repetível. Guarde e verifique a ativação. Compare uma nova execução com a execução anterior. Os registos anteriores continuam a descrever o comportamento anterior.
 
 </details>
 
-**Guias relacionados** · [Quando é executado o meu workflow?](../workflow-learning-path/workflow-execution-model.md) · [Diagnosticar problemas de workflow sistematicamente](../workflow-learning-path/workflow-troubleshooting.md)
+Continue com o [guia Advanced Workflows](README.md) ou os [Workflow Logs](../workflow-logs.md).

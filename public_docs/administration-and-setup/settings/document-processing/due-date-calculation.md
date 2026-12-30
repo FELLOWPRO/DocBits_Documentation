@@ -1,6 +1,6 @@
 # Obliczanie terminu płatności
 
-<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-pl.png" alt="Strona Obliczanie terminu płatności z kartą Obliczanie terminu płatności faktury, konwencją weekendową, polem kodu przypisania AP i dwiema kartami nadpisań"><figcaption><p>Strona Obliczanie terminu płatności</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-pl.png" alt="Strona Due Date Calculation z kartą Invoice Due Date Calculation, konwencją Weekend convention, polem kodu przypisania AP i dwiema kartami nadpisań"><figcaption><p>Strona Due Date Calculation</p></figcaption></figure>
 
 Strona **Due Date Calculation** (**Settings → Document Processing → Due Date Calculation**) kontroluje, jak DocBits oblicza termin płatności faktury, termin płatności rabatu za wcześniejszą płatność (*Skonto*, czyli obniżka ceny za szybszą zapłatę) oraz kod przypisania AP.
 
@@ -41,7 +41,7 @@ Wybierz **Weekend convention**, aby określić, jak dostosowywany jest termin p�
 | **Nearest** | Sobota → piątek, niedziela → poniedziałek. |
 | **Modified Following** | Następny poniedziałek, chyba że wypada w następnym miesiącu; wtedy poprzedni piątek. |
 
-<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-pl.png" alt="Lista konwencji weekendowej z pięcioma opcjami: Brak, Następne, Poprzednio, Najbliższy i Zmodyfikowany następny"><figcaption><p>Opcje konwencji weekendowej</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-pl.png" alt="Lista Weekend convention z pięcioma opcjami: None, Following, Preceding, Nearest i Modified Following"><figcaption><p>Opcje Weekend convention</p></figcaption></figure>
 
 Wybierz konwencję zgodną z Twoim cyklem płatności lub umowami. Przesunięcie daty wcześniej (**Preceding**) oznacza zapłatę przed terminem umownym, a przesunięcie później (**Following**) może oznaczać zapłatę po nim i utratę terminu rabatu.
 
@@ -55,7 +55,7 @@ Jeśli zmienisz pole, upewnij się, że dane podstawowe dostawcy zawierają w ty
 
 Użyj **Discount Term Overwrites**, aby zdefiniować własne znaczenie kodu rabatu. Wpisz kod rabatu, tak jak występuje na fakturze, lub jego prefiks (na przykład `143`). Mapowanie ustawia procent i liczbę dni dla najdłuższego pasującego wpisu, więc wpis dla pełnego kodu ma pierwszeństwo przed wpisem dla krótszego prefiksu. Pozostaw **Percentage** lub **Days** puste, aby zachować standardowy odczyt tej części (zobacz Obsługiwane formaty).
 
-<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-pl.png" alt="Karta Nadpisania terminu rabatowego z tabelą prefiksów, procentów i dni"><figcaption><p>Karta Nadpisania terminu rabatowego</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-pl.png" alt="Karta Discount Term Overwrites z tabelą prefiksów, procentów i dni"><figcaption><p>Karta Discount Term Overwrites</p></figcaption></figure>
 
 Kliknij **Add Mapping**, aby dodać wiersz z następującymi polami:
 
@@ -65,7 +65,7 @@ Kliknij **Add Mapping**, aby dodać wiersz z następującymi polami:
 | **Percentage** | 0 do 100. |
 | **Days** | 0 do 365. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-pl.png" alt="Okno Dodaj zniżkę Nadpisz z polami Prefiks, Procent i DNI"><figcaption><p>Okno dodawania nadpisania rabatu</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-pl.png" alt="Okno Add Discount Overwrite z polami Prefix, Percentage i DAYS"><figcaption><p>Okno Add Discount Overwrite</p></figcaption></figure>
 
 Tabela zawiera kolumny **Prefix**, **Percentage**, **Days** i **Actions**. Procent lub liczba dni równa 0 lub mniejsza oznacza brak rabatu.
 
@@ -73,13 +73,13 @@ Tabela zawiera kolumny **Prefix**, **Percentage**, **Days** i **Actions**. Proce
 * **Change:** nie ma akcji edycji. Kliknij **Add Mapping** i wpisz ten sam prefiks ponownie: istniejący wiersz zostanie nadpisany.
 * **Remove:** otwórz menu wiersza (⋮) i wybierz **Delete**, a następnie potwierdź.
 
-<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-pl.png" alt="Menu wiersza mapowania rabatu zawierające tylko pozycję Usuwać"><figcaption><p>Menu wiersza zawiera tylko pozycję Usuwać</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-pl.png" alt="Menu wiersza mapowania rabatu zawierające tylko pozycję Delete"><figcaption><p>Menu wiersza zawiera tylko pozycję Delete</p></figcaption></figure>
 
 Mapowania dotyczą wyłącznie Twojej organizacji.
 
 ## Nadpisanie terminu płatności
 
-<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-pl.png" alt="Karta Nadpisanie terminu płatności z tabelą kodów, typów terminu, dni i opisów"><figcaption><p>Karta Nadpisanie terminu płatności</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-pl.png" alt="Karta Payment Term Overwrites z tabelą kodów, typów terminu, dni i opisów"><figcaption><p>Karta Payment Term Overwrites</p></figcaption></figure>
 
 Użyj **Payment Term Overwrites**, aby zdefiniować własne znaczenie kodu warunków płatności, na przykład kodu specyficznego dla jednego dostawcy lub Twojego systemu ERP. DocBits sprawdza te mapowania w pierwszej kolejności, przed standardowym odczytem kodu. Kliknij **Add Mapping**, aby dodać wiersz z następującymi polami:
 
@@ -90,9 +90,9 @@ Użyj **Payment Term Overwrites**, aby zdefiniować własne znaczenie kodu warun
 | **Days** | 0 do 365 (dla Day of Month: 1 do 31). |
 | **Description** | Do 100 znaków. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-pl.png" alt="Okno Dodaj mapowanie warunków płatności z otwartą listą Typ terminu: Net, Receipt, DOM i EOM"><figcaption><p>Okno dodawania mapowania warunków płatności z listą Typ terminu</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-pl.png" alt="Okno Add Payment Term Mapping z otwartą listą Term Type: Net, Receipt, DOM i EOM"><figcaption><p>Okno Add Payment Term Mapping z listą Term Type</p></figcaption></figure>
 
-| Typ terminu | Znaczenie |
+| Term Type | Znaczenie |
 |-------------|-----------|
 | **Net (Standard)** | Płatne po podanej liczbie dni liczonej od daty faktury. |
 | **Receipt (Immediate)** | Płatne w dniu daty faktury. |

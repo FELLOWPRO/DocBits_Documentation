@@ -6,11 +6,11 @@
 
 Nestas configurações, pode:
 
-* Controlar como os documentos carregados são **divididos** e quantas páginas são processadas
-* Configurar a **formatação de valores** para a comparação de montantes
-* Configurar a **extração de tabelas**, incluindo o modelo de IA usado por fornecedor
+* Controlar como os documentos carregados são **split** e quantas páginas são processadas
+* Configurar a **amount formatting** para a comparação de montantes
+* Configurar a **table extraction**, incluindo o modelo de IA usado por fornecedor
 * Ativar ou desativar o processamento de ficheiros **ZUGFeRD** não suportados
-* Definir **regras de classificação** que atribuem automaticamente um tipo de documento
+* Definir **classification rules** que atribuem automaticamente um tipo de documento
 * Consultar os **AI Models** e as suas etiquetas treinadas
 
 A página tem **General** e **Classification Rules** e, além disso, **AI Models** quando o módulo de modelos e etiquetas está ativado para a sua organização. Os modelos de classificação personalizados e as etiquetas em **AI Models** são separados do seletor de nível de extração em **General → Extraction**.
@@ -29,12 +29,12 @@ Aceda a **Settings** → **Document Processing** → **Classification and Extrac
 
 <figure><img src="../../../../.gitbook/assets/process-extraction-pt-20261028.png" alt="Processo do ficheiro aos dados reconhecidos: entrada, tipo de documento, valores extraídos e resultado"><figcaption><p>Classificação e extração em cada etapa do processo. O diagrama é esquemático; as configurações ativas da sua organização determinam o comportamento real.</p></figcaption></figure>
 
-A classificação responde à pergunta **“Que tipo de documento é este?”**. A extração responde **“Que valores contém?”**. As configurações nesta página afetam pontos diferentes do processamento e não devem ser entendidas como um único interruptor de IA.
+A classificação responde à pergunta **“What kind of document is this?”**. A extração responde **“What values does it contain?”**. As configurações nesta página afetam pontos diferentes do processamento e não devem ser entendidas como um único interruptor de IA.
 
-1. **Preparar a entrada:** Nos PDFs pode usar-se o texto existente ou o OCR; os documentos eletrónicos suportados podem fornecer valores estruturados. Uma divisão ativada pode separar um documento recebido com base nos critérios de código de barras ou QR configurados.
-2. **Determinar o tipo de documento:** As regras e os modelos de classificação atribuem documentos a um tipo e, se necessário, a um subtipo. Esta atribuição deve distinguir-se da extração posterior de campos e tabelas.
-3. **Extrair valores:** As tabelas podem seguir caminhos diferentes consoante a configuração e as regras guardadas aplicáveis. Os campos de cabeçalho têm os seus próprios indicadores de origem. O modelo de IA selecionado, por si só, não explica portanto cada linha ou valor de campo.
-4. **Seguir o resultado:** No ecrã de validação, verifique que separador de tabela contém as linhas e que indicador de origem tem um campo de cabeçalho. Se faltar uma etapa de processamento, leia os registos do documento antes de alterar configurações.
+1. **Prepare input:** Nos PDFs pode usar-se o texto existente ou o OCR; os documentos eletrónicos suportados podem fornecer valores estruturados. Uma divisão ativada pode separar um documento recebido com base nos critérios de código de barras ou QR configurados.
+2. **Determine document type:** As regras e os modelos de classificação atribuem documentos a um tipo e, se necessário, a um subtipo. Esta atribuição deve distinguir-se da extração posterior de campos e tabelas.
+3. **Extract values:** As tabelas podem seguir caminhos diferentes consoante a configuração e as regras guardadas aplicáveis. Os campos de cabeçalho têm os seus próprios indicadores de origem. O modelo de IA selecionado, por si só, não explica portanto cada linha ou valor de campo.
+4. **Trace the result:** No ecrã de validação, verifique que separador de tabela contém as linhas e que indicador de origem tem um campo de cabeçalho. Se faltar uma etapa de processamento, leia os registos do documento antes de alterar configurações.
 
 ### Distinguir entre o caminho das regras e o caminho da IA
 
@@ -100,12 +100,12 @@ Apenas um dos dois interruptores pode estar ativo de cada vez; ativar um desativ
 ### Table Extraction
 
 {% hint style="info" %}
-**Pré-requisitos para uma extração de tabelas funcional**
+**Prerequisites for a working table extraction**
 
-* O tipo de documento tem **colunas de tabela** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sem colunas, não há nada para onde extrair.
+* O tipo de documento tem **table columns** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Sem colunas, não há nada para onde extrair.
 * **Table Extraction** ou **AI Table Extraction** está ligado abaixo, para toda a organização.
 * O documento tem texto legível: o OCR foi executado ou usa-se E-Text para PDFs nativos digitais ([OCR Settings](../ocr-settings.md)).
-* O treino e as substituições do modelo de IA aplicam-se **por layout**, não por nome de fornecedor. Uma tabela treinada aplica-se a todos os documentos que o DocBits atribui a esse layout. Normalmente provêm de um só fornecedor, mas também podem provir de outro fornecedor com um layout muito semelhante.
+* O treino e as substituições do modelo de IA aplicam-se **per layout**, não por nome de fornecedor. Uma tabela treinada aplica-se a todos os documentos que o DocBits atribui a esse layout. Normalmente provêm de um só fornecedor, mas também podem provir de outro fornecedor com um layout muito semelhante.
 {% endhint %}
 
 Pode extrair tabelas de documentos ativando **Table Extraction** ou **AI Table Extraction**. Uma tabela treinada (com base em IA ou manual) está sempre associada a um layout reconhecido.
@@ -144,7 +144,7 @@ Mais informações sobre esta configuração [aqui](auto-extract-tax-code.md).
 
 **AI Model:** Define o modelo da organização para a extração de campos e tabelas. O menu oferece Full, Fast, Nexus, Nexus Flash, Auto e Auto Nexus. Verifique a disponibilidade, a qualidade, o tempo de execução e o custo com documentos representativos. Um nível não é sempre o mais preciso ou o mais rápido para todos os documentos. As substituições de modelo podem substituir a configuração da organização. A tabela abaixo do seletor mostra:
 
-* Que **fornecedores** usam que modelo de IA
+* Que **suppliers** usam que modelo de IA
 * Se usam extração estruturada (IA) e E-Text
 * Opções para eliminar uma entrada e repor assim o fornecedor no valor predefinido
 
@@ -154,9 +154,9 @@ Esta configuração é explicada em detalhe [aqui](ai-model.md).
 
 O processamento da tabela depende das regras guardadas e das configurações no contexto do fornecedor ou do modelo em causa:
 
-* **Regras guardadas** (treino de tabelas): posição da tabela e mapeamento das suas colunas no layout desse fornecedor.
-* **Etiquetas e regras de formatação da tabela de IA**: indicações que o utilizador guardou para a tabela de IA desse layout.
-* **Modelo de IA específico do modelo:** A seleção feita no ecrã de validação é guardada por organização e modelo de extração atual. Não altera automaticamente todos os modelos do mesmo fornecedor. Sem uma substituição, usa-se a configuração aplicável da organização.
+* **Saved rules** (treino de tabelas): posição da tabela e mapeamento das suas colunas no layout desse fornecedor.
+* **AI table tags and formatting rules**: indicações que o utilizador guardou para a tabela de IA desse layout.
+* **Template-specific AI model:** A seleção feita no ecrã de validação é guardada por organização e modelo de extração atual. Não altera automaticamente todos os modelos do mesmo fornecedor. Sem uma substituição, usa-se a configuração aplicável da organização.
 
 Assim, o fornecedor A com regras guardadas mostra uma tabela determinística no separador *Extracted table* do ecrã de validação, enquanto o fornecedor B sem regras recebe a *AI Extracted table*. Para que o fornecedor B se comporte como o A, treine a tabela de B uma vez. Para repor um fornecedor, elimine as suas regras no ecrã de validação ou reponha os seus dados de treino na tabela do AI Model. Isto pressupõe que o DocBits atribui A e B a layouts diferentes: se ambos partilharem um layout, partilham também as regras guardadas, e eliminá-las afeta os dois.
 
@@ -195,7 +195,7 @@ Notas:
 * `AI_MODEL` e `USE_STRUCTURED_EXTRACTION` não têm uma predefinição fixa: enquanto a sua organização não tiver guardado um valor próprio, aplica-se a predefinição do seu ambiente DocBits. A página de definições mostra o valor em vigor. Num layout novo sem regras de tabela guardadas, o DocBits pode ativar automaticamente a extração estruturada e guardar essa definição para o layout, consulte [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Um `TABLE_EXTRACTION_VISION_MODE` não definido é resolvido a partir do interruptor antigo `TABLE_EXTRACTION_USE_VISION`: `true` resolve para `vision`, qualquer outro valor para `off`.
 * Alterar uma chave produz efeito nos documentos processados posteriormente. Reinicie um documento para o extrair novamente com a nova configuração.
-* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` e `USE_ETEXT_IF_AVAILABLE` podem ser substituídas para um único layout: um administrador abre um documento com esse layout no ecrã de validação e altera a definição em **Mais opções**. A substituição passa então a ter precedência sobre a preferência da organização e o documento é reiniciado. Consulte [Modelo de IA específico do fornecedor](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) e [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` e `USE_ETEXT_IF_AVAILABLE` podem ser substituídas para um único layout: um administrador abre um documento com esse layout no ecrã de validação e altera a definição em **More options**. A substituição passa então a ter precedência sobre a preferência da organização e o documento é reiniciado. Consulte [Modelo de IA específico do fornecedor](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) e [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Através do [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md), `get_preference` lê uma chave e `set_preference` escreve-a. Para escrever são necessários direitos de administrador da organização.
 
 ### Electronic Document
@@ -209,7 +209,7 @@ A lista de versões **ZUGFeRD** suportadas encontra-se [aqui](../../global-setti
 
 ## Classification Rules
 
-O separador **Classification Rules** lista as regras que atribuem automaticamente um tipo de documento durante o processamento. Cada regra compara um **padrão regex** com o nome de origem do documento e, em caso de correspondência, define o tipo de documento e, opcionalmente, um subtipo de documento.
+O separador **Classification Rules** lista as regras que atribuem automaticamente um tipo de documento durante o processamento. Cada regra compara um **regex pattern** com o nome de origem do documento e, em caso de correspondência, define o tipo de documento e, opcionalmente, um subtipo de documento.
 
 Mude para o separador clicando em **Classification Rules** no topo da página.
 
@@ -291,8 +291,8 @@ Se não existir nenhum modelo personalizado para a organização, o separador mo
 
 Cada modelo é uma entrada expansível com:
 
-* O **nome do modelo** e um badge **Default** no modelo que é usado quando nada mais se aplica.
-* O número de **etiquetas** treinadas para esse modelo.
+* O **model name** e um badge **Default** no modelo que é usado quando nada mais se aplica.
+* O número de **labels** treinadas para esse modelo.
 * Por modelo, uma vez expandido: **Type**, **First page only** e **Version**.
 
 Abaixo dessa informação, são listadas as etiquetas do modelo.

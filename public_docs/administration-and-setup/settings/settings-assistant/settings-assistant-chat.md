@@ -153,6 +153,7 @@ Jeśli wartość zmieniła się od chwili otwarcia okna, zobaczysz _This setting
 | Utworzenie nieaktywnej reguły walidacji z katalogu | Otwórz **Custom Validation Rules** i opisz kontrolę |
 | Utworzenie nieaktywnej reguły transformacji | „Utwórz regułę, która usuwa myślniki z numeru VAT dostawcy" |
 | Wyłączenie lub usunięcie połączenia importu | Użyj przycisków na karcie ustalenia |
+| Konfiguracja SSO i zabezpieczenie logowania krok po kroku | „Skonfiguruj SSO”. Zobacz [Konfigurowanie SSO za pomocą Settings Assistant](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Wyłączenie typu dokumentu, usunięcie pola i usunięcie połączenia importu wpływają na bieżące przetwarzanie. Sprawdź podgląd dwa razy. Usunięcia połączenia importu nie można cofnąć, a przy pozostałych zmianach nie zakładaj, że oferowane jest **Undo**.
 

@@ -16,6 +16,7 @@ Ta strona służy do zmiany danych lub praw użytkownika, wyłączenia konta, gd
    | **E-Mail** | Tylko do odczytu. Adresu e-mail nie można zmienić. |
    | **Password** i **Confirm Password** | Opcjonalne. Wypełnij je tylko wtedy, gdy chcesz ustawić użytkownikowi nowe hasło. Hasło musi mieć co najmniej 8 znaków, w tym małą literę, wielką literę, cyfrę i znak specjalny; okno pokazuje, które zasady są spełnione, i ostrzega, gdy oba wpisy się nie zgadzają. Nowe hasło ustawione tutaj kończy bieżące sesje użytkownika. |
    | **Account Active** | Wyłącz, aby zablokować użytkownikowi logowanie bez usuwania konta. |
+   | **Można się zalogować tylko za pomocą logowania jednokrotnego (SSO)** | Ogranicza użytkownika do dostawcy tożsamości i wyłącza logowanie hasłem. Zobacz [Logowanie tylko przez SSO](../../company-information/sso-only-sign-in.md). |
    | **Admin** | Nadaje prawa administratora: dostęp do wszystkich ustawień i zarządzania użytkownikami. Zaznaczenie **System Admin** ustawia je automatycznie. |
    | **System Admin** | Jedyne konto, którego DocBits używa do automatycznych działań. Jeśli organizacja ma już takie konto, DocBits odmawia drugiego. Nie możesz tego zmienić dla własnego konta. Zobacz [Uprawnienia administratora](admin-privileges.md#admin-vs-system-admin). |
 

@@ -1,6 +1,6 @@
 # Calcolo della data di scadenza
 
-<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-it.png" alt="Pagina Calcolo della data di scadenza con la scheda Calcolo della data di scadenza della fattura, la convenzione per i fine settimana, il campo del codice di assegnazione AP e le due schede di sostituzione"><figcaption><p>La pagina delle impostazioni Calcolo della data di scadenza</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-it.png" alt="Pagina Due Date Calculation con la scheda Invoice Due Date Calculation, la convenzione Weekend convention, il campo del codice di assegnazione AP e le due schede di sostituzione"><figcaption><p>La pagina delle impostazioni Due Date Calculation</p></figcaption></figure>
 
 La pagina **Due Date Calculation** (**Settings → Document Processing → Due Date Calculation**) controlla come DocBits determina la data di scadenza di una fattura, la data di scadenza del relativo sconto per pagamento anticipato (*Skonto*, una riduzione del prezzo per chi paga in anticipo) e il codice di assegnazione AP.
 
@@ -41,7 +41,7 @@ Scegli la **Weekend convention** per controllare come viene rettificata una data
 | **Nearest** | Sabato → venerdì, domenica → lunedì. |
 | **Modified Following** | Lunedì successivo, a meno che non passi al mese successivo; in tal caso, venerdì precedente. |
 
-<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-it.png" alt="Elenco delle convenzioni per i fine settimana con le cinque opzioni"><figcaption><p>Le opzioni della convenzione per i fine settimana</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-it.png" alt="Elenco Weekend convention con le cinque opzioni None, Following, Preceding, Nearest e Modified Following"><figcaption><p>Le opzioni di Weekend convention</p></figcaption></figure>
 
 Scegli la convenzione che corrisponde al tuo ciclo di pagamento o ai tuoi contratti. Anticipare una data (**Preceding**) significa pagare prima della data contrattuale, mentre posticiparla (**Following**) può significare pagare dopo di essa e perdere la scadenza dello sconto.
 
@@ -55,7 +55,7 @@ Se cambi il campo, assicurati che i dati anagrafici del fornitore contengano in 
 
 Usa la scheda **Discount Term Overwrites** per definire un significato tuo per un codice di sconto. Inserisci il codice di sconto così come compare sulla fattura, o un suo prefisso (ad esempio `143`). L'associazione imposta la percentuale e il numero di giorni per la voce corrispondente più lunga, così una voce per il codice completo prevale su una voce per un prefisso più corto. Lascia vuoto **Percentage** o **Days** per mantenere la lettura standard di quella parte (vedi Formati supportati).
 
-<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-it.png" alt="Scheda Le condizioni di sconto sovrascrivono con una tabella di prefissi, percentuali e giorni"><figcaption><p>La scheda Le condizioni di sconto sovrascrivono</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-it.png" alt="Scheda Discount Term Overwrites con una tabella di prefissi, percentuali e giorni"><figcaption><p>La scheda Discount Term Overwrites</p></figcaption></figure>
 
 Fai clic su **Add Mapping** per aggiungere una riga con questi campi:
 
@@ -67,19 +67,19 @@ Fai clic su **Add Mapping** per aggiungere una riga con questi campi:
 
 La tabella mostra le colonne **Prefix**, **Percentage**, **Days** e **Actions**. Una percentuale o un numero di giorni pari o inferiore a 0 significa nessuno sconto.
 
-<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-it.png" alt="Finestra Aggiungi sconto Sovrascrivi con i campi Prefisso, Percentuale e GIORNI"><figcaption><p>La finestra Aggiungi sconto Sovrascrivi</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-it.png" alt="Finestra Add Discount Overwrite con i campi Prefix, Percentage e GIORNI"><figcaption><p>La finestra Add Discount Overwrite</p></figcaption></figure>
 
 * **Add:** l'aggiunta di un'associazione ha effetto immediato.
 * **Change:** non c'è un'azione di modifica. Fai clic su **Add Mapping** e inserisci di nuovo lo stesso prefisso: la riga esistente viene sovrascritta.
 * **Remove:** apri il menu della riga (⋮) e scegli **Delete**, poi conferma.
 
-<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-it.png" alt="Menu della riga di un'associazione di sconto che contiene solo la voce Cancellare"><figcaption><p>Il menu della riga contiene solo Cancellare</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-it.png" alt="Menu della riga di un'associazione di sconto che contiene solo la voce Delete"><figcaption><p>Il menu della riga contiene solo Delete</p></figcaption></figure>
 
 Le associazioni valgono solo per la tua organizzazione.
 
 ## Sostituzioni dei termini di pagamento
 
-<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-it.png" alt="Scheda Sovrascrittura dei termini di pagamento con una tabella di codici, tipi di termine, giorni e descrizioni"><figcaption><p>La scheda Sovrascrittura dei termini di pagamento</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-it.png" alt="Scheda Payment Term Overwrites con una tabella di codici, tipi di termine, giorni e descrizioni"><figcaption><p>La scheda Payment Term Overwrites</p></figcaption></figure>
 
 Usa la scheda **Payment Term Overwrites** per definire un significato tuo per un codice di condizione di pagamento, ad esempio un codice specifico di un fornitore o del tuo ERP. DocBits controlla prima queste associazioni, prima della lettura standard di un codice. Fai clic su **Add Mapping** per aggiungere una riga con questi campi:
 
@@ -90,7 +90,7 @@ Usa la scheda **Payment Term Overwrites** per definire un significato tuo per un
 | **Days** | Da 0 a 365 (per Day of Month: da 1 a 31). |
 | **Description** | Fino a 100 caratteri. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-it.png" alt="Finestra Aggiungi la mappatura dei termini di pagamento con l'elenco Tipo di termine aperto"><figcaption><p>La finestra Aggiungi la mappatura dei termini di pagamento con l'elenco Tipo di termine</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-it.png" alt="Finestra Add Payment Term Mapping con l'elenco Term Type aperto"><figcaption><p>La finestra Add Payment Term Mapping con l'elenco Term Type</p></figcaption></figure>
 
 | Term Type | Significato |
 |-----------|-------------|

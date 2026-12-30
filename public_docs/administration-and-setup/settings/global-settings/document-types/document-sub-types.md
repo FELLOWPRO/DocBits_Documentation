@@ -43,4 +43,4 @@ Create a sub type only when the variation needs its own fields, layout or script
 
 <figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207.png" alt="Create New Sub Document Type dialog with the fields Name and Title, a hint that the name can only contain characters and underscore, and the buttons Cancel and Save"><figcaption><p>A new sub type is created in the Create New Sub Document Type dialog.</p></figcaption></figure>
 
-After saving, the new sub type appears in the list. Its fields, layout and scripts are not set in the **New** dialog; open the **Actions** menu of the row and follow [Configure subtypes](configure-subtypes.md). To copy or delete a sub type, see [Using Actions](using-actions.md).
+After saving, the new sub type appears in the list. Its fields, layout and scripts are not set in the **New** dialog; open the **Actions** menu of the row and follow [Configure subtypes](configure-subtypes.md). To copy or delete a sub type, see [Using Actions](using-actions.md). To set up a new edition of a form as a copy of its sub type, follow [Add a new edition of a form](new-form-edition.md).

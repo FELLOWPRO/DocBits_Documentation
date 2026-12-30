@@ -153,6 +153,7 @@ Si el valor cambió desde que abrió el diálogo, verá _This setting changed si
 | Crear una regla de validación inactiva a partir de un catálogo | Abra **Custom Validation Rules** y describa la comprobación |
 | Crear una regla de transformación inactiva | "Create a rule that removes dashes from the supplier VAT number" |
 | Desactivar o eliminar una conexión de importación | Use los botones de la tarjeta de aviso |
+| Configurar SSO y proteger el inicio de sesión, paso a paso | «Configurar SSO». Consulte [Configurar SSO con el Settings Assistant](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Desactivar un tipo de documento, eliminar un campo y eliminar una conexión de importación afectan al procesamiento en producción. Revise dos veces la vista previa. Eliminar una conexión de importación no se puede deshacer, y en los demás cambios no dé por supuesto que se ofrezca **Undo**.
 

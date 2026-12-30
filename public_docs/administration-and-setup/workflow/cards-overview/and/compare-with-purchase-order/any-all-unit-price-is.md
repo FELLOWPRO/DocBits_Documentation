@@ -14,7 +14,7 @@ Ta karta przepływu pracy służy do porównywania ceny jednostkowej w dokumenci
 
 ## **Elementy karty:**
 
-1. **Dowolny / Wszystkie:**
+1. **Any / All:**
    * **Opis**: Określa, czy warunek ma zastosowanie do jednego czy wszystkich przypadków porównywania ceny jednostkowej.
    * **Opcje**:
      * **Any**: Warunek jest spełniony, jeśli jakakolwiek cena jednostkowa spełnia określony warunek porównania.
@@ -22,22 +22,22 @@ Ta karta przepływu pracy służy do porównywania ceny jednostkowej w dokumenci
 2. **Operator:**
    * **Opis**: Definiuje warunek porównania ceny jednostkowej z określoną wartością.
    * **Opcje**:
-     * **Równa się (=)**: Sprawdza, czy cena jednostkowa odpowiada określonej wartości.
-     * **Nie równa się (≠)**: Zapewnia, że cena jednostkowa różni się od określonej wartości.
-     * **Większy niż (>)**: Sprawdza, czy cena jednostkowa jest większa niż określona wartość.
-     * **Większy lub równy (≥)**: Sprawdza, czy cena jednostkowa jest większa lub równa określonej wartości.
-     * **Mniejszy niż (<)**: Sprawdza, czy cena jednostkowa jest niższa od określonej wartości.
-     * **Mniejszy lub równy (≤)**: Sprawdza, czy cena jednostkowa jest mniejsza lub równa określonej wartości.
+     * **Equals (=)**: Sprawdza, czy cena jednostkowa odpowiada określonej wartości.
+     * **Not Equals (≠)**: Zapewnia, że cena jednostkowa różni się od określonej wartości.
+     * **Greater Than (>)**: Sprawdza, czy cena jednostkowa jest większa niż określona wartość.
+     * **Greater or Equals (≥)**: Sprawdza, czy cena jednostkowa jest większa lub równa określonej wartości.
+     * **Less Than (<)**: Sprawdza, czy cena jednostkowa jest niższa od określonej wartości.
+     * **Less or Equals (≤)**: Sprawdza, czy cena jednostkowa jest mniejsza lub równa określonej wartości.
 
 ## **Dodatkowe komponenty w wersji 4:**
 
-**Typ porównania:**
+**Comparison Type:**
 
 * **Opis**: Umożliwia użytkownikom wybór, jakie podmioty będą porównywane oprócz ceny jednostkowej.
 * **Opcje**:
-  * **Zamówienie zakupu do dokumentu**: Porównuje cenę jednostkową w zamówieniu z ceną jednostkową w dokumencie.
-  * **Odebrano do dokumentu**: Porównuje kwotę po stronie otrzymanej uzyskaną z dopasowanego zamówienia zakupu z kwotą po stronie dokumentu.
-  * **Zamówienie zakupu do otrzymanego**: Porównuje stronę zamówienia zakupu z uzyskaną kwotą po stronie otrzymania.
+  * **Purchase Order to Document**: Porównuje cenę jednostkową w zamówieniu z ceną jednostkową w dokumencie.
+  * **Received to Document**: Porównuje kwotę po stronie otrzymanej uzyskaną z dopasowanego zamówienia zakupu z kwotą po stronie dokumentu.
+  * **Purchase Order to Received**: Porównuje stronę zamówienia zakupu z uzyskaną kwotą po stronie otrzymania.
 
 ## **Funkcjonalność:**
 
@@ -55,9 +55,9 @@ Ta karta przepływu pracy służy do porównywania ceny jednostkowej w dokumenci
 
 *   **Wersja 3 Przykład:**
 
-    Na fakturze widnieje cena jednostkowa wynosząca 50 dolarów. Powiązane zamówienie ma cenę jednostkową wynoszącą 45 USD. Karta porównuje dwie ceny jednostkowe za pomocą operatora „Większe niż”. Ponieważ cena jednostkowa w dokumencie (50 USD) jest wyższa niż cena jednostkowa w zamówieniu (45 USD), przepływ pracy uruchomi warunek prawdziwy (np. wyślij dokument do przeglądu).
+    Na fakturze widnieje cena jednostkowa wynosząca 50 $. Powiązane zamówienie ma cenę jednostkową wynoszącą 45 $. Karta porównuje dwie ceny jednostkowe za pomocą operatora "Greater Than". Ponieważ cena jednostkowa w dokumencie (50 $) jest wyższa niż cena jednostkowa w zamówieniu (45 $), przepływ pracy uruchomi warunek prawdziwy (np. wyślij dokument do przeglądu).
 * **Wersja 4 Przykład:**\
-  Na fakturze widnieje cena jednostkowa wynosząca 50 USD, a w powiązanym zamówieniu autoryzowana jest cena jednostkowa wynosząca 45 USD. Dodatkowo otrzymana ilość to 60 sztuk. Karta porównuje otrzymaną ilość z ceną jednostkową dokumentu za pomocą operatora „Większe niż”. Ponieważ otrzymana ilość (60) jest większa niż cena jednostkowa (50 USD), przepływ pracy wyzwala warunek prawdziwy, a dokument zostaje oznaczony do dalszej analizy.
+  Faktura pokazuje cenę jednostkową 50 $, a powiązane zamówienie zakupu autoryzowało cenę jednostkową 45 $. Ponadto otrzymana ilość wynosi 60 jednostek. Z **Comparison Type** *Purchase Order to Document* i operatorem "Greater Than" karta porównuje cenę jednostkową w dokumencie (50 $) z ceną jednostkową w zamówieniu zakupu (45 $). Ponieważ 50 $ jest większe niż 45 $, przepływ pracy uruchamia warunek prawdziwy, a dokument zostaje oznaczony do dalszej weryfikacji.
 
 ## **Konkluzja:**
 

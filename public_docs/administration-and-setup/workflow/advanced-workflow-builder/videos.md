@@ -1,28 +1,30 @@
 ---
-description: "Cinq chapitres en français sur les workflows avancés et leurs journaux, avec sous-titres et transcriptions."
+description: "Cinq chapitres commentés en français sur les Advanced Workflows et les Workflow Logs, avec fichiers de sous-titres et transcriptions."
 ---
 
 # Vidéos Advanced Workflow
 
-Les cinq chapitres proposent une narration en français, un fichier de sous-titres et une transcription. Le premier montre la création du workflow de démonstration étape par étape ; les suivants approfondissent les différents sujets.
+Apprenez à construire, tester et diagnostiquer un Advanced Workflow. Chaque chapitre dispose d’une narration en français ; les durées figurent ci-dessous.
 
-Les trois premiers chapitres montrent le véritable concepteur DocBits avec des brouillons de démonstration. L’aperçu de recherche montre le traitement réel des documents et les commandes des journaux avec des résultats vides. Le chapitre de diagnostic utilise encore des schémas pédagogiques identifiés comme illustrations.
+Le premier chapitre présente Alain, puis montre ses actions dans le véritable concepteur DocBits. Les deux chapitres suivants utilisent aussi de véritables brouillons de démonstration DocBits. L’aperçu de recherche d’exécution montre le traitement réel des documents et les commandes des journaux avec des résultats vides. Le chapitre de diagnostic utilise encore des schémas pédagogiques identifiés. Pour la description complète des commandes, consultez le [guide Advanced Workflows](README.md), la [barre d’outils et le canevas](toolbar-and-canvas.md), les [nœuds](nodes.md), les [variables](variables.md) et la [validation et les tests](validation-and-testing.md).
 
-Chaque vidéo propose des sous-titres WebVTT et une transcription dépliable.
+Les fichiers de sous-titres sont disponibles au format WebVTT sous chaque vidéo. Ouvrez la transcription dépliable pour lire l’explication sans regarder la vidéo.
 
-1. [Constructeur et canevas](#builder-and-canvas) · 3:37
-2. [Nœuds et chemins](#nodes-and-routes) · 1:49
-3. [Variables, tests et activation](#variables-tests-and-activation) · 1:53
-4. [Trouver l’exécution pertinente](#find-the-relevant-execution) · 1:45
-5. [Suivre les nœuds et diagnostiquer](#trace-nodes-and-diagnose) · 1:47
+| Chapitre | Durée |
+| --- | --- |
+| [1. Constructeur et canevas](#builder-and-canvas) | 3:36 |
+| [2. Nœuds et chemins](#nodes-and-routes) | 1:49 |
+| [3. Variables, tests et activation](#variables-tests-and-activation) | 1:56 |
+| [4. Trouver l’exécution pertinente](#find-the-relevant-execution) | 1:46 |
+| [5. Suivre les nœuds et diagnostiquer](#trace-nodes-and-diagnose) | 1:47 |
 
 ## Constructeur et canevas {#builder-and-canvas}
 
-Rencontrez Alain et suivez ses explications dans la véritable interface française de DocBits. Il vérifie le tableau de bord, la liste des workflows et la licence, puis ouvre un brouillon non enregistré dans le concepteur. Il nomme le workflow, configure le contrôle du montant et deux actions, dispose les cartes et relie les deux chemins, étape par étape. Il présente ensuite la préparation des tests avec un document ou des données personnalisées. Le compte de démonstration ne dispose pas d’abonnement Advanced Workflow et bloque la validation ; le brouillon reste non enregistré et inactif.
+Rencontrez Alain, puis suivez ses explications directement dans la véritable interface française de DocBits. Suivez Workflow Dashboard, Workflow List et License avant qu’il n’ouvre un aperçu non enregistré dans le concepteur. Observez-le nommer un brouillon, configurer un contrôle du montant de facture et deux actions, disposer les cartes, relier les deux chemins et examiner les options de test avec un document ou Custom Data. Le compte de démonstration bloque la validation, car il ne dispose pas d’abonnement Advanced Workflow ; le workflow reste non enregistré et inactif.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.mp4" %}
 
-[Ouvrir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.vtt) · [Transcription (texte)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.txt) · 3:37
+[Ouvrir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.vtt) · [Transcription (texte)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/fr.txt) · 3:36
 
 | Dans cette vidéo | Début |
 | --- | --- |
@@ -42,11 +44,11 @@ Rencontrez Alain et suivez ses explications dans la véritable interface frança
 
 **Présentation de l’administrateur**
 
-Je m’occupe de DocBits ici. Je vous montre comment créer un contrôle de facture avec deux chemins.
+Je m’occupe de DocBits ici. Je vous montre comment je construis un contrôle de facture et relie ses deux chemins.
 
 **Vérifier l’accès**
 
-Je commence dans le tableau de bord des workflows et j’ouvre la liste. Ensuite, je vérifie la licence. Workflow et Advanced Workflow doivent tous les deux disposer d’un accès actif. Lorsque ces accès sont actifs, Nouveau workflow propose Advanced Workflow. Ce compte de documentation n’a pas de licence workflow active. Je continue donc avec un aperçu non enregistré dans le concepteur.
+Je commence dans Workflow Dashboard et j’ouvre Workflow List. Ensuite, je vérifie License. Workflow et Advanced Workflow doivent tous les deux disposer d’un accès actif. Lorsque ces accès sont actifs, New Workflow propose Advanced Workflow. Ce compte de documentation n’a pas d’abonnement workflow actif, cette vidéo se poursuit donc avec un aperçu non enregistré dans le concepteur.
 
 **Nommer le workflow**
 
@@ -54,35 +56,37 @@ Je travaille dans le véritable concepteur DocBits. Je donne d’abord un nom cl
 
 **Configurer le contrôle du montant**
 
-J’ouvre le menu d’ajout et je choisis une carte de condition. Dans la catégorie Champ de document, je sélectionne la condition Docfield. Je renseigne le champ total_amount. Puis je choisis le comparateur supérieur à. Et je saisis mille. Utilisez votre propre identifiant de champ. Un montant égal à mille ne satisfait pas cette comparaison.
+J’ouvre Add et je choisis And. Sous Document Field, je sélectionne la condition Docfield. Je renseigne le champ sur le montant total. Puis je choisis Greater Than. Et je saisis mille. Utilisez votre propre identifiant de champ de document. Un montant exactement égal à mille ne satisfait pas cette comparaison.
 
 **Ajouter l’action Approval**
 
-J’ajoute maintenant une carte d’action de la catégorie Champ de document. Cette action définit la valeur d’un champ du document. J’utilise la clé de démonstration approval_route. Et je saisis la valeur Approval. Cela identifie le chemin. Un véritable processus d’approbation nécessite ses propres actions métier.
+J’ajoute maintenant une carte Then depuis Document Field. Cette action définit un champ du document. J’utilise la clé de démonstration approval_route, et je saisis Approval. Cela identifie le chemin. Un véritable processus d’approbation a besoin de ses propres actions métier.
 
 **Ajouter l’action Standard**
 
-J’ajoute une deuxième carte avec la même action. Cette action définit la valeur d’un champ du document. J’utilise la clé de démonstration approval_route. Cette fois, le champ de démonstration reçoit la valeur Standard. Les deux cartes sont configurées. Leurs connexions doivent encore déterminer quelle action sera exécutée.
+J’ajoute une deuxième carte Then avec la même action. Cette action définit un champ du document. J’utilise la clé de démonstration approval_route. Cette fois, le champ de démonstration reçoit la valeur Standard. Les deux cartes sont configurées. Il leur faut encore des connexions pour définir quelle action s’exécute.
 
 **Organiser les cartes**
 
-Je déplace les cartes pour obtenir une disposition lisible. Les deux actions vont à droite. La condition est au centre et Start à gauche. Déplacer une carte change sa position. Cela ne crée aucune connexion.
+Je fais glisser les cartes pour obtenir une disposition lisible. Les deux actions vont à droite. La condition se trouve au milieu, avec Start à gauche. Déplacer les cartes change leur position. Cela ne crée aucune connexion.
 
 **Relier les chemins**
 
-Je relie la sortie de Start à l’entrée de la condition. Le chemin de succès rejoint Approval par une connexion bleue. Le chemin orange de condition non satisfaite rejoint Standard. La sortie rouge d’erreur est distincte et traite les erreurs d’évaluation. Ici, elle reste sans connexion. Dans un workflow de production, définissez comment traiter ces erreurs.
+Je relie la sortie de Start à l’entrée de la condition. Le chemin de succès rejoint Approval par une connexion bleue. Le chemin orange de condition non satisfaite rejoint Standard. La sortie rouge d’erreur est distincte et traite les échecs d’évaluation. Ici, elle reste sans connexion. Dans un workflow de production, définissez comment traiter ces échecs.
 
 **Préparer les tests**
 
-Le bouton de test dans la barre d’outils ouvre la sélection d’un document de test. Je peux choisir un document de démonstration ou préparer des données personnalisées complètes. Testez des montants supérieurs, inférieurs et égaux à mille. Vérifiez aussi un montant absent. Ce compte n’a pas de licence Advanced Workflow. Je montre la préparation du test, pas un résultat exécuté.
+Le bouton Test de la barre d’outils ouvre Select Test Document. Je peux sélectionner un document de démonstration ou préparer des Custom Data complètes. Testez des montants supérieurs, inférieurs et exactement égaux à mille. Vérifiez aussi un montant absent. Ce compte n’a pas d’abonnement Advanced Workflow. Je montre la préparation du test, pas un résultat exécuté.
 
 **Valider, enregistrer et activer**
 
-La validation vérifie les connexions et les paramètres des cartes. Ici, l’absence de licence bloque cette validation. Avec un compte autorisé, j’enregistrerais explicitement le workflow sur le serveur. Ensuite, je vérifierais séparément l’activation. L’interrupteur est désactivé avant le premier enregistrement. L’indicateur de brouillon automatique désigne une copie locale du navigateur. Il ne signifie pas que le workflow est enregistré ou activé.
+Je repère Validate pour vérifier les connexions et les paramètres des cartes. Ce compte bloque la validation, car l’abonnement n’est pas disponible. Dans un compte activé, j’enregistrerais explicitement sur le serveur. Vérifiez ensuite l’activation séparément. L’interrupteur est désactivé avant le premier enregistrement. L’indicateur de brouillon automatique désigne une copie locale du navigateur. Il ne signifie pas que ce workflow est enregistré ou activé.
 
 </details>
 
 ## Nœuds et chemins {#nodes-and-routes}
+
+Suivez un brouillon de démonstration connecté dans le véritable concepteur DocBits. Observez les chemins de succès, de condition fausse et d’erreur, puis connectez deux nœuds sources à Wait ALL, Wait ANY et OR. Les actions de l’exemple écrivent des valeurs de démonstration qui identifient les chemins.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/fr.mp4" %}
 
@@ -91,73 +95,49 @@ La validation vérifie les connexions et les paramètres des cartes. Ici, l’ab
 <details>
 <summary>Transcription</summary>
 
-**Le rôle de chaque nœud**
+Start est l’entrée manuelle. When définit un déclencheur d’événement. Aucun des deux n’accepte de connexion entrante. And vérifie une condition. Then exécute une action. Les deux constructeurs partagent le catalogue de cartes. Les notes expliquent la conception sans s’exécuter.
 
-Start lance manuellement. When définit un événement. Aucun des deux ne reçoit de connexion entrante. And vérifie une condition. Then exécute une action. Les deux constructeurs partagent le catalogue de cartes. Les notes expliquent sans être exécutées.
+Reliez une sortie à l’entrée suivante. Dans le concepteur, le bleu signifie succès, l’orange condition fausse et le rouge erreur. And possède trois résultats. Then possède succès et erreur. Les vues d’exécution affichent le succès en vert.
 
-**Trois résultats distincts**
+Vérifiez si une facture dépasse un seuil. Reliez le bleu à l’approbation, l’orange au traitement normal et le rouge à la gestion des erreurs. Une condition fausse peut continuer par son chemin connecté. Elle n’arrête pas toutes les branches.
 
-Reliez une sortie à l’entrée suivante. Dans le concepteur, bleu signifie succès, orange condition fausse, rouge erreur. And possède trois résultats ; Then, succès et erreur. Les vues d’exécution affichent le succès en vert.
+Wait ALL réunit des branches. Chaque source doit avoir suivi un chemin relié à la jonction. Connectez les deux contrôles requis et l’action suivante. Un chemin non sélectionné ne peut pas fournir de résultat requis.
 
-**Construisez une alternative**
+Wait ANY et OR réunissent les branches lorsqu’au moins une source a suivi un chemin connecté. OR exige deux nœuds sources différents. Ces jonctions ne créent pas de choix exclusifs et n’annulent pas les autres actions. Testez le graphe complet.
 
-Vérifiez si une facture dépasse le seuil. Reliez bleu à l’approbation, orange au traitement normal et rouge à la gestion des erreurs. Une condition fausse continue par son chemin connecté ; elle n’arrête pas toutes les branches.
-
-**Joindre avec Wait ALL**
-
-Wait ALL réunit des branches. Chaque nœud source doit avoir suivi un chemin relié à la jonction. Connectez les deux contrôles requis et l’action suivante. Un chemin non sélectionné ne fournit pas le résultat attendu.
-
-**Alternatives avec ANY et OR**
-
-Wait ANY et OR réunissent les branches si au moins une source suit un chemin connecté. OR exige deux nœuds sources distincts. Ces jonctions ne rendent pas les choix exclusifs et n’annulent pas d’autres actions. Testez le graphe entier.
-
-**Gardez un graphe exécutable**
-
-Rendez les nœuds accessibles depuis une entrée. Évitez les cycles et les connexions entrantes vers Start ou When. Incluez une action Then et validez les chemins. Les nœuds Delay importés exigent une durée positive ; Ajouter ne propose pas Delay.
+Gardez les nœuds de traitement accessibles depuis une entrée. Évitez les cycles et les connexions entrantes vers les nœuds d’entrée. Incluez une action Then. Validez les chemins modifiés. Les nœuds Delay importés ont besoin d’une durée positive. Le menu Add actuel ne propose pas Delay.
 
 </details>
 
 ## Variables, tests et activation {#variables-tests-and-activation}
 
-Suivez le workflow de facture connecté dans le véritable concepteur DocBits. Ouvrez Variables, comparez les types et la référence de document, repérez Valider, préparez des tests avec document ou données personnalisées, puis identifiez Enregistrer et l’activation. Les scènes de test montrent la configuration des données d’exemple ; elles ne montrent pas de résultat exécuté.
+Suivez le workflow de facture connecté dans le véritable concepteur DocBits. Ouvrez Variables, comparez les types et la référence de document, repérez Validate, préparez des tests avec document ou Custom Data, puis identifiez Save et l’activation. Les scènes de test montrent la configuration des données d’exemple ; elles ne montrent pas de résultat exécuté.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/fr.mp4" %}
 
-[Ouvrir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/fr.vtt) · 1:57
+[Ouvrir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/fr.vtt) · 1:56
 
 <details>
 <summary>Transcription</summary>
 
-**Choisissez le type**
+Ouvrez Variables avec l’icône des accolades. Choisissez Texte, Nombre, Oui ou Non, ou Document. La recherche trouve les noms de variables. Une variable Document stocke une référence définie par une action de workflow dédiée. Ce formulaire n’accepte pas de valeurs de document.
 
-Ouvrez Variables avec les accolades. Choisissez texte, nombre, oui ou non, ou document. Recherchez les noms. Document contient une référence définie par une action dédiée ; ce formulaire n’accepte pas de valeur documentaire.
+Choisissez un nom unique, un type et une valeur initiale. La création, la modification et la suppression des variables sont enregistrées immédiatement pour l’organisation. D’autres workflows peuvent partager ces valeurs. Enregistrer ou abandonner le canevas ne peut pas annuler les modifications de variables.
 
-**Portée de l’organisation**
+Sélectionnez Validate. Examinez les erreurs et les avertissements au-dessus du canevas. Cliquez sur un message pour cibler son nœud. Vérifiez les actions, les connexions d’entrée, les poignées, les cycles et les jonctions. La validation structurelle ne prouve pas que les données d’exécution sont correctes.
 
-Choisissez un nom unique, un type et une valeur initiale. Création, modification et suppression sont enregistrées immédiatement dans l’organisation. D’autres workflows partagent ces valeurs. Enregistrer ou abandonner le canevas n’annule pas ces changements.
+Le bouton de lecture de la barre d’outils ouvre Select Test Document. Choisissez un document, Custom Data ou Test Without Document pour les cartes indépendantes. Start lance directement l’exécution. Les tests utilisent le canevas actuel, y compris les modifications non enregistrées, et simulent les actions destructrices.
 
-**Validez la structure**
+Préparez des tests séparés au-dessus, au-dessous et exactement à mille, ainsi que des données manquantes. Après l’exécution, examinez les messages et les durées des nœuds : vert succès, orange faux, rouge erreur, gris ignoré. Testez à nouveau les corrections ; utilisez Test Manager pour des scénarios reproductibles.
 
-Cliquez sur Valider. Examinez erreurs et avertissements au-dessus du canevas. Un message cible son nœud. Vérifiez actions, entrées, sorties, cycles et jonctions. Une structure valide ne garantit pas des données correctes.
-
-**Choisissez le contexte**
-
-La lecture dans la barre ouvre le choix du document. Choisissez document, données personnalisées ou test sans document pour les cartes indépendantes. Start lance directement. Les tests incluent les modifications non enregistrées et simulent les actions destructrices.
-
-**Préparer et vérifier les scénarios de test**
-
-Préparez des tests au-dessus, au-dessous et exactement à mille, puis sans données. Après exécution, vérifiez les messages et les durées : vert signifie réussite, orange faux, rouge erreur, gris ignoré. Retestez les corrections. Le gestionnaire de tests permet de répéter les scénarios.
-
-**Enregistrez avant d’activer**
-
-Le brouillon local est enregistré automatiquement environ toutes les trente secondes après modification. Enregistrez explicitement sur le serveur. Activez après le premier enregistrement. Vérifiez l’état dans la liste avant d’attendre une exécution automatique.
+L’enregistrement automatique conserve un brouillon local du navigateur environ toutes les trente secondes après les modifications. Enregistrez explicitement sur le serveur. L’interrupteur d’activation n’est pas disponible avant le premier enregistrement. Vérifiez l’état activé dans Workflow List avant d’attendre une exécution automatique.
 
 </details>
 
 ## Trouver l’exécution pertinente {#find-the-relevant-execution}
 
 {% hint style="info" %}
-Aperçu à tester : véritables écrans DocBits avec actions du document, flux de documents, durée des étapes, journaux vides et filtres de statut et de date. Le document ne contient aucune exécution Advanced Workflow enregistrée. Cet aperçu ne montre pas encore les lignes d’exécution, la pagination ni le diagnostic des nœuds.
+Aperçu à tester : véritables actions de document DocBits, Document Flow, durée des étapes, Workflow Logs vides et filtres de statut et de date. Le document de démonstration ne contient aucune exécution Advanced Workflow enregistrée. Les lignes d’exécution, la pagination et le diagnostic des nœuds ne sont pas inclus dans cet aperçu.
 {% endhint %}
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/fr.mp4" %}
@@ -169,31 +149,33 @@ Aperçu à tester : véritables écrans DocBits avec actions du document, flux d
 
 **Commencer par le document**
 
-Dans le tableau de bord des documents, ouvrez le menu des actions et choisissez le flux de documents. L’historique réel montre l’importation et l’OCR. Ouvrez une étape pour examiner les temps d’attente et de traitement. Ces étapes sont distinctes des nœuds Advanced Workflow.
+Dans le Dashboard du document, ouvrez le menu des actions et choisissez Document flow. L’historique réel du traitement montre l’importation et l’OCR. Ouvrez une étape pour examiner les temps d’attente et de traitement. Ces étapes de traitement sont distinctes des nœuds Advanced Workflow.
 
 **Lire les compteurs réels**
 
-Voici les journaux de workflow du même document. Le bleu indique le total, le rouge les erreurs, le jaune les conditions non remplies et le vert les réussites. Ce document de démonstration ne contient aucune exécution enregistrée. Les quatre compteurs affichent donc zéro.
+Voici les Workflow Logs du même document. Le bleu est le total, le rouge les erreurs, le jaune les conditions non remplies et le vert les réussites. Ce document de démonstration ne contient aucune exécution de workflow enregistrée. Les quatre compteurs affichent donc zéro.
 
 **Vérifier les colonnes des exécutions**
 
-Les colonnes indiquent le nom du workflow, la date de création, la durée et le résultat. Distinguez les exécutions répétées grâce à l’horodatage. Ce document ne contient aucune ligne à ouvrir.
+Le tableau comporte des colonnes pour le nom du workflow, l’heure de création, la durée d’exécution et le résultat. Utilisez l’horodatage pour distinguer les exécutions répétées. Cet aperçu ne contient aucune ligne d’exécution à ouvrir. Une liste vide ne prouve pas à elle seule une erreur d’exécution.
 
 **Ouvrir les filtres de statut**
 
-L’icône des filtres ouvre le véritable menu. Triez par nom ou date de création, dans l’ordre croissant ou décroissant. Le statut propose réussite, condition non remplie et erreur.
+L’icône de réglage ouvre le véritable menu de filtres. Choisissez le tri par nom ou par heure de création et sélectionnez l’ordre croissant ou décroissant. Le statut propose succès, condition non remplie et erreur. L’interface montrée ici est le véritable écran DocBits.
 
 **Choisir les dates et effacer les filtres**
 
-Choisissez une période avec les dates de début et de fin ou le calendrier. Le format est année, mois et jour. Appliquer demande les résultats. Effacer les filtres réinitialise la sélection. Effacez la recherche séparément. Dans cette version, les mois du calendrier restent en anglais.
+Utilisez les champs de début et de fin ou le calendrier pour choisir une période. Les dates utilisent l’année, le mois et le jour. Apply demande les résultats. Clear filters réinitialise les sélections. Effacez la recherche séparément. Dans cette version, les mois du calendrier restent en anglais.
 
 **Aperçu : une exécution enregistrée manque encore**
 
-Cet aperçu permet de vérifier l’accès au document, les détails du traitement et les commandes des journaux. Une exécution Advanced Workflow enregistrée manque encore pour montrer les lignes réelles, la pagination, les routes et les messages des nœuds. Ces résultats ne sont pas simulés dans la vidéo.
+Cet aperçu permet de vérifier la navigation dans le document, les détails du traitement et les commandes des journaux. Une exécution Advanced Workflow enregistrée reste nécessaire pour montrer les lignes réelles, la pagination, les chemins et les messages des nœuds. Ces résultats ne sont pas simulés dans cette vidéo.
 
 </details>
 
 ## Suivre les nœuds et diagnostiquer {#trace-nodes-and-diagnose}
+
+Développez une exécution avancée, sélectionnez des nœuds, distinguez les conditions fausses, les erreurs et les nœuds ignorés, examinez les résultats de jonction, puis corrigez, testez et vérifiez le workflow.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v2/fr.mp4" %}
 
@@ -202,30 +184,18 @@ Cet aperçu permet de vérifier l’accès au document, les détails du traiteme
 <details>
 <summary>Transcription</summary>
 
-**Développez une exécution**
+Développez la ligne du workflow. Une exécution avancée affiche son graphe à gauche et ses messages à droite. Les workflows Standard affichent une suite de cartes. Les données d’exécution disponibles décrivent cette exécution, qui peut différer du concepteur actuel.
 
-Développez la ligne du workflow. Une exécution avancée affiche le graphe à gauche et les messages à droite ; un workflow standard montre une suite de cartes. Ces données décrivent cette exécution et peuvent différer du concepteur actuel.
+Déplacez ou zoomez, puis cliquez sur un nœud. Card Logs affiche ses messages. Les nœuds de contrôle, dont Wait ALL et Wait ANY, peuvent afficher des messages au niveau du nœud. Lisez le message avec le nœud sélectionné et l’horodatage de l’exécution.
 
-**Sélectionnez un nœud**
+Vert signifie succès, orange condition fausse, rouge erreur et gris ignoré. Un nœud ignoré n’a pas été exécuté. Avant de modifier ce nœud, vérifiez si une autre branche a été sélectionnée ou s’il manquait une entrée de jonction requise.
 
-Déplacez ou zoomez le graphe, puis cliquez sur un nœud. Card Logs affiche ses messages. Wait ALL et Wait ANY peuvent aussi avoir des messages de nœud. Reliez le message au nœud sélectionné et à l’horodatage.
+Suivez le chemin réel depuis l’entrée. Pour un contrôle de montant faux, examinez l’orange. Pour une erreur, lisez le message et examinez le rouge. Un traitement d’erreur peut réussir alors que l’exécution globale signale toujours l’erreur d’origine.
 
-**Distinguez les états**
+Pour Wait ALL, contrôlez chaque source et chaque résultat connecté. Pour ANY ou OR, trouvez une source correspondante. Deux poignées d’une même source ne constituent pas des approbations indépendantes. Un résultat orange de condition peut être intentionnel.
 
-Vert signifie succès ; orange, condition fausse ; rouge, erreur ; gris, ignoré. Un nœud ignoré n’a pas été exécuté. Avant de le modifier, vérifiez si une autre branche a été choisie ou si une entrée de jonction manque.
-
-**Suivez la première divergence**
-
-Suivez le chemin réel depuis l’entrée. Pour un contrôle de montant faux, examinez orange ; pour une erreur, lisez le message et examinez rouge. Le traitement d’erreur peut réussir tandis que l’exécution conserve l’erreur initiale.
-
-**Vérifiez les jonctions**
-
-Pour Wait ALL, contrôlez chaque source et résultat connecté. Pour ANY ou OR, cherchez une source correspondante. Deux sorties du même nœud ne constituent pas des approbations indépendantes. Une condition orange peut être voulue.
-
-**Corrigez et vérifiez**
-
-Notez workflow, référence documentaire, horodatage, nœud et message exact. Corrigez données ou configuration, puis testez un scénario reproductible. Enregistrez et vérifiez l’activation. Comparez une nouvelle exécution à l’ancienne ; les anciens journaux conservent le comportement antérieur.
+Notez le nom du workflow, la référence du document, l’horodatage, le nœud et le message exact. Corrigez la configuration ou les données, puis testez un scénario reproductible. Enregistrez et vérifiez l’activation. Comparez une nouvelle exécution avec l’ancienne. Les journaux antérieurs décrivent encore le comportement antérieur.
 
 </details>
 
-**Guides associés** · [Quand mon workflow s’exécute-t-il ?](../workflow-learning-path/workflow-execution-model.md) · [Diagnostiquer les problèmes de workflow](../workflow-learning-path/workflow-troubleshooting.md)
+Poursuivez avec le [guide Advanced Workflows](README.md) ou les [Workflow Logs](../workflow-logs.md).

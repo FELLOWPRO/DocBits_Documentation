@@ -21,7 +21,7 @@ Esta página controla tudo o que envolve pedidos de compra, contabilidade e pedi
 | **Vertex Tax Integration** | Somente um aviso: o Vertex é configurado em **Settings → Third-party integrations** |
 | **Order Intake** | Pedidos de clientes por e-mail ou texto colado. Exibido somente se a sua organização tiver o AI Workforce (DocNet). Consulte [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pt.png" alt="A página Order &amp; Finance de Settings → Module com o cartão Purchase Order aberto e, abaixo, os cartões Auto accounting, Vertex Tax Integration e Order Intake fechados."><figcaption><p>A página Ordem e Finanças: o cartão Ordem de compra está aberto, os outros três estão recolhidos.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pt.png" alt="A página Order &amp; Finance de Settings → Module com o cartão Purchase Order aberto e, abaixo, os cartões Auto accounting, Vertex Tax Integration e Order Intake fechados."><figcaption><p>A página Order &amp; Finance: o cartão Purchase Order está aberto, os outros três estão recolhidos.</p></figcaption></figure>
 
 ### Ordem de compra
 
@@ -56,7 +56,7 @@ O Auto accounting propõe atribuições de contas e de dimensões para faturas. 
 
 As listas que você pode escolher vêm dos dados mestres que você importa em **Settings → Lookup Master Data**. Consulte os guias para [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) e [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), e o [guia de teste](../../../setup/testing/auto-accounting/README.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-pt.png" alt="O cartão Auto accounting aberto com o interruptor Auto accounting ativado, Type M3, as listas Accounts, Dimension Range Dropdown, General Dropdown e PO Account List Name, e o interruptor Clear accounting lines when tax data is edited."><figcaption><p>O cartão Contabilidade automática com o tipo <strong>M3</strong>: as listas de dados mestres e o interruptor para limpar linhas contábeis.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-pt.png" alt="O cartão Auto accounting aberto com o interruptor Auto accounting ativado, Type M3, as listas Accounts, Dimension Range Dropdown, General Dropdown e PO Account List Name, e o interruptor Clear accounting lines when tax data is edited."><figcaption><p>O cartão Auto accounting com o tipo <strong>M3</strong>: as listas de dados mestres e o interruptor para limpar linhas contábeis.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-pt.png" alt="A dica informativa do interruptor Clear accounting lines when tax data is edited, que explica o que acontece quando está ativado e quando está desativado."><figcaption><p>O ícone de informação ao lado de <strong>Clear accounting lines when tax data is edited</strong> explica os dois estados.</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ As listas que você pode escolher vêm dos dados mestres que você importa em **
 
 O cartão **Vertex Tax Integration** nesta página não contém mais nenhum campo. Ele mostra a nota *Vertex Tax is now configured under Third-party integrations* e o botão **Open Vertex Tax**, que leva você a **Settings → Third-party integrations → Vertex Tax** (grupo **System & Administration** da barra lateral). Os dados de conexão, a tolerância e o gatilho estão descritos em [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-pt.png" alt="O cartão Vertex Tax Integration aberto com a nota de que o Vertex Tax agora é configurado em Third-party integrations e o botão Open Vertex Tax."><figcaption><p>O cartão Integração de Impostos Vertex apenas aponta para Integrações de terceiros.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-pt.png" alt="O cartão Vertex Tax Integration aberto com a nota de que o Vertex Tax agora é configurado em Third-party integrations e o botão Open Vertex Tax."><figcaption><p>O cartão Vertex Tax Integration apenas aponta para Third-party integrations.</p></figcaption></figure>
 
 ### Entrada de Pedidos
 
 O cartão **Order Intake** controla o agente que transforma pedidos de clientes em pedidos de venda verificados: ativação, sobre quais divergências o agente pode perguntar ao cliente, o que ele pode enviar ou exportar por conta própria, dados obrigatórios do pedido, limites de correspondência, a verificação de preços e a exportação para o ERP. Cada item é explicado em [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate).
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-pt.png" alt="O cartão Order Intake aberto com o interruptor Activate Order Intake dashboard, os interruptores de Automation, Order requirements, Matching thresholds com Save e Cancel, e a secção de exportação para o ERP."><figcaption><p>O cartão Entrada de Pedidos, do interruptor de ativação até a exportação para o ERP.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-pt.png" alt="O cartão Order Intake aberto com o interruptor Activate Order Intake dashboard, os interruptores de Automation, Order requirements, Matching thresholds com Save e Cancel, e a secção de exportação para o ERP."><figcaption><p>O cartão Order Intake, do interruptor de ativação até a exportação para o ERP.</p></figcaption></figure>
 
 ## Painéis
 
@@ -78,7 +78,7 @@ A página **Dashboards & Analytics** tem quatro cartões nesta ordem: **Dashboar
 
 O cartão **Dashboards** liga os painéis e as funções de pesquisa que os usuários veem no aplicativo.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-pt.png" alt="O cartão Dashboards aberto com os interruptores Advance Shipment Dashboard, Invoice Dashboard com o campo Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log e Touchless Intelligence e, abaixo, os quatro campos do relatório Touchless."><figcaption><p>O cartão Painéis. <strong>Analytics dashboard</strong> e <strong>Change log</strong> aparecem esmaecidos enquanto o <strong>DB Access</strong> do cartão Painel de IA está desligado.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-pt.png" alt="O cartão Dashboards aberto com os interruptores Advance Shipment Dashboard, Invoice Dashboard com o campo Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log e Touchless Intelligence e, abaixo, os quatro campos do relatório Touchless."><figcaption><p>O cartão Dashboards. <strong>Analytics dashboard</strong> e <strong>Change log</strong> aparecem esmaecidos enquanto o AI Document Warehouse está desligado.</p></figcaption></figure>
 
 | Configuração | Padrão | O que faz | Bom saber |
 |---------|---------|--------------|--------------|
@@ -123,7 +123,7 @@ O cartão **AI Dashboard** contém o warehouse de análises. Ele está fechado q
 
 O cartão **Database Access** está fechado quando você chega.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-pt.png" alt="O cartão Database Access aberto com o interruptor DB Access ativado e as credenciais só de leitura Username, Password, Database, Host e Port com ícones de cópia, seguidas da lista Available tables for report. Os valores mostrados são exemplos."><figcaption><p>O cartão Acesso ao banco de dados com o interruptor ligado. Os valores das credenciais nesta captura de tela são fictícios.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-pt.png" alt="O cartão Database Access aberto com o interruptor DB Access ativado e as credenciais só de leitura Username, Password, Database, Host e Port com ícones de cópia, seguidas da lista Available tables for report. Os valores mostrados são exemplos."><figcaption><p>O cartão Database Access com o interruptor <strong>DB Access</strong> ligado. Os valores das credenciais nesta captura de tela são fictícios.</p></figcaption></figure>
 
 | Configuração | Padrão | O que faz | Bom saber |
 |---------|---------|--------------|--------------|
@@ -143,7 +143,7 @@ Este cartão está na página **Document Integration**. Ele fica fechado por pad
 
 Este cartão está na página **Document Integration** e está aberto por padrão. As configurações aparecem na ordem da tabela. A menos que uma linha diga o contrário, um interruptor fica **off** até um administrador ligá-lo, e é salvo imediatamente.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-pt.png" alt="A parte superior do cartão Document Type na página Document Integration com os interruptores Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction com o campo Select, e Custom Master Data."><figcaption><p>As primeiras linhas do cartão Tipo de documento, de <strong>Workflow Builder</strong> até <strong>Custom Master Data</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-pt.png" alt="A parte superior do cartão Document Type na página Document Integration com os interruptores Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction com o campo Select, e Custom Master Data."><figcaption><p>As primeiras linhas do cartão Document Type, de <strong>Workflow Builder</strong> até <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Configuração | O que faz e quando alterá-la | Dependências, efeito e risco |
 |---------|------------------------------------|-------------------------------|
@@ -203,7 +203,7 @@ Este cartão está na página **Document Integration** e fica fechado por padrã
 
 O cartão **Analytics** tem um interruptor, **Use PostgreSQL for Quality Analytics**. Ele escolhe de onde as análises de qualidade leem os seus dados. A alteração é salva imediatamente e nenhuma mensagem de confirmação aparece. Os textos deste cartão são exibidos em inglês em todos os idiomas da interface.
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-pt.png" alt="O cartão Analytics aberto com o interruptor Use PostgreSQL for Quality Analytics e a tabela Feature Comparison de Prometheus e PostgreSQL."><figcaption><p>O cartão Análise com o interruptor e a comparação de funções. O conteúdo do cartão ainda não está traduzido no produto.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-pt.png" alt="O cartão Analytics aberto com o interruptor Use PostgreSQL for Quality Analytics e a tabela Feature Comparison de Prometheus e PostgreSQL."><figcaption><p>O cartão Analytics com o interruptor e a comparação de funções. O conteúdo do cartão ainda não está traduzido no produto.</p></figcaption></figure>
 
 | | Prometheus (interruptor desligado) | PostgreSQL (interruptor ligado) |
 |---|---|---|

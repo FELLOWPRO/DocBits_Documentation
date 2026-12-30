@@ -14,30 +14,30 @@ Diese Workflow-Karte wird verwendet, um den Stückpreis in einem Dokument mit de
 
 ## **Bestandteile der Karte:**
 
-1. **Alle / Alle:**
+1. **Any / All:**
    * **Beschreibung**: Definiert, ob die Bedingung für einige oder alle Fälle gilt, in denen der Stückpreis verglichen wird.
    * **Optionen**:
      * **Any**: Die Bedingung ist erfüllt, wenn ein Stückpreis die angegebene Vergleichsbedingung erfüllt.
-     * **Alle**: Die Bedingung ist nur erfüllt, wenn alle Einzelpreise die angegebene Vergleichsbedingung erfüllen.
+     * **All**: Die Bedingung ist nur erfüllt, wenn alle Einzelpreise die angegebene Vergleichsbedingung erfüllen.
 2. **Operator:**
    * **Beschreibung**: Definiert die Bedingung für den Vergleich des Stückpreises mit dem angegebenen Wert.
    * **Optionen**:
-     * **Gleich (=)**: Überprüft, ob der Stückpreis mit dem angegebenen Wert übereinstimmt.
-     * **Ungleich (≠)**: Stellt sicher, dass der Stückpreis vom angegebenen Wert abweicht.
-     * **Größer als (>)**: Überprüft, ob der Stückpreis größer als der angegebene Wert ist.
-     * **Größer oder gleich (≥)**: Überprüft, ob der Stückpreis größer oder gleich dem angegebenen Wert ist.
-     * **Kleiner als (<)**: Überprüft, ob der Stückpreis unter dem angegebenen Wert liegt.
-     * **Kleiner oder gleich (≤)**: Überprüft, ob der Stückpreis kleiner oder gleich dem angegebenen Wert ist.
+     * **Equals (=)**: Überprüft, ob der Stückpreis mit dem angegebenen Wert übereinstimmt.
+     * **Not Equals (≠)**: Stellt sicher, dass der Stückpreis vom angegebenen Wert abweicht.
+     * **Greater Than (>)**: Überprüft, ob der Stückpreis größer als der angegebene Wert ist.
+     * **Greater or Equals (≥)**: Überprüft, ob der Stückpreis größer oder gleich dem angegebenen Wert ist.
+     * **Less Than (<)**: Überprüft, ob der Stückpreis unter dem angegebenen Wert liegt.
+     * **Less or Equals (≤)**: Überprüft, ob der Stückpreis kleiner oder gleich dem angegebenen Wert ist.
 
 ## **Zusätzliche Komponenten in Version 4:**
 
-**Vergleichstyp:**
+**Comparison Type:**
 
 * **Beschreibung**: Ermöglicht Benutzern die Auswahl der zu vergleichenden Einheiten zusätzlich zum Stückpreis.
 * **Optionen**:
-  * **Bestellung zum Dokument**: Vergleicht den Stückpreis in der Bestellung mit dem Stückpreis im Dokument.
-  * **Als Dokument erhalten**: Vergleicht den aus der abgeglichenen Bestellung abgeleiteten eingangsseitigen Betrag mit dem dokumentseitigen Betrag.
-  * **Bestellung auf Empfangen umstellen**: Vergleicht die Bestellseite mit dem abgeleiteten Betrag auf der Empfangsseite.
+  * **Purchase Order to Document**: Vergleicht den Stückpreis in der Bestellung mit dem Stückpreis im Dokument.
+  * **Received to Document**: Vergleicht den aus der abgeglichenen Bestellung abgeleiteten eingangsseitigen Betrag mit dem dokumentseitigen Betrag.
+  * **Purchase Order to Received**: Vergleicht die Bestellseite mit dem abgeleiteten Betrag auf der Empfangsseite.
 
 ## **Funktionalität:**
 
@@ -55,7 +55,7 @@ Diese Workflow-Karte wird verwendet, um den Stückpreis in einem Dokument mit de
 
 *   **Version 3 Beispiel:**
 
-    Eine Rechnung weist einen Stückpreis von 50 $ aus. Die zugehörige Bestellung hat einen Stückpreis von 45 $. Die Karte vergleicht die beiden Einheitspreise mithilfe des Operators „Größer als“. Da der Stückpreis im Dokument (50 $) höher ist als der Stückpreis in der Bestellung (45 $), löst der Workflow die wahre Bedingung aus (z. B. das Dokument zur Überprüfung senden).
+    Eine Rechnung weist einen Stückpreis von 50 $ aus. Die zugehörige Bestellung hat einen Stückpreis von 45 $. Die Karte vergleicht die beiden Einheitspreise mithilfe des Operators "Greater Than". Da der Stückpreis im Dokument (50 $) höher ist als der Stückpreis in der Bestellung (45 $), löst der Workflow die wahre Bedingung aus (z. B. das Dokument zur Überprüfung senden).
 * **Version 4 Beispiel:**\
   Eine Rechnung weist einen Stückpreis von 50 $ aus und die zugehörige Bestellung genehmigt einen Stückpreis von 45 $. Darüber hinaus beträgt die erhaltene Menge 60 Einheiten. Mit **Comparison Type** *Purchase Order to Document* und dem Operator "Greater Than" vergleicht die Karte den Stückpreis des Dokuments (50 $) mit dem Stückpreis der Bestellung (45 $). Da 50 $ größer als 45 $ ist, löst der Workflow die wahre Bedingung aus und das Dokument wird zur weiteren Prüfung markiert.
 

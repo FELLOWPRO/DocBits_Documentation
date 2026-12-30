@@ -57,7 +57,7 @@ Esta tarjeta de flujo de trabajo se utiliza para comparar el precio unitario en 
 
     Una factura muestra un precio unitario de $50. La orden de compra relacionada tiene un precio unitario de $45. La tarjeta compara los dos precios unitarios utilizando el operador "Mayor que". Dado que el precio unitario en el documento ($50) es mayor que el precio unitario en la orden de compra ($45), el flujo de trabajo activará la condición verdadera (por ejemplo, enviar el documento para revisión).
 * **Versión 4 Ejemplo:**\
-  Una factura muestra un precio unitario de $50 y la orden de compra relacionada autoriza un precio unitario de $45. Además, la cantidad recibida es de 60 unidades. La tarjeta compara la cantidad recibida con el precio unitario del documento utilizando el operador "Mayor que". Dado que la cantidad recibida (60) es mayor que el precio unitario ($50), el flujo de trabajo activa la condición verdadera y el documento se marca para su posterior revisión.
+  Una factura muestra un precio unitario de $50 y la orden de compra relacionada autoriza un precio unitario de $45. Además, la cantidad recibida es de 60 unidades. Con **Comparison Type** *Purchase Order to Document* y el operador "Greater Than", la tarjeta compara el precio unitario del documento ($50) con el precio unitario de la orden de compra ($45). Dado que $50 es mayor que $45, el flujo de trabajo activa la condición verdadera y el documento se marca para su posterior revisión.
 
 ## **Conclusión:**
 

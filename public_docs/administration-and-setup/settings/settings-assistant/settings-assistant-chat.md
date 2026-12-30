@@ -153,6 +153,7 @@ Is de waarde gewijzigd sinds u het venster opende, dan ziet u _This setting chan
 | Een inactieve validatieregel uit een catalogus aanmaken | Open **Custom Validation Rules** en beschrijf de controle |
 | Een inactieve transformatieregel aanmaken | "Maak een regel die streepjes uit het btw-nummer van de leverancier verwijdert" |
 | Een importverbinding uitschakelen of verwijderen | Gebruik de knoppen in de bevindingenkaart |
+| SSO instellen en de aanmelding beveiligen, stap voor stap | "SSO instellen". Zie [SSO instellen met de Instellingenassistent](../global-settings/integration/configuring-single-sign-on-sso/set-up-sso-with-the-assistant.md). |
 
 Het uitschakelen van een documenttype, het verwijderen van een veld en het verwijderen van een importverbinding raken de live verwerking. Controleer het voorbeeld tweemaal. Het verwijderen van een importverbinding kan niet ongedaan worden gemaakt en ga er bij de andere wijzigingen niet van uit dat **Undo** wordt aangeboden.
 

@@ -16,7 +16,7 @@ La ventana de tolerancia define un rango de fechas aceptables en torno a la fech
 
 Si selecciona solo algunos días de la semana en **Allowed Tolerance Days**, los días omitidos no cuentan y la ventana crece. El ejemplo al final de esta página muestra la misma configuración con lunes a viernes seleccionados.
 
-> <mark style="color:red;">Solo los</mark> <mark style="color:red;"></mark><mark style="color:red;">**Días de tolerancia permitidos**</mark> <mark style="color:red;"></mark><mark style="color:red;">seleccionados (días de la semana) se cuentan al calcular esta ventana.</mark>
+> <mark style="color:red;">Solo los</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">seleccionados (días de la semana) se cuentan al calcular esta ventana.</mark>
 
 ### Ejemplo de línea de tiempo visual
 

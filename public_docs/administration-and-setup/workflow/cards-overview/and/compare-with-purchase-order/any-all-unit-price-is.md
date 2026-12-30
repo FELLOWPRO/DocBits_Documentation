@@ -14,30 +14,30 @@ Esta tarjeta de flujo de trabajo se utiliza para comparar el precio unitario en 
 
 ## **Componentes de la Tarjeta:**
 
-1. **Cualquiera / Todos:**
+1. **Any / All:**
    * **Descripción**: Define si la condición se aplica a cualquiera o a todos los casos en los que se compara el precio unitario.
    * **Opciones**:
-     * **Cualquiera**: La condición se cumple si algún precio unitario cumple con la condición de comparación especificada.
-     * **Todos**: La condición se cumple solo si todos los precios unitarios cumplen la condición de comparación especificada.
+     * **Any**: La condición se cumple si algún precio unitario cumple con la condición de comparación especificada.
+     * **All**: La condición se cumple solo si todos los precios unitarios cumplen la condición de comparación especificada.
 2. **Operador:**
    * **Descripción**: Define la condición para comparar el precio unitario con el valor especificado.
    * **Opciones**:
-     * **Igual a (=)**: Verifica si el precio unitario coincide con el valor especificado.
-     * **No es igual a (≠)**: Garantiza que el precio unitario sea diferente del valor especificado.
-     * **Mayor que (>)**: Verifica si el precio unitario es mayor que el valor especificado.
-     * **Mayor o Igual (≥)**: Verifica si el precio unitario es mayor o igual al valor especificado.
-     * **Menor que (<)**: Verifica si el precio unitario es menor que el valor especificado.
-     * **Menor o Igual (≤)**: Verifica si el precio unitario es menor o igual al valor especificado.
+     * **Equals (=)**: Verifica si el precio unitario coincide con el valor especificado.
+     * **Not Equals (≠)**: Garantiza que el precio unitario sea diferente del valor especificado.
+     * **Greater Than (>)**: Verifica si el precio unitario es mayor que el valor especificado.
+     * **Greater or Equals (≥)**: Verifica si el precio unitario es mayor o igual al valor especificado.
+     * **Less Than (<)**: Verifica si el precio unitario es menor que el valor especificado.
+     * **Less or Equals (≤)**: Verifica si el precio unitario es menor o igual al valor especificado.
 
 ## **Componentes adicionales en la versión 4:**
 
-**Tipo de comparación:**
+**Comparison Type:**
 
 * **Descripción**: Permite a los usuarios elegir qué entidades se compararán además del precio unitario.
 * **Opciones**:
-  * **Orden de compra para documentar**: Compara el precio unitario en la orden de compra con el precio unitario en el documento.
-  * **Recibido en el documento**: Compara el monto del lado recibido derivado de la orden de compra casada con el monto del lado del documento.
-  * **Orden de compra a recibir**: Compara el lado de la orden de compra con el monto derivado del lado recibido.
+  * **Purchase Order to Document**: Compara el precio unitario en la orden de compra con el precio unitario en el documento.
+  * **Received to Document**: Compara el monto del lado recibido derivado de la orden de compra casada con el monto del lado del documento.
+  * **Purchase Order to Received**: Compara el lado de la orden de compra con el monto derivado del lado recibido.
 
 ## **Funcionalidad:**
 
@@ -55,7 +55,7 @@ Esta tarjeta de flujo de trabajo se utiliza para comparar el precio unitario en 
 
 *   **Versión 3 Ejemplo:**
 
-    Una factura muestra un precio unitario de $50. La orden de compra relacionada tiene un precio unitario de $45. La tarjeta compara los dos precios unitarios utilizando el operador "Mayor que". Dado que el precio unitario en el documento ($50) es mayor que el precio unitario en la orden de compra ($45), el flujo de trabajo activará la condición verdadera (por ejemplo, enviar el documento para revisión).
+    Una factura muestra un precio unitario de $50. La orden de compra relacionada tiene un precio unitario de $45. La tarjeta compara los dos precios unitarios utilizando el operador "Greater Than". Dado que el precio unitario en el documento ($50) es mayor que el precio unitario en la orden de compra ($45), el flujo de trabajo activará la condición verdadera (por ejemplo, enviar el documento para revisión).
 * **Versión 4 Ejemplo:**\
   Una factura muestra un precio unitario de $50 y la orden de compra relacionada autoriza un precio unitario de $45. Además, la cantidad recibida es de 60 unidades. Con **Comparison Type** *Purchase Order to Document* y el operador "Greater Than", la tarjeta compara el precio unitario del documento ($50) con el precio unitario de la orden de compra ($45). Dado que $50 es mayor que $45, el flujo de trabajo activa la condición verdadera y el documento se marca para su posterior revisión.
 

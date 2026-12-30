@@ -60,7 +60,7 @@
 
 ### 数量、差异和折扣
 
-根据配置，匹配可以比较订购数量、已收货数量或剩余交货数量，以及单价、物料编号和其他映射字段。如果文档类型配置了容差，差异可能会被接受。接受前请检查显示的不匹配。 [容差设置](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)和[折扣说明](discounts.md)介绍了这些情况。
+根据配置，匹配可以比较订购数量、已收货数量或剩余交货数量，以及单价、物料编号和其他映射字段。如果文档类型配置了容差，差异可能会被接受。接受前请检查显示的不匹配。 [容差设置](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)和[折扣说明](../review-quote-details/discounts.md)介绍了这些情况。
 
 总计区域（如有）可帮助将发票净额与已匹配的行和费用进行核对。如果仍有 **Unsettled amount**，请在导出前检查各行数值以及是否存在[成本要素](../../../administration-and-setup/settings/document-processing/classification-and-extraction/table-extraction-for-costing-element.md)。
 
@@ -70,4 +70,4 @@
 
 预览工具栏可用于在文档页面之间切换、缩放、下载原件以及打开更大的视图。用它来确认采购订单号和行数值确实出现在发票上。如果你在匹配更改未保存的情况下离开，这些更改可能会丢失。
 
-可用的比较项和容差值取决于你的文档类型设置。有关管理员设置，请参阅 [PO Matching Rules](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)、[Tolerance Settings](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)、[Disabled Statuses](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-disable-statuses.md) 和 [Consumed PO Line Status](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md)。对于多对一行，请参阅 [Discounts](discounts.md) 和 [Matching Tools](purchase-order-matching-tools.md)。
+可用的比较项和容差值取决于你的文档类型设置。有关管理员设置，请参阅 [PO Matching Rules](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)、[Tolerance Settings](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)、[Disabled Statuses](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-disable-statuses.md) 和 [Consumed PO Line Status](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md)。对于多对一行，请参阅 [Discounts](../review-quote-details/discounts.md) 和 [Matching Tools](purchase-order-matching-tools.md)。

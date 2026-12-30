@@ -16,7 +16,7 @@ A janela de tolerância define um intervalo de datas aceitáveis em torno da dat
 
 Se selecionar apenas alguns dias da semana em **Allowed Tolerance Days**, os dias ignorados não contam e a janela aumenta. O exemplo no final desta página mostra a mesma configuração com segunda a sexta-feira selecionados.
 
-> <mark style="color:red;">Apenas os</mark> <mark style="color:red;"></mark><mark style="color:red;">**Dias de tolerância permitidos**</mark> <mark style="color:red;"></mark><mark style="color:red;">selecionados (dias da semana) são contabilizados ao calcular esta janela.</mark>
+> <mark style="color:red;">Apenas os</mark> <mark style="color:red;"></mark><mark style="color:red;">**Allowed Tolerance Days**</mark> <mark style="color:red;"></mark><mark style="color:red;">selecionados (dias da semana) são contabilizados ao calcular esta janela.</mark>
 
 ### Exemplo de cronologia visual
 

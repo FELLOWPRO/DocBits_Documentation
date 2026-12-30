@@ -21,10 +21,10 @@ Als u onder **Allowed Tolerance Days** slechts enkele weekdagen selecteert, tell
 ### Visueel Tijdlijnvoorbeeld
 
 ```
-← Verleden                       Toekomst →
+← Past                           Future →
 |-----|-----|-----|-----|-----|-----|-----|
-     6 jan      9 jan      12 jan
-   (Start)    (PO Datum)    (Einde) 
+     6 Jan      9 Jan      12 Jan
+   (Start)    (PO Date)     (End)
 ```
 
 ### Gedrag van de Operator Uitgelegd met Voorbeelden
@@ -74,7 +74,7 @@ Als u onder **Allowed Tolerance Days** slechts enkele weekdagen selecteert, tell
   * **Geldige Datums:**
     * Elke datum **voor 6 jan**
   * **Ongeldige Datums:**
-    * Elke datum **op van na 6 jan**
+    * Elke datum **op of na 6 jan**
 
 ## Hoe "Toegestane Tolerantiedagen" het Tolerantievenster Beïnvloeden
 

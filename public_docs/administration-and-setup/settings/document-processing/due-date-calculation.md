@@ -1,6 +1,6 @@
 # Vervaldatumberekening
 
-<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-nl.png" alt="Pagina Berekening van de vervaldatum met de kaart Berekening van de vervaldatum van de factuur, de weekendconventie, het AP-toewijzingscodeveld en de twee overschrijvingskaarten"><figcaption><p>De pagina Berekening van de vervaldatum</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-nl.png" alt="Pagina Due Date Calculation met de kaart Invoice Due Date Calculation, de Weekend convention, het AP-toewijzingscodeveld en de twee overschrijvingskaarten"><figcaption><p>De pagina Due Date Calculation</p></figcaption></figure>
 
 De pagina **Due Date Calculation** (**Settings → Document Processing → Due Date Calculation**) bepaalt hoe DocBits de vervaldatum van een factuur, de vervaldatum van de bijbehorende kortingsregeling voor vroege betaling (*Skonto*, een prijsverlaging bij vroege betaling) en de AP-toewijzingscode vaststelt.
 
@@ -41,7 +41,7 @@ Kies de **Weekend convention** om te bepalen hoe een vervaldatum die op een zate
 | **Nearest** | Zaterdag → vrijdag, zondag → maandag. |
 | **Modified Following** | Volgende maandag, tenzij die in de volgende maand valt; dan de vorige vrijdag. |
 
-<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-nl.png" alt="Lijst Weekendconventie met de vijf opties voor de weekendconventie"><figcaption><p>De opties van de Weekendconventie</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-nl.png" alt="Lijst Weekend convention met de vijf opties None, Following, Preceding, Nearest en Modified Following"><figcaption><p>De opties van Weekend convention</p></figcaption></figure>
 
 Kies de conventie die bij uw betaalrun of uw contracten past. Een datum naar voren halen (**Preceding**) betekent betalen vóór de contractuele datum, terwijl een datum naar achteren schuiven (**Following**) kan betekenen dat u na die datum betaalt en een kortingstermijn mist.
 
@@ -55,7 +55,7 @@ Wijzigt u het veld, zorg dan dat de leveranciersstamgegevens de routeringswaarde
 
 Gebruik **Discount Term Overwrites** om uw eigen betekenis voor een kortingscode te definiëren. Voer de kortingscode in zoals die op de factuur staat, of een voorvoegsel ervan (bijvoorbeeld `143`). De koppeling bepaalt het percentage en het aantal dagen voor de langste overeenkomende vermelding, zodat een vermelding voor de volledige code voorrang heeft op een vermelding voor een korter voorvoegsel. Laat **Percentage** of **Days** leeg om voor dat onderdeel de standaardlezing te behouden (zie Ondersteunde formaten).
 
-<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-nl.png" alt="Kaart Kortingstermijn wordt overschreven met een tabel van voorvoegsels, percentages en dagen"><figcaption><p>De kaart Kortingstermijn wordt overschreven</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-nl.png" alt="Kaart Discount Term Overwrites met een tabel van voorvoegsels, percentages en dagen"><figcaption><p>De kaart Discount Term Overwrites</p></figcaption></figure>
 
 Klik op **Add Mapping** om een rij met de volgende velden toe te voegen:
 
@@ -65,7 +65,7 @@ Klik op **Add Mapping** om een rij met de volgende velden toe te voegen:
 | **Percentage** | 0 tot 100. |
 | **Days** | 0 tot 365. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-nl.png" alt="Dialoog Voeg korting toe (overschrijf) met de velden Voorvoegsel, Percentage en DAGEN"><figcaption><p>De dialoog Voeg korting toe (overschrijf)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-nl.png" alt="Dialoog Add Discount Overwrite met de velden Prefix, Percentage en DAYS"><figcaption><p>De dialoog Add Discount Overwrite</p></figcaption></figure>
 
 De tabel toont de kolommen **Prefix**, **Percentage**, **Days** en **Actions**. Een percentage of aantal dagen van 0 of lager betekent geen korting.
 
@@ -73,13 +73,13 @@ De tabel toont de kolommen **Prefix**, **Percentage**, **Days** en **Actions**. 
 * **Change:** er is geen bewerkactie. Klik op **Add Mapping** en voer hetzelfde voorvoegsel opnieuw in: de bestaande rij wordt overschreven.
 * **Remove:** open het rijmenu (⋮) en kies **Delete**, bevestig daarna.
 
-<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-nl.png" alt="Rijmenu van een kortingskoppeling met alleen de optie Verwijderen"><figcaption><p>Het rijmenu bevat alleen Verwijderen</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-nl.png" alt="Rijmenu van een kortingskoppeling met alleen de optie Delete"><figcaption><p>Het rijmenu bevat alleen Delete</p></figcaption></figure>
 
 Koppelingen gelden alleen voor uw organisatie.
 
 ## Betalingstermijn wordt overschreven
 
-<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-nl.png" alt="Kaart Betalingstermijn wordt overschreven met een tabel van codes, termtypes, dagen en beschrijvingen"><figcaption><p>De kaart Betalingstermijn wordt overschreven</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-nl.png" alt="Kaart Payment Term Overwrites met een tabel van codes, termtypes, dagen en beschrijvingen"><figcaption><p>De kaart Payment Term Overwrites</p></figcaption></figure>
 
 Gebruik **Payment Term Overwrites** om uw eigen betekenis voor een betalingsvoorwaardecode te definiëren, bijvoorbeeld een code die specifiek is voor één leverancier of uw ERP. DocBits controleert deze koppelingen eerst, vóór de standaardlezing van een code. Klik op **Add Mapping** om een rij met de volgende velden toe te voegen:
 
@@ -90,7 +90,7 @@ Gebruik **Payment Term Overwrites** om uw eigen betekenis voor een betalingsvoor
 | **Days** | 0 tot 365 (bij Day of Month: 1 tot 31). |
 | **Description** | Maximaal 100 tekens. |
 
-<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-nl.png" alt="Dialoog Betalingstermijnen toevoegen met de geopende lijst Termtype met Net, Receipt, DOM en EOM"><figcaption><p>De dialoog Betalingstermijnen toevoegen met de lijst Termtype</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-nl.png" alt="Dialoog Add Payment Term Mapping met de geopende lijst Term Type met Net, Receipt, DOM en EOM"><figcaption><p>De dialoog Add Payment Term Mapping met de lijst Term Type</p></figcaption></figure>
 
 | Termtype | Betekenis |
 |-------------|-----------|

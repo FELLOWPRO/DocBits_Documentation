@@ -21,7 +21,7 @@ Esta página controla todo lo relacionado con pedidos de compra, contabilidad y 
 | **Vertex Tax Integration** | Solo un aviso: Vertex se configura en **Settings → Third-party integrations** |
 | **Order Intake** | Pedidos de clientes por correo electrónico o texto pegado. Solo se muestra si su organización dispone de AI Workforce (DocNet). Consulte [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-es.png" alt="La página Order &amp; Finance de Settings → Module con la tarjeta Purchase Order abierta y, debajo, las tarjetas Auto accounting, Vertex Tax Integration y Order Intake plegadas."><figcaption><p>La página Pedido y Finanzas: la tarjeta Orden de compra está abierta; las otras tres tarjetas están plegadas.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-es.png" alt="La página Order &amp; Finance de Settings → Module con la tarjeta Purchase Order abierta y, debajo, las tarjetas Auto accounting, Vertex Tax Integration y Order Intake plegadas."><figcaption><p>La página Order &amp; Finance: la tarjeta Purchase Order está abierta; las otras tres tarjetas están plegadas.</p></figcaption></figure>
 
 ### Purchase Order
 
@@ -54,7 +54,7 @@ Auto accounting propone asignaciones de cuentas y dimensiones para las facturas.
 | **PO Account List Name** (solo M3) | Vacío | La lista de datos maestros con las cuentas utilizadas para contabilizaciones basadas en pedidos de compra. |
 | **Clear accounting lines when tax data is edited** | Desactivado | Activado: si una factura ya tiene líneas contables y un usuario cambia **Net Amount**, **Tax Code** o **Tax Country** de una línea de impuestos, DocBits pide confirmación y a continuación elimina las líneas contables, de modo que no se exporten líneas obsoletas. **Cancel** conserva el valor original. Desactivado: tales cambios dejan las líneas sin modificar. Cambiar el **Invoice Sub Type** siempre borra las líneas. Los usuarios pierden el trabajo contable manual cuando confirman. |
 
-<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-es.png" alt="La tarjeta Auto accounting abierta con el interruptor Auto accounting activado, Type M3, las listas Accounts, Dimension Range Dropdown, General Dropdown y PO Account List Name, y el interruptor Clear accounting lines when tax data is edited."><figcaption><p>La tarjeta Contabilidad automática con el tipo <strong>M3</strong>: las listas de datos maestros y el interruptor para borrar las líneas contables.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-es.png" alt="La tarjeta Auto accounting abierta con el interruptor Auto accounting activado, Type M3, las listas Accounts, Dimension Range Dropdown, General Dropdown y PO Account List Name, y el interruptor Clear accounting lines when tax data is edited."><figcaption><p>La tarjeta Auto accounting con el tipo <strong>M3</strong>: las listas de datos maestros y el interruptor para borrar las líneas contables.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207-es.png" alt="La información emergente del interruptor Clear accounting lines when tax data is edited, que explica qué ocurre cuando está activado y cuando está desactivado."><figcaption><p>El icono de información junto a <strong>Clear accounting lines when tax data is edited</strong> explica ambos estados.</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ Las listas que puede elegir proceden de los datos maestros que importa en **Sett
 
 La tarjeta **Vertex Tax Integration** de esta página ya no contiene ningún campo. Muestra la nota *Vertex Tax ahora está configurado en Integraciones de terceros.* y el botón **Open Vertex Tax**, que le lleva a **Settings → Third-party integrations → Vertex Tax** (grupo **System & Administration** de la barra lateral). Los datos de conexión, la tolerancia y el desencadenante se describen en [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
-<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-es.png" alt="La tarjeta Vertex Tax Integration abierta con la nota de que Vertex Tax ahora se configura en Third-party integrations y el botón Open Vertex Tax."><figcaption><p>La tarjeta Integración fiscal de Vertex solo remite a Integraciones con terceros.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207-es.png" alt="La tarjeta Vertex Tax Integration abierta con la nota de que Vertex Tax ahora se configura en Third-party integrations y el botón Open Vertex Tax."><figcaption><p>La tarjeta Vertex Tax Integration solo remite a Third-party integrations.</p></figcaption></figure>
 
 ### Order Intake
 
 La tarjeta **Order Intake** controla el agente que convierte los pedidos de clientes en pedidos de venta comprobados: activación, sobre qué discrepancias puede preguntar el agente al cliente, qué puede enviar o exportar por sí solo, datos de pedido obligatorios, umbrales de matching, la comprobación de precios y la exportación al ERP. Cada elemento se explica en [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#como-activarla).
 
-<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-es.png" alt="La tarjeta Order Intake abierta con el interruptor Activate Order Intake dashboard, los interruptores de Automation, Order requirements, Matching thresholds con Save y Cancel, y la sección de exportación al ERP."><figcaption><p>La tarjeta Recepción de pedidos, desde el interruptor de activación hasta la exportación al ERP.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207-es.png" alt="La tarjeta Order Intake abierta con el interruptor Activate Order Intake dashboard, los interruptores de Automation, Order requirements, Matching thresholds con Save y Cancel, y la sección de exportación al ERP."><figcaption><p>La tarjeta Order Intake, desde el interruptor de activación hasta la exportación al ERP.</p></figcaption></figure>
 
 ## Dashboards
 
@@ -78,7 +78,7 @@ La página **Dashboards & Analytics** tiene cuatro tarjetas en este orden: **Das
 
 La tarjeta **Dashboards** activa los paneles y las funciones de búsqueda que los usuarios ven en la aplicación.
 
-<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-es.png" alt="La tarjeta Dashboards abierta con los interruptores Advance Shipment Dashboard, Invoice Dashboard con su campo Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log y Touchless Intelligence y, debajo, los cuatro campos del informe Touchless."><figcaption><p>La tarjeta Tableros. <strong>Analytics dashboard</strong> y <strong>Change log</strong> aparecen en gris con un icono de información naranja mientras el AI Document Warehouse está desactivado.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207-es.png" alt="La tarjeta Dashboards abierta con los interruptores Advance Shipment Dashboard, Invoice Dashboard con su campo Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log y Touchless Intelligence y, debajo, los cuatro campos del informe Touchless."><figcaption><p>La tarjeta Dashboards. <strong>Analytics dashboard</strong> y <strong>Change log</strong> aparecen en gris con un icono de información naranja mientras el AI Document Warehouse está desactivado.</p></figcaption></figure>
 
 | Ajuste | Valor predeterminado | Qué hace | Conviene saber |
 |---------|---------|--------------|--------------|
@@ -123,7 +123,7 @@ La tarjeta **AI Dashboard** contiene el warehouse de análisis. Está cerrada al
 
 La tarjeta **Database Access** está cerrada al entrar.
 
-<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-es.png" alt="La tarjeta Database Access abierta con el interruptor DB Access activado y las credenciales de solo lectura Username, Password, Database, Host y Port con iconos de copiar, seguidas de la lista Available tables for report. Los valores mostrados son valores de ejemplo."><figcaption><p>La tarjeta Acceso a bases de datos con <strong>DB Access</strong> activado. Los valores de las credenciales de esta captura son valores de ejemplo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-es.png" alt="La tarjeta Database Access abierta con el interruptor DB Access activado y las credenciales de solo lectura Username, Password, Database, Host y Port con iconos de copiar, seguidas de la lista Available tables for report. Los valores mostrados son valores de ejemplo."><figcaption><p>La tarjeta Database Access con <strong>DB Access</strong> activado. Los valores de las credenciales de esta captura son valores de ejemplo.</p></figcaption></figure>
 
 | Ajuste | Valor predeterminado | Qué hace | Conviene saber |
 |---------|---------|--------------|--------------|
@@ -143,7 +143,7 @@ Esta tarjeta está en la página **Document Integration**. Está cerrada de form
 
 Esta tarjeta está en la página **Document Integration** y está abierta de forma predeterminada. Los ajustes aparecen en el orden de la tabla. Salvo que una fila indique otra cosa, un interruptor está **off** hasta que un administrador lo activa y se guarda de inmediato.
 
-<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-es.png" alt="La parte superior de la tarjeta Document Type de la página Document Integration con los interruptores Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction con su campo Select y Custom Master Data."><figcaption><p>Las primeras filas de la tarjeta Tipo de Documento, desde <strong>Workflow Builder</strong> hasta <strong>Custom Master Data</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-es.png" alt="La parte superior de la tarjeta Document Type de la página Document Integration con los interruptores Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction con su campo Select y Custom Master Data."><figcaption><p>Las primeras filas de la tarjeta Document Type, desde <strong>Workflow Builder</strong> hasta <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Ajuste | Qué hace y cuándo cambiarlo | Dependencias, efecto y riesgo |
 |---------|------------------------------------|-------------------------------|
@@ -203,7 +203,7 @@ Esta tarjeta está en la página **Document Integration** y está cerrada de for
 
 La tarjeta **Analytics** tiene un único interruptor, **Use PostgreSQL for Quality Analytics**. Elige de dónde leen sus datos los análisis de calidad. El cambio se guarda al instante y no aparece ningún mensaje de confirmación. Los textos de esta tarjeta se muestran en inglés en todos los idiomas de la interfaz.
 
-<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-es.png" alt="La tarjeta Analytics abierta con el interruptor Use PostgreSQL for Quality Analytics y la tabla Feature Comparison de Prometheus y PostgreSQL."><figcaption><p>La tarjeta Analítica con el interruptor y la comparación de funciones.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-es.png" alt="La tarjeta Analytics abierta con el interruptor Use PostgreSQL for Quality Analytics y la tabla Feature Comparison de Prometheus y PostgreSQL."><figcaption><p>La tarjeta Analytics con el interruptor y la comparación de funciones.</p></figcaption></figure>
 
 | | Prometheus (interruptor desactivado) | PostgreSQL (interruptor activado) |
 |---|---|---|

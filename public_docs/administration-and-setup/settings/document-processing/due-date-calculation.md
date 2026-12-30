@@ -51,7 +51,7 @@ Si cambia el campo, asegúrese de que los datos maestros del proveedor contengan
 
 ## Anulaciones de condiciones de descuento
 
-Use las **Discount Term Overwrites** para definir su propio significado de un código de descuento. Introduzca el código de descuento tal como aparece en la factura, o un prefijo del mismo (por ejemplo, `143`). La asignación fija el porcentaje y el número de días para la entrada coincidente más larga, de modo que una entrada del código completo prevalece sobre una entrada de un prefijo más corto. Deje **Percentage** o **Days** vacío para mantener la lectura estándar de esa parte (véase Formatos admitidos).
+Use las **Discount Term Overwrites** para definir su propio significado de un código de descuento. Introduzca el código de descuento tal como aparece en la factura, o un prefijo del mismo (por ejemplo, `143`). La asignación fija el porcentaje y el número de días para la entrada coincidente más larga, de modo que una entrada del código completo prevalece sobre una entrada de un prefijo más corto. Deje **Percentage** o **Days** vacío para mantener la lectura estándar de esa parte (see Supported formats).
 
 Haga clic en **Add Mapping** para agregar una fila con estos campos:
 

@@ -63,14 +63,4 @@ Die Workflow-Karte "Compare Two Fields with Tolerance" ist ein leistungsstarkes 
 
 Die Beispiele beschreiben erwartete Ergebnisse. Verwenden Sie die in Ihrer Organisation tatsächlich konfigurierten Felder und angebotenen Werte.
 
-## Admin-Beispielvideo
-
-Wann ich zwei Beträge mit einer zulässigen Abweichung vergleiche und wie ich die Felder und Toleranzen einstelle. Die Beispiele zeigen erwartete Ergebnisse.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-two-fields-tolerance-admin/v1/de.mp4" %}
-
-[Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-two-fields-tolerance-admin/v1/de-theme-v4.html)
-
-[Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-two-fields-tolerance-admin/v1/de.txt)
-
 **Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../../workflow-learning-path/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../../workflow-learning-path/card-reference-standard.md)

@@ -57,7 +57,7 @@ Diese Workflow-Karte wird verwendet, um den Stückpreis in einem Dokument mit de
 
     Eine Rechnung weist einen Stückpreis von 50 $ aus. Die zugehörige Bestellung hat einen Stückpreis von 45 $. Die Karte vergleicht die beiden Einheitspreise mithilfe des Operators „Größer als“. Da der Stückpreis im Dokument (50 $) höher ist als der Stückpreis in der Bestellung (45 $), löst der Workflow die wahre Bedingung aus (z. B. das Dokument zur Überprüfung senden).
 * **Version 4 Beispiel:**\
-  Eine Rechnung weist einen Stückpreis von 50 $ aus und die zugehörige Bestellung genehmigt einen Stückpreis von 45 $. Darüber hinaus beträgt die erhaltene Menge 60 Einheiten. Die Karte vergleicht die erhaltene Menge mit dem Stückpreis des Dokuments mithilfe des Operators „Größer als“. Da die erhaltene Menge (60) größer ist als der Stückpreis (50 $), löst der Workflow die wahre Bedingung aus und das Dokument wird zur weiteren Prüfung markiert.
+  Eine Rechnung weist einen Stückpreis von 50 $ aus und die zugehörige Bestellung genehmigt einen Stückpreis von 45 $. Darüber hinaus beträgt die erhaltene Menge 60 Einheiten. Mit **Comparison Type** *Purchase Order to Document* und dem Operator "Greater Than" vergleicht die Karte den Stückpreis des Dokuments (50 $) mit dem Stückpreis der Bestellung (45 $). Da 50 $ größer als 45 $ ist, löst der Workflow die wahre Bedingung aus und das Dokument wird zur weiteren Prüfung markiert.
 
 ## **Fazit:**
 

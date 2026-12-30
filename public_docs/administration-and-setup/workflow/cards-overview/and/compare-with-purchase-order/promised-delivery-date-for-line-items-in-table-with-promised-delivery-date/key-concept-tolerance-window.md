@@ -8,11 +8,13 @@ Wie das Toleranzfenster berechnet wird, mit Beispielen wie „heute oder morgen�
 
 Das Toleranzfenster definiert einen Bereich akzeptabler Daten rund um das zugesagte Lieferdatum der Bestellung.
 
-**Beispiel:**
+**Beispiel (alle Wochentage zulässig, daher zählt jeder Kalendertag):**
 
 * Bestelldatum: **9. Januar**
 * Toleranztage: **3**
 * Toleranzfenster: **6. Januar → 12. Januar**
+
+Wenn Sie unter **Allowed Tolerance Days** nur einzelne Wochentage auswählen, zählen die übersprungenen Tage nicht mit und das Fenster wächst. Das Beispiel am Ende dieser Seite zeigt dieselbe Konfiguration mit Montag bis Freitag.
 
 > <mark style="color:red;">Nur die ausgewählten</mark> <mark style="color:red;"></mark><mark style="color:red;">**Zulässigen Toleranztage**</mark> <mark style="color:red;"></mark><mark style="color:red;">(Wochentage) werden bei der Berechnung dieses Fensters gezählt.</mark>
 

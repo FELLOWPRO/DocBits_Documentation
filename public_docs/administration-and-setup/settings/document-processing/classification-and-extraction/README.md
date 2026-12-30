@@ -2,15 +2,15 @@
 
 ## 概述
 
-**分类与提取**控制 DocBits 如何识别收到的文档属于哪种类型（分类），以及如何从中读取值和表格（提取）。管理员使用它为整个组织调整拆分、表格提取、金额比较和自动分配文档类型。更改会影响之后处理的文档。
+**Classification and Extraction**控制 DocBits 如何识别收到的文档属于哪种类型（分类），以及如何从中读取值和表格（提取）。管理员使用它为整个组织调整拆分、表格提取、金额比较和自动分配文档类型。更改会影响之后处理的文档。
 
 在这些设置中，您可以：
 
-* 控制上传的文档如何被**拆分**，以及处理多少页
-* 为金额比较配置**金额格式**
-* 设置**表格提取**，包括每个供应商使用的 AI 模型
+* 控制上传的文档如何被**split**，以及处理多少页
+* 为金额比较配置**amount formatting**
+* 设置**table extraction**，包括每个供应商使用的 AI 模型
 * 切换是否处理不受支持的 **ZUGFeRD** 文件
-* 定义可自动分配文档类型的**分类规则**
+* 定义可自动分配文档类型的**classification rules**
 * 查看 **AI Models** 及其训练过的标签
 
 该页面包含 **General** 和 **Classification Rules**，当您的组织启用了模型与标签模块时还包含 **AI Models**。**AI Models** 中的自定义分类模型和标签与 **General → Extraction** 下的提取层级选择器相互独立。
@@ -23,18 +23,18 @@
 
 ## 访问分类与提取设置
 
-前往**设置** → **文档处理** → **分类与提取**。
+前往**Settings** → **Document Processing** → **Classification and Extraction**。
 
 ## 哪个设置作用于哪个处理步骤？
 
 <figure><img src="../../../../.gitbook/assets/process-extraction-zh-20261028.png" alt="从文件到识别数据的流程：输入、文档类型、提取的值和结果"><figcaption><p>各处理步骤中的分类与提取。该图是示意性的；您组织的活动设置决定实际行为。</p></figcaption></figure>
 
-分类回答的是 **“这是什么类型的文档？”** 这个问题。提取回答的是 **“它包含哪些值？”**。本页上的设置影响处理过程中的不同环节，不应把它们理解为一个统一的 AI 开关。
+分类回答的是 **“What kind of document is this?”** 这个问题。提取回答的是 **“What values does it contain?”**。本页上的设置影响处理过程中的不同环节，不应把它们理解为一个统一的 AI 开关。
 
-1. **准备输入:** 对于 PDF，可以使用已有的文本或 OCR；受支持的电子文档可以提供结构化值。已启用的拆分可以根据配置的条形码或二维码条件，把收到的文档分开。
-2. **确定文档类型:** 分类规则和模型把文档归入某个类型，并在必要时归入某个子类型。这一归类要与后续的字段和表格提取区分开来。
-3. **提取值:** 表格可能根据配置和适用的已保存规则走不同路径。标题字段有自己的来源标示。因此，仅凭所选的 AI 模型并不能解释每一行或每一个字段值。
-4. **追踪结果:** 在验证界面中，检查包含这些行的表格选项卡是哪一个，以及某个标题字段的来源标示是什么。如果缺少某个处理步骤，请在更改设置之前阅读文档日志。
+1. **Prepare input:** 对于 PDF，可以使用已有的文本或 OCR；受支持的电子文档可以提供结构化值。已启用的拆分可以根据配置的条形码或二维码条件，把收到的文档分开。
+2. **Determine document type:** 分类规则和模型把文档归入某个类型，并在必要时归入某个子类型。这一归类要与后续的字段和表格提取区分开来。
+3. **Extract values:** 表格可能根据配置和适用的已保存规则走不同路径。标题字段有自己的来源标示。因此，仅凭所选的 AI 模型并不能解释每一行或每一个字段值。
+4. **Trace the result:** 在验证界面中，检查包含这些行的表格选项卡是哪一个，以及某个标题字段的来源标示是什么。如果缺少某个处理步骤，请在更改设置之前阅读文档日志。
 
 ### 区分规则路径与 AI 路径
 
@@ -101,12 +101,12 @@
 ### Table Extraction
 
 {% hint style="info" %}
-**表格提取正常工作所需的前提**
+**Prerequisites for a working table extraction**
 
-* 文档类型具有**表格列**（Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)）。没有列就没有可提取的目标。
+* 文档类型具有**table columns**（Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)）。没有列就没有可提取的目标。
 * 下文中为整个组织启用了 **Table Extraction** 或 **AI Table Extraction**。
 * 文档具有可读文本：已运行 OCR，或对原生数字 PDF 使用 E-Text（[OCR Settings](../ocr-settings.md)）。
-* 训练和 AI 模型覆盖设置**按版式**生效，而不是按供应商名称。已训练的表格适用于 DocBits 归入该版式的所有文档。这些文档通常来自同一供应商，但也可能来自版式非常相似的其他供应商。
+* 训练和 AI 模型覆盖设置**per layout**生效，而不是按供应商名称。已训练的表格适用于 DocBits 归入该版式的所有文档。这些文档通常来自同一供应商，但也可能来自版式非常相似的其他供应商。
 {% endhint %}
 
 您可以通过启用 **Table Extraction** 或 **AI Table Extraction** 来从文档中提取表格。已训练的表格（无论基于 AI 还是手动训练）始终与识别出的版式绑定。
@@ -145,7 +145,7 @@
 
 **AI Model:** 设置用于字段和表格提取的组织模型。菜单提供 Full、Fast、Nexus、Nexus Flash、Auto 和 Auto Nexus。请用有代表性的文档检查可用性、质量、运行时间和成本。某个层级并不总是对每份文档都最准确或最快。模板覆盖可以取代组织设置。选择器下方的表格显示：
 
-* 哪些**供应商**使用哪个 AI 模型
+* 哪些**suppliers**使用哪个 AI 模型
 * 它们是否使用结构化提取（AI）和 E-Text
 * 删除某个条目、从而把该供应商重置为默认值的选项
 
@@ -155,9 +155,9 @@
 
 表格处理取决于相关供应商或模板上下文中已保存的规则和设置：
 
-* **已保存的规则**（表格训练）：表格位置及其列在该供应商版式上的映射。
-* **AI 表格标签和格式规则**：用户为该版式的 AI 表格保存的提示。
-* **模板专属 AI 模型:** 在验证界面上做出的选择按组织和当前提取模板保存。它不会自动更改同一供应商的所有模板。没有覆盖时，使用适用的组织设置。
+* **Saved rules**（表格训练）：表格位置及其列在该供应商版式上的映射。
+* **AI table tags and formatting rules**：用户为该版式的 AI 表格保存的提示。
+* **Template-specific AI model:** 在验证界面上做出的选择按组织和当前提取模板保存。它不会自动更改同一供应商的所有模板。没有覆盖时，使用适用的组织设置。
 
 因此，具有已保存规则的供应商 A 会在验证界面的 *Extracted table* 选项卡中显示确定性表格，而没有规则的供应商 B 会得到 *AI Extracted table*。要让供应商 B 表现得像 A，请训练一次 B 的表格。要重置某个供应商，请在验证界面上删除其规则，或在 AI Model 表中重置其训练数据。前提是 DocBits 将 A 和 B 归入不同的版式：如果两者共用一个版式，也会共用已保存的规则，删除规则会同时影响两者。
 
@@ -196,7 +196,7 @@
 * `AI_MODEL` 和 `USE_STRUCTURED_EXTRACTION` 没有固定的默认值：在您的组织保存自己的值之前，适用您所在 DocBits 环境的默认值。设置页面会显示当前生效的值。对于没有已保存表格规则的新版式，DocBits 可以自动启用结构化提取，并为该版式保存此设置，参见[表格的 Structured Output](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
 * `TABLE_EXTRACTION_VISION_MODE` 未设置时，由旧版 `TABLE_EXTRACTION_USE_VISION` 开关决定：`true` 解析为 `vision`，其他情况解析为 `off`。
 * 更改某个键后，对之后处理的文档生效。重新启动文档即可用新设置重新提取。
-* `AI_MODEL`、`USE_STRUCTURED_EXTRACTION` 和 `USE_ETEXT_IF_AVAILABLE` 可以针对单个版式进行覆盖：管理员在验证界面打开该版式的文档，并在 **更多选项** 下更改设置。此后该覆盖设置优先于组织偏好，文档会重新启动。参见[供应商专属 AI 模型](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)和[表格的 Structured Output](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
+* `AI_MODEL`、`USE_STRUCTURED_EXTRACTION` 和 `USE_ETEXT_IF_AVAILABLE` 可以针对单个版式进行覆盖：管理员在验证界面打开该版式的文档，并在 **More options** 下更改设置。此后该覆盖设置优先于组织偏好，文档会重新启动。参见[供应商专属 AI 模型](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)和[表格的 Structured Output](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
 * 通过 [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)，`get_preference` 读取某个键，`set_preference` 写入该键。写入需要组织管理员权限。
 
 ### Electronic Document
@@ -210,7 +210,7 @@
 
 ## Classification Rules
 
-**Classification Rules** 选项卡列出了在处理过程中自动分配文档类型的规则。每条规则把**正则模式**与文档的来源名称进行匹配，匹配时设置文档类型，并可选地设置子文档类型。
+**Classification Rules** 选项卡列出了在处理过程中自动分配文档类型的规则。每条规则把**regex pattern**与文档的来源名称进行匹配，匹配时设置文档类型，并可选地设置子文档类型。
 
 点击页面顶部的 **Classification Rules** 切换到该选项卡。
 
@@ -292,8 +292,8 @@
 
 每个模型都是一个可展开的条目，包含：
 
-* **模型名称**，以及在没有其他模型适用时所使用的模型上的 **Default** 徽标。
-* 为该模型训练的**标签**数量。
+* **model name**，以及在没有其他模型适用时所使用的模型上的 **Default** 徽标。
+* 为该模型训练的**labels**数量。
 * 展开后，每个模型还会显示:**Type**、**First page only** 和 **Version**。
 
 在这些信息下方，列出该模型的标签。

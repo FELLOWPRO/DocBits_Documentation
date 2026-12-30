@@ -4,11 +4,11 @@
 
 In deze instellingen kun je:
 
-* Bepalen hoe geüploade documenten worden **gesplitst** en hoeveel pagina's worden verwerkt
-* **Bedragopmaak** configureren voor de vergelijking van bedragen
-* **Tabelextractie** instellen, inclusief het AI-model per leverancier
+* Bepalen hoe geüploade documenten worden **split** en hoeveel pagina's worden verwerkt
+* **amount formatting** configureren voor de vergelijking van bedragen
+* **table extraction** instellen, inclusief het AI-model per leverancier
 * De verwerking van niet-ondersteunde **ZUGFeRD**-bestanden in- of uitschakelen
-* **Classificatieregels** definiëren die automatisch een documenttype toewijzen
+* **classification rules** definiëren die automatisch een documenttype toewijzen
 * De **AI Models** en hun getrainde labels bekijken
 
 De pagina heeft **General** en **Classification Rules**, plus **AI Models** wanneer de module voor modellen en labels voor je organisatie is ingeschakeld. Aangepaste classificatiemodellen en labels in **AI Models** staan los van de selectie van de extractielaag onder **General → Extraction**.
@@ -27,12 +27,12 @@ Ga naar **Settings** → **Document Processing** → **Classification and Extrac
 
 <figure><img src="../../../../.gitbook/assets/process-extraction-nl-20261028.png" alt="Proces van bestand tot herkende gegevens: invoer, documenttype, geëxtraheerde waarden en resultaat"><figcaption><p>Classificatie en extractie per processtap. Het diagram is schematisch; de actieve instellingen van je organisatie bepalen het werkelijke gedrag.</p></figcaption></figure>
 
-Classificatie beantwoordt de vraag **“Wat voor soort document is dit?”**. Extractie beantwoordt **“Welke waarden bevat het?”**. De instellingen op deze pagina beïnvloeden verschillende punten in de verwerking en mogen niet als één enkele AI-schakelaar worden opgevat.
+Classificatie beantwoordt de vraag **“What kind of document is this?”**. Extractie beantwoordt **“What values does it contain?”**. De instellingen op deze pagina beïnvloeden verschillende punten in de verwerking en mogen niet als één enkele AI-schakelaar worden opgevat.
 
-1. **Invoer voorbereiden:** Voor PDF's kan bestaande tekst of OCR worden gebruikt; ondersteunde elektronische documenten kunnen gestructureerde waarden leveren. Een geactiveerde splitsing kan een binnenkomend document scheiden op basis van de geconfigureerde barcode- of QR-criteria.
-2. **Documenttype bepalen:** Classificatieregels en -modellen wijzen documenten toe aan een type en, indien nodig, een subtype. Deze toewijzing is te onderscheiden van de latere veld- en tabelextractie.
-3. **Waarden extraheren:** Tabellen kunnen verschillende paden volgen, afhankelijk van de configuratie en de geldende opgeslagen regels. Kopvelden hebben hun eigen bronindicatoren. Het geselecteerde AI-model alleen verklaart dus niet elke rij- of veldwaarde.
-4. **Het resultaat volgen:** Controleer in het validatiescherm welk tabeltabblad de rijen bevat en welke bronindicator een kopveld heeft. Ontbreekt een verwerkingsstap, lees dan de documentlogboeken voordat je instellingen wijzigt.
+1. **Prepare input:** Voor PDF's kan bestaande tekst of OCR worden gebruikt; ondersteunde elektronische documenten kunnen gestructureerde waarden leveren. Een geactiveerde splitsing kan een binnenkomend document scheiden op basis van de geconfigureerde barcode- of QR-criteria.
+2. **Determine document type:** Classificatieregels en -modellen wijzen documenten toe aan een type en, indien nodig, een subtype. Deze toewijzing is te onderscheiden van de latere veld- en tabelextractie.
+3. **Extract values:** Tabellen kunnen verschillende paden volgen, afhankelijk van de configuratie en de geldende opgeslagen regels. Kopvelden hebben hun eigen bronindicatoren. Het geselecteerde AI-model alleen verklaart dus niet elke rij- of veldwaarde.
+4. **Trace the result:** Controleer in het validatiescherm welk tabeltabblad de rijen bevat en welke bronindicator een kopveld heeft. Ontbreekt een verwerkingsstap, lees dan de documentlogboeken voordat je instellingen wijzigt.
 
 ### Onderscheid tussen regelpad en AI-pad
 
@@ -97,12 +97,12 @@ Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen 
 ### Table Extraction
 
 {% hint style="info" %}
-**Voorwaarden voor een werkende tabelextractie**
+**Prerequisites for a working table extraction**
 
-* Het documenttype heeft **tabelkolommen** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Zonder kolommen is er niets om in te extraheren.
+* Het documenttype heeft **table columns** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Zonder kolommen is er niets om in te extraheren.
 * **Table Extraction** of **AI Table Extraction** is hieronder ingeschakeld, voor de hele organisatie.
 * Het document heeft leesbare tekst: OCR is uitgevoerd, of E-Text wordt gebruikt voor digitaal aangemaakte PDF's ([OCR Settings](../ocr-settings.md)).
-* Training en afwijkende AI-modellen gelden **per lay-out**, niet per leveranciersnaam. Een getrainde tabel geldt voor alle documenten die DocBits aan deze lay-out toewijst. Meestal komen die van één leverancier, maar ze kunnen ook van een andere leverancier met een sterk gelijkende lay-out komen.
+* Training en afwijkende AI-modellen gelden **per layout**, niet per leveranciersnaam. Een getrainde tabel geldt voor alle documenten die DocBits aan deze lay-out toewijst. Meestal komen die van één leverancier, maar ze kunnen ook van een andere leverancier met een sterk gelijkende lay-out komen.
 {% endhint %}
 
 Je kunt tabellen uit documenten extraheren door **Table Extraction** of **AI Table Extraction** in te schakelen. Een getrainde tabel (of die nu AI-gebaseerd of handmatig is) is altijd gekoppeld aan een herkende lay-out.
@@ -141,7 +141,7 @@ Meer informatie over deze instelling vind je [hier](auto-extract-tax-code.md).
 
 **AI Model:** Stelt het organisatiemodel in voor veld- en tabelextractie. Het menu biedt Full, Fast, Nexus, Nexus Flash, Auto en Auto Nexus. Controleer beschikbaarheid, kwaliteit, looptijd en kosten met representatieve documenten. Een laag is niet voor elk document de meest nauwkeurige of de snelste. Sjabloonafwijkingen kunnen de organisatie-instelling vervangen. De tabel onder de selector toont:
 
-* Welke **leveranciers** welk AI-model gebruiken
+* Welke **suppliers** welk AI-model gebruiken
 * Of ze gestructureerde extractie (AI) en E-Text gebruiken
 * Opties om een regel te verwijderen en de leverancier zo naar de standaard terug te zetten
 
@@ -151,9 +151,9 @@ Deze instelling wordt in detail uitgelegd [hier](ai-model.md).
 
 Tabelverwerking hangt af van de opgeslagen regels en instellingen in de context van de betreffende leverancier of het betreffende sjabloon:
 
-* **Opgeslagen regels** (tabeltraining): positie van de tabel en de koppeling van de kolommen op de lay-out van die leverancier.
-* **AI-tabeltags en opmaakregels**: aanwijzingen die de gebruiker voor de AI-tabel van die lay-out heeft opgeslagen.
-* **Sjabloonspecifiek AI-model:** De keuze op het validatiescherm wordt per organisatie en per huidig extractiesjabloon opgeslagen. Die wijzigt niet automatisch elk sjabloon van dezelfde leverancier. Zonder afwijking geldt de toepasselijke organisatie-instelling.
+* **Saved rules** (tabeltraining): positie van de tabel en de koppeling van de kolommen op de lay-out van die leverancier.
+* **AI table tags and formatting rules**: aanwijzingen die de gebruiker voor de AI-tabel van die lay-out heeft opgeslagen.
+* **Template-specific AI model:** De keuze op het validatiescherm wordt per organisatie en per huidig extractiesjabloon opgeslagen. Die wijzigt niet automatisch elk sjabloon van dezelfde leverancier. Zonder afwijking geldt de toepasselijke organisatie-instelling.
 
 Leverancier A met opgeslagen regels toont dus een deterministische tabel in het tabblad *Extracted table* van het validatiescherm, terwijl leverancier B zonder regels de *AI Extracted table* krijgt. Om leverancier B zich als A te laten gedragen, train je de tabel van B één keer. Om een leverancier te resetten, verwijder je de regels op het validatiescherm of reset je de trainingsgegevens in de tabel van AI Model. Dit veronderstelt dat DocBits A en B aan verschillende lay-outs toewijst: delen beide een lay-out, dan delen ze ook de opgeslagen regels en geldt het verwijderen van de regels voor allebei.
 
@@ -192,7 +192,7 @@ Opmerkingen:
 * `AI_MODEL` en `USE_STRUCTURED_EXTRACTION` hebben geen vaste standaard: zolang je organisatie geen eigen waarde heeft opgeslagen, geldt de standaard van je DocBits-omgeving. De instellingenpagina toont de waarde die geldt. Bij een nieuwe lay-out zonder opgeslagen tabelregels kan DocBits gestructureerde extractie automatisch inschakelen en dat voor de lay-out opslaan, zie [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Een niet-ingestelde `TABLE_EXTRACTION_VISION_MODE` wordt afgeleid van de oude schakelaar `TABLE_EXTRACTION_USE_VISION`: `true` wordt `vision`, al het andere `off`.
 * Een gewijzigde sleutel geldt voor documenten die daarna worden verwerkt. Start een document opnieuw om het met de nieuwe instelling opnieuw te extraheren.
-* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` en `USE_ETEXT_IF_AVAILABLE` kun je voor één lay-out laten afwijken: een beheerder opent een document met deze lay-out op het validatiescherm en wijzigt de instelling onder **Meer opties**. De afwijking krijgt dan voorrang op de organisatievoorkeur en het document start opnieuw. Zie [Leveranciersspecifiek AI-model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) en [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` en `USE_ETEXT_IF_AVAILABLE` kun je voor één lay-out laten afwijken: een beheerder opent een document met deze lay-out op het validatiescherm en wijzigt de instelling onder **More options**. De afwijking krijgt dan voorrang op de organisatievoorkeur en het document start opnieuw. Zie [Leveranciersspecifiek AI-model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) en [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Via de [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md) leest `get_preference` een sleutel en schrijft `set_preference` die. Voor schrijven zijn beheerdersrechten van de organisatie nodig.
 
 ### Electronic Document
@@ -206,7 +206,7 @@ De lijst met ondersteunde **ZUGFeRD**-versies vind je [hier](../../global-settin
 
 ## Classification Rules
 
-Het tabblad **Classification Rules** toont de regels die tijdens de verwerking automatisch een documenttype toewijzen. Elke regel vergelijkt een **regex-patroon** met de bronnaam van het document en stelt bij een treffer het documenttype en optioneel een subdocumenttype in.
+Het tabblad **Classification Rules** toont de regels die tijdens de verwerking automatisch een documenttype toewijzen. Elke regel vergelijkt een **regex pattern** met de bronnaam van het document en stelt bij een treffer het documenttype en optioneel een subdocumenttype in.
 
 Schakel naar het tabblad door boven aan de pagina op **Classification Rules** te klikken.
 
@@ -288,7 +288,7 @@ Is er geen aangepast model voor de organisatie beschikbaar, dan toont het tabbla
 
 Elk model is een uitklapbare regel met:
 
-* De **modelnaam** en een badge **Default** bij het model dat wordt gebruikt wanneer niets anders van toepassing is.
+* De **model name** en een badge **Default** bij het model dat wordt gebruikt wanneer niets anders van toepassing is.
 * Het aantal **labels** dat voor dat model is getraind.
 * Per model, na uitklappen: **Type**, **First page only** en **Version**.
 

@@ -1,15 +1,26 @@
 ---
-description: "Fünf Erklärvideos zu Advanced Workflows und Workflow Logs auf Deutsch, mit Untertiteldateien und Transkripten."
+description: "Fünf kommentierte Kapitel zu Advanced Workflows und Workflow Logs auf Deutsch, mit Untertiteldateien und Transkripten."
 ---
 
 # Videoanleitung
 
-Alle fünf Kapitel haben eine deutsche Tonspur, eine Untertiteldatei und ein Transkript. Das erste Kapitel zeigt die Erstellung des Beispielworkflows Schritt für Schritt; die weiteren Kapitel vertiefen die einzelnen Themen.
+Erfahren Sie, wie Sie einen Advanced Workflow aufbauen, testen und diagnostizieren. Jedes Kapitel hat eine deutsche Tonspur; die Dauern stehen unten.
 
-Die ersten drei Kapitel zeigen den echten DocBits-Designer mit Demonstrationsentwürfen. Die Testfassung zur Ausführungssuche zeigt echte Dokumentverarbeitung und Protokollfunktionen mit leeren Ergebnissen. Das Diagnosekapitel verwendet weiterhin gekennzeichnete Lehrgrafiken. Die [Advanced-Workflow-Anleitung](README.md) und die [Workflow-Protokolle](../workflow-logs.md) ergänzen die Videos.
-## Builder und Canvas
+Das erste Kapitel stellt Thomas vor und zeigt dann seine Aktionen im echten DocBits-Designer. Die nächsten beiden Kapitel verwenden ebenfalls echte DocBits-Demonstrationsentwürfe. Die Vorschau zur Ausführungssuche zeigt echte Dokumentverarbeitung und Protokollfunktionen mit leeren Ergebnissen. Das Diagnosekapitel verwendet weiterhin gekennzeichnete Lehrdiagramme. Für vollständige Beschreibungen der Steuerelemente verwenden Sie die [Anleitung zu Advanced Workflows](README.md), [Werkzeugleiste & Canvas](toolbar-and-canvas.md), [Knoten](nodes.md), [Variablen](variables.md) und [Validierung & Tests](validation-and-testing.md).
 
-Lernen Sie Thomas kennen und folgen Sie seiner Erklärung direkt in der deutschen DocBits-Oberfläche. Er prüft Workflow-Dashboard, Workflow-Liste und Lizenz und öffnet anschließend einen ungespeicherten Designerentwurf. Schritt für Schritt benennt er den Workflow, konfiguriert die Betragsprüfung und zwei Aktionen, ordnet die Karten an und verbindet beide Routen. Danach zeigt er die Testvorbereitung mit Dokumenten und eigenen Daten. Das Demokonto besitzt kein Advanced-Workflow-Abonnement und blockiert die Validierung; der Entwurf bleibt ungespeichert und inaktiv.
+Untertiteldateien stehen im WebVTT-Format unter jedem Video zur Verfügung. Öffnen Sie das ausklappbare Transkript, um die Erklärung zu lesen, ohne das Video abzuspielen.
+
+| Kapitel | Dauer |
+| --- | --- |
+| [1. Builder und Canvas](#builder-and-canvas) | 3:21 |
+| [2. Knoten und Routen](#nodes-and-routes) | 1:55 |
+| [3. Variablen, Tests und Aktivierung](#variables-tests-and-activation) | 1:54 |
+| [4. Die passende Ausführung finden](#find-the-relevant-execution) | 1:51 |
+| [5. Knoten verfolgen und Fehler diagnostizieren](#trace-nodes-and-diagnose) | 1:55 |
+
+## Builder und Canvas {#builder-and-canvas}
+
+Lernen Sie Thomas kennen und folgen Sie seiner Erklärung direkt in der deutschen DocBits-Oberfläche. Verfolgen Sie Workflow Dashboard, Workflow List und License, bevor er eine ungespeicherte Designer-Vorschau öffnet. Sehen Sie zu, wie er einen Entwurf benennt, eine Rechnungsbetragsprüfung und zwei Aktionen konfiguriert, die Karten anordnet, beide Routen verbindet und die Testoptionen mit Dokument und Custom Data prüft. Das Demokonto blockiert die Validierung, weil es kein Advanced Workflow-Abonnement besitzt; der Workflow bleibt ungespeichert und inaktiv.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_canvas-admin/v7/de.mp4" %}
 
@@ -33,101 +44,100 @@ Lernen Sie Thomas kennen und folgen Sie seiner Erklärung direkt in der deutsche
 
 **Administrator kennenlernen**
 
-Ich kümmere mich hier um DocBits. Ich zeige euch, wie ich einen Rechnungsworkflow mit zwei Routen aufbaue.
+Ich kümmere mich hier um DocBits. Lassen Sie mich zeigen, wie ich eine Rechnungsprüfung aufbaue und ihre beiden Routen verbinde.
 
 **Workflow-Zugang prüfen**
 
-Ich beginne im Workflow-Dashboard und öffne die Workflow-Liste. Dann prüfe ich die Lizenz. Workflow und Advanced Workflow benötigen beide einen aktiven Zugang. Mit diesen Freigaben bietet Neuer Workflow auch Advanced Workflow an. Dieses Dokumentationskonto hat keine aktive Workflow-Lizenz. Deshalb arbeite ich mit einer ungespeicherten Vorschau im Designer weiter.
+Ich beginne im Workflow Dashboard und öffne die Workflow List. Dann prüfe ich License. Workflow und Advanced Workflow benötigen beide einen aktiven Zugang. Sind diese freigeschaltet, bietet New Workflow auch Advanced Workflow an. Dieses Dokumentationskonto hat kein aktives Workflow-Abonnement, deshalb geht das Video mit einer ungespeicherten Designer-Vorschau weiter.
 
 **Workflow benennen**
 
-Ich arbeite im echten DocBits-Designer. Zuerst gebe ich dem Entwurf einen klaren Namen. Wir prüfen einen Rechnungsbetrag und zeigen die beiden möglichen Routen mit einfachen Aktionen. Der Entwurf bleibt ungespeichert.
+Ich arbeite im echten DocBits-Designer. Zuerst gebe ich diesem Entwurf einen klaren Namen. Wir prüfen einen Rechnungsbetrag und verwenden dann zwei einfache Aktionen, um die möglichen Routen zu zeigen. Diese Demonstration bleibt ungespeichert.
 
 **Betragsprüfung einrichten**
 
-Ich öffne das Menü zum Hinzufügen und wähle eine Bedingungskarte. Unter Dokumentenfeld wähle ich die Docfield-Bedingung. Als Feld trage ich total_amount ein. Dann wähle ich den Vergleich größer als. Und gebe eintausend ein. Verwendet euren eigenen Dokumentenfeldschlüssel. Genau eintausend erfüllt diesen Vergleich nicht.
+Ich öffne Add und wähle And. Unter Document Field wähle ich die Docfield-Bedingung. Ich setze das Feld auf total amount. Dann wähle ich Greater Than. Und gebe eintausend ein. Verwenden Sie Ihren eigenen Dokumentfeldschlüssel. Genau eintausend besteht diesen Vergleich nicht.
 
 **Aktion Approval hinzufügen**
 
-Jetzt füge ich eine Aktionskarte aus der Kategorie Dokumentenfeld hinzu. Die Aktion setzt ein Dokumentenfeld. Ich verwende den Beispielschlüssel approval_route. Und trage den Wert Approval ein. Das kennzeichnet die Route. Ein echter Freigabeprozess benötigt die passenden Geschäftsaktionen.
+Jetzt füge ich eine Then-Karte aus Document Field hinzu. Die Aktion setzt ein Dokumentfeld. Ich verwende den Demonstrationsschlüssel approval_route und gebe Approval ein. Das kennzeichnet die Route. Ein echter Freigabeprozess benötigt eigene Geschäftsaktionen.
 
 **Aktion Standard hinzufügen**
 
-Ich füge eine zweite Aktionskarte mit derselben Aktion hinzu. Die Aktion setzt ein Dokumentenfeld. Ich verwende den Beispielschlüssel approval_route. Diesmal erhält das Beispielfeld den Wert Standard. Beide Karten sind konfiguriert. Erst ihre Verbindungen bestimmen, welche Aktion ausgeführt wird.
+Ich füge eine zweite Then-Karte mit derselben Aktion hinzu. Die Aktion setzt ein Dokumentfeld. Ich verwende den Demonstrationsschlüssel approval_route. Diesmal erhält das Demonstrationsfeld den Wert Standard. Beide Karten sind konfiguriert. Sie brauchen noch Verbindungen, die festlegen, welche Aktion ausgeführt wird.
 
 **Karten anordnen**
 
-Ich ziehe die Karten in eine übersichtliche Anordnung. Die beiden Aktionen kommen nach rechts. Die Bedingung steht in der Mitte, Start links. Verschieben ändert nur die Position. Es erstellt keine Verbindung.
+Ich ziehe die Karten in eine lesbare Anordnung. Die beiden Aktionen kommen nach rechts. Die Bedingung sitzt in der Mitte, Start links. Verschieben der Karten ändert ihre Position. Es erstellt keine Verbindung.
 
 **Routen verbinden**
 
-Ich ziehe vom Ausgang von Start zum Eingang der Bedingung. Die Erfolgsroute führt über die blaue Verbindung zu Approval. Die orange Route für eine nicht erfüllte Bedingung führt zu Standard. Der rote Fehlerausgang ist ein eigener Ausgang für Auswertungsfehler. Hier bleibt er unverbunden. Legt für einen produktiven Workflow fest, wie solche Fehler behandelt werden.
+Ich ziehe vom Ausgang von Start zum Eingang der Bedingung. Die Erfolgsroute führt über eine blaue Verbindung zu Approval. Die orange Route für eine nicht erfüllte Bedingung führt zu Standard. Der rote Fehlerausgang ist ein eigener Ausgang für Auswertungsfehler. Hier bleibt er unverbunden. Legen Sie für einen produktiven Workflow fest, wie Sie diese Fehler behandeln.
 
 **Testfälle vorbereiten**
 
-Die Test-Schaltfläche in der Werkzeugleiste öffnet die Auswahl eines Testdokuments. Ich kann ein Beispieldokument auswählen oder vollständige benutzerdefinierte Daten vorbereiten. Testet Beträge über, unter und genau bei eintausend. Prüft auch einen fehlenden Betrag. Dieses Konto hat keine Advanced-Workflow-Lizenz. Ich zeige die Testvorbereitung, kein ausgeführtes Testergebnis.
+Die Schaltfläche Test in der Werkzeugleiste öffnet Select Test Document. Ich kann ein Demonstrationsdokument auswählen oder vollständige Custom Data vorbereiten. Testen Sie Beträge über, unter und genau bei eintausend. Prüfen Sie auch einen fehlenden Betrag. Dieses Konto hat kein Advanced Workflow-Abonnement. Ich zeige die Testvorbereitung, kein ausgeführtes Ergebnis.
 
 **Validieren, speichern und aktivieren**
 
-Mit Validieren prüft man Verbindungen und Karteneinstellungen. Hier blockiert die fehlende Lizenz die Validierung. Mit einem freigeschalteten Konto würde ich ausdrücklich auf dem Server speichern. Danach prüfe ich die Aktivierung getrennt. Vor dem ersten Speichern ist der Schalter deaktiviert. Der automatische Entwurfsstatus bezieht sich auf eine lokale Browserkopie. Er bedeutet nicht, dass der Workflow gespeichert oder aktiviert ist.
+Ich suche Validate, um Verbindungen und Karteneinstellungen zu prüfen. Dieses Konto blockiert die Validierung, weil das Abonnement nicht verfügbar ist. In einem freigeschalteten Konto würde ich ausdrücklich auf dem Server speichern. Danach prüfe ich die Aktivierung getrennt. Der Schalter ist vor dem ersten Speichern deaktiviert. Der automatische Entwurfsindikator bezieht sich auf eine lokale Browserkopie. Er bedeutet nicht, dass dieser Workflow gespeichert oder aktiviert ist.
 
 </details>
 
-## Knoten und Routen
+## Knoten und Routen {#nodes-and-routes}
 
-Ein verbundener Demoentwurf zeigt Erfolgs-, Alternativ- und Fehlerwege im echten DocBits-Designer. Zwei Quellknoten führen anschließend zu Wait ALL, Wait ANY und OR. Die Beispielaktionen schreiben Demowerte, um die Routen zu kennzeichnen.
-
+Folgen Sie einem verbundenen Demonstrationsentwurf im echten DocBits-Designer. Sehen Sie Erfolgs-, Falschbedingungs- und Fehlerrouten und verbinden Sie dann zwei Quellknoten mit Wait ALL, Wait ANY und OR. Die Beispielaktionen schreiben Demonstrationswerte, um die Routen zu kennzeichnen.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/de.mp4" %}
 
-[Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/de.vtt)
+[Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_logic/v2/de.vtt) · 1:55
 
 <details>
-<summary>Transkript</summary>
+<summary>Transkript (Deutsch)</summary>
 
-Start ist der manuelle Einstieg. When reagiert auf Ereignisse. Beide haben keinen Eingang. And prüft Bedingungen, Then führt Aktionen aus. Beide Editoren verwenden denselben Kartenkatalog.
+Start ist der manuelle Einstieg. When definiert einen Ereignisauslöser. Beide akzeptieren keine eingehenden Verbindungen. And prüft eine Bedingung. Then führt eine Aktion aus. Beide Builder nutzen denselben Kartenkatalog. Notes erklären den Entwurf, ohne ihn auszuführen.
 
-Ziehen Sie einen Ausgang zum nächsten Eingang. Blau ist im Editor der Erfolgsweg. Orange bedeutet Bedingung falsch, Rot einen Ausführungsfehler. And hat drei Ergebnisse. Then hat Erfolg und Fehler. In Ergebnisansichten ist Erfolg grün.
+Ziehen Sie einen Ausgang zum nächsten Eingang. Im Designer bedeutet Blau Erfolg, Orange eine falsche Bedingung und Rot einen Fehler. And hat drei Ergebnisse. Then hat Erfolg und Fehler. Ausführungsansichten zeigen Erfolg in Grün.
 
-Prüfen Sie, ob ein Rechnungsbetrag einen Grenzwert überschreitet. Verbinden Sie Blau mit einer Freigabeaufgabe, Orange mit normaler Verarbeitung und Rot mit einer Fehlerbehandlung. Eine falsche Bedingung folgt ihrem verbundenen Weg. Sie stoppt nicht alle Zweige.
+Prüfen Sie, ob eine Rechnung einen Schwellenwert überschreitet. Verbinden Sie Blau mit der Freigabe, Orange mit der normalen Verarbeitung und Rot mit der Fehlerbehandlung. Eine falsche Bedingung kann über ihre verbundene Route weiterlaufen. Sie stoppt nicht jeden Zweig.
 
-Wait ALL führt Zweige zusammen. Jede Quelle muss einen zum Kontrollknoten verbundenen Weg genommen haben. Verbinden Sie beide Prüfungen und die nächste Aktion. Ein nicht gewählter Weg kann kein erforderliches Ergebnis liefern.
+Wait ALL führt Zweige zusammen. Jede Quelle muss eine Route genommen haben, die mit dem Kontrollknoten verbunden ist. Verbinden Sie beide erforderlichen Prüfungen und die nächste Aktion. Eine nicht gewählte Route kann kein erforderliches Ergebnis liefern.
 
-Wait ANY und OR führen Zweige zusammen. Mindestens eine Quelle muss einen verbundenen Weg genommen haben. OR benötigt zwei verschiedene Quellknoten. Diese Knoten erzeugen keine exklusive Auswahl und brechen andere Aktionen nicht ab.
+Wait ANY und OR führen Zweige zusammen, wenn mindestens eine Quelle eine verbundene Route genommen hat. OR benötigt zwei verschiedene Quellknoten. Diese Kontrollknoten erzeugen weder exklusive Auswahlmöglichkeiten noch brechen sie andere Aktionen ab. Testen Sie das vollständige Diagramm.
 
-Verarbeitungsknoten müssen von einem Einstieg erreichbar sein. Vermeiden Sie Schleifen und eingehende Verbindungen an Einstiegsknoten. Fügen Sie eine Then Aktion hinzu und validieren Sie. Importierte Delay Knoten brauchen eine positive Dauer. Das aktuelle Hinzufügen Menü bietet Delay nicht an.
+Halten Sie Verarbeitungsknoten von einem Einstieg aus erreichbar. Vermeiden Sie Zyklen und eingehende Verbindungen an Einstiegsknoten. Fügen Sie eine Then-Aktion hinzu. Validieren Sie geänderte Routen. Importierte Delay-Knoten benötigen eine positive Dauer. Das aktuelle Add-Menü bietet Delay nicht an.
 
 </details>
 
-## Variablen, Tests und Aktivierung
+## Variablen, Tests und Aktivierung {#variables-tests-and-activation}
 
-Folgen Sie dem verbundenen Rechnungsworkflow im echten DocBits-Designer. Öffnen Sie Variablen, vergleichen Sie die Typen und die Dokumentreferenz, finden Sie Validieren, bereiten Sie Tests mit Dokumenten oder eigenen Daten vor und sehen Sie Speichern und Aktivierung. Die Testszenen zeigen die Eingabekonfiguration; sie zeigen kein ausgeführtes Testergebnis.
+Folgen Sie dem verbundenen Rechnungsworkflow im echten DocBits-Designer. Öffnen Sie Variables, vergleichen Sie die Typen und das Formular für die Dokumentreferenz, suchen Sie Validate, bereiten Sie Tests mit Dokument oder Custom Data vor und erkennen Sie Save und die Aktivierung. Die Testszenen zeigen eine Beispiel-Eingabekonfiguration; sie zeigen kein ausgeführtes Ergebnis.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/de.mp4" %}
 
-[Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/de.vtt)
+[Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/de.vtt) · 1:54
 
 <details>
-<summary>Transkript</summary>
+<summary>Transkript (Deutsch)</summary>
 
-Öffnen Sie Variablen über die geschweiften Klammern. Wählen Sie Text, Number, Yes oder No oder Document. Die Suche findet Namen. Eine Workflow Aktion setzt die Dokumentreferenz. Das Formular nimmt keinen Dokumentwert an.
+Öffnen Sie Variables über das Symbol mit den geschweiften Klammern. Wählen Sie Text, Number, Yes or No oder Document. Die Suche findet Variablennamen. Eine Document-Variable speichert eine Referenz, die eine eigene Workflow-Aktion setzt. Dieses Formular nimmt keine Dokumentwerte an.
 
-Wählen Sie eindeutigen Namen, Typ und Anfangswert. Anlegen, Bearbeiten und Löschen speichern sofort für die Organisation. Andere Workflows können die Werte teilen. Speichern oder Verwerfen des Canvas macht Variablenänderungen nicht rückgängig.
+Wählen Sie einen eindeutigen Namen, Typ und Anfangswert. Anlegen, Bearbeiten und Löschen von Variablen werden sofort für die Organisation gespeichert. Andere Workflows können diese Werte teilen. Speichern oder Verwerfen des Canvas kann Variablenänderungen nicht rückgängig machen.
 
-Wählen Sie Validieren. Ein Klick auf Fehler oder Warnungen zeigt den Knoten. Prüfen Sie Aktionen, Einstiegsverbindungen, Anschlüsse, Schleifen und Zusammenführungen. Strukturvalidierung beweist keine korrekten Laufzeitdaten.
+Wählen Sie Validate. Prüfen Sie Fehler und Warnungen über dem Canvas. Klicken Sie auf eine Meldung, um ihren Knoten zu fokussieren. Prüfen Sie Aktionen, Einstiegsverbindungen, Anschlüsse, Zyklen und Zusammenführungen. Strukturelle Validierung beweist nicht, dass Laufzeitdaten korrekt sind.
 
-Die Wiedergabetaste öffnet Select Test Document. Wählen Sie Dokument, Custom Data oder Test Without Document für unabhängige Karten. Start spielt direkt ab. Tests verwenden ungespeicherte Änderungen und simulieren destruktive Aktionen.
+Die Wiedergabeschaltfläche in der Werkzeugleiste öffnet Select Test Document. Wählen Sie ein Dokument, Custom Data oder Test Without Document für unabhängige Karten. Start Play führt direkt aus. Tests verwenden den aktuellen Canvas einschließlich ungespeicherter Änderungen und simulieren destruktive Aktionen.
 
-Bereite getrennte Tests über, unter und genau bei eintausend sowie mit fehlenden Daten vor. Prüfe nach dem Lauf Meldungen und Laufzeiten: Grün bedeutet Erfolg, Orange falsch, Rot Fehler und Grau übersprungen. Teste Korrekturen erneut. Der Testmanager verwaltet wiederholbare Szenarien.
+Bereiten Sie getrennte Tests über, unter und genau bei eintausend sowie mit fehlenden Daten vor. Prüfen Sie nach dem Lauf Knotenmeldungen und Laufzeiten: Grün Erfolg, Orange falsch, Rot Fehler, Grau übersprungen. Testen Sie Korrekturen erneut; verwenden Sie Test Manager für wiederholbare Szenarien.
 
-Auto-Save sichert Änderungen etwa alle dreißig Sekunden als lokalen Browserentwurf. Speichern Sie ausdrücklich auf dem Server. Der Aktivierungsschalter bleibt vor dem ersten Speichern gesperrt. Prüfen Sie den aktiven Zustand in der Workflow Liste.
+Auto-Save bewahrt nach Änderungen etwa alle dreißig Sekunden einen lokalen Browserentwurf auf. Speichern Sie ausdrücklich auf dem Server. Der Aktivierungsschalter ist vor dem ersten Speichern nicht verfügbar. Prüfen Sie den aktivierten Zustand in der Workflow List, bevor Sie eine automatische Ausführung erwarten.
 
 </details>
 
-## Die passende Ausführung finden
+## Die passende Ausführung finden {#find-the-relevant-execution}
 
 {% hint style="info" %}
-Testfassung: Echte DocBits-Aufnahmen zeigen Dokumentaktionen, Dokumentenfluss, Schrittzeiten, leere Workflow Logs sowie Status- und Datumsfilter. Das Demodokument enthält keine gespeicherte Advanced-Workflow-Ausführung. Ausführungszeilen, Seitenauswahl und Knotendiagnose sind in dieser Vorschau noch nicht enthalten.
+Vorschau zu Testzwecken: echte DocBits-Dokumentaktionen, Document Flow, Schrittzeiten, leere Workflow Logs sowie Status- und Datumsfilter. Das Demonstrationsdokument hat keine gespeicherte Advanced Workflow-Ausführung. Ausführungszeilen, Paginierung und Knotendiagnose sind in dieser Vorschau nicht enthalten.
 {% endhint %}
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/de.mp4" %}
@@ -135,55 +145,57 @@ Testfassung: Echte DocBits-Aufnahmen zeigen Dokumentaktionen, Dokumentenfluss, S
 [Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_search/v3/de.vtt) · 1:51
 
 <details>
-<summary>Transkript</summary>
+<summary>Transkript (Deutsch)</summary>
 
 **Beim Dokument beginnen**
 
-Öffnen Sie im Dokumenten-Dashboard das Aktionsmenü und wählen Sie Dokumentenfluss. Die Verarbeitungshistorie zeigt Import und OCR. Öffnen Sie einen Schritt für Wartezeit und Verarbeitungszeit. Diese Schritte sind keine Advanced-Workflow-Knoten.
+Öffnen Sie im Dokument-Dashboard das Menü Actions und wählen Sie Document flow. Die echte Verarbeitungshistorie zeigt Import und OCR. Öffnen Sie einen Schritt, um Warte- und Verarbeitungszeit zu prüfen. Diese Verarbeitungsschritte sind von Advanced Workflow-Knoten getrennt.
 
 **Die echten Protokollzähler lesen**
 
-Hier sehen Sie die Workflow Logs desselben Dokuments. Blau zählt alle Läufe, Rot Fehler, Gelb nicht erfüllte Bedingungen und Grün Erfolge. Für dieses Demodokument sind keine Workflow-Ausführungen gespeichert. Deshalb zeigen alle vier Zähler null.
+Hier sind die Workflow Logs für dasselbe Dokument. Blau ist die Gesamtzahl, Rot die Fehler, Gelb die fehlgeschlagenen Bedingungen und Grün die Erfolge. Für dieses Demonstrationsdokument sind keine Workflow-Ausführungen aufgezeichnet. Deshalb zeigen alle vier Zähler null.
 
 **Die Ausführungsspalten prüfen**
 
-Die Spalten zeigen Workflow-Name, Erstellungszeit, Laufzeit und Ergebnis. Unterscheiden Sie wiederholte Läufe am Zeitstempel. Dieses Demodokument enthält keine Ausführungszeile zum Öffnen.
+Die Tabelle hat Spalten für Workflow-Name, Erstellungszeit, Laufzeit und Ergebnis. Unterscheiden Sie wiederholte Läufe am Zeitstempel. Diese Vorschau enthält keine Ausführungszeile zum Öffnen. Eine leere Liste allein beweist keinen Ausführungsfehler.
 
 **Die Statusfilter öffnen**
 
-Das Filtersymbol öffnet das echte Filtermenü. Wählen Sie die Sortierung nach Name oder Erstellungszeit sowie aufsteigende oder absteigende Reihenfolge. Der Status bietet Erfolg, gescheiterte Bedingung und Fehler.
+Das Filtersymbol öffnet das tatsächliche Filtermenü. Wählen Sie die Sortierung nach Name oder Erstellungszeit und aufsteigende oder absteigende Reihenfolge. Der Status bietet Erfolg, fehlgeschlagene Bedingung und Fehler. Die hier gezeigte Oberfläche ist der echte DocBits-Bildschirm.
 
-**Zeitraum wählen und Filter löschen**
+**Zeitraum wählen und Filter zurücksetzen**
 
-Wählen Sie einen Zeitraum über Start, Ende oder den Kalender. Das Datumsformat ist Jahr, Monat und Tag. Anwenden lädt die Ergebnisse. Filter löschen setzt die Auswahl zurück. Leeren Sie die Suche gesondert. Die Monatsnamen im Kalender bleiben in dieser Version Englisch.
+Nutzen Sie die Felder Start und Ende oder den Kalender, um einen Zeitraum zu wählen. Datumsangaben verwenden Jahr, Monat und Tag. Apply fordert die Ergebnisse an. Clear filters setzt die Auswahl zurück. Leeren Sie die Suche getrennt. Die Monatsnamen im Kalender bleiben in dieser Version englisch.
 
-**Testfassung: Ein gespeicherter Lauf fehlt noch**
+**Vorschau: Eine gespeicherte Ausführung fehlt noch**
 
-Mit dieser Testfassung prüfen Sie den Dokumentzugang, Verarbeitungsdetails und Protokollfunktionen. Für echte Ausführungszeilen, Seitenauswahl, Routen und Knotenmeldungen fehlt noch eine gespeicherte Advanced-Workflow-Ausführung. Diese Ergebnisse werden im Video nicht simuliert.
+Diese Vorschau ermöglicht Ihnen, Dokumentnavigation, Verarbeitungsdetails und Protokollfunktionen zu prüfen. Eine gespeicherte Advanced Workflow-Ausführung fehlt weiterhin, um tatsächliche Zeilen, Paginierung, Routen und Knotenmeldungen zu zeigen. Diese Ergebnisse werden in diesem Video nicht simuliert.
 
 </details>
 
-## Knoten verfolgen und Fehler diagnostizieren
+## Knoten verfolgen und Fehler diagnostizieren {#trace-nodes-and-diagnose}
 
-Ausführungsreihenfolge und Zustände prüfen, Knotenmeldungen lesen und die Ursache eines falschen oder fehlerhaften Ergebnisses eingrenzen.
+Klappen Sie eine Advanced-Ausführung auf, wählen Sie Knoten aus, unterscheiden Sie falsche Bedingungen, Fehler und übersprungene Knoten, prüfen Sie Ergebnisse von Zusammenführungen und korrigieren, testen und verifizieren Sie dann den Workflow.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/de.mp4" %}
 
-[Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/de.vtt)
+[Video öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/de.mp4) · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflow_logs_diagnosis/v1/de.vtt) · 1:55
 
 <details>
-<summary>Transkript</summary>
+<summary>Transkript (Deutsch)</summary>
 
-Öffnen Sie die Workflow Zeile. Advanced Ausführungen zeigen links das Diagramm, rechts die Meldungen. Standard Workflows zeigen ihre Kartenfolge. Vorhandene Ausführungsdaten beschreiben diesen Lauf. Er kann vom heutigen Editor abweichen.
+Klappen Sie die Workflow-Zeile auf. Eine Advanced-Ausführung zeigt links ihr Diagramm und rechts die Meldungen. Standard Workflows zeigen eine Kartenfolge. Die vorhandenen Ausführungsdaten beschreiben diesen Lauf, der vom heutigen Designer abweichen kann.
 
-Verschieben oder zoomen Sie das Diagramm und klicken Sie einen Knoten an. Card Logs zeigt seine Meldungen. Kontrollknoten wie Wait ALL und Wait ANY können eigene Meldungen haben. Lesen Sie Meldung, gewählten Knoten und Zeitstempel gemeinsam.
+Verschieben oder zoomen Sie das Diagramm, dann klicken Sie einen Knoten an. Card Logs zeigt seine Meldungen. Kontrollknoten, einschließlich Wait ALL und Wait ANY, können Meldungen auf Knotenebene zeigen. Lesen Sie die Meldung zusammen mit dem gewählten Knoten und dem Ausführungszeitstempel.
 
-Grün bedeutet Erfolg, Orange Bedingung falsch, Rot Fehler und Grau übersprungen. Ein übersprungener Knoten wurde nicht ausgeführt. Prüfen Sie den gewählten Zweig und erforderliche Eingänge der Zusammenführung, bevor Sie diesen Knoten ändern.
+Grün bedeutet Erfolg, Orange eine falsche Bedingung, Rot einen Fehler und Grau übersprungen. Ein übersprungener Knoten wurde nicht ausgeführt. Prüfen Sie, ob ein anderer Zweig gewählt wurde oder ein erforderlicher Eingang der Zusammenführung fehlte, bevor Sie diesen Knoten ändern.
 
-Verfolgen Sie den tatsächlichen Weg vom Einstieg. Prüfen Sie bei falscher Betragsbedingung Orange, bei einem Fehler die Meldung und Rot. Eine Fehlerbehandlung kann erfolgreich sein, während der Gesamtlauf weiterhin den ursprünglichen Fehler meldet.
+Verfolgen Sie die tatsächliche Route vom Einstieg aus. Prüfen Sie bei einer falschen Betragsprüfung Orange. Lesen Sie bei einem Fehler die Meldung und prüfen Sie Rot. Eine Fehlerbehandlung kann erfolgreich sein, während die Gesamtausführung weiterhin den ursprünglichen Fehler meldet.
 
-Prüfen Sie bei Wait ALL jede Quelle und ihr verbundenes Ergebnis. Suchen Sie bei ANY oder OR die Quelle mit passender Verbindung. Zwei Ausgänge derselben Quelle sind keine unabhängigen Freigaben. Eine falsche Bedingung kann beabsichtigt sein, wenn ihr orangefarbener Weg verbunden ist.
+Prüfen Sie bei Wait ALL jede Quelle und jedes verbundene Ergebnis. Suchen Sie bei ANY oder OR eine passende Quelle. Zwei Anschlüsse aus einer Quelle sind keine unabhängigen Freigaben. Ein oranges Bedingungsergebnis kann beabsichtigt sein.
 
-Notieren Sie Workflow Namen, Dokumentreferenz, Zeitstempel, Knoten und genaue Meldung. Korrigieren Sie Daten oder Konfiguration und testen Sie wiederholbar. Speichern Sie und prüfen Sie die Aktivierung. Vergleichen Sie einen neuen Lauf. Alte Protokolle beschreiben weiterhin das frühere Verhalten.
+Notieren Sie Workflow-Name, Dokumentreferenz, Zeitstempel, Knoten und die genaue Meldung. Korrigieren Sie Konfiguration oder Daten und testen Sie dann ein wiederholbares Szenario. Speichern Sie und prüfen Sie die Aktivierung. Vergleichen Sie eine neue Ausführung mit dem alten Lauf. Frühere Protokolle beschreiben weiterhin das frühere Verhalten.
 
 </details>
+
+Weiter mit der [Anleitung zu Advanced Workflows](README.md) oder den [Workflow Logs](../workflow-logs.md).

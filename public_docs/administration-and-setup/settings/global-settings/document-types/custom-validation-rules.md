@@ -1,6 +1,8 @@
 # Regras de Validação Personalizadas
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/5a99e5f42b9c/pt.mp4" %}
+
+[Legendas em português (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/5a99e5f42b9c/pt.vtt)
 
 ## Visão Geral
 

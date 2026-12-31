@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="iso-svg iso" data-theme="light" viewBox="0 0 640 300" role="img" aria-label="A scanner gantry over a tray of eight sheets. A barcode that matches the configured type and pattern starts a new document: a divider stands in front of sheets 3 and 6, so the eight sheets fall into three groups of two, three and three. A sheet with a barcode that does not match the pattern does not split. One rubber band round the whole tray stands for the batch the new documents share."><style>
+<svg xmlns="http://www.w3.org/2000/svg" class="iso-svg iso" data-theme="light" viewBox="0 0 640 300" role="img" aria-label="扫描器读取托盘中的八张纸。第 3 张和第 6 张上的条码符合指定的类型和模式，因此各自开始一份新文档。不匹配的条码不会触发拆分。拆分后的三份文档分别有 2 页、3 页和 3 页。托盘上的橡皮筋表示它们仍属于同一批次。"><style>
 .iso{
   --anatomy-page:#0b0b0b;--anatomy-card:#131313;--anatomy-text:#a3a3a3;--anatomy-strong:#e6e6e6;--anatomy-muted:#6e6e6e;
   --anatomy-paper:#131313;--anatomy-face:#1b1b1b;--anatomy-top:#1c1c1c;

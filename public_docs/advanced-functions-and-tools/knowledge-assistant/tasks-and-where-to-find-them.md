@@ -86,6 +86,8 @@ Die Wissensdatenbank zeigt ihre Dokumente in einer Liste mit Name, Tags und Stat
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-de.png" alt="Liste der Wissensdatenbanken mit Beschreibung und Dokumentanzahl auf jeder Karte"><figcaption><p>Die Wissensdatenbanken Ihrer Organisation.</p></figcaption></figure>
 
+Wenn Sie in **CROSS** arbeiten, klicken Sie auf **Dokument hinzufügen** und wechseln Sie auf Aufforderung in die Unterorganisation, zu der die Wissensdatenbank gehört. Klicken Sie dort erneut auf **Dokument hinzufügen**, um das Menü zu öffnen.
+
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-de.png" alt="Dokumentliste einer Wissensdatenbank mit geöffnetem Menü Dokument hinzufügen: Dokument hochladen, Ordner hochladen und Online bearbeiten"><figcaption><p>Das Menü Dokument hinzufügen.</p></figcaption></figure>
 
 1. Wissensdatenbank → Wissensdatenbank öffnen → **Dokument hinzufügen** → **Dokument hochladen**.

@@ -146,7 +146,7 @@ Sette livelli portano dal primo sguardo al designer dei workflow fino alla respo
 
 | Domanda | Risposta |
 | --- | --- |
-| `false` è vuoto in Field is v2? | Sì. Il numero 0 e il testo "false" non sono vuoti. |
+| false è vuoto in Field is v2? | Sì. Il numero 0 e il testo "false" non sono vuoti. |
 | Un test OR verde garantisce l’esecuzione documentale? | No. Nel caso verificato MERGE-04 un test valuta l’unione che un’esecuzione documentale salta quando un predecessore non arriva mai. |
 | Run Workflow può chiamare una destinazione inattiva? | Sì, nella chiamata esplicita verificata. Controllate comunque le condizioni della destinazione e il risultato. |
 | Un HTTP 200 espone automaticamente api.response.cost\_center? | No. Le azioni verificate non offrono questo contratto di output JSON automatico. |

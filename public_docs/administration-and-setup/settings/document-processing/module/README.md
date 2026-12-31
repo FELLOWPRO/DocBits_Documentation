@@ -92,22 +92,22 @@ Karta **Dashboards** włącza dashboardy i funkcje wyszukiwania widoczne dla uż
 | **Change log** | Wył. | Włącza Change Log, czyli historię zmian Twoich obiektów. | Również wymaga **AI Document Warehouse** i jest wyszarzony w ten sam sposób. Jeśli magazyn zostanie później wyłączony, **Analytics dashboard** i **Change log** zachowują ostatnią wartość, ale nie można ich zmienić, dopóki magazyn nie zostanie ponownie włączony. |
 | **Touchless Intelligence** | Wył. | Pokazuje strony Touchless Intelligence w aplikacji. | Działa razem z **Analytics dashboard**: raport otwiera się tylko wtedy, gdy **Analytics dashboard** jest włączony, a użytkownik ma dostęp. W przeciwieństwie do dwóch powyższych przełączników ten nie jest wyszarzony, gdy magazyn jest wyłączony. |
 
-### Touchless report settings
+### Ustawienia raportu Touchless <a href="#touchless-report-settings" id="touchless-report-settings"></a>
 
-Raport Touchless pokazuje, ile dokumentów przeszło bez interwencji w przetwarzanie i ile kosztuje interwencja. Potrzebuje dwóch grup wartości: celu, względem którego mierzy, oraz widoku kosztów. Obie są ustawieniami organizacji.
+Otwórz **Ustawienia → Moduł → Panele I Analityka**. Gdy panel analityczny jest aktywny, pod przełącznikiem **Inteligencja bezdotykowa** zobaczysz cztery pola. Ustaw w nich docelowy odsetek dokumentów przetwarzanych bez udziału człowieka i oszacuj koszt ręcznych poprawek w dziale zobowiązań (AP).
 
-Cztery pola pod przełącznikiem **Touchless Intelligence** są widoczne, gdy włączony jest **Analytics dashboard**. Pod przełącznikami podpowiedź przypomina, że puste pole używa wartości domyślnej (70 %, 6 min, 40 za godzinę, EUR). DocBits zapisuje pole, gdy tylko je opuścisz, i nie zapisuje wartości, której nie może użyć: czerwony komunikat pod polem oznacza, że wartość nie została zapisana. Akceptowany jest przecinek lub kropka dziesiętna.
+<figure><img src="../../../../.gitbook/assets/touchless-settings-pl-20261231.png" alt="Cel, czas interwencji, koszt godziny pracy i waluta w raporcie Touchless."><figcaption><p>Pozostaw pole puste, aby użyć wartości domyślnej podanej nad polami.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p><em>Ilustracja · angielski</em> — Pola raportu Touchless pojawiają się pod przełącznikiem Touchless Intelligence.</p></figcaption></figure>
+| Ustawienie | Wartość domyślna | Dozwolone wartości | Znaczenie |
+|---|---|---|---|
+| **Cel bezdotykowy (czysty wskaźnik)** | 70% | Powyżej 0 do 100 włącznie | Linia na wykresie oznacza docelowy odsetek dokumentów przetwarzanych bez interwencji. |
+| **Minuty na interwencję AP** | 6 min | Powyżej 0 do 480 włącznie | Średni czas potrzebny na poprawienie i zatwierdzenie dokumentu. |
+| **Koszt za godzinę AP** | 40 | Od 0 do 10 000 | Koszt godziny pracy w wybranej walucie. |
+| **Waluta (kod ISO)** | EUR | Trzy litery zgodne z ISO 4217, np. `EUR`, `CHF` lub `USD` | DocBits zapisuje kod wielkimi literami i odrzuca błędne kody. |
 
-| Ustawienie | Domyślnie | Dozwolone wartości | Co kontroluje |
-|------------|-----------|--------------------|---------------|
-| **Touchless target (pure rate)** | 70 % | Więcej niż 0 i do 100 | Udział dokumentów, które powinny przejść bez interwencji w przetwarzanie. Raport używa go jako znacznika celu na wykresie wskaźnika. Ustaw cel, który Twoja organizacja uzgodniła dla automatyzacji. |
-| **Minutes per AP intervention** | 6 min | Więcej niż 0 i do 480 | Czas, którego pracownik AP potrzebuje na poprawienie i zwolnienie jednego dokumentu. Używany w widoku kosztów; podaj własną zmierzoną średnią. |
-| **Cost per AP hour** | 40 | od 0 do 10 000 | Koszt jednej godziny pracy AP w walucie podanej niżej. Wartość 0 jest dozwolona. |
-| **Currency (ISO code)** | EUR | Trzyliterowy kod ISO 4217, na przykład `EUR`, `CHF` lub `USD` | Waluta widoku kosztów. DocBits przechowuje kod wielkimi literami i odrzuca wartość, która nie jest kodem waluty. |
+Przy wartościach domyślnych jedna interwencja kosztuje **4 €** (6 ÷ 60 × 40 €). Aby uściślić wyliczenie, wpisz średni czas pracy i stawkę godzinową swojego zespołu. Te ustawienia organizacji wpływają na cel i szacowane koszty w raporcie. Sposób przetwarzania dokumentów pozostaje bez zmian.
 
-Zmiana tych wartości zmienia znacznik celu i kwoty kosztów w raporcie, a nie przetwarzanie dokumentów. API ponownie sprawdza zapisane wartości i dla wartości, z którą nie może pracować, używa domyślnej. Raport i jego obliczenia opisano w [przewodniku Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Część dziesiętną możesz oddzielić przecinkiem lub kropką. DocBits zapisuje wartość po opuszczeniu pola. Czerwony komunikat oznacza, że zapis się nie powiódł. Popraw wartość i ponownie opuść pole. Interfejs API sprawdza zapisane dane i w razie błędu używa wartości domyślnej. Szczegóły obliczeń znajdziesz w [przewodniku po Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
 
 ## AI Dashboard
 

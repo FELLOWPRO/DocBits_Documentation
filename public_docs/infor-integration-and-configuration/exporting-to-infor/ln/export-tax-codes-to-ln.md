@@ -32,7 +32,7 @@ Este guia irá orientá-lo pelo processo de configuração para garantir que os 
 
     * Se você tiver vários valores, clique em **Add Row** novamente para cada valor adicional.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Formulário de novo valor: suborganização, sinônimos e traduções. Nenhum valor foi inserido ou salvo; a escolha do idioma refere-se à tradução do valor.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pt.png" alt="Formulário de novo valor: suborganização, sinônimos e traduções. Nenhum valor foi inserido ou salvo; a escolha do idioma refere-se à tradução do valor."><figcaption><p>Formulário de novo valor: suborganização, sinônimos e traduções. Nenhum valor foi inserido ou salvo; a escolha do idioma refere-se à tradução do valor.</p></figcaption></figure></div>
 
     * **NOTE:** Você pode encontrar os códigos fiscais no LN em: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -122,7 +122,7 @@ Após fazer o upload de um novo documento no DocBits com as configurações de d
 
     * Se você tiver vários valores, clique em **Add Row** novamente para cada valor adicional.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Formulário de novo valor: suborganização, sinônimos e traduções. Nenhum valor foi inserido ou salvo; a escolha do idioma refere-se à tradução do valor.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pt.png" alt="Formulário de novo valor: suborganização, sinônimos e traduções. Nenhum valor foi inserido ou salvo; a escolha do idioma refere-se à tradução do valor."><figcaption><p>Formulário de novo valor: suborganização, sinônimos e traduções. Nenhum valor foi inserido ou salvo; a escolha do idioma refere-se à tradução do valor.</p></figcaption></figure></div>
 
     * **NOTE:** Você pode encontrar os códigos fiscais no LN em: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 

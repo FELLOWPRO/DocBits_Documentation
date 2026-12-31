@@ -92,6 +92,7 @@
   * [Dashboard Fatture](end-user-and-partner-section/end-user-section/invoice-dashboard.md)
   * [Interpretare le statistiche di consegna dei fornitori](end-user-and-partner-section/end-user-section/supplier-statistics.md)
   * [Dashboard Ordini di Spedizione](end-user-and-partner-section/end-user-section/shipment-order-dashboard.md)
+  * [Registri di sistema](end-user-and-partner-section/end-user-section/system-logs.md)
   * [Opzioni di Configurazione Utente](end-user-and-partner-section/end-user-section/user-configuration-options.md)
   * [Schermo di validazione](end-user-and-partner-section/end-user-section/validation-screen/README.md)
     * [Modello di IA Specifico per Fornitore per l'Estrazione di Campi e Tabelle](end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)

@@ -36,7 +36,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 您能说出规则何时才会被考虑，以及哪类依据能把模拟与真实单据运行区分开。
 
-**延伸阅读:** [我的工作流什么时候运行？](workflow-execution-model.md) · [不重启工作流就改变状态](masterclass/status-and-reentry.md)
+**延伸阅读:** [我的工作流什么时候运行？](workflow-learning-path/workflow-execution-model.md) · [不重启工作流就改变状态](workflow-learning-path/status-and-reentry.md)
 
 ## 2. 构建第一条规则 <a href="#level-2" id="level-2"></a>
 
@@ -52,7 +52,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 只有 1000.01 会到达 REVIEW，缺失金额显示为错误而不是低于阈值的普通结果，并且结束时规则重新处于关闭状态。
 
-**延伸阅读:** [Advanced 业务案例：发票路由](advanced-workflow-case-study.md) · [工作流练习包](workflow-training-kit.md)
+**延伸阅读:** [Advanced 业务案例：发票路由](workflow-learning-path/advanced-workflow-case-study.md) · [工作流练习包](workflow-learning-path/workflow-training-kit.md)
 
 ## 3. 字段、类型与边界 <a href="#level-3" id="level-3"></a>
 
@@ -68,7 +68,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 您能从值、类型、参考侧和现有数据解释真、假和错误。在订单卡片的版本 5 中，单据没有可比行属于数据错误，不是成功审批。
 
-**延伸阅读:** [Field is、Docfield is 与两个字段比较](masterclass/field-conditions.md) · [让容差和订单参考侧没有歧义](masterclass/tolerances-and-po.md)
+**延伸阅读:** [Field is、Docfield is 与两个字段比较](workflow-learning-path/field-conditions.md) · [让容差和订单参考侧没有歧义](workflow-learning-path/tolerances-and-po.md)
 
 ## 4. 业务规则与审批 <a href="#level-4" id="level-4"></a>
 
@@ -92,7 +92,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 您能区分责任人、任务、通知和真实批准；A → 批准 → B → 批准按这个顺序发生；A 的拒绝阻止了导出；接收人缺失没有算作已完成批准。
 
-**延伸阅读:** [把决策表追踪到分配](masterclass/decision-table-routing.md) · [区分分配、任务和连续审批](masterclass/assignment-task-sequential.md)
+**延伸阅读:** [把决策表追踪到分配](workflow-learning-path/decision-table-routing.md) · [区分分配、任务和连续审批](workflow-learning-path/assignment-task-sequential.md)
 
 ## 5. Advanced 控制流与子工作流 <a href="#level-5" id="level-5"></a>
 
@@ -108,7 +108,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 您能解释 MERGE-04 案例中第 2 步的测试与运行差异、来源如何计数以及错误会往哪里走。Run Workflow 调用显示绿色仍需在目标侧核对。这里的 v2 指案例图的第二个版本：每条路径的状态卡直接进入共同的收尾卡，没有等待中的 OR 节点。
 
-**延伸阅读:** [正确连接 Wait ALL、Wait ANY 和 OR](masterclass/control-nodes.md) · [理解 Run Workflow、目标条件和错误](masterclass/run-workflow.md) · [Advanced 业务案例：发票路由](advanced-workflow-case-study.md)
+**延伸阅读:** [正确连接 Wait ALL、Wait ANY 和 OR](workflow-learning-path/control-nodes.md) · [理解 Run Workflow、目标条件和错误](workflow-learning-path/run-workflow.md) · [Advanced 业务案例：发票路由](workflow-learning-path/advanced-workflow-case-study.md)
 
 ## 6. 计算、接口与导出 <a href="#level-6" id="level-6"></a>
 
@@ -124,7 +124,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 字段里的后续值、接收方收到以及 ERP 处理各自需要独立依据。模拟或排队的导出不算送达。
 
-**延伸阅读:** [计算表格并检查正则依赖](masterclass/table-calculations.md) · [检查 API 调用与响应的后续使用](masterclass/api-response-contract.md) · [导出变体、未完成任务和收尾状态](masterclass/export-lifecycle.md)
+**延伸阅读:** [计算表格并检查正则依赖](workflow-learning-path/table-calculations.md) · [检查 API 调用与响应的后续使用](workflow-learning-path/api-response-contract.md) · [导出变体、未完成任务和收尾状态](workflow-learning-path/export-lifecycle.md)
 
 ## 7. 变更与专家运维 <a href="#level-7" id="level-7"></a>
 
@@ -140,7 +140,7 @@ description: "从入门到专家的学习路径"
 
 **完成标准:** 您能验收变更、恢复已保存的配置，并用依据比较一次新的单据运行。记录原因、修正以及仍然存在的限制。
 
-**延伸阅读:** [系统地诊断工作流错误](workflow-troubleshooting.md) · [理解卡片并可靠地配置](card-reference-standard.md)
+**延伸阅读:** [系统地诊断工作流错误](workflow-learning-path/workflow-troubleshooting.md) · [理解卡片并可靠地配置](workflow-learning-path/card-reference-standard.md)
 
 ## 自测理解程度
 
@@ -154,6 +154,6 @@ description: "从入门到专家的学习路径"
 
 ## 记录您验收过的内容
 
-从[工作流练习包](workflow-training-kit.md)下载 `workflow-training-kit-v2.zip`，解压并打开 `acceptance-record-template.json`。这是一份空白记录，不是要导入的东西；同一个 ZIP 里还有各层级引用的数据、期望结果和已保存的测试响应。
+从[工作流练习包](workflow-learning-path/workflow-training-kit.md)下载 `workflow-training-kit-v2.zip`，解压并打开 `acceptance-record-template.json`。这是一份空白记录，不是要导入的东西；同一个 ZIP 里还有各层级引用的数据、期望结果和已保存的测试响应。
 
 记录您测试了什么以及凭什么知道：场景、配置（工作流导出的哈希、卡片版本）、您的预期、您观察到的现象，以及您手上是哪一类依据。把 Advanced Test 中的测试、孤立的来源核对、真实单据运行、接收方收到和 ERP 处理分开，未测试的步骤保持为未完成。

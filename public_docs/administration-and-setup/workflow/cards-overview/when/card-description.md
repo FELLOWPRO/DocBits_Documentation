@@ -12,4 +12,4 @@
 
 此卡片还可用于指定工作流应影响的多种文档类型。
 
-**相关指南** · [更改状态而不重新启动 Workflow](../../masterclass/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-execution-model.md)
+**相关指南** · [更改状态而不重新启动 Workflow](../../workflow-learning-path/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md)

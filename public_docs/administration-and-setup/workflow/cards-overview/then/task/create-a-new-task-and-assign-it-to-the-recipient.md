@@ -67,4 +67,4 @@
 
 这是一个说明性的测试配置和预期结果；它没有被执行。使用测试组织中配置的数据和收件人。
 
-**相关指南** · [P1：区分文档分配、任务与顺序审批](../../../masterclass/assignment-task-sequential.md) · [工作流日志](../../../workflow-logs.md)
+**相关指南** · [P1：区分文档分配、任务与顺序审批](../../../workflow-learning-path/assignment-task-sequential.md) · [工作流日志](../../../workflow-logs.md)

@@ -50,4 +50,4 @@
 
 部署“文档类型”卡片后，组织可以自动执行文档分类，确保文档处理方式一致，并提高文档管理工作流的效率。
 
-**相关指南** · [更改状态而不重新启动 Workflow](../../masterclass/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-execution-model.md)
+**相关指南** · [更改状态而不重新启动 Workflow](../../workflow-learning-path/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md)

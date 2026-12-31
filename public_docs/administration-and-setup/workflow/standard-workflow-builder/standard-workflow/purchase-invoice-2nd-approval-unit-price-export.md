@@ -25,4 +25,4 @@
 
 此规则展示了如何有效利用工作流自动化，在组织内精确、高效地处理财务文档，尤其适用于需要细致验证的大量交易。
 
-**相关指南** · [我的工作流何时运行？](../../workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-learning-path/workflow-troubleshooting.md)

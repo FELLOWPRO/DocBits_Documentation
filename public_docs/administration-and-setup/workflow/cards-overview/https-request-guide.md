@@ -362,4 +362,4 @@ HTTPS 请求卡片使用已配置的 HTTPS URL 和自己的请求头。`call_api
 
 这是一个说明性的测试配置和预期结果；它没有被执行。使用测试组织中配置的数据和收件人。
 
-**相关指南** · [理解并配置工作流卡片](../card-reference-standard.md) · [工作流日志](../workflow-logs.md)
+**相关指南** · [理解并配置工作流卡片](../workflow-learning-path/card-reference-standard.md) · [工作流日志](../workflow-logs.md)

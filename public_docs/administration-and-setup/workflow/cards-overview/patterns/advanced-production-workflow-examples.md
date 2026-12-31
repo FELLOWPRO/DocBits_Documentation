@@ -202,4 +202,4 @@
 
 在获授权的测试环境中验证调整后的工作流，覆盖每种相关的条件结果以及分配数据缺失的情况。这些生产环境示例仅作读取，未进行修改或重新运行。
 
-**相关指南** · [理解并配置工作流卡片](../../card-reference-standard.md) · [工作流日志](../../workflow-logs.md)
+**相关指南** · [理解并配置工作流卡片](../../workflow-learning-path/card-reference-standard.md) · [工作流日志](../../workflow-logs.md)

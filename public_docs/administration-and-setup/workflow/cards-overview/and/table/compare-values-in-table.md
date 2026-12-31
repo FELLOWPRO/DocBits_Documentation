@@ -30,4 +30,4 @@
 
 使用“列值比较”卡片，组织可以确保数据一致性、维持质量标准并验证表格中的数据关系。
 
-**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../workflow-learning-path/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

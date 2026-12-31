@@ -27,4 +27,4 @@ hidden: true
 
 使用“发票上的供应商 … 采购订单上的供应商”卡片，企业可以自动验证发票开具供应商及其对应的订单确认。
 
-**相关指南** · [明确容差参考侧与采购订单比较方向](../../../masterclass/tolerances-and-po.md) · [PO 匹配卡 - 完整指南](../../po-matching-complete-guide.md)
+**相关指南** · [明确容差参考侧与采购订单比较方向](../../../workflow-learning-path/tolerances-and-po.md) · [PO 匹配卡 - 完整指南](../../po-matching-complete-guide.md)

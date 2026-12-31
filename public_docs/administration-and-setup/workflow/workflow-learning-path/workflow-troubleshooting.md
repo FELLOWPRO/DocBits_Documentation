@@ -40,7 +40,7 @@ description: "根据执行事件、输入数据、实际路径及结果诊断工
 
 从 invalid-number 开始，保存 amount 的首条错误及整体 error。再使用 above 运行并比较新依据，保留旧错误记录。错误处理成功本身并不足够。
 
-[学习路径](workflow-learning-path.md)
+[学习路径](./)
 
 ## 明确范围后重复单卡测试
 

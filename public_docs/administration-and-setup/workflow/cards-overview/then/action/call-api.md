@@ -26,4 +26,4 @@
 
 预期结果与反例：假设 HTTP `200` 响应的完整文本为 `true`，卡片结果为真；文本为 `false` 时为假。`{"approved": true}` 这样的对象不会自动映射为真。应分别检查实际响应和日志。本示例已对照执行代码核实；未执行任何请求或工作流。
 
-**相关指南** · [理解并配置工作流卡片](../../../card-reference-standard.md) · [工作流日志](../../../workflow-logs.md)
+**相关指南** · [理解并配置工作流卡片](../../../workflow-learning-path/card-reference-standard.md) · [工作流日志](../../../workflow-logs.md)

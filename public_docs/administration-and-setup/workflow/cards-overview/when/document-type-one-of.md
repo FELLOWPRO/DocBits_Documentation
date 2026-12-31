@@ -48,4 +48,4 @@
 
 通过使用“多种文档类型验证”卡片，组织可以提高工作流的灵活性、实现分类自动化，并确保即使适用多种类型，文档也能得到妥善处理。
 
-**相关指南** · [更改状态而不重新启动 Workflow](../../masterclass/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-execution-model.md)
+**相关指南** · [更改状态而不重新启动 Workflow](../../workflow-learning-path/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md)

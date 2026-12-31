@@ -25,4 +25,4 @@
 
 通过使用“所有值正则表达式模式匹配”卡片，组织可以执行严格的数据标准并提高工作流准确性，确保指定列中的每个条目在工作流继续之前都符合要求的格式。
 
-**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../workflow-learning-path/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

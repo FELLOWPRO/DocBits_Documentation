@@ -27,4 +27,4 @@
 
 与前一条规则一样，此规则有助于自动化工作流，减少人工操作并提高对组织财务政策的遵循程度。这是一个示例，说明如何有效运用工作流自动化来管理公司内部复杂的财务流程。
 
-**相关指南** · [我的工作流何时运行？](../../workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-learning-path/workflow-troubleshooting.md)

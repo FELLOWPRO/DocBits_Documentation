@@ -27,7 +27,7 @@ flowchart LR
 
 前置检查使用 `invoice_id`、`eq` 和 `WF-TRAINING-001`；其他编号会跳过全部后续操作。金额检查使用 **Docfield is** 版本 2，参数为 `total_amount`、`gt`、`1000`。文本操作写入 `wf_training_route`。状态卡片使用版本 3，且 **Trigger Workflows = false**。
 
-**v2：** 所选路径的状态卡片直接连接共同的 Then 卡片 `complete`，写入 `wf_training_complete = YES`，不再依赖等待中的 OR。v1 只证明测试模式：存在未到达前驱时，正常调度器可能跳过测试仍会求值的汇合节点。[P0 指南](masterclass/control-nodes.md)解释这一区别。共同 Then 的直接连接不能替代多个同时执行的必需操作所需的等待屏障。
+**v2：** 所选路径的状态卡片直接连接共同的 Then 卡片 `complete`，写入 `wf_training_complete = YES`，不再依赖等待中的 OR。v1 只证明测试模式：存在未到达前驱时，正常调度器可能跳过测试仍会求值的汇合节点。[P0 指南](control-nodes.md)解释这一区别。共同 Then 的直接连接不能替代多个同时执行的必需操作所需的等待屏障。
 
 ## 搭建与验证
 
@@ -51,7 +51,7 @@ flowchart LR
 
 ## 扩展业务流程
 
-测试于 2026 年 10 月 21 日针对已部署的 Dev 服务 DocFlow **2.10.38** 执行。练习包包含真实测试响应，其中字段和状态变更是模拟操作。它不包含持久化的文档 Workflow Logs，也不证明个人审批或真实导出交付已经完成。
+测试于 21 October 2026 针对已部署的 Dev 服务 DocFlow **2.10.38** 执行。练习包包含真实测试响应，其中字段和状态变更是模拟操作。它不包含持久化的文档 Workflow Logs，也不证明个人审批或真实导出交付已经完成。
 
 实际业务中，应将路由标记替换为已配置的分配和审批操作。导出必须接在明确验证过的审批条件之后。使用自己的培训文档和指定测试目标，分别在文档上确认真实执行，并在接收端确认交付。[诊断指南](workflow-troubleshooting.md)说明了所需证据。
 
@@ -59,6 +59,6 @@ flowchart LR
 
 运行全部七个用例，记录 amount 出口、所选路径、状态消息、complete 和整体结果。分别验收测试与真实文档运行；不能因完成节点成功就把已处理错误记录为无错误运行。
 
-[学习路径](workflow-learning-path.md)
+[学习路径](./)
 
-**金额正好为 1,000 欧元时会怎样？** · [审批和工作流](../../practice/50-cases.md#set-5)
+**金额正好为 1,000 欧元时会怎样？** · [审批和工作流](../../../practice/50-cases.md#set-5)

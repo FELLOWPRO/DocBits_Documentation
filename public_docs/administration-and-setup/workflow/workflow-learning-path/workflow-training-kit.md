@@ -6,7 +6,7 @@ description: "下载合成发票、工作流 JSON、测试输入、预期结果�
 
 此包配合[高级案例](advanced-workflow-case-study.md)使用，包含合成发票、可导入的工作流、七份完整文档输入、独立预期结果及实际保存的测试响应。所有语言版本的技术键名和路径名称保持一致。
 
-{% file src="../../.gitbook/assets/workflow-training-kit-v2.zip" %}
+{% file src="../../../.gitbook/assets/workflow-training-kit-v2.zip" %}
 包含示例与结果的工作流练习包
 {% endfile %}
 
@@ -48,6 +48,6 @@ Advanced 测试成功表示提供的测试数据得到了处理。模拟操作�
 
 解压 v2，用 prepare_inputs.py 调整组织并执行 verify_results.py。decision-table-setup.json 是搭建指引，acceptance-record-template.json 是记录模板，两者都不是工作流导入文件。导入前确认未启用状态。
 
-[学习路径](workflow-learning-path.md)
+[学习路径](./)
 
-**如何测试总额缺失的情况？** · [审批和工作流](../../practice/50-cases.md#set-5)
+**如何测试总额缺失的情况？** · [审批和工作流](../../../practice/50-cases.md#set-5)

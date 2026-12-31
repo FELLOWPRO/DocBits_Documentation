@@ -68,7 +68,7 @@
 
 ## 三个审批测试场景
 
-测试金额正好等于阈值及刚好超过阈值的情况。 [高级案例：发票路由](../administration-and-setup/workflow/advanced-workflow-case-study.md)
+测试金额正好等于阈值及刚好超过阈值的情况。 [高级案例：发票路由](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md)
 
 若支持代理审批，请在代理期开始前、期间和结束后各测试一次。 [审批代理](../end-user-and-partner-section/end-user-section/approval-delegation.md)
 

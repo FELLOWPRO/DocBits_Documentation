@@ -6,7 +6,7 @@
 
 下载练习包并打开示例发票。核对发票号和币种。此发票为虚构示例，请勿付款。
 
-**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [工作流练习包](../administration-and-setup/workflow/workflow-training-kit.md)
+**WF-TRAINING-001** · EUR · `training-invoice.pdf` · [工作流练习包](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md)
 
 ## 3–6 min · 手动导入
 
@@ -32,7 +32,7 @@
 
 查看已保存的测试响应。练习中超过 1,000 欧元的发票会进入复核流程，示例发票也符合条件。模拟操作不能证明发票已获批准或已在 ERP 中入账。
 
-[高级案例：发票路由](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [配置和测试发票审批](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [审批历史](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
+[高级案例：发票路由](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) · [配置和测试发票审批](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [审批历史](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 
 ## 验收测试
 
@@ -47,7 +47,7 @@
 | `missing` · `invalid-number` | — | `DATA_ERROR` |
 | `other-invoice` | — | `failed_condition` |
 
-[工作流练习包](../administration-and-setup/workflow/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
+[工作流练习包](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) · `python3 verify_results.py` · `acceptance-record-template.json`
 
 短视频 · [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/zh/index.html?v=short-workflow-validate) · [字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.vtt)
 

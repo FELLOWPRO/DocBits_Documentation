@@ -11,7 +11,7 @@ description: >-
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.mp4" %}
 
-**视频:** “更改状态”卡与循环防护 · 0:40 · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.vtt)
+**视频:** “更改状态”卡与循环防护 · 0:44 · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.vtt)
 
 <details>
 
@@ -25,11 +25,11 @@ description: >-
 
 触发工作流决定后续。开启后，若新状态会启动 Workflow（如准备验证），Workflow 会为此文档重新运行。
 
-**关闭：不会循环** · [0:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.mp4#t=19.983)
+**关闭：不会循环** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.mp4#t=19.983)
 
 Workflow 若设置会再启动自身的状态，就可能循环。状态更改不应启动 Workflow 时，请关闭触发工作流。
 
-**示例：拒绝，不再重新启动** · [0:30](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.mp4#t=30.416)
+**示例：拒绝，不再重新启动** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/zh.mp4#t=30.416)
 
 例如：检查失败，此卡将状态设为被拒绝，并关闭触发工作流，因此不会重新启动。
 
@@ -88,5 +88,5 @@ Workflow 设计器中的测试只模拟状态更改。状态不会被保存，�
 
 * [将状态更改为](../cards-overview/then/status/change-status-to.md)：卡片、其状态和版本
 * [单个文档状态条件](../cards-overview/and/status/single-document-status-condition.md)：在条件中检查文档状态
-* [我的工作流何时运行？](../workflow-execution-model.md)
-* [学习路径概览](../workflow-learning-path.md)
+* [我的工作流何时运行？](workflow-execution-model.md)
+* [学习路径概览](./)

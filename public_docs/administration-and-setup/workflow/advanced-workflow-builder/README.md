@@ -98,7 +98,7 @@
 
 ## 发票会进入哪条分支？
 
-在[练习工作流](../advanced-workflow-case-study.md)中，系统会检查发票总额是否**超过 1,000 欧元**。沿着其中一条连线向右查看处理结果。
+在[练习工作流](../workflow-learning-path/advanced-workflow-case-study.md)中，系统会检查发票总额是否**超过 1,000 欧元**。沿着其中一条连线向右查看处理结果。
 
 <figure><img src="../../../.gitbook/assets/workflow-routing-zh.png" alt="金额检查后，发票进入审批、验证或错误处理分支。三条分支在最后一张卡片汇合。"><figcaption><p>每张发票只经过一条分支。</p></figcaption></figure>
 

@@ -25,4 +25,4 @@
 
 此设置展示了如何利用工作流自动化提升运营效率并确保财务诚信，尤其是在管理公司内部复杂采购流程时。
 
-**相关指南** · [我的工作流何时运行？](../../workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-learning-path/workflow-troubleshooting.md)

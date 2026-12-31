@@ -330,4 +330,4 @@ description: >-
 
 如果 DocBits 检测到某个订单可能是先前订单的**重复订单**（客户和采购订单号相同，或订单行非常相似），横幅会提供**作为重复订单拒绝**、**查看重复项**和**无论如何继续**。
 
-**相关指南** · [采购订单匹配工具](purchase-order-matching/purchase-order-matching-tools.md) · [明确容差参考侧与采购订单比较方向](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**相关指南** · [采购订单匹配工具](purchase-order-matching/purchase-order-matching-tools.md) · [明确容差参考侧与采购订单比较方向](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

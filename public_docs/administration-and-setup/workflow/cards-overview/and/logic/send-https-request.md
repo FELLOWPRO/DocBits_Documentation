@@ -28,4 +28,4 @@
 
 使用“发送 HTTPS 请求”卡片，组织可以自动化外部集成、改善系统间通信，并简化复杂工作流。
 
-**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [我的工作流何时运行？](../../../workflow-learning-path/workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

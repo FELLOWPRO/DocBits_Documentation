@@ -116,9 +116,9 @@
 
 | № | 练习问题 | 指南 |
 | --- | --- | --- |
-| 26 | 金额正好为 1,000 欧元时会怎样？ | [高级案例：发票路由](../administration-and-setup/workflow/advanced-workflow-case-study.md) |
+| 26 | 金额正好为 1,000 欧元时会怎样？ | [高级案例：发票路由](../administration-and-setup/workflow/workflow-learning-path/advanced-workflow-case-study.md) |
 | 27 | 谁负责第二级审批？ | [配置和测试发票审批](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) |
-| 28 | 如何测试总额缺失的情况？ | [工作流练习包](../administration-and-setup/workflow/workflow-training-kit.md) |
+| 28 | 如何测试总额缺失的情况？ | [工作流练习包](../administration-and-setup/workflow/workflow-learning-path/workflow-training-kit.md) |
 | 29 | 谁已做出审批决定？ | [审批历史](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
 | 30 | 工作流何时启动？ | [工作流](../administration-and-setup/workflow/README.md) |
 

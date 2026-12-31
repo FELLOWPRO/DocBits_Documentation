@@ -165,4 +165,4 @@ Then: **Assign document to:** Approval owner
 
 根据设置，该用户会在 DocBits 中获得一个新任务，并可选地收到一封邮件，通知其有新任务。
 
-**相关指南** · [我的工作流何时运行？](../workflow-execution-model.md) · [系统诊断工作流问题](../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../workflow-learning-path/workflow-troubleshooting.md)

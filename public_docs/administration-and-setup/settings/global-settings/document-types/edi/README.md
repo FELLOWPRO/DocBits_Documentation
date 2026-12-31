@@ -42,6 +42,7 @@ Los demás atributos del formato, por ejemplo el Structure Descriptor de los for
 Seleccione una tarjeta para abrir ese paso. El menú de tres puntos de una tarjeta ofrece estas acciones:
 
 <figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-es.png" alt="El menú de tres puntos de la tarjeta Transformación del formato EDI con la acción Personalizar"><figcaption><p>El menú de tres puntos de un paso predeterminado ofrece <strong>Personalizar</strong> (la acción <strong>Customize</strong> de la tabla).</p></figcaption></figure>
+
 | Acción | Cuándo | Qué hace |
 | --- | --- | --- |
 | **Customize** | Paso predeterminado | Crea la copia propia de su organización (versión 1 de su paso personalizado) y la abre. El valor predeterminado no cambia. |

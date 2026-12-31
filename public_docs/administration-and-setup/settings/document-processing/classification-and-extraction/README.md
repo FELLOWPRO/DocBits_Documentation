@@ -131,7 +131,7 @@
 
 **Use Structured Extraction (AI):** 该开关设置组织的结构化输出默认值。请求的列取决于三态 Use AI 选择；模板覆盖和供应商训练也有影响。请阅读完整的 [Structured Output for Tables 配置、预览与示例指南](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
 
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-en-20261104.png" alt="Current Extraction controls. Structured Output is off in this existing configuration, so no schema preview is shown."><figcaption><p>Current Extraction controls. Structured Output is off in this existing configuration, so no schema preview is shown.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-zh-20261104.png" alt="提取设置中未开启结构化输出，因此不显示架构预览。"><figcaption><p>提取设置中未开启结构化输出，因此不显示架构预览。</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** 启用后，DocBits 可以在行项目层面从表格中提取成本要素并相应分类。\
 详细说明见 [here](table-extraction-for-costing-element.md)。

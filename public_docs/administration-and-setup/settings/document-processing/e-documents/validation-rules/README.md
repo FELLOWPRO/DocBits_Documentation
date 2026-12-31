@@ -1,8 +1,15 @@
 # 电子发票验证
 
-演示视频使用英语；本页的操作说明与截图使用中文。
+报告里有一个错误和四条警告，应该先查哪一行？跟着中文演示核对验证设置，区分文件结构错误和卖方标识缺失，再从报告跳到对应的 XML 行。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.mp4" %}
+
+[在视频库中观看中文字幕版](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/f65e15b061064c6e/index.html?v=einvoice-validation) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.vtt) · [打开视频文件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.mp4)
+
+* [0:00　启用验证与阻塞](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.mp4#t=0.0)
+* [0:39　版本、配置文件和规则](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.mp4#t=39.875)
+* [1:00　从错误报告定位到具体行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.mp4#t=60.333)
+* [1:39　更正发票、拒绝文件与下载报告](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/einvoice-validation/d63ee527a803/zh.mp4#t=99.542)
 
 如果报告中有错误，发票却仍在继续处理，请检查该文档类型的**阻塞**开关。关闭此开关后，DocBits 会记录错误并继续处理发票。
 

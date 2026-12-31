@@ -9,10 +9,10 @@ Quando questa impostazione è attiva, DocBits compila automaticamente il campo d
 
 ## Dove attivarla
 
-1. Vai su **Settings → Document Processing → Classification and Extraction** (gruppo **Document Processing** della barra laterale).
-2. Espandi **Extraction** nella scheda **General** e attiva **Auto extract tax code**.
+1. Vai su **Impostazioni → Elaborazione documenti → Classificazione ed estrazione**.
+2. Espandi **Estrazione** nella scheda **Generale** e attiva **Estrazione automatica del codice fiscale**.
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="La sezione Extraction delle impostazioni Classification and Extraction con l’interruttore Auto extract tax code"><figcaption><p>L’interruttore <strong>Auto extract tax code</strong> nelle impostazioni di estrazione.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1-it.png" alt="Sezione Estrazione con l’opzione per l’estrazione automatica del codice d’imposta disattivata"><figcaption><p>L’opzione «Estrazione automatica del codice fiscale» compila il codice d’imposta della fattura. In questo contesto, la dicitura si riferisce al codice usato dall’ERP per l’imposta.</p></figcaption></figure>
 
 ## Come viene determinato il codice d’imposta
 

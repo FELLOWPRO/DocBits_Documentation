@@ -50,7 +50,7 @@ Regole per il nome:
 
 La creazione di una sotto-organizzazione aggiunge solo nome e descrizione; non copia impostazioni o documenti da un'altra unità.
 
-<figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization.png" alt="Finestra per la creazione di una sotto-organizzazione con i campi Nome e Descrizione"><figcaption><p>La finestra per creare una sotto-organizzazione.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-it.png" alt="Finestra per creare una sotto-organizzazione con i campi per il nome e la descrizione"><figcaption><p>Inserisci il nome e la descrizione della sotto-organizzazione, poi seleziona «Salva».</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-it.png" alt="Finestra Creare una nuova sotto-organizzazione con un trattino nel nome e il messaggio di convalida Il campo può contenere solo caratteri"><figcaption><p>Un nome con un carattere non consentito, qui un trattino, viene rifiutato con un messaggio sotto il campo.</p></figcaption></figure>
 

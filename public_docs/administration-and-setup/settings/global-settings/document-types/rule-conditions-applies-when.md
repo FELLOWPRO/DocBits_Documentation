@@ -88,6 +88,26 @@ Informazioni che DocBits conosce sul documento stesso, indipendentemente dai cam
 | **Document Status** | `doc.status` | Pronto per la convalida, In attesa di approvazione, In attesa di seconda approvazione... | layout per fase del workflow, regole che si applicano solo prima dell'approvazione |
 | **Sub Document Type** | `doc.sub_doc_type` | i propri sottotipi, ad es. nota di credito | regole per un solo sottotipo |
 
+### Testo del documento (`doc.`) <a id="document-text-doc"></a>
+
+Una condizione può cercare un’informazione presente nel documento anche se non hai configurato un campo apposito. Puoi per esempio cercare «inversione contabile» in tutte le pagine oppure «nota di credito» solo nella prima. Nel selettore dei campi, apri il gruppo **Document text**.
+
+| Campo | Chiave | Che cosa verifica | Esempio |
+| --- | --- | --- | --- |
+| **Document Content** | `doc.content` | Il testo riconosciuto in tutte le pagine | Cerca «inversione contabile» in tutto il documento |
+| **First Page Content** | `doc.first_page_content` | Il testo riconosciuto nella prima pagina | Cerca «nota di credito» nella prima pagina |
+| **Page Count** | `doc.page_count` | Il numero di pagine | Usa **greater than** con `1` per individuare i documenti di più pagine |
+
+Per i due campi di testo puoi usare **contains**, **contains any of**, **contains all of**, **matches (regex)**, **is empty** e **is not empty**. Attiva **Whole words only** per cercare parole intere. In questo modo «nota» non corrisponde a «annotazione». Con **Ignore case** la ricerca ignora le differenze tra maiuscole e minuscole. Nelle ricerche letterali, uno spazio può corrispondere anche a più spazi o a interruzioni di riga nel testo riconosciuto. Per **Page Count** usa i confronti numerici.
+
+Se DocBits non riesce a valutare la condizione perché il testo è illeggibile o l’espressione regolare supera il tempo massimo, sia la condizione sia la sua negazione con `not` risultano false.
+
+{% hint style="warning" %}
+**Document Content** e **First Page Content** riportano l’indicazione **Slower** perché caricano tutto il testo del documento a ogni esecuzione della regola. Se un campo estratto contiene già l’informazione che cerchi, usalo per velocizzare la verifica. **Page Count** legge solo il numero di pagine.
+{% endhint %}
+
+Puoi usare il testo del documento per selezionare un layout, applicare regole di trasformazione e convalidare campi dell’intestazione o tabelle intere. Non è disponibile per la convalida delle singole righe della tabella.
+
 ### Campi dell'intestazione (`header.`)
 
 Ogni campo del tipo di documento, ad esempio **Invoice Number** (`header.invoice_id`), **Supplier ID** (`header.supplier_id`), **Total Amount** (`header.total_amount`), **Currency** (`header.currency`), **Supplier Tax ID** (`header.supplier_tax_id`), **Purchase Order** (`header.purchase_order`). Il selettore mostra l'etichetta e, tra parentesi, la chiave tecnica. Il valore utilizzato è il valore corrente del campo — comprese le correzioni apportate da un utente.
@@ -122,7 +142,8 @@ Usare i percorsi JSON con parsimonia. Dipendono dalla struttura interna dei dati
 | | Convalida: campo intestazione | Convalida: riga di tabella | Convalida: intera tabella | Trasformazione: intestazione / instradamento / righe di tabella | Trasformazione: colonna di tabella | Selezione del layout |
 | --- | --- | --- | --- | --- | --- | --- |
 | attributi del documento `doc.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| campi dell'intestazione `header.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Testo del documento `doc.` | ✓ | – | ✓ | ✓ | ✓ | ✓ |
+| Campi dell'intestazione `header.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | colonne della tabella `row.` | – | ✓ | – | – | ✓ | – |
 | percorso JSON `$` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
@@ -210,7 +231,7 @@ Per i campi il cui valore si sceglie da un menu a discesa (origine, stato, valut
 
 Ogni funzione consente di provare una condizione prima di farvi affidamento:
 
-* **Regole di convalida** — **Test rule** esegue la regola su un documento reale. "*Rule skipped — scope not matched*" significa che la condizione era falsa per quel documento. Vedere [Test rule](custom-validation-rules.md#testare-la-regola).
+* **Regole di convalida** — **Test rule** esegue la regola su un documento reale. "*Rule skipped — scope not matched*" significa che la condizione era falsa per quel documento. Vedere [Test rule](custom-validation-rules.md#test-rule).
 * **Regole di trasformazione** — la **Live preview** ha **Condition values**: digitare un valore per ogni campo della condizione e vedere "*Conditions match — rule runs*" oppure "*Conditions do not match — rule is skipped*".
 * **Regole di selezione del layout** — il pannello **Live preview · /resolve** mostra quale regola ha corrisposto per un documento di esempio.
 

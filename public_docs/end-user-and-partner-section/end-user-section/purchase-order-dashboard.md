@@ -5,3 +5,5 @@ Ta sekcja oferuje szczegółowy przegląd wszystkich zamówień zakupu. Zawiera 
 <figure><img src="../../.gitbook/assets/s150-purchase-order-pl.png" alt="Widok zamówień zakupu z ukrytymi danymi zamówień."><figcaption><p>Widok zamówień zakupu z ukrytymi danymi zamówień.</p></figcaption></figure>
 
 **Powiązane instrukcje** · [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching/purchase-order-matching-tools.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)
+
+W [szczegółach zamówienia zakupu](purchase-order-detail.md) sprawdzisz otrzymane ilości, ceny i opłaty oraz porównasz je z oryginalnym dokumentem.

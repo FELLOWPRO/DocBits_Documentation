@@ -44,7 +44,7 @@ DocBits 会以您在 DocBits 中使用的语言请求说明。如果该服务无
 
 ## 相关页面
 
-* [Touchless Intelligence](./)
+* [非接触式智能](./)
 * [供应商诊断与问题集群](touchless-supplier-diagnosis.md)
 * [PO 匹配诊断](touchless-po-matching-diagnosis.md)
 

@@ -94,7 +94,7 @@ Document 卡片列出文档类型、供应商、发票号、采购订单、页�
 
 ## 相关页面
 
-* [Touchless Intelligence](./)
+* [非接触式智能](./)
 * [供应商诊断与问题集群](touchless-supplier-diagnosis.md)
 * [PO 匹配诊断](touchless-po-matching-diagnosis.md)
 

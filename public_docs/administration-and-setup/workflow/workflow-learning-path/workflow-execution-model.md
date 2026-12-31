@@ -10,6 +10,28 @@ Un workflow nécessite un événement d’exécution et des conditions correspon
 
 ## De l’événement à l’action
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4" %}
+
+**Vidéo:** Quand un workflow démarre · 0:42 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.vtt)
+
+<details>
+
+<summary>Transcription</summary>
+
+**Un changement de statut démarre les workflows** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=0.25)
+
+Les workflows démarrent lorsque le statut d’un document change. La première fois, c’est lorsqu’un nouveau document est prêt pour la validation. Les workflows s’exécutent en arrière-plan et, pendant leur exécution, le document est verrouillé.
+
+**Workflow In Progress : le document est verrouillé** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
+
+Dans le tableau de bord des documents, le document affiche Workflow In Progress. Il ne peut pas être ouvert, ainsi personne ne le modifie pendant qu’un workflow y travaille.
+
+**Terminé : le statut revient** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
+
+Lorsque les workflows sont terminés, le tableau de bord se met à jour tout seul : le document affiche de nouveau son statut et s’ouvre comme d’habitude. Pour voir ce que les workflows ont fait, ouvrez le menu du document et choisissez Workflow logs.
+
+</details>
+
 1. Vérifiez l’organisation, les autorisations et le module Workflow, ainsi que l’habilitation Advanced si nécessaire.
 2. Identifiez l’événement : traitement documentaire, appel manuel explicite ou déclencheur pris en charge. Utilisez uniquement les déclencheurs réellement disponibles dans le catalogue de votre version.
 3. Dans Standard Workflow, When et toutes les conditions And doivent être satisfaits. Une condition fausse arrête cette séquence linéaire.
@@ -33,7 +55,7 @@ Test Manager et le dialogue de test Advanced sont des surfaces d’exécution di
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4" %}
 
-**Vidéo:** Ordre d'exécution des Workflows · 1:16 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.vtt)
+**Vidéo:** Ordre d'exécution des Workflows · 1:14 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.vtt)
 
 <details>
 
@@ -43,15 +65,15 @@ Test Manager et le dialogue de test Advanced sont des surfaces d’exécution di
 
 Quand un document atteint un statut, chaque Workflow actif qui correspond s'exécute, l'un après l'autre. La colonne Ordre d'exécution du flux de travail fixe la séquence : les petits nombres passent en premier.
 
-**Modifier l'ordre d'exécution** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=15.883)
+**Modifier l'ordre d'exécution** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=16.016)
 
 Pour la modifier, ouvrez les actions d'un Workflow et choisissez Modifier l'ordre d'exécution du flux de travail. Saisissez un nombre de zéro à mille. Les nouveaux Workflows commencent à cinq cents, et ceux qui ont le même nombre passent par ordre alphabétique.
 
-**Chacun voit ce qu'ont fait les précédents** · [0:32](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=32.983)
+**Chacun voit ce qu'ont fait les précédents** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=31.916)
 
 L'ordre compte, car chaque Workflow travaille avec ce que les précédents ont laissé. Un Workflow suivant voit les champs qu'un Workflow antérieur a remplis. Les cartes agissent tout de suite, même pour attribuer ou exporter le document. Seules les cartes d'attribution séquentielle, la carte d'export en file d'attente et les prompts DocOperator attendent la fin du dernier Workflow. Et si un Workflow finit par une condition échouée ou une erreur, les suivants tournent quand même.
 
-**Préparer d'abord, décider ensuite** · [0:59](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=59.583)
+**Préparer d'abord, décider ensuite** · [0:59](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=59.316)
 
 Un schéma simple : donnez des petits nombres aux Workflows qui préparent les données, par exemple en remplissant des champs, et des nombres plus grands à ceux qui vérifient, orientent ou approuvent le document. Laissez des écarts pour insérer de nouveaux Workflows.
 
@@ -59,7 +81,7 @@ Un schéma simple : donnez des petits nombres aux Workflows qui préparent les d
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4" %}
 
-**Vidéo:** Limites d'exécution des Workflows · 0:48 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.vtt)
+**Vidéo:** Limites d'exécution des Workflows · 0:49 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.vtt)
 
 <details>
 
@@ -69,15 +91,15 @@ Un schéma simple : donnez des petits nombres aux Workflows qui préparent les d
 
 Un flux ne peut s'exécuter qu'un nombre limité de fois sur le même document. Quand un flux a atteint cette limite, les journaux de flux du document l'indiquent en haut.
 
-**L'icône rouge signale le flux** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4#t=13.25)
+**L'icône rouge signale le flux** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4#t=13.183)
 
 Chaque exécution d'un flux qui a atteint la limite porte cette icône rouge à côté de son nom. Survolez-la pour voir pourquoi.
 
-**Par flux et par document** · [0:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4#t=22.683)
+**Par flux et par document** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4#t=23.283)
 
 La limite compte les exécutions d'un flux sur un document. Une fois atteinte, ce flux est ignoré pour ce document, et tous les autres flux continuent de s'exécuter.
 
-**Comprendre pourquoi il a tant tourné** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4#t=34.083)
+**Comprendre pourquoi il a tant tourné** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/fr.mp4#t=34.783)
 
 Si un flux atteint la limite, regardez dans ses journaux pourquoi il a tourné si souvent. Vérifiez par exemple s'il change quelque chose qui le relance, et restreignez ses conditions pour qu'il ne tourne que quand il le doit.
 

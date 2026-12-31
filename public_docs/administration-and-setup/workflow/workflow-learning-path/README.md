@@ -146,7 +146,7 @@ Sept niveaux vous mènent du premier regard sur le concepteur de workflows jusqu
 
 | Question | Réponse |
 | --- | --- |
-| `false` compte-t-il comme vide dans Field is v2 ? | Oui. Le nombre 0 et le texte "false" ne sont pas vides. |
+| false compte-t-il comme vide dans Field is v2 ? | Oui. Le nombre 0 et le texte "false" ne sont pas vides. |
 | Un test OR au vert garantit-il l’exécution documentaire ? | Non. Dans le cas vérifié MERGE-04, un test évalue la jonction qu’une exécution documentaire saute lorsqu’un prédécesseur n’arrive jamais. |
 | Run Workflow peut-il appeler une cible inactive ? | Oui, dans l’appel explicite vérifié. Vérifiez tout de même les conditions de la cible et le résultat. |
 | Un HTTP 200 expose-t-il automatiquement api.response.cost\_center ? | Non. Les actions vérifiées n’offrent pas ce contrat de sortie JSON automatique. |

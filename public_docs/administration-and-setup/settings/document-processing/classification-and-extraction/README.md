@@ -7,10 +7,10 @@
 In deze instellingen kun je:
 
 * Bepalen hoe geüploade documenten worden **gesplitst** en hoeveel pagina's worden verwerkt
-* **Bedragopmaak** configureren voor de vergelijking van bedragen
+* **amount formatting** configureren voor de vergelijking van bedragen
 * **Tabelextractie** instellen, inclusief het AI-model per leverancier
 * De verwerking van niet-ondersteunde **ZUGFeRD**-bestanden in- of uitschakelen
-* **Classificatieregels** definiëren die automatisch een documenttype toewijzen
+* **classification rules** definiëren die automatisch een documenttype toewijzen
 * De **AI Models** en hun getrainde labels bekijken
 
 De pagina heeft **General** en **Classification Rules**, plus **AI Models** wanneer de module voor modellen en labels voor je organisatie is ingeschakeld. Aangepaste classificatiemodellen en labels in **AI Models** staan los van de selectie van de extractielaag onder **General → Extraction**.
@@ -44,11 +44,11 @@ De diagnosehandleiding [Welk extractiepad is gebruikt?](../../../../overview-and
 
 <figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificatie en extractie met General, Classification Rules en AI Models, plus Document Splitting en Document Processing"><figcaption><p><em>Afbeelding · Engels</em> — General bevat de verwerkingsinstellingen. AI Models is hier zichtbaar omdat de module is ingeschakeld; de aangepaste classificatiemodellen staan los van de selectie van de extractielaag.</p></figcaption></figure>
 
+## General
+
 {% hint style="warning" %}
 Instellingen hier gelden voor de hele organisatie en voor documenten die daarna worden verwerkt. Start een document opnieuw om het met een gewijzigde instelling opnieuw te extraheren.
 {% endhint %}
-
-## General
 
 Het tabblad **General** groepeert de instellingen in uitklapbare secties. De meeste bedieningselementen slaan op wanneer hun waarde verandert. Een gewijzigd, niet-leeg **Barcode Pattern** gebruikt de bijbehorende validatie en **Save**, en een wijziging van de tabelextractieversie moet worden bevestigd. Controleer de organisatie en het beoogde gedrag voordat je een instelling wijzigt.
 
@@ -101,7 +101,7 @@ Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen 
 {% hint style="info" %}
 **Voorwaarden voor een werkende tabelextractie**
 
-* Het documenttype heeft **tabelkolommen** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Zonder kolommen is er niets om in te extraheren.
+* Het documenttype heeft **table columns** (Settings → Document Processing → Document Types → [Table Columns](../../global-settings/document-types/table-columns/README.md)). Zonder kolommen is er niets om in te extraheren.
 * **Table Extraction** of **AI Table Extraction** is hieronder ingeschakeld, voor de hele organisatie.
 * Het document heeft leesbare tekst: OCR is uitgevoerd, of E-Text wordt gebruikt voor digitaal aangemaakte PDF's ([OCR Settings](../ocr-settings.md)).
 * Training en afwijkende AI-modellen gelden **per lay-out**, niet per leveranciersnaam. Een getrainde tabel geldt voor alle documenten die DocBits aan deze lay-out toewijst. Meestal komen die van één leverancier, maar ze kunnen ook van een andere leverancier met een sterk gelijkende lay-out komen.
@@ -127,7 +127,7 @@ Meer informatie over trainen vind je [hier](../../../setup/document-training/tra
 <figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Huidige Engelse Vision-keuzelijst met Off (text only), Images only, Hybrid (text and images) en Auto (decided per document)"><figcaption><p><em>Afbeelding · Engels</em> — De vier invoermodi van het Vision-menu.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
-**Use Structured Extraction (AI):** De schakelaar bepaalt de standaard voor gestructureerde uitvoer van de organisatie. De gevraagde kolommen hangen af van de keuze in drie standen onder Use AI; sjabloonafwijkingen en leverancierstraining spelen ook mee. Lees de volledige [handleiding voor configuratie, voorbeeld en praktijkvoorbeeld](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) voor Structured Output for Tables.
+**Use Structured Extraction (AI):** De schakelaar bepaalt de standaard voor gestructureerde uitvoer van de organisatie. De gevraagde kolommen hangen af van de keuze in drie standen onder Use AI; sjabloonafwijkingen en leverancierstraining spelen ook mee. Lees de volledige [handleiding voor configuratie, voorvertoning en praktijkvoorbeeld](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) voor Structured Output for Tables.
 
 <figure><img src="../../../../.gitbook/assets/structured-output-settings-nl-20261104.png" alt="Huidige extractie-instellingen. Structured Output staat uit in deze bestaande configuratie; daarom wordt geen schemavoorbeeld getoond."><figcaption><p>Huidige extractie-instellingen. Structured Output staat uit in deze bestaande configuratie; daarom wordt geen schemavoorbeeld getoond.</p></figcaption></figure>
 
@@ -192,7 +192,7 @@ Opmerkingen:
 * `AI_MODEL` en `USE_STRUCTURED_EXTRACTION` hebben geen vaste standaard: zolang je organisatie geen eigen waarde heeft opgeslagen, geldt de standaard van je DocBits-omgeving. De instellingenpagina toont de waarde die geldt. Bij een nieuwe lay-out zonder opgeslagen tabelregels kan DocBits gestructureerde extractie automatisch inschakelen en dat voor de lay-out opslaan, zie [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Een niet-ingestelde `TABLE_EXTRACTION_VISION_MODE` wordt afgeleid van de oude schakelaar `TABLE_EXTRACTION_USE_VISION`: `true` wordt `vision`, al het andere `off`.
 * Een gewijzigde sleutel geldt voor documenten die daarna worden verwerkt. Start een document opnieuw om het met de nieuwe instelling opnieuw te extraheren.
-* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` en `USE_ETEXT_IF_AVAILABLE` kun je voor één lay-out laten afwijken: een beheerder opent een document met deze lay-out op het validatiescherm en wijzigt de instelling onder **Meer opties**. De afwijking krijgt dan voorrang op de organisatievoorkeur en het document start opnieuw. Zie [Leveranciersspecifiek AI-model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) en [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+* `AI_MODEL`, `USE_STRUCTURED_EXTRACTION` en `USE_ETEXT_IF_AVAILABLE` kun je voor één lay-out laten afwijken: een beheerder opent een document met deze lay-out op het validatiescherm en wijzigt de instelling onder **More options**. De afwijking krijgt dan voorrang op de organisatievoorkeur en het document start opnieuw. Zie [Leveranciersspecifiek AI-model](../../../../end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md) en [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
 * Via de [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md) leest `get_preference` een sleutel en schrijft `set_preference` die. Voor schrijven zijn beheerdersrechten van de organisatie nodig.
 
 ### Electronic Document

@@ -134,7 +134,7 @@ Zwei Optionen steuern, wie oft die Regel angewendet wird:
 
 ### Schritt 3 — Die Pipeline
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-pipeline.png" alt="Processing steps of a transformation rule in the English editor."><figcaption><p>Verarbeitungsschritte einer Transformationsregel im englischen Editor.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-pipeline-de.png" alt="Pipeline mit Eingabefeld, Verarbeitungsschritt Trimmen und Ausgabefeld"><figcaption><p>Die Regel liest den Feldwert, entfernt Leerzeichen am Anfang und Ende und schreibt das Ergebnis in das Zielfeld.</p></figcaption></figure>
 
 * **Read from** — **das Feld (oder die Spalte) selbst** oder **ein anderes Feld**. Lesen aus einem anderen Feld erlaubt es, ein Feld aus einem anderen zu füllen, zum Beispiel die Bestellnummer aus einem Freitextfeld zu kopieren.
 * **Steps** — der Wert durchläuft die Schritte **von oben nach unten**; die Ausgabe eines Schritts ist die Eingabe des nächsten. Fügen Sie Schritte mit **+ Add a step** hinzu, ändern Sie die Reihenfolge mit den Pfeilen, entfernen Sie sie mit **✕**. Jeder Schritt zeigt rechts seinen Zwischenwert für das Beispiel.
@@ -205,13 +205,13 @@ Header field **Invoice Number** · nur wenn _Supplier ID is HP0000278_ · Trim �
 
 Table column **INVOICE\_TABLE / UNIT** · always · Trim → Map values `STK → PCE`, `KG → KGM`, `Std → HUR`, **Ignore case when matching** on, Wert ohne Treffer leer (Eingabe behalten).
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-column-value-map.png" alt="Value mapping for a table column in the transformation editor."><figcaption><p>Wertezuordnung für eine Tabellenspalte im Transformations-Editor.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-column-value-map-de.png" alt="Schritt zur Wertezuordnung nach dem Trimmen in der Transformationsregel"><figcaption><p>Ordnen Sie den Ausgangswerten die gewünschten Zielwerte zu. Legen Sie auch fest, was bei einer fehlenden Übereinstimmung passieren soll.</p></figcaption></figure>
 
 ### Eine Summenzeile für einen über die Summe zugeordneten Lieferanten
 
 Table rows **INVOICE\_TABLE** · nur wenn _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Nicht gespeicherter Transformationsschritt zum Hinzufügen einer Tabellenzeile.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns-de.png" alt="Zeilenoperation für INVOICE_TABLE mit der Zuordnung zur Spalte CUSTOMER_DISCOUNT"><figcaption><p>Wählen Sie für jede Spalte der neuen Zeile ein Feld oder einen Festwert. Nicht zugeordnete Spalten bleiben leer.</p></figcaption></figure>
 
 Die Reihenfolge ist wichtig: **Clear all rows** muss **vor** **Add a row** stehen. Der Editor warnt Sie, wenn das nicht der Fall ist („Clear all rows runs after Add a row …“), und er warnt auch, wenn einem Schritt **Add a row** kein **Clear all rows** vorausgeht, weil die Regel dann bei jedem Speichern eine weitere Kopie der Zeile anhängen würde. Kombinieren Sie diese Regel mit einer PO-matching-Regel für die Zuordnung über die Summe, die für Dokumente mit einer Position aktiv ist.
 

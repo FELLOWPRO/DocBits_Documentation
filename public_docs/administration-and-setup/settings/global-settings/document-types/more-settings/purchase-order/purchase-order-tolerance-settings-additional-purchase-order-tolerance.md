@@ -30,7 +30,7 @@ Toleranzen gelten in beide Richtungen: Der Rechnungswert darf im erlaubten Berei
      * **Percent:** ein Prozentsatz des Bestellwerts. Die Seite akzeptiert einen Prozentsatz von 1 bis 100 und zeigt außerhalb dieses Bereichs einen Fehler an.
      * **Value:** ein fester Betrag, um den der Wert abweichen darf. Bei der Menge ist das eine Anzahl von Einheiten, beim Stückpreis ein Betrag in der Währung der Bestellung.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Toleranz für Menge und Stückpreis, jeweils mit einem Betrag und einem Typ (Percent oder Value).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance-de.png" alt="PO-Toleranzeinstellung mit 0,5 als Mengenwert und einem Prozent für den Einzelpreis"><figcaption><p>Im Beispiel gilt für die Menge eine absolute Toleranz von 0,5 und für den Einzelpreis eine relative Toleranz von einem Prozent.</p></figcaption></figure>
 
 ### **Beispielszenario:**
 

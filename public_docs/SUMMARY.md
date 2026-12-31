@@ -92,6 +92,7 @@
   * [Factuurdashboard](end-user-and-partner-section/end-user-section/invoice-dashboard.md)
   * [Leveranciersstatistieken voor leveringen begrijpen](end-user-and-partner-section/end-user-section/supplier-statistics.md)
   * [Dashboard voor verzendorders](end-user-and-partner-section/end-user-section/shipment-order-dashboard.md)
+  * [Systeemlogboeken](end-user-and-partner-section/end-user-section/system-logs.md)
   * [Gebruikersconfiguratie-opties](end-user-and-partner-section/end-user-section/user-configuration-options.md)
   * [Validatiescherm](end-user-and-partner-section/end-user-section/validation-screen/README.md)
     * [Leverancierspecifiek AI-model voor Veld- en Tabelextractie](end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)

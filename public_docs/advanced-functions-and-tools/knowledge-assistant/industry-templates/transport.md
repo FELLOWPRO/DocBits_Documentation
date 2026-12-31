@@ -6,9 +6,13 @@ A transportadora pergunta quando é que alguém notou os danos. Peça a observa�
 
 ## Duas palavras sobre uma guia de remessa
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**O que comprova a observação na guia de transporte?**
 
-[Ver com legendas em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Descarregar o vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+No vídeo aparece a indicação «Palete tombada». Antes de responder ao transportador, confirme o texto original na guia de transporte. A observação, por si só, não permite determinar responsabilidades.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/51c00be561f4/pt.mp4" %}
+
+[Ver com legendas em português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/dc279e8de8417503/index.html?v=company-brain-transport) · [Descarregar o vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/51c00be561f4/pt.mp4)
 
 [Criar uma base de conhecimento](../set-up-a-knowledge-base.md) · [Configurar um agente](../agents.md) · [Todos os nove vídeos setoriais](README.md)
 

@@ -6,9 +6,13 @@
 
 ## 关于运单的两点说明
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**运单上的备注能证明什么？**
 
-[观看带英文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+视频将运单上的备注译为“托盘倾倒”。回复承运人之前，请打开运单核对原文。仅凭这条备注无法确定责任归属。
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/5bd09a58b6f5/zh.mp4" %}
+
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=company-brain-transport) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/5bd09a58b6f5/zh.mp4)
 
 [创建知识库](../set-up-a-knowledge-base.md) · [设置智能体](../agents.md) · [全部九个行业视频](README.md)
 

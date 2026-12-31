@@ -10,9 +10,7 @@ The Purchase Order Detail page gives you a complete view of a single purchase or
 
 The Purchase Order Detail page opens and shows the purchase order number in the heading, for example **Purchase Order #DBDOC-A-PO-001**.
 
-![Purchase Order Detail page in English showing the order data and the line item table of purchase order DBDOC-A-PO-001](../../.gitbook/assets/purchase-order-detail-testa-en.png)
-
-The image above shows the English interface with the synthetic Sandbox purchase order `DBDOC-A-PO-001`. The charges icon of a line is only visible when charges exist for that line; in this example none of the lines has charges.
+<figure><img src="../../.gitbook/assets/purchase-order-detail-testa-en.png" alt="Purchase order DBDOC-A-PO-001 with order details above a table of quantities, receipts and prices"><figcaption><p>The English interface shows a sample purchase order in the sandbox. None of its lines have charges, so the charges icon is hidden.</p></figcaption></figure>
 
 ## Order data
 

@@ -172,13 +172,13 @@ Observações são só para pessoas. Não estão ligadas a nenhum cartão e nunc
 
 </details>
 
-- **+ Add** — abre o menu de nós para adicionar um nó (consulte [Nós](nodes.md)).
+- **+ Adicionar** — abre o menu de nós para adicionar um nó (consulte [Nós](nodes.md)).
 - **Undo / Redo** — recue ou avance pelas suas alterações.
 - **Zoom in / Zoom out** — altere o nível de zoom da tela.
-- **Workflow name** — nomeie o fluxo de trabalho diretamente.
+- **Nome do fluxo de trabalho** — nomeie o fluxo de trabalho diretamente.
 - **Edit description** — adicione uma descrição para o fluxo de trabalho.
 - **Variables** — abra o painel [Variables](variables.md).
-- **Help** — abra os atalhos de teclado e a caixa de diálogo de ajuda.
+- **Atalhos de teclado e ajuda** — prima **?** para consultar as combinações disponíveis.
 - **Validate / Test** — verifique e execute o fluxo (consulte [Validação e Testes](validation-and-testing.md)).
 - **Snap to grid** — ative/desative o alinhamento dos nós à grelha para esquemas organizados.
 - **Mini-map** — ative/desative um pequeno mapa de visão geral para navegar em grafos grandes.
@@ -186,23 +186,36 @@ Observações são só para pessoas. Não estão ligadas a nenhum cartão e nunc
 
 ## Atalhos de teclado
 
-Prima <kbd>?</kbd> na tela para abrir a caixa de diálogo de atalhos e ajuda a qualquer momento.
+Apagou um cartão por engano? Prima **⌘ + Z** no Mac ou **Ctrl + Z** no Windows e no Linux para anular a última ação. Se estiver a escrever num campo, clique primeiro numa zona vazia do editor para que o atalho se aplique ao fluxo de trabalho.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Caixa de diálogo de atalhos de teclado e ajuda"><figcaption><p>A caixa de diálogo de atalhos de teclado e ajuda — atalhos, realce do caminho de execução e cores das ligações.</p></figcaption></figure>
+Prima **?** para abrir **Atalhos de teclado e ajuda**. A janela mostra as combinações do seu sistema. Prima **Esc** para voltar ao editor.
 
-| Atalho | Ação |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Guardar fluxo de trabalho |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Validar fluxo de trabalho |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Testar fluxo de trabalho |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Anular / Refazer |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Copiar / Colar / Duplicar nós selecionados |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Selecionar todos os nós |
-| <kbd>Shift</kbd> + Arrastar | Selecionar nós (arrastando) |
-| <kbd>Cmd/Ctrl</kbd> + Clique esquerdo | Adicionar/remover nó da seleção |
-| Clique direito | Menu de adição de nós |
-| <kbd>Del</kbd> | Eliminar nó selecionado |
-| <kbd>?</kbd> | Mostrar esta ajuda |
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-pt-20261231.png" alt="Atalhos de teclado e ajuda no Mac, com a tecla de comando representada por ⌘." width="560"><figcaption><p>No Mac, mantenha a tecla ⌘ premida ao copiar, colar ou duplicar um cartão.</p></figcaption></figure>
+
+| Ação | Mac | Windows e Linux |
+|---|---|---|
+| Anular | ⌘ + Z | Ctrl + Z |
+| Refazer | ⌘ + Shift + Z | Ctrl + Shift + Z |
+| Copiar a seleção | ⌘ + C | Ctrl + C |
+| Colar | ⌘ + V | Ctrl + V |
+| Duplicar a seleção | ⌘ + D | Ctrl + D |
+| Selecionar todos os cartões | ⌘ + A | Ctrl + A |
+| Adicionar ou retirar um cartão da seleção | ⌘ + clique | Ctrl + clique |
+| Selecionar uma área | Shift + arrastar | Shift + arrastar |
+| Eliminar a seleção | Retrocesso ou Del | Del |
+| Validar a estrutura | ⌘ + Shift + V | Ctrl + Shift + V |
+| Abrir a janela de teste | ⌘ + Shift + T | Ctrl + Shift + T |
+| Guardar | ⌘ + S | Ctrl + S |
+
+Para adicionar um cartão, clique com o botão direito numa zona vazia do editor e escolha **Adicionar**. Para limpar a seleção, basta clicar numa zona vazia com o botão esquerdo.
+
+**O que confirma a validação?** No exemplo, a condição verifica se o documento é uma fatura e a ação aprova o documento. Ao validar, o editor confirma que a estrutura é válida.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-pt-20261231.png" alt="Mensagem verde com o texto O fluxo de trabalho é válido." width="356"><figcaption><p>A validação verifica a estrutura. Abra a janela de teste para escolher o documento e verificar o resultado.</p></figcaption></figure>
+
+Mesmo com uma estrutura válida, o editor pode recusar a gravação. Se aparecer o aviso abaixo, preencha **Nome do fluxo de trabalho** com pelo menos três caracteres e volte a guardar.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-pt-20261231.png" alt="Aviso de que o nome do fluxo de trabalho é obrigatório e deve ter pelo menos três caracteres." width="356"><figcaption><p>Neste exemplo, o rascunho ficou por guardar porque faltava o nome.</p></figcaption></figure>
 
 ## Próximos passos
 

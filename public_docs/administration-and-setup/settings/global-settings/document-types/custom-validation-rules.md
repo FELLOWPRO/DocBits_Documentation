@@ -12,7 +12,7 @@ Una regola risponde a tre domande:
 2. **Quando** si applica la regola? Sempre, oppure solo per i documenti (o le righe) che soddisfano una condizione — vedi [Condizioni delle regole (Applies when)](rule-conditions-applies-when.md).
 3. **Cosa** deve essere vero? Un campo deve essere compilato, rispettare un formato, rientrare in un intervallo, corrispondere a un elenco, confrontarsi correttamente con un altro campo oppure tornare con il totale.
 
-Quando il controllo fallisce, DocBits contrassegna il campo o la cella nella **schermata di convalida** e mostra il tuo messaggio — esattamente come per un controllo integrato. Con la gravità **Error** il documento non può essere convalidato finché il problema non viene risolto. Con **Warning** anche il documento viene trattenuto, ma l'utente può sbloccarlo confermando il messaggio sul campo, senza modificarne il valore — vedi [Confermare un avviso nella schermata di convalida](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+Quando il controllo fallisce, DocBits contrassegna il campo o la cella nella **schermata di convalida** e mostra il tuo messaggio — esattamente come per un controllo integrato. Con la gravità **Error** il documento non può essere convalidato finché il problema non viene risolto. Con **Warning** anche il documento viene trattenuto, ma l'utente può sbloccarlo confermando il messaggio sul campo, senza modificarne il valore — vedi [Confermare un avviso nella schermata di convalida](custom-validation-rules.md#confermare-un-avviso-nella-schermata-di-convalida).
 
 Le regole sono definite per **tipo di documento** e vengono eseguite su ogni documento di quel tipo: durante l'elaborazione e a ogni salvataggio del documento.
 
@@ -39,14 +39,14 @@ Le regole di convalida personalizzate si attivano **per tipo di documento**. Non
 3. Apri la sezione **Custom Validation Rules** e attiva l'interruttore.
 4. Clicca su **Manage validation rules** per aprire l'elenco delle regole.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>Gli interruttori per Manage Layouts, Custom Validation Rules e Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-it.png" alt="Impostazioni del tipo di documento con le regole di convalida personalizzate attive"><figcaption><p>Attiva le regole di convalida personalizzate, poi seleziona «Gestisci le regole di convalida» per aprire l’elenco.</p></figcaption></figure>
 
 Da questo momento la scheda del tipo di documento mostra anche un link **Validation Rules** e un link **Logs** per i log di esecuzione.
 
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>I link sulla scheda del tipo di documento</p></figcaption></figure>
 
 {% hint style="warning" %}
-**L'interruttore cambia il modo in cui vengono eseguiti i controlli sugli importi.** Finché le regole di convalida personalizzate sono attive per un tipo di documento, i controlli sugli importi vengono eseguiti da regole: il controllo dei totali ("importo totale = importo netto + imposta") torna come **regola predefinita di sistema attiva** (`totals_sum_check_us` / `totals_sum_check_eu`), quindi non devi ricrearlo. I controlli su importo di riga / sconto (`line_total_math*`) sono regole predefinite di sistema **inattive** per impostazione predefinita; attiva quella adatta ai tuoi documenti se ne hai bisogno. Vedi [Regole predefinite di sistema](custom-validation-rules.md#system-default-rules-catalog). Tutte le altre convalide dei campi (campi obbligatori, formati, dati anagrafici) continuano a essere eseguite.
+**L'interruttore cambia il modo in cui vengono eseguiti i controlli sugli importi.** Finché le regole di convalida personalizzate sono attive per un tipo di documento, i controlli sugli importi vengono eseguiti da regole: il controllo dei totali ("importo totale = importo netto + imposta") torna come **regola predefinita di sistema attiva** (`totals_sum_check_us` / `totals_sum_check_eu`), quindi non devi ricrearlo. I controlli su importo di riga / sconto (`line_total_math*`) sono regole predefinite di sistema **inattive** per impostazione predefinita; attiva quella adatta ai tuoi documenti se ne hai bisogno. Vedi [Regole predefinite di sistema](custom-validation-rules.md#catalogo-delle-regole-predefinite-di-sistema). Tutte le altre convalide dei campi (campi obbligatori, formati, dati anagrafici) continuano a essere eseguite.
 {% endhint %}
 
 ## L'elenco delle regole
@@ -92,7 +92,7 @@ Clicca su **New rule**. Il builder ha tre passaggi. **Test rule** e **Save** si 
 
 | Impostazione | Cosa fa |
 | --- | --- |
-| **Rule level** | Cosa guarda la regola e dove viene mostrato l'errore — vedi [Livelli delle regole](custom-validation-rules.md#rule-levels). |
+| **Rule level** | Cosa guarda la regola e dove viene mostrato l'errore — vedi [Livelli delle regole](custom-validation-rules.md#livelli-delle-regole). |
 | **Severity** | **Error** contrassegna il campo come non valido e blocca la convalida finché il valore non viene corretto. **Warning** trattiene anch'esso il documento, ma l'utente può sbloccarlo con **Acknowledge** nella schermata di convalida senza modificare il valore. |
 | **Rule Name** | Mostrato nell'elenco, nei log e agli amministratori. Scegli un nome che descriva la regola ("La partita IVA del fornitore è obbligatoria per le fatture tedesche"). |
 | **Rule key** | Una chiave tecnica generata dal nome. Resta invariata se in seguito rinomini la regola. Clicca sulla matita per scegliere una chiave tua prima del primo salvataggio; dopo non è più modificabile. |
@@ -146,7 +146,7 @@ Usalo insieme a **Applies when** per rendere un campo obbligatorio **in modo con
 
 Un confronto aritmetico. L'espressione contiene esattamente **un** confronto (`==`, `!=`, `>`, `>=`, `<`, `<=`); entrambi i lati possono usare `+ - * /`, numeri, parentesi e riferimenti ai campi.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207.png" alt="A Whole table rule with the Formula check, a tolerance and placeholders in the error message"><figcaption><p>Una formula su Whole table con tolleranza e segnaposto nel messaggio. Le regole Whole table offrono solo il controllo Formula.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-it.png" alt="Regola per l’intera tabella con formula, tolleranza e messaggio di errore"><figcaption><p>Confronta la somma degli importi netti delle righe con l’importo netto della fattura. La tolleranza stabilisce lo scarto ammesso. Nel messaggio di errore, {actual} e {expected} mostrano il valore calcolato e quello atteso.</p></figcaption></figure>
 
 * Clicca sui chip sotto l'espressione per inserire funzioni e prefissi dei campi: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Mentre digiti il nome di un campo si apre un elenco dei campi corrispondenti.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` operano su tutte le righe e sono disponibili solo al livello **Whole table**. `count()` conta le righe in cui la colonna è compilata.

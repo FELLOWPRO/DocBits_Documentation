@@ -172,37 +172,52 @@ Les notes sont seulement pour les personnes. Elles ne sont reliées à aucune ca
 
 </details>
 
-- **+ Add** — ouvre le menu de nœud pour ajouter un nœud (voir [Nœuds](nodes.md)).
-- **Undo / Redo** — recule ou avance dans vos modifications.
-- **Zoom in / Zoom out** — modifie le niveau de zoom du canevas.
-- **Workflow name** — nomme le workflow en ligne.
-- **Edit description** — ajoute une description au workflow.
-- **Variables** — ouvre le panneau [Variables](variables.md).
-- **Help** — ouvre la boîte de dialogue des raccourcis clavier et de l'aide.
-- **Validate / Test** — vérifie et exécute le flux (voir [Validation & Test](validation-and-testing.md)).
-- **Snap to grid** — active ou désactive l'alignement des nœuds sur la grille pour des dispositions soignées.
-- **Mini-map** — active ou désactive une petite carte de vue d'ensemble pour naviguer dans les grands graphes.
-- **Save** — enregistre le workflow. Un indicateur **auto-save** indique la date du dernier enregistrement automatique du flux.
+- Cliquez sur **+ Ajouter** pour ouvrir le menu des [nœuds](nodes.md).
+- Les flèches permettent d’annuler ou de rétablir une modification. Utilisez le zoom pour agrandir ou réduire la vue du canevas.
+- Renseignez le champ **Nom du flux de travail** et ajoutez une description si nécessaire.
+- Ouvrez le panneau des [variables](variables.md) pour définir les valeurs à utiliser dans le flux.
+- Consultez l’aide pour les raccourcis. Pour vérifier le flux avec un document, consultez [Validation et tests](validation-and-testing.md).
+- Activez l’alignement sur la grille pour disposer les nœuds. La mini-carte vous permet de vous repérer dans les grands flux.
+- Enregistrez le flux. L’indicateur de sauvegarde automatique affiche l’heure du dernier enregistrement automatique.
 
 ## Raccourcis clavier
 
-Appuyez sur <kbd>?</kbd> sur le canevas pour ouvrir à tout moment la boîte de dialogue des raccourcis et de l'aide.
+Vous avez supprimé un nœud par erreur ? Récupérez-le avec **⌘ + Z** sur Mac ou **Ctrl + Z** sous Windows et Linux. Si vous étiez en train de saisir du texte, cliquez d’abord sur une zone vide du canevas pour appliquer le raccourci au flux.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Boîte de dialogue des raccourcis clavier et de l'aide"><figcaption><p>La boîte de dialogue des raccourcis clavier et de l'aide — raccourcis, mise en évidence du chemin d'exécution et couleurs des connexions.</p></figcaption></figure>
+La vidéo montre comment copier, déplacer et restaurer les nœuds. À la fin, vous verrez comment vérifier la structure du flux et ouvrir la fenêtre de sélection d’un document de test.
 
-| Raccourci | Action |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Enregistrer le workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Valider le workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Tester le workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Annuler / Rétablir |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Copier / Coller / Dupliquer les nœuds sélectionnés |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Sélectionner tous les nœuds |
-| <kbd>Shift</kbd> + Glisser | Sélectionner des nœuds (glisser) |
-| <kbd>Cmd/Ctrl</kbd> + Clic gauche | Ajouter/retirer un nœud de la sélection |
-| Clic droit | Menu d'ajout de nœud |
-| <kbd>Del</kbd> | Supprimer le nœud sélectionné |
-| <kbd>?</kbd> | Afficher cette aide |
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/cebb8c82e331/fr.mp4" %}
+
+[Voir dans la vidéothèque · 1:33](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/aa3b675e5c54ebba/index.html?v=short-workflow-shortcuts) · [Sous-titres français (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/cebb8c82e331/fr.vtt)
+
+Appuyez sur **?** pour afficher les raccourcis clavier et l’aide. Appuyez sur **Échap** pour revenir au canevas.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-fr-20261231.png" alt="Raccourcis clavier de l’éditeur de flux de travail sur Mac." width="560"><figcaption><p>Le symbole ⌘ désigne la touche Commande sur Mac. Sous Windows et Linux, utilisez Ctrl.</p></figcaption></figure>
+
+| Action | Mac | Windows et Linux |
+|---|---|---|
+| Annuler | ⌘ + Z | Ctrl + Z |
+| Rétablir | ⌘ + Maj + Z | Ctrl + Maj + Z |
+| Copier la sélection | ⌘ + C | Ctrl + C |
+| Coller | ⌘ + V | Ctrl + V |
+| Dupliquer la sélection | ⌘ + D | Ctrl + D |
+| Sélectionner tous les nœuds | ⌘ + A | Ctrl + A |
+| Ajouter un nœud à la sélection ou l’en retirer | ⌘ + clic gauche | Ctrl + clic gauche |
+| Tracer un cadre de sélection | Maj + glisser | Maj + glisser |
+| Supprimer la sélection | Retour arrière ou Suppr | Suppr |
+| Valider le flux | ⌘ + Maj + V | Ctrl + Maj + V |
+| Ouvrir la fenêtre de test | ⌘ + Maj + T | Ctrl + Maj + T |
+| Enregistrer le flux | ⌘ + S | Ctrl + S |
+
+Un clic droit sur une zone vide du canevas ouvre le menu d’ajout de nœuds. Un clic gauche sur une zone vide annule la sélection.
+
+**Que confirme la validation ?** Dans cet exemple, le premier nœud vérifie que le document est une facture et le second l’approuve. Le message vert confirme que la structure du flux est valide.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-fr-20261231.png" alt="Confirmation en vert « Le flux de travail est valide »." width="356"><figcaption><p>Pour vérifier le résultat, ouvrez la fenêtre Sélectionner le document de test et choisissez un document.</p></figcaption></figure>
+
+Si le message **Le nom du flux de travail est obligatoire** apparaît, saisissez au moins trois caractères dans **Nom du flux de travail**, puis enregistrez à nouveau.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-fr-20261231.png" alt="Avertissement indiquant que le nom du flux doit comporter au moins trois caractères." width="356"><figcaption><p>Le brouillon de la vidéo n’a pas été enregistré car il n’avait pas de nom.</p></figcaption></figure>
 
 ## Étapes suivantes
 

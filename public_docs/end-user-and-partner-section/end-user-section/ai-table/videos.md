@@ -41,17 +41,17 @@ Desconto e imposto em falta em faturas canadianas e britânicas, e linhas que n�
 
 ### O que a IA já lê corretamente <a href="#id-5.-o-que-a-ia-ja-le-corretamente" id="id-5.-o-que-a-ia-ja-le-corretamente"></a>
 
-[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.vtt) · *Idioma do vídeo · inglês*
+[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/073437939ae8/pt.mp4" %}
 
 Cinco layouts de fatura invulgares que o DocBits lê corretamente sem qualquer ajuda, e o que fazer primeiro.
 
 ### O Assistente e quem pode alterar o quê <a href="#id-6.-o-assistente-e-quem-pode-alterar-o-que" id="id-6.-o-assistente-e-quem-pode-alterar-o-que"></a>
 
-[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.vtt) · *Idioma do vídeo · inglês*
+[▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/ecda24079393/pt.mp4" %}
 
 Como o Assistente ajuda com a tabela de IA, como sugerir uma melhoria e o que só os administradores podem alterar.
 

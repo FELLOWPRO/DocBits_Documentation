@@ -132,11 +132,11 @@ Formatar datas e números corretamente.
 
 Para preencher apenas destinos vazios, adicione a condição **target is empty** e use **Fix value**. No menu de passos do editor não existe um passo "default" separado.
 
-Vídeo: Copiar campos, valores fixos, Clear (em inglês)
+Vídeo: Copiar campos, valores fixos, Clear
 
 [▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/pt.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/pt.mp4" %}
 Transportar campos, valores fixos, Clear e valores por omissão.
 {% endembed %}
 
@@ -172,11 +172,11 @@ Routing, ordem, dados mestre e repetições.
 
 ### Fundamentos e âmbitos
 
-Vídeo: Fundamentos, âmbitos e testes seguros (em inglês)
+Vídeo: Fundamentos, âmbitos e testes seguros
 
 [▶ Português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/pt.mp4) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/pt.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/pt.mp4" %}
 Escolher um âmbito, configurar origem e destino e verificar o resultado.
 {% endembed %}
 

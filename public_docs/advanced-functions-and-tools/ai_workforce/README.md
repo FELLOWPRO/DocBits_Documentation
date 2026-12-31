@@ -12,7 +12,7 @@ Zie het als een team dat je aanstuurt in plaats van een tool die je bedient. Elk
 * Het plan wordt opgesplitst in **Problemen** (afzonderlijke taken), die elk worden afgehandeld door een **Specialist-agent** of een **mens**.
 * Specialisten rapporteren hun resultaten terug en de Orchestrator brengt het resultaat samen.
 
-De _agenten_ die deze rollen invullen liggen niet vast: DocBits levert een kant-en-klare **DocBits Orchestrator** en twee standaardspecialisten, en je kunt je eigen agenten aanmaken (zie [Agenten](.#agents)).
+De _agenten_ die deze rollen invullen liggen niet vast: DocBits levert een kant-en-klare **DocBits Orchestrator** en twee standaardspecialisten, en je kunt je eigen agenten aanmaken (zie [Agenten](.#agenten)).
 
 Een typische uitvoering, van begin tot eind: er komt een factuur binnen per e-mail → er wordt een Missie aangemaakt → de Orchestrator plant deze en verstuurt Problemen naar specialisten (classificeren, extraheren, valideren, PO-matchen) → een gevoelige stap pauzeert in de **Inbox** zodat een mens kan goedkeuren → na goedkeuring wordt het document geëxporteerd en de Missie voltooid. Je volgt het hele proces vanuit het **Dashboard**, houdt gerelateerde uitvoeringen bij elkaar in **Projecten**, en grijpt in via de **Inbox** en **Problemen** wanneer een menselijke beslissing nodig is.
 
@@ -28,20 +28,28 @@ Zodra AI Workforce is ingeschakeld, verschijnt **AI Workforce** in de hoofdnavig
 
 ## Dashboard
 
-Het **Dashboard** biedt je een overzicht van de AI Workforce — KPI's, grafieken en activiteitenlijsten in één oogopslag. Je bepaalt zelf welke statistieken worden getoond.
+Op het **Dashboard** zie je welke agenten aan het werk zijn en hoe ver de missies zijn gevorderd. Als je **Agentenvloot** inschakelt, verschijnt er voor elke agent een kaart.
 
-Om de actieve statistieken te configureren, open je de **Instellingen** (tandwielpictogram) en gebruik je het paneel **Dashboard Widgets**. Schakel elke widget in of uit en klik op **Opslaan**; je selectie wordt opgeslagen als persoonlijke voorkeur, zodat elke gebruiker zijn eigen weergave kan aanpassen.
+<figure><img src="../../.gitbook/assets/ai-workforce-cards-nl-20270101.png" alt="Drie agentkaarten met de rol Specialist en de status inactief"><figcaption><p>Onder de naam van elke agent zie je de rol en de huidige status. In dit voorbeeld zijn de drie specialisten inactief.</p></figcaption></figure>
 
-Beschikbare widgets zijn onder meer:
+**De keuze van de dashboardwidgets geldt voor de hele organisatie.** Overleg met je team welke informatie iedereen nodig heeft voordat je de wijzigingen opslaat.
 
-* **Fleet monitoring** — livestatus van al je agenten.
+1. Open **Instellingen** in AI Workforce.
+2. Onder **Dashboardwidgets** vind je twee opties met de naam **Actieve missies**. Schakel de KPI-kaart in om te zien hoeveel missies er lopen. Schakel de lijst in om een missie te openen en de taken te bekijken. Je kunt beide opties tegelijk gebruiken.
+3. Klik op **Opslaan** en controleer het resultaat op het **Dashboard**.
+
+<figure><img src="../../.gitbook/assets/ai-workforce-scope-nl-20270101.png" alt="Dashboardwidgets met Agentenvloot ingeschakeld en alle KPI-kaarten uitgeschakeld"><figcaption><p>Het dashboard toont de agentenvloot. De KPI-kaart voor actieve missies staat uit. Je kunt de lijst met missies apart inschakelen.</p></figcaption></figure>
+
+Je kunt onder meer de volgende widgets inschakelen.
+
+* **Agentenvloot** toont de huidige status van alle agenten.
 * **KPI-kaarten** — Openstaande Problemen, Actieve Missies, Ingeschakelde Agenten, Uitvoeringen Vandaag, Tokengebruik en Openstaande Goedkeuringen.
 * **Grafieken** — problementrend in de tijd, missies per status, e-mailinname, problemen per prioriteit, uitvoeringen per dag en tokengebruik per agent.
 * **Lijsten** — actieve missies, recente activiteit, openstaande goedkeuringen, je openstaande problemen, agenten aan het werk en geblokkeerde items.
 
 ## Inbox
 
-De **Inbox** is de plek waar werk wacht op **menselijke aandacht**. Wanneer een agent op het punt staat een tool uit te voeren die goedkeuring vereist, pauzeert deze de taak en stelt hier een **goedkeuringsverzoek** in. Dit is Human-in-the-Loop (HITL): de actie wordt niet uitgevoerd totdat een persoon een beslissing neemt. Of een bepaalde tool goedkeuring vereist, wordt bepaald door de **goedkeuringsmodus** van de agent en de **kritisch**-markeringen van zijn tools (zie [Agentinstellingen](.#agent-settings)).
+De **Inbox** is de plek waar werk wacht op **menselijke aandacht**. Wanneer een agent op het punt staat een tool uit te voeren die goedkeuring vereist, pauzeert deze de taak en stelt hier een **goedkeuringsverzoek** in. Dit is Human-in-the-Loop (HITL): de actie wordt niet uitgevoerd totdat een persoon een beslissing neemt. Of een bepaalde tool goedkeuring vereist, wordt bepaald door de **goedkeuringsmodus** van de agent en de **kritisch**-markeringen van zijn tools (zie [Agentinstellingen](.#agentinstellingen)).
 
 Elk Inbox-item toont de titel van het verzoek, de agent die het heeft ingesteld en een korte beschrijving van waarover een beslissing nodig is. Vanuit het item kun je:
 

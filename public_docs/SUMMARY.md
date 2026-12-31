@@ -976,6 +976,7 @@
 
 * [FAQ Segurança e Conformidade](security/security-and-compliance-faq.md)
 * [Armazenamento, retenção e eliminação de dados](security/data-storage-and-retention.md)
+* [Política de privacidade do DocBits Company Brain para Chrome](security/company-brain-chrome-privacy.md)
 * [Armazenamento seguro de credenciais](security/secure-storage-of-credentials.md)
 * [Cifragem em repouso](security/encryption-at-rest.md)
 * [Cookies e armazenamento do navegador](security/cookies-and-browser-storage.md)

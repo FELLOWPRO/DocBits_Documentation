@@ -11,7 +11,7 @@ Questa guida ti accompagna passo per passo nella configurazione per assicurare c
 
 1.  Vai su **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Elenchi di valori in DocBits; i nomi degli elenchi specifici dell’organizzazione sono nascosti.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-it.png" alt="Elenchi di valori in DocBits; i nomi degli elenchi specifici dell’organizzazione sono nascosti."><figcaption><p>Elenchi di valori in DocBits; i nomi degli elenchi specifici dell’organizzazione sono nascosti.</p></figcaption></figure>
 2.  Clicca su **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -32,7 +32,7 @@ Questa guida ti accompagna passo per passo nella configurazione per assicurare c
 
     * Se hai più valori, clicca di nuovo su **Add Row** per ogni valore aggiuntivo.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Modulo per un nuovo valore: sotto-organizzazione, sinonimi e traduzioni. Non è stato inserito né salvato alcun valore; la scelta della lingua riguarda la traduzione del valore.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-it.png" alt="Modulo per un nuovo valore: sotto-organizzazione, sinonimi e traduzioni. Non è stato inserito né salvato alcun valore; la scelta della lingua riguarda la traduzione del valore."><figcaption><p>Modulo per un nuovo valore: sotto-organizzazione, sinonimi e traduzioni. Non è stato inserito né salvato alcun valore; la scelta della lingua riguarda la traduzione del valore.</p></figcaption></figure></div>
 
     * **NOTE:** Puoi trovare i Codici d’imposta in LN sotto: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -101,7 +101,7 @@ Dopo aver caricato un nuovo documento in DocBits con le impostazioni di document
 
 1.  Vai su **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Elenchi di valori in DocBits; i nomi degli elenchi specifici dell’organizzazione sono nascosti.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-it.png" alt="Elenchi di valori in DocBits; i nomi degli elenchi specifici dell’organizzazione sono nascosti."><figcaption><p>Elenchi di valori in DocBits; i nomi degli elenchi specifici dell’organizzazione sono nascosti.</p></figcaption></figure>
 2.  Clicca su **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -122,7 +122,7 @@ Dopo aver caricato un nuovo documento in DocBits con le impostazioni di document
 
     * Se hai più valori, clicca di nuovo su **Add Row** per ogni valore aggiuntivo.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Modulo per un nuovo valore: sotto-organizzazione, sinonimi e traduzioni. Non è stato inserito né salvato alcun valore; la scelta della lingua riguarda la traduzione del valore.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-it.png" alt="Modulo per un nuovo valore: sotto-organizzazione, sinonimi e traduzioni. Non è stato inserito né salvato alcun valore; la scelta della lingua riguarda la traduzione del valore."><figcaption><p>Modulo per un nuovo valore: sotto-organizzazione, sinonimi e traduzioni. Non è stato inserito né salvato alcun valore; la scelta della lingua riguarda la traduzione del valore.</p></figcaption></figure></div>
 
     * **NOTE:** Puoi trovare i Codici d’imposta in LN sotto: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 

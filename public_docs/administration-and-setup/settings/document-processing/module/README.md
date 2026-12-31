@@ -94,21 +94,20 @@ La carte **Dashboards** active les tableaux de bord et les fonctions de recherch
 
 ### Paramètres du rapport Touchless
 
-Le rapport Touchless indique combien de documents ont été traités sans intervention et ce que coûte une intervention. Il nécessite deux groupes de valeurs : l'objectif par rapport auquel il mesure et la vue des coûts. Les deux sont des paramètres de l'organisation.
+Ouvrez **Paramètres → Module → Tableaux De Bord Et Analyses**. Lorsque le tableau de bord analytique est activé, les quatre champs sous **Intelligence sans contact** vous permettent de fixer un objectif de traitement sans intervention et d’estimer le coût des corrections manuelles en comptabilité fournisseurs (AP).
 
-Les quatre champs situés sous l'interrupteur **Touchless Intelligence** s'affichent lorsque **Analytics dashboard** est activé. Sous les interrupteurs, une indication rappelle qu'un champ vide utilise la valeur par défaut (70 %, 6 min, 40 par heure, EUR). DocBits enregistre un champ dès que vous le quittez et n'enregistre pas une valeur qu'il ne peut pas utiliser : un message rouge sous le champ signifie que la valeur n'a pas été enregistrée. Une virgule ou un point décimal est accepté.
+<figure><img src="../../../../.gitbook/assets/touchless-settings-fr-20261231.png" alt="Objectif, durée par intervention, coût horaire et devise du rapport Touchless."><figcaption><p>Laissez un champ vide pour appliquer la valeur par défaut indiquée au-dessus des champs.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="L'interrupteur Touchless Intelligence de la carte Dashboards avec l'indication « Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR) » et les champs Touchless target (pure rate) avec un signe pourcentage, Minutes per AP intervention avec le suffixe min, Cost per AP hour et Currency (ISO code)."><figcaption><p><em>Illustration · anglais</em> — Les champs du rapport Touchless s'affichent sous l'interrupteur Touchless Intelligence.</p></figcaption></figure>
-<!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/module-touchless-report-settings-en-20261109.png -->
+| Paramètre | Valeur par défaut | Valeurs admises | Effet |
+|---|---|---|---|
+| **Cible sans contact (taux pur)** | 70 % | Plus de 0 et jusqu’à 100 | La ligne du graphique indique la part des documents que vous souhaitez traiter sans intervention. |
+| **Minutes par intervention AP** | 6 min | Plus de 0 et jusqu’à 480 | Temps moyen nécessaire pour corriger et approuver un document. |
+| **Coût par heure AP** | 40 | De 0 à 10 000 | Coût d’une heure de travail dans la devise choisie. |
+| **Devise (code ISO)** | EUR | Trois lettres selon la norme ISO 4217, par exemple `EUR`, `CHF` ou `USD` | DocBits enregistre le code en majuscules et refuse les codes non valides. |
 
-| Paramètre | Par défaut | Valeurs autorisées | Ce qu'il contrôle |
-|---------|---------|----------------|------------------|
-| **Touchless target (pure rate)** | 70 % | Plus de 0 et jusqu'à 100 | La part des documents qui doivent passer sans intervention de traitement. Le rapport l'utilise comme repère d'objectif dans le graphique du taux. Réglez-le sur l'objectif d'automatisation convenu dans votre organisation. |
-| **Minutes per AP intervention** | 6 min | Plus de 0 et jusqu'à 480 | Le temps dont un collaborateur de la comptabilité fournisseurs a besoin pour corriger et libérer un document. Utilisé pour la vue des coûts ; utilisez votre propre moyenne mesurée. |
-| **Cost per AP hour** | 40 | 0 à 10 000 | Le coût d'une heure de travail en comptabilité fournisseurs, dans la devise ci-dessous. La valeur 0 est autorisée. |
-| **Currency (ISO code)** | EUR | Un code ISO 4217 à trois lettres, par exemple `EUR`, `CHF` ou `USD` | La devise de la vue des coûts. DocBits enregistre le code en majuscules et rejette une valeur qui n'est pas un code de devise. |
+Avec les valeurs par défaut, une intervention coûte **4 €** (6 ÷ 60 × 40 €). Pour affiner l’estimation, renseignez le temps moyen et le coût horaire de votre équipe. Ces paramètres de l’organisation modifient l’objectif et les coûts du rapport. Le traitement des documents reste inchangé.
 
-La modification de ces valeurs change le repère d'objectif et les chiffres de coûts du rapport, et non le traitement des documents. L'API vérifie à nouveau les valeurs enregistrées et utilise la valeur par défaut pour une valeur qu'elle ne peut pas exploiter. Le rapport et son calcul sont décrits dans le [guide Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Vous pouvez utiliser la virgule ou le point comme séparateur décimal. DocBits enregistre la valeur lorsque vous quittez le champ. Un message rouge indique que la valeur n’a pas été enregistrée. Corrigez-la et quittez le champ à nouveau. L’API vérifie les données enregistrées et applique la valeur par défaut si une donnée est invalide. Consultez le [guide de Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md) pour le détail du calcul.
 
 ## AI Dashboard
 

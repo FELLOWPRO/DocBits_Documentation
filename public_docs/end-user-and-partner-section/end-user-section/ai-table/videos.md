@@ -40,11 +40,9 @@ Fünf ungewöhnliche Rechnungslayouts, die DocBits ohne jede Hilfe richtig liest
 
 ### 6. Der Assistent und wer was ändern darf
 
-*Videosprache · Englisch*
-
 [▶ Deutsch](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4" %}
 
 Wie der Assistent bei der KI-Tabelle hilft, wie Sie eine Verbesserung vorschlagen und was nur Administratoren ändern können.
 

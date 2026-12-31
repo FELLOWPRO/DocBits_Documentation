@@ -2,7 +2,7 @@
 
 **Integration & SSO** 页面是管理员让其他系统和身份提供商连接到 DocBits 的地方：**API keys** 让脚本、您的 ERP 或合作伙伴应用程序无需用户登录即可访问，**single sign-on (SSO)** 则让您的用户使用公司登录方式登录。请在 **Settings → System & Administration → Integration & SSO** 下打开该页面。
 
-<figure><img src="../../../../.gitbook/assets/prior-t010-en.png" alt="Integration and SSO page with the sections API Key, ID, SSO Service Provider Settings and Identity Service Provider Settings"><figcaption><p>Integration & SSO 页面。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t010-zh.png" alt="API 密钥、标识符、服务提供商设置和身份提供商设置。"><figcaption><p>集成与单点登录 (SSO)</p></figcaption></figure>
 
 | 页面上的部分 | 用途 | 详情 |
 |---|---|---|

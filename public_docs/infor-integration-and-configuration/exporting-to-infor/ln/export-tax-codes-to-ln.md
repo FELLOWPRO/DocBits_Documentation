@@ -11,7 +11,7 @@
 
 1.  前往 **Settings** -> **Document Processing** -> **List of Values**。
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>DocBits 中的值列表；组织特定的列表名称已隐藏。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-zh.png" alt="DocBits 中的值列表；组织特定的列表名称已隐藏。"><figcaption><p>DocBits 中的值列表；组织特定的列表名称已隐藏。</p></figcaption></figure>
 2.  点击 **New**。
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -32,7 +32,7 @@
 
     * 如果有多个值，请为每个附加值再次点击 **Add Row**。
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。"><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
 
     * **NOTE:** 您可以在 LN 中的以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -42,7 +42,7 @@
 
 1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
 2.  在您希望添加字段的文档类型处，选择对应的 **Fields** 菜单。
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -64,7 +64,7 @@
 
 1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
 2.  打开要编辑的文档类型的 **Layouts** 菜单。
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -101,7 +101,7 @@
 
 1.  前往 **Settings** -> **Document Processing** -> **List of Values**。
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>DocBits 中的值列表；组织特定的列表名称已隐藏。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-zh.png" alt="DocBits 中的值列表；组织特定的列表名称已隐藏。"><figcaption><p>DocBits 中的值列表；组织特定的列表名称已隐藏。</p></figcaption></figure>
 2.  点击 **New**。
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -122,7 +122,7 @@
 
     * 如果有多个值，请为每个附加值再次点击 **Add Row**。
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。"><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
 
     * **NOTE:** 您可以在 LN 中的以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -132,7 +132,7 @@
 
 1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
 2.  在您希望添加字段的文档类型处，选择对应的 **Fields** 菜单。
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -154,7 +154,7 @@
 
 1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
 2.  打开要编辑的文档类型的 **Layouts** 菜单。
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>

@@ -6,9 +6,13 @@ Il trasportatore chiede quando qualcuno ha notato il danno. Chiedi la nota sulla
 
 ## Due parole sulla lettera di vettura
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**Che cosa dimostra la nota sulla lettera di vettura?**
 
-[Guarda con sottotitoli in inglese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Scarica il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+Nel video compare la dicitura «Pallet ribaltato». Prima di rispondere al trasportatore, verifica il testo originale sulla lettera di vettura. La nota da sola non indica chi sia responsabile.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/1cc9fdffc747/it.mp4" %}
+
+[Guarda con i sottotitoli in italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/41cfc83637771a5a/index.html?v=company-brain-transport) · [Scarica il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/1cc9fdffc747/it.mp4)
 
 [Crea una base di conoscenza](../set-up-a-knowledge-base.md) · [Configura un agente](../agents.md) · [Tutti e nove i video di settore](README.md)
 

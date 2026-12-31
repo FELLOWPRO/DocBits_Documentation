@@ -53,7 +53,7 @@ Korzystaj z tych przewodników równolegle z notami wydania, aby zrozumieć powi
 * [Wybór odpowiedniej automatyzacji — w tym miejsce Reguł dopasowywania zamówień](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/pl.mp4)
 * [Zasady transformacji](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pl.mp4)
 * [Niestandardowe reguły walidacji (Film po polsku)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/pl.mp4)
-* [Układy i reguły selekcji (Film po angielsku)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/63c8b1887129/pl.mp4)
+* [Układy i reguły selekcji](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/63c8b1887129/pl.mp4)
 * [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v2/pl.mp4)
 * [Walidacja e-faktur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/pl.mp4)
 * [Użytkownicy i dostęp administratora](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/pl.mp4)
@@ -61,12 +61,12 @@ Korzystaj z tych przewodników równolegle z notami wydania, aby zrozumieć powi
 
 ### AI Table: pięć krótkich filmów
 
-Te filmy są w języku angielskim. Obejrzyj całą serię lub wybierz interesujący Cię temat.
+Film o tym, co sztuczna inteligencja już odczytuje poprawnie, jest dostępny po polsku. Pozostałe filmy z tej listy są po angielsku.
 
 1. [Popraw kolumnę i naucz DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
 2. [Trzy typowe problemy](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trzy-typowe-problemy)
 3. [Linie rabatowe, podatkowe i z zerową ilością](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-4. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
+4. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
 5. [Asystent i zakres możliwości zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4)
 
 Aby zobaczyć zrzuty ekranu i szczegółowe instrukcje, zapoznaj się z [przewodnikiem po AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).

@@ -21,8 +21,8 @@ Questa pagina controlla tutto ciò che riguarda ordini d'acquisto, contabilità 
 | **Vertex Tax Integration** | Solo un avviso: Vertex si configura in **Settings → Third-party integrations** |
 | **Order Intake** | Ordini dei clienti per e-mail o testo incollato. Visibile solo se la tua organizzazione dispone di AI Workforce (DocNet). Vedi [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-
 <figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-it.png" alt="La pagina Order &amp; Finance di Settings → Module con la card Purchase Order aperta e, sotto, le card Auto accounting, Vertex Tax Integration e Order Intake chiuse."><figcaption><p>La pagina Order &amp; Finance: la scheda Purchase Order è aperta, le altre tre schede sono chiuse.</p></figcaption></figure>
+
 ### Purchase Order
 
 Usa questa scheda per decidere fino a che punto il PO Matching può agire da solo e quali dashboard degli ordini d'acquisto vedono i tuoi utenti. Tutti gli interruttori sono disattivati finché non li attivi.
@@ -123,8 +123,8 @@ La scheda **AI Dashboard** contiene il warehouse analitico. È chiusa all'ingres
 
 La scheda **Database Access** è chiusa all'ingresso.
 
-
 <figure><img src="../../../../.gitbook/assets/modules-database-access-20261207-it.png" alt="La card Database Access aperta con l'interruttore DB Access attivo e le credenziali di sola lettura Username, Password, Database, Host e Port con icone di copia, seguite dall'elenco Available tables for report. I valori mostrati sono segnaposto."><figcaption><p>La scheda Database Access con <strong>DB Access</strong> attivo. I valori delle credenziali in questa schermata sono segnaposto.</p></figcaption></figure>
+
 | Impostazione | Predefinito | Cosa fa | Da sapere |
 |---------|---------|--------------|--------------|
 | **DB Access** | Off | Mette a disposizione della tua organizzazione un utente di database in sola lettura per strumenti SQL e BI. | L'attivazione apre una finestra di abbonamento. Dopo la conferma compaiono **Username**, **Password**, **Database**, **Host**, **Port** e l'elenco **Available tables for report**, ciascuno con un'icona di copia. Disattivandolo si rimuovono le credenziali. Vedi [Accesso diretto al database](how-to-create-database-access-for-a-specific-organization-user/README.md). |
@@ -143,8 +143,8 @@ Questa scheda si trova nella pagina **Document Integration**. È chiusa per impo
 
 Questa scheda si trova nella pagina **Document Integration** ed è aperta per impostazione predefinita. Le impostazioni compaiono nell'ordine della tabella. Salvo diversa indicazione nella riga, un interruttore è **off** finché un amministratore non lo attiva e viene salvato subito.
 
-
 <figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207-it.png" alt="La parte superiore della card Document Type nella pagina Document Integration con gli interruttori Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction con il suo campo Select e Custom Master Data."><figcaption><p>Le prime righe della scheda Document Type, da <strong>Workflow Builder</strong> a <strong>Custom Master Data</strong>.</p></figcaption></figure>
+
 | Impostazione | Cosa fa e quando modificarla | Dipendenze, effetto e rischio |
 |---------|------------------------------------|-------------------------------|
 | **Workflow Builder** | L'interruttore principale di DocFlow, il motore di workflow per instradamento, passaggi di approvazione, condizioni e azioni successive. Attivalo quando i documenti devono seguire passaggi definiti. Una finestra chiede il piano (DocFlow Standard, facoltativamente DocFlow Advanced). | L'attivazione avvia un abbonamento; l'impostazione viene attivata solo dopo la conferma. **Switching off cancels the subscription and stops all workflows of the organisation.** Concordala prima con i responsabili dei workflow e con il contratto. Vedi [Workflow Builder](workflow-builder.md). |
@@ -165,10 +165,10 @@ Questa scheda si trova nella pagina **Document Integration** ed è aperta per im
 | **Set Negative Sign For Credit Notes** | Per le fatture il cui tipo di fattura è **credit note**, gli importi vengono resi negativi; se il tipo torna a **invoice**, tornano positivi. Disattivalo solo se il tuo sistema a valle gestisce il segno da sé. | Dipende da un tipo di fattura corretto. Rischio medio: modifica gli importi contabilizzati. Se l'impostazione non è mai stata salvata, l'elaborazione la considera attiva anche se l'interruttore può essere mostrato come disattivato. Vedi [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
 | **Skip Hybrid PDF XML Extraction** | Elabora i PDF ZUGFeRD/Factur-X tramite OCR e ignora la fattura XML incorporata. Il PDF originale con il suo XML resta memorizzato. È pensato per organizzazioni senza obbligo di fatturazione elettronica, ad esempio quelle statunitensi. | Lascialo **off** nell'UE e in Germania, dove la fattura elettronica strutturata è la fattura giuridicamente rilevante. Vedi [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
 
-
 <figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207-it.png" alt="La card Document Type con Tasks &amp; Notifications attivo e le sue quattro sottorighe Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion e Non-admin task completion, seguite da DocBits Operator, AI Workforce e Company Brain."><figcaption><p><strong>Tasks &amp; Notifications</strong> con le sue quattro righe, poi <strong>DocBits Operator</strong>, <strong>AI Workforce</strong> e <strong>Company Brain</strong>.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207-it.png" alt="La parte inferiore della card Document Type con IDM ACL Updater (campo ION-Mapping File e la tabella Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes e Skip Hybrid PDF XML Extraction."><figcaption><p><strong>IDM ACL Updater</strong>, <strong>Barcode Assignment</strong>, <strong>Set Negative Sign For Credit Notes</strong> e <strong>Skip Hybrid PDF XML Extraction</strong>.</p></figcaption></figure>
+
 ### Funzioni di Company Brain
 
 Sotto **Company Brain**, il blocco **Functions** (visibile agli amministratori finché Company Brain è attivo) permette di scegliere quali funzioni di Company Brain usa la tua organizzazione. Una modifica ha effetto dopo la riapertura di Company Brain; un messaggio sotto l'elenco lo ricorda. Una riga con il testo **Not available in this version.** non può essere attivata. Una riga con il testo **Switch on "..." first.** richiede prima un'altra funzione (**Skills** richiede **Code sandbox**). Se l'elenco non può essere caricato, il blocco mostra un errore con il pulsante **Try again**.
@@ -197,14 +197,14 @@ Questa scheda si trova nella pagina **Document Integration** ed è chiusa per im
 | **BOD Connection Stream** | Attiva l'integrazione BOD (Business Object Document). **Effetto:** l'attivazione apre una finestra di conferma; dopo la conferma la connessione viene creata come abbonamento e DocBits genera lo **Stream Name**. La disattivazione annulla l'abbonamento allo stream. **Predefinito:** off. |
 | **Stream Name** | Compare finché l'interruttore è attivo. Il campo è di sola lettura; usa l'icona di copia per copiare il nome e inseriscilo in Infor OS sotto **ION → Data Flows**. Vedi [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
-
 <figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207-it.png" alt="La pagina Document Integration con la card Shipping &amp; Supplier che mostra l'interruttore Supplier Portal e la card BOD Connection Stream che mostra l'interruttore con il campo di sola lettura Stream Name e un'icona di copia. Il nome del flusso è un segnaposto."><figcaption><p>Le schede <strong>Shipping &amp; Supplier</strong> e <strong>BOD Connection Stream</strong> (il nome del flusso è un segnaposto).</p></figcaption></figure>
+
 ## Analytics
 
 La scheda **Analytics** ha un solo interruttore, **Use PostgreSQL for Quality Analytics**. Sceglie da dove le analisi della qualità leggono i dati. La modifica viene salvata subito e non compare alcun messaggio di conferma. I testi di questa scheda sono mostrati in inglese in ogni lingua dell'interfaccia.
 
-
 <figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207-it.png" alt="La card Analytics aperta con l'interruttore Use PostgreSQL for Quality Analytics e la tabella Feature Comparison di Prometheus e PostgreSQL."><figcaption><p>La scheda Analytics con l'interruttore e il confronto delle funzioni.</p></figcaption></figure>
+
 | | Prometheus (interruttore off) | PostgreSQL (interruttore on) |
 |---|---|---|
 | Persistenza dei dati | Si azzera a ogni deploy | Conservati per 90 giorni |

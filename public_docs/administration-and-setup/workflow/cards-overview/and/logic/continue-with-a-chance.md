@@ -24,4 +24,4 @@
 
 通过使用“按条件继续”卡片，组织可以在工作流中引入受控随机性、开展流程实验，并利用概率条件改进决策。
 
-**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [我的工作流何时运行？](../../../workflow-learning-path/workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

@@ -25,4 +25,4 @@
 
 通过使用“Any Value of”卡片，组织可以根据动态的模式验证自动执行工作流，从而简化流程，并确保只有相关条目才能触发后续操作。
 
-**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../workflow-learning-path/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

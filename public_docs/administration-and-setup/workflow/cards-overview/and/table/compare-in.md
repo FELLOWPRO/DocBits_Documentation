@@ -32,4 +32,4 @@
 
 借助“条件列比较”卡片，组织可以在数据集中创建高级的、依赖模式的比较，从而实现精细的数据处理，并提高条件工作流的准确性。
 
-**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../workflow-learning-path/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

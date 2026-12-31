@@ -16,4 +16,4 @@
 
 有多条规则匹配该金额，DocBits 会应用其中优先级最高的匹配规则。**规则 5** 的优先级为 1，因此决策树返回 **GROUP_5**.
 
-**相关指南** · [决策树](README.md) · [P1：从决策表追踪到文档分配](../../../workflow/masterclass/decision-table-routing.md)
+**相关指南** · [决策树](README.md) · [P1：从决策表追踪到文档分配](../../../workflow/workflow-learning-path/decision-table-routing.md)

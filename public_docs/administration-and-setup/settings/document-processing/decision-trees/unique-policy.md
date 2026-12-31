@@ -22,4 +22,4 @@
 
 由于匹配了多条规则（**规则 2**、**规则 3**、**规则 4**、**规则 5**），决策树将返回 **false**，因为 **唯一** 策略确保最多只能匹配一条规则。
 
-**相关指南** · [决策树](README.md) · [P1：从决策表追踪到文档分配](../../../workflow/masterclass/decision-table-routing.md)
+**相关指南** · [决策树](README.md) · [P1：从决策表追踪到文档分配](../../../workflow/workflow-learning-path/decision-table-routing.md)

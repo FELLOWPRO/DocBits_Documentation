@@ -24,4 +24,4 @@
 
 通过使用“Module Active Check”卡片，组织可以提高工作流的可靠性，避免因模块未激活而导致的错误，并确保流程与系统配置保持一致。
 
-**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [我的工作流何时运行？](../../../workflow-learning-path/workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

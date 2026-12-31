@@ -24,4 +24,4 @@
 
 对于需要处理多种发票类型，并确保每种发票都按照特定流程处理的组织而言，这类规则至关重要。它可以降低出错风险，并确保符合内部控制和外部法规。
 
-**相关指南** · [我的工作流何时运行？](../../workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-learning-path/workflow-troubleshooting.md)

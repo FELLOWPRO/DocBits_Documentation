@@ -13,4 +13,4 @@
 
 通过验证并获接受后，您的自定义卡片会与内置卡片一起显示在 **添加卡** 库中。
 
-**相关指南** · [我的工作流何时运行？](workflow-execution-model.md) · [系统诊断工作流问题](workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](workflow-learning-path/workflow-troubleshooting.md)

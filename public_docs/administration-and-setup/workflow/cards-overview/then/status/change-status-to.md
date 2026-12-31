@@ -36,7 +36,7 @@
 * **假：** 此次状态更改不会启动任何 Workflow。除非另一个 Workflow 需要在新状态下继续处理该文档，否则请使用此值。
 * **真：** DocBits 会启动条件与文档新状态匹配的 Workflow。它们在当前 Workflow 结束后启动。卡片不会等待它们，也不会显示它们是否成功；请查看 Workflow 日志。
 
-请始终选择一个值。选择 **真** 时，请确保包含此卡片的 Workflow 本身不匹配新状态，否则它会第二次运行。请参阅[更改状态而不重新启动 Workflow](../../../masterclass/status-and-reentry.md)。
+请始终选择一个值。选择 **真** 时，请确保包含此卡片的 Workflow 本身不匹配新状态，否则它会第二次运行。请参阅[更改状态而不重新启动 Workflow](../../../workflow-learning-path/status-and-reentry.md)。
 
 ## 卡片版本
 

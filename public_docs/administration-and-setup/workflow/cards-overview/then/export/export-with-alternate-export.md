@@ -26,4 +26,4 @@
 
 这是一个说明性的测试配置和预期结果；它没有被执行。使用测试组织中配置的数据和收件人。
 
-**相关指南** · [P1：选择导出方式、待办检查与最终状态](../../../masterclass/export-lifecycle.md) · [工作流日志](../../../workflow-logs.md)
+**相关指南** · [P1：选择导出方式、待办检查与最终状态](../../../workflow-learning-path/export-lifecycle.md) · [工作流日志](../../../workflow-logs.md)

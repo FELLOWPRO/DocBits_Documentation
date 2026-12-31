@@ -35,4 +35,4 @@
 
 这些工作流将纳入标准工作流
 
-**相关指南** · [我的工作流何时运行？](../../workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-learning-path/workflow-troubleshooting.md)

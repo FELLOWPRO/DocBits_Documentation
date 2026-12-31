@@ -28,4 +28,4 @@ hidden: true
 
 使用“与采购订单比较：订单类型”卡片，组织可以自动验证订单类型，确保处理优先级一致，并减少人工分类错误。
 
-**相关指南** · [明确容差参考侧与采购订单比较方向](../../../masterclass/tolerances-and-po.md) · [PO 匹配卡 - 完整指南](../../po-matching-complete-guide.md)
+**相关指南** · [明确容差参考侧与采购订单比较方向](../../../workflow-learning-path/tolerances-and-po.md) · [PO 匹配卡 - 完整指南](../../po-matching-complete-guide.md)

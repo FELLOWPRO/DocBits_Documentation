@@ -54,4 +54,4 @@
 
 “使用以下方式计算列”工作流卡片会自动为表格行添加计算值。行合计及类似的值无需手动计算，即可供后续卡片和导出使用。
 
-**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../workflow-learning-path/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md)

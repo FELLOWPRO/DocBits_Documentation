@@ -42,4 +42,4 @@
 
 提供的分组（包括 EU、Schengen 和 NAFTA）来自此卡的实现。在将分组用于业务规则前，请检查您所用版本中包含的国家。
 
-**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../workflow-learning-path/field-conditions.md) · [理解并配置工作流卡片](../../../workflow-learning-path/card-reference-standard.md)

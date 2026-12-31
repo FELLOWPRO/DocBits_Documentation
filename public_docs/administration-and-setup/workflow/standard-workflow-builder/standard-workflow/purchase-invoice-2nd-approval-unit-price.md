@@ -23,4 +23,4 @@
 * **简化审批流程**：根据特定差异自动分配审核任务，有助于简化审批流程，并确保相关人员及时处理问题。
 * **加强财务监督**：要求进行二次审批，尤其是基于价格匹配的二次审批，可以强化组织内部的财务控制和问责机制。
 
-**相关指南** · [我的工作流何时运行？](../../workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../../workflow-learning-path/workflow-troubleshooting.md)

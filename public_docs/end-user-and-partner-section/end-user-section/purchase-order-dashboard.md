@@ -4,4 +4,4 @@
 
 <figure><img src="../../.gitbook/assets/s150-purchase-order-zh.png" alt="采购订单视图；订单数据已隐藏。"><figcaption><p>采购订单视图；订单数据已隐藏。</p></figcaption></figure>
 
-**相关指南** · [采购订单匹配工具](purchase-order-matching/purchase-order-matching-tools.md) · [明确容差参考侧与采购订单比较方向](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)
+**相关指南** · [采购订单匹配工具](purchase-order-matching/purchase-order-matching-tools.md) · [明确容差参考侧与采购订单比较方向](../../administration-and-setup/workflow/workflow-learning-path/tolerances-and-po.md)

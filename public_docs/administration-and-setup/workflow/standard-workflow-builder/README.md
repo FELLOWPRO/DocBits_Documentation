@@ -191,4 +191,4 @@ Workflow 工具栏中的 **Templates** 按钮会打开 **Workflow Templates** �
 * 使用 **Workflow Pattern Guides** 将卡片组合成经过验证的解决方案。
 * 对于包含并行路径（Wait ALL / Wait ANY / OR）的分支流程，请使用 **Advanced Workflow** 构建器。
 
-**相关指南** · [我的工作流何时运行？](../workflow-execution-model.md) · [系统诊断工作流问题](../workflow-troubleshooting.md)
+**相关指南** · [我的工作流何时运行？](../workflow-learning-path/workflow-execution-model.md) · [系统诊断工作流问题](../workflow-learning-path/workflow-troubleshooting.md)

@@ -500,4 +500,4 @@ Click "Next" (assumes it's always there)
 * **ACTION\_SET\_FIELD\_TO\_TEXT** - 使用提取的数据
 * **CONDITION\_HTTPS\_REQUEST\_STATUS** - 检查请求状态
 
-**相关指南** · [理解并配置工作流卡片](../card-reference-standard.md) · [工作流日志](../workflow-logs.md)
+**相关指南** · [理解并配置工作流卡片](../workflow-learning-path/card-reference-standard.md) · [工作流日志](../workflow-logs.md)

@@ -88,6 +88,26 @@ Informatie die DocBits over het document zelf kent, los van de geëxtraheerde ve
 | **Document Status** | `doc.status` | Klaar voor validatie, In afwachting van goedkeuring, In afwachting van tweede goedkeuring … | lay-outs per workflowfase, regels die alleen vóór de goedkeuring gelden |
 | **Sub Document Type** | `doc.sub_doc_type` | uw subtypen, bijv. creditnota | regels voor slechts één subtype |
 
+### Documenttekst (`doc.`) <a id="document-text-doc"></a>
+
+Met een voorwaarde kunt u woorden in het document zoeken, ook als u er geen apart veld voor hebt ingesteld. Zo kunt u in het hele document naar ‘btw verlegd’ zoeken of alleen op de eerste pagina naar ‘creditnota’. Open daarvoor de groep **Document text** in de veldkiezer.
+
+| Veld | Sleutel | Wat DocBits controleert | Voorbeeld |
+| --- | --- | --- | --- |
+| **Document Content** | `doc.content` | De herkende tekst van alle pagina’s | Zoek ‘btw verlegd’ in het hele document |
+| **First Page Content** | `doc.first_page_content` | De herkende tekst van de eerste pagina | Zoek ‘creditnota’ op de eerste pagina |
+| **Page Count** | `doc.page_count` | Het aantal pagina’s | Kies **greater than** en voer `1` in voor documenten met meerdere pagina’s |
+
+Bij de twee tekstvelden kunt u **contains**, **contains any of**, **contains all of**, **matches (regex)**, **is empty** en **is not empty** gebruiken. Schakel **Whole words only** in om alleen hele woorden te vinden. Zo vindt u met ‘nota’ geen ‘creditnota’. Met **Ignore case** negeert u het verschil tussen hoofdletters en kleine letters. Bij letterlijk zoeken kan een spatie ook overeenkomen met meerdere spaties of een regelafbreking in de herkende tekst. Gebruik voor **Page Count** een numerieke vergelijking.
+
+Als DocBits de voorwaarde niet kan beoordelen doordat de tekst onleesbaar is of de reguliere expressie te veel tijd kost, zijn zowel de voorwaarde als de ontkenning met `not` onwaar.
+
+{% hint style="warning" %}
+Bij **Document Content** en **First Page Content** staat **Slower**. De regel laadt bij elke uitvoering de volledige documenttekst. Gebruik een al uitgelezen veld als dat de gezochte informatie bevat. Dat gaat sneller. **Page Count** leest alleen het aantal pagina’s.
+{% endhint %}
+
+U kunt de documenttekst gebruiken voor het selecteren van een lay-out, voor transformatieregels en voor validatieregels op een koptekstveld of een hele tabel. Bij validatie per tabelrij is de documenttekst niet beschikbaar.
+
 ### Headervelden (`header.`)
 
 Elk veld van het documenttype, bijvoorbeeld **Invoice Number** (`header.invoice_id`), **Supplier ID** (`header.supplier_id`), **Total Amount** (`header.total_amount`), **Currency** (`header.currency`), **Supplier Tax ID** (`header.supplier_tax_id`), **Purchase Order** (`header.purchase_order`). De kiezer toont het label en, tussen haakjes, de technische sleutel. De gebruikte waarde is de huidige waarde van het veld — inclusief correcties die een gebruiker heeft aangebracht.
@@ -122,6 +142,7 @@ Gebruik JSON-paden spaarzaam. Ze hangen af van de interne structuur van de geëx
 | | Validatie: headerveld | Validatie: tabelregel | Validatie: hele tabel | Transformatie: header / routering / tabelrijen | Transformatie: tabelkolom | Lay-outselectie |
 | --- | --- | --- | --- | --- | --- | --- |
 | `doc.` documentattributen | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `doc.content`, `doc.first_page_content`, `doc.page_count` documenttekst | ✓ | – | ✓ | ✓ | ✓ | ✓ |
 | `header.` headervelden | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `row.` tabelkolommen | – | ✓ | – | – | ✓ | – |
 | `$` JSON-pad | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -210,7 +231,7 @@ Bij velden waarvan de waarde uit een keuzelijst wordt gekozen (herkomst, status,
 
 Elke functie laat u een voorwaarde uitproberen voordat u erop vertrouwt:
 
-* **Validatieregels** — **Test rule** voert de regel uit op een echt document. "*Rule skipped — scope not matched*" betekent dat de voorwaarde voor dat document onwaar was. Zie [Regel testen](custom-validation-rules.md#regel-testen).
+* **Validatieregels** — **Testregel** voert de regel uit op een echt document. "*Rule skipped — scope not matched*" betekent dat de voorwaarde voor dat document onwaar was. Zie [Regel testen](custom-validation-rules.md#test-rule).
 * **Transformatieregels** — de **Live preview** heeft **Condition values**: typ een waarde voor elk veld van de voorwaarde en zie "*Conditions match — rule runs*" of "*Conditions do not match — rule is skipped*".
 * **Lay-outselectieregels** — het paneel **Live preview · /resolve** toont welke regel overeenkwam voor een voorbeelddocument.
 
@@ -231,6 +252,6 @@ De logboeken kunnen worden doorzocht op **Rule key**, **Rule ID** of **Document*
 | *greater than* komt nooit overeen | Het veld is geen getal, of het is een datum | Gebruik een getalveld; vergelijk datums in een validatiecontrole |
 | De regel is van toepassing op te veel documenten | Regels zijn gecombineerd met **ANY** in plaats van **All** | Controleer de keuzelijst van elke groep |
 | Tabelkolommen ontbreken in de kiezer | De regel draait eenmaal per document | Gebruik het niveau **Table line** (validatie) of de scope **Table column** (transformatie) |
-| De voorwaarde werkte in de voorvertoning maar niet op het document | De voorvertoning gebruikte waarden die u had getypt | Test met **Test rule** op een echt document, of controleer het logspoor |
+| De voorwaarde werkte in de voorvertoning maar niet op het document | De voorvertoning gebruikte waarden die u had getypt | Test met **Testregel** op een echt document, of controleer het logspoor |
 
 **Wanneer moet de regel gelden?** · [Velden en regels](../../../../practice/50-cases.md#set-3)

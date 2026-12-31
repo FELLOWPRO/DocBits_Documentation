@@ -1,14 +1,14 @@
 # Aankooporder tolerantie-instellingen / Extra aankooporder tolerantie
 
-Toleranties bepalen hoever een factuur mag afwijken van de inkooporder voordat DocBits een afwijking markeert. Kleine verschillen, bijvoorbeeld een afrondingsverschil in de eenheidsprijs of iets hogere vrachtkosten, kunnen dan zonder handmatig werk worden geaccepteerd. Deze pagina behandelt de toleranties die u in de instellingen van het documenttype opgeeft: **PO Tolerance Setting** (hoeveelheid en eenheidsprijs) en **Additional PO Tolerance Setting** (vracht, kosten en belasting).
+Toleranties bepalen hoever een factuur mag afwijken van de inkooporder voordat DocBits een afwijking markeert. Kleine verschillen, bijvoorbeeld een afrondingsverschil in de eenheidsprijs of iets hogere vrachtkosten, kunnen dan zonder handmatig werk worden geaccepteerd. Deze pagina behandelt de toleranties die u in de instellingen van het documenttype opgeeft: **PO-tolerantie-instelling** (hoeveelheid en eenheidsprijs) en **Additional PO Tolerance Setting** (vracht, kosten en belasting).
 
 ## Wanneer deze toleranties gelden
 
-Deze waarden worden gebruikt wanneer de schakelaar **PO Tolerance Setting** aan staat. In dat geval komen de toleranties voor eenheidsprijs en hoeveelheid uit de instellingen van het documenttype op deze pagina en niet uit de regelset. Anders geldt de tolerantie van de matchingregels. Zie [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md), die ook een opmerking bij het regeldiagram toont wanneer de instellingen van het documenttype worden gebruikt.
+Deze waarden worden gebruikt wanneer de schakelaar **PO-tolerantie-instelling** aan staat. In dat geval komen de toleranties voor eenheidsprijs en hoeveelheid uit de instellingen van het documenttype op deze pagina en niet uit de regelset. Anders geldt de tolerantie van de matchingregels. Zie [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md), die ook een opmerking bij het regeldiagram toont wanneer de instellingen van het documenttype worden gebruikt.
 
 ## **Instelling om aankooporder-toleranties te configureren**
 
-Ga naar **Settings → Document Processing → Document Types**, selecteer het tandwielpictogram (**More Settings**) op de kaart van het documenttype, open de sectie **Purchase Order** en zoek **PO Tolerance Setting**.
+Ga naar **Instellingen → Documentverwerking → Documenttypen**, selecteer het tandwielpictogram (**More Settings**) op de kaart van het documenttype, open de sectie **Purchase Order** en zoek **PO-tolerantie-instelling**.
 
 ### **Hoe het werkt**
 
@@ -21,7 +21,7 @@ Toleranties werken in beide richtingen: de factuurwaarde mag binnen het toegesta
 ### **Instellen**
 
 1. **Schakel de instelling in:**
-   * Zet de PO Tolerance Setting aan met de schakelaar.
+   * Schakel de PO-tolerantie-instelling in.
 2. **Configureer de toleranties:**
    * Er verschijnen twee velden:
      * Eén veld voor **Quantity Tolerance Amount**.
@@ -30,7 +30,7 @@ Toleranties werken in beide richtingen: de factuurwaarde mag binnen het toegesta
      * **Percent:** een percentage van de waarde op de inkooporder. De pagina accepteert een percentage van 1 tot 100 en toont een foutmelding daarbuiten.
      * **Value:** een vast bedrag waarmee de waarde mag afwijken. Bij de hoeveelheid is dat een aantal eenheden, bij de eenheidsprijs een bedrag in de valuta van de inkooporder.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Tolerantie voor hoeveelheid en eenheidsprijs, elk met een bedrag en een type (Percent of Value).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance-nl.png" alt="PO-tolerantie van 0,5 eenheid voor de hoeveelheid en 1% voor de eenheidsprijs"><figcaption><p>Voor de hoeveelheid geldt hier een vaste marge van 0,5 eenheid. Voor de eenheidsprijs geldt een marge van 1%.</p></figcaption></figure>
 
 ### **Voorbeeldscenario:**
 
@@ -49,7 +49,7 @@ Toleranties werken in beide richtingen: de factuurwaarde mag binnen het toegesta
 
 ## Instelling om extra aankooporder-toleranties te configureren
 
-Ga naar **Settings → Document Processing → Document Types**, selecteer het tandwielpictogram (**More Settings**) op de kaart van het documenttype, open de sectie **Purchase Order** en zoek **Additional PO Tolerance Setting**.
+Ga naar **Instellingen → Documentverwerking → Documenttypen**, selecteer het tandwielpictogram (**More Settings**) op de kaart van het documenttype, open de sectie **Purchase Order** en zoek **Additional PO Tolerance Setting**.
 
 ### **Hoe het werkt**
 

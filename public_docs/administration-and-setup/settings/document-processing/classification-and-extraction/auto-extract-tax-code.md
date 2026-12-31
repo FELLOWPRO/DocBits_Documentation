@@ -9,10 +9,10 @@ Wanneer deze instelling aan staat, vult DocBits het veld voor de belastingcode o
 
 ## Waar u het inschakelt
 
-1. Ga naar **Settings → Document Processing → Classification and Extraction** (zijbalkgroep **Documentverwerking**).
-2. Klap **Extraction** uit op het tabblad **General** en schakel **Auto extract tax code** in.
+1. Ga naar **Instellingen → Documentverwerking → Classificatie en extractie**.
+2. Klap **Extractie** uit op het tabblad **Algemeen** en schakel **Automatisch belastingcode ophalen** in.
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="Het gedeelte Extraction van de instellingen voor Classification and Extraction met de schakelaar Auto extract tax code"><figcaption><p>De schakelaar <strong>Auto extract tax code</strong> in de extractie-instellingen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1-nl.png" alt="De uitgeschakelde optie Automatisch belastingcode ophalen onder Extractie"><figcaption><p>Schakel Automatisch belastingcode ophalen in om de belastingcode op het validatiescherm te laten invullen.</p></figcaption></figure>
 
 ## Hoe de belastingcode wordt bepaald
 

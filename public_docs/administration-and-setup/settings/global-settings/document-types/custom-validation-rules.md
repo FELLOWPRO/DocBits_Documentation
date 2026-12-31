@@ -12,7 +12,7 @@ Een regel beantwoordt drie vragen:
 2. **Wanneer** is de regel van toepassing? Altijd, of alleen voor documenten (of rijen) die aan een voorwaarde voldoen — zie [Regelvoorwaarden (Applies when)](rule-conditions-applies-when.md).
 3. **Wat** moet waar zijn? Een veld moet gevuld zijn, een formaat volgen, binnen een bereik liggen, overeenkomen met een lijst, correct vergelijken met een ander veld of optellen.
 
-Als de controle mislukt, markeert DocBits het veld of de cel op het **validatiescherm** en toont uw bericht — precies zoals bij een ingebouwde controle. Bij de ernst **Error** kan het document niet worden gevalideerd totdat het probleem is opgelost. Bij **Warning** wordt het document ook tegengehouden, maar de gebruiker kan het vrijgeven door de melding op het veld te bevestigen zonder de waarde te wijzigen — zie [Een waarschuwing bevestigen op het validatiescherm](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+Als de controle mislukt, markeert DocBits het veld of de cel op het **validatiescherm** en toont uw bericht — precies zoals bij een ingebouwde controle. Bij de ernst **Fout** kan het document niet worden gevalideerd totdat het probleem is opgelost. Bij **Waarschuwing** wordt het document ook tegengehouden, maar de gebruiker kan het vrijgeven door de melding op het veld te bevestigen zonder de waarde te wijzigen — zie [Een waarschuwing bevestigen op het validatiescherm](custom-validation-rules.md#een-waarschuwing-bevestigen-op-het-validatiescherm).
 
 Regels worden per **documenttype** gedefinieerd en worden uitgevoerd op elk document van dat type: tijdens de verwerking en telkens wanneer het document wordt opgeslagen.
 
@@ -22,31 +22,31 @@ Iedereen die de instellingen kan openen, kan de regels lezen en testen. Het aanm
 
 | Zakelijke eis                                                   | Zonder aangepaste regels               | Met een aangepaste regel                                                                             |
 | --------------------------------------------------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Duitse facturen boven 250 EUR moeten het btw-nummer van de leverancier vermelden | een script, of gebruikers moeten eraan denken | **Required** op Supplier Tax ID, _applies when_ de herkomst DE is en het totaalbedrag groter is dan 250 |
-| De factuurnummers van een leverancier zien er altijd uit als `INV-123456` | typefouten bereiken het ERP           | **Pattern** `^INV-\d{6}$` op Invoice Number voor die leverancier                                    |
-| Elke artikelregel heeft een hoeveelheid groter dan nul nodig    | regels met hoeveelheid 0 worden geëxporteerd | **Range** (minimum 0.01) op de kolom Quantity                                                        |
-| De vervaldatum mag niet vóór de factuurdatum liggen             | verkeerde betaalruns                   | **Compare fields**: Due Date op of na Invoice Date                                                   |
-| De regels moeten optellen tot het nettobedrag                   | alleen de vaste ingebouwde controle    | **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount` met uw eigen tolerantie                 |
-| Alleen valuta's die uw ERP kent zijn toegestaan                 | exportfouten in het ERP                | **List of Values** op Currency                                                                       |
-| Ongebruikelijke waarden markeren zonder een correctie af te dwingen | een script, of gebruikers moeten eraan denken | elke regel met de ernst **Warning** — de gebruiker bevestigt de waarde met **Acknowledge**    |
+| Duitse facturen boven 250 EUR moeten het btw-nummer van de leverancier vermelden | een script, of gebruikers moeten eraan denken | **Vereist** op Supplier Tax ID, _applies when_ de herkomst DE is en het totaalbedrag groter is dan 250 |
+| De factuurnummers van een leverancier zien er altijd uit als `INV-123456` | typefouten bereiken het ERP           | **Patroon** `^INV-\d{6}$` op Invoice Number voor die leverancier                                    |
+| Elke artikelregel heeft een hoeveelheid groter dan nul nodig    | regels met hoeveelheid 0 worden geëxporteerd | **Bereik** (minimum 0.01) op de kolom Quantity                                                        |
+| De vervaldatum mag niet vóór de factuurdatum liggen             | verkeerde betaalruns                   | **Vergelijk velden**: Due Date op of na Invoice Date                                                   |
+| De regels moeten optellen tot het nettobedrag                   | alleen de vaste ingebouwde controle    | **Formule** `sum(row.NET_AMOUNT) == header.total_net_amount` met uw eigen tolerantie                 |
+| Alleen valuta's die uw ERP kent zijn toegestaan                 | exportfouten in het ERP                | **Lijst met waarden** op Currency                                                                       |
+| Ongebruikelijke waarden markeren zonder een correctie af te dwingen | een script, of gebruikers moeten eraan denken | elke regel met de ernst **Waarschuwing** — de gebruiker bevestigt de waarde met **Acknowledge**    |
 
 ## Aangepaste validatieregels inschakelen
 
 Aangepaste validatieregels worden **per documenttype** ingeschakeld. Er is geen schakelaar voor de hele organisatie.
 
-1. Ga naar **Settings → Document Processing → Document Types**.
-2. Klik op de kaart van het documenttype op het **settings**-pictogram (tandwiel).
-3. Open het gedeelte **Custom Validation Rules** en zet de schakelaar aan.
-4. Klik op **Manage validation rules** om de regellijst te openen.
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen**.
+2. Klik op de kaart van het documenttype op het tandwiel.
+3. Open het gedeelte **Aangepaste validatieregels** en zet de schakelaar aan.
+4. Klik op **Validatieregels beheren** om de regellijst te openen.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>De schakelaars voor Manage Layouts, Custom Validation Rules en Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-nl.png" alt="Schakelaars voor lay-outs, aangepaste validatieregels en transformatieregels"><figcaption><p>Schakel Aangepaste validatieregels in en klik op Validatieregels beheren om de regels voor dit documenttype te bekijken.</p></figcaption></figure>
 
 Vanaf nu toont de kaart van het documenttype ook een link **Validation Rules**, en een link **Logs** voor de uitvoeringslogboeken.
 
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>De links op de kaart van het documenttype</p></figcaption></figure>
 
 {% hint style="warning" %}
-**De schakelaar verandert hoe de bedragcontroles worden uitgevoerd.** Zolang aangepaste validatieregels voor een documenttype zijn ingeschakeld, worden de bedragcontroles door regels uitgevoerd: de totaalcontrole ("totaalbedrag = nettobedrag + btw-bedrag") komt terug als een **actieve systeemstandaardregel** (`totals_sum_check_us` / `totals_sum_check_eu`), dus u hoeft die niet opnieuw aan te maken. De controles op regelbedrag en korting (`line_total_math*`) zijn systeemstandaarden die standaard **inactief** zijn; activeer degene die bij uw documenten past als u erop vertrouwt. Zie [Systeemstandaardregels](custom-validation-rules.md#system-default-rules-catalog). Alle andere veldvalidaties (verplichte velden, formaten, stamgegevens) blijven gewoon draaien.
+**De schakelaar verandert hoe de bedragcontroles worden uitgevoerd.** Zolang aangepaste validatieregels voor een documenttype zijn ingeschakeld, worden de bedragcontroles door regels uitgevoerd: de totaalcontrole ("totaalbedrag = nettobedrag + btw-bedrag") komt terug als een **actieve systeemstandaardregel** (`totals_sum_check_us` / `totals_sum_check_eu`), dus u hoeft die niet opnieuw aan te maken. De controles op regelbedrag en korting (`line_total_math*`) zijn systeemstandaarden die standaard **inactief** zijn; activeer degene die bij uw documenten past als u erop vertrouwt. Zie [Systeemstandaardregels](custom-validation-rules.md#catalogus-van-systeemstandaardregels). Alle andere veldvalidaties (verplichte velden, formaten, stamgegevens) blijven gewoon draaien.
 {% endhint %}
 
 ## De regellijst
@@ -57,7 +57,7 @@ Vanaf nu toont de kaart van het documenttype ook een link **Validation Rules**, 
 
 Elke kaart toont de naam en beschrijving van de regel en de badges voor het **niveau** (Header / Line / Table / Field group), de **ernst** (Error / Warning), het **veld** waaraan de fout is gekoppeld en de **bron**. Gebruik de schakelaar rechts om een regel te activeren of te deactiveren en het menu **⋮** om de regel te bewerken, te dupliceren, te exporteren of te verwijderen. Filter de lijst op niveau (**All / Header / Line / Table / Field group**) en op status (**All / Active / Inactive**), of doorzoek hem. Elke kaart toont ook wie de regel het laatst heeft gewijzigd en wanneer. De schakelaar wordt direct opgeslagen.
 
-De werkbalk heeft de knoppen **Import** en **Export**. Export schrijft de regels van het documenttype naar een bestand; Import leest zo'n bestand in voor hetzelfde of een ander documenttype of een andere organisatie. Het menu **⋮** van een regel biedt ook **Export** voor die ene regel. Controleer geïmporteerde regels met **Test rule** voordat u erop vertrouwt.
+De werkbalk heeft de knoppen **Import** en **Export**. Export schrijft de regels van het documenttype naar een bestand; Import leest zo'n bestand in voor hetzelfde of een ander documenttype of een andere organisatie. Het menu **⋮** van een regel biedt ook **Export** voor die ene regel. Controleer geïmporteerde regels met **Testregel** voordat u erop vertrouwt.
 
 ### Systeemstandaard-, Customized- en Custom-regels
 
@@ -84,16 +84,16 @@ DocBits levert deze systeemstandaardregels mee voor het documenttype Invoice (ve
 
 ## Een regel aanmaken
 
-Klik op **New rule**. De builder heeft drie stappen. **Test rule** en **Save** staan rechtsboven. **Save** slaat de regel op en activeert hem meteen; zet hem in de lijst uit als hij nog niet moet draaien.
+Klik op **Nieuwe regel**. De builder heeft drie stappen. **Testregel** en **Opslaan** staan rechtsboven. **Opslaan** slaat de regel op en activeert hem meteen; zet hem in de lijst uit als hij nog niet moet draaien.
 
 ### Stap 1 — Naam en bereik
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207.png" alt="Step 1 of the validation rule builder with the four rule levels Header field, Table line, Whole table and Field group"><figcaption><p>Stap 1 voor een regel op een headerveld. De vier niveauknoppen bepalen wat de regel kan zien en waar de fout terechtkomt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-nl.png" alt="Eerste stap van een nieuwe validatieregel voor een koptekstveld"><figcaption><p>Kies het regelniveau en de ernst. Het niveau bepaalt welke waarden de regel kan lezen en waar de melding verschijnt.</p></figcaption></figure>
 
 | Instelling                         | Wat het doet                                                                                                                                                                      |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level**                     | Waar de regel naar kijkt en waar de fout wordt getoond — zie [Regelniveaus](custom-validation-rules.md#rule-levels).                                                             |
-| **Severity**                       | **Error** markeert het veld als ongeldig en blokkeert de validatie totdat de waarde is gecorrigeerd. **Warning** houdt het document ook tegen, maar de gebruiker kan het op het validatiescherm met **Acknowledge** vrijgeven zonder de waarde te wijzigen. |
+| **Regelniveau**                     | Waar de regel naar kijkt en waar de fout wordt getoond — zie [Regelniveaus](custom-validation-rules.md#regelniveaus).                                                             |
+| **Ernst**                       | **Fout** markeert het veld als ongeldig en blokkeert de validatie totdat de waarde is gecorrigeerd. **Waarschuwing** houdt het document ook tegen, maar de gebruiker kan het op het validatiescherm met **Acknowledge** vrijgeven zonder de waarde te wijzigen. |
 | **Rule Name**                      | Wordt getoond in de lijst, in de logboeken en aan beheerders. Laat de naam de regel beschrijven ("Btw-nummer leverancier verplicht voor Duitse facturen").                      |
 | **Rule key**                       | Een technische sleutel die uit de naam wordt gegenereerd. Hij blijft gelijk wanneer u de regel later hernoemt. Klik op het potlood om vóór de eerste keer opslaan een eigen sleutel te kiezen; daarna staat hij vast. |
 | **Description**                    | Optionele toelichting voor andere beheerders.                                                                                                                                     |
@@ -105,18 +105,18 @@ Klik op **New rule**. De builder heeft drie stappen. **Test rule** en **Save** s
 
 | Niveau             | Wordt uitgevoerd                                | Fout wordt getoond op       | Kan lezen                                                                        | Typische regel                                      |
 | ------------------ | ----------------------------------------------- | --------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| **Header field**   | eenmaal per document                            | een headerveld              | `header.*`, `doc.*`                                                              | "Het btw-nummer van de leverancier is verplicht voor Duitse facturen" |
-| **Table line**     | eenmaal voor elke rij van de geselecteerde tabel | de cel van de mislukte rij | `row.*` (de huidige rij), `header.*`, `doc.*`                                    | "De hoeveelheid moet groter zijn dan nul"            |
-| **Whole table**    | eenmaal per document, waarbij alle rijen samen worden bekeken | een headerveld | totalen over de rijen (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "De nettobedragen van de regels moeten optellen tot het nettobedrag" |
-| **Field group**    | eenmaal voor elke instantie van een veldgroep   | de instantie van de veldgroep | de velden van de groep (`group.*`), `header.*`, `doc.*`                          | een controle die geldt voor elke instantie van een herhaalde veldgroep |
+| **Koptekstveld**   | eenmaal per document                            | een headerveld              | `header.*`, `doc.*`                                                              | "Het btw-nummer van de leverancier is verplicht voor Duitse facturen" |
+| **Tabellijn**     | eenmaal voor elke rij van de geselecteerde tabel | de cel van de mislukte rij | `row.*` (de huidige rij), `header.*`, `doc.*`                                    | "De hoeveelheid moet groter zijn dan nul"            |
+| **Hele tabel**    | eenmaal per document, waarbij alle rijen samen worden bekeken | een headerveld | totalen over de rijen (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "De nettobedragen van de regels moeten optellen tot het nettobedrag" |
+| **Veldgroep**    | eenmaal voor elke instantie van een veldgroep   | de instantie van de veldgroep | de velden van de groep (`group.*`), `header.*`, `doc.*`                          | een controle die geldt voor elke instantie van een herhaalde veldgroep |
 
-Regels voor **Whole table** bieden alleen de controle **Formula**; de andere controles zijn op dit niveau niet beschikbaar. Voor een regel voor **Field group** toont stap 1 een keuzelijst **Field group** (de regel wordt in de lijst getoond met de badge *Field group · naam*).
+Regels voor **Hele tabel** bieden alleen de controle **Formule**; de andere controles zijn op dit niveau niet beschikbaar. Voor een regel voor **Veldgroep** toont stap 1 een keuzelijst **Veldgroep** (de regel wordt in de lijst getoond met de badge *Field group · naam*).
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207.png" alt="Step 1 of a Field group rule with the Field group picker next to the rule name and key"><figcaption><p>Stap 1 van een regel voor Field group: de keuzelijst Field group vervangt het doelveld. De keuzelijst is leeg wanneer geen lay-out een herhaalbare groep heeft.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-nl.png" alt="Regelniveau Veldgroep met een lege keuzelijst voor de veldgroep"><figcaption><p>De lijst blijft leeg als geen enkele lay-out van dit documenttype een herhaalbare veldgroep bevat.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207.png" alt="Step 1 for a table line rule with the table name and the column that shows the error"><figcaption><p>Een Table line-regel: de tabel en de kolom die de fout toont</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-nl.png" alt="Validatieregel voor de kolom QUANTITY van een factuurtabel"><figcaption><p>Selecteer de tabel en vervolgens de kolom waarin de foutmelding moet verschijnen. Hier is dat de kolom voor de hoeveelheid.</p></figcaption></figure>
 
-### Stap 2 — Applies when
+### Stap 2 — Van toepassing wanneer <a id="stap-2-applies-when"></a>
 
 Bepaal of de regel voor elk document wordt uitgevoerd of alleen voor sommige. Laat het veld leeg om elk document te controleren. Voeg anders voorwaarderegels toe — bijvoorbeeld "Document Origin is Deutsch" en "Total Amount greater than 250" — en combineer ze met **All** / **ANY** en geneste groepen.
 
@@ -132,9 +132,9 @@ Voorwaarden worden uitgebreid uitgelegd — elk veld, elke operator en elke verg
 
 Kies één controle. De instellingen onder de kaarten veranderen met de controle die u kiest.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207.png" alt="Step 3 of the rule builder with the seven checks Required, Formula, Pattern, Range, Compare fields, Allowed values and List of Values"><figcaption><p>De zeven controles. Required heeft geen verdere instellingen nodig.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-nl.png" alt="Zeven soorten controles met Vereist geselecteerd"><figcaption><p>Kies Vereist om te controleren of het veld een waarde bevat. Hiervoor hoeft u geen extra opties in te stellen.</p></figcaption></figure>
 
-#### Required — veld moet een waarde hebben
+#### Vereist — veld moet een waarde hebben <a id="required-veld-moet-een-waarde-hebben"></a>
 
 Mislukt wanneer het veld leeg is (ontbreekt of bevat alleen spaties). Geen verdere instellingen.
 
@@ -142,16 +142,16 @@ Gebruik het samen met **Applies when** om een veld **voorwaardelijk** verplicht 
 
 > _Btw-nummer leverancier is verplicht_ — applies when _Document Origin is Deutsch_ en _Total Amount greater than 250_.
 
-#### Formula — bedragen moeten optellen
+#### Formule — bedragen moeten optellen <a id="formula-bedragen-moeten-optellen"></a>
 
 Een rekenkundige vergelijking. De expressie bevat precies **één** vergelijking (`==`, `!=`, `>`, `>=`, `<`, `<=`); beide zijden mogen `+ - * /`, getallen, haakjes en veldverwijzingen gebruiken.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207.png" alt="A Whole table rule with the Formula check, a tolerance and placeholders in the error message"><figcaption><p>Een formule voor de hele tabel met een tolerantie en plaatsaanduidingen in het bericht. Regels voor Whole table bieden alleen de controle Formula.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-nl.png" alt="Formule die de som van de nettobedragen vergelijkt met het nettobedrag in de koptekst"><figcaption><p>De tolerantie is hier 0,05. Bij een grotere afwijking toont de foutmelding het berekende bedrag op de plaats van {actual} en het verwachte bedrag op de plaats van {expected}.</p></figcaption></figure>
 
 * Klik op de chips onder de expressie om functies en veldvoorvoegsels in te voegen: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Terwijl u een veldnaam typt, opent zich een lijst met passende velden.
-* `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` werken over alle rijen en zijn alleen beschikbaar op het niveau **Whole table**. `count()` telt de rijen waarin de kolom gevuld is.
+* `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` werken over alle rijen en zijn alleen beschikbaar op het niveau **Hele tabel**. `count()` telt de rijen waarin de kolom gevuld is.
 * `default(header.discount, 0)` gebruikt `0` wanneer het veld leeg is; `coalesce(header.a, header.b, 0)` gebruikt de eerste gevulde waarde.
-* **Tolerance**: bij `==` en `!=` gelden verschillen tot dit bedrag als gelijk. Gebruik `0.01` of `0.05` om afrondingen op te vangen. Het heeft geen effect op `<`, `>`, `<=` en `>=`.
+* **Tolerantie**: bij `==` en `!=` gelden verschillen tot dit bedrag als gelijk. Gebruik `0.01` of `0.05` om afrondingen op te vangen. Het heeft geen effect op `<`, `>`, `<=` en `>=`.
 * Lege of onleesbare bedragen tellen als `0`. Een deling door nul slaat de regel over in plaats van een fout te veroorzaken.
 * In de foutmelding wordt `{actual}` vervangen door het resultaat van de linkerzijde en `{expected}` door het resultaat van de rechterzijde.
 
@@ -165,7 +165,7 @@ Voorbeelden:
 | Btw niet hoger dan 19 % van het nettobedrag | Header field | `header.total_tax_amount <= header.total_net_amount * 0.19`                | –          |
 | Minstens één regel                         | Whole table  | `count(row.ITEM_NUMBER) >= 1`                                              | 0          |
 
-#### Pattern — formaat / regex controleren
+#### Patroon — formaat / regex controleren <a id="pattern-formaat-regex-controleren"></a>
 
 De waarde moet overeenkomen met een **reguliere expressie**. De expressie zoekt in de waarde, dus veranker haar met `^` (begin) en `$` (einde) wanneer de hele waarde moet overeenkomen. Vink **Case-insensitive match** aan als hoofdletters er niet toe doen.
 
@@ -177,15 +177,15 @@ De waarde moet overeenkomen met een **reguliere expressie**. De expressie zoekt 
 | Alleen cijfers                                      | `^\d+$`                          |
 | IBAN (grove controle)                               | `^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$` |
 
-#### Range — tussen minimum en maximum
+#### Bereik — tussen minimum en maximum <a id="range-tussen-minimum-en-maximum"></a>
 
 De waarde moet een getal zijn tussen **Minimum** en **Maximum** (beide inbegrepen). Vul er één of beide in. Een waarde die geen getal is, mislukt. Opgemaakte bedragen zoals `1.234,56` worden begrepen.
 
 De grenzen zelf voert u in als gewone getallen: een optioneel teken en cijfers, waarbij een komma als decimaalteken wordt geaccepteerd (`0,5`). Duizendscheidingstekens, exponenten en woorden worden bij het opslaan geweigerd, met de melding dat de grens geen getal is. Vul minstens één grens in, want een bereik zonder minimum en maximum wordt niet opgeslagen, en houd het minimum gelijk aan of lager dan het maximum.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207.png" alt="A table line rule with the Range check and a minimum of 0.01"><figcaption><p>Range met alleen een minimum: hoeveelheden moeten minstens 0.01 zijn</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-nl.png" alt="Bereik voor de hoeveelheid met een minimum van 0,01 en zonder maximum"><figcaption><p>DocBits controleert elke rij. Een hoeveelheid onder 0,01 levert een foutmelding op.</p></figcaption></figure>
 
-#### Compare fields — bijv. vervaldatum ≥ factuurdatum
+#### Vergelijk velden — bijv. vervaldatum ≥ factuurdatum <a id="compare-fields-bijv.-vervaldatum-factuurdatum"></a>
 
 Vergelijkt de waarde van een veld met een ander veld, met **vandaag** of met een vaste waarde, met _gelijk aan_, _niet gelijk aan_, _groter dan_, _kleiner dan_, _op of na (≥)_ of _op of vóór (≤)_. Getallen worden als getallen vergeleken en datums als datums.
 
@@ -193,19 +193,19 @@ Vergelijkt de waarde van een veld met een ander veld, met **vandaag** of met een
 * Invoice Date **op of vóór (≤)** vandaag — geen facturen met een datum in de toekomst
 * Discount **kleiner dan** 100
 
-#### Allowed values — uit een vaste lijst
+#### Toegestane waarden — uit een vaste lijst <a id="allowed-values-uit-een-vaste-lijst"></a>
 
 De waarde moet een van de door u getypte waarden zijn, **één waarde per regel**. Optioneel hoofdletterongevoelig. Geschikt voor korte, stabiele lijsten (`EUR`, `CHF`, `USD`).
 
-#### List of Values — uit een benoemde LOV
+#### Lijst met waarden — uit een benoemde LOV <a id="list-of-values-uit-een-benoemde-lov"></a>
 
-Zoals _Allowed values_, maar de waarden komen uit een gedeelde **List of Values** die u beheert onder **Settings › List of Values**. Kies de lijst in plaats van haar opnieuw te typen; wanneer de lijst verandert, gebruikt de regel de nieuwe waarden (na een korte cachevertraging). Alleen de waarden van de lijstitems tellen, niet hun labels.
+Zoals _Toegestane waarden_, maar de waarden komen uit een gedeelde **Lijst met waarden** die u beheert onder **Instellingen → Documentverwerking → Lijst met waarden**. Kies de lijst in plaats van haar opnieuw te typen; wanneer de lijst verandert, gebruikt de regel de nieuwe waarden (na een korte cachevertraging). Alleen de waarden van de lijstitems tellen, niet hun labels.
 
 {% hint style="info" %}
-Behalve **Required** **slaagt elke controle wanneer de waarde leeg is**. Een Pattern-regel op de inkooporder klaagt niet over facturen zonder inkooporder. Als een lege waarde ook een probleem is, voeg dan een Required-regel toe of beperk de regel met _Applies when … is not empty_.
+Behalve **Vereist** **slaagt elke controle wanneer de waarde leeg is**. Een Pattern-regel op de inkooporder klaagt niet over facturen zonder inkooporder. Als een lege waarde ook een probleem is, voeg dan een Required-regel toe of beperk de regel met _Applies when … is not empty_.
 {% endhint %}
 
-#### Error message and error code
+#### Foutmelding en foutcode <a id="error-message-and-error-code"></a>
 
 * **Error message shown to the processing user** — de tekst op het validatiescherm. Zeg wat er mis is **en** wat te doen: "Btw-nummer leverancier ontbreekt. Duitse facturen boven 250 EUR moeten het vermelden."
 * **Error code** — een korte technische code, bijvoorbeeld `REQUIRED_CONDITIONAL`, `FORMAT_MISMATCH`, `OUT_OF_RANGE`, `DATE_ORDER`, `LINES_HEADER_MISMATCH`, `VALUE_NOT_ALLOWED`. Hij verschijnt in exports en logboeken en laat u fouten groeperen.
@@ -216,9 +216,9 @@ Een validatieregel heeft een positie op de documentpagina nodig. Als een veld ee
 
 Geef het veld een positie in de sjabloon of in de mapping en sla de regel dan opnieuw op.
 
-## Test rule
+## Regel testen <a id="test-rule"></a>
 
-Klik op **Test rule** om de huidige versie van de regel — opgeslagen of niet — uit te voeren op een document. Voer een **Document ID** in, of schakel over naar **By Document JSON** en plak geëxtraheerde gegevens. **Nothing is saved**, en het document wordt niet gewijzigd.
+Klik op **Testregel** om de huidige versie van de regel — opgeslagen of niet — uit te voeren op een document. Voer een **Document ID** in, of schakel over naar **By Document JSON** en plak geëxtraheerde gegevens. **Nothing is saved**, en het document wordt niet gewijzigd.
 
 Het resultaat is een van drie uitkomsten:
 
@@ -247,7 +247,7 @@ Test elke nieuwe regel op minstens één document dat moet mislukken, één dat 
 
 ## Een waarschuwing bevestigen op het validatiescherm
 
-Een mislukte regel met de ernst **Warning** houdt het document op dezelfde manier tegen als een fout: totdat het veld is bevestigd, kan het document niet worden gevalideerd. Het verschil is wat de gebruiker moet doen.
+Een mislukte regel met de ernst **Waarschuwing** houdt het document op dezelfde manier tegen als een fout: totdat het veld is bevestigd, kan het document niet worden gevalideerd. Het verschil is wat de gebruiker moet doen.
 
 Op het validatiescherm verschijnt het bericht van de regel onder het veld, samen met de knop **Acknowledge**. Eén klik bevestigt alle waarschuwingen op dat veld zonder de waarde te wijzigen. Het bericht wordt dan vervangen door de melding **Acknowledged. Changing the value asks again.**
 
@@ -267,29 +267,29 @@ Zoek op regelsleutel, regel-ID of document en verfijn de lijst op regeltype, uit
 
 Kopieer deze regels als uitgangspunt. De veld- en kolomsleutels zijn die van het standaarddocumenttype **Invoice**; pas ze aan uw documenttypen aan.
 
-**1. Btw-nummer van de leverancier voor Duitse facturen boven 250 EUR** Header field · Error · koppelen aan _Supplier Tax ID_ · Applies when **All**: _Document Origin_ is _Deutsch_, _Total Amount_ groter dan _250_ · Controle **Required** · Bericht "Btw-nummer leverancier ontbreekt. Duitse facturen boven 250 EUR moeten het vermelden." · Code `REQUIRED_CONDITIONAL`.
+**1. Btw-nummer van de leverancier voor Duitse facturen boven 250 EUR** Header field · Error · koppelen aan _Supplier Tax ID_ · Applies when **All**: _Document Origin_ is _Deutsch_, _Total Amount_ groter dan _250_ · Controle **Vereist** · Bericht "Btw-nummer leverancier ontbreekt. Duitse facturen boven 250 EUR moeten het vermelden." · Code `REQUIRED_CONDITIONAL`.
 
-**2. Headertotalen tellen op** (een strengere variant van de actieve systeemstandaard `totals_sum_check_*`) Header field · Error · koppelen aan _Total Amount_ · altijd · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerantie `0.01` · Bericht "Totaal {actual} is niet gelijk aan netto plus btw ({expected})."
+**2. Headertotalen tellen op** (een strengere variant van de actieve systeemstandaard `totals_sum_check_*`) Header field · Error · koppelen aan _Total Amount_ · altijd · **Formule** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerantie `0.01` · Bericht "Totaal {actual} is niet gelijk aan netto plus btw ({expected})."
 
-**3. Regels tellen op tot het nettobedrag** (vergelijkbaar met de inactieve systeemstandaard `lines_sum_matches_net`) Whole table · Error · koppelen aan _Total Net Amount_ · altijd · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerantie `0.05` · Bericht "De nettobedragen van de regels tellen op tot {actual}, maar het nettobedrag van de factuur is {expected}." · Code `LINES_HEADER_MISMATCH`.
+**3. Regels tellen op tot het nettobedrag** (vergelijkbaar met de inactieve systeemstandaard `lines_sum_matches_net`) Whole table · Error · koppelen aan _Total Net Amount_ · altijd · **Formule** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerantie `0.05` · Bericht "De nettobedragen van de regels tellen op tot {actual}, maar het nettobedrag van de factuur is {expected}." · Code `LINES_HEADER_MISMATCH`.
 
-**4. Hoeveelheid moet positief zijn op artikelregels** Table line · Error · tabel `INVOICE_TABLE`, kolom `QUANTITY` · Applies when _row.ITEM\_NUMBER_ niet leeg is · **Range** minimum `0.01` · Code `OUT_OF_RANGE`.
+**4. Hoeveelheid moet positief zijn op artikelregels** Table line · Error · tabel `INVOICE_TABLE`, kolom `QUANTITY` · Applies when _row.ITEM\_NUMBER_ niet leeg is · **Bereik** minimum `0.01` · Code `OUT_OF_RANGE`.
 
-**5. Regelbedrag = hoeveelheid × eenheidsprijs** Table line · Warning · kolom `NET_AMOUNT` · altijd · **Formula** `row.NET_AMOUNT == row.QUANTITY * row.UNIT_PRICE`, tolerantie `0.01`.
+**5. Regelbedrag = hoeveelheid × eenheidsprijs** Table line · Warning · kolom `NET_AMOUNT` · altijd · **Formule** `row.NET_AMOUNT == row.QUANTITY * row.UNIT_PRICE`, tolerantie `0.01`.
 
-**6. Factuurnummerformaat van één leverancier** Header field · Error · _Invoice Number_ · Applies when _Supplier ID_ is _20723_ · **Pattern** `^INV-\d{6}$`.
+**6. Factuurnummerformaat van één leverancier** Header field · Error · _Invoice Number_ · Applies when _Supplier ID_ is _20723_ · **Patroon** `^INV-\d{6}$`.
 
-**7. Vervaldatum niet vóór factuurdatum** Header field · Error · _Due Date_ · altijd · **Compare fields** Due Date _op of na (≥)_ Invoice Date · Code `DATE_ORDER`.
+**7. Vervaldatum niet vóór factuurdatum** Header field · Error · _Due Date_ · altijd · **Vergelijk velden** Due Date _op of na (≥)_ Invoice Date · Code `DATE_ORDER`.
 
-**8. Geen facturen met een datum in de toekomst** Header field · Error · _Invoice Date_ · altijd · **Compare fields** Invoice Date _op of vóór (≤)_ vandaag.
+**8. Geen facturen met een datum in de toekomst** Header field · Error · _Invoice Date_ · altijd · **Vergelijk velden** Invoice Date _op of vóór (≤)_ vandaag.
 
-**9. Alleen goedgekeurde valuta's (bevestigen in plaats van corrigeren)** Header field · **Warning** · _Currency_ · altijd · **List of Values** _approved\_currencies_ · Code `VALUE_NOT_ALLOWED`. De gebruiker moet de waarschuwing bevestigen voordat het document kan worden gevalideerd.
+**9. Alleen goedgekeurde valuta's (bevestigen in plaats van corrigeren)** Header field · **Waarschuwing** · _Currency_ · altijd · **Lijst met waarden** _approved\_currencies_ · Code `VALUE_NOT_ALLOWED`. De gebruiker moet de waarschuwing bevestigen voordat het document kan worden gevalideerd.
 
-**10. Inkooporder verplicht boven 5,000** Header field · Error · _Purchase Order_ · Applies when _Total Amount_ groter dan _5000_ · **Required**.
+**10. Inkooporder verplicht boven 5,000** Header field · Error · _Purchase Order_ · Applies when _Total Amount_ groter dan _5000_ · **Vereist**.
 
 ## Aanbevolen werkwijzen
 
-* **Begin als waarschuwing.** Omdat opslaan een regel direct activeert, kiest u voor een nieuwe regel de ernst **Warning**, volgt u haar een paar dagen (Test rule, logboeken) en zet haar daarna om naar **Error**. Gebruikers hoeven de waarde niet te corrigeren, maar worden tegengehouden totdat ze elke treffer hebben bevestigd.
+* **Begin als waarschuwing.** Omdat opslaan een regel direct activeert, kiest u voor een nieuwe regel de ernst **Waarschuwing**, volgt u haar een paar dagen (Test rule, logboeken) en zet haar daarna om naar **Fout**. Gebruikers hoeven de waarde niet te corrigeren, maar worden tegengehouden totdat ze elke treffer hebben bevestigd.
 * **Eén regel, één bericht.** Meerdere kleine regels met duidelijke berichten zijn gemakkelijker te begrijpen dan één grote formule.
 * **Gebruik Applies when in plaats van kopieën.** Eén regel met een voorwaarde is beter dan vijf kopieën voor vijf leveranciers.
 * **Wees tolerant met geld.** Geef bedragformules altijd een tolerantie.
@@ -300,13 +300,13 @@ Kopieer deze regels als uitgangspunt. De veld- en kolomsleutels zijn die van het
 
 | Symptoom                                    | Wat te controleren                                                                                                                                  |
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| De regel meldt nooit een fout              | Is de functie ingeschakeld voor het documenttype en is de regel **Active**? Voer **Test rule** uit op het document: "skipped" betekent dat _Applies when_ onwaar was. |
-| Een leeg veld wordt niet gemeld             | Alleen **Required** meldt lege waarden. Voeg een Required-regel toe.                                                                               |
+| De regel meldt nooit een fout              | Is de functie ingeschakeld voor het documenttype en is de regel **Active**? Voer **Testregel** uit op het document: "skipped" betekent dat _Applies when_ onwaar was. |
+| Een leeg veld wordt niet gemeld             | Alleen **Vereist** meldt lege waarden. Voeg een Required-regel toe.                                                                               |
 | De controles op regelbedragen draaien niet | De systeemstandaarden `line_total_math*` zijn standaard inactief. Activeer degene die past, of maak een Formula-regel (recept 5). De totaalcontrole is een actieve systeemstandaard. |
 | Een gewijzigde regel heeft geen effect op een document | Documenten worden bij hun volgende keer opslaan opnieuw gecontroleerd. Sla het document op of verwerk het opnieuw.                      |
 | Een Pattern komt overeen met waarden die dat niet zouden moeten | Patronen zoeken binnen de waarde. Veranker met `^` en `$`.                                                                             |
 | Van twee fouten wordt er maar één op een veld getoond | Een veld toont alleen de eerste mislukte regel (fouten vóór waarschuwingen). Koppel een van de regels aan een ander veld of voeg ze samen tot één regel. |
-| Tabelkolommen ontbreken in _Applies when_  | Ze zijn alleen beschikbaar op het niveau **Table line**.                                                                                           |
+| Tabelkolommen ontbreken in _Applies when_  | Ze zijn alleen beschikbaar op het niveau **Tabellijn**.                                                                                           |
 | De systeemstandaardregel kan niet worden gewijzigd | Klik op **Customize** om uw eigen kopie te maken.                                                                                          |
 
 ## Gerelateerd

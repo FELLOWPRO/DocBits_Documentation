@@ -21,7 +21,7 @@
 
 * [**转换规则**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/)：清理和重写提取的值，构建步骤序列并预览结果。**观看：** [观看视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4)。
 * [**自定义验证规则**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)：定义字段和表格行的检查项，选择条件和严重性，并测试您的规则。**观看：** [观看视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/89621cb7bac9/zh.mp4)。
-* [**采购订单匹配规则**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)：配置匹配类型、容差和执行顺序，并管理规则版本。**相关视频 — 选择合适的自动化：** [观看视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/en.mp4)。
+* [**采购订单匹配规则**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)：配置匹配类型、容差和执行顺序，并管理规则版本。**相关视频 — 选择合适的自动化：** [观看中文视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4)。
 
 [浏览所有功能视频](nova-minor-release-4-november-2026.md#watch-the-feature-videos)，包括布局、Touchless Intelligence、电子发票验证以及六部分 AI Table 系列。
 

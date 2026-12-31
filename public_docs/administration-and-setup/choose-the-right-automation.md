@@ -1,10 +1,15 @@
 # 选择合适的自动化工具
 
-*视频语言 · 英语*
+发票上的订单号多了一个空格，票面金额又比明细合计多了十元。哪些问题可以自动修正，哪些需要经办人核实？跟着这张示例发票，看看如何设置规则、脚本和审批流程。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4" %}
 
-这段五分钟的视频分为四部分，讲解相同的主题：**0:00** 各工具在文档流程中的运行位置，**1:27** 代码、工作流与对比，**2:33** 各工具能做什么和不能做什么，**3:33** 最佳实践和常见错误。
+[在视频库中观看中文字幕版](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/ce7b9811b36049e0/index.html?v=docs-choose-automation) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.vtt) · [打开视频文件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4)
+
+* [0:00　文档处理顺序](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4#t=0.0)
+* [1:31　脚本与工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4#t=91.292)
+* [2:39　各工具的适用范围](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4#t=159.417)
+* [3:44　选择工具与常见误区](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4#t=224.917)
 
 DocBits 提供了多种方式来更改、检查和路由文档：**转换规则**、**自定义验证规则**、**采购订单匹配规则**、**脚本**、**标准工作流**、**高级工作流**和 **Workflow SDK 卡片**。这些工具有意覆盖相同的一些功能。本页将说明该选择哪一种、**每种工具在文档流程中的运行时机**，以及各自能做什么和不能做什么。
 

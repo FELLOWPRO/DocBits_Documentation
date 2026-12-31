@@ -18,9 +18,9 @@
 
 采购部门找到一份在四月 30 日到期的证书。只搜索到期日期会漏掉第二项要求。产品数据表还列出了一种材料证书，而这种证书没有截止日期。采购员需要**申请一次续期，并澄清一个缺失的日期**。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/certificate-review/f1acff929bce/zh.mp4" %}
 
-[观看带英文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [探索九个行业视频](industry-templates/README.md)
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=company-brain-certificate-review) · [探索九个行业视频](industry-templates/README.md)
 
 ## 用三份文档试一试
 
@@ -61,17 +61,21 @@
 
 ## 更多入门视频
 
+**怎样把一次提问变成每周检查？**
+
+在聊天中提问，打开知识库中的原文核对答案。通过 Wiki 了解背景，用知识图谱查看各份文档之间的关系。让自定义智能体执行同样的检查，确认结果后再设置每周运行。
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/7464d773891d/zh.mp4" %}
+
+_Company Brain · 中文 · 2:03_
+
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=company-brain-overview) · [下载 Company Brain 视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/7464d773891d/zh.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _使用虚构数据的演示 · 英文 · 1:23 分钟 · FullHD_
 
 [带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [下载视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
-
-_Company Brain：从共享知识到智能体自动化 · 英文 · 2:22 分钟_
-
-[下载 Company Brain 视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
 

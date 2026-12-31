@@ -12,7 +12,7 @@ Traktuj to jako zespół, którym zarządzasz, a nie narzędzie, które obsługu
 * Plan jest dzielony na **Kwestie** (pojedyncze zadania), z których każdą zajmuje się **agent Specjalista** lub **człowiek**.
 * Specjaliści raportują swoje wyniki, a Orkiestrator scala rezultat.
 
-_Agenci_, którzy wypełniają te role, nie są niezmienni: DocBits dostarcza gotowego do użycia **DocBits Orchestrator** oraz dwóch domyślnych specjalistów, a Ty możesz tworzyć własnych (zobacz [Agenci](.#agents)).
+_Agenci_, którzy wypełniają te role, nie są niezmienni: DocBits dostarcza gotowego do użycia **DocBits Orchestrator** oraz dwóch domyślnych specjalistów, a Ty możesz tworzyć własnych (zobacz [Agenci](.#agenci)).
 
 Typowy przebieg od początku do końca: faktura przychodzi pocztą e-mail → tworzona jest Misja → Orkiestrator planuje ją i rozsyła Kwestie do specjalistów (klasyfikacja, ekstrakcja, weryfikacja, dopasowanie do zamówienia zakupu) → wrażliwy krok wstrzymuje się w **Skrzynce odbiorczej**, oczekując na zatwierdzenie przez człowieka → po zatwierdzeniu dokument zostaje wyeksportowany, a Misja się kończy. Obserwujesz cały ten proces z poziomu **Panelu**, utrzymujesz powiązane przebiegi razem w **Projektach** i wkraczasz do akcji przez **Skrzynkę odbiorczą** oraz **Kwestie**, ilekroć potrzebna jest decyzja człowieka.
 
@@ -28,9 +28,17 @@ Po włączeniu **AI Workforce** pojawia się w głównym pasku nawigacyjnym, a o
 
 ## Panel
 
-**Panel** to Twój przegląd AI Workforce — wskaźniki KPI, wykresy i listy aktywności w jednym miejscu. Sam wybierasz, które metryki są wyświetlane.
+Na pulpicie nawigacyjnym sprawdzisz, którzy agenci pracują i jak przebiegają misje. Po włączeniu opcji **Flota agentów** zobaczysz osobną kartę każdego agenta.
 
-Aby skonfigurować aktywne metryki, otwórz **Ustawienia** (ikona koła zębatego) i skorzystaj z panelu **Widżety panelu**. Włączaj lub wyłączaj poszczególne widżety i **Zapisz**; Twój wybór jest przechowywany jako preferencja osobista, dzięki czemu każdy użytkownik może dostosować własny widok.
+<figure><img src="../../.gitbook/assets/ai-workforce-cards-pl-20270101.png" alt="Trzy karty agentów z rolą Specjalista i statusem bezczynny"><figcaption><p>Pod nazwą każdego agenta widzisz jego rolę i bieżący status. W tym przykładzie żaden z trzech specjalistów nie wykonuje zadania.</p></figcaption></figure>
+
+**Wybór widżetów dotyczy całej organizacji.** Przed zapisaniem zmian ustal z zespołem, jakie informacje powinny być widoczne dla wszystkich.
+
+1. W AI Workforce otwórz **Ustawienia**.
+2. W sekcji **Widżety pulpitu nawigacyjnego** znajdź dwie opcje o nazwie **Aktywne misje**. Włącz kartę KPI, aby zobaczyć liczbę trwających misji. Włącz listę, aby otworzyć wybraną misję i przejrzeć jej zadania. Możesz włączyć obie opcje jednocześnie.
+3. Kliknij **Zapisz** i wróć do pulpitu, aby sprawdzić wynik.
+
+<figure><img src="../../.gitbook/assets/ai-workforce-scope-pl-20270101.png" alt="Widżety pulpitu nawigacyjnego z włączoną flotą agentów i wyłączonymi kartami KPI"><figcaption><p>W tym przykładzie na pulpicie widać flotę agentów. Karta KPI z liczbą aktywnych misji jest wyłączona. Listę misji można włączyć osobno.</p></figcaption></figure>
 
 Dostępne widżety obejmują:
 
@@ -41,7 +49,7 @@ Dostępne widżety obejmują:
 
 ## Skrzynka odbiorcza
 
-**Skrzynka odbiorcza** to miejsce, w którym praca oczekuje na **uwagę człowieka**. Gdy agent ma uruchomić narzędzie wymagające akceptacji, wstrzymuje zadanie i zgłasza tutaj **prośbę o zatwierdzenie**. To Human-in-the-Loop (HITL): działanie nie zostanie uruchomione, dopóki człowiek nie podejmie decyzji. To, czy dane narzędzie wymaga akceptacji, jest określane przez **tryb zatwierdzania** agenta oraz oznaczenia **krytyczne** jego narzędzi (zobacz [Ustawienia agenta](.#agent-settings)).
+**Skrzynka odbiorcza** to miejsce, w którym praca oczekuje na **uwagę człowieka**. Gdy agent ma uruchomić narzędzie wymagające akceptacji, wstrzymuje zadanie i zgłasza tutaj **prośbę o zatwierdzenie**. To Human-in-the-Loop (HITL): działanie nie zostanie uruchomione, dopóki człowiek nie podejmie decyzji. To, czy dane narzędzie wymaga akceptacji, jest określane przez **tryb zatwierdzania** agenta oraz oznaczenia **krytyczne** jego narzędzi (zobacz [Ustawienia agenta](.#ustawienia-agenta)).
 
 Każdy element Skrzynki odbiorczej pokazuje tytuł prośby, agenta, który ją zgłosił, oraz krótki opis tego, co wymaga decyzji. Z poziomu elementu możesz:
 
@@ -125,7 +133,7 @@ Każdy agent — systemowy lub niestandardowy — ma menu ustawień z następuj�
   * **Średni** _(domyślny)_ — zrównoważona jakość i koszt.
   * **Wysoki** — pogłębione rozumowanie do trudniejszych zadań; wyższy koszt.
   * **Bardzo wysoki** — maksymalne rozumowanie; najwyższy koszt.
-* **Tryb zatwierdzania** — jaka część pracy agenta wymaga akceptacji człowieka w [Skrzynce odbiorczej](.#inbox):
+* **Tryb zatwierdzania** — jaka część pracy agenta wymaga akceptacji człowieka w [Skrzynce odbiorczej](.#skrzynka-odbiorcza):
   * **Brak** — agent uruchamia każde narzędzie automatycznie; nic nie jest wysyłane do zatwierdzenia.
   * **Krytyczne** _(domyślne)_ — akceptacji wymagają tylko narzędzia oznaczone jako **krytyczne**; wszystko inne uruchamia się automatycznie. Narzędzia krytyczne to wrażliwe działania zapisujące/zewnętrzne (na przykład _przesłanie/import dokumentu_, _aktualizacja pól dokumentu_, _odpowiedź na e-mail_, _wysłanie powiadomienia_). W tym trybie narzędzie krytyczne **zawsze** zgłasza prośbę o zatwierdzenie w Skrzynce odbiorczej. Możesz precyzyjnie dostosować poszczególne narzędzia (oznaczyć zwykle bezpieczne narzędzie jako wymagające zatwierdzenia lub zdjąć to oznaczenie z krytycznego) — te nadpisania na poziomie narzędzia obowiązują tylko w trybie Krytyczne.
   * **Wszystkie** — każde narzędzie uruchamiane przez agenta wymaga zatwierdzenia.

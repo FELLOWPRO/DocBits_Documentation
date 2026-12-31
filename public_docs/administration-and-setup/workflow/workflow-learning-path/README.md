@@ -146,7 +146,7 @@ Sete níveis levam do primeiro olhar ao designer de workflows até à responsabi
 
 | Pergunta | Resposta |
 | --- | --- |
-| `false` conta como vazio em Field is v2? | Sim. O número 0 e o texto "false" não estão vazios. |
+| false conta como vazio em Field is v2? | Sim. O número 0 e o texto "false" não estão vazios. |
 | Um teste OR verde garante a execução documental? | Não. No caso verificado MERGE-04, um teste avalia a junção que uma execução documental salta quando um antecessor nunca chega. |
 | O Run Workflow pode chamar um destino inativo? | Sim, na chamada explícita verificada. Verifique mesmo assim as condições do destino e o resultado. |
 | Um HTTP 200 expõe automaticamente api.response.cost\_center? | Não. As ações verificadas não oferecem esse contrato automático de saída JSON. |

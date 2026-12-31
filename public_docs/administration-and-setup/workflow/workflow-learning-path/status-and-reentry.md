@@ -1,76 +1,76 @@
 ---
 description: >-
-  Use o cartão Alterar status para de modo que uma alteração de status não
-  volte a iniciar o mesmo Workflow.
+  Use o cartão Change Status to para que uma alteração de status não volte a
+  iniciar o mesmo Workflow.
 ---
 
 # Alterar o status sem reiniciar o seu Workflow
 
-Quando um documento recebe um novo status, o DocBits inicia os Workflows previstos para esse status. Entre eles pode estar o Workflow que acabou de alterar o status. Se as condições dele continuarem a ser cumpridas, volta a ser executado e cria uma segunda tarefa ou exportação.
+Quando um documento recebe um novo status, o DocBits inicia os Workflows previstos para esse status. Entre eles pode estar o Workflow que acabou de alterar o status. Se as condições dele continuarem a corresponder, volta a ser executado e cria uma segunda tarefa ou exportação.
 
 Esta página mostra como configurar o seu Workflow para que cada documento passe por ele apenas uma vez.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4" %}
 
-**Vídeo:** Cartão Alterar status e prevenção de loops · 0:44 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.vtt)
+**Vídeo:** Cartão Change status e prevenção de loops · 0:44 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.vtt)
 
 <details>
 
 <summary>Transcrição</summary>
 
-**Alterar status** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=0.25)
+**Change status** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=0.25)
 
-O cartão Alterar status coloca o documento num novo status, por exemplo Rejeitado.
+O cartão Change status define o documento com um novo status, por exemplo Rejected.
 
-**Acionar fluxos de trabalho** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=10.083)
+**Trigger workflows** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=10.116)
 
-Acionar fluxos de trabalho decide o que acontece depois. Se estiver ativado e o novo status iniciar Workflows, como Pronto para validação, os Workflows são executados de novo para este documento.
+Trigger workflows decide o que acontece a seguir. Quando está ativado e o novo status é um que inicia Workflows, como Ready for validation, os Workflows são executados novamente para este documento.
 
-**Desativado: sem loop** · [0:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=22.516)
+**Desativado: sem loop** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=23.05)
 
-Se um Workflow define um status que inicia o mesmo Workflow de novo, ele pode rodar em loop. Desative Acionar fluxos de trabalho quando a mudança de status não deva iniciar nenhum Workflow.
+Se um Workflow define um status que inicia novamente o mesmo Workflow, pode entrar em loop. Desative trigger workflows quando a alteração de status não deve iniciar nenhum Workflow.
 
-**Exemplo: rejeitar, sem novo início** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=34.55)
+**Exemplo: rejeitar, sem novo início** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/pt.mp4#t=35.416)
 
-Por exemplo: uma verificação falha, este cartão define o status como Rejeitado com Acionar fluxos de trabalho desativado, então nada recomeça.
+Por exemplo: uma verificação falha, este cartão define o status como Rejected com trigger workflows desativado, então nada volta a iniciar.
 
 </details>
 
 ## A definição que importa
 
-O cartão [Alterar status para](../cards-overview/then/status/change-status-to.md) define o novo status. A sua definição **Fluxos de trabalho de gatilho** decide se esta alteração de status pode iniciar Workflows:
+O cartão [Change Status to](../cards-overview/then/status/change-status-to.md) define o novo status. A sua definição **Trigger Workflows** decide se esta alteração de status pode iniciar Workflows:
 
-* **Falso:** nenhum Workflow é iniciado. Use este valor, a menos que outro Workflow deva continuar com o documento.
-* **Verdadeiro:** o DocBits inicia os Workflows cujas condições correspondem ao documento no seu novo status. Entre eles pode estar o Workflow que fez a alteração.
+* **false:** nenhum Workflow é iniciado. Use este valor, a menos que outro Workflow deva continuar com o documento.
+* **true:** o DocBits inicia os Workflows cujas condições correspondem ao documento no seu novo status. Entre eles pode estar o Workflow que fez a alteração.
 
 A página do cartão descreve todos os status e as versões do cartão.
 
 ## Que Workflows são iniciados após uma alteração de status
 
-Com **Fluxos de trabalho de gatilho** definido como **Verdadeiro**, o DocBits analisa todos os Workflows ativos e verifica as condições de cada um sobre o tipo e o status do documento, por exemplo um cartão **Status do documento**. Um Workflow é iniciado se o documento, com o novo status, corresponder às condições.
+Com **Trigger Workflows** definido como **true**, o DocBits analisa todos os Workflows ativados e verifica as condições de cada um sobre o tipo e o status do documento, por exemplo um cartão **Document status**. Um Workflow é iniciado se o documento, com o seu novo status, corresponder.
 
-Um Workflow que não verifica o status corresponde a **qualquer** status. Por isso, quando ele próprio altera o status, o novo status volta a iniciá-lo.
+Um Workflow que não verifica o status corresponde a **qualquer** status. Por isso, quando é ele próprio que altera o status, o novo status volta a iniciá-lo.
 
-Alterar um documento para o status que já tem não produz efeito: o status mantém-se e nenhum Workflow é iniciado.
+Alterar um documento para o status que já tem não faz nada: o status mantém-se e nenhum Workflow é iniciado.
 
-## Exemplo: executado uma vez ou duas vezes
+## Exemplo: uma execução vs. duas execuções
 
-A regra: depois de o seu Workflow cumprir a sua tarefa, as condições dele já não podem ser cumpridas.
+A regra: depois de o seu Workflow ter feito o seu trabalho, as suas próprias condições já não devem corresponder.
 
-<figure><img src="../../../.gitbook/assets/status-change-runs-once-vs-twice-pt.png" alt="Dois workflows, ambos com Fluxos de trabalho de gatilho definido como Verdadeiro. À esquerda: a condição verifica se o tipo é Fatura e o status é Pronto para validação. Após a alteração para Aprovação pendente, a condição deixa de ser cumprida, o workflow não volta a ser iniciado, resultado 1 tarefa. À direita: a condição verifica apenas se o tipo é Fatura. O novo status inicia o workflow uma segunda vez, que cria uma segunda tarefa e volta a definir Aprovação pendente, o que não altera nada. Resultado 2 tarefas." width="800"><figcaption><p>O mesmo workflow com e sem condição de status</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/status-change-runs-once-vs-twice-pt.png" alt="Two workflows, both with Trigger Workflows set to true. Left: the condition checks Type is Invoice and status is Ready for validation. After the change to Pending Approval the condition no longer matches, the workflow is not started again, result 1 task. Right: the condition only checks Type is Invoice. The new status starts the workflow a second time, it creates a second task and sets Pending Approval again, which changes nothing. Result 2 tasks." width="800"><figcaption><p>O mesmo Workflow com e sem condição de status</p></figcaption></figure>
 
-À direita, o Workflow é executado uma segunda vez e cria uma tarefa duplicada. Só para aí porque a segunda alteração define um status que o documento já tem.
+À direita, o Workflow é executado uma segunda vez e cria uma tarefa duplicada. Só para aí porque a segunda alteração de status define um status que o documento já tem.
 
-**Dois Workflows podem iniciar-se um ao outro.** Se um Workflow define **Aprovação pendente** e outro volta a pôr o documento em **Pronto para validação**, ambos com **Verdadeiro**, continuam a iniciar-se um ao outro. Dê a cada Workflow uma condição sobre o status de que parte e use **Verdadeiro** apenas onde for necessário.
+**Dois Workflows podem iniciar-se um ao outro.** Se um Workflow define **Pending Approval** e outro volta a colocar o documento em **Ready for validation**, ambos com **true**, continuam a iniciar-se um ao outro. Dê a cada Workflow uma condição sobre o status de onde parte e use **true** apenas onde é necessário.
 
-## Configuração passo a passo
+## Configure passo a passo
 
-1. **Use a versão 3 de Alterar status para.** As versões anteriores não têm a definição **Fluxos de trabalho de gatilho** (consulte as versões do cartão em [Alterar status para](../cards-overview/then/status/change-status-to.md)).
-2. **Verifique o status de partida.** Adicione o cartão **E** **Status do documento** (em **E → Status**) e defina-o como **É** **Pronto para validação**. Consulte [Condição de status de documento único](../cards-overview/and/status/single-document-status-condition.md). Se o status, por si só, não indicar se o passo já foi feito, verifique também um campo que o seu Workflow preenche quando termina.
+1. **Use a versão 3 de Change Status to.** As versões anteriores não têm a definição **Trigger Workflows** (consulte [Card versions](../cards-overview/then/status/change-status-to.md#versões-do-cartão)).
+2. **Verifique o status de partida.** Adicione o cartão **And** **Document status** (em **And → Status**) e defina-o como **Is** **Ready for validation**. Consulte [Single Document Status Condition](../cards-overview/and/status/single-document-status-condition.md). Se o status, por si só, não indicar se o passo está concluído, verifique também um campo que o seu Workflow preenche quando termina.
 3. **Adicione a ação**, por exemplo criar uma tarefa ou exportar o documento.
-4. **Adicione Alterar status para** e escolha o status seguinte, por exemplo **Aprovação pendente**.
-5. **Escolha Fluxos de trabalho de gatilho.** Comece com **Falso**. Escolha **Verdadeiro** apenas se outro Workflow deve continuar com o novo status.
-6. **Experimente com um documento real.** Confirme que foi criada exatamente uma tarefa ou exportação e que o documento tem o novo status.
+4. **Adicione Change Status to** e escolha o status seguinte, por exemplo **Pending Approval**.
+5. **Escolha Trigger Workflows.** Comece com **false**. Escolha **true** apenas se outro Workflow deve continuar com o novo status.
+6. **Experimente com um documento real.** Verifique que foi criada exatamente uma tarefa ou exportação e que o documento tem o novo status.
 
 {% hint style="info" %}
 Os testes no designer de Workflows apenas simulam a alteração de status. O status não é guardado e nenhum outro Workflow é iniciado. Para ver o comportamento real, use um documento real.
@@ -78,16 +78,16 @@ Os testes no designer de Workflows apenas simulam a alteração de status. O sta
 
 ## Proteção integrada
 
-O DocBits limita os danos quando Workflows se iniciam uns aos outros repetidamente:
+O DocBits limita os danos quando os Workflows se iniciam uns aos outros repetidamente:
 
 * **Uma execução de Workflow de cada vez por documento.** As execuções para o mesmo documento esperam umas pelas outras, e cada execução vê o documento tal como a anterior o deixou.
-* **Limite de execuções.** Por predefinição, o mesmo Workflow é executado no máximo 50 vezes no mesmo documento. A partir daí, o DocBits deixa de o iniciar para esse documento.
+* **Limite de execuções.** Por predefinição, o mesmo Workflow é executado no máximo 50 vezes num documento. A partir daí, o DocBits deixa de o iniciar para esse documento.
 
-Estes limites acabam por parar a repetição, mas até lá podem já existir muitas tarefas ou exportações. O que a evita é uma condição sobre o status. Se um duplicado for um problema real, verifique-o também antes de agir, por exemplo se já existe uma tarefa aberta para o documento.
+Estes limites acabam por travar a repetição, mas até lá podem já existir muitas tarefas ou exportações. O que a evita é uma condição sobre o status. Se um duplicado for um problema real, verifique-o também antes de agir, por exemplo se já existe uma tarefa aberta para o documento.
 
 ## Relacionado
 
-* [Alterar status para](../cards-overview/then/status/change-status-to.md): o cartão, os seus status e versões
-* [Condição de status de documento único](../cards-overview/and/status/single-document-status-condition.md): verificar o status do documento numa condição
+* [Change Status to](../cards-overview/then/status/change-status-to.md): o cartão, os seus status e as suas versões
+* [Single Document Status Condition](../cards-overview/and/status/single-document-status-condition.md): verificar o status do documento numa condição
 * [Quando é executado o meu workflow?](workflow-execution-model.md)
-* [Visão geral do percurso de aprendizagem](README.md)
+* [Visão geral do percurso de aprendizagem](./)

@@ -4,11 +4,33 @@ description: "Distinguir eventos, condições, ordem de execução, testes e ati
 
 # Quando é executado o meu workflow?
 
-Um workflow precisa de um motivo de execução e de condições correspondentes. **O tipo de documento é Fatura** seleciona documentos; não significa que qualquer alteração de uma fatura inicie automaticamente outra execução.
+Um workflow precisa de um motivo de execução e de condições correspondentes. **Document type is Invoice** seleciona documentos; não significa que qualquer alteração de uma fatura inicie automaticamente outra execução.
 
 <figure><img src="../../../.gitbook/assets/workflow-execution-pt-v3.png" alt="Exemplos conceptuais: uma sequência padrão linear executa ações apenas quando as condições são cumpridas; caso contrário, essa sequência para. Um nó de condição avançado pode utilizar caminhos de resultado configurados separadamente. Um caminho só continua se existir uma ligação. As ramificações padrão opcionais foram omitidas; não é uma captura da interface do DocBits."><figcaption>Exemplos conceptuais: uma sequência padrão linear executa ações apenas quando as condições são cumpridas; caso contrário, essa sequência para. Um nó de condição avançado pode utilizar caminhos de resultado configurados separadamente. Um caminho só continua se existir uma ligação. As ramificações padrão opcionais foram omitidas; não é uma captura da interface do DocBits.</figcaption></figure>
 
 ## Do evento à ação
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4" %}
+
+**Vídeo:** Quando um workflow começa · 0:42 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.vtt)
+
+<details>
+
+<summary>Transcrição</summary>
+
+**Uma alteração de status inicia os workflows** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=0.25)
+
+Os workflows iniciam quando o status de um documento muda. A primeira vez é quando um novo documento fica pronto para validação. Os workflows executam em segundo plano e, enquanto executam, o documento fica bloqueado.
+
+**Workflow In Progress: the document is locked** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
+
+No painel de documentos, o documento mostra Workflow In Progress. Não pode ser aberto, por isso ninguém o altera enquanto um workflow trabalha nele.
+
+**Done: the status is back** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
+
+Quando os workflows terminam, o painel atualiza-se sozinho: o documento volta a mostrar o seu status e abre como habitualmente. Para ver o que os workflows fizeram, abra o menu do documento e escolha Workflow logs.
+
+</details>
 
 1. Verifique a organização, as permissões e o módulo Workflow, além da habilitação Advanced quando necessária.
 2. Identifique o motivo: processamento documental, chamada manual explícita ou acionador de evento suportado. Utilize apenas acionadores realmente disponíveis no catálogo da sua versão.
@@ -33,7 +55,7 @@ O Test Manager e a janela de teste Advanced são superfícies de execução dife
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4" %}
 
-**Vídeo:** Ordem de execução dos Workflows · 1:10 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.vtt)
+**Vídeo:** Workflow execution order · 1:14 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.vtt)
 
 <details>
 
@@ -43,15 +65,15 @@ O Test Manager e a janela de teste Advanced são superfícies de execução dife
 
 Quando um documento chega a um status, cada Workflow ativo que corresponde é executado, um após o outro. A coluna Ordem de Execução do Fluxo de Trabalho define a sequência: números menores vão primeiro.
 
-**Editar a ordem de execução** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4#t=13.516)
+**Edit execution order** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4#t=16.016)
 
 Para mudar, abra as ações de um Workflow e escolha Editar ordem de execução do fluxo de trabalho. Digite um número de zero a mil. Workflows novos começam em quinhentos, e Workflows com o mesmo número rodam em ordem alfabética.
 
-**Cada um vê o que os anteriores fizeram** · [0:28](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4#t=28.616)
+**Cada um vê o que os anteriores fizeram** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4#t=31.916)
 
 A ordem importa porque cada Workflow trabalha com o que os anteriores deixaram. Um Workflow posterior vê os campos que um anterior preencheu. Os cartões agem na hora, também ao atribuir ou exportar o documento. Só os cartões de atribuição sequencial, o cartão de exportação em fila e os prompts do DocOperator esperam o último Workflow terminar. E se um Workflow terminar com condição não atendida ou erro, os seguintes rodam mesmo assim.
 
-**Primeiro preparar, depois decidir** · [0:55](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4#t=55.783)
+**Primeiro preparar, depois decidir** · [0:59](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/pt.mp4#t=59.316)
 
 Um esquema simples: dê números baixos aos Workflows que preparam dados, como preencher campos, e números mais altos aos que verificam, encaminham ou aprovam o documento. Deixe intervalos para que novos Workflows caibam no meio.
 
@@ -59,7 +81,7 @@ Um esquema simples: dê números baixos aos Workflows que preparam dados, como p
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4" %}
 
-**Vídeo:** Limites de execução dos Workflows · 0:45 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.vtt)
+**Vídeo:** Workflow execution limits · 0:49 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.vtt)
 
 <details>
 
@@ -69,15 +91,15 @@ Um esquema simples: dê números baixos aos Workflows que preparam dados, como p
 
 Um Workflow só pode ser executado um número limitado de vezes no mesmo documento. Quando um Workflow atinge esse limite, os Registros de fluxo de trabalho do documento mostram isso no topo.
 
-**O ícone vermelho marca o Workflow** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4#t=12.683)
+**O ícone vermelho marca o Workflow** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4#t=13.183)
 
 Cada execução de um Workflow que atingiu o limite tem este ícone vermelho ao lado do nome. Passe o mouse sobre ele para ver o motivo.
 
-**Por Workflow e por documento** · [0:21](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4#t=21.35)
+**Por Workflow e por documento** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4#t=23.283)
 
 O limite conta as execuções de um Workflow em um documento. Depois de atingido, esse Workflow é ignorado para este documento, enquanto todos os outros continuam rodando.
 
-**Descobrir por que rodou tanto** · [0:32](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4#t=32.05)
+**Descobrir por que rodou tanto** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/pt.mp4#t=34.783)
 
 Se um Workflow atingir o limite, veja nos registros dele por que rodou tantas vezes. Verifique, por exemplo, se ele muda algo que o inicia de novo, e restrinja as condições para que rode só quando deve.
 

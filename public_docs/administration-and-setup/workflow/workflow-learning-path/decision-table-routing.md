@@ -1,22 +1,19 @@
 ---
-description: "P1: seguir a tabela de decisão até à atribuição"
+description: 'P1: seguir a tabela de decisão até à atribuição'
 ---
 
 # P1: seguir a tabela de decisão até à atribuição
 
-Uma tabela de decisão liga campos de entrada a resultados tipados. O exemplo usa `cost_center=4711` e `total_amount`: revisor A até 1000, B acima de 1000. Crie duas regras sem sobreposição e use utilizadores válidos da organização de teste. O ficheiro do pacote descreve a configuração; não garante uma importação no editor.
+Uma tabela de decisão decide **quem trata de um documento** num workflow. Compara os campos do documento com as suas regras e devolve utilizadores, grupos ou ambos. Os cartões de workflow utilizam depois esses retornos para atribuir o documento ou criar tarefas.
 
-Em **Decision Table has Returns** v3, ative `store_data=wf_store_data`. A v2 lê antes a opção booleana de armazenamento. A atribuição seguinte precisa de resultados guardados na mesma execução. Uma tabela executada com sucesso não confirma ainda um utilizador válido.
+Funciona em **dois passos**:
 
-Um resultado de utilizador pode conter `output_type=user` e `value=101`; 101 é sintético e deve ser substituído por um utilizador de teste existente. Depois escolha **Assign document based on decision table** com `assignee_type=user`. A versão 2 analisada desta ação escolhe o último resultado correspondente. Várias correspondências não exigem automaticamente aprovação de todos os utilizadores.
-
-Teste uma, nenhuma e várias correspondências, tipo incorreto, utilizador inválido e armazenamento desativado. Ligue ausência de correspondência e erros de atribuição a uma alternativa explícita. Defina ordem e política de correspondências; não transforme uma ordem ocasional em regra de negócio. Aceite a atribuição real no documento.
-
-A condição de tabela de decisão chama realmente o serviço para avaliar a tabela. O teste não garante ausência de todos os efeitos; use apenas dados próprios de teste e examine as ações envolvidas.
+1. Um cartão **AND** executa a tabela de decisão e guarda os seus retornos.
+2. Os cartões **THEN** leem os retornos guardados e atribuem o documento ou criam tarefas.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4" %}
 
-**Vídeo:** Tabelas de decisão em cartões de atribuição · 1:51 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.vtt)
+**Vídeo:** Tabelas de decisão nos cartões de atribuição · 1:59 · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.vtt)
 
 <details>
 
@@ -24,64 +21,133 @@ A condição de tabela de decisão chama realmente o serviço para avaliar a tab
 
 **Tabelas de decisão em dois passos** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=0.25)
 
-Tabelas de decisão decidem quem cuida de um documento. Em um Workflow, elas funcionam em dois passos. Um cartão E executa a tabela de decisão e guarda o que ela retorna. Cartões Então usam esses retornos para atribuir o documento ou criar tarefas.
+As tabelas de decisão decidem quem trata de um documento. Num workflow funcionam em dois passos. Um cartão And executa a tabela de decisão e guarda o que devolve. Os cartões Then utilizam esses retornos para atribuir o documento ou criar tarefas.
 
-**Sucesso, condição não atendida ou erro** · [0:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=14.616)
+**Success, failed condition ou error** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=16.15)
 
-O cartão E tem sucesso quando a tabela retorna pelo menos uma correspondência para o documento. Sem correspondência, termina como condição não atendida e segue o caminho laranja. Sem tabela selecionada, ou quando a tabela não pode rodar, termina como erro.
+O cartão And tem sucesso quando a tabela devolve pelo menos uma correspondência para o documento. Sem correspondência, termina como failed condition e segue o caminho laranja de failed condition. Sem tabela selecionada, ou quando a tabela não consegue executar, termina como error.
 
-**Executar a tabela e guardar os retornos** · [0:30](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=30.65)
+**Executar a tabela e guardar os retornos** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=31.25)
 
-Adicione o cartão E que verifica se a tabela de decisão tem retornos e escolha a tabela. Depois configure-o para armazenar os dados retornados. Sem isso, os cartões seguintes não têm com o que trabalhar.
+Adicione o cartão And Decision table has returns e escolha a tabela de decisão. Depois, defina-o para armazenar os dados devolvidos. Sem isso, os cartões seguintes não têm nada com que trabalhar.
 
-**O primeiro usuário recebe o documento** · [0:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=45.716)
+**O primeiro utilizador recebe o documento, todos recebem uma tarefa** · [0:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=46.283)
 
-No caminho de sucesso, o cartão Então que atribui com base no primeiro usuário retornado entrega o documento ao primeiro usuário da tabela. Cada usuário retornado, inclusive o primeiro, recebe uma tarefa ou uma notificação. Dê à tarefa um título, uma descrição e uma prioridade, e escolha se também envia um e-mail. Grupos nos retornos são ignorados.
+No caminho de sucesso, o cartão Then Assign the document based on the first user return entrega o documento ao primeiro utilizador que a tabela devolve. Todos os utilizadores devolvidos, incluindo o primeiro, recebem uma tarefa ou uma notificação. Dê à tarefa um título, uma descrição e uma prioridade, e escolha se também deve enviar um email. Os grupos nos retornos são ignorados.
 
-**Sem campos: tudo vem da tabela** · [1:11](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=71.516)
+**Sem campos: tudo a partir da tabela** · [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=76.483)
 
-Já o cartão que atribui o documento de forma sequencial a um usuário ou grupo com base na tabela de decisão não tem nenhum campo. Ele pega usuários e grupos da tabela, cada um com a prioridade que a tabela retorna, ou uma padrão. No fim da execução, a entrada com o menor número de prioridade recebe o documento, a menos que outro cartão já o tenha atribuído diretamente.
+Em alternativa, o cartão Assign the document sequentially to User or Group based on decision table não tem campos de todo. Recebe utilizadores e grupos da tabela, cada um com a prioridade que a tabela devolve, ou uma predefinição. No fim da execução, a entrada com o menor número de prioridade recebe o documento, a menos que outro cartão já o tenha atribuído diretamente.
 
-**Qual cartão para cada caso** · [1:33](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=93.316)
+**Que cartão para que tarefa** · [1:38](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pt.mp4#t=98.916)
 
-Resumindo: para entregar o documento a uma pessoa e informar todos os outros, use o cartão do primeiro usuário. Para deixar a tabela decidir tudo, inclusive as prioridades, use o cartão sequencial sem campos. Para só criar tarefas, use o cartão de tarefas para retornos da tabela de decisão.
+Em resumo: para entregar o documento a uma pessoa e informar todas as outras, utilize o cartão do primeiro utilizador. Para deixar que a tabela decida tudo, incluindo as prioridades, utilize o cartão sequencial sem campos. Para criar apenas tarefas, utilize o cartão de tarefas para retornos da tabela de decisão.
 
 </details>
 
-## Cartões e parâmetros de exemplo
+---
 
-Os valores descrevem parâmetros de cartões, não um workflow completo importável. Substitua YOUR_* por seleções próprias de teste. O designer gere o ID oculto do chamador. Catálogo: Dev, DocFlow 2.10.38, 21 de outubro de 2026; confirme versões e permissões da organização.
+## Exemplo utilizado nesta página
 
-### `condition_decision_tree_data` · v3
+Os documentos Invoice são encaminhados por cost center e montante:
 
-Identidade: `c40160ce-805f-4312-8726-51b0fd7af8ec`
+| Regra | Cost center | Total amount | Retornos           |
+| ---- | ----------- | ------------ | ----------------- |
+| 1    | 4711        | até 1,000.00 | Reviewer A (user) |
+| 2    | 4711        | acima de 1,000.00 | Reviewer B (user) |
 
-| Parâmetro | Tipo / opções | Exemplo |
-| --- | --- | --- |
-| `decision_table` | `decision_table:str` | `"YOUR_TEST_DECISION_TABLE_ID"` |
-| `boolean` | `boolean:bool` | `true` |
-| `store_data` | `wf_store_data / wf_do_not_store_data` | `"wf_store_data"` |
+Certifique-se de que as regras **não se sobrepõem**, para que cada documento corresponda exatamente a uma regra. Utilize utilizadores que existam na sua organização.
 
-### `action_assign_doc_based_on_decision_table` · v2
+---
 
-Identidade: `699912a7-2369-47e0-9092-8d027e13752a`
+## Passo 1: executar a tabela de decisão (cartão AND)
 
-| Parâmetro | Tipo / opções | Exemplo |
-| --- | --- | --- |
-| `assignee_type` | `user / group` | `"user"` |
+Adicione o cartão AND **"Decision table … has returns for the document or supplier organisation. Store returned data for use in subsequent cards."**
 
-## Casos de teste de negócio
+| Definição      | O que escolher                                           |
+| -------------- | -------------------------------------------------------- |
+| Decision table | A tabela que pretende executar, p. ex. *Approval by cost center* |
+| Returned data  | **Store**                                                |
 
-| Caso | Entrada / configuração | Resultado esperado |
-| --- | --- | --- |
-| DT-01 | 4711; 1000; store_data=wf_store_data | USER_A |
-| DT-02 | 4711; 1000.01; store_data=wf_store_data | USER_B |
-| DT-03 | sem resultado / utilizador inválido / tipo incorreto | Percurso alternativo |
-| DT-04 | returns=[USER_A, USER_B]; assign v2 | USER_B |
-| DT-05 | store_data=wf_do_not_store_data | sem resultado guardado para atribuição |
+> ⚠️ **Importante:** se escolher *Do not store*, os cartões THEN seguintes não têm nada com que trabalhar e não atribuem a ninguém.
 
-## Provas e limites
+<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-en.png" alt="Construtor de workflow: uma condição When no tipo de documento Invoice leva ao cartão de lógica Decision table, com os dados devolvidos definidos como Store." width="800"><figcaption><p>O cartão AND executa a tabela e guarda os seus retornos</p></figcaption></figure>
 
-Parâmetros e comportamento foram comparados com o catálogo Dev e o código analisado. Os casos de negócio são uma orientação de aceitação. Não foram feitas aprovações pessoais, alterações reais nem entregas neste capítulo.
+### Os três caminhos de resultado
 
-[Continuar a aprender](README.md) · [Pacote de formação](workflow-training-kit.md)
+| Caminho                          | Quando acontece                                      | O que ligar                           |
+| ----------------------------- | ---------------------------------------------------- | ----------------------------------------- |
+| **Success**                   | A tabela devolve pelo menos uma correspondência para o documento | O seu cartão de atribuição ou de tarefa (Passo 2)     |
+| **Failed condition** (laranja) | Nenhuma regra corresponde ao documento                         | Um fallback, p. ex. atribuir a um grupo predefinido |
+| **Error** (vermelho)               | Nenhuma tabela de decisão está selecionada, ou a tabela não consegue executar | Um fallback e uma notificação para um administrador  |
+
+> ℹ️ Ligue sempre os caminhos **Failed condition** e **Error**. Caso contrário, o documento fica sem atribuição e ninguém é notificado.
+
+---
+
+## Passo 2: escolher o que acontece com os retornos (cartão THEN)
+
+Ligue um destes cartões ao caminho **Success**:
+
+| O seu objetivo                                                   | Cartão                                                                                                | O que faz                                                                                                                                                                                                                                              |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Uma pessoa é responsável pelo documento, todas as outras são informadas** | *Assign the document based on the first user return of the decision table and create a task for all* | Atribui o documento ao **primeiro** utilizador devolvido. **Todos** os utilizadores devolvidos recebem uma tarefa ou notificação, incluindo o primeiro. Os grupos nos retornos são ignorados.                                                                                        |
+| **A tabela decide tudo, incluindo a prioridade**        | *Assign the document sequentially to User / Group based on decision table*                          | Não tem campos. Recebe utilizadores e grupos da tabela, cada um com a prioridade que a tabela devolve ou uma predefinição. No fim da execução, a entrada com o **menor número de prioridade** recebe o documento, a menos que outro cartão já o tenha atribuído diretamente. |
+| **Criar apenas tarefas, sem atribuição**                        | *Assign task with title … to user/group return of decision table*                                   | Cria uma tarefa ou notificação para cada utilizador ou grupo devolvido. O documento em si não é atribuído.                                                                                                                                                        |
+| **Atribuir a um utilizador ou grupo**                             | *Assign document to user/group based on decision table*                                             | Atribui o documento ao utilizador ou grupo devolvido. Se várias regras corresponderem, a **última** correspondência prevalece.                                                                                                                                                        |
+
+<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-en.png" alt="Construtor de workflow com o cartão Decision table ligado no seu caminho Success ao cartão Assignee Assign the document based on the first user return of the decision table and create a task for all." width="800"><figcaption><p>O cartão do primeiro utilizador no caminho Success</p></figcaption></figure>
+
+### Definições de tarefa
+
+| Definição             | Significado                                          |
+| ------------------- | ------------------------------------------------ |
+| Task / Notification | Uma tarefa exige ação; uma notificação apenas informa |
+| Title / Description | Apresentados ao utilizador na sua lista de tarefas             |
+| Priority            | Low / Medium / High                              |
+| Notify via email    | Notificar também o utilizador por email                    |
+
+<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-en.png" alt="Construtor de workflow: o cartão do primeiro utilizador preenchido com o título Check invoice, a descrição Check the invoice and approve it, a prioridade High e a notificação por email ativada, mais um segundo cartão Assignee Assign the document sequentially to User / Group based on decision table sem campos." width="800"><figcaption><p>O cartão do primeiro utilizador preenchido, mais o cartão sequencial sem campos</p></figcaption></figure>
+
+### Outros cartões de tabela de decisão
+
+| Cartão                                                                                                  | Utilização                                                                          |
+| ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| *Assign the document sequentially to user/group based on decision table, with priority of …*          | Como o cartão sequencial acima, mas define a prioridade no próprio cartão |
+| *Assign the document to and create a task … return of decision table. Set an assignment priority of …* | Atribuição sequencial mais uma tarefa num único cartão                                |
+| *Assign the first returned user of the decision table to the supplier*                                 | Workflows de fornecedores: define o utilizador responsável do fornecedor                      |
+
+---
+
+## Quando várias regras correspondem
+
+Que pessoa recebe o documento depende do cartão:
+
+| Cartão                           | Quem recebe o documento                        |
+| ------------------------------ | -------------------------------------------- |
+| First user return + tasks      | O **primeiro** utilizador devolvido                  |
+| Assign based on decision table | O **último** utilizador ou grupo devolvido          |
+| Sequential (user and/or group) | A entrada com o **menor número de prioridade** |
+
+> ⚠️ Várias correspondências **não** significam que todos esses utilizadores tenham de aprovar. Não confie na ordem das linhas da tabela. Se a ordem for importante, defina prioridades na tabela e utilize o cartão sequencial.
+
+<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-en.png" alt="Três cartões then comparados: atribuir ao primeiro utilizador e criar tarefas, atribuir sequencialmente sem campos e criar tarefas a partir dos retornos, cada um com uma descrição de uma linha." width="800"><figcaption><p>Que cartão then para que tarefa</p></figcaption></figure>
+
+---
+
+## Testar a sua configuração
+
+Teste apenas com utilizadores de teste e documentos de teste. O cartão AND executa realmente a tabela de decisão, mesmo em modo de teste.
+
+| #   | Teste                                   | Resultado esperado                                     |
+| --- | -------------------------------------- | --------------------------------------------------- |
+| 1   | Cost center 4711, montante 1,000.00       | Reviewer A                                          |
+| 2   | Cost center 4711, montante 1,000.01       | Reviewer B                                          |
+| 3   | Cost center 9999 (nenhuma regra corresponde)      | Caminho laranja → fallback                              |
+| 4   | Ambas as regras correspondem (montantes sobrepostos)  | Depende do cartão (ver "Quando várias regras correspondem") |
+| 5   | Returned data definido como *Do not store*     | Nada é atribuído                                 |
+| 6   | O utilizador devolvido foi eliminado           | Error → fallback                                    |
+
+Verifique o resultado no próprio documento (responsável e tarefas) e no registo do workflow.
+
+[Continuar a aprender](./) · [Kit de formação](workflow-training-kit.md)

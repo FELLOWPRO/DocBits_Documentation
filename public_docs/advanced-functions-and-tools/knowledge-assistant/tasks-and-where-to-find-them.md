@@ -1,8 +1,8 @@
 # Tarefas e onde encontrá-las
 
-Tudo começa no cliente DocBits, em **Company Brain**. Os separadores no topo mostram **Chat**, **Base de conhecimento**, **Agentes**, **Automações**, **Ferramentas**, **Espaço Compartilhado** e **Configurações** (em inglês: Knowledge Base, Agents, Automations, Toolbox, Shared Space, Settings). Faz perguntas no **Chat**, gere documentos na **Knowledge Base** e um administrador ativa os modelos setoriais em **Settings**. **Toolbox** e **Shared Space** não são abordados nesta documentação.
+Tudo começa no cliente DocBits, em **Company Brain**. Os separadores no topo mostram **Chat**, **Base de conhecimento**, **Agentes**, **Automações**, **Ferramentas**, **Espaço Compartilhado** e **Configurações**. Faz perguntas no **Chat**, gere documentos na **Base de conhecimento** e um administrador ativa os modelos setoriais em **Configurações**. **Ferramentas** e **Espaço Compartilhado** não são abordados nesta documentação.
 
-Os ecrãs seguem o idioma do seu utilizador DocBits. Verificámos o inglês e o alemão; os nomes abaixo são os ingleses, exatamente como aparecem no ecrã. Os nomes das bases de conhecimento e dos agentes de um modelo setorial são criados no idioma da pessoa que ativa o modelo (alemão ou inglês) e mantêm-se nesse idioma depois.
+Os ecrãs seguem o idioma do seu utilizador DocBits. Alguns comandos são apresentados em inglês e podem ter nomes diferentes na sua versão do DocBits. Os nomes das bases de conhecimento e dos agentes de um modelo setorial são criados no idioma da pessoa que ativa o modelo (alemão ou inglês) e mantêm-se nesse idioma depois.
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-pt.png" alt="Menu Company Brain com Chat, Base de conhecimento, Agentes, Automações, Ferramentas, Espaço Compartilhado e Configurações, e o chat vazio com o campo de introdução e a seleção de agente Standard"><figcaption><p>O menu Company Brain e um chat vazio.</p></figcaption></figure>
 
@@ -12,42 +12,42 @@ Coluna de estado: **Disponível** funciona nos nossos testes. **Limitado** funci
 
 | Tarefa | Caminho de cliques | O que acontece | Estado |
 | --- | --- | --- | --- |
-| Ativar o Company Brain | Settings → Module → Document Integration → cartão **Company Brain** (administrador) | A entrada **Company Brain** aparece no menu à esquerda. | Disponível |
-| Ativar a pesquisa web (opcional) | Company Brain → Settings → **Organisation** → **Functions** → **Web search** (administrador) | O assistente pode pesquisar na internet pública; por predefinição, cada texto de pesquisa exige a sua confirmação. Consulte [Ativar e controlar a pesquisa web](web-search-admin.md). | Limitado: melhor esforço |
+| Ativar o Company Brain | Configurações → Módulo → Integração De Documentos → cartão **Company Brain** (administrador) | A entrada **Company Brain** aparece no menu à esquerda. | Disponível |
+| Ativar a pesquisa web (opcional) | Company Brain → Configurações → **Organisation** → **Functions** → **Web search** (administrador) | O assistente pode pesquisar na internet pública; por predefinição, cada texto de pesquisa exige a sua confirmação. Consulte [Ativar e controlar a pesquisa web](web-search-admin.md). | Limitado: melhor esforço |
 | Usar a pesquisa web numa pergunta | Company Brain → Chat → agente **Thorough** → fazer uma pergunta que exija informação pública | O assistente propõe um texto de pesquisa; confirma-o com **Send**, a não ser que o seu administrador tenha desativado a confirmação. Consulte [Utilizar a pesquisa web no assistente](web-search-use.md). | Limitado: melhor esforço |
-| Ativar um modelo setorial | Company Brain → Settings → **Organisation** → **Industry templates** (administrador) | São criadas três bases de conhecimento e três assistentes. | Disponível |
-| Ativar a reconciliação de unidades de medida (opcional) | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile** (administrador) | O assistente pode explicar diferenças de unidade, tamanho da embalagem, quantidade e preço de uma única fatura em relação à encomenda, à receção de mercadorias e ao conhecimento de embarque. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). | Limitado: uma fatura por pergunta, só leitura |
-| Ativar os tempos de processamento de faturas (opcional) | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times** (administrador) | O assistente pode explicar passo a passo o tempo de processamento de uma única fatura. Consulte [Configurar os tempos de processamento de faturas](invoice-processing-times-setup.md). | Limitado: uma fatura por pergunta |
+| Ativar um modelo setorial | Company Brain → Configurações → **Organisation** → **Industry templates** (administrador) | São criadas três bases de conhecimento e três assistentes. | Disponível |
+| Ativar a reconciliação de unidades de medida (opcional) | Company Brain → Configurações → **Organisation** → **Functions** → **Unit of measure reconcile** (administrador) | O assistente pode explicar diferenças de unidade, tamanho da embalagem, quantidade e preço de uma única fatura em relação à encomenda, à receção de mercadorias e ao conhecimento de embarque. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). | Limitado: uma fatura por pergunta, só leitura |
+| Ativar os tempos de processamento de faturas (opcional) | Company Brain → Configurações → **Organisation** → **Functions** → **Invoice processing times** (administrador) | O assistente pode explicar passo a passo o tempo de processamento de uma única fatura. Consulte [Configurar os tempos de processamento de faturas](invoice-processing-times-setup.md). | Limitado: uma fatura por pergunta |
 | Perguntar por que motivo uma fatura foi paga com atraso | Company Brain → Chat → agente **Thorough** → perguntar com o número da fatura ou o ID do documento | Obtém os dias por etapa. Consulte [Pedir no chat a explicação dos tempos de processamento de faturas](invoice-processing-times.md). | Limitado: sem montantes, sem avaliação de muitas faturas |
 | Perguntar por que motivo as quantidades ou unidades de uma fatura não coincidem | Company Brain → Chat → agente **Thorough** → perguntar com o número da fatura, o nome do ficheiro ou o ID do documento | Obtém os documentos por linha, o fator de conversão com a sua fonte e a tolerância. Consulte [Pedir no chat a explicação de diferenças nas unidades de medida](uom-reconcile.md). | Limitado: uma fatura por pergunta, sem alterações aos fatores |
 | Fazer uma pergunta | Company Brain → Chat → escolher um agente por baixo do campo de introdução → escrever a pergunta | Obtém uma resposta com uma referência de fonte. | Disponível |
 | Abrir uma fonte | Chat → clicar na referência de fonte por baixo da resposta | O documento abre-se à direita, na página onde a resposta foi encontrada. | Disponível; limitado para Excel e imagens |
 | Iniciar uma nova conversa | **New chat** (o botão **+** junto à lista de chats) | Uma conversa vazia, sem o histórico anterior. | Disponível |
-| Criar uma base de conhecimento | Knowledge Base → **Create Knowledge Base** | Escolhe o tipo e a indexação e introduz um nome. | Disponível |
-| Carregar documentos | Knowledge Base → abrir uma base de conhecimento → **Add Document** → **Upload Document** | Os ficheiros são lidos e tornados pesquisáveis. | Disponível; fotografias não reverificadas |
-| Carregar uma pasta inteira | **Add Document** → **Upload Folder** | A estrutura de pastas é mantida. | Limitado: a estrutura foi testada, a caixa de seleção não |
-| Escrever texto diretamente | **Add Document** → **Online Edit** | Escreve um documento Markdown e liberta-o com **Publish**. | Disponível |
+| Criar uma base de conhecimento | Base de conhecimento → **Create Knowledge Base** | Escolhe o tipo e a indexação e introduz um nome. | Disponível |
+| Carregar documentos | Base de conhecimento → abrir uma base de conhecimento → **Adicionar documento** → **Carregar documento** | Os ficheiros são lidos e tornados pesquisáveis. | Disponível; fotografias não reverificadas |
+| Carregar uma pasta inteira | **Adicionar documento** → **Pasta de upload** | A estrutura de pastas é mantida. | Limitado: a estrutura foi testada, a caixa de seleção não |
+| Escrever texto diretamente | **Adicionar documento** → **Edição online** | Escreve um documento Markdown e liberta-o com **Publish**. | Disponível |
 | Adicionar documentos do DocBits | Abrir uma base de conhecimento → **From DocBits** | Seleciona documentos do DocBits e adiciona-os à base de conhecimento. | Limitado: ver abaixo |
 | Ler o estado de processamento | Base de conhecimento → lista de documentos, coluna **Status** | Completed, Failed ou May be stuck; um clique no documento mostra os respetivos detalhes e o pipeline de processamento. | Disponível |
-| Processar um documento novamente | Selecionar um documento → **Rebuild Document** | O documento é lido novamente. | Disponível |
+| Processar um documento novamente | Selecionar um documento → **Recriar documento** | O documento é lido novamente. | Disponível |
 | Pastas e etiquetas | Base de conhecimento → árvore de pastas à esquerda; **Add tags** na linha do documento | Os documentos podem ser ordenados e filtrados. | Disponível |
-| Mover documentos entre pastas | Selecionar documentos → **Move to folder** | O documento muda de pasta sem ser lido novamente. | Disponível |
-| Descarregar vários documentos | Selecionar documentos → **Download selected** | Obtém um ficheiro ZIP com os originais. | Disponível |
+| Mover documentos entre pastas | Selecionar documentos → **Mover para a pasta** | O documento muda de pasta sem ser lido novamente. | Disponível |
+| Descarregar vários documentos | Selecionar documentos → **Baixar selecionado** | Obtém um ficheiro ZIP com os originais. | Disponível |
 | Editar secções de texto | Abrir um documento → **View Chunks** → lápis na secção | O texto alterado é usado de imediato nas respostas. | Disponível |
 | Manter metadados | Abrir um documento → **Custom metadata** → lápis | Até 20 campos personalizados por documento. | Disponível |
 | Rastrear alterações | Base de conhecimento → símbolo de engrenagem → **Management & Audit** → **Activity** | Uma lista de criação, carregamento e alterações, com hora e pessoa. | Disponível |
 | Ver imagens de documentos | Base de conhecimento → separador **Gallery** | Mostra imagens incorporadas em documentos. | Limitado |
-| Resumo semanal | Company Brain → **Automations** | Um assistente compila um resumo dos documentos prestes a caducar. | Limitado |
+| Resumo semanal | Company Brain → **Automações** | Um assistente compila um resumo dos documentos prestes a caducar. | Limitado |
 | Copiar uma base de conhecimento | Função **Copy** da base de conhecimento | A cópia é criada em segundo plano, incluindo as pastas. | Limitado: o caminho no ecrã não foi verificado separadamente |
 | Mover documentos entre bases de conhecimento | – | Não é oferecido na seleção múltipla. | Não disponível |
 | Obter um documento por endereço web | – | A importação por endereço web está desativada. | Não disponível |
 
 ## Ativar o Company Brain (administrador)
 
-1. Abra **Settings** → **Module** → **Document Integration**.
-2. Localize o cartão **Company Brain** e ative-o. O cartão indica: «Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.» e «After you switch this on, Company Brain appears in the left menu.»
+1. Abra **Configurações** → **Módulo** → **Integração De Documentos**.
+2. Ative **Company Brain**. A opção aparece no menu à esquerda.
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: o cartão Company Brain com a respetiva descrição e um interruptor ativado"><figcaption><p>O cartão Company Brain em Document Integration. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-pt-1231.png" alt="Interruptor do Company Brain antes da ativação"><figcaption><p>Ative o Company Brain com o interruptor à direita.</p></figcaption></figure>
 
 {% hint style="info" %}
 Se a entrada **Company Brain** não existir no menu à esquerda, o módulo não está ativado para a sua organização. Fale com o seu administrador.
@@ -55,7 +55,7 @@ Se a entrada **Company Brain** não existir no menu à esquerda, o módulo não 
 
 ## Ativar um modelo setorial (administrador)
 
-Abra **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Existem modelos para Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering, Legal and contracts e Transport. Consulte [Modelos setoriais](industry-templates/README.md) para saber o que cada um oferece.
+Abra **Company Brain** → **Configurações** → **Organisation** → **Industry templates**. Existem modelos para Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering, Legal and contracts e Transport. Consulte [Modelos setoriais](industry-templates/README.md) para saber o que cada um oferece.
 
 <figure><img src="../../.gitbook/assets/cb-templates-pt.png" alt="Company Brain Settings, secção Modelos da indústria: nove cartões, cada um com 3 agentes e 3 bases de conhecimento e um botão Ligar"><figcaption><p>A secção Modelos da indústria com os nove modelos.</p></figcaption></figure>
 
@@ -63,7 +63,7 @@ Abra **Company Brain** → **Settings** → **Organisation** → **Industry temp
 2. Carregue documentos para as bases de conhecimento.
 3. Para o desativar, escolha **Switch off**. Os assistentes desaparecem; as bases de conhecimento e os documentos mantêm-se. Voltar a ativá-lo não cria duplicados.
 
-Apenas os administradores veem o separador **Organisation** com **Industry templates**. Os membros sem direitos de administrador utilizam o Chat e os assistentes existentes. **Settings** contém também os separadores **Assistant**, **Chat history**, **Memory** e **Models**; não são abordados aqui.
+Apenas os administradores veem o separador **Organisation** com **Industry templates**. Os membros sem direitos de administrador utilizam o Chat e os assistentes existentes. **Configurações** contém também os separadores **Assistant**, **Chat history**, **Memory** e **Models**; não são abordados aqui.
 
 ## Fazer uma pergunta e abrir a fonte
 
@@ -82,13 +82,15 @@ Cada resposta com um local de origem mostra uma referência de fonte por baixo d
 
 ## Carregar documentos e ler o estado
 
-A base de conhecimento mostra os seus documentos numa lista com nome, etiquetas e estado. **Add Document** abre um menu com **Upload Document**, **Upload Folder** e **Online Edit**.
+A base de conhecimento mostra os seus documentos numa lista com nome, etiquetas e estado. **Adicionar documento** abre um menu com **Carregar documento**, **Pasta de upload** e **Edição online**.
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-pt.png" alt="Lista de bases de conhecimento com uma descrição e uma contagem de documentos em cada cartão"><figcaption><p>As bases de conhecimento da sua organização.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista de documentos de uma base de conhecimento com o menu Add Document aberto, a mostrar Upload Document, Upload Folder e Online Edit"><figcaption><p>O menu Add Document. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+Na vista **CROSS**, selecione **Adicionar documento** e mude para a suborganização à qual pertence a base de conhecimento. Selecione novamente **Adicionar documento** para abrir o menu. Para carregar uma pasta do computador, escolha **Pasta de upload**.
 
-1. Knowledge Base → abrir uma base de conhecimento → **Add Document** → **Upload Document**.
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-pt-1231.png" alt="Menu para carregar um ficheiro ou uma pasta e escrever um documento online"><figcaption><p>Escolha um ficheiro ou uma pasta ou escreva um documento online.</p></figcaption></figure>
+
+1. Base de conhecimento → abrir uma base de conhecimento → **Adicionar documento** → **Carregar documento**.
 2. Escolha os ficheiros. Na página de confirmação pode definir etiquetas e opções, por exemplo se é criado um resumo. Depois escolha **Upload and parse**.
 3. O painel de carregamento mostra contadores («Parsing 0 of 7») e estados intermédios («Waiting to parse», «Generating summary...», «Searchable, still optimizing», «Done»). Pode sair da página; o processamento continua.
 
@@ -103,19 +105,19 @@ Notas sobre ficheiros:
 
 | Indicação | Significado | O que fazer |
 | --- | --- | --- |
-| Completed | Lido e pesquisável. | Nada. |
-| Failed | O processamento falhou; a mensagem é mostrada no cartão. | Selecione o documento → **Rebuild Document**. Se falhar novamente, consulte [Resolução de problemas](troubleshooting.md). |
-| May be stuck | Sem progresso há algum tempo. | Abra o pipeline de processamento, escolha **Stop parsing** e depois **Rebuild Document**. Sem ação, o documento é definido automaticamente como Failed ao fim de algum tempo. |
+| Concluído | Lido e pesquisável. | Nada. |
+| Failed | O processamento falhou; a mensagem é mostrada no cartão. | Selecione o documento → **Recriar documento**. Se falhar novamente, consulte [Resolução de problemas](troubleshooting.md). |
+| May be stuck | Sem progresso há algum tempo. | Abra o pipeline de processamento, escolha **Stop parsing** e depois **Recriar documento**. Sem ação, o documento é definido automaticamente como Failed ao fim de algum tempo. |
 
-Clique num documento para ver os seus detalhes: **Basic info**, **Custom metadata**, **Summary** e **File Content** com **Preview** e **View Chunks**. O símbolo de pipeline no topo dos detalhes abre o **Processing pipeline**. Mostra a duração, as fases principais e as fases numa linha cronológica: **Document parsing**, **Chunking**, **Vectorization**, **Multimodal recognition** e **Post-processing**. O símbolo de informação mostra que configuração de leitura a execução utilizou, por exemplo «Using knowledge base defaults».
+Clique num documento para ver os seus detalhes: **Basic info**, **Custom metadata**, **Summary** e **File Content** com **Preview** e **View Chunks**. Na parte superior dos detalhes do documento, selecione o ícone do gráfico (**Ver rastreamento**). A cronologia indica quanto tempo demorou cada etapa. Passe o ponteiro sobre o ícone de informação para ver as opções utilizadas neste processamento.
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Pipeline de processamento de um documento com estado Done, duração, fases principais, uma linha cronológica das fases e a dica Parse config for this run: Using knowledge base defaults"><figcaption><p>O pipeline de processamento de um documento concluído. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-pt-1231.png" alt="Cronologia do processamento e opções de análise do documento"><figcaption><p>Neste exemplo, a criação do resumo está ativada.</p></figcaption></figure>
 
-Quando é detetada uma paragem, aparece um aviso: «No progress for N minutes; this may be stuck». Quando uma paragem termina automaticamente, a mensagem de erro indica «task stuck in processing…». Utilize **Rebuild Document** para tentar novamente. Vimos estas mensagens em versões de teste anteriores.
+Quando é detetada uma paragem, aparece um aviso: «No progress for N minutes; this may be stuck». Quando uma paragem termina automaticamente, a mensagem de erro indica «task stuck in processing…». Utilize **Recriar documento** para tentar novamente. Vimos estas mensagens em versões de teste anteriores.
 
 ## Adicionar documentos do DocBits
 
-Utilize **From DocBits**, junto a **Add Document**, para adicionar documentos que o DocBits já contém, como faturas, sem os carregar novamente. O painel «Add documents from DocBits» lista os seus documentos do DocBits com um campo de pesquisa, um contador («0 of 20 selected») e o botão **Add N documents**. Por baixo, «Copies from DocBits in this knowledge base» lista o que adicionou anteriormente.
+Utilize **From DocBits**, junto a **Adicionar documento**, para adicionar documentos que o DocBits já contém, como faturas, sem os carregar novamente. O painel «Add documents from DocBits» lista os seus documentos do DocBits com um campo de pesquisa, um contador («0 of 20 selected») e o botão **Add N documents**. Por baixo, «Copies from DocBits in this knowledge base» lista o que adicionou anteriormente.
 
 {% hint style="warning" %}
 Todas as pessoas que podem abrir esta base de conhecimento podem ler o conteúdo dos documentos que adicionar, mesmo que não os possam abrir no DocBits. Adicione apenas documentos que todos os leitores da base de conhecimento possam ver.
@@ -125,7 +127,7 @@ Estado: verificámos a transferência de documentos do DocBits através da inter
 
 ## Criar uma base de conhecimento
 
-Knowledge Base → **Create Knowledge Base**. Escolhe:
+Base de conhecimento → **Create Knowledge Base**. Escolhe:
 
 * **Tipo de conteúdo:** Documents ou FAQ.
 * **Indexação (Indexing Strategy):** «RAG Search» para pesquisar documentos, «Wiki» para páginas wiki ligadas. O grafo de conhecimento é uma definição separada (**Knowledge Graph**).
@@ -141,20 +143,20 @@ Os modelos para embedding, resumo e processamento de imagens estão predefinidos
 
 ## Pastas e etiquetas
 
-* A **árvore de pastas** está à esquerda na base de conhecimento. Mova documentos com **Move to folder**; não são lidos novamente.
+* A **árvore de pastas** está à esquerda na base de conhecimento. Mova documentos com **Mover para a pasta**; não são lidos novamente.
 * Mover uma pasta para uma das suas próprias subpastas é rejeitado. Testámos a mudança de nome, a movimentação e a fusão de pastas através da interface para programadores (API), não separadamente no ecrã.
-* **Etiquetas:** utilize **Add tags** na linha do documento ou selecione vários documentos e escolha **Batch Tag**. Atenção: **Batch Tag substitui as etiquetas existentes** dos documentos selecionados.
+* **Etiquetas:** utilize **Add tags** na linha do documento ou selecione vários documentos e escolha **Etiqueta de lote**. Atenção: **Batch Tag substitui as etiquetas existentes** dos documentos selecionados.
 * Filtrar por várias etiquetas mostra os documentos que têm qualquer uma das etiquetas (OU).
 * As etiquetas automáticas (Auto-Tag, no máximo 3 por documento) são opcionais, estão desativadas por predefinição e afetam apenas os documentos processados depois de as ativar.
 
 ## Selecionar vários documentos
 
-Selecione documentos com as caixas de seleção. Uma barra na parte inferior mostra quantos estão selecionados e as ações **Download selected**, **Rebuild Document**, **Batch Tag**, **Move to folder** e **Delete selected**.
+Selecione documentos com as caixas de seleção. Uma barra na parte inferior mostra quantos estão selecionados e as ações **Baixar selecionado**, **Recriar documento**, **Etiqueta de lote**, **Mover para a pasta** e **Excluir selecionados**.
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Lista de documentos com dois documentos selecionados e a barra de ações com Download selected, Rebuild Document, Batch Tag, Move to folder e Delete selected"><figcaption><p>A barra de ações para documentos selecionados. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-pt-1231.png" alt="Barra de ações com dois documentos selecionados"><figcaption><p>Verifique quantos documentos selecionou antes de aplicar uma ação a todos.</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Delete selected** remove os documentos selecionados. Verifique a seleção antes de confirmar.
+**Excluir selecionados** remove os documentos selecionados. Verifique a seleção antes de confirmar.
 {% endhint %}
 
 ## Editar secções de texto
@@ -179,11 +181,11 @@ Cada documento pode ter até 20 campos personalizados (apresentados como «20/20
 
 ## Resumo semanal (Automations)
 
-**Automations** lista um calendário semanal por modelo setorial («Every Mon at 07:00»). Cada calendário começa como **Paused**. O assistente por detrás compila o que está prestes a caducar de acordo com os seus documentos, com o local de origem e uma nota quando falta uma data. Nos nossos testes, o resumo foi executado com sucesso no arranque manual em oito dos nove setores.
+**Automações** lista um calendário semanal por modelo setorial («Every Mon at 07:00»). Cada calendário começa como **Paused**. O assistente por detrás compila o que está prestes a caducar de acordo com os seus documentos, com o local de origem e uma nota quando falta uma data. Nos nossos testes, o resumo foi executado com sucesso no arranque manual em oito dos nove setores.
 
 <figure><img src="../../.gitbook/assets/cb-automations-pt.png" alt="Lista de automações com calendários semanais, cada um Todo seg. em 07:00 e marcado Em pausa"><figcaption><p>Os calendários semanais dos modelos setoriais, todos em pausa.</p></figcaption></figure>
 
-Limitações: o resultado aparece no histórico do assistente; não há envio por e-mail. Não testámos separadamente o arranque a partir do ecrã **Automations**. Verificámos o resultado quanto ao êxito e à forma, não cada linha quanto à correção.
+Limitações: o resultado aparece no histórico do assistente; não há envio por e-mail. Não testámos separadamente o arranque a partir do ecrã **Automações**. Verificámos o resultado quanto ao êxito e à forma, não cada linha quanto à correção.
 
 ## Funções
 

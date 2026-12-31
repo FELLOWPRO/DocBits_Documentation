@@ -198,6 +198,7 @@
       * [Documentsubtypen](administration-and-setup/settings/global-settings/document-types/document-sub-types.md)
       * [Subtypen configureren](administration-and-setup/settings/global-settings/document-types/configure-subtypes.md)
       * [Acties gebruiken](administration-and-setup/settings/global-settings/document-types/using-actions.md)
+      * [Een nieuwe versie van een formulier instellen](administration-and-setup/settings/global-settings/document-types/new-form-edition.md)
       * [Tabelkolommen](administration-and-setup/settings/global-settings/document-types/table-columns/README.md)
         * [Doel en gebruik](administration-and-setup/settings/global-settings/document-types/table-columns/purpose-and-use.md)
         * [Een nieuwe kolom toevoegen](administration-and-setup/settings/global-settings/document-types/table-columns/adding-a-new-column.md)

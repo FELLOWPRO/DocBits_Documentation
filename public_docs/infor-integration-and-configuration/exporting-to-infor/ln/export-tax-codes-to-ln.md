@@ -11,7 +11,7 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 1.  Gehen Sie zu **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-de.png" alt="Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet."><figcaption><p>Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet.</p></figcaption></figure>
 2.  Klicken Sie auf **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -32,7 +32,7 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
     * Wenn Sie mehrere Werte haben, klicken Sie für jeden weiteren Wert erneut auf **Add Row**.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Formular für einen neuen Wert: Unterorganisation, Synonyme und Übersetzungen. Es wurde kein Wert eingegeben oder gespeichert; die Sprachauswahl betrifft die Übersetzung des Werts.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-de.png" alt="Formular für einen neuen Wert: Unterorganisation, Synonyme und Übersetzungen. Es wurde kein Wert eingegeben oder gespeichert; die Sprachauswahl betrifft die Übersetzung des Werts."><figcaption><p>Formular für einen neuen Wert: Unterorganisation, Synonyme und Übersetzungen. Es wurde kein Wert eingegeben oder gespeichert; die Sprachauswahl betrifft die Übersetzung des Werts.</p></figcaption></figure></div>
 
     * **NOTE:** Sie finden die Steuercodes in LN unter: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -42,7 +42,7 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
 2.  Wählen Sie das Menü **Fields** für den Document Type, bei dem Sie die Felder hinzufügen möchten.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -64,7 +64,7 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
 2.  Öffnen Sie das Menü **Layouts** für den Document Type, den Sie bearbeiten möchten.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -101,7 +101,7 @@ Nachdem Sie ein neues Dokument mit den korrekt ausgewählten Dokumenteinstellung
 
 1.  Gehen Sie zu **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-de.png" alt="Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet."><figcaption><p>Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet.</p></figcaption></figure>
 2.  Klicken Sie auf **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -122,7 +122,7 @@ Nachdem Sie ein neues Dokument mit den korrekt ausgewählten Dokumenteinstellung
 
     * Wenn Sie mehrere Werte haben, klicken Sie für jeden weiteren Wert erneut auf **Add Row**.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Formular für einen neuen Wert: Unterorganisation, Synonyme und Übersetzungen. Es wurde kein Wert eingegeben oder gespeichert; die Sprachauswahl betrifft die Übersetzung des Werts.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-de.png" alt="Formular für einen neuen Wert: Unterorganisation, Synonyme und Übersetzungen. Es wurde kein Wert eingegeben oder gespeichert; die Sprachauswahl betrifft die Übersetzung des Werts."><figcaption><p>Formular für einen neuen Wert: Unterorganisation, Synonyme und Übersetzungen. Es wurde kein Wert eingegeben oder gespeichert; die Sprachauswahl betrifft die Übersetzung des Werts.</p></figcaption></figure></div>
 
     * **NOTE:** Sie finden die Steuercodes in LN unter: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -132,7 +132,7 @@ Nachdem Sie ein neues Dokument mit den korrekt ausgewählten Dokumenteinstellung
 
 1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
 2.  Wählen Sie das Menü **Fields** für den Document Type, bei dem Sie die Felder hinzufügen möchten.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -154,7 +154,7 @@ Nachdem Sie ein neues Dokument mit den korrekt ausgewählten Dokumenteinstellung
 
 1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim passenden Typ die Felder aus. Es wurden keine Schalter verändert.</p></figcaption></figure>
 2.  Öffnen Sie das Menü **Layouts** für den Document Type, den Sie bearbeiten möchten.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>

@@ -41,9 +41,9 @@ Brakujący rabat i podatek na fakturach kanadyjskich i brytyjskich oraz wiersze,
 
 ### Co AI już odczytuje poprawnie <a href="#id-5.-co-ai-juz-odczytuje-poprawnie" id="id-5.-co-ai-juz-odczytuje-poprawnie"></a>
 
-[▶ Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4) · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.vtt) · *Język filmu · angielski*
+[▶ Polski](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4) · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4" %}
 
 Pięć nietypowych układów faktur, które DocBits odczytuje poprawnie bez żadnej pomocy, i co zrobić najpierw.
 

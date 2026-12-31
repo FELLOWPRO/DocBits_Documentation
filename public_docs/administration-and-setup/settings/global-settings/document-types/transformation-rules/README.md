@@ -54,7 +54,7 @@ Transformation rules vervangen het grootste deel van de kleine scripts die organ
 
 Transformation rules worden **per documenttype** ingeschakeld door een **organisatiebeheerder**. De schakelaar staat **standaard uit**: zolang hij voor een documenttype uit staat, loopt geen van de regels ervan, ook al bestaan er regels.
 
-1. Ga naar **Settings → Document Processing → Document Types**.
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen**.
 2. Klik op het pictogram **settings** (tandwiel) op de workflowkaart van het documenttype.
 3. Open **Transformation Rules** en zet de schakelaar aan (hij staat uit totdat u dat doet). Klik op **Manage transformation rules** om de lijst te openen.
 
@@ -131,7 +131,7 @@ Twee opties bepalen hoe vaak de regel geldt:
 
 | Optie                                             | Effect                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Run only once per document**                    | Normaal lopen regels bij elke opslag opnieuw. Met deze optie past de regel **hoogstens één keer** toe op een document en is daarna klaar met dat document. Een doorgang waarin de voorwaarden niet kloppen, telt niet, dus de regel kan bij een latere opslag alsnog toegepast worden. Nodig voor stappen die de waarde bij elke opslag opnieuw zouden wijzigen (zie [Idempotentie](.#run-once-and-idempotency)) en voor gegevenstabelregels die de regels niet opnieuw mogen opbouwen. |
+| **Run only once per document**                    | Normaal lopen regels bij elke opslag opnieuw. Met deze optie past de regel **hoogstens één keer** toe op een document en is daarna klaar met dat document. Een doorgang waarin de voorwaarden niet kloppen, telt niet, dus de regel kan bij een latere opslag alsnog toegepast worden. Nodig voor stappen die de waarde bij elke opslag opnieuw zouden wijzigen (zie [Idempotentie](.#eenmalig-lopen-en-idempotentie)) en voor gegevenstabelregels die de regels niet opnieuw mogen opbouwen. |
 | **Also run after master data lookup** | Voert de regel uit in een extra doorgang nadat de lookupgegevens (bijvoorbeeld stamgegevens van leveranciers) zijn ingevuld, en vóór purchase order matching. Gebruik dit wanneer de regel een waarde nodig heeft die een lookup levert. De regel loopt ook op de gebruikelijke fasen. Een eenmalige regel met deze optie wordt tijdens de doorgang na de extractie tegengehouden; als de lookup wordt overgeslagen, kan een latere doorgang hem alsnog toepassen. |
 
 ### Stap 3 — De pijplijn
@@ -285,16 +285,16 @@ Regels lopen **vóór** purchase order matching, zodat ze precies kunnen voorber
 
 | De matcher leest                        | Een regel kan                                                                         | Voorbeeld                                                                                                         |
 | --------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Het purchase order-nummer in de header  | het uit een ander formulierveld kopiëren, uit een tekst extraheren, voorvoegsels en voorloopnullen verwijderen | [De purchase order vullen vanuit het formulierveld voor het factuurnummer](.#fill-the-purchase-order-from-the-invoice-number-field) |
-| De artikelnummers van de regels         | voorvoegsels verwijderen, speciale tekens verwijderen, de schrijfwijze gelijktrekken  | [Artikelnummers vergelijkbaar maken](.#make-item-numbers-comparable-for-purchase-order-matching)               |
-| De eenheidscodes                        | de codes van de leverancier aan de uwe toewijzen                                      | [Eenheidscodes toewijzen](.#map-unit-codes)                                                                     |
-| Het aantal regels                       | de regels samenvoegen tot één totaalregel                                             | [Eén totaalregel](.#one-total-line-for-a-supplier-matched-on-the-total)                                        |
+| Het purchase order-nummer in de header  | het uit een ander formulierveld kopiëren, uit een tekst extraheren, voorvoegsels en voorloopnullen verwijderen | [De purchase order vullen vanuit het formulierveld voor het factuurnummer](.#de-purchase-order-vullen-vanuit-het-formulierveld-voor-het-factuurnummer) |
+| De artikelnummers van de regels         | voorvoegsels verwijderen, speciale tekens verwijderen, de schrijfwijze gelijktrekken  | [Artikelnummers vergelijkbaar maken](.#artikelnummers-vergelijkbaar-maken-voor-purchase-order-matching)               |
+| De eenheidscodes                        | de codes van de leverancier aan de uwe toewijzen                                      | [Eenheidscodes toewijzen](.#eenheidscodes-toewijzen)                                                                     |
+| Het aantal regels                       | de regels samenvoegen tot één totaalregel                                             | [Eén totaalregel](.#een-totaalregel-voor-een-leverancier-die-op-het-totaal-wordt-gematcht)                                        |
 
 Regels op gegevenstabellen en kolomregels wijzigen wat de PO-matcher ziet:
 
 * Een gegevenstabelregel die regels **opnieuw opbouwt** (bijvoorbeeld alle rijen wissen en één totaalregel toevoegen) behoudt een bestaande purchase order-match zolang hij **dezelfde regels opnieuw** oplevert — waarden worden op betekenis vergeleken, dus `1.0` en `1.00` zijn dezelfde regel. De regels behouden hun identiteit en de match overleeft elke opslag.
 * Als een regel **gematchte regels vervangt of verwijdert**, kan de match niet worden behouden. Het document legt dan vast welke regel de match heeft laten vallen, het scherm Purchase Order Matching toont dit als reden ("_The PO match could not be saved: the transformation rule \"…\" rebuilt the table_") en beheerders krijgen een link naar de regel. De **matchinggeschiedenis** van het document toont een stap _Transformation rules_ vóór de eerste matchingfase met de regels die gelopen hebben.
-* Het aantal regels na de regels is wat de [activeringsvoorwaarden](../more-settings/purchase-order/purchase-order-matching-rules.md#activation-conditions) van de matchingregels tellen. Een regel die een factuur samenvoegt tot **één** regel heeft alleen zin samen met een match-on-total-regel die actief is voor documenten met één regel (`[[count(table_lines)]] >= 1`).
+* Het aantal regels na de regels is wat de [activeringsvoorwaarden](../more-settings/purchase-order/purchase-order-matching-rules.md#activatievoorwaarden) van de matchingregels tellen. Een regel die een factuur samenvoegt tot **één** regel heeft alleen zin samen met een match-on-total-regel die actief is voor documenten met één regel (`[[count(table_lines)]] >= 1`).
 
 ## Logs
 

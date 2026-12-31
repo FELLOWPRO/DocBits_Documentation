@@ -9,46 +9,46 @@ Deze handleiding leidt u door het instelproces om ervoor te zorgen dat belasting
 
 ### **Stap 1: Lijst met waarden instellen**
 
-1.  Ga naar **Settings** -> **Document Processing** -> **List of Values**.
+1.  Ga naar **Instellingen → Documentverwerking → Lijst met waarden**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-nl.png" alt="Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd."><figcaption><p>Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd.</p></figcaption></figure>
-2.  Klik op **New**.
+2.  Klik op **Nieuw**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
-3.  Maak een lijst met de naam `Tax_Country` en klik op **Save**.
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-nl.png" alt="Overzicht van de waardenlijsten met de knop Nieuw boven de lijsten"><figcaption><p>Klik op Nieuw om een waardenlijst voor belastinglanden of belastingcodes te maken.</p></figcaption></figure>
+3.  Maak een lijst met de naam `Tax_Country` en klik op **Opslaan**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207.png" alt="Create New list dialog with the name Tax_Country entered and the Save button highlighted" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Country" width="375"><figcaption><p>Voer Tax_Country in en klik op Opslaan. In deze lijst komen de landcodes uit LN.</p></figcaption></figure>
 4.  Maak de volgende drie extra lijsten aan:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207.png" alt="Create New list dialog with the name Tax_Code_Full entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207.png" alt="Create New list dialog with the name Tax_Code_Reduced entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207.png" alt="Create New list dialog with the name Tax_Code_Free entered and the Save button highlighted"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Code_Full"><figcaption><p>Gebruik Tax_Code_Full voor belastingcodes voor het normale tarief.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Code_Reduced"><figcaption><p>Gebruik Tax_Code_Reduced voor belastingcodes voor het verlaagde tarief.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Code_Free"><figcaption><p>Gebruik Tax_Code_Free voor belastingcodes voor vrijstellingen.</p></figcaption></figure></div>
 5.  Klik op een van de nieuw aangemaakte lijsten om deze te openen. Druk vervolgens op de knop **Add Row** om een nieuwe rij toe te voegen.
 
     <figure><img src="../../../.gitbook/assets/taxcode-4-20261207.png" alt="List of Values page with the Tax Country list selected and the Add Row button at the top right"><figcaption></figcaption></figure>
-6.  Voer de gewenste bijbehorende waarden uit **LN** in en druk op **Save** om de wijzigingen op te slaan.
+6.  Neem de waarden over uit **LN** en klik op **Opslaan**.
 
     * Als u meerdere waarden hebt, klikt u op **Add Row** voor elke extra waarde.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-nl.png" alt="Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-nl.png" alt="Invoervenster voor een nieuwe waarde met DE als landcode"><figcaption><p>Neem de code over uit LN. In dit voorbeeld is DE de landcode voor Duitsland.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-nl.png" alt="Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
 
-    * **NOTE:** U vindt de belastingcodes in LN onder: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
+    * **Opmerking** U vindt de belastingcodes in LN onder: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_LN.png" alt="LN Tax Codes by Country screen for country AT listing tax codes such as 000, 001 and 002"><figcaption></figcaption></figure>
 
 ### **Stap 2: Velden toevoegen in DocBits**
 
-1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
+1.  Ga naar **Instellingen → Documentverwerking → Documenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
-2.  Kies het menu **Fields** van het documenttype waaraan u de velden wilt toevoegen.
+2.  Open het tabblad **Velden** van het documenttype waaraan u de velden wilt toevoegen.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-nl.png" alt="Tabblad Velden van het documenttype Factuur"><figcaption><p>Open Velden om de velden voor de belastinglanden en belastingcodes toe te voegen.</p></figcaption></figure>
 3.  Maak onder **Tax Rates & Amounts** zes nieuwe velden aan, als volgt:
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207.png" alt="Fields page of the Invoice type with the Create field button highlighted in the Tax Rates &amp; Amounts group"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-nl.png" alt="Veldinstellingen van het documenttype met de zoekfunctie boven de lijst"><figcaption><p>Zoek op naam om te controleren of een veld al bestaat voordat u het toevoegt.</p></figcaption></figure>
 
 <table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><strong>Title</strong></td><td><strong>Field Type</strong></td><td><strong>List of Values</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
@@ -62,12 +62,12 @@ Deze handleiding leidt u door het instelproces om ervoor te zorgen dat belasting
 
 ### **Stap 3: Lay-out bewerken**
 
-1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
+1.  Ga naar **Instellingen → Documentverwerking → Documenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
-2.  Open het menu **Layouts** voor het documenttype dat u wilt bewerken.
+2.  Open het tabblad **Indelingen** voor het documenttype dat u wilt bewerken.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-nl.png" alt="Tabblad Indelingen van het documenttype Factuur"><figcaption><p>Open Indelingen om te bepalen waar de belastingvelden op het validatiescherm staan.</p></figcaption></figure>
 3.  Selecteer de juiste **Document Origin** waarvoor u de belastingcodes wilt toepassen
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>
@@ -99,46 +99,46 @@ Nadat u een nieuw document in DocBits hebt geüpload met de juiste documentinste
 
 ### **Stap 1: Lijst met waarden instellen**
 
-1.  Ga naar **Settings** -> **Document Processing** -> **List of Values**.
+1.  Ga naar **Instellingen → Documentverwerking → Lijst met waarden**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-nl.png" alt="Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd."><figcaption><p>Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd.</p></figcaption></figure>
-2.  Klik op **New**.
+2.  Klik op **Nieuw**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
-3.  Maak een lijst met de naam `Tax_Country` en klik op **Save**.
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-nl.png" alt="Overzicht van de waardenlijsten met de knop Nieuw boven de lijsten"><figcaption><p>Klik op Nieuw om een waardenlijst voor belastinglanden of belastingcodes te maken.</p></figcaption></figure>
+3.  Maak een lijst met de naam `Tax_Country` en klik op **Opslaan**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207.png" alt="Create New list dialog with the name Tax_Country entered and the Save button highlighted" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Country" width="375"><figcaption><p>Voer Tax_Country in en klik op Opslaan. In deze lijst komen de landcodes uit LN.</p></figcaption></figure>
 4.  Maak de volgende drie extra lijsten aan:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207.png" alt="Create New list dialog with the name Tax_Code_Full entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207.png" alt="Create New list dialog with the name Tax_Code_Reduced entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207.png" alt="Create New list dialog with the name Tax_Code_Free entered and the Save button highlighted"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Code_Full"><figcaption><p>Gebruik Tax_Code_Full voor belastingcodes voor het normale tarief.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Code_Reduced"><figcaption><p>Gebruik Tax_Code_Reduced voor belastingcodes voor het verlaagde tarief.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-nl.png" alt="Nieuwe waardenlijst met de naam Tax_Code_Free"><figcaption><p>Gebruik Tax_Code_Free voor belastingcodes voor vrijstellingen.</p></figcaption></figure></div>
 5.  Klik op een van de nieuw aangemaakte lijsten om deze te openen. Druk vervolgens op de knop **Add Row** om een nieuwe rij toe te voegen.
 
     <figure><img src="../../../.gitbook/assets/taxcode-4-20261207.png" alt="List of Values page with the Tax Country list selected and the Add Row button at the top right"><figcaption></figcaption></figure>
-6.  Voer de gewenste bijbehorende waarden uit **LN** in en druk op **Save** om de wijzigingen op te slaan.
+6.  Neem de waarden over uit **LN** en klik op **Opslaan**.
 
     * Als u meerdere waarden hebt, klikt u op **Add Row** voor elke extra waarde.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-nl.png" alt="Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-nl.png" alt="Invoervenster voor een nieuwe waarde met DE als landcode"><figcaption><p>Neem de code over uit LN. In dit voorbeeld is DE de landcode voor Duitsland.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-nl.png" alt="Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
 
-    * **NOTE:** U vindt de belastingcodes in LN onder: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
+    * **Opmerking** U vindt de belastingcodes in LN onder: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_LN.png" alt="LN Tax Codes by Country screen for country AT listing tax codes such as 000, 001 and 002"><figcaption></figcaption></figure>
 
 ### **Stap 2: Velden toevoegen in DocBits**
 
-1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
+1.  Ga naar **Instellingen → Documentverwerking → Documenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
-2.  Kies het menu **Fields** van het documenttype waaraan u de velden wilt toevoegen.
+2.  Open het tabblad **Velden** van het documenttype waaraan u de velden wilt toevoegen.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-nl.png" alt="Tabblad Velden van het documenttype Factuur"><figcaption><p>Open Velden om de velden voor de belastinglanden en belastingcodes toe te voegen.</p></figcaption></figure>
 3.  Maak onder **Tax Rates & Amounts** zes nieuwe velden aan, als volgt:
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207.png" alt="Fields page of the Invoice type with the Create field button highlighted in the Tax Rates &amp; Amounts group"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-nl.png" alt="Veldinstellingen van het documenttype met de zoekfunctie boven de lijst"><figcaption><p>Zoek op naam om te controleren of een veld al bestaat voordat u het toevoegt.</p></figcaption></figure>
 
 <table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><strong>Title</strong></td><td><strong>Field Type</strong></td><td><strong>Value</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
@@ -152,12 +152,12 @@ Nadat u een nieuw document in DocBits hebt geüpload met de juiste documentinste
 
 ### **Stap 3: Lay-out bewerken**
 
-1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
+1.  Ga naar **Instellingen → Documentverwerking → Documenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
-2.  Open het menu **Layouts** voor het documenttype dat u wilt bewerken.
+2.  Open het tabblad **Indelingen** voor het documenttype dat u wilt bewerken.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-nl.png" alt="Tabblad Indelingen van het documenttype Factuur"><figcaption><p>Open Indelingen om te bepalen waar de belastingvelden op het validatiescherm staan.</p></figcaption></figure>
 3.  Selecteer de juiste **Document Origin** waarvoor u de belastingcodes wilt toepassen
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>

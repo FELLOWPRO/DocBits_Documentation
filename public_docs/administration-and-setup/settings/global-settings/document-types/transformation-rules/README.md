@@ -2,7 +2,14 @@
 
 ## 从提取值到下游校验
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>图示语言 · 英语</em> — 提取值会变成经过专门处理的值。该图仅为示意；您所在组织的活动设置决定实际行为。</p></figcaption></figure>
+**示例：补齐采购订单号。** 如果某个供应商的订单号被提取到了发票号码字段，先把规则限定到这个供应商，再按以下步骤配置并测试。
+
+1. 读取发票号码字段（`invoice_id`）中的值。
+2. 仅在采购订单号（`purchase_order`）为空时运行。
+3. 去除首尾空格，再将字母转成大写。
+4. 将结果写入采购订单号，供后续匹配使用。保存后还要核对执行日志和实际匹配结果。
+
+<figure><img src="../../../../../.gitbook/assets/transformation-preview-po-zh-20261231.png" alt="示例输入来自 invoice_id。采购订单号为空，规则去除首尾空白并将 po-4711 转为 PO-4711，写入 purchase_order。" width="323"><figcaption><p>实时预览显示每一步的结果。再用已有订单号测试一次，确认规则会跳过。</p></figcaption></figure>
 
 变换会更改现有数据；它不会再次执行 OCR。它读取一个输入、检查其条件、运行已配置的步骤，并写回结果。如果条件不满足，则跳过该规则。
 
@@ -15,9 +22,16 @@
 
 **检查重复执行：** 规则不应在每次保存时都更改其已经准备好的值。请使用合适的幂等步骤、未更改的源或预期的一次性执行。详细内容和示例见下文；[PO matching 规则](../more-settings/purchase-order/purchase-order-matching-rules.md) 说明了下游映射。
 
-*视频语言 · 英语*
+**中文演示：转换规则**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4" %}
+
+[在视频库中观看中文字幕版](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/85d880b4f9021547/index.html?v=transformation-rules) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.vtt) · [打开视频文件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4)
+
+* [0:00　选择目标字段并设置条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4#t=0.0)
+* [0:41　检查来源、实时预览和反例](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4#t=41.583)
+* [1:06　统一物料编号并合并明细](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4#t=66.375)
+* [1:37　运行时机、日志和复查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4#t=97.708)
 
 ## 实际示例
 

@@ -51,7 +51,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 将以下演示教程与发布说明配合使用，以了解相关功能及其配置。提供简体中文的视频已在下方链接；其他视频均明确标注为英文。
 
 * [选择合适的自动化方式——包括采购订单匹配规则的适用场景（中文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/choose-automation/4187080fd2de/zh.mp4)
-* [转换规则（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4)
+* [转换规则（中文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/transformation-rules/63fbd1fcf343/zh.mp4)
 * [自定义验证规则](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/custom-validation-rules/89621cb7bac9/zh.mp4)
 * [布局和选择规则](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/6966ee1e3ebd/zh.mp4)
 * [无接触智能（英文视频）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v2/en.mp4)

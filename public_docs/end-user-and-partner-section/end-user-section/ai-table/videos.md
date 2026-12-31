@@ -43,9 +43,7 @@ Remise et taxes manquantes sur des factures canadiennes et britanniques, et des 
 
 [▶ Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.vtt)
 
-*Langue de la vidéo intégrée · anglais*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.mp4" %}
 
 Cinq mises en page de facture inhabituelles que DocBits lit correctement sans aucune aide, et ce qu'il faut faire en premier.
 
@@ -53,9 +51,7 @@ Cinq mises en page de facture inhabituelles que DocBits lit correctement sans au
 
 [▶ Français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.mp4) · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.vtt)
 
-*Langue de la vidéo intégrée · anglais*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.mp4" %}
 
 Comment l'Assistant aide avec le tableau IA, comment suggérer une amélioration et ce que seuls les administrateurs peuvent modifier.
 

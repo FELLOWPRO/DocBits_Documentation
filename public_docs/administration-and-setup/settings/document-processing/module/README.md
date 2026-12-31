@@ -94,20 +94,20 @@ De kaart **Dashboards** schakelt de dashboards en zoekfuncties in die gebruikers
 
 ### Instellingen van het Touchless-rapport
 
-Het Touchless-rapport toont hoeveel documenten zonder verwerkingsingreep zijn doorgekomen en wat een ingreep kost. Het heeft twee groepen waarden nodig: het doel waartegen wordt gemeten en de kostenweergave. Beide zijn organisatie-instellingen.
+Open **Instellingen → Module → Dashboards En Analyses**. Als het analysedashboard is ingeschakeld, zie je onder **Contactloze intelligentie** vier velden. Stel hier in welk percentage documenten je zonder handmatige tussenkomst wilt verwerken. Je kunt ook schatten wat de correcties door de crediteurenadministratie (AP) kosten.
 
-De vier velden onder de schakelaar **Touchless Intelligence** worden getoond zolang **Analytics dashboard** aan staat. Onder de schakelaars herinnert een hint eraan dat een leeg veld de standaardwaarde gebruikt (70 %, 6 min, 40 per uur, EUR). DocBits slaat een veld op zodra u het verlaat en slaat geen waarde op die het niet kan gebruiken: een rode melding onder het veld betekent dat de waarde niet is opgeslagen. Een decimale komma of punt wordt geaccepteerd.
+<figure><img src="../../../../.gitbook/assets/touchless-settings-nl-20261231.png" alt="Streefpercentage, tijd per ingreep, uurtarief en valuta voor het Touchless-rapport."><figcaption><p>Laat een veld leeg om de standaardwaarde te gebruiken die boven de velden staat.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p><em>Afbeelding · Engels</em> — De velden van het Touchless-rapport staan onder de schakelaar Touchless Intelligence.</p></figcaption></figure>
+| Instelling | Standaardwaarde | Toegestane waarden | Betekenis |
+|---|---|---|---|
+| **Contactloos doel (zuiver percentage)** | 70% | Groter dan 0 tot en met 100 | De lijn in de grafiek geeft aan welk percentage documenten je zonder ingreep wilt verwerken. |
+| **Minuten per AP-interventie** | 6 min | Groter dan 0 tot en met 480 | Gemiddelde tijd om een document te corrigeren en goed te keuren. |
+| **Kosten per AP-uur** | 40 | Van 0 tot en met 10.000 | Kosten van een uur werk in de gekozen valuta. |
+| **Valuta (ISO-code)** | EUR | Drie letters volgens ISO 4217, bijvoorbeeld `EUR`, `CHF` of `USD` | DocBits slaat de code in hoofdletters op en weigert ongeldige codes. |
 
-| Instelling | Standaard | Toegestane waarden | Wat het regelt |
-|---------|-----------|----------------|------------------|
-| **Touchless target (pure rate)** | 70 % | Meer dan 0 en maximaal 100 | Het aandeel documenten dat zonder verwerkingsingreep moet doorkomen. Het rapport gebruikt het als streefmarkering in de grafiek van het percentage. Stel het in op het doel dat uw organisatie voor automatisering heeft afgesproken. |
-| **Minutes per AP intervention** | 6 min | Meer dan 0 en maximaal 480 | De tijd die een AP-medewerker nodig heeft om één document te corrigeren en vrij te geven. Gebruikt voor de kostenweergave; gebruik uw eigen gemeten gemiddelde. |
-| **Cost per AP hour** | 40 | 0 tot 10.000 | De kosten van één uur AP-werk, in de hieronder genoemde valuta. De waarde 0 is toegestaan. |
-| **Currency (ISO code)** | EUR | Een ISO 4217-code van drie letters, zoals `EUR`, `CHF` of `USD` | De valuta van de kostenweergave. DocBits slaat de code in hoofdletters op en weigert een waarde die geen valutacode is. |
+Met de standaardwaarden kost een ingreep **€ 4** (6 ÷ 60 × 40 euro). Vul de gemiddelde tijd en het uurtarief van je team in voor een betere schatting. Deze organisatie-instellingen wijzigen het streefpercentage en de geschatte kosten in het rapport. De documentverwerking blijft hetzelfde.
 
-Het wijzigen van deze waarden verandert de streefmarkering en de kostencijfers van het rapport, niet de verwerking van documenten. De API controleert de opgeslagen waarden opnieuw en gebruikt de standaardwaarde voor een waarde waarmee ze niet kan werken. Het rapport en de berekening ervan worden beschreven in de [handleiding Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Je kunt een komma of een punt als decimaalteken gebruiken. DocBits slaat de waarde op zodra je het veld verlaat. Een rode melding betekent dat de waarde niet is opgeslagen. Corrigeer de waarde en verlaat het veld opnieuw. De API controleert de opgeslagen waarden nogmaals en gebruikt de standaardwaarde als een waarde ongeldig is. In de [handleiding voor Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md) lees je hoe de berekening werkt.
 
 ## AI Dashboard
 

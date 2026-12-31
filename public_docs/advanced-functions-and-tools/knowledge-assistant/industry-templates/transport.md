@@ -6,9 +6,13 @@ El transportista pregunta cuándo notó alguien el daño. Pide la observación d
 
 ## Dos palabras sobre una carta de porte
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**¿Qué demuestra la anotación en la carta de porte?**
 
-[Ver con subtítulos en inglés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Descargar el vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+El vídeo muestra «Palé volcado». Compruebe el texto original en la carta de porte antes de responder al transportista. La anotación por sí sola no determina quién es responsable.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/e7d47f8b8eaa/es.mp4" %}
+
+[Ver con subtítulos en español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/4296e67247c259d7/index.html?v=company-brain-transport) · [Descargar el vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/e7d47f8b8eaa/es.mp4)
 
 [Crear una base de conocimiento](../set-up-a-knowledge-base.md) · [Configurar un agente](../agents.md) · [Los nueve vídeos del sector](README.md)
 

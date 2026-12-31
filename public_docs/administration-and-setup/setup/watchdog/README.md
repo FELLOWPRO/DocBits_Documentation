@@ -1,22 +1,30 @@
 # WatchDog
 
-**1. Wat WatchDog is en waar het draait**
+**Hoe komt een scan uit uw kantoor in het ERP-systeem?**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/en.mp4" %}
+WatchDog draait als Windows-service in uw netwerk. De service haalt nieuwe documenten uit de bewaakte mappen en stuurt ze naar DocBits. Na de verwerking haalt WatchDog de lokale exporttaken op en levert de resultaten af in de doelmap of het ERP-systeem.
 
-**2. Hoe het werkt en hoe het verschilt van de cloud**
+**1. Welke mappen bewaakt WatchDog?**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/watchdog-overview-part1/c12f68f812be/nl.mp4" %}
 
-**3. Het traject van een document door het systeem**
+[Bekijken met Nederlandse ondertitels · 2:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=short-watchdog-overview-part1)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/en.mp4" %}
+**2. Wanneer hebt u WatchDog nodig en wanneer volstaat de cloud?**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/watchdog-overview-part2/a6eeea53cd56/nl.mp4" %}
+
+[Bekijken met Nederlandse ondertitels · 1:56](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=short-watchdog-overview-part2)
+
+**3. Van de scannermap via DocBits naar het ERP-systeem**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/watchdog-overview-part3/57f32a635ff6/nl.mp4" %}
+
+[Bekijken met Nederlandse ondertitels · 2:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=short-watchdog-overview-part3)
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-nl.svg" alt="WatchDog: mapbewaking, verwerking in DocBits en exportbestemmingen."><figcaption><p>WatchDog: mapbewaking, verwerking in DocBits en exportbestemmingen.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infographic over WatchDog"><figcaption><em>Afbeelding · Engels</em> — </figcaption></figure>
-
-**WatchDog** is een Windows-gebaseerde on-premise service die lokale mappen controleert op binnenkomende documenten, deze ter verwerking uploadt naar de DocBits Cloud en voltooide documenten terug exporteert naar lokale mappen of ERP-systemen.
+<figure><img src="../../../.gitbook/assets/watchdog-chart-nl-de1c2ac56f.png" alt="WatchDog stuurt documenten naar DocBits en haalt de resultaten op voor lokale bestemmingen."><figcaption><p>WatchDog stuurt documenten naar DocBits en haalt de resultaten op voor lokale bestemmingen.</p></figcaption></figure>
 
 ## Belangrijkste functies
 
@@ -28,21 +36,21 @@
 
 ## Snelstart
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Tabblad General van WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-tabs-nl-ef657423be.png" alt="Open WatchDog in de instellingen en kies het tabblad Algemeen."><figcaption><p>Open WatchDog in de instellingen en kies het tabblad Algemeen.</p></figcaption></figure>
 
 ### 1. WatchDog downloaden
 
-Download `WatchDog.exe` via **Settings → System & Administration → Watchdog → General Tab** in de DocBits-applicatie.
+<figure><img src="../../../.gitbook/assets/watchdog-download-nl-45c1e33e1a.png" alt="Kies Download nu voor het Windows-installatieprogramma."><figcaption><p>Kies Download nu voor het Windows-installatieprogramma.</p></figcaption></figure>
 
-### 2. Configureren met API Key
+### 2. Configureren met een API-sleutel
 
-Open de **Command Prompt as Administrator** en voer uit:
+Open de **opdrachtprompt als administrator** en voer uit:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Opmerking:** De API Key is beschikbaar in uw DocBits-instellingen op het tabblad WatchDog General. Hiermee koppelt u WatchDog aan uw DocBits-organisatie.
+> U vindt de API-sleutel van uw organisatie in WatchDog op het tabblad **Algemeen**. Houd deze sleutel geheim.
 
 ### 3. Installeren als Windows-service
 
@@ -55,10 +63,10 @@ WatchDog.exe start
 
 Alle import- en exportconfiguraties worden rechtstreeks in de **DocBits-applicatie** gemaakt:
 
-**Settings → System & Administration → Watchdog → Configurations Tab**
+Open WatchDog in de instellingen en kies het tabblad Configuraties.
 
-* **Import Configurations** — definieer bewaakte mappen en documenttypen
-* **Export Configurations** — definieer exportbestemmingen, XSLT-templates en exportmethoden
+* **Importconfiguraties** — definieer bewaakte mappen en documenttypen
+* **Exportconfiguraties** — definieer exportbestemmingen, XSLT-templates en exportmethoden
 
 > **Belangrijk:** Voor exportconfiguraties is een **documenttype** (`doc_type`) vereist. Configuraties zonder documenttype worden geweigerd.
 
@@ -68,7 +76,7 @@ Om WatchDog automatisch bij het opstarten te laten starten:
 
 1. Open **Services** (`Win + R` → `services.msc`)
 2. Zoek **WatchDog** in de lijst
-3. Stel **Startup Type** in op **Automatic (Delayed Start)**
+3. Stel **Opstarttype** in op **Automatisch (vertraagd starten)**
 
 ## Opdrachtenoverzicht
 

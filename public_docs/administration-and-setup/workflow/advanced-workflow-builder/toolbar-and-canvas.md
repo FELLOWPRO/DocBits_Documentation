@@ -172,37 +172,52 @@ Le note sono solo per le persone. Non sono collegate a nessuna scheda e non veng
 
 </details>
 
-- **+ Add** — apre il menu nodi per aggiungere un nodo (vedi [Nodi](nodes.md)).
-- **Undo / Redo** — torna indietro o avanti tra le tue modifiche.
-- **Zoom in / Zoom out** — cambia il livello di zoom del canvas.
-- **Workflow name** — assegna un nome al workflow direttamente in linea.
-- **Edit description** — aggiungi una descrizione per il workflow.
-- **Variables** — apre il pannello [Variabili](variables.md).
-- **Help** — apre la finestra delle scorciatoie da tastiera e dell'aiuto.
-- **Validate / Test** — controlla ed esegui il flusso (vedi [Validazione e test](validation-and-testing.md)).
-- **Snap to grid** — attiva o disattiva l'allineamento dei nodi alla griglia per layout ordinati.
-- **Mini-map** — attiva o disattiva una piccola mappa di panoramica per navigare grafi di grandi dimensioni.
-- **Save** — salva il workflow. Un indicatore di **auto-save** mostra quando il flusso è stato salvato automaticamente l'ultima volta.
+- Fai clic su **+ Aggiungi** per aprire il menu dei [nodi](nodes.md).
+- Usa le frecce per annullare o ripetere una modifica e i comandi dello zoom per ingrandire o ridurre la vista del canvas.
+- Compila il campo **Nome del flusso di lavoro**. Se vuoi, aggiungi una descrizione.
+- Apri il pannello delle [variabili](variables.md) per impostare i valori da usare nel flusso.
+- Apri la guida per vedere le scorciatoie. Per verificare il flusso con un documento, consulta [Convalida e test](validation-and-testing.md).
+- Attiva l’allineamento alla griglia per disporre i nodi. Usa la minimappa per orientarti nei flussi più grandi.
+- Salva il flusso. L’indicatore del salvataggio automatico mostra quando il sistema ha salvato il flusso l’ultima volta.
 
 ## Scorciatoie da tastiera
 
-Premi <kbd>?</kbd> sul canvas per aprire in qualsiasi momento la finestra delle scorciatoie e dell'aiuto.
+Hai eliminato un nodo per errore? Recuperalo con **⌘ + Z** su Mac o **Ctrl + Z** su Windows e Linux. Se stai modificando un testo, fai prima clic su un punto vuoto del canvas per applicare la scorciatoia al flusso.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Finestra delle scorciatoie da tastiera e dell'aiuto"><figcaption><p>La finestra delle scorciatoie da tastiera e dell'aiuto — scorciatoie, evidenziazione del percorso di esecuzione e colori dei collegamenti.</p></figcaption></figure>
+Il video mostra come copiare, spostare e ripristinare i nodi. Alla fine vedrai come verificare la struttura del flusso e aprire la finestra per scegliere un documento di prova.
 
-| Scorciatoia | Azione |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Salva workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Valida workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Testa workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Annulla / Ripeti |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Copia / Incolla / Duplica i nodi selezionati |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Seleziona tutti i nodi |
-| <kbd>Shift</kbd> + Trascina | Seleziona i nodi (trascinamento) |
-| <kbd>Cmd/Ctrl</kbd> + Clic sinistro | Aggiungi/rimuovi un nodo dalla selezione |
-| Clic destro | Menu di aggiunta nodi |
-| <kbd>Del</kbd> | Elimina il nodo selezionato |
-| <kbd>?</kbd> | Mostra questo aiuto |
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/a9e7092ab5c3/it.mp4" %}
+
+[Guarda nella videoteca · 1:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/13703be7a85c4760/index.html?v=short-workflow-shortcuts) · [Sottotitoli in italiano (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/a9e7092ab5c3/it.vtt)
+
+Premi **?** per aprire la guida con le scorciatoie da tastiera. Premi **Esc** per tornare al canvas.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-it-20261231.png" alt="Scorciatoie da tastiera nell’editor dei flussi di lavoro su Mac." width="560"><figcaption><p>Il simbolo ⌘ indica il tasto Comando su Mac. Su Windows e Linux usa Ctrl.</p></figcaption></figure>
+
+| Azione | Mac | Windows e Linux |
+|---|---|---|
+| Annullare | ⌘ + Z | Ctrl + Z |
+| Ripetere l’azione annullata | ⌘ + Maiusc + Z | Ctrl + Maiusc + Z |
+| Copiare la selezione | ⌘ + C | Ctrl + C |
+| Incollare | ⌘ + V | Ctrl + V |
+| Duplicare la selezione | ⌘ + D | Ctrl + D |
+| Selezionare tutti i nodi | ⌘ + A | Ctrl + A |
+| Aggiungere o rimuovere un nodo dalla selezione | ⌘ + clic sinistro | Ctrl + clic sinistro |
+| Selezionare un’area | Maiusc + trascinamento | Maiusc + trascinamento |
+| Eliminare la selezione | Backspace o Canc | Canc |
+| Convalidare il flusso | ⌘ + Maiusc + V | Ctrl + Maiusc + V |
+| Aprire la finestra di test | ⌘ + Maiusc + T | Ctrl + Maiusc + T |
+| Salvare il flusso | ⌘ + S | Ctrl + S |
+
+Fai clic con il tasto destro su un punto vuoto del canvas per aprire il menu di aggiunta dei nodi. Un clic con il tasto sinistro sullo spazio vuoto annulla la selezione.
+
+**Che cosa conferma la convalida?** Nell’esempio il primo nodo verifica se il documento è una fattura e il secondo lo approva. Il messaggio verde conferma che la struttura del flusso è valida.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-it-20261231.png" alt="Messaggio verde «Il flusso di lavoro è valido»." width="356"><figcaption><p>Per verificare il risultato, apri la finestra Seleziona il documento di prova e scegli un documento.</p></figcaption></figure>
+
+Se compare **Il nome del flusso di lavoro è obbligatorio**, inserisci almeno tre caratteri nel campo **Nome del flusso di lavoro** e salva di nuovo.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-it-20261231.png" alt="Avviso sulla lunghezza minima di tre caratteri per il nome del flusso." width="356"><figcaption><p>La bozza del video è rimasta senza nome e quindi non è stata salvata.</p></figcaption></figure>
 
 ## Passi successivi
 

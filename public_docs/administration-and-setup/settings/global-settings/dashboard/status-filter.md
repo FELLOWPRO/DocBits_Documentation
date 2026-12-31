@@ -26,7 +26,7 @@ Os administradores da organização definem o padrão da organização. Quando o
 4. Selecione **Aplicar** para salvar a seleção. Uma seleção vazia restaura **Todos**.
 5. Volte ao painel para usar as opções de status configuradas.
 
-<figure><img src="../../../../.gitbook/assets/prior-u015-en.png" alt="Configurações do filtro de status do painel com Personalizado selecionado, o seletor de status e o botão Aplicar."><figcaption><p><em>Imagem · inglês</em> — Personalizado selecionado, com o seletor de status e o botão Aplicar.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-u015-pt.png" alt="Filtro de status com o estilo Custom, o seletor de status e o botão Aplicar."><figcaption><p>Filtro de status personalizado com o botão Aplicar.</p></figcaption></figure>
 
 ## Restaurar as opções padrão
 

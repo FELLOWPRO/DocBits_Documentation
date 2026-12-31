@@ -53,7 +53,7 @@ Gebruik deze handleidingen naast de releasenotes om de gerelateerde functies en 
 * [Kies de juiste automatisering — inclusief waar Inkoopordermatchingsregels passen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/nl.mp4)
 * [Transformatieregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/nl.mp4)
 * [Aangepaste validatieregels (Nederlandse video)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/nl.mp4)
-* [Lay-outs en selectieregels (Engelse video)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/af7e20230693/nl.mp4)
+* [Lay-outs en selectieregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/af7e20230693/nl.mp4)
 * [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v2/nl.mp4)
 * [Validatie van e-facturen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/nl.mp4)
 * [Gebruikers en beheerderstoegang](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/nl.mp4)
@@ -61,13 +61,13 @@ Gebruik deze handleidingen naast de releasenotes om de gerelateerde functies en 
 
 ### AI Table: vijf korte video's
 
-Deze video's zijn in het Engels. Bekijk de volledige serie of kies het onderwerp dat u nodig heeft.
+De laatste twee video’s in deze lijst zijn in het Nederlands. De eerste drie zijn in het Engels.
 
 1. [Corrigeer een kolom en leer DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
 2. [Drie typische problemen](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-drie-typische-problemen)
 3. [Kortings-, belasting- en nulhoeveelheidsregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
-4. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4)
-5. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4) · [Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4)
+4. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4)
+5. [De Assistent en wie wat kan wijzigen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4)
 
 Raadpleeg de [AI Table-handleiding](../../end-user-and-partner-section/end-user-section/ai-table/README.md) voor screenshots en gedetailleerde instructies.
 

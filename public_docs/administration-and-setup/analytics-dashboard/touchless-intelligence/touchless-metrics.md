@@ -137,7 +137,7 @@ rate = (Pure touchless + AP touchless)
 
 ## 相关页面
 
-* [Touchless Intelligence](./)
+* [非接触式智能](./)
 * [使用仪表板](touchless-dashboard.md)
 * [示例：价格与数量](touchless-examples.md)
 * [供应商诊断和问题簇](touchless-supplier-diagnosis.md)

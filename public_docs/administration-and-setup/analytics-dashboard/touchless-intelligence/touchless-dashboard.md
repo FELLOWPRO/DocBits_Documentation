@@ -17,7 +17,7 @@
 
 您在 DocBits 顶部选择的**子组织**会收窄关键指标和供应商队列。问题集群和 AI 分析则始终覆盖整个组织。
 
-报告涵盖 Touchless Intelligence 启用之后 DocBits 所记录的文档。如需纳入更早的文档，请参阅[纳入早期文档](touchless-earlier-documents.md)。
+报告只统计启用非接触式智能后 DocBits 记录的文档。如需纳入更早的文档，请参阅[纳入早期文档](touchless-earlier-documents.md)。
 
 ### 顶层文档类型与已学习规则提案
 
@@ -175,7 +175,7 @@ DocBits 每晚根据您的组织已处理的文档推导一次图谱。供应商
 
 图谱也支持无鼠标操作：Tab 移到分组或节点，Enter 或 Space 选中它并填充 **Explanation**。
 
-## 使用 Touchless Intelligence：日常工作流程
+## 非接触式智能的日常使用流程 <a id="shi-yong-touchless-intelligence-ri-chang-gong-zuo-liu-cheng"></a>
 
 1. **每周**：打开该选项卡，对照目标检查**比率**和**趋势**。
 2. 查看**诊断覆盖率**。低于约 80 % 时，先查明文档为何停下。
@@ -196,7 +196,7 @@ DocBits 每晚根据您的组织已处理的文档推导一次图谱。供应商
 
 ## 相关页面
 
-* [Touchless Intelligence](./)
+* [非接触式智能](./)
 * [指标与计算](touchless-metrics.md)
 * [完整示例：价格与数量](touchless-examples.md)
 * [供应商诊断与问题集群](touchless-supplier-diagnosis.md)

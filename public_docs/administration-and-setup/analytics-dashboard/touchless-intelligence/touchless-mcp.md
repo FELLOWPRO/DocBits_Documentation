@@ -115,7 +115,7 @@ Touchless 衡量的是整个流程。即使提取正确，错误或过时的 Inf
 
 ## 相关页面
 
-* [Touchless Intelligence](./)
+* [非接触式智能](./)
 * [指标与计算](touchless-metrics.md)
 * [使用仪表板](touchless-dashboard.md)
 * [完整示例：价格与数量](touchless-examples.md)

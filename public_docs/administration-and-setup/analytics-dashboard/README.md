@@ -185,6 +185,6 @@
 
 <figure><img src="../../.gitbook/assets/analytics_dashboard_data_table_export.png" alt="将数据表导出为 CSV"><figcaption></figcaption></figure>
 
-## 无接触式智能分析
+## 非接触式智能 <a id="wu-jie-chu-shi-zhi-neng-fen-xi"></a>
 
-**无接触式智能分析**选项卡会显示有多少文档在无人介入的情况下通过 DocBits 完成处理，以及其余文档停止处理的原因。请参阅[无接触式智能分析](touchless-intelligence/)。
+**非接触式智能**选项卡会显示有多少文档在无人介入的情况下通过 DocBits 完成处理，以及其余文档停止处理的原因。请参阅[非接触式智能](touchless-intelligence/)。

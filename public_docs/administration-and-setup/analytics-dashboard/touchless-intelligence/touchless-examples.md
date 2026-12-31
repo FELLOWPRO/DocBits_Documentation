@@ -19,7 +19,7 @@
 不要为了让一份错误的订单匹配，就把正确提取的 €10.00 改为 €9.00，也不要仅仅为了掩盖差异而放宽容差。请确认约定值，并更正相应的数据或配置。匹配阻塞点说明流程在哪里停下，而不是说明是谁造成的。
 {% endhint %}
 
-关于另一个提取质量示例和 AP touchless 计算，参见 [Touchless Intelligence](./)；需要对比证据时，参见 [Document Trace](touchless-document-trace.md)。
+关于另一个提取质量示例和 AP touchless 计算，参见 [非接触式智能](./)；需要对比证据时，参见 [Document Trace](touchless-document-trace.md)。
 
 ## 三张自建演示 PO：值一致、价格和数量
 
@@ -39,7 +39,7 @@
 
 ## 相关页面
 
-* [Touchless Intelligence](./)
+* [非接触式智能](./)
 * [指标与计算](touchless-metrics.md)
 * [使用仪表板](touchless-dashboard.md)
 * [供应商诊断与问题集群](touchless-supplier-diagnosis.md)

@@ -1,93 +1,93 @@
 ---
 description: >-
-  Usare la scheda Cambiare lo stato in in modo che un cambio di stato non avvii
-  di nuovo lo stesso Workflow.
+  Usare la scheda Change Status to in modo che un cambio di stato non avvii di
+  nuovo lo stesso Workflow.
 ---
 
 # Cambiare lo stato senza riavviare il Workflow
 
-Quando un documento riceve un nuovo stato, DocBits avvia i Workflow previsti per quello stato. Tra questi può esserci anche il Workflow che ha appena cambiato lo stato. Se le sue condizioni corrispondono ancora, viene eseguito di nuovo e crea una seconda attività o una seconda esportazione.
+Quando un documento riceve un nuovo stato, DocBits avvia i Workflow previsti per quello stato. Tra questi può esserci il Workflow che ha appena cambiato lo stato. Se le sue condizioni corrispondono ancora, viene eseguito di nuovo e crea una seconda attività o una seconda esportazione.
 
-Questa pagina mostra come impostare il Workflow in modo che ogni documento lo attraversi una sola volta.
+Questa pagina mostra come configurare il Workflow in modo che ogni documento lo attraversi una sola volta.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4" %}
 
-**Video:** Scheda Cambia lo stato e prevenzione dei cicli · 0:45 · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.vtt)
+**Video:** Scheda Change status e prevenzione dei cicli · 0:44 · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.vtt)
 
 <details>
 
 <summary>Trascrizione</summary>
 
-**Cambia lo stato** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=0.25)
+**Change status** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=0.25)
 
-La scheda Cambia lo stato porta il documento a un nuovo stato, per esempio Rifiutato.
+La scheda Change status imposta sul documento un nuovo stato, per esempio Rejected.
 
-**Attivare i flussi di lavoro** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=10.083)
+**Trigger workflows** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=10.116)
 
-Attivare i flussi di lavoro decide cosa succede dopo. Se è attivo e il nuovo stato avvia dei Workflow, come Pronto per la convalida, i Workflow ripartono per questo documento.
+Trigger workflows decide cosa succede dopo. Se è attivo e il nuovo stato è uno stato che avvia Workflow, come Ready for validation, i Workflow vengono eseguiti di nuovo per questo documento.
 
-**Disattivato: nessun loop** · [0:21](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=21.716)
+**Disattivato: nessun ciclo** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=23.05)
 
-Se un Workflow imposta uno stato che riavvia lo stesso Workflow, può girare in loop. Disattiva l'opzione Attivare i flussi di lavoro quando il cambio di stato non deve avviare alcun Workflow.
+Se un Workflow imposta uno stato che riavvia lo stesso Workflow, può entrare in un ciclo. Disattivare trigger workflows quando il cambio di stato non deve avviare nessun Workflow.
 
-**Esempio: rifiuto, nessun nuovo avvio** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=34.716)
+**Esempio: rifiuto, nessun nuovo avvio** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/it.mp4#t=35.416)
 
-Per esempio: un controllo fallisce, questa scheda imposta lo stato su Rifiutato con Attivare i flussi di lavoro disattivato, quindi nulla riparte.
+Per esempio: un controllo non va a buon fine, questa scheda imposta lo stato su Rejected con trigger workflows disattivato, così non si avvia più nulla.
 
 </details>
 
-## L'impostazione decisiva
+## L’impostazione che conta
 
-La scheda [Cambiare lo stato in](../cards-overview/then/status/change-status-to.md) imposta il nuovo stato. La sua impostazione **Attivare i flussi di lavoro** decide se questo cambio di stato può avviare Workflow:
+La scheda [Change Status to](../cards-overview/then/status/change-status-to.md) imposta il nuovo stato. La sua impostazione **Trigger Workflows** decide se questo cambio di stato può avviare Workflow:
 
-* **Falso:** non viene avviato nessun Workflow. Usare questo valore, a meno che un altro Workflow debba proseguire con il documento.
-* **Vero:** DocBits avvia i Workflow le cui condizioni corrispondono al documento nel suo nuovo stato. Tra questi può esserci anche il Workflow che ha eseguito il cambio.
+* **false:** non viene avviato nessun Workflow. Usare questo valore a meno che un altro Workflow non debba proseguire con il documento.
+* **true:** DocBits avvia i Workflow le cui condizioni corrispondono al documento nel suo nuovo stato. Tra questi può esserci il Workflow che ha effettuato il cambio.
 
 La pagina della scheda descrive tutti gli stati e le versioni della scheda.
 
 ## Quali Workflow si avviano dopo un cambio di stato
 
-Con **Attivare i flussi di lavoro** impostato su **Vero**, DocBits esamina ogni Workflow attivo e ne controlla le condizioni su tipo di documento e stato, per esempio una scheda **Document status**. Un Workflow si avvia se il documento, con il suo nuovo stato, corrisponde.
+Con **Trigger Workflows** impostato su **true**, DocBits esamina ogni Workflow abilitato e controlla le sue condizioni su tipo di documento e stato, per esempio una scheda **Document status**. Un Workflow si avvia se il documento, con il suo nuovo stato, corrisponde.
 
-Un Workflow che non controlla lo stato corrisponde a **ogni** stato. Quindi, se cambia lui stesso lo stato, il nuovo stato lo avvia di nuovo.
+Un Workflow che non controlla lo stato corrisponde a **ogni** stato. Quindi, se è il Workflow stesso a cambiare lo stato, il nuovo stato lo avvia di nuovo.
 
-Impostare un documento sullo stato che ha già non produce alcun effetto: lo stato resta invariato e non si avvia nessun Workflow.
+Cambiare un documento allo stato che ha già non produce alcun effetto: lo stato resta e non si avvia nessun Workflow.
 
-## Esempio: una esecuzione o due
+## Esempio: si avvia una volta o due volte
 
-La regola: quando il Workflow ha svolto il suo compito, le sue condizioni non devono più corrispondere.
+La regola: una volta che il Workflow ha fatto il suo lavoro, le sue condizioni non devono più corrispondere.
 
-<figure><img src="../../../.gitbook/assets/status-change-runs-once-vs-twice-it.png" alt="Due Workflow, entrambi con Attivare i flussi di lavoro impostato su Vero. A sinistra la condizione controlla che il tipo sia Fattura e lo stato sia Pronto per la convalida. Dopo il cambio in In attesa di approvazione la condizione non corrisponde più, il Workflow non viene riavviato, risultato 1 attività. A destra la condizione controlla solo che il tipo sia Fattura. Il nuovo stato avvia il Workflow una seconda volta, che crea una seconda attività e imposta di nuovo In attesa di approvazione, senza alcun effetto. Risultato 2 attività." width="800"><figcaption><p>Lo stesso Workflow con e senza condizione sullo stato</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/status-change-runs-once-vs-twice-it.png" alt="Two workflows, both with Trigger Workflows set to true. Left: the condition checks Type is Invoice and status is Ready for validation. After the change to Pending Approval the condition no longer matches, the workflow is not started again, result 1 task. Right: the condition only checks Type is Invoice. The new status starts the workflow a second time, it creates a second task and sets Pending Approval again, which changes nothing. Result 2 tasks." width="800"><figcaption><p>Lo stesso Workflow con e senza una condizione sullo stato</p></figcaption></figure>
 
-A destra il Workflow viene eseguito una seconda volta e crea un'attività duplicata. Si ferma lì solo perché il secondo cambio di stato imposta uno stato che il documento ha già.
+A destra il Workflow viene eseguito una seconda volta e crea un’attività duplicata. Si ferma solo perché il secondo cambio di stato imposta uno stato che il documento ha già.
 
-**Due Workflow possono avviarsi a vicenda.** Se un Workflow imposta **In attesa di approvazione** e un altro riporta il documento a **Pronto per la convalida**, entrambi con **Vero**, continuano ad avviarsi a vicenda. Dare a ogni Workflow una condizione sullo stato da cui parte e usare **Vero** solo dove serve.
+**Due Workflow possono avviarsi a vicenda.** Se un Workflow imposta **Pending Approval** e un altro riporta il documento a **Ready for validation**, entrambi con **true**, continuano ad avviarsi l’un l’altro. Assegnare a ogni Workflow una condizione sullo stato da cui parte e usare **true** solo dove serve.
 
-## Impostazione passo per passo
+## Configurazione passo per passo
 
-1. **Usare la versione 3 di Cambiare lo stato in.** Le versioni precedenti non hanno l'impostazione **Attivare i flussi di lavoro** (vedere [Versioni della scheda](../cards-overview/then/status/change-status-to.md#versioni-della-scheda)).
-2. **Controllare lo stato di partenza.** Aggiungere la scheda **E** **Document status** (in **E → Stato**) e impostarla su **È** **Pronto per la convalida**. Vedere [Condizione di stato del singolo documento](../cards-overview/and/status/single-document-status-condition.md). Se lo stato da solo non indica se il passaggio è già stato svolto, controllare anche un campo che il Workflow compila al termine.
-3. **Aggiungere l'azione**, per esempio la creazione di un'attività o l'esportazione del documento.
-4. **Aggiungere Cambiare lo stato in** e scegliere lo stato successivo, per esempio **In attesa di approvazione**.
-5. **Scegliere Attivare i flussi di lavoro.** Iniziare con **Falso**. Scegliere **Vero** solo se un altro Workflow deve proseguire con il nuovo stato.
-6. **Provare con un documento reale.** Verificare che sia stata creata esattamente un'attività o un'esportazione e che il documento abbia il nuovo stato.
+1. **Usare la versione 3 di Change Status to.** Le versioni precedenti non hanno l’impostazione **Trigger Workflows** (vedere [Card versions](../cards-overview/then/status/change-status-to.md#versioni-della-scheda)).
+2. **Controllare lo stato di partenza.** Aggiungere la scheda **And** **Document status** (in **And → Status**) e impostarla su **Is** **Ready for validation**. Vedere [Single Document Status Condition](../cards-overview/and/status/single-document-status-condition.md). Se il solo stato non indica se il passaggio è concluso, controllare anche un campo che il Workflow compila al termine.
+3. **Aggiungere l’azione**, per esempio creare un’attività o esportare il documento.
+4. **Aggiungere Change Status to** e scegliere lo stato successivo, per esempio **Pending Approval**.
+5. **Scegliere Trigger Workflows.** Partire da **false**. Scegliere **true** solo se un altro Workflow deve proseguire con il nuovo stato.
+6. **Provarlo con un documento reale.** Verificare che sia stata creata esattamente un’attività o un’esportazione e che il documento abbia il nuovo stato.
 
 {% hint style="info" %}
-I test nel designer dei Workflow simulano soltanto il cambio di stato. Lo stato non viene salvato e nessun altro Workflow si avvia. Per vedere il comportamento reale, usare un documento reale.
+I test nel designer dei Workflow simulano soltanto il cambio di stato. Lo stato non viene salvato e non si avvia nessun altro Workflow. Per vedere il comportamento reale, usare un documento reale.
 {% endhint %}
 
 ## Protezione integrata
 
-DocBits limita i danni quando dei Workflow si avviano a vicenda in continuazione:
+DocBits limita i danni quando i Workflow si avviano ripetutamente l’un l’altro:
 
-* **Una sola esecuzione di Workflow alla volta per documento.** Le esecuzioni per lo stesso documento si attendono a vicenda e ognuna vede il documento come l'ha lasciato la precedente.
-* **Limite di esecuzioni.** Per impostazione predefinita, lo stesso Workflow viene eseguito al massimo 50 volte su un documento. Dopo, DocBits smette di avviarlo per quel documento.
+* **Un’esecuzione di Workflow alla volta per documento.** Le esecuzioni sullo stesso documento si attendono a vicenda e ciascuna vede il documento come l’ha lasciato la precedente.
+* **Limite di esecuzioni.** Per impostazione predefinita, lo stesso Workflow viene eseguito al massimo 50 volte su un documento. Dopo di che, DocBits smette di avviarlo per questo documento.
 
-Questi limiti fermano la ripetizione prima o poi, ma a quel punto possono già esistere molte attività o esportazioni. Ciò che la evita è una condizione sullo stato. Se un duplicato sarebbe un vero problema, controllarlo anche prima di agire, per esempio verificando se per il documento esiste già un'attività aperta.
+Questi limiti fermano prima o poi la ripetizione, ma a quel punto possono esistere già molte attività o esportazioni. È una condizione sullo stato a impedirla. Se un duplicato sarebbe un problema reale, controllarlo anche prima di agire, per esempio se per il documento esiste già un’attività aperta.
 
-## Argomenti correlati
+## Contenuti correlati
 
-* [Cambiare lo stato in](../cards-overview/then/status/change-status-to.md): la scheda, i suoi stati e le sue versioni
-* [Condizione di stato del singolo documento](../cards-overview/and/status/single-document-status-condition.md): controllare lo stato del documento in una condizione
-* [Quando viene eseguito il mio workflow?](workflow-execution-model.md)
-* [Panoramica del percorso di apprendimento](README.md)
+* [Change Status to](../cards-overview/then/status/change-status-to.md): la scheda, i suoi stati e le versioni
+* [Single Document Status Condition](../cards-overview/and/status/single-document-status-condition.md): controllare lo stato del documento in una condizione
+* [Quando viene eseguito il Workflow?](workflow-execution-model.md)
+* [Percorso dal principiante all’esperto](./)

@@ -61,9 +61,9 @@ Utilice estos recorridos junto con las notas de la versión para comprender las 
 
 ### AI Table: seis videos breves
 
-Los capítulos 1 y 5 están en español y los demás en inglés. Vea la serie completa o elija el tema que necesite.
+El capítulo 5 está en español y los demás en inglés. Vea la serie completa o elija el tema que necesite.
 
-1. [Leer la tabla de AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/es.mp4)
+1. [Leer la tabla de AI](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-1.-leer-la-tabla-de-ia)
 2. [Corregir una columna y enseñar a DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
 3. [Tres problemas típicos](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tres-problemas-tipicos)
 4. [Líneas de descuento, impuesto y cantidad cero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)

@@ -39,7 +39,6 @@ Busca por palabra clave o filtra por tema y público. Usa **Anterior** y **Sigui
 * [Revisar y finalizar una factura](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=invoice-review-customer)
 * [Novedades de la versión Nova](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=nova-release)
 * [Notas de versión — 14 de octubre de 2026](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=release-notes-2026-10-14)
-* [Tabla de IA, parte 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=ai-table-part1)
 * [Tabla de IA, parte 5](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=ai-table-part5)
 * [Tabla de IA, parte 2](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=i-table-part2)
 * [Tabla de IA, parte 3 (España)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/es/index.html?v=i-table-part3)

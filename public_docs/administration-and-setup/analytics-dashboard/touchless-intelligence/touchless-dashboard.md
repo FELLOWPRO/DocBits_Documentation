@@ -6,12 +6,14 @@
 
 ### 筛选
 
+<figure><img src="../../../.gitbook/assets/touchless-filters-zh-20261231.png" alt="可选七天、三十天和九十天，右侧为文档类型筛选框。" width="365"><figcaption><p>比较前后两次结果时，请使用相同的时间跨度和文档类型。</p></figcaption></figure>
+
 | 筛选 | 作用 |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **7D / 30D / 90D** | 关键指标和队列所用的期间。默认为 30 天 |
-| **Document Type** | 将 Touchless 指标及相关分析限定为某一类型，例如 INVOICE。已学习规则提案目前有独立的选择，见下文 |
+| **7天 / 30天 / 90天** | 关键指标和队列所用的期间。默认为 30 天 |
+| **文档类型** | 将 Touchless 指标及相关分析限定为某一类型，例如 INVOICE。已学习规则提案目前有独立的选择，见下文 |
 | **Segment field / Segment value** | 仅当您的组织通过同一文档类型运行多个流程时使用（例如 `order_type` 字段中的直接、间接和 EAM 订单）。选择字段可查看细分，选择值可将全部内容收窄到该值 |
-| **Document ID** | 为某一份文档打开 **Document Trace** |
+| **文档 ID** | 为某一份文档打开 **Document Trace** |
 
 您在 DocBits 顶部选择的**子组织**会收窄关键指标和供应商队列。问题集群和 AI 分析则始终覆盖整个组织。
 
@@ -61,6 +63,8 @@
 
 #### 为什么文件不能非接触式传输（Nova 发布渠道）
 
+<figure><img src="../../../.gitbook/assets/touchless-why-not-widget-zh-20261231.png" alt="首个阻碍分布中，验证占四份，导出和设置占两份，情况不明占一份。"><figcaption><p>七份文档中有四份首先在验证环节遇到阻碍。展开“验证”查看具体原因。</p></figcaption></figure>
+
 **Nova** 发布渠道中的组织通过可展开列表而不是条形图查看同一问题的答案。面板标题为**为什么文件不能非接触式传输**，位于**无接触率随时间变化**旁边。
 
 <figure><img src="../../../.gitbook/assets/touchless-why-reasons-zh-20261126.png" alt="展开的“验证”区域包含 32 个文档，原因是“电子发票验证失败”。“文档”操作会打开相应的侧栏。"><figcaption><p>展开区域可查看其原因，并打开某个原因对应的文档。测试报告还包含一个有 22 个文档的“导出和设置”区域。</p></figcaption></figure>
@@ -99,21 +103,23 @@
 
 ### 供应商机会
 
-<figure><img src="../../../.gitbook/assets/touchless-supplier-queue.png" alt="Supplier opportunities 表，包含 volume、pure rate、lost documents、root cause、recoverable documents、expected lift、confidence 和 status"><figcaption><p>供应商队列（缩短为首四行）。第一家供应商有 106 份文档、38.7 % 的 pure 比率和 65 份可挽回文档，因此修复它价值 <strong>+21 pp</strong>。示例组织，使用演示数据；供应商名称为虚构。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-queue-zh-20261231.png" alt="供应商机会列表中的未找到供应商一行，七份文档中有两份可恢复。"><figcaption><p>“预期升温”列显示预计可提升的百分点。示例中两份可恢复文档除以七份符合条件的文档，约为 28.6 个百分点。</p></figcaption></figure>
+
+“未找到供应商”汇总了无法识别供应商的文档。它并不代表一家供应商。若只看到这一行，请先检查供应商识别结果，暂时无法比较两家供应商。
 
 该队列回答**“我们应该先修复哪家供应商？”**。它按**可挽回**文档数排序，从高到低，每页 25 行。
 
 | 列                         | 含义                                                                                                                                                   |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Supplier Number / Supplier** | 供应商。无法识别供应商的文档显示为 **No supplier identified (n documents)**                                                  |
-| **Volume**                     | 该期间内该供应商符合条件的文档数                                                                                                          |
-| **Pure Rate**                  | pure touchless 文档的占比。达到或超过目标为绿色，低于目标为红色                                                                          |
-| **Lost Documents**             | 最终成为 AP assisted 或流程异常的文档。并不总意味着有人参与：ERP 拒收或停滞七天的文档也计入 |
-| **Root Cause**                 | 修复责任的归属：Configuration、ERP integration、Export、Extraction、Master data、Measurement、PO matching、User process、Validation 或 Unknown          |
-| **Recoverable**                | 原因可由 DocBits 修复的流失文档：配置、主数据或供应商模板                                                               |
-| **Expected Lift**              | 如果该供应商所有可挽回文档都能 touchless 运行，贵组织的比率将提升多少**百分点**（**+x pp**）               |
-| **Confidence**                 | **High**、**Medium** 或 **Low**：诊断的确定程度                                                                                                |
-| **Status**                     | New、Open、Investigating、In progress、Confirmed、Resolved、Dismissed。文档数过少的供应商显示 **NEEDS\_DIAGNOSIS**                       |
+| **供应商编号 / 供应商** | 供应商。无法识别供应商的文档显示为 **未找到供应商（n 份文件）**                                                  |
+| **体积**                     | 该期间内该供应商符合条件的文档数                                                                                                          |
+| **纯无接触率**                  | pure touchless 文档的占比。达到或超过目标为绿色，低于目标为红色                                                                          |
+| **丢失的文件**             | 最终成为 AP assisted 或流程异常的文档。并不总意味着有人参与：ERP 拒收或停滞七天的文档也计入 |
+| **根本原因**                 | 修复责任的归属：Configuration、ERP integration、Export、Extraction、Master data、Measurement、PO matching、User process、Validation 或 Unknown          |
+| **可恢复**                | 原因可由 DocBits 修复的流失文档：配置、主数据或供应商模板                                                               |
+| **预期升温**              | 如果该供应商所有可挽回文档都能 touchless 运行，贵组织的比率将提升多少**百分点**（**+x pp**）               |
+| **信心**                 | **High**、**Medium** 或 **Low**：诊断的确定程度                                                                                                |
+| **状态**                     | New、Open、Investigating、In progress、Confirmed、Resolved、Dismissed。文档数过少的供应商显示 **NEEDS\_DIAGNOSIS**                       |
 
 **示例。**贵组织在该期间有 1,000 份符合条件的文档。供应商 A 有 40 份可挽回文档，供应商 B 有 90 份流失文档但只有 10 份可挽回（其问题在供应商一侧）。
 
@@ -137,9 +143,9 @@
 
 <figure><img src="../../../.gitbook/assets/touchless-compare-suppliers.png" alt="Compare suppliers 页面，三家供应商并排显示，并有各结果的柱状图"><figcaption><p>三家供应商并排比较：pure 比率、流失与可挽回文档、根本原因、预期提升，以及各结果的柱状图。每个 <strong>Open</strong> 都指向 Supplier Diagnosis。示例组织，使用演示数据；供应商名称为虚构。</p></figcaption></figure>
 
-点击 **Compare suppliers**，勾选**两到五家**供应商（每家都会列出其受阻文档数），然后点击 **Compare**。
+点击 **比较供应商**，勾选**两到五家**供应商（每家都会列出其受阻文档数），然后点击 **Compare**。
 
-比较结果会并排显示各供应商的 **Pure rate**、**Lost documents**、**Recoverable**、**Root cause**、**Expected lift**，各结果的柱状图，以及指向每个 **Supplier Diagnosis** 的链接。
+比较结果会并排显示各供应商的 **Pure rate**、**Lost documents**、**可恢复**、**Root cause**、**Expected lift**，各结果的柱状图，以及指向每个 **Supplier Diagnosis** 的链接。
 
 **示例。**供应商 A 和 B 发送相同的发票版式。B 的 pure 比率为 80 %，A 只有 35 %。A 的诊断提示“Master data”。在确认该原因之前，请比较原始发票、提取值和导入的供应商记录。仅凭比率差异不能证明版式正确，也不能证明 A 的主数据不完整。
 

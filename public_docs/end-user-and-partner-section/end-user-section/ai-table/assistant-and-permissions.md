@@ -29,9 +29,9 @@
 你不能通过此方式建议**AI 表格指令、列映射或训练**。如果表格需要修正，请在文档中进行修改并告知管理员，或请管理员在该供应商的某份文档上点击 **Save as training**。管理员可以保存规则；参见[谁可以执行哪些操作](assistant-and-permissions.md#who-can-do-what)。
 {% endhint %}
 
-**管理员看到的内容。** 管理员会收到任务和电子邮件通知。他们可以打开 **Touchless Intelligence**，在 **Open improvements** 下找到建议（_Open_ 选项卡显示待处理建议，_History_ 选项卡显示历史记录）。点击建议后，会打开 _Improvement suggestion_ 侧边栏，其中包含示例文档和预览。管理员可以选择 **Approve** 或 **Reject**。批准时，**Switch on right away** 用于决定是否立即启用新规则；如果未启用该选项，规则会以未启用状态创建，管理员需要在规则列表中将其启用。拒绝时，管理员必须填写原因，也可以附上给请求者的备注。参见 [Touchless Intelligence](../../../administration-and-setup/analytics-dashboard/touchless-intelligence/)。
+**管理员看到的内容。** 管理员会收到任务和电子邮件通知。在 **分析仪表板 → 非接触式智能 → 报告** 中找到 **待处理的改进**。打开 **待处理** 查看新建议，或选择 **历史** 查看以往记录。点击建议后，会打开改进建议侧边栏，其中包含示例文档和预览。管理员可以选择批准或拒绝建议。批准时，可以选择是否立即启用新规则；如果未启用该选项，规则会以未启用状态创建，管理员需要在规则列表中将其启用。拒绝时，管理员必须填写原因，也可以附上给请求者的备注。参见 [非接触式智能](../../../administration-and-setup/analytics-dashboard/touchless-intelligence/)。
 
-<figure><img src="../../../.gitbook/assets/ai-table-touchless-open-improvements-en.png" alt="Touchless Intelligence 中的 Open improvements 区域，当前为空"><figcaption><p><em>图示语言 · 英语</em> — 管理员可以在 **Open improvements** 下找到建议。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-improvements-zh-20261231.png" alt="待处理的改进区域，待处理标签显示四条建议，右侧为历史。"><figcaption><p>在“待处理”中查看尚未处理的建议，在“历史”中查找以前的处理记录。</p></figcaption></figure>
 
 ## 谁可以执行哪些操作 <a id="who-can-do-what"></a>
 

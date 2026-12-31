@@ -1,6 +1,6 @@
-# 无接触智能
+# 非接触式智能
 
-Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正确地提取了发票？**以及：**整个流程是否在没有处理干预的情况下完成？**即使提取正确，只要 Infor 数据不同，仍可能需要返工。AP 指人工应付账款团队。
+在 **分析仪表板** 中打开 **非接触式智能**（Touchless Intelligence），选择 **报告**。先看 DocBits 是否正确提取了发票数据，再看整个流程是否需要人工干预。即使提取正确，如果发票内容与 Infor 中的数据不符，应付账款（AP）团队仍可能需要核对。
 
 ## 视频：Touchless 报告概览
 
@@ -38,18 +38,22 @@ Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正�
 | [变更提案与报告](touchless-change-proposals.md) | 区分预览、应用、效果测量与回滚 |
 | [通过 MCP 解释和改进 Touchless](touchless-mcp.md) | 通过 MCP 解释、诊断并执行受控改进 |
 
-<figure><img src="../../../.gitbook/assets/touchless-overview.png" alt="Touchless Intelligence 选项卡，包含五项关键指标、改进建议和 touchless 率图表"><figcaption><p>Touchless Intelligence 选项卡：关键指标、改进项、随时间的比率以及首要流失图表。示例组织，使用演示数据；供应商名称为虚构。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-title-zh-20261231.png" alt="分析仪表板中选中的非接触式智能标签及下方的报告选项。" width="425"><figcaption><p>选择“报告”查看处理结果。先确定统计范围，再分析原因。</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/touchless-kpi-row-zh-20261231.png" alt="四种处理结果和诊断覆盖范围。示例中七份文档均为处理异常，其中六份有已知原因。"><figcaption><p>诊断覆盖范围为 85.7%，表示七份异常文档中有六份找到了原因。它不代表自动处理成功率。</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/touchless-method-zh-20261231.png" alt="期间共 1723 份文档，1716 份仍在进行中，7 份计入统计。" width="415"><figcaption><p>打开“非接触式计算方法”核对分母。示例中只有七份文档计入统计，不能把七份异常除以全部 1723 份。</p></figcaption></figure>
 
 ## 报告设置
 
-报告读取四项组织设置，管理员在**设置 → 文档处理 → 模块 → Dashboards & Analytics**（卡片 **Dashboards**）下维护。这些字段在 **Analytics dashboard** 开启时显示。它们决定目标值和成本视图；字段为空表示 DocBits 使用默认值。
+管理员可在 **设置 → 模块 → 仪表盘与分析** 的 **仪表板** 卡片上查看 **非接触式智能** 开关下方的四个字段。它们只影响报告的目标和成本估算，不改变文档的处理方式。字段留空时使用默认值。
 
 | 设置 | 默认值 | 控制内容 |
 | --- | --- | --- |
-| Touchless target (pure rate) | 70 % | 应在没有处理干预的情况下通过的文档占比。报告将其用作比率图表中的目标标记。 |
-| Minutes per AP intervention | 6 min | AP 员工更正并放行一份文档所需的时间。 |
-| Cost per AP hour | 40 | 按下方货币计的一小时 AP 工作成本。 |
-| Currency (ISO code) | EUR | 成本视图使用的货币，为三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD`。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值，因此拼写错误不会进入报告。 |
+| 无接触目标（纯无接触率） | 70 % | 应在没有处理干预的情况下通过的文档占比。报告将其用作比率图表中的目标标记。 |
+| 每次应付账款人工干预的分钟数 | 6 min | AP 员工更正并放行一份文档所需的时间。 |
+| 应付账款每小时成本 | 40 | 按下方货币计的一小时 AP 工作成本。 |
+| 货币（ISO 代码） | EUR | 成本视图使用的货币，为三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD`。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值，因此拼写错误不会进入报告。 |
 
 同一张卡片还包含 **将早期文件纳入非接触式报告**。它是一项操作，而不是设置：请参阅[纳入早期文档](touchless-earlier-documents.md)。
 

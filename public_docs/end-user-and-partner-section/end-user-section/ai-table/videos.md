@@ -41,17 +41,17 @@ Sconto e imposte mancanti su fatture canadesi e britanniche, e righe non spedite
 
 ### Cosa l'AI legge già correttamente <a href="#id-5.-cosa-lai-legge-gia-correttamente" id="id-5.-cosa-lai-legge-gia-correttamente"></a>
 
-[▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.vtt) · *Lingua del video · inglese*
+[▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.mp4" %}
 
 Cinque layout di fattura insoliti che DocBits legge correttamente senza alcun aiuto, e cosa fare per primo.
 
 ### L'Assistente e chi può cambiare cosa <a href="#id-6.-lassistente-e-chi-puo-cambiare-cosa" id="id-6.-lassistente-e-chi-puo-cambiare-cosa"></a>
 
-[▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.vtt) · *Lingua del video · inglese*
+[▶ Italiano](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4) · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4" %}
 
 Come l'Assistente aiuta con la tabella AI, come proporre un miglioramento e cosa possono cambiare solo gli amministratori.
 

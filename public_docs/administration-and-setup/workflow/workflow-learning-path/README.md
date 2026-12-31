@@ -146,7 +146,7 @@ Siete niveles le llevan de la primera mirada al diseñador de workflows hasta la
 
 | Pregunta | Respuesta |
 | --- | --- |
-| ¿`false` cuenta como vacío en Field is v2? | Sí. El número 0 y el texto "false" no están vacíos. |
+| ¿false cuenta como vacío en Field is v2? | Sí. El número 0 y el texto "false" no están vacíos. |
 | ¿Una prueba OR en verde garantiza la ejecución documental? | No. En el caso revisado MERGE-04, una prueba evalúa la unión que una ejecución documental omite cuando un predecesor no llega nunca. |
 | ¿Puede Run Workflow llamar a un destino inactivo? | Sí, en la llamada explícita revisada. Compruebe igualmente las condiciones del destino y el resultado. |
 | ¿Un HTTP 200 expone automáticamente api.response.cost\_center? | No. Las acciones revisadas no ofrecen ese contrato de salida JSON automático. |

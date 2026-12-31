@@ -11,7 +11,7 @@ Ce guide vous accompagnera dans le processus de configuration pour garantir que 
 
 1.  Allez dans **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Value lists in DocBits; organization-specific list names are hidden.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-fr.png" alt="Listes de valeurs dans DocBits. Les noms propres à l’organisation sont masqués."><figcaption><p>Listes de valeurs dans DocBits. Les noms propres à l’organisation sont masqués.</p></figcaption></figure>
 2.  Cliquez sur **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -32,7 +32,7 @@ Ce guide vous accompagnera dans le processus de configuration pour garantir que 
 
     * Si vous avez plusieurs valeurs, cliquez à nouveau sur **Add Row** pour chaque valeur supplémentaire.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-fr.png" alt="Formulaire de création d’une valeur avec sous-organisation, synonymes et traductions. La langue choisie concerne la traduction de la valeur. Aucune valeur n’a été saisie ni enregistrée."><figcaption><p>Formulaire de création d’une valeur avec sous-organisation, synonymes et traductions. La langue choisie concerne la traduction de la valeur. Aucune valeur n’a été saisie ni enregistrée.</p></figcaption></figure></div>
 
     * **NOTE:** Vous pouvez trouver les codes de taxe dans LN sous : **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -42,7 +42,7 @@ Ce guide vous accompagnera dans le processus de configuration pour garantir que 
 
 1.  Naviguez vers **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Document types: select the fields for the relevant type. No switches were changed.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-fr.png" alt="Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié."><figcaption><p>Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié.</p></figcaption></figure>
 2.  Choisissez le menu **Fields** correspondant au Document Type auquel vous souhaitez ajouter les champs.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -64,7 +64,7 @@ Ce guide vous accompagnera dans le processus de configuration pour garantir que 
 
 1.  Allez dans **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Document types: select the fields for the relevant type. No switches were changed.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-fr.png" alt="Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié."><figcaption><p>Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié.</p></figcaption></figure>
 2.  Ouvrez le menu **Layouts** pour le Document Type que vous souhaitez modifier.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -101,7 +101,7 @@ Après avoir téléversé un nouveau document dans DocBits avec les paramètres 
 
 1.  Allez dans **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Value lists in DocBits; organization-specific list names are hidden.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-fr.png" alt="Listes de valeurs dans DocBits. Les noms propres à l’organisation sont masqués."><figcaption><p>Listes de valeurs dans DocBits. Les noms propres à l’organisation sont masqués.</p></figcaption></figure>
 2.  Cliquez sur **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -122,7 +122,7 @@ Après avoir téléversé un nouveau document dans DocBits avec les paramètres 
 
     * Si vous avez plusieurs valeurs, cliquez à nouveau sur **Add Row** pour chaque valeur supplémentaire.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-fr.png" alt="Formulaire de création d’une valeur avec sous-organisation, synonymes et traductions. La langue choisie concerne la traduction de la valeur. Aucune valeur n’a été saisie ni enregistrée."><figcaption><p>Formulaire de création d’une valeur avec sous-organisation, synonymes et traductions. La langue choisie concerne la traduction de la valeur. Aucune valeur n’a été saisie ni enregistrée.</p></figcaption></figure></div>
 
     * **NOTE:** Vous pouvez trouver les codes de taxe dans LN sous : **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -132,7 +132,7 @@ Après avoir téléversé un nouveau document dans DocBits avec les paramètres 
 
 1.  Naviguez vers **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Document types: select the fields for the relevant type. No switches were changed.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-fr.png" alt="Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié."><figcaption><p>Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié.</p></figcaption></figure>
 2.  Choisissez le menu **Fields** correspondant au Document Type auquel vous souhaitez ajouter les champs.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -154,7 +154,7 @@ Après avoir téléversé un nouveau document dans DocBits avec les paramètres 
 
 1.  Allez dans **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Document types: select the fields for the relevant type. No switches were changed.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-fr.png" alt="Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié."><figcaption><p>Sélectionnez les champs du type de document concerné. Aucun interrupteur n’a été modifié.</p></figcaption></figure>
 2.  Ouvrez le menu **Layouts** pour le Document Type que vous souhaitez modifier.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>

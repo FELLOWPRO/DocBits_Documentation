@@ -4,7 +4,7 @@ description: "Distinguer événements, conditions, ordre d’exécution, tests e
 
 # Quand mon workflow s’exécute-t-il ?
 
-Un workflow nécessite un événement d’exécution et des conditions correspondantes. **Le type de document est Facture** sélectionne des documents ; cela ne signifie pas que toute modification d’une facture déclenche automatiquement une nouvelle exécution.
+Un workflow nécessite un événement d’exécution et des conditions correspondantes. **Document type is Invoice** sélectionne des documents ; cela ne signifie pas que toute modification d’une facture déclenche automatiquement une nouvelle exécution.
 
 <figure><img src="../../../.gitbook/assets/workflow-execution-fr-v3.png" alt="Exemples schématiques : une séquence standard linéaire exécute les actions uniquement si ses conditions sont remplies ; sinon, cette séquence s’arrête. Un nœud de condition avancé peut utiliser des chemins de résultat configurés séparément. Un chemin ne continue que si une connexion existe. Les branches standard facultatives sont omises ; il ne s’agit pas d’une capture de l’interface DocBits."><figcaption>Exemples schématiques : une séquence standard linéaire exécute les actions uniquement si ses conditions sont remplies ; sinon, cette séquence s’arrête. Un nœud de condition avancé peut utiliser des chemins de résultat configurés séparément. Un chemin ne continue que si une connexion existe. Les branches standard facultatives sont omises ; il ne s’agit pas d’une capture de l’interface DocBits.</figcaption></figure>
 
@@ -22,11 +22,11 @@ Un workflow nécessite un événement d’exécution et des conditions correspon
 
 Les workflows démarrent lorsque le statut d’un document change. La première fois, c’est lorsqu’un nouveau document est prêt pour la validation. Les workflows s’exécutent en arrière-plan et, pendant leur exécution, le document est verrouillé.
 
-**Workflow In Progress : le document est verrouillé** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
+**Workflow In Progress: the document is locked** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
 
 Dans le tableau de bord des documents, le document affiche Workflow In Progress. Il ne peut pas être ouvert, ainsi personne ne le modifie pendant qu’un workflow y travaille.
 
-**Terminé : le statut revient** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
+**Done: the status is back** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
 
 Lorsque les workflows sont terminés, le tableau de bord se met à jour tout seul : le document affiche de nouveau son statut et s’ouvre comme d’habitude. Pour voir ce que les workflows ont fait, ouvrez le menu du document et choisissez Workflow logs.
 
@@ -55,7 +55,7 @@ Test Manager et le dialogue de test Advanced sont des surfaces d’exécution di
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4" %}
 
-**Vidéo:** Ordre d'exécution des Workflows · 1:14 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.vtt)
+**Vidéo:** Workflow execution order · 1:14 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.vtt)
 
 <details>
 
@@ -63,11 +63,11 @@ Test Manager et le dialogue de test Advanced sont des surfaces d’exécution di
 
 **Les petits nombres d'abord** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=0.25)
 
-Quand un document atteint un statut, chaque Workflow actif qui correspond s'exécute, l'un après l'autre. La colonne Ordre d'exécution du flux de travail fixe la séquence : les petits nombres passent en premier.
+Quand un document atteint un statut, chaque Workflow actif qui correspond s'exécute, l'un après l'autre. La colonne Workflow Execution Order fixe la séquence : les petits nombres passent en premier.
 
-**Modifier l'ordre d'exécution** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=16.016)
+**Edit execution order** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=16.016)
 
-Pour la modifier, ouvrez les actions d'un Workflow et choisissez Modifier l'ordre d'exécution du flux de travail. Saisissez un nombre de zéro à mille. Les nouveaux Workflows commencent à cinq cents, et ceux qui ont le même nombre passent par ordre alphabétique.
+Pour la modifier, ouvrez les actions d'un Workflow et choisissez Edit execution order. Saisissez un nombre de zéro à mille. Les nouveaux Workflows commencent à cinq cents, et ceux qui ont le même nombre passent par ordre alphabétique.
 
 **Chacun voit ce qu'ont fait les précédents** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/fr.mp4#t=31.916)
 
@@ -105,7 +105,7 @@ Si un flux atteint la limite, regardez dans ses journaux pourquoi il a tourné s
 
 </details>
 
-Les plus petites valeurs d’**ordre d’exécution** passent en premier. Par exemple, le workflow 100 prépare un champ et le 200 le contrôle. Utilisez des valeurs distinctes et confirmez les données effectivement lues lors d’une nouvelle exécution. La position d’une carte Advanced sur le canevas ne détermine pas l’ordre.
+Les plus petites valeurs d’**execution order** passent en premier. Par exemple, le workflow 100 prépare un champ et le 200 le contrôle. Utilisez des valeurs distinctes et confirmez les données effectivement lues lors d’une nouvelle exécution. La position d’une carte Advanced sur le canevas ne détermine pas l’ordre.
 
 **Change Status to → Trigger Workflows** peut provoquer une autre exécution. **Run Workflow** appelle un workflow sélectionné. Les deux nécessitent des conditions réfléchies ; aucun ne garantit une exécution unique. Limitez les tâches et exports par l’état métier et testez explicitement un deuxième passage. Un indicateur de fin ne protège pas, à lui seul, contre tous les doublons simultanés.
 

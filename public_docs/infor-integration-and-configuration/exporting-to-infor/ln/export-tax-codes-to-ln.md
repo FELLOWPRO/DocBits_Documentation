@@ -9,43 +9,43 @@
 
 ### **步骤 1：设置值列表**
 
-1.  前往 **Settings** -> **Document Processing** -> **List of Values**。
+1.  前往 **设置 → 文档处理 → 值列表**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-zh.png" alt="DocBits 中的值列表；组织特定的列表名称已隐藏。"><figcaption><p>DocBits 中的值列表；组织特定的列表名称已隐藏。</p></figcaption></figure>
-2.  点击 **New**。
+2.  点击 **新的**。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
-3.  创建名为 `Tax_Country` 的列表，然后点击 **Save**。
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-zh.png" alt="值列表左侧的“新的”按钮"><figcaption><p>点击搜索框下方的“新的”，创建值列表。</p></figcaption></figure>
+3.  创建名为 `Tax_Country` 的列表，然后点击 **保存**。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207.png" alt="Create New list dialog with the name Tax_Country entered and the Save button highlighted" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-zh.png" alt="“创建新列表”对话框中的名称为 Tax_Country" width="375"><figcaption><p>输入 Tax_Country，然后点击“保存”。</p></figcaption></figure>
 4.  另外创建以下三个列表：
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207.png" alt="Create New list dialog with the name Tax_Code_Full entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207.png" alt="Create New list dialog with the name Tax_Code_Reduced entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207.png" alt="Create New list dialog with the name Tax_Code_Free entered and the Save button highlighted"><figcaption></figcaption></figure></div>
-5.  点击其中一个新建的列表以将其打开。然后按 **Add Row** 按钮添加新行。
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-zh.png" alt="新列表的名称为 Tax_Code_Full"><figcaption><p>在 Tax_Code_Full 列表中维护标准税率对应的税码。</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-zh.png" alt="新列表的名称为 Tax_Code_Reduced"><figcaption><p>在 Tax_Code_Reduced 列表中维护优惠税率对应的税码。</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-zh.png" alt="新列表的名称为 Tax_Code_Free"><figcaption><p>在 Tax_Code_Free 列表中维护免税项目对应的税码。</p></figcaption></figure></div>
+5.  点击其中一个新建的列表以将其打开。然后按 **添加行** 按钮添加新行。
 
     <figure><img src="../../../.gitbook/assets/taxcode-4-20261207.png" alt="List of Values page with the Tax Country list selected and the Add Row button at the top right"><figcaption></figcaption></figure>
-6.  输入 **LN** 中对应的所需值，然后按 **Save** 保存更改。
+6.  输入 **LN** 中的对应值，然后点击**保存**。
 
-    * 如果有多个值，请为每个附加值再次点击 **Add Row**。
+    * 如果有多个值，请为每个附加值再次点击 **添加行**。
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。"><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-zh.png" alt="“创建值”对话框的“值”字段中填有 DE"><figcaption><p>图中以德国的国家代码 DE 为例。请填写与 LN 一致的代码。</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。"><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
 
-    * **NOTE:** 您可以在 LN 中的以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
+    * **注意** 您可以在 LN 中的以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_LN.png" alt="LN Tax Codes by Country screen for country AT listing tax codes such as 000, 001 and 002"><figcaption></figcaption></figure>
 
 ### **步骤 2：在 DocBits 中添加字段**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置 → 文档处理 → 文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
-2.  在您希望添加字段的文档类型处，选择对应的 **Fields** 菜单。
+2.  选择要添加字段的文档类型，打开**字段**选项卡。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-zh.png" alt="发票文档类型中的“字段”选项卡"><figcaption><p>点击“字段”，为发票添加税码相关字段。</p></figcaption></figure>
 3.  在 **Tax Rates & Amounts** 下，按如下方式创建六个新字段：
 
     <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207.png" alt="Fields page of the Invoice type with the Create field button highlighted in the Tax Rates &amp; Amounts group"><figcaption></figcaption></figure>
@@ -56,18 +56,18 @@
 
 <div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207.png" alt="Document field details dialog for tax_code_without_country, a Dropdown using the Tax_Code_Full list"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207.png" alt="Document field details dialog for tax_code_without_country_2, a Dropdown using the Tax_Code_Reduced list"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15 (1).png" alt="Document field details dialog for tax_code_without_country_3, a Dropdown using the Tax_Code_Free list"><figcaption></figcaption></figure></div>
 
-4.  保存每个字段后，点击 **Save Settings** 应用更改。
+4.  保存每个字段后，点击 **保存设置** 应用更改。
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_20 (2).png" alt="Fields page listing the six new tax country and tax code fields with Save Settings highlighted"><figcaption></figcaption></figure>
 
 ### **步骤 3：编辑布局**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置 → 文档处理 → 文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
-2.  打开要编辑的文档类型的 **Layouts** 菜单。
+2.  选择要编辑的文档类型，打开**布局**选项卡。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-zh.png" alt="发票文档类型中的“布局”选项卡"><figcaption><p>点击“布局”，选择要编辑的发票布局。</p></figcaption></figure>
 3.  选择要应用税码的相应 **Document Origin**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>
@@ -99,43 +99,43 @@
 
 ### **步骤 1：设置值列表**
 
-1.  前往 **Settings** -> **Document Processing** -> **List of Values**。
+1.  前往 **设置 → 文档处理 → 值列表**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-zh.png" alt="DocBits 中的值列表；组织特定的列表名称已隐藏。"><figcaption><p>DocBits 中的值列表；组织特定的列表名称已隐藏。</p></figcaption></figure>
-2.  点击 **New**。
+2.  点击 **新的**。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
-3.  创建名为 `Tax_Country` 的列表，然后点击 **Save**。
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-zh.png" alt="值列表左侧的“新的”按钮"><figcaption><p>点击搜索框下方的“新的”，创建值列表。</p></figcaption></figure>
+3.  创建名为 `Tax_Country` 的列表，然后点击 **保存**。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207.png" alt="Create New list dialog with the name Tax_Country entered and the Save button highlighted" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-zh.png" alt="“创建新列表”对话框中的名称为 Tax_Country" width="375"><figcaption><p>输入 Tax_Country，然后点击“保存”。</p></figcaption></figure>
 4.  另外创建以下三个列表：
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207.png" alt="Create New list dialog with the name Tax_Code_Full entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207.png" alt="Create New list dialog with the name Tax_Code_Reduced entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207.png" alt="Create New list dialog with the name Tax_Code_Free entered and the Save button highlighted"><figcaption></figcaption></figure></div>
-5.  点击其中一个新建的列表以将其打开。然后按 **Add Row** 按钮添加新行。
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-zh.png" alt="新列表的名称为 Tax_Code_Full"><figcaption><p>在 Tax_Code_Full 列表中维护标准税率对应的税码。</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-zh.png" alt="新列表的名称为 Tax_Code_Reduced"><figcaption><p>在 Tax_Code_Reduced 列表中维护优惠税率对应的税码。</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-zh.png" alt="新列表的名称为 Tax_Code_Free"><figcaption><p>在 Tax_Code_Free 列表中维护免税项目对应的税码。</p></figcaption></figure></div>
+5.  点击其中一个新建的列表以将其打开。然后按 **添加行** 按钮添加新行。
 
     <figure><img src="../../../.gitbook/assets/taxcode-4-20261207.png" alt="List of Values page with the Tax Country list selected and the Add Row button at the top right"><figcaption></figcaption></figure>
-6.  输入 **LN** 中对应的所需值，然后按 **Save** 保存更改。
+6.  输入 **LN** 中的对应值，然后点击**保存**。
 
-    * 如果有多个值，请为每个附加值再次点击 **Add Row**。
+    * 如果有多个值，请为每个附加值再次点击 **添加行**。
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。"><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-zh.png" alt="“创建值”对话框的“值”字段中填有 DE"><figcaption><p>图中以德国的国家代码 DE 为例。请填写与 LN 一致的代码。</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。"><figcaption><p>新建值表单：子组织、同义词和翻译。未输入或保存任何值；语言选择涉及该值的翻译。</p></figcaption></figure></div>
 
-    * **NOTE:** 您可以在 LN 中的以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
+    * **注意** 您可以在 LN 中的以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_LN.png" alt="LN Tax Codes by Country screen for country AT listing tax codes such as 000, 001 and 002"><figcaption></figcaption></figure>
 
 ### **步骤 2：在 DocBits 中添加字段**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置 → 文档处理 → 文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
-2.  在您希望添加字段的文档类型处，选择对应的 **Fields** 菜单。
+2.  选择要添加字段的文档类型，打开**字段**选项卡。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-zh.png" alt="发票文档类型中的“字段”选项卡"><figcaption><p>点击“字段”，为发票添加税码相关字段。</p></figcaption></figure>
 3.  在 **Tax Rates & Amounts** 下，按如下方式创建六个新字段：
 
     <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207.png" alt="Fields page of the Invoice type with the Create field button highlighted in the Tax Rates &amp; Amounts group"><figcaption></figcaption></figure>
@@ -146,18 +146,18 @@
 
 <div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207.png" alt="Document field details dialog for tax_code_without_country, a Dropdown using the Tax_Code_Full list"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207.png" alt="Document field details dialog for tax_code_without_country_2, a Dropdown using the Tax_Code_Reduced list"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15 (1).png" alt="Document field details dialog for tax_code_without_country_3, a Dropdown using the Tax_Code_Free list"><figcaption></figcaption></figure></div>
 
-4.  保存每个字段后，点击 **Save Settings** 应用更改。
+4.  保存每个字段后，点击 **保存设置** 应用更改。
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_20 (2).png" alt="Fields page listing the six new tax country and tax code fields with Save Settings highlighted"><figcaption></figcaption></figure>
 
 ### **步骤 3：编辑布局**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置 → 文档处理 → 文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="文档类型：为相关类型选择字段。未更改任何开关。"><figcaption><p>文档类型：为相关类型选择字段。未更改任何开关。</p></figcaption></figure>
-2.  打开要编辑的文档类型的 **Layouts** 菜单。
+2.  选择要编辑的文档类型，打开**布局**选项卡。
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-zh.png" alt="发票文档类型中的“布局”选项卡"><figcaption><p>点击“布局”，选择要编辑的发票布局。</p></figcaption></figure>
 3.  选择要应用税码的相应 **Document Origin**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>

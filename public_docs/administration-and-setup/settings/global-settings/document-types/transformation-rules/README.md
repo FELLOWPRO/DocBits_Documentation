@@ -149,7 +149,7 @@
 
 | 选项 | 效果 |
 | --- | --- |
-| **Run only once per document** | 通常规则在每次保存时都会再次运行。启用此选项后，规则对某个文档**至多适用一次**，之后即完成。条件不匹配的那一轮不计入，因此规则仍可能在之后的某次保存中适用。对于每次保存都会再次更改值的步骤（见[幂等性](./#run-once-and-idempotency)），以及不应再次重建行的数据表规则，需要此选项。 |
+| **Run only once per document** | 通常规则在每次保存时都会再次运行。启用此选项后，规则对某个文档**至多适用一次**，之后即完成。条件不匹配的那一轮不计入，因此规则仍可能在之后的某次保存中适用。对于每次保存都会再次更改值的步骤（见[幂等性](./#jin-yun-xing-yi-ci-yu-mi-deng-xing)），以及不应再次重建行的数据表规则，需要此选项。 |
 | **Also run after master data lookup** | 在 lookup 数据（例如供应商主数据）填充之后、采购订单匹配之前，于额外的一轮中运行该规则。当规则需要某个由 lookup 提供的值时使用它。规则仍会在通常的各阶段运行。启用此选项的一次性规则会在提取后的那一轮中被暂缓；如果 lookup 被跳过，后续的某一轮仍可能应用它。 |
 
 ### 第 3 步 —— 管道
@@ -303,10 +303,10 @@ DocBits 不会在第一条匹配的规则处停止。**每一条条件匹配的�
 
 | 匹配器读取 | 规则可以 | 示例 |
 | --- | --- | --- |
-| header 中的采购订单编号 | 从另一个字段复制它、从文本中提取它、去除前缀和前导零 | [从发票编号字段填充采购订单](./#fill-the-purchase-order-from-the-invoice-number-field) |
-| 各行的物料编号 | 去除前缀、移除特殊字符、统一大小写 | [使物料编号可比](./#make-item-numbers-comparable-for-purchase-order-matching) |
-| 单位代码 | 将供应商的代码映射为您的代码 | [映射单位代码](./#map-unit-codes) |
-| 行数 | 将各行合并为一行合计 | [一行合计](./#one-total-line-for-a-supplier-matched-on-the-total) |
+| header 中的采购订单编号 | 从另一个字段复制它、从文本中提取它、去除前缀和前导零 | [从发票编号字段填充采购订单](./#cong-fa-piao-bian-hao-zi-duan-tian-chong-cai-gou-ding-dan) |
+| 各行的物料编号 | 去除前缀、移除特殊字符、统一大小写 | [使物料编号可比](./#rang-wu-liao-bian-hao-ke-yu-cai-gou-ding-dan-pi-pei) |
+| 单位代码 | 将供应商的代码映射为您的代码 | [映射单位代码](./#ying-she-dan-wei-dai-ma) |
+| 行数 | 将各行合并为一行合计 | [一行合计](./#wei-an-zongepi-pei-de-gong-ying-shang-sheng-cheng-yi-hang-he-ji) |
 
 数据表规则和 column 规则会改变 PO 匹配器看到的内容：
 

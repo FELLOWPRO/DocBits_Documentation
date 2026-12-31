@@ -41,17 +41,17 @@ Ontbrekende korting en belasting op Canadese en Britse facturen, en regels die n
 
 ### Wat de AI al goed leest <a href="#id-5.-wat-de-ai-al-goed-leest" id="id-5.-wat-de-ai-al-goed-leest"></a>
 
-[▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.vtt) · *Videotaal · Engels*
+[▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4" %}
 
 Vijf ongebruikelijke factuurlay-outs die DocBits zonder enige hulp goed leest, en wat u eerst moet doen.
 
 ### De Assistent en wie wat mag wijzigen <a href="#id-6.-de-assistent-en-wie-wat-mag-wijzigen" id="id-6.-de-assistent-en-wie-wat-mag-wijzigen"></a>
 
-[▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.vtt) · *Videotaal · Engels*
+[▶ Nederlands](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/750972fe4d2c/nl.mp4" %}
 
 Hoe de Assistent helpt bij de AI-tabel, hoe u een verbetering voorstelt en wat alleen beheerders kunnen wijzigen.
 

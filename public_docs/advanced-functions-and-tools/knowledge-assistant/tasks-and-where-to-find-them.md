@@ -1,8 +1,8 @@
 # Tareas y dónde encontrarlas
 
-Todo empieza en el cliente de DocBits, en **Company Brain**. Las pestañas de la parte superior muestran **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** y **Settings** (en la interfaz en español: **Chat**, **Base de conocimientos**, **Agentes**, **Automatizaciones**, **Herramientas**, **Espacio compartido** y **Ajustes**). Haces preguntas en **Chat**, gestionas los documentos en **Knowledge Base** y un administrador activa las plantillas sectoriales en **Settings**. **Toolbox** y **Shared Space** no se tratan en esta documentación.
+Todo empieza en el cliente de DocBits, en **Company Brain**. Las pestañas de la parte superior muestran **Chat**, **Base de conocimientos**, **Agentes**, **Automatizaciones**, **Herramientas**, **Espacio compartido** y **Ajustes**. Haces preguntas en **Chat**, gestionas los documentos en **Base de conocimientos** y un administrador activa las plantillas sectoriales en **Ajustes**. **Herramientas** y **Espacio compartido** no se tratan en esta documentación.
 
-Las pantallas siguen el idioma de tu usuario de DocBits. Comprobamos inglés y alemán; los nombres que figuran a continuación son los ingleses, exactamente como aparecen en pantalla. Los nombres de las bases de conocimiento y de los agentes de una plantilla sectorial se crean en el idioma de la persona que activa la plantilla (alemán o inglés) y después se conservan en ese idioma.
+Las pantallas siguen el idioma de tu usuario de DocBits. Algunos controles se indican en inglés y pueden tener otro nombre en tu versión de DocBits. Los nombres de las bases de conocimiento y de los agentes de una plantilla sectorial se crean en el idioma de la persona que activa la plantilla (alemán o inglés) y después se conservan en ese idioma.
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-es.png" alt="Pestañas de Company Brain con Chat, Base de conocimientos, Agentes, Automatizaciones, Herramientas, Espacio compartido y Ajustes, y el chat vacío con el campo de entrada y la selección de agente Standard"><figcaption><p>Las pestañas de Company Brain y un chat vacío. La captura muestra la interfaz en español.</p></figcaption></figure>
 
@@ -12,7 +12,7 @@ Columna de estado: **Disponible** funciona en nuestras pruebas. **Limitado** fun
 
 | Tarea | Ruta de clics | Qué ocurre | Estado |
 | --- | --- | --- | --- |
-| Activar Company Brain | Settings → Module → Document Integration → tarjeta **Company Brain** (administrador) | La entrada **Company Brain** aparece en el menú de la izquierda. | Disponible |
+| Activar Company Brain | Ajustes → Módulo → Integración De Documentos → tarjeta **Company Brain** (administrador) | La entrada **Company Brain** aparece en el menú de la izquierda. | Disponible |
 | Activar la búsqueda web (opcional) | Company Brain → Ajustes → **Organisation** → **Functions** → **Web search** (administrador) | El asistente puede buscar en internet público; de forma predeterminada, cada texto de búsqueda necesita tu confirmación. Consulta [Activar y controlar la búsqueda web](web-search-admin.md). | Limitado: mejor esfuerzo |
 | Usar la búsqueda web en una pregunta | Company Brain → Chat → agente **Thorough** → haz una pregunta que requiera información pública | El asistente propone un texto de búsqueda; lo confirmas con **Send**, salvo que tu administrador haya desactivado la confirmación. Consulta [Usar la búsqueda web en el asistente](web-search-use.md). | Limitado: mejor esfuerzo |
 | Activar una plantilla sectorial | Company Brain → Ajustes → **Organisation** → **Plantillas de la industria** (administrador) | Se crean tres bases de conocimiento y tres agentes. | Disponible |
@@ -23,21 +23,21 @@ Columna de estado: **Disponible** funciona en nuestras pruebas. **Limitado** fun
 | Hacer una pregunta | Company Brain → Chat → elige un agente debajo del campo de entrada → escribe la pregunta | Obtienes una respuesta con una referencia de fuente. | Disponible |
 | Abrir una fuente | Chat → haz clic en la referencia de fuente debajo de la respuesta | El documento se abre a la derecha, con la página donde se encontró la respuesta. | Disponible; limitado para Excel e imágenes |
 | Iniciar una nueva conversación | **New chat** (el botón **+** junto a la lista de chats) | Una conversación vacía sin el historial anterior. | Disponible |
-| Crear una base de conocimiento | Knowledge Base → **Create Knowledge Base** | Eliges el tipo y la indexación e introduces un nombre. | Disponible |
-| Cargar documentos | Knowledge Base → abre una base de conocimiento → **Add Document** → **Upload Document** | Los archivos se leen y se hacen consultables. | Disponible; fotos sin volver a comprobar |
-| Cargar una carpeta completa | **Add Document** → **Upload Folder** | Se conserva la estructura de carpetas. | Limitado: se probó la estructura, no el cuadro de selección |
-| Escribir texto directamente | **Add Document** → **Online Edit** | Escribes un documento Markdown y lo liberas con **Publish**. | Disponible |
+| Crear una base de conocimiento | Base de conocimientos → **Create Knowledge Base** | Eliges el tipo y la indexación e introduces un nombre. | Disponible |
+| Cargar documentos | Base de conocimientos → abre una base de conocimiento → **Agregar documento** → **Cargar documento** | Los archivos se leen y se hacen consultables. | Disponible; fotos sin volver a comprobar |
+| Cargar una carpeta completa | **Agregar documento** → **Carpeta de carga** | Se conserva la estructura de carpetas. | Limitado: se probó la estructura, no el cuadro de selección |
+| Escribir texto directamente | **Agregar documento** → **Edición en línea** | Escribes un documento Markdown y lo liberas con **Publish**. | Disponible |
 | Añadir documentos de DocBits | Abre una base de conocimiento → **From DocBits** | Seleccionas documentos de DocBits y los añades a la base de conocimiento. | Limitado: véase más abajo |
 | Leer el estado de procesamiento | Base de conocimiento → lista de documentos, columna **Status** | Completed, Failed o May be stuck; un clic en el documento muestra sus detalles y su canal de procesamiento. | Disponible |
-| Procesar de nuevo un documento | Selecciona un documento → **Rebuild Document** | El documento se lee de nuevo. | Disponible |
+| Procesar de nuevo un documento | Selecciona un documento → **Reconstruir documento** | El documento se lee de nuevo. | Disponible |
 | Carpetas y etiquetas | Base de conocimiento → árbol de carpetas a la izquierda; **Add tags** en la fila del documento | Los documentos se pueden ordenar y filtrar. | Disponible |
-| Mover documentos entre carpetas | Selecciona documentos → **Move to folder** | El documento cambia de carpeta sin leerse de nuevo. | Disponible |
-| Descargar varios documentos | Selecciona documentos → **Download selected** | Obtienes un archivo ZIP con los originales. | Disponible |
+| Mover documentos entre carpetas | Selecciona documentos → **Mover a carpeta** | El documento cambia de carpeta sin leerse de nuevo. | Disponible |
+| Descargar varios documentos | Selecciona documentos → **Descargar seleccionado** | Obtienes un archivo ZIP con los originales. | Disponible |
 | Editar secciones de texto | Abre un documento → **View Chunks** → lápiz en la sección | El texto modificado se usa de inmediato para las respuestas. | Disponible |
 | Mantener los metadatos | Abre un documento → **Custom metadata** → lápiz | Hasta 20 campos propios por documento. | Disponible |
 | Seguir los cambios | Base de conocimiento → símbolo de engranaje → **Management & Audit** → **Activity** | Una lista de creaciones, cargas y cambios con hora y persona. | Disponible |
 | Ver imágenes de documentos | Base de conocimiento → pestaña **Gallery** | Muestra las imágenes incrustadas en documentos. | Limitado |
-| Resumen semanal | Company Brain → **Automations** | Un asistente recopila un resumen de los documentos que van a caducar. | Limitado |
+| Resumen semanal | Company Brain → **Automatizaciones** | Un asistente recopila un resumen de los documentos que van a caducar. | Limitado |
 | Copiar una base de conocimiento | Función **Copy** de la base de conocimiento | La copia se crea en segundo plano, incluidas las carpetas. | Limitado: la ruta en pantalla no se comprobó por separado |
 | Mover documentos entre bases de conocimiento | – | No se ofrece en la selección múltiple. | No disponible |
 | Obtener un documento por dirección web | – | La importación por dirección web está desactivada. | No disponible |
@@ -46,10 +46,10 @@ Columna de estado: **Disponible** funciona en nuestras pruebas. **Limitado** fun
 
 ## Activar Company Brain (administrador)
 
-1. Abre **Settings** → **Module** → **Document Integration**.
-2. Busca la tarjeta **Company Brain** y actívala. La tarjeta dice: «Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.» y «After you switch this on, Company Brain appears in the left menu.»
+1. Abre **Ajustes** → **Módulo** → **Integración De Documentos**.
+2. Activa **Company Brain**. La opción aparecerá en el menú de la izquierda.
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: la tarjeta Company Brain con su descripción y un interruptor activado"><figcaption><p>La tarjeta Company Brain en Document Integration. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-es-1231.png" alt="Interruptor de Company Brain antes de activar el módulo"><figcaption><p>Activa Company Brain con el interruptor de la derecha.</p></figcaption></figure>
 
 {% hint style="info" %}
 Si falta la entrada **Company Brain** en el menú de la izquierda, el módulo no está activado para tu organización. Pregunta a tu administrador.
@@ -67,7 +67,7 @@ Abre **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de 
 2. Carga documentos en las bases de conocimiento.
 3. Para desactivarla, elige **Switch off**. Los agentes desaparecen; las bases de conocimiento y los documentos se conservan. Al volver a activarla no se crean duplicados.
 
-Solo los administradores ven la pestaña **Organisation** con **Plantillas de la industria**. Los miembros sin derechos de administrador usan el Chat y los agentes existentes. **Settings** contiene además las pestañas **Assistant**, **Chat history**, **Memory** y **Models**; no se tratan aquí.
+Solo los administradores ven la pestaña **Organisation** con **Plantillas de la industria**. Los miembros sin derechos de administrador usan el Chat y los agentes existentes. **Ajustes** contiene además las pestañas **Assistant**, **Chat history**, **Memory** y **Models**; no se tratan aquí.
 
 <a href="#ask-a-question-and-open-the-source" id="ask-a-question-and-open-the-source"></a>
 
@@ -88,13 +88,15 @@ Cada respuesta con un lugar de origen muestra una referencia de fuente debajo de
 
 ## Cargar documentos y leer el estado
 
-La base de conocimiento muestra sus documentos en una lista con nombre, etiquetas y estado. **Add Document** abre un menú con **Upload Document**, **Upload Folder** y **Online Edit**.
+La base de conocimiento muestra sus documentos en una lista con nombre, etiquetas y estado. **Agregar documento** abre un menú con **Cargar documento**, **Carpeta de carga** y **Edición en línea**.
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-es.png" alt="Lista de bases de conocimiento con una descripción y un recuento de documentos en cada tarjeta"><figcaption><p>Las bases de conocimiento de tu organización. La captura muestra la interfaz en español.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista de documentos de una base de conocimiento con el menú Add Document abierto que muestra Upload Document, Upload Folder y Online Edit"><figcaption><p>El menú Add Document. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+Si estás en **CROSS**, pulsa **Agregar documento** y cambia a la suborganización a la que pertenece la base de conocimiento. Vuelve a pulsar **Agregar documento** para abrir el menú. Elige **Carpeta de carga** para cargar una carpeta desde tu equipo.
 
-1. Knowledge Base → abre una base de conocimiento → **Add Document** → **Upload Document**.
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-es-1231.png" alt="Menú para cargar un archivo o una carpeta y redactar un documento en línea"><figcaption><p>Elige un archivo o una carpeta o escribe el documento en línea.</p></figcaption></figure>
+
+1. Base de conocimientos → abre una base de conocimiento → **Agregar documento** → **Cargar documento**.
 2. Elige los archivos. En la página de confirmación puedes establecer etiquetas y opciones, por ejemplo si se crea un resumen. Después elige **Upload and parse**.
 3. El panel de carga muestra contadores («Parsing 0 of 7») y estados intermedios («Waiting to parse», «Generating summary...», «Searchable, still optimizing», «Done»). Puedes salir de la página; el procesamiento continúa.
 
@@ -109,19 +111,19 @@ Notas sobre los archivos:
 
 | Indicación | Significado | Qué hacer |
 | --- | --- | --- |
-| Completed | Leído y consultable. | Nada. |
-| Failed | El procesamiento falló; el mensaje se muestra en la tarjeta. | Selecciona el documento → **Rebuild Document**. Si vuelve a fallar, consulta [Solución de problemas](troubleshooting.md). |
-| May be stuck | Sin progreso desde hace un tiempo. | Abre el canal de procesamiento, elige **Stop parsing** y después **Rebuild Document**. Sin ninguna acción, el documento se pone en Failed automáticamente pasado un tiempo. |
+| Terminado | Leído y consultable. | Nada. |
+| Failed | El procesamiento falló; el mensaje se muestra en la tarjeta. | Selecciona el documento → **Reconstruir documento**. Si vuelve a fallar, consulta [Solución de problemas](troubleshooting.md). |
+| May be stuck | Sin progreso desde hace un tiempo. | Abre el canal de procesamiento, elige **Stop parsing** y después **Reconstruir documento**. Sin ninguna acción, el documento se pone en Failed automáticamente pasado un tiempo. |
 
-Haz clic en un documento para ver sus detalles: **Basic info**, **Custom metadata**, **Summary** y **File Content** con **Preview** y **View Chunks**. El símbolo de canal en la parte superior de los detalles abre el **Processing pipeline**. Muestra la duración, las etapas principales y las etapas en una cronología: **Document parsing**, **Chunking**, **Vectorization**, **Multimodal recognition** y **Post-processing**. El símbolo de información muestra qué configuración de lectura utilizó la ejecución, por ejemplo «Using knowledge base defaults».
+Haz clic en un documento para ver sus detalles: **Basic info**, **Custom metadata**, **Summary** y **File Content** con **Preview** y **View Chunks**. En la parte superior de los detalles del documento, pulsa el icono del gráfico (**Ver trazado**). La cronología muestra cuánto duró cada etapa. Pasa el puntero por el icono de información para consultar las opciones que se usaron en este proceso.
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Canal de procesamiento de un documento con estado Done, duración, etapas principales, una cronología de las etapas y la información Parse config for this run: Using knowledge base defaults"><figcaption><p>El canal de procesamiento de un documento completado. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-es-1231.png" alt="Cronología del procesamiento y opciones de análisis del documento"><figcaption><p>En este ejemplo está activada la generación del resumen.</p></figcaption></figure>
 
-Cuando se detecta un bloqueo, aparece un aviso: «No progress for N minutes; this may be stuck». Cuando un bloqueo termina automáticamente, el mensaje de error dice «task stuck in processing…». Usa **Rebuild Document** para intentarlo de nuevo. Vimos estos mensajes en versiones de prueba anteriores.
+Cuando se detecta un bloqueo, aparece un aviso: «No progress for N minutes; this may be stuck». Cuando un bloqueo termina automáticamente, el mensaje de error dice «task stuck in processing…». Usa **Reconstruir documento** para intentarlo de nuevo. Vimos estos mensajes en versiones de prueba anteriores.
 
 ## Añadir documentos de DocBits
 
-Usa **From DocBits**, junto a **Add Document**, para añadir documentos que DocBits ya tiene, como facturas, sin volver a cargarlos. El panel «Add documents from DocBits» enumera tus documentos de DocBits con un campo de búsqueda, un contador («0 of 20 selected») y el botón **Add N documents**. Debajo, «Copies from DocBits in this knowledge base» enumera lo que añadiste antes.
+Usa **From DocBits**, junto a **Agregar documento**, para añadir documentos que DocBits ya tiene, como facturas, sin volver a cargarlos. El panel «Add documents from DocBits» enumera tus documentos de DocBits con un campo de búsqueda, un contador («0 of 20 selected») y el botón **Add N documents**. Debajo, «Copies from DocBits in this knowledge base» enumera lo que añadiste antes.
 
 {% hint style="warning" %}
 Todas las personas que pueden abrir esta base de conocimiento pueden leer el contenido de los documentos que añadas, aunque no puedan abrirlos en DocBits. Añade solo documentos que puedan ver todos los lectores de la base de conocimiento.
@@ -131,7 +133,7 @@ Estado: verificamos la transferencia de documentos de DocBits a través de la in
 
 ## Crear una base de conocimiento
 
-Knowledge Base → **Create Knowledge Base**. Eliges:
+Base de conocimientos → **Create Knowledge Base**. Eliges:
 
 * **Tipo de contenido:** Documents o FAQ.
 * **Indexación (Indexing Strategy):** «RAG Search» para buscar en documentos, «Wiki» para páginas wiki enlazadas. El grafo de conocimiento es un ajuste aparte (**Knowledge Graph**).
@@ -147,20 +149,20 @@ Los modelos de embeddings, resumen y procesamiento de imágenes están predefini
 
 ## Carpetas y etiquetas
 
-* El **árbol de carpetas** está a la izquierda en la base de conocimiento. Mueve documentos con **Move to folder**; no se vuelven a leer.
+* El **árbol de carpetas** está a la izquierda en la base de conocimiento. Mueve documentos con **Mover a carpeta**; no se vuelven a leer.
 * Mover una carpeta a su propia subcarpeta se rechaza. Probamos renombrar, mover y combinar carpetas a través de la interfaz para desarrolladores (API), no por separado en pantalla.
-* **Etiquetas:** usa **Add tags** en la fila del documento, o selecciona varios documentos y elige **Batch Tag**. Atención: **Batch Tag sustituye las etiquetas existentes** de los documentos seleccionados.
+* **Etiquetas:** usa **Add tags** en la fila del documento, o selecciona varios documentos y elige **Etiqueta de lote**. Atención: **Batch Tag sustituye las etiquetas existentes** de los documentos seleccionados.
 * Filtrar por varias etiquetas muestra los documentos que tienen cualquiera de ellas (OR).
 * Las etiquetas automáticas (Auto-Tag, como máximo 3 por documento) son opcionales, están desactivadas de forma predeterminada y solo afectan a los documentos procesados después de activarlas.
 
 ## Seleccionar varios documentos
 
-Selecciona documentos con las casillas. Una barra en la parte inferior muestra cuántos están seleccionados y las acciones **Download selected**, **Rebuild Document**, **Batch Tag**, **Move to folder** y **Delete selected**.
+Selecciona documentos con las casillas. Una barra en la parte inferior muestra cuántos están seleccionados y las acciones **Descargar seleccionado**, **Reconstruir documento**, **Etiqueta de lote**, **Mover a carpeta** y **Eliminar seleccionado**.
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Lista de documentos con dos documentos seleccionados y la barra de acciones con Download selected, Rebuild Document, Batch Tag, Move to folder y Delete selected"><figcaption><p>La barra de acciones para los documentos seleccionados. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-es-1231.png" alt="Barra de acciones con dos documentos seleccionados"><figcaption><p>Comprueba cuántos documentos has seleccionado antes de aplicar una acción a todos.</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Delete selected** elimina los documentos seleccionados. Comprueba la selección antes de confirmar.
+**Eliminar seleccionado** elimina los documentos seleccionados. Comprueba la selección antes de confirmar.
 {% endhint %}
 
 ## Editar secciones de texto
@@ -186,11 +188,11 @@ Cada documento puede tener hasta 20 campos propios (se muestra como «20/20»). 
 
 ## Resumen semanal (Automations)
 
-**Automations** enumera una programación semanal por plantilla sectorial («Every Mon at 07:00»). Cada programación comienza como **Paused**. El asistente que hay detrás recopila lo que está a punto de caducar según tus documentos, con el lugar de origen y una nota cuando falta una fecha. En nuestras pruebas, el resumen se ejecutó correctamente con inicio manual en ocho de las nueve plantillas sectoriales.
+**Automatizaciones** enumera una programación semanal por plantilla sectorial («Every Mon at 07:00»). Cada programación comienza como **Paused**. El asistente que hay detrás recopila lo que está a punto de caducar según tus documentos, con el lugar de origen y una nota cuando falta una fecha. En nuestras pruebas, el resumen se ejecutó correctamente con inicio manual en ocho de las nueve plantillas sectoriales.
 
 <figure><img src="../../.gitbook/assets/cb-automations-es.png" alt="Lista de Automatizaciones con programaciones semanales, cada una Cada lun a las 07:00 y marcada como Pausa"><figcaption><p>Las programaciones semanales de las plantillas sectoriales, todas en pausa. La captura muestra la interfaz en español.</p></figcaption></figure>
 
-Limitaciones: el resultado aparece en el historial del asistente; no hay entrega por correo electrónico. No probamos por separado el inicio desde la pantalla **Automations**. Comprobamos el resultado en cuanto a éxito y forma, no la corrección de cada línea.
+Limitaciones: el resultado aparece en el historial del asistente; no hay entrega por correo electrónico. No probamos por separado el inicio desde la pantalla **Automatizaciones**. Comprobamos el resultado en cuanto a éxito y forma, no la corrección de cada línea.
 
 ## Roles
 

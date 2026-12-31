@@ -9,10 +9,10 @@ Lorsque ce paramètre est activé, DocBits renseigne automatiquement le champ co
 
 ## Où l'activer
 
-1. Accédez à **Settings → Document Processing → Classification and Extraction** (groupe de la barre latérale **Document Processing**).
-2. Développez **Extraction** dans l'onglet **General** et activez **Auto extract tax code**.
+1. Accédez à **Paramètres → Traitement des documents → Classification et extraction**.
+2. Développez **Extraction** dans l'onglet **Général** et activez **Extraction automatique du code fiscal**.
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="La section Extraction des paramètres Classification et extraction avec l'interrupteur Auto extract tax code"><figcaption><p>L'interrupteur <strong>Auto extract tax code</strong> dans les paramètres d'extraction.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1-fr.png" alt="Section Extraction avec l’option Extraction automatique du code fiscal désactivée"><figcaption><p>Activez « Extraction automatique du code fiscal » pour que DocBits renseigne le champ lors du traitement de la facture.</p></figcaption></figure>
 
 ## Comment le code fiscal est déterminé
 

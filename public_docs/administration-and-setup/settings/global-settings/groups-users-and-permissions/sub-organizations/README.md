@@ -49,7 +49,7 @@ La création d'une sous-organisation n'ajoute que le nom et la description ; ell
 
 <figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-fr.png" alt="Boîte de dialogue Créer une nouvelle sous-organisation avec un trait d'union dans le nom et le message de validation Le champ ne peut contenir que des caractères"><figcaption><p>Un nom contenant un caractère non autorisé, ici un trait d'union, est refusé avec un message sous le champ.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization.png" alt="Boîte de dialogue de création d'une sous-organisation avec les champs Nom et Description"><figcaption><p>La boîte de dialogue de création d'une sous-organisation.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-fr.png" alt="Fenêtre de création d’une sous-organisation avec les champs de nom et de description"><figcaption><p>Saisissez le nom de la sous-organisation et sa description, puis sélectionnez « Enregistrer ».</p></figcaption></figure>
 
 ## Gérer les utilisateurs d'une sous-organisation
 

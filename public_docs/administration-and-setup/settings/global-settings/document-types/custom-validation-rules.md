@@ -12,7 +12,7 @@ Une règle répond à trois questions :
 2. **Quand** la règle s'applique-t-elle ? Toujours, ou uniquement pour les documents (ou les lignes) qui remplissent une condition — voir [Conditions de règle (Applies when)](rule-conditions-applies-when.md).
 3. **Qu'est-ce qui doit être vrai ?** Un champ doit être renseigné, respecter un format, se situer dans une plage, correspondre à une liste, se comparer correctement à un autre champ ou s'additionner correctement.
 
-Lorsque le contrôle échoue, DocBits marque le champ ou la cellule sur l'**écran de validation** et affiche votre message — exactement comme pour un contrôle intégré. Avec la sévérité **Error**, le document ne peut pas être validé tant que le problème n'est pas corrigé. Avec **Warning**, le document est lui aussi retenu, mais l'utilisateur peut le lever en confirmant le message sur le champ, sans modifier la valeur — voir [Confirmer un avertissement sur l'écran de validation](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+Lorsque le contrôle échoue, DocBits marque le champ ou la cellule sur l'**écran de validation** et affiche votre message — exactement comme pour un contrôle intégré. Avec la sévérité **Error**, le document ne peut pas être validé tant que le problème n'est pas corrigé. Avec **Warning**, le document est lui aussi retenu, mais l'utilisateur peut le lever en confirmant le message sur le champ, sans modifier la valeur — voir [Confirmer un avertissement sur l'écran de validation](custom-validation-rules.md#confirmer-un-avertissement-sur-lecran-de-validation).
 
 Les règles sont définies par **type de document** et s'exécutent sur chaque document de ce type : pendant le traitement et à chaque enregistrement du document.
 
@@ -39,14 +39,14 @@ Les règles de validation personnalisées s'activent **par type de document**. I
 3. Ouvrez la section **Custom Validation Rules** et activez le bouton.
 4. Cliquez sur **Manage validation rules** pour ouvrir la liste des règles.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>Les boutons pour Manage Layouts, Custom Validation Rules et Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-fr.png" alt="Paramètres du type de document avec les règles de validation personnalisées activées"><figcaption><p>Activez les règles de validation personnalisées, puis sélectionnez « Gérer les règles de validation » pour ouvrir la liste.</p></figcaption></figure>
 
 Désormais, la carte du type de document affiche aussi un lien **Validation Rules**, ainsi qu'un lien **Logs** pour les journaux d'exécution.
 
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>Les liens sur la carte du type de document</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Le bouton modifie la manière dont les contrôles de montants s'exécutent.** Tant que les règles de validation personnalisées sont activées pour un type de document, les contrôles de montants sont réalisés par des règles : le contrôle des totaux (« montant total = montant net + montant de la taxe ») revient sous la forme d'une **règle système par défaut active** (`totals_sum_check_us` / `totals_sum_check_eu`), vous n'avez donc pas besoin de la recréer. Les contrôles du montant des lignes et des remises (`line_total_math*`) sont des règles système par défaut **inactives** par défaut ; activez celle qui convient à vos documents si vous vous appuyez dessus. Voir [Règles système par défaut](custom-validation-rules.md#system-default-rules-catalog). Toutes les autres validations de champs (champs obligatoires, formats, données de base) continuent de s'exécuter.
+**Le bouton modifie la manière dont les contrôles de montants s'exécutent.** Tant que les règles de validation personnalisées sont activées pour un type de document, les contrôles de montants sont réalisés par des règles : le contrôle des totaux (« montant total = montant net + montant de la taxe ») revient sous la forme d'une **règle système par défaut active** (`totals_sum_check_us` / `totals_sum_check_eu`), vous n'avez donc pas besoin de la recréer. Les contrôles du montant des lignes et des remises (`line_total_math*`) sont des règles système par défaut **inactives** par défaut ; activez celle qui convient à vos documents si vous vous appuyez dessus. Voir [Règles système par défaut](custom-validation-rules.md#catalogue-des-regles-systeme-par-defaut). Toutes les autres validations de champs (champs obligatoires, formats, données de base) continuent de s'exécuter.
 {% endhint %}
 
 ## La liste des règles
@@ -92,7 +92,7 @@ Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** 
 
 | Paramètre                          | Ce qu'il fait                                                                                                                                                                    |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level**                     | Ce que la règle examine et où l'erreur est affichée — voir [Niveaux de règle](custom-validation-rules.md#rule-levels).                                                            |
+| **Rule level**                     | Ce que la règle examine et où l'erreur est affichée — voir [Niveaux de règle](custom-validation-rules.md#niveaux-de-regle).                                                            |
 | **Severity**                       | **Error** marque le champ comme invalide et bloque la validation jusqu'à ce que la valeur soit corrigée. **Warning** retient aussi le document, mais l'utilisateur peut le lever avec **Acknowledge** sur l'écran de validation sans modifier la valeur. |
 | **Rule Name**                      | Affiché dans la liste, dans les journaux et pour les administrateurs. Faites-lui décrire la règle (« Numéro fiscal du fournisseur obligatoire pour les factures allemandes »).   |
 | **Rule key**                       | Une clé technique générée à partir du nom. Elle reste la même si vous renommez la règle plus tard. Cliquez sur le crayon pour choisir votre propre clé avant le premier enregistrement ; ensuite elle est fixe. |

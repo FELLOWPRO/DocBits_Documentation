@@ -88,6 +88,26 @@ Informations que DocBits connaît sur le document lui-même, indépendamment des
 | **Statut du document** | `doc.status` | Prêt pour validation, En attente d’approbation, En attente de deuxième approbation… | mises en page par étape de workflow, règles qui ne s'appliquent qu'avant l'approbation |
 | **Sous-type de document** | `doc.sub_doc_type` | vos sous-types, par ex. avoir | règles pour un seul sous-type |
 
+### Texte du document (`doc.`) <a id="document-text-doc"></a>
+
+Une condition peut rechercher une mention qui figure sur le document sans avoir son propre champ. Vous pouvez par exemple rechercher « autoliquidation » sur toutes les pages ou « avoir » sur la première page uniquement. Dans le sélecteur de champs, ouvrez le groupe **Document text**.
+
+| Champ | Clé | Élément vérifié | Exemple |
+| --- | --- | --- | --- |
+| **Document Content** | `doc.content` | Le texte reconnu sur toutes les pages | Rechercher « autoliquidation » dans tout le document |
+| **First Page Content** | `doc.first_page_content` | Le texte reconnu sur la première page | Rechercher « avoir » en première page |
+| **Page Count** | `doc.page_count` | Le nombre de pages | Utiliser **greater than** avec `1` pour identifier les documents de plusieurs pages |
+
+Pour les deux champs de texte, vous pouvez utiliser **contains**, **contains any of**, **contains all of**, **matches (regex)**, **is empty** et **is not empty**. Activez **Whole words only** pour rechercher des mots entiers. Ainsi, « avoir » ne correspond pas à « savoir ». Avec **Ignore case**, la recherche ignore les différences entre majuscules et minuscules. En recherche littérale, une espace peut aussi correspondre à plusieurs espaces ou à des sauts de ligne dans le texte reconnu. Pour **Page Count**, utilisez une comparaison numérique.
+
+Si DocBits ne peut pas évaluer la condition parce que le texte est illisible ou que l’expression régulière dépasse le délai imparti, ni la condition ni sa négation avec `not` ne sont satisfaites.
+
+{% hint style="warning" %}
+**Document Content** et **First Page Content** portent la mention **Slower**. Ces deux champs chargent tout le texte du document à chaque exécution de la règle. Si un champ extrait contient déjà l’information recherchée, utilisez-le pour accélérer la vérification. **Page Count** lit uniquement le nombre de pages.
+{% endhint %}
+
+Vous pouvez utiliser le texte du document pour sélectionner une mise en page, appliquer des règles de transformation et valider des champs d’en-tête ou des tableaux entiers. Il n’est pas disponible pour la validation ligne par ligne.
+
 ### Champs d'en-tête (`header.`)
 
 Chaque champ du type de document, par exemple **Numéro de facture** (`header.invoice_id`), **ID fournisseur** (`header.supplier_id`), **Montant total** (`header.total_amount`), **Devise** (`header.currency`), **Numéro de TVA du fournisseur** (`header.supplier_tax_id`), **Bon de commande** (`header.purchase_order`). Le sélecteur affiche le libellé et, entre parenthèses, la clé technique. La valeur utilisée est la valeur actuelle du champ — y compris les corrections apportées par un utilisateur.
@@ -122,7 +142,8 @@ Utilisez les chemins JSON avec parcimonie. Ils dépendent de la structure intern
 | | Validation : champ d'en-tête | Validation : ligne de tableau | Validation : tableau entier | Transformation : en-tête / routage / lignes de tableau | Transformation : colonne de tableau | Sélection de mise en page |
 | --- | --- | --- | --- | --- | --- | --- |
 | attributs du document `doc.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| champs d'en-tête `header.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Texte du document `doc.` | ✓ | – | ✓ | ✓ | ✓ | ✓ |
+| Champs d'en-tête `header.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | colonnes de tableau `row.` | – | ✓ | – | – | ✓ | – |
 | chemin JSON `$` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 

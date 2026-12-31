@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="iso-svg iso" data-theme="light" viewBox="0 0 640 300" role="img" aria-label="A scanner gantry over a tray of eight sheets. A barcode that matches the configured type and pattern starts a new document: a divider stands in front of sheets 3 and 6, so the eight sheets fall into three groups of two, three and three. A sheet with a barcode that does not match the pattern does not split. One rubber band round the whole tray stands for the batch the new documents share."><style>
+<svg xmlns="http://www.w3.org/2000/svg" class="iso-svg iso" data-theme="light" viewBox="0 0 640 300" role="img" aria-label="Um leitor verifica oito folhas. Os códigos que correspondem ao tipo e ao padrão configurados iniciam novos documentos nas folhas 3 e 6. Um código que não corresponde ao padrão não provoca uma divisão. Os três documentos de duas, três e três folhas ficam no mesmo lote, representado pelo elástico."><style>
 .iso{
   --anatomy-page:#0b0b0b;--anatomy-card:#131313;--anatomy-text:#a3a3a3;--anatomy-strong:#e6e6e6;--anatomy-muted:#6e6e6e;
   --anatomy-paper:#131313;--anatomy-face:#1b1b1b;--anatomy-top:#1c1c1c;

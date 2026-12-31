@@ -18,9 +18,9 @@ Télécharger le pack d'exercice · douze PDF fictifs répartis dans quatre doss
 
 Les achats trouvent un certificat qui expire le 30 avril. Une recherche sur les seules dates d'expiration manquerait une seconde exigence. La fiche produit mentionne aussi un certificat de matière, et ce certificat n'a pas de date de fin. L'acheteur doit **demander un renouvellement et clarifier une date manquante**.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/certificate-review/8b81d8cb9957/fr.mp4" %}
 
-[Regarder avec les sous-titres anglais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Découvrir neuf vidéos sectorielles](industry-templates/README.md)
+[Voir la vidéo en français dans la vidéothèque](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/da95dfce7379d0c8/index.html?v=company-brain-certificate-review) · [Découvrir neuf vidéos sectorielles](industry-templates/README.md)
 
 ## Essayer avec trois documents
 
@@ -61,17 +61,21 @@ Les achats peuvent commencer chaque semaine avec les problèmes en attente. Lors
 
 ## Plus de vidéos de présentation
 
+**Comment passer d’une question à un contrôle hebdomadaire ?**
+
+Posez la question dans le chat et vérifiez la réponse dans le document cité de la base de connaissances. Le wiki donne le contexte et le graphe montre les liens entre les documents. Testez le même contrôle avec un agent personnalisé avant de le programmer.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/fr.mp4" %}
+
+_Company Brain · Français · 2:35_
+
+[Voir la vidéo en français dans la vidéothèque](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/da95dfce7379d0c8/index.html?v=company-brain-overview) · [Télécharger la vidéo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/fr.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _Démonstration avec des données inventées · Anglais · 1:23 min · Full HD_
 
 [Vidéo anglaise avec sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Télécharger la vidéo anglaise](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
-
-_Company Brain : des connaissances partagées à l'automatisation par les agents · Anglais · 2:22 min_
-
-[Télécharger la vidéo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
 

@@ -172,37 +172,52 @@ Notatki są tylko dla ludzi. Nie są połączone z żadną kartą i nigdy się n
 
 </details>
 
-- **+ Add** — otwiera menu węzłów, aby dodać węzeł (zobacz [Węzły](nodes.md)).
-- **Undo / Redo** — cofa lub przywraca Twoje zmiany.
-- **Zoom in / Zoom out** — zmienia poziom powiększenia kanwy.
-- **Workflow name** — nadaje nazwę workflow w miejscu.
-- **Edytuj opis** — dodanie opisu przepływu pracy.
-- **Variables** — otwiera panel [Zmiennych](variables.md).
-- **Help** — otwiera okno skrótów klawiszowych i pomocy.
-- **Validate / Test** — sprawdza i uruchamia przepływ (zobacz [Walidacja i Testowanie](validation-and-testing.md)).
-- **Snap to grid** — włącza lub wyłącza przyciąganie węzłów do siatki dla schludnych układów.
-- **Mini-map** — włącza lub wyłącza małą mapę poglądową do nawigowania po dużych grafach.
-- **Save** — zapisuje workflow. Wskaźnik **auto-save** pokazuje, kiedy przepływ został ostatnio zapisany automatycznie.
+- Kliknij **+ Dodać**, aby otworzyć menu [węzłów](nodes.md).
+- Strzałkami cofniesz lub ponowisz zmianę. Przyciski powiększania i pomniejszania zmieniają skalę płótna.
+- Wypełnij pole **Nazwa przepływu pracy**. Możesz też dodać opis.
+- Otwórz panel [zmiennych](variables.md), aby zdefiniować wartości używane w przepływie.
+- W pomocy znajdziesz skróty klawiszowe. W artykule [Walidacja i testowanie](validation-and-testing.md) sprawdzisz, jak przetestować przepływ na dokumencie.
+- Włącz przyciąganie do siatki, aby wyrównać węzły. Minimapa ułatwia poruszanie się po dużych przepływach.
+- Zapisz przepływ. Wskaźnik automatycznego zapisu pokazuje, kiedy system ostatnio zapisał zmiany.
 
 ## Skróty klawiszowe
 
-Naciśnij <kbd>?</kbd> na kanwie, aby w dowolnym momencie otworzyć okno skrótów i pomocy.
+Przypadkowo usunięty węzeł możesz przywrócić skrótem **⌘ + Z** na Macu lub **Ctrl + Z** w systemach Windows i Linux. Jeśli edytujesz tekst, najpierw kliknij puste miejsce na płótnie. Skrót zadziała wtedy w przepływie.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Okno skrótów klawiszowych i pomocy"><figcaption><p>Okno skrótów klawiszowych i pomocy — skróty, podświetlanie ścieżki wykonania i kolory połączeń.</p></figcaption></figure>
+Film pokazuje, jak kopiować, przenosić i przywracać węzły. Na końcu zobaczysz, jak sprawdzić strukturę przepływu i otworzyć okno wyboru dokumentu testowego.
 
-| Skrót | Działanie |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Zapisz workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Zwaliduj workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Przetestuj workflow |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Cofnij / Przywróć |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Kopiuj / Wklej / Duplikuj zaznaczone węzły |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Zaznacz wszystkie węzły |
-| <kbd>Shift</kbd> + Przeciągnięcie | Zaznacz węzły (przeciągnięciem) |
-| <kbd>Cmd/Ctrl</kbd> + Lewy przycisk myszy | Dodaj/usuń węzeł z zaznaczenia |
-| Prawy przycisk myszy | Menu dodawania węzła |
-| <kbd>Del</kbd> | Usuń zaznaczony węzeł |
-| <kbd>?</kbd> | Pokaż tę pomoc |
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/4dec204b04b3/pl.mp4" %}
+
+[Obejrzyj w bibliotece filmów · 1:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/db9d4d09a52e3dad/index.html?v=short-workflow-shortcuts) · [Polskie napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/4dec204b04b3/pl.vtt)
+
+Naciśnij **?**, aby otworzyć pomoc ze skrótami klawiszowymi. Naciśnij **Esc**, aby wrócić do płótna.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-pl-20261231.png" alt="Skróty klawiszowe w edytorze przepływu pracy na Macu." width="560"><figcaption><p>Symbol ⌘ oznacza klawisz Command na Macu. W systemach Windows i Linux użyj klawisza Ctrl.</p></figcaption></figure>
+
+| Czynność | Mac | Windows i Linux |
+|---|---|---|
+| Cofnij | ⌘ + Z | Ctrl + Z |
+| Ponów | ⌘ + Shift + Z | Ctrl + Shift + Z |
+| Kopiuj zaznaczenie | ⌘ + C | Ctrl + C |
+| Wklej | ⌘ + V | Ctrl + V |
+| Powiel zaznaczenie | ⌘ + D | Ctrl + D |
+| Zaznacz wszystkie węzły | ⌘ + A | Ctrl + A |
+| Dodaj węzeł do zaznaczenia lub usuń go z zaznaczenia | ⌘ + lewy przycisk myszy | Ctrl + lewy przycisk myszy |
+| Zaznacz obszar | Shift + przeciągnięcie | Shift + przeciągnięcie |
+| Usuń zaznaczone węzły | Backspace lub Delete | Delete |
+| Sprawdź poprawność przepływu | ⌘ + Shift + V | Ctrl + Shift + V |
+| Otwórz okno testu | ⌘ + Shift + T | Ctrl + Shift + T |
+| Zapisz przepływ | ⌘ + S | Ctrl + S |
+
+Kliknij prawym przyciskiem myszy puste miejsce na płótnie, aby otworzyć menu dodawania węzłów. Kliknięcie pustego miejsca lewym przyciskiem myszy anuluje zaznaczenie.
+
+**Co potwierdza walidacja?** W tym przykładzie pierwszy węzeł sprawdza, czy dokument jest fakturą, a drugi go zatwierdza. Zielony komunikat potwierdza poprawność struktury przepływu.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-pl-20261231.png" alt="Zielony komunikat „Przepływ pracy jest prawidłowy”." width="356"><figcaption><p>Aby sprawdzić wynik, otwórz okno Wybierz dokument testowy i wybierz dokument.</p></figcaption></figure>
+
+Jeśli pojawi się komunikat **Nazwa przepływu pracy jest wymagana**, wpisz co najmniej trzy znaki w polu **Nazwa przepływu pracy** i ponownie zapisz przepływ.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-pl-20261231.png" alt="Komunikat informujący, że nazwa przepływu musi mieć co najmniej trzy znaki." width="356"><figcaption><p>Wersja robocza pokazana w filmie nie została zapisana, ponieważ nie miała nazwy.</p></figcaption></figure>
 
 ## Następne kroki
 

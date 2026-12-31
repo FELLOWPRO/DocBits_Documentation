@@ -9,46 +9,46 @@ Ten przewodnik przeprowadzi Cię przez proces konfiguracji, aby mieć pewność,
 
 ### **Krok 1: Ustaw Listę Wartości**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **List of Values**.
+1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Lista wartości**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Listy wartości w DocBits; nazwy list specyficzne dla organizacji są ukryte.</p></figcaption></figure>
-2.  Kliknij **New**.
+2.  Kliknij **Nowy**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
-3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Save**.
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-pl.png" alt="Przycisk Nowy nad istniejącymi listami wartości"><figcaption><p>Kliknij Nowy, aby utworzyć listę krajów lub kodów podatkowych.</p></figcaption></figure>
+3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Zapisz**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207.png" alt="Create New list dialog with the name Tax_Country entered and the Save button highlighted" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-pl.png" alt="Okno tworzenia listy z nazwą Tax_Country" width="375"><figcaption><p>Wpisz Tax_Country i kliknij Zapisz. Do tej listy dodasz kody krajów z LN.</p></figcaption></figure>
 4.  Utwórz trzy dodatkowe listy:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207.png" alt="Create New list dialog with the name Tax_Code_Full entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207.png" alt="Create New list dialog with the name Tax_Code_Reduced entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207.png" alt="Create New list dialog with the name Tax_Code_Free entered and the Save button highlighted"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-pl.png" alt="Nowa lista wartości o nazwie Tax_Code_Full"><figcaption><p>Na liście Tax_Code_Full umieść kody dla podstawowej stawki podatku.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-pl.png" alt="Nowa lista wartości o nazwie Tax_Code_Reduced"><figcaption><p>Na liście Tax_Code_Reduced umieść kody dla obniżonej stawki podatku.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-pl.png" alt="Nowa lista wartości o nazwie Tax_Code_Free"><figcaption><p>Na liście Tax_Code_Free umieść kody zwolnienia z podatku.</p></figcaption></figure></div>
 5.  Kliknij na jedną z nowo utworzonych list, aby ją otworzyć. Następnie naciśnij przycisk **Add Row**, aby dodać nowy wiersz.
 
     <figure><img src="../../../.gitbook/assets/taxcode-4-20261207.png" alt="List of Values page with the Tax Country list selected and the Add Row button at the top right"><figcaption></figcaption></figure>
-6.  Wprowadź odpowiednie wartości z **LN** i naciśnij **Save**, aby zapisać zmiany.
+6.  Wprowadź wartości z **LN** i kliknij **Zapisz**.
 
     * Jeśli masz wiele wartości, kliknij **Add Row** ponownie dla każdej dodatkowej wartości.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-pl.png" alt="Kod kraju DE wpisany w polu wartości"><figcaption><p>Wpisz kod zgodny z danymi w LN. W tym przykładzie DE oznacza Niemcy.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
 
-    * **NOTE:** Możesz znaleźć Kody Podatkowe w LN w: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
+    * Kody podatkowe w LN znajdziesz w menu **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_LN.png" alt="LN Tax Codes by Country screen for country AT listing tax codes such as 000, 001 and 002"><figcaption></figcaption></figure>
 
 ### **Krok 2: Dodaj Pola w DocBits**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Typy dokumentów: wybierz pola dla odpowiedniego typu. Żadne przełączniki nie zostały zmienione.</p></figcaption></figure>
-2.  Wybierz menu **Fields** odpowiadające Typowi Dokumentu, w którym chcesz dodać pola.
+2.  Otwórz kartę **Pola** dla typu dokumentu, do którego chcesz dodać pola.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-pl.png" alt="Karta Pola dla typu dokumentu Faktura"><figcaption><p>Otwórz kartę Pola, aby dodać pola kraju i kodu podatkowego.</p></figcaption></figure>
 3.  W grupie **Tax Rates & Amounts** utwórz sześć nowych pól w następujący sposób:
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207.png" alt="Fields page of the Invoice type with the Create field button highlighted in the Tax Rates &amp; Amounts group"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-pl.png" alt="Lista pól typu dokumentu z wyszukiwarką nad tabelą"><figcaption><p>Przed dodaniem pola wyszukaj je po nazwie, aby sprawdzić, czy już istnieje.</p></figcaption></figure>
 
 <table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><strong>Title</strong></td><td><strong>Field Type</strong></td><td><strong>List of Values</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
@@ -62,12 +62,12 @@ Ten przewodnik przeprowadzi Cię przez proces konfiguracji, aby mieć pewność,
 
 ### **Krok 3: Edytuj Układ**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Typy dokumentów: wybierz pola dla odpowiedniego typu. Żadne przełączniki nie zostały zmienione.</p></figcaption></figure>
-2.  Otwórz menu **Layouts** dla Typu Dokumentu, który chcesz edytować.
+2.  Otwórz kartę **Układy** dla typu dokumentu, który chcesz edytować.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-pl.png" alt="Karta Układy dla typu dokumentu Faktura"><figcaption><p>Otwórz kartę Układy, aby określić położenie pól podatkowych na ekranie walidacji.</p></figcaption></figure>
 3.  Wybierz odpowiednie **Document Origin**, dla którego chcesz zastosować Kody Podatkowe
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>
@@ -99,46 +99,46 @@ Po przesłaniu nowego dokumentu do DocBits z wybranymi poprawnymi ustawieniami d
 
 ### **Krok 1: Ustaw Listę Wartości**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **List of Values**.
+1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Lista wartości**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Listy wartości w DocBits; nazwy list specyficzne dla organizacji są ukryte.</p></figcaption></figure>
-2.  Kliknij **New**.
+2.  Kliknij **Nowy**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
-3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Save**.
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-pl.png" alt="Przycisk Nowy nad istniejącymi listami wartości"><figcaption><p>Kliknij Nowy, aby utworzyć listę krajów lub kodów podatkowych.</p></figcaption></figure>
+3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Zapisz**.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207.png" alt="Create New list dialog with the name Tax_Country entered and the Save button highlighted" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-pl.png" alt="Okno tworzenia listy z nazwą Tax_Country" width="375"><figcaption><p>Wpisz Tax_Country i kliknij Zapisz. Do tej listy dodasz kody krajów z LN.</p></figcaption></figure>
 4.  Utwórz trzy dodatkowe listy:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207.png" alt="Create New list dialog with the name Tax_Code_Full entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207.png" alt="Create New list dialog with the name Tax_Code_Reduced entered and the Save button highlighted"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207.png" alt="Create New list dialog with the name Tax_Code_Free entered and the Save button highlighted"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-pl.png" alt="Nowa lista wartości o nazwie Tax_Code_Full"><figcaption><p>Na liście Tax_Code_Full umieść kody dla podstawowej stawki podatku.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-pl.png" alt="Nowa lista wartości o nazwie Tax_Code_Reduced"><figcaption><p>Na liście Tax_Code_Reduced umieść kody dla obniżonej stawki podatku.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-pl.png" alt="Nowa lista wartości o nazwie Tax_Code_Free"><figcaption><p>Na liście Tax_Code_Free umieść kody zwolnienia z podatku.</p></figcaption></figure></div>
 5.  Kliknij na jedną z nowo utworzonych list, aby ją otworzyć. Następnie naciśnij przycisk **Add Row**, aby dodać nowy wiersz.
 
     <figure><img src="../../../.gitbook/assets/taxcode-4-20261207.png" alt="List of Values page with the Tax Country list selected and the Add Row button at the top right"><figcaption></figcaption></figure>
-6.  Wprowadź odpowiednie wartości z **LN** i naciśnij **Save**, aby zapisać zmiany.
+6.  Wprowadź wartości z **LN** i kliknij **Zapisz**.
 
     * Jeśli masz wiele wartości, kliknij **Add Row** ponownie dla każdej dodatkowej wartości.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-pl.png" alt="Kod kraju DE wpisany w polu wartości"><figcaption><p>Wpisz kod zgodny z danymi w LN. W tym przykładzie DE oznacza Niemcy.</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
 
-    * **NOTE:** Możesz znaleźć Kody Podatkowe w LN w: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
+    * Kody podatkowe w LN znajdziesz w menu **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_LN.png" alt="LN Tax Codes by Country screen for country AT listing tax codes such as 000, 001 and 002"><figcaption></figcaption></figure>
 
 ### **Krok 2: Dodaj Pola w DocBits**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Typy dokumentów: wybierz pola dla odpowiedniego typu. Żadne przełączniki nie zostały zmienione.</p></figcaption></figure>
-2.  Wybierz menu **Fields** odpowiadające Typowi Dokumentu, w którym chcesz dodać pola.
+2.  Otwórz kartę **Pola** dla typu dokumentu, do którego chcesz dodać pola.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-pl.png" alt="Karta Pola dla typu dokumentu Faktura"><figcaption><p>Otwórz kartę Pola, aby dodać pola kraju i kodu podatkowego.</p></figcaption></figure>
 3.  W grupie **Tax Rates & Amounts** utwórz sześć nowych pól w następujący sposób:
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207.png" alt="Fields page of the Invoice type with the Create field button highlighted in the Tax Rates &amp; Amounts group"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-pl.png" alt="Lista pól typu dokumentu z wyszukiwarką nad tabelą"><figcaption><p>Przed dodaniem pola wyszukaj je po nazwie, aby sprawdzić, czy już istnieje.</p></figcaption></figure>
 
 <table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><strong>Title</strong></td><td><strong>Field Type</strong></td><td><strong>Value</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
@@ -152,12 +152,12 @@ Po przesłaniu nowego dokumentu do DocBits z wybranymi poprawnymi ustawieniami d
 
 ### **Krok 3: Edytuj Układ**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Typy dokumentów: wybierz pola dla odpowiedniego typu. Żadne przełączniki nie zostały zmienione.</p></figcaption></figure>
-2.  Otwórz menu **Layouts** dla Typu Dokumentu, który chcesz edytować.
+2.  Otwórz kartę **Układy** dla typu dokumentu, który chcesz edytować.
 
-    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-pl.png" alt="Karta Układy dla typu dokumentu Faktura"><figcaption><p>Otwórz kartę Układy, aby określić położenie pól podatkowych na ekranie walidacji.</p></figcaption></figure>
 3.  Wybierz odpowiednie **Document Origin**, dla którego chcesz zastosować Kody Podatkowe
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt="Layout Builder with the document origin dropdown open, listing Default, Deutsch, United States and other origins"><figcaption></figcaption></figure>

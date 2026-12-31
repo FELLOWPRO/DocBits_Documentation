@@ -1,14 +1,14 @@
 # Ustawienia tolerancji zamówienia zakupu / Dodatkowa tolerancja zamówienia zakupu
 
-Tolerancje decydują, jak bardzo faktura może odbiegać od zamówienia zakupu, zanim DocBits oznaczy niezgodność. Małe różnice, na przykład różnica zaokrąglenia ceny jednostkowej lub nieco wyższy koszt transportu, mogą wtedy zostać zaakceptowane bez pracy ręcznej. Ta strona opisuje tolerancje ustawiane w ustawieniach typu dokumentu: **PO Tolerance Setting** (ilość i cena jednostkowa) oraz **Additional PO Tolerance Setting** (transport, opłaty i podatek).
+Tolerancje decydują, jak bardzo faktura może odbiegać od zamówienia zakupu, zanim DocBits oznaczy niezgodność. Małe różnice, na przykład różnica zaokrąglenia ceny jednostkowej lub nieco wyższy koszt transportu, mogą wtedy zostać zaakceptowane bez pracy ręcznej. Ta strona opisuje tolerancje ustawiane w ustawieniach typu dokumentu: **Ustawienie tolerancji PO** (ilość i cena jednostkowa) oraz **Additional PO Tolerance Setting** (transport, opłaty i podatek).
 
 ## Kiedy te tolerancje obowiązują
 
-Wartości te są używane, gdy przełącznik **PO Tolerance Setting** jest włączony. Wtedy tolerancje ceny jednostkowej i ilości pochodzą z ustawień typu dokumentu na tej stronie, a nie z zestawu zasad. W przeciwnym razie obowiązuje tolerancja zasad dopasowywania. Zobacz [Zasady dopasowywania zamówień zakupu](purchase-order-matching-rules.md), gdzie na diagramie zasad pojawia się też uwaga, gdy używane są ustawienia typu dokumentu.
+Wartości te są używane, gdy przełącznik **Ustawienie tolerancji PO** jest włączony. Wtedy tolerancje ceny jednostkowej i ilości pochodzą z ustawień typu dokumentu na tej stronie, a nie z zestawu zasad. W przeciwnym razie obowiązuje tolerancja zasad dopasowywania. Zobacz [Zasady dopasowywania zamówień zakupu](purchase-order-matching-rules.md), gdzie na diagramie zasad pojawia się też uwaga, gdy używane są ustawienia typu dokumentu.
 
 ## **Ustawienie do konfigurowania tolerancji zamówienia zakupu**
 
-Przejdź do **Settings → Document Processing → Document Types**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu, otwórz sekcję **Purchase Order** i znajdź **PO Tolerance Setting**.
+Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu, otwórz sekcję **Purchase Order** i znajdź **Ustawienie tolerancji PO**.
 
 ### **Jak to działa**
 
@@ -21,7 +21,7 @@ Tolerancje działają w obu kierunkach: wartość faktury może być wyższa lub
 ### **Jak to ustawić**
 
 1. **Włącz ustawienie:**
-   * Włącz PO Tolerance Setting za pomocą przycisku przełącznika.
+   * Włącz opcję **Ustawienie tolerancji PO**.
 2. **Skonfiguruj tolerancje:**
    * Pojawią się dwa pola:
      * Jedno pole dla **Quantity Tolerance Amount**.
@@ -30,7 +30,7 @@ Tolerancje działają w obu kierunkach: wartość faktury może być wyższa lub
      * **Percent:** procent wartości zamówienia zakupu. Strona przyjmuje procent od 1 do 100 i poza tym zakresem wyświetla błąd.
      * **Value:** stała kwota, o którą wartość może się różnić. Dla ilości jest to liczba jednostek, dla ceny jednostkowej kwota w walucie zamówienia zakupu.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Tolerancja ilości i ceny jednostkowej, każda z kwotą i typem (Percent lub Value).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance-pl.png" alt="Tolerancja ilości wynosi 0,5 jednostki, a tolerancja ceny jednostkowej wynosi 1%"><figcaption><p>W tym przykładzie dla ilości dopuszczalne jest odchylenie o stałą wartość 0,5. Dla ceny jednostkowej margines wynosi 1%.</p></figcaption></figure>
 
 ### **Przykładowy scenariusz:**
 
@@ -49,7 +49,7 @@ Tolerancje działają w obu kierunkach: wartość faktury może być wyższa lub
 
 ## Ustawienie do konfigurowania dodatkowych ustawień tolerancji zamówienia zakupu
 
-Przejdź do **Settings → Document Processing → Document Types**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu, otwórz sekcję **Purchase Order** i znajdź **Additional PO Tolerance Setting**.
+Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu, otwórz sekcję **Purchase Order** i znajdź **Additional PO Tolerance Setting**.
 
 ### **Jak to działa**
 

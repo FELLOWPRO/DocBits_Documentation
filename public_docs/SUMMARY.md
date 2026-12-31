@@ -97,6 +97,7 @@
   * [发票仪表板](end-user-and-partner-section/end-user-section/invoice-dashboard.md)
   * [理解供应商交付统计](end-user-and-partner-section/end-user-section/supplier-statistics.md)
   * [发货订单仪表板](end-user-and-partner-section/end-user-section/shipment-order-dashboard.md)
+  * [系统日志](end-user-and-partner-section/end-user-section/system-logs.md)
   * [用户配置选项](end-user-and-partner-section/end-user-section/user-configuration-options.md)
   * [验证界面](end-user-and-partner-section/end-user-section/validation-screen/README.md)
     * [选择用于字段和表格提取的供应商专属 AI 模型](end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)

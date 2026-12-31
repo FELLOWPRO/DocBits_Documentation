@@ -146,7 +146,7 @@ Siedem poziomów prowadzi od pierwszego spojrzenia na projektanta workflow do sa
 
 | Pytanie | Odpowiedź |
 | --- | --- |
-| Czy `false` jest puste w Field is v2? | Tak. Liczba 0 i tekst "false" nie są puste. |
+| Czy false jest puste w Field is v2? | Tak. Liczba 0 i tekst "false" nie są puste. |
 | Czy zielony test OR gwarantuje przebieg dokumentu? | Nie. W sprawdzonym przypadku MERGE-04 test ocenia połączenie, które przebieg dokumentu pomija, gdy poprzednik nigdy nie dotrze. |
 | Czy Run Workflow może wywołać nieaktywny cel? | Tak, w sprawdzonym jawnym wywołaniu. Mimo to sprawdź warunki celu i wynik. |
 | Czy HTTP 200 automatycznie udostępnia api.response.cost\_center? | Nie. Sprawdzone akcje nie oferują tego automatycznego kontraktu wyjścia JSON. |

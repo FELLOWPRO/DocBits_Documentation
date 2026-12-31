@@ -14,7 +14,7 @@ Uma regra responde a três perguntas:
 2. **Quando** a regra se aplica? Sempre, ou somente para documentos (ou linhas) que atendem a uma condição — veja [Condições da Regra (Applies when)](rule-conditions-applies-when.md).
 3. **O que** deve ser verdadeiro? Um campo deve estar preenchido, corresponder a um formato, estar em um intervalo, corresponder a uma lista, ser comparado corretamente com outro campo ou fechar a soma.
 
-Quando a verificação falha, o DocBits marca o campo ou a célula na **tela de validação** e exibe a sua mensagem — exatamente como uma verificação nativa. Com a severidade **Error**, o documento não pode ser validado até que o problema seja corrigido. Com **Warning**, o documento também fica retido, mas o usuário pode liberá-lo reconhecendo a mensagem no campo, sem alterar o valor — veja [Confirmar um aviso na tela de validação](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+Quando a verificação falha, o DocBits marca o campo ou a célula na **tela de validação** e exibe a sua mensagem — exatamente como uma verificação nativa. Com a severidade **Erro**, o documento não pode ser validado até que o problema seja corrigido. Com **Aviso**, o documento também fica retido, mas o usuário pode liberá-lo reconhecendo a mensagem no campo, sem alterar o valor — veja [Confirmar um aviso na tela de validação](custom-validation-rules.md#confirmar-um-aviso-na-tela-de-validacao).
 
 As regras são definidas por **tipo de documento** e são executadas em todos os documentos desse tipo: durante o processamento e sempre que o documento é salvo.
 
@@ -24,31 +24,31 @@ Todos que podem abrir as configurações podem ler as regras e testá-las. Criar
 
 | Requisito de negócio                                         | Sem regras personalizadas              | Com uma regra personalizada                                                                       |
 | ------------------------------------------------------------ | -------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Faturas alemãs acima de 250 EUR devem exibir o número de identificação fiscal do fornecedor | um script, ou os usuários precisam se lembrar | **Required** em Supplier Tax ID, _applies when_ a origem é DE e o valor total é maior que 250 |
-| Os números de fatura de um fornecedor sempre têm o formato `INV-123456`   | erros de digitação chegam ao ERP                    | **Pattern** `^INV-\d{6}$` em Invoice Number para esse fornecedor                                     |
-| Toda linha de artigo precisa de uma quantidade maior que zero               | linhas com quantidade 0 são exportadas     | **Range** (mínimo 0.01) na coluna Quantity                                                   |
-| A data de vencimento não pode ser anterior à data da fatura             | execuções de pagamento incorretas                     | **Compare fields**: Due Date igual ou posterior a Invoice Date                                             |
-| As linhas devem somar o valor líquido                      | apenas a verificação nativa fixa          | **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount` com a sua própria tolerância              |
-| Somente moedas que o seu ERP conhece são permitidas                   | erros de exportação no ERP               | **List of Values** em Currency                                                                    |
-| Sinalizar valores incomuns sem forçar uma correção             | um script, ou os usuários precisam se lembrar | qualquer regra com a severidade **Warning** — o usuário confirma o valor com **Acknowledge**         |
+| Faturas alemãs acima de 250 EUR devem exibir o número de identificação fiscal do fornecedor | um script, ou os usuários precisam se lembrar | **Obrigatório** em Supplier Tax ID, _applies when_ a origem é DE e o valor total é maior que 250 |
+| Os números de fatura de um fornecedor sempre têm o formato `INV-123456`   | erros de digitação chegam ao ERP                    | **Padrão** `^INV-\d{6}$` em Invoice Number para esse fornecedor                                     |
+| Toda linha de artigo precisa de uma quantidade maior que zero               | linhas com quantidade 0 são exportadas     | **Faixa** (mínimo 0.01) na coluna Quantity                                                   |
+| A data de vencimento não pode ser anterior à data da fatura             | execuções de pagamento incorretas                     | **Comparar campos**: Due Date igual ou posterior a Invoice Date                                             |
+| As linhas devem somar o valor líquido                      | apenas a verificação nativa fixa          | **Fórmula** `sum(row.NET_AMOUNT) == header.total_net_amount` com a sua própria tolerância              |
+| Somente moedas que o seu ERP conhece são permitidas                   | erros de exportação no ERP               | **Lista de Valores** em Currency                                                                    |
+| Sinalizar valores incomuns sem forçar uma correção             | um script, ou os usuários precisam se lembrar | qualquer regra com a severidade **Aviso** — o usuário confirma o valor com **Acknowledge**         |
 
 ## Ativar as regras de validação personalizadas
 
 As regras de validação personalizadas são ativadas **por tipo de documento**. Não existe uma chave geral para toda a organização.
 
-1. Acesse **Settings → Document Processing → Document Types**.
+1. Acesse **Configurações → Processamento de documentos → Tipos de documentos**.
 2. No cartão do tipo de documento, clique no ícone de **configurações** (engrenagem).
-3. Abra a seção **Custom Validation Rules** e ative o alternador.
-4. Clique em **Manage validation rules** para abrir a lista de regras.
+3. Abra a seção **Regras de Validação Personalizadas** e ative o alternador.
+4. Clique em **Gerenciar regras de validação** para abrir a lista de regras.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>Os alternadores de Manage Layouts, Custom Validation Rules e Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pt.png" alt="Opções de layouts, regras de validação personalizadas e regras de transformação"><figcaption><p>Ative Regras de Validação Personalizadas e clique em Gerenciar regras de validação para ver as regras desse tipo de documento.</p></figcaption></figure>
 
 A partir de agora, o cartão do tipo de documento também mostra um link **Validation Rules** e um link **Logs** para os registros de execução.
 
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>Os links no cartão do tipo de documento</p></figcaption></figure>
 
 {% hint style="warning" %}
-**O alternador altera a forma como as verificações de valores são executadas.** Enquanto as regras de validação personalizadas estiverem ativadas para um tipo de documento, as verificações de valores são realizadas por regras: a verificação dos totais ("valor total = valor líquido + valor do imposto") volta como uma **regra padrão do sistema ativa** (`totals_sum_check_us` / `totals_sum_check_eu`), portanto você não precisa recriá-la. As verificações de valor de linha / desconto (`line_total_math*`) são regras padrão do sistema **inativas** por padrão; ative a que se ajusta aos seus documentos se você depende dela. Consulte [Regras padrão do sistema](custom-validation-rules.md#system-default-rules-catalog). Todas as outras validações de campo (campos obrigatórios, formatos, dados mestres) continuam sendo executadas.
+**O alternador altera a forma como as verificações de valores são executadas.** Enquanto as regras de validação personalizadas estiverem ativadas para um tipo de documento, as verificações de valores são realizadas por regras: a verificação dos totais ("valor total = valor líquido + valor do imposto") volta como uma **regra padrão do sistema ativa** (`totals_sum_check_us` / `totals_sum_check_eu`), portanto você não precisa recriá-la. As verificações de valor de linha / desconto (`line_total_math*`) são regras padrão do sistema **inativas** por padrão; ative a que se ajusta aos seus documentos se você depende dela. Consulte [Regras padrão do sistema](custom-validation-rules.md#catalogo-de-regras-padrao-do-sistema). Todas as outras validações de campo (campos obrigatórios, formatos, dados mestres) continuam sendo executadas.
 {% endhint %}
 
 ## A lista de regras
@@ -59,7 +59,7 @@ A partir de agora, o cartão do tipo de documento também mostra um link **Valid
 
 Cada cartão mostra o nome e a descrição da regra, além dos selos de seu **nível** (Header / Line / Table / Field group), **severidade** (Error / Warning), do **campo** ao qual o erro está associado e de sua **origem**. Use o interruptor à direita para ativar ou desativar uma regra e o menu **⋮** para editá-la, duplicá-la, exportá-la ou excluí-la. Filtre a lista por nível (**All / Header / Line / Table / Field group**) e por estado (**All / Active / Inactive**), ou pesquise nela. Cada cartão também mostra quem alterou a regra por último e quando. O interruptor é salvo imediatamente.
 
-A barra de ferramentas tem botões **Import** e **Export**. Export grava as regras do tipo de documento em um arquivo; Import lê esse arquivo para o mesmo tipo de documento ou para outro tipo de documento ou organização. O menu **⋮** de uma regra também oferece **Export** para essa regra individual. Verifique as regras importadas com **Test rule** antes de depender delas.
+A barra de ferramentas tem botões **Import** e **Export**. Export grava as regras do tipo de documento em um arquivo; Import lê esse arquivo para o mesmo tipo de documento ou para outro tipo de documento ou organização. O menu **⋮** de uma regra também oferece **Export** para essa regra individual. Verifique as regras importadas com **Regra de teste** antes de depender delas.
 
 ### Regras System default, Customized e Custom
 
@@ -86,16 +86,16 @@ O DocBits fornece estas regras padrão do sistema para o tipo de documento Invoi
 
 ## Criar uma regra
 
-Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** ficam no canto superior direito. **Save** armazena a regra e a ativa imediatamente; desative-a na lista se ela ainda não deve ser executada.
+Clique em **Nova regra**. O construtor tem três etapas. **Regra de teste** e **Salvar** ficam no canto superior direito. **Salvar** armazena a regra e a ativa imediatamente; desative-a na lista se ela ainda não deve ser executada.
 
 ### Etapa 1 — Nome e escopo
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207.png" alt="Step 1 of the validation rule builder with the four rule levels Header field, Table line, Whole table and Field group"><figcaption><p>Etapa 1 de uma regra de campo de cabeçalho. Os quatro botões de nível decidem o que a regra pode ver e onde o erro aparece.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-pt.png" alt="Primeira etapa de uma regra para um campo de cabeçalho"><figcaption><p>Escolha o nível da regra e a gravidade. O nível determina quais valores a regra pode ler e onde a mensagem aparece.</p></figcaption></figure>
 
 | Configuração                            | O que faz                                                                                                                                                                      |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level**                     | O que a regra observa e onde o erro é exibido — veja [Níveis da regra](custom-validation-rules.md#rule-levels).                                                                  |
-| **Severity**                       | **Error** marca o campo como inválido e bloqueia a validação até que o valor seja corrigido. **Warning** também retém o documento, mas o usuário pode liberá-lo com **Acknowledge** na tela de validação sem alterar o valor. |
+| **Nível da regra**                     | O que a regra observa e onde o erro é exibido — veja [Níveis da regra](custom-validation-rules.md#niveis-da-regra).                                                                  |
+| **Gravidade**                       | **Erro** marca o campo como inválido e bloqueia a validação até que o valor seja corrigido. **Aviso** também retém o documento, mas o usuário pode liberá-lo com **Acknowledge** na tela de validação sem alterar o valor. |
 | **Rule Name**                      | Exibido na lista, nos registros e para os administradores. Faça com que descreva a regra ("Supplier tax ID required for German invoices").                                                 |
 | **Rule key**                       | Uma chave técnica gerada a partir do nome. Ela permanece a mesma quando você renomeia a regra mais tarde. Clique no lápis para escolher a sua própria chave antes do primeiro salvamento; depois disso, ela fica fixa. |
 | **Description**                    | Explicação opcional para outros administradores.                                                                                                                                    |
@@ -107,18 +107,18 @@ Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** 
 
 | Nível            | Executa                                            | O erro é exibido em           | Pode ler                                                                         | Regra típica                                         |
 | ---------------- | ----------------------------------------------- | --------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| **Header field** | uma vez por documento                               | um campo de cabeçalho              | `header.*`, `doc.*`                                                              | "Supplier tax ID is required for German invoices"    |
-| **Table line**   | uma vez para cada linha da tabela selecionada        | a célula da linha que falhou | `row.*` (a linha atual), `header.*`, `doc.*`                                   | "Quantity must be greater than zero"                 |
-| **Whole table**  | uma vez por documento, olhando todas as linhas em conjunto | um campo de cabeçalho              | totais sobre as linhas (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "The line net amounts must add up to the net amount" |
-| **Field group**  | uma vez para cada instância de um grupo de campos       | a instância do grupo de campos    | os campos do grupo (`group.*`), `header.*`, `doc.*`                         | uma verificação que se aplica a cada instância de um grupo de campos repetido |
+| **Campo de cabeçalho** | uma vez por documento                               | um campo de cabeçalho              | `header.*`, `doc.*`                                                              | "Supplier tax ID is required for German invoices"    |
+| **Linha da tabela**   | uma vez para cada linha da tabela selecionada        | a célula da linha que falhou | `row.*` (a linha atual), `header.*`, `doc.*`                                   | "Quantity must be greater than zero"                 |
+| **Tabela inteira**  | uma vez por documento, olhando todas as linhas em conjunto | um campo de cabeçalho              | totais sobre as linhas (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "The line net amounts must add up to the net amount" |
+| **Grupo de campo**  | uma vez para cada instância de um grupo de campos       | a instância do grupo de campos    | os campos do grupo (`group.*`), `header.*`, `doc.*`                         | uma verificação que se aplica a cada instância de um grupo de campos repetido |
 
-As regras **Whole table** oferecem apenas a verificação **Formula**; as demais verificações não estão disponíveis nesse nível. Para uma regra **Field group**, a etapa 1 exibe um seletor **Field group** (a regra é listada com o selo *Field group · name*).
+As regras **Tabela inteira** oferecem apenas a verificação **Fórmula**; as demais verificações não estão disponíveis nesse nível. Para uma regra **Grupo de campo**, a etapa 1 exibe um seletor **Grupo de campo** (a regra é listada com o selo *Field group · name*).
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207.png" alt="Step 1 of a Field group rule with the Field group picker next to the rule name and key"><figcaption><p>Etapa 1 de uma regra Field group: o seletor Field group substitui o campo de destino. O seletor fica vazio quando nenhum layout tem um grupo repetível.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-pt.png" alt="Nível Grupo de campo com a lista de grupos vazia"><figcaption><p>A lista fica vazia se nenhum layout desse tipo de documento tiver um grupo de campos que possa se repetir.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207.png" alt="Step 1 for a table line rule with the table name and the column that shows the error"><figcaption><p>Uma regra Table line: a tabela e a coluna que exibe o erro</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-pt.png" alt="Regra para a coluna QUANTITY da tabela INVOICE_TABLE"><figcaption><p>Selecione a tabela e a coluna em que o erro deve aparecer. Neste exemplo, a coluna é a de quantidade.</p></figcaption></figure>
 
-### Etapa 2 — Applies when
+### Etapa 2 — Aplica-se quando <a id="etapa-2-applies-when"></a>
 
 Decida se a regra é executada para todos os documentos ou apenas para alguns. Deixe em branco para verificar todos os documentos. Caso contrário, adicione linhas de condição — por exemplo "Document Origin is Deutsch" e "Total Amount greater than 250" — e combine-as com **All** / **ANY** e grupos aninhados.
 
@@ -134,9 +134,9 @@ As condições são explicadas em detalhes — cada campo, operador e regra de c
 
 Escolha uma verificação. As configurações abaixo dos cartões mudam conforme a verificação que você escolher.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207.png" alt="Step 3 of the rule builder with the seven checks Required, Formula, Pattern, Range, Compare fields, Allowed values and List of Values"><figcaption><p>As sete verificações. Required não precisa de mais configurações.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-pt.png" alt="Sete tipos de verificação com a opção Obrigatório selecionada"><figcaption><p>Escolha Obrigatório para verificar se o campo contém um valor. Essa verificação não exige outros ajustes.</p></figcaption></figure>
 
-#### Required — o campo deve ter um valor
+#### Obrigatório — o campo deve ter um valor <a id="required-o-campo-deve-ter-um-valor"></a>
 
 Falha quando o campo está vazio (ausente ou contendo apenas espaços). Nenhuma configuração adicional.
 
@@ -144,14 +144,14 @@ Use-a junto com **Applies when** para tornar um campo **obrigatório condicional
 
 > _Supplier Tax ID is required_ — aplica-se quando _Document Origin is Deutsch_ e _Total Amount greater than 250_.
 
-#### Formula — os valores devem fechar a soma
+#### Fórmula — os valores devem fechar a soma <a id="formula-os-valores-devem-fechar-a-soma"></a>
 
 Uma comparação aritmética. A expressão contém exatamente **uma** comparação (`==`, `!=`, `>`, `>=`, `<`, `<=`); ambos os lados podem usar `+ - * /`, números, parênteses e referências a campos.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207.png" alt="A Whole table rule with the Formula check, a tolerance and placeholders in the error message"><figcaption><p>Uma regra Whole table com a verificação Formula, uma tolerância e marcadores na mensagem. As regras Whole table oferecem apenas a verificação Formula.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-pt.png" alt="Fórmula para conferir o valor líquido da fatura com a soma dos valores líquidos das linhas"><figcaption><p>A tolerância é de 0,05. Se a diferença for maior, a mensagem de erro mostrará o valor calculado no lugar de {actual} e o esperado no lugar de {expected}.</p></figcaption></figure>
 
 * Clique nos chips abaixo da expressão para inserir funções e prefixos de campo: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Enquanto você digita um nome de campo, uma lista de campos correspondentes é aberta.
-* `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` funcionam sobre todas as linhas e estão disponíveis somente no nível **Whole table**. `count()` conta as linhas em que a coluna está preenchida.
+* `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` funcionam sobre todas as linhas e estão disponíveis somente no nível **Tabela inteira**. `count()` conta as linhas em que a coluna está preenchida.
 * `default(header.discount, 0)` usa `0` quando o campo está vazio; `coalesce(header.a, header.b, 0)` usa o primeiro valor preenchido.
 * **Tolerance**: para `==` e `!=`, diferenças até esse valor contam como iguais. Use `0.01` ou `0.05` para absorver arredondamentos. Não tem efeito sobre `<`, `>`, `<=` e `>=`.
 * Valores vazios ou ilegíveis contam como `0`. Uma divisão por zero ignora a regra em vez de gerar um erro.
@@ -167,7 +167,7 @@ Exemplos:
 | Imposto não superior a 19 % do valor líquido | Header field | `header.total_tax_amount <= header.total_net_amount * 0.19`                | –         |
 | Pelo menos uma linha                          | Whole table  | `count(row.ITEM_NUMBER) >= 1`                                              | 0         |
 
-#### Pattern — corresponder a um formato / regex
+#### Padrão — corresponder a um formato / regex <a id="pattern-corresponder-a-um-formato-regex"></a>
 
 O valor deve corresponder a uma **expressão regular**. A expressão pesquisa dentro do valor, portanto ancore-a com `^` (início) e `$` (fim) quando o valor inteiro precisar corresponder. Marque **Case-insensitive match** se maiúsculas e minúsculas não importarem.
 
@@ -179,15 +179,15 @@ O valor deve corresponder a uma **expressão regular**. A expressão pesquisa de
 | Somente dígitos                                        | `^\d+$`                          |
 | IBAN (verificação aproximada)                                 | `^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$` |
 
-#### Range — entre mínimo e máximo
+#### Faixa — entre mínimo e máximo <a id="range-entre-minimo-e-maximo"></a>
 
 O valor deve ser um número entre **Minimum** e **Maximum** (ambos incluídos). Preencha um ou ambos. Um valor que não é um número falha. Valores formatados como `1.234,56` são compreendidos.
 
 Os próprios limites são digitados como números simples: um sinal opcional e dígitos, com vírgula aceita como separador decimal (`0,5`). Separadores de milhar, expoentes e palavras são recusados ao salvar, com uma dica de que o limite não é um número. Preencha pelo menos um limite, porque um intervalo sem um mínimo e sem um máximo não é salvo, e mantenha o mínimo igual ou abaixo do máximo.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207.png" alt="A table line rule with the Range check and a minimum of 0.01"><figcaption><p>Range apenas com um mínimo: as quantidades devem ser pelo menos 0.01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-pt.png" alt="Verificação de faixa com mínimo de 0,01 e sem máximo definido"><figcaption><p>O DocBits verifica cada linha da tabela. Uma quantidade inferior a 0,01 gera um erro.</p></figcaption></figure>
 
-#### Compare fields — por exemplo, vencimento ≥ data da fatura
+#### Comparar campos — por exemplo, vencimento ≥ data da fatura <a id="compare-fields-por-exemplo-vencimento-data-da-fatura"></a>
 
 Compara o valor de um campo com outro campo, com **hoje** ou com um valor fixo, usando _equal to_, _not equal to_, _greater than_, _less than_, _on or after (≥)_ ou _on or before (≤)_. Números são comparados como números e datas como datas.
 
@@ -195,16 +195,16 @@ Compara o valor de um campo com outro campo, com **hoje** ou com um valor fixo, 
 * Invoice Date **on or before (≤)** today — nenhuma fatura com data no futuro
 * Discount **less than** 100
 
-#### Allowed values — de uma lista fixa
+#### Valores permitidos — de uma lista fixa <a id="allowed-values-de-uma-lista-fixa"></a>
 
 O valor deve ser um dos valores que você digitar, **um valor por linha**. Opcionalmente, sem diferenciar maiúsculas de minúsculas. Bom para listas curtas e estáveis (`EUR`, `CHF`, `USD`).
 
-#### List of Values — de uma LOV nomeada
+#### Lista de Valores — de uma LOV nomeada <a id="list-of-values-de-uma-lov-nomeada"></a>
 
-Como _Allowed values_, mas os valores vêm de uma **List of Values** compartilhada, gerenciada em **Settings › List of Values**. Escolha a lista em vez de digitá-la novamente; quando a lista muda, a regra passa a usar os novos valores (após um pequeno atraso de cache). Contam apenas os valores das entradas da lista, não os rótulos.
+Como _Valores permitidos_, mas os valores vêm de uma **Lista de Valores** compartilhada, gerenciada em **Configurações → Processamento de documentos → Lista de Valores**. Escolha a lista em vez de digitá-la novamente; quando a lista muda, a regra passa a usar os novos valores (após um pequeno atraso de cache). Contam apenas os valores das entradas da lista, não os rótulos.
 
 {% hint style="info" %}
-Exceto para **Required**, toda verificação **passa quando o valor está vazio**. Uma regra Pattern em Purchase Order não reclama de faturas sem pedido de compra. Se um valor vazio também for um problema, adicione uma regra Required ou limite a regra com _Applies when … is not empty_.
+Exceto para **Obrigatório**, toda verificação **passa quando o valor está vazio**. Uma regra Pattern em Purchase Order não reclama de faturas sem pedido de compra. Se um valor vazio também for um problema, adicione uma regra Required ou limite a regra com _Applies when … is not empty_.
 {% endhint %}
 
 #### Mensagem de erro e código de erro
@@ -218,9 +218,9 @@ Uma regra de validação precisa de uma posição na página do documento. Se um
 
 Dê ao campo uma posição no modelo ou no mapeamento e salve a regra novamente.
 
-## Test rule
+## Testar a regra <a id="test-rule"></a>
 
-Clique em **Test rule** para executar a versão atual da regra — salva ou não — em um documento. Informe um **Document ID** ou mude para **By Document JSON** e cole os dados extraídos. **Nothing is saved**, e o documento não é alterado.
+Clique em **Regra de teste** para executar a versão atual da regra — salva ou não — em um documento. Informe um **ID do documento** ou mude para **Por documento JSON** e cole os dados extraídos. **Nothing is saved**, e o documento não é alterado.
 
 O resultado é uma de três alternativas:
 
@@ -249,7 +249,7 @@ Teste cada nova regra em pelo menos um documento que deve falhar, um que deve pa
 
 ## Confirmar um aviso na tela de validação
 
-Uma regra que falha com a severidade **Warning** retém o documento da mesma forma que um erro: até que o campo seja reconhecido, o documento não pode ser validado. A diferença está no que o usuário precisa fazer.
+Uma regra que falha com a severidade **Aviso** retém o documento da mesma forma que um erro: até que o campo seja reconhecido, o documento não pode ser validado. A diferença está no que o usuário precisa fazer.
 
 Na tela de validação, a mensagem da regra aparece abaixo do campo, junto com o botão **Acknowledge**. Um clique confirma todos os avisos naquele campo sem alterar o valor. A mensagem é então substituída pela nota **Acknowledged. Changing the value asks again.**
 
@@ -269,29 +269,29 @@ Pesquise por chave de regra, ID de regra ou documento, e restrinja a lista por t
 
 Copie estas regras como ponto de partida. As chaves de campos e colunas são as do tipo de documento **Invoice** padrão; ajuste-as aos seus tipos de documento.
 
-**1. Número de identificação fiscal do fornecedor para faturas alemãs acima de 250 EUR** Header field · Error · associar a _Supplier Tax ID_ · Applies when **All**: _Document Origin_ é _Deutsch_, _Total Amount_ maior que _250_ · Verificação **Required** · Mensagem "Supplier tax ID is missing. German invoices over 250 EUR must show it." · Código `REQUIRED_CONDITIONAL`.
+**1. Número de identificação fiscal do fornecedor para faturas alemãs acima de 250 EUR** Campo de cabeçalho · Erro · associar a _Supplier Tax ID_ · Aplica-se quando **All**: _Document Origin_ é _Deutsch_, _Total Amount_ maior que _250_ · Verificação **Obrigatório** · Mensagem "Supplier tax ID is missing. German invoices over 250 EUR must show it." · Código `REQUIRED_CONDITIONAL`.
 
-**2. Totais do cabeçalho fecham a soma** (uma variante mais rigorosa da regra padrão do sistema ativa `totals_sum_check_*`) Header field · Error · associar a _Total Amount_ · sempre · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerância `0.01` · Mensagem "Total {actual} does not equal net plus tax ({expected})."
+**2. Totais do cabeçalho fecham a soma** (uma variante mais rigorosa da regra padrão do sistema ativa `totals_sum_check_*`) Campo de cabeçalho · Erro · associar a _Total Amount_ · sempre · **Fórmula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerância `0.01` · Mensagem "Total {actual} does not equal net plus tax ({expected})."
 
-**3. As linhas somam o valor líquido** (semelhante à regra padrão do sistema inativa `lines_sum_matches_net`) Whole table · Error · associar a _Total Net Amount_ · sempre · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerância `0.05` · Mensagem "Line net amounts add up to {actual}, but the invoice net amount is {expected}." · Código `LINES_HEADER_MISMATCH`.
+**3. As linhas somam o valor líquido** (semelhante à regra padrão do sistema inativa `lines_sum_matches_net`) Tabela inteira · Erro · associar a _Total Net Amount_ · sempre · **Fórmula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerância `0.05` · Mensagem "Line net amounts add up to {actual}, but the invoice net amount is {expected}." · Código `LINES_HEADER_MISMATCH`.
 
-**4. A quantidade deve ser positiva nas linhas de artigo** Table line · Error · tabela `INVOICE_TABLE`, coluna `QUANTITY` · Applies when _row.ITEM\_NUMBER_ não está vazio · **Range** mínimo `0.01` · Código `OUT_OF_RANGE`.
+**4. A quantidade deve ser positiva nas linhas de artigo** Linha da tabela · Erro · tabela `INVOICE_TABLE`, coluna `QUANTITY` · Aplica-se quando _row.ITEM\_NUMBER_ não está vazio · **Faixa** mínimo `0.01` · Código `OUT_OF_RANGE`.
 
-**5. Valor da linha = quantidade × preço unitário** Table line · Warning · coluna `NET_AMOUNT` · sempre · **Formula** `row.NET_AMOUNT == row.QUANTITY * row.UNIT_PRICE`, tolerância `0.01`.
+**5. Valor da linha = quantidade × preço unitário** Linha da tabela · Aviso · coluna `NET_AMOUNT` · sempre · **Fórmula** `row.NET_AMOUNT == row.QUANTITY * row.UNIT_PRICE`, tolerância `0.01`.
 
-**6. Formato do número de fatura de um fornecedor** Header field · Error · _Invoice Number_ · Applies when _Supplier ID_ é _20723_ · **Pattern** `^INV-\d{6}$`.
+**6. Formato do número de fatura de um fornecedor** Campo de cabeçalho · Erro · _Invoice Number_ · Aplica-se quando _Supplier ID_ é _20723_ · **Padrão** `^INV-\d{6}$`.
 
-**7. Data de vencimento não anterior à data da fatura** Header field · Error · _Due Date_ · sempre · **Compare fields** Due Date _on or after (≥)_ Invoice Date · Código `DATE_ORDER`.
+**7. Data de vencimento não anterior à data da fatura** Campo de cabeçalho · Erro · _Due Date_ · sempre · **Comparar campos** Due Date _on or after (≥)_ Invoice Date · Código `DATE_ORDER`.
 
-**8. Nenhuma fatura com data no futuro** Header field · Error · _Invoice Date_ · sempre · **Compare fields** Invoice Date _on or before (≤)_ today.
+**8. Nenhuma fatura com data no futuro** Campo de cabeçalho · Erro · _Invoice Date_ · sempre · **Comparar campos** Invoice Date _on or before (≤)_ today.
 
-**9. Somente moedas aprovadas (confirmar em vez de corrigir)** Header field · **Warning** · _Currency_ · sempre · **List of Values** _approved\_currencies_ · Código `VALUE_NOT_ALLOWED`. O usuário precisa reconhecer o aviso antes que o documento possa ser validado.
+**9. Somente moedas aprovadas (confirmar em vez de corrigir)** Campo de cabeçalho · **Aviso** · _Currency_ · sempre · **Lista de Valores** _approved\_currencies_ · Código `VALUE_NOT_ALLOWED`. O usuário precisa reconhecer o aviso antes que o documento possa ser validado.
 
-**10. Pedido de compra obrigatório acima de 5,000** Header field · Error · _Purchase Order_ · Applies when _Total Amount_ maior que _5000_ · **Required**.
+**10. Pedido de compra obrigatório acima de 5.000** Campo de cabeçalho · Erro · _Purchase Order_ · Aplica-se quando _Total Amount_ maior que _5000_ · **Obrigatório**.
 
 ## Melhores práticas
 
-* **Comece como um aviso.** Como o salvamento ativa uma regra imediatamente, escolha a severidade **Warning** para uma regra nova, acompanhe-a por alguns dias (Test rule, registros) e então mude-a para **Error**. Os usuários não são forçados a corrigir o valor, mas ficam impedidos até reconhecerem cada ocorrência.
+* **Comece como um aviso.** Como o salvamento ativa uma regra imediatamente, escolha a severidade **Aviso** para uma regra nova, acompanhe-a por alguns dias (Test rule, registros) e então mude-a para **Erro**. Os usuários não são forçados a corrigir o valor, mas ficam impedidos até reconhecerem cada ocorrência.
 * **Uma regra, uma mensagem.** Várias regras pequenas com mensagens claras são mais fáceis de entender do que uma única fórmula grande.
 * **Use Applies when em vez de cópias.** Uma regra com uma condição é melhor do que cinco cópias para cinco fornecedores.
 * **Seja tolerante com valores monetários.** Dê sempre uma tolerância às fórmulas de valores.
@@ -302,13 +302,13 @@ Copie estas regras como ponto de partida. As chaves de campos e colunas são as 
 
 | Sintoma                                     | O que verificar                                                                                                                                      |
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A regra nunca gera um erro              | O recurso está ativado para o tipo de documento e a regra está **Active**? Execute **Test rule** no documento: "skipped" significa que _Applies when_ era falso. |
-| Um campo vazio não é relatado              | Somente **Required** relata valores vazios. Adicione uma regra Required.                                                                                       |
+| A regra nunca gera um erro              | O recurso está ativado para o tipo de documento e a regra está **Active**? Execute **Regra de teste** no documento: "skipped" significa que _Applies when_ era falso. |
+| Um campo vazio não é relatado              | Somente **Obrigatório** relata valores vazios. Adicione uma regra Required.                                                                                       |
 | As verificações de valor de linha não estão em execução      | As regras padrão do sistema `line_total_math*` estão inativas por padrão. Ative a que se ajusta ou crie uma regra Formula (receita 5). A verificação de totais é uma regra padrão do sistema ativa.                                                              |
 | Uma regra alterada não tem efeito em um documento  | Os documentos são verificados novamente no próximo salvamento. Salve ou reprocesse o documento.                                                                       |
 | Um Pattern corresponde a valores que não deveria      | Os padrões pesquisam dentro do valor. Ancore com `^` e `$`.                                                                                         |
 | Apenas um de dois erros é exibido em um campo  | Um campo exibe apenas a primeira regra que falha (erros antes de avisos). Associe uma das regras a outro campo ou combine-as em uma única regra.                                      |
-| As colunas da tabela estão ausentes em _Applies when_ | Elas estão disponíveis somente no nível **Table line**.                                                                                               |
+| As colunas da tabela estão ausentes em _Applies when_ | Elas estão disponíveis somente no nível **Linha da tabela**.                                                                                               |
 | A regra padrão do sistema não pode ser alterada   | Clique em **Customize** para criar sua própria cópia.                                                                                                       |
 
 ## Relacionado

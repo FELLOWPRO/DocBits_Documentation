@@ -9,7 +9,7 @@ Uma transformação altera dados existentes; não executa o OCR novamente. Lê u
 **Exemplo:** Uma célula da tabela de dados contém `STK`. Um mapeamento de valores aplicável ao fornecedor grava `PCE`. O PO matching a jusante usa depois o código de unidade normalizado. Teste também um valor já normalizado e um valor ao qual a regra não deve ser aplicada.
 
 1. **Acionamento:** As regras são executadas após a extração e novamente sempre que o documento é gravado com dados de extração alterados. A opção **Also run after master data lookup** acrescenta mais uma passagem depois do lookup de dados mestre e antes do PO matching.
-2. **Ordem:** Numa mesma execução, os âmbitos são processados nesta ordem: as regras **Header field** e **Field group** em conjunto (por prioridade) → **Routing** → **Table rows** → **Table column**. Dentro de um âmbito, a prioridade e a chave da regra determinam a ordem. Todas as regras que correspondem são executadas, uma a seguir à outra; não existe "a primeira que corresponde ganha" (consulte [Quando várias regras escrevem o mesmo destino](#quando-várias-regras-escrevem-o-mesmo-destino)).
+2. **Ordem:** Numa mesma execução, os âmbitos são processados nesta ordem: as regras **Header field** e **Field group** em conjunto (por prioridade) → **Routing** → **Table rows** → **Table column**. Dentro de um âmbito, a prioridade e a chave da regra determinam a ordem. Todas as regras que correspondem são executadas, uma a seguir à outra; não existe "a primeira que corresponde ganha" (consulte [Quando várias regras escrevem o mesmo destino](#quando-varias-regras-escrevem-o-mesmo-destino)).
 3. **Efeito:** Uma regra de tabela de dados pode alterar ou remover itens de linha. Isso pode alterar a contagem de linhas e os pré-requisitos do PO matching. Substituir linhas que já foram correspondidas pode remover uma atribuição existente.
 4. **Controlo:** Compare a entrada, a pré-visualização e o resultado gravado. Quando o registo de execução está ativado, o rasto da condição mostra porque é que a regra foi aplicada ou ignorada.
 
@@ -31,7 +31,7 @@ Uma transformação altera dados existentes; não executa o OCR novamente. Lê u
 * as **rows** de uma tabela de dados (limpá-las, adicionar uma linha),
 * um **atributo do documento** — atualmente a sub-organização a que pertence (**Routing**).
 
-Cada regra **lê** um valor, envia-o por uma curta **pipeline** de passos e **grava** o resultado de volta. As regras são executadas antes do PO matching; consulte [Quando as regras são executadas](#quando-as-regras-são-executadas) para ver as passagens exatas. Se uma regra tiver de ser executada numa ordem fixa relativamente à validação ou a scripts, verifique primeiro o registo de execução.
+Cada regra **lê** um valor, envia-o por uma curta **pipeline** de passos e **grava** o resultado de volta. As regras são executadas antes do PO matching; consulte [Quando as regras são executadas](#quando-as-regras-sao-executadas) para ver as passagens exatas. Se uma regra tiver de ser executada numa ordem fixa relativamente à validação ou a scripts, verifique primeiro o registo de execução.
 
 As regras de transformação substituem a maior parte dos pequenos scripts que as organizações escreviam para "limpar sempre este campo", "mapear os códigos de unidade deste fornecedor", "adicionar o prefixo que o nosso ERP espera" ou "colapsar as linhas deste fornecedor numa única linha de total" — com um formulário, uma pré-visualização em tempo real e sem código.
 
@@ -54,17 +54,17 @@ As regras de transformação substituem a maior parte dos pequenos scripts que a
 
 As regras de transformação são ativadas **por tipo de documento** por um **administrador da organização**. O interruptor está **desativado por predefinição**: enquanto estiver desativado para um tipo de documento, nenhuma das suas regras é executada, mesmo que existam regras.
 
-1. Aceda a **Settings → Document Processing → Document Types**.
-2. Clique no ícone **settings** (roda dentada) no cartão do tipo de documento.
-3. Abra **Transformation Rules** e ative o interruptor (está desativado até o fazer). Clique em **Manage transformation rules** para abrir a lista.
+1. Aceda a **Configurações → Processamento de documentos → Tipos de documentos**.
+2. Clique no ícone **configurações** (roda dentada) no cartão do tipo de documento.
+3. Abra **Regras de Transformação** e ative o interruptor (está desativado até o fazer). Clique em **Gerenciar regras de transformação** para abrir a lista.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pt.png" alt="Os alternadores de regras nas configurações adicionais de um tipo de documento, incluindo Regras de Transformação"><figcaption><p>O alternador Regras de Transformação nas configurações adicionais de um tipo de documento</p></figcaption></figure>
 
-O cartão do tipo de documento mostra agora uma ligação **Transformation Rules** e uma ligação **Logs** para os registos de execução.
+O cartão do tipo de documento mostra agora uma ligação **Regras de Transformação** e uma ligação **Logs** para os registos de execução.
 
 ## A lista de regras
 
-A lista mostra todas as regras do tipo de documento, ordenadas por **prioridade** e depois por nome. Esta **não** é a ordem em que as regras são executadas: quando um documento é processado, primeiro vem o âmbito (consulte [Quando as regras são executadas](#quando-as-regras-são-executadas)); a prioridade só decide a ordem dentro de um âmbito.
+A lista mostra todas as regras do tipo de documento, ordenadas por **prioridade** e depois por nome. Esta **não** é a ordem em que as regras são executadas: quando um documento é processado, primeiro vem o âmbito (consulte [Quando as regras são executadas](#quando-as-regras-sao-executadas)); a prioridade só decide a ordem dentro de um âmbito.
 
 <figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-pt.png" alt="A lista de Regras de Transformação com números de ordem, filtros de âmbito, botões Exportar e Importar e o menu de linha aberto de uma regra"><figcaption><p>A lista de regras: ordem, filtros de âmbito e de estado no topo, Exportar e Importar e o menu de linha com Editar, Duplicado, Exportar e Excluir.</p></figcaption></figure>
 
@@ -131,7 +131,7 @@ Duas opções controlam a frequência com que a regra se aplica:
 
 | Opção | Efeito |
 | --- | --- |
-| **Run only once per document** | Normalmente, as regras são executadas novamente em cada gravação. Com esta opção ativa, a regra aplica-se **no máximo uma vez** a um documento e fica concluída com ele. Uma passagem em que as condições não correspondem não conta, pelo que a regra ainda pode aplicar-se numa gravação posterior. Necessário para passos que voltariam a alterar o valor em cada gravação (ver [Idempotency](#execução-única-e-idempotência)) e para regras de tabela de dados que não devem reconstruir as linhas novamente. |
+| **Run only once per document** | Normalmente, as regras são executadas novamente em cada gravação. Com esta opção ativa, a regra aplica-se **no máximo uma vez** a um documento e fica concluída com ele. Uma passagem em que as condições não correspondem não conta, pelo que a regra ainda pode aplicar-se numa gravação posterior. Necessário para passos que voltariam a alterar o valor em cada gravação (ver [Idempotência](#execucao-unica-e-idempotencia)) e para regras de tabela de dados que não devem reconstruir as linhas novamente. |
 | **Also run after master data lookup** | Executa a regra numa passagem adicional depois de os dados de lookup (por exemplo, dados mestre do fornecedor) terem sido preenchidos e antes do PO matching. Use-a quando a regra precisa de um valor fornecido por um lookup. A regra continua a ser executada também nas etapas habituais. Uma regra de execução única com esta opção fica retida durante a passagem posterior à extração; se o lookup for ignorado, uma passagem posterior ainda pode aplicá-la. |
 
 ### Passo 3 — A pipeline
@@ -285,20 +285,20 @@ As regras são executadas **antes** do PO matching, para poderem preparar exatam
 
 | O matcher lê | Uma regra pode | Exemplo |
 | --- | --- | --- |
-| O número da ordem de compra no cabeçalho | copiá-lo de outro campo, extraí-lo de um texto, remover prefixos e zeros à esquerda | [Preencher a ordem de compra a partir do campo do número da fatura](#preencher-a-ordem-de-compra-a-partir-do-campo-do-número-da-fatura) |
-| Os números de artigo das linhas | remover prefixos, remover caracteres especiais, unificar as maiúsculas/minúsculas | [Tornar os números de artigo comparáveis](#tornar-os-números-de-artigo-comparáveis-para-o-po-matching) |
-| Os códigos de unidade | mapear os códigos do fornecedor para os seus | [Mapear códigos de unidade](#mapear-códigos-de-unidade) |
-| O número de linhas | colapsar as linhas numa única linha de total | [Uma única linha de total](#uma-única-linha-de-total-para-um-fornecedor-correspondido-pelo-total) |
+| O número da ordem de compra no cabeçalho | copiá-lo de outro campo, extraí-lo de um texto, remover prefixos e zeros à esquerda | [Preencher a ordem de compra a partir do campo do número da fatura](#preencher-a-ordem-de-compra-a-partir-do-campo-do-numero-da-fatura) |
+| Os números de artigo das linhas | remover prefixos, remover caracteres especiais, unificar as maiúsculas/minúsculas | [Tornar os números de artigo comparáveis](#tornar-os-numeros-de-artigo-comparaveis-para-o-po-matching) |
+| Os códigos de unidade | mapear os códigos do fornecedor para os seus | [Mapear códigos de unidade](#mapear-codigos-de-unidade) |
+| O número de linhas | colapsar as linhas numa única linha de total | [Uma única linha de total](#uma-unica-linha-de-total-para-um-fornecedor-correspondido-pelo-total) |
 
 As regras de tabela de dados e as regras de coluna alteram o que o matcher de PO vê:
 
 * Uma regra de tabela de dados que **reconstrói** linhas (por exemplo, limpar todas as linhas e adicionar uma linha de total) mantém uma correspondência de ordem de compra existente desde que produza **novamente as mesmas linhas** — os valores são comparados pelo significado, pelo que `1.0` e `1.00` são a mesma linha. As linhas mantêm a sua identidade e a correspondência sobrevive a cada gravação.
 * Se uma regra **substituir ou remover linhas que foram correspondidas**, a correspondência não pode ser mantida. O documento regista então qual regra a eliminou, o ecrã Purchase Order Matching apresenta isso como motivo ("_The PO match could not be saved: the transformation rule "…" rebuilt the table_") e os administradores recebem uma ligação para a regra. O **histórico de correspondência** do documento mostra um passo _Transformation rules_ antes da primeira etapa de correspondência, com as regras que foram executadas.
-* O número de linhas após as regras é o que contam as [condições de ativação](../more-settings/purchase-order/purchase-order-matching-rules.md#activation-conditions) das regras de correspondência. Uma regra que colapsa uma fatura em **uma** só linha apenas faz sentido em conjunto com uma regra baseada no total que esteja ativa para documentos com uma linha (`[[count(table_lines)]] >= 1`).
+* O número de linhas após as regras é o que contam as [condições de ativação](../more-settings/purchase-order/purchase-order-matching-rules.md#condicoes-de-ativacao) das regras de correspondência. Uma regra que colapsa uma fatura em **uma** só linha apenas faz sentido em conjunto com uma regra baseada no total que esteja ativa para documentos com uma linha (`[[count(table_lines)]] >= 1`).
 
 ## Registos
 
-Com **Log execution** ativo, cada aplicação da regra é escrita em **Document Types → (document type) → Logs**, com o resultado (applied, no change, skipped), o documento e — para as regras ignoradas — o rasto da condição que explica o motivo. Consulte [Registos de Execução de Regras](../rule-execution-logs.md) e [Ler o rastreamento da condição](../rule-conditions-applies-when.md#ler-o-rastreamento-da-condição-nos-logs).
+Com **Log execution** ativo, cada aplicação da regra é escrita em **Document Types → (document type) → Logs**, com o resultado (applied, no change, skipped), o documento e — para as regras ignoradas — o rasto da condição que explica o motivo. Consulte [Registos de Execução de Regras](../rule-execution-logs.md) e [Ler o rastreamento da condição](../rule-conditions-applies-when.md#ler-o-rastreamento-da-condicao-nos-logs).
 
 ## Boas práticas
 

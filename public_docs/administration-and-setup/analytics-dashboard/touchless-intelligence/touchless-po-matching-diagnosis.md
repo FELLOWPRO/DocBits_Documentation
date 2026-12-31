@@ -53,11 +53,11 @@ Os casos separados de preço e quantidade e as respetivas evidências estão em 
 
 O fluxo de decisão mostra como o DocBits tenta fazer corresponder uma linha da fatura a uma linha do PO. Tem **cinco etapas** e o primeiro match vence:
 
-1. **Single match validation**: aplica as regras por ordem de prioridade. É o caso normal, uma linha da fatura e uma linha do PO
-2. **Multi match validation**: depois de um match único, quando estão envolvidas várias linhas de um dos lados
-3. **Total match validation**: apenas quando nada correspondeu. O total da linha do PO é comparado com a soma das suas linhas de tabela
-4. **Single mismatch validation**: o preço unitário é ignorado, de modo que uma linha pode ser correspondida por artigo e quantidade mesmo que o preço difira
-5. **Fallback logic**: resta uma linha do PO e uma linha de tabela, por isso são emparelhadas
+1. **Comparação de uma linha com outra** (Single match validation) — aplica as regras por ordem de prioridade. É o caso normal, uma linha da fatura e uma linha do PO
+2. **Comparação com várias linhas** (Multi match validation) — depois de um match único, quando estão envolvidas várias linhas de um dos lados
+3. **Comparação pelo total** (Total match validation) — apenas quando nada correspondeu. O total da linha do PO é comparado com a soma das suas linhas de tabela
+4. **Comparação sem o preço unitário** (Single mismatch validation) — o preço unitário é ignorado, de modo que uma linha pode ser correspondida por artigo e quantidade mesmo que o preço difira
+5. **Última tentativa** (Fallback logic) — resta uma linha do PO e uma linha de tabela, por isso são emparelhadas
 
 Dentro das etapas o DocBits tenta, por esta ordem:
 
@@ -65,9 +65,9 @@ Dentro das etapas o DocBits tenta, por esta ordem:
 * **Tolerance-based match**: os valores numéricos podem desviar-se dentro da tolerância
 * **Package criteria**: a última passagem, com base nos critérios de embalagem do conjunto de regras
 
-Cada passo pergunta **Match found?** A resposta **Yes** (verde) leva a **Match found** e o documento continua. A resposta **No match** (vermelho) passa ao passo seguinte e, depois do último passo, o resultado é **No match found**: o documento para e precisa de uma pessoa.
+Em cada etapa, o diagrama pergunta **Correspondência encontrada?** Siga a seta verde **Sim** quando houver uma correspondência. A seta vermelha **Nenhuma correspondência** leva à próxima tentativa. Se a última tentativa também falhar, o documento precisa de revisão manual.
 
-<figure><img src="../../../.gitbook/assets/touchless-po-matching-flow.png" alt="O fluxo de decisão do PO matching: cabeçalho do conjunto de regras, cinco etapas de matching numeradas com as suas passagens e os pontos finais Match found e No match found"><figcaption><p>O fluxo de decisão do PO matching, aberto a partir de <strong>How this organisation matches</strong> na página Supplier Diagnosis. O cabeçalho mostra o conjunto de regras (versão 7, propriedade desta organização) e as tolerâncias. Abaixo, as cinco etapas com as suas passagens correm de cima para baixo. O verde leva a <strong>Match found</strong>, o vermelho passa ao passo seguinte e termina em <strong>No match found</strong>. Organização de exemplo com dados de demonstração.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/touchless-po-matching-flow-pt.png" alt="Fluxo de correspondência de pedidos de compra com cinco etapas e dois resultados possíveis"><figcaption><p>Siga as setas verdes para ver onde o DocBits encontra uma correspondência. As vermelhas levam à próxima tentativa. Os nomes das regras e das etapas aparecem em inglês neste exemplo.</p></figcaption></figure>
 
 ### O que o cabeçalho do diagrama lhe diz
 
@@ -98,7 +98,7 @@ Uma linha da fatura tem um preço unitário de **10.40**. A linha do PO indica *
 
 * O **Exact match** falha (10.40 não é 10.00).
 * O **Tolerance-based match** tem sucesso: a diferença é **4 %**, dentro dos 5 %.
-* A linha é correspondida. **Match found.**
+* O resultado para essa linha é **Correspondência encontrada**.
 
 Com uma tolerância de **3 %** o tolerance-based match também falha. Depois de todas as etapas o documento para com **Unit price outside PO tolerance**. O diagrama mostra exatamente este caminho e a correção é ou a tolerância (se 4 % for aceitável para o seu negócio) ou uma correção no fornecedor.
 

@@ -18,9 +18,9 @@ Oefenpakket downloaden · twaalf fictieve pdf-bestanden in vier mappen
 
 Inkoop vindt een certificaat dat op 30 april verloopt. Alleen op vervaldata zoeken zou een tweede eis missen. Het productblad noemt ook een materiaalcertificaat, en dat certificaat heeft geen einddatum. De inkoper moet **één verlenging aanvragen en één ontbrekende datum verduidelijken**.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/certificate-review/f106d99fe0fd/nl.mp4" %}
 
-[Bekijken met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Negen branchevideo's ontdekken](industry-templates/README.md)
+[Bekijken met Nederlandse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=company-brain-certificate-review) · [Negen branchevideo's ontdekken](industry-templates/README.md)
 
 ## Uitproberen met drie documenten
 
@@ -61,17 +61,21 @@ Inkoop kan elke week beginnen met de openstaande kwesties. Komt er een nieuw cer
 
 ## Meer inleidende video's
 
+**Hoe maakt u van één vraag een wekelijkse controle?**
+
+Stel uw vraag in de chat en controleer de bron in de kennisbank. Gebruik de wiki om de context te lezen en de kennisgraaf om verbanden te volgen. Laat een eigen agent dezelfde controle uitvoeren en plan die pas in nadat u de uitkomst hebt getest.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/057cdfc62477/nl.mp4" %}
+
+_Company Brain · Nederlands · 2:07_
+
+[Bekijken met Nederlandse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=company-brain-overview) · [Company Brain-video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/company-brain-xiaohei/057cdfc62477/nl.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _Demo met verzonnen gegevens · Engels · 1:23 min · FullHD_
 
 [Video met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.html) · [Video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4)
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
-
-_Company Brain: van gedeelde kennis naar agentautomatisering · Engels · 2:22 min_
-
-[Company Brain-video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/en.mp4" %}
 

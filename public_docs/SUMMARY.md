@@ -198,6 +198,7 @@
       * [Dokument-Untertypen](administration-and-setup/settings/global-settings/document-types/document-sub-types.md)
       * [Untertypen konfigurieren](administration-and-setup/settings/global-settings/document-types/configure-subtypes.md)
       * [Aktionen verwenden](administration-and-setup/settings/global-settings/document-types/using-actions.md)
+      * [Neue Version eines Formulars einrichten](administration-and-setup/settings/global-settings/document-types/new-form-edition.md)
       * [Tabellenspalten](administration-and-setup/settings/global-settings/document-types/table-columns/README.md)
         * [Zweck und Verwendung](administration-and-setup/settings/global-settings/document-types/table-columns/purpose-and-use.md)
         * [Neue Spalte hinzufügen](administration-and-setup/settings/global-settings/document-types/table-columns/adding-a-new-column.md)

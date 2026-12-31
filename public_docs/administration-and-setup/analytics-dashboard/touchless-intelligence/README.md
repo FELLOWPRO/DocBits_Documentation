@@ -4,13 +4,13 @@ Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正�
 
 ## 视频：Touchless 报告概览
 
-这段图文介绍视频说明 DocBits 如何将文档转化为 Touchless 处理结果、如何解读 Touchless 率与趋势，以及文档追踪如何帮助您发现并消除反复出现的阻塞点。
+**只审批发票，也算人工干预吗？**
 
-*视频语言 · 英语*
+对比只经过审批的发票和修改过金额的发票，看看这两种操作如何影响无接触处理率。再通过文档追踪找出处理在哪一步中断。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/touchless-report-xiaohei/5dcaed387b29/zh.mp4" %}
 
-视频为英文版；也可以[观看德语版](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/de.mp4)。
+[观看带中文字幕的视频 · 1:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-touchless-report-xiaohei)
 
 ## 视频：Touchless 报告功能
 

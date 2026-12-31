@@ -11,6 +11,10 @@
 
 <figure><img src="../../../../../.gitbook/assets/transformation-preview-po-zh-20261231.png" alt="示例输入来自 invoice_id。采购订单号为空，规则去除首尾空白并将 po-4711 转为 PO-4711，写入 purchase_order。" width="323"><figcaption><p>实时预览显示每一步的结果。再用已有订单号测试一次，确认规则会跳过。</p></figcaption></figure>
 
+**再试一次，检查已有的订单号是否会被覆盖。** 保持示例输入 `po-4711` 不变，在“条件值”中为 `purchase_order` 填入 `PO-9820`。如果预览仍显示规则运行，请检查条件是否设为“空”。
+
+<figure><img src="../../../../../.gitbook/assets/transformation-skip-po-zh-20261231.png" alt="采购订单号已有值 PO-9820，预览显示“条件不匹配——规则被跳过”。" width="308"><figcaption><p>订单号已有值时，规则会跳过这一步，保留原来的 PO-9820。</p></figcaption></figure>
+
 变换会更改现有数据；它不会再次执行 OCR。它读取一个输入、检查其条件、运行已配置的步骤，并写回结果。如果条件不满足，则跳过该规则。
 
 **示例：** 一个数据表单元格包含 `STK`。一条适用于该供应商的值映射写入 `PCE`。下游的 PO matching 随后使用规范化后的单位代码。同时还要测试一个已经规范化的值，以及一个该规则不应适用的值。

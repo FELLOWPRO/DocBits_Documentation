@@ -1,8 +1,8 @@
 # Tâches et où les trouver
 
-Tout commence dans le client DocBits sous **Company Brain**. Les onglets en haut affichent **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** et **Settings**. Vous posez vos questions dans **Chat**, vous gérez les documents dans **Knowledge Base**, et un administrateur active les modèles sectoriels sous **Settings**. **Toolbox** et **Shared Space** ne sont pas traités dans cette documentation.
+Tout commence dans le client DocBits sous **Company Brain**. Les onglets en haut affichent **Chat**, **Base de connaissances**, **Agents**, **Automatisations**, **Boîte à outils**, **Espace partagé** et **Paramètres**. Vous posez vos questions dans **Chat**, vous gérez les documents dans **Base de connaissances**, et un administrateur active les modèles sectoriels sous **Paramètres**. **Boîte à outils** et **Espace partagé** ne sont pas traités dans cette documentation.
 
-Les écrans suivent la langue de votre utilisateur DocBits. Nous avons vérifié l'anglais et l'allemand ; les noms ci-dessous sont les noms anglais, exactement tels qu'ils apparaissent à l'écran. Les noms des bases de connaissances et des agents d'un modèle sectoriel sont créés dans la langue de la personne qui active le modèle (allemand ou anglais) et restent ensuite dans cette langue. Dans l'interface française, les onglets s'appellent **Chat**, **Base de connaissances**, **Agents**, **Automatisations**, **Boîte à outils**, **Espace partagé** et **Paramètres**.
+Les écrans suivent la langue de votre utilisateur DocBits. Certains libellés sont également indiqués en anglais pour faciliter le repérage selon la version de DocBits. Les noms des bases de connaissances et des agents d'un modèle sectoriel sont créés dans la langue de la personne qui active le modèle (allemand ou anglais) et restent ensuite dans cette langue.
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-fr.png" alt="Menu Company Brain avec Chat, Base de connaissances, Agents, Automatisations, Boîte à outils, Espace partagé et Paramètres, et chat vide avec le champ de saisie et la sélection de l'agent Standard"><figcaption><p>Le menu Company Brain et un chat vide.</p></figcaption></figure>
 
@@ -12,42 +12,42 @@ Colonne État : **Disponible** fonctionne lors de nos tests. **Limité** fonctio
 
 | Tâche | Chemin de clic | Ce qui se passe | État |
 | --- | --- | --- | --- |
-| Activer Company Brain | Settings → Module → Document Integration → carte **Company Brain** (administrateur) | L'entrée **Company Brain** apparaît dans le menu de gauche. | Disponible |
-| Activer la recherche web (facultatif) | Company Brain → Settings → **Organisation** → **Functions** → **Web search** (administrateur) | L'assistant peut chercher sur Internet public ; chaque texte de recherche nécessite par défaut votre confirmation. Voir [Activer et contrôler la recherche web](web-search-admin.md). | Limité : au mieux |
+| Activer Company Brain | Paramètres → Module → Intégration De Documents → carte **Company Brain** (administrateur) | L'entrée **Company Brain** apparaît dans le menu de gauche. | Disponible |
+| Activer la recherche web (facultatif) | Company Brain → Paramètres → **Organisation** → **Functions** → **Web search** (administrateur) | L'assistant peut chercher sur Internet public ; chaque texte de recherche nécessite par défaut votre confirmation. Voir [Activer et contrôler la recherche web](web-search-admin.md). | Limité : au mieux |
 | Utiliser la recherche web dans une question | Company Brain → Chat → agent **Thorough** → poser une question qui nécessite des informations publiques | L'assistant propose un texte de recherche ; vous le confirmez avec **Send**, sauf si votre administrateur a désactivé la confirmation. Voir [Utiliser la recherche web dans l'assistant](web-search-use.md). | Limité : au mieux |
-| Activer un modèle sectoriel | Company Brain → Settings → **Organisation** → **Industry templates** (administrateur) | Trois bases de connaissances et trois assistants sont créés. | Disponible |
-| Activer le rapprochement des unités de mesure (facultatif) | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile** (administrateur) | L'assistant peut expliquer les écarts d'unité, de taille de conditionnement, de quantité et de prix d'une seule facture par rapport à la commande, à la réception de marchandises et au connaissement. Voir [Configurer le rapprochement des unités de mesure](uom-reconcile-setup.md). | Limité : une facture par question, lecture seule |
-| Activer les délais de traitement des factures (facultatif) | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times** (administrateur) | L'assistant peut expliquer étape par étape le délai de traitement d'une seule facture. Voir [Configurer les délais de traitement des factures](invoice-processing-times-setup.md). | Limité : une facture par question |
+| Activer un modèle sectoriel | Company Brain → Paramètres → **Organisation** → **Industry templates** (administrateur) | Trois bases de connaissances et trois assistants sont créés. | Disponible |
+| Activer le rapprochement des unités de mesure (facultatif) | Company Brain → Paramètres → **Organisation** → **Functions** → **Unit of measure reconcile** (administrateur) | L'assistant peut expliquer les écarts d'unité, de taille de conditionnement, de quantité et de prix d'une seule facture par rapport à la commande, à la réception de marchandises et au connaissement. Voir [Configurer le rapprochement des unités de mesure](uom-reconcile-setup.md). | Limité : une facture par question, lecture seule |
+| Activer les délais de traitement des factures (facultatif) | Company Brain → Paramètres → **Organisation** → **Functions** → **Invoice processing times** (administrateur) | L'assistant peut expliquer étape par étape le délai de traitement d'une seule facture. Voir [Configurer les délais de traitement des factures](invoice-processing-times-setup.md). | Limité : une facture par question |
 | Demander pourquoi une facture a été payée en retard | Company Brain → Chat → agent **Thorough** → poser la question avec le numéro de facture ou l'ID du document | Vous obtenez les jours par étape. Voir [Faire expliquer les délais de traitement des factures dans le chat](invoice-processing-times.md). | Limité : pas de montants, pas d'analyse sur de nombreuses factures |
 | Demander pourquoi les quantités ou les unités d'une facture ne concordent pas | Company Brain → Chat → agent **Thorough** → poser la question avec le numéro de facture, le nom de fichier ou l'ID du document | Vous obtenez les documents par ligne, le facteur de conversion avec sa source et la tolérance. Voir [Faire expliquer les écarts d'unité de mesure dans le chat](uom-reconcile.md). | Limité : une facture par question, aucune modification des facteurs |
 | Poser une question | Company Brain → Chat → choisir un agent sous le champ de saisie → saisir la question | Vous obtenez une réponse avec une référence de source. | Disponible |
 | Ouvrir une source | Chat → cliquer sur la référence de la source sous la réponse | Le document s'ouvre à droite, à la page où la réponse a été trouvée. | Disponible ; limité pour Excel et les images |
 | Démarrer une nouvelle conversation | **New chat** (le bouton **+** à côté de la liste des chats) | Une conversation vide, sans l'historique précédent. | Disponible |
-| Créer une base de connaissances | Knowledge Base → **Create Knowledge Base** | Vous choisissez le type et l'indexation et saisissez un nom. | Disponible |
-| Téléverser des documents | Knowledge Base → ouvrir une base de connaissances → **Add Document** → **Upload Document** | Les fichiers sont lus et rendus consultables. | Disponible ; photos non revérifiées |
-| Téléverser un dossier entier | **Add Document** → **Upload Folder** | La structure des dossiers est conservée. | Limité : la structure a été testée, la boîte de dialogue de sélection non |
-| Rédiger du texte directement | **Add Document** → **Online Edit** | Vous rédigez un document Markdown et le publiez avec **Publish**. | Disponible |
+| Créer une base de connaissances | Base de connaissances → **Create Knowledge Base** | Vous choisissez le type et l'indexation et saisissez un nom. | Disponible |
+| Téléverser des documents | Base de connaissances → ouvrir une base de connaissances → **Ajouter un document** → **Téléverser un document** | Les fichiers sont lus et rendus consultables. | Disponible ; photos non revérifiées |
+| Téléverser un dossier entier | **Ajouter un document** → **Télécharger le dossier** | La structure des dossiers est conservée. | Limité : la structure a été testée, la boîte de dialogue de sélection non |
+| Rédiger du texte directement | **Ajouter un document** → **Modifier en ligne** | Vous rédigez un document Markdown et le publiez avec **Publish**. | Disponible |
 | Ajouter des documents depuis DocBits | Ouvrir une base de connaissances → **From DocBits** | Vous sélectionnez des documents DocBits et les ajoutez à la base de connaissances. | Limité : voir ci-dessous |
 | Lire l'état du traitement | Base de connaissances → liste des documents, colonne **Status** | Completed, Failed ou May be stuck ; un clic sur le document affiche ses détails et son pipeline de traitement. | Disponible |
-| Traiter à nouveau un document | Sélectionner un document → **Rebuild Document** | Le document est lu à nouveau. | Disponible |
+| Traiter à nouveau un document | Sélectionner un document → **Reconstruire le document** | Le document est lu à nouveau. | Disponible |
 | Dossiers et étiquettes | Base de connaissances → arborescence des dossiers à gauche ; **Add tags** dans la ligne du document | Les documents peuvent être triés et filtrés. | Disponible |
-| Déplacer des documents entre dossiers | Sélectionner des documents → **Move to folder** | Le document change de dossier sans être relu. | Disponible |
-| Télécharger plusieurs documents | Sélectionner des documents → **Download selected** | Vous obtenez un fichier ZIP avec les originaux. | Disponible |
+| Déplacer des documents entre dossiers | Sélectionner des documents → **Déplacer vers le dossier** | Le document change de dossier sans être relu. | Disponible |
+| Télécharger plusieurs documents | Sélectionner des documents → **Télécharger la sélection** | Vous obtenez un fichier ZIP avec les originaux. | Disponible |
 | Modifier des sections de texte | Ouvrir un document → **View Chunks** → crayon sur la section | Le texte modifié est utilisé immédiatement pour les réponses. | Disponible |
 | Gérer les métadonnées | Ouvrir un document → **Custom metadata** → crayon | Jusqu'à 20 champs personnalisés par document. | Disponible |
 | Suivre les modifications | Base de connaissances → symbole d'engrenage → **Management & Audit** → **Activity** | Une liste des créations, téléversements et modifications avec l'heure et la personne. | Disponible |
 | Afficher les images des documents | Base de connaissances → onglet **Gallery** | Affiche les images intégrées dans les documents. | Limité |
-| Aperçu hebdomadaire | Company Brain → **Automations** | Un assistant compile un aperçu des documents arrivant à échéance. | Limité |
+| Aperçu hebdomadaire | Company Brain → **Automatisations** | Un assistant compile un aperçu des documents arrivant à échéance. | Limité |
 | Copier une base de connaissances | Fonction **Copy** de la base de connaissances | La copie est créée en arrière-plan, dossiers compris. | Limité : le chemin à l'écran n'a pas été vérifié séparément |
 | Déplacer des documents entre bases de connaissances | – | Non proposé dans la sélection multiple. | Non disponible |
 | Récupérer un document par adresse web | – | L'import par adresse web est désactivé. | Non disponible |
 
 ## Activer Company Brain (administrateur)
 
-1. Ouvrez **Settings** → **Module** → **Document Integration**.
-2. Trouvez la carte **Company Brain** et activez-la. La carte indique : « Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations. » et « After you switch this on, Company Brain appears in the left menu. »
+1. Ouvrez **Paramètres** → **Module** → **Intégration De Documents**.
+2. Activez **Company Brain**. L’entrée apparaît ensuite dans le menu de gauche.
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration : la carte Company Brain avec sa description et un commutateur activé"><figcaption><p><em>Illustration · anglais</em> — La carte Company Brain sous Document Integration.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-fr-1231.png" alt="Interrupteur de Company Brain en position désactivée"><figcaption><p>Activez Company Brain à l’aide de l’interrupteur à droite.</p></figcaption></figure>
 
 {% hint style="info" %}
 Si l'entrée **Company Brain** est absente du menu de gauche, le module n'est pas activé pour votre organisation. Demandez à votre administrateur.
@@ -55,7 +55,7 @@ Si l'entrée **Company Brain** est absente du menu de gauche, le module n'est pa
 
 ## Activer un modèle sectoriel (administrateur)
 
-Ouvrez **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Des modèles existent pour la construction, la chimie, l'électrique, le commerce, l'alimentation, les sciences de la vie, la construction mécanique, le juridique et les contrats, et le transport. Voir [Modèles sectoriels](industry-templates/README.md) pour ce que chacun fournit.
+Ouvrez **Company Brain** → **Paramètres** → **Organisation** → **Industry templates**. Des modèles existent pour la construction, la chimie, l'électrique, le commerce, l'alimentation, les sciences de la vie, la construction mécanique, le juridique et les contrats, et le transport. Voir [Modèles sectoriels](industry-templates/README.md) pour ce que chacun fournit.
 
 <figure><img src="../../.gitbook/assets/cb-templates-fr.png" alt="Company Brain Paramètres, section Modèles industriels : neuf cartes avec 3 agents et 3 bases de connaissances et un bouton Allumer"><figcaption><p>La section Modèles industriels avec les neuf modèles.</p></figcaption></figure>
 
@@ -63,7 +63,7 @@ Ouvrez **Company Brain** → **Settings** → **Organisation** → **Industry te
 2. Téléversez des documents dans les bases de connaissances.
 3. Pour le désactiver, choisissez **Switch off**. Les assistants disparaissent ; les bases de connaissances et les documents restent. La réactivation ne crée aucun doublon.
 
-Seuls les administrateurs voient l'onglet **Organisation** avec **Industry templates**. Les membres sans droits d'administrateur utilisent Chat et les assistants existants. **Settings** contient aussi les onglets **Assistant**, **Chat history**, **Memory** et **Models** ; ils ne sont pas traités ici.
+Seuls les administrateurs voient l'onglet **Organisation** avec **Industry templates**. Les membres sans droits d'administrateur utilisent Chat et les assistants existants. **Paramètres** contient aussi les onglets **Assistant**, **Chat history**, **Memory** et **Models** ; ils ne sont pas traités ici.
 
 ## Poser une question et ouvrir la source
 
@@ -82,13 +82,15 @@ Chaque réponse ayant un lieu d'origine affiche une référence de source sous l
 
 ## Téléverser des documents et lire l'état
 
-La base de connaissances affiche ses documents dans une liste avec nom, étiquettes et état. **Add Document** ouvre un menu avec **Upload Document**, **Upload Folder** et **Online Edit**.
+La base de connaissances affiche ses documents dans une liste avec nom, étiquettes et état. **Ajouter un document** ouvre un menu avec **Téléverser un document**, **Télécharger le dossier** et **Modifier en ligne**.
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-fr.png" alt="Liste des bases de connaissances avec une description et un nombre de documents sur chaque carte"><figcaption><p>Les bases de connaissances de votre organisation.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Liste des documents d'une base de connaissances avec le menu Add Document ouvert montrant Upload Document, Upload Folder et Online Edit"><figcaption><p><em>Illustration · anglais</em> — Le menu Add Document.</p></figcaption></figure>
+Dans **CROSS**, cliquez sur **Ajouter un document** et passez à la sous-organisation de la base de connaissances. Cliquez de nouveau sur **Ajouter un document** pour afficher le menu. Pour importer un dossier depuis votre ordinateur, choisissez **Télécharger le dossier**.
 
-1. Knowledge Base → ouvrez une base de connaissances → **Add Document** → **Upload Document**.
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-fr-1231.png" alt="Menu d’ajout de documents avec les options de fichier, de dossier et de rédaction en ligne"><figcaption><p>Choisissez un fichier ou un dossier, ou rédigez un document en ligne.</p></figcaption></figure>
+
+1. Base de connaissances → ouvrez une base de connaissances → **Ajouter un document** → **Téléverser un document**.
 2. Choisissez des fichiers. Sur la page de confirmation, vous pouvez définir des étiquettes et des options, par exemple si un résumé est créé. Choisissez ensuite **Upload and parse**.
 3. Le panneau de téléversement affiche des compteurs (« Parsing 0 of 7 ») et des états intermédiaires (« Waiting to parse », « Generating summary... », « Searchable, still optimizing », « Done »). Vous pouvez quitter la page ; le traitement continue.
 
@@ -103,19 +105,19 @@ Remarques sur les fichiers :
 
 | Affichage | Signification | Que faire |
 | --- | --- | --- |
-| Completed | Lu et consultable. | Rien. |
-| Failed | Le traitement a échoué ; le message est affiché sur la carte. | Sélectionnez le document → **Rebuild Document**. S'il échoue de nouveau, voir [Dépannage](troubleshooting.md). |
-| May be stuck | Aucune progression depuis un moment. | Ouvrez le pipeline de traitement, choisissez **Stop parsing**, puis **Rebuild Document**. Sans action, le document passe automatiquement à Failed au bout d'un moment. |
+| Complété | Lu et consultable. | Rien. |
+| Failed | Le traitement a échoué ; le message est affiché sur la carte. | Sélectionnez le document → **Reconstruire le document**. S'il échoue de nouveau, voir [Dépannage](troubleshooting.md). |
+| May be stuck | Aucune progression depuis un moment. | Ouvrez le pipeline de traitement, choisissez **Stop parsing**, puis **Reconstruire le document**. Sans action, le document passe automatiquement à Failed au bout d'un moment. |
 
-Cliquez sur un document pour voir ses détails : **Basic info**, **Custom metadata**, **Summary** et **File Content** avec **Preview** et **View Chunks**. Le symbole de pipeline en haut des détails ouvre le **Processing pipeline**. Il affiche la durée, les étapes principales et les étapes dans une chronologie : **Document parsing**, **Chunking**, **Vectorization**, **Multimodal recognition** et **Post-processing**. Le symbole d'information indique quelle configuration d'analyse l'exécution a utilisée, par exemple « Using knowledge base defaults ».
+Cliquez sur un document pour voir ses détails : **Basic info**, **Custom metadata**, **Summary** et **File Content** avec **Preview** et **View Chunks**. En haut de la fiche du document, cliquez sur le graphique (**Afficher la trace**) pour afficher les étapes du traitement. La chronologie indique la durée de chaque étape. Survolez l’icône d’information pour vérifier les options utilisées lors de ce traitement.
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Pipeline de traitement d'un document avec l'état Done, la durée, les étapes principales, une chronologie des étapes et l'info-bulle Parse config for this run : Using knowledge base defaults"><figcaption><p><em>Illustration · anglais</em> — Le pipeline de traitement d'un document terminé.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-fr-1231.png" alt="Chronologie du traitement et options d’analyse du document"><figcaption><p>Dans cet exemple, la génération du résumé est activée.</p></figcaption></figure>
 
-Lorsqu'un blocage est détecté, un avis apparaît : « No progress for N minutes; this may be stuck ». Lorsqu'un blocage se termine automatiquement, le message d'erreur indique « task stuck in processing… ». Utilisez **Rebuild Document** pour réessayer. Nous avons vu ces messages dans des versions de test antérieures.
+Lorsqu'un blocage est détecté, un avis apparaît : « No progress for N minutes; this may be stuck ». Lorsqu'un blocage se termine automatiquement, le message d'erreur indique « task stuck in processing… ». Utilisez **Reconstruire le document** pour réessayer. Nous avons vu ces messages dans des versions de test antérieures.
 
 ## Ajouter des documents depuis DocBits
 
-Utilisez **From DocBits** à côté de **Add Document** pour ajouter des documents que DocBits détient déjà, comme des factures, sans les téléverser à nouveau. Le panneau « Add documents from DocBits » liste vos documents DocBits avec un champ de recherche, un compteur (« 0 of 20 selected ») et le bouton **Add N documents**. En dessous, « Copies from DocBits in this knowledge base » liste ce que vous avez ajouté auparavant.
+Utilisez **From DocBits** à côté de **Ajouter un document** pour ajouter des documents que DocBits détient déjà, comme des factures, sans les téléverser à nouveau. Le panneau « Add documents from DocBits » liste vos documents DocBits avec un champ de recherche, un compteur (« 0 of 20 selected ») et le bouton **Add N documents**. En dessous, « Copies from DocBits in this knowledge base » liste ce que vous avez ajouté auparavant.
 
 {% hint style="warning" %}
 Toute personne qui peut ouvrir cette base de connaissances peut lire le contenu des documents que vous ajoutez, même si elle ne peut pas les ouvrir dans DocBits. N'ajoutez que des documents que tous les lecteurs de la base de connaissances ont le droit de voir.
@@ -125,7 +127,7 @@ Toute personne qui peut ouvrir cette base de connaissances peut lire le contenu 
 
 ## Créer une base de connaissances
 
-Knowledge Base → **Create Knowledge Base**. Vous choisissez :
+Base de connaissances → **Create Knowledge Base**. Vous choisissez :
 
 * **Type de contenu :** Documents ou FAQ.
 * **Indexation (Indexing Strategy) :** « RAG Search » pour la recherche dans les documents, « Wiki » pour des pages wiki reliées. Le graphe de connaissances est un paramètre distinct (**Knowledge Graph**).
@@ -141,20 +143,20 @@ Les modèles d'embedding, de synthèse et de traitement des images sont prédéf
 
 ## Dossiers et étiquettes
 
-* L'**arborescence des dossiers** se trouve à gauche dans la base de connaissances. Déplacez des documents avec **Move to folder** ; ils ne sont pas relus.
+* L'**arborescence des dossiers** se trouve à gauche dans la base de connaissances. Déplacez des documents avec **Déplacer vers le dossier** ; ils ne sont pas relus.
 * Déplacer un dossier dans son propre sous-dossier est refusé. Nous avons testé le renommage, le déplacement et la fusion de dossiers via l'interface pour développeurs (API), pas séparément à l'écran.
-* **Étiquettes :** utilisez **Add tags** dans la ligne du document, ou sélectionnez plusieurs documents et choisissez **Batch Tag**. Attention : **Batch Tag remplace les étiquettes existantes** des documents sélectionnés.
+* **Étiquettes :** utilisez **Add tags** dans la ligne du document, ou sélectionnez plusieurs documents et choisissez **Étiquette de lot**. Attention : **Batch Tag remplace les étiquettes existantes** des documents sélectionnés.
 * Le filtrage par plusieurs étiquettes affiche les documents qui possèdent l'une quelconque des étiquettes (OU).
 * Les étiquettes automatiques (Auto-Tag, au maximum 3 par document) sont facultatives, désactivées par défaut et n'affectent que les documents traités après leur activation.
 
 ## Sélectionner plusieurs documents
 
-Sélectionnez des documents avec les cases à cocher. Une barre en bas indique combien sont sélectionnés et les actions **Download selected**, **Rebuild Document**, **Batch Tag**, **Move to folder** et **Delete selected**.
+Sélectionnez des documents avec les cases à cocher. Une barre en bas indique combien sont sélectionnés et les actions **Télécharger la sélection**, **Reconstruire le document**, **Étiquette de lot**, **Déplacer vers le dossier** et **Supprimer la sélection**.
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Liste des documents avec deux documents sélectionnés et la barre d'actions avec Download selected, Rebuild Document, Batch Tag, Move to folder et Delete selected"><figcaption><p><em>Illustration · anglais</em> — La barre d'actions pour les documents sélectionnés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-fr-1231.png" alt="Barre d’actions pour deux documents sélectionnés"><figcaption><p>Vérifiez le nombre de documents sélectionnés avant de lancer une action groupée.</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Delete selected** supprime les documents sélectionnés. Vérifiez la sélection avant de confirmer.
+**Supprimer la sélection** supprime les documents sélectionnés. Vérifiez la sélection avant de confirmer.
 {% endhint %}
 
 ## Modifier des sections de texte
@@ -178,11 +180,11 @@ Chaque document peut avoir jusqu'à 20 champs personnalisés (affichés « 20/20
 
 ## Aperçu hebdomadaire (Automations)
 
-**Automations** liste une planification hebdomadaire par modèle sectoriel (« Every Mon at 07:00 »). Chaque planification démarre en **Paused**. L'assistant qui la sous-tend compile ce qui arrive à échéance d'après vos documents, avec le lieu d'origine et une remarque lorsqu'une date manque. Lors de nos tests, l'aperçu s'est exécuté avec succès sur démarrage manuel dans huit des neuf secteurs.
+**Automatisations** liste une planification hebdomadaire par modèle sectoriel (« Every Mon at 07:00 »). Chaque planification démarre en **Paused**. L'assistant qui la sous-tend compile ce qui arrive à échéance d'après vos documents, avec le lieu d'origine et une remarque lorsqu'une date manque. Lors de nos tests, l'aperçu s'est exécuté avec succès sur démarrage manuel dans huit des neuf secteurs.
 
 <figure><img src="../../.gitbook/assets/cb-automations-fr.png" alt="Liste Automatisations avec des planifications hebdomadaires, chacune Chaque lun. à 07:00 et marquée En pause"><figcaption><p>Les planifications hebdomadaires des modèles sectoriels, toutes en pause.</p></figcaption></figure>
 
-Limites : le résultat apparaît dans l'historique de l'assistant ; il n'y a pas d'envoi par e-mail. Nous n'avons pas testé séparément le démarrage depuis l'écran **Automations**. Nous avons vérifié le résultat quant à son succès et à sa forme, pas chaque ligne quant à son exactitude.
+Limites : le résultat apparaît dans l'historique de l'assistant ; il n'y a pas d'envoi par e-mail. Nous n'avons pas testé séparément le démarrage depuis l'écran **Automatisations**. Nous avons vérifié le résultat quant à son succès et à sa forme, pas chaque ligne quant à son exactitude.
 
 ## Rôles
 

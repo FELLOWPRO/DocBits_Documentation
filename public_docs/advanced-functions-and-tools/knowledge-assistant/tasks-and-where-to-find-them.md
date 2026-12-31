@@ -86,6 +86,8 @@ The knowledge base shows its documents in a list with name, tags and status. **A
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-en.png" alt="List of knowledge bases with a description and a document count on each card"><figcaption><p>The knowledge bases of your organization.</p></figcaption></figure>
 
+If you are working in **CROSS**, select **Add Document**. When prompted, switch to the sub-organization that owns the knowledge base. Select **Add Document** again to open the menu.
+
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Document list of a knowledge base with the open Add Document menu showing Upload Document, Upload Folder and Online Edit"><figcaption><p>The Add Document menu.</p></figcaption></figure>
 
 1. Knowledge Base → open a knowledge base → **Add Document** → **Upload Document**.

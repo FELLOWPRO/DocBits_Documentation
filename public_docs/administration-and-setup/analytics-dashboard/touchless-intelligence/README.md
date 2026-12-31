@@ -4,11 +4,13 @@ Touchless Intelligence beantwoordt twee afzonderlijke vragen: **Heeft DocBits de
 
 ## Video: overzicht van het Touchless-rapport
 
-Deze geïllustreerde inleiding legt uit hoe DocBits documenten omzet in touchless verwerkingsresultaten, hoe u het Touchless-percentage en de trend leest en hoe Document Trace u helpt terugkerende blokkades te vinden en weg te nemen. De video is beschikbaar in het Engels en het Duits.
+**Telt een goedkeuring mee als handmatige bewerking?**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4" %}
+Van de 200 documenten in het voorbeeld zijn er 120 volledig automatisch verwerkt en 40 alleen goedgekeurd. Bekijk waarom het gecombineerde percentage 80% is en hoe u in Document Trace ziet waar een document bleef steken.
 
-[Duitse versie bekijken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/de.mp4)
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/touchless-report-xiaohei/4774d46b0fe8/nl.mp4" %}
+
+[Bekijken met Nederlandse ondertitels · 1:29](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=docs-touchless-report-xiaohei)
 
 ## Video: functies van het Touchless-rapport
 

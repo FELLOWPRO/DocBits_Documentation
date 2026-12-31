@@ -34,6 +34,7 @@ The video shows the five groups of the Settings Overview, the search and Quick L
 | Receive documents by e-mail, FTP or upload | Document Processing → Import | [Import](document-processing/import/README.md) |
 | Send processed documents to the ERP | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Get an API key or set up single sign-on | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Connect DocBits to Infor ION or Vertex Tax | System & Administration → Third-party integrations | [Third-party integrations](third-party-integrations.md) |
 | Change who receives e-mail alerts | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Use the search field at the top of the Settings overview to find any page by name; the Quick Links jump to the pages used most often.
@@ -84,7 +85,7 @@ Control how DocBits communicates with users.
 Manage integrations, monitor system activity and maintain security.
 
 * **Integration & SSO**: API keys for external integrations and Single Sign-On with identity providers. See [Integration](global-settings/integration/README.md).
-* **Third-party integrations**: connections to external systems.
+* **Third-party integrations**: connections to external systems such as Infor ION and Vertex Tax. See [Third-party integrations](third-party-integrations.md).
 * **Watchdog**: automated document import from local directories. See [Watchdog](../setup/watchdog/README.md).
 * **Dashboard**: dashboard behaviour such as filters, export settings, action permissions and status display. See [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit**: system events and audit trails of sign-ins and changes across your organisation. See [Access Audit](log-settings/access-audit.md) and [Analytics](log-settings/analytics.md).

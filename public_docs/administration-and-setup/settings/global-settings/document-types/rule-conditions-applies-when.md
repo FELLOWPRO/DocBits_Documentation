@@ -88,6 +88,26 @@ Informationen, die DocBits über das Dokument selbst kennt, unabhängig von den 
 | **Document Status** | `doc.status` | Ready for validation, Pending Approval, Pending second approval … | Layouts je Workflow-Stufe, Regeln, die nur vor der Genehmigung gelten |
 | **Sub Document Type** | `doc.sub_doc_type` | Ihre Untertypen, z. B. Gutschrift | Regeln nur für einen Untertyp |
 
+### Dokumenttext (`doc.`) <a id="document-text-doc"></a>
+
+Manche Hinweise stehen im Dokument, ohne dass dafür ein eigenes Feld eingerichtet ist. Eine Bedingung kann zum Beispiel alle Seiten nach „Reverse Charge“ durchsuchen oder nur auf der ersten Seite nach „Gutschrift“ suchen. In der Feldauswahl finden Sie dafür die Gruppe **Document text**.
+
+| Feld | Schlüssel | Was die Regel prüft | Beispiel |
+| --- | --- | --- | --- |
+| **Document Content** | `doc.content` | Den erkannten Text aller Seiten | „Reverse Charge“ an beliebiger Stelle |
+| **First Page Content** | `doc.first_page_content` | Nur den Text der ersten Seite | „Gutschrift“ im Briefkopf |
+| **Page Count** | `doc.page_count` | Die Anzahl der Seiten | **greater than** `1` für mehrseitige Dokumente |
+
+Für die beiden Textfelder stehen **contains**, **contains any of**, **contains all of**, **matches (regex)**, **is empty** und **is not empty** zur Verfügung. Mit **Whole words only** suchen Sie nach ganzen Wörtern. So findet „Art“ keinen Treffer in „Artikel“. Mit **Ignore case** ignorieren Sie Groß- und Kleinschreibung. Bei der wörtlichen Suche entspricht ein Leerzeichen auch mehreren Leerzeichen oder Zeilenumbrüchen im erkannten Text. Für **Page Count** verwenden Sie Zahlenvergleiche.
+
+Kann DocBits eine Bedingung nicht auswerten, etwa weil der Text unlesbar ist oder ein regulärer Ausdruck zu lange benötigt, gelten sowohl die Bedingung als auch ihre Verneinung mit `not` als nicht erfüllt.
+
+{% hint style="warning" %}
+**Document Content** und **First Page Content** tragen den Hinweis **Slower**. Beide laden bei jedem Regeldurchlauf den gesamten Dokumenttext. Verwenden Sie ein extrahiertes Feld, wenn es die benötigte Information bereits enthält. **Page Count** liest nur die Seitenzahl aus.
+{% endhint %}
+
+Sie können den Dokumenttext bei der Layoutauswahl, in Transformationsregeln und bei der Validierung von Kopffeldern oder ganzen Tabellen verwenden. Bei der Validierung einzelner Tabellenzeilen steht er nicht zur Verfügung.
+
 ### Kopffelder (`header.`)
 
 Jedes Feld des Dokumenttyps, zum Beispiel **Invoice Number** (`header.invoice_id`), **Supplier ID** (`header.supplier_id`), **Total Amount** (`header.total_amount`), **Currency** (`header.currency`), **Supplier Tax ID** (`header.supplier_tax_id`), **Purchase Order** (`header.purchase_order`). Die Auswahl zeigt die Bezeichnung und in Klammern den technischen Schlüssel. Verwendet wird der aktuelle Wert des Feldes – einschließlich der Korrekturen, die ein Benutzer vorgenommen hat.
@@ -122,6 +142,7 @@ Verwenden Sie JSON-Pfade sparsam. Sie hängen von der internen Struktur der extr
 | | Validierung: Kopffeld | Validierung: Tabellenzeile | Validierung: ganze Tabelle | Transformation: Kopf / Routing / Tabellenzeilen | Transformation: Tabellenspalte | Layoutauswahl |
 | --- | --- | --- | --- | --- | --- | --- |
 | `doc.` Dokumentattribute | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `doc.` Dokumenttext | ✓ | – | ✓ | ✓ | ✓ | ✓ |
 | `header.` Kopffelder | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `row.` Tabellenspalten | – | ✓ | – | – | ✓ | – |
 | `$` JSON-Pfad | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |

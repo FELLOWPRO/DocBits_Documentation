@@ -11,35 +11,35 @@ description: 'P1: 追踪决策表直到分配'
 1. **AND 卡片**运行决策表并存储其返回值。
 2. **THEN 卡片**读取已存储的返回值并分配文档或创建任务。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4" %}
 
-**视频：** 分配卡片中的决策表 · 1:59 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.vtt)
+**视频：** 分配卡片中的决策表 · 1:40 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.vtt)
 
 <details>
 
-<summary>转录文本</summary>
+<summary>按时间查看讲解要点</summary>
 
-**两步完成决策表** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4#t=0.25)
+**两步完成决策表** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=0.25)
 
 决策表决定谁处理一张文档。在工作流中它们分两步工作。And 卡片运行决策表并保留它返回的内容。然后 Then 卡片使用这些返回值来分配文档或创建任务。
 
-**成功、条件不满足或错误** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4#t=16.15)
+**成功、条件不满足或错误** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=13.816)
 
 当决策表为该文档返回至少一个匹配时，And 卡片成功。没有匹配时它以条件不满足结束，并沿橙色的条件不满足路径继续。未选择决策表或决策表无法运行时，它以错误结束。
 
-**运行决策表并存储返回值** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4#t=31.25)
+**运行决策表并存储返回值** · [0:27](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=27.15)
 
 添加 And 卡片 Decision table has returns 并选择决策表。然后将其设置为存储返回的数据。不这样做，后面的卡片就没有可用的内容。
 
-**第一位用户获得文档，所有人获得任务** · [0:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4#t=46.283)
+**第一位用户获得文档，所有人获得任务** · [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=42.183)
 
 在成功路径上，Then 卡片 Assign the document based on the first user return 把文档交给决策表返回的第一位用户。每位返回的用户（包括第一位）都会获得一个任务或通知。请为任务指定标题、描述和优先级，并选择是否同时发送电子邮件。返回值中的组会被忽略。
 
-**无字段：一切来自决策表** · [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4#t=76.483)
+**无字段：一切来自决策表** · [1:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=66.416)
 
 相反，卡片 Assign the document sequentially to User or Group based on decision table 完全没有字段。它从决策表中获取用户和组，各自带有决策表返回的优先级或默认值。在运行结束时，优先级数字最小的条目获得文档，除非另一张卡片已经直接分配了它。
 
-**哪种卡片用于哪种任务** · [1:38](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/en.mp4#t=98.916)
+**哪种卡片用于哪种任务** · [1:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=85.35)
 
 简而言之：要把文档交给一个人并通知其他所有人，使用第一位用户卡片。要让决策表决定一切（包括优先级），使用不带字段的按序卡片。如果只想创建任务，使用用于决策表返回值的任务卡片。
 

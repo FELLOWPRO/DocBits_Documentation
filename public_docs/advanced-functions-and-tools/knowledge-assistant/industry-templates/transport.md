@@ -6,9 +6,13 @@ De vervoerder vraagt wanneer iemand de schade heeft opgemerkt. Vraag naar de opm
 
 ## Twee woorden over een vrachtbrief
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**Wat bewijst de aantekening op de vrachtbrief?**
 
-[Bekijken met Engelse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [De video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+In de video staat ‘Pallet gekanteld’. Controleer de oorspronkelijke tekst op de vrachtbrief voordat u de vervoerder antwoordt. Uit de aantekening alleen blijkt niet wie verantwoordelijk is.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/2c7c54ccbb8c/nl.mp4" %}
+
+[Bekijken met Nederlandse ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/0f55dedddf61bf6c/index.html?v=company-brain-transport) · [De video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/2c7c54ccbb8c/nl.mp4)
 
 [Een kennisbank aanmaken](../set-up-a-knowledge-base.md) · [Een agent instellen](../agents.md) · [Alle negen branchevideo's](README.md)
 

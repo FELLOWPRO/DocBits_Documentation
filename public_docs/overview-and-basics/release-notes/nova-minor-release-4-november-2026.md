@@ -53,7 +53,7 @@ Utilice estos recorridos junto con las notas de la versión para comprender las 
 * [Elegir la automatización adecuada — incluido dónde encajan las Reglas de conciliación de pedidos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/es.mp4)
 * [Reglas de transformación](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/es.mp4)
 * [Reglas de validación personalizadas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/es.mp4)
-* [Diseños y reglas de selección (Vídeo en inglés)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/layouts/v1/en.mp4) · [Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/341025d9d062/es.mp4)
+* [Diseños y reglas de selección](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/layouts/341025d9d062/es.mp4)
 * [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence/v2/es.mp4)
 * [Validación de facturas electrónicas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/es.mp4)
 * [Usuarios y acceso de administrador](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/es.mp4)
@@ -61,14 +61,14 @@ Utilice estos recorridos junto con las notas de la versión para comprender las 
 
 ### AI Table: seis videos breves
 
-Los capítulos 1 y 5 están en español y los demás en inglés. Vea la serie completa o elija el tema que necesite.
+Los vídeos 1, 2, 3, 5 y 6 están en español. El vídeo 4 está en inglés.
 
 1. [Leer la tabla de AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/es.mp4)
-2. [Corregir una columna y enseñar a DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
-3. [Tres problemas típicos](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tres-problemas-tipicos)
+2. [Corregir una columna y enseñar a DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/i-table-part2/v1/es.mp4)
+3. [Dos problemas típicos](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tres-problemas-tipicos)
 4. [Líneas de descuento, impuesto y cantidad cero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 5. [Lo que la IA ya lee correctamente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/es.mp4)
-6. [El asistente y quién puede cambiar qué](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4) · [Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
+6. [El asistente y quién puede cambiar qué](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
 
 Para capturas de pantalla e instrucciones detalladas, consulte la [guía de AI Table](../../end-user-and-partner-section/end-user-section/ai-table/README.md).
 

@@ -14,20 +14,20 @@ Qué ve en la pantalla de validación y qué hace cada icono, columna y botón. 
 
 ### 2. Corregir una columna y enseñar a DocBits
 
-*Idioma del vídeo · inglés*
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/i-table-part2/v1/es.mp4" %}
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
+[Subtítulos en español (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/i-table-part2/v1/es.vtt)
 
-Cómo elegir la columna correcta, dar instrucciones a la IA, probar un cambio y conservarlo para las próximas facturas. Unos 1,7 minutos.
+Cómo elegir la columna correcta, dar instrucciones a la IA, probar un cambio y conservarlo para las próximas facturas. Algo menos de dos minutos.
 
-### 3. Tres problemas típicos
+### 3. Dos problemas típicos <a id="id-3.-tres-problemas-tipicos"></a>
 
-*Idioma del vídeo · inglés*
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/i-table-part3/v1/es.mp4" %}
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
+[Subtítulos en español (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/i-table-part3/v1/es.vtt)
 
 {% hint style="warning" %}
-**No siga el consejo de este vídeo sobre el problema 2 (descuento).** Haga esto en su lugar:
+**Evite aplicar el descuento dos veces.** Elija una de estas opciones según los datos de la factura.
 
 * **La factura muestra un precio de lista y un descuento:** ponga el precio de lista en **Precio unitario**. Ponga el descuento en **Descuento Porcentual**, o en **Descuento** si es un importe para toda la línea.
 * **La factura solo muestra el precio neto, o usted quiere usar el precio neto:** ponga el precio neto en **Precio unitario** y deje vacías las columnas de descuento.
@@ -35,7 +35,7 @@ Cómo elegir la columna correcta, dar instrucciones a la IA, probar un cambio y 
 Nunca use a la vez el precio neto y el descuento: DocBits restaría el descuento dos veces. Ejemplo: 10 unidades, precio de lista 100, descuento del 10 %, importe de línea 900. Con el precio neto 90 y el 10 %, DocBits espera 810 y muestra un error.
 {% endhint %}
 
-Una columna rellena tres campos, un descuento que no se lee y filas adicionales de flete y recargo. Qué ve, qué escribir, cómo comprobarlo. Unos 1,7 minutos.
+Aprenda a corregir la cantidad a la que se refiere el precio y a evitar que se descuente dos veces el mismo importe. Pruebe el cambio y revise las demás columnas antes de guardarlo.
 
 ### 4. Descuento, impuestos y líneas con cantidad cero
 
@@ -53,9 +53,9 @@ Cinco diseños de factura poco habituales que DocBits lee bien sin ayuda, y qué
 
 ### 6. El asistente y quién puede cambiar qué
 
-[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.vtt) · *Idioma del vídeo · inglés*
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4) · [Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.vtt)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4" %}
 
 Cómo ayuda el asistente con la tabla de IA, cómo proponer una mejora y qué solo pueden cambiar los administradores.
 

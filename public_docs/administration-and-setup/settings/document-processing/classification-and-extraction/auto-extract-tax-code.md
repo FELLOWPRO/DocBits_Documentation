@@ -9,10 +9,10 @@ Gdy to ustawienie jest włączone, DocBits automatycznie wypełnia pole kodu pod
 
 ## Gdzie to włączyć
 
-1. Przejdź do **Settings → Document Processing → Classification and Extraction** (grupa na pasku bocznym **Document Processing**).
-2. Na zakładce **General** rozwiń **Extraction** i włącz **Auto extract tax code**.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Klasyfikacja i ekstrakcja**.
+2. Na karcie **Ogólne** rozwiń sekcję **Ekstrakcja** i włącz **Automatyczne wyodrębnianie kodu podatkowego**.
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="Sekcja Extraction w ustawieniach Classification and Extraction z przełącznikiem Auto extract tax code"><figcaption><p>Przełącznik <strong>Auto extract tax code</strong> w ustawieniach Extraction.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1-pl.png" alt="Wyłączona opcja Automatyczne wyodrębnianie kodu podatkowego w sekcji Ekstrakcja"><figcaption><p>Włącz tę opcję, aby DocBits automatycznie uzupełniał kod podatkowy na ekranie walidacji.</p></figcaption></figure>
 
 ## Jak wyznaczany jest kod podatkowy
 
@@ -38,4 +38,4 @@ Powyższe kody to te, których używa logika automatyczna. To, czy można je zmi
 
 Osoby weryfikujące nadal mogą zmienić kod podatkowy na ekranie walidacji przed zatwierdzeniem dokumentu.
 
-**Powiązane instrukcje** · [Classification And Extraction](README.md)
+**Powiązane instrukcje** · [Klasyfikacja i ekstrakcja](README.md)

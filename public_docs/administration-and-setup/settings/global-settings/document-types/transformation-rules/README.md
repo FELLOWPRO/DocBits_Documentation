@@ -54,13 +54,13 @@ Zasady transformacji zastępują większość małych skryptów, które organiza
 
 Zasady transformacji są włączane **dla każdego typu dokumentu** przez **administratora organizacji**. Przełącznik jest **domyślnie wyłączony**: dopóki jest wyłączony dla typu dokumentu, żadna z jego reguł nie jest uruchamiana, nawet jeśli reguły istnieją.
 
-1. Przejdź do **Settings → Document Processing → Document Types**.
-2. Kliknij ikonę **settings** (koło zębate) na karcie workflow typu dokumentu.
-3. Otwórz **Transformation Rules** i włącz przełącznik (dopóki tego nie zrobisz, jest wyłączony). Kliknij **Manage transformation rules**, aby otworzyć listę.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
+2. Kliknij ikonę ustawień (koło zębate) na karcie workflow typu dokumentu.
+3. Otwórz **Zasady transformacji** i włącz przełącznik (dopóki tego nie zrobisz, jest wyłączony). Kliknij **Zarządzaj regułami transformacji**, aby otworzyć listę.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pl.png" alt="Przełączniki Zarządzaj układami, Niestandardowe reguły walidacji i Zasady transformacji w ustawieniach dodatkowych typu dokumentu"><figcaption><p>Przełącznik Zasady transformacji w ustawieniach dodatkowych typu dokumentu</p></figcaption></figure>
 
-Karta workflow typu dokumentu pokazuje teraz link **Transformation Rules** oraz link **Logs** do dzienników wykonania.
+Karta workflow typu dokumentu pokazuje teraz link **Zasady transformacji** oraz link **Logs** do dzienników wykonania.
 
 ## Lista reguł
 
@@ -129,7 +129,7 @@ Dwie opcje kontrolują, jak często reguła jest stosowana:
 
 | Opcja | Efekt |
 | --- | --- |
-| **Run only once per document** | Zwykle reguły uruchamiają się ponownie przy każdym zapisie. Po włączeniu tej opcji reguła jest stosowana do dokumentu **co najwyżej raz** i następnie zostaje z nim zakończona. Przebieg, w którym warunki nie są spełnione, nie jest liczony, więc reguła może jeszcze zostać zastosowana przy późniejszym zapisie. Potrzebne dla kroków, które przy każdym zapisie zmieniłyby wartość ponownie (zobacz [Idempotency](.#run-once-and-idempotency)), oraz dla reguł tabeli danych, które nie powinny ponownie odtwarzać wierszy. |
+| **Run only once per document** | Zwykle reguły uruchamiają się ponownie przy każdym zapisie. Po włączeniu tej opcji reguła jest stosowana do dokumentu **co najwyżej raz** i następnie zostaje z nim zakończona. Przebieg, w którym warunki nie są spełnione, nie jest liczony, więc reguła może jeszcze zostać zastosowana przy późniejszym zapisie. Potrzebne dla kroków, które przy każdym zapisie zmieniłyby wartość ponownie (zobacz [Idempotencja](.#uruchomienie-jednorazowe-i-idempotencja)), oraz dla reguł tabeli danych, które nie powinny ponownie odtwarzać wierszy. |
 | **Also run after master data lookup** | Uruchamia regułę w dodatkowym przebiegu po uzupełnieniu danych Lookup (na przykład danych podstawowych dostawcy) i przed PO matching. Użyj tej opcji, gdy reguła potrzebuje wartości dostarczanej przez Lookup. Reguła nadal uruchamia się też na zwykłych etapach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. |
 
 ### Krok 3 — Potok
@@ -223,7 +223,7 @@ Header field **Purchase Order** · tylko gdy _Purchase Order is empty_ · **Read
 
 Niektórzy dostawcy drukują numer zamówienia tam, gdzie ekstrakcja oczekuje numeru faktury. Wtedy **Invoice Number** zawiera numer PO, a **Purchase Order** jest puste, więc moduł dopasowujący zamówienia nie znajduje nic do dopasowania. Ta reguła kopiuje wartość, zanim rozpocznie się dopasowywanie. Dokument z dokładnie tym problemem może przejść z _not matched_ do _fully matched_ po zapisaniu z regułą. Reguła działa tylko wtedy, gdy **Purchase Order** jest puste, więc nigdy nie nadpisuje numeru wyodrębnionego poprawnie.
 
-### Uporównywalnianie numerów pozycji na potrzeby PO matching
+### Ujednolicanie numerów pozycji przy dopasowywaniu zamówień <a id="uporownywalnianie-numerow-pozycji-na-potrzeby-po-matching"></a>
 
 Table column **INVOICE\_TABLE / ITEM\_NUMBER** · zawsze · Affix: usuń prefiks `Art.-Nr.` → Sanitise: zachowaj znaki alfanumeryczne → Change case UPPERCASE.
 
@@ -283,16 +283,16 @@ Reguły uruchamiają się **przed** PO matching, więc mogą przygotować dokła
 
 | Moduł dopasowujący odczytuje | Reguła może | Przykład |
 | --- | --- | --- |
-| Numer zamówienia w nagłówku | skopiować go z innego pola formularza, wyodrębnić z tekstu, usunąć prefiksy i zera wiodące | [Uzupełnianie zamówienia z pola numeru faktury](.#fill-the-purchase-order-from-the-invoice-number-field) |
-| Numery pozycji wierszy | usunąć prefiksy, usunąć znaki specjalne, ujednolicić wielkość liter | [Uporównywalnianie numerów pozycji](.#make-item-numbers-comparable-for-purchase-order-matching) |
-| Kody jednostek | mapować kody dostawcy na Twoje | [Mapowanie kodów jednostek](.#map-unit-codes) |
-| Liczbę wierszy | scalić wiersze w jeden wiersz sumy | [Jeden wiersz sumy](.#one-total-line-for-a-supplier-matched-on-the-total) |
+| Numer zamówienia w nagłówku | skopiować go z innego pola formularza, wyodrębnić z tekstu, usunąć prefiksy i zera wiodące | [Uzupełnianie zamówienia z pola numeru faktury](.#uzupelnianie-zamowienia-z-pola-numeru-faktury) |
+| Numery pozycji wierszy | usunąć prefiksy, usunąć znaki specjalne, ujednolicić wielkość liter | [Ujednolicanie numerów pozycji](.#uporownywalnianie-numerow-pozycji-na-potrzeby-po-matching) |
+| Kody jednostek | mapować kody dostawcy na Twoje | [Mapowanie kodów jednostek](.#mapowanie-kodow-jednostek) |
+| Liczbę wierszy | scalić wiersze w jeden wiersz sumy | [Jeden wiersz sumy](.#jeden-wiersz-sumy-dla-dostawcy-dopasowywanego-po-sumie) |
 
 Reguły tabeli danych i reguły kolumn zmieniają to, co widzi moduł dopasowujący PO:
 
 * Reguła tabeli danych, która **odtwarza** wiersze (na przykład czyści wszystkie wiersze i dodaje jeden wiersz sumy), zachowuje istniejące dopasowanie zamówienia, o ile tworzy **ponownie te same wiersze** — wartości są porównywane znaczeniowo, więc `1.0` i `1.00` to ten sam wiersz. Wiersze zachowują tożsamość, a dopasowanie przetrwa każdy zapis.
 * Jeśli reguła **zastępuje lub usuwa dopasowane wiersze**, dopasowania nie można zachować. Dokument zapisuje wtedy, która reguła je usunęła, ekran Purchase Order Matching pokazuje to jako przyczynę („_The PO match could not be saved: the transformation rule "…" rebuilt the table_”) oraz administratorzy otrzymują link do reguły. **Historia dopasowań** dokumentu pokazuje krok _Transformation rules_ przed pierwszym etapem dopasowywania wraz z regułami, które zostały uruchomione.
-* Liczba wierszy po zastosowaniu reguł jest tym, co liczą [warunki aktywacji](../more-settings/purchase-order/purchase-order-matching-rules.md#activation-conditions) reguł dopasowujących. Reguła, która scala fakturę w **jeden** wiersz, ma sens tylko razem z regułą dopasowującą po sumie, aktywną dla dokumentów jednopozycyjnych (`[[count(table_lines)]] >= 1`).
+* Liczba wierszy po zastosowaniu reguł jest tym, co liczą [warunki aktywacji](../more-settings/purchase-order/purchase-order-matching-rules.md#warunki-aktywacji) reguł dopasowujących. Reguła, która scala fakturę w **jeden** wiersz, ma sens tylko razem z regułą dopasowującą po sumie, aktywną dla dokumentów jednopozycyjnych (`[[count(table_lines)]] >= 1`).
 
 ## Logs
 

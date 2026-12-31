@@ -88,6 +88,26 @@ Informacje, które DocBits zna o samym dokumencie, niezależnie od wyekstrahowan
 | **Document Status** | `doc.status` | Gotowy do zatwierdzenia, w oczekiwaniu na zatwierdzenie, w oczekiwaniu na drugie zatwierdzenie… | układy dla poszczególnych etapów procesu, reguły obowiązujące tylko przed akceptacją |
 | **Sub Document Type** | `doc.sub_doc_type` | Twoje podtypy, np. nota kredytowa | reguły tylko dla jednego podtypu |
 
+### Tekst dokumentu (`doc.`) <a id="document-text-doc"></a>
+
+Warunek może sprawdzić, czy dokument zawiera określone słowa, nawet jeśli nie ma osobnego pola na tę informację. Możesz na przykład wyszukać zwrot „odwrotne obciążenie” w całym dokumencie lub słowo „korekta” tylko na pierwszej stronie. Na liście pól otwórz grupę **Document text**.
+
+| Pole | Klucz | Co sprawdza DocBits | Przykład |
+| --- | --- | --- | --- |
+| **Document Content** | `doc.content` | Tekst rozpoznany na wszystkich stronach | Wyszukaj „odwrotne obciążenie” w całym dokumencie |
+| **First Page Content** | `doc.first_page_content` | Tekst rozpoznany na pierwszej stronie | Wyszukaj „korekta” na pierwszej stronie |
+| **Page Count** | `doc.page_count` | Liczbę stron dokumentu | Wybierz **greater than** i wpisz `1`, aby znaleźć dokumenty wielostronicowe |
+
+Dla obu pól tekstowych możesz użyć operatorów **contains**, **contains any of**, **contains all of**, **matches (regex)**, **is empty** i **is not empty**. Włącz **Whole words only**, aby wyszukiwać tylko całe słowa. Wtedy „nota” nie pasuje do słowa „adnotacja”. Opcja **Ignore case** pozwala pominąć różnice między wielkimi i małymi literami. Przy wyszukiwaniu dosłownym pojedyncza spacja może odpowiadać kilku spacjom lub znakom końca wiersza w rozpoznanym tekście. Dla **Page Count** użyj porównania liczbowego.
+
+Jeśli tekst jest nieczytelny lub sprawdzanie wyrażenia regularnego trwa zbyt długo, DocBits nie może ocenić warunku. Zarówno warunek, jak i jego zaprzeczenie za pomocą `not` zwracają wtedy fałsz.
+
+{% hint style="warning" %}
+Pola **Document Content** i **First Page Content** mają oznaczenie **Slower**. Przy każdym uruchomieniu reguły DocBits wczytuje cały tekst dokumentu. Jeśli szukana informacja jest już w wyodrębnionym polu, użyj go, aby przyspieszyć sprawdzanie. **Page Count** odczytuje tylko liczbę stron.
+{% endhint %}
+
+Tekstu dokumentu możesz używać przy wyborze układu, w regułach transformacji oraz w regułach walidacji dla nagłówka i całej tabeli. Nie jest dostępny przy walidacji pojedynczych wierszy tabeli.
+
 ### Pola nagłówka (`header.`)
 
 Każde pole typu dokumentu, na przykład **Invoice Number** (`header.invoice_id`), **Supplier ID** (`header.supplier_id`), **Total Amount** (`header.total_amount`), **Currency** (`header.currency`), **Supplier Tax ID** (`header.supplier_tax_id`), **Purchase Order** (`header.purchase_order`). Selektor pokazuje etykietę i w nawiasie klucz techniczny. Używana jest bieżąca wartość pola — wraz z poprawkami wprowadzonymi przez użytkownika.
@@ -122,6 +142,7 @@ Używaj ścieżek JSON oszczędnie. Zależą od wewnętrznej struktury wyekstrah
 | | Walidacja: pole nagłówka | Walidacja: wiersz tabeli | Walidacja: cała tabela | Transformacja: nagłówek / routing / wiersze tabeli | Transformacja: kolumna tabeli | Wybór układu |
 | --- | --- | --- | --- | --- | --- | --- |
 | atrybuty dokumentu `doc.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| tekst dokumentu `doc.content`, `doc.first_page_content`, `doc.page_count` | ✓ | – | ✓ | ✓ | ✓ | ✓ |
 | pola nagłówka `header.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | kolumny tabeli `row.` | – | ✓ | – | – | ✓ | – |
 | ścieżka JSON `$` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -210,7 +231,7 @@ Dla pól, których wartość wybiera się z listy rozwijanej (pochodzenie, statu
 
 Każda funkcja pozwala wypróbować warunek, zanim na nim polegasz:
 
-* **Reguły walidacji** — **Test rule** uruchamia regułę na rzeczywistym dokumencie. „*Rule skipped — scope not matched*” oznacza, że warunek był dla tego dokumentu fałszywy. Zobacz [Test reguły](custom-validation-rules.md#test-reguly).
+* **Reguły walidacji** — **Reguła testowa** uruchamia regułę na rzeczywistym dokumencie. „*Rule skipped — scope not matched*” oznacza, że warunek był dla tego dokumentu fałszywy. Zobacz [Test reguły](custom-validation-rules.md#test-rule).
 * **Zasady transformacji** — **Live preview** ma sekcję **Condition values**: wpisz wartość dla każdego pola warunku i zobacz „*Conditions match — rule runs*” lub „*Conditions do not match — rule is skipped*”.
 * **Reguły wyboru układu** — panel **Live preview · /resolve** pokazuje, która reguła pasuje do przykładowego dokumentu.
 
@@ -231,6 +252,6 @@ Logi można przeszukiwać według **Rule key**, **Rule ID** lub **Document** ora
 | *greater than* nigdy nie pasuje | Pole nie jest liczbą albo jest datą | Użyj pola liczbowego; daty porównuj w kontroli walidacji |
 | Reguła ma zastosowanie do zbyt wielu dokumentów | Linie połączono przez **ANY** zamiast **All** | Sprawdź selektor każdej grupy |
 | W selektorze brakuje kolumn tabeli | Reguła działa raz na dokument | Użyj poziomu **Table line** (walidacja) lub zakresu **Table column** (transformacja) |
-| Warunek działał w podglądzie, ale nie na dokumencie | Podgląd używał wartości wpisanych przez Ciebie | Przetestuj za pomocą **Test rule** na rzeczywistym dokumencie lub sprawdź ślad w logu |
+| Warunek działał w podglądzie, ale nie na dokumencie | Podgląd używał wartości wpisanych przez Ciebie | Użyj opcji **Reguła testowa** na rzeczywistym dokumencie lub sprawdź ślad w logu |
 
 **Kiedy stosować regułę?** · [Pola i reguły](../../../../practice/50-cases.md#set-3)

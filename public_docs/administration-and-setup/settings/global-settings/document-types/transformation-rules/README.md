@@ -31,7 +31,7 @@ Una transformación modifica datos existentes; no vuelve a ejecutar el OCR. Lee 
 * las **rows** de una tabla de datos (vaciarlas, añadir una fila),
 * un **atributo del documento** — hoy la suborganización a la que pertenece (**Routing**).
 
-Cada regla **lee** un valor, lo envía a través de un breve **pipeline** de pasos y **vuelve a escribir** el resultado. Las reglas se ejecutan antes de la comparación de pedidos; consulte [Cuándo se ejecutan las reglas](#cuándo-se-ejecutan-las-reglas) para ver las pasadas exactas. Si una regla debe ejecutarse en un orden fijo respecto a la validación o a los scripts, compruebe primero el registro de ejecución.
+Cada regla **lee** un valor, lo envía a través de un breve **pipeline** de pasos y **vuelve a escribir** el resultado. Las reglas se ejecutan antes de la comparación de pedidos; consulte [Cuándo se ejecutan las reglas](#cuando-se-ejecutan-las-reglas) para ver las pasadas exactas. Si una regla debe ejecutarse en un orden fijo respecto a la validación o a los scripts, compruebe primero el registro de ejecución.
 
 Las reglas de transformación sustituyen la mayoría de los pequeños scripts que las organizaciones solían escribir para «recortar siempre este campo», «asignar los códigos de unidad de este proveedor», «añadir el prefijo que espera nuestro ERP» o «agrupar las líneas de este proveedor en una única línea de total» — con un formulario, una vista previa en vivo y sin código.
 
@@ -64,7 +64,7 @@ La tarjeta del tipo de documento muestra ahora un enlace **Transformation Rules*
 
 ## La lista de reglas
 
-La lista muestra todas las reglas del tipo de documento, ordenadas por **prioridad** y después por nombre. Este **no** es el orden en que se ejecutan las reglas: cuando se procesa un documento, primero va el ámbito (consulte [Cuándo se ejecutan las reglas](#cuándo-se-ejecutan-las-reglas)); la prioridad solo decide el orden dentro de un ámbito.
+La lista muestra todas las reglas del tipo de documento, ordenadas por **prioridad** y después por nombre. Este **no** es el orden en que se ejecutan las reglas: cuando se procesa un documento, primero va el ámbito (consulte [Cuándo se ejecutan las reglas](#cuando-se-ejecutan-las-reglas)); la prioridad solo decide el orden dentro de un ámbito.
 
 <figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-es.png" alt="La lista de reglas de transformación con números de posición, filtros de ámbito, los botones Exportar e Importar y el menú abierto de una regla"><figcaption><p>La lista de reglas: posición, etiquetas de ámbito y filtros arriba, Exportar e Importar en la barra de herramientas y el menú de una regla.</p></figcaption></figure>
 
@@ -129,7 +129,7 @@ Dos opciones controlan con qué frecuencia se aplica la regla:
 
 | Opción | Efecto |
 | --- | --- |
-| **Run only once per document** | Normalmente las reglas se ejecutan de nuevo en cada guardado. Con esta opción activada, la regla se aplica **como máximo una vez** a un documento y después queda terminada para él. Una pasada en la que las condiciones no coinciden no cuenta, así que la regla aún puede aplicarse en un guardado posterior. Necesario para pasos que volverían a cambiar el valor en cada guardado (consulte [Idempotencia](.#run-once-and-idempotency)) y para reglas de tabla de datos que no deben reconstruir las líneas otra vez. |
+| **Run only once per document** | Normalmente las reglas se ejecutan de nuevo en cada guardado. Con esta opción activada, la regla se aplica **como máximo una vez** a un documento y después queda terminada para él. Una pasada en la que las condiciones no coinciden no cuenta, así que la regla aún puede aplicarse en un guardado posterior. Necesario para pasos que volverían a cambiar el valor en cada guardado (consulte [Idempotencia](.#ejecucion-unica-e-idempotencia)) y para reglas de tabla de datos que no deben reconstruir las líneas otra vez. |
 | **Also run after master data lookup** | Ejecuta la regla en una pasada adicional después de rellenar los datos del lookup (por ejemplo, los datos maestros del proveedor) y antes de la comparación de pedidos. Úsela cuando la regla necesite un valor que proporciona un lookup. La regla se sigue ejecutando también en las etapas habituales. Una regla de ejecución única con esta opción se retiene durante la pasada posterior a la extracción; si se omite el lookup, una pasada posterior aún puede aplicarla. |
 
 ### Paso 3 — El pipeline
@@ -283,16 +283,16 @@ Las reglas se ejecutan **antes** de la comparación de pedidos, así que pueden 
 
 | El comparador lee | Una regla puede | Ejemplo |
 | --- | --- | --- |
-| El número de pedido de la cabecera | copiarlo desde otro campo, extraerlo de un texto, quitar prefijos y ceros iniciales | [Rellenar el pedido desde el campo del número de factura](.#fill-the-purchase-order-from-the-invoice-number-field) |
-| Los números de artículo de las líneas | quitar prefijos, eliminar caracteres especiales, unificar mayúsculas y minúsculas | [Hacer comparables los números de artículo](.#make-item-numbers-comparable-for-purchase-order-matching) |
-| Los códigos de unidad | asignar los códigos del proveedor a los suyos | [Asignar códigos de unidad](.#map-unit-codes) |
-| El número de líneas | agrupar las líneas en una única línea de total | [Una única línea de total](.#one-total-line-for-a-supplier-matched-on-the-total) |
+| El número de pedido de la cabecera | copiarlo desde otro campo, extraerlo de un texto, quitar prefijos y ceros iniciales | [Rellenar el pedido desde el campo del número de factura](.#rellenar-el-pedido-desde-el-campo-del-numero-de-factura) |
+| Los números de artículo de las líneas | quitar prefijos, eliminar caracteres especiales, unificar mayúsculas y minúsculas | [Hacer comparables los números de artículo](.#hacer-comparables-los-numeros-de-articulo-para-la-comparacion-de-pedidos) |
+| Los códigos de unidad | asignar los códigos del proveedor a los suyos | [Asignar códigos de unidad](.#asignar-codigos-de-unidad) |
+| El número de líneas | agrupar las líneas en una única línea de total | [Una única línea de total](.#una-unica-linea-de-total-para-un-proveedor-comparado-por-el-total) |
 
 Las reglas de tabla de datos y las reglas de columna cambian lo que ve el comparador de pedidos:
 
 * Una regla de tabla de datos que **reconstruye** líneas (por ejemplo, vaciar todas las filas y añadir una línea de total) mantiene una coincidencia de pedido existente siempre que produzca **las mismas líneas otra vez** — los valores se comparan por significado, así que `1.0` y `1.00` son la misma línea. Las líneas conservan su identidad y la coincidencia sobrevive a cada guardado.
 * Si una regla **reemplaza o elimina líneas que estaban comparadas**, la coincidencia no se puede mantener. El documento registra entonces qué regla la descartó, la pantalla Purchase Order Matching lo muestra como motivo («_The PO match could not be saved: the transformation rule "…" rebuilt the table_») y los administradores reciben un enlace a la regla. El **historial de coincidencias** del documento muestra un paso _Transformation rules_ antes de la primera etapa de comparación con las reglas que se ejecutaron.
-* El número de líneas después de las reglas es lo que cuentan las [condiciones de activación](../more-settings/purchase-order/purchase-order-matching-rules.md#activation-conditions) de las reglas de comparación. Una regla que agrupa una factura en **una** línea solo tiene sentido junto con una regla de comparación por total que esté activa para documentos de una línea (`[[count(table_lines)]] >= 1`).
+* El número de líneas después de las reglas es lo que cuentan las [condiciones de activación](../more-settings/purchase-order/purchase-order-matching-rules.md#condiciones-de-activacion) de las reglas de comparación. Una regla que agrupa una factura en **una** línea solo tiene sentido junto con una regla de comparación por total que esté activa para documentos de una línea (`[[count(table_lines)]] >= 1`).
 
 ## Registros
 

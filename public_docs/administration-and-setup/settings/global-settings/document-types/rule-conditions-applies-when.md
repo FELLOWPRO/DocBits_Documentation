@@ -88,6 +88,26 @@ Información que DocBits conoce sobre el propio documento, independiente de los 
 | **Document Status** | `doc.status` | Listo para validación, Pendiente de aprobación, Pendiente de segunda aprobación… | diseños por fase del flujo de trabajo, reglas que solo se aplican antes de la aprobación |
 | **Sub Document Type** | `doc.sub_doc_type` | sus subtipos, p. ej., abono | reglas para un solo subtipo |
 
+### Texto del documento (`doc.`) <a id="document-text-doc"></a>
+
+Si un dato aparece en el documento y no tiene un campo propio, puedes buscarlo en el texto reconocido. Por ejemplo, una regla puede buscar «inversión del sujeto pasivo» en cualquier página o «abono» solo en la primera. En el selector de campos, abre **Document text**.
+
+| Campo | Clave | Qué comprueba | Ejemplo |
+| --- | --- | --- | --- |
+| **Document Content** | `doc.content` | El texto de todas las páginas | Buscar «inversión del sujeto pasivo» en todo el documento |
+| **First Page Content** | `doc.first_page_content` | El texto de la primera página | Buscar «abono» en la portada |
+| **Page Count** | `doc.page_count` | El número de páginas | Usar **greater than** con `1` para detectar documentos de varias páginas |
+
+Los dos campos de texto admiten **contains**, **contains any of**, **contains all of**, **matches (regex)**, **is empty** e **is not empty**. Activa **Whole words only** para buscar palabras completas. Así, «pago» no coincide con «impago». Con **Ignore case** se ignora la diferencia entre mayúsculas y minúsculas. En una búsqueda literal, un espacio también puede coincidir con varios espacios o saltos de línea del texto reconocido. Para **Page Count**, usa comparaciones numéricas.
+
+Si DocBits no puede evaluar la condición porque el texto es ilegible o se agota el tiempo de una expresión regular, tanto la condición como su negación con `not` se consideran incumplidas.
+
+{% hint style="warning" %}
+**Document Content** y **First Page Content** llevan la etiqueta **Slower** porque cargan todo el texto cada vez que se ejecuta la regla. Si ya tienes un campo con el dato extraído, úsalo para agilizar la comprobación. **Page Count** solo consulta el número de páginas.
+{% endhint %}
+
+Puedes usar el texto del documento para seleccionar diseños, aplicar reglas de transformación y validar campos de cabecera o tablas completas. No está disponible para validar filas individuales.
+
 ### Campos de cabecera (`header.`)
 
 Cada campo del tipo de documento, por ejemplo **Invoice Number** (`header.invoice_id`), **Supplier ID** (`header.supplier_id`), **Total Amount** (`header.total_amount`), **Currency** (`header.currency`), **Supplier Tax ID** (`header.supplier_tax_id`), **Purchase Order** (`header.purchase_order`). El selector muestra la etiqueta y, entre paréntesis, la clave técnica. El valor utilizado es el valor actual del campo, incluidas las correcciones realizadas por un usuario.
@@ -122,6 +142,7 @@ Utilice las rutas JSON con moderación. Dependen de la estructura interna de los
 | | Validation: Header field | Validation: Table line | Validation: Whole table | Transformación: encabezado/enrutamiento/filas de tabla | Transformation: Table column | Layout selection |
 | --- | --- | --- | --- | --- | --- | --- |
 | Atributos del documento `doc.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Texto del documento `doc.` | ✓ | – | ✓ | ✓ | ✓ | ✓ |
 | Campos de cabecera `header.` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Columnas de tabla `row.` | – | ✓ | – | – | ✓ | – |
 | Ruta JSON `$` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -210,7 +231,7 @@ En los campos cuyo valor se elige en una lista desplegable (origen, estado, mone
 
 Cada función le permite probar una condición antes de confiar en ella:
 
-* **Reglas de validación** — **Test rule** ejecuta la regla contra un documento real. “*Rule skipped — scope not matched*” significa que la condición era falsa para ese documento. Consulte [Test rule](custom-validation-rules.md#test-rule).
+* **Reglas de validación** — **Test rule** ejecuta la regla contra un documento real. “*Rule skipped — scope not matched*” significa que la condición era falsa para ese documento. Consulte [Probar regla](custom-validation-rules.md#probar-regla).
 * **Reglas de transformación** — la **Live preview** tiene **Condition values**: escriba un valor para cada campo de la condición y vea “*Conditions match — rule runs*” o “*Conditions do not match — rule is skipped*”.
 * **Reglas de selección de diseño** — el panel **Live preview · /resolve** muestra qué regla coincidió para un documento de muestra.
 

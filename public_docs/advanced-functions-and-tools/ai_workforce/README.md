@@ -12,7 +12,7 @@ Piense en ello como un equipo que usted dirige, no como una herramienta que uste
 * El plan se descompone en **Asuntos** (tareas individuales), cada uno gestionado por un **agente Especialista** o por una **persona**.
 * Los Especialistas informan de sus resultados y el Orquestador sintetiza el resultado final.
 
-Los _agentes_ que desempeñan esos roles no son fijos: DocBits incluye un **DocBits Orchestrator** listo para usar y dos especialistas predeterminados, y usted puede crear los suyos propios (consulte [Agentes](.#agents)).
+Los _agentes_ que desempeñan esos roles no son fijos: DocBits incluye un **DocBits Orchestrator** listo para usar y dos especialistas predeterminados, y usted puede crear los suyos propios (consulte [Agentes](.#agentes)).
 
 Una ejecución típica, de principio a fin: llega una factura por correo electrónico → se crea una Misión → el Orquestador la planifica y despacha Asuntos a los especialistas (clasificar, extraer, validar, conciliar con la orden de compra) → un paso sensible se detiene en la **Bandeja de entrada** para que una persona lo apruebe → tras la aprobación, el documento se exporta y la Misión se completa. Usted observa todo el proceso desde el **Panel**, mantiene juntas las ejecuciones relacionadas en **Proyectos** e interviene a través de la **Bandeja de entrada** y los **Asuntos** siempre que se necesite una decisión humana.
 
@@ -28,9 +28,17 @@ Una vez habilitada, **AI Workforce** aparece en la barra lateral de navegación 
 
 ## Panel
 
-El **Panel** es su vista general de la AI Workforce: KPI, gráficos y listas de actividad de un vistazo. Usted elige qué métricas se muestran.
+El **Panel** le permite consultar el estado de los agentes y el avance de las misiones. Si está activada la **Flota de agentes**, las tarjetas de la parte superior muestran qué agentes están trabajando.
 
-Para configurar las métricas activas, abra los **Ajustes** (icono de engranaje) y utilice el panel **Widgets del panel**. Active o desactive cada widget y pulse **Guardar**; su selección se almacena como una preferencia personal, de modo que cada usuario puede adaptar su propia vista.
+<figure><img src="../../.gitbook/assets/ai-workforce-cards-es-20270101.png" alt="Tres tarjetas de agentes con el rol Especialista y el estado inactivo"><figcaption><p>En este ejemplo, los tres especialistas están inactivos. El nombre identifica al agente y la última línea indica su estado.</p></figcaption></figure>
+
+**La selección de widgets se aplica a toda la organización.** Antes de cambiarla, compruebe qué datos necesita el resto del equipo.
+
+1. Abra **Ajustes** en el menú de AI Workforce.
+2. En **Widgets del panel de control**, active o desactive los elementos que quiera mostrar. Por ejemplo, **Misiones activas** está disponible como indicador y como lista. El indicador muestra cuántas hay y la lista permite abrir una misión para revisar sus tareas.
+3. Pulse **Guardar** y vuelva al **Panel** para comprobar el resultado.
+
+<figure><img src="../../.gitbook/assets/ai-workforce-scope-es-20270101.png" alt="Aviso de que los cambios en los widgets se aplican a toda la organización"><figcaption><p>Compruebe el alcance del cambio antes de guardar la selección de widgets.</p></figcaption></figure>
 
 Los widgets disponibles incluyen:
 
@@ -41,7 +49,7 @@ Los widgets disponibles incluyen:
 
 ## Bandeja de entrada
 
-La **Bandeja de entrada** es donde el trabajo espera la **atención humana**. Cuando un agente está a punto de ejecutar una herramienta que necesita autorización, detiene la tarea y genera aquí una **solicitud de aprobación**. Esto es la supervisión humana (HITL, Human-in-the-Loop): la acción no se ejecuta hasta que una persona lo decide. Que una herramienta concreta necesite autorización lo determinan el **modo de aprobación** del agente y los marcadores de **crítico** de sus herramientas (consulte [Ajustes del agente](.#agent-settings)).
+La **Bandeja de entrada** es donde el trabajo espera la **atención humana**. Cuando un agente está a punto de ejecutar una herramienta que necesita autorización, detiene la tarea y genera aquí una **solicitud de aprobación**. Esto es la supervisión humana (HITL, Human-in-the-Loop): la acción no se ejecuta hasta que una persona lo decide. Que una herramienta concreta necesite autorización lo determinan el **modo de aprobación** del agente y los marcadores de **crítico** de sus herramientas (consulte [Ajustes del agente](.#ajustes-del-agente)).
 
 Cada elemento de la Bandeja de entrada muestra el título de la solicitud, el agente que la generó y una breve descripción de lo que requiere una decisión. Desde el elemento puede:
 
@@ -125,7 +133,7 @@ Cada agente —del sistema o personalizado— tiene un menú de ajustes con las 
   * **Medium** _(predeterminado)_: calidad y coste equilibrados.
   * **High**: razonamiento profundo para tareas más difíciles; mayor coste.
   * **X-High**: máximo razonamiento; coste más alto.
-* **Modo de aprobación**: cuánto del trabajo del agente necesita autorización humana en la [Bandeja de entrada](.#inbox):
+* **Modo de aprobación**: cuánto del trabajo del agente necesita autorización humana en la [Bandeja de entrada](.#bandeja-de-entrada):
   * **None**: el agente ejecuta cada herramienta automáticamente; no se envía nada para aprobación.
   * **Critical** _(predeterminado)_: solo las herramientas marcadas como **críticas** requieren aprobación; todo lo demás se ejecuta automáticamente. Las herramientas críticas son las acciones sensibles, de escritura o externas (por ejemplo, _cargar/importar documento_, _actualizar campos del documento_, _responder correo electrónico_, _enviar notificación_). En este modo, una herramienta crítica **siempre** genera una solicitud de aprobación en la Bandeja de entrada. Puede ajustar herramientas individuales (marcar una herramienta normalmente segura como que necesita aprobación, o quitar esa marca a una crítica); estas anulaciones por herramienta solo se aplican en el modo Critical.
   * **All**: cada herramienta que ejecuta el agente requiere aprobación.

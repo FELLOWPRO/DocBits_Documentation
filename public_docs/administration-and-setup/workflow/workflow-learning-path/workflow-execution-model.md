@@ -10,6 +10,28 @@ Een workflow heeft een aanleiding en passende voorwaarden nodig. **Documenttype 
 
 ## Van gebeurtenis naar actie
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4" %}
+
+**Video:** Wanneer een workflow start · 0:42 · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.vtt)
+
+<details>
+
+<summary>Transcriptie</summary>
+
+**Een statuswijziging start de workflows** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=0.25)
+
+Workflows starten wanneer de status van een document verandert. De eerste keer is wanneer een nieuw document klaar is voor validatie. De workflows lopen op de achtergrond en zolang ze lopen, is het document vergrendeld.
+
+**Workflow In Progress: het document is vergrendeld** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
+
+In het documentdashboard toont het document Workflow In Progress. Het kan niet worden geopend, zodat niemand het wijzigt terwijl een workflow ermee bezig is.
+
+**Klaar: de status is terug** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
+
+Wanneer de workflows klaar zijn, werkt het dashboard zichzelf bij: het document toont weer zijn status en opent zoals gewoonlijk. Om te zien wat de workflows hebben gedaan, opent u het menu van het document en kiest u Workflow logs.
+
+</details>
+
 1. Controleer de organisatie, rechten en Workflow-module, plus de Advanced-toegang waar nodig.
 2. Bepaal de aanleiding: documentverwerking, een expliciete handmatige aanroep of een ondersteunde gebeurtenistrigger. Gebruik alleen triggers die de kaartcatalogus van uw versie daadwerkelijk aanbiedt.
 3. In Standard Workflow moeten When en alle And-voorwaarden overeenkomen. Een onware voorwaarde stopt die lineaire kaartvolgorde.

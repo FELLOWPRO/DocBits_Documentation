@@ -172,38 +172,53 @@ Notities zijn alleen voor mensen. Ze hangen aan geen enkele kaart en worden nooi
 
 </details>
 
-- **+ Add** — open het nodemenu om een node toe te voegen (zie [Nodes](nodes.md)).
-- **Undo / Redo** — stap achteruit of vooruit door je wijzigingen.
-- **Zoom in / Zoom out** — wijzig het zoomniveau van het canvas.
-- **Workflow name** — geef de workflow inline een naam.
-- **Edit description** — voeg een beschrijving voor de workflow toe.
-- **Variables** — open het [Variables](variables.md)-paneel.
-- **Help** — open het dialoogvenster met sneltoetsen en hulp.
-- **Validate / Test** — controleer en voer de stroom uit (zie [Validation & Testing](validation-and-testing.md)).
-- **Snap to grid** — schakel het uitlijnen van nodes op het raster in of uit voor nette indelingen.
-- **Mini-map** — schakel een klein overzichtskaartje in of uit om door grote grafen te navigeren.
-- **Save** — sla de workflow op. Een **auto-save**-indicator toont wanneer de stroom voor het laatst automatisch is opgeslagen.
+- Klik op **+ Toevoegen** om het menu met [knooppunten](nodes.md) te openen.
+- Met de pijlen maak je wijzigingen ongedaan of herstel je ze. Zoom in of uit om meer of minder details op het canvas te zien.
+- Vul **Workflownaam** in en voeg eventueel een beschrijving toe.
+- Open het paneel met [variabelen](variables.md) om waarden voor de workflow in te stellen.
+- Open de hulp voor een overzicht van de sneltoetsen. In [Valideren en testen](validation-and-testing.md) lees je hoe je de workflow met een document test.
+- Lijn de knooppunten uit op het raster. Gebruik de minikaart om je weg te vinden in grote workflows.
+- Sla de workflow op. De indicator voor automatisch opslaan toont wanneer DocBits de workflow voor het laatst automatisch heeft opgeslagen.
 
 ## Sneltoetsen
 
-Druk op <kbd>?</kbd> op het canvas om op elk moment het dialoogvenster met sneltoetsen en hulp te openen.
+Per ongeluk een knooppunt verwijderd? Haal het terug met **⌘ + Z** op een Mac of **Ctrl + Z** in Windows en Linux. Was je tekst aan het bewerken? Klik dan eerst op een leeg deel van het canvas, zodat de sneltoets op de workflow werkt.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Dialoogvenster met sneltoetsen en hulp"><figcaption><p>Het dialoogvenster met sneltoetsen en hulp — sneltoetsen, markeren van het uitvoeringspad en verbindingskleuren.</p></figcaption></figure>
+In de video zie je hoe je knooppunten kopieert, verplaatst en terugzet. Aan het einde controleer je de opbouw van de workflow en open je het venster waarin je een testdocument kiest.
 
-| Sneltoets | Actie |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Workflow opslaan |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Workflow valideren |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Workflow testen |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Ongedaan maken / Opnieuw |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Geselecteerde nodes kopiëren / plakken / dupliceren |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Alle nodes selecteren |
-| <kbd>Shift</kbd> + Slepen | Nodes selecteren (slepen) |
-| <kbd>Cmd/Ctrl</kbd> + Linkerklik | Node toevoegen aan/verwijderen uit selectie |
-| Rechterklik | Menu Node toevoegen |
-| <kbd>Del</kbd> | Geselecteerde node verwijderen |
-| <kbd>?</kbd> | Deze hulp tonen |
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/e67fab7a4b10/nl.mp4" %}
+
+[Bekijk in de videotheek · 1:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/e17665bf3ca3c934/index.html?v=short-workflow-shortcuts) · [Nederlandse ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/e67fab7a4b10/nl.vtt)
+
+Druk op **?** om de hulp met sneltoetsen te openen. Met **Esc** ga je terug naar het canvas.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-nl-20261231.png" alt="Sneltoetsen in de workfloweditor op een Mac." width="560"><figcaption><p>Het symbool ⌘ staat voor de Command-toets op een Mac. Gebruik Ctrl in Windows en Linux.</p></figcaption></figure>
+
+| Actie | Mac | Windows en Linux |
+|---|---|---|
+| Ongedaan maken | ⌘ + Z | Ctrl + Z |
+| Opnieuw uitvoeren | ⌘ + Shift + Z | Ctrl + Shift + Z |
+| Selectie kopiëren | ⌘ + C | Ctrl + C |
+| Plakken | ⌘ + V | Ctrl + V |
+| Selectie dupliceren | ⌘ + D | Ctrl + D |
+| Alle knooppunten selecteren | ⌘ + A | Ctrl + A |
+| Knooppunt aan de selectie toevoegen of eruit verwijderen | ⌘ + linkermuisknop | Ctrl + linkermuisknop |
+| Selectiekader trekken | Shift + slepen | Shift + slepen |
+| Geselecteerde knooppunten verwijderen | Backspace of Delete | Delete |
+| Workflow valideren | ⌘ + Shift + V | Ctrl + Shift + V |
+| Testvenster openen | ⌘ + Shift + T | Ctrl + Shift + T |
+| Workflow opslaan | ⌘ + S | Ctrl + S |
+
+Klik met de rechtermuisknop op een leeg deel van het canvas om het menu voor het toevoegen van een knooppunt te openen. Klik met de linkermuisknop op een leeg deel om de selectie op te heffen.
+
+**Wat bevestigt de validatie?** In dit voorbeeld controleert het eerste knooppunt of het document een factuur is. Het tweede knooppunt keurt het document goed. De groene melding bevestigt dat de workflow geldig is opgebouwd.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-nl-20261231.png" alt="Groene melding ‘De workflow is geldig.’" width="356"><figcaption><p>Open het venster Selecteer testdocument en kies een document om het resultaat te controleren.</p></figcaption></figure>
+
+Zie je de melding **De naam van de workflow moet worden opgegeven**? Vul bij **Workflownaam** minstens drie tekens in en sla de workflow opnieuw op.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-nl-20261231.png" alt="Melding over de minimale lengte van drie tekens voor de workflownaam." width="356"><figcaption><p>Het concept in de video is niet opgeslagen omdat de naam ontbrak.</p></figcaption></figure>
 
 ## Volgende stappen
 
-- Bouw de stroom met [Nodes](nodes.md) en [Variables](variables.md).
+- Bouw de workflow met [knooppunten](nodes.md) en [variabelen](variables.md).

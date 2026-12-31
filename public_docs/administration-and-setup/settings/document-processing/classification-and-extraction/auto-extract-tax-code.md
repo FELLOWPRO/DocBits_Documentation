@@ -9,10 +9,10 @@ Wenn diese Einstellung eingeschaltet ist, füllt DocBits das Steuercode-Feld im 
 
 ## Aktivierung
 
-1. Öffnen Sie **Settings → Document Processing → Classification and Extraction** (Seitenleistengruppe **Document Processing**).
-2. Klappen Sie auf dem Tab **General** den Abschnitt **Extraction** auf und schalten Sie **Auto extract tax code** ein.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Klassifizierung und Extraktion**.
+2. Klappen Sie auf der Registerkarte **Allgemein** den Abschnitt **Extraktion** auf und schalten Sie **Steuercode automatisch extrahieren** ein.
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="Der Abschnitt Extraction der Einstellungen für Klassifizierung und Extraktion mit dem Schalter Auto extract tax code"><figcaption><p>Der Schalter <strong>Auto extract tax code</strong> in den Extraktionseinstellungen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1-de.png" alt="Abschnitt Extraktion mit dem ausgeschalteten Schalter Steuercode automatisch extrahieren"><figcaption><p>Aktivieren Sie „Steuercode automatisch extrahieren“, damit DocBits das Feld bei der Verarbeitung ausfüllt.</p></figcaption></figure>
 
 ## So wird der Steuercode ermittelt
 

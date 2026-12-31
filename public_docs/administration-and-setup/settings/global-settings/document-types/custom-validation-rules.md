@@ -39,7 +39,7 @@ Benutzerdefinierte Validierungsregeln werden **pro Dokumenttyp** eingeschaltet. 
 3. Öffnen Sie den Abschnitt **Custom Validation Rules** und schalten Sie den Schalter ein.
 4. Klicken Sie auf **Manage validation rules**, um die Regelliste zu öffnen.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>Die Schalter für Manage Layouts, Custom Validation Rules und Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-de.png" alt="Zusätzliche Einstellungen eines Dokumenttyps mit Schaltern für Layouts, Validierungsregeln und Transformationsregeln"><figcaption><p>Aktivieren Sie die benutzerdefinierten Validierungsregeln für den Dokumenttyp. Über „Validierungsregeln verwalten“ öffnen Sie die Regelliste.</p></figcaption></figure>
 
 Ab sofort zeigt die Karte des Dokumenttyps auch einen Link **Validation Rules** und einen Link **Logs** für die Ausführungsprotokolle.
 
@@ -88,7 +88,7 @@ Klicken Sie auf **New rule**. Der Builder hat drei Schritte. **Test rule** und *
 
 ### Schritt 1 — Name & Geltungsbereich
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207.png" alt="Step 1 of the validation rule builder with the four rule levels Header field, Table line, Whole table and Field group"><figcaption><p>Schritt 1 für eine Kopffeld-Regel. Die vier Schaltflächen der Ebene bestimmen, was die Regel sehen kann und wo der Fehler angezeigt wird.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-de.png" alt="Auswahl der Regelebene im ersten Schritt für eine neue Kopffeldregel"><figcaption><p>Wählen Sie unter „Name und Geltungsbereich“ die passende Ebene. Sie bestimmt, welche Werte die Regel prüfen kann und wo Fehler erscheinen.</p></figcaption></figure>
 
 | Einstellung                            | Was sie bewirkt                                                                                                                                                                      |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -112,9 +112,9 @@ Klicken Sie auf **New rule**. Der Builder hat drei Schritte. **Test rule** und *
 
 **Whole table**-Regeln bieten nur die Prüfung **Formula**; die anderen Prüfungen sind auf dieser Ebene nicht verfügbar. Bei einer **Field group**-Regel zeigt Schritt 1 eine Auswahl **Field group** (die Regel wird mit dem Badge *Field group · name* aufgelistet).
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207.png" alt="Step 1 of a Field group rule with the Field group picker next to the rule name and key"><figcaption><p>Schritt 1 einer Field group-Regel: Die Auswahl Field group ersetzt das Zielfeld. Die Auswahl ist leer, wenn kein Layout eine wiederholbare Gruppe hat.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-de.png" alt="Auswahl einer Feldgruppe und Zuordnung des Fehlers zu einem Feld"><figcaption><p>Eine Feldgruppenregel prüft jede Wiederholung der Gruppe. Ohne wiederholbare Gruppe im Layout bleibt die Auswahl leer.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207.png" alt="Step 1 for a table line rule with the table name and the column that shows the error"><figcaption><p>Eine Table line-Regel: die Tabelle und die Spalte, die den Fehler anzeigt</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-de.png" alt="Regel für eine Tabellenzeile mit Auswahl der Tabelle und Fehlerspalte"><figcaption><p>Legen Sie fest, welche Tabelle die Regel prüft und in welcher Spalte der Fehler erscheinen soll.</p></figcaption></figure>
 
 ### Schritt 2 — Applies when
 
@@ -124,7 +124,7 @@ Legen Sie fest, ob die Regel für jedes Dokument oder nur für einige gilt. Lass
 
 Bei Table line-Regeln kann die Bedingung auch die Spalten der aktuellen Zeile verwenden und wird **Zeile für Zeile** ausgewertet: Zeilen, die nicht zutreffen, werden einfach nicht geprüft.
 
-<figure><img src="../../../../.gitbook/assets/applies-when-row-condition.png" alt="A row condition"><figcaption><p>Nur Artikelzeilen (Zeilen mit einer Artikelnummer) werden geprüft</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/applies-when-row-condition-de.png" alt="Zeilenbedingung für eine nicht leere Artikelnummer im Feld ITEM_NUMBER"><figcaption><p>Die Prüfung gilt nur für Zeilen mit einer Artikelnummer. Der Operator „is not empty“ schließt leere Felder aus.</p></figcaption></figure>
 
 Bedingungen werden ausführlich — jedes Feld, jeder Operator und jede Vergleichsregel, mit vielen Beispielen — auf [Rule Conditions (Applies when)](rule-conditions-applies-when.md) erklärt. Eine Bedingung am Kopf oder an der ganzen Tabelle kann auch den Text auf dem Dokument selbst prüfen (**Document text**-Felder wie _Document Content_ und _First Page Content_, markiert als **Slower**) — siehe [Document text](rule-conditions-applies-when.md#document-text-doc).
 
@@ -132,7 +132,7 @@ Bedingungen werden ausführlich — jedes Feld, jeder Operator und jede Vergleic
 
 Wählen Sie eine Prüfung. Die Einstellungen unter den Karten ändern sich je nach gewählter Prüfung.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207.png" alt="Step 3 of the rule builder with the seven checks Required, Formula, Pattern, Range, Compare fields, Allowed values and List of Values"><figcaption><p>Die sieben Prüfungen. Required benötigt keine weiteren Einstellungen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-de.png" alt="Sieben Prüfarten im dritten Schritt mit der ausgewählten Option Erforderlich"><figcaption><p>„Erforderlich“ prüft, ob das Zielfeld einen Wert enthält. Weitere Einstellungen sind dafür nicht nötig.</p></figcaption></figure>
 
 #### Required — Feld muss einen Wert haben
 
@@ -146,7 +146,7 @@ Verwenden Sie sie zusammen mit **Applies when**, um ein Feld **bedingt** erforde
 
 Ein arithmetischer Vergleich. Der Ausdruck enthält genau **einen** Vergleich (`==`, `!=`, `>`, `>=`, `<`, `<=`); beide Seiten können `+ - * /`, Zahlen, Klammern und Feldverweise verwenden.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207.png" alt="A Whole table rule with the Formula check, a tolerance and placeholders in the error message"><figcaption><p>Eine Whole table-Formel mit Toleranz und Platzhaltern in der Meldung. Whole table-Regeln bieten nur die Prüfung Formula.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-de.png" alt="Formelprüfung für die gesamte Tabelle mit Toleranz und Platzhaltern in der Fehlermeldung"><figcaption><p>Vergleichen Sie die Summe der Zeilen mit dem Kopfwert. Die Toleranz legt fest, welche Abweichung die Regel zulässt.</p></figcaption></figure>
 
 * Klicken Sie auf die Chips unter dem Ausdruck, um Funktionen und Feldpräfixe einzufügen: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Während Sie einen Feldnamen tippen, öffnet sich eine Liste passender Felder.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` arbeiten über alle Zeilen und sind nur auf der Ebene **Whole table** verfügbar. `count()` zählt die Zeilen, in denen die Spalte gefüllt ist.
@@ -183,7 +183,7 @@ Der Wert muss eine Zahl zwischen **Minimum** und **Maximum** sein (beide eingesc
 
 Die Grenzen selbst werden als einfache Zahlen eingegeben: ein optionales Vorzeichen und Ziffern, wobei ein Komma als Dezimaltrennzeichen akzeptiert wird (`0,5`). Tausendertrennzeichen, Exponenten und Wörter werden beim Speichern abgelehnt, mit dem Hinweis, dass die Grenze keine Zahl ist. Tragen Sie mindestens eine Grenze ein, denn ein Bereich ohne Minimum und Maximum wird nicht gespeichert, und halten Sie das Minimum gleich oder unter dem Maximum.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207.png" alt="A table line rule with the Range check and a minimum of 0.01"><figcaption><p>Range nur mit Minimum: Mengen müssen mindestens 0.01 betragen</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-de.png" alt="Bereichsprüfung der Spalte QUANTITY mit einer Untergrenze von 0,01"><figcaption><p>Die Regel prüft jede Zeile. Eine Menge unter 0,01 löst einen Fehler in der Mengenspalte aus.</p></figcaption></figure>
 
 #### Compare fields — z. B. Fälligkeitsdatum ≥ Rechnungsdatum
 

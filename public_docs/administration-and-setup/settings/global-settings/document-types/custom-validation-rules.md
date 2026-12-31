@@ -12,7 +12,7 @@ Eine Regel beantwortet drei Fragen:
 2. **Wann** gilt die Regel? Immer oder nur für Dokumente (oder Zeilen), die eine Bedingung erfüllen — siehe [Rule Conditions (Applies when)](rule-conditions-applies-when.md).
 3. **Was** muss zutreffen? Ein Feld muss gefüllt sein, einem Format entsprechen, in einem Bereich liegen, in einer Liste vorkommen, sich korrekt mit einem anderen Feld vergleichen lassen oder sich aufsummieren.
 
-Schlägt die Prüfung fehl, markiert DocBits das Feld oder die Zelle auf dem **Validierungsbildschirm** und zeigt Ihre Meldung an — genau wie bei einer integrierten Prüfung. Bei der Schwere **Error** kann das Dokument nicht validiert werden, bis das Problem behoben ist. Bei **Warning** wird das Dokument ebenfalls angehalten, der Benutzer kann es jedoch aufheben, indem er die Meldung am Feld bestätigt, ohne den Wert zu ändern — siehe [Eine Warnung auf dem Validierungsbildschirm bestätigen](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+Schlägt die Prüfung fehl, markiert DocBits das Feld oder die Zelle auf dem **Validierungsbildschirm** und zeigt Ihre Meldung an — genau wie bei einer integrierten Prüfung. Bei der Schwere **Error** kann das Dokument nicht validiert werden, bis das Problem behoben ist. Bei **Warning** wird das Dokument ebenfalls angehalten, der Benutzer kann es jedoch aufheben, indem er die Meldung am Feld bestätigt, ohne den Wert zu ändern — siehe [Eine Warnung auf dem Validierungsbildschirm bestätigen](custom-validation-rules.md#eine-warnung-auf-dem-validierungsbildschirm-bestatigen).
 
 Regeln werden pro **Dokumenttyp** definiert und laufen für jedes Dokument dieses Typs: während der Verarbeitung und bei jedem Speichern des Dokuments.
 
@@ -46,7 +46,7 @@ Ab sofort zeigt die Karte des Dokumenttyps auch einen Link **Validation Rules** 
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>Die Links auf der Dokumenttyp-Karte</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Der Schalter ändert, wie die Betragsprüfungen laufen.** Solange benutzerdefinierte Validierungsregeln für einen Dokumenttyp aktiviert sind, werden die Betragsprüfungen von Regeln übernommen: Die Summenprüfung („Gesamtbetrag = Nettobetrag + Steuerbetrag“) kommt als **aktive System-Standardregel** (`totals_sum_check_us` / `totals_sum_check_eu`) zurück, Sie müssen sie also nicht neu anlegen. Die Prüfungen für Zeilenbetrag und Rabatt (`line_total_math*`) sind System-Standardregeln, die standardmäßig **inaktiv** sind; aktivieren Sie die passende, wenn Sie sich auf sie verlassen. Siehe [System default rules](custom-validation-rules.md#system-default-rules-catalog). Alle übrigen Feldvalidierungen (Pflichtfelder, Formate, Stammdaten) laufen weiterhin.
+**Der Schalter ändert, wie die Betragsprüfungen laufen.** Solange benutzerdefinierte Validierungsregeln für einen Dokumenttyp aktiviert sind, werden die Betragsprüfungen von Regeln übernommen: Die Summenprüfung („Gesamtbetrag = Nettobetrag + Steuerbetrag“) kommt als **aktive System-Standardregel** (`totals_sum_check_us` / `totals_sum_check_eu`) zurück, Sie müssen sie also nicht neu anlegen. Die Prüfungen für Zeilenbetrag und Rabatt (`line_total_math*`) sind System-Standardregeln, die standardmäßig **inaktiv** sind; aktivieren Sie die passende, wenn Sie sich auf sie verlassen. Siehe [Katalog der System-Standardregeln](custom-validation-rules.md#katalog-der-system-standardregeln). Alle übrigen Feldvalidierungen (Pflichtfelder, Formate, Stammdaten) laufen weiterhin.
 {% endhint %}
 
 ## Die Regelliste
@@ -92,7 +92,7 @@ Klicken Sie auf **New rule**. Der Builder hat drei Schritte. **Test rule** und *
 
 | Einstellung                            | Was sie bewirkt                                                                                                                                                                      |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level**                     | Worauf die Regel schaut und wo der Fehler angezeigt wird — siehe [Rule levels](custom-validation-rules.md#rule-levels).                                                                  |
+| **Rule level**                     | Worauf die Regel schaut und wo der Fehler angezeigt wird — siehe [Regelebenen](custom-validation-rules.md#regelebenen).                                                                  |
 | **Severity**                       | **Error** markiert das Feld als ungültig und blockiert die Validierung, bis der Wert korrigiert ist. **Warning** hält das Dokument ebenfalls an, der Benutzer kann es jedoch mit **Acknowledge** auf dem Validierungsbildschirm aufheben, ohne den Wert zu ändern. |
 | **Rule Name**                      | Wird in der Liste, in den Protokollen und für Administratoren angezeigt. Lassen Sie ihn die Regel beschreiben („Steuernummer des Lieferanten für deutsche Rechnungen erforderlich“).                                                 |
 | **Rule key**                       | Ein technischer Schlüssel, der aus dem Namen erzeugt wird. Er bleibt gleich, wenn Sie die Regel später umbenennen. Klicken Sie auf den Stift, um vor dem ersten Speichern einen eigenen Schlüssel zu wählen; danach ist er fest. |
@@ -126,7 +126,7 @@ Bei Table line-Regeln kann die Bedingung auch die Spalten der aktuellen Zeile ve
 
 <figure><img src="../../../../.gitbook/assets/applies-when-row-condition-de.png" alt="Zeilenbedingung für eine nicht leere Artikelnummer im Feld ITEM_NUMBER"><figcaption><p>Die Prüfung gilt nur für Zeilen mit einer Artikelnummer. Der Operator „is not empty“ schließt leere Felder aus.</p></figcaption></figure>
 
-Bedingungen werden ausführlich — jedes Feld, jeder Operator und jede Vergleichsregel, mit vielen Beispielen — auf [Rule Conditions (Applies when)](rule-conditions-applies-when.md) erklärt. Eine Bedingung am Kopf oder an der ganzen Tabelle kann auch den Text auf dem Dokument selbst prüfen (**Document text**-Felder wie _Document Content_ und _First Page Content_, markiert als **Slower**) — siehe [Document text](rule-conditions-applies-when.md#document-text-doc).
+Bedingungen werden ausführlich — jedes Feld, jeder Operator und jede Vergleichsregel, mit vielen Beispielen — auf [Rule Conditions (Applies when)](rule-conditions-applies-when.md) erklärt. Eine Bedingung am Kopf oder an der ganzen Tabelle kann auch den Text auf dem Dokument selbst prüfen (**Document text**-Felder wie _Document Content_ und _First Page Content_, markiert als **Slower**) — siehe [Dokumenttext](rule-conditions-applies-when.md#document-text-doc).
 
 ### Schritt 3 — Prüfung: Was muss zutreffen
 

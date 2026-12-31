@@ -1,22 +1,30 @@
 # WatchDog
 
-**1. WatchDog 是什么以及在哪里运行**
+**办公室里的扫描件如何进入 ERP 系统？**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/en.mp4" %}
+WatchDog 作为 Windows 服务在公司网络中运行。它监控指定文件夹，将新文件上传到 DocBits。处理完成后，WatchDog 获取本地导出任务，将结果保存到目标文件夹或发送到 ERP 系统。
 
-**2. 工作原理以及与云端的区别**
+**1. WatchDog 监控哪些文件夹？**
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/watchdog-overview-part1/20dd16cea702/zh.mp4" %}
 
-**3. 文档在系统中的流转路径**
+[观看带中文字幕的视频 · 2:08](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=short-watchdog-overview-part1)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/en.mp4" %}
+**2. 什么时候需要 WatchDog，什么时候只用云端就够了？**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/watchdog-overview-part2/385aac4fcc4e/zh.mp4" %}
+
+[观看带中文字幕的视频 · 1:49](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=short-watchdog-overview-part2)
+
+**3. 从扫描文件夹经 DocBits 到 ERP 系统**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/watchdog-overview-part3/7542efae1b86/zh.mp4" %}
+
+[观看带中文字幕的视频 · 2:39](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=short-watchdog-overview-part3)
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-zh.svg" alt="WatchDog 的文件夹监控、DocBits 处理流程及导出目标。"><figcaption><p>WatchDog 的文件夹监控、DocBits 处理流程及导出目标。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="WatchDog 信息图"><figcaption></figcaption></figure>
-
-**WatchDog** 是一项基于 Windows 的本地部署服务，可监控本地文件夹中的新文档，将其上传到 DocBits Cloud 进行处理，并将处理完成的文档导出到本地文件夹或 ERP 系统。
+<figure><img src="../../../.gitbook/assets/watchdog-chart-zh-6cae03ca41.png" alt="WatchDog 将文件上传至 DocBits，并获取要导出到本地的处理结果。"><figcaption><p>WatchDog 将文件上传至 DocBits，并获取要导出到本地的处理结果。</p></figcaption></figure>
 
 ## 主要功能
 
@@ -28,21 +36,23 @@
 
 ## 快速入门
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-zh.png" alt="当前中文 WatchDog General Tab 页面，同时展示服务状态和安装入口。图中的离线状态只是测试环境的当前值；命令和安装路径已隐藏，未重启或配置服务。"><figcaption><p>当前中文 WatchDog General Tab 页面，同时展示服务状态和安装入口。图中的离线状态只是测试环境的当前值；命令和安装路径已隐藏，未重启或配置服务。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-zh.png" alt="WatchDog 的“一般的”选项卡显示服务状态和安装入口。图中为测试环境的离线状态，命令和安装路径已隐藏。"><figcaption><p>WatchDog 的“一般的”选项卡显示服务状态和安装入口。图中为测试环境的离线状态，命令和安装路径已隐藏。</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/watchdog-tabs-zh-9b098dfa9b.png" alt="在设置中打开 WatchDog，选择“一般的”选项卡。"><figcaption><p>在设置中打开 WatchDog，选择“一般的”选项卡。</p></figcaption></figure>
 
 ### 1. 下载 WatchDog
 
-在 DocBits 应用的 **Settings → System & Administration → Watchdog → General Tab** 中下载 `WatchDog.exe`。
+<figure><img src="../../../.gitbook/assets/watchdog-download-zh-228ebeacfd.png" alt="点击“立即下载”获取 Windows 安装程序。"><figcaption><p>点击“立即下载”获取 Windows 安装程序。</p></figcaption></figure>
 
 ### 2. 使用 API 密钥进行配置
 
-以管理员身份打开 **Command Prompt as Administrator** 并运行：
+以管理员身份打开**命令提示符**，将 `YOUR_API_KEY` 替换为您的 API 密钥，然后运行以下命令。
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **注意：** API 密钥可在 DocBits 的 WatchDog General Tab 设置中找到。此密钥用于将 WatchDog 连接到您的 DocBits 组织。
+> 您可以在 WatchDog 的“一般的”选项卡中找到组织的 API 密钥。请妥善保管密钥。
 
 ### 3. 安装为 Windows 服务
 
@@ -55,10 +65,10 @@ WatchDog.exe start
 
 所有导入和导出配置都直接在 **DocBits 应用** 中创建：
 
-**Settings → System & Administration → Watchdog → Configurations Tab**
+在设置中打开 WatchDog，选择“配置”选项卡。
 
-* **Import Configurations** — 定义监控文件夹和文档类型
-* **Export Configurations** — 定义导出目标、XSLT 模板和导出方式
+* **导入配置** — 定义监控文件夹和文档类型
+* **导出配置** — 定义导出目标、XSLT 模板和导出方式
 
 > **重要：** 导出配置必须指定**文档类型**（`doc_type`）。未指定文档类型的配置将被拒绝。
 
@@ -66,9 +76,9 @@ WatchDog.exe start
 
 如需在启动时自动启动 WatchDog：
 
-1. 打开 **Services**（`Win + R` → `services.msc`）
+1. 打开 **服务**（`Win + R` → `services.msc`）
 2. 在列表中找到 **WatchDog**
-3. 将**Startup Type**设为**Automatic (Delayed Start)**
+3. 将**启动类型**设为**自动（延迟启动）**
 
 ## 命令参考
 

@@ -1,8 +1,8 @@
 # 任务及其所在位置
 
-一切都从 DocBits 客户端的 **Company Brain** 开始。顶部的选项卡显示 **聊天**、**知识库**、**智能体**、**自动化**、**工具箱**、**共享空间** 和 **设置**（英文界面中为 Chat、Knowledge Base、Agents、Automations、Toolbox、Shared Space 和 Settings；下表使用这些英文名称）。您在 **聊天** 中提问，在 **知识库** 中管理文档，管理员在 **设置** 下启用行业模板。**Toolbox** 和 **Shared Space** 不在本文档的涵盖范围内。
+一切都从 DocBits 客户端的 **Company Brain** 开始。顶部的选项卡显示 **聊天**、**知识库**、**智能体**、**自动化**、**工具箱**、**共享空间** 和 **设置**。您在 **聊天** 中提问，在 **知识库** 中管理文档，管理员在 **设置** 下启用行业模板。**工具箱** 和 **共享空间** 不在本文档的涵盖范围内。
 
-界面语言跟随您的 DocBits 用户语言。我们检查了英文和德文；下面的名称是界面上显示的英文名称，与屏幕上完全一致。行业模板的知识库和智能体的名称，会以开启该模板的人所用的语言（德文或英文）创建，之后一直保持该语言。
+界面语言跟随您的 DocBits 用户语言。部分按钮保留了英文名称，在您使用的 DocBits 版本中，名称可能有所不同。行业模板的知识库和智能体的名称，会以开启该模板的人所用的语言（德文或英文）创建，之后一直保持该语言。
 
 <figure><img src="../../.gitbook/assets/cb-chat-start-zh.png" alt="Company Brain 的选项卡聊天、知识库、智能体、自动化、工具箱、共享空间和设置，以及带有输入框的空聊天"><figcaption><p>Company Brain 菜单和一个空聊天。</p></figcaption></figure>
 
@@ -12,42 +12,42 @@
 
 | 任务 | 点击路径 | 结果 | 状态 |
 | --- | --- | --- | --- |
-| 启用 Company Brain | Settings → Module → Document Integration → 卡片 **Company Brain**（管理员） | 左侧菜单中出现 **Company Brain** 条目。 | 可用 |
-| 启用网络搜索（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Web search**（管理员） | 助手可以搜索公共互联网；默认情况下每个搜索文本都需要您确认。请参阅[启用并控制网络搜索](web-search-admin.md)。 | 有限：尽力而为 |
-| 在提问时使用网络搜索 | Company Brain → Chat → 智能体 **Thorough** → 提出需要公开信息的问题 | 助手提出一个搜索文本；您用 **Send** 确认，除非管理员关闭了确认。请参阅[在助手中使用网络搜索](web-search-use.md)。 | 有限：尽力而为 |
-| 启用行业模板 | Company Brain → Settings → **Organisation** → **Industry templates**（管理员） | 创建三个知识库和三个助手。 | 可用 |
-| 启用计量单位核对（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile**（管理员） | 助手可以将单张发票的单位、包装规格、数量和价格差异与订单、收货单和提单进行对照并加以解释。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 | 有限：每个问题一张发票，只读 |
-| 启用发票处理时间（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times**（管理员） | 助手可以逐步解释单张发票的处理时间。请参阅[设置发票处理时间](invoice-processing-times-setup.md)。 | 有限：每个问题一张发票 |
-| 询问发票为何延迟付款 | Company Brain → Chat → 智能体 **Thorough** → 附上发票号码或文档 ID 提问 | 您会得到每个步骤的天数。请参阅[在聊天中解释发票处理时间](invoice-processing-times.md)。 | 有限：不含金额，不对多张发票进行评估 |
-| 询问发票的数量或单位为何不一致 | Company Brain → Chat → 智能体 **Thorough** → 附上发票号码、文件名或文档 ID 提问 | 您会得到每个行项目对应的文档、带来源的换算系数以及容差。请参阅[在聊天中解释计量单位差异](uom-reconcile.md)。 | 有限：每个问题一张发票，不会更改系数 |
-| 提问 | Company Brain → Chat → 在输入框下方选择一个智能体 → 输入问题 | 您会得到带来源引用的答案。 | 可用 |
-| 打开来源 | Chat → 点击答案下方的来源引用 | 文档在右侧打开，并显示找到答案的页面。 | 可用；Excel 和图像有限 |
+| 启用 Company Brain | 设置 → 模块 → 文档集成 → 卡片 **Company Brain**（管理员） | 左侧菜单中出现 **Company Brain** 条目。 | 可用 |
+| 启用网络搜索（可选） | Company Brain → 设置 → **Organisation** → **Functions** → **Web search**（管理员） | 助手可以搜索公共互联网；默认情况下每个搜索文本都需要您确认。请参阅[启用并控制网络搜索](web-search-admin.md)。 | 有限：尽力而为 |
+| 在提问时使用网络搜索 | Company Brain → 聊天 → 智能体 **Thorough** → 提出需要公开信息的问题 | 助手提出一个搜索文本；您用 **Send** 确认，除非管理员关闭了确认。请参阅[在助手中使用网络搜索](web-search-use.md)。 | 有限：尽力而为 |
+| 启用行业模板 | Company Brain → 设置 → **Organisation** → **Industry templates**（管理员） | 创建三个知识库和三个助手。 | 可用 |
+| 启用计量单位核对（可选） | Company Brain → 设置 → **Organisation** → **Functions** → **Unit of measure reconcile**（管理员） | 助手可以将单张发票的单位、包装规格、数量和价格差异与订单、收货单和提单进行对照并加以解释。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 | 有限：每个问题一张发票，只读 |
+| 启用发票处理时间（可选） | Company Brain → 设置 → **Organisation** → **Functions** → **Invoice processing times**（管理员） | 助手可以逐步解释单张发票的处理时间。请参阅[设置发票处理时间](invoice-processing-times-setup.md)。 | 有限：每个问题一张发票 |
+| 询问发票为何延迟付款 | Company Brain → 聊天 → 智能体 **Thorough** → 附上发票号码或文档 ID 提问 | 您会得到每个步骤的天数。请参阅[在聊天中解释发票处理时间](invoice-processing-times.md)。 | 有限：不含金额，不对多张发票进行评估 |
+| 询问发票的数量或单位为何不一致 | Company Brain → 聊天 → 智能体 **Thorough** → 附上发票号码、文件名或文档 ID 提问 | 您会得到每个行项目对应的文档、带来源的换算系数以及容差。请参阅[在聊天中解释计量单位差异](uom-reconcile.md)。 | 有限：每个问题一张发票，不会更改系数 |
+| 提问 | Company Brain → 聊天 → 在输入框下方选择一个智能体 → 输入问题 | 您会得到带来源引用的答案。 | 可用 |
+| 打开来源 | 聊天 → 点击答案下方的来源引用 | 文档在右侧打开，并显示找到答案的页面。 | 可用；Excel 和图像有限 |
 | 开始新对话 | **New chat**（聊天列表旁的 **+** 按钮） | 一个没有此前历史记录的空对话。 | 可用 |
-| 创建知识库 | Knowledge Base → **Create Knowledge Base** | 选择类型和索引方式并输入名称。 | 可用 |
-| 上传文档 | Knowledge Base → 打开一个知识库 → **Add Document** → **Upload Document** | 文件被读取并变为可搜索。 | 可用；照片未重新检查 |
-| 上传整个文件夹 | **Add Document** → **Upload Folder** | 保留文件夹结构。 | 有限：测试了结构，没有测试选择对话框 |
-| 直接撰写文本 | **Add Document** → **Online Edit** | 您撰写 Markdown 文档，并用 **Publish** 发布。 | 可用 |
+| 创建知识库 | 知识库 → **Create Knowledge Base** | 选择类型和索引方式并输入名称。 | 可用 |
+| 上传文档 | 知识库 → 打开一个知识库 → **添加文档** → **上传文档** | 文件被读取并变为可搜索。 | 可用；照片未重新检查 |
+| 上传整个文件夹 | **添加文档** → **上传文件夹** | 保留文件夹结构。 | 有限：测试了结构，没有测试选择对话框 |
+| 直接撰写文本 | **添加文档** → **在线编辑** | 您撰写 Markdown 文档，并用 **Publish** 发布。 | 可用 |
 | 从 DocBits 添加文档 | 打开一个知识库 → **From DocBits** | 您选择 DocBits 文档并将其添加到知识库。 | 有限：见下文 |
 | 查看处理状态 | 知识库 → 文档列表，**Status** 列 | Completed、Failed 或 May be stuck；点击文档可查看其详情和处理管线。 | 可用 |
-| 重新处理文档 | 选择一个文档 → **Rebuild Document** | 文档被重新读取。 | 可用 |
+| 重新处理文档 | 选择一个文档 → **重建知识** | 文档被重新读取。 | 可用 |
 | 文件夹和标签 | 知识库 → 左侧文件夹树；文档行中的 **Add tags** | 文档可以排序和筛选。 | 可用 |
-| 在文件夹之间移动文档 | 选择文档 → **Move to folder** | 文档更换文件夹，且不会被重新读取。 | 可用 |
-| 下载多个文档 | 选择文档 → **Download selected** | 您会得到包含原件的 ZIP 文件。 | 可用 |
+| 在文件夹之间移动文档 | 选择文档 → **移动到目录** | 文档更换文件夹，且不会被重新读取。 | 可用 |
+| 下载多个文档 | 选择文档 → **批量下载** | 您会得到包含原件的 ZIP 文件。 | 可用 |
 | 编辑文本段落 | 打开文档 → **View Chunks** → 段落上的铅笔 | 修改后的文本会立即用于回答。 | 可用 |
 | 维护元数据 | 打开文档 → **Custom metadata** → 铅笔 | 每个文档最多 20 个自定义字段。 | 可用 |
 | 追踪更改 | 知识库 → 齿轮符号 → **Management & Audit** → **Activity** | 列出创建、上传和更改，并附时间和人员。 | 可用 |
 | 查看文档中的图像 | 知识库 → **Gallery** 选项卡 | 显示文档中嵌入的图像。 | 有限 |
-| 每周概览 | Company Brain → **Automations** | 助手汇总即将到期的文档概览。 | 有限 |
+| 每周概览 | Company Brain → **自动化** | 助手汇总即将到期的文档概览。 | 有限 |
 | 复制知识库 | 知识库的 **Copy** 功能 | 副本在后台创建，包括文件夹。 | 有限：未单独检查屏幕上的路径 |
 | 在知识库之间移动文档 | – | 多选操作中不提供。 | 不可用 |
 | 通过网址获取文档 | – | 通过网址导入已被关闭。 | 不可用 |
 
 ## 启用 Company Brain（管理员）
 
-1. 打开 **Settings** → **Module** → **Document Integration**。
-2. 找到卡片 **Company Brain** 并将其启用。卡片上写着：“Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.”以及“After you switch this on, Company Brain appears in the left menu.”
+1. 打开 **设置** → **模块** → **文档集成**。
+2. 打开 **Company Brain** 开关。左侧菜单随即会显示 **Company Brain**。
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings、Module、Document Integration：Company Brain 卡片，含说明和已开启的开关"><figcaption><p><em>图示语言 · 英语</em> — Document Integration 下的 Company Brain 卡片。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-zh-1231.png" alt="尚未开启的 Company Brain 开关"><figcaption><p>点击右侧开关即可启用 Company Brain。</p></figcaption></figure>
 
 {% hint style="info" %}
 如果左侧菜单中缺少 **Company Brain** 条目，则说明您的组织没有启用该模块。请联系您的管理员。
@@ -55,7 +55,7 @@
 
 ## 启用行业模板（管理员）
 
-打开 **Company Brain** → **Settings** → **Organisation** → **Industry templates**。模板涵盖建筑、化工、电气、贸易、食品、生命科学、机械工程、法务与合同和运输。每个模板提供什么，请参阅[行业模板](industry-templates/README.md)。
+打开 **Company Brain** → **设置** → **Organisation** → **Industry templates**。模板涵盖建筑、化工、电气、贸易、食品、生命科学、机械工程、法务与合同和运输。每个模板提供什么，请参阅[行业模板](industry-templates/README.md)。
 
 <figure><img src="../../.gitbook/assets/cb-templates-zh.png" alt="Company Brain 设置，“行业模板”部分：九张卡片，显示 3 个智能体和 3 个知识库，以及“打开”按钮"><figcaption><p>带有九个模板的“行业模板”部分。</p></figcaption></figure>
 
@@ -63,11 +63,11 @@
 2. 将文档上传到这些知识库。
 3. 要关闭，请选择 **Switch off**。助手会消失；知识库和文档保留。再次启用不会产生重复项。
 
-只有管理员能看到带有 **Industry templates** 的 **Organisation** 选项卡。没有管理员权限的成员使用 Chat 和现有的助手。**Settings** 还包含 **Assistant**、**Chat history**、**Memory** 和 **Models** 选项卡；此处不作介绍。
+只有管理员能看到带有 **Industry templates** 的 **Organisation** 选项卡。没有管理员权限的成员使用 Chat 和现有的助手。**设置** 还包含 **Assistant**、**Chat history**、**Memory** 和 **Models** 选项卡；此处不作介绍。
 
 ## 提问并打开来源
 
-打开 **Chat**。输入框下方的按钮显示所选的智能体；默认是 **Standard**。在 **Custom Agents** 下选择一个智能体，即可使用行业模板的助手。该助手的知识库随后会显示为输入框上方的标签。输入问题并发送。[选择合适的智能体](choose-the-right-agent.md)说明了内置智能体之间的区别。
+打开 **聊天**。输入框下方的按钮显示所选的智能体；默认是 **Standard**。在 **Custom Agents** 下选择一个智能体，即可使用行业模板的助手。该助手的知识库随后会显示为输入框上方的标签。输入问题并发送。[选择合适的智能体](choose-the-right-agent.md)说明了内置智能体之间的区别。
 
 <figure><img src="../../.gitbook/assets/cb-agent-picker-zh.png" alt="聊天输入框下方的智能体选择，标题为“选择智能体”，下方是内置智能体和自定义智能体列表"><figcaption><p>选择智能体：先是内置智能体，然后是您的模板的自定义智能体。</p></figcaption></figure>
 
@@ -82,13 +82,15 @@
 
 ## 上传文档并查看状态
 
-知识库以列表形式显示其文档，包含名称、标签和状态。**Add Document** 会打开一个菜单，包含 **Upload Document**、**Upload Folder** 和 **Online Edit**。
+知识库以列表形式显示其文档，包含名称、标签和状态。**添加文档** 会打开一个菜单，包含 **上传文档**、**上传文件夹** 和 **在线编辑**。
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-zh.png" alt="知识库列表，每张卡片带有说明和文档数量"><figcaption><p>您组织的知识库。</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="知识库的文档列表，已打开的 Add Document 菜单显示 Upload Document、Upload Folder 和 Online Edit"><figcaption><p><em>图示语言 · 英语</em> — Add Document 菜单。</p></figcaption></figure>
+在 **CROSS** 视图中，点击 **添加文档**，按提示切换到该知识库所属的子组织。再次点击 **添加文档** 即可打开菜单。
 
-1. Knowledge Base → 打开一个知识库 → **Add Document** → **Upload Document**。
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-zh-1231.png" alt="文档添加菜单中的文件上传、文件夹上传和在线编辑选项"><figcaption><p>您可以选择文件或文件夹，也可以在线编写文档。</p></figcaption></figure>
+
+1. 知识库 → 打开一个知识库 → **添加文档** → **上传文档**。
 2. 选择文件。在确认页面上，您可以设置标签和选项，例如是否生成摘要。然后选择 **Upload and parse**。
 3. 上传面板显示计数器（“Parsing 0 of 7”）和中间状态（“Waiting to parse”、“Generating summary...”、“Searchable, still optimizing”、“Done”）。您可以离开该页面；处理会继续进行。
 
@@ -103,19 +105,19 @@
 
 | 显示 | 含义 | 该怎么做 |
 | --- | --- | --- |
-| Completed | 已读取并可搜索。 | 无需操作。 |
-| Failed | 处理失败；消息显示在卡片上。 | 选择文档 → **Rebuild Document**。如果再次失败，请参阅[故障排除](troubleshooting.md)。 |
-| May be stuck | 一段时间内没有进展。 | 打开处理管线，选择 **Stop parsing**，然后选择 **Rebuild Document**。如果不采取行动，文档会在一段时间后自动设置为 Failed。 |
+| 已完成 | 已读取并可搜索。 | 无需操作。 |
+| Failed | 处理失败；消息显示在卡片上。 | 选择文档 → **重建知识**。如果再次失败，请参阅[故障排除](troubleshooting.md)。 |
+| May be stuck | 一段时间内没有进展。 | 打开处理管线，选择 **Stop parsing**，然后选择 **重建知识**。如果不采取行动，文档会在一段时间后自动设置为 Failed。 |
 
-点击某个文档可查看其详情：**Basic info**、**Custom metadata**、**Summary** 和 **File Content**（含 **Preview** 和 **View Chunks**）。详情顶部的管线符号会打开 **Processing pipeline**。它显示持续时间、主要阶段，以及时间线中的各阶段：**Document parsing**、**Chunking**、**Vectorization**、**Multimodal recognition** 和 **Post-processing**。信息符号显示该次运行使用了哪种解析配置，例如“Using knowledge base defaults”。
+点击某个文档可查看其详情：**Basic info**、**Custom metadata**、**Summary** 和 **File Content**（含 **Preview** 和 **View Chunks**）。点击文档详情顶部的图表图标（**查看 Trace**），即可在时间轴上查看各处理阶段的耗时。将鼠标指针移到信息图标上，可查看本次处理使用的设置。
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="状态为 Done 的文档处理管线，显示持续时间、主要阶段、各阶段时间线以及提示 Parse config for this run: Using knowledge base defaults"><figcaption><p><em>图示语言 · 英语</em> — 已完成文档的处理管线。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-zh-1231.png" alt="文档处理时间轴及本次解析使用的设置"><figcaption><p>本例已启用文档摘要生成功能。</p></figcaption></figure>
 
-检测到停滞时，会出现提示：“No progress for N minutes; this may be stuck”。当停滞自动结束时，错误消息为“task stuck in processing…”。请使用 **Rebuild Document** 重试。我们在早期测试版本中见过这些消息。
+检测到停滞时，会出现提示：“No progress for N minutes; this may be stuck”。当停滞自动结束时，错误消息为“task stuck in processing…”。请使用 **重建知识** 重试。我们在早期测试版本中见过这些消息。
 
 ## 从 DocBits 添加文档
 
-使用 **Add Document** 旁边的 **From DocBits**，可以添加 DocBits 中已有的文档（例如发票），而无需再次上传。面板“Add documents from DocBits”列出您的 DocBits 文档，带有搜索字段、计数器（“0 of 20 selected”）和按钮 **Add N documents**。其下方的“Copies from DocBits in this knowledge base”列出您此前添加的内容。
+使用 **添加文档** 旁边的 **From DocBits**，可以添加 DocBits 中已有的文档（例如发票），而无需再次上传。面板“Add documents from DocBits”列出您的 DocBits 文档，带有搜索字段、计数器（“0 of 20 selected”）和按钮 **Add N documents**。其下方的“Copies from DocBits in this knowledge base”列出您此前添加的内容。
 
 {% hint style="warning" %}
 凡是能打开该知识库的人，都可以阅读您添加的文档内容，即使他们无法在 DocBits 中打开这些文档。请只添加该知识库所有读者都可以查看的文档。
@@ -125,7 +127,7 @@
 
 ## 创建知识库
 
-Knowledge Base → **Create Knowledge Base**。您需要选择：
+知识库 → **Create Knowledge Base**。您需要选择：
 
 * **内容类型：**Documents 或 FAQ。
 * **索引方式（Indexing Strategy）：**“RAG Search”用于搜索文档，“Wiki”用于相互链接的 Wiki 页面。知识图谱是单独的设置（**Knowledge Graph**）。
@@ -141,20 +143,20 @@ Knowledge Base → **Create Knowledge Base**。您需要选择：
 
 ## 文件夹和标签
 
-* **文件夹树**位于知识库左侧。使用 **Move to folder** 移动文档；它们不会被重新读取。
+* **文件夹树**位于知识库左侧。使用 **移动到目录** 移动文档；它们不会被重新读取。
 * 将文件夹移入其自身的子文件夹会被拒绝。我们通过开发者接口（API）测试了文件夹的重命名、移动和合并，没有单独在屏幕上测试。
-* **标签：**使用文档行中的 **Add tags**，或选择多个文档并选择 **Batch Tag**。注意：**Batch Tag 会替换**所选文档的现有标签。
+* **标签：**使用文档行中的 **Add tags**，或选择多个文档并选择 **批量打标签**。注意：**Batch Tag 会替换**所选文档的现有标签。
 * 按多个标签筛选时，显示拥有其中任意一个标签的文档（或）。
 * 自动标签（Auto-Tag，每个文档最多 3 个）是可选的，默认关闭，并且只影响您启用之后处理的文档。
 
 ## 选择多个文档
 
-使用复选框选择文档。底部的栏显示已选数量以及操作 **Download selected**、**Rebuild Document**、**Batch Tag**、**Move to folder** 和 **Delete selected**。
+使用复选框选择文档。底部的栏显示已选数量以及操作 **批量下载**、**重建知识**、**批量打标签**、**移动到目录** 和 **批量删除**。
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="选中两个文档的文档列表，以及包含 Download selected、Rebuild Document、Batch Tag、Move to folder 和 Delete selected 的操作栏"><figcaption><p><em>图示语言 · 英语</em> — 所选文档的操作栏。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-zh-1231.png" alt="选中两份文档时显示的操作栏"><figcaption><p>执行批量操作前，请核对已选文档的数量。</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Delete selected** 会删除所选文档。确认前请检查所选内容。
+**批量删除** 会删除所选文档。确认前请检查所选内容。
 {% endhint %}
 
 ## 编辑文本段落
@@ -178,11 +180,11 @@ Knowledge Base → **Create Knowledge Base**。您需要选择：
 
 ## 每周概览（Automations）
 
-**Automations** 为每个行业模板列出一个每周计划（“Every Mon at 07:00”）。每个计划最初都是 **Paused**。其背后的助手根据您的文档汇总即将到期的内容，附带出处，并在缺少日期时给出提示。在我们的测试中，该概览在九个行业中的八个手动启动时成功运行。
+**自动化** 为每个行业模板列出一个每周计划（“Every Mon at 07:00”）。每个计划最初都是 **Paused**。其背后的助手根据您的文档汇总即将到期的内容，附带出处，并在缺少日期时给出提示。在我们的测试中，该概览在九个行业中的八个手动启动时成功运行。
 
 <figure><img src="../../.gitbook/assets/cb-automations-zh.png" alt="自动化列表，包含每周计划，均为“每周 周一 07:00”并标记为“已暂停”"><figcaption><p>行业模板的每周计划，全部处于暂停状态。</p></figcaption></figure>
 
-限制：结果出现在助手的历史记录中；不提供电子邮件发送。我们没有单独测试从 **Automations** 屏幕启动。我们检查了结果是否成功以及格式，没有逐行检查其正确性。
+限制：结果出现在助手的历史记录中；不提供电子邮件发送。我们没有单独测试从 **自动化** 屏幕启动。我们检查了结果是否成功以及格式，没有逐行检查其正确性。
 
 ## 角色
 

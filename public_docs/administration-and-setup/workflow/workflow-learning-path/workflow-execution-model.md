@@ -10,6 +10,28 @@ Een workflow heeft een aanleiding en passende voorwaarden nodig. **Documenttype 
 
 ## Van gebeurtenis naar actie
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4" %}
+
+**Video:** Wanneer een workflow start · 0:42 · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.vtt)
+
+<details>
+
+<summary>Transcriptie</summary>
+
+**Een statuswijziging start de workflows** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=0.25)
+
+Workflows starten wanneer de status van een document verandert. De eerste keer is wanneer een nieuw document klaar is voor validatie. De workflows lopen op de achtergrond en zolang ze lopen, is het document vergrendeld.
+
+**Workflow In Progress: het document is vergrendeld** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
+
+In het documentdashboard toont het document Workflow In Progress. Het kan niet worden geopend, zodat niemand het wijzigt terwijl een workflow ermee bezig is.
+
+**Klaar: de status is terug** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
+
+Wanneer de workflows klaar zijn, werkt het dashboard zichzelf bij: het document toont weer zijn status en opent zoals gewoonlijk. Om te zien wat de workflows hebben gedaan, opent u het menu van het document en kiest u Workflow logs.
+
+</details>
+
 1. Controleer de organisatie, rechten en Workflow-module, plus de Advanced-toegang waar nodig.
 2. Bepaal de aanleiding: documentverwerking, een expliciete handmatige aanroep of een ondersteunde gebeurtenistrigger. Gebruik alleen triggers die de kaartcatalogus van uw versie daadwerkelijk aanbiedt.
 3. In Standard Workflow moeten When en alle And-voorwaarden overeenkomen. Een onware voorwaarde stopt die lineaire kaartvolgorde.
@@ -33,7 +55,7 @@ Test Manager en het Advanced-testvenster zijn verschillende uitvoeringsmogelijkh
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4" %}
 
-**Video:** Uitvoeringsvolgorde van Workflows · 1:15 · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.vtt)
+**Video:** Uitvoeringsvolgorde van Workflows · 1:14 · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.vtt)
 
 <details>
 
@@ -43,15 +65,15 @@ Test Manager en het Advanced-testvenster zijn verschillende uitvoeringsmogelijkh
 
 Bereikt een document een status, dan loopt elke actieve Workflow die erbij past, de een na de ander. De kolom Volgorde van workflow-uitvoering bepaalt de volgorde: lagere nummers lopen eerst.
 
-**Uitvoeringsvolgorde bewerken** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4#t=16.083)
+**Uitvoeringsvolgorde bewerken** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4#t=16.016)
 
 Open daarvoor de acties van een Workflow en kies Volgorde van workflow-uitvoering bewerken. Vul een getal van nul tot duizend in. Nieuwe Workflows starten op vijfhonderd, en Workflows met hetzelfde getal lopen alfabetisch.
 
-**Elke Workflow ziet wat de vorige deden** · [0:32](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4#t=32.516)
+**Elke Workflow ziet wat de vorige deden** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4#t=31.916)
 
 De volgorde telt, omdat elke Workflow werkt met wat de vorige achterlieten. Een latere Workflow ziet de velden die een eerdere heeft ingesteld. Kaarten handelen meteen, ook als ze het document toewijzen of exporteren. Alleen de kaarten voor sequentiële toewijzing, de exportkaart met wachtrij en DocOperator-prompts wachten tot de laatste Workflow klaar is. En eindigt een Workflow met een mislukte conditie of een fout, dan lopen de volgende toch.
 
-**Eerst voorbereiden, dan beslissen** · [0:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4#t=58.416)
+**Eerst voorbereiden, dan beslissen** · [0:59](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/nl.mp4#t=59.316)
 
 Een eenvoudig schema: geef Workflows die gegevens voorbereiden, zoals velden instellen, lage nummers, en Workflows die het document controleren, doorsturen of goedkeuren hogere. Laat ruimte, zodat nieuwe Workflows ertussen passen.
 
@@ -59,7 +81,7 @@ Een eenvoudig schema: geef Workflows die gegevens voorbereiden, zoals velden ins
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4" %}
 
-**Video:** Uitvoeringslimieten van Workflows · 0:50 · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.vtt)
+**Video:** Uitvoeringslimieten van Workflows · 0:49 · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.vtt)
 
 <details>
 
@@ -69,15 +91,15 @@ Een eenvoudig schema: geef Workflows die gegevens voorbereiden, zoals velden ins
 
 Een Workflow kan maar een beperkt aantal keren op hetzelfde document lopen. Heeft een Workflow die limiet bereikt, dan staat dat bovenaan in de Workflowlogboeken van het document.
 
-**Het rode pictogram markeert de Workflow** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4#t=13.783)
+**Het rode pictogram markeert de Workflow** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4#t=13.183)
 
 Elke uitvoering van een Workflow die de limiet bereikte, draagt dit rode pictogram bij de naam. Beweeg erover voor de reden.
 
-**Per Workflow en document** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4#t=23.35)
+**Per Workflow en document** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4#t=23.283)
 
 De limiet telt de uitvoeringen van één Workflow op één document. Is die bereikt, dan wordt die Workflow voor dit document overgeslagen, terwijl alle andere Workflows nog lopen.
 
-**Zoek uit waarom hij zo vaak liep** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4#t=35.25)
+**Zoek uit waarom hij zo vaak liep** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-limits/v1/nl.mp4#t=34.783)
 
 Bereikt een Workflow de limiet, kijk dan in de logboeken waarom hij zo vaak liep. Controleer bijvoorbeeld of hij iets wijzigt dat hem opnieuw start, en verscherp de condities zodat hij alleen loopt wanneer dat moet.
 

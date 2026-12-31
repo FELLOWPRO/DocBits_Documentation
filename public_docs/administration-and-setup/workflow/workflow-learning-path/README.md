@@ -146,7 +146,7 @@ Zeven niveaus brengen u van de eerste blik in de workflow-ontwerper tot het zelf
 
 | Vraag | Antwoord |
 | --- | --- |
-| Is `false` bij Field is v2 leeg? | Ja. Het getal 0 en de tekst "false" zijn niet leeg. |
+| Is false bij Field is v2 leeg? | Ja. Het getal 0 en de tekst "false" zijn niet leeg. |
 | Garandeert een groene OR-test de documentuitvoering? | Nee. In het gecontroleerde geval MERGE-04 evalueert een test de samenvoeging die een documentuitvoering overslaat wanneer een voorganger nooit aankomt. |
 | Kan Run Workflow een inactief doel aanroepen? | Ja, bij de gecontroleerde expliciete aanroep. Controleer toch de doelvoorwaarden en het resultaat. |
 | Maakt HTTP 200 automatisch api.response.cost\_center beschikbaar? | Nee. De gecontroleerde acties bieden dat automatische JSON-uitvoercontract niet. |

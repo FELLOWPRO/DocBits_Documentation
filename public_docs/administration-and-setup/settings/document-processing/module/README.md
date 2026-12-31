@@ -94,20 +94,20 @@ Die Karte **Dashboards** schaltet die Dashboards und Suchfunktionen ein, die Ben
 
 ### Einstellungen für den Touchless-Bericht
 
-Der Touchless-Bericht zeigt, wie viele Dokumente ohne Bearbeitungseingriff durchgelaufen sind und was ein Eingriff kostet. Er braucht zwei Gruppen von Werten: das Ziel, an dem er misst, und die Kostenansicht. Beides sind Organisationseinstellungen.
+Öffnen Sie **Einstellungen → Module → Dashboards & Analysen**. Unter dem eingeschalteten Schalter **Touchless Intelligence** finden Sie vier Felder. Hier legen Sie das Ziel für die automatische Verarbeitung fest und schätzen die Kosten für manuelle Eingriffe der Kreditorenbuchhaltung (AP).
 
-Die vier Felder unter dem Schalter **Touchless Intelligence** werden angezeigt, solange **Analytics dashboard** eingeschaltet ist. Unter den Schaltern erinnert ein Hinweis daran, dass ein leeres Feld den Standard verwendet (70 %, 6 min, 40 pro Stunde, EUR). DocBits speichert ein Feld, sobald Sie es verlassen, und speichert keinen Wert, den es nicht verwenden kann: Eine rote Meldung unter dem Feld bedeutet, dass der Wert nicht gespeichert wurde. Ein Dezimalkomma oder -punkt wird akzeptiert.
+<figure><img src="../../../../.gitbook/assets/touchless-settings-de-20261231.png" alt="Aktivierte Touchless Intelligence mit Feldern für Zielquote, Zeit je Eingriff, Stundensatz und Währung."><figcaption><p>Wenn Sie ein Feld leer lassen, gilt dafür der Standardwert aus dem Hinweis über den Feldern.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p>Die Felder des Touchless-Berichts erscheinen unter dem Schalter Touchless Intelligence.</p></figcaption></figure>
+| Einstellung | Standard | Erlaubte Werte | Bedeutung |
+|---|---|---|---|
+| **Touchless-Ziel (reine Quote)** | 70 % | Über 0 bis 100 | Die Zielmarke im Diagramm zeigt, welchen Anteil der Dokumente Sie ohne Eingriff verarbeiten möchten. |
+| **Minuten je AP-Eingriff** | 6 Min. | Über 0 bis 480 | So lange dauert es im Durchschnitt, ein Dokument zu korrigieren und freizugeben. |
+| **Kosten je AP-Stunde** | 40 | 0 bis 10.000 | Kosten einer Arbeitsstunde in der gewählten Währung. |
+| **Währung (ISO-Code)** | EUR | Drei Buchstaben nach ISO 4217, etwa `EUR`, `CHF` oder `USD` | DocBits speichert das Kürzel in Großbuchstaben und weist ungültige Codes zurück. |
 
-| Einstellung | Standard | Erlaubte Werte | Was sie steuert |
-|---------|---------|----------------|------------------|
-| **Touchless target (pure rate)** | 70 % | Mehr als 0 und bis zu 100 | Der Anteil der Dokumente, der ohne Bearbeitungseingriff durchlaufen soll. Der Bericht verwendet ihn als Zielmarke im Quotendiagramm. Setzen Sie ihn auf das Ziel, das Ihre Organisation für die Automatisierung vereinbart hat. |
-| **Minutes per AP intervention** | 6 min | Mehr als 0 und bis zu 480 | Die Zeit, die ein AP-Mitarbeiter braucht, um ein Dokument zu korrigieren und freizugeben. Wird für die Kostenansicht verwendet; nehmen Sie Ihren eigenen gemessenen Durchschnitt. |
-| **Cost per AP hour** | 40 | 0 bis 10.000 | Die Kosten einer Stunde AP-Arbeit in der unten genannten Währung. Der Wert 0 ist erlaubt. |
-| **Currency (ISO code)** | EUR | Ein dreibuchstabiger ISO-4217-Code wie `EUR`, `CHF` oder `USD` | Die Währung der Kostenansicht. DocBits speichert den Code in Großbuchstaben und weist einen Wert zurück, der kein Währungscode ist. |
+Mit den Standardwerten kostet ein Eingriff rechnerisch **4 €** (6 ÷ 60 × 40 €). Tragen Sie für eine realistische Schätzung die durchschnittliche Bearbeitungszeit und den Stundensatz Ihres Teams ein. Die Einstellungen beeinflussen die Zielmarke und die Kostenschätzung im Bericht. Die Dokumentverarbeitung bleibt unverändert.
 
-Eine Änderung dieser Werte ändert die Zielmarke und die Kostenzahlen des Berichts, nicht die Verarbeitung der Dokumente. Die API prüft die gespeicherten Werte erneut und verwendet für einen Wert, mit dem sie nicht arbeiten kann, den Standard. Der Bericht und seine Berechnung sind im [Leitfaden zu Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md) beschrieben.
+DocBits speichert die Eingabe, sobald Sie das Feld verlassen. Als Dezimalzeichen können Sie ein Komma oder einen Punkt verwenden. Eine rote Meldung unter dem Feld bedeutet, dass DocBits die Eingabe verworfen hat. Die API prüft die gespeicherten Werte erneut und verwendet bei einem ungültigen Wert den Standard. Wie sich die Quote berechnet, erklärt der [Leitfaden zu Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
 
 ## AI-Dashboard
 

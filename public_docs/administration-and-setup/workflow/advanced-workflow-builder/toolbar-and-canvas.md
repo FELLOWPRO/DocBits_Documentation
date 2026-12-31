@@ -175,10 +175,10 @@ Notizen sind nur für Menschen. Sie sind mit keiner Karte verbunden und werden n
 - **+ Add** — öffnet das Knotenmenü zum Hinzufügen eines Knotens (siehe [Knoten](nodes.md)).
 - **Undo / Redo** — schrittweise rückwärts oder vorwärts durch Ihre Änderungen.
 - **Zoom in / Zoom out** — ändert die Zoomstufe der Arbeitsfläche.
-- **Workflow name** — benennt den Workflow direkt vor Ort.
+- **Workflow-Name** — hier geben Sie dem Workflow einen Namen.
 - **Edit description** — fügt eine Beschreibung für den Workflow hinzu.
 - **Variables** — öffnet das Panel [Variablen](variables.md).
-- **Help** — öffnet den Dialog mit Tastenkürzeln und Hilfe.
+- **Tastenkombinationen und Hilfe** — mit **?** öffnen Sie die Übersicht.
 - **Validate / Test** — prüft und startet den Ablauf (siehe [Validierung & Test](validation-and-testing.md)).
 - **Snap to grid** — schaltet das Einrasten von Knoten am Raster für aufgeräumte Layouts um.
 - **Mini-map** — schaltet eine kleine Übersichtskarte zum Navigieren großer Graphen um.
@@ -186,23 +186,42 @@ Notizen sind nur für Menschen. Sie sind mit keiner Karte verbunden und werden n
 
 ## Tastenkürzel
 
-Drücken Sie jederzeit <kbd>?</kbd> auf der Arbeitsfläche, um den Dialog mit Tastenkürzeln und Hilfe zu öffnen.
+Eine Karte zu viel gelöscht? Mit **⌘ + Z** auf dem Mac oder **Strg + Z** unter Windows und Linux holen Sie sie zurück. Wenn Sie gerade Text bearbeiten, klicken Sie zuerst auf eine freie Stelle der Arbeitsfläche. Dann gilt das Kürzel für den Workflow.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Dialog mit Tastenkürzeln und Hilfe"><figcaption><p>Der Dialog mit Tastenkürzeln und Hilfe — Tastenkürzel, Hervorhebung des Ausführungspfads und Verbindungsfarben.</p></figcaption></figure>
+Im Video sehen Sie, wie Sie Karten kopieren, verschieben und wiederherstellen. Am Ende prüfen Sie den Aufbau und öffnen die Auswahl für ein Testdokument.
 
-| Tastenkürzel | Aktion |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Workflow speichern |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Workflow validieren |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Workflow testen |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Rückgängig / Wiederholen |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Ausgewählte Knoten kopieren / einfügen / duplizieren |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Alle Knoten auswählen |
-| <kbd>Shift</kbd> + Ziehen | Knoten auswählen (Ziehen) |
-| <kbd>Cmd/Ctrl</kbd> + Linksklick | Knoten zur Auswahl hinzufügen/entfernen |
-| Rechtsklick | Menü zum Hinzufügen von Knoten |
-| <kbd>Del</kbd> | Ausgewählten Knoten löschen |
-| <kbd>?</kbd> | Diese Hilfe anzeigen |
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/5ab72bbe5b9f/de.mp4" %}
+
+[Video in der Videothek ansehen · 1 Min. 26 Sek.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/01651913289f8a93/index.html?v=short-workflow-shortcuts) · [Deutsche Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/5ab72bbe5b9f/de.vtt)
+
+Drücken Sie **?**, um **Tastenkombinationen und Hilfe** zu öffnen. Mit **Esc** kehren Sie zur Arbeitsfläche zurück.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-de-20261231.png" alt="Tastenkombinationen und Hilfe im Workflow-Designer auf dem Mac." width="560"><figcaption><p>Auf dem Mac steht das Symbol ⌘ für die Befehlstaste. Unter Windows und Linux verwenden Sie die Steuerungstaste.</p></figcaption></figure>
+
+| Aktion | Mac | Windows und Linux |
+|---|---|---|
+| Rückgängig machen | ⌘ + Z | Strg + Z |
+| Wiederholen | ⌘ + Umschalt + Z | Strg + Umschalt + Z |
+| Auswahl kopieren | ⌘ + C | Strg + C |
+| Einfügen | ⌘ + V | Strg + V |
+| Auswahl duplizieren | ⌘ + D | Strg + D |
+| Alle Karten auswählen | ⌘ + A | Strg + A |
+| Karte zur Auswahl hinzufügen oder daraus entfernen | ⌘ + Linksklick | Strg + Linksklick |
+| Auswahlrahmen ziehen | Umschalt + Ziehen | Umschalt + Ziehen |
+| Auswahl löschen | Rückschritttaste oder Entf | Entf |
+| Workflow validieren | ⌘ + Umschalt + V | Strg + Umschalt + V |
+| Testdialog öffnen | ⌘ + Umschalt + T | Strg + Umschalt + T |
+| Workflow speichern | ⌘ + S | Strg + S |
+
+Mit einem Rechtsklick auf die freie Arbeitsfläche öffnen Sie das Menü zum Hinzufügen einer Karte. Ein Linksklick auf die freie Fläche hebt die Auswahl auf.
+
+**Was bestätigt die Validierung?** Im Beispiel prüft die erste Karte, ob das Dokument eine Rechnung ist. Die zweite Karte genehmigt das Dokument. Die grüne Meldung bestätigt, dass der Aufbau gültig ist.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-de-20261231.png" alt="Grüne Meldung „Workflow ist gültig“." width="356"><figcaption><p>Für einen Testlauf öffnen Sie anschließend den Testdialog und wählen ein Dokument aus.</p></figcaption></figure>
+
+Auch ein gültiger Workflow braucht zum Speichern einen Namen. Erscheint die folgende Meldung, geben Sie mindestens drei Zeichen in das Feld **Workflow-Name** ein und speichern Sie erneut.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-de-20261231.png" alt="Hinweis zum fehlenden Workflow-Namen mit der Mindestlänge von drei Zeichen." width="356"><figcaption><p>Der Entwurf im Video blieb ungespeichert, weil der Name fehlte.</p></figcaption></figure>
 
 ## Nächste Schritte
 

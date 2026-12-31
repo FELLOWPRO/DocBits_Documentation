@@ -528,6 +528,7 @@
   * [Cache Management](administration-and-setup/settings/cache-management.md)
   * [Infrastructure](administration-and-setup/settings/infrastructure.md)
   * [Appearance](administration-and-setup/settings/appearance.md)
+  * [Third-party Integrations](administration-and-setup/settings/third-party-integrations.md)
 * [Performance Metrics](administration-and-setup/performance-metrics.md)
 * [Workflow](administration-and-setup/workflow/README.md)
   * [Learning path from beginner to expert](administration-and-setup/workflow/workflow-learning-path/README.md "Learning path – beginner to expert")

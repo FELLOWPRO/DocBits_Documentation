@@ -2,7 +2,7 @@
 
 La pagina **Integration & SSO** è il punto in cui gli amministratori consentono ad altri sistemi e provider di identità di connettersi a DocBits: le **API keys** danno a script, al vostro ERP o alle applicazioni partner accesso senza che un utente effettui il login, e il **single sign-on (SSO)** consente ai vostri utenti di accedere con il login aziendale. Aprirla in **Settings → System & Administration → Integration & SSO**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t010-en.png" alt="Integration and SSO page with the sections API Key, ID, SSO Service Provider Settings and Identity Service Provider Settings"><figcaption><p>La pagina Integration & SSO.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t010-it.png" alt="Chiave API, identificativi e impostazioni dei fornitori di servizi e di identità."><figcaption><p>Integrazione e accesso singolo (SSO)</p></figcaption></figure>
 
 | Sezione della pagina | A cosa serve | Dettagli |
 |---|---|---|

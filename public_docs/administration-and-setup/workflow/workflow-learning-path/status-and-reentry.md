@@ -39,8 +39,8 @@ Workflow 若设置会再启动自身的状态，就可能循环。状态更改�
 
 [Change Status to](../cards-overview/then/status/change-status-to.md) 卡片用于设置新状态。它的 **Trigger Workflows** 设置决定此次状态更改是否可以启动 Workflow：
 
-* **false：** 不启动任何 Workflow。除非另一个 Workflow 需要继续处理该文档，否则请使用此值。
-* **true：** DocBits 会启动条件与文档新状态匹配的 Workflow。其中可能包括执行此更改的 Workflow 本身。
+* **false:** 不启动任何 Workflow。除非另一个 Workflow 需要继续处理该文档，否则请使用此值。
+* **true:** DocBits 会启动条件与文档新状态匹配的 Workflow。其中可能包括执行此更改的 Workflow 本身。
 
 卡片页面介绍了所有状态和卡片版本。
 

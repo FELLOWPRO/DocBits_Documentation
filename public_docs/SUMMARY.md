@@ -129,6 +129,7 @@
   * [DocBits 中的技术支持](end-user-and-partner-section/end-user-section/technical-support-in-docbits/README.md)
     * [创建工单](end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)
     * [帮助图标](end-user-and-partner-section/end-user-section/technical-support-in-docbits/help-icons.md)
+    * [支持页面](end-user-and-partner-section/end-user-section/technical-support-in-docbits/support-page.md)
     * [调试收集器](end-user-and-partner-section/end-user-section/technical-support-in-docbits/debug-collector.md)
   * [创意看板](end-user-and-partner-section/end-user-section/idea-board.md)
   * [课程](end-user-and-partner-section/end-user-section/course/README.md)

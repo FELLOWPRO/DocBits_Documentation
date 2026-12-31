@@ -12,7 +12,7 @@ Una regla responde a tres preguntas:
 2. **¿Cuándo** se aplica la regla? Siempre, o solo para los documentos (o filas) que cumplen una condición; consulta [Condiciones de la regla (Se aplica cuando)](rule-conditions-applies-when.md).
 3. **¿Qué** debe cumplirse? Un campo tiene que estar relleno, coincidir con un formato, estar dentro de un rango, coincidir con una lista, compararse correctamente con otro campo o cuadrar.
 
-Cuando la comprobación falla, DocBits marca el campo o la celda en la **pantalla de validación** y muestra tu mensaje, exactamente igual que una comprobación integrada. Con la gravedad **Error**, el documento no se puede validar hasta que se corrija el problema. Con **Warning**, el documento también queda retenido, pero el usuario puede liberarlo confirmando el mensaje en el campo, sin cambiar el valor; consulta [Confirmar una advertencia en la pantalla de validación](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen).
+Cuando la comprobación falla, DocBits marca el campo o la celda en la **pantalla de validación** y muestra tu mensaje, exactamente igual que una comprobación integrada. Con la gravedad **Error**, el documento no se puede validar hasta que se corrija el problema. Con **Warning**, el documento también queda retenido, pero el usuario puede liberarlo confirmando el mensaje en el campo, sin cambiar el valor; consulta [Confirmar una advertencia en la pantalla de validación](custom-validation-rules.md#confirmar-una-a-dvertencia-en-la-pantalla-de-validacion).
 
 Las reglas se definen por **tipo de documento** y se ejecutan en cada documento de ese tipo: durante el procesamiento y cada vez que se guarda el documento.
 
@@ -39,14 +39,14 @@ Las reglas de validación personalizadas se activan **por tipo de documento**. N
 3. Abre la sección **Custom Validation Rules** y activa el interruptor.
 4. Haz clic en **Manage validation rules** para abrir la lista de reglas.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>Los interruptores de Manage Layouts, Custom Validation Rules y Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-es.png" alt="Ajustes del tipo de documento con las reglas de validación personalizadas activadas"><figcaption><p>Activa las reglas de validación personalizadas y selecciona «Gestionar reglas de validación» para abrir la lista.</p></figcaption></figure>
 
 A partir de este momento, la tarjeta del tipo de documento también muestra un enlace **Validation Rules** y un enlace **Logs** para los registros de ejecución.
 
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>Los enlaces de la tarjeta del tipo de documento</p></figcaption></figure>
 
 {% hint style="warning" %}
-**El interruptor cambia la forma en que se ejecutan las comprobaciones de importes.** Mientras las reglas de validación personalizadas están activadas para un tipo de documento, las comprobaciones de importes las realizan reglas: la comprobación de totales («importe total = importe neto + importe de impuestos») vuelve a aparecer como una **regla del sistema predeterminada activa** (`totals_sum_check_us` / `totals_sum_check_eu`), así que no hace falta volver a crearla. Las comprobaciones de importe de línea / descuento (`line_total_math*`) son reglas del sistema predeterminadas que están **inactivas** de forma predeterminada; activa la que encaje con tus documentos si dependes de ella. Consulta [Reglas System default](custom-validation-rules.md#system-default-rules-catalog). Todas las demás validaciones de campos (campos obligatorios, formatos, datos maestros) siguen ejecutándose.
+**El interruptor cambia la forma en que se ejecutan las comprobaciones de importes.** Mientras las reglas de validación personalizadas están activadas para un tipo de documento, las comprobaciones de importes las realizan reglas: la comprobación de totales («importe total = importe neto + importe de impuestos») vuelve a aparecer como una **regla del sistema predeterminada activa** (`totals_sum_check_us` / `totals_sum_check_eu`), así que no hace falta volver a crearla. Las comprobaciones de importe de línea / descuento (`line_total_math*`) son reglas del sistema predeterminadas que están **inactivas** de forma predeterminada; activa la que encaje con tus documentos si dependes de ella. Consulta [Reglas System default](custom-validation-rules.md#catalogo-de-reglas-system-default). Todas las demás validaciones de campos (campos obligatorios, formatos, datos maestros) siguen ejecutándose.
 {% endhint %}
 
 ## La lista de reglas
@@ -88,11 +88,11 @@ Haz clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Sav
 
 ### Paso 1 — Name & scope
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207.png" alt="Step 1 of the validation rule builder with the four rule levels Header field, Table line, Whole table and Field group"><figcaption><p>Paso 1 para una regla de campo de encabezado. Los cuatro botones de nivel deciden qué puede ver la regla y dónde acaba el error.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-es.png" alt="Primer paso del editor de reglas con el nivel de campo de encabezado seleccionado"><figcaption><p>El nivel elegido en «Nombre y alcance» determina qué datos puede comprobar la regla y dónde se muestra el error.</p></figcaption></figure>
 
 | Ajuste | Qué hace |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level** | Qué examina la regla y dónde se muestra el error; consulta [Niveles de regla](custom-validation-rules.md#rule-levels). |
+| **Rule level** | Qué examina la regla y dónde se muestra el error; consulta [Niveles de regla](custom-validation-rules.md#niveles-de-regla). |
 | **Severity** | **Error** marca el campo como no válido y bloquea la validación hasta que se corrija el valor. **Warning** también retiene el documento, pero el usuario puede liberarlo con **Acknowledge** en la pantalla de validación sin cambiar el valor. |
 | **Rule Name** | Se muestra en la lista, en los registros y a los administradores. Haz que describa la regla («Supplier tax ID required for German invoices»). |
 | **Rule key** | Una clave técnica generada a partir del nombre. Se mantiene igual cuando más adelante renombras la regla. Haz clic en el lápiz para elegir tu propia clave antes del primer guardado; después queda fija. |
@@ -112,9 +112,9 @@ Haz clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Sav
 
 Las reglas **Whole table** solo ofrecen la comprobación **Formula**; las demás comprobaciones no están disponibles en este nivel. En una regla **Field group**, el paso 1 muestra un selector **Field group** (la regla aparece en la lista con la insignia *Field group · nombre*).
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207.png" alt="Step 1 of a Field group rule with the Field group picker next to the rule name and key"><figcaption><p>Paso 1 de una regla Field group: el selector Field group sustituye al campo de destino. El selector está vacío cuando ningún diseño tiene un grupo repetible.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-es.png" alt="Selector de grupos de campos sin grupos repetibles disponibles"><figcaption><p>La regla comprueba cada copia del grupo. Si ningún diseño del tipo de documento incluye un grupo repetible, el selector queda vacío.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207.png" alt="Step 1 for a table line rule with the table name and the column that shows the error"><figcaption><p>Una regla de línea de tabla: la tabla y la columna que muestran el error</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-es.png" alt="Regla de línea para comprobar la cantidad en la columna QUANTITY"><figcaption><p>La regla comprueba cada fila de la tabla. El ejemplo exige una cantidad mínima de 0,01.</p></figcaption></figure>
 
 ### Paso 2 — Applies when
 

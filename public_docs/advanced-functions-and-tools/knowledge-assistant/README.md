@@ -61,17 +61,21 @@ Der Einkauf kann jetzt jede Woche mit den offenen Punkten beginnen. Bei einem ne
 
 ## Weitere Einführungen
 
+**Wie wird aus einer Frage eine wöchentliche Prüfung?**
+
+Fragen Sie im Chat nach den fälligen Nachweisen und öffnen Sie die Quelle in der Wissensbasis. Das Wiki liefert den Kontext, der Wissensgraph zeigt die Verbindungen. Geben Sie einem eigenen Agenten dieselbe Prüfaufgabe und testen Sie das Ergebnis, bevor Sie einen Zeitplan einrichten.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/de.mp4" %}
+
+_Company Brain · Deutsch · 2:24_
+
+[In der Videothek ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/759f88586592e18a/index.html?v=company-brain-overview) · [Company-Brain-Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/de.mp4)
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/de.mp4" %}
 
 _Demo mit erfundenen Daten · Deutsch · 1:23 Min. · FullHD_
 
 [Video mit Untertiteln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/de.mp4)
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4" %}
-
-_Company Brain: von gemeinsamem Wissen zur Agenten-Automatisierung · Englisch · 2:22 Min._
-
-[Company-Brain-Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-swiss/v1/de.mp4" %}
 

@@ -1,5 +1,7 @@
 # Classificatie en extractie
 
+## Overzicht
+
 **Classification and Extraction** bepaalt hoe DocBits herkent wat voor soort document het heeft ontvangen (classificatie) en hoe het de waarden en tabellen eruit leest (extractie). Beheerders gebruiken het om splitsing, tabelextractie, bedragvergelijking en de automatische toewijzing van documenttypen voor de hele organisatie af te stellen. Wijzigingen gelden voor documenten die daarna worden verwerkt.
 
 In deze instellingen kun je:
@@ -157,11 +159,9 @@ Tabelverwerking hangt af van de opgeslagen regels en instellingen in de context 
 
 Leverancier A met opgeslagen regels toont dus een deterministische tabel in het tabblad *Extracted table* van het validatiescherm, terwijl leverancier B zonder regels de *AI Extracted table* krijgt. Om leverancier B zich als A te laten gedragen, train je de tabel van B één keer. Om een leverancier te resetten, verwijder je de regels op het validatiescherm of reset je de trainingsgegevens in de tabel van AI Model. Dit veronderstelt dat DocBits A en B aan verschillende lay-outs toewijst: delen beide een lay-out, dan delen ze ook de opgeslagen regels en geldt het verwijderen van de regels voor allebei.
 
-<a id="preference-keys"></a>
-
 #### Voorkeurssleutels
 
-Elke schakelaar in deze sectie wordt opgeslagen als organisatievoorkeur. Gebruik de sleutel wanneer je de waarde instelt via de API (`/preferences/set_preference`), een script of de DocBits MCP (`get_preference` / `set_preference`).
+Elke schakelaar in deze sectie wordt opgeslagen als organisatievoorkeur. Gebruik de sleutel wanneer je de waarde instelt via de API (`/preferences/set_preference`), een script of de DocBits MCP (`set_preference`).
 
 | Instelling (UI-label) | Voorkeurssleutel | Waarden | Standaard | Bereik |
 |---|---|---|---|---|

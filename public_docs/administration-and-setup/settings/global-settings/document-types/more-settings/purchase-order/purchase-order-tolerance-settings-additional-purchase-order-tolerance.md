@@ -1,14 +1,14 @@
 # Paramètres de tolérance de commande d'achat / Tolérance de commande d'achat supplémentaire
 
-Les tolérances déterminent de combien une facture peut s'écarter de la commande d'achat avant que DocBits signale un désaccord. De petits écarts, par exemple une différence d'arrondi sur le prix unitaire ou des frais de transport légèrement plus élevés, peuvent ainsi être acceptés sans travail manuel. Cette page couvre les tolérances que vous définissez dans les paramètres du type de document : **PO Tolerance Setting** (quantité et prix unitaire) et **Additional PO Tolerance Setting** (fret, frais et taxe).
+Les tolérances déterminent de combien une facture peut s'écarter de la commande d'achat avant que DocBits signale un désaccord. De petits écarts, par exemple une différence d'arrondi sur le prix unitaire ou des frais de transport légèrement plus élevés, peuvent ainsi être acceptés sans travail manuel. Cette page couvre les tolérances que vous définissez dans les paramètres du type de document : **Paramètre de tolérance PO** (quantité et prix unitaire) et **Additional PO Tolerance Setting** (fret, frais et taxe).
 
 ## Quand ces tolérances s'appliquent
 
-Ces valeurs sont utilisées lorsque l'interrupteur **PO Tolerance Setting** est activé. Dans ce cas, les tolérances de prix unitaire et de quantité proviennent des paramètres du type de document de cette page et non du jeu de règles. Sinon, la tolérance des règles de rapprochement s'applique. Voir [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md), qui affiche également une note sur le diagramme des règles lorsque les paramètres du type de document sont utilisés.
+Ces valeurs sont utilisées lorsque l'interrupteur **Paramètre de tolérance PO** est activé. Dans ce cas, les tolérances de prix unitaire et de quantité proviennent des paramètres du type de document de cette page et non du jeu de règles. Sinon, la tolérance des règles de rapprochement s'applique. Voir [Règles de Correspondance des Bons de Commande](purchase-order-matching-rules.md), qui affiche également une note sur le diagramme des règles lorsque les paramètres du type de document sont utilisés.
 
 ## **Paramètre pour configurer les tolérances de commande d'achat**
 
-Allez dans **Settings → Document Processing → Document Types**, sélectionnez l'icône d'engrenage (**More Settings**) sur la carte du type de document, ouvrez la section **Purchase Order** et trouvez **PO Tolerance Setting**.
+Allez dans **Paramètres → Traitement des documents → Types de documents**, sélectionnez l'icône d'engrenage (**Plus de paramètres**) sur la carte du type de document, ouvrez la section **Purchase Order** et trouvez **Paramètre de tolérance PO**.
 
 ### **Comment ça fonctionne**
 
@@ -30,7 +30,7 @@ Les tolérances fonctionnent dans les deux sens : la valeur de la facture peut �
      * **Percent:** un pourcentage de la valeur de la commande d'achat. La page accepte un pourcentage de 1 à 100 et affiche une erreur en dehors de cette plage.
      * **Value:** un montant fixe dont la valeur peut différer. Pour la quantité, il s'agit d'un nombre d'unités ; pour le prix unitaire, d'un montant dans la devise de la commande d'achat.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Tolérance de quantité et de prix unitaire, chacune avec un montant et un type (Percent ou Value).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance-fr.png" alt="Tolérances de commande avec une quantité de 0,5 et un prix unitaire à 1 %"><figcaption><p>La quantité peut varier de 0,5 unité. Pour le prix unitaire, l’écart autorisé est de 1 %.</p></figcaption></figure>
 
 ### **Scénario d'exemple :**
 
@@ -49,7 +49,7 @@ Les tolérances fonctionnent dans les deux sens : la valeur de la facture peut �
 
 ## Paramètre pour configurer les paramètres de tolérance de commande d'achat supplémentaires
 
-Allez dans **Settings → Document Processing → Document Types**, sélectionnez l'icône d'engrenage (**More Settings**) sur la carte du type de document, ouvrez la section **Purchase Order** et trouvez **Additional PO Tolerance Setting**.
+Allez dans **Paramètres → Traitement des documents → Types de documents**, sélectionnez l'icône d'engrenage (**Plus de paramètres**) sur la carte du type de document, ouvrez la section **Purchase Order** et trouvez **Additional PO Tolerance Setting**.
 
 ### **Comment ça fonctionne**
 

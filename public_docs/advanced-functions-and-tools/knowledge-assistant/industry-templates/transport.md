@@ -6,9 +6,13 @@ Le transporteur demande quand quelqu'un a constaté le dommage. Demandez la rema
 
 ## Deux mots sur la lettre de voiture
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**Que prouve la mention sur la lettre de voiture ?**
 
-[Regarder avec les sous-titres anglais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Télécharger la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+La vidéo indique « Palette renversée ». Vérifiez le libellé original dans la lettre de voiture avant de répondre au transporteur. Cette mention seule ne permet pas de déterminer qui est responsable.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/5e59cffe03ed/fr.mp4" %}
+
+[Voir la vidéo avec les sous-titres français](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/da95dfce7379d0c8/index.html?v=company-brain-transport) · [Télécharger la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/5e59cffe03ed/fr.mp4)
 
 [Créer une base de connaissances](../set-up-a-knowledge-base.md) · [Configurer un agent](../agents.md) · [Les neuf vidéos sectorielles](README.md)
 

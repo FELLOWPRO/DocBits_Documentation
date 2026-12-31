@@ -2,7 +2,7 @@
 
 ## Übersicht
 
-**Classification and Extraction** steuert, wie DocBits erkennt, welche Art von Dokument eingegangen ist (Klassifizierung), und wie es die Werte und Tabellen daraus liest (Extraktion). Administratoren nutzen es, um Aufteilung, Tabellenextraktion, Betragsvergleich und die automatische Zuweisung des Dokumenttyps für die gesamte Organisation abzustimmen. Änderungen wirken auf Dokumente, die danach verarbeitet werden.
+**Klassifizierung und Extraktion** steuert, wie DocBits erkennt, welche Art von Dokument eingegangen ist (Klassifizierung), und wie es die Werte und Tabellen daraus liest (Extraktion). Administratoren nutzen es, um Aufteilung, Tabellenextraktion, Betragsvergleich und die automatische Zuweisung des Dokumenttyps für die gesamte Organisation abzustimmen. Änderungen wirken auf Dokumente, die danach verarbeitet werden.
 
 In diesen Einstellungen können Sie:
 
@@ -11,19 +11,19 @@ In diesen Einstellungen können Sie:
 * die **Tabellenextraktion** einrichten, einschließlich des je Lieferant verwendeten KI-Modells
 * die Verarbeitung nicht unterstützter **ZUGFeRD**-Dateien ein- oder ausschalten
 * **Klassifizierungsregeln** definieren, die automatisch einen Dokumenttyp zuweisen
-* die **AI Models** und ihre trainierten Labels prüfen
+* die **AI-Modelle** und ihre trainierten Labels prüfen
 
-Die Seite hat **General** und **Classification Rules**, dazu **AI Models**, wenn das Modul für Modelle und Labels für Ihre Organisation aktiviert ist. Eigene Klassifizierungsmodelle und Labels unter **AI Models** sind vom Selektor der Extraktionsstufe unter **General → Extraction** getrennt.
+Unter **Allgemein** legen Sie fest, wie DocBits ein Dokument verarbeitet. Unter **Klassifizierungsregeln** bestimmen Sie, wann DocBits einen Dokumenttyp zuweist. Wenn Ihre Organisation das Modul für Modelle und Labels nutzt, sehen Sie auch den Reiter **AI-Modelle**. Dort finden Sie die Klassifizierungsmodelle. Die Extraktionsstufe wählen Sie unter **Allgemein → Extraktion**.
 
 | Tab | Inhalt |
 |---|---|
-| General | Document Splitting, Document Processing, Amount Formatting, Table Extraction, Electronic Document |
-| Classification Rules | Regex-Regeln, die Dokumente anhand des Quellnamens klassifizieren |
-| AI Models | Individuell trainierte Modelle mit ihren Labels, Dokumenttypen und Prioritäten |
+| Allgemein | Aufteilung von Dokumenten, Verarbeitung von Dokumenten, Betragsformatierung, Extraktion, Elektronisches Dokument |
+| Klassifizierungsregeln | Regex-Regeln, die Dokumente anhand des Quellnamens klassifizieren |
+| AI-Modelle | Individuell trainierte Modelle mit ihren Labels, Dokumenttypen und Prioritäten |
 
 ## Zugriff auf die Einstellungen für Klassifizierung und Extraktion
 
-Gehen Sie zu **Settings** → **Document Processing** → **Classification and Extraction**.
+Gehen Sie zu **Einstellungen** → **Dokumentenverarbeitung** → **Klassifizierung und Extraktion**.
 
 ## Welche Einstellung wirkt an welchem Prozessschritt?
 
@@ -44,28 +44,28 @@ Die Diagnoseanleitung [Welcher Extraktionspfad wurde verwendet?](../../../../ove
 
 <figure><img src="../../../../.gitbook/assets/settings-classification-20261208-de.png" alt="Klassifizierung und Extraktion mit den Reitern Allgemein, Klassifizierungsregeln und AI-Modelle sowie den Bereichen Aufteilung und Verarbeitung von Dokumenten"><figcaption><p>Unter Allgemein finden Sie die Einstellungen für die Aufteilung und Verarbeitung. Die beiden anderen Reiter verwalten Klassifizierungsregeln und KI-Modelle.</p></figcaption></figure>
 
-## General
+## Allgemein <a href="#general" id="general"></a>
 
 {% hint style="warning" %}
 Die Einstellungen hier gelten für die gesamte Organisation und für Dokumente, die danach verarbeitet werden. Starten Sie ein Dokument neu, um es mit einer geänderten Einstellung erneut zu extrahieren.
 {% endhint %}
 
-Der Tab **General** fasst Einstellungen in aufklappbaren Abschnitten zusammen. Die meisten Steuerelemente speichern, sobald sich ihr Wert ändert. Ein geändertes, nicht leeres **Barcode Pattern** verwendet seine Aktion zur Validierung bzw. **Save**, und eine Änderung der Version der Tabellenextraktion erfordert eine Bestätigung. Prüfen Sie Organisation und beabsichtigtes Verhalten, bevor Sie ein Steuerelement bearbeiten.
+Der Tab **Allgemein** fasst Einstellungen in aufklappbaren Abschnitten zusammen. Die meisten Steuerelemente speichern, sobald sich ihr Wert ändert. Ein geändertes, nicht leeres **Barcode-Muster** verwendet seine Aktion zur Validierung bzw. **Speichern**, und eine Änderung der Version der Tabellenextraktion erfordert eine Bestätigung. Prüfen Sie Organisation und beabsichtigtes Verhalten, bevor Sie ein Steuerelement bearbeiten.
 
 ### Dokumentenaufteilung
 
-**Split** entscheidet, ob ein hochgeladenes Dokument in mehrere Dokumente aufgeteilt wird, wenn auf einer seiner Seiten ein Barcode erscheint. Das Dropdown bietet:
+**Teilen** entscheidet, ob ein hochgeladenes Dokument in mehrere Dokumente aufgeteilt wird, wenn auf einer seiner Seiten ein Barcode erscheint. Das Dropdown bietet:
 
-* **Do not split uploaded documents** – die Standardeinstellung; das Dokument wird als eine Datei verarbeitet.
-* **Split by Barcode/QR-Code** – das Dokument wird an jedem erkannten Barcode geteilt.
+* Ohne Aufteilung verarbeitet DocBits die hochgeladene Datei als ein Dokument. Dies ist die Standardeinstellung.
+* **Aufteilung nach Barcode/QR-Code** – das Dokument wird an jedem erkannten Barcode geteilt.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting mit Aufteilung nach Barcode und QR-Code, gewählten Barcode-Typen und dem unkenntlich gemachten Feld Barcode Pattern"><figcaption><p><em>Abbildung · Englisch</em> — Prüfen Sie die Aufteilungsmethode und die Barcode-Typen, bevor Sie sie ändern.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/classify-split-de-1231.png" alt="Aufteilung nach Barcode/QR-Code mit CODE-128 und QR-CODE. Das Barcode-Muster ist abgedeckt."><figcaption><p>Prüfen Sie unter „Barcode Typ“, welche Codes eine Aufteilung auslösen können.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
-Ist **Split by Barcode/QR-Code** gewählt, erscheinen zwei weitere Felder:
+Ist **Aufteilung nach Barcode/QR-Code** gewählt, erscheinen zwei weitere Felder:
 
-* **Barcode Type** – ein oder mehrere zu erkennende Barcode-Typen, zum Beispiel *CODE-128* oder *QR-CODE*.
-* **Barcode Pattern** – ein Regex, dem der Barcode-Wert entsprechen muss, bevor die Aufteilung ausgelöst wird. Lassen Sie das Feld leer, um bei jedem Barcode der gewählten Typen zu teilen. Das Muster wird vor dem Speichern validiert; ein ungültiger Ausdruck wird sofort gemeldet.
+* **Barcode Typ** – ein oder mehrere zu erkennende Barcode-Typen, zum Beispiel *CODE-128* oder *QR-CODE*.
+* **Barcode-Muster** – ein Regex, dem der Barcode-Wert entsprechen muss, bevor die Aufteilung ausgelöst wird. Lassen Sie das Feld leer, um bei jedem Barcode der gewählten Typen zu teilen. Das Muster wird vor dem Speichern validiert; ein ungültiger Ausdruck wird sofort gemeldet.
 
 Nach einer erfolgreichen Aufteilung wird das Ausgangsdokument gelöscht, und die Seiten laufen als eigenständige Dokumente weiter, die denselben Batch teilen.
 
@@ -73,9 +73,9 @@ Nach einer erfolgreichen Aufteilung wird das Ausgangsdokument gelöscht, und die
 
 ### Dokumentverarbeitung
 
-**Pages to process** begrenzt, wie viele Seiten pro Dokument per OCR erkannt, klassifiziert und extrahiert werden.
+**Zu verarbeitende Seiten** begrenzt, wie viele Seiten pro Dokument per OCR erkannt, klassifiziert und extrahiert werden.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing mit Pages to process auf 10 und dem Hinweis, dass spätere Seiten gespeichert und schreibgeschützt bleiben"><figcaption><p><em>Abbildung · Englisch</em> — Dieses Beispiel hat ein Limit von 10 verarbeiteten Seiten. Das Feld erklärt, dass leer oder 0 alle Seiten bedeutet; der angezeigte Wert wurde nicht geändert.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/classify-process-de-1231.png" alt="Zu verarbeitende Seiten mit dem eingetragenen Wert 10 und dem Hinweis auf die ersten zehn Seiten."><figcaption><p>DocBits verarbeitet in diesem Beispiel die ersten zehn Seiten. Ein leeres Feld oder der Wert 0 schließt alle Seiten ein.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-processing-en-20261030.png -->
 
 * Leer oder **0** bedeutet, dass alle Seiten verarbeitet werden.
@@ -115,14 +115,14 @@ Mehr zum Training erfahren Sie [hier](../../../setup/document-training/training-
 
 **AI Table Extraction:** Nutzt KI, um Tabellen beliebiger Lieferanten ohne Training zu extrahieren. Sind die Ergebnisse für ein Layout nicht genau genug, trainieren Sie die Tabelle an einem Dokument mit diesem Layout; die gespeicherten Regeln haben dann für dieses Layout Vorrang vor der KI.
 
-**Use Table Extraction Vision (AI):** Wählen Sie die Eingabe für die KI-Tabellenextraktion aus einem Dropdown mit vier Modi. Das ist eine Modusauswahl und kein eigener Ein-/Aus-Schalter. Ein Wechsel des gewählten Modus speichert die Einstellung sofort:
+**Tabellenextraktions-Vision (KI) verwenden** – Wählen Sie die Eingabe für die KI-Tabellenextraktion aus einem Dropdown mit vier Modi. Das ist eine Modusauswahl und kein eigener Ein-/Aus-Schalter. Ein Wechsel des gewählten Modus speichert die Einstellung sofort:
 
-* **Off (text only)** – Es wird nur OCR-Text verwendet.
-* **Images only** – Es wird nur das Seitenbild gelesen.
-* **Hybrid (text and images)** – Textlayer und Seitenbild werden in derselben Anfrage kombiniert.
-* **Auto (decided per document)** – DocBits wählt für jedes Dokument Texteingabe oder Hybrid.
+* **Aus (nur Text)** – Es wird nur OCR-Text verwendet.
+* **Nur Bild** – Es wird nur das Seitenbild gelesen.
+* **Hybrid (Text und Bild)** – Textlayer und Seitenbild werden in derselben Anfrage kombiniert.
+* **Auto (pro Dokument entschieden)** – DocBits wählt für jedes Dokument Texteingabe oder Hybrid.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Aktuelles englisches Vision-Dropdown mit Off (text only), Images only, Hybrid (text and images) und Auto (decided per document)"><figcaption><p><em>Abbildung · Englisch</em> — Die vier Eingabemodi.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/classify-vision-de-1231.png" alt="Vier Modi für die Tabellenextraktion mit der aktuellen Auswahl „Aus (nur Text)“."><figcaption><p>Wählen Sie, ob DocBits Text, Bild oder beides auswertet. Im Modus „Auto“ entscheidet DocBits für jedes Dokument.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** Der Schalter setzt den Organisationsstandard für strukturierte Ausgabe. Welche Spalten angefordert werden, hängt von der dreistufigen Use AI-Auswahl ab; auch Vorlagenüberschreibungen und Lieferantentraining wirken mit. Lesen Sie die vollständige [Anleitung zu Konfiguration, Vorschau und Beispiel](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) für Structured Output für Tabellen.
@@ -205,47 +205,47 @@ Die Liste der unterstützten **ZUGFeRD**-Versionen finden Sie [hier](../../globa
 
 ## Klassifizierungsregeln
 
-Der Tab **Classification Rules** listet die Regeln, die während der Verarbeitung automatisch einen Dokumenttyp zuweisen. Jede Regel gleicht ein **Regex-Muster** mit dem Quellnamen des Dokuments ab und setzt bei einem Treffer den Dokumenttyp und optional einen Unterdokumenttyp.
+Der Tab **Klassifizierungsregeln** listet die Regeln, die während der Verarbeitung automatisch einen Dokumenttyp zuweisen. Jede Regel gleicht ein **Regex-Muster** mit dem Quellnamen des Dokuments ab und setzt bei einem Treffer den Dokumenttyp und optional einen Unterdokumenttyp.
 
-Wechseln Sie zum Tab, indem Sie oben auf der Seite auf **Classification Rules** klicken.
+Wechseln Sie zum Tab, indem Sie oben auf der Seite auf **Klassifizierungsregeln** klicken.
 
 <figure><img src="../../../../.gitbook/assets/settings-classification-rules-20261208-de.png" alt="Reiter Klassifizierungsregeln mit Spaltensuche, der Schaltfläche Hinzufügen und den Spalten Typ, Muster, Dokumenttyp, Unterdokumenttyp, Unterorganisation und Aktionen"><figcaption><p>Durchsuchen Sie die Regeltabelle nach Spalten oder öffnen Sie über Hinzufügen das Formular für eine neue Regel.</p></figcaption></figure>
 
 Die Tabelle hat eine Zeile pro Regel mit diesen Spalten:
 
-* **Type** – wo das Muster angewendet wird. Es gibt zwei Typen: **Barcode** und **E-Mail**.
-* **Pattern** – der für die Regel gespeicherte Regex.
-* **Document Type** – der Dokumenttyp, der zugewiesen wird, wenn das Muster passt.
-* **Sub Document Type** – der Unterdokumenttyp, der zugewiesen wird, wenn das Muster passt.
-* **Sub Organization** – die Unterorganisation, auf die die Regel beschränkt ist. Leer bedeutet, dass die Regel für alle Unterorganisationen gilt.
+* **Typ** – wo das Muster angewendet wird. Es gibt zwei Typen: **Barcode** und **E-Mail**.
+* **Muster** – der für die Regel gespeicherte Regex.
+* **Dokumenttyp** – der Dokumenttyp, der zugewiesen wird, wenn das Muster passt.
+* **Unterdokument Typ** – der Unterdokumenttyp, der zugewiesen wird, wenn das Muster passt.
+* **Unterorganisation** – die Unterorganisation, auf die die Regel beschränkt ist. Leer bedeutet, dass die Regel für alle Unterorganisationen gilt.
 * **Actions** – das Zeilenmenü mit *Edit* und *Delete*.
 
 Das Suchfeld über der Tabelle filtert alle Spalten, einschließlich der Anzeigelabels der Dropdown-Spalten.
 
 ### Neue Klassifizierungsregel hinzufügen
 
-1.  Klicken Sie über der Tabelle auf **Add**.
+1.  Klicken Sie über der Tabelle auf **hinzufügen**.
 
-    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leerer Dialog Configure classification Rule mit Pattern, Show help, Type, Organisation, Dokumenttyp, Cancel und Save"><figcaption><p><em>Abbildung · Englisch</em> — Add öffnet dieses leere Regelformular.</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/classify-rule-de-1231.png" alt="Leeres Formular „Klassifizierungsregel konfigurieren“ mit dem Schalter „Hilfe anzeigen“ unter dem Feld „Muster“."><figcaption><p>Wählen Sie den Typ der Regel und geben Sie das Muster und den gewünschten Dokumenttyp an.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Füllen Sie die Felder aus:
-   * **Pattern** (erforderlich) – der Regex, nach dem die Regel sucht.
-   * **Type** (erforderlich) – **Barcode** oder **E-Mail**. Das entscheidet, gegen welchen Quellnamen das Muster abgeglichen wird.
-   * **Sub Organization** *(optional)* – beschränkt die Regel auf eine Unterorganisation.
-   * **Document Type** – der Dokumenttyp, der zugewiesen wird, wenn das Muster passt.
-   * **Sub Document Type** *(optional)* – ein spezifischerer Typ; die Liste hängt vom gewählten Dokumenttyp ab. Ein Wechsel des Dokumenttyps leert den Unterdokumenttyp.
-3.  Klicken Sie auf **Save**.
+   * **Muster** (erforderlich) – der Regex, nach dem die Regel sucht.
+   * **Typ** (erforderlich) – **Barcode** oder **E-Mail**. Das entscheidet, gegen welchen Quellnamen das Muster abgeglichen wird.
+   * **Unterorganisation** *(optional)* – beschränkt die Regel auf eine Unterorganisation.
+   * **Dokumenttyp** – der Dokumenttyp, der zugewiesen wird, wenn das Muster passt.
+   * **Unterdokument Typ** *(optional)* – ein spezifischerer Typ; die Liste hängt vom gewählten Dokumenttyp ab. Ein Wechsel des Dokumenttyps leert den Unterdokumenttyp.
+3.  Klicken Sie auf **Speichern**.
 
 Der Dialog validiert das Muster vor dem Speichern. Ein Muster, das bereits eine andere Regel verwendet, wird mit *Pattern already exists* abgelehnt; ein leeres Muster wird mit der Meldung zum Pflichtfeld abgelehnt.
 
 #### Musterhilfe
 
-Der Schalter **Show help** unter dem Musterfeld öffnet eine Inline-Referenz mit den Quellnamen-Formaten, gegen die das Muster abgeglichen wird:
+Der Schalter **Hilfe anzeigen** unter dem Musterfeld öffnet eine Inline-Referenz mit den Quellnamen-Formaten, gegen die das Muster abgeglichen wird:
 
-* **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
-* **Gmail** – `Email + Folder › Folder › Email › Id`
+* **O365** – `Gemeinsame E-Mail + Ordner › Gemeinsame E-Mail › Ordner › E-Mail › ID`
+* **Gmail** – `E-Mail + Ordner › Ordner › E-Mail › ID`
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Musterhilfe mit den Quellnamen-Formaten für O365 und Gmail, Beispielen für reguläre Ausdrücke und Hinweisen zum Abgleich"><figcaption><p><em>Abbildung · Englisch</em> — Add öffnet dieses leere Regelformular.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/classify-help-de-1231.png" alt="Musterhilfe mit den Quellnamen für O365 und Gmail und zwei Beispielen für reguläre Ausdrücke."><figcaption><p>Die Reihenfolge der Felder hängt vom E-Mail-Dienst ab. Der Doppelpunkt trennt die einzelnen Felder im Quellnamen.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rule-pattern-help-en-20261030.png -->
 
 Beispiele im Panel:
@@ -262,7 +262,7 @@ Wenn Sie den Typ **E-Mail** verwenden, wird das Muster gegen die Postfach- und O
 1.  Klicken Sie in der Spalte **Actions** der Regel, die Sie ändern möchten, auf die drei Punkte.
 2.  Wählen Sie **Edit**. Der Dialog öffnet sich mit den aktuellen Werten der Regel.
 3. Nehmen Sie Ihre Änderungen an Muster, Typ, Unterorganisation, Dokumenttyp oder Unterdokumenttyp vor.
-4.  Klicken Sie auf **Save**.
+4.  Klicken Sie auf **Speichern**.
 
 Es gilt dieselbe Validierung wie beim Hinzufügen einer Regel: Das Muster darf nicht leer sein und darf das Muster einer anderen Regel nicht duplizieren.
 
@@ -275,7 +275,7 @@ Die Regel wird sofort aus der Liste entfernt. Das Löschen einer Regel ändert k
 
 ## KI-Modelle
 
-Der Tab **AI Models** zeigt die individuell trainierten Modelle, die für die Dokumentklassifizierung verfügbar sind, und ihre Labels. Er erscheint nur, wenn das Modul für Modelle und Labels für Ihre Organisation aktiviert ist.
+Der Tab **AI-Modelle** zeigt die individuell trainierten Modelle, die für die Dokumentklassifizierung verfügbar sind, und ihre Labels. Er erscheint nur, wenn das Modul für Modelle und Labels für Ihre Organisation aktiviert ist.
 
 <figure><img src="../../../../.gitbook/assets/settings-classification-models-20261208-de.png" alt="Reiter AI-Modelle mit dem leeren Zustand Kein Datensatz gefunden"><figcaption><p>Der Reiter AI-Modelle zeigt die Klassifizierungsmodelle der Organisation. Gibt es keine Einträge, zeigt DocBits Kein Datensatz gefunden.</p></figcaption></figure>
 

@@ -94,21 +94,20 @@ La scheda **Dashboards** attiva i dashboard e le funzioni di ricerca che gli ute
 
 ### Impostazioni del report Touchless
 
-Il report Touchless mostra quanti documenti sono passati senza un intervento di elaborazione e quanto costa un intervento. Servono due gruppi di valori: l'obiettivo rispetto al quale misura e la vista dei costi. Entrambi sono impostazioni dell'organizzazione.
+Apri **Impostazioni → Modulo → Dashboard E Analisi**. Quando la dashboard di analisi è attiva, sotto **Intelligenza senza contatto** trovi quattro campi. Qui puoi stabilire quale percentuale di documenti elaborare senza interventi manuali e stimare il costo delle correzioni del reparto contabilità fornitori (AP).
 
-I quattro campi sotto l'interruttore **Touchless Intelligence** sono visibili finché **Analytics dashboard** è attivo. Sotto gli interruttori, un avviso ricorda che un campo vuoto usa il valore predefinito (70 %, 6 min, 40 all'ora, EUR). DocBits salva un campo non appena lo lasci e non salva un valore che non può usare: un messaggio rosso sotto il campo indica che il valore non è stato salvato. Sono accettati sia la virgola sia il punto decimale.
+<figure><img src="../../../../.gitbook/assets/touchless-settings-it-20261231.png" alt="Obiettivo, minuti per intervento, costo orario e valuta del report Touchless."><figcaption><p>Lascia vuoto un campo per usare il valore predefinito indicato sopra i campi.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p><em>Immagine · inglese</em> — I campi del report Touchless compaiono sotto l'interruttore Touchless Intelligence.</p></figcaption></figure>
-<!-- English source image: module-touchless-report-settings-en-20261109.png -->
+| Impostazione | Valore predefinito | Valori ammessi | Significato |
+|---|---|---|---|
+| **Obiettivo senza contatto (tasso puro)** | 70 % | Maggiore di 0 e fino a 100 | La linea nel grafico indica la percentuale di documenti che vuoi elaborare senza interventi. |
+| **Minuti per intervento AP** | 6 min | Maggiore di 0 e fino a 480 | Tempo medio necessario per correggere e approvare un documento. |
+| **Costo per ora di AP** | 40 | Da 0 a 10.000 | Costo di un’ora di lavoro nella valuta scelta. |
+| **Valuta (codice ISO)** | EUR | Tre lettere secondo ISO 4217, ad esempio `EUR`, `CHF` o `USD` | DocBits salva il codice in maiuscolo e rifiuta i codici non validi. |
 
-| Impostazione | Predefinito | Valori ammessi | Cosa controlla |
-|---------|---------|----------------|------------------|
-| **Touchless target (pure rate)** | 70 % | Più di 0 e fino a 100 | La quota di documenti che dovrebbe passare senza un intervento di elaborazione. Il report la usa come linea dell'obiettivo nel grafico del tasso. Imposta l'obiettivo di automazione concordato nella tua organizzazione. |
-| **Minutes per AP intervention** | 6 min | Più di 0 e fino a 480 | Il tempo di cui un collaboratore AP ha bisogno per correggere e rilasciare un documento. Usato per la vista dei costi; usa la tua media misurata. |
-| **Cost per AP hour** | 40 | Da 0 a 10.000 | Il costo di un'ora di lavoro AP, nella valuta indicata sotto. Il valore 0 è ammesso. |
-| **Currency (ISO code)** | EUR | Un codice ISO 4217 di tre lettere, ad esempio `EUR`, `CHF` o `USD` | La valuta della vista dei costi. DocBits memorizza il codice in maiuscolo e rifiuta un valore che non è un codice di valuta. |
+Con i valori predefiniti un intervento costa **4 €** (6 ÷ 60 × 40 €). Per affinare la stima, inserisci il tempo medio e il costo orario del tuo team. Queste impostazioni dell’organizzazione modificano l’obiettivo e la stima dei costi nel report. L’elaborazione dei documenti rimane invariata.
 
-La modifica di questi valori cambia la linea dell'obiettivo e le cifre dei costi del report, non l'elaborazione dei documenti. L'API ricontrolla i valori memorizzati e usa il valore predefinito per un valore che non può elaborare. Il report e il suo calcolo sono descritti nella [guida a Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Puoi usare la virgola o il punto decimale. DocBits salva il valore quando esci dal campo. Se compare un messaggio rosso, il valore non è stato salvato. Correggilo ed esci di nuovo dal campo. L’API ricontrolla i valori salvati e usa quello predefinito se il dato non è valido. Per i dettagli del calcolo consulta la [guida a Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
 
 ## AI Dashboard
 

@@ -8,7 +8,7 @@ O **Mapa de Números de Itens do Fornecedor** é uma tabela das atribuições en
 
 Vá a **Configurações → Processamento de documentos → Tipos de documentos**, selecione o ícone de engrenagem (**Mais configurações**) no cartão do tipo de documento e desloque-se até ao cartão **Mapa de Números de Itens do Fornecedor**, no fim da página, abaixo das configurações de Ordem de compra.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map.png" alt="A tabela Mapa de Números de Itens do Fornecedor"><figcaption><p>O Mapa de Números de Itens do Fornecedor nas configurações do tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-pt.png" alt="Mapa de Números de Itens do Fornecedor sem registros"><figcaption><p>Pesquise por coluna para conferir a relação entre o número interno do item e o número usado pelo fornecedor. Neste exemplo, a tabela está vazia.</p></figcaption></figure>
 
 ## A tabela
 

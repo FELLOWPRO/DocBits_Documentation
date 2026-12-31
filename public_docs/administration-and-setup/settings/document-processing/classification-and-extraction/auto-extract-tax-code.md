@@ -9,10 +9,10 @@ Quando esta definição está ativa, o DocBits preenche automaticamente o campo 
 
 ## Onde ativar
 
-1. Aceda a **Settings → Document Processing → Classification and Extraction** (grupo **Document Processing** da barra lateral).
-2. Expanda **Extraction** no separador **General** e ative **Auto extract tax code**.
+1. Acesse **Configurações → Processamento de documentos → Classificação e extração**.
+2. Na aba **Geral**, expanda **Extração** e ative **Extração automática do código tributário**.
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="A secção Extraction das definições de Classification and Extraction com o interruptor Auto extract tax code"><figcaption><p>O interruptor <strong>Auto extract tax code</strong> nas definições de Extraction.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1-pt.png" alt="Seção Extração com a opção de extração automática do código tributário desativada"><figcaption><p>Ative a opção Extração automática do código tributário para que o DocBits preencha o código na tela de validação.</p></figcaption></figure>
 
 ## Como o código de imposto é determinado
 

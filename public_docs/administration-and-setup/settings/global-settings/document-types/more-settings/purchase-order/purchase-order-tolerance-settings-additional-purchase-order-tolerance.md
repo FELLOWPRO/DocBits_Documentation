@@ -1,14 +1,14 @@
 # Configurações de tolerância de pedido de compra / Tolerância adicional de pedido de compra
 
-As tolerâncias determinam o quanto uma fatura pode diferir do pedido de compra antes que o DocBits sinalize uma divergência. Pequenas diferenças, por exemplo um arredondamento no preço unitário ou um frete um pouco mais alto, podem então ser aceitas sem trabalho manual. Esta página aborda as tolerâncias definidas nas configurações do tipo de documento: **PO Tolerance Setting** (quantidade e preço unitário) e **Additional PO Tolerance Setting** (frete, encargos e imposto).
+As tolerâncias determinam o quanto uma fatura pode diferir do pedido de compra antes que o DocBits sinalize uma divergência. Pequenas diferenças, por exemplo um arredondamento no preço unitário ou um frete um pouco mais alto, podem então ser aceitas sem trabalho manual. Esta página aborda as tolerâncias definidas nas configurações do tipo de documento: **Configuração de tolerância PO** (quantidade e preço unitário) e **Additional PO Tolerance Setting** (frete, encargos e imposto).
 
 ## Quando estas tolerâncias se aplicam
 
-Esses valores são usados quando a opção **PO Tolerance Setting** está ativada. Nesse caso, as tolerâncias de preço unitário e de quantidade vêm das configurações do tipo de documento desta página, e não do conjunto de regras. Caso contrário, aplica-se a tolerância das regras de correspondência. Consulte [Regras de correspondência de pedido de compra](purchase-order-matching-rules.md), que também mostra uma observação no diagrama de regras quando as configurações do tipo de documento estão em uso.
+Esses valores são usados quando a opção **Configuração de tolerância PO** está ativada. Nesse caso, as tolerâncias de preço unitário e de quantidade vêm das configurações do tipo de documento desta página, e não do conjunto de regras. Caso contrário, aplica-se a tolerância das regras de correspondência. Consulte [Regras de correspondência de pedido de compra](purchase-order-matching-rules.md), que também mostra uma observação no diagrama de regras quando as configurações do tipo de documento estão em uso.
 
 ## **Configuração das tolerâncias de pedido de compra**
 
-Acesse **Settings → Document Processing → Document Types**, selecione o ícone de engrenagem (**More Settings**) no cartão do tipo de documento, abra a seção **Purchase Order** e localize **PO Tolerance Setting**.
+Acesse **Configurações → Processamento de documentos → Tipos de documentos**, selecione o ícone de engrenagem (**More Settings**) no cartão do tipo de documento, abra a seção **Purchase Order** e localize **Configuração de tolerância PO**.
 
 ### **Como funciona**
 
@@ -21,7 +21,7 @@ As tolerâncias funcionam nos dois sentidos: o valor da fatura pode ser maior ou
 ### **Como configurar**
 
 1. **Ativar a configuração:**
-   * Ative o PO Tolerance Setting com o botão de alternância.
+   * Ative a opção **Configuração de tolerância PO**.
 2. **Configurar as tolerâncias:**
    * Dois campos aparecerão:
      * Um campo para **Quantity Tolerance Amount**.
@@ -30,7 +30,7 @@ As tolerâncias funcionam nos dois sentidos: o valor da fatura pode ser maior ou
      * **Percent:** um percentual do valor do pedido de compra. A página aceita um percentual de 1 a 100 e mostra um erro fora desse intervalo.
      * **Value:** um valor fixo pelo qual o valor pode diferir. Para a quantidade, é um número de unidades; para o preço unitário, um valor na moeda do pedido de compra.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Tolerância de quantidade e de preço unitário, cada uma com um valor e um tipo (Percent ou Value).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance-pt.png" alt="Tolerância de 0,5 unidade na quantidade e de 1% no preço unitário"><figcaption><p>Neste exemplo, a quantidade pode variar até 0,5 unidade. Para o preço unitário, a margem é de 1%.</p></figcaption></figure>
 
 ### **Cenário de exemplo:**
 
@@ -49,7 +49,7 @@ As tolerâncias funcionam nos dois sentidos: o valor da fatura pode ser maior ou
 
 ## Configuração da tolerância adicional de pedido de compra
 
-Acesse **Settings → Document Processing → Document Types**, selecione o ícone de engrenagem (**More Settings**) no cartão do tipo de documento, abra a seção **Purchase Order** e localize **Additional PO Tolerance Setting**.
+Acesse **Configurações → Processamento de documentos → Tipos de documentos**, selecione o ícone de engrenagem (**More Settings**) no cartão do tipo de documento, abra a seção **Purchase Order** e localize **Additional PO Tolerance Setting**.
 
 ### **Como funciona**
 

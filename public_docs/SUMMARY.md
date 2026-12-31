@@ -93,6 +93,7 @@
   * [Pending Input](end-user-and-partner-section/end-user-section/pending-input.md)
   * [预发货仪表板](end-user-and-partner-section/end-user-section/advance-shipment-dashboard.md)
   * [采购订单仪表板](end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
+    * [采购订单详情](end-user-and-partner-section/end-user-section/purchase-order-detail.md)
   * [发票仪表板](end-user-and-partner-section/end-user-section/invoice-dashboard.md)
   * [理解供应商交付统计](end-user-and-partner-section/end-user-section/supplier-statistics.md)
   * [发货订单仪表板](end-user-and-partner-section/end-user-section/shipment-order-dashboard.md)

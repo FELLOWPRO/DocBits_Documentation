@@ -94,20 +94,20 @@ La tarjeta **Dashboards** activa los paneles y las funciones de búsqueda que lo
 
 ### Ajustes del informe Touchless
 
-El informe Touchless muestra cuántos documentos pasaron sin intervención de procesamiento y cuánto cuesta una intervención. Necesita dos grupos de valores: el objetivo con el que se mide y la vista de costes. Ambos son ajustes de la organización.
+Abra **Ajustes → Módulo → Paneles De Control Y Análisis**. Con el panel de análisis activo, busque los cuatro campos bajo **Inteligencia sin contacto**. Aquí puede fijar el porcentaje de documentos que quiere procesar sin intervención y estimar el coste de las correcciones manuales de cuentas por pagar (AP).
 
-Los cuatro campos situados debajo del interruptor **Touchless Intelligence** se muestran mientras **Analytics dashboard** está activado. Bajo los interruptores, una indicación le recuerda que un campo vacío utiliza el valor predeterminado (70 %, 6 min, 40 por hora, EUR). DocBits guarda un campo en cuanto sale de él y no guarda un valor que no pueda utilizar: un mensaje rojo bajo el campo significa que el valor no se guardó. Se acepta tanto la coma como el punto decimal.
-
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p><em>Imagen · inglés</em> — Los campos del informe Touchless aparecen debajo del interruptor Touchless Intelligence.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/touchless-settings-es-20261231.png" alt="Objetivo, tiempo por intervención, coste por hora y moneda en Inteligencia sin contacto."><figcaption><p>Deje un campo vacío para usar el valor predeterminado que figura encima de los campos.</p></figcaption></figure>
 
 | Ajuste | Valor predeterminado | Valores permitidos | Qué controla |
-|---------|---------|---------|------------------|
-| **Touchless target (pure rate)** | 70 % | Más de 0 y hasta 100 | La proporción de documentos que deben pasar sin intervención de procesamiento. El informe la utiliza como marca de objetivo en el gráfico de la tasa. Fíjela en el objetivo que su organización haya acordado para la automatización. |
-| **Minutes per AP intervention** | 6 min | Más de 0 y hasta 480 | El tiempo que necesita un empleado de AP para corregir y liberar un documento. Se utiliza para la vista de costes; use su propio promedio medido. |
-| **Cost per AP hour** | 40 | De 0 a 10.000 | El coste de una hora de trabajo de AP, en la moneda indicada a continuación. Se permite el valor 0. |
-| **Currency (ISO code)** | EUR | Un código ISO 4217 de tres letras, como `EUR`, `CHF` o `USD` | La moneda de la vista de costes. DocBits guarda el código en mayúsculas y rechaza un valor que no sea un código de moneda. |
+|---|---|---|---|
+| **Objetivo sin contacto (tasa pura)** | 70 % | Mayor que 0 y hasta 100 | La línea del gráfico indica qué porcentaje de documentos espera procesar sin intervención. |
+| **Minutos por intervención de AP** | 6 min | Mayor que 0 y hasta 480 | Tiempo medio para corregir y aprobar un documento. |
+| **Costo por hora de AP** | 40 | De 0 a 10.000 | Coste de una hora de trabajo en la moneda elegida. |
+| **Moneda (código ISO)** | EUR | Tres letras según ISO 4217, como `EUR`, `CHF` o `USD` | DocBits guarda el código en mayúsculas y rechaza los códigos no válidos. |
 
-Cambiar estos valores modifica la marca de objetivo y las cifras de coste del informe, no el procesamiento de los documentos. La API vuelve a comprobar los valores guardados y utiliza el valor predeterminado cuando no puede trabajar con uno. El informe y su cálculo se describen en la [guía de Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Con los valores predeterminados, una intervención cuesta **4 €** (6 ÷ 60 × 40 €). Use el tiempo medio y la tarifa de su equipo para ajustar la estimación. Estos ajustes de la organización solo afectan al objetivo y a los costes del informe. El procesamiento de documentos sigue igual.
+
+Puede usar una coma o un punto decimal. DocBits guarda el valor al salir del campo. Si aparece un mensaje rojo, corrija el valor porque no se ha guardado. La API vuelve a comprobar los datos guardados y usa el valor predeterminado si encuentra un dato no válido. Consulte la [guía de Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md) para ver cómo se calcula el informe.
 
 ## AI Dashboard
 

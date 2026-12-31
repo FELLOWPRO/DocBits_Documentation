@@ -172,37 +172,52 @@ Las notas son solo para las personas. No están conectadas a ninguna tarjeta y n
 
 </details>
 
-- **+ Add** — abre el menú de nodos para añadir un nodo (consulta [Nodos](nodes.md)).
-- **Undo / Redo** — retrocede o avanza por tus cambios.
-- **Zoom in / Zoom out** — cambia el nivel de zoom del lienzo.
-- **Workflow name** — nombra el flujo de trabajo en línea.
-- **Edit description** — añade una descripción para el flujo de trabajo.
-- **Variables** — abre el panel de [Variables](variables.md).
-- **Help** — abre el diálogo de ayuda y atajos de teclado.
-- **Validate / Test** — comprueba y ejecuta el flujo (consulta [Validación y pruebas](validation-and-testing.md)).
-- **Snap to grid** — activa o desactiva el ajuste de los nodos a la cuadrícula para diseños ordenados.
-- **Mini-map** — activa o desactiva un pequeño mapa general para navegar por grafos grandes.
-- **Save** — guarda el flujo de trabajo. Un indicador de **auto-save** muestra cuándo se guardó el flujo automáticamente por última vez.
+- Pulsa **+ Agregar** para abrir el menú de [nodos](nodes.md).
+- Usa las flechas para deshacer o rehacer cambios y los controles de zoom para acercar o alejar el lienzo.
+- Escribe un nombre en **Nombre de flujo de trabajo**. Si quieres, añade una descripción.
+- Abre el panel de [variables](variables.md) para definir los valores que usará el flujo.
+- Abre la ayuda para consultar los atajos. Consulta [Validación y pruebas](validation-and-testing.md) para comprobar el flujo con un documento.
+- Activa el ajuste a la cuadrícula para alinear los nodos. El minimapa te ayuda a orientarte en flujos grandes.
+- Guarda el flujo y consulta el indicador de guardado automático para saber cuándo se guardó por última vez.
 
 ## Atajos de teclado
 
-Pulsa <kbd>?</kbd> en el lienzo para abrir el diálogo de ayuda y atajos en cualquier momento.
+¿Has borrado un nodo por error? Recupéralo con **⌘ + Z** en Mac o **Ctrl + Z** en Windows y Linux. Si estás editando texto, haz clic primero en un espacio vacío del lienzo para aplicar el atajo al flujo.
 
-<figure><img src="../../../.gitbook/assets/workflow_advanced_shortcuts.png" alt="Diálogo de ayuda y atajos de teclado"><figcaption><p>El diálogo de ayuda y atajos de teclado — atajos, resaltado de la ruta de ejecución y colores de conexión.</p></figcaption></figure>
+En el vídeo verás cómo copiar, mover y recuperar nodos. Al final comprobarás la estructura del flujo y abrirás el selector de documentos de prueba.
 
-| Atajo | Acción |
-|---|---|
-| <kbd>Cmd/Ctrl</kbd> + <kbd>S</kbd> | Guardar flujo de trabajo |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> | Validar flujo de trabajo |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Probar flujo de trabajo |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Shift</kbd> + <kbd>Z</kbd> | Deshacer / Rehacer |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Copiar / Pegar / Duplicar nodos seleccionados |
-| <kbd>Cmd/Ctrl</kbd> + <kbd>A</kbd> | Seleccionar todos los nodos |
-| <kbd>Shift</kbd> + Arrastrar | Seleccionar nodos (arrastrar) |
-| <kbd>Cmd/Ctrl</kbd> + Clic izquierdo | Añadir/quitar nodo de la selección |
-| Clic derecho | Menú para añadir nodos |
-| <kbd>Del</kbd> | Eliminar nodo seleccionado |
-| <kbd>?</kbd> | Mostrar esta ayuda |
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/2268b8d9619e/es.mp4" %}
+
+[Ver en la videoteca · 1:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/4296e67247c259d7/index.html?v=short-workflow-shortcuts) · [Subtítulos en español (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/workflow-shortcuts/2268b8d9619e/es.vtt)
+
+Pulsa **?** para abrir **Métodos abreviados de teclado y ayuda**. Pulsa **Esc** para volver al lienzo.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-help-es-20261231.png" alt="Atajos del editor de flujos de trabajo en Mac." width="560"><figcaption><p>El símbolo ⌘ representa la tecla Comando en Mac. En Windows y Linux usa Ctrl.</p></figcaption></figure>
+
+| Acción | Mac | Windows y Linux |
+|---|---|---|
+| Deshacer | ⌘ + Z | Ctrl + Z |
+| Rehacer | ⌘ + Mayús + Z | Ctrl + Mayús + Z |
+| Copiar la selección | ⌘ + C | Ctrl + C |
+| Pegar | ⌘ + V | Ctrl + V |
+| Duplicar la selección | ⌘ + D | Ctrl + D |
+| Seleccionar todos los nodos | ⌘ + A | Ctrl + A |
+| Añadir o quitar un nodo de la selección | ⌘ + clic izquierdo | Ctrl + clic izquierdo |
+| Seleccionar un área | Mayús + arrastrar | Mayús + arrastrar |
+| Eliminar la selección | Retroceso o Supr | Supr |
+| Validar el flujo | ⌘ + Mayús + V | Ctrl + Mayús + V |
+| Abrir el diálogo de prueba | ⌘ + Mayús + T | Ctrl + Mayús + T |
+| Guardar el flujo | ⌘ + S | Ctrl + S |
+
+Haz clic con el botón derecho en un espacio vacío del lienzo para añadir un nodo. Un clic con el botón izquierdo en ese espacio cancela la selección.
+
+**¿Qué confirma la validación?** En el ejemplo, el primer nodo comprueba si el documento es una factura y el segundo lo aprueba. El mensaje verde confirma que la estructura del flujo es válida.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-es-20261231.png" alt="Confirmación en verde «El flujo de trabajo es válido»." width="356"><figcaption><p>Para comprobar el resultado, abre el diálogo Seleccionar documento de prueba y elige un documento.</p></figcaption></figure>
+
+Si aparece **Se requiere el nombre del flujo de trabajo**, escribe al menos tres caracteres en **Nombre de flujo de trabajo** y vuelve a guardar.
+
+<figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-es-20261231.png" alt="Aviso sobre la longitud mínima de tres caracteres para el nombre del flujo." width="356"><figcaption><p>El borrador del vídeo quedó sin guardar porque faltaba el nombre.</p></figcaption></figure>
 
 ## Próximos pasos
 

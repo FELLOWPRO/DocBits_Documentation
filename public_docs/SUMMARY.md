@@ -92,6 +92,7 @@
   * [Painel de faturas](end-user-and-partner-section/end-user-section/invoice-dashboard.md)
   * [Interpretar as estatísticas de entrega dos fornecedores](end-user-and-partner-section/end-user-section/supplier-statistics.md)
   * [Painel de ordens de expedição](end-user-and-partner-section/end-user-section/shipment-order-dashboard.md)
+  * [Logs do sistema](end-user-and-partner-section/end-user-section/system-logs.md)
   * [Opções de Configuração do Usuário](end-user-and-partner-section/end-user-section/user-configuration-options.md)
   * [Ecrã de validação](end-user-and-partner-section/end-user-section/validation-screen/README.md)
     * [Modelo de IA Específico do Fornecedor para Extração de Campos e Tabelas](end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)

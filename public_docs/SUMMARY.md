@@ -203,6 +203,7 @@
       * [文档子类型](administration-and-setup/settings/global-settings/document-types/document-sub-types.md)
       * [配置子类型](administration-and-setup/settings/global-settings/document-types/configure-subtypes.md)
       * [使用操作](administration-and-setup/settings/global-settings/document-types/using-actions.md)
+      * [添加新版表单](administration-and-setup/settings/global-settings/document-types/new-form-edition.md)
       * [表格列](administration-and-setup/settings/global-settings/document-types/table-columns/README.md)
         * [目的和用途](administration-and-setup/settings/global-settings/document-types/table-columns/purpose-and-use.md)
         * [添加新列](administration-and-setup/settings/global-settings/document-types/table-columns/adding-a-new-column.md)

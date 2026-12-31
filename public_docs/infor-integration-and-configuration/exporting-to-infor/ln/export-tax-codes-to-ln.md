@@ -11,7 +11,7 @@ Deze handleiding leidt u door het instelproces om ervoor te zorgen dat belasting
 
 1.  Ga naar **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-nl.png" alt="Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd."><figcaption><p>Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd.</p></figcaption></figure>
 2.  Klik op **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -32,7 +32,7 @@ Deze handleiding leidt u door het instelproces om ervoor te zorgen dat belasting
 
     * Als u meerdere waarden hebt, klikt u op **Add Row** voor elke extra waarde.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-nl.png" alt="Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
 
     * **NOTE:** U vindt de belastingcodes in LN onder: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -42,7 +42,7 @@ Deze handleiding leidt u door het instelproces om ervoor te zorgen dat belasting
 
 1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
 2.  Kies het menu **Fields** van het documenttype waaraan u de velden wilt toevoegen.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -64,7 +64,7 @@ Deze handleiding leidt u door het instelproces om ervoor te zorgen dat belasting
 
 1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
 2.  Open het menu **Layouts** voor het documenttype dat u wilt bewerken.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -101,7 +101,7 @@ Nadat u een nieuw document in DocBits hebt geüpload met de juiste documentinste
 
 1.  Ga naar **Settings** -> **Document Processing** -> **List of Values**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-en.png" alt="Value lists in DocBits; organization-specific list names are hidden."><figcaption><p>Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-nl.png" alt="Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd."><figcaption><p>Waardenlijsten in DocBits; de namen van organisatiespecifieke lijsten zijn afgeschermd.</p></figcaption></figure>
 2.  Klik op **New**.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207.png" alt="List of Values settings page with existing lists and the New button highlighted"><figcaption></figcaption></figure>
@@ -122,7 +122,7 @@ Nadat u een nieuw document in DocBits hebt geüpload met de juiste documentinste
 
     * Als u meerdere waarden hebt, klikt u op **Add Row** voor elke extra waarde.
 
-    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-en.png" alt="New-value form: suborganization, synonyms and translations. No value was entered or saved; the language choice concerns the value translation."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207.png" alt="Create values panel with the value DE entered in the Value field"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-nl.png" alt="Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde."><figcaption><p>Formulier voor een nieuwe waarde met suborganisatie, synoniemen en vertalingen. Er is geen waarde ingevoerd of opgeslagen; de taalkeuze betreft de vertaling van de waarde.</p></figcaption></figure></div>
 
     * **NOTE:** U vindt de belastingcodes in LN onder: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -132,7 +132,7 @@ Nadat u een nieuw document in DocBits hebt geüpload met de juiste documentinste
 
 1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
 2.  Kies het menu **Fields** van het documenttype waaraan u de velden wilt toevoegen.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207.png" alt="Document Types page with the Fields link of the Invoice type highlighted"><figcaption></figcaption></figure>
@@ -154,7 +154,7 @@ Nadat u een nieuw document in DocBits hebt geüpload met de juiste documentinste
 
 1.  Ga naar **Settings** -> **Document Processing** -> **Document Types**.
 
-    <figure><img src="../../../.gitbook/assets/site-extra-document-types-en.png" alt="Document types: select the fields for the relevant type. No switches were changed."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/site-extra-document-types-nl.png" alt="Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd."><figcaption><p>Documenttypen: selecteer de velden voor het betreffende type. Er zijn geen schakelaars gewijzigd.</p></figcaption></figure>
 2.  Open het menu **Layouts** voor het documenttype dat u wilt bewerken.
 
     <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207.png" alt="Document Types page with the Layouts link of the Invoice type highlighted"><figcaption></figcaption></figure>

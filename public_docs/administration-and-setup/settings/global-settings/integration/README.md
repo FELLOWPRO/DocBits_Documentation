@@ -2,7 +2,7 @@
 
 Op de pagina **Integration & SSO** geven beheerders andere systemen en identiteitsproviders toegang tot DocBits: **API keys** geven scripts, uw ERP of partnerapplicaties toegang zonder dat een gebruiker inlogt, en **single sign-on (SSO)** laat uw gebruikers inloggen met de bedrijfslogin. U opent de pagina onder **Settings → System & Administration → Integration & SSO**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t010-en.png" alt="Integration and SSO page with the sections API Key, ID, SSO Service Provider Settings and Identity Service Provider Settings"><figcaption><p>De pagina Integration & SSO.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t010-nl.png" alt="API-sleutel, identificatiecodes en instellingen voor de serviceprovider en de identiteitsprovider."><figcaption><p>Integratie en eenmalige aanmelding (SSO)</p></figcaption></figure>
 
 | Sectie op de pagina | Waarvoor hij dient | Details |
 |---|---|---|

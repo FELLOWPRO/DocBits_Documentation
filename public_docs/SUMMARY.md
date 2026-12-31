@@ -124,6 +124,7 @@
   * [Support technique dans DocBits](end-user-and-partner-section/end-user-section/technical-support-in-docbits/README.md)
     * [Créer un ticket](end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)
     * [Icônes d'aide](end-user-and-partner-section/end-user-section/technical-support-in-docbits/help-icons.md)
+    * [Page d’assistance](end-user-and-partner-section/end-user-section/technical-support-in-docbits/support-page.md)
     * [Collecteur de débogage](end-user-and-partner-section/end-user-section/debug-collector.md)
   * [Tableau d'Idées](end-user-and-partner-section/end-user-section/idea-board.md)
   * [Cours](end-user-and-partner-section/end-user-section/course/README.md)

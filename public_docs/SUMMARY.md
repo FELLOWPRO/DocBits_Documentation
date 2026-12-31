@@ -92,6 +92,7 @@
   * [Dashboard für Rechnungen](end-user-and-partner-section/end-user-section/invoice-dashboard.md)
   * [Lieferantenstatistiken verstehen](end-user-and-partner-section/end-user-section/supplier-statistics.md)
   * [Versandauftrags-Dashboard](end-user-and-partner-section/end-user-section/shipment-order-dashboard.md)
+  * [Systemprotokolle](end-user-and-partner-section/end-user-section/system-logs.md)
   * [Benutzerkonfigurationsoptionen](end-user-and-partner-section/end-user-section/user-configuration-options.md)
   * [Validierungsbildschirm](end-user-and-partner-section/end-user-section/validation-screen/README.md)
     * [Lieferantenspezifisches KI-Modell für Feld- und Tabellenextraktion](end-user-and-partner-section/end-user-section/validation-screen/supplier-specific-ai-model-for-field-and-table-extraction.md)

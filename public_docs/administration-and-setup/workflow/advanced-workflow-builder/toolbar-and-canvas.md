@@ -172,17 +172,16 @@ Notizen sind nur für Menschen. Sie sind mit keiner Karte verbunden und werden n
 
 </details>
 
-- **+ Add** — öffnet das Knotenmenü zum Hinzufügen eines Knotens (siehe [Knoten](nodes.md)).
-- **Undo / Redo** — schrittweise rückwärts oder vorwärts durch Ihre Änderungen.
-- **Zoom in / Zoom out** — ändert die Zoomstufe der Arbeitsfläche.
-- **Workflow-Name** — hier geben Sie dem Workflow einen Namen.
-- **Edit description** — fügt eine Beschreibung für den Workflow hinzu.
-- **Variables** — öffnet das Panel [Variablen](variables.md).
-- **Tastenkombinationen und Hilfe** — mit **?** öffnen Sie die Übersicht.
-- **Validate / Test** — prüft und startet den Ablauf (siehe [Validierung & Test](validation-and-testing.md)).
-- **Snap to grid** — schaltet das Einrasten von Knoten am Raster für aufgeräumte Layouts um.
-- **Mini-map** — schaltet eine kleine Übersichtskarte zum Navigieren großer Graphen um.
-- **Save** — speichert den Workflow. Eine **auto-save**-Anzeige zeigt, wann der Ablauf zuletzt automatisch gespeichert wurde.
+- Mit **Hinzufügen** öffnen Sie das Menü für neue [Knoten](nodes.md).
+- Mit **Rückgängig** und **Wiederholen** nehmen Sie eine Änderung zurück oder stellen sie wieder her.
+- Vergrößern oder verkleinern Sie die Ansicht, um einzelne Karten oder den gesamten Ablauf zu sehen.
+- Geben Sie im Feld **Name des Workflow** einen eindeutigen Namen ein. Ergänzen Sie bei Bedarf eine Beschreibung.
+- Öffnen Sie die [Variablen](variables.md), um die im Workflow verfügbaren Werte zu sehen.
+- Mit **?** öffnen Sie **Tastenkombinationen und Hilfe**.
+- **Workflow validieren** prüft die Struktur. **Workflow testen** öffnet den Dialog **Testdokument auswählen**. Details finden Sie unter [Validierung & Test](validation-and-testing.md).
+- Aktivieren Sie das Einrasten am Raster, um Karten gleichmäßig auszurichten.
+- Blenden Sie die Übersichtskarte ein, um sich in großen Workflows zu orientieren.
+- Mit **Workflow speichern** sichern Sie Ihre Änderungen. Die Anzeige für die automatische Speicherung nennt den letzten Speicherzeitpunkt.
 
 ## Tastenkürzel
 
@@ -219,7 +218,7 @@ Mit einem Rechtsklick auf die freie Arbeitsfläche öffnen Sie das Menü zum Hin
 
 <figure><img src="../../../.gitbook/assets/workflow-shortcuts-validate-de-20261231.png" alt="Grüne Meldung „Workflow ist gültig“." width="356"><figcaption><p>Für einen Testlauf öffnen Sie anschließend den Testdialog und wählen ein Dokument aus.</p></figcaption></figure>
 
-Auch ein gültiger Workflow braucht zum Speichern einen Namen. Erscheint die folgende Meldung, geben Sie mindestens drei Zeichen in das Feld **Workflow-Name** ein und speichern Sie erneut.
+Auch ein gültiger Workflow braucht zum Speichern einen Namen. Wenn die Meldung **Workflow-Name ist erforderlich** erscheint, geben Sie im Feld **Name des Workflow** mindestens drei Zeichen ein. Speichern Sie anschließend erneut.
 
 <figure><img src="../../../.gitbook/assets/workflow-shortcuts-save-de-20261231.png" alt="Hinweis zum fehlenden Workflow-Namen mit der Mindestlänge von drei Zeichen." width="356"><figcaption><p>Der Entwurf im Video blieb ungespeichert, weil der Name fehlte.</p></figcaption></figure>
 

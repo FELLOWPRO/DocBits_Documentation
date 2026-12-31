@@ -88,6 +88,26 @@ DocBits 掌握的文档自身信息，与提取字段无关：
 | **Document Status** | `doc.status` | Ready for validation、Pending Approval、Pending second approval 等 | 按工作流阶段设置布局；设置仅在审批前适用的规则 |
 | **Sub Document Type** | `doc.sub_doc_type` | 您的子类型，例如贷项通知单 | 仅适用于一种子类型的规则 |
 
+### 文档文本（`doc.`） <a id="document-text-doc"></a>
+
+即使没有为某项信息配置提取字段，也可以用文档中的文字作为规则条件。例如，要识别贷项通知单，可以只在首页查找“贷项通知单”。要查找代扣税说明，则可以搜索整份文档。在字段选择器中展开 **Document text**（文档文本），选择相应的字段。
+
+| 字段 | 技术键 | 检查内容 | 示例 |
+| --- | --- | --- | --- |
+| **Document Content**（文档内容） | `doc.content` | 所有页面中识别出的文字 | 在全文中查找“代扣税” |
+| **First Page Content**（首页内容） | `doc.first_page_content` | 首页中识别出的文字 | 只在首页查找“贷项通知单” |
+| **Page Count**（页数） | `doc.page_count` | 文档的总页数 | 选择 **greater than**（大于）并输入 `1`，找出多页文档 |
+
+两个文本字段均支持 **contains**（包含）、**contains any of**（包含任一项）、**contains all of**（包含所有项）、**matches (regex)**（匹配正则表达式）、**is empty**（为空）和 **is not empty**（不为空）。启用 **Whole words only**（仅匹配完整单词）后，搜索 `art` 不会匹配 `party`。启用 **Ignore case** 可忽略大小写。按字面匹配短语时，短语中的一个空格可以匹配识别结果中连续的多个空格或换行符。页数使用数值比较运算符。
+
+如果文档没有可读文本，或正则表达式匹配超时，DocBits 无法判断条件是否成立。此时该条件和用 `not` 取反后的条件都不会匹配。
+
+{% hint style="warning" %}
+**Document Content** 和 **First Page Content** 标有 **Slower**（较慢），因为每次运行规则都需要加载文档全文。若已提取的字段足以判断条件，请优先使用该字段。**Page Count** 直接读取页数，无需加载全文。
+{% endhint %}
+
+文档文本可用于转换规则、布局选择规则，以及针对文档头或整张表格的验证规则。**Table line**（表格行）级别的验证规则逐行执行，无法使用文档文本。
+
 ### 标题字段（`header.`）
 
 文档类型中的每个字段，例如 **Invoice Number**（`header.invoice_id`）、**Supplier ID**（`header.supplier_id`）、**Total Amount**（`header.total_amount`）、**Currency**（`header.currency`）、**Supplier Tax ID**（`header.supplier_tax_id`）、**Purchase Order**（`header.purchase_order`）。选择器会显示标签，并在括号中显示技术键。使用的值是该字段当前的值，包括用户所做的更正。
@@ -122,6 +142,7 @@ DocBits 掌握的文档自身信息，与提取字段无关：
 | | 验证：标题字段 | 验证：表格行 | 验证：整张表格 | 转换：标题 / 路由 / 表格行 | 转换：表格列 | 布局选择 |
 | --- | --- | --- | --- | --- | --- | --- |
 | `doc.` 文档属性 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 文档文本和页数 `doc.content`、`doc.first_page_content`、`doc.page_count` | ✓ | – | ✓ | ✓ | ✓ | ✓ |
 | `header.` 标题字段 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `row.` 表格列 | – | ✓ | – | – | ✓ | – |
 | `$` JSON 路径 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -210,7 +231,7 @@ DocBits 掌握的文档自身信息，与提取字段无关：
 
 每项功能都允许您在依赖条件之前先试用：
 
-* **验证规则** — **Test rule** 会对真实文档运行规则。“*Rule skipped — scope not matched*”表示该文档的条件为假。请参阅[Test rule](custom-validation-rules.md#test-rule)。
+* **验证规则** — **Test rule** 会对真实文档运行规则。“*Rule skipped — scope not matched*”表示该文档的条件为假。请参阅[测试规则](custom-validation-rules.md#ce-shi-gui-ze)。
 * **转换规则** — **Live preview** 中提供 **Condition values**：为条件中的每个字段输入一个值，然后查看“*Conditions match — rule runs*”或“*Conditions do not match — rule is skipped*”。
 * **布局选择规则** — **Live preview · /resolve** 面板会显示示例文档匹配了哪条规则。
 

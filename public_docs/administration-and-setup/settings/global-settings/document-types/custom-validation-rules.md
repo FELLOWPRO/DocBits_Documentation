@@ -14,7 +14,7 @@
 2. **何时**应用该规则？始终应用，还是仅对满足条件的文档（或行）应用——参见 [规则条件（Applies when）](rule-conditions-applies-when.md)。
 3. **必须满足什么**？字段必须已填写、符合某种格式、处于某个范围、匹配某个列表、与另一字段比较结果正确，或加总相符。
 
-当检查失败时，DocBits 会在**验证界面**上标记该字段或单元格，并显示您的消息——与内置检查完全一致。严重级别为 **Error** 时，在问题修复之前文档无法通过验证。为 **Warning** 时，文档同样会被拦截，但用户可以通过在字段上确认该消息来消除警告，而无需更改值——参见[在验证界面上确认警告](custom-validation-rules.md#acknowledge-a-warning-on-the-validation-screen)。
+当检查失败时，DocBits 会在**验证界面**上标记该字段或单元格，并显示您的消息——与内置检查完全一致。严重级别为 **Error** 时，在问题修复之前文档无法通过验证。为 **Warning** 时，文档同样会被拦截，但用户可以通过在字段上确认该消息来消除警告，而无需更改值——参见[在验证界面上确认警告](custom-validation-rules.md#zai-yan-zheng-jie-mian-shang-que-ren-jing-gao)。
 
 规则按**文档类型**定义，并对该类型的每个文档运行：在处理过程中以及每次保存文档时。
 
@@ -48,7 +48,7 @@
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="带有 Validation Rules 链接的文档类型卡片"><figcaption><p>文档类型卡片上的链接</p></figcaption></figure>
 
 {% hint style="warning" %}
-**该开关会改变金额检查的运行方式。** 当某个文档类型启用了自定义验证规则时，金额检查由规则来执行：合计检查（“总金额 = 净额 + 税额”）会以**已激活的系统默认规则**（`totals_sum_check_us` / `totals_sum_check_eu`）的形式恢复，因此您无需重新创建。行金额 / 折扣检查（`line_total_math*`）是系统默认规则，默认**未激活**；如果您依赖它，请激活适合您文档的那一条。参见[系统默认规则目录](custom-validation-rules.md#system-default-rules-catalog)。所有其他字段验证（必填字段、格式、主数据）仍会继续运行。
+**该开关会改变金额检查的运行方式。** 当某个文档类型启用了自定义验证规则时，金额检查由规则来执行：合计检查（“总金额 = 净额 + 税额”）会以**已激活的系统默认规则**（`totals_sum_check_us` / `totals_sum_check_eu`）的形式恢复，因此您无需重新创建。行金额 / 折扣检查（`line_total_math*`）是系统默认规则，默认**未激活**；如果您依赖它，请激活适合您文档的那一条。参见[系统默认规则目录](custom-validation-rules.md#xi-tong-mo-ren-gui-ze-mu-lu)。所有其他字段验证（必填字段、格式、主数据）仍会继续运行。
 {% endhint %}
 
 ## 规则列表
@@ -94,7 +94,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 | 设置                               | 作用                                                                                                                                                                             |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Rule level**                     | 规则检查的对象以及错误的显示位置——参见[规则级别](custom-validation-rules.md#rule-levels)。                                                                                        |
+| **Rule level**                     | 规则检查的对象以及错误的显示位置——参见[规则级别](custom-validation-rules.md#gui-ze-ji-bie)。                                                                                        |
 | **Severity**                       | **Error** 会将字段标记为无效，并在值更正之前阻止验证。**Warning** 同样会拦截文档，但用户可以在验证界面上通过 **Acknowledge** 消除该警告而无需更改值。                             |
 | **Rule Name**                      | 显示在列表中、日志中，以及呈现给管理员。请让名称描述规则本身（“Supplier tax ID required for German invoices”）。                                                                  |
 | **Rule key**                       | 根据名称生成的技术键。之后重命名规则时该键保持不变。首次保存前点击铅笔图标可自行选择键；保存之后即固定。                                                                          |

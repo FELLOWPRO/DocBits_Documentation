@@ -461,7 +461,7 @@
         * [Przypadek 15: Opłata w nagłówku - Opłata za jednostkę poza granicami tolerancji (Odrzucono)](administration-and-setup/settings/document-processing/rule-manager/transactionconfig-pro-template/case-15-header-charge-charge-per-unit-outside-tolerance-rejected.md)
         * [Pozycje podatkowe](administration-and-setup/settings/document-processing/rule-manager/transactionconfig-pro-template/tax-lines.md)
     * [Ustawienia OCR](administration-and-setup/settings/document-processing/ocr-settings.md)
-    * [Classification And Extraction](administration-and-setup/settings/document-processing/classification-and-extraction/README.md)
+    * [Klasyfikacja i ekstrakcja](administration-and-setup/settings/document-processing/classification-and-extraction/README.md)
       * [Wyodrębnianie tabel dla elementu kosztowego](administration-and-setup/settings/document-processing/classification-and-extraction/table-extraction-for-costing-element.md)
       * [Automatyczny odczyt kodu podatkowego](administration-and-setup/settings/document-processing/classification-and-extraction/auto-extract-tax-code.md)
       * [Model sztucznej inteligencji](administration-and-setup/settings/document-processing/classification-and-extraction/ai-model.md)

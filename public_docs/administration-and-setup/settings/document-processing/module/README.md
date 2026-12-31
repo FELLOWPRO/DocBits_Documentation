@@ -87,27 +87,27 @@ Auto accounting 为发票提出科目和维度分配建议。仅当您 ERP 的�
 | **Invoice Date Limit** | 空（显示为“-”） | 将仪表板限制为在您所选日期之后创建的发票。 | 点击日历图标，选择日期，然后在弹出窗口中点击 **Save**。**Close** 保持已存储的值不变。日期按您自己的日期格式显示。字段旁的 (i) 图标提示：“If date is set, suppliers will be shown invoices created after this date.”日期过晚会对供应商隐藏发票。 |
 | **Fact Sheet PDF** | 关闭 | 将每张发票显示为生成的 Fact Sheet PDF，作为发票预览。 | **Fact Sheet PDF** 和 **Invoice Document** 只能开启其中一个。开启其中一个会关闭另一个，并重置已存储的发票预览。 |
 | **Invoice Document** | 关闭 | 将原始发票文档显示为发票预览。 | 参见 **Fact Sheet PDF**。如果供应商应当看到文档的原始样子，请选择此项。 |
-| **Full text search** | 关闭 | 开启对文档内容的搜索。 | 开启时会弹出订阅对话框；确认后才会创建搜索索引。关闭会立即保存，**deletes the search index**，同时关闭 Fulltext Search 设置中的向量搜索选项。再次开启不会重新开启向量选项，且索引需要重建。请与管理员一起规划关闭操作。请参阅 [Fulltext Search](fulltext-search.md)。 |
-| **Analytics dashboard** | 关闭 | 开启分析区域和 Touchless Intelligence 报告。 | 需要 **AI Document Warehouse** 卡片中的 **AI Dashboard**。该项关闭时，此开关为灰色，橙色信息图标显示“Requires AI Document Warehouse subscription”。只有管理员或其角色已被授予 Analytics Dashboard 权限的用户才能打开分析。 |
-| **Change log** | 关闭 | 开启 Change Log，即对象更改的历史记录。 | 同样需要 **AI Document Warehouse**，并以同样方式变灰。如果之后关闭了仓库，**Analytics dashboard** 和 **Change log** 会保留其最后的值，但在重新开启仓库之前无法更改。 |
-| **Touchless Intelligence** | 关闭 | 在应用程序中显示 Touchless Intelligence 页面。 | 与 **Analytics dashboard** 配合使用：只有当 **Analytics dashboard** 开启且用户有权限时，报告才会打开。与上面两个开关不同，仓库关闭时此开关不会变灰。 |
+| **Full text search** | 关闭 | 开启对文档内容的搜索。 | 开启时会弹出订阅对话框；确认后才会创建搜索索引。关闭会立即保存，**删除搜索索引**，同时关闭 Fulltext Search 设置中的向量搜索选项。再次开启不会重新开启向量选项，且索引需要重建。请与管理员一起规划关闭操作。请参阅 [Fulltext Search](fulltext-search.md)。 |
+| **分析仪表板** | 关闭 | 开启分析区域和非接触式智能报告。 | 需要 **AI Document Warehouse** 卡片中的 **AI Dashboard**。该项关闭时，此开关为灰色，橙色信息图标显示“Requires AI Document Warehouse subscription”。只有管理员或其角色已被授予 Analytics Dashboard 权限的用户才能打开分析。 |
+| **Change log** | 关闭 | 开启 Change Log，即对象更改的历史记录。 | 同样需要 **AI Document Warehouse**，并以同样方式变灰。如果之后关闭了仓库，**分析仪表板** 和 **Change log** 会保留其最后的值，但在重新开启仓库之前无法更改。 |
+| **非接触式智能** | 关闭 | 在应用程序中显示非接触式智能页面。 | 与 **分析仪表板** 配合使用：只有当 **分析仪表板** 开启且用户有权限时，报告才会打开。与上面两个开关不同，仓库关闭时此开关不会变灰。 |
 
 ### Touchless 报告设置
 
 Touchless 报告显示有多少文档在没有处理干预的情况下通过，以及一次干预的成本。它需要两组值：衡量所依据的目标和成本视图。两者都是组织设置。
 
-当 **Touchless Intelligence** 开启时，会显示 **Analytics dashboard** 开关下方的四个字段。开关下方的提示说明，字段留空则使用默认值（70 %、6 min、每小时 40、EUR）。DocBits 会在您离开某个字段时立即保存，并且不会保存无法使用的值：字段下方出现红色信息表示该值未保存。可以使用小数逗号或小数点。
+打开 **设置 → 模块 → 仪表盘与分析**，找到 **仪表板** 卡片。启用 **非接触式智能** 后，下方会显示四个报告字段。开关下方的提示说明，字段留空则使用默认值（70 %、6 min、每小时 40、EUR）。DocBits 会在您离开某个字段时立即保存，并且不会保存无法使用的值：字段下方出现红色信息表示该值未保存。可以使用小数逗号或小数点。
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p><em>图示语言 · 英语</em> — Touchless 报告字段显示在 Touchless Intelligence 开关下方。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/touchless-settings-zh-20261231.png" alt="非接触式智能开关及下方的目标、干预时间、每小时成本和货币字段。"><figcaption><p>字段留空时，报告按 70% 的目标、每次 6 分钟和每小时 40 欧元进行估算。</p></figcaption></figure>
 
 | 设置 | 默认值 | 允许的值 | 控制内容 |
 |------|--------|----------|----------|
-| **Touchless target (pure rate)** | 70 % | 大于 0 且不超过 100 | 应在没有处理干预的情况下通过的文档占比。报告将其用作比率图表中的目标标记。请设置为您的组织就自动化商定的目标。 |
-| **Minutes per AP intervention** | 6 min | 大于 0 且不超过 480 | AP 员工更正并放行一份文档所需的时间。用于成本视图；请使用您自己测得的平均值。 |
-| **Cost per AP hour** | 40 | 0 至 10,000 | 一小时 AP 工作的成本，以下方货币计。允许值 0。 |
-| **Currency (ISO code)** | EUR | 三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD` | 成本视图使用的货币。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值。 |
+| **无接触目标（纯无接触率）** | 70 % | 大于 0 且不超过 100 | 应在没有处理干预的情况下通过的文档占比。报告将其用作比率图表中的目标标记。请设置为您的组织就自动化商定的目标。 |
+| **每次应付账款人工干预的分钟数** | 6 min | 大于 0 且不超过 480 | AP 员工更正并放行一份文档所需的时间。用于成本视图；请使用您自己测得的平均值。 |
+| **应付账款每小时成本** | 40 | 0 至 10,000 | 一小时 AP 工作的成本，以下方货币计。允许值 0。 |
+| **货币（ISO 代码）** | EUR | 三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD` | 成本视图使用的货币。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值。 |
 
-更改这些值会改变报告的目标标记和成本数字，而不会改变文档的处理。API 会再次检查已存储的值，对无法使用的值则采用默认值。报告及其计算方式请参阅 [Touchless Intelligence 指南](../../../analytics-dashboard/touchless-intelligence/README.md)。
+更改这些值会改变报告的目标标记和成本数字，而不会改变文档的处理。API 会再次检查已存储的值，对无法使用的值则采用默认值。报告及其计算方式请参阅 [非接触式智能指南](../../../analytics-dashboard/touchless-intelligence/README.md)。
 
 ## AI Dashboard
 
@@ -115,7 +115,7 @@ Touchless 报告显示有多少文档在没有处理干预的情况下通过，�
 
 | 设置 | 默认值 | 作用 | 须知 |
 |------|--------|------|------|
-| **AI Document Warehouse** | 关闭 | 将您的文档数据复制到 Clickhouse 仓库中用于分析。 | 需要 Clickhouse 订阅：开关打开之前会弹出对话框请您确认；在确认之前保持关闭。它会解锁 Dashboards 卡片上的 **Analytics dashboard** 和 **Change log**，以及下面两项设置。关闭它同时会关闭 Reporting Engine 并清除其凭据。 |
+| **AI Document Warehouse** | 关闭 | 将您的文档数据复制到 Clickhouse 仓库中用于分析。 | 需要 Clickhouse 订阅：开关打开之前会弹出对话框请您确认；在确认之前保持关闭。它会解锁 Dashboards 卡片上的 **分析仪表板** 和 **Change log**，以及下面两项设置。关闭它同时会关闭 Reporting Engine 并清除其凭据。 |
 | **Reporting Engine**（仅在仓库开启时显示；较早的截图中称为 **Clickhouse Direct Access**） | 关闭 | 创建读取凭据，使 BI 工具可以直接读取仓库。 | 显示 **Username**、**Password**、**Database**、**Host**、**Port** 以及列表 **Available tables for report**；点击值旁边的复制图标可复制该值。密码以明文显示：请勿分享此卡片的截图，并且只将这些数据提供给有权读取您组织分析数据的人员。关闭它会清除凭据。 |
 | **Supplier Statistics**（仅在仓库开启时显示） | 关闭 | 开启供应商统计。 | DocBits 同时会开启统计所使用的采购订单分组。请参阅[供应商统计](../../../../end-user-and-partner-section/end-user-section/supplier-statistics.md)用户指南。 |
 

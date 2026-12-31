@@ -768,7 +768,7 @@
     * [WatchDog 管理员常见问题与故障排查](administration-and-setup/setup/watchdog/watchdog-admin-faq.md)
 * [报告页面](administration-and-setup/report-page.md)
 * [分析仪表板](administration-and-setup/analytics-dashboard/README.md)
-  * [无接触智能](administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)
+  * [非接触式智能](administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)
     * [指标与计算](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-metrics.md)
     * [使用仪表板](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md)
     * [纳入早期文档](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-earlier-documents.md)

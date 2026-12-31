@@ -6,9 +6,13 @@ Przewoźnik pyta, kiedy ktoś zauważył szkodę. Zapytaj o adnotację do przesy
 
 ## Dwa słowa o liście przewozowym
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+**Co potwierdza adnotacja w liście przewozowym?**
 
-[Obejrzyj z angielskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Pobierz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+W filmie pojawia się adnotacja „Przewrócona paleta”. Przed udzieleniem odpowiedzi przewoźnikowi sprawdź oryginalny zapis w liście przewozowym. Sam zapis nie wskazuje, kto odpowiada za szkodę.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/f29dc5281d27/pl.mp4" %}
+
+[Obejrzyj z polskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/0fd88f83aab0435f/index.html?v=company-brain-transport) · [Pobierz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/knowledge-assistant/industry-transport/f29dc5281d27/pl.mp4)
 
 [Utwórz bazę wiedzy](../set-up-a-knowledge-base.md) · [Skonfiguruj agenta](../agents.md) · [Wszystkie dziewięć filmów branżowych](README.md)
 

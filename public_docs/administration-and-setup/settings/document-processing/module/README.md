@@ -90,24 +90,24 @@ O cartão **Dashboards** liga os painéis e as funções de pesquisa que os usu�
 | **Full text search** | Desligado | Liga a pesquisa no conteúdo dos seus documentos. | Ligar abre um diálogo de assinatura; o índice de pesquisa é criado depois que você confirma. Desligar salva imediatamente, **deletes the search index** e também desliga as opções de pesquisa vetorial das configurações de Fulltext Search. Ligar novamente não religa as opções vetoriais, e o índice precisa ser reconstruído. Planeje o desligamento com os seus administradores. Consulte [Fulltext Search](fulltext-search.md). |
 | **Analytics dashboard** | Desligado | Liga a área de análises e o relatório Touchless Intelligence. | Exige o **AI Document Warehouse** do cartão **AI Dashboard**. Enquanto ele estiver desligado, o interruptor fica acinzentado e o ícone de informação laranja diz "Requires AI Document Warehouse subscription". Os usuários só podem abrir as análises se forem administradores ou se a sua função tiver recebido a permissão Analytics Dashboard. |
 | **Change log** | Desligado | Liga o Change Log, o histórico de alterações dos seus objetos. | Também exige o **AI Document Warehouse** e fica acinzentado da mesma forma. Se o warehouse for desligado depois, **Analytics dashboard** e **Change log** mantêm o último valor, mas não podem ser alterados até que o warehouse seja ligado novamente. |
-| **Touchless Intelligence** | Desligado | Mostra as páginas do Touchless Intelligence no aplicativo. | Funciona em conjunto com **Analytics dashboard**: o relatório só abre quando **Analytics dashboard** está ligado e o usuário tem acesso. Diferentemente dos dois interruptores acima, este não fica acinzentado enquanto o warehouse está desligado. |
+| **Inteligência sem contato** (Touchless Intelligence) | Desligado | Mostra as páginas do Touchless Intelligence no aplicativo. | Funciona em conjunto com **Analytics dashboard**: o relatório só abre quando **Analytics dashboard** está ligado e o usuário tem acesso. Diferentemente dos dois interruptores acima, este não fica acinzentado enquanto o warehouse está desligado. |
 
 ### Configurações do relatório Touchless
 
-O relatório Touchless mostra quantos documentos passaram sem uma intervenção de processamento e quanto custa uma intervenção. Ele precisa de dois grupos de valores: a meta com que mede e a visão de custos. Ambos são configurações da organização.
+Em **Configurações → Módulo → Painéis E Análises**, procure **Inteligência sem contato** (Touchless Intelligence). Com a opção ativa, pode ajustar a meta do relatório e estimar o custo das intervenções da equipa de contas a pagar (AP).
 
-Os quatro campos abaixo do interruptor **Touchless Intelligence** são exibidos enquanto **Analytics dashboard** está ligado. Sob os interruptores, uma dica lembra que um campo vazio usa o padrão (70 %, 6 min, 40 por hora, EUR). O DocBits salva um campo assim que você sai dele e não salva um valor que não consiga usar: uma mensagem vermelha sob o campo significa que o valor não foi salvo. Uma vírgula ou um ponto decimal é aceito.
+<figure><img src="../../../../.gitbook/assets/touchless-settings-pt-20261231.png" alt="Opção Inteligência sem contato ativa e campos da meta, dos minutos por intervenção, do custo por hora e da moeda."><figcaption><p>Se deixar um campo em branco, o relatório usa o valor predefinido indicado acima dos campos.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="The Touchless Intelligence switch of the Dashboards card with the hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” and the fields Touchless target (pure rate) with a percent sign, Minutes per AP intervention with a min suffix, Cost per AP hour and Currency (ISO code)."><figcaption><p><em>Imagem · inglês</em> — Os campos do relatório Touchless aparecem abaixo do interruptor Touchless Intelligence.</p></figcaption></figure>
+| Campo | Valor predefinido | Valores aceites | Como é usado |
+|---|---|---|---|
+| **Alvo sem contato (taxa pura)** | 70 % | Acima de 0 e até 100 | Define a meta no gráfico da percentagem de documentos processados sem intervenção. |
+| **Minutos por intervenção de AP** | 6 min | Acima de 0 e até 480 | Tempo médio necessário para corrigir e libertar um documento. |
+| **Custo por hora de AP** | 40 | De 0 a 10 000 | Custo de uma hora de trabalho na moeda escolhida. |
+| **Moeda (código ISO)** | EUR | Código ISO 4217 de três letras, como `EUR`, `CHF` ou `USD` | O DocBits guarda o código em maiúsculas e rejeita códigos inválidos. |
 
-| Configuração | Padrão | Valores permitidos | O que controla |
-|---------|---------|----------------|------------------|
-| **Touchless target (pure rate)** | 70 % | Mais de 0 e até 100 | A parcela de documentos que deve passar sem uma intervenção de processamento. O relatório a usa como marca da meta no gráfico de taxa. Defina-a com a meta que a sua organização acordou para a automação. |
-| **Minutes per AP intervention** | 6 min | Mais de 0 e até 480 | O tempo de que um funcionário de AP precisa para corrigir e liberar um documento. Usado na visão de custos; use a sua própria média medida. |
-| **Cost per AP hour** | 40 | 0 a 10.000 | O custo de uma hora de trabalho de AP, na moeda abaixo. O valor 0 é permitido. |
-| **Currency (ISO code)** | EUR | Um código ISO 4217 de três letras, como `EUR`, `CHF` ou `USD` | A moeda da visão de custos. O DocBits armazena o código em maiúsculas e rejeita um valor que não seja um código de moeda. |
+Com os valores predefinidos, uma intervenção de seis minutos custa cerca de 4 € (6 ÷ 60 × 40 €). Ajuste os valores à sua equipa. A alteração afeta apenas a meta e a estimativa de custos do relatório. O processamento dos documentos mantém-se igual.
 
-Alterar esses valores altera a marca da meta e os valores de custo do relatório, não o processamento dos documentos. A API verifica novamente os valores armazenados e usa o padrão para um valor com o qual não consiga trabalhar. O relatório e o seu cálculo estão descritos no [guia do Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Ao sair de um campo, o DocBits guarda o valor. Pode usar vírgula ou ponto decimal. Uma mensagem a vermelho indica que o valor não foi guardado. A API volta a verificar os valores guardados e usa o valor predefinido se algum for inválido. Consulte o [guia do Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
 
 ## Painel de IA
 

@@ -43,9 +43,7 @@
 
 [▶ 中文](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4) · [字幕 (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.vtt)
 
-*视频语言 · 英语*
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4" %}
 
 五种 DocBits 无需任何帮助即可正确读取的非常规发票版式，以及首先该做什么。
 

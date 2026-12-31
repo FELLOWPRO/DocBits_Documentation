@@ -11,11 +11,11 @@ R1.0.15）中的变更，涵盖自 [9 月 15 日热修复版本](incremental-upd
 每个服务列出正在部署的版本，然后以通俗易懂的语言说明
 新增或修复的内容。未列出的服务没有面向客户的变更。_
 
-发布概览视频（英文）：
+版本更新概览
 
-*视频语言 · 英语*
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/release-notes/2026-10-14/cddfc0106f5c/zh.mp4" %}
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-10-14/en.mp4" %}
+[下载中文字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/release-notes/2026-10-14/cddfc0106f5c/zh.vtt)
 
 ---
 

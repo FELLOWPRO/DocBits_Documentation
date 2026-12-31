@@ -24,9 +24,9 @@ description: Learning path from beginner to expert
 
 ## 1. 入门与执行模型 <a href="#level-1" id="level-1"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-01-admin/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-01-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-01-admin/v2/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-01-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-01-admin/v1/zh.vtt)。
 
 **目标：** 了解什么会启动工作流，以及测试结果能说明什么、不能说明什么。
 
@@ -40,9 +40,9 @@ description: Learning path from beginner to expert
 
 ## 2. 您的第一条规则 <a href="#level-2" id="level-2"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-02-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-02-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-02-admin/v1/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-02-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-02-admin/v1/zh.vtt)。
 
 **目标：** 在不触碰任何文档的情况下，让一条规则从设计器走到可检查的结果。
 
@@ -56,9 +56,9 @@ description: Learning path from beginner to expert
 
 ## 3. 字段、类型与边界 <a href="#level-3" id="level-3"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-03-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-03-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-03-admin/v1/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-03-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-03-admin/v1/zh.vtt)。
 
 **目标：** 在相信条件返回的结果之前，了解它究竟比较了什么。
 
@@ -72,9 +72,9 @@ description: Learning path from beginner to expert
 
 ## 4. 业务规则与审批 <a href="#level-4" id="level-4"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-04-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-04-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-04-admin/v1/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-04-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-04-admin/v1/zh.vtt)。
 
 **目标：** 通过决策表把发票交给正确的人，然后运行一个等待首位审核人的审批链。
 
@@ -96,9 +96,9 @@ description: Learning path from beginner to expert
 
 ## 5. 高级控制流与子工作流 <a href="#level-5" id="level-5"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-05-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-05-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-05-admin/v1/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-05-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-05-admin/v1/zh.vtt)。
 
 **目标：** 正确汇合并行路径，并把工作交给另一个工作流。
 
@@ -112,9 +112,9 @@ description: Learning path from beginner to expert
 
 ## 6. 计算、集成与导出 <a href="#level-6" id="level-6"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-06-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-06-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-06-admin/v1/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-06-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-06-admin/v1/zh.vtt)。
 
 **目标：** 计算值、从外部系统获得结果，并且只在真实审批之后导出。
 
@@ -128,9 +128,9 @@ description: Learning path from beginner to expert
 
 ## 7. 变更管理与专家运维 <a href="#level-7" id="level-7"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-07-admin/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-07-admin/v1/zh.mp4" %}
 
-[打开带英文字幕和文字稿的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-07-admin/v1/en.html)。
+[观看带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/a2f5a2bc854a48c7/index.html?v=docs-workflow-learning-step-07-admin) · [下载字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-07-admin/v1/zh.vtt)。
 
 **目标：** 修改一个不是您构建的工作流，并且能够撤销这次修改。
 

@@ -523,6 +523,7 @@
   * [缓存管理](administration-and-setup/settings/cache-management.md)
   * [基础设施](administration-and-setup/settings/infrastructure.md)
   * [外观](administration-and-setup/settings/appearance.md)
+* [性能指标](administration-and-setup/performance-metrics.md)
 * [工作流](administration-and-setup/workflow/README.md)
   * [从入门到专家的学习路径](administration-and-setup/workflow/workflow-learning-path/README.md "学习路径：从入门到专家")
     * [我的工作流何时运行？](administration-and-setup/workflow/workflow-learning-path/workflow-execution-model.md)

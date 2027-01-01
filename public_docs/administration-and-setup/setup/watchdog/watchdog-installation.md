@@ -1,6 +1,6 @@
 # Instalacja WatchDog
 
-<figure><img src="../../../.gitbook/assets/watchdog-installation-pl.svg" alt="Instalacja WatchDog i główne wymagania."><figcaption><p>Instalacja WatchDog i główne wymagania.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-setup-1164-pl.svg" alt="Instalacja WatchDog w systemie Windows"><figcaption><p>Od przygotowania folderów do sprawdzenia pierwszego połączenia z DocBits.</p></figcaption></figure>
 
 > **Zalecane:** Użyj nowoczesnej konfiguracji opisanej poniżej. Konfiguracje WatchDog są teraz tworzone bezpośrednio w aplikacji DocBits — lokalne pliki konfiguracyjne nie są potrzebne.
 
@@ -9,7 +9,7 @@
 * Windows Server lub Windows 10/11
 * Dostęp administratora
 * Łączność sieciowa z API DocBits
-* Klucz API DocBits (dostępny w Settings → System & Administration → Watchdog → karta General)
+* Klucz API DocBits (dostępny w Ustawienia → WatchDog → Ogólny)
 
 ## Kroki instalacji
 
@@ -30,7 +30,9 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Pobierz `WatchDog.exe` z aplikacji DocBits:
 
-**Settings → System & Administration → Watchdog → General Tab → Download**
+**Ustawienia → WatchDog → Ogólny → Pobierz teraz**
+
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-pl.png" alt="Sekcja Pobierz WatchDog z przyciskiem Pobierz teraz"><figcaption><p>Ilustracja pochodzi ze środowiska testowego. Pobierz program ze środowiska DocBits swojej organizacji.</p></figcaption></figure>
 
 Umieść pobrany plik `WatchDog.exe` w `C:\WatchDog\`.
 
@@ -59,10 +61,12 @@ WatchDog.exe start
 
 ### 6. Utwórz konfiguracje w DocBits
 
-Przejdź w DocBits do **Settings → System & Administration → Watchdog → karta Configurations**:
+Przejdź w DocBits do **Ustawienia → WatchDog → Konfiguracje**:
 
-* Kliknij **New Import Configuration**, aby ustawić foldery nadzorowane
-* Kliknij **New Export Configuration**, aby ustawić miejsca docelowe eksportu
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-pl.png" alt="Karta Konfiguracje z przyciskami tworzenia konfiguracji eksportu i importu"><figcaption><p>Na liście sprawdź podorganizację, typ dokumentu i stan wybranej konfiguracji.</p></figcaption></figure>
+
+* Kliknij **Nowa konfiguracja importu**, aby ustawić foldery nadzorowane
+* Kliknij **Nowa konfiguracja eksportu**, aby ustawić miejsca docelowe eksportu
 
 > **Ważne:** Konfiguracje eksportu wymagają **typu dokumentu**. Wszystkie konfiguracje są zarządzane centralnie w DocBits, a nie w lokalnych plikach konfiguracyjnych.
 
@@ -78,12 +82,12 @@ Przejdź w DocBits do **Settings → System & Administration → Watchdog → ka
 
 Po instalacji sprawdź stan WatchDog w DocBits:
 
-**Settings → System & Administration → Watchdog → karta General**
+**Ustawienia → WatchDog → Ogólny**
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Karta General WatchDog — stan usługi"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-pl.png" alt="Stan usługi WatchDog, czas ostatniego połączenia, wersja i zasoby systemu"><figcaption><p>Pole „Wolny dysk” pokazuje ilość wolnego miejsca na dysku. Aby sprawdzić wynik eksportu konkretnego dokumentu, otwórz kartę Dzienniki.</p></figcaption></figure>
 
 * ✅ **Online** — WatchDog jest połączony i wysyła heartbeat
-* Powinny być widoczne wersja, czas ostatniego restartu i informacje o systemie
+* Sprawdź wersję i czas ostatniego połączenia. Następnie [skonfiguruj foldery](watchdog-v2-configuration.md) i sprawdź import jednego dokumentu. W razie problemów zajrzyj do [FAQ dla administratora](watchdog-admin-faq.md).
 
 ## Opis poleceń
 
@@ -109,29 +113,31 @@ Poniższa metoda konfiguracji V1 z lokalnymi plikami konfiguracyjnymi jest **prz
 <details>
 <summary>Konfiguracja V1 (kliknij, aby rozwinąć)</summary>
 
+Poniższe cztery ilustracje przedstawiają angielski interfejs wersji 1. Przy instalacji bieżącej wersji skorzystaj z instrukcji powyżej.
+
 ### Konfigurowanie WatchDog w DocBits (V1)
 
 1. **Dostęp do ustawień WatchDog**
-   * Przejdź do **Settings → System & Administration → Watchdog**
+   * Przejdź do **Ustawienia → System i administracja → WatchDog**
 2. **Ustawienia folderów**
    * Zdefiniuj ścieżki: `C:/WatchDog/Read` i `C:/WatchDog/Processed`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="Ustawienia folderów WatchDog"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="V1 · Foldery wejściowe i wyjściowe"><figcaption><p>Foldery wejściowe i wyjściowe (zrzut archiwalny z wersji 1 w języku angielskim).</p></figcaption></figure>
 
 3. **Ustawienia ogólne**
    * Wybierz typy dokumentów, skonfiguruj miejsce docelowe eksportu
 
-   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="Ustawienia ogólne WatchDog"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="V1 · Typy dokumentów i miejsce docelowe"><figcaption><p>Typy dokumentów i miejsce docelowe (zrzut archiwalny z wersji 1 w języku angielskim).</p></figcaption></figure>
 
 4. **Konfiguracje eksportu**
    * Pokazuje skonfigurowane eksporty dla przetwarzania lokalnego (on-premise)
 
-   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="Konfiguracje eksportu WatchDog"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="V1 · Lista konfiguracji eksportu"><figcaption><p>Lista konfiguracji eksportu (zrzut archiwalny z wersji 1 w języku angielskim).</p></figcaption></figure>
 
 5. **Pobierz konfigurację**
    * Pobierz `watchdog-config.json` i umieść go w `C:\WatchDog\`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Pobierz konfigurację"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="V1 · Pobieranie pliku konfiguracyjnego"><figcaption><p>Pobieranie pliku konfiguracyjnego (zrzut archiwalny z wersji 1 w języku angielskim).</p></figcaption></figure>
 
 </details>
 

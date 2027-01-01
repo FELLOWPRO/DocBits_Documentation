@@ -40,11 +40,13 @@ description: "使用 Text、Number、Yes/No 和 Document 变量，包括组织�
 | **Yes/No** | 一个布尔标志。 | 设置初始的 Yes/No 开关。 |
 | **Document** | 一个文档引用。 | 由相应的 Workflow 操作分配。此表单不接受手动输入的文档默认值。 |
 
+<figure><img src="../../../.gitbook/assets/advanced_workflows_variable_form-zh.png" alt="新变量窗口中的四种类型、名称和值输入框"><figcaption><p>选择变量类型并输入唯一的名称。金额阈值应选择 Number，文档引用则由工作流操作赋值。</p></figcaption></figure>
+
 **示例** — 创建名为 `approval_limit` 的数字变量，将默认值设为 500。在条件节点中比较发票总金额与该变量，测试金额为 500 和 501 时分别走哪条分支。
 
 ## 创建与使用
 
-1. 打开 **Variables → New Variable**。
+1. 打开 **变量 → 新变量**。
 2. 选择类型。
 3. 输入一个非空且尚未在该组织中使用的名称。
 4. 在适用的情况下设置初始值。

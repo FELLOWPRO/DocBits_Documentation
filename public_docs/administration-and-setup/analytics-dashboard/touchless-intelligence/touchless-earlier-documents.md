@@ -12,6 +12,8 @@ Um administrador a inicia nas configurações, não no relatório:
 2. Verifique se **Analytics dashboard** está ligado. O cartão da digitalização só aparece enquanto ele estiver ligado.
 3. No cartão **Inclua documentos anteriores no relatório Touchless**, selecione **Digitalize documentos anteriores**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-pt.png" alt="Digitalização de documentos anteriores com o estado Ainda não foi executado"><figcaption><p>A digitalização ainda não começou. Se apenas vir o estado, peça a um administrador que inicie a digitalização nas definições do módulo.</p></figcaption></figure>
+
 A digitalização abrange os **últimos 12 meses**. Ela apenas lê o histórico dos documentos e acrescenta dados ao relatório. Não altera nenhum documento nem nenhuma configuração. Se você não tiver permissão para iniciar a digitalização, o DocBits responde com a mensagem **Você não tem permissão para iniciar a verificação.**
 
 ## O que você vê durante a execução

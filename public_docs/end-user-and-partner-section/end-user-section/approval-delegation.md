@@ -96,9 +96,7 @@ Tylko administratorzy organizacji mogą włączać i wyłączać tę funkcję. D
 1. Otwórz **Ustawienia > Informacje o firmie**.
 2. Rozwiń sekcję **Delegacja w procesie zatwierdzania** i włącz opcję **Włącz delegacje**.
 
-![Przełącznik zastępstw w informacjach o firmie](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
-
-*Ilustracja · niemiecki*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-pl.png" alt="Przełącznik zastępstw w informacjach o firmie" width="800"><figcaption></figcaption></figure>
 
 Po wyłączeniu funkcji znikają pozycje menu i strony. Zapisane reguły pozostają zachowane. DocBits znów sprawdza zatwierdzenia tak jak przed włączeniem funkcji. Nikt nie może już zatwierdzać dokumentów w zastępstwie.
 

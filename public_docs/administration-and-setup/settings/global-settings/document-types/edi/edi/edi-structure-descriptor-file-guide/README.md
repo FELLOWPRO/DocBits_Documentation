@@ -13,41 +13,38 @@ _Pour un exemple complet avec le détail des segments, consultez_ [_Structure De
 
 #### **Accéder au fichier**
 
-1. Accédez à **Paramètres → Traitement des documents → Types de documents** et ouvrez **E-Doc** pour le type de document que vous souhaitez configurer (par exemple _Bon de commande_). Ces fichiers sont normalement gérés par des administrateurs.
+1. Dans les paramètres, ouvrez la liste des types de documents. Repérez le bon de commande (`PURCHASE_ORDER`) et ouvrez **E-Doc**.
 
-    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Ancienne vue de la page E-Doc avec le format EDI déplié et la ligne JSON STRUCTURE DESCRIPTOR listée au-dessus de TRANSFORMATION, PREVIEW et EXTRACTION PATHS"><figcaption><em>Illustration · anglais</em> — Ouvrez E-Doc pour votre type de document ; le format EDI liste ses fichiers de configuration.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/edi-structure-list-20270101-fr.png" alt="Configuration EDI d’un bon de commande avec la carte JSON sous les trois étapes de traitement"><figcaption><p>Le descripteur se trouve en bas à gauche, sous la transformation.</p></figcaption></figure>
 
-2. Dépliez le format **EDI**. Ses étapes sont affichées sous forme de cartes de pipeline, et le descripteur de structure est listé avec les autres attributs du format.
-3. Sélectionnez le **descripteur de structure** (type JSON) pour l'ouvrir.
+2. Développez **International et autres**, puis **EDI**.
+3. Sous les trois étapes de traitement, ouvrez la carte JSON **Descripteur de structure**. Elle correspond au quatrième onglet de l’éditeur.
 
 #### **Gestion des brouillons**
 
-La liste déroulante **Version** de l'en-tête présente les versions du fichier. La version marquée **Active** est celle utilisée par DocBits.
+Ouvrez la liste des versions en haut de la page en cliquant sur **v1** dans cet exemple. DocBits utilise la version qui porte la mention **Actif**.
 
-* **Créer un brouillon** : cliquez sur **Modifier** (ou sur le crayon ✏️ de la liste déroulante) pour commencer la modification. Le fichier actif lui-même ne peut pas être modifié directement.
+* Sélectionnez **Éditer** pour créer un brouillon. La version active reste inchangée.
 * **Supprimer des brouillons** : utilisez l'icône corbeille 🗑️ pour supprimer les brouillons inutilisés et inactifs.
 * **Enregistrer** est désactivé tant que le JSON est invalide.
 * **Activer les modifications** : cliquez sur l'icône de validation ✅ d'un brouillon pour approuver et publier vos modifications.
-  * <mark style="color:red;">**Note**</mark> : l'activation d'une nouvelle version **désactive automatiquement** la précédente.
+  * <mark style="color:red;">**Opmerking**</mark> : l'activation d'une nouvelle version **désactive automatiquement** la précédente.
 
-<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Ancienne vue de l'éditeur JSON Structure Descriptor avec la liste des versions à gauche, la version 1 marquée Active et une icône crayon permettant de créer un brouillon"><figcaption><em>Illustration · anglais</em> — Le fichier Structure Descriptor et sa liste des versions ; le crayon crée un brouillon que vous pouvez modifier.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-detail-20270101-fr.png" alt="Éditeur JSON affichant la version active v1 et les champs du groupe N1"><figcaption><p>Dans cet exemple, les segments N1, N2, N3, N4 et PER font partie du même groupe.</p></figcaption></figure>
 
 ## 3. Tester avec un document d'exemple (sortie analysée)
 
-Le sélecteur **Document d'exemple** et **Exécuter toutes les étapes** vous permettent de tester comment un fichier EDI importé est analysé avec le Structure Descriptor actuellement affiché, avant d'activer une quelconque modification.
+Avant d’activer vos modifications, vérifiez comment DocBits regroupe les segments du bon de commande.
 
 #### Utilisation
 
-* Importez un fichier EDI via le flux d'import standard.
-* Ouvrez le fichier **Structure Descriptor** comme décrit ci-dessus.
-* Sous **Document d'exemple**, choisissez le fichier importé dans la liste des derniers documents, ou collez son ID ou son URL.
+1. Dans **Document d'exemple**, choisissez le bon de commande `Beispielbestellung EDI` (`edi_purchase_order.edi`). Pour tester vos propres données, importez un fichier EDI du même type et sélectionnez-le ici.
+2. Cliquez sur **Exécuter toutes les étapes** et attendez la fin du traitement.
+3. Ouvrez **Flux**, puis sélectionnez **XML source** tout à gauche.
 
-    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Ancienne vue de la page Structure Descriptor avec le panneau de test ouvert, montrant le champ de saisie Document Id et le bouton Test" width="560"><figcaption><em>Illustration · anglais</em> — Le panneau de test dans l'ancienne vue ; aujourd'hui, vous choisissez un document d'exemple et cliquez sur Exécuter toutes les étapes.</figcaption></figure></div>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-preview-20270101-fr.png" alt="Flux avec le nœud XML source sélectionné et les premières lignes du fichier EDI analysé sous le diagramme"><figcaption><p>Le XML source présente les groupes avant la transformation. Le XML DocBits montre le résultat de la transformation.</p></figcaption></figure>
 
-* Cliquez sur **Exécuter toutes les étapes**.
-* La **sortie structurée** obtenue s'affiche à côté de l'éditeur.
-
-Cette fonction est particulièrement utile pour déboguer les mappages et valider les regroupements structurels en temps réel. Un document EDI représentatif de votre propre format est nécessaire ; le résultat affiché dépend du fichier importé.
+Recherchez `N1` dans le XML source. Si la commande comporte plusieurs adresses, vérifiez que les segments `N2`, `N3` et `N4` se rapportent à la bonne adresse.
 
 ## 4. Video Walkthrough
 

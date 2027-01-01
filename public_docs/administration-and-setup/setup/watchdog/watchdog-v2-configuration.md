@@ -6,16 +6,16 @@ Deze handleiding legt uit hoe u de WatchDog-service binnen de DocBits-applicatie
 
 ---
 
-## 1. Tabblad General
+## 1. Tabblad Algemeen <a href="#id-1.-tabblad-general" id="id-1.-tabblad-general"></a>
 
-Het tabblad General bevat installatie-instructies, downloadlinks en update-instellingen.
+Open **Instellingen** en zoek naar **Waakhond**. Op **Algemeen** ziet u bovenaan de servicestatus. Daaronder vindt u de download, installatie-instructies en instellingen voor automatische updates.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-nl.png" alt="Downloadkaart voor WatchDog met de knop Download nu" width="717"><figcaption><p>De afbeelding toont de testomgeving. Gebruik de download in uw eigen DocBits-omgeving.</p></figcaption></figure>
 
 ### 1.1 Download en installatie
 
-* Download de nieuwste `WatchDog.exe` rechtstreeks via het tabblad General
-* Kopieer de getoonde API Key
+* Download de nieuwste `WatchDog.exe` via **Download nu** op het tabblad **Algemeen**
+* Kopieer de getoonde API-sleutel
 * Voer de configuratieopdracht uit in een opdrachtprompt met Administrator-rechten:
 
 ```powershell
@@ -33,53 +33,53 @@ WatchDog.exe -api YOUR_API_KEY
 
 ---
 
-## 2. Tabblad Configurations
+## 2. Tabblad Configuraties <a href="#id-2.-tabblad-configurations" id="id-2.-tabblad-configurations"></a>
 
 Maak import- en exportconfiguraties aan en beheer ze. Alle configuraties worden rechtstreeks in DocBits aangemaakt, lokale configuratiebestanden zijn niet nodig.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_03.png" alt="WatchDog Configurations Overview"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-nl.png" alt="Configuraties met de knoppen voor een nieuwe export of import en de kolommen van de lijst"><figcaption><p>Controleer bij een export of het documenttype en de suborganisatie overeenkomen met de configuratie.</p></figcaption></figure>
 
 ### 2.1 Importconfiguraties
 
-Definieer waar WatchDog naar nieuwe documenten zoekt.
+Open **Configuraties** en kies **Nieuwe importconfiguratie**. Selecteer in het menu opnieuw **Nieuwe importconfiguratie**. Geef de configuratie een naam en kies de map die WatchDog moet bewaken.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_02.png" alt="WatchDog Import Configuration"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-import-1164-nl.png" alt="Nieuwe importconfiguratie met de configuratienaam, suborganisatie, het documenttype en de twee mappaden" width="600"><figcaption><p>Vul het bewaakte mappad in. Met het tweede pad bepaalt u waar de bestanden na een geslaagde import terechtkomen.</p></figcaption></figure>
 
 | Veld | Beschrijving |
 | :--- | :--- |
-| **Name** | Weergavenaam van deze configuratie |
-| **Watch Folder** | Map die op nieuwe documenten wordt bewaakt (verplicht) |
-| **Success Folder** | Waarheen bestanden na een geslaagde import worden verplaatst |
-| **Document Type** | INVOICE, CREDIT\_NOTE, PURCHASE\_ORDER enzovoort |
-| **Sub-Organisation** | Optioneel: documenten naar een specifieke suborganisatie routeren |
+| **Configuratienaam** | Weergavenaam van deze configuratie |
+| **Mappad van de bewakingsfunctie** | Map die op nieuwe documenten wordt bewaakt (verplicht) |
+| **Pad naar de succesvolle map** | Waarheen bestanden na een geslaagde import worden verplaatst |
+| **Documenttype** | INVOICE, CREDIT\_NOTE, PURCHASE\_ORDER enzovoort |
+| **Suborganisatie** | Optioneel: documenten naar een specifieke suborganisatie routeren |
 
 ### 2.2 Exportconfiguraties
 
-Definieer hoe en waarheen verwerkte documenten worden geëxporteerd.
+Open **Configuraties** en kies **Nieuwe exportconfiguratie**. Geef op welke documenten u wilt exporteren en waar ze terecht moeten komen.
 
 > **Belangrijk:** Exportconfiguraties **vereisen nu een documenttype** (`doc_type`). Configuraties zonder documenttype worden door het systeem geweigerd.
 
 | Veld | Beschrijving |
 | :--- | :--- |
-| **Name** | Weergavenaam van deze configuratie |
-| **Document Type** | Verplicht: INVOICE, CREDIT\_NOTE enzovoort |
-| **Export Method** | Hoe documenten worden geëxporteerd (zie hieronder) |
-| **Export Folder** | Doelmap voor mapexports |
-| **Execution Order** | Prioriteit wanneer meerdere configuraties overeenkomen (standaard: 1) |
-| **XSLT Template** | Optioneel: sjabloon voor XML-transformatie |
+| **Configuratietitel** | Naam van de exportconfiguratie |
+| **Documenttype** | Verplicht: INVOICE, CREDIT\_NOTE enzovoort |
+| **Exporteren** | Hoe documenten worden geëxporteerd (zie hieronder) |
+| **XML-export** | Doelmap voor mapexports |
+| **Uitvoeringsvolgorde** | Prioriteit wanneer meerdere configuraties overeenkomen (standaard: 1) |
+| **XSLT-sjabloon** | Optioneel: sjabloon voor XML-transformatie |
 
 ### 2.3 Exportmethoden
 
 | Methode | Beschrijving |
 | :--- | :--- |
-| **Folder (watcher)** | PDF + XML exporteren naar een lokale map |
+| **Waakhond** | XML exporteren naar een lokale map of netwerkmap. Schakel **PDF exporteren** in als u ook het PDF-bestand nodig hebt. |
 | **Infor IDM** | Uploaden naar Infor Document Management |
 | **Infor BOD** | BOD-XML versturen naar Infor ERP / SAP |
 | **ION API** | Infor ION API-endpoints aanroepen |
 | **GLS840MI** | M3-batchverwerking (via REST API) |
 | **REST API** | Versturen naar een externe API met ION OAuth-authenticatie |
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_04.png" alt="WatchDog Export Configuration"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-export-1164-nl.png" alt="Basisgegevens van een nieuwe exportconfiguratie met Waakhond als bestemming"><figcaption><p>Kies Waakhond bij Exporteren en vul bij XML-export het volledige mappad in. Schakel PDF exporteren in als u ook een PDF wilt ontvangen.</p></figcaption></figure>
 
 ### 2.4 Verwerkingsopties
 
@@ -88,24 +88,24 @@ Definieer hoe en waarheen verwerkte documenten worden geëxporteerd.
 
 ---
 
-## 3. Tabblad Status
+## 3. Servicestatus op het tabblad Algemeen <a href="#id-3.-tabblad-status" id="id-3.-tabblad-status"></a>
 
-Bewaak de status en activiteit van de WatchDog-service.
+Open **Algemeen** en kijk onder **WatchDog-servicestatus**. Controleer bij **Laatst gezien** wanneer de service voor het laatst contact had met DocBits.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog Service Status"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-nl.png" alt="WatchDog-servicestatus op Algemeen met de laatste activiteit, de huidige versie en de vrije capaciteit"><figcaption><p>Online geeft aan dat WatchDog verbinding heeft met DocBits. Controleer in Logboeken of een specifiek document is geëxporteerd.</p></figcaption></figure>
 
 ### Statusinformatie
 
 | Veld | Beschrijving |
 | :--- | :--- |
 | **Online/Offline** | Actuele verbindingsstatus (drempel van 30 s voor de heartbeat) |
-| **Version** | Geïnstalleerde WatchDog-versie |
-| **Version First Seen** | Wanneer deze versie voor het eerst werd gemeld |
-| **Last Restart** | Tijdstip van de laatste herstart van de service |
-| **Auto-Update Enabled** | Of automatische updates actief zijn |
-| **Latest Version** | Nieuwste beschikbare versie |
-| **Latest Version Checked At** | Wanneer voor het laatst is gecontroleerd op de nieuwste versie |
-| **System Info** | Installatiepad, vrij RAM-geheugen, vrije schijfruimte |
+| **Huidige versie** | Geïnstalleerde WatchDog-versie |
+| **Versie voor het eerst gezien** | Wanneer deze versie voor het eerst werd gemeld |
+| **Laatste herstart** | Tijdstip van de laatste herstart van de service |
+| **Automatische updates ingeschakeld** | Of automatische updates actief zijn |
+| **Nieuwste versie** | Nieuwste beschikbare versie |
+| **Laatste versiecontrole** | Wanneer voor het laatst is gecontroleerd op de nieuwste versie |
+| **Systeembronnen** | Installatiepad, vrij RAM-geheugen, vrije schijfruimte |
 
 ### Statusindicator
 
@@ -113,39 +113,39 @@ Bewaak de status en activiteit van de WatchDog-service.
 | :--- | :--- |
 | ✅ **Online** | WatchDog is verbonden en actief |
 | ⚠️ **Offline** | Al 30+ seconden geen heartbeat ontvangen |
-| ❌ **Not Installed** | WatchDog heeft nog nooit verbinding gemaakt met deze organisatie |
+| ❌ **Niet geïnstalleerd** | WatchDog heeft nog nooit verbinding gemaakt met deze organisatie |
 
 ---
 
-## 4. Tabblad Logs
+## 4. Tabblad Logboeken <a href="#id-4.-tabblad-logs" id="id-4.-tabblad-logs"></a>
 
-Bekijk alle WatchDog-gebeurtenissen die in OpenSearch zijn opgeslagen.
+Gebruik **Logboeken** om te controleren wat er met een document is gebeurd. WatchDog haalt deze gebeurtenissen uit OpenSearch.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-nl.png" alt="Logboeken met zoekveld, logniveau en tijdsbereik"><figcaption><p>Zoek op export en vergelijk de documentcodes. Een geslaagde export kan bij een ander document horen.</p></figcaption></figure>
 
-* Filter op datum, gebeurtenistype of trefwoorden
+* Kies het juiste **Tijdsbereik** en **Logniveau**. Zoek vervolgens op een trefwoord.
 * Gebeurtenistypen: `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED`, `SERVICE_RESTART_COMPLETED`
 
 ---
 
-## 5. Tabblad XSLT Templates
+## 5. Tabblad XSLT-sjablonen <a href="#id-5.-tabblad-xslt-templates" id="id-5.-tabblad-xslt-templates"></a>
 
-Beheer de XSLT-transformatiesjablonen die voor XML-exports worden gebruikt.
+Open **XSLT-sjablonen** en kies **Nieuw sjabloon**. Kies vervolgens **Een nieuw sjabloon maken** om de editor te openen.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="XSLT Templates List"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-nl.png" alt="XSLT-sjablonen met de knop Nieuw sjabloon en de kolom Exportconfiguratie"><figcaption><p>Controleer welk sjabloon aan de exportconfiguratie is gekoppeld.</p></figcaption></figure>
 
 * XSLT-sjablonen uploaden en bewerken
 * **Live validatie**: test sjablonen met voorbeeld-XML inclusief veldanalyse
 * Sjablonen koppelen aan exportconfiguraties
 * Gebruiksaantal bekijken (welke configuraties elk sjabloon gebruiken)
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_07.png" alt="XSLT Template Editor"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-editor-1164-nl.png" alt="XSLT-editor met de velden Sjabloonnaam, Valideren tegen en XSLT-inhoud"><figcaption><p>Vul de sjabloonnaam en de XSLT-inhoud in. Kies bij Valideren tegen het documenttype en klik op Valideer XSLT.</p></figcaption></figure>
 
 ---
 
-## 6. Tabblad Exportconfiguraties
+## 6. Exportconfiguraties beheren <a href="#id-6.-tabblad-exportconfiguraties" id="id-6.-tabblad-exportconfiguraties"></a>
 
-Overzicht van alle actieve exportconfiguraties met verbindingsstatus.
+Open **Configuraties** en zoek de exportconfiguratie in de lijst. Controleer het documenttype en de suborganisatie voordat u de instellingen wijzigt.
 
 * Bewaak het tijdstip van de laatste geslaagde verbinding
 * Beheer configuraties direct in de lijst (bewerken, kopiëren, verwijderen)

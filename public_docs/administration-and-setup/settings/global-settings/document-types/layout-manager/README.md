@@ -1,6 +1,6 @@
 # Gestore dei layout
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts e regole di selezione per il tipo di documento Invoice: le schede Layouts e Selection rules, il chip Document Type, le schede di schermata Field Validation, Approval, Reject e Review, le schede dei layout con il badge Custom e le azioni Edit, Clone e Delete e il pulsante New layout"><figcaption>Il Gestore dei layout per il tipo di documento Invoice (schermata in inglese).</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-manager-20270101-it.png" alt="Layout per la convalida dei campi della fattura. Sopra le schede puoi cambiare schermata e filtrare i layout." width="750"><figcaption><p>Layout per la convalida dei campi della fattura. Sopra le schede puoi cambiare schermata e filtrare i layout.</p></figcaption></figure>
 
 Il **Layout Manager** stabilisce come un tipo di documento appare a chi convalida, approva, rifiuta e rivede i documenti: quali campi e gruppi compaiono sullo schermo, in quale ordine e come si comporta ogni campo. Ogni tipo di documento ha i propri layout.
 

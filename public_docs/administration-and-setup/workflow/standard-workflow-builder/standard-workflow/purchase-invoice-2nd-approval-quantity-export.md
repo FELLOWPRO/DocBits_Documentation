@@ -1,6 +1,6 @@
 # Factura de compra: exportación tras la segunda aprobación de cantidad
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-export-es.png" alt="Exportación de una factura de compra si todas las cantidades coinciden con el pedido."><figcaption><p>Compare la cantidad de cada línea con la del pedido. Si una sola cantidad difiere, esta regla no inicia la exportación.</p></figcaption></figure>
 
 Este título indica que la regla está configurada para gestionar la segunda fase de aprobación de las facturas de compra, con énfasis en los detalles de cantidad, garantizando que las cantidades de la factura coincidan con las del pedido de compra original.
 

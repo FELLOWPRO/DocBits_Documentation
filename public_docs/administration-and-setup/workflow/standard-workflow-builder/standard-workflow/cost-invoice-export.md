@@ -1,6 +1,6 @@
 # Factura de gastos: exportación
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-cost-invoice-export-es.png" alt="Factura de gastos pendiente de segunda aprobación con validación activa para la exportación."><figcaption><p>Utilice el subtipo configurado en su sistema, aquí «Cost Invoice». El ejemplo inicia la exportación mientras la segunda aprobación sigue pendiente. Compruebe si su procedimiento permite hacerlo.</p></figcaption></figure>
 
 Este título indica que la regla está configurada específicamente para gestionar facturas de coste e implica una acción de exportación, posiblemente para la generación de informes, el procesamiento posterior o la integración con otros sistemas.
 

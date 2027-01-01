@@ -48,7 +48,7 @@ La scheda esiste in due varianti. **Assign the document sequentially to User / G
 
 ## **Configurazione e impostazione**
 
-1. Aggiungi la scheda **Assegnare il documento in sequenza** al tuo workflow.
+1. Aggiungi la scheda **Assign the Document Sequentially** al tuo workflow.
 2. Configura il campo **Priority (Value)**:
    * Inserisci un valore numerico per impostare la priorità di assegnazione.
 3. Salva e attiva il workflow per applicare la configurazione.
@@ -65,7 +65,7 @@ La scheda di workflow "**Assegnare il documento in sequenza all'utente/gruppo in
 
 **Configurazione:** Configura una regola della tabella decisionale demo corrispondente che restituisce l'utente o il gruppo desiderato, quindi seleziona quella tabella sulla scheda.
 
-**Risultato atteso e controesempio:** L'assegnatario restituito viene utilizzato per l'assegnazione sequenziale dei documenti. In assenza di rendimento corrispondente, non presupporre un assegnatario predefinito; controllare il risultato e il comportamento di fallback configurato di questa versione.
+**Risultato atteso e controesempio:** L'assegnatario restituito viene utilizzato per l'assegnazione sequenziale dei documenti. In assenza di una restituzione corrispondente, non presupporre un assegnatario predefinito; controllare il risultato e il comportamento di fallback configurato di questa versione.
 
 Questa è una configurazione illustrativa e il risultato atteso. Utilizza campi, utenti e gruppi configurati nella tua organizzazione di test; non si afferma che questo esempio sia stato eseguito.
 

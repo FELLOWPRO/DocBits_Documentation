@@ -14,11 +14,9 @@ Abra **Delegaciones** en la barra lateral para ir directamente a **Mi delegació
 
 Utilice la búsqueda `/sitemap?q=Vertretung` para encontrar las páginas disponibles para su rol. Si no aparece la entrada, pregunte al administrador de su organización si la función está activada.
 
-![Delegaciones en la barra lateral contraída con el submenú abierto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png" alt="Delegaciones en la barra lateral contraída con el submenú abierto" width="282"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-es.png" alt="Mi delegación en diciembre. Las columnas van de lunes a domingo. Seleccione una barra para ver los detalles de la sustitución."><figcaption><p>Mi delegación en diciembre. Las columnas van de lunes a domingo. Seleccione una barra para ver los detalles de la sustitución.</p></figcaption></figure>
-
-*Imagen · alemán*
 
 ## Planificar quién le sustituirá
 
@@ -28,9 +26,7 @@ Utilice la búsqueda `/sitemap?q=Vertretung` para encontrar las páginas disponi
 4. Revise la vista previa. Solo si el período incluye el día de hoy, **Actualmente abierto: N** indica el número de aprobaciones pendientes en este momento. Si no hay ninguna, se omite la cifra. No se hacen previsiones para períodos futuros.
 5. Seleccione **Salven al diputado**. La delegación finaliza automáticamente al terminar el último día.
 
-![Nueva delegación con el correo electrónico activado](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
-
-*Imagen · alemán*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png" alt="Nueva delegación con el correo electrónico activado" width="800"><figcaption></figcaption></figure>
 
 Solo una persona puede sustituirle cada día. Si los períodos se solapan y la regla existente está disponible, DocBits muestra el nombre de quien le sustituye y el período correspondiente. Seleccione **Abrir la delegación existente** o cambie las fechas.
 
@@ -52,17 +48,13 @@ Abra la entrada del calendario. Seleccione **Editar adjunto** para ajustar el pe
 Pase el cursor sobre el icono naranja de delegación en el panel para ver a quién sustituye. Haga clic para mostrar solo las aprobaciones pendientes que puede tramitar en nombre de esas personas. Haga clic de nuevo para quitar el filtro. Si todas las delegaciones empiezan más adelante, el icono es gris. Al hacer clic, la lista del panel queda vacía hasta que comience la primera delegación. Para gestionar las delegaciones, use el menú lateral.
 {% endhint %}
 
-![Panel filtrado por dos personas](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
-
-*Imagen · alemán*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png" alt="Panel filtrado por dos personas" width="800"><figcaption></figcaption></figure>
 
 1. Abra el documento con su propia cuenta. Compruebe en el formulario de aprobación a quién representa y en qué etapa interviene.
 2. Revise el documento. Al actuar en nombre de otra persona, solo puede utilizar **Aprobar** y **Aprobar y corregir**. Las opciones **Rechazar**, **En espera** y **Rechazar y corregir** quedan excluidas.
 3. Consulte el historial de aprobaciones. Indica que usted tomó la decisión y muestra en nombre de quién aprobó el documento.
 
-![Historial de aprobaciones con la persona delegada y la persona representada](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
-
-*Imagen · alemán*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png" alt="Historial de aprobaciones con la persona delegada y la persona representada" width="521"><figcaption></figcaption></figure>
 
 ### Cuándo no se aplica la delegación
 
@@ -81,9 +73,7 @@ En una vista almacenada en caché, es posible que una nueva delegación solo apa
 2. Busque por nombre o seleccione un responsable en **Alcance**. El calendario mostrará la rama de ese responsable. Utilice **Estado** para filtrar, por ejemplo, por personas con o sin sustituto.
 3. Seleccione el primer día en la fila de la persona. Defina el período y elija quién la sustituirá. Seleccione **Activar ahora** o, para comenzar más adelante, **Horario para …**.
 
-![Calendario de equipo de cuatro semanas con filtros de alcance y estado](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
-
-*Imagen · alemán*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png" alt="Calendario de equipo de cuatro semanas con filtros de alcance y estado" width="800"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 **Sin adjunto** no implica automáticamente **Descubierto hoy**. Solo hay una falta de cobertura si se confirma que la persona está ausente hoy y nadie la sustituye de forma efectiva. Actualmente no hay ninguna fuente de datos de ausencias conectada en producción. Sin esos datos, la vista de faltas de cobertura no muestra ningún caso. Compruebe personalmente las ausencias conocidas en el calendario.
@@ -114,8 +104,6 @@ Si su organización ha activado el asistente de configuración, como administrad
 DocBits rechaza las asignaciones que crean un ciclo, superan la profundidad máxima de la jerarquía o dan a una persona varios superiores directos. Las opciones **Importar CSV** y **Sugerir desde grupos** de **Establecer organización** sirven como punto de partida. Revise las asignaciones antes de aplicarlas.
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-es.png" alt="El organigrama de mi equipo muestra quién depende de quién. A la izquierda aparecen las personas sin responsable asignado."><figcaption><p>El organigrama de mi equipo muestra quién depende de quién. A la izquierda aparecen las personas sin responsable asignado.</p></figcaption></figure>
-
-*Imagen · alemán*
 
 ## Páginas relacionadas
 

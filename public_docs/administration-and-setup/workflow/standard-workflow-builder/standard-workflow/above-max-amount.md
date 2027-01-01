@@ -1,6 +1,6 @@
 # Boven het maximumbedrag
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-approval-above-limit-nl.png" alt="Het totaalbedrag van de factuur die op goedkeuring wacht, ligt boven de limiet van de goedkeurder. De workflow wijst de factuur toe aan de volgende goedkeurder."><figcaption><p>In dit voorbeeld staat de limiet in ‘approver max amount’ en de volgende goedkeurder in ‘next level approver’. Pas de velden aan uw configuratie aan en kies een vervanger voordat u opslaat.</p></figcaption></figure>
 
 Deze titel geeft aan dat de regel is ontworpen om gevallen te beheren waarin het factuurtotaal hoger is dan het maximumbedrag dat een goedkeurder mag verwerken.
 

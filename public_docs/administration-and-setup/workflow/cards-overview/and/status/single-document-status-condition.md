@@ -15,7 +15,7 @@ Diese Workflow-Karte ist darauf zugeschnitten, Operationen an Dokumenten auf Bas
      * **Is Not**: Löst die Operation aus, wenn der aktuelle Status des Dokuments nicht mit dem ausgewählten Status übereinstimmt.
 2. **Status**
    * **Beschreibung**: Ermöglicht die Auswahl eines einzelnen Dokumentstatus zur Festlegung der Bedingung.
-   * **Statuses you can choose**: Error, Export Error, Finished, Rejected, Ready for review, Ready for validation, Pending Approval, Pending second approval, Exported and VERTEX TAX REJECTED.
+   * **Auswählbare Status**: Error, Export Error, Finished, Rejected, Ready for review, Ready for validation, Pending Approval, Pending second approval, Exported and VERTEX TAX REJECTED.
    * **Detailliert**: Benutzer wählen einen Status aus einem Dropdown oder einer Reihe von Optionsfeldern. Dieser Status dient dann als Kriterium für die Operation der Karte.
 
 **Funktionalität**
@@ -57,11 +57,11 @@ Dies ist eine beispielhafte Testkonfiguration und ein erwartetes Ergebnis; sie w
 
 **Dokumentstatus ist / ist nicht** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status/v1/de.mp4#t=0.25)
 
-Die Karte Dokumentstatus prüft den Status des Dokuments in dem Moment, in dem der Workflow läuft. Wählen Sie **Is** oder **Is Not** und dann einen Status, zum Beispiel Ready for validation. **Is Not** trifft auf jeden anderen Status zu.
+Die Karte Dokumentstatus prüft den Status des Dokuments in dem Moment, in dem der Workflow läuft. Wählen Sie is oder is not und dann einen Status, zum Beispiel Ready for validation. Is not trifft auf jeden anderen Status zu.
 
-**Beispiel: nur zuweisen, wenn bereit zur Validierung** · [0:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status/v1/de.mp4#t=17.15)
+**Beispiel: nur zuweisen, wenn bereit zur Validierung** · [0:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status/v1/de.mp4#t=17.383)
 
-Zum Beispiel werden Rechnungen nur zugewiesen, solange sie bereit zur Validierung sind: die Wenn-Karte für Rechnungen, dann Dokumentstatus ist Bereit zur Validierung, dann die Zuweisungskarte. In jedem anderen Status erreicht das Dokument die Zuweisung nicht.
+Zum Beispiel werden Rechnungen nur zugewiesen, solange sie bereit zur Validierung sind: die Wenn-Karte für Rechnungen, dann Dokumentstatus ist Ready for validation, dann die Zuweisungskarte. In jedem anderen Status erreicht das Dokument die Zuweisung nicht.
 
 </details>
 

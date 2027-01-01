@@ -15,14 +15,14 @@ Diese Karte ist darauf ausgelegt, Workflow-Aktionen auf Basis des aktuellen Stat
      * **Is Not**: Löst die Aktionen aus, wenn der Status des Dokuments mit keinem der angegebenen Status übereinstimmt.
 2. **Status ( List )**
    * **Beschreibung**: Listet die spezifischen Status auf, mit denen der aktuelle Status des Dokuments verglichen wird.
-   * **Statuses you can choose**: Error, Export Error, Finished, Rejected, Ready for review, Ready for validation, Pending Approval, Pending second approval, Exported and VERTEX TAX REJECTED. Sie können mehrere auswählen.
+   * **Auswählbare Status**: Error, Export Error, Finished, Rejected, Ready for review, Ready for validation, Pending Approval, Pending second approval, Exported and VERTEX TAX REJECTED. Sie können mehrere auswählen.
 
 **Funktionalität**
 
 * **Statuserkennung**: Identifiziert automatisch den aktuellen Status eines Dokuments, während es sich durch den Workflow des ERP-Systems bewegt.
 * **Bedingungsauswertung**: Wendet den gewählten Operator (**Is** oder **Is Not**) auf den Status des Dokuments im Vergleich zu den aufgeführten Status an:
-  * Bei **Is** wird geprüft, ob der Status des Dokuments mit einem Status in der Liste übereinstimmt.
-  * Bei **Is Not** wird geprüft, ob der Status des Dokuments nicht in der Liste erscheint.
+  * Bei **is** wird geprüft, ob der Status des Dokuments mit einem Status in der Liste übereinstimmt.
+  * Bei **is not** wird geprüft, ob der Status des Dokuments nicht in der Liste erscheint.
 * **Ausführung der Aktion**: Je nach Ergebnis der Bedingungsauswertung:
   * **True**: Führt vordefinierte Aktionen oder Workflows aus, wenn die Bedingung erfüllt ist.
   * **False**: Überspringt die Aktion oder löst alternative Workflows aus, wenn die Bedingung nicht erfüllt ist.
@@ -57,7 +57,7 @@ Dies ist eine beispielhafte Testkonfiguration und ein erwartetes Ergebnis; sie w
 
 **Dokumentstatus: einer aus einer Liste** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.mp4#t=0.25)
 
-Die Karte Dokumentstatus in Liste prüft den Status des Dokuments gegen mehrere Status auf einmal. Wählen Sie **Is** oder **Is Not** und dann die Status. **Is** trifft zu, wenn das Dokument einen davon hat.
+Die Karte Dokumentstatus in Liste prüft den Status des Dokuments gegen mehrere Status auf einmal. Wählen Sie is oder is not und dann die Status. Is trifft zu, wenn das Dokument einen davon hat.
 
 **Beispiel: zwei Status, eine Erinnerung** · [0:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.mp4#t=19.35)
 

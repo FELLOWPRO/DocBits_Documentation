@@ -67,7 +67,9 @@ Opslaan doet dezelfde controles, maar slaat de Workflow ook op als er nog proble
 
 </details>
 
-Klik op de **Validate**-knop (het check-circle-pictogram, of druk op <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). Validatie controleert de graaf op problemen — niet-verbonden nodes, ontbrekende configuratie en ongeldige verbindingen — en wijst ze aan zodat u ze kunt oplossen voordat de workflow op echte documenten wordt uitgevoerd.
+Klik op het vinkje in de cirkel of druk op <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Fouten en waarschuwingen verschijnen boven het werkblad. Klik op een melding die naar een knooppunt verwijst om dat knooppunt te vinden.
+
+Verbind **Start** of **When** met de workflow en voeg minstens één **Then**-actie toe. Verwijder lussen en controleer de in- en uitgangen. **Wait ALL** en **Wait ANY** vereisen minstens twee ingangen, **OR** twee verschillende bronnen. Controleer ontbrekende kaarten en versiewaarschuwingen. Een wachttijd moet langer zijn dan nul seconden en mag hoogstens 86.400 seconden duren.
 
 ## Test
 
@@ -113,7 +115,17 @@ Kortom: groen betekent succes, oranje een mislukte conditie en rood een fout. Ka
 
 </details>
 
-Klik op de **Test**-knop (het play-pictogram, of druk op <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>) om de huidige flow tegen een voorbeeld uit te voeren en te zien hoe deze zich gedraagt, zonder live documenten te beïnvloeden. Dit is de snelste manier om een wijziging die u zojuist op het canvas hebt gemaakt te controleren.
+Open **Selecteer testdocument** met de afspeelknop op de werkbalk of met <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. De afspeelknop op het knooppunt **Start** voert de test meteen uit zonder het venster te openen.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-nl.png" alt="Zoekveld met de knoppen Test zonder document en Test"><figcaption><p>Typ op het tabblad Zoekdocument minstens twee tekens, selecteer een document en klik op Test.</p></figcaption></figure>
+
+Kies **Test zonder document** alleen voor stappen die geen documentvelden lezen. Open **Aangepaste gegevens** om grensgevallen te testen. Voer geldige JSON in met de volledige gegevensstructuur van het document.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-nl.png" alt="JSON-veld op het tabblad Aangepaste gegevens"><figcaption><p>De Engelse tekst is alleen een opmerking. Vul alle documentgegevens in, inclusief de gegevens over de lay-out.</p></figcaption></figure>
+
+**Voorbeeld** – Test de voorwaarde ‘bedrag groter dan 500’ met 499, 500 en 501. Alleen 501 mag aan de voorwaarde voldoen. Verwijder daarna het bedragveld en controleer wat er gebeurt als het bedrag ontbreekt.
+
+De test neemt ook niet-opgeslagen wijzigingen mee, simuleert destructieve acties en slaat wachttijden over. Een gesimuleerde verzending bevestigt de bezorging niet. Groen betekent geslaagd, oranje dat de voorwaarde onwaar is, rood een fout en grijs een overgeslagen stap. Bekijk de melding en de duur per knooppunt. Herhaal een gedeeltelijke test vanaf het begin om ook de eerdere stappen en het samenkomen van de takken te controleren.
 
 ## Wanneer welke gebruiken
 

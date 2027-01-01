@@ -1,16 +1,16 @@
 # Commande d'achat
 
-La carte **Purchase Order** des **More Settings** d'un type de document contrôle la manière dont les documents de ce type sont appariés aux commandes d'achat. Les paramètres s'appliquent à un seul type de document à la fois : ouvrez donc d'abord le type de document que vous voulez modifier sous **Settings → Document Processing → Document Types**.
+La section **Bon de commande** permet de définir, pour chaque type de document, comment DocBits le rapproche des commandes d’achat.
 
 Pour trouver les paramètres d'une facture, par exemple :
 
-1. Ouvrez **Settings → Document Processing → Document Types**.
-2. Trouvez la carte **Invoice** et sélectionnez son icône d'engrenage (**More Settings**).
-3. Ouvrez la section **Purchase Order** pour examiner ses options d'appariement et de validation.
+1. Ouvrez **Paramètres → Types de Documents**.
+2. Dans la fiche **Facture**, cliquez sur la roue dentée **Plus de paramètres** en haut à droite.
+3. Développez **Bon de commande** pour consulter les options de rapprochement et de validation.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Illustration · anglais</em> — La carte Invoice. Utilisez l'icône d'engrenage pour ouvrir More Settings ; les autres contrôles s'appliquent au type de document.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-fr.png" alt="Fiche « Facture » avec la roue dentée « Plus de paramètres » en haut à droite" width="800"><figcaption><p>La roue dentée ouvre les paramètres de ce type de document.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Illustration · anglais</em> — La section Purchase Order dans More Settings, affichée fermée. Déployez son en-tête pour voir les options.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-po-0101-fr.png" alt="Section « Bon de commande » repliée avec le sous-titre « Appariement et validation des bons de commande »" width="800"><figcaption><p>Cliquez sur « Bon de commande » pour afficher les options de rapprochement.</p></figcaption></figure>
 
 Commencez par les règles d'appariement et les tolérances, puis ajustez le comportement autour de l'appariement et de l'export :
 

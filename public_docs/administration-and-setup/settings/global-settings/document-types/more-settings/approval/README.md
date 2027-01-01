@@ -32,7 +32,7 @@ I moduli che vedono i revisori si progettano nella stessa scheda; vedi [Progetta
 Attivare l’approvazione cambia il percorso di ogni nuovo documento di questo tipo. I documenti attendono una decisione finché un revisore autorizzato non interviene, quindi conferma prima revisori e permessi. La sola storia delle approvazioni non dimostra che un documento sia arrivato all’ERP.
 {% endhint %}
 
-<figure><img src="../../../../../../.gitbook/assets/admin-options-en-2322c0ba802b.png" alt="Impostazioni di approvazione salvate nella scheda Approvazione e rifiuto di un tipo di documento"><figcaption><p>Impostazioni di approvazione di un tipo di documento (schermata in inglese).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-options-20270101-it.png" alt="Pannello di approvazione e rifiuto con i quattro interruttori disattivati."><figcaption><p>Prima di attivare il processo, verifica chi può approvare i documenti.</p></figcaption></figure>
 
 ## Verificare il processo con documenti di prova
 
@@ -44,25 +44,25 @@ Prima di usare il processo su documenti reali, fai passare un documento di prova
 4. Apri la storia delle approvazioni e verifica entrambi i revisori, gli orari e le note.
 5. Rifiuta un altro documento di prova indicando un motivo e verifica la decisione dopo aver ricaricato la pagina. Prima approvazione, seconda approvazione in sospeso e rifiuto sono esiti diversi, e i valori della fattura devono restare invariati dopo ogni decisione.
 
-<figure><img src="../../../../../../.gitbook/assets/admin-second-en-2322c0ba802b.png" alt="Storia delle approvazioni con due revisori diversi e le loro note di revisione"><figcaption><p>Due revisori diversi e le loro note di revisione salvate (schermata in inglese).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-reviews-20270101-it.png" alt="Due revisori approvano la stessa fattura di prova e lasciano due note distinte." width="400"><figcaption><p>Il primo revisore controlla l’originale e il secondo conferma l’importo.</p></figcaption></figure>
 
 ## Progettare i moduli di approvazione
 
-Ogni fase di approvazione mostra al revisore un proprio modulo. Progetta il modulo prima di attivare la fase, in modo che il revisore veda i campi giusti nell’ordine giusto.
+Configura i moduli e provali su documenti di prova prima di usare il processo con fatture reali.
 
-Con **Approvare prima dell’esportazione** attivo, il pannello mostra un collegamento accanto a ogni fase di approvazione. Seleziona il collegamento per aprire il generatore del modulo:
+Per aprire lo strumento di progettazione, seleziona il collegamento della fase da configurare.
 
 | Collegamento nel pannello | Accanto a | Modulo che vede il revisore |
 | --- | --- | --- |
-| **MODULO DI APPROVAZIONE DEL PROGETTO** (DESIGN APPROVAL FORM) | **Approvare prima dell’esportazione** | Il modulo di approvazione standard per un documento in attesa di approvazione. |
-| **MODULO DI APPROVAZIONE DEL PROGETTO V2** (DESIGN APPROVAL FORM V2) | **Approvare prima dell’esportazione V2** | Il modulo di approvazione per la schermata di approvazione più recente. |
-| **MODULO DI SECONDA APPROVAZIONE DEL PROGETTO** (DESIGN SECOND APPROVAL FORM) | **Seconda approvazione** | Il modulo per la seconda fase di approvazione. |
-| **MODULO DI REVISIONE DEL PROGETTO** (DESIGN IN REVIEW FORM) | una riga propria, mostrata finché **Approvare prima dell’esportazione** è attivo | Il modulo che un revisore usa mentre controlla un documento in revisione. |
-| **PROGETTA IL MODULO DI RIFIUTO** (DESIGN REJECT FORM) | una riga propria | Il modulo che un revisore usa per rifiutare un documento, così da registrare un motivo. |
+| **PROGETTA IL MODULO DI APPROVAZIONE** | **Approvare prima dell'esportazione** | Il modulo di approvazione standard per un documento in attesa di approvazione. |
+| Modulo di approvazione V2 | **Approvare prima dell'esportazione V2** | Il modulo di approvazione per la schermata di approvazione più recente. |
+| Modulo di seconda approvazione | **Seconda approvazione** | Il modulo per la seconda fase di approvazione. |
+| **PROGETTA IL MODULO DI REVISIONE** | una riga propria, mostrata finché **Approvare prima dell'esportazione** è attivo | Il modulo che un revisore usa mentre controlla un documento in revisione. |
+| **PROGETTA IL MODULO DI RIFIUTO** | una riga propria | Il modulo che un revisore usa per rifiutare un documento, così da registrare un motivo. |
 
-Un collegamento compare solo quando la fase corrispondente è attiva. La riga del modulo in revisione viene mostrata finché **Approvare prima dell’esportazione** è attivo; la riga del modulo di rifiuto è sempre disponibile nel pannello. Il pannello dell’esempio qui sotto ha **Approvare prima dell’esportazione** attivo, quindi mostra già il collegamento di approvazione più le righe del modulo in revisione e del modulo di rifiuto:
+Il collegamento per la seconda approvazione compare quando attivi quella fase. Puoi progettare il modulo di rifiuto anche con l’approvazione disattivata.
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Pannello Approvazione e rifiuto in inglese con il collegamento DESIGN APPROVAL FORM e le righe Design In Review Form e Design Reject Form"><figcaption>Le fasi di approvazione e i relativi collegamenti di progettazione. Ogni collegamento apre il generatore del modulo per quella fase (schermata in inglese).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-forms-20270101-it.png" alt="Collegamenti per progettare i moduli di approvazione, revisione e rifiuto."><figcaption><p>In questo esempio sono attive l’approvazione prima dell’esportazione e la cronologia delle approvazioni.</p></figcaption></figure>
 
 Selezionando un collegamento si apre il **generatore del modulo**. È lo stesso generatore usato per i layout dei documenti: la barra superiore inizia con il selettore lingua-origine (qui **Predefinito**) seguito da un badge colorato che indica il modulo che stai modificando: **Approval**, **Review** o **Reject**. Il pannello a sinistra ha tre schede:
 

@@ -14,7 +14,7 @@ Die fachliche Abnahme benötigt A→genehmigen→B→genehmigen, eine Ablehnung 
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-two-step/v2/de.mp4" %}
 
-**Video:** Zweistufige Genehmigung mit Entscheidungstabellen · 3:18 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-two-step/v2/de.vtt)
+**Video:** Zweistufige Genehmigung mit Entscheidungstabellen · 3:21 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-two-step/v2/de.vtt)
 
 <details>
 

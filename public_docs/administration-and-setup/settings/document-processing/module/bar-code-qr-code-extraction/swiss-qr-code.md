@@ -12,8 +12,6 @@ La **Swiss QR Bill** es el estándar nacional de comprobantes de pago que, desde
 
 Las Swiss QR Bills siguen el estándar de pagos **ISO 20022** y se emiten en dos versiones: **v1.0** (despliegue inicial) y **v2.0** (actual). El extractor de DocBits soporta ambas. Los payloads reconocidos se decodifican en un conjunto completo de campos — acreedor, deudor, IBAN / QR-IBAN, importe, divisa, tipo de referencia (QRR, SCOR o NON), mensajes estructurados y libres, y esquemas de pago alternativos.
 
-<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt="Un comprobante de pago Swiss QR Bill con el código QR que DocBits decodifica"><figcaption><p>Ejemplo de un código QR que DocBits decodifica en campos de pago.</p></figcaption></figure>
-
 
 ***
 
@@ -65,4 +63,6 @@ Todos los campos usan el prefijo `swissqr_`:
 
 ### Cómo habilitar la función
 
-No se requiere ninguna configuración específica del estándar. El análisis está cubierto por el interruptor general del módulo **Bar-Code / QR Code Extraction**. Consulte [Cómo habilitar la Extracción de Códigos de Barras / QR](README.md) para ver los pasos y la [descripción general de todos los estándares de códigos QR de pago](README.md).
+No se requiere ninguna configuración específica del estándar. El análisis está cubierto por el interruptor general del módulo **Extracción de códigos de barras/códigos QR**. Consulte [Cómo habilitar la Extracción de Códigos de Barras / QR](README.md#como-habilitar-la-extraccion-de-codigos-de-barras-qr) para ver los pasos y la [descripción general de todos los estándares de códigos QR de pago](README.md#estandares-de-pagos-mediante-qr).
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-es-11643.png" alt="La extracción está activada y QRCODE figura entre los formatos seleccionados."><figcaption><p>Para las facturas QR suizas, compruebe que QRCODE esté seleccionado. Mantenga los demás formatos que utilice su equipo.</p></figcaption></figure>

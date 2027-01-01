@@ -842,6 +842,7 @@
 
 * [Kennisgrafiekverkenner](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Company Brain installeren op macOS en Windows](advanced-functions-and-tools/knowledge-assistant/install-company-brain.md)
   * [Leerpad · Kennis overdragen](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Samenwerken met meerdere agenten](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
   * [12 praktijkgevallen met meerdere agenten](advanced-functions-and-tools/knowledge-assistant/multi-agent-use-cases.md)

@@ -1,6 +1,6 @@
 # Fatura de custo — Exportação
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-cost-invoice-export-pt.png" alt="Fatura de despesas a aguardar a segunda aprovação, com validação ativa na exportação."><figcaption><p>Utilize o subtipo definido no seu sistema, neste caso «Cost Invoice». O exemplo inicia a exportação enquanto a segunda aprovação está pendente. Confirme se o seu procedimento o permite.</p></figcaption></figure>
 
 Este título indica que a regra está especificamente configurada para gerir faturas de custo e envolve uma ação de exportação, possivelmente para relatórios, processamento adicional ou integração com outros sistemas.
 

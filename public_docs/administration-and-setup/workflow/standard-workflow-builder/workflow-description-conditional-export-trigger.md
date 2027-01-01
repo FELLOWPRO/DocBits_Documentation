@@ -1,8 +1,6 @@
 # Descrição do fluxo de trabalho: acionamento condicional da exportação
 
-
-
-
+<figure><img src="../../../.gitbook/assets/workflow-workflow-description-conditional-export-trigger-pt.png" alt="A confirmação da encomenda pendente de aprovação é comparada com a encomenda antes da exportação."><figcaption><p>O preço unitário, o montante do desconto e a quantidade têm de coincidir em cada linha. As três condições têm de ser cumpridas em simultâneo.</p></figcaption></figure>
 
 Este fluxo de trabalho descreve as condições sob as quais um processo de exportação deve ser iniciado. Garante que apenas os documentos que cumprem todos os critérios especificados são processados para exportação, reforçando a integridade dos dados e o alinhamento com as regras de negócio.
 

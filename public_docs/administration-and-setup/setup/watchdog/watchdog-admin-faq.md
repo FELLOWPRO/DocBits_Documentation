@@ -1,47 +1,48 @@
 # WatchDog Admin-FAQ und Fehlerbehebung
 
-<figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-infographic.svg" alt="WatchDog-Kurzreferenz zur Fehlerbehebung"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-diagnosis-1164-de.svg" alt="Fehler beim Export eingrenzen"><figcaption><p>Prüfen Sie bei einem Exportfehler auch, ob das Ziel die Datei bereits erhalten hat.</p></figcaption></figure>
 
 Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen und Probleme zu beheben.
 
-**Ort in der Oberfläche:** Settings → System & Administration → Watchdog
+Öffnen Sie **Einstellungen** und suchen Sie nach **WatchDog**. Den Dienststatus finden Sie unter **Allgemein**, die Import- und Exportregeln unter **Konfigurationen**.
 
 ---
 
 ## 1. WatchDog-Einstellungsseiten (Oberfläche)
 
-### 1.1 Registerkarte „General“
+### 1.1 Registerkarte „Allgemein“ <a href="#id-1.1-registerkarte-general" id="id-1.1-registerkarte-general"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Registerkarte „General“ von WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-de.png" alt="WatchDog herunterladen mit der Schaltfläche „Jetzt herunterladen“"><figcaption><p>Die Abbildung zeigt eine Testumgebung. Laden Sie WatchDog in Ihrer eigenen DocBits-Umgebung herunter.</p></figcaption></figure>
 
-* **Download:** Die neueste WatchDog.exe herunterladen
-* **API Key:** Den Konfigurationsbefehl kopieren
-* **Auto-Update Schedule:** Die Häufigkeit der Updates konfigurieren
-* **Installation Guide:** Schritt-für-Schritt-Anleitung zur Einrichtung
+* Laden Sie mit **Jetzt herunterladen** die aktuelle Version von `WatchDog.exe` herunter.
+* Kopieren Sie den Konfigurationsbefehl mit Ihrem API-Schlüssel.
+* Legen Sie fest, wie oft WatchDog nach Aktualisierungen sucht.
+* Folgen Sie der [Installationsanleitung](watchdog-installation.md).
 
-### 1.2 Registerkarte „Configurations“
+### 1.2 Registerkarte „Konfigurationen“ <a href="#id-1.2-registerkarte-configurations" id="id-1.2-registerkarte-configurations"></a>
 
-* **Import Configurations:** Überwachungsordner und Dokumenttypen definieren
-* **Export Configurations:** Exportziele und Exportmethoden definieren
-* **Bulk Copy:** Konfigurationen auf Unterorganisationen kopieren
-* **Import/Export:** Konfigurationen als JSON importieren/exportieren
+* Mit **Neue Importkonfiguration** legen Sie Überwachungsordner und Dokumenttypen fest.
+* Mit **Neue Exportkonfiguration** wählen Sie das Ziel und die Exportmethode aus.
+* Sie können Konfigurationen in andere Unterorganisationen kopieren und als JSON importieren oder exportieren.
+
+Die [Konfigurationsanleitung](watchdog-v2-configuration.md) erklärt die Felder und die Auswahl der Exportmethode.
 
 > **Wichtig:** Export-Konfigurationen **erfordern jetzt einen Dokumenttyp** (`doc_type`). Konfigurationen ohne gültigen Dokumenttyp werden abgelehnt.
 
-### 1.3 Registerkarte „Status“
+### 1.3 Dienststatus unter „Allgemein“ <a href="#id-1.3-registerkarte-status" id="id-1.3-registerkarte-status"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog-Dienststatus"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-de.png" alt="Dienststatus unter Allgemein mit letztem Kontakt, Version und freiem Speicher"><figcaption><p>„WatchDog Service Status“ zeigt die Verbindung zum Dienst. Ob ein bestimmtes Dokument angekommen ist, prüfen Sie unter Logs.</p></figcaption></figure>
 
 * Zeigt den Verbindungsstatus von WatchDog in Echtzeit an
 * **Neue Felder:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
 * **Systeminformationen:** Installationspfad, freier Arbeitsspeicher, freier Festplattenspeicher
 
-### 1.4 Registerkarte „Logs“
+### 1.4 Registerkarte „Logs“ <a href="#id-1.4-registerkarte-logs" id="id-1.4-registerkarte-logs"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="WatchDog-Protokolle"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-de.png" alt="Protokollsuche mit Filtern für Protokollebene und Zeitbereich"><figcaption><p>Grenzen Sie den Zeitbereich ein und suchen Sie nach der Dokument-ID. Prüfen Sie, ob der Export abgeschlossen wurde oder fehlgeschlagen ist.</p></figcaption></figure>
 
 * Zeigt alle WatchDog-Ereignisse aus OpenSearch an
-* Filterbar nach Ereignistyp, Zeitraum usw.
+* Nach Protokollebene und Zeitbereich filtern und die Protokolle durchsuchen.
 * **Ereignistypen:**
   * `FILE_IMPORT_STARTED`: Dateiimport gestartet
   * `FILE_IMPORT_COMPLETED`: Import erfolgreich
@@ -54,9 +55,9 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
   * `SERVICE_RESTART_INITIATED`: Dienstneustart angefordert
   * `SERVICE_RESTART_COMPLETED`: Dienst neu gestartet
 
-### 1.5 Registerkarte „XSLT Templates“
+### 1.5 Registerkarte „XSLT-Vorlagen“ <a href="#id-1.5-registerkarte-xslt-templates" id="id-1.5-registerkarte-xslt-templates"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Liste der XSLT-Vorlagen"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-de.png" alt="XSLT-Vorlagen mit der Schaltfläche Neue Vorlage"><figcaption><p>„Total Templates“ zeigt die Gesamtzahl der Vorlagen. „Im Einsatz“ zählt die verwendeten Vorlagen.</p></figcaption></figure>
 
 * XSLT-Transformationsvorlagen hochladen und verwalten
 * Live-Validierung mit Feldanalyse
@@ -75,9 +76,9 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 
 **Betroffene Ordner:**
 
-* **Watch Folder (Import):** Hier sucht WatchDog nach neuen Dateien
-* **Success Folder:** Hierhin werden erfolgreich importierte Dateien verschoben
-* **Export Folder:** Hier werden exportierte XML-/PDF-Dateien abgelegt
+* **Überwachungsordner (Import):** Hier sucht WatchDog nach neuen Dateien
+* **Erfolgsordner:** Hierhin werden erfolgreich importierte Dateien verschoben
+* **Exportordner:** Hier werden exportierte XML-/PDF-Dateien abgelegt
 
 ---
 
@@ -165,7 +166,7 @@ WatchDog sendet etwa alle 10 Sekunden einen Heartbeat mit Systeminformationen an
 | :--- | :--- |
 | ✅ **Online** | WatchDog ist verbunden und aktiv |
 | ⚠️ **Offline** | Seit mehr als 30 Sekunden kein Heartbeat |
-| ❌ **Not Installed** | WatchDog hat sich noch nie verbunden |
+| ❌ **Nicht installiert** | WatchDog hat sich noch nie verbunden |
 
 **Heartbeat-Fehler:**
 
@@ -180,7 +181,7 @@ WatchDog sendet etwa alle 10 Sekunden einen Heartbeat mit Systeminformationen an
 ### Problem: WatchDog importiert keine Dateien
 
 1. Prüfen Sie, ob der Dienst läuft: `services.msc` → WatchDog
-2. Prüfen Sie die Protokolle: Settings → WatchDog → Registerkarte „Logs“
+2. Prüfen Sie die Protokolle: **Einstellungen → WatchDog → Logs**
 3. Prüfen Sie die Ordnerberechtigungen für das WatchDog-Dienstkonto
 4. Testen Sie die API-Verbindung: `WatchDog.exe debug` in der Eingabeaufforderung
 5. Prüfen Sie, ob der Dateityp PDF ist
@@ -202,7 +203,7 @@ WatchDog sendet etwa alle 10 Sekunden einen Heartbeat mit Systeminformationen an
 
 ### Problem: XSLT-Transformation schlägt fehl
 
-1. Ist die XSLT-Vorlage gültig? (Registerkarte „XSLT Templates“ → Validate verwenden)
+1. Ist die XSLT-Vorlage gültig? (Unter **XSLT-Vorlagen** die Vorlage öffnen und **XSLT validieren** wählen)
 2. Passt die Vorlage zum Dokumenttyp?
 3. Prüfen Sie die XML-Struktur des Dokuments
 4. Der V3-Ordnerexport verwendet serverseitige Transformation — prüfen Sie die API-Konnektivität

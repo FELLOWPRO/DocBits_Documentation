@@ -34,6 +34,7 @@ DocBits 中的设置总览与模块
 | 通过电子邮件、FTP 或上传接收文档 | 文档处理 → Import | [Import](document-processing/import/README.md) |
 | 将处理后的文档发送到 ERP | 文档处理 → Export | [Export](document-processing/export/README.md) |
 | 获取 API 密钥或设置单点登录 | 系统与管理 → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| 连接 Infor ION 或 Vertex Tax | 系统与管理 → 第三方集成 | [第三方集成](third-party-integrations.md) |
 | 更改谁接收电子邮件提醒 | 通信与通知 → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 使用设置总览顶部的搜索框可按名称查找任何页面；快速链接可直接跳转到最常用的页面。
@@ -84,7 +85,7 @@ DocBits 中的设置总览与模块
 管理集成、监控系统活动并维护安全。
 
 * **Integration & SSO**：用于外部集成的 API 密钥，以及与身份提供商的单点登录（SSO）。请参阅 [Integration](global-settings/integration/README.md)。
-* **Third-party integrations**：与外部系统的连接。
+* **[第三方集成](third-party-integrations.md)** – 配置 Infor ION 和 Vertex Tax 连接，选择 DocBits 可以读取的 Infor 数据。
 * **Watchdog**：从本地目录自动导入文档。请参阅 [Watchdog](../setup/watchdog/README.md)。
 * **Dashboard**：仪表板行为，例如筛选器、导出设置、操作权限和状态显示。请参阅 [Dashboard](global-settings/dashboard/README.md)。
 * **Activity & Audit**：整个组织的系统事件以及登录和更改的审计轨迹。请参阅 [Access Audit](log-settings/access-audit.md) 和 [Analytics](log-settings/analytics.md)。

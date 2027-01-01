@@ -6,13 +6,18 @@
 
 Video brevi per l'uso quotidiano. Guardali in ordine o passa a quello che ti serve.
 
-### Correggere una colonna e insegnare a DocBits <a href="#id-2.-correggere-una-colonna-e-insegnare-a-docbits" id="id-2.-correggere-una-colonna-e-insegnare-a-docbits"></a>
+### Correggere i codici articolo del fornitore e dell’acquirente <a href="#id-2.-correggere-una-colonna-e-insegnare-a-docbits" id="id-2.-correggere-una-colonna-e-insegnare-a-docbits"></a>
 
-*Lingua del video · inglese*
+Il totale netto è corretto, ma i codici del fornitore sono sbagliati in tutte e quattro le righe. Come puoi recuperarli senza riscriverli? Segui la correzione, poi riapri la fattura e controlla che anche il numero d’ordine sia rimasto al suo posto.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4" %}
 
-Come scegliere la colonna giusta, dare istruzioni all'AI, provare una modifica e conservarla per le fatture successive. Circa 1,7 minuti.
+[Guarda il video in italiano con i sottotitoli (4 min 11 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/3dffe2d9c40135cf/index.html?v=ai-table-part2) · [Scarica i sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.vtt) · [Apri il file video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4)
+
+* [0:00 · Riconoscere i codici scambiati anche se il totale è corretto](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4#t=0.0)
+* [0:46 · Provare un’istruzione e verificare le celle modificate](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4#t=46.25)
+* [1:46 · Verificare il numero d’ordine prima di applicare le modifiche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4#t=106.333)
+* [2:31 · Ripristinare la colonna, riassegnare i codici e riaprire la fattura](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4#t=151.917)
 
 ### Tre problemi tipici <a href="#id-3.-tre-problemi-tipici" id="id-3.-tre-problemi-tipici"></a>
 

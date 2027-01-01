@@ -39,11 +39,16 @@ Aprenda a corregir la cantidad a la que se refiere el precio y a evitar que se d
 
 ### 4. Descuento, impuestos y líneas con cantidad cero
 
-*Idioma del vídeo · inglés*
+En la factura canadiense, el total cuadra aunque falten seis datos en la tabla. Vea cómo recuperar los descuentos y los impuestos, conservar los gastos de transporte en una factura británica y excluir los artículos no entregados en una factura estadounidense.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4" %}
 
-Descuento e impuestos que faltan en facturas canadienses y británicas, y líneas que no se enviaron. Unos 1,4 minutos.
+[Ver el vídeo en español con subtítulos (2 min 48 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/612130e5e3eaaca1/index.html?v=ai-table-part4) · [Descargar subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.vtt) · [Abrir el vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4)
+
+* [0:00 · Canadá · Asignar el descuento y el importe del impuesto](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4#t=0.0)
+* [1:07 · Reino Unido · Comprobar el IVA del transporte](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4#t=67.125)
+* [1:36 · Estados Unidos · Omitir los artículos no entregados](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4#t=96.917)
+* [2:16 · Comprobar la cabecera y decidir cuándo guardar el entrenamiento](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4#t=136.75)
 
 ### 5. Lo que la IA ya lee correctamente
 

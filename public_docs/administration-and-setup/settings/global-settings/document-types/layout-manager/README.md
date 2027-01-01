@@ -1,6 +1,6 @@
 # Gestor de Layouts
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules do tipo de documento Invoice: os separadores Layouts e Selection rules, o chip Document Type, os separadores de ecrã Field Validation, Approval, Reject e Review, os cartões de layout com o selo Custom e as ações Edit, Clone e Delete, e o botão New layout"><figcaption>O Layout Manager do tipo de documento Invoice (captura de ecrã com a interface em inglês).</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-manager-20270101-pt.png" alt="Layouts para validar os campos da fatura. Acima dos cartões, pode mudar de ecrã e filtrar os layouts." width="750"><figcaption><p>Layouts para validar os campos da fatura. Acima dos cartões, pode mudar de ecrã e filtrar os layouts.</p></figcaption></figure>
 
 O **Layout Manager** determina o aspeto de um tipo de documento para as pessoas que validam, aprovam, rejeitam e revêem documentos: que campos e grupos aparecem no ecrã, em que ordem e como se comporta cada campo. Cada tipo de documento tem os seus próprios layouts.
 

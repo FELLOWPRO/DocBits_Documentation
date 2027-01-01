@@ -18,7 +18,7 @@ Przeczytaj nazwę techniczną pola, zanim zmienisz opcję. Dwa pola mogą mieć 
 
 Panel grupuje opcje w zwijane sekcje. Wyświetlane są tylko sekcje, które dotyczą zaznaczonego elementu — element tekstowy nie ma na przykład sekcji **Behaviour**. Wybierz nagłówek sekcji, aby ją otworzyć lub zamknąć.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Panel Properties pola Invoice number z otwartą sekcją Display, w której widać Label, Field Name, Display Label On Left, Element Width in Percentage z ustawieniami wstępnymi od 25 do 100 oraz Is Textarea, a także z otwartą sekcją Behaviour, w której widać Readonly, Hidden i Tab index"><figcaption><p><strong>Display</strong> i <strong>Behaviour</strong> zaznaczonego pola.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-display-20270101-pl.png" alt="Przy szerokości 50% numer faktury zajmuje połowę wiersza." width="340"><figcaption><p>Przy szerokości 50% numer faktury zajmuje połowę wiersza.</p></figcaption></figure>
 
 | Sekcja | Opcje | Co zmienia |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Panel grupuje opcje w zwijane sekcje. Wyświetlane są tylko sekcje, które doty
 
 **Element Width in Percentage** przyjmuje liczbę; ustawienia wstępne **25**, **33**, **50**, **66**, **75** i **100** obok niej ustawiają ją jednym kliknięciem. Pole o wartości **50** wypełnia połowę swojego wiersza; dwa pola o wartości **50** mieszczą się obok siebie.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Panel Properties przewinięty do sekcji Behaviour, Values & lists i Automation: Readonly, Hidden i Tab index, następnie Select AI modeltype, Select list of values, Field length i Banned keywords, a potem Run workflow on change i Run script on Change"><figcaption><p><strong>Values & lists</strong> i <strong>Automation</strong> dla tego samego pola.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-values-20270101-pl.png" alt="Pod ustawieniami trybu tylko do odczytu i widoczności znajdują się listy wartości oraz akcje uruchamiane po zmianie pola." width="340"><figcaption><p>Pod ustawieniami trybu tylko do odczytu i widoczności znajdują się listy wartości oraz akcje uruchamiane po zmianie pola.</p></figcaption></figure>
 
 **Banned keywords** przyjmuje listę rozdzieloną przecinkami, na przykład `_, *`. **Field length** ogranicza liczbę znaków, które przyjmuje pole.
 

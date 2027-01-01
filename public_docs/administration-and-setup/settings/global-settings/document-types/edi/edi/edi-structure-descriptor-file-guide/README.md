@@ -13,41 +13,38 @@ _Ein vollständiges Beispiel mit Details zu den Segmenten finden Sie unter_ [_St
 
 #### **Zugriff auf die Datei**
 
-1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und öffnen Sie **E-Doc** für den Dokumenttyp, den Sie konfigurieren möchten (zum Beispiel _Bestellung_). Diese Dateien werden normalerweise von Administratoren gepflegt.
+1. Öffnen Sie in den **Einstellungen** die **Dokumenttypen**. Wählen Sie bei **Bestellung** die Option **E-Doc**.
 
-    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Ältere Ansicht der Seite E-Doc mit aufgeklapptem EDI-Format und der Zeile STRUCTURE DESCRIPTOR (JSON) oberhalb von TRANSFORMATION, PREVIEW und EXTRACTION PATHS (englische Oberfläche)"><figcaption><em>Abbildung · Englisch</em> — Öffnen Sie E-Doc für Ihren Dokumenttyp; das EDI-Format listet seine Konfigurationsdateien auf.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/edi-structure-list-20270101-de.png" alt="EDI-Konfiguration einer Bestellung mit der JSON-Karte unter den drei Verarbeitungsschritten"><figcaption><p>Die Strukturbeschreibung steht links unten unter der Transformation.</p></figcaption></figure>
 
-2. Klappen Sie das Format **EDI** auf. Seine Schritte werden als Pipeline-Karten angezeigt, und der Structure Descriptor ist zusammen mit den anderen Attributen des Formats aufgelistet.
-3. Wählen Sie den **Structure Descriptor** (Typ JSON), um ihn zu öffnen.
+2. Klappen Sie **International & sonstige** und danach **EDI** auf.
+3. Öffnen Sie unter den drei Verarbeitungsschritten die JSON-Karte **Strukturbeschreibung**. Im Editor ist das der vierte Reiter.
 
 #### **Umgang mit Entwürfen**
 
-Das Dropdown **Version** in der Kopfzeile listet die Versionen der Datei auf. Die mit **Aktiv** gekennzeichnete Version wird von DocBits verwendet.
+Öffnen Sie oben die Versionsliste, im Beispiel über **v1**. DocBits verwendet die mit **Aktiv** markierte Version.
 
-* **Einen Entwurf erstellen**: Klicken Sie auf **Bearbeiten** (oder auf den Stift ✏️ im Dropdown), um die Bearbeitung zu beginnen. Die aktive Datei selbst kann nicht direkt bearbeitet werden.
+* Wählen Sie **Bearbeiten**, um einen Entwurf anzulegen. Die aktive Version bleibt unverändert.
 * **Entwürfe löschen**: Über das Papierkorbsymbol 🗑️ entfernen Sie nicht benötigte, inaktive Entwürfe.
 * **Änderungen aktivieren**: Klicken Sie auf das Häkchen-Symbol ✅ eines Entwurfs, um Ihre Änderungen zu bestätigen und zu veröffentlichen.
 * **Speichern** ist deaktiviert, solange das JSON ungültig ist.
   * <mark style="color:red;">**Hinweis**</mark>: Beim Aktivieren einer neuen Version wird die vorherige **automatisch deaktiviert**.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Ältere Ansicht des JSON-Editors des Structure Descriptors mit der Versionsliste links, in der Version 1 als Aktiv markiert ist, und einem Stiftsymbol zum Erstellen eines Entwurfs (englische Oberfläche)"><figcaption><em>Abbildung · Englisch</em> — Die Structure-Descriptor-Datei mit ihrer Versionsliste; über den Stift erstellen Sie einen bearbeitbaren Entwurf.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-detail-20270101-de.png" alt="JSON-Editor mit der aktiven Version v1 und den Feldern der Gruppe N1"><figcaption><p>Im Beispiel gehören N1, N2, N3, N4 und PER zur selben Gruppe.</p></figcaption></figure>
 
 ## 3. Mit einem Beispieldokument testen (geparste Ausgabe)
 
-Mit der Auswahl **Beispieldokument** und **Alle Schritte ausführen** testen Sie, wie eine hochgeladene EDI-Datei mit dem aktuell angezeigten Structure Descriptor geparst wird, bevor Sie eine Änderung aktivieren.
+Prüfen Sie vor der Aktivierung, wie DocBits die Segmente einer Bestellung zusammenfasst.
 
 #### Verwendung
 
-* Laden Sie eine EDI-Datei über den üblichen Upload-Ablauf hoch.
-* Öffnen Sie die Datei **Structure Descriptor** wie oben beschrieben.
-* Wählen Sie unter **Beispieldokument** die hochgeladene Datei aus der Liste der neuesten Dokumente, oder fügen Sie ihre Dokument-ID oder URL ein.
+1. Wählen Sie unter **Beispieldokument** die Beispielbestellung `edi_purchase_order.edi`. Für einen Test mit eigenen Daten laden Sie zuerst eine passende EDI-Datei hoch und wählen sie hier aus.
+2. Klicken Sie auf **Alle Schritte ausführen** und warten Sie, bis die Verarbeitung abgeschlossen ist.
+3. Wechseln Sie zu **Ablauf** und klicken Sie ganz links auf **Quell-XML**.
 
-    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Ältere Ansicht der Structure-Descriptor-Seite mit geöffnetem Testbereich, der das Eingabefeld Document Id und die Schaltfläche Test zeigt (englische Oberfläche)" width="560"><figcaption><em>Abbildung · Englisch</em> — Der Testbereich in der älteren Ansicht; heute wählen Sie ein Beispieldokument und klicken auf Alle Schritte ausführen.</figcaption></figure></div>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-preview-20270101-de.png" alt="Ablauf mit ausgewähltem Quell-XML und dem Beginn der geparsten EDI-Datei unter dem Diagramm"><figcaption><p>Das Quell-XML zeigt die Gruppierung vor der Transformation. Das DocBits-XML zeigt das Ergebnis danach.</p></figcaption></figure>
 
-* Klicken Sie auf **Alle Schritte ausführen**.
-* Die resultierende **strukturierte Ausgabe** wird neben dem Editor angezeigt.
-
-Das ist besonders hilfreich, um Zuordnungen zu debuggen und strukturelle Gruppierungen in Echtzeit zu prüfen. Dazu ist ein repräsentatives EDI-Dokument Ihres eigenen Formats erforderlich; das angezeigte Ergebnis hängt von der hochgeladenen Datei ab.
+Suchen Sie im Quell-XML nach `N1`. Prüfen Sie bei mehreren Adressen, ob die Segmente `N2`, `N3` und `N4` jeweils zur richtigen Adresse gehören.
 
 ## 4. Videoanleitung
 

@@ -1,11 +1,5 @@
 # Groepen en machtigingen
 
-{% embed url="https://youtu.be/xE4RQnbOMug" %}
-DocBits Zelfstudie Groepen en machtigingen: gebruikersrollen en toegangsrechten instellen en uw werkruimte beveiligen
-{% endembed %}
-
-<figure><img src="../../../../../.gitbook/assets/prior-t009-nl.png" alt="Details van de geselecteerde groep; persoonsgegevens zijn afgeschermd."><figcaption><p>Details van de geselecteerde groep; persoonsgegevens zijn afgeschermd.</p></figcaption></figure>
-
 Groepen en machtigingen bepalen wat gebruikers in DocBits mogen doen en welke documenten ze mogen zien. U verzamelt gebruikers in **groepen** (bijvoorbeeld ACCOUNTS_PAYABLE of PROCUREMENT) en geeft elke groep eigen rechten per documenttype en veld. Een gebruiker erft de rechten van elke groep waartoe hij behoort; verlenen meerdere groepen verschillende niveaus voor dezelfde actie, dan geldt het hoogste. Organisatiebeheerders worden nooit door groepen beperkt.
 
 Typisch gebruik: het team Crediteurenadministratie moet facturen kunnen zien en bewerken maar niet verwijderen, en het inkoopteam mag alleen inkooporders zien. U maakt één groep per team, voegt de gebruikers toe en stelt de machtigingen eenmalig in, in plaats van elke persoon afzonderlijk te configureren.
@@ -16,7 +10,7 @@ U opent de pagina onder **Settings → Organization & Access → Groups and Perm
 DocBits Zelfstudie Groepen en machtigingen: gebruikersrollen en toegangsrechten instellen en uw werkruimte beveiligen
 {% endembed %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-t009-nl.png" alt="Pagina Groepen en machtigingen met links de groepsnavigator en rechts de details van de geselecteerde groep"><figcaption><p>De groepsnavigator (links) en de details van de geselecteerde groep (rechts).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-t009-nl.png" alt="Details van een groep in een eerdere versie van DocBits. Persoonsgegevens zijn afgeschermd."><figcaption><p>Details van een groep in een eerdere versie van DocBits. Persoonsgegevens zijn afgeschermd.</p></figcaption></figure>
 
 ## Het systeem in- of uitschakelen
 
@@ -58,16 +52,15 @@ Kan een gebruiker een document of actie niet zien die hij wel zou moeten zien, r
 
 ## Menu Tab Access
 
-Beheerders zien in het detailvlak van de groep een sectie **Menu tabs**. Deze bepaalt welke menutabs de leden van deze groep mogen zien:
+Selecteer een groep en ga in het detailvenster naar **Menutabbladen**. In dit voorbeeld kunt u toegang geven tot twee tabbladen, **Analyse-dashboard** en **Orderverwerking**.
 
-* Vink een tab aan om die aan deze groep toe te kennen.
-* Wis het vinkje van een tab om die bij deze groep weg te nemen.
-* Elke klik wordt direct opgeslagen; een korte melding bevestigt dit.
+* Vink het selectievakje naast een tabblad aan om het zichtbaar te maken voor de groepsleden.
+* Haal het vinkje weg om de toegang via deze groep in te trekken.
 
-Elke groep wordt afzonderlijk geconfigureerd, dus twee groepen kunnen verschillende menutabs zien. De lijst bevat alleen tabs die een beheerder aan een groep mag geven, momenteel het **Analytics dashboard**.
+DocBits slaat elke wijziging meteen op en toont een bevestiging. U stelt de toegang voor elke groep afzonderlijk in.
 
 {% hint style="info" %}
-**Leeg = alleen organisatiebeheerders.** Als voor een groep geen tab is aangevinkt, zien de leden van die groep geen van de afgeschermde tabs; alleen organisatiebeheerders houden er toegang toe.
+Als u beide vakjes leeg laat, geeft deze groep geen toegang tot deze tabbladen. Organisatiebeheerders houden toegang.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Groepsdetails met de sectie Menu tabs"><figcaption><p><em>Afbeelding · Engels</em> — Als u een groep selecteert, openen de details ervan, inclusief de sectie <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-20270101-nl.png" alt="Menutabbladen met lege selectievakjes voor Analyse-dashboard en Orderverwerking" width="507"><figcaption><p>Voor deze groep is geen van beide menutabbladen geselecteerd.</p></figcaption></figure>

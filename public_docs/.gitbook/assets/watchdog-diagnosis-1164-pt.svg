@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="pt" viewBox="0 0 944 432" width="944" height="432" role="img" aria-labelledby="heading" font-family="Arial, Helvetica, sans-serif">
+  <title id="heading">Onde parou a exportação?</title>
+  <rect x="1" y="1" width="942" height="430" rx="18" fill="#f3f8fa" stroke="#cfdee5"/>
+  <text x="25" y="50" font-size="29" font-weight="700" fill="#112d3d">Onde parou a exportação?</text>
+  <text x="906" y="49" text-anchor="end" font-size="18" font-weight="700" fill="#136581">WatchDog</text>
+  <g transform="translate(23 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">1</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Verifique a conexão</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Na aba Em geral, confirme o estado</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">do serviço e o último contato.</text>
+  </g>
+  <g transform="translate(479 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Verifique as regras</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Confira o tipo de documento,</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">a suborganização e o destino.</text>
+  </g>
+  <g transform="translate(23 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">3</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Consulte os registros</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Na aba Registros, procure o código</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">do documento e a hora do envio.</text>
+  </g>
+  <g transform="translate(479 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">4</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Confirme a entrega</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Antes de repetir o envio, verifique</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">se o destino já recebeu o arquivo.</text>
+  </g>
+</svg>

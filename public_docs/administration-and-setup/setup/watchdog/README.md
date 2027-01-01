@@ -14,35 +14,37 @@
 
 <figure><img src="../../../.gitbook/assets/watchdog-overview-pt.svg" alt="WatchDog: monitorização de pastas, processamento no DocBits e destinos de exportação."><figcaption><p>WatchDog: monitorização de pastas, processamento no DocBits e destinos de exportação.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="Infográfico do WatchDog"><figcaption><em>Imagem · inglês</em> — </figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-route-1164-pt.svg" alt="Como acompanhar um documento"><figcaption><p>Da pasta monitorada à entrega do arquivo, acompanhe o mesmo documento pelo ID.</p></figcaption></figure>
 
 O **WatchDog** é um serviço on-premise baseado em Windows que monitora pastas locais em busca de documentos recebidos, envia-os para a DocBits Cloud para processamento e exporta os documentos finalizados de volta para pastas locais ou sistemas ERP.
+
+O WatchDog aguarda o fim da gravação do arquivo na pasta local ou de rede antes de enviá-lo ao DocBits. Se o documento não chegar ao ERP, confira a conexão em **Em geral** e procure o ID do documento em **Registros**. Verifique a pasta de destino antes de enviar o arquivo outra vez.
 
 ## Principais Recursos
 
 * **Monitoramento automático de pastas** — observa caminhos locais e caminhos de rede UNC em busca de novos PDFs
 * **Suporte a várias configurações** — várias configurações de importação/exportação por instância
-* **6 métodos de exportação** — Local Folder, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
-* **Auto-Update** — atualizações automáticas de versão com rollback em caso de falha
+* **6 métodos de exportação** — pasta local, Infor IDM, Infor BOD, ION API, GLS840MI, REST API
+* **Atualização automática** — em caso de falha, o serviço volta à versão anterior
 * **Gerenciamento remoto** — reinicie, atualize e configure pela interface do DocBits
 
 ## Início Rápido
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-pt.png" alt="Baixe o WatchDog com o botão Baixe agora"><figcaption><p>A imagem mostra um ambiente de teste. Baixe o programa no ambiente DocBits da sua organização.</p></figcaption></figure>
 
 ### 1. Baixe o WatchDog
 
-Baixe o `WatchDog.exe` em **Settings → System & Administration → Watchdog → General Tab** no aplicativo DocBits.
+Baixe o `WatchDog.exe` em **Configurações → WatchDog → Em geral → Baixe agora** no aplicativo DocBits.
 
-### 2. Configure com a API Key
+### 2. Configure a chave de API <a href="#id-2.-configure-com-a-api-key" id="id-2.-configure-com-a-api-key"></a>
 
-Abra o **Command Prompt as Administrator** e execute:
+Abra o **Prompt de Comando** como **administrador** e execute:
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
 ```
 
-> **Nota:** A API Key está disponível nas configurações do DocBits, na aba General do WatchDog. Ela conecta o WatchDog à sua organização no DocBits.
+> **Nota:** A chave de API está disponível nas configurações do DocBits, na aba **Em geral** do WatchDog. Ela conecta o WatchDog à sua organização no DocBits.
 
 ### 3. Instale como Serviço do Windows
 
@@ -55,10 +57,12 @@ WatchDog.exe start
 
 Todas as configurações de importação e exportação são criadas diretamente no **aplicativo DocBits**:
 
-**Settings → System & Administration → Watchdog → Configurations Tab**
+**Configurações → WatchDog → Configurações**
 
-* **Import Configurations** — definem as pastas monitoradas e os tipos de documento
-* **Export Configurations** — definem os destinos de exportação, os modelos XSLT e os métodos de exportação
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-pt.png" alt="Aba Configurações com as opções de criar uma importação ou uma exportação"><figcaption><p>Confira a suborganização, o tipo de documento e o status de cada configuração.</p></figcaption></figure>
+
+* Em **Nova configuração de importação**, escolha as pastas monitoradas e os tipos de documento.
+* Em **Nova configuração de exportação**, defina o destino e o modelo XSLT, se necessário.
 
 > **Importante:** As configurações de exportação exigem um **tipo de documento** (`doc_type`). Configurações sem tipo de documento serão rejeitadas.
 
@@ -66,9 +70,9 @@ Todas as configurações de importação e exportação são criadas diretamente
 
 Para iniciar o WatchDog automaticamente na inicialização:
 
-1. Abra **Services** (`Win + R` → `services.msc`)
+1. Abra **Serviços** (`Win + R` → `services.msc`)
 2. Encontre **WatchDog** na lista
-3. Defina **Startup Type** como **Automatic (Delayed Start)**
+3. Defina **Tipo de inicialização** como **Automático (Atraso na Inicialização)**
 
 ## Referência de Comandos
 

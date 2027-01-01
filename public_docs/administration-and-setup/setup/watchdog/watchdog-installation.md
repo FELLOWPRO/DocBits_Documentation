@@ -16,7 +16,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part4/v1/pt.mp4" %}
 
-<figure><img src="../../../.gitbook/assets/watchdog-installation-pt.svg" alt="Instalação do WatchDog e requisitos principais."><figcaption><p>Instalação do WatchDog e requisitos principais.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-setup-1164-pt.svg" alt="Instalar o WatchDog no Windows"><figcaption><p>Etapas para instalar o serviço e confirmar a conexão com a organização.</p></figcaption></figure>
 
 > **Recomendado:** Use a configuração moderna descrita abaixo. As configurações do WatchDog agora são criadas diretamente no aplicativo DocBits — não são necessários arquivos de configuração locais.
 
@@ -25,7 +25,7 @@
 * Windows Server ou Windows 10/11
 * Acesso de administrador
 * Conectividade de rede com a API do DocBits
-* Chave de API do DocBits (disponível em Configurações → WatchDog → aba General)
+* Chave de API do DocBits (disponível em Configurações → WatchDog → aba **Em geral**)
 
 ## Etapas de instalação
 
@@ -46,13 +46,15 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Baixe o `WatchDog.exe` no aplicativo DocBits:
 
-**Settings → System & Administration → Watchdog → General Tab → Download**
+**Configurações → WatchDog → Em geral → Baixe agora**
+
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-pt.png" alt="Baixe o WatchDog com o botão Baixe agora"><figcaption><p>A imagem mostra um ambiente de teste. Baixe o programa no ambiente DocBits da sua organização.</p></figcaption></figure>
 
 Coloque o arquivo `WatchDog.exe` baixado em `C:\WatchDog\`.
 
 ### 3. Configurar a conexão com a API
 
-Abra o **Command Prompt (CMD)** como **Administrator** e execute:
+Abra o **Prompt de Comando (CMD)** como **administrador** e execute:
 
 ```powershell
 cd C:\WatchDog
@@ -75,31 +77,33 @@ WatchDog.exe start
 
 ### 6. Criar configurações no DocBits
 
-No DocBits, acesse **Settings → System & Administration → Watchdog → Configurations Tab**:
+No DocBits, acesse **Configurações → WatchDog → Configurações**:
 
-* Clique em **New Import Configuration** para configurar as pastas monitoradas
-* Clique em **New Export Configuration** para configurar os destinos de exportação
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-pt.png" alt="Aba Configurações com as opções de criar uma importação ou uma exportação"><figcaption><p>Confira a suborganização, o tipo de documento e o status de cada configuração.</p></figcaption></figure>
 
-> **Importante:** As configurações de exportação exigem um **document type**. Todas as configurações são gerenciadas de forma centralizada no DocBits, não em arquivos de configuração locais.
+* Clique em **Nova configuração de importação** para configurar as pastas monitoradas
+* Clique em **Nova configuração de exportação** para configurar os destinos de exportação
+
+> **Importante:** As configurações de exportação exigem um **tipo de documento**. Todas as configurações são gerenciadas de forma centralizada no DocBits, não em arquivos de configuração locais.
 
 ### 7. Definir a inicialização automática
 
-1. Abra **Services** (`Win + R` → `services.msc`)
+1. Abra **Serviços** (`Win + R` → `services.msc`)
 2. Localize o **WatchDog** na lista de serviços
 3. Clique duas vezes para abrir as propriedades
-4. Defina o **Startup Type** como **Automatic (Delayed Start)**
+4. Defina o **Tipo de inicialização** como **Automático (Atraso na Inicialização)**
 5. Clique em **OK**
 
 ## Verificar a instalação
 
 Após a instalação, verifique o status do WatchDog no DocBits:
 
-**Settings → WatchDog → General Tab**
+**Configurações → WatchDog → Em geral**
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog — status do serviço"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-pt.png" alt="Status do serviço WatchDog com a última conexão, a versão e os recursos do sistema"><figcaption><p>O campo “Disco grátis” indica o espaço livre em disco. Para confirmar o recebimento de um documento, consulte a aba Registros.</p></figcaption></figure>
 
 * ✅ **Online** — o WatchDog está conectado e enviando heartbeats
-* A versão, a última reinicialização e as informações do sistema devem estar visíveis
+* Confira a versão e o horário da última conexão. Depois [configure as pastas](watchdog-v2-configuration.md) e teste a importação de um documento. Em caso de falha, consulte a [FAQ do administrador](watchdog-admin-faq.md).
 
 ## Referência de comandos
 
@@ -125,29 +129,31 @@ O método de configuração V1 abaixo, com arquivos de configuração locais, es
 <details>
 <summary>Configuração V1 (clique para expandir)</summary>
 
+As quatro imagens a seguir mostram a interface antiga em inglês. Para instalar a versão atual, siga as etapas acima.
+
 ### Configurando o WatchDog no DocBits (V1)
 
 1. **Acessar as configurações do WatchDog**
-   * Acesse **Settings → System & Administration → Watchdog**
-2. **Folder Settings**
+   * Acesse **Configurações → Sistema e administração → WatchDog**
+2. **Configurações de pasta**
    * Defina os caminhos: `C:/WatchDog/Read` e `C:/WatchDog/Processed`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="Configurações de pasta do WatchDog"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="V1 · Pastas de entrada e saída"><figcaption><p>Pastas de entrada e saída (imagem de arquivo da versão 1 em inglês).</p></figcaption></figure>
 
-3. **General Settings**
+3. **Configurações gerais**
    * Selecione os tipos de documento e configure o destino de exportação
 
-   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="Configurações gerais do WatchDog"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="V1 · Tipos de documento e destino"><figcaption><p>Tipos de documento e destino (imagem de arquivo da versão 1 em inglês).</p></figcaption></figure>
 
-4. **Export Configurations**
+4. **Configurações de exportação**
    * Mostra as exportações configuradas para processamento local
 
-   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="Configurações de exportação do WatchDog"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="V1 · Lista de configurações de exportação"><figcaption><p>Lista de configurações de exportação (imagem de arquivo da versão 1 em inglês).</p></figcaption></figure>
 
-5. **Download Configuration**
+5. **Baixar configuração**
    * Baixe o `watchdog-config.json` e coloque-o em `C:\WatchDog\`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Baixar configuração"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="V1 · Download do arquivo de configuração"><figcaption><p>Download do arquivo de configuração (imagem de arquivo da versão 1 em inglês).</p></figcaption></figure>
 
 </details>
 

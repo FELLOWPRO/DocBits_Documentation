@@ -16,15 +16,15 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part4/v1/pt.mp4" %}
 
-Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Todas as configurações são gerenciadas diretamente em **Configurações → Sistema e Administração → Watchdog**.
+Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Abra **Configurações** e procure **WatchDog**. Há quatro abas. O status do serviço fica em **Em geral** e as regras de exportação ficam em **Configurações**.
 
-<figure><img src="../../../.gitbook/assets/watchdog-configuration-pt.svg" alt="Configuração do WatchDog: funções dos quatro separadores."><figcaption><p>Configuração do WatchDog: funções dos quatro separadores.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-tabs-1164-pt.svg" alt="Onde encontro cada opção?"><figcaption><p>As quatro abas do WatchDog no DocBits.</p></figcaption></figure>
 
 ---
 
-## 1. Aba General
+## 1. Aba Em geral <a href="#id-1.-aba-general" id="id-1.-aba-general"></a>
 
-**A ideia, a aba General e os comandos**
+**A aba Em geral e os comandos do serviço**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-remote-management-part1/v1/pt.mp4" %}
 
@@ -36,13 +36,13 @@ Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Tod
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-remote-management-part3/v1/pt.mp4" %}
 
-A aba General oferece instruções de configuração, links de download e opções de atualização.
+A aba **Em geral** oferece instruções de configuração, links de download e opções de atualização.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-pt.png" alt="Baixe o WatchDog com o botão Baixe agora"><figcaption><p>A imagem mostra um ambiente de teste. Baixe o programa no ambiente DocBits da sua organização.</p></figcaption></figure>
 
 ### 1.1 Download e configuração
 
-* Baixe o `WatchDog.exe` mais recente diretamente na aba General
+* Baixe o `WatchDog.exe` mais recente clicando em **Baixe agora**
 * Copie a chave de API exibida
 * Execute o comando de configuração em um Prompt de Comando como administrador:
 
@@ -66,18 +66,18 @@ WatchDog.exe -api YOUR_API_KEY
 
 | Opção | Intervalo |
 | :--- | :--- |
-| On Startup Only | Verifica uma vez na inicialização |
-| Hourly | A cada 3600 segundos |
-| Daily | A cada 86400 segundos |
-| Weekly | A cada 604800 segundos |
+| Somente na inicialização | Verifica uma vez na inicialização |
+| A cada hora | A cada 3600 segundos |
+| Diariamente | A cada 86400 segundos |
+| Semanalmente | A cada 604800 segundos |
 
 ---
 
-## 2. Aba Configurations
+## 2. Aba Configurações <a href="#id-2.-aba-configurations" id="id-2.-aba-configurations"></a>
 
-Crie e gerencie configurações de importação e exportação. Todas as configurações são criadas diretamente no DocBits — não são necessários arquivos de configuração locais.
+Escolha **Nova configuração de importação** ou **Nova configuração de exportação**. Todas as configurações são criadas diretamente no DocBits — não são necessários arquivos de configuração locais.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_03.png" alt="Visão geral das configurações do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-pt.png" alt="Aba Configurações com as opções de criar uma importação ou uma exportação"><figcaption><p>Confira a suborganização, o tipo de documento e o status de cada configuração.</p></figcaption></figure>
 
 ### 2.1 Configurações de importação
 
@@ -99,15 +99,15 @@ Crie e gerencie configurações de importação e exportação. Todas as configu
 
 Defina onde o WatchDog monitora a chegada de novos documentos.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_02.png" alt="Configuração de importação do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-import-1164-pt.png" alt="Nova configuração de importação com as pastas de monitoramento e de sucesso" width="600"><figcaption><p>O WatchDog lê os arquivos da pasta monitorada. Se você definir uma pasta de sucesso, ele moverá os arquivos para lá após a importação.</p></figcaption></figure>
 
 | Campo | Descrição |
 | :--- | :--- |
-| **Name** | Nome de exibição desta configuração |
-| **Watch Folder** | Diretório monitorado para novos documentos (obrigatório) |
-| **Success Folder** | Para onde os arquivos são movidos após uma importação bem-sucedida |
-| **Document Type** | INVOICE, CREDIT\_NOTE, PURCHASE\_ORDER etc. |
-| **Sub-Organisation** | Opcional — encaminha os documentos para uma suborganização específica |
+| **Nome da configuração** | Nome de exibição desta configuração |
+| **Caminho da pasta de monitoramento** | Diretório monitorado para novos documentos (obrigatório) |
+| **Caminho da pasta de sucesso** | Para onde os arquivos são movidos após uma importação bem-sucedida |
+| **Tipo de documento** | INVOICE, CREDIT\_NOTE, PURCHASE\_ORDER etc. |
+| **Suborganização** | Opcional — encaminha os documentos para uma suborganização específica |
 
 ### 2.2 Configurações de exportação
 
@@ -127,40 +127,40 @@ Defina onde o WatchDog monitora a chegada de novos documentos.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-export-part4/v1/pt.mp4" %}
 
-Defina como e para onde os documentos processados são exportados.
+Selecione o **Tipo de documento**. Em **Exportar**, escolha a opção do WatchDog, exibida nesta versão como **Cão de guarda**. Em **Exportação XML**, informe o caminho completo da pasta de destino.
 
 > **Importante:** As configurações de exportação agora **exigem um tipo de documento** (`doc_type`). Configurações sem tipo de documento são rejeitadas pelo sistema.
 
 | Campo | Descrição |
 | :--- | :--- |
-| **Name** | Nome de exibição desta configuração |
-| **Document Type** | Obrigatório — INVOICE, CREDIT\_NOTE etc. |
-| **Export Method** | Como os documentos são exportados (veja abaixo) |
-| **Export Folder** | Diretório de destino para exportações em pasta |
-| **Execution Order** | Prioridade quando várias configurações correspondem (padrão: 1) |
-| **XSLT Template** | Opcional — modelo de transformação XML |
+| **Título da configuração** | Nome de exibição desta configuração |
+| **Tipo de documento** | Obrigatório — INVOICE, CREDIT\_NOTE etc. |
+| **Exportar** | Como os documentos são exportados (veja abaixo) |
+| **Exportação XML** | Diretório de destino para exportações em pasta |
+| **Ordem de execução** | Prioridade quando várias configurações correspondem (padrão: 1) |
+| **Modelo XSLT** | Opcional — modelo de transformação XML |
 
 ### 2.3 Métodos de exportação
 
 | Método | Descrição |
 | :--- | :--- |
-| **Folder (watcher)** | Exporta PDF + XML para uma pasta local |
+| **Pasta local via WatchDog** | Salva o XML na pasta indicada. Para incluir o PDF, ative **Exportar PDF** |
 | **Infor IDM** | Envia para o Infor Document Management |
 | **Infor BOD** | Envia BOD XML para o Infor ERP / SAP |
 | **ION API** | Chama endpoints da API Infor ION |
 | **GLS840MI** | Processamento em lote do M3 (via REST API) |
 | **REST API** | Envia para uma API externa com autenticação ION OAuth |
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_04.png" alt="Configuração de exportação do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-export-1164-pt.png" alt="Configuração de exportação com destino do XML e opção Exportar PDF"><figcaption><p>A opção “Cão de guarda” no campo Exportar corresponde ao WatchDog. Ative Exportar PDF para salvar também uma cópia em PDF.</p></figcaption></figure>
 
 ### 2.4 Opções de processamento
 
-* **Barcode Divider:** divide automaticamente documentos de várias páginas com base em códigos de barras
+* **Separador por código de barras:** divide automaticamente documentos de várias páginas com base em códigos de barras
 * **DocBits Operator:** habilita tarefas de automação do navegador
 
 ---
 
-## 3. Aba Status
+## 3. Status do serviço na aba Em geral <a href="#id-3.-aba-status" id="id-3.-aba-status"></a>
 
 **Heartbeat e o cartão de status**
 
@@ -170,26 +170,24 @@ Defina como e para onde os documentos processados são exportados.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-monitoring-logging-part2/v1/pt.mp4" %}
 
-**Detecção de falhas, alertas e a aba Logs**
+**Detecção de falhas, alertas e a aba Registros**
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-monitoring-logging-part3/v1/pt.mp4" %}
 
 Monitore a integridade e a atividade do serviço WatchDog.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="Status do serviço WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-pt.png" alt="Status do serviço WatchDog com a última conexão, a versão e os recursos do sistema"><figcaption><p>O campo “Disco grátis” indica o espaço livre em disco. Para confirmar o recebimento de um documento, consulte a aba Registros.</p></figcaption></figure>
 
 ### Informações de status
 
 | Campo | Descrição |
 | :--- | :--- |
-| **Online/Offline** | Status atual da conexão (limite de heartbeat de 30 s) |
-| **Version** | Versão instalada do WatchDog |
-| **Version First Seen** | Quando esta versão foi reportada pela primeira vez |
-| **Last Restart** | Data e hora da última reinicialização do serviço |
-| **Auto-Update Enabled** | Indica se as atualizações automáticas estão ativas |
-| **Latest Version** | Versão mais recente disponível |
-| **Latest Version Checked At** | Quando a versão mais recente foi verificada pela última vez |
-| **System Info** | Caminho de instalação, RAM livre, espaço livre em disco |
+| **Visto pela última vez** | Quando o serviço se comunicou com o DocBits pela última vez |
+| **Versão atual** | Versão instalada do WatchDog |
+| **RAM livre** | Memória disponível no computador que executa o serviço |
+| **Disco grátis** | Espaço livre no disco desse computador, em GB |
+
+Para investigar reinicializações e atualizações, procure os eventos correspondentes em **Registros**. A [FAQ do administrador](watchdog-admin-faq.md) também descreve os campos técnicos de status.
 
 ### Indicador de integridade
 
@@ -197,22 +195,22 @@ Monitore a integridade e a atividade do serviço WatchDog.
 | :--- | :--- |
 | ✅ **Online** | O WatchDog está conectado e ativo |
 | ⚠️ **Offline** | Nenhum heartbeat recebido há mais de 30 segundos |
-| ❌ **Not Installed** | O WatchDog nunca se conectou a esta organização |
+| ❌ **Não instalado** | O WatchDog nunca se conectou a esta organização |
 
 ---
 
-## 4. Aba Logs
+## 4. Aba Registros <a href="#id-4.-aba-logs" id="id-4.-aba-logs"></a>
 
 Veja todos os eventos do WatchDog armazenados no OpenSearch.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Logs do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-pt.png" alt="Pesquisa de registros com filtros de nível de log e intervalo de tempo"><figcaption><p>Pesquise o ID do documento no período em que ocorreu o envio. Verifique se o registro indica conclusão ou falha.</p></figcaption></figure>
 
-* Filtre por data, tipo de evento ou palavras-chave
+* Digite um termo em **Pesquisar registros**. Restrinja os resultados por **Nível de Log** e **Intervalo de tempo**.
 * Tipos de evento: `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED`, `SERVICE_RESTART_COMPLETED`
 
 ---
 
-## 5. Aba XSLT Templates
+## 5. Aba Modelos XSLT <a href="#id-5.-aba-xslt-templates" id="id-5.-aba-xslt-templates"></a>
 
 **O que é um modelo, criação e validação**
 
@@ -228,23 +226,19 @@ Veja todos os eventos do WatchDog armazenados no OpenSearch.
 
 Gerencie os modelos de transformação XSLT usados nas exportações XML.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Lista de modelos XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-pt.png" alt="Aba Modelos XSLT com o botão Novo modelo"><figcaption><p>Clique em Novo modelo para preparar a transformação do XML de saída.</p></figcaption></figure>
 
-* Faça upload e edite modelos XSLT
+* Clique em **Novo modelo**, informe o **Nome do modelo** e preencha **Conteúdo XSLT**.
 * **Validação em tempo real** — teste os modelos com um XML de exemplo, com análise de campos
 * Vincule modelos a configurações de exportação
 * Veja a contagem de uso (quais configurações usam cada modelo)
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_07.png" alt="Editor de modelos XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-editor-1164-pt.png" alt="Editor com nome do modelo, tipo de documento e conteúdo XSLT"><figcaption><p>Em Validar em relação a, selecione o tipo de documento. Depois clique em Validar XSLT.</p></figcaption></figure>
 
 ---
 
-## 6. Aba Configurações de exportação
+## 6. Exportações na aba Configurações <a href="#id-6.-aba-configuracoes-de-exportacao" id="id-6.-aba-configuracoes-de-exportacao"></a>
 
-Visão geral de todas as configurações de exportação ativas com o status da conexão.
-
-* Monitore a data e hora da última conexão bem-sucedida
-* Gerencie as configurações diretamente na lista (editar, copiar, excluir)
-* Copie configurações em lote entre suborganizações
+Na aba **Configurações**, localize a exportação pelo nome. Confira o status da regra, a suborganização e o tipo de documento. Use as ações da linha para gerenciar a configuração. Para confirmar quando o serviço se conectou pela última vez, volte a **Em geral**.
 
 **Guias relacionados** · [WatchDog](README.md)

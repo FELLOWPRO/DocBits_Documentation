@@ -12,6 +12,8 @@ Ein Administrator startet ihn in den Einstellungen, nicht im Bericht:
 2. Stellen Sie sicher, dass **Analytics dashboard** eingeschaltet ist. Die Scan-Karte erscheint nur, solange es eingeschaltet ist.
 3. Wählen Sie in der Karte **Frühere Dokumente in den Touchless-Report aufnehmen** die Schaltfläche **Frühere Dokumente scannen**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-de.png" alt="Scan für frühere Dokumente mit dem Status Noch nicht ausgeführt"><figcaption><p>Hier wurde noch kein Scan gestartet. Wenn nur der Status angezeigt wird, bitten Sie einen Administrator, den Scan in den Moduleinstellungen zu starten.</p></figcaption></figure>
+
 Der Scan umfasst die **letzten 12 Monate**. Er liest nur den Dokumentverlauf und ergänzt Berichtsdaten. Er verändert weder ein Dokument noch eine Einstellung. Dürfen Sie den Scan nicht starten, antwortet DocBits mit der Meldung **Keine Berechtigung, den Scan zu starten.**
 
 ## Was Sie während des Laufs sehen

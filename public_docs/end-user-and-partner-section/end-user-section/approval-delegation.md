@@ -14,11 +14,9 @@
 
 使用 `/sitemap?q=Vertretung` 搜索您的角色可以访问的页面。如果找不到相应入口，请向组织管理员确认是否已启用该功能。
 
-![侧边栏收起时展开的委托子菜单](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png" alt="侧边栏收起时展开的委托子菜单" width="282"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-zh.png" alt="十二月的代理日历按周一至周日排列。每个横条代表一段代理时间，点击横条即可查看详情。"><figcaption><p>十二月的代理日历按周一至周日排列。每个横条代表一段代理时间，点击横条即可查看详情。</p></figcaption></figure>
-
-*图示语言 · 德语*
 
 ## 安排他人代您审批
 
@@ -28,9 +26,7 @@
 4. 查看预览。仅当所选时间段包含今天时，**目前开放审批：N** 才会显示当前待审批的数量。数量为零时不显示数字。系统不会预测未来时间段的待审批数量。
 5. 选择 **拯救副手**。最后一天结束后，委托自动失效。
 
-![新建代理并启用邮件通知](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
-
-*图示语言 · 德语*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png" alt="新建代理并启用邮件通知" width="800"><figcaption></figcaption></figure>
 
 每天只能有一人代您审批。如果时间段重叠且已有规则可用，DocBits 会显示现有代理人的姓名和代理时间段。请选择 **打开现有委托** 或更改日期。
 
@@ -52,17 +48,13 @@
 将鼠标悬停在仪表板上的橙色代理图标上，即可查看您正在代理的人员。单击该图标，只显示您可以代为处理的待审批事项。再次单击可清除筛选条件。如果所有代理安排都尚未开始，图标为灰色。单击图标即可在仪表板中筛选列表。在第一项代理安排生效前，筛选结果为空。请通过侧边栏管理代理安排。
 {% endhint %}
 
-![按两位被代理人筛选的仪表板](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
-
-*图示语言 · 德语*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png" alt="按两位被代理人筛选的仪表板" width="800"><figcaption></figcaption></figure>
 
 1. 使用您自己的账号打开文档。在审批表单中确认您代表谁审批，以及您负责哪个审批层级。
 2. 核对单据。代理审批时只能使用 **批准** 和 **批准并更正**。不能使用 **拒绝**、**抓住** 和 **拒绝并纠正**。
 3. 查看审批历史记录。记录会将您列为决策人，并显示您代表谁批准了文档。
 
-![审批历史记录中的代理人和被代理人](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
-
-*图示语言 · 德语*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png" alt="审批历史记录中的代理人和被代理人" width="521"><figcaption></figcaption></figure>
 
 ### 委托不适用的情形
 
@@ -81,9 +73,7 @@
 2. 按姓名搜索，或在 **范围** 中选择一位负责人。日历随即显示该负责人所辖的分支。您可以使用 **地位** 进行筛选，例如查看已安排或未安排代理人的人员。
 3. 在相应人员所在的行中选择第一天。设置时间段并选择代理人。选择 **立即激活**，如需稍后开始，请选择 **… 的日程安排**。
 
-![显示四周的团队日历，带有范围和状态筛选条件](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
-
-*图示语言 · 德语*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png" alt="显示四周的团队日历，带有范围和状态筛选条件" width="800"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 **无代理人** 并不一定意味着 **今日揭晓**。只有在确认某人今天缺勤且没有生效的代理安排时，才会出现代理空缺。目前生产环境尚未接入缺勤数据源。没有这些数据，空缺视图就不会显示任何案例。请自行对照日历核查已知的缺勤情况。
@@ -114,8 +104,6 @@
 如果分配会形成循环、超出允许的最大层级深度或使某人拥有多位直属上级，DocBits 会拒绝该分配。初次设置时，可以使用 **建立组织** 下的 **导入CSV** 和 **小组建议**。应用前请核对分配关系。
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-zh.png" alt="团队组织架构图中的连线表示上下级关系。左侧列出尚未分配主管的人员。"><figcaption><p>团队组织架构图中的连线表示上下级关系。左侧列出尚未分配主管的人员。</p></figcaption></figure>
-
-*图示语言 · 德语*
 
 ## 相关页面
 

@@ -8,20 +8,9 @@ description: "仪表板所有行操作的参考：重复项图标和操作菜单
 
 您能看到哪些条目，取决于您的权限、文档状态、组织设置和已启用的模块。不适用于某个文档的条目不会显示。如果您期望的条目缺失，请先对照下表中的条件检查，再联系管理员。
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-zh.png" alt="待验证的 PDF 发票的操作菜单" width="248"><figcaption><p>点击发票所在行的三点菜单。这张发票有十个可用操作。下文说明了在什么条件下会显示工作流相关选项。</p></figcaption></figure>
 
 ## 所有条目一览
 
@@ -66,11 +55,15 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 
 当您有权更新文档、文档未完成、不在工作流中、未运行或重启，并且组织的**分配给**设置允许您操作时，才会看到该条目：**仅限管理员**（仅管理员，默认值）或**所有用户**。请参阅[仪表板设置](../../../administration-and-setup/settings/global-settings/dashboard/README.md)。
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-zh.png" alt="选择子组织和接收人" width="400"><figcaption><p>选择用户或用户组，保存前核对接收人。</p></figcaption></figure>
+
 ## 文档流
 
 **用途：** 了解文档经过了哪些处理步骤，以及卡在了哪里。
 
 **文档流**对每个文档都可用，并在单独页面中以编号卡片显示处理历史，每个步骤包含模块、状态、耗时和日志。如何阅读这些卡片，请参阅[文档流程](document-flow.md)。
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-zh.png" alt="发票的处理进度" width="320"><figcaption><p>共 15 个步骤，已完成 12 个，还有 3 个在等待，因此进度为 80%。</p></figcaption></figure>
 
 ## 下载
 
@@ -102,9 +95,13 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 
 **用途：** 只处理超长文档的前几页，或处理被截断文档的全部页面。
 
-**重新开始页面**的作用与**重启**相同，但会先询问要处理多少页。在对话框中选择**全部页面**，或选择“从 1 到”某个数字的范围（起始页始终为第 1 页；默认值为 5），然后选择**重启**。文档会从原始文件重新处理，仅处理到该数字为止的页面。该限制随文档一并保存，因此之后的普通重启会保持该限制，直到您选择**全部页面**。无效的值会被拒绝。
+**重新开始页面**的作用与**重启**相同，但会先询问要处理多少页。如需处理整个文件，请选择 **所有页面**。如需限定页数，请选择 **范围从**，在右侧填入最后一页的页码。处理始终从第 1 页开始，默认结束页为第 5 页。点击 **重启**。文档会从原始文件重新处理，仅处理到该数字为止的页面。该限制随文档一并保存，因此之后的普通重启会保持该限制，直到您选择**所有页面**。无效的值会被拒绝。
 
 适用与**重启**相同的显示规则，并且文档等待质量确认时该条目不可用。同样适用关于丢弃数据的警告。
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-zh.png" alt="仅处理第 1 页的页码范围" width="420"><figcaption><p>起始页固定为第 1 页。要只处理这一页，请在右侧输入 1。</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-zh.png" alt="已选中所有页面" width="420"><figcaption><p>选择处理所有页面，下次重新处理时就会取消原来的页数限制。</p></figcaption></figure>
 
 ## 重启工作流程
 
@@ -118,7 +115,9 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 
 **用途：** 查看文档发生了什么，以及谁更改了它的状态。
 
-**文档日志**会打开一个弹窗，显示已记录的条目（**修改人/时间**、**描述**、**先前状态**、**当前状态**）。弹窗的详细说明请参阅仪表板指南中的[文档日志](README.md#wen-dang-ri-zhi)。该条目始终显示。
+**文档日志**会打开一个弹窗，显示已记录的条目（**修改人/修改日期**、**描述**、**先前状态**、**当前状态**）。弹窗的详细说明请参阅仪表板指南中的[文档日志](README.md#wen-dang-ri-zhi)。该条目始终显示。
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-zh.png" alt="文档日志的列标题" width="800"><figcaption><p>对比右侧两列即可查看状态变化。左侧显示修改人、修改时间和修改内容。</p></figcaption></figure>
 
 ## 工作流日志
 
@@ -132,11 +131,15 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 
 **规则执行日志**会在全屏对话框中打开该文档的规则日志；文档及其文档类型已预先填好。该视图为只读。当文档类型使用管理布局、转换规则或自定义验证规则时，管理员可看到它。请参阅[规则执行日志](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)。
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-zh.png" alt="规则执行日志的筛选条件" width="508"><figcaption><p>选择规则类型，再查看规则是否执行以及执行结果。</p></figcaption></figure>
+
 ## 分析
 
 **用途：** 获取文档处理方式的说明，包括耗时。
 
 **分析**会在表格旁的面板中打开助手对文档的分析；在较窄的窗口中，面板会覆盖在表格上。对同一文档再次选择**分析**会重新开始分析。当管理员在 **设置 → 组织与访问 → 公司信息 → 助手** 下开启了**验证助手**时，该条目可用；请参阅[公司信息](../../../administration-and-setup/settings/global-settings/company-information/README.md)。同样的分析也可从状态弹窗中打开。如果文档没有记录处理耗时，面板会予以说明。
+
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-zh.png" alt="各处理阶段的耗时" width="380"><figcaption><p>提取耗时 4.46 秒。排队等待的时间单独列出。部分技术阶段使用英文名称。</p></figcaption></figure>
 
 ## 删除
 
@@ -145,6 +148,8 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 在您确认警告**文档将被删除**后，**删除**会将文档从仪表板中移除。您需要有删除该文档的权限。已导出或已完成的文档，以及正在处理的文档（运行中、工作流中、重启中），无法删除。
 
 删除会将文档标记为已删除（软删除）；已删除文档的保留时长请参阅[文档过期时间](../../../administration-and-setup/settings/document-processing/documents-expiry.md)。一次删除多个文档且其中部分无法删除时，会有消息说明原因。
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-zh.png" alt="删除文档前的确认提示" width="400"><figcaption><p>点击“取消”即可保留文档。</p></figcaption></figure>
 
 ## 条件条目
 

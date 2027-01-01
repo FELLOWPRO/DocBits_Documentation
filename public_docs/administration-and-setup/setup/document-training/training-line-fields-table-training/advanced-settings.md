@@ -10,7 +10,7 @@ Open de tabelextractie en schakel de **Trainingsmodus** in. Zie je nog geen tabe
 
 Tel de rijen met kolomnamen en eenheden. Staat er ‘Prijs’ op de eerste regel en ‘in EUR’ direct daaronder, dan horen beide rijen bij de tabelkop.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Tabelkop met kolomnamen in de eerste rij en valuta in de tweede"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-nl.png" alt="Tabelkop met kolomnamen in de eerste rij en valuta in de tweede" width="700"><figcaption><p>Tabelkop met kolomnamen in de eerste rij en valuta in de tweede</p></figcaption></figure>
 
 Vul in dit voorbeeld **2** in bij **Aantal koprijen**.
 
@@ -28,7 +28,7 @@ Als je maar één koprij opgeeft, kan DocBits de tweede rij als artikel opnemen.
 
 Een omschrijving kan meerdere regels beslaan. Controleer eerst of de volgende regels belangrijke informatie bevatten, zoals een artikelnummer.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Artikelen met omschrijvingen van meerdere regels in het brondocument"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-nl.png" alt="Artikelen met omschrijvingen van meerdere regels in het brondocument" width="700"><figcaption><p>Artikelen met omschrijvingen van meerdere regels in het brondocument</p></figcaption></figure>
 
 Heb je alleen de eerste rij per artikel nodig? Kies dan **Afval** bij **Verplaats extra rijen naar**.
 
@@ -68,7 +68,7 @@ Komt dezelfde groepssleutel vaker voor? Schakel dan **Verschillende groepskolomm
 
 Staat het positienummer onder de omschrijving? Dan horen de regels boven het nummer bij die positie.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Omschrijving boven de regel met het positienummer en het bedrag"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-nl.png" alt="Omschrijving boven de regel met het positienummer en het bedrag" width="700"><figcaption><p>Omschrijving boven de regel met het positienummer en het bedrag</p></figcaption></figure>
 
 Schakel **Omgekeerde groepering** in en groepeer de rijen op de kolom met de sleutel. Controleer vooral het eerste en het laatste artikel.
 

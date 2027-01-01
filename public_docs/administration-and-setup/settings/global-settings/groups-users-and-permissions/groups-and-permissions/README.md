@@ -50,16 +50,15 @@ Se un utente non vede un documento o un'azione che dovrebbe vedere, vedi [Risolu
 
 ## Accesso alle schede del menu
 
-Gli amministratori vedono una sezione **Menu tabs** nel riquadro dei dettagli del gruppo. Definisce, per questo gruppo, quali schede del menu possono vedere i membri del gruppo:
+Seleziona un gruppo e cerca la sezione **Schede del menu** nel riquadro dei dettagli. In questo esempio puoi concedere l’accesso a due schede, **Dashboard di analisi** e **Acquisizione ordini**.
 
-* Spunta una scheda per concederla a questo gruppo.
-* Deseleziona una scheda per toglierla a questo gruppo.
-* Ogni clic viene salvato immediatamente; un breve messaggio lo conferma.
+* Seleziona la casella accanto al nome della scheda per renderla visibile ai membri del gruppo.
+* Deseleziona la casella per revocare l’accesso concesso tramite questo gruppo.
 
-Ogni gruppo è configurato in modo indipendente, perciò due gruppi possono vedere schede del menu diverse. L'elenco contiene solo le schede che un amministratore può assegnare a un gruppo, attualmente la **Analytics dashboard**.
+DocBits salva subito ogni modifica e mostra una conferma. Puoi configurare ogni gruppo separatamente.
 
 {% hint style="info" %}
-**Vuoto = solo amministratori dell'organizzazione.** Se per un gruppo non è spuntata alcuna scheda, i membri di quel gruppo non vedono nessuna delle schede protette; solo gli amministratori dell'organizzazione mantengono l'accesso.
+Se lasci vuote entrambe le caselle, il gruppo non concede l’accesso a nessuna delle due schede. Gli amministratori dell’organizzazione continuano a vederle.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Dettagli del gruppo con la sezione Menu tabs"><figcaption><p><em>Immagine · inglese</em> — Selezionando un gruppo si aprono i suoi dettagli, compresa la sezione <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-20270101-it.png" alt="Schede del menu con le caselle Dashboard di analisi e Acquisizione ordini deselezionate" width="507"><figcaption><p>Per questo gruppo non è selezionata alcuna scheda del menu.</p></figcaption></figure>

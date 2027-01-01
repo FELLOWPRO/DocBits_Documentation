@@ -1,6 +1,6 @@
 # Fattura di acquisto: esportazione dopo la seconda approvazione del prezzo unitario
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-export-it.png" alt="Per esportare la fattura, tutti i prezzi unitari devono corrispondere a quelli dell’ordine."><figcaption><p>Confronta il prezzo unitario di ogni riga. Anche se i totali coincidono, i singoli prezzi possono essere diversi.</p></figcaption></figure>
 
 Questo titolo indica che la regola è configurata per gestire la seconda fase di approvazione delle fatture d'acquisto con particolare attenzione al prezzo unitario, garantendo che corrisponda ai termini concordati.
 

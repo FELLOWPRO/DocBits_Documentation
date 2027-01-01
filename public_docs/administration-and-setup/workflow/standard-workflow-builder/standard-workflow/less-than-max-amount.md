@@ -1,6 +1,6 @@
 # Inferiore all’importo massimo
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-less-than-max-amount-it.png" alt="Il totale della fattura è inferiore o uguale al limite di chi deve approvarla."><figcaption><p>La regola include anche l’importo esatto del limite. Adatta i campi «approver max amount» e «approver name» e seleziona un sostituto prima di salvare.</p></figcaption></figure>
 
 Questo titolo suggerisce che la regola o condizione in fase di configurazione è progettata per gestire le fatture in cui l'importo totale è minore o uguale a un importo massimo specificato.
 

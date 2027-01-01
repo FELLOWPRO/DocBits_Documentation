@@ -1,6 +1,6 @@
 # Fattura di costo: esportazione
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-cost-invoice-export-it.png" alt="Fattura di spesa in attesa della seconda approvazione con convalida attiva per l’esportazione."><figcaption><p>Usa il sottotipo configurato nel tuo sistema, in questo esempio «Cost Invoice». La regola avvia l’esportazione mentre la seconda approvazione è ancora in sospeso. Verifica che la tua procedura lo consenta.</p></figcaption></figure>
 
 Questo titolo indica che la regola è configurata specificamente per la gestione delle fatture di costo e prevede un'azione di esportazione, eventualmente per la reportistica, l'ulteriore elaborazione o l'integrazione con altri sistemi.
 

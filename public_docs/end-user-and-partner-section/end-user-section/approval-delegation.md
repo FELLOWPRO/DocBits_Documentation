@@ -14,11 +14,9 @@ Open **Delegaties** in de zijbalk om direct naar **Mijn delegatie** te gaan. Voo
 
 Gebruik de zoekopdracht `/sitemap?q=Vertretung` om de pagina’s te vinden die voor uw rol beschikbaar zijn. Ontbreekt de optie, vraag dan aan uw organisatiebeheerder of de functie is ingeschakeld.
 
-![Delegaties in de ingeklapte zijbalk met het submenu geopend](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png" alt="Delegaties in de ingeklapte zijbalk met het submenu geopend" width="282"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-nl.png" alt="Mijn vervangingen in december. Elke balk geeft een vervangingsperiode aan. Klik op een balk voor de details."><figcaption><p>Mijn vervangingen in december. Elke balk geeft een vervangingsperiode aan. Klik op een balk voor de details.</p></figcaption></figure>
-
-*Afbeelding · Duits*
 
 ## Uw eigen vervanging plannen
 
@@ -28,9 +26,7 @@ Gebruik de zoekopdracht `/sitemap?q=Vertretung` om de pagina’s te vinden die v
 4. Controleer het voorbeeld. Alleen als vandaag binnen de periode valt, geeft **Momenteel open: N** aan hoeveel goedkeuringen er nu openstaan. Bij nul wordt het aantal weggelaten. Voor toekomstige perioden wordt geen schatting gegeven.
 5. Selecteer **Red de plaatsvervanger**. De delegatie eindigt automatisch na de laatste dag.
 
-![Nieuwe vervanging met e-mail ingeschakeld](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
-
-*Afbeelding · Duits*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png" alt="Nieuwe vervanging met e-mail ingeschakeld" width="800"><figcaption></figcaption></figure>
 
 Per dag kan slechts één persoon u vervangen. Als perioden elkaar overlappen en de bestaande regel beschikbaar is, toont DocBits de naam van de plaatsvervanger en de bijbehorende periode. Selecteer **Open de bestaande delegatie** of wijzig de datums.
 
@@ -52,17 +48,13 @@ Open de vermelding in de kalender. Selecteer **Bewerk plaatsvervanger** om de pe
 Beweeg de muis over het oranje vervangingspictogram op het dashboard om te zien wie je vervangt. Klik om alleen de openstaande goedkeuringen te tonen die je namens hen kunt afhandelen. Klik nogmaals om het filter te verwijderen. Als alle vervangingen later beginnen, is het pictogram grijs. Klik erop om de lijst op het dashboard te filteren. De lijst blijft leeg tot de eerste vervanging begint. Via het zijmenu beheer je de vervangingen.
 {% endhint %}
 
-![Dashboard gefilterd op twee personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
-
-*Afbeelding · Duits*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png" alt="Dashboard gefilterd op twee personen" width="800"><figcaption></figcaption></figure>
 
 1. Open het document met uw eigen account. Controleer in het goedkeuringsformulier namens wie en op welk niveau u handelt.
 2. Controleer het document. Als plaatsvervanger kunt u alleen **Goedkeuren** en **Goedkeuren en corrigeren** gebruiken. De opties **Afwijzen**, **Uitstel** en **Afwijzen en corrigeren** zijn uitgesloten.
 3. Controleer de goedkeuringsgeschiedenis. Daarin staat dat u de beslissing hebt genomen en namens wie u het document hebt goedgekeurd.
 
-![Goedkeuringsgeschiedenis met de plaatsvervanger en de persoon die wordt vervangen](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
-
-*Afbeelding · Duits*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png" alt="Goedkeuringsgeschiedenis met de plaatsvervanger en de persoon die wordt vervangen" width="521"><figcaption></figcaption></figure>
 
 ### Wanneer delegatie niet van toepassing is
 
@@ -81,9 +73,7 @@ In een weergave uit de cache kan een nieuwe delegatie pas zichtbaar worden nadat
 2. Zoek op naam of selecteer een teamleider onder **Domein**. De kalender toont dan de tak van die teamleider. Met **Status** kunt u bijvoorbeeld filteren op personen met of zonder plaatsvervanger.
 3. Selecteer de eerste dag in de rij van de persoon. Stel de periode in en kies de plaatsvervanger. Selecteer **Activeer nu** of, voor een latere ingangsdatum, **Rooster voor …**.
 
-![Teamkalender voor vier weken met filters voor domein en status](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
-
-*Afbeelding · Duits*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png" alt="Teamkalender voor vier weken met filters voor domein en status" width="800"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 **Zonder plaatsvervanger** betekent niet automatisch **Vandaag ontdekt**. Een afwezigheid zonder vervanging wordt alleen gemeld als de persoon vandaag aantoonbaar afwezig is en er geen geldige vervanging is. In de productieomgeving is momenteel geen gegevensbron voor afwezigheid gekoppeld. Zonder deze gegevens blijft het overzicht van afwezigheden zonder vervanging leeg. Controleer bekende afwezigheden zelf in de kalender.
@@ -114,8 +104,6 @@ Als uw organisatie de instellingenassistent heeft ingeschakeld, kunt u als organ
 DocBits weigert toewijzingen die een kring vormen, de maximale diepte van de hiërarchie overschrijden of iemand meerdere directe leidinggevenden geven. Gebruik **CSV importeren** en **Suggesties van groepen** onder **Organisatie opzetten** als uitgangspunt. Controleer de toewijzingen voordat u ze toepast.
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-nl.png" alt="De lijnen in het organigram van mijn team laten zien wie aan wie rapporteert. Links staan de mensen zonder leidinggevende."><figcaption><p>De lijnen in het organigram van mijn team laten zien wie aan wie rapporteert. Links staan de mensen zonder leidinggevende.</p></figcaption></figure>
-
-*Afbeelding · Duits*
 
 ## Gerelateerde pagina’s
 

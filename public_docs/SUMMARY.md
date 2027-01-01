@@ -843,6 +843,7 @@
   * [使用 DocBits API 导入和导出数据](advanced-functions-and-tools/api-integration/import-and-export.md)
 * [知识图谱探索器](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [在 macOS 和 Windows 上安装 Company Brain](advanced-functions-and-tools/knowledge-assistant/install-company-brain.md)
   * [学习路径 · 知识传递](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [多智能体协作实战](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
   * [12 个多智能体协作案例](advanced-functions-and-tools/knowledge-assistant/multi-agent-use-cases.md)

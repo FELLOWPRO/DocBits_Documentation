@@ -1,5 +1,7 @@
 # Company Brain
 
+[在 macOS 和 Windows 上安装 Company Brain](install-company-brain.md)
+
 [12 个多智能体协作案例](multi-agent-use-cases.md)
 
 [多智能体协作实战](multi-agent.md)

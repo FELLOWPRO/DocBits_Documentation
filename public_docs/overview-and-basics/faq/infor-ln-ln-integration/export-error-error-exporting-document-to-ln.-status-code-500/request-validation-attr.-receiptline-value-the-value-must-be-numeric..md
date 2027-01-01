@@ -1,5 +1,9 @@
 # la valeur doit être numérique.
 
+**Message d’erreur dans LN**
+
+`Request validation; Attr. 'ReceiptLine', Value " " : the value must be numeric.`
+
 ## **Étape 1: Examiner la commande d'achat**
 
 **1. Vérifier la commande d'achat depuis le tableau de bord**
@@ -45,11 +49,9 @@ Si la **Commande d'achat** semble correcte et contient les détails nécessaires
 2. Recherchez le champ **IRF\_ReceiptLine**.
    * Si le champ **IRF\_ReceiptLine** est présent et défini sur **rien** (vide), mettez à jour avec **TF\_delivery\_line**.
    * Si le champ **IRF\_ReceiptLine** n'est **pas présent**, ajoutez-le au fichier et définissez sa valeur sur **TF\_delivery\_line**.
-3. Pour le champ **Champs de réception de facture**, ajoutez **ReceiptLine** aux valeurs.
+3. Vérifiez la liste `InvoiceReceiptFields`. Si `ReceiptLine` est absent, ajoutez-le en le séparant par une virgule. Conservez les autres entrées comme `PackingSlip`.
 
-Il devrait ressembler à ceci:
-
-<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="Fichier de correspondance LN contenant ReceiptLine dans la liste et la correspondance IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>Les deux occurrences de ReceiptLine sont surlignées dans la liste et dans la règle de correspondance.</p></figcaption></figure>
 
 ## **Étape 4: Ajouter le fichier mis à jour à DocBits**
 

@@ -34,7 +34,7 @@ Nella [schermata di abbinamento degli ordini di acquisto](../../../../../../end-
 
 **Stati disponibili**
 
-Sono gli stati della riga dell'ordine di acquisto così come li fornisce il tuo ERP. Di norma vengono disabilitati gli stati che indicano che l'ordine non può più essere fatturato, come Canceled, Deleted o Closed. Stati come Open o Partially Received restano normalmente abilitati, perché le fatture vengono abbinate proprio a queste righe.
+Sono gli stati della riga dell'ordine di acquisto così come li fornisce il tuo ERP. Di norma vengono disabilitati gli stati che indicano che l'ordine non può più essere fatturato, come Annullato, Eliminato o Chiuso. Stati come Aperto o Parzialmente ricevuto restano normalmente abilitati, perché le fatture vengono abbinate proprio a queste righe.
 
 * Annullato
 * Eliminato

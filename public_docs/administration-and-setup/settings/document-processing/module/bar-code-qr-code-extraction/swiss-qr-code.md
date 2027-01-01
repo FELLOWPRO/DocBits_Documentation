@@ -64,4 +64,6 @@ Tutti i campi utilizzano il prefisso `swissqr_`:
 
 ### Come abilitare la funzione
 
-Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre / QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre--qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).
+Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre/codici QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre-qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-it-11643.png" alt="L’estrazione è attiva e QRCODE è tra i formati selezionati."><figcaption><p>Per le fatture QR svizzere, verifica che QRCODE sia selezionato. Mantieni gli altri formati utilizzati dal tuo gruppo.</p></figcaption></figure>

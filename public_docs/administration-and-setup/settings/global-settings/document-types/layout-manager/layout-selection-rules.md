@@ -2,7 +2,7 @@
 
 ## Overzicht
 
-Een **layout** bepaalt welke velden en groepen een gebruiker ziet — en in welke volgorde — op de schermen **Field Validation**, **Approval**, **Reject** en **Review** van een document. Je ontwerpt layouts in de [Layout Manager](.).
+Een **layout** bepaalt welke velden en groepen een gebruiker ziet — en in welke volgorde — op de schermen **Veldvalidatie**, **Goedkeuring**, **Reject** en **Review** van een document. Je ontwerpt layouts in de [Layout Manager](.).
 
 Klassiek koos DocBits de layout op basis van de **herkomst** van het document: het land of de regio uit de taalinstellingen van het document, zoals `DE` of `US`. Elke herkomst had een eigen kopie van de layout, en niets anders kon de keuze beïnvloeden.
 
@@ -28,12 +28,11 @@ Op regels gebaseerde layouts worden **per documenttype** ingeschakeld door een *
 
 1. Ga naar **Settings → Document Processing → Document Types**.
 2. Klik op het **settings**-pictogram (tandwiel) op de kaart van het documenttype.
-3. Open **Manage Layouts** en zet de schakelaar aan.
+3. Open **Lay-outs beheren** en zet de schakelaar aan.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="De sectie Manage Layouts in de aanvullende instellingen van een documenttype, met de ondertitel Enable Layout Management en de schakelaar Manage Layouts aan"><figcaption><p><em>Afbeelding · Engels</em> — De schakelaar Manage Layouts in de aanvullende instellingen van een documenttype</p></figcaption></figure>
-<!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-toggle-20270101-nl.png" alt="Het beheer van lay-outs is ingeschakeld voor facturen." width="750"><figcaption><p>Het beheer van lay-outs is ingeschakeld voor facturen.</p></figcaption></figure>
 
-De link **Layouts** op de kaart van het documenttype opent altijd **Layouts & Selection Rules**. Wat de schakelaar wijzigt, is hoe de layout wordt gekozen en hoe hij opent: met **Manage Layouts** ingeschakeld kiezen [selectieregels](#hoe-een-layout-wordt-gekozen) de layout en openen de layouts in de op regels gebaseerde builder; uitgeschakeld toont de pagina alleen de layouts, openen ze in de op herkomst gebaseerde builder ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)) en kiest de herkomst van het document de layout. Het tabblad **Selection rules** blijft in beide gevallen zichtbaar.
+De link **Indelingen** op de kaart van het documenttype opent altijd **Indelingen en selectieregels**. Wat de schakelaar wijzigt, is hoe de layout wordt gekozen en hoe hij opent: met **Lay-outs beheren** ingeschakeld kiezen [selectieregels](#hoe-een-layout-wordt-gekozen) de layout en openen de layouts in de op regels gebaseerde builder; uitgeschakeld toont de pagina alleen de layouts, openen ze in de op herkomst gebaseerde builder ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)) en kiest de herkomst van het document de layout. Het tabblad **Selectieregels** blijft in beide gevallen zichtbaar.
 
 ### Wat er gebeurt als je het inschakelt
 
@@ -42,8 +41,7 @@ DocBits zet je bestaande layouts op basis van herkomst eenmalig om in regels —
 * De layout van de herkomst **DEFAULT** wordt de **default layout** (de terugvaloptie).
 * Elke layout van een specifieke herkomst wordt een regel **"Layout for XX"** met de voorwaarde _Document Origin is XX_, die naar die layout verwijst. Deze regels krijgen prioriteiten in stappen van 10 (bijvoorbeeld 2000, 2010, 2020 …), zodat je je eigen regels ervoor, ertussen of erna kunt plaatsen.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="De onderkant van de lijst met selectieregels: de laatste herkomstregels Layout for UY en Layout for VN, gevolgd door de FALLBACK-rij Default layout met de markering is_default, die wordt gebruikt wanneer geen enkele regel erboven overeenkomt."><figcaption><p><em>Afbeelding · Engels</em> — De herkomstregels die bij de activering worden aangemaakt, gevolgd door de default layout (FALLBACK)</p></figcaption></figure>
-<!-- English source image: lsr-default-layout-row-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-default-20270101-nl.png" alt="De laatste rij toont de standaardlay-out die altijd beschikbaar is voor veldvalidatie." width="514"><figcaption><p>De laatste rij toont de standaardlay-out die altijd beschikbaar is voor veldvalidatie.</p></figcaption></figure>
 
 Er wordt niets verwijderd of gewijzigd aan de layouts zelf. Direct na de activering krijgt elk document daarom precies de layout die het ervoor ook kreeg. Pas wanneer je regels toevoegt of wijzigt, verandert het gedrag.
 
@@ -51,15 +49,14 @@ Er wordt niets verwijderd of gewijzigd aan de layouts zelf. Direct na de activer
 
 ## Het scherm Layouts & Selection Rules
 
-<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Het tabblad Layouts van Layouts and Selection Rules voor het documenttype INVOICE: de schermtabbladen Field Validation, Approval, Reject en Review, het filter All, My layouts en System, de knop New layout en layoutkaarten met Edit, Clone en Delete."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Layouts: elke layout van het documenttype als kaart</p></figcaption></figure>
-<!-- English source image: lsr-layouts-overview-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-overview-20270101-nl.png" alt="Voor facturen kunt u schakelen tussen lay-outs en selectieregels." width="750"><figcaption><p>Voor facturen kunt u schakelen tussen lay-outs en selectieregels.</p></figcaption></figure>
 
-* **Layouts / Selection rules** (in de paginakop) schakelen tussen de lijst met layouts en de lijst met regels. De getallen tonen hoeveel er zijn.
-* **Field Validation / Approval / Reject / Review** schakelen het **scherm** om. Elk scherm heeft zijn eigen layouts, eigen regels en eigen default layout — een Approval-regel wijzigt het validatiescherm nooit.
-* Op het tabblad **Layouts** kun je layouts aanmaken, bewerken, klonen en verwijderen. Elke kaart toont of een regel de layout gebruikt ("Not targeted by rules" wanneer geen enkele regel dat doet). Filter met **All / My layouts / System**; systeemlayouts worden met DocBits meegeleverd en kunnen worden bekeken en gekloond, maar niet gewijzigd of verwijderd. Een kloon wordt voorgesteld als de layoutnaam gevolgd door **(Clone)**, met een nummer als de naam al bestaat. Een layout waarnaar een regel nog verwijst, kan niet worden verwijderd.
+* **Indelingen / Selectieregels** (in de paginakop) schakelen tussen de lijst met layouts en de lijst met regels. De getallen tonen hoeveel er zijn.
+* **Veldvalidatie / Goedkeuring / Afwijzen / Beoordeling** schakelen het **scherm** om. Elk scherm heeft zijn eigen layouts, eigen regels en eigen default layout — een Approval-regel wijzigt het validatiescherm nooit.
+* Op het tabblad **Indelingen** kun je layouts aanmaken, bewerken, klonen en verwijderen. Elke kaart toont of een regel de layout gebruikt ("Not targeted by rules" wanneer geen enkele regel dat doet). Filter met **Alle / Mijn lay-outs / Systeem**; systeemlayouts worden met DocBits meegeleverd en kunnen worden bekeken en gekloond, maar niet gewijzigd of verwijderd. Een kloon wordt voorgesteld als de layoutnaam gevolgd door **(Clone)**, met een nummer als de naam al bestaat. Een layout waarnaar een regel nog verwijst, kan niet worden verwijderd.
 
 {% hint style="info" %}
-Eerste en tweede goedkeuring delen de **Approval**-layouts en -regels. Om de tweede goedkeuringsfase een eigen scherm te geven, voeg je een Approval-regel toe met de voorwaarde _Document Status is Pending second approval_ — zie het [voorbeeld](layout-selection-rules.md#verschillende-schermen-voor-eerste-en-tweede-goedkeuring).
+Eerste en tweede goedkeuring delen de **Goedkeuring**-layouts en -regels. Om de tweede goedkeuringsfase een eigen scherm te geven, voeg je een Approval-regel toe met de voorwaarde _Document Status is Pending second approval_ — zie het [voorbeeld](layout-selection-rules.md#verschillende-schermen-voor-eerste-en-tweede-goedkeuring).
 {% endhint %}
 
 ## Hoe een layout wordt gekozen
@@ -74,7 +71,7 @@ Regels waarvan de layout is verwijderd of leeg is, worden overgeslagen.
 
 ### Een uitgewerkt voorbeeld
 
-Regels van het scherm **Field Validation**:
+Regels van het scherm **Veldvalidatie**:
 
 | Prioriteit | Regel                  | Voorwaarde                                   | Layout                         |
 | -------- | --------------------- | ------------------------------------------- | ------------------------------ |
@@ -100,14 +97,13 @@ De layout wordt altijd gekozen op basis van de **huidige** waarden van het docum
 
 ## Selectieregels beheren
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Het tabblad Selection rules van het scherm Field Validation: een tabel met de kolommen Priority, Rule en voorwaarden, Target layout, Source en Active, de eerste rij gemarkeerd met FIRST, sleepgrepen links en een menu met drie puntjes op elke rij."><figcaption><p><em>Afbeelding · Engels</em> — Het tabblad Selection rules van het scherm Field Validation</p></figcaption></figure>
-<!-- English source image: lsr-rules-list-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-list-20270101-nl.png" alt="De actieve regels controleren de herkomstcodes AR, BE en AT met respectievelijk prioriteit 0, 10 en 20." width="750"><figcaption><p>De actieve regels controleren de herkomstcodes AR, BE en AT met respectievelijk prioriteit 0, 10 en 20.</p></figcaption></figure>
 
-Elke rij toont de **prioriteit** (de eerste rij is gemarkeerd met **FIRST**), de **regelnaam en -sleutel** met de bijbehorende **voorwaarden**, de **target layout**, de **source**-badge en een **Active**-schakelaar.
+Elke rij toont de **prioriteit** (de eerste rij is gemarkeerd met **EERST**), de **regelnaam en -sleutel** met de bijbehorende **voorwaarden**, de **target layout**, de **source**-badge en een **Active**-schakelaar.
 
 | Taak | Hoe |
 | ------------------- | ---------------------------------------------------------------------------------- |
-| Een regel aanmaken | **New rule**                                                                       |
+| Een regel aanmaken | **Nieuwe regel**                                                                       |
 | Een regel bewerken | Klik op de rij                                                                      |
 | De volgorde wijzigen | Sleep de greep links van een rij omhoog of omlaag. De nieuwe volgorde wordt direct opgeslagen. |
 | Een regel uitschakelen | Schakelaar **Active**. Inactieve regels worden genegeerd.                          |
@@ -132,10 +128,9 @@ Om een andere terugvallayout te gebruiken, maak je een regel **zonder enige voor
 
 ## Een regel aanmaken
 
-Klik op **New rule** op het tabblad Selection rules van het scherm dat je wilt wijzigen.
+Klik op **Nieuwe regel** op het tabblad Selectieregels van het scherm dat je wilt wijzigen.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="De editor voor een layoutselectieregel voor een factuur: bovenaan de samenvattende zin, dan Step 1 Scope and priority met Rule name, Rule key, Document Type, Layout Type, Priority en een selectievakje Log execution, Step 2 Applies when met de voorwaarde Document Origin is AR en de knoppen Add Condition en Add nested group, Step 3 Target layout met de geselecteerde Field Validation Layout (AR), en rechts het live voorvertoningspaneel met Sample document, matched_by, Resolved layout, Priority hit en watched_fields."><figcaption><p><em>Afbeelding · Engels</em> — De recordeditor: reikwijdte en prioriteit, de voorwaarden, de target layout en de live voorvertoning van wat de regel zou doen.</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-editor-20270101-nl.png" alt="De regel origin-ar heeft prioriteit 0 en geldt voor facturen met herkomstcode AR." width="750"><figcaption><p>De regel origin-ar heeft prioriteit 0 en geldt voor facturen met herkomstcode AR.</p></figcaption></figure>
 
 De zin bovenaan vat de regel samen terwijl je hem opbouwt — "When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins."
 
@@ -145,7 +140,7 @@ De zin bovenaan vat de regel samen terwijl je hem opbouwt — "When doc.doc_orig
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | **Rule Name**                       | Wordt getoond in de regellijst. Beschrijf de zakelijke aanleiding: "Project invoices", "E-invoices", "High value approval". |
 | **Rule key**                        | Gegenereerd uit de naam; blijft gelijk wanneer je de regel hernoemt.                                              |
-| **Document Type** / **Layout type** | Het documenttype en het scherm waarvoor de regel geldt. Overgenomen van waar je op **New rule** klikte.           |
+| **Document Type** / **Layout type** | Het documenttype en het scherm waarvoor de regel geldt. Overgenomen van waar je op **Nieuwe regel** klikte.           |
 | **Priority**                        | Lagere nummers worden eerst gecontroleerd. Laat tussenruimte (5, 10, 20 …) zodat je later regels kunt invoegen.   |
 | **Log execution**                   | Legt elke beoordeling van de regel vast, zodat je later kunt nagaan waarom een document wel of niet overeenkwam. Laat het uit totdat je die trace nodig hebt. Zie [Rule Execution Logs](../rule-execution-logs.md). |
 
@@ -183,26 +178,25 @@ Klik op **Create Rule** (of **Save rule** bij het bewerken) om op te slaan. **Ca
 
 ### Extra velden voor één leverancier
 
-Scherm **Field Validation** · prioriteit **5** · _Supplier ID is 10020_ · target _Invoice with project fields_ (een kloon van je standaardlayout met de extra velden voor project en kostenplaats).
+Scherm **Veldvalidatie** · prioriteit **5** · _Supplier ID is 10020_ · target _Invoice with project fields_ (een kloon van je standaardlayout met de extra velden voor project en kostenplaats).
 
 ### Eén layout voor meerdere landen
 
-Scherm **Field Validation** · prioriteit **100** · **ANY of**: _Document Origin is Deutsch_, _Document Origin is Austria_, _Document Origin is Switzerland_ · target _DACH invoice_. Deactiveer de gemigreerde regels "Layout for AT" en "Layout for CH" als ze naar oudere kopieën verwijzen.
+Scherm **Veldvalidatie** · prioriteit **100** · **ANY of**: _Document Origin is Deutsch_, _Document Origin is Austria_, _Document Origin is Switzerland_ · target _DACH invoice_. Deactiveer de gemigreerde regels "Layout for AT" en "Layout for CH" als ze naar oudere kopieën verwijzen.
 
 ### Een eenvoudiger scherm voor e-facturen
 
-Scherm **Field Validation** · prioriteit **10** · _Extraction Method is ELECTRONIC\_DOCUMENT_ · target _E-invoice_ (zonder OCR-gerelateerde velden).
+Scherm **Veldvalidatie** · prioriteit **10** · _Extraction Method is ELECTRONIC\_DOCUMENT_ · target _E-invoice_ (zonder OCR-gerelateerde velden).
 
 ### Een strenger goedkeuringsscherm voor hoge bedragen
 
-Scherm **Approval** · prioriteit **10** · _Total Amount greater than 10000_ · target _High value approval_ (met kostenplaats, budgethouder en contractnummer).
+Scherm **Goedkeuring** · prioriteit **10** · _Total Amount greater than 10000_ · target _High value approval_ (met kostenplaats, budgethouder en contractnummer).
 
 ### Verschillende schermen voor eerste en tweede goedkeuring
 
-Scherm **Approval** · prioriteit **5** · _Document Status is Pending second approval_ · target _Second Approval Layout_. Documenten in de eerste goedkeuringsstap komen niet overeen en krijgen de default layout van Approval.
+Scherm **Goedkeuring** · prioriteit **5** · _Document Status is Pending second approval_ · target _Second Approval Layout_. Documenten in de eerste goedkeuringsstap komen niet overeen en krijgen de default layout van Approval.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Een Approval-selectieregel in de editor: Rule name Layout for DE, prioriteit 2000, de voorwaarden Document Status is Pending second approval en Document Origin is Deutsch, de target layout Second Approval Layout (DE), en de live voorvertoning met het voorbeelddocument, matched_by rule, de opgeloste layout en priority hit 2000."><figcaption><p><em>Afbeelding · Engels</em> — Een Approval-regel voor de tweede goedkeuringsstap — de live voorvertoning rechts laat al zien dat deze regel wint bij prioriteit 2000.</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-approval-20270101-nl.png" alt="De regel met prioriteit 2000 geldt alleen als de tweede goedkeuring nog openstaat en de herkomstcode DE is." width="750"><figcaption><p>De regel met prioriteit 2000 geldt alleen als de tweede goedkeuring nog openstaat en de herkomstcode DE is.</p></figcaption></figure>
 
 ### Een speciaal afwijzingsscherm voor sommige leveranciers
 

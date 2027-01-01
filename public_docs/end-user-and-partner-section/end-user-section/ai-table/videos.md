@@ -26,11 +26,16 @@ Eine Preiseinheit, die in der falschen Spalte steht, und ein Rabatt, der doppelt
 
 ### 4. Rabatt, Steuer und Zeilen mit Menge null
 
-*Videosprache · Englisch*
+Die Rechnungssumme stimmt, doch in drei Zeilen fehlen Rabatt und Steuer. An drei Musterrechnungen sehen Sie, wie Sie die fehlenden Werte sichtbar machen und eine falsche Liefermenge schon in der Vorschau erkennen.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4" %}
 
-Fehlender Rabatt und fehlende Steuer auf kanadischen und britischen Rechnungen und Zeilen, die nicht geliefert wurden. Etwa 1,4 Minuten.
+[Video auf Deutsch mit Untertiteln ansehen (2 Min. 55 Sek.)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/a41fe17f4213b1dc/index.html?v=ai-table-part4) · [Untertitel herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.vtt) · [Videodatei öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4)
+
+* [0:00 · Kanada · Rabatt und Steuerbetrag einblenden und zuordnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4#t=0.0)
+* [1:06 · Großbritannien · Den Steuersatz der Fracht prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4#t=66.125)
+* [1:31 · USA · Bestellte und gelieferte Mengen unterscheiden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4#t=91.083)
+* [2:19 · Den Rechnungskopf prüfen und entscheiden, wann ein Training sinnvoll ist](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4#t=139.458)
 
 ### 5. Was die KI bereits richtig liest
 

@@ -26,13 +26,13 @@ Abra **Ajustes → Procesamiento de Documentos → Tipos de Documento**, selecci
 | [Historial de aprobaciones](approval-history.md) | Muestra quién aprobó o rechazó el documento, cuándo y con qué nota, en la pantalla de aprobación y en la validación de campos. |
 | [Sello de aprobación](approval-stamp.md) | Coloca en el documento un sello con el nombre del aprobador y la fecha cuando se aprueba. |
 
-Los formularios que ven los revisores se diseñan en la misma tarjeta; consulte [Diseñar los formularios de aprobación](#diseñar-los-formularios-de-aprobación) más abajo.
+Los formularios que ven los revisores se diseñan en la misma tarjeta; consulte [Diseñar los formularios de aprobación](#disenar-los-formularios-de-aprobacion) más abajo.
 
 {% hint style="warning" %}
 Activar la aprobación cambia la ruta de cada documento nuevo de este tipo. Los documentos esperan una decisión hasta que un revisor autorizado actúe, así que confirme antes los revisores y los permisos. El historial de aprobaciones por sí solo no demuestra que un documento haya llegado al ERP.
 {% endhint %}
 
-<figure><img src="../../../../../../.gitbook/assets/admin-options-en-2322c0ba802b.png" alt="Ajustes de aprobación guardados en la tarjeta Aprobación y rechazo de un tipo de documento"><figcaption><p>Ajustes de aprobación de un tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-options-20270101-es.png" alt="Panel de aprobación y rechazo con los cuatro interruptores desactivados."><figcaption><p>Antes de activar la aprobación, compruebe quién puede revisar los documentos.</p></figcaption></figure>
 
 ## Comprobar el proceso con documentos de prueba
 
@@ -44,25 +44,25 @@ Antes de usar el proceso con documentos reales, pase un documento de prueba por 
 4. Abra el historial de aprobaciones y verifique ambos revisores, las horas y las notas.
 5. Rechace con un motivo otro documento de prueba y verifique esa decisión tras recargar. La primera aprobación, la segunda aprobación pendiente y el rechazo son resultados distintos, y los valores de la factura deben permanecer sin cambios tras cada decisión.
 
-<figure><img src="../../../../../../.gitbook/assets/admin-second-en-2322c0ba802b.png" alt="Historial de aprobaciones con dos revisores distintos y sus notas de revisión"><figcaption><p>Dos revisores distintos y sus notas de revisión guardadas.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-reviews-20270101-es.png" alt="Dos revisores aprueban la misma factura de prueba y dejan notas independientes." width="400"><figcaption><p>El primer revisor comprueba el original y el segundo confirma el importe.</p></figcaption></figure>
 
 ## Diseñar los formularios de aprobación
 
-Cada etapa de aprobación muestra su propio formulario al revisor. Diseñe el formulario antes de activar la etapa, para que el revisor vea los campos correctos en el orden correcto.
+Configure los formularios con documentos de prueba antes de usar el proceso con facturas reales.
 
-Con **Aprobar antes de la exportación** activado, el panel muestra un enlace junto a cada etapa de aprobación. Seleccione el enlace para abrir el creador de formularios de ese formulario:
+Para abrir el creador, seleccione el enlace de la etapa que desea configurar.
 
 | Enlace del panel | Junto a | Formulario que ve el revisor |
 | --- | --- | --- |
-| **Formulario de aprobación de diseño** | **Aprobar antes de la exportación** | El formulario de aprobación estándar de un documento que espera aprobación. |
-| **Design Approval Form V2** | **Aprobar antes de la exportación V2** | El formulario de aprobación de la pantalla de aprobación más reciente. |
-| **Design Second Approval Form** | **Segunda aprobación** | El formulario de la segunda etapa de aprobación. |
-| **Formulario de diseño en revisión** | su propia fila, visible mientras **Aprobar antes de la exportación** está activado | El formulario que usa un revisor mientras comprueba un documento en revisión. |
-| **Diseñar el formulario de rechazo** | su propia fila | El formulario que usa un revisor para rechazar un documento, de modo que pueda registrar un motivo. |
+| **FORMULARIO DE APROBACIÓN DE DISEÑO** | **Aprobar antes de la exportación** | El formulario de aprobación estándar de un documento que espera aprobación. |
+| Formulario de aprobación V2 | **Aprobar antes de la exportación V2** | El formulario de aprobación de la pantalla de aprobación más reciente. |
+| Formulario de segunda aprobación | **Segunda aprobación** | El formulario de la segunda etapa de aprobación. |
+| **FORMULARIO DE DISEÑO EN REVISIÓN** | su propia fila, visible mientras **Aprobar antes de la exportación** está activado | El formulario que usa un revisor mientras comprueba un documento en revisión. |
+| **DISEÑAR EL FORMULARIO DE RECHAZO** | su propia fila | El formulario que usa un revisor para rechazar un documento, de modo que pueda registrar un motivo. |
 
-Un enlace aparece solo cuando la etapa correspondiente está activada. La fila **Formulario de diseño en revisión** se muestra mientras **Aprobar antes de la exportación** esté activado; la fila **Diseñar el formulario de rechazo** está siempre disponible en el panel. El panel del ejemplo anterior tiene **Aprobar antes de la exportación** activado, por lo que ya muestra el enlace **Formulario de aprobación de diseño** más las filas **Formulario de diseño en revisión** y **Diseñar el formulario de rechazo**:
+El enlace de la segunda aprobación aparece cuando se activa esa etapa. El formulario de rechazo también se puede diseñar con la aprobación desactivada.
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Panel Aprobación y rechazo con el enlace Design Approval Form y las filas Design In Review Form y Design Reject Form"><figcaption><em>Imagen · inglés</em> — Las etapas de aprobación y sus enlaces de diseño. Cada enlace abre el creador de formularios de esa etapa.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-forms-20270101-es.png" alt="Enlaces para diseñar los formularios de aprobación, revisión y rechazo."><figcaption><p>En este ejemplo están activados la aprobación previa a la exportación y el historial de aprobaciones.</p></figcaption></figure>
 
 Al seleccionar un enlace se abre el **creador de formularios** de ese formulario. Es el mismo creador que se usa para los diseños de documentos: la barra superior empieza con el selector de origen de idioma (aquí **DEFAULT**) seguido de una insignia de color que nombra el formulario que está editando: **Approval**, **Review** o **Reject**. El panel izquierdo tiene tres pestañas:
 

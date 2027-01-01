@@ -12,9 +12,6 @@ La **Swiss QR Bill** est le standard national de bulletin de paiement qui, depui
 
 Les Swiss QR Bills suivent le standard de paiement **ISO 20022** et sont émises en deux versions : **v1.0** (déploiement initial) et **v2.0** (actuelle). L'extracteur DocBits prend en charge les deux. Les payloads reconnus sont décodés en un ensemble complet de champs — créancier, débiteur, IBAN / QR-IBAN, montant, devise, type de référence (QRR, SCOR ou NON), messages structurés et libres, schémas de paiement alternatifs.
 
-<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="Un bulletin de paiement Swiss QR Bill avec le QR code que DocBits décode"><figcaption><p>Exemple de QR code que DocBits décode en champs de paiement.</p></figcaption></figure>
-<!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/qr_code_extraction_example.png -->
-
 ***
 
 ### Détection
@@ -65,4 +62,6 @@ Tous les champs utilisent le préfixe `swissqr_` :
 
 ### Comment activer la fonctionnalité
 
-Aucune configuration spécifique au standard n'est nécessaire. L'analyse est couverte par l'interrupteur général du module **Extraction de codes-barres / QR**. Voir [Comment activer l'extraction de codes-barres / QR](README.md#comment-activer-lextraction-de-codes-barres--qr) pour les étapes et l'[aperçu de tous les standards de QR codes de paiement](README.md#standards-de-qr-codes-de-paiement).
+Aucune configuration spécifique au standard n'est nécessaire. L'analyse est couverte par l'interrupteur général du module **Extraction de codes-barres/codes QR**. Voir [Comment activer l'extraction de codes-barres / QR](README.md#comment-activer-lextraction-de-codes-barres-qr) pour les étapes et l'[aperçu de tous les standards de QR codes de paiement](README.md#standards-de-qr-codes-de-paiement).
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-fr-11643.png" alt="L’extraction est activée et QRCODE figure dans la sélection."><figcaption><p>Pour les factures QR suisses, vérifiez que QRCODE est sélectionné. Conservez les autres formats utilisés par votre équipe.</p></figcaption></figure>

@@ -61,9 +61,9 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 ### AI 表格：五段短视频 <a id="ai-table-liu-duan-duan-shi-pin"></a>
 
-本列表中介绍 AI 已正确识别内容的视频为中文，其余视频为英文。
+下面第 1 个和第 4 个视频提供中文解说，其余视频为英文。
 
-1. [修正列并教导 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
+1. [纠正物料号的列映射](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4)
 2. [三个典型问题](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-san-ge-dian-xing-wen-ti)
 3. [折扣、税和零数量行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 4. [AI 已正确识别的内容](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/7a3d9618aed7/zh.mp4)

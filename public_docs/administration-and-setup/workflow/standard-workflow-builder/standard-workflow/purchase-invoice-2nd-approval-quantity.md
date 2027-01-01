@@ -1,6 +1,6 @@
 # Fattura di acquisto: seconda approvazione della quantità
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-it.png" alt="Se una quantità differisce da quella dell’ordine, la fattura viene assegnata all’acquirente."><figcaption><p>È sufficiente una differenza su una riga. Adatta il campo «buyer name» e seleziona un utente sostitutivo.</p></figcaption></figure>
 
 Questo titolo indica che la regola riguarda specificamente la gestione delle fatture d'acquisto durante una fase di approvazione secondaria, con particolare attenzione alla verifica dell'accuratezza delle quantità elencate.
 

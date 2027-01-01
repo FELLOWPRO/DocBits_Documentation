@@ -1,5 +1,7 @@
 # Fattura di acquisto: seconda approvazione del prezzo unitario
 
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-it.png" alt="Una differenza di prezzo unitario comporta l’assegnazione della fattura all’acquirente."><figcaption><p>Se il prezzo unitario di una riga differisce da quello dell’ordine, la regola usa il campo «buyer name». Seleziona anche un sostituto.</p></figcaption></figure>
+
 Questa pagina descrive una **regola di esempio configurata**, non un comportamento attivo per tutte le fatture. Le seguenti stringhe tecniche identificano le condizioni e l’azione dell’esempio e restano in inglese.
 
 ## Condizioni dell’esempio

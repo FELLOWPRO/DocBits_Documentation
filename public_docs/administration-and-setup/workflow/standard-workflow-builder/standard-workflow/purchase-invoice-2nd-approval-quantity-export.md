@@ -1,6 +1,6 @@
 # Fattura di acquisto: esportazione dopo la seconda approvazione della quantità
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-export-it.png" alt="La fattura di acquisto viene esportata se tutte le quantità corrispondono all’ordine."><figcaption><p>Confronta le quantità riga per riga. Basta una sola differenza perché questa regola non avvii l’esportazione.</p></figcaption></figure>
 
 Questo titolo indica che la regola è configurata per gestire la seconda fase di approvazione delle fatture d'acquisto con particolare attenzione ai dettagli sulle quantità, garantendo che le quantità sulla fattura corrispondano a quelle sull'ordine di acquisto originale.
 

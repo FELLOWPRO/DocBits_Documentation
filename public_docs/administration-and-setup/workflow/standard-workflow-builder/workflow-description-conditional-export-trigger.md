@@ -1,8 +1,6 @@
 # Descrizione del Workflow: Trigger di Esportazione Condizionale
 
-
-
-
+<figure><img src="../../../.gitbook/assets/workflow-workflow-description-conditional-export-trigger-it.png" alt="Prima dell’esportazione, la conferma in attesa di approvazione viene confrontata con l’ordine."><figcaption><p>Per ogni riga devono coincidere il prezzo unitario, l’importo dello sconto e la quantità. Tutte e tre le condizioni devono essere soddisfatte.</p></figcaption></figure>
 
 Questo workflow descrive le condizioni in cui deve essere avviato un processo di esportazione. Garantisce che solo i documenti che soddisfano tutti i criteri specificati vengano elaborati per l'esportazione, migliorando l'integrità dei dati e l'allineamento con le regole aziendali.
 

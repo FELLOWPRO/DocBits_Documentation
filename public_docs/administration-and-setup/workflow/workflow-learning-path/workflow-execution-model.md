@@ -1,14 +1,38 @@
 ---
-description: "Ereignisse, Bedingungen, Reihenfolge, Tests und Aktivierung von Workflows richtig unterscheiden."
+description: >-
+  Ausführungsereignisse, Bedingungen, Ausführungsreihenfolge, Tests und
+  Aktivierung von Workflows unterscheiden.
 ---
 
 # Wann läuft mein Workflow?
 
-Ein Workflow benötigt einen Ausführungsanlass und passende Bedingungen. **Dokumenttyp ist Rechnung** beschreibt eine Auswahl. Daraus folgt nicht, dass jede beliebige Änderung an einer Rechnung automatisch einen neuen Lauf startet.
+Ein Workflow benötigt ein Ausführungsereignis und passende Bedingungen. **Document type is Invoice** wählt Dokumente aus; es bedeutet nicht, dass jede Änderung an einer Rechnung automatisch einen weiteren Lauf startet.
 
-<figure><img src="../../../.gitbook/assets/workflow-execution-de-v3.png" alt="Schematische Beispiele: Eine lineare Standard-Folge führt Aktionen nur aus, wenn ihre Bedingungen erfüllt sind; andernfalls endet diese Folge. Ein Advanced-Bedingungsknoten kann getrennte konfigurierte Ergebnispfade verwenden. Ein Pfad wird nur mit Verbindung fortgesetzt. Optionale Standard-Verzweigungen sind nicht dargestellt; dies ist kein Screenshot der DocBits-Oberfläche."><figcaption>Schematische Beispiele: Eine lineare Standard-Folge führt Aktionen nur aus, wenn ihre Bedingungen erfüllt sind; andernfalls endet diese Folge. Ein Advanced-Bedingungsknoten kann getrennte konfigurierte Ergebnispfade verwenden. Ein Pfad wird nur mit Verbindung fortgesetzt. Optionale Standard-Verzweigungen sind nicht dargestellt; dies ist kein Screenshot der DocBits-Oberfläche.</figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-execution-de-v3.png" alt="Schematische Beispiele: Eine lineare Standard-Folge führt Aktionen nur aus, wenn ihre Bedingungen erfüllt sind; andernfalls endet diese Folge. Ein Advanced-Bedingungsknoten kann getrennte konfigurierte Ergebnispfade verwenden. Ein Pfad wird nur mit Verbindung fortgesetzt. Optionale Standard-Verzweigungen sind nicht dargestellt; dies ist kein Screenshot der DocBits-Oberfläche."><figcaption><p>Schematische Beispiele: Eine lineare Standard-Folge führt Aktionen nur aus, wenn ihre Bedingungen erfüllt sind; andernfalls endet diese Folge. Ein Advanced-Bedingungsknoten kann getrennte konfigurierte Ergebnispfade verwenden. Ein Pfad wird nur mit Verbindung fortgesetzt. Optionale Standard-Verzweigungen sind nicht dargestellt; dies ist kein Screenshot der DocBits-Oberfläche.</p></figcaption></figure>
 
 ## Vom Ereignis zur Aktion
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4" %}
+
+**Video:** Wann ein Workflow startet · 0:42 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.vtt)
+
+<details>
+
+<summary>Transkript</summary>
+
+**Eine Statusänderung startet die Workflows** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=0.25)
+
+Workflows starten, wenn sich der Status eines Dokuments ändert. Das erste Mal ist der Fall, wenn ein neues Dokument bereit zur Validierung wird. Die Workflows laufen im Hintergrund, und während sie laufen, ist das Dokument gesperrt.
+
+**Workflow In Progress: das Dokument ist gesperrt** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=15.583)
+
+Im Dokument-Dashboard zeigt das Dokument Workflow In Progress. Es lässt sich nicht öffnen, damit niemand es ändert, während ein Workflow daran arbeitet.
+
+**Fertig: der Status ist zurück** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-start/v1/en.mp4#t=26.683)
+
+Wenn die Workflows fertig sind, aktualisiert sich das Dashboard von selbst: Das Dokument zeigt wieder seinen Status und öffnet sich wie gewohnt. Um zu sehen, was die Workflows getan haben, öffnen Sie das Menü des Dokuments und wählen Workflow logs.
+
+</details>
 
 1. Prüfen Sie Organisation, Berechtigungen, Workflow-Modul und bei Advanced zusätzlich die Advanced-Freigabe.
 2. Bestimmen Sie den Anlass: dokumentbezogene Verarbeitung, expliziter manueller Aufruf oder ein unterstützter Ereignis-Trigger. Verwenden Sie nur Trigger, die der Kartenkatalog Ihrer Version tatsächlich anbietet.
@@ -16,20 +40,20 @@ Ein Workflow benötigt einen Ausführungsanlass und passende Bedingungen. **Doku
 4. Im Advanced Workflow bestimmen Einstieg und verbundene Ergebnisausgänge den Weg. Eine falsche And-Bedingung kann über Orange weiterlaufen; Rot behandelt einen Auswertungsfehler.
 5. Prüfen Sie das Ergebnis am richtigen Ort: Testantwort, gespeicherter Lauf, Dokument oder angeschlossenes Zielsystem.
 
-**Start** dient als manueller Einstieg. Das Übungspaket verwendet einen When-Einstieg für Rechnung und eine zusätzliche Begrenzung auf die Trainingsnummer, damit es auch die Anforderungen der aktuellen Oberfläche erfüllt. Es wird inaktiv importiert und manuell getestet; ein erfolgreicher manueller Test belegt keinen automatischen Dokumentereignis-Trigger.
+**Start** dient als manueller Einstieg. Das Übungspaket verwendet einen When-Einstieg für Invoice und eine exakte Trainingsrechnungsnummer und erfüllt damit die Anforderungen der aktuellen Oberfläche. Importieren Sie es deaktiviert und testen Sie manuell. Ein erfolgreicher manueller Test belegt keinen automatischen Dokumentereignis-Trigger.
 
 ## Speichern, Testen und Aktivieren
 
-| Zustand | Bedeutung |
-| --- | --- |
-| Lokaler Entwurf | Eine Browserkopie ersetzt kein Speichern auf dem Server. |
-| Gespeichert | Die Konfiguration ist vorhanden. Prüfen Sie den Aktivzustand separat; Speichern kann eine neue Regel bereits aktivieren. |
-| Advanced-Test | Prüft den aktuellen Graphen, auch mit ungespeicherten Änderungen. Dokumentaktionen werden im Testmodus simuliert. |
-| Aktiviert | Die Regel kann bei ihrem passenden Ausführungsanlass berücksichtigt werden. Das ersetzt keinen Test dieses Anlasses. |
+| Zustand        | Bedeutung                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------- |
+| Lokaler Entwurf | Eine Browserkopie ersetzt kein Speichern auf dem Server.                                             |
+| Gespeichert    | Die Konfiguration ist vorhanden. Prüfen Sie die Aktivierung getrennt; das Speichern einer neuen Regel kann sie bereits aktivieren. |
+| Advanced-Test  | Wertet den aktuellen Graphen einschließlich ungespeicherter Änderungen aus. Dokumentaktionen werden im Testmodus simuliert. |
+| Aktiviert      | Die Regel kann für ihr passendes Ausführungsereignis berücksichtigt werden. Testen Sie dieses Ereignis getrennt. |
 
-Der Test Manager und der Advanced-Testdialog sind verschiedene Ausführungsoberflächen. Ein Statusvergleich allein bestätigt keine Zuweisung, Nachricht oder Exportzustellung. Prüfen Sie mögliche Nebenwirkungen der verwendeten Testoberfläche vor einem Lauf an echten Dokumenten.
+Der Test Manager und der Advanced-Testdialog sind unterschiedliche Ausführungsoberflächen. Ein Statusvergleich allein bestätigt keine Zuweisung, keine Benachrichtigung und keine Exportzustellung. Prüfen Sie die Nebenwirkungen der ausgewählten Testoberfläche, bevor Sie gegen echte Dokumente laufen.
 
-## Mehrere Workflows und erneute Ausführung
+## Mehrere Workflows und wiederholte Ausführung
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-order/v1/de.mp4" %}
 
@@ -83,22 +107,14 @@ Erreicht ein Workflow das Limit, sehen Sie in seinen Logs nach, warum er so oft 
 
 </details>
 
-Kleinere Werte der **Ausführungsreihenfolge** laufen zuerst. Beispiel: Workflow 100 bereitet ein Feld vor; Workflow 200 prüft dessen Wert. Verwenden Sie unterschiedliche Werte und bestätigen Sie die tatsächlich gelesenen Daten in einem neuen Lauf. Die Position einer Advanced-Karte auf der Arbeitsfläche bestimmt keine Reihenfolge.
+Kleinere Werte der **Ausführungsreihenfolge** laufen zuerst. Beispiel: Workflow 100 bereitet ein Feld vor; Workflow 200 prüft dessen Wert. Verwenden Sie unterschiedliche Werte und bestätigen Sie die tatsächlich gelesenen Daten in einem neuen Lauf. Die Position einer Advanced-Karte auf der Zeichenfläche bestimmt keine Ausführungsreihenfolge.
 
-**Change Status to → Trigger Workflows** kann eine weitere Workflow-Ausführung anstoßen. **Run Workflow** ruft einen ausgewählten Workflow auf. Beide Mechanismen benötigen bewusst gesetzte Bedingungen; sie sind keine Zusicherung einer einmaligen Ausführung. Begrenzen Sie Aufgaben und Exporte über einen fachlichen Bearbeitungszustand und prüfen Sie den zweiten Lauf ausdrücklich. Ein Erledigt-Merkmal allein ist bei gleichzeitigen Aufrufen kein allgemeiner Schutz vor Doppelverarbeitung.
+**Change Status to → Trigger Workflows** kann eine weitere Ausführung anstoßen. **Run Workflow** ruft einen ausgewählten Workflow auf. Beide Mechanismen benötigen bewusst gesetzte Bedingungen; keine dieser beiden garantiert eine einmalige Ausführung. Begrenzen Sie Aufgaben und Exporte über einen fachlichen Bearbeitungszustand und prüfen Sie den zweiten Lauf ausdrücklich. Ein Erledigt-Merkmal allein ist kein allgemeiner Schutz vor gleichzeitiger Doppelverarbeitung.
 
 Weiter mit dem [Advanced-Geschäftsfall](advanced-workflow-case-study.md), dem [Übungspaket](workflow-training-kit.md) und der [Fehlerdiagnose](workflow-troubleshooting.md).
 
-## Zustand und Ausführung getrennt am Bildschirm prüfen
-
-<figure><img src="../../../.gitbook/assets/wf-companion-20261022-inactive-import-check-de.png" alt="Deutsche Workflow-Liste mit eigener Trainingsregel, ausgeschaltetem Aktivschalter, Advanced Workflow, Reihenfolge 500 sowie den Aktionen Aktivieren und Workflow testen"><figcaption><p>Zustandskontrolle an der vorhandenen Trainingsregel: Schalter aus, Menüeintrag „Aktivieren“, eigener Testzugang. Aufnahme aus dem bereits veröffentlichten deutschen Lernvideo, Stufe 1. Das Bild zeigt den kontrollierten Zustand; es ist kein neuer Importnachweis.</p></figcaption></figure>
-
-Der Schalter bestätigt den inaktiven Zustand. **Workflow testen** öffnet einen Testweg; es ist keine Aktivierung für alle passenden Dokumentereignisse. Prüfen Sie anschließend am konkreten Test beziehungsweise gespeicherten Lauf, welcher Einstieg und welche Aktion tatsächlich erreicht wurden. Die angezeigte Ausführungsreihenfolge 500 ordnet diese Regel ein; sie legt nicht die Position ihrer Karten auf der Zeichenfläche fest.
-
-Im [bestehenden Lernvideo Stufe 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-learning-step-01-admin/v1/de.html) zeigt Thomas die Liste und diesen Zustand ab etwa 0:21. Die Unterscheidung zwischen Test und tatsächlicher Dokumentwirkung folgt im selben Film. Es ist kein zusätzliches Einführungsvideo nötig.
-
 ## WF-01: Übung und Abnahme
 
-Notieren Sie für Ihre Regel Anlass, Filter, Aktivzustand und Kartenversion. Prüfen Sie zwei aufeinanderfolgende Ausführungen und die Reihenfolge 100/200 mit einem tatsächlich gelesenen Folgefeld. Trennen Sie erwartete Folgeausführung und beobachteten Lauf.
+Notieren Sie für Ihre Regel Ausführungsereignis, Filter, Aktivzustand und Kartenversion. Prüfen Sie zwei aufeinanderfolgende Läufe und die Reihenfolge 100/200 mit einem tatsächlich gelesenen Folgefeld. Trennen Sie eine erwartete Folgeausführung von einem beobachteten Lauf.
 
-[Lernweg](README.md)
+[Lernweg](./)

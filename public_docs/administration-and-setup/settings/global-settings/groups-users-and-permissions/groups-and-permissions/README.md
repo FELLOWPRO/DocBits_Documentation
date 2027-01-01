@@ -23,7 +23,7 @@ La page est divisée en deux volets. Le volet de gauche est le navigateur de gro
 | Élément | Description |
 |---------|-------------|
 | **Search Group** | Filtre la liste des groupes par nom et description pendant la saisie. |
-| **+ New** | Crée un nouveau groupe. Voir [Créer ou modifier un groupe](#create-or-edit-a-group). |
+| **+ New** | Crée un nouveau groupe. Voir [Créer ou modifier un groupe](#creer-ou-modifier-un-groupe). |
 | **Entrée de groupe** | Sélectionne le groupe et ouvre ses détails dans le volet de droite. Tant qu'aucun groupe n'est sélectionné, le volet de droite affiche *Select a group to view details*. |
 
 Chaque entrée de groupe possède un menu **⋮** (autres actions). Le volet de détails à droite propose les mêmes actions sous forme de boutons-icônes (modifier, gérer le contrôle d'accès, supprimer) et un bouton de fermeture.
@@ -53,16 +53,15 @@ Si un utilisateur ne voit pas un document ou une action qu'il devrait voir, cons
 
 ## Accès aux onglets de menu
 
-Les administrateurs voient une section **Menu tabs** dans le volet de détails du groupe. Elle définit, pour ce groupe, quels onglets de menu les membres du groupe peuvent voir :
+Sélectionnez un groupe et repérez la section **Onglets du menu** dans le volet de détails. Dans cet exemple, vous pouvez donner accès à deux onglets, **Tableau de bord analytique** et **Prise de commandes**.
 
-* Cochez un onglet pour l'accorder à ce groupe.
-* Décochez un onglet pour le retirer à ce groupe.
-* Chaque clic est enregistré immédiatement ; un bref message le confirme.
+* Cochez la case d’un onglet pour le rendre accessible aux membres du groupe.
+* Décochez-la pour retirer l’accès accordé par ce groupe.
 
-Chaque groupe est configuré séparément ; deux groupes peuvent donc voir des onglets de menu différents. La liste ne contient que les onglets qu'un administrateur peut attribuer à un groupe, actuellement le **Analytics dashboard**.
+DocBits enregistre chaque modification immédiatement et affiche une confirmation. Les réglages sont propres à chaque groupe.
 
 {% hint style="info" %}
-**Vide = administrateurs de l'organisation uniquement.** Si aucun onglet n'est coché pour un groupe, les membres de ce groupe ne voient aucun des onglets protégés ; seuls les administrateurs de l'organisation y conservent l'accès.
+Si les deux cases restent vides, ce groupe ne donne accès à aucun de ces onglets. Les administrateurs de l’organisation y ont toujours accès.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Détails du groupe avec la section Menu tabs"><figcaption><p><em>Illustration · anglais</em> — La sélection d'un groupe ouvre ses détails, y compris la section <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-20270101-fr.png" alt="Onglets du menu avec les cases Tableau de bord analytique et Prise de commandes décochées" width="507"><figcaption><p>Aucun onglet du menu n’est sélectionné pour ce groupe.</p></figcaption></figure>

@@ -4,14 +4,14 @@ Elementy kosztowe to opłaty lub inne kwoty, które pojawiają się jako osobne 
 
 ## Włącz ustawienie
 
-1. Otwórz **Settings → Document Processing → Classification and Extraction** (grupa na pasku bocznym **Document Processing**).
-2. Pozostań na **General** i rozwiń **Extraction**.
-3. Znajdź **Table extraction for costing element** poniżej pól wymaganych do wyodrębniania tabel. Administrator może włączyć ten przełącznik dla organizacji.
+1. Jako administrator otwórz **Klasyfikacja I Ekstrakcja** w ustawieniach. Jeśli w menu nie ma tej pozycji, otwórz `/settings/classify-extract` w swoim środowisku DocBits.
+2. Na karcie **Ogólny** rozwiń sekcję **Ekstrakcja**.
+3. Pod listą wymaganych pól włącz opcję **Ekstrakcja tabeli dla elementu kosztowego**.
 
-<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p><em>Ilustracja · angielski</em> — Przełącznik <strong>Table extraction for costing element</strong> znajduje się między <strong>Use Structured Extraction (AI)</strong> a <strong>Auto extract tax code</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-charge-0101-pl.png" alt="Przełącznik „Ekstrakcja tabeli dla elementu kosztowego” nad opcją „Automatyczne wyodrębnianie kodu podatkowego”" width="800"><figcaption><p>Górny przełącznik włącza rozpoznawanie elementów kosztowych. W tym przykładzie jest wyłączony.</p></figcaption></figure>
 
 {% hint style="info" %}
-Sam przełącznik nie tworzy elementów kosztowych ani wierszy faktury. Najpierw skonfiguruj elementy i zaimportuj wymagane dane. Połączony [przewodnik konfiguracji elementów kosztowych](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) opisuje przykład M3. Pozostałe elementy sterowania ekstrakcją opisuje strona [Classification and Extraction](README.md).
+Sam przełącznik nie tworzy elementów kosztowych ani wierszy faktury. Najpierw skonfiguruj elementy i zaimportuj wymagane dane. Połączony [przewodnik konfiguracji elementów kosztowych](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) opisuje przykład M3. Pozostałe elementy sterowania ekstrakcją opisuje strona [Klasyfikacja I Ekstrakcja](README.md).
 {% endhint %}
 
 ## Sprawdź lub popraw pozycję

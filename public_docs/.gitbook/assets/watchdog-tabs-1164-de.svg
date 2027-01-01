@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="de" viewBox="0 0 944 432" width="944" height="432" role="img" aria-labelledby="heading" font-family="Arial, Helvetica, sans-serif">
+  <title id="heading">Wo finde ich welche Einstellung?</title>
+  <rect x="1" y="1" width="942" height="430" rx="18" fill="#f3f8fa" stroke="#cfdee5"/>
+  <text x="25" y="50" font-size="29" font-weight="700" fill="#112d3d">Wo finde ich welche Einstellung?</text>
+  <text x="906" y="49" text-anchor="end" font-size="18" font-weight="700" fill="#136581">WatchDog</text>
+  <g transform="translate(23 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">1</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Allgemein</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Dienststatus und Version prüfen</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">oder WatchDog herunterladen.</text>
+  </g>
+  <g transform="translate(479 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Konfigurationen</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Importordner, Dokumenttyp</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">und Exportziel festlegen.</text>
+  </g>
+  <g transform="translate(23 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">3</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Logs</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Ereignisse nach Zeitraum und</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">Protokollebene filtern.</text>
+  </g>
+  <g transform="translate(479 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">4</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">XSLT-Vorlagen</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Vorlagen für den XML-Export</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">erstellen und prüfen.</text>
+  </g>
+</svg>

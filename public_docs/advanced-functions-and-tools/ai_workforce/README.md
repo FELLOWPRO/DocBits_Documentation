@@ -28,14 +28,22 @@ Una volta abilitata, **AI Workforce** appare nella barra di navigazione principa
 
 ## Dashboard
 
-La **Dashboard** è la tua panoramica dell'AI Workforce — KPI, grafici ed elenchi di attività a colpo d'occhio. Sei tu a scegliere quali metriche visualizzare.
+Nella **Dashboard** puoi seguire il lavoro degli agenti e lo stato delle missioni. Attiva **Agent Fleet** per visualizzare una scheda per ciascun agente.
 
-Per configurare le metriche attive, apri le **Impostazioni** (icona a forma di ingranaggio) e usa il pannello **Widget della dashboard**. Attiva o disattiva ogni widget e premi **Salva**; la tua selezione viene memorizzata come preferenza personale, così ogni utente può personalizzare la propria vista.
+<figure><img src="../../.gitbook/assets/ai-workforce-cards-it-20270101.png" alt="Tre agenti con il ruolo Specialista, tutti in attesa di un incarico"><figcaption><p>Sotto il nome di ogni agente trovi il ruolo e lo stato. La dicitura «oziare» indica che al momento l’agente non sta eseguendo alcuna attività.</p></figcaption></figure>
 
-I widget disponibili includono:
+**La scelta dei widget della dashboard vale per tutta l’organizzazione.** Prima di salvare le modifiche, concorda con il team quali informazioni tenere in vista.
 
-* **Monitoraggio della flotta** — stato in tempo reale di tutti i tuoi agenti.
-* **Schede KPI** — Problemi aperti, Missioni attive, Agenti abilitati, Esecuzioni di oggi, Utilizzo dei token e Approvazioni in sospeso.
+1. Apri **Impostazioni** in AI Workforce.
+2. In **Widget della dashboard** trovi due opzioni chiamate **Missioni attive**. Attiva la scheda KPI per vedere quante missioni sono in corso. Attiva l’elenco per aprire una missione e consultarne le attività. Puoi attivare entrambe le opzioni.
+3. Seleziona **Salva** e controlla il risultato nella **Dashboard**.
+
+<figure><img src="../../.gitbook/assets/ai-workforce-scope-it-20270101.png" alt="Widget della dashboard con Agent Fleet attivo e le sei schede KPI disattivate"><figcaption><p>In questo esempio la dashboard mostra la flotta degli agenti. La scheda KPI Missioni attive è disattivata. Puoi attivare l’elenco delle missioni separatamente.</p></figcaption></figure>
+
+Tra i widget disponibili trovi le seguenti opzioni.
+
+* **Agent Fleet** mostra lo stato di ogni agente.
+* Le **schede KPI** mostrano il numero di questioni aperte, le missioni attive, gli agenti abilitati, le esecuzioni di oggi, l’utilizzo dei token e le approvazioni in sospeso. La voce **Corse oggi** indica quante esecuzioni sono state avviate oggi.
 * **Grafici** — andamento dei problemi nel tempo, missioni per stato, ricezione di e-mail, problemi per priorità, esecuzioni al giorno e utilizzo dei token per agente.
 * **Elenchi** — missioni attive, attività recenti, approvazioni in sospeso, i tuoi problemi aperti, agenti al lavoro ed elementi bloccati.
 

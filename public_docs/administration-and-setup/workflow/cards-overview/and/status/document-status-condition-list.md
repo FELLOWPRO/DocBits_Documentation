@@ -11,8 +11,8 @@
 1. **运算符**
    * **说明**: 决定如何按指定条件评估文档状态。
    * **选项**:
-     * **是**: 如果文档的当前状态与所选状态之一匹配，则触发关联操作。
-     * **不是**: 如果文档的状态与任何所选状态都不匹配，则触发操作。
+     * **Is**: 如果文档的当前状态与所选状态之一匹配，则触发关联操作。
+     * **Is Not**: 如果文档的状态与任何所选状态都不匹配，则触发操作。
 2. **状态（列表）**
    * **说明**: 列出用于比较文档当前状态的具体状态。
    * **可选择的状态**: Error、Export Error、Finished、Rejected、Ready for review、Ready for validation、Pending Approval、Pending second approval、Exported 和 VERTEX TAX REJECTED。可以选择多个。
@@ -21,8 +21,8 @@
 
 * **状态识别**: 文档在 ERP 系统的 Workflow 中流转时，自动识别其当前状态。
 * **条件评估**: 将所选运算符（是或不是）应用于文档状态并与列表中的状态进行比较：
-  * 选择 **是** 时，检查文档状态是否与列表中的任一状态匹配。
-  * 选择 **不是** 时，检查文档状态是否未出现在列表中。
+  * 选择 **is** 时，检查文档状态是否与列表中的任一状态匹配。
+  * 选择 **is not** 时，检查文档状态是否未出现在列表中。
 * **操作执行**: 根据条件评估的结果：
   * **True**: 条件满足时执行预定义的操作或 Workflow。
   * **False**: 条件不满足时跳过或触发替代 Workflow。
@@ -57,7 +57,7 @@
 
 **文档状态：列表中之一** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/zh.mp4#t=0.25)
 
-文档状态列表卡片一次将文档的状态与多个状态进行比较。选择是或不是，然后选择状态。文档处于其中之一时，是成立。
+文档状态列表卡片一次将文档的状态与多个状态进行比较。选择 is 或 is not，然后选择状态。文档处于其中之一时，is 成立。
 
 **示例：两个状态，一个提醒** · [0:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/zh.mp4#t=19.35)
 

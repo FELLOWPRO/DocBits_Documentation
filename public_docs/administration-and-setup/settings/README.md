@@ -34,6 +34,7 @@ El vídeo muestra los cinco grupos de la vista general de Configuración, la bú
 | Recibir documentos por correo, FTP o carga de archivos | Document Processing → Import | [Import](document-processing/import/README.md) |
 | Enviar los documentos procesados al ERP | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Obtener una clave de API o configurar el inicio de sesión único | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Conectar Infor ION o Vertex Tax | Sistema y administración → Integraciones con terceros | [Integraciones con terceros](third-party-integrations.md) |
 | Cambiar quién recibe las alertas por correo | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Use el campo de búsqueda situado en la parte superior de la vista general de Settings para encontrar cualquier página por su nombre; los Quick Links saltan a las páginas más utilizadas.
@@ -84,7 +85,7 @@ Controle cómo se comunica DocBits con los usuarios.
 Gestione integraciones, supervise la actividad del sistema y mantenga la seguridad.
 
 * **Integration & SSO**: claves de API para integraciones externas e inicio de sesión único con proveedores de identidad. Consulte [Integration](global-settings/integration/README.md).
-* **Third-party integrations**: conexiones con sistemas externos.
+* **[Integraciones con terceros](third-party-integrations.md)** – Configure Infor ION y Vertex Tax y elija qué datos de Infor puede consultar DocBits.
 * **Watchdog**: importación automática de documentos desde directorios locales. Consulte [Watchdog](../setup/watchdog/README.md).
 * **Dashboard**: comportamiento del panel, como filtros, ajustes de exportación, permisos de acciones y visualización de estados. Consulte [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit**: eventos del sistema y pistas de auditoría de inicios de sesión y cambios en su organización. Consulte [Access Audit](log-settings/access-audit.md) y [Analytics](log-settings/analytics.md).

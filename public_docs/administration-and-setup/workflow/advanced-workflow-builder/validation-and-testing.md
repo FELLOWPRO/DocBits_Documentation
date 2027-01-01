@@ -67,7 +67,9 @@ Salvar faz as mesmas verificações, mas salva o Workflow mesmo com problemas, e
 
 </details>
 
-Clique no controlo **Validate** (o ícone de círculo de verificação, ou prima <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). A validação verifica o grafo em busca de problemas — nós não ligados, configuração em falta e ligações inválidas — e assinala-os para que os possa corrigir antes de o fluxo de trabalho ser executado em documentos reais.
+Clique na marca de verificação dentro do círculo ou prima <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Os erros e avisos aparecem acima da área de trabalho. Clique numa mensagem que identifique um nó para o localizar.
+
+Ligue **Start** ou **When** ao fluxo e inclua pelo menos uma ação **Then**. Elimine os ciclos e verifique as entradas e saídas. **Wait ALL** e **Wait ANY** exigem pelo menos duas entradas e **OR** requer duas origens distintas. Verifique os cartões em falta e os avisos de versão. Cada espera deve durar mais de zero segundos e não pode exceder 86 400 segundos.
 
 ## Teste
 
@@ -113,7 +115,17 @@ Resumindo: verde é sucesso, laranja uma condição não atendida e vermelho um 
 
 </details>
 
-Clique no controlo **Test** (o ícone de reprodução, ou prima <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>) para executar o fluxo atual contra uma amostra e observar o seu comportamento, sem afetar documentos em produção. Esta é a forma mais rápida de verificar uma alteração que acabou de fazer na tela.
+Para abrir **Selecione o documento de teste**, clique no botão de reprodução da barra de ferramentas ou prima <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. O botão de reprodução do nó **Start** inicia o teste diretamente, sem abrir a janela.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-pt.png" alt="Pesquisa de documentos com os botões Teste sem documento e Teste"><figcaption><p>Em Pesquisar documento, introduza pelo menos dois caracteres, selecione um documento e clique em Teste.</p></figcaption></figure>
+
+Utilize **Teste sem documento** apenas para passos que não leem campos do documento. Para verificar casos limite, abra **Dados personalizados** e introduza JSON válido com a estrutura completa dos dados do documento.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-pt.png" alt="Campo JSON no separador Dados personalizados"><figcaption><p>O texto em inglês é apenas um comentário. Introduza todos os dados do documento, incluindo as informações sobre a disposição dos elementos na página.</p></figcaption></figure>
+
+**Exemplo** – Teste a condição «montante superior a 500» com 499, 500 e 501. Apenas 501 deve satisfazer a condição. Em seguida, remova o campo do montante e verifique como o fluxo reage à falta desse dado.
+
+O teste inclui alterações por guardar, simula ações destrutivas e ignora os tempos de espera. A simulação de um envio não confirma a entrega. O verde indica sucesso, o laranja uma condição falsa, o vermelho um erro e o cinzento um passo ignorado. Consulte a mensagem e a duração de cada nó. Após um teste parcial, repita o cenário desde o início para verificar os passos anteriores e a junção dos ramos.
 
 ## Quando usar qual
 

@@ -16,11 +16,11 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part4/v1/fr.mp4" %}
 
-<figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-fr.svg" alt="Aide au diagnostic des imports, exports et connexions WatchDog."><figcaption><p>Aide au diagnostic des imports, exports et connexions WatchDog.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-diagnosis-1164-fr.svg" alt="Où l’exportation s’est-elle arrêtée ?"><figcaption><p>Avant de relancer une exportation, vérifiez les journaux et le dossier de destination pour éviter un doublon.</p></figcaption></figure>
 
 Cette documentation aide les administrateurs à comprendre les messages d'erreur de WatchDog et à résoudre les problèmes.
 
-**Emplacement dans l'interface :** Settings → System & Administration → Watchdog
+Ouvrez **Paramètres** et recherchez **WatchDog**. Si un fichier manque, vérifiez la dernière connexion du service, puis recherchez le document dans les journaux. Avant de le renvoyer, vérifiez si le destinataire l’a déjà reçu.
 
 ---
 
@@ -28,43 +28,41 @@ Cette documentation aide les administrateurs à comprendre les messages d'erreur
 
 ### 1.1 Général
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-fr.png" alt="Section Télécharger WatchDog et bouton Télécharger maintenant"><figcaption><p>La capture provient d’un environnement de test. Utilisez le téléchargement proposé dans l’environnement DocBits de votre organisation.</p></figcaption></figure>
 
-* **Download:** Téléchargez le dernier WatchDog.exe
-* **API Key:** Copiez la commande de configuration
-* **Auto-Update Schedule:** Configurez la fréquence des mises à jour
-* **Installation Guide:** Instructions d’installation pas à pas
-
-Général réunit l’état, la version, le téléchargement et les instructions de l’environnement. Utilisez une clé API autorisée et ne partagez pas les commandes contenant des secrets.
+* Sélectionnez **Télécharger maintenant** pour obtenir le programme.
+* Suivez le [guide d’installation](watchdog-installation.md) avec la clé API de votre organisation. Gardez cette clé confidentielle.
+* Choisissez la fréquence des mises à jour automatiques.
 
 ### 1.2 Configurations
 
-* **Import Configurations:** Définissez les dossiers surveillés et les types de documents
-* **Export Configurations:** Définissez les destinations et les méthodes d’exportation
-* **Bulk Copy:** Copiez les configurations entre sous-organisations
-* **Import/Export:** Importez et exportez des configurations au format JSON
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-fr.png" alt="Onglet Configurations et boutons de création des règles d’importation et d’exportation"><figcaption><p>Vérifiez le type de document, la sous-organisation et le statut de la règle.</p></figcaption></figure>
+
+* Sélectionnez **Nouvelle configuration d’importation** pour définir les dossiers surveillés et les types de documents.
+* Choisissez **Nouvelle configuration d’exportation** pour définir le mode de transfert et la destination.
+* Pour réutiliser les règles, copiez-les entre sous-organisations ou exportez-les et importez-les au format JSON. Consultez le [guide de configuration](watchdog-v2-configuration.md).
 
 > **Important :** les configurations d’exportation **exigent désormais un type de document** (`doc_type`). Les configurations sans type de document valide sont rejetées.
 
-Les importations définissent les dossiers et le périmètre des documents ; les exportations définissent la méthode et la destination. Les champs de l’assistant dépendent de la méthode. Examinez séparément la portée des actions de copie ou d’importation/exportation des configurations.
+Vérifiez que la règle est active et correspond à la sous-organisation du document.
 
-### 1.3 Statut
+### 1.3 État du service dans Général <a href="#id-1.3-statut" id="id-1.3-statut"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog Service Status"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-fr.png" alt="État du service WatchDog, dernière connexion, version actuelle et ressources disponibles"><figcaption><p>En ligne indique que le service communique avec DocBits. Pour vérifier le résultat d’une exportation, consultez les journaux.</p></figcaption></figure>
 
-* Affiche en temps réel l’état de la connexion de WatchDog
+* Dans **Général**, comparez la **Dernière connexion** avec l’heure de l’incident.
 * **Nouveaux champs :** `last_restart`, `version_first_seen`, `latest_version_checked_at`
-* **Informations système :** Installation path, free RAM, free disk space
+* **Informations système :** chemin d’installation, mémoire vive disponible et espace disque libre
 
 ### 1.4 Journaux
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-logs-fr.png" alt="Onglet Journaux avec Niveau de journalisation, Période et recherche. Les valeurs des événements sont masquées ; la période illustrée ne définit pas une règle universelle de conservation et ne prouve pas la santé du service."><figcaption><p>Onglet Journaux avec Niveau de journalisation, Période et recherche. Les valeurs des événements sont masquées ; la période illustrée ne définit pas une règle universelle de conservation et ne prouve pas la santé du service.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-fr.png" alt="Onglet Journaux avec le champ de recherche et les filtres de niveau et de période"><figcaption><p>Recherchez l’identifiant du document et comparez le début et le résultat de la même opération.</p></figcaption></figure>
 
 Limitez la consultation avec **Niveau de journalisation**, **Période** et recherche de texte. Les événements peuvent inclure `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED` et `SERVICE_RESTART_COMPLETED`.
 
 ### 1.5 Modèles XSLT
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-templates-fr.png" alt="Onglet Modèles XSLT avec Nouveau modèle et des modèles existants dont les noms sont masqués. Aucun menu de ligne n’a été ouvert et aucune transformation n’a été exécutée."><figcaption><p>Onglet Modèles XSLT avec Nouveau modèle et des modèles existants dont les noms sont masqués. Aucun menu de ligne n’a été ouvert et aucune transformation n’a été exécutée.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-fr.png" alt="Onglet Modèles XSLT et bouton Nouveau modèle"><figcaption><p>Cliquez sur Nouveau modèle, puis sur Créer un nouveau modèle pour ouvrir l’éditeur.</p></figcaption></figure>
 
 **Nouveau modèle** ouvre le gestionnaire. Vous pouvez y préparer un éditeur vide et examiner **Valider par rapport à** et **Valider XSLT** avant de sauvegarder un modèle. La configuration d’exportation détermine son utilisation.
 
@@ -81,9 +79,9 @@ Limitez la consultation avec **Niveau de journalisation**, **Période** et reche
 
 **Dossiers concernés :**
 
-* **Watch Folder (Import) :** où WatchDog recherche les nouveaux fichiers
-* **Success Folder :** où les fichiers importés avec succès sont déplacés
-* **Export Folder :** où les fichiers XML/PDF exportés sont écrits
+* **Dossier surveillé :** où WatchDog recherche les nouveaux fichiers
+* **Dossier de destination après importation :** où les fichiers importés avec succès sont déplacés
+* **Dossier d’exportation :** où WatchDog enregistre le fichier XML et, si vous avez activé cette option, le PDF
 
 ---
 
@@ -94,8 +92,8 @@ Limitez la consultation avec **Niveau de journalisation**, **Période** et reche
 | `file_not_found` | Le fichier a été supprimé avant l'importation | Fournir de nouveau le fichier |
 | `invalid_file_type` | Seuls les fichiers PDF sont pris en charge | Retirer les autres types de fichiers |
 | `api_not_accessible` | L'API DocBits est inaccessible | Vérifier le réseau/pare-feu, contrôler l'URL de l'API |
-| `api_check_failed` | Échec du contrôle d'état de l'API | Vérifier l'API Key et la connexion |
-| `upload_failed` | Échec du téléversement vers l'API | Vérifier l'API Key, le réseau et l'état du serveur |
+| `api_check_failed` | Échec du contrôle d'état de l'API | Vérifier la clé API et la connexion |
+| `upload_failed` | Échec du téléversement vers l'API | Vérifier la clé API, le réseau et l'état du serveur |
 
 ---
 
@@ -157,25 +155,25 @@ WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes
 
 | Données envoyées | Description |
 | :--- | :--- |
-| Timestamp | Heure actuelle |
+| Horodatage | Heure actuelle |
 | Version | Version de WatchDog installée |
-| Last Restart | Heure du dernier redémarrage du service |
-| Auto-Update Enabled | Indique si la mise à jour automatique est active |
-| Latest Version | Version disponible la plus récente |
-| Installation Path | Emplacement d'installation de WatchDog |
-| Free RAM / Disk | Ressources système disponibles |
+| Dernier redémarrage | Heure du dernier redémarrage du service |
+| Mises à jour automatiques | Indique si la mise à jour automatique est active |
+| Dernière version | Version disponible la plus récente |
+| Chemin d’installation | Emplacement d'installation de WatchDog |
+| Mémoire et espace disque disponibles | Ressources système disponibles |
 
 ### État de la connexion
 
 | État | Signification |
 | :--- | :--- |
-| ✅ **Online** | WatchDog est connecté et actif |
-| ⚠️ **Offline** | Aucun heartbeat depuis plus de 30 secondes : examinez sa date et les journaux |
-| ❌ **Not Installed** | WatchDog ne s'est jamais connecté |
+| ✅ **En ligne** | WatchDog est connecté et actif |
+| ⚠️ **Hors ligne** | Aucun heartbeat depuis plus de 30 secondes : examinez sa date et les journaux |
+| ❌ **Non installé** | WatchDog ne s'est jamais connecté |
 
 **Erreurs de heartbeat :**
 
-* `Heartbeat failed - invalid API key` → l'API Key n'est pas valide
+* `Heartbeat failed - invalid API key` → la clé API n'est pas valide
 * `Heartbeat failed: 401` → échec de l'authentification
 * `Heartbeat failed: 5xx` → problème côté serveur
 
@@ -186,7 +184,7 @@ WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes
 ### Problème : WatchDog n'importe pas les fichiers
 
 1. Vérifiez que le service est en cours d'exécution : `services.msc` → WatchDog
-2. Consultez les journaux : Settings → WatchDog → Logs Tab
+2. Consultez les journaux : **Paramètres → WatchDog → Journaux**
 3. Vérifiez les autorisations des dossiers pour le compte de service WatchDog
 4. Testez la connexion à l'API : `WatchDog.exe debug` dans CMD
 5. Vérifiez que le type de fichier est PDF
@@ -208,7 +206,7 @@ WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes
 
 ### Problème : la transformation XSLT échoue
 
-1. Le modèle XSLT est-il valide ? (utilisez XSLT Templates Tab → Validate)
+1. Le modèle XSLT est-il valide ? Dans **Modèles XSLT**, ouvrez le modèle associé à l’exportation et cliquez sur **Valider XSLT**.
 2. Le modèle correspond-il au type de document ?
 3. Vérifiez la structure XML du document
 4. L'exportation vers un dossier V3 utilise une transformation côté serveur — vérifiez la connectivité à l'API
@@ -237,35 +235,35 @@ WatchDog communique son état à DocBits par un heartbeat envoyé environ toutes
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part3/v1/fr.mp4" %}
 
 ```bash
-# Configure API connection
+# Configurer la connexion à l’API
 WatchDog.exe -api YOUR_API_KEY
 
-# Install Service
+# Installer le service
 WatchDog.exe install
 
-# Start Service
+# Démarrer le service
 WatchDog.exe start
 
-# Stop Service
+# Arrêter le service
 WatchDog.exe stop
 
-# Run in debug mode (console output)
+# Activer le mode de débogage dans la console
 WatchDog.exe debug
 
-# Uninstall Service
+# Désinstaller le service
 WatchDog.exe remove
 
-# Show version
+# Afficher la version
 WatchDog.exe --version
 
-# List watch folders
+# Lister les dossiers surveillés
 WatchDog.exe --list-folders
 
-# Add/remove watch folder
+# Ajouter ou retirer un dossier surveillé
 WatchDog.exe --add-folder "C:\Import\Invoices"
 WatchDog.exe --remove-folder "C:\Import\Invoices"
 
-# Check Windows service status
+# Vérifier l’état du service Windows
 sc query WatchDog
 ```
 
@@ -282,6 +280,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Niveau de journalisation :** DEBUG, INFO, WARNING, ERROR
 
-**Journaux distants :** WatchDog envoie également ses journaux à DocBits (consultables dans Logs Tab) et, en option, au service de journalisation cloud Logtail.
+**Journaux distants :** WatchDog envoie également ses journaux à DocBits (consultables dans **Journaux**) et, en option, au service de journalisation cloud Logtail.
 
 **Guides associés** · [WatchDog](README.md)

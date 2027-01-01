@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" viewBox="0 0 944 432" width="944" height="432" role="img" aria-labelledby="heading" font-family="Arial, Helvetica, sans-serif">
+  <title id="heading">Le fichier est-il déjà arrivé ?</title>
+  <rect x="1" y="1" width="942" height="430" rx="18" fill="#f3f8fa" stroke="#cfdee5"/>
+  <text x="25" y="50" font-size="29" font-weight="700" fill="#112d3d">Le fichier est-il déjà arrivé ?</text>
+  <text x="906" y="49" text-anchor="end" font-size="18" font-weight="700" fill="#136581">WatchDog</text>
+  <g transform="translate(23 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">1</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Identifier le document</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Notez son identifiant et l’heure de la</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">tentative d’exportation.</text>
+  </g>
+  <g transform="translate(479 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Ouvrir les journaux</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Recherchez cet identifiant et choisissez</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">la période correspondante.</text>
+  </g>
+  <g transform="translate(23 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">3</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Comparer les événements</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Vérifiez si le début de l’exportation</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">est suivi d’un succès ou d’une erreur.</text>
+  </g>
+  <g transform="translate(479 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">4</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Vérifier la destination</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Si le fichier est déjà arrivé, vérifiez</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">la confirmation avant de le renvoyer.</text>
+  </g>
+</svg>

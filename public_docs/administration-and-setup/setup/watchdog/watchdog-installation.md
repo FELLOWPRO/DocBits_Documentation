@@ -16,7 +16,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part4/v1/fr.mp4" %}
 
-<figure><img src="../../../.gitbook/assets/watchdog-installation-fr.svg" alt="Installation de WatchDog et principaux prérequis."><figcaption><p>Installation de WatchDog et principaux prérequis.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-setup-1164-fr.svg" alt="Installer WatchDog sous Windows"><figcaption><p>Étapes pour installer le service et vérifier la connexion à DocBits.</p></figcaption></figure>
 
 > **Recommandé :** utilisez la configuration moderne décrite ci-dessous. Les configurations WatchDog sont désormais créées directement dans l’application DocBits — aucun fichier de configuration local n’est nécessaire.
 
@@ -43,7 +43,9 @@ Les chemins réseau UNC, comme `\\server\share`, nécessitent l’accès de la v
 
 ### 2. Télécharger WatchDog
 
-Dans **Settings → System & Administration → Watchdog → General Tab**, téléchargez `WatchDog.exe` adapté à l’environnement et placez le fichier `WatchDog.exe` téléchargé dans `C:\WatchDog\`.
+Dans **Paramètres → WatchDog → Général → Télécharger maintenant**, téléchargez `WatchDog.exe` adapté à l’environnement et placez le fichier `WatchDog.exe` téléchargé dans `C:\WatchDog\`.
+
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-fr.png" alt="Section Télécharger WatchDog et bouton Télécharger maintenant"><figcaption><p>La capture provient d’un environnement de test. Utilisez le téléchargement proposé dans l’environnement DocBits de votre organisation.</p></figcaption></figure>
 
 ### 3. Configurer la connexion à l’API
 
@@ -70,36 +72,38 @@ WatchDog.exe start
 
 ### 6. Définir les importations et exportations
 
-Ouvrez **Settings → System & Administration → Watchdog → Configurations Tab**. **New Import Configuration** définit notamment les dossiers et le périmètre ; **New Export Configuration** ouvre l’assistant d’exportation. Choisissez un type de document pour l’exportation et vérifiez les paramètres propres à la méthode sélectionnée.
+Ouvrez **Paramètres → WatchDog → Configurations**.
 
-> **Important :** les configurations d’exportation exigent un **document type**. Toutes les configurations sont gérées de manière centralisée dans DocBits, et non dans des fichiers de configuration locaux.
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-fr.png" alt="Onglet Configurations et boutons de création des règles d’importation et d’exportation"><figcaption><p>Vérifiez le type de document, la sous-organisation et le statut de la règle.</p></figcaption></figure>
+
+* Dans **Nouvelle configuration d’importation**, choisissez les dossiers à surveiller et les types de documents.
+* Dans **Nouvelle configuration d’exportation**, choisissez le type de document, la méthode et la destination.
+
+> **Important :** les configurations d’exportation exigent un **type de document**. Toutes les configurations sont gérées de manière centralisée dans DocBits, et non dans des fichiers de configuration locaux.
 
 ### 7. Configurer le démarrage automatique
 
 1. Ouvrez **Services** (`Win + R` → `services.msc`)
 2. Recherchez **WatchDog** dans la liste des services
 3. Double-cliquez pour ouvrir les propriétés
-4. Définissez **Startup Type** sur **Automatic (Delayed Start)**
+4. Définissez **Type de démarrage** sur **Automatique (début différé)**
 5. Cliquez sur **OK**
 
 ## Vérifier l’installation
 
 Après l’installation, vérifiez l’état de WatchDog dans DocBits :
 
-**Settings → WatchDog → General Tab**
+**Paramètres → WatchDog → Général**
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-fr.png" alt="État du service WatchDog, dernière connexion, version actuelle et ressources disponibles"><figcaption><p>En ligne indique que le service communique avec DocBits. Pour vérifier le résultat d’une exportation, consultez les journaux.</p></figcaption></figure>
 
-Cette vue montre Hors ligne dans l’environnement de test ; elle ne constitue pas la preuve d’une installation ou d’une connexion réussie.
-
-* ✅ **Online** — WatchDog est connecté et envoie des heartbeats
-* La version, le dernier redémarrage et les informations système doivent être visibles
+Quand **En ligne** s’affiche, vérifiez la version et l’heure de la dernière connexion. Suivez le [guide de configuration](watchdog-v2-configuration.md) et importez un document de test. En cas d’erreur, consultez la [FAQ de WatchDog](watchdog-admin-faq.md).
 
 ## Référence des commandes
 
 | Commande | Description |
 | :--- | :--- |
-| `WatchDog.exe -api KEY` | Configurer l'API Key |
+| `WatchDog.exe -api KEY` | Configurer la clé API |
 | `WatchDog.exe install` | Installer en tant que service Windows |
 | `WatchDog.exe start` | Démarrer le service |
 | `WatchDog.exe stop` | Arrêter le service |
@@ -121,29 +125,31 @@ Le fichier local `watchdog-config.json` appartient aux anciennes configurations 
 <details>
 <summary>Configuration V1 (cliquer pour développer)</summary>
 
+Les quatre captures suivantes montrent l’ancienne interface en anglais. Pour une installation actuelle, suivez la procédure ci-dessus.
+
 ### Configurer WatchDog dans DocBits (V1)
 
 1. **Accéder aux paramètres WatchDog**
-   * Accédez à **Settings → System & Administration → Watchdog**
-2. **Folder Settings**
+   * Accédez à **Paramètres → Système et administration → WatchDog**
+2. **Paramètres des dossiers**
    * Définissez les chemins : `C:/WatchDog/Read` et `C:/WatchDog/Processed`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="WatchDog Folder Settings"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="V1 · Dossiers d’entrée et de destination"><figcaption><p>Dossiers d’entrée et de destination (image d’archive de la version 1 en anglais).</p></figcaption></figure>
 
-3. **General Settings**
+3. **Paramètres généraux**
    * Sélectionnez les types de document, configurez la destination d’exportation
 
-   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="WatchDog General Settings"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="V1 · Types de documents et destination"><figcaption><p>Types de documents et destination (image d’archive de la version 1 en anglais).</p></figcaption></figure>
 
-4. **Export Configurations**
+4. **Configurations d’exportation**
    * Affiche les exportations configurées pour le traitement on-premise
 
-   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="WatchDog Export Configurations"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="V1 · Liste des configurations d’exportation"><figcaption><p>Liste des configurations d’exportation (image d’archive de la version 1 en anglais).</p></figcaption></figure>
 
-5. **Download Configuration**
+5. **Télécharger la configuration**
    * Téléchargez le fichier de configuration et placez-le dans `C:\WatchDog\`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Download Configuration"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="V1 · Téléchargement de la configuration"><figcaption><p>Téléchargement de la configuration (image d’archive de la version 1 en anglais).</p></figcaption></figure>
 
 </details>
 

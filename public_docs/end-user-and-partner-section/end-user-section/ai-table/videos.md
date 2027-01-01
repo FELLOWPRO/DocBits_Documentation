@@ -38,11 +38,16 @@ Une colonne qui remplit trois champs, une remise qui n'est pas lue et des lignes
 
 ### Remise, taxes et lignes à quantité nulle <a href="#id-4.-remise-taxes-et-lignes-a-quantite-nulle" id="id-4.-remise-taxes-et-lignes-a-quantite-nulle"></a>
 
-*Langue de la vidéo · anglais*
+Le total de la facture canadienne est juste, mais six valeurs manquent dans le tableau. Retrouvez les remises et les taxes, puis vérifiez que les frais de transport restent dans la bonne colonne sur une facture britannique. Sur la facture américaine, comparez les quantités commandées et livrées avant de valider les lignes.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4" %}
 
-Remise et taxes manquantes sur des factures canadiennes et britanniques, et des lignes qui n'ont pas été expédiées. Environ 1,4 minute.
+[Voir la vidéo en français avec les sous-titres (3 min 22 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/b20ccc964d394430/index.html?v=ai-table-part4) · [Télécharger les sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.vtt) · [Ouvrir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4)
+
+* [0:00 · Canada · Retrouver la remise et le montant de taxe](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4#t=0.0)
+* [1:21 · Royaume-Uni · Vérifier la TVA sur les frais de transport](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4#t=81.125)
+* [1:59 · États-Unis · Écarter les articles non livrés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4#t=119.417)
+* [2:42 · Contrôler les totaux et distinguer enregistrement et formation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4#t=162.542)
 
 ### Ce que l'IA lit déjà correctement <a href="#id-5.-ce-que-lia-lit-deja-correctement" id="id-5.-ce-que-lia-lit-deja-correctement"></a>
 

@@ -34,6 +34,7 @@ W obszarze **Settings** administratorzy konfigurują DocBits dla swojej organiza
 | Odbierać dokumenty e-mailem, przez FTP lub przesyłanie plików | Document Processing → Import | [Import](document-processing/import/README.md) |
 | Wysyłać przetworzone dokumenty do ERP | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Uzyskać klucz API lub skonfigurować logowanie jednokrotne | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Łączenie z Infor ION lub Vertex Tax | System i administracja → Integracje z rozwiązaniami innych firm | [Integracje z rozwiązaniami innych firm](third-party-integrations.md) |
 | Zmienić, kto otrzymuje alerty e-mail | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Użyj pola wyszukiwania u góry przeglądu Ustawień, aby znaleźć dowolną stronę po nazwie; szybkie linki prowadzą do najczęściej używanych stron.
@@ -84,7 +85,7 @@ Kontroluj, jak DocBits komunikuje się z użytkownikami.
 Zarządzaj integracjami, monitoruj aktywność systemu i dbaj o bezpieczeństwo.
 
 * **Integration & SSO**: klucze API dla integracji zewnętrznych i Single Sign-On z dostawcami tożsamości. Zobacz [Integration](global-settings/integration/README.md).
-* **Third-party integrations**: połączenia z systemami zewnętrznymi.
+* **[Integracje z rozwiązaniami innych firm](third-party-integrations.md)** – Skonfiguruj połączenia z Infor ION i Vertex Tax i wybierz dane, które DocBits może odczytywać z systemów Infor.
 * **Watchdog**: automatyczny import dokumentów z katalogów lokalnych. Zobacz [Watchdog](../setup/watchdog/README.md).
 * **Dashboard**: zachowanie pulpitu, takie jak filtry, ustawienia eksportu, uprawnienia do akcji i wyświetlanie statusów. Zobacz [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit**: zdarzenia systemowe i ścieżki audytu logowań i zmian w całej organizacji. Zobacz [Access Audit](log-settings/access-audit.md) i [Analytics](log-settings/analytics.md).

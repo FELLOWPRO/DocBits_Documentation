@@ -96,9 +96,7 @@ Só os administradores da organização podem ativar e desativar a funcionalidad
 1. Abra **Configurações > Informações da empresa**.
 2. Abra a secção **Delegação no fluxo de trabalho de aprovação** e ative **Habilitar delegações**.
 
-![Interruptor das delegações nas informações da empresa](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
-
-*Imagem · alemão*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-pt.png" alt="Interruptor das delegações nas informações da empresa" width="800"><figcaption></figcaption></figure>
 
 Ao desativar a funcionalidade, as entradas de menu e as páginas desaparecem. As regras guardadas mantêm-se. O DocBits volta a verificar as aprovações como antes da ativação. Ninguém pode voltar a aprovar como substituto enquanto a funcionalidade estiver desativada.
 

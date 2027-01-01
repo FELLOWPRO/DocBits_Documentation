@@ -6,16 +6,16 @@
 
 | 如果您的文档…… | 使用 |
 | --- | --- |
-| 作为文件放置在 FTP、FTPS 或 SFTP 服务器上 | [FTP 导入](#ftp-import) |
-| 到达您拥有的邮箱（IMAP 或 Microsoft 365） | [电子邮件导入](#email-import) |
-| 可由获批的发件人直接发送到 DocBits 地址 | [入站电子邮件](#inbound-emails) |
+| 作为文件放置在 FTP、FTPS 或 SFTP 服务器上 | [FTP 导入](#ftp-dao-ru) |
+| 到达您拥有的邮箱（IMAP 或 Microsoft 365） | [电子邮件导入](#dian-zi-you-jian-dao-ru) |
+| 可由获批的发件人直接发送到 DocBits 地址 | [入站电子邮件](#ru-zhan-dian-zi-you-jian) |
 
 <figure><img src="../../../../.gitbook/assets/import-overview-20261207-zh.png" alt="导入设置页面，包含“查看导入流程”按钮、“FTP 导入”卡片和“电子邮件导入”卡片，各自带有“新的”和导入日志按钮"><figcaption><p>导入页面：<strong>FTP 导入</strong>和<strong>电子邮件导入</strong>，各自带有自己的<strong>新的</strong>按钮和导入日志按钮。此示例中的服务器、邮箱和用户名已替换为示例值。</p></figcaption></figure>
 
 ## 如何访问
 
 1. 依次转到**设置** → **文档处理** → **导入**。
-2. 展开所需的部分。**FTP 导入**和**电子邮件导入**各自带有自己的**新的**按钮。只有在为您的组织启用了入站电子邮件选项时，才会显示**入站电子邮件**部分（参见 [Inbound Emails](#inbound-emails)）。
+2. 展开所需的部分。**FTP 导入**和**电子邮件导入**各自带有自己的**新的**按钮。只有在为您的组织启用了入站电子邮件选项时，才会显示**入站电子邮件**部分（参见 [入站电子邮件](#ru-zhan-dian-zi-you-jian)）。
 
 ## 查看导入流程
 
@@ -92,7 +92,7 @@
 
 ## 电子邮件导入
 
-已连接的邮箱与 [Inbound Emails](#inbound-emails) 中描述的 DocBits 入站电子邮件地址是分开的。请选择适合您流程的方法。
+已连接的邮箱与 [入站电子邮件](#ru-zhan-dian-zi-you-jian) 中描述的 DocBits 入站电子邮件地址是分开的。请选择适合您流程的方法。
 
 列表按连接显示用户名、电子邮件地址、共享电子邮件地址、协议、加密方式、子组织、文件夹、文档路由、最后更改者（**Updated By**）以及更改时间（**Last Modified On**）。介绍文字链接到 DocBits 网站上的更多信息。
 
@@ -124,24 +124,24 @@
 
 ### 添加新的 IMAP 连接
 
-1. 在**电子邮件导入**中点击**新的**，并在 **Protocol** 下选择 **IMAP**。
-2. 在 **Email Server Setup** 中，输入服务器名称、端口、加密方式（**SSL** 或 **TLS**）、用户名、电子邮件地址和密码。使用您的邮件提供商要求的值；993 是常用的 IMAP over SSL 端口，但必须与您的提供商一致。
+1. 在**电子邮件导入**中点击**新的**，并在 **协议** 下选择 **IMAP**。
+2. 在 **电子邮件服务器设置** 中，输入服务器名称、端口、加密方式（**SSL** 或 **TLS**）、用户名、电子邮件地址和密码。使用您的邮件提供商要求的值；993 是常用的 IMAP over SSL 端口，但必须与您的提供商一致。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup，包含协议、服务器、端口、加密、账户凭据和 Next"><figcaption><p><em>图示语言 · 英语</em> — 在点击 Next 之前填写所需的服务器和账户字段。密码区域已被遮盖；此示例未提交任何邮箱凭据。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-server-20270101-zh.png" alt="IMAP 连接示例使用服务器 mail.example.com、端口 993 和 SSL 加密。请以邮件服务商提供的参数为准。" width="700"><figcaption><p>IMAP 连接示例使用服务器 mail.example.com、端口 993 和 SSL 加密。请以邮件服务商提供的参数为准。</p></figcaption></figure>
 
-**Password** 旁的复制图标会将输入的密码复制到剪贴板。**Cancel** 或关闭图标会在不保存的情况下离开此新连接向导。
+**密码** 旁的复制图标会将输入的密码复制到剪贴板。**取消** 或关闭图标会在不保存的情况下离开此新连接向导。
 
-3. 点击 **Next** 打开 **Options**。选择 **Merge attached documents** 或 **Block duplicate filename import**。**Email Notification** 会在导入后启用确认电子邮件；仅当需要该行为时才启用它。
+3. 点击 **下一个** 打开 **选项**。选择 **合并附加文档** 或 **阻止重复文件名导入**。**电子邮件通知** 会在导入后启用确认电子邮件；仅当需要该行为时才启用它。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="IMAP Options 步骤，显示合并附件、重复文件名过滤、电子邮件通知、Back 和 Next"><figcaption><p><em>图示语言 · 英语</em> — Options 将导入行为与电子邮件通知分开。在此未保存的示例中，两个复选框和通知开关均处于关闭状态。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-options-20270101-zh.png" alt="选择是否合并附件、阻止导入同名文件，或在导入完成后接收确认邮件。" width="700"><figcaption><p>选择是否合并附件、阻止导入同名文件，或在导入完成后接收确认邮件。</p></figcaption></figure>
 
-4. 点击 **Next** 打开 **Config**。选择所需的 **Sub-Organizations**，检查现有的 **API Key**，设置导入错误的接收方，并检查 **Document Routing**。仅在流程需要其他选项时才展开 **Advanced Settings**。
+4. 点击 **下一个** 打开 **配置**。选择所需的 **子组织**，检查现有的 **API 密钥**，设置导入错误的接收方，并检查 **文件路由**。仅在流程需要其他选项时才展开 **高级设置**。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="IMAP Config 步骤，包含组织、被遮盖的 API 密钥、错误通知、文档路由、Advanced Settings 和 Save"><figcaption><p><em>图示语言 · 英语</em> — Config 汇集了组织分配、现有密钥、错误通知和路由。密钥已被遮盖，且尚未使用 Save。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-config-20270101-zh.png" alt="保存前请核对子组织、错误通知和文档的发送目标。图中的 API 密钥已隐藏。" width="700"><figcaption><p>保存前请核对子组织、错误通知和文档的发送目标。图中的 API 密钥已隐藏。</p></figcaption></figure>
 
-在 **Config** 中，眼睛图标显示或隐藏现有的 **API Key**，**Copy** 将其复制到剪贴板。这两个控件都不会生成新密钥。
+在 **配置** 中，眼睛图标显示或隐藏现有的 **API 密钥**，**复制** 将其复制到剪贴板。这两个控件都不会生成新密钥。
 
-5. 配置准备好后点击 **Save**。然后在已保存连接的 **Actions** 菜单中使用 **Activate** 启动自动处理。
+5. 配置准备好后点击 **保存**。然后在已保存连接的 **Actions** 菜单中使用 **Activate** 启动自动处理。
 
 对于已保存的 IMAP 连接，**Edit** 提供文件夹和导入后处理选项。仅当连接已创建且可用文件夹能够加载后，才选择源文件夹和已移动电子邮件的目标文件夹。
 
@@ -151,13 +151,13 @@
 
 ### 添加新的 OAuth Office365 连接
 
-1. 在**电子邮件导入**中点击**新的**，并在 **Protocol** 下选择 **OAuth Office365**。对于由管理员管理的租户应用程序，选择 **OAuth Office365 - Tenant** 并按照 [O365 Tenant](o365-tenant.md) 操作。
-2. 在身份验证之前检查 **Document Routing**。
+1. 在**电子邮件导入**中点击**新的**，并在 **协议** 下选择 **OAuth Office365**。对于由管理员管理的租户应用程序，选择 **OAuth Office365 - Tenant** 并按照 [O365 Tenant](o365-tenant.md) 操作。
+2. 在身份验证之前检查 **文件路由**。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365 设置，显示 Document Routing 和 Microsoft 身份验证之前的 Authenticate 按钮"><figcaption><p><em>图示语言 · 英语</em> — 在 Authenticate 之前选择路由。此视图处于登录之前；尚未启动 Microsoft 身份验证。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-oauth-20270101-zh.png" alt="选择 OAuth Office365 后，请先指定文档的发送目标，再启动 Microsoft 身份验证。" width="700"><figcaption><p>选择 OAuth Office365 后，请先指定文档的发送目标，再启动 Microsoft 身份验证。</p></figcaption></figure>
 
-3. 邮箱连接获得授权后点击 **Authenticate**。使用 DocBits 显示的代码完成 Microsoft 设备代码登录，然后返回并选择 **Finish Authentication**。
-4. 身份验证后，检查为该连接提供的组织、文件夹、共享邮箱、移动文件夹和错误通知选项。当 **Next** 可用时使用它继续前往 **Config**，然后保存预期设置。
+3. 邮箱连接获得授权后点击 **认证**。使用 DocBits 显示的代码完成 Microsoft 设备代码登录，然后返回并选择 **Finish Authentication**。
+4. 身份验证后，检查为该连接提供的组织、文件夹、共享邮箱、移动文件夹和错误通知选项。当 **下一个** 可用时使用它继续前往 **配置**，然后保存预期设置。
 5. 当应运行自动导入时，激活已保存的连接。对于已保存的连接，在提供 **Import** 时，它会启动实际导入；请谨慎使用。
 
 ### OAuth Office365 的操作

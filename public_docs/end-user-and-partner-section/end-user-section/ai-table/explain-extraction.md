@@ -6,18 +6,18 @@
 
 表格下方的四个按钮用于说明提取结果。
 
-<figure><img src="../../../.gitbook/assets/ai-table-explain-buttons-en.png" alt="“解释提取”（Explain extraction）、“打开为页面”（Open as page）、“处理流程”（Processing pipeline）和“人工智能建议”（AI advice）按钮"><figcaption><p><em>图示语言 · 英语</em> — 说明按钮。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-explain-buttons-0101-zh.png" alt="解释提取、打开为页面、处理流程和人工智能建议四个按钮" width="800"><figcaption><p>在 AI 提取的表格下方选择要查看的说明。</p></figcaption></figure>
 
 * **解释提取** 会打开 _AI表格是如何得出其数值的_，其中包含文档、AI 提取信息（层级、识别出的列数和行数）、与当前结构的映射，以及各列的结果和来源。
 * **打开为页面** 会在单独的窗口中显示相同的说明。
 * **处理流程** 会列出文档的处理步骤，以及处理在哪一步停止。
-* **人工智能建议** 会询问 Nexus 如何改进提取结果，并列出具体建议，例如 _Enable structured output_ 或 _Add an instruction tag for Net Amount_。这些只是建议，由你决定是否采纳。
+* **人工智能建议** 会询问 Nexus 如何改进提取结果，并列出具体建议，例如启用结构化输出，或为净额列添加一条指令。建议内容可能以英文显示。请先核对发票，再决定是否采纳。
 
 <figure><img src="../../../.gitbook/assets/ai-table-explain-zh.png" alt="包含四个步骤的“解释提取”（Explain extraction）对话框"><figcaption><p>解释提取（Explain extraction）：从文档到结果的四个步骤。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/ai-table-advice-en.png" alt="包含两条建议的 “人工智能建议”（AI advice）对话框"><figcaption><p><em>图示语言 · 英语</em> — 人工智能建议（AI advice）会提出后续步骤建议。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-advice-0101-zh.png" alt="人工智能建议窗口中的三条英文建议" width="720"><figcaption><p>本例中，Nexus 建议补充位置和总金额的提取说明，或更换 AI 层级。请先核对原件中是否存在所需信息。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/ai-table-pipeline-en.png" alt="“处理流程”（Processing pipeline）对话框"><figcaption><p><em>图示语言 · 英语</em> — 处理流程（Processing pipeline）会显示文档在哪一步停止；此处显示文档停在字段验证阶段。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-pipeline-0101-zh.png" alt="处理流程在第 11 步字段验证处标出缺少必填字段" width="720"><figcaption><p>部分步骤名称和状态以英文显示。找到“在此停止”标记，本例停在字段验证（Field Validation）这一步。</p></figcaption></figure>
 
 这些说明属于 **分析仪表板** 模块。如果没有该模块的许可证，或者你的角色无权访问分析选项卡，DocBits 会告知你需要向管理员提出什么请求（在设置 → 模块中启用该模块，或在设置 → 角色中为你的角色授予该选项卡的访问权限）。
 

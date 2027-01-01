@@ -8,20 +8,9 @@ De actiekolom van het dashboard bevat per document twee dingen: een pictogram da
 
 Welke opties u ziet, hangt af van uw rechten, de documentstatus, de instellingen van uw organisatie en de actieve modules. Een optie die niet op een document van toepassing is, wordt niet getoond. Ontbreekt een verwachte optie, controleer dan eerst de voorwaarden in de onderstaande tabel en vraag daarna uw beheerder.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-nl.png" alt="Acties voor een pdf-factuur die klaar is voor validatie" width="248"><figcaption><p>Open het menu met de drie puntjes in de rij. Voor deze factuur zijn tien acties beschikbaar. De opties voor workflows hangen af van de voorwaarden verderop.</p></figcaption></figure>
 
 ## Alle opties in één overzicht
 
@@ -66,11 +55,15 @@ Hoe DocBits duplicaten herkent, wordt per documenttype ingesteld, zie [Duplicaat
 
 U ziet de optie als u het document mag bijwerken, het document niet is voltooid, niet in een workflow staat, niet actief in verwerking is of wordt herstart, en de instelling **Toewijzen aan** van uw organisatie het toestaat: **Alleen voor Admin** (alleen beheerders, de standaardwaarde) of **Alle gebruikers**. Zie [Dashboardinstellingen](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-nl.png" alt="Keuze van de suborganisatie en de ontvanger" width="400"><figcaption><p>Kies een gebruiker of een groep. Controleer de ontvanger voordat u de toewijzing opslaat.</p></figcaption></figure>
+
 ## Documentstroom
 
 **Doel:** begrijpen welke verwerkingsstappen een document heeft doorlopen en waar het vastzit.
 
 **Documentstroom** is voor elk document beschikbaar en opent de verwerkingsgeschiedenis op een eigen pagina als genummerde kaarten met module, status, duur en logboeken per stap. Zie [Documentstroom](document-flow.md) voor het lezen van de kaarten.
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-nl.png" alt="Voortgang van de factuur in de documentstroom" width="320"><figcaption><p>Van de 15 stappen zijn er 12 voltooid en staan er 3 in de wacht. De voortgang is dus 80%.</p></figcaption></figure>
 
 ## Download
 
@@ -102,9 +95,13 @@ Opnieuw starten verwijdert de geëxtraheerde gegevens en uw correcties. Controle
 
 **Doel:** alleen de eerste pagina's van een zeer lang document verwerken, of alle pagina's van een document dat was afgekapt.
 
-**Opnieuw beginnen met pagina's** doet hetzelfde als **Opnieuw starten**, maar vraagt eerst hoeveel pagina's moeten worden verwerkt. Kies in het dialoogvenster alle pagina's of een bereik (**Variëren van** 1 **naar** een getal; de start is altijd pagina 1 en de standaardwaarde is 5) en kies daarna **Opnieuw starten**. Het document wordt opnieuw vanuit het originele bestand verwerkt, met alleen de pagina's tot dat getal. De limiet wordt bij het document opgeslagen, dus latere gewone herstarts behouden haar totdat u alle pagina's kiest. Ongeldige waarden worden geweigerd.
+**Opnieuw beginnen met pagina's** doet hetzelfde als **Opnieuw starten**, maar vraagt eerst hoeveel pagina's moeten worden verwerkt. Kies **Alle pagina's** om het hele bestand te verwerken. Kies **Variëren van** voor een deel van het bestand en vul rechts de laatste pagina in. De verwerking begint altijd op pagina 1 en eindigt standaard op pagina 5. Klik op **Opnieuw starten**. Het document wordt opnieuw vanuit het originele bestand verwerkt, met alleen de pagina's tot dat getal. De limiet wordt bij het document opgeslagen, dus latere gewone herstarts behouden haar totdat u **Alle pagina's** kiest. Ongeldige waarden worden geweigerd.
 
 Dezelfde zichtbaarheidsregels als bij **Opnieuw starten** gelden, en de optie is niet beschikbaar zolang een document op kwaliteitsbevestiging wacht. Dezelfde waarschuwing over verwijderde gegevens geldt ook hier.
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-nl.png" alt="Paginabereik beperkt tot de eerste pagina" width="420"><figcaption><p>Het bereik begint altijd op pagina 1. Vul rechts een 1 in om alleen de eerste pagina te verwerken.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-nl.png" alt="Alle pagina’s geselecteerd" width="420"><figcaption><p>Selecteer alle pagina’s om de eerdere limiet bij de volgende herstart op te heffen.</p></figcaption></figure>
 
 ## Werkprocessen opnieuw starten
 
@@ -118,7 +115,9 @@ De optie wordt aan beheerders getoond als Workflows zijn ingeschakeld, en alleen
 
 **Doel:** zien wat er met een document is gebeurd en wie de status heeft gewijzigd.
 
-**Documentlogboeken** opent een venster met de vastgelegde vermeldingen (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Zie [Documentlogboeken](README.md#documentlogboeken) in de dashboardhandleiding voor de details van het venster. De optie wordt altijd getoond.
+**Documentlogboeken** opent een venster met de vastgelegde vermeldingen (**Gewijzigd Door/Op**, **Beschrijving**, **Vorige Status**, **Huidige Status**). Zie [Documentlogboeken](README.md#documentlogboeken) in de dashboardhandleiding voor de details van het venster. De optie wordt altijd getoond.
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-nl.png" alt="Kolomkoppen van het documentlogboek" width="800"><figcaption><p>Vergelijk de laatste twee kolommen om de statuswijziging te zien. Links ziet u wie wat heeft gewijzigd en wanneer.</p></figcaption></figure>
 
 ## Workflowlogboeken
 
@@ -132,11 +131,15 @@ De optie wordt aan beheerders getoond als Workflows zijn ingeschakeld, en alleen
 
 **Logboeken van regeluitvoering** opent het regellogboek van het document in een dialoogvenster op volledig scherm; het document en het documenttype zijn al ingevuld. De weergave is alleen-lezen. De optie wordt aan beheerders getoond als het documenttype Lay-outs beheren, Transformatieregels of Aangepaste validatieregels gebruikt. Zie [Regeluitvoeringslogboeken](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-nl.png" alt="Filters voor de uitvoering van regels" width="508"><figcaption><p>Kies het type regel en controleer of de regel is uitgevoerd en met welk resultaat.</p></figcaption></figure>
+
 ## Analyseren
 
 **Doel:** een uitleg krijgen over hoe het document is verwerkt, inclusief tijdsduren.
 
 **Analyseren** opent de analyse van het document door de assistent in een paneel naast de tabel; in smalle vensters ligt het paneel over de tabel. Kiest u **Analyseren** opnieuw voor hetzelfde document, dan start de analyse opnieuw. De optie is beschikbaar als een beheerder de **Validatieassistent** heeft ingeschakeld in de bedrijfsinformatie (sectie Assistants); zie [Bedrijfsinformatie](../../../administration-and-setup/settings/global-settings/company-information/README.md). Dezelfde analyse opent ook vanuit het statusvenster. Zijn er voor het document geen verwerkingstijden vastgelegd, dan meldt het paneel dat.
+
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-nl.png" alt="Verwerkingstijd per fase" width="380"><figcaption><p>De extractie duurde 4,46 seconden. De wachttijden staan apart vermeld. Sommige technische fasen hebben een Engelse naam.</p></figcaption></figure>
 
 ## Verwijderen
 
@@ -145,6 +148,8 @@ De optie wordt aan beheerders getoond als Workflows zijn ingeschakeld, en alleen
 **Verwijderen** haalt het document uit het dashboard nadat u de waarschuwing **Waarschuwing: Dit document wordt verwijderd.** hebt bevestigd. U hebt het recht nodig om het document te verwijderen. Documenten die al zijn geëxporteerd of voltooid, en documenten die worden verwerkt (actief, in een workflow, bezig met herstarten), kunnen niet worden verwijderd.
 
 Verwijderen markeert het document als verwijderd (soft delete); zie [Bewaartermijn van documenten](../../../administration-and-setup/settings/document-processing/documents-expiry.md) voor hoe lang verwijderde documenten worden bewaard. Als u meerdere documenten tegelijk verwijdert en sommige niet kunnen worden verwijderd, geeft een bericht de redenen.
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-nl.png" alt="Waarschuwing vóór het verwijderen" width="518"><figcaption><p>Kies ‘Annuleren’ om het document te behouden.</p></figcaption></figure>
 
 ## Voorwaardelijke opties
 

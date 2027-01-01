@@ -837,6 +837,7 @@
 
 * [Eksplorator grafów wiedzy](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Instalacja Company Brain w systemach macOS i Windows](advanced-functions-and-tools/knowledge-assistant/install-company-brain.md)
   * [Ścieżka nauki · Przekazywanie wiedzy](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Jak zlecić zadanie kilku agentom](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
   * [12 przykładów współpracy kilku agentów](advanced-functions-and-tools/knowledge-assistant/multi-agent-use-cases.md)

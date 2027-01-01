@@ -1,47 +1,47 @@
 # WatchDog Admin FAQ i rozwiązywanie problemów
 
-<figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-pl.svg" alt="Diagnostyka problemów z importem, eksportem i połączeniem w WatchDog."><figcaption><p>Diagnostyka problemów z importem, eksportem i połączeniem w WatchDog.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-diagnosis-1164-pl.svg" alt="Gdzie zatrzymał się eksport?"><figcaption><p>Przed ponowieniem eksportu sprawdź dzienniki i folder docelowy, aby uniknąć duplikatów.</p></figcaption></figure>
 
 Ta dokumentacja pomaga administratorom zrozumieć komunikaty o błędach WatchDog i rozwiązywać problemy.
 
-**Lokalizacja w interfejsie:** Settings → System & Administration → Watchdog
+Otwórz **Ustawienia** i wyszukaj **WatchDog**. Jeśli plik nie dotarł do odbiorcy, sprawdź stan usługi, uprawnienia do folderu i dostęp do API. Następnie porównaj typ dokumentu i podorganizację z konfiguracją eksportu.
 
 ---
 
 ## 1. Strony ustawień WatchDog (interfejs)
 
-### 1.1 Karta General
+### 1.1 Karta Ogólny <a href="#id-1.1-karta-general" id="id-1.1-karta-general"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Karta General WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-pl.png" alt="Sekcja Pobierz WatchDog z przyciskiem Pobierz teraz"><figcaption><p>Ilustracja pochodzi ze środowiska testowego. Pobierz program ze środowiska DocBits swojej organizacji.</p></figcaption></figure>
 
-* **Download:** Pobierz najnowszy plik WatchDog.exe
-* **API Key:** Skopiuj polecenie konfiguracyjne
-* **Auto-Update Schedule:** Skonfiguruj częstotliwość aktualizacji
-* **Installation Guide:** Instrukcja instalacji krok po kroku
+* Wybierz **Pobierz teraz**, aby pobrać program.
+* Użyj klucza API swojej organizacji zgodnie z [instrukcją instalacji](watchdog-installation.md).
+* Ustal częstotliwość automatycznych aktualizacji.
 
-### 1.2 Karta Configurations
+### 1.2 Karta Konfiguracje <a href="#id-1.2-karta-configurations" id="id-1.2-karta-configurations"></a>
 
-* **Import Configurations:** Zdefiniuj foldery nadzorowane i typy dokumentów
-* **Export Configurations:** Zdefiniuj miejsca docelowe i metody eksportu
-* **Bulk Copy:** Kopiuj konfiguracje między podorganizacjami
-* **Import/Export:** Importuj/eksportuj konfiguracje jako JSON
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-pl.png" alt="Karta Konfiguracje z przyciskami tworzenia konfiguracji eksportu i importu"><figcaption><p>Na liście sprawdź podorganizację, typ dokumentu i stan wybranej konfiguracji.</p></figcaption></figure>
+
+* Wybierz **Nowa konfiguracja importu**, aby wskazać obserwowany folder i typ dokumentu.
+* Wybierz **Nowa konfiguracja eksportu**, aby określić metodę eksportu i miejsce docelowe.
+* Możesz kopiować konfiguracje między podorganizacjami oraz importować i eksportować je w formacie JSON. Zobacz [instrukcję konfiguracji](watchdog-v2-configuration.md).
 
 > **Ważne:** Konfiguracje eksportu **wymagają teraz typu dokumentu** (`doc_type`). Konfiguracje bez prawidłowego typu dokumentu zostaną odrzucone.
 
-### 1.3 Karta Status
+### 1.3 Stan usługi na karcie Ogólny <a href="#id-1.3-karta-status" id="id-1.3-karta-status"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="Status usługi WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-pl.png" alt="Stan usługi WatchDog, czas ostatniego połączenia, wersja i zasoby systemu"><figcaption><p>Pole „Wolny dysk” pokazuje ilość wolnego miejsca na dysku. Aby sprawdzić wynik eksportu konkretnego dokumentu, otwórz kartę Dzienniki.</p></figcaption></figure>
 
-* Pokazuje stan połączenia WatchDog w czasie rzeczywistym
+* Otwórz kartę **Ogólny**. Pole **Ostatnio widziany** wskazuje czas ostatniego kontaktu z usługą.
 * **Nowe pola:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
 * **Informacje o systemie:** ścieżka instalacji, wolna pamięć RAM, wolne miejsce na dysku
 
-### 1.4 Karta Logs
+### 1.4 Karta Dzienniki <a href="#id-1.4-karta-logs" id="id-1.4-karta-logs"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Logi WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-pl.png" alt="Wyszukiwarka dzienników z filtrami poziomu dziennika i zakresu czasu"><figcaption><p>Wybierz zakres czasu i odszukaj identyfikator dokumentu. Porównaj wpis o rozpoczęciu eksportu z informacją o wyniku.</p></figcaption></figure>
 
 * Pokazuje wszystkie zdarzenia WatchDog z OpenSearch
-* Można filtrować według typu zdarzenia, okresu itp.
+* Użyj pól **Poziom dziennika** i **Zakres czasu**, aby zawęzić wyniki.
 * **Typy zdarzeń:**
   * `FILE_IMPORT_STARTED`: Rozpoczęto import pliku
   * `FILE_IMPORT_COMPLETED`: Import zakończony powodzeniem
@@ -54,9 +54,9 @@ Ta dokumentacja pomaga administratorom zrozumieć komunikaty o błędach WatchDo
   * `SERVICE_RESTART_INITIATED`: Zażądano ponownego uruchomienia usługi
   * `SERVICE_RESTART_COMPLETED`: Usługa została uruchomiona ponownie
 
-### 1.5 Karta XSLT Templates
+### 1.5 Karta Szablony XSLT <a href="#id-1.5-karta-xslt-templates" id="id-1.5-karta-xslt-templates"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Lista szablonów XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-pl.png" alt="Karta Szablony XSLT z przyciskiem Nowy szablon"><figcaption><p>Kliknij Nowy szablon, aby określić sposób przekształcenia pliku XML.</p></figcaption></figure>
 
 * Przesyłaj szablony transformacji XSLT i zarządzaj nimi
 * Walidacja na żywo z analizą pól
@@ -180,7 +180,7 @@ WatchDog wysyła do DocBits sygnał heartbeat mniej więcej co 10 sekund wraz z 
 ### Problem: WatchDog nie importuje plików
 
 1. Sprawdź, czy usługa jest uruchomiona: `services.msc` → WatchDog
-2. Sprawdź logi: Settings → System & Administration → Watchdog → karta Logs
+2. Sprawdź logi: **Ustawienia → WatchDog → Dzienniki**
 3. Sprawdź uprawnienia do folderów dla konta usługi WatchDog
 4. Przetestuj połączenie z API: `WatchDog.exe debug` w CMD
 5. Sprawdź, czy typ pliku to PDF
@@ -202,7 +202,7 @@ WatchDog wysyła do DocBits sygnał heartbeat mniej więcej co 10 sekund wraz z 
 
 ### Problem: Transformacja XSLT kończy się niepowodzeniem
 
-1. Czy szablon XSLT jest prawidłowy? (użyj karty XSLT Templates → Validate)
+1. Czy szablon XSLT jest prawidłowy? (na karcie **Szablony XSLT** otwórz szablon i kliknij **Sprawdź poprawność XSLT**)
 2. Czy szablon pasuje do typu dokumentu?
 3. Sprawdź strukturę XML dokumentu
 4. Eksport V3 do folderu używa transformacji po stronie serwera — sprawdź łączność z API
@@ -219,35 +219,35 @@ WatchDog wysyła do DocBits sygnał heartbeat mniej więcej co 10 sekund wraz z 
 ## 9. Polecenia wiersza poleceń
 
 ```bash
-# Configure API connection
+# Skonfiguruj połączenie z API
 WatchDog.exe -api YOUR_API_KEY
 
-# Install Service
+# Zainstaluj usługę
 WatchDog.exe install
 
-# Start Service
+# Uruchom usługę
 WatchDog.exe start
 
-# Stop Service
+# Zatrzymaj usługę
 WatchDog.exe stop
 
-# Run in debug mode (console output)
+# Uruchom w trybie debugowania z wynikiem w konsoli
 WatchDog.exe debug
 
-# Uninstall Service
+# Odinstaluj usługę
 WatchDog.exe remove
 
-# Show version
+# Wyświetl wersję
 WatchDog.exe --version
 
-# List watch folders
+# Wyświetl listę obserwowanych folderów
 WatchDog.exe --list-folders
 
-# Add/remove watch folder
+# Dodaj lub usuń obserwowany folder
 WatchDog.exe --add-folder "C:\Import\Invoices"
 WatchDog.exe --remove-folder "C:\Import\Invoices"
 
-# Check Windows service status
+# Sprawdź stan usługi w systemie Windows
 sc query WatchDog
 ```
 
@@ -264,6 +264,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Poziom logowania:** DEBUG, INFO, WARNING, ERROR
 
-**Logi zdalne:** WatchDog wysyła logi także do DocBits (widoczne na karcie Logs) oraz opcjonalnie do chmurowego systemu logowania Logtail.
+**Logi zdalne:** WatchDog wysyła logi także do DocBits (widoczne na karcie **Dzienniki**) oraz opcjonalnie do chmurowego systemu logowania Logtail.
 
 **Powiązane instrukcje** · [WatchDog](README.md)

@@ -12,6 +12,8 @@ Un administrador lo inicia en los ajustes, no en el informe:
 2. Compruebe que **Analytics dashboard** está activado. La tarjeta del escaneo solo aparece mientras está activado.
 3. En la tarjeta **Incluir documentos anteriores en el informe Touchless**, seleccione **Escanee documentos anteriores**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-es.png" alt="Escaneo de documentos anteriores con el estado Aún no se ha ejecutado"><figcaption><p>El escaneo todavía no se ha iniciado. Si solo ve el estado, pida a un administrador que inicie el escaneo en la configuración del módulo.</p></figcaption></figure>
+
 El escaneo abarca los **últimos 12 meses**. Solo lee el historial de los documentos y añade datos al informe. No modifica ningún documento ni ningún ajuste. Si no tiene permiso para iniciar el escaneo, DocBits responde con el mensaje **No tienes permiso para iniciar el escaneo.**
 
 ## Qué ve mientras se ejecuta

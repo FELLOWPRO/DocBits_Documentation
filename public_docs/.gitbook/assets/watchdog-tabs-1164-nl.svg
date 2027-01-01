@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="nl" viewBox="0 0 944 432" width="944" height="432" role="img" aria-labelledby="heading" font-family="Arial, Helvetica, sans-serif">
+  <title id="heading">Waar vindt u welke instelling?</title>
+  <rect x="1" y="1" width="942" height="430" rx="18" fill="#f3f8fa" stroke="#cfdee5"/>
+  <text x="25" y="50" font-size="29" font-weight="700" fill="#112d3d">Waar vindt u welke instelling?</text>
+  <text x="906" y="49" text-anchor="end" font-size="18" font-weight="700" fill="#136581">WatchDog</text>
+  <g transform="translate(23 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">1</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Algemeen</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Bekijk de status en de versie</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">of download WatchDog.</text>
+  </g>
+  <g transform="translate(479 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Configuraties</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Kies de importmap, het documenttype</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">en de bestemming voor de export.</text>
+  </g>
+  <g transform="translate(23 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">3</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Logboeken</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Filter gebeurtenissen op periode</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">en logniveau.</text>
+  </g>
+  <g transform="translate(479 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">4</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">XSLT-sjablonen</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Maak en controleer sjablonen</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">voor de XML-export.</text>
+  </g>
+</svg>

@@ -88,8 +88,8 @@ Open **Instellingen** en zoek naar **Waakhond**. Op de pagina van WatchDog staan
 | `file_not_found` | Bestand is verwijderd vóór de import | Lever het bestand opnieuw aan |
 | `invalid_file_type` | Alleen PDF-bestanden worden ondersteund | Verwijder andere bestandstypen |
 | `api_not_accessible` | DocBits-API niet bereikbaar | Controleer netwerk/firewall, controleer de API-URL |
-| `api_check_failed` | API-healthcheck mislukt | Controleer API Key en verbinding |
-| `upload_failed` | Upload naar de API mislukt | Controleer API Key, netwerk en serverstatus |
+| `api_check_failed` | API-healthcheck mislukt | Controleer de API-sleutel en de verbinding |
+| `upload_failed` | Upload naar de API mislukt | Controleer de API-sleutel, de netwerkverbinding en de serverstatus |
 
 ---
 
@@ -169,7 +169,7 @@ WatchDog stuurt ongeveer elke 10 seconden een heartbeat naar DocBits met systeem
 
 **Heartbeat-fouten:**
 
-* `Heartbeat failed - invalid API key` → API Key is ongeldig
+* `Heartbeat failed - invalid API key` → De API-sleutel is ongeldig
 * `Heartbeat failed: 401` → Authenticatie mislukt
 * `Heartbeat failed: 5xx` → Serverprobleem
 

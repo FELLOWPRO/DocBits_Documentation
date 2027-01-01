@@ -1,14 +1,24 @@
 # 访问审计
 
-<!-- Obsolete illustration retired: Retire legacy English audit screenshots: current native zh feature body is still English (verified product localization gap). Preserve complete bilingual procedure and state the limitation; do not present an English image as localized. -->
+如果某项设置发生了变化，您可以通过审计日志查找修改人和修改时间。日志也会记录文档等资源的创建和删除操作。
 
-当前中文界面的访问审计正文和控件仍显示英文，这是已确认的产品翻译缺口。因此下表保留实际英文控件名，并提供中文说明；本页不将该功能标为已完整本地化。
+**在新版界面中查找更改记录**
 
-访问审计会记录谁在何时创建、更改或删除了资源。打开 **Settings → Activity Logging → Access Audit** 查看日志。只有在计划收集审计事件时，才为组织启用此服务。
+打开 **设置 → 系统与管理 → 活动与审计**，选择 **变化** 选项卡。
+
+<figure><img src="../../../.gitbook/assets/activity-audit-nav-zh-20270102.png" alt="活动与审计页面的四个选项卡，当前选中“变化”" width="372"><figcaption><p>查看资源的更改记录时，请选择“变化”。如需查看登录记录，请选择“登录”。</p></figcaption></figure>
+
+例如，要查找最近一周内某项设置的更新记录，请将时间范围设为 **7天**，选择 **设置** 类别，然后在 **操作** 下拉列表中选择 **已更新**。在搜索框中输入设置名称，进一步缩小范围。
+
+<figure><img src="../../../.gitbook/assets/activity-audit-filters-zh-20270102.png" alt="搜索框右侧的操作筛选器已选中“已更新”" width="488"><figcaption><p>选择“已更新”后，列表只显示更新记录。单击右侧的 × 即可清除该筛选条件。</p></figcaption></figure>
+
+如果找不到记录，请先清除筛选条件并扩大时间范围，再单击 **刷新**。如果组织尚未启用审计日志，请先确认是否需要收集审计事件。
+
+**旧版界面**
+
+如果您看到的是 **Settings → Activity Logging → Access Audit**，请按以下说明操作。下文保留了旧版界面的英文控件名称。
 
 ## 审计日志关闭时
-
-<!-- Obsolete illustration retired: Retire legacy English audit screenshots: current native zh feature body is still English (verified product localization gap). Preserve complete bilingual procedure and state the limitation; do not present an English image as localized. -->
 
 在浏览器会话中首次访问时，可能会显示 **Audit Trail is Disabled**。**Close** 会关闭对话框并保持审计日志关闭。**Enable Audit Trail** 会为当前组织启用该服务。对话框后方页面上的 **Enable Now** 和 **Enable Audit Trail Service** 开关也可以启用该服务。这些控件会更改组织设置；它们并非仅用于预览功能。
 

@@ -4,14 +4,14 @@
 
 ## 启用该设置
 
-1. 打开 **Settings → Document Processing → Classification and Extraction**（侧边栏分组 **Document Processing**）。
-2. 停留在 **General**，并展开 **Extraction**。
-3. 在表格提取所需字段下方找到 **Table extraction for costing element**。管理员可以为组织启用此开关。
+1. 以管理员身份在设置中打开 **分类与提取**。如果菜单中没有此项，请在当前 DocBits 环境中打开 `/settings/classify-extract`。
+2. 在 **一般的** 选项卡中展开 **提取**。
+3. 在请求的字段列表下方，开启 **成本要素表提取**。
 
-<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p><em>图示语言 · 英语</em> — <strong>Table extraction for costing element</strong> 开关位于 <strong>Use Structured Extraction (AI)</strong> 和 <strong>Auto extract tax code</strong> 之间。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-charge-0101-zh.png" alt="“成本要素表提取”开关位于“自动提取税号”上方" width="800"><figcaption><p>上方的开关用于识别成本要素。图中该开关处于关闭状态。</p></figcaption></figure>
 
 {% hint style="info" %}
-仅启用该开关不会创建成本要素或发票行。请先配置这些要素并导入所需数据。链接的[成本要素设置指南](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)介绍了 M3 示例。其他提取控制项请参阅 [Classification and Extraction](README.md)。
+仅启用该开关不会创建成本要素或发票行。请先配置这些要素并导入所需数据。链接的[成本要素设置指南](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)介绍了 M3 示例。其他提取控制项请参阅 [分类与提取](README.md)。
 {% endhint %}
 
 ## 审核或更正某一行

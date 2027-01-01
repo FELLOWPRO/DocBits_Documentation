@@ -34,6 +34,7 @@ Le **Impostazioni** sono il punto in cui gli amministratori configurano DocBits 
 | Ricevere documenti via email, FTP o caricamento | Document Processing → Import | [Import](document-processing/import/README.md) |
 | Inviare i documenti elaborati all'ERP | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Ottenere una chiave API o configurare il Single Sign-On | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Collegare Infor ION o Vertex Tax | Sistema e amministrazione → Integrazioni di terze parti | [Integrazioni di terze parti](third-party-integrations.md) |
 | Cambiare chi riceve gli avvisi email | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Usa il campo di ricerca in alto nella panoramica delle Impostazioni per trovare qualsiasi pagina per nome; i collegamenti rapidi portano alle pagine usate più spesso.
@@ -84,7 +85,7 @@ Controlla come DocBits comunica con gli utenti.
 Gestisci le integrazioni, monitora l'attività del sistema e mantieni la sicurezza.
 
 * **Integration & SSO**: chiavi API per le integrazioni esterne e Single Sign-On con provider di identità. Vedi [Integration](global-settings/integration/README.md).
-* **Third-party integrations**: collegamenti a sistemi esterni.
+* **[Integrazioni di terze parti](third-party-integrations.md)** – Configura le connessioni a Infor ION e Vertex Tax e scegli quali dati Infor può leggere DocBits.
 * **Watchdog**: import automatico dei documenti da directory locali. Vedi [Watchdog](../setup/watchdog/README.md).
 * **Dashboard**: comportamento della dashboard, come filtri, impostazioni di export, permessi sulle azioni e visualizzazione degli stati. Vedi [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit**: eventi di sistema e tracce di audit di accessi e modifiche nella tua organizzazione. Vedi [Access Audit](log-settings/access-audit.md) e [Analytics](log-settings/analytics.md).

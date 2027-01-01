@@ -96,9 +96,7 @@ Alleen organisatiebeheerders kunnen de functie in- en uitschakelen. De functie i
 1. Open **Instellingen > Bedrijfsinformatie**.
 2. Open het gedeelte **Delegatie in de goedkeuringsworkflow** en zet **Delegaties inschakelen** aan.
 
-![Schakelaar voor delegaties onder bedrijfsinformatie](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
-
-*Afbeelding · Duits*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-nl.png" alt="Schakelaar voor delegaties onder bedrijfsinformatie" width="800"><figcaption></figcaption></figure>
 
 Als u de functie uitschakelt, verdwijnen de menuopties en pagina’s. Opgeslagen regels blijven behouden. DocBits controleert goedkeuringen weer zoals vóór het inschakelen. Niemand kan nog als plaatsvervanger goedkeuren.
 

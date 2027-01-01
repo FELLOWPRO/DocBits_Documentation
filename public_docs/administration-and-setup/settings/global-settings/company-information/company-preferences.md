@@ -21,7 +21,7 @@ Open **Datumpatroon** en selecteer de volgorde en het scheidingsteken die u voor
 
 Open **Bedrag opmaak** en selecteer het regionale formaat dat uw organisatie gebruikt. De lijst biedt de beschikbare regionale formaten, bijvoorbeeld voor Duitsland, de Verenigde Staten, Groot-Brittannië of Frankrijk; de exacte labels komen uit DocBits.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Keuzelijst Bedrag opmaak met regionale formaatopties"><figcaption><p>Selecteer een regionaal bedragformaat (Engelstalige interface).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-20270101-nl.png" alt="Keuzelijst Bedrag opmaak met regionale formaatopties" width="618"><figcaption><p>Kies bij Bedrag opmaak bijvoorbeeld Deutsch voor 1.000,00 of United States voor 1,000.00.</p></figcaption></figure>
 
 Klik na een wijziging op **Opslaan** binnen **Bedrijfsvoorkeuren**. Dit staat los van de knop Opslaan in **Bedrijfsinformatie** daarboven.
 

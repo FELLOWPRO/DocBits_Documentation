@@ -5,12 +5,12 @@ Die Seiten zu den EDI-Zuordnungen sind Referenztabellen. Jede Zeile nennt ein Do
 So finden Sie die Zuordnungshierarchie in der aktuellen Anwendung:
 
 1. Öffnen Sie **Einstellungen → Dokumenttypen** und suchen Sie den Dokumenttyp, den Sie für das elektronische Dokument verwenden, zum Beispiel **Rechnung**.
-2. Wählen Sie **E-Doc** auf der Karte dieses Dokumenttyps. Die nächste Ansicht gruppiert die verfügbaren Zuordnungsteile nach dem Format des elektronischen Dokuments.
-3. Suchen Sie **EDI** in der Formatliste und klappen Sie die Gruppe auf. Die abgebildete Hierarchie enthält **Structure Descriptor**, **Transformation**, **Preview** und **Extraction Paths**. Die Spalten zeigen Name, Status, Typ, Version und Datum der letzten Änderung jedes Teils.
+2. Auf der Karte **Rechnung** finden Sie unten **E-Doc**. Öffnen Sie diesen Link, um die Zuordnungen nach Format anzuzeigen.
+3. Suchen Sie **EDI** in der Formatliste und klappen Sie die Gruppe auf. Die abgebildete Hierarchie enthält **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** und **EXTRACTION PATHS**. Die Spalten zeigen Name, Status, Typ, Version und Datum der letzten Änderung jedes Teils.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Karte des Dokumenttyps Rechnung mit dem Link E-Doc in der Fußzeile (englische Oberfläche)"><figcaption><em>Abbildung · Englisch</em> — Wählen Sie E-Doc auf der Karte des betreffenden Dokumenttyps. Dieses Beispiel verwendet Rechnung.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-invoice-0101-de.png" alt="Karte „Rechnung“ mit dem Link „E-Doc“ in der unteren Leiste" width="800"><figcaption><p>Öffnen Sie für EDI-Zuordnungen den Link „E-Doc“ auf der Karte des passenden Dokumenttyps.</p></figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Aufgeklappte EDI-Zuordnungsgruppe mit Structure Descriptor, Transformation, Preview und Extraction Paths, mit den Typen JSON und XSLT (englische Oberfläche)"><figcaption><em>Abbildung · Englisch</em> — Die aufgeklappte EDI-Gruppe. Die Spalte Status zeigt, ob eine Datei die Standardversion oder eine benutzerdefinierte Version Ihrer Organisation ist.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-edi-0101-de.png" alt="EDI-Gruppe mit vier Einträgen für Strukturbeschreibung, Transformation, Vorschau und Extraktionspfade" width="800"><figcaption><p>Die Spalte „Status“ zeigt, ob Ihre Organisation die Standarddatei oder eine angepasste Version verwendet.</p></figcaption></figure>
 
 Öffnen Sie die Seite für den Nachrichtentyp, mit dem Sie arbeiten:
 

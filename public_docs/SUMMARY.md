@@ -524,6 +524,7 @@
   * [Zarządzanie pamięcią podręczną](administration-and-setup/settings/cache-management.md)
   * [Infrastruktura](administration-and-setup/settings/infrastructure.md)
   * [Wygląd](administration-and-setup/settings/appearance.md)
+  * [Integracje z rozwiązaniami innych firm](administration-and-setup/settings/third-party-integrations.md)
 * [Wskaźniki wydajności](administration-and-setup/performance-metrics.md)
 * [Przepływ pracy](administration-and-setup/workflow/README.md)
   * [Ścieżka od początkującego do eksperta](administration-and-setup/workflow/workflow-learning-path/README.md "Ścieżka nauki – od początkującego do eksperta")

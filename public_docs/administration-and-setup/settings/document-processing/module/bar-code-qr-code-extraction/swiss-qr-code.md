@@ -12,8 +12,6 @@
 
 瑞士 QR 账单遵循 **ISO 20022** 支付标准，共有两个版本：**v1.0**（早期推出）和 **v2.0**（当前版本）。DocBits 提取器支持这两个版本。识别出的数据会解码为一组完整的支付字段，包括债权人、债务人、IBAN / QR-IBAN、金额、货币、参考类型（QRR、SCOR 或 NON）、结构化和非结构化消息，以及替代支付方案。
 
-<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="带有 DocBits 所解码二维码的瑞士 QR 账单付款单"><figcaption><p>DocBits 将其解码为付款字段的二维码示例。</p></figcaption></figure>
-
 
 ***
 
@@ -65,4 +63,6 @@
 
 ### 如何启用
 
-无需针对特定标准进行配置。解析由通用的 **Bar-Code / QR Code Extraction** 模块开关控制。步骤请参阅[如何启用条形码 / QR 码提取](README.md#how-to-enable-bar-code--qr-code-extraction)，所有付款 QR 码标准请参阅[概览](README.md#payment-qr-code-standards)。
+无需针对特定标准进行配置。解析由通用的 **条形码/二维码提取** 模块开关控制。步骤请参阅[如何启用条形码 / QR 码提取](README.md#how-to-enable-bar-code--qr-code-extraction)，所有付款 QR 码标准请参阅[概览](README.md#payment-qr-code-standards)。
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-zh-11643.png" alt="提取开关已开启，所选格式中包含 QRCODE。"><figcaption><p>处理瑞士二维码账单时，请确认已选中 QRCODE，并保留团队使用的其他格式。</p></figcaption></figure>

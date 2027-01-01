@@ -12,7 +12,7 @@
 
 <summary>Trascrizione</summary>
 
-**Assegna in sequenza in base a una tabella decisionale** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/it.mp4#t=0.25)
+**Assign sequentially based on a decision table** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/it.mp4#t=0.25)
 
 La scheda Assegna in sequenza in base a una tabella decisionale dà il documento, uno dopo l'altro, agli utenti e ai gruppi restituiti da una tabella decisionale. La scheda non ha impostazioni: tutto viene dalla tabella.
 

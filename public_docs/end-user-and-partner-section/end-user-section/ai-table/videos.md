@@ -6,13 +6,18 @@
 
 De courtes vidéos pour le quotidien. Regardez-les dans l'ordre ou passez directement à celle dont vous avez besoin.
 
-### Corriger une colonne et apprendre à DocBits <a href="#id-2.-corriger-une-colonne-et-apprendre-a-docbits" id="id-2.-corriger-une-colonne-et-apprendre-a-docbits"></a>
+### Corriger les références du fournisseur et de l’acheteur <a href="#id-2.-corriger-une-colonne-et-apprendre-a-docbits" id="id-2.-corriger-une-colonne-et-apprendre-a-docbits"></a>
 
-*Langue de la vidéo · anglais*
+Le total hors taxes est bien de 286 €, mais les quatre références du fournisseur sont fausses. Comment les retrouver sans les ressaisir ? Suivez la correction, puis rouvrez la facture pour vérifier les deux séries de références.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4" %}
 
-Comment choisir la bonne colonne, donner des instructions à l'IA, tester un changement et le conserver pour les factures suivantes. Environ 1,7 minute.
+[Voir la vidéo en français avec les sous-titres (3 min 55 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/37a5582e198606c0/index.html?v=ai-table-part2) · [Télécharger les sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.vtt) · [Ouvrir le fichier vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4)
+
+* [0:00 · Repérer les références inversées malgré un total correct](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4#t=0.0)
+* [0:40 · Tester une instruction et vérifier les cellules modifiées](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4#t=40.333)
+* [1:36 · Vérifier le numéro de commande avant d’accepter les changements](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4#t=96.333)
+* [2:18 · Restaurer la colonne, réaffecter les références et vérifier la facture enregistrée](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4#t=138.167)
 
 ### Trois problèmes typiques <a href="#id-3.-trois-problemes-typiques" id="id-3.-trois-problemes-typiques"></a>
 

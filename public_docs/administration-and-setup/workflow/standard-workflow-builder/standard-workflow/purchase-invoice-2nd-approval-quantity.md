@@ -1,6 +1,6 @@
 # Facture d’achat : deuxième approbation de quantité
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-fr.png" alt="Une quantité diffère de la commande et la facture d’achat est affectée à l’acheteur."><figcaption><p>Un écart sur une seule ligne suffit. Adaptez le champ « buyer name » à votre configuration et sélectionnez un remplaçant.</p></figcaption></figure>
 
 Ce titre indique que la règle concerne spécifiquement le traitement des factures d'achat lors d'une phase d'approbation secondaire, en mettant l'accent sur la vérification de l'exactitude des quantités indiquées.
 

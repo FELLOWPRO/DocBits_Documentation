@@ -1,8 +1,6 @@
 # Description du flux de travail : Déclencheur d'exportation conditionnelle
 
-
-
-
+<figure><img src="../../../.gitbook/assets/workflow-workflow-description-conditional-export-trigger-fr.png" alt="La confirmation de commande en attente d’approbation est comparée à la commande avant l’export."><figcaption><p>Les prix unitaires, les montants des remises et les quantités doivent tous correspondre sur chaque ligne. Les trois conditions sont liées par « Et ».</p></figcaption></figure>
 
 Ce flux de travail décrit les conditions dans lesquelles un processus d'exportation doit être initié. Il garantit que seuls les documents répondant à tous les critères spécifiés sont traités pour l'exportation, renforçant l'intégrité des données et l'alignement sur les règles métier.
 

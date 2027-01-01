@@ -1,5 +1,7 @@
 # Facture d’achat : deuxième approbation du prix unitaire
 
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-fr.png" alt="Une différence de prix unitaire entraîne l’affectation de la facture d’achat à l’acheteur."><figcaption><p>Si le prix unitaire d’une ligne diffère de la commande, la règle utilise le champ « buyer name ». Sélectionnez également un remplaçant.</p></figcaption></figure>
+
 Cet exemple de workflow dirige une facture d’achat vers un utilisateur chargé d’examiner un écart de prix unitaire. Les noms ci-dessous sont les expressions techniques de l’exemple ; ils ne définissent pas une configuration obligatoire pour toutes les organisations.
 
 ## Conditions

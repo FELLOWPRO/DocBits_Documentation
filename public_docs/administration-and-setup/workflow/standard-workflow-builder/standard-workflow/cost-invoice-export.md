@@ -1,6 +1,6 @@
 # Facture de frais : exportation
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-cost-invoice-export-fr.png" alt="Facture de frais en attente d’une deuxième approbation avec validation activée pour l’export."><figcaption><p>Utilisez la valeur de sous-type configurée chez vous, ici « Cost Invoice ». Dans cet exemple, l’export démarre dès que la facture attend une deuxième approbation. Vérifiez que cette étape correspond à votre procédure.</p></figcaption></figure>
 
 Ce titre indique que la règle est spécifiquement configurée pour gérer les factures de coûts et implique une action d'exportation, possiblement à des fins de reporting, de traitement ultérieur ou d'intégration avec d'autres systèmes.
 

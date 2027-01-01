@@ -8,20 +8,9 @@ La colonne **Actions** du tableau de bord contient deux éléments pour chaque d
 
 Les entrées affichées dépendent de vos autorisations, du statut du document, des réglages de votre organisation et des modules actifs. Une entrée qui ne s’applique pas à un document n’est pas affichée. Si une entrée attendue est absente, vérifiez d’abord les conditions du tableau ci-dessous, puis demandez à votre administrateur.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-fr.png" alt="Menu des actions pour une facture PDF à valider" width="248"><figcaption><p>Ouvrez les trois points de la ligne. Dix actions sont disponibles pour cette facture. Les actions liées aux workflows dépendent des conditions décrites plus bas.</p></figcaption></figure>
 
 ## Toutes les entrées en un coup d’œil
 
@@ -66,11 +55,15 @@ La manière dont DocBits détecte les doublons se règle par type de document, v
 
 Vous voyez l’entrée si vous pouvez mettre le document à jour, si le document n’est ni terminé, ni dans un workflow, ni en cours de traitement ou de redémarrage, et si le réglage **Attribuer à** de votre organisation vous y autorise : **Uniquement pour les Admin** (administrateurs seulement, valeur par défaut) ou **Tous les utilisateurs**. Voir [Paramètres du tableau de bord](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-fr.png" alt="Choix de la sous-organisation et du destinataire" width="400"><figcaption><p>Dans la fenêtre « Assigner à », choisissez un utilisateur ou un groupe. Vérifiez le destinataire avant d’enregistrer.</p></figcaption></figure>
+
 ## flux de documents
 
 **Objet :** comprendre par quelles étapes de traitement un document est passé et où il est bloqué.
 
 **flux de documents** est disponible pour chaque document et ouvre l’historique de traitement sur sa propre page, sous forme de cartes numérotées indiquant le module, le statut, la durée et les journaux de chaque étape. Voir [Flux du document](document-flow.md) pour savoir comment lire les cartes.
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-fr.png" alt="Statistiques du traitement de la facture" width="320"><figcaption><p>Sur 15 étapes, 12 sont terminées et 3 sont en attente. La progression est donc de 80 %.</p></figcaption></figure>
 
 ## Télécharger
 
@@ -102,9 +95,13 @@ Redémarrer supprime les données extraites et vos corrections. Consultez d’ab
 
 **Objet :** ne traiter que les premières pages d’un document très long, ou toutes les pages d’un document qui a été tronqué.
 
-**Redémarrer avec les pages** fait la même chose que **Redémarrer**, mais demande d’abord combien de pages traiter. Dans la boîte de dialogue, choisissez **All pages** ou une plage **from 1 to** un nombre (le début est toujours la page 1 ; la valeur par défaut est 5), puis sélectionnez **Restart**. Le document est traité à nouveau à partir du fichier d’origine, avec uniquement les pages jusqu’à ce nombre. La limite est enregistrée avec le document : les redémarrages simples suivants la conservent jusqu’à ce que vous choisissiez **All pages**. Les valeurs non valides sont refusées.
+**Redémarrer avec les pages** fait la même chose que **Redémarrer**, mais demande d’abord combien de pages traiter. Sélectionnez **Toutes les pages** pour traiter tout le fichier. Si vous choisissez **Gamme de**, indiquez la dernière page dans le champ de droite. Le traitement commence toujours à la page 1 et se termine par défaut à la page 5. Cliquez sur **Redémarrer**. Le document est traité à nouveau à partir du fichier d’origine, avec uniquement les pages jusqu’à ce nombre. La limite est enregistrée avec le document : les redémarrages simples suivants la conservent jusqu’à ce que vous choisissiez **Toutes les pages**. Les valeurs non valides sont refusées.
 
 Les mêmes règles de visibilité que pour **Redémarrer** s’appliquent, et l’entrée n’est pas disponible tant qu’un document attend une confirmation de qualité. Le même avertissement sur les données supprimées s’applique.
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-fr.png" alt="Plage limitée à la première page" width="420"><figcaption><p>La plage commence toujours à la page 1. Pour traiter uniquement cette page, saisissez 1 dans le champ de droite.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-fr.png" alt="Toutes les pages sélectionnées" width="420"><figcaption><p>Sélectionnez toutes les pages pour lever la limite précédente au prochain redémarrage.</p></figcaption></figure>
 
 ## Redémarrer les flux de travail
 
@@ -118,7 +115,9 @@ L’entrée est affichée aux administrateurs si les workflows sont activés, et
 
 **Objet :** voir ce qui est arrivé à un document et qui a modifié son statut.
 
-**Registres des documents** ouvre une fenêtre avec les entrées enregistrées (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Voir [Registres des documents](README.md#registres-des-documents) dans le guide du tableau de bord pour le détail de cette fenêtre. L’entrée est toujours affichée.
+**Registres des documents** ouvre une fenêtre avec les entrées enregistrées (**Modifié Par/Le**, **Description**, **Statut Précédent**, **Statut Actuel**). Voir [Registres des documents](README.md#registres-des-documents) dans le guide du tableau de bord pour le détail de cette fenêtre. L’entrée est toujours affichée.
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-fr.png" alt="En-têtes du journal du document" width="800"><figcaption><p>Comparez les deux colonnes de droite pour repérer le changement de statut. À gauche figurent la personne, la date et la description.</p></figcaption></figure>
 
 ## Journaux de flux de travail
 
@@ -132,11 +131,15 @@ L’entrée est affichée aux administrateurs si les workflows sont activés, et
 
 **Journaux d'exécution des règles** ouvre le journal des règles du document dans une boîte de dialogue plein écran ; le document et son type de document sont déjà renseignés. La vue est en lecture seule. L’entrée est affichée aux administrateurs lorsque le type de document utilise Manage Layouts, les règles de transformation ou les règles de validation personnalisées. Voir [Journaux d'exécution des règles](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-fr.png" alt="Filtres du journal des règles" width="508"><figcaption><p>Choisissez le type de règle, puis vérifiez si la règle a été exécutée et avec quel résultat.</p></figcaption></figure>
+
 ## Analyser
 
 **Objet :** obtenir une explication de la manière dont le document a été traité, y compris les durées.
 
 **Analyser** ouvre l’analyse du document par l’assistant dans un panneau à côté du tableau ; sur les fenêtres étroites, le panneau recouvre le tableau. Sélectionner à nouveau **Analyser** pour le même document relance l’analyse. L’entrée est disponible lorsqu’un administrateur a activé l’**Assistant de validation** sous **Paramètres → Organisation et accès → Informations sur l’entreprise → Assistants** ; voir [Informations sur l’entreprise](../../../administration-and-setup/settings/global-settings/company-information/README.md). La même analyse s’ouvre depuis la fenêtre de statut. Si aucune durée de traitement n’a été enregistrée pour le document, le panneau l’indique.
+
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-fr.png" alt="Durée de chaque étape du traitement" width="380"><figcaption><p>L’extraction a duré 4,46 secondes. Les temps d’attente sont affichés séparément. Certaines étapes techniques portent un nom anglais.</p></figcaption></figure>
 
 ## Supprimer
 
@@ -145,6 +148,8 @@ L’entrée est affichée aux administrateurs si les workflows sont activés, et
 **Supprimer** retire le document du tableau de bord après que vous avez confirmé l’avertissement **Document will be deleted**. Vous devez disposer de l’autorisation de supprimer le document. Les documents déjà exportés ou terminés, ainsi que les documents en cours de traitement (en cours, dans un workflow, en redémarrage), ne peuvent pas être supprimés.
 
 La suppression marque le document comme supprimé (suppression logique) ; voir [Expiration des documents](../../../administration-and-setup/settings/document-processing/documents-expiry.md) pour savoir combien de temps les documents supprimés sont conservés. Si vous supprimez plusieurs documents à la fois et que certains ne peuvent pas l’être, un message en indique les raisons.
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-fr.png" alt="Confirmation de suppression" width="490"><figcaption><p>Annulez pour conserver le document.</p></figcaption></figure>
 
 ## Entrées conditionnelles
 

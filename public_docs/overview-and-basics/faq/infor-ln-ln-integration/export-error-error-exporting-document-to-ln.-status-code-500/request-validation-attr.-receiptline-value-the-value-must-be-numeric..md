@@ -1,5 +1,9 @@
 # 请求验证；属性 'ReceiptLine'，值 " "：值必须为数字。
 
+**LN 报错信息**
+
+`Request validation; Attr. 'ReceiptLine', Value " " : the value must be numeric.`
+
 ## **步骤 1：调查采购订单**
 
 **1. 在仪表板中检查采购订单**
@@ -45,11 +49,9 @@
 2. 搜索字段 **IRF\_ReceiptLine**。
    * 如果字段 **IRF\_ReceiptLine** 存在且为空，请将其更新为 **TF\_delivery\_line**。
    * 如果字段 **IRF\_ReceiptLine** 不存在，请将其添加到文件中，并将值设为 **TF\_delivery\_line**。
-3. 对于字段 **InvoiceReceiptFields，** 请在值中添加 **ReceiptLine**。
+3. 检查 `InvoiceReceiptFields` 列表。如果缺少 `ReceiptLine`，请将其添加到列表中，使用英文逗号分隔各项。保留 `PackingSlip` 等其他现有字段。
 
-文件应如下所示：
-
-<figure><img src="../../../../.gitbook/assets/image (117).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (117).png" alt="LN 映射文件中的 ReceiptLine 列表项及其映射 IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>高亮部分显示了 ReceiptLine 在字段列表和映射规则中的位置。</p></figcaption></figure>
 
 ## **步骤 4：将更新后的文件添加回 DocBits**
 

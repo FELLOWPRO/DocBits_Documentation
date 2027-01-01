@@ -14,11 +14,9 @@ Na pasku bocznym wybierz **Delegacje**, aby przejść bezpośrednio do strony **
 
 Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertretung`. Jeśli brakuje tej pozycji, zapytaj administratora organizacji, czy funkcja jest włączona.
 
-![Zastępstwa na zwiniętym pasku bocznym z otwartym podmenu](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png" alt="Zastępstwa na zwiniętym pasku bocznym z otwartym podmenu" width="282"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-pl.png" alt="Moje zastępstwa w grudniu. Kolumny pokazują dni od poniedziałku do niedzieli. Kliknij pasek, aby zobaczyć szczegóły."><figcaption><p>Moje zastępstwa w grudniu. Kolumny pokazują dni od poniedziałku do niedzieli. Kliknij pasek, aby zobaczyć szczegóły.</p></figcaption></figure>
-
-*Ilustracja · niemiecki*
 
 ## Planowanie zastępstwa na czas swojej nieobecności
 
@@ -28,9 +26,7 @@ Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertr
 4. Sprawdź podgląd. Tylko jeśli okres obejmuje dzisiejszy dzień, wskaźnik **Aktualnie otwarte: N** podaje liczbę spraw oczekujących obecnie na zatwierdzenie. Jeśli wynosi ona zero, liczba się nie pojawia. Dla przyszłych okresów nie ma prognoz.
 5. Wybierz **Zastępca ratownika**. Zastępstwo kończy się automatycznie po upływie ostatniego dnia.
 
-![Nowe zastępstwo z włączonym powiadomieniem e-mail](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
-
-*Ilustracja · niemiecki*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png" alt="Nowe zastępstwo z włączonym powiadomieniem e-mail" width="800"><figcaption></figcaption></figure>
 
 Każdego dnia może Cię zastępować tylko jedna osoba. Jeśli okresy się pokrywają i istniejąca reguła jest dostępna, DocBits wyświetla imię i nazwisko zastępcy oraz okres zastępstwa. Wybierz **Otwórz istniejącą delegację** lub zmień daty.
 
@@ -52,17 +48,13 @@ Otwórz wpis w kalendarzu. Wybierz **Edytuj zastępcę**, aby zmienić okres. Je
 Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo zastępujesz. Kliknij, aby wyświetlić tylko oczekujące zatwierdzenia, które możesz obsłużyć w imieniu tych osób. Kliknij ponownie, aby wyłączyć filtr. Jeśli wszystkie zastępstwa rozpoczną się później, ikona jest szara. Kliknij ją, aby przefiltrować listę na pulpicie. Lista pozostanie pusta do początku pierwszego zastępstwa. Zastępstwami możesz zarządzać w menu bocznym.
 {% endhint %}
 
-![Pulpit z filtrem dla dwóch zastępowanych osób](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
-
-*Ilustracja · niemiecki*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png" alt="Pulpit z filtrem dla dwóch zastępowanych osób" width="800"><figcaption></figcaption></figure>
 
 1. Otwórz dokument na własnym koncie. Sprawdź w formularzu zatwierdzania, w czyim imieniu i na którym poziomie działasz.
 2. Sprawdź dokument. W ramach zastępstwa dostępne są tylko działania **Zatwierdzić** i **Zatwierdź i popraw**. Opcje **Odrzucić**, **Trzymać** i **Odrzuć i popraw** są wykluczone.
 3. Sprawdź historię zatwierdzania. Wskazuje ona Ciebie jako osobę podejmującą decyzję i pokazuje, w czyim imieniu zatwierdzono dokument.
 
-![Historia zatwierdzania z zastępcą i osobą zastępowaną](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
-
-*Ilustracja · niemiecki*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png" alt="Historia zatwierdzania z zastępcą i osobą zastępowaną" width="521"><figcaption></figcaption></figure>
 
 ### Kiedy zastępstwo nie ma zastosowania
 
@@ -81,9 +73,7 @@ W widoku zapisanym w pamięci podręcznej nowe zastępstwo może się pojawić d
 2. Wyszukaj osobę po imieniu lub nazwisku albo wybierz kierownika w polu **Zakres**. Kalendarz pokaże wtedy gałąź tego kierownika. Użyj filtra **Status**, aby wyświetlić na przykład osoby z zastępcą lub bez zastępcy.
 3. W wierszu danej osoby wybierz pierwszy dzień. Określ okres i wybierz zastępcę. Wybierz **Aktywuj teraz** lub, jeśli zastępstwo ma się rozpocząć później, **Harmonogram na …**.
 
-![Czterotygodniowy kalendarz zespołu z filtrami zakresu i statusu](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
-
-*Ilustracja · niemiecki*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png" alt="Czterotygodniowy kalendarz zespołu z filtrami zakresu i statusu" width="800"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 **Bez zastępcy** nie oznacza automatycznie **Odkryto dzisiaj**. Brak zastępstwa jest sygnalizowany tylko wtedy, gdy potwierdzono dzisiejszą nieobecność danej osoby i nie ma ona faktycznego zastępstwa. W środowisku produkcyjnym nie podłączono obecnie żadnego źródła danych o nieobecnościach. Bez tych danych widok nieobecności bez zastępstwa nie pokazuje żadnych przypadków. Samodzielnie sprawdź w kalendarzu znane nieobecności.
@@ -114,8 +104,6 @@ Jeśli organizacja włączyła asystenta ustawień, jako administrator organizac
 DocBits odrzuca przypisania, które tworzą cykl, przekraczają maksymalną głębokość hierarchii lub przydzielają jednej osobie kilku bezpośrednich przełożonych. Na początek możesz skorzystać z opcji **Importuj CSV** i **Zaproponuj z grup** w sekcji **Załóż organizację**. Sprawdź przypisania przed ich zastosowaniem.
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-pl.png" alt="Linie na schemacie mojego zespołu pokazują, kto komu podlega. Po lewej stronie widać osoby bez przypisanego przełożonego."><figcaption><p>Linie na schemacie mojego zespołu pokazują, kto komu podlega. Po lewej stronie widać osoby bez przypisanego przełożonego.</p></figcaption></figure>
-
-*Ilustracja · niemiecki*
 
 ## Powiązane strony
 

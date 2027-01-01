@@ -12,6 +12,8 @@ Un administrateur la lance dans les paramètres, et non dans le rapport :
 2. Vérifiez que **Analytics dashboard** est activé. La carte de l'analyse n'apparaît que lorsqu'il l'est.
 3. Dans la carte **Inclure les documents antérieurs dans le rapport sans contact**, sélectionnez **Numérisez les documents précédents**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-fr.png" alt="Analyse des documents antérieurs avec le statut Pas encore exécuté"><figcaption><p>Aucune analyse n’a encore été lancée. Si seul le statut apparaît, demandez à un administrateur de lancer l’analyse dans les paramètres du module.</p></figcaption></figure>
+
 L'analyse couvre les **12 derniers mois**. Elle ne fait que lire l'historique des documents et ajouter des données au rapport. Elle ne modifie aucun document ni aucun paramètre. Si vous n'êtes pas autorisé à lancer l'analyse, DocBits répond par le message **Vous n'êtes pas autorisé à lancer l'analyse.**
 
 ## Ce que vous voyez pendant l'exécution

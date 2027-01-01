@@ -9,19 +9,19 @@ Preferencje firmy ustawiają format wyświetlania dat i kwot w całej organizacj
 
 Zmiana dotyczy całej organizacji, dlatego poinformuj zespół, zanim ją wprowadzisz. Jeśli Twoje dokumenty są eksportowane do innego systemu, po zmianie tych wartości sprawdź testowy eksport.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-panel-en-20260928.png" alt="Rozwinięta sekcja Preferencje firmy z polami Wzór daty i Formatowanie kwoty oraz własnym przyciskiem Zapisz"><figcaption><p>Dwie preferencje firmy i przycisk Zapisz (zrzut ekranu w języku angielskim).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-panel-20270101-pl.png" alt="Rozwinięta sekcja Preferencje firmy z polami Wzór daty i Formatowanie kwoty oraz własnym przyciskiem Zapisz" width="800"><figcaption><p>Ustaw format daty i kwoty, a następnie wybierz Zapisz.</p></figcaption></figure>
 
 ## Wybór wzoru daty
 
 Otwórz **Wzór daty** i wybierz kolejność oraz separator dla wyświetlanych dat. Na przykład jedna opcja wyświetla dzień, miesiąc i czterocyfrowy rok z kropkami; inna stawia miesiąc na początku i używa ukośników. Lista w DocBits pokazuje wszystkie dostępne wzory, a ich nazwy pochodzą z DocBits.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-date-options-en-20260928.png" alt="Lista rozwijana Wzór daty z dostępnymi wzorami dat"><figcaption><p>Wybierz wzór daty odpowiedni dla Twojej organizacji (zrzut ekranu w języku angielskim).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-date-options-20270101-pl.png" alt="Lista rozwijana Wzór daty z dostępnymi wzorami dat" width="618"><figcaption><p>Wybierz %d.%m.%Y, aby wyświetlać datę w formacie 31.12.2026.</p></figcaption></figure>
 
 ## Wybór formatowania kwot
 
 Otwórz **Formatowanie kwoty** i wybierz format regionalny używany w Twojej organizacji. Lista oferuje dostępne formaty regionalne, na przykład dla Niemiec, Stanów Zjednoczonych, Wielkiej Brytanii lub Francji; dokładne nazwy pochodzą z DocBits.
 
-<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Lista rozwijana Formatowanie kwoty z opcjami formatów regionalnych"><figcaption><p>Wybierz regionalny format kwot (zrzut ekranu w języku angielskim).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-20270101-pl.png" alt="Lista rozwijana Formatowanie kwoty z opcjami formatów regionalnych" width="618"><figcaption><p>Wybierz Deutsch, aby wyświetlać kwoty w formacie 1.000,00, lub United States, aby uzyskać 1,000.00.</p></figcaption></figure>
 
 Po wprowadzeniu zmiany kliknij **Zapisz** wewnątrz sekcji **Preferencje firmy**. Jest to osobny przycisk, niezależny od przycisku Zapisz w sekcji **Informacje o firmie** powyżej.
 

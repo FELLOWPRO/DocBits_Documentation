@@ -67,7 +67,9 @@ Zapisz wykonuje te same kontrole, ale zapisuje Workflow nawet z problemami, wię
 
 </details>
 
-Kliknij element sterujący **Validate** (ikona okręgu z zaznaczeniem lub naciśnij <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). Walidacja sprawdza graf pod kątem problemów — niepołączonych węzłów, brakującej konfiguracji i nieprawidłowych połączeń — i wskazuje je, abyś mógł je naprawić, zanim przepływ pracy zostanie uruchomiony na rzeczywistych dokumentach.
+Kliknij znacznik wyboru w kółku lub naciśnij <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Błędy i ostrzeżenia pojawią się nad obszarem roboczym. Kliknij komunikat ze wskazaniem węzła, aby do niego przejść.
+
+Połącz **Start** lub **When** z resztą przepływu i dodaj co najmniej jedną akcję **Then**. Usuń pętle i sprawdź wejścia oraz wyjścia. Węzły **Wait ALL** i **Wait ANY** wymagają co najmniej dwóch wejść, a **OR** dwóch różnych źródeł. Sprawdź brakujące karty i ostrzeżenia o wersjach. Opóźnienie musi być większe od zera i nie może przekraczać 86 400 sekund.
 
 ## Test
 
@@ -113,7 +115,17 @@ Krótko: zielony oznacza sukces, pomarańczowy niespełniony warunek, a czerwony
 
 </details>
 
-Kliknij element sterujący **Test** (ikona odtwarzania lub naciśnij <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>), aby uruchomić bieżący przepływ na przykładowych danych i obserwować, jak się zachowuje, bez wpływu na rzeczywiste dokumenty. To najszybszy sposób na sprawdzenie poprawności zmiany, którą właśnie wprowadziłeś na kanwie.
+Otwórz okno **Wybierz dokument testowy** przyciskiem odtwarzania na pasku narzędzi lub skrótem <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. Przycisk odtwarzania w węźle **Start** uruchamia test bez otwierania tego okna.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-pl.png" alt="Wyszukiwarka dokumentów z przyciskami Test bez dokumentu i Test"><figcaption><p>Na karcie Wyszukaj dokument wpisz co najmniej dwa znaki, wybierz dokument i kliknij Test.</p></figcaption></figure>
+
+Wybierz **Test bez dokumentu** tylko dla kroków, które nie odczytują pól dokumentu. Aby sprawdzić przypadki graniczne, otwórz kartę **Dane niestandardowe** i wprowadź poprawny kod JSON z pełną strukturą danych dokumentu.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-pl.png" alt="Pole JSON na karcie Dane niestandardowe"><figcaption><p>Angielski tekst to tylko komentarz. Wprowadź kompletne dane dokumentu wraz z informacjami o układzie.</p></figcaption></figure>
+
+**Przykład** – Sprawdź warunek „kwota większa niż 500” dla wartości 499, 500 i 501. Tylko 501 spełnia warunek. Następnie usuń pole kwoty i sprawdź reakcję przepływu na brak danych.
+
+Test uwzględnia niezapisane zmiany, symuluje działania destrukcyjne i pomija czas oczekiwania. Symulacja wysyłki nie potwierdza doręczenia. Kolor zielony oznacza sukces, pomarańczowy niespełniony warunek, czerwony błąd, a szary pominięty krok. Sprawdź komunikat i czas wykonania każdego węzła. Po teście częściowym powtórz scenariusz od początku, aby sprawdzić wcześniejsze kroki i łączenie gałęzi.
 
 ## Kiedy czego używać
 

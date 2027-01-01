@@ -28,9 +28,9 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 ### 2. WatchDog downloaden
 
-Download `WatchDog.exe` uit de DocBits-applicatie:
+Open **Instellingen** in DocBits en zoek naar **Waakhond**. Open het tabblad **Algemeen** en klik op **Download nu** om `WatchDog.exe` te downloaden.
 
-**Settings → System & Administration → Watchdog → tabblad General → Download**
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-nl.png" alt="Downloadkaart voor WatchDog met de knop Download nu" width="717"><figcaption><p>De afbeelding toont de testomgeving. Gebruik de download in uw eigen DocBits-omgeving.</p></figcaption></figure>
 
 Plaats het gedownloade bestand `WatchDog.exe` in `C:\WatchDog\`.
 
@@ -59,10 +59,14 @@ WatchDog.exe start
 
 ### 6. Maak configuraties aan in DocBits
 
-Navigeer in DocBits naar **Settings → System & Administration → Watchdog → tabblad Configurations**:
+Open **Instellingen**, zoek naar **Waakhond** en ga naar **Configuraties**.
 
-* Klik op **New Import Configuration** om bewaakte mappen in te stellen
-* Klik op **New Export Configuration** om exportbestemmingen in te stellen
+* Kies **Nieuwe importconfiguratie** en selecteer dezelfde optie in het menu. Vul de bewaakte map in en geef aan waar de verwerkte bestanden terechtkomen.
+* Kies **Nieuwe exportconfiguratie** voor een export. Selecteer de bestemming **Waakhond** en vul het pad voor de XML-bestanden in. Schakel **PDF exporteren** in als u ook een PDF wilt ontvangen.
+
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-nl.png" alt="Configuraties met de knoppen voor een nieuwe export of import en de kolommen van de lijst"><figcaption><p>Controleer bij een export of het documenttype en de suborganisatie overeenkomen met de configuratie.</p></figcaption></figure>
+
+Zie [WatchDog configureren](watchdog-v2-configuration.md) voor de overige instellingen.
 
 > **Belangrijk:** Exportconfiguraties vereisen een **documenttype**. Alle configuraties worden centraal in DocBits beheerd, niet in lokale configuratiebestanden.
 
@@ -71,19 +75,16 @@ Navigeer in DocBits naar **Settings → System & Administration → Watchdog →
 1. Open **Services** (`Win + R` → `services.msc`)
 2. Zoek **WatchDog** in de lijst met services
 3. Dubbelklik om de eigenschappen te openen
-4. Stel **Startup Type** in op **Automatic (Delayed Start)**
+4. Kies bij **Opstarttype** de optie **Automatisch (vertraagd starten)**
 5. Klik op **OK**
 
 ## Installatie controleren
 
-Controleer na de installatie de WatchDog-status in DocBits:
+Open **Waakhond** in **Instellingen**. Controleer op **Algemeen** of de status **Online** is en wanneer WatchDog voor het laatst contact heeft gemaakt met DocBits.
 
-**Settings → System & Administration → Watchdog → tabblad General**
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-nl.png" alt="WatchDog-servicestatus op Algemeen met de laatste activiteit, de huidige versie en de vrije capaciteit"><figcaption><p>Online geeft aan dat WatchDog verbinding heeft met DocBits. Controleer in Logboeken of een specifiek document is geëxporteerd.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab — Service Status"><figcaption></figcaption></figure>
-
-* ✅ **Online** — WatchDog is verbonden en stuurt heartbeats
-* Versie, laatste herstart en systeeminformatie moeten zichtbaar zijn
+Controleer bij een probleem ook het documentnummer en het tijdstip in **Logboeken**. Een actieve verbinding betekent op zichzelf nog niet dat een export is gelukt. Zie [Veelgestelde vragen en probleemoplossing](watchdog-admin-faq.md).
 
 ## Opdrachtoverzicht
 
@@ -109,6 +110,8 @@ De onderstaande V1-installatiemethode met lokale configuratiebestanden is **vero
 <details>
 <summary>V1-installatie (klik om uit te klappen)</summary>
 
+De vier archiefbeelden hieronder tonen de oude Engelstalige interface van versie 1. Gebruik voor versie 2 de stappen hierboven.
+
 ### WatchDog configureren in DocBits (V1)
 
 1. **Toegang tot de WatchDog-instellingen**
@@ -116,22 +119,22 @@ De onderstaande V1-installatiemethode met lokale configuratiebestanden is **vero
 2. **Mapinstellingen**
    * Definieer de paden: `C:/WatchDog/Read` en `C:/WatchDog/Processed`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="WatchDog Folder Settings"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_folder_settings.png" alt="WatchDog V1 · Mappen voor het inlezen en verplaatsen van verwerkte bestanden"><figcaption><p>Mappen voor het inlezen en verplaatsen van verwerkte bestanden (V1, Engelstalig archiefbeeld).</p></figcaption></figure>
 
 3. **Algemene instellingen**
    * Selecteer documenttypes, configureer de exportbestemming
 
-   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="WatchDog General Settings"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_general_settings_doctypes.png" alt="WatchDog V1 · Documenttypen en exportbestemming in de algemene instellingen"><figcaption><p>Documenttypen en exportbestemming in de algemene instellingen (V1, Engelstalig archiefbeeld).</p></figcaption></figure>
 
 4. **Exportconfiguraties**
    * Toont geconfigureerde exports voor on-premise verwerking
 
-   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="WatchDog Export Configurations"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_export_configurations_list.png" alt="WatchDog V1 · Overzicht van exportconfiguraties voor lokale verwerking"><figcaption><p>Overzicht van exportconfiguraties voor lokale verwerking (V1, Engelstalig archiefbeeld).</p></figcaption></figure>
 
 5. **Configuratie downloaden**
    * Download `watchdog-config.json` en plaats het in `C:\WatchDog\`
 
-   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="Download Configuration"><figcaption></figcaption></figure>
+   <figure><img src="../../../.gitbook/assets/watchdog_download_configuration.png" alt="WatchDog V1 · Download van het lokale configuratiebestand"><figcaption><p>Download van het lokale configuratiebestand (V1, Engelstalig archiefbeeld).</p></figcaption></figure>
 
 </details>
 

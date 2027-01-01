@@ -34,6 +34,7 @@ De video toont de vijf groepen van het Instellingenoverzicht, de zoekfunctie en 
 | Documenten ontvangen via e-mail, FTP of upload | Document Processing → Import | [Import](document-processing/import/README.md) |
 | Verwerkte documenten naar het ERP sturen | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Een API-sleutel krijgen of single sign-on instellen | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Infor ION of Vertex Tax koppelen | Systeem & beheer → Integraties met externe partijen | [Integraties met externe partijen](third-party-integrations.md) |
 | Wijzigen wie e-mailmeldingen ontvangt | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Gebruik het zoekveld bovenaan het instellingenoverzicht om elke pagina op naam te vinden; de snelkoppelingen (Quick Links) springen naar de meest gebruikte pagina's.
@@ -84,7 +85,7 @@ Bepaal hoe DocBits met gebruikers communiceert.
 Beheer integraties, bewaak systeemactiviteit en houd de beveiliging op orde.
 
 * **Integration & SSO**: API-sleutels voor externe integraties en Single Sign-On met identiteitsproviders. Zie [Integration](global-settings/integration/README.md).
-* **Third-party integrations**: verbindingen met externe systemen.
+* **[Integraties met externe partijen](third-party-integrations.md)** – Stel de verbindingen met Infor ION en Vertex Tax in en kies welke gegevens DocBits uit Infor mag lezen.
 * **Watchdog**: automatische documentimport uit lokale mappen. Zie [Watchdog](../setup/watchdog/README.md).
 * **Dashboard**: dashboardgedrag zoals filters, exportinstellingen, actiemachtigingen en statusweergave. Zie [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit**: systeemgebeurtenissen en audit trails van aanmeldingen en wijzigingen in uw organisatie. Zie [Access Audit](log-settings/access-audit.md) en [Analytics](log-settings/analytics.md).

@@ -1,16 +1,16 @@
 # Ordine di acquisto
 
-La scheda **Purchase Order** nei **More Settings** di un tipo di documento controlla come i documenti di quel tipo vengono abbinati agli ordini di acquisto. Le impostazioni valgono per un tipo di documento alla volta, quindi apri prima il tipo di documento che vuoi modificare in **Settings → Document Processing → Document Types**.
+Nella sezione **Ordine di acquisto** puoi definire per ogni tipo di documento come DocBits lo abbina agli ordini di acquisto.
 
 Per trovare, ad esempio, le impostazioni di una fattura:
 
-1. Apri **Settings → Document Processing → Document Types**.
-2. Trova la scheda **Invoice** e seleziona l'icona a ingranaggio (**More Settings**).
-3. Apri la sezione **Purchase Order** per esaminare le opzioni di abbinamento e validazione.
+1. Apri **Impostazioni → Tipi di Documento**.
+2. Nella scheda **Fattura**, seleziona l’ingranaggio **Altre impostazioni** in alto a destra.
+3. Espandi **Ordine di acquisto** per controllare le opzioni di abbinamento e convalida.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Immagine · inglese</em> — La scheda Invoice. Usa l'icona a ingranaggio per aprire More Settings; gli altri controlli si applicano al tipo di documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-it.png" alt="Scheda «Fattura» con l’ingranaggio «Altre impostazioni» in alto a destra" width="800"><figcaption><p>L’ingranaggio apre le impostazioni del tipo di documento.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Immagine · inglese</em> — La sezione Purchase Order in More Settings, mostrata chiusa. Espandi l'intestazione per vedere le opzioni;.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-po-0101-it.png" alt="Sezione «Ordine di acquisto» chiusa con il sottotitolo «Corrispondenza e convalida degli ordini di acquisto»" width="800"><figcaption><p>Seleziona «Ordine di acquisto» per vedere le opzioni di abbinamento.</p></figcaption></figure>
 
 Inizia con le regole di abbinamento e le tolleranze, poi regola il comportamento di abbinamento ed esportazione:
 

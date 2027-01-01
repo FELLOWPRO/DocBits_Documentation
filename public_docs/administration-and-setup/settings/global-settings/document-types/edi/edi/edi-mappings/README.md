@@ -4,13 +4,13 @@ Le pagine delle mappature EDI sono tabelle di riferimento. Ogni riga indica un c
 
 Per trovare la gerarchia delle mappature nell'applicazione attuale:
 
-1. Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e trova il tipo di documento che usi per il documento elettronico, ad esempio **Fattura**.
-2. Seleziona **E-Doc** nella scheda di quel tipo di documento. La vista successiva raggruppa le parti di mappatura disponibili per formato di documento elettronico.
-3. Trova **EDI** nell'elenco dei formati ed espandi il gruppo. La gerarchia illustrata contiene **Structure Descriptor**, **Transformation**, **Preview** ed **Extraction Paths**. Le colonne mostrano nome, stato, tipo, versione e data dell'ultima modifica di ogni parte.
+1. Apri **Impostazioni → Tipi di Documento** e trova il tipo di documento che usi per il documento elettronico, ad esempio **Fattura**.
+2. Nella parte inferiore della scheda **Fattura**, seleziona **E-Doc** per visualizzare le mappature per formato.
+3. Trova **EDI** nell'elenco dei formati ed espandi il gruppo. La gerarchia illustrata contiene **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** ed **EXTRACTION PATHS**. Le colonne mostrano nome, stato, tipo, versione e data dell'ultima modifica di ogni parte.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Scheda del tipo di documento Invoice (interfaccia in inglese) con il collegamento E-Doc nel piè di pagina"><figcaption><em>Immagine · inglese</em> — Seleziona E-Doc nella scheda del tipo di documento interessato. Questo esempio usa Invoice.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-invoice-0101-it.png" alt="Scheda «Fattura» con il collegamento «E-Doc» in basso" width="800"><figcaption><p>Per le mappature EDI, seleziona «E-Doc» nella scheda del tipo di documento interessato.</p></figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Gruppo di mappatura EDI espanso con Structure Descriptor, Transformation, Preview ed Extraction Paths, con i tipi JSON e XSLT"><figcaption><em>Immagine · inglese</em> — Il gruppo EDI espanso. La colonna Status indica se un file è la versione Default o una versione Custom per la tua organizzazione.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-edi-0101-it.png" alt="Gruppo EDI con descrizione della struttura, trasformazione, anteprima e percorsi di estrazione" width="800"><figcaption><p>La colonna «Stato» indica se l’organizzazione usa il file predefinito o una versione personalizzata.</p></figcaption></figure>
 
 Apri la pagina del tipo di messaggio con cui lavori:
 

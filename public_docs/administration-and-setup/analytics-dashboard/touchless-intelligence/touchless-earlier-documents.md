@@ -12,6 +12,8 @@ Een beheerder start de scan in de instellingen, niet in het rapport:
 2. Controleer of **Analytics dashboard** aan staat. De scankaart verschijnt alleen als de instelling aan staat.
 3. Selecteer in de kaart **Neem eerdere documenten op in het Touchless-rapport** de knop **Scan eerdere documenten**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-nl.png" alt="Scan van eerdere documenten met de status Nog niet uitgevoerd"><figcaption><p>De scan is nog niet gestart. Ziet u alleen de status, vraag dan een beheerder om de scan via de module-instellingen te starten.</p></figcaption></figure>
+
 De scan beslaat de **laatste 12 maanden**. Hij leest alleen de documentgeschiedenis en voegt rapportgegevens toe. Hij wijzigt geen document en geen instelling. Als u de scan niet mag starten, antwoordt DocBits met de melding **Je hebt geen toestemming om de scan te starten.**
 
 ## Wat u ziet terwijl de scan loopt

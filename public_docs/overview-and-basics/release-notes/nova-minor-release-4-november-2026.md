@@ -61,9 +61,9 @@ Gebruik deze handleidingen naast de releasenotes om de gerelateerde functies en 
 
 ### AI Table: vijf korte video's
 
-De laatste twee video’s in deze lijst zijn in het Nederlands. De eerste drie zijn in het Engels.
+Video’s 1, 4 en 5 zijn in het Nederlands. Video’s 2 en 3 zijn in het Engels.
 
-1. [Corrigeer een kolom en leer DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4)
+1. [De artikelnummers van de koper en de leverancier corrigeren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4)
 2. [Drie typische problemen](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-drie-typische-problemen)
 3. [Kortings-, belasting- en nulhoeveelheidsregels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
 4. [Wat de AI al correct leest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/fdf5b8591fd9/nl.mp4)

@@ -4,7 +4,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-set-field-text/v1/de.mp4" %}
 
-**Video:** Karte: Feld auf Text setzen · 0:37 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-set-field-text/v1/de.vtt)
+**Video:** Karte: Feld auf Text setzen · 0:40 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-set-field-text/v1/de.vtt)
 
 <details>
 
@@ -18,7 +18,7 @@ Die Karte Feld auf Text setzen schreibt Text in ein Feld des Dokuments. Wählen 
 
 Der Text ersetzt, was vorher im Feld stand, und das Dokument wird damit gespeichert. Kann das Dokument nicht gespeichert werden, nimmt die Karte ihren Fehlerpfad.
 
-**Beispiel: der Grund in Anmerkungen** · [0:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-set-field-text/v1/de.mp4#t=26.183)
+**Beispiel: der Grund in Anmerkungen** · [0:28](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-set-field-text/v1/de.mp4#t=26.183)
 
 Zum Beispiel schreibt die Karte bei fehlgeschlagener Stückpreisprüfung Stückpreis prüfen in Anmerkungen. Der Validierer sieht sofort, warum das Dokument angehalten hat.
 
@@ -60,24 +60,12 @@ Die Workflow-Karte **„Feld auf Text setzen“** bietet eine unkomplizierte Mö
 
 ## Praxisbeispiel
 
-**Wann nutzen:** Ein Dokument mit einer festen Kennzeichnung zur manuellen Prüfung versehen.
+**Wann nutzen:** Ein Routing-Ergebnis in ein Dokumentenfeld schreiben.
 
-**Wo:** Standard-Workflow-Designer → Dann → Dokumentenfeld.
+**Konfiguration:** Wählen Sie das Textfeld `routing_result` und setzen Sie den Text auf `manual review`.
 
-**Konfiguration:** Wählen Sie in Version 2 das vorhandene Textfeld `custom_field_1` und tragen Sie den festen Text `MANUAL_REVIEW` ein.
+**Erwartetes Ergebnis und Gegenbeispiel:** Das Feld enthält genau `manual review`. Eine nachfolgende Gleichheitsbedingung kann diesen Wert nutzen; es ist ein Dokumentenfeld und keine Organisationsvariable.
 
-**Erwartetes Ergebnis und Gegenbeispiel:** Erreicht der Beleg die Aktion und gelingt die Aktualisierung, enthält das Feld `MANUAL_REVIEW`. Eine falsche vorhergehende Bedingung verhindert das Erreichen der Aktion. Die Karte weist keinen Benutzer zu. Prüfen Sie Feldtyp, gespeicherten Wert und mögliche Aktualisierungsfehler.
-
-Die Beispiele beschreiben erwartete Ergebnisse. Verwenden Sie die in Ihrer Organisation tatsächlich konfigurierten Felder und angebotenen Werte.
-
-## Admin-Beispielvideo
-
-Wann ich einen festen Text als Kennzeichnung benötige und wie ich ein vorhandenes Dokumentenfeld dafür auswähle. Die Beispiele zeigen erwartete Ergebnisse.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-set-field-text-admin/v1/de.mp4" %}
-
-[Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-set-field-text-admin/v1/de-theme-v4.html)
-
-[Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-set-field-text-admin/v1/de.txt)
+Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen; es ist keine Aussage, dass dieses Beispiel ausgeführt wurde.
 
 **Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../../workflow-learning-path/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../../workflow-learning-path/card-reference-standard.md)

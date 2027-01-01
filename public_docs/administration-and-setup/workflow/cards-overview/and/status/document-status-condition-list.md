@@ -38,11 +38,18 @@ Diese Karte ist darauf ausgelegt, Workflow-Aktionen auf Basis des aktuellen Stat
 
 Die Workflow-Karte "Document Status Condition" ist unverzichtbar, um sicherzustellen, dass Dokumente entsprechend ihrem aktuellen Status korrekt verarbeitet werden, und stärkt so Kontrolle und Effizienz innerhalb des ERP-Systems. Eine klare Dokumentation dieser Karte im Systemhandbuch hilft den Benutzern, sie effektiv einzusetzen und zu verwalten und ihre Funktionalität zu nutzen, um reibungslose und konforme Dokument-Workflows aufrechtzuerhalten. Diese Karte ist besonders nützlich für die Verwaltung von Dokumentlebenszyklen und stellt sicher, dass nur Dokumente, die bestimmte Kriterien erfüllen, in nachfolgende Phasen von Geschäftsprozessen übergehen.
 
-<!-- workflow-card-practical-example-20261021 -->
+<!-- workflow-card-complete-example-20261021 condition_doc_status_is_isnot_in_list -->
 
+### Status-list example
+
+**Konfiguration:** Wählen Sie den Operator, der den aktuellen Status innerhalb der Liste verlangt. Wählen Sie in der Statusliste `Pending Approval` und `Pending second approval` aus.
+
+**Erwartetes Ergebnis und Gegenbeispiel:** Die Bedingung ist für ein Dokument mit einem der ausgewählten Status erfüllt. Sie ist nicht erfüllt für ein Dokument mit dem Status `Ready for validation`. Mit dem Operator, der den Status außerhalb der Liste verlangt, kehren sich diese Ergebnisse um. Prüfen Sie die tatsächliche Liste und vergleichen Sie nicht einen kommagetrennten Freitextwert.
+
+Dies ist eine beispielhafte Testkonfiguration und ein erwartetes Ergebnis; sie wurde nicht ausgeführt. Verwenden Sie Daten und Empfänger, die in Ihrer Testorganisation konfiguriert sind.
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.mp4" %}
 
-**Video:** Karte: Dokumentstatus: einer aus einer Liste · 0:36 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.vtt)
+**Video:** Karte: Dokumentstatus: einer aus einer Liste · 0:37 · [Untertitel (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.vtt)
 
 <details>
 
@@ -52,32 +59,10 @@ Die Workflow-Karte "Document Status Condition" ist unverzichtbar, um sicherzuste
 
 Die Karte Dokumentstatus in Liste prüft den Status des Dokuments gegen mehrere Status auf einmal. Wählen Sie Ist oder Ist nicht und dann die Status. Ist trifft zu, wenn das Dokument einen davon hat.
 
-**Beispiel: zwei Status, eine Erinnerung** · [0:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.mp4#t=18.65)
+**Beispiel: zwei Status, eine Erinnerung** · [0:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/de.mp4#t=19.35)
 
 Zum Beispiel geht die Erinnerung raus, solange eine Rechnung Bereit zur Validierung oder Genehmigung ausstehend ist: die Wenn-Karte für Rechnungen, dann Dokumentstatus in dieser Liste, dann die Erinnerung. In jedem anderen Status erreicht das Dokument die Erinnerung nicht.
 
 </details>
-
-## Praxisbeispiel
-
-**Wann nutzen:** Eine gemeinsame Prüfung auf die erste oder zweite Freigabestufe anwenden.
-
-**Wo:** Standard-Workflow-Designer → Und → Status.
-
-**Konfiguration:** Wählen Sie in Version 2 den Operator **Ist** und in der Mehrfachauswahl Genehmigung ausstehend (`validated_pending_approval`) sowie Zweite Genehmigung ausstehend (`approved_pending_second_approval`). Prüfen Sie nach dem Schließen der Auswahl beide Einträge auf der Karte.
-
-**Erwartetes Ergebnis und Gegenbeispiel:** Einer der ausgewählten Status genügt. Ein exportierter Beleg erfüllt diese Bedingung nicht. Ein Beleg muss nicht zwei Status gleichzeitig besitzen.
-
-Die Beispiele beschreiben erwartete Ergebnisse. Verwenden Sie die in Ihrer Organisation tatsächlich konfigurierten Felder und angebotenen Werte.
-
-## Admin-Beispielvideo
-
-Wann einer von mehreren Belegstatus passen darf und wie ich die Statusliste als Bedingung einrichte. Die Beispiele zeigen erwartete Ergebnisse.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/de.mp4" %}
-
-[Video mit deutschen Untertiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/de-theme-v4.html)
-
-[Transkript lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-document-status-list-admin/v1/de.txt)
 
 **Passende Anleitungen** · [Status ändern, ohne den Workflow neu zu starten](../../../workflow-learning-path/status-and-reentry.md) · [Wann läuft mein Workflow?](../../../workflow-learning-path/workflow-execution-model.md)

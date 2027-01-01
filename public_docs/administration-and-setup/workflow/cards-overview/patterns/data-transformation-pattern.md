@@ -4,7 +4,9 @@
 
 ***
 
-U bouwt dit patroon in de **Workflow-bouwer** (Workflow Dashboard → Workflowlijst → Workflow Toevoegen). Klik op **Kaart toevoegen** en open de categorie **Documentveld** — deze bevat de lees-, schrijf-, bereken- en opmaakkaarten die dit patroon aan elkaar koppelt:
+U bouwt dit patroon in de **Workflow-bouwer** (Workflow Dashboard → Workflowlijst → Workflow Toevoegen). Klik op **Kaart toevoegen** en open de categorie **Documentveld** — deze bevat de lees-, schrijf-, bereken- en opmaakkaarten die dit patroon aan elkaar koppelt.
+
+<figure><img src="../../../../.gitbook/assets/workflow_add_card_picker-nl.png" alt="De categorie Documentveld in de linkerkolom van de kaartkiezer"><figcaption><p>Kies links Documentveld om de kaarten voor het lezen, berekenen en opmaken van veldwaarden te bekijken.</p></figcaption></figure>
 
 ***
 

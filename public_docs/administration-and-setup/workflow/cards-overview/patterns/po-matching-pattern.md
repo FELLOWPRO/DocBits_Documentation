@@ -4,7 +4,9 @@
 
 ***
 
-U bouwt dit patroon in de **Workflow-bouwer** (Workflow Dashboard → Workflowlijst → Workflow Toevoegen). Klik op **Kaart toevoegen** en open de categorie **Vergelijk met inkooporder** — deze bevat elke matchingkaart die dit patroon gebruikt (kaarten voor het vergelijken van prijs, hoeveelheid, tolerantie en regelitems):
+U bouwt dit patroon in de **Workflow-bouwer** (Workflow Dashboard → Workflowlijst → Workflow Toevoegen). Klik op **Kaart toevoegen** en open de categorie **Vergelijk met inkooporder** — deze bevat elke matchingkaart die dit patroon gebruikt (kaarten voor het vergelijken van prijs, hoeveelheid, tolerantie en regelitems).
+
+<figure><img src="../../../../.gitbook/assets/workflow_add_card_picker-nl.png" alt="Kaarten om leverdatums, hoeveelheden en belastingen met een inkooporder te vergelijken"><figcaption><p>Kies onder Vergelijk met inkooporder de kaart voor de waarde die u wilt controleren.</p></figcaption></figure>
 
 ***
 

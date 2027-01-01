@@ -4,12 +4,12 @@ description: 'P1: 追踪决策表直到分配'
 
 # P1: 追踪决策表直到分配
 
-决策表在工作流中决定**谁处理一张文档**。它把文档的字段与您的规则比较，并返回用户、组或两者。工作流卡片随后使用这些返回值来分配文档或创建任务。
+同一个成本中心的两张发票，一张金额为 1,000.00，另一张为 1,000.01。为什么要交给不同的人审核？决策表将文档字段与规则逐一比对，返回匹配的用户或组。工作流卡片再根据这些结果分配文档或创建任务。
 
-它分**两步**工作：
+在中文界面中，**AND** 对应 **和**，**THEN** 对应 **然后**。配置分为两步。
 
-1. **AND 卡片**运行决策表并存储其返回值。
-2. **THEN 卡片**读取已存储的返回值并分配文档或创建任务。
+1. 用 **和** 卡片运行决策表并存储返回结果。
+2. 用 **然后** 卡片读取结果，分配文档或创建任务。
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4" %}
 
@@ -19,29 +19,29 @@ description: 'P1: 追踪决策表直到分配'
 
 <summary>按时间查看讲解要点</summary>
 
-**两步完成决策表** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=0.25)
+**决策表分两步工作** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=0.25)
 
-决策表决定谁处理一张文档。在工作流中它们分两步工作。And 卡片运行决策表并保留它返回的内容。然后 Then 卡片使用这些返回值来分配文档或创建任务。
+决策表决定由谁处理文档。在工作流中，决策表分两步工作。先用“和”卡片运行决策表并保留返回结果，再用“然后”卡片根据这些结果分配文档或创建任务。
 
-**成功、条件不满足或错误** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=13.816)
+**成功、失败条件或错误** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=13.816)
 
-当决策表为该文档返回至少一个匹配时，And 卡片成功。没有匹配时它以条件不满足结束，并沿橙色的条件不满足路径继续。未选择决策表或决策表无法运行时，它以错误结束。
+决策表为文档返回至少一条匹配结果时，“和”卡片执行成功。没有匹配结果时，条件不满足，工作流沿橙色路径继续。如果没有选择决策表或决策表无法运行，卡片会报错。
 
-**运行决策表并存储返回值** · [0:27](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=27.15)
+**运行决策表并保存返回结果** · [0:27](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=27.15)
 
-添加 And 卡片 Decision table has returns 并选择决策表。然后将其设置为存储返回的数据。不这样做，后面的卡片就没有可用的内容。
+添加用于检查决策表是否有返回结果的“和”卡片，选择决策表，然后设置卡片以存储返回的数据。否则后续卡片没有可用的数据。
 
-**第一位用户获得文档，所有人获得任务** · [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=42.183)
+**第一个用户获得文档** · [0:42](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=42.183)
 
-在成功路径上，Then 卡片 Assign the document based on the first user return 把文档交给决策表返回的第一位用户。每位返回的用户（包括第一位）都会获得一个任务或通知。请为任务指定标题、描述和优先级，并选择是否同时发送电子邮件。返回值中的组会被忽略。
+在成功路径上，选择按第一个用户分配文档的“然后”卡片。第一个返回的用户获得文档。所有返回的用户，包括第一个用户，都会收到任务或通知。设置任务的标题、描述和优先级，并选择是否同时发送电子邮件。卡片会忽略结果中的组。
 
-**无字段：一切来自决策表** · [1:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=66.416)
+**没有字段：全部来自决策表** · [1:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=66.416)
 
-相反，卡片 Assign the document sequentially to User or Group based on decision table 完全没有字段。它从决策表中获取用户和组，各自带有决策表返回的优先级或默认值。在运行结束时，优先级数字最小的条目获得文档，除非另一张卡片已经直接分配了它。
+根据决策表将文档按顺序分配给用户或组的卡片没有需要填写的字段。它从决策表获取用户和组，使用表中返回的优先级或默认值。运行结束时，优先级数值最小的用户或组获得文档，除非其他卡片已直接分配该文档。
 
-**哪种卡片用于哪种任务** · [1:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=85.35)
+**哪张卡片适合哪项工作** · [1:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/zh.mp4#t=85.35)
 
-简而言之：要把文档交给一个人并通知其他所有人，使用第一位用户卡片。要让决策表决定一切（包括优先级），使用不带字段的按序卡片。如果只想创建任务，使用用于决策表返回值的任务卡片。
+要将文档交给一个人并通知所有人，请使用分配给第一个用户的卡片。要让决策表同时决定优先级，请使用没有字段的顺序分配卡片。如果只需创建任务，请使用根据返回结果创建任务的卡片。
 
 </details>
 
@@ -49,105 +49,105 @@ description: 'P1: 追踪决策表直到分配'
 
 ## 本页使用的示例
 
-发票按成本中心和金额路由：
+成本中心为 4711 时，发票总金额决定由谁审核。
 
 | 规则 | 成本中心 | 总金额           | 返回值             |
 | ---- | -------- | ---------------- | ------------------ |
-| 1    | 4711     | 最高 1,000.00     | Reviewer A（用户） |
-| 2    | 4711     | 高于 1,000.00     | Reviewer B（用户） |
+| 1 | 4711 | 不超过 1,000.00 | 审核人 A |
+| 2 | 4711 | 超过 1,000.00 | 审核人 B |
 
-请确保这些规则**不重叠**，这样每张文档恰好匹配一条规则。使用您组织中存在的用户。
+请确保各条规则的金额范围**互不重叠**，使每张发票只匹配一条规则。请选择组织中已有的用户。
 
 ---
 
 ## 第 1 步：运行决策表（AND 卡片）
 
-添加 AND 卡片 **"Decision table … has returns for the document or supplier organisation. Store returned data for use in subsequent cards."**
+添加 **和** 卡片，检查决策表是否为文档或供应商组织返回结果。选择决策表并设置数据存储方式。
 
 | 设置         | 选择什么                                           |
 | ------------ | -------------------------------------------------- |
-| Decision table | 您要运行的决策表，例如 *Approval by cost center* |
-| Returned data  | **Store**                                          |
+| 决策表 | 本例选择 *Approval by cost center*（按成本中心审批）。 |
+| 存储数据 | **存储** |
 
-> ⚠️ **重要：** 如果您选择 *Do not store*，其后的 THEN 卡片就没有可用的内容，不会分配给任何人。
+> ⚠️ 如果选择 **请勿储存**，后续的 **然后** 卡片就无法使用这些结果分配文档。
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-en.png" alt="Workflow builder: a When condition on document type Invoice leads to the Logic card Decision table, returned data set to Store." width="800"><figcaption><p>AND 卡片运行决策表并存储其返回值</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-zh.png" alt="“和”卡片的“存储数据”菜单提供“存储”和“请勿储存”两个选项。" width="428"><figcaption><p>选择“存储”，以便后续卡片读取决策表的返回结果。</p></figcaption></figure>
 
 ### 三条结果路径
 
 | 路径                          | 何时发生                                      | 连接什么                           |
 | ----------------------------- | --------------------------------------------- | ---------------------------------- |
-| **Success**                   | 决策表为该文档返回至少一个匹配                | 您的分配或任务卡片（第 2 步）      |
-| **Failed condition**（橙色）  | 没有规则匹配该文档                            | 一个回退处理，例如分配给默认组     |
-| **Error**（红色）             | 未选择决策表，或决策表无法运行                | 一个回退处理以及给管理员的通知     |
+| **成功** | 文档至少匹配一条规则。 | 连接第 2 步中用于分配文档或创建任务的卡片。 |
+| **条件不满足**（橙色） | 文档没有匹配任何规则。 | 设置备用操作，例如将文档分配给默认组。 |
+| **错误**（红色） | 未选择决策表或无法运行决策表。 | 设置备用操作并通知管理员。 |
 
-> ℹ️ 请始终连接 **Failed condition** 和 **Error** 路径。否则文档会保持未分配，也不会有人收到通知。
+> ℹ️ 请同时连接 **条件不满足** 和 **错误** 两条路径，否则文档可能无人处理，也没有人收到通知。
 
 ---
 
 ## 第 2 步：选择如何处理返回值（THEN 卡片）
 
-将下列卡片之一连接到 **Success** 路径：
+根据所需的处理方式，将下列一种 **然后** 卡片连接到 **成功** 路径。
 
 | 您的目标                                                   | 卡片                                                                                                | 它的作用                                                                                                                                                                                                                                              |
 | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **一个人负责该文档，其他所有人得到通知** | *Assign the document based on the first user return of the decision table and create a task for all* | 把文档分配给返回的**第一位**用户。返回的**每位**用户都会获得一个任务或通知，包括第一位。返回值中的组会被忽略。                                                                                        |
-| **决策表决定一切，包括优先级**        | *Assign the document sequentially to User / Group based on decision table*                          | 没有字段。从决策表中获取用户和组，各自带有决策表返回的优先级或默认值。在运行结束时，**优先级数字最小**的条目获得文档，除非另一张卡片已经直接分配了它。 |
-| **只创建任务，不分配**                        | *Assign task with title … to user/group return of decision table*                                   | 为返回的每位用户或组创建一个任务或通知。文档本身不被分配。                                                                                                                                                        |
-| **分配给一个用户或组**                             | *Assign document to user/group based on decision table*                                             | 把文档分配给返回的用户或组。如果多条规则匹配，**最后**一个匹配胜出。                                                                                                                                                        |
+| **一人负责，所有人收到通知** | 将文档分配给第一个用户并为所有人创建任务 | **第一个**返回的用户获得文档。所有返回的用户都会收到任务或通知，包括第一个用户。卡片会忽略组。 |
+| **由决策表决定优先级** | 按顺序分配给用户或组 | 无需填写字段。卡片使用表中返回的优先级或默认值。运行结束时，**优先级数值最小**的用户或组获得文档，除非其他卡片已直接分配该文档。 |
+| **只创建任务** | 根据返回结果创建任务 | 为每个返回的用户或组创建任务或通知，保留文档原有的分配状态。 |
+| **分配给一个用户或组** | 根据决策表直接分配文档 | 将文档分配给最后返回的用户或组。 |
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-en.png" alt="Workflow builder with the Decision table card connected on its Success path to the Assignee card Assign the document based on the first user return of the decision table and create a task for all." width="800"><figcaption><p>成功路径上的第一位用户卡片</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-zh.png" alt="蓝线连接“和”与“然后”卡片，右侧展开“任务/通知”菜单。" width="670"><figcaption><p>需要接收人处理时选择“任务”，只需告知时选择“通知”。</p></figcaption></figure>
 
 ### 任务设置
 
 | 设置                | 含义                                             |
 | ------------------- | ------------------------------------------------ |
-| Task / Notification | 任务需要处理；通知只是告知                       |
-| Title / Description | 在用户的任务列表中显示给该用户                   |
-| Priority            | Low / Medium / High                              |
-| Notify via email    | 同时通过电子邮件通知该用户                       |
+| 任务 / 通知 | 任务要求接收人采取行动，通知仅用于告知。 |
+| 标题 / 描述 | 接收人可以在任务列表中查看这两项内容。 |
+| 优先级 | 本例选择 **高的**。 |
+| 通过电子邮件通知他们 | 选择 **真** 可同时发送电子邮件。 |
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-en.png" alt="Workflow builder: the first-user card filled in with title Check invoice, description Check the invoice and approve it, priority High and email notification on, plus a second Assignee card Assign the document sequentially to User / Group based on decision table without fields." width="800"><figcaption><p>已填写的第一位用户卡片，以及不带字段的按序卡片</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-zh.png" alt="“检查发票”任务设置了高优先级，并启用了电子邮件通知。" width="326"><figcaption><p>在描述中写明具体要求。本例要求接收人检查并审批发票。</p></figcaption></figure>
 
 ### 其他决策表卡片
 
 | 卡片                                                                                                  | 用途                                                                          |
 | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| *Assign the document sequentially to user/group based on decision table, with priority of …*          | 与上面的按序卡片相同，但优先级由您在卡片上自行设置                             |
-| *Assign the document to and create a task … return of decision table. Set an assignment priority of …* | 在一个卡片中完成按序分配加任务                                |
-| *Assign the first returned user of the decision table to the supplier*                                 | 供应商工作流：设置供应商的负责用户                      |
+| 按指定的优先级顺序分配文档 | 在卡片上自行设置优先级。 |
+| 分配文档、创建任务并设置分配优先级 | 在同一张卡片中完成顺序分配和任务创建。 |
+| 将第一个返回的用户指定为供应商负责人 | 在供应商工作流中，由决策表返回的第一个用户负责该供应商。 |
 
 ---
 
 ## 多条规则匹配时
 
-谁能获得文档取决于卡片：
+多条规则同时匹配时，卡片类型决定文档的接收人。
 
 | 卡片                           | 谁获得文档                        |
 | ------------------------------ | -------------------------------------------- |
-| 第一位用户返回值 + 任务      | **第一位**返回的用户                  |
-| 基于决策表分配 | **最后**返回的用户或组          |
-| 按序（用户和/或组） | **优先级数字最小**的条目 |
+| 分配给第一个用户并创建任务 | **第一个**返回的用户 |
+| 根据决策表直接分配 | **最后一个**返回的用户或组 |
+| 顺序分配 | **优先级数值最小**的用户或组 |
 
 > ⚠️ 多个匹配**并不**意味着所有这些用户都必须审批。不要依赖表格中的行顺序。如果顺序很重要，请在决策表中设置优先级并使用按序卡片。
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-en.png" alt="Three then cards compared: assign to the first user and create tasks, assign sequentially without fields, and create tasks from the returns, each with a one-line description." width="800"><figcaption><p>哪种 then 卡片用于哪种任务</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-zh.png" alt="三种卡片分别用于分配给第一个用户、顺序分配和只创建任务。" width="800"><figcaption><p>先确定谁应收到文档，再决定是否需要创建任务。</p></figcaption></figure>
 
 ---
 
 ## 测试您的设置
 
-只用测试用户和测试文档进行测试。AND 卡片即使在测试模式下也会真正运行决策表。
+请仅使用测试账号和测试文档。即使在测试模式下，**和** 卡片也会实际运行决策表。
 
 | #   | 测试                                   | 预期结果                                     |
 | --- | -------------------------------------- | --------------------------------------------------- |
-| 1   | 成本中心 4711，金额 1,000.00       | Reviewer A                                          |
-| 2   | 成本中心 4711，金额 1,000.01       | Reviewer B                                          |
+| 1 | 成本中心 4711，金额 1,000.00 | 审核人 A |
+| 2 | 成本中心 4711，金额 1,000.01 | 审核人 B |
 | 3   | 成本中心 9999（没有规则匹配）      | 橙色路径 → 回退处理                              |
 | 4   | 两条规则都匹配（金额重叠）  | 取决于卡片（见“多条规则匹配时”） |
-| 5   | 返回数据设置为 *Do not store*     | 不会分配任何内容                                 |
-| 6   | 返回的用户已被删除           | Error → 回退处理                                    |
+| 5 | 在 **存储数据** 中选择 **请勿储存** | 后续卡片无法根据这些结果分配文档。 |
+| 6 | 返回的用户已被删除 | 沿 **错误** 路径执行备用操作。 |
 
-请在文档本身（接收人和任务）以及工作流日志中检查结果。
+在文档中确认负责人和已创建的任务，再查看工作流日志，核对实际执行的路径。
 
 [继续学习](./) · [培训套件](workflow-training-kit.md)

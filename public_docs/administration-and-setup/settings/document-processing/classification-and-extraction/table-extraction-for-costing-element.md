@@ -4,14 +4,14 @@ Kostenelementen zijn kostenposten of andere bedragen die als aparte regels in ee
 
 ## De instelling inschakelen
 
-1. Open **Settings → Document Processing → Classification and Extraction** (zijbalkgroep **Documentverwerking**).
-2. Blijf op **General** en klap **Extraction** uit.
-3. Zoek **Table extraction for costing element** onder de velden die voor tabelextractie worden gevraagd. Een beheerder kan deze schakelaar voor de organisatie aanzetten.
+1. Open als beheerder **Classificatie En Extractie** in de instellingen. Ontbreekt dit menuonderdeel, open dan `/settings/classify-extract` in uw DocBits-omgeving.
+2. Klap op het tabblad **Algemeen** de sectie **Extractie** uit.
+3. Schakel onder de aangevraagde velden **Tabelextractie voor kostenelement** in.
 
-<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p><em>Afbeelding · Engels</em> — De schakelaar <strong>Table extraction for costing element</strong> staat tussen <strong>Use Structured Extraction (AI)</strong> en <strong>Auto extract tax code</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-charge-0101-nl.png" alt="Schakelaar ‘Tabelextractie voor kostenelement’ boven ‘Automatisch belastingcode ophalen’" width="800"><figcaption><p>Met de bovenste schakelaar herkent DocBits kostenelementen. In dit voorbeeld staat de schakelaar uit.</p></figcaption></figure>
 
 {% hint style="info" %}
-De schakelaar alleen maakt geen kostenelementen of factuurregels aan. Configureer eerst de elementen en importeer eventueel vereiste gegevens. De gekoppelde [handleiding voor het instellen van kostenelementen](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) legt het M3-voorbeeld uit. Zie [Classification and Extraction](README.md) voor de andere extractiebesturingselementen.
+De schakelaar alleen maakt geen kostenelementen of factuurregels aan. Configureer eerst de elementen en importeer eventueel vereiste gegevens. De gekoppelde [handleiding voor het instellen van kostenelementen](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) legt het M3-voorbeeld uit. Zie [Classificatie En Extractie](README.md) voor de andere extractiebesturingselementen.
 {% endhint %}
 
 ## Een regel controleren of corrigeren

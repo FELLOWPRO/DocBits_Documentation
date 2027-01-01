@@ -10,7 +10,7 @@ Het paneel **Properties** rechts van de builder is altijd geopend en volgt wat u
 2. Selecteer **Edit** bij de lay-out die u wilt wijzigen. De Layout Builder opent op het tabblad **Fields**.
 3. Selecteer het veld op het canvas, of een rij op het tabblad **Structure** of **Fields**. Het veld wordt op het canvas gemarkeerd en het paneel **Properties** toont het: het label en direct onder de kop de technische veldnaam met een kopieerpictogram.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder with the Invoice number field selected on the Invoice canvas; the Properties panel on the right shows the label Invoice number, the technical name invoice_id with a copy icon and the Display section with Element Width in Percentage 50 and the presets 25, 33, 50, 66, 75 and 100"><figcaption><p><em>Afbeelding · Engels</em> — Het paneel Properties toont het geselecteerde veld, hier <strong>Invoice number</strong> met de technische naam <code>invoice_id</code>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-field-20270101-nl.png" alt="Het factuurnummer is geselecteerd. Rechts staat de technische veldnaam invoice_id." width="750"><figcaption><p>Het factuurnummer is geselecteerd. Rechts staat de technische veldnaam invoice_id.</p></figcaption></figure>
 
 Lees de technische veldnaam voordat u een optie wijzigt. Twee velden kunnen hetzelfde label dragen, bijvoorbeeld twee velden met de naam **Delivery date**, en alleen de technische naam maakt het onderscheid.
 
@@ -18,7 +18,7 @@ Lees de technische veldnaam voordat u een optie wijzigt. Twee velden kunnen hetz
 
 Het paneel groepeert zijn opties in inklapbare secties. Alleen de secties die voor het geselecteerde element gelden, worden getoond — een tekstelement heeft bijvoorbeeld geen sectie **Behaviour**. Selecteer een sectiekop om die te openen of te sluiten.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Properties panel of the Invoice number field with the Display section open showing Label, Field Name, Display Label On Left, Element Width in Percentage with the presets 25 to 100 and Is Textarea, and the Behaviour section open showing Readonly, Hidden and Tab index"><figcaption><p><em>Afbeelding · Engels</em> — <strong>Display</strong> en <strong>Behaviour</strong> van het geselecteerde veld.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-display-20270101-nl.png" alt="Met een breedte van 50% neemt het factuurnummer de helft van de regel in." width="340"><figcaption><p>Met een breedte van 50% neemt het factuurnummer de helft van de regel in.</p></figcaption></figure>
 
 | Sectie | Opties | Wat het wijzigt |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Het paneel groepeert zijn opties in inklapbare secties. Alleen de secties die vo
 
 **Element Width in Percentage** neemt een getal; de voorinstellingen **25**, **33**, **50**, **66**, **75** en **100** ernaast stellen het met één klik in. Een veld op **50** vult de helft van zijn rij; twee velden op **50** passen naast elkaar.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties panel scrolled to the Behaviour, Values & lists and Automation sections: Readonly, Hidden and Tab index, then Select AI modeltype, Select list of values, Field length and Banned keywords, then Run workflow on change and Run script on Change"><figcaption><p><em>Afbeelding · Engels</em> — <strong>Values & lists</strong> en <strong>Automation</strong> voor hetzelfde veld.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-values-20270101-nl.png" alt="Onder de instellingen voor alleen-lezen en zichtbaarheid staan de waardelijsten en de acties bij een wijziging." width="340"><figcaption><p>Onder de instellingen voor alleen-lezen en zichtbaarheid staan de waardelijsten en de acties bij een wijziging.</p></figcaption></figure>
 
 **Banned keywords** accepteert een door komma's gescheiden lijst, bijvoorbeeld `_, *`. **Field length** beperkt hoeveel tekens het veld accepteert.
 

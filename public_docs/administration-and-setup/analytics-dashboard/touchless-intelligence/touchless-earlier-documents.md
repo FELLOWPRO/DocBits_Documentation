@@ -12,6 +12,8 @@ DocBits 在文档**经过处理的过程中**记录 Touchless 结果。在启用
 2. 确认 **Analytics dashboard** 已开启。只有开启时才会显示扫描卡片。
 3. 在卡片 **将早期文件纳入非接触式报告** 中，选择 **扫描之前的文档**。
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-zh.png" alt="早期文档扫描卡片显示“尚未运行”"><figcaption><p>此处尚未启动扫描。如果只能看到状态，请联系管理员在模块设置中启动扫描。</p></figcaption></figure>
+
 扫描涵盖**最近 12 个月**。它只读取文档历史并添加报告数据，不会更改任何文档或设置。如果您无权启动扫描，DocBits 会返回消息 **您没有权限开始扫描。**
 
 ## 运行时的显示内容

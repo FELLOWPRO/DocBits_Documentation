@@ -10,7 +10,7 @@
 
 数一下列名和单位一共占几行。如果第一行写着“价格”，第二行标明“单位为欧元”，这两行都属于表头。
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261006.png" alt="表头第一行是列名，第二行是货币单位"><figcaption><p><em>图示语言 · 英语</em> — 表头跨越两行的表格。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-zh.png" alt="表头第一行是列名，第二行是货币单位" width="700"><figcaption><p>表头第一行是列名，第二行是货币单位</p></figcaption></figure>
 
 在这个例子中，请将 **标题行数** 设为 **2**。
 
@@ -28,7 +28,7 @@
 
 商品描述可能占用多行。舍弃后续行之前，请检查其中是否包含商品编号等重要信息。
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261006.png" alt="原始文档中有多行商品描述"><figcaption><p><em>图示语言 · 英语</em> — 描述延伸到了多行，其中只有第一行是相关内容。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-zh.png" alt="原始文档中有多行商品描述" width="700"><figcaption><p>原始文档中有多行商品描述</p></figcaption></figure>
 
 如果每件商品只需要保留第一行，请在 **将额外行移动到** 中选择 **垃圾**。
 
@@ -68,7 +68,7 @@
 
 如果商品描述在上方，行号在下方，就需要把行号上方的描述归到该行号对应的明细中。
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261006.png" alt="商品描述位于行号和金额所在行的上方"><figcaption><p><em>图示语言 · 英语</em> — 分组行出现在应被其分组的行之后。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-zh.png" alt="商品描述位于行号和金额所在行的上方" width="700"><figcaption><p>商品描述位于行号和金额所在行的上方</p></figcaption></figure>
 
 勾选 **反向分组**，再按包含分组值的列进行分组。请特别检查第一条和最后一条明细。
 

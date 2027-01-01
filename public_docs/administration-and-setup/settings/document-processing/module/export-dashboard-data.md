@@ -1,17 +1,24 @@
 # Dashboardgegevens exporteren
 
-1.  **Navigeer naar Instellingen**: Ga naar **Instellingen → Module**.\
+De export gebruikt de actieve filters, de snelle zoekopdracht en de opgeslagen kolommen van het geselecteerde dashboard. Sla wijzigingen in de kolomindeling eerst op.
 
+## Exporteren inschakelen
 
-    <figure><img src="../../../../.gitbook/assets/image (10) (1) (2) (1).png" alt=""><figcaption></figcaption></figure>
-2.  **Exporteren van dashboardgegevens inschakelen**: Zoek en activeer de optie **Exporteren van dashboardgegevens**.\
+Ga naar **Instellingen → Dashboard → [Algemeen](../../global-settings/dashboard/README.md#algemeen)**. Schakel onder **Dashboardgegevens** de optie **Dashboardgegevens exporteren** in. Met de schakelaar erboven stelt u afzonderlijk in of het dashboard automatisch wordt vernieuwd.
 
+<figure><img src="../../../../.gitbook/assets/dashboard-export-settings-nl-20270101.png" alt="De twee schakelaars voor automatisch vernieuwen en exporteren van dashboardgegevens."><figcaption><p>Met de onderste schakelaar maakt u de exportfunctie beschikbaar.</p></figcaption></figure>
 
-    <figure><img src="../../../../.gitbook/assets/image (11) (1) (2) (1).png" alt=""><figcaption></figcaption></figure>
-3. **Dashboard exporteren**: Eenmaal ingeschakeld, verschijnt er een knop op het dashboard waarmee u de gegevens kunt exporteren als een CSV-bestand.
+## Een bestand aanvragen
 
-<figure><img src="../../../../.gitbook/assets/docbits_notification_card_2.png" alt="Docbits Melding Card 2"><figcaption></figcaption></figure>
+1. Ga via het zijmenu terug naar het documentdashboard. Selecteer het gewenste dashboard en controleer de organisatie, de periode en de filters.
+2. Open **Exporteer deze tabel** in de werkbalk. De export start zodra u **Exporteren naar CSV-bestand** of **Exporteren naar XLSX-bestand** kiest.
 
-<figure><img src="../../../../.gitbook/assets/image (12) (1) (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dashboard-export-menu-nl-20270101.png" alt="Het exportmenu in de werkbalk met de opties voor CSV en XLSX."><figcaption><p>Kies de bestandsindeling via het tabelpictogram.</p></figcaption></figure>
+
+Ontbreekt het pictogram terwijl de optie is ingeschakeld? Open **Instellingen → Dashboard**, wacht tot de instellingen zijn geladen en ga via het zijmenu terug naar het documentdashboard. Laat de instellingen van uw organisatie en uw rechten controleren als het pictogram nog steeds ontbreekt.
+
+## De aanvraag controleren
+
+DocBits maakt het bestand op de achtergrond aan en stuurt u per e-mail een downloadlink. In [Exportgeschiedenis](../../global-settings/dashboard/README.md#exportgeschiedenis) kunt u de ontvanger, de status, de bestandsindeling, de filters en de tijdstippen van aanvraag en voltooiing controleren.
 
 **Gerelateerde handleidingen** · [Module](README.md)

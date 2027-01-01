@@ -1,96 +1,93 @@
 # Erweiterte Einstellungen
 
-In einigen Dokumenten können Tabellenstrukturen komplex sein - über mehrere Zeilen reichen, gruppierte Informationen enthalten oder unnötige zusätzliche Zeilen enthalten. Die _Erweiterten Einstellungen_ im Trainingsmodus ermöglichen es Ihnen, die Tabellenauswertung für solche Fälle fein abzustimmen, um Genauigkeit und Konsistenz zu verbessern.
+Eine Bestellposition hat drei Zeilen, die nächste nur eine. Woran erkennt DocBits, welche Zeilen zusammengehören? Im Trainingsmodus legen Sie fest, wo der Tabellenkopf endet, welche Zeilen eine Position bilden und wie DocBits Text an Spaltengrenzen trennt.
 
-Um auf diese Einstellungen zuzugreifen, aktivieren Sie den **Trainingsmodus** und klicken Sie auf das **Einstellungen**-Zahnrad-Symbol in der oberen Aktionsleiste:
+Öffnen Sie die Tabellenextraktion und schalten Sie den **Trainingsmodus** ein. Wenn noch keine Tabelle erkannt wurde, nutzen Sie die automatische Tabellenerkennung. Klicken Sie über der erkannten Tabelle auf das Zahnrad **Einstellungen**. Klappen Sie **Erweiterte Einstellungen** auf, um die Optionen für die Gruppierung zu sehen.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-gear-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-gear-20270101-de.png" alt="Trainingsmodus eingeschaltet und Zahnrad mit dem Hinweis „Einstellungen“" width="591"><figcaption></figcaption></figure>
 
 ## Anzahl der Kopfzeilen
 
-**Verwenden Sie diese Einstellung, um festzulegen, wie viele Zeilen den Tabellenkopf bilden.**
+Zählen Sie die Zeilen mit Spaltennamen und Einheiten. Steht „Preis“ oben und „in EUR“ direkt darunter, gehören beide Zeilen zum Tabellenkopf.
 
-Einige Tabellen haben mehrzeilige Kopfzeilen. Zum Beispiel erstreckt sich der Kopf dieser Tabelle über zwei Zeilen:
+![Tabellenkopf mit Spaltennamen in der ersten Zeile und Währungsangaben in der zweiten](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png)
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png)
+Setzen Sie **Anzahl der Kopfzeilen** in diesem Beispiel auf **2**.
 
-Stellen Sie die **Anzahl der Kopfzeilen** entsprechend ein:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-row-count-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-header-20270101-de.png" alt="Anzahl der Kopfzeilen auf 2 eingestellt" width="700"><figcaption></figcaption></figure>
 
 ### Warum ist das wichtig?
 
-Wenn Sie dies nicht einstellen, könnte DocBits die zweite Zeile als Daten anstelle eines Teils des Kopfes behandeln, was zu Extraktionsfehlern führen könnte:
+Bei nur einer Kopfzeile kann die zweite Zeile als Position in der Tabelle landen. Vergleichen Sie die erste extrahierte Position mit dem Beleg.
 
-**Vorher:**
+![Vor der Korrektur erscheint die zweite Kopfzeile als Datenzeile.](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png)
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png)
-
-Nachher:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png)
+![Nach der Korrektur beginnt die Tabelle mit der ersten Position.](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png)
 
 ## Zusätzliche Zeilen in den Papierkorb verschieben
 
-**Verwenden Sie dies, um unerwünschte mehrzeilige Einträge wie Überlaufbeschreibungen zu verwerfen.**
+Manchmal läuft eine Beschreibung über mehrere Zeilen. Prüfen Sie vor dem Entfernen, ob die Folgezeilen wichtige Angaben wie Artikelnummern enthalten.
 
-In diesem Beispiel läuft die Beschreibung über mehrere Zeilen, aber nur die erste Zeile ist relevant:
+![Artikel mit mehrzeiligen Beschreibungen im Beleg](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png)
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png)
+Wenn nur die erste Zeile benötigt wird, wählen Sie unter **Zusätzliche Zeilen verschieben nach** den **Papierkorb**.
 
-Aktivieren Sie **Zusätzliche Zeilen in den Papierkorb verschieben**, um den Überlauf zu entfernen:
+<figure><img src="../../../../.gitbook/assets/training-advanced-trash-20270101-de.png" alt="Papierkorb als Ziel für zusätzliche Zeilen ausgewählt" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-move-extra-rows-en-20261014.png)
-
-**Ergebnis nach Zuordnung:**
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png)
+![Extrahierte Tabelle mit einer Zeile pro Position](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png)
 
 ## Mindestanzahl gruppierte Zeilen
 
-**Verwenden Sie dies, wenn Zeilen unter einer Hauptzeile gruppiert werden müssen (z. B. Positionen mit mehreren Unterzeilen).**
+Gehören je zwei Zeilen zu einer Position, bilden sechs Belegzeilen drei Positionen. Tragen Sie für **Minimum gruppierter Zeilen** den Wert **2** ein. Dieser Wert legt fest, ab wie vielen Zeilen DocBits eine Gruppe zusammenfasst.
 
-Hier sind nur drei von sechs Zeilen relevant. Zwei Schlüsselspalten sind zugeordnet (z. B. Position, Beschreibung), während andere als benutzerdefinierte Felder behandelt werden.
+<figure><img src="../../../../.gitbook/assets/training-advanced-min-20270101-de.png" alt="Minimum der gruppierten Zeilen auf 2 eingestellt" width="700"><figcaption></figcaption></figure>
 
-Beginnen Sie mit der Einstellung von **Anzahl der Kopfzeilen** und der **Mindestanzahl gruppierte Zeilen**:
+Sind die zusätzlichen Zeilen nach der Zuordnung überflüssig, wählen Sie auch hier **Papierkorb**.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-min-grouped-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-mintrash-20270101-de.png" alt="Zwei Kopfzeilen, mindestens zwei Zeilen je Gruppe und Papierkorb als Ziel" width="700"><figcaption></figcaption></figure>
 
-Aktivieren Sie auch **Zusätzliche Zeilen in den Papierkorb verschieben**, um irrelevante Daten zu bereinigen.
+Öffnen Sie das Menü der Spalte mit dem Gruppenschlüssel, zum Beispiel *Position*, und wählen Sie **Zeilen gruppieren**. Prüfen Sie danach, ob jede Position nur einmal erscheint.
 
-Definieren Sie dann die Gruppierungsschlüsselspalte, z. B. _Position_:
+![Spaltenmenü mit der Funktion zum Gruppieren der Zeilen](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png)
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png)
+![Ergebnis der Gruppierung nach Position](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png)
 
-**Ergebnis:**
+## Maximal gruppierte Zeilen
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png)
+Eine Position besteht normalerweise aus zwei oder drei Zeilen. Setzen Sie **Maximal gruppierte Zeilen** auf **3**. Ein Block mit vier Zeilen bleibt dann ungruppiert und kann einzeln geprüft werden. Lassen Sie das Feld leer, wenn Sie keine Obergrenze benötigen.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-max-20270101-de.png" alt="Untergrenze 2 und Obergrenze 3 für die Zeilen einer Gruppe" width="700"><figcaption></figcaption></figure>
+
+## Eindeutige Gruppenspalten
+
+Taucht derselbe Gruppenschlüssel mehrfach auf, aktivieren Sie **Eindeutige Gruppenspalten**. DocBits zeigt den Wert nur beim ersten Vorkommen an. Bei weiteren Gruppen mit diesem Schlüssel bleibt die Schlüsselzelle leer. Die übrigen Spalten behalten ihre Werte.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-unique-20270101-de.png" alt="Eindeutige Gruppenspalten aktiviert" width="700"><figcaption></figcaption></figure>
 
 ## Umgekehrte Gruppierung
 
-**Verwenden Sie dies, wenn die Gruppierungszeile** _**nach**_ **den Zeilen erscheint, die sie gruppieren soll.**
+Steht die Positionsnummer unter der Beschreibung, gehören die Zeilen oberhalb des Schlüssels zu dieser Position.
 
-Wenn die Zeile, die mit anderen Daten gruppiert werden soll, _über_ dem Gruppierungsschlüssel erscheint, aktivieren Sie diese Option:
+![Beschreibung oberhalb der Zeile mit Positionsnummer und Betrag](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png)
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png)
+Aktivieren Sie **Gruppierung umkehren** und gruppieren Sie nach der Spalte mit dem Schlüssel. Kontrollieren Sie besonders die erste und die letzte Position.
 
-Aktivieren Sie **Umgekehrte Gruppierung**, gruppieren Sie nach einer Hauptspalte (z. B. Nettobetrag) und verwenden Sie **Zusätzliche Zeilen in den Papierkorb verschieben**, wenn nötig:
+<figure><img src="../../../../.gitbook/assets/training-advanced-reverse-20270101-de.png" alt="Gruppierung umkehren aktiviert und Papierkorb für zusätzliche Zeilen ausgewählt" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-dialog-en-20261014.png)
+![Die Beschreibungen sind den darunterstehenden Positionen zugeordnet.](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png)
 
-**Endresultat:**
+## Texttrennung
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png)
+Stehen Beschreibung und Menge zusammen in einer Zelle, prüfen Sie zuerst die Position der Trennlinie zwischen den beiden Spalten. Aktivieren Sie dann **Texttrennung**. DocBits trennt den Text bei der erneuten Extraktion genau an dieser Linie.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-split-20270101-de.png" alt="Texttrennung als letzte Option in den erweiterten Einstellungen ausgewählt" width="700"><figcaption></figcaption></figure>
+
+Das Kontrollkästchen öffnet eine Rückfrage. Klicken Sie auf **Weiter**, um die Tabelle erneut zu extrahieren. Mit **Abbrechen** kehren Sie zu den Einstellungen zurück. Kontrollieren Sie anschließend die Werte auf beiden Seiten der Trennlinie.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-confirm-20270101-de.png" alt="Rückfrage vor der erneuten Tabellenextraktion mit Abbrechen und Weiter" width="360"><figcaption></figcaption></figure>
 
 ## Zusammenfassung
 
-Verwenden Sie die _Erweiterten Einstellungen_, um DocBits beizubringen, wie komplexere oder inkonsistente Tabellenstrukturen genau behandelt werden sollen. Diese Einstellungen verbessern die Extraktionsgenauigkeit, indem sie berücksichtigen:
-
-* Mehrzeilige Kopfzeilen
-* Mehrzeilige Beschreibungen
-* Gruppierte Positionen
-* Umgekehrte Reihenfolge gruppierte Daten
-
-Durch Aktivieren dieser Optionen während des Trainings stellt DocBits sicher, dass die richtige Struktur für zukünftige Dokumente mit demselben Layout gespeichert wird.
+Vergleichen Sie vor dem Speichern der Regeln die Zahl der Positionen, die erste und letzte Zeile sowie Mengen und Beträge mit dem Original. Prüfen Sie auch eine Position mit mehrzeiliger Beschreibung. Gespeicherte Regeln können für weitere Dokumente desselben Typs mit gleichem Layout gelten.
 
 **Passende Anleitungen** · [Positionsfelder und Tabellen trainieren](README.md) · [Dokumententraining](../README.md)

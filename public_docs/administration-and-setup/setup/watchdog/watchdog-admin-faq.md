@@ -4,44 +4,44 @@
 
 Deze documentatie helpt beheerders om foutmeldingen van WatchDog te begrijpen en problemen op te lossen.
 
-**Locatie in de UI:** Settings → System & Administration → Watchdog
+Open **Instellingen** en zoek naar **Waakhond**. Op de pagina van WatchDog staan vier tabbladen. Op **Algemeen** controleert u de verbinding. Onder **Configuraties** beheert u de import en export. Open **Logboeken** voor afzonderlijke gebeurtenissen en **XSLT-sjablonen** voor XML-transformaties.
 
 ---
 
 ## 1. WatchDog-instellingenpagina's (UI)
 
-### 1.1 Tabblad General
+### 1.1 Tabblad Algemeen <a href="#id-1.1-tabblad-general" id="id-1.1-tabblad-general"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-nl.png" alt="Downloadkaart voor WatchDog met de knop Download nu" width="717"><figcaption><p>De afbeelding toont de testomgeving. Gebruik de download in uw eigen DocBits-omgeving.</p></figcaption></figure>
 
-* **Download:** Haal de nieuwste WatchDog.exe op
-* **API Key:** Kopieer de configuratieopdracht
-* **Auto-Update Schedule:** Stel de updatefrequentie in
-* **Installation Guide:** Stapsgewijze installatie-instructies
+* Kies **Download nu** om WatchDog.exe te downloaden.
+* Kopieer de configuratieopdracht met uw API-sleutel.
+* Stel in hoe vaak WatchDog op updates controleert.
+* Volg de stappen van de installatiehandleiding.
 
-### 1.2 Tabblad Configurations
+### 1.2 Tabblad Configuraties <a href="#id-1.2-tabblad-configurations" id="id-1.2-tabblad-configurations"></a>
 
-* **Import Configurations:** Definieer bewaakte mappen en documenttypes
-* **Export Configurations:** Definieer exportbestemmingen en -methoden
-* **Bulk Copy:** Kopieer configuraties naar andere suborganisaties
-* **Import/Export:** Importeer/exporteer configuraties als JSON
+* Kies **Nieuwe importconfiguratie** om een bewaakte map en een documenttype in te stellen.
+* Kies **Nieuwe exportconfiguratie** om de bestemming en de exportmethode te kiezen.
+* Kopieer meerdere configuraties naar andere suborganisaties.
+* Importeer of exporteer configuraties als JSON.
 
 > **Belangrijk:** Exportconfiguraties **vereisen nu een documenttype** (`doc_type`). Configuraties zonder geldig documenttype worden geweigerd.
 
-### 1.3 Tabblad Status
+### 1.3 Servicestatus op het tabblad Algemeen <a href="#id-1.3-tabblad-status" id="id-1.3-tabblad-status"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="WatchDog Service Status"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-nl.png" alt="WatchDog-servicestatus op Algemeen met de laatste activiteit, de huidige versie en de vrije capaciteit"><figcaption><p>Online geeft aan dat WatchDog verbinding heeft met DocBits. Controleer in Logboeken of een specifiek document is geëxporteerd.</p></figcaption></figure>
 
-* Toont de actuele verbindingsstatus van WatchDog in realtime
-* **Nieuwe velden:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
-* **Systeeminformatie:** installatiepad, vrij RAM-geheugen, vrije schijfruimte
+* Kijk op **Algemeen** bij **WatchDog-servicestatus** of de service online is. Controleer ook **Laatst gezien**.
+* **Velden voor de diagnose** zijn `last_restart`, `version_first_seen`, `latest_version_checked_at`
+* Onder **Systeembronnen** ziet u onder meer het vrije geheugen en de vrije schijfruimte.
 
-### 1.4 Tabblad Logs
+### 1.4 Tabblad Logboeken <a href="#id-1.4-tabblad-logs" id="id-1.4-tabblad-logs"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-nl.png" alt="Logboeken met zoekveld, logniveau en tijdsbereik"><figcaption><p>Zoek op export en vergelijk de documentcodes. Een geslaagde export kan bij een ander document horen.</p></figcaption></figure>
 
-* Toont alle WatchDog-gebeurtenissen uit OpenSearch
-* Filterbaar op gebeurtenistype, periode enzovoort
+* Hier vindt u de WatchDog-gebeurtenissen uit OpenSearch.
+* Pas **Tijdsbereik** en **Logniveau** aan en voer een zoekterm in.
 * **Gebeurtenistypen:**
   * `FILE_IMPORT_STARTED`: bestandsimport gestart
   * `FILE_IMPORT_COMPLETED`: import geslaagd
@@ -54,11 +54,11 @@ Deze documentatie helpt beheerders om foutmeldingen van WatchDog te begrijpen en
   * `SERVICE_RESTART_INITIATED`: herstart van de service aangevraagd
   * `SERVICE_RESTART_COMPLETED`: service herstart
 
-### 1.5 Tabblad XSLT Templates
+### 1.5 Tabblad XSLT-sjablonen <a href="#id-1.5-tabblad-xslt-templates" id="id-1.5-tabblad-xslt-templates"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="XSLT Templates List"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-nl.png" alt="XSLT-sjablonen met de knop Nieuw sjabloon en de kolom Exportconfiguratie"><figcaption><p>Controleer welk sjabloon aan de exportconfiguratie is gekoppeld.</p></figcaption></figure>
 
-* Upload en beheer XSLT-transformatiesjablonen
+* Kies **Nieuw sjabloon** en daarna **Een nieuw sjabloon maken** om een transformatie toe te voegen.
 * Live validatie met veldanalyse
 * Koppel sjablonen aan exportconfiguraties
 
@@ -165,7 +165,7 @@ WatchDog stuurt ongeveer elke 10 seconden een heartbeat naar DocBits met systeem
 | :--- | :--- |
 | ✅ **Online** | WatchDog is verbonden en actief |
 | ⚠️ **Offline** | Al 30+ seconden geen heartbeat |
-| ❌ **Not Installed** | WatchDog heeft nog nooit verbinding gemaakt |
+| ❌ **Niet geïnstalleerd** | WatchDog heeft nog nooit verbinding gemaakt |
 
 **Heartbeat-fouten:**
 
@@ -180,7 +180,7 @@ WatchDog stuurt ongeveer elke 10 seconden een heartbeat naar DocBits met systeem
 ### Probleem: WatchDog importeert geen bestanden
 
 1. Controleer of de service draait: `services.msc` → WatchDog
-2. Controleer de logs: Settings → System & Administration → Watchdog → tabblad Logs
+2. Open **Logboeken** op de pagina van WatchDog. Zoek naar de documentcode en controleer de laatste gebeurtenis.
 3. Controleer de maprechten voor het WatchDog-serviceaccount
 4. Test de API-verbinding: `WatchDog.exe debug` in CMD
 5. Controleer of het bestandstype PDF is
@@ -202,7 +202,7 @@ WatchDog stuurt ongeveer elke 10 seconden een heartbeat naar DocBits met systeem
 
 ### Probleem: XSLT-transformatie mislukt
 
-1. Is het XSLT-sjabloon geldig? (gebruik tabblad XSLT Templates → Validate)
+1. Open **XSLT-sjablonen** en valideer het sjabloon met een XML-voorbeeld.
 2. Past het sjabloon bij het documenttype?
 3. Controleer de XML-structuur van het document
 4. V3 Folder Export gebruikt transformatie aan serverzijde: controleer de API-connectiviteit
@@ -264,6 +264,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Logniveau:** DEBUG, INFO, WARNING, ERROR
 
-**Externe logs:** WatchDog stuurt logs ook naar DocBits (zichtbaar op het tabblad Logs) en optioneel naar de cloudlogging van Logtail.
+**Externe logs:** WatchDog stuurt logs ook naar DocBits (zichtbaar op het tabblad **Logboeken**) en optioneel naar de cloudlogging van Logtail.
 
 **Gerelateerde handleidingen** · [WatchDog](README.md)

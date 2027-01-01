@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="pt" viewBox="0 0 944 432" width="944" height="432" role="img" aria-labelledby="heading" font-family="Arial, Helvetica, sans-serif">
+  <title id="heading">Instalar o WatchDog no Windows</title>
+  <rect x="1" y="1" width="942" height="430" rx="18" fill="#f3f8fa" stroke="#cfdee5"/>
+  <text x="25" y="50" font-size="29" font-weight="700" fill="#112d3d">Instalar o WatchDog no Windows</text>
+  <text x="906" y="49" text-anchor="end" font-size="18" font-weight="700" fill="#136581">WatchDog</text>
+  <g transform="translate(23 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">1</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Prepare as pastas</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Confirme os caminhos e as permissões</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">da conta que executa o serviço.</text>
+  </g>
+  <g transform="translate(479 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Configure a conexão</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Baixe o programa e defina</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">a chave de API da organização.</text>
+  </g>
+  <g transform="translate(23 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">3</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Inicie o serviço</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Instale e inicie o serviço. Configure</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">a entrada e a saída no DocBits.</text>
+  </g>
+  <g transform="translate(479 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">4</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Verifique a instalação</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Ative o início automático e confira</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">o estado na aba Em geral.</text>
+  </g>
+</svg>

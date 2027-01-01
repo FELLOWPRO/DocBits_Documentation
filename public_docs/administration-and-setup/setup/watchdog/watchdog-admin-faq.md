@@ -16,48 +16,48 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part4/v1/pt.mp4" %}
 
-<figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-pt.svg" alt="Diagnóstico de problemas de importação, exportação e ligação do WatchDog."><figcaption><p>Diagnóstico de problemas de importação, exportação e ligação do WatchDog.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-diagnosis-1164-pt.svg" alt="Onde parou a exportação?"><figcaption><p>Antes de repetir uma exportação, confira os registros e a pasta de destino para evitar duplicatas.</p></figcaption></figure>
 
 Esta documentação ajuda os administradores a entender as mensagens de erro do WatchDog e a solucionar problemas.
 
-**Local na interface:** Settings → System & Administration → Watchdog
+Em **Configurações**, procure **WatchDog**. Se um arquivo não chegar, confira as permissões da pasta e o acesso à API. Em seguida, verifique o tipo de documento, a pasta de destino e o modelo XSLT da exportação.
 
 ---
 
 ## 1. Páginas de Configurações do WatchDog (Interface)
 
-### 1.1 Aba General
+### 1.1 Aba Em geral <a href="#id-1.1-aba-general" id="id-1.1-aba-general"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-pt.png" alt="Baixe o WatchDog com o botão Baixe agora"><figcaption><p>A imagem mostra um ambiente de teste. Baixe o programa no ambiente DocBits da sua organização.</p></figcaption></figure>
 
-* **Download:** Baixe o WatchDog.exe mais recente
-* **API Key:** Copie o comando de configuração
-* **Auto-Update Schedule:** Configure a frequência das atualizações
-* **Installation Guide:** Instruções de instalação passo a passo
+* Clique em **Baixe agora** para obter o executável.
+* Use a chave de API da sua organização ao seguir as [instruções de instalação](watchdog-installation.md).
+* Defina a frequência das atualizações automáticas.
 
-### 1.2 Aba Configurations
+### 1.2 Aba Configurações <a href="#id-1.2-aba-configurations" id="id-1.2-aba-configurations"></a>
 
-* **Import Configurations:** Defina as pastas monitoradas e os tipos de documento
-* **Export Configurations:** Defina os destinos e os métodos de exportação
-* **Bulk Copy:** Copie configurações entre suborganizações
-* **Import/Export:** Importe/exporte configurações como JSON
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-pt.png" alt="Aba Configurações com as opções de criar uma importação ou uma exportação"><figcaption><p>Confira a suborganização, o tipo de documento e o status de cada configuração.</p></figcaption></figure>
+
+* Clique em **Nova configuração de importação** para definir pastas e tipos de documento.
+* Clique em **Nova configuração de exportação** para escolher o método e o destino.
+* Para reutilizar regras, copie as configurações entre suborganizações ou importe e exporte o arquivo JSON. Consulte o [guia de configuração](watchdog-v2-configuration.md).
 
 > **Importante:** As configurações de exportação agora **exigem um tipo de documento** (`doc_type`). Configurações sem um tipo de documento válido serão rejeitadas.
 
-### 1.3 Aba Status
+### 1.3 Status do serviço na aba Em geral <a href="#id-1.3-aba-status" id="id-1.3-aba-status"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_status.png" alt="Status do serviço WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-pt.png" alt="Status do serviço WatchDog com a última conexão, a versão e os recursos do sistema"><figcaption><p>O campo “Disco grátis” indica o espaço livre em disco. Para confirmar o recebimento de um documento, consulte a aba Registros.</p></figcaption></figure>
 
-* Mostra o status da conexão do WatchDog em tempo real
+* Abra **Em geral** e confira **Visto pela última vez**. Se o serviço estiver desconectado, confira a chave de API e a conexão de rede.
 * **Novos campos:** `last_restart`, `version_first_seen`, `latest_version_checked_at`
 * **Informações do sistema:** caminho de instalação, RAM livre, espaço livre em disco
 
-### 1.4 Aba Logs
+### 1.4 Aba Registros <a href="#id-1.4-aba-logs" id="id-1.4-aba-logs"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Logs do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-pt.png" alt="Pesquisa de registros com filtros de nível de log e intervalo de tempo"><figcaption><p>Pesquise o ID do documento no período em que ocorreu o envio. Verifique se o registro indica conclusão ou falha.</p></figcaption></figure>
 
 * Mostra todos os eventos do WatchDog vindos do OpenSearch
-* Filtrável por tipo de evento, período etc.
+* Use **Nível de Log** e **Intervalo de tempo** para restringir a pesquisa.
 * **Tipos de evento:**
   * `FILE_IMPORT_STARTED`: Importação de arquivo iniciada
   * `FILE_IMPORT_COMPLETED`: Importação concluída com sucesso
@@ -70,9 +70,9 @@ Esta documentação ajuda os administradores a entender as mensagens de erro do 
   * `SERVICE_RESTART_INITIATED`: Reinício do serviço solicitado
   * `SERVICE_RESTART_COMPLETED`: Serviço reiniciado
 
-### 1.5 Aba XSLT Templates
+### 1.5 Aba Modelos XSLT <a href="#id-1.5-aba-xslt-templates" id="id-1.5-aba-xslt-templates"></a>
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Lista de modelos XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-pt.png" alt="Aba Modelos XSLT com o botão Novo modelo"><figcaption><p>Clique em Novo modelo para preparar a transformação do XML de saída.</p></figcaption></figure>
 
 * Envie e gerencie modelos de transformação XSLT
 * Validação em tempo real com análise de campos
@@ -104,8 +104,8 @@ Esta documentação ajuda os administradores a entender as mensagens de erro do 
 | `file_not_found` | O arquivo foi excluído antes da importação | Forneça o arquivo novamente |
 | `invalid_file_type` | Somente arquivos PDF são suportados | Remova os outros tipos de arquivo |
 | `api_not_accessible` | API do DocBits inacessível | Verifique a rede/firewall e a URL da API |
-| `api_check_failed` | Falha na verificação de integridade da API | Verifique a API Key e a conexão |
-| `upload_failed` | Falha no envio para a API | Verifique a API Key, a rede e o status do servidor |
+| `api_check_failed` | Falha na verificação de integridade da API | Verifique a chave de API e a conexão |
+| `upload_failed` | Falha no envio para a API | Verifique a chave de API, a rede e o status do servidor |
 
 ---
 
@@ -185,7 +185,7 @@ O WatchDog envia um heartbeat ao DocBits a cada ~10 segundos com informações d
 
 **Erros de heartbeat:**
 
-* `Heartbeat failed - invalid API key` → A API Key é inválida
+* `Heartbeat failed - invalid API key` → A chave de API é inválida
 * `Heartbeat failed: 401` → Falha na autenticação
 * `Heartbeat failed: 5xx` → Problema no servidor
 
@@ -196,7 +196,7 @@ O WatchDog envia um heartbeat ao DocBits a cada ~10 segundos com informações d
 ### Problema: o WatchDog não importa arquivos
 
 1. Verifique se o serviço está em execução: `services.msc` → WatchDog
-2. Verifique os logs: Settings → WatchDog → aba Logs
+2. Verifique os logs: **Configurações → WatchDog → Registros**
 3. Verifique as permissões das pastas para a conta de serviço do WatchDog
 4. Teste a conexão com a API: `WatchDog.exe debug` no CMD
 5. Verifique se o tipo de arquivo é PDF
@@ -218,7 +218,7 @@ O WatchDog envia um heartbeat ao DocBits a cada ~10 segundos com informações d
 
 ### Problema: a transformação XSLT falha
 
-1. O modelo XSLT é válido? (use a aba XSLT Templates → Validate)
+1. O modelo XSLT é válido? (use a aba **Modelos XSLT** e clique em **Validar XSLT**)
 2. O modelo é adequado ao tipo de documento?
 3. Verifique a estrutura XML do documento
 4. A exportação em pasta V3 usa transformação no lado do servidor — verifique a conectividade com a API
@@ -247,35 +247,35 @@ O WatchDog envia um heartbeat ao DocBits a cada ~10 segundos com informações d
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part3/v1/pt.mp4" %}
 
 ```bash
-# Configure API connection
+# Configurar a conexão com a API
 WatchDog.exe -api YOUR_API_KEY
 
-# Install Service
+# Instalar o serviço
 WatchDog.exe install
 
-# Start Service
+# Iniciar o serviço
 WatchDog.exe start
 
-# Stop Service
+# Parar o serviço
 WatchDog.exe stop
 
-# Run in debug mode (console output)
+# Executar no modo de depuração com saída no console
 WatchDog.exe debug
 
-# Uninstall Service
+# Desinstalar o serviço
 WatchDog.exe remove
 
-# Show version
+# Mostrar a versão
 WatchDog.exe --version
 
-# List watch folders
+# Listar as pastas monitoradas
 WatchDog.exe --list-folders
 
-# Add/remove watch folder
+# Adicionar ou remover uma pasta monitorada
 WatchDog.exe --add-folder "C:\Import\Invoices"
 WatchDog.exe --remove-folder "C:\Import\Invoices"
 
-# Check Windows service status
+# Verificar o status do serviço no Windows
 sc query WatchDog
 ```
 
@@ -292,6 +292,6 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 
 **Nível de log:** DEBUG, INFO, WARNING, ERROR
 
-**Logs remotos:** O WatchDog também envia logs ao DocBits (visíveis na aba Logs) e, opcionalmente, ao serviço de log em nuvem Logtail.
+**Logs remotos:** O WatchDog também envia logs ao DocBits (visíveis na aba **Registros**) e, opcionalmente, ao serviço de log em nuvem Logtail.
 
 **Guias relacionados** · [WatchDog](README.md)

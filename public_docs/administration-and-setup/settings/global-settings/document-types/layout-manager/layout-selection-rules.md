@@ -28,12 +28,11 @@
 
 1. 前往 **Settings → Document Processing → Document Types**。
 2. 点击文档类型卡片上的 **settings**（齿轮）图标。
-3. 打开 **Manage Layouts** 并启用开关。
+3. 打开 **管理布局** 并启用开关。
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="管理布局开关"><figcaption><p>文档类型其他设置中的 Manage Layouts 开关</p></figcaption></figure>
-<!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-toggle-20270101-zh.png" alt="发票的布局管理开关已开启。" width="750"><figcaption><p>发票的布局管理开关已开启。</p></figcaption></figure>
 
-文档类型卡片上的 **Layouts** 链接始终打开 **Layouts & Selection Rules**。该开关改变的是布局的选择方式和打开方式：**Manage Layouts** 开启时，由[选择规则](#如何选择布局)选取布局，布局在基于规则的构建器中打开；关闭时，页面只显示布局，它们在基于来源的构建器中打开（[来源布局](../../../../setup/document-types/origin-layouts.md)），并由文档的来源地选取布局。无论哪种情况，**Selection rules** 选项卡都保持可见。
+文档类型卡片上的 **布局** 链接始终打开 **布局和选择规则**。该开关改变的是布局的选择方式和打开方式：**管理布局** 开启时，由[选择规则](#如何选择布局)选取布局，布局在基于规则的构建器中打开；关闭时，页面只显示布局，它们在基于来源的构建器中打开（[来源布局](../../../../setup/document-types/origin-layouts.md)），并由文档的来源地选取布局。无论哪种情况，**选择规则** 选项卡都保持可见。
 
 ### 启用后会发生什么
 
@@ -42,8 +41,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 * 来源地为 **DEFAULT** 的布局成为**默认布局**（回退布局）。
 * 每个特定来源地的布局都会转换为一条名为 **“Layout for XX”** 的规则，条件为 _Document Origin is XX_，并指向该布局。这些规则的优先级按 10 递增（例如 2000、2010、2020……），因此您可以在它们之前、之间或之后放置自己的规则。
 
-<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="选择规则列表的末尾：最后两条来源地规则 Layout for UY 和 Layout for VN，随后是标有 is_default 的 FALLBACK 行 Default layout，当上方没有规则匹配时使用该布局。"><figcaption><p><em>图示语言 · 英语</em> — 启用时创建的来源地规则，随后是默认布局（FALLBACK）</p></figcaption></figure>
-<!-- English source image: lsr-default-layout-row-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-default-20270101-zh.png" alt="最后一行显示字段验证时始终可用的默认布局。" width="514"><figcaption><p>最后一行显示字段验证时始终可用的默认布局。</p></figcaption></figure>
 
 布局本身不会被删除或更改。因此启用后，每份文档获得的布局与启用前完全相同。只有当您添加或更改规则时，行为才会改变。
 
@@ -51,15 +49,14 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ## “Layouts & Selection Rules”界面
 
-<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="INVOICE 文档类型下 Layouts & Selection Rules 的 Layouts 选项卡：界面选项卡 Field Validation、Approval、Reject 和 Review，All、My layouts 和 System 筛选器，New layout 按钮以及带 Edit、Clone 和 Delete 的布局卡片。"><figcaption><p><em>图示语言 · 英语</em> — Layouts 选项卡：该文档类型的每个布局以卡片形式显示</p></figcaption></figure>
-<!-- English source image: lsr-layouts-overview-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-overview-20270101-zh.png" alt="在发票设置中，可以在布局和选择规则之间切换。" width="750"><figcaption><p>在发票设置中，可以在布局和选择规则之间切换。</p></figcaption></figure>
 
-* 页面标题中的 **Layouts / Selection rules** 用于在布局列表和规则列表之间切换。数字表示相应项目的数量。
-* **Field Validation / Approval / Reject / Review** 用于切换**界面**。每个界面都有自己的布局、规则和默认布局——审批规则绝不会更改验证界面。
-* 在 **Layouts** 选项卡中，您可以创建、编辑、克隆和删除布局。每张卡片都会显示是否有规则使用该布局（如果没有规则使用，则显示“Not targeted by rules”）。可使用 **All / My layouts / System** 进行筛选；系统布局随 DocBits 提供，可以查看和克隆，但不能更改或删除。克隆时建议的布局名称为原布局名称后加 **(Clone)**，如果该名称已被占用则加上编号。仍被某条规则指向的布局不能被删除。
+* 页面标题中的 **布局 / 选择规则** 用于在布局列表和规则列表之间切换。数字表示相应项目的数量。
+* **字段验证 / 赞同 / 拒绝 / 审查** 用于切换**界面**。每个界面都有自己的布局、规则和默认布局——审批规则绝不会更改验证界面。
+* 在 **布局** 选项卡中，您可以创建、编辑、克隆和删除布局。每张卡片都会显示是否有规则使用该布局（如果没有规则使用，则显示“Not targeted by rules”）。可使用 **全部 / 我的布局 / 系统** 进行筛选；系统布局随 DocBits 提供，可以查看和克隆，但不能更改或删除。克隆时建议的布局名称为原布局名称后加 **(Clone)**，如果该名称已被占用则加上编号。仍被某条规则指向的布局不能被删除。
 
 {% hint style="info" %}
-首次审批和第二次审批共用 **Approval** 布局和规则。如需让第二个审批阶段使用自己的界面，请添加一条条件为 _Document Status is Pending second approval_ 的审批规则，参见[示例](#different-screens-for-first-and-second-approval)。
+首次审批和第二次审批共用 **赞同** 布局和规则。如需让第二个审批阶段使用自己的界面，请添加一条条件为 _Document Status is Pending second approval_ 的审批规则，参见[示例](#different-screens-for-first-and-second-approval)。
 {% endhint %}
 
 ## 如何选择布局
@@ -74,7 +71,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ### 示例
 
-**Field Validation** 界面的规则：
+**字段验证** 界面的规则：
 
 | 优先级 | 规则 | 条件 | 布局 |
 | --- | --- | --- | --- |
@@ -100,14 +97,13 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ## 管理选择规则
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Field Validation 界面的 Selection rules 选项卡：表格包含 Priority、Rule 及其条件、Target layout、Source 和 Active 列，第一行标有 FIRST，左侧有拖动手柄，每行都有一个三点菜单。"><figcaption><p><em>图示语言 · 英语</em> — Field Validation 界面的 Selection rules 选项卡</p></figcaption></figure>
-<!-- English source image: lsr-rules-list-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-list-20270101-zh.png" alt="已启用的规则按优先级 0、10 和 20 依次检查来源代码 AR、BE 和 AT。" width="750"><figcaption><p>已启用的规则按优先级 0、10 和 20 依次检查来源代码 AR、BE 和 AT。</p></figcaption></figure>
 
-每行都会显示**优先级**（第一行标有 **FIRST**）、包含条件的**规则名称和键**、**目标布局**、**来源**徽标以及 **Active** 开关。
+每行都会显示**优先级**（第一行标有 **第一的**）、包含条件的**规则名称和键**、**目标布局**、**来源**徽标以及 **Active** 开关。
 
 | 任务 | 操作方法 |
 | --- | --- |
-| 创建规则 | **New rule** |
+| 创建规则 | **新规则** |
 | 编辑规则 | 点击该行 |
 | 更改顺序 | 拖动行左侧的手柄向上或向下移动。新顺序会立即保存。 |
 | 停用规则 | **Active** 开关。已停用的规则会被忽略。 |
@@ -132,10 +128,9 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ## 创建规则
 
-在要更改的界面的 Selection rules 选项卡中点击 **New rule**。
+在要更改的界面的 选择规则 选项卡中点击 **新规则**。
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="针对一张发票的布局选择规则编辑器：顶部是概括语句，然后是 Step 1 Scope and priority，包含 Rule Name、Rule key、Document Type、Layout Type、Priority 和一个 Log execution 复选框；Step 2 Applies when，条件为 Document Origin is AR，以及按钮 Add Condition 和 Add nested group；Step 3 Target layout，已选定 Field Validation Layout (AR)；右侧是实时预览面板，包含 Sample document、matched_by、Resolved layout、Priority hit 和 watched_fields。"><figcaption><p><em>图示语言 · 英语</em> — 规则编辑器：作用范围与优先级、条件、目标布局，以及该规则实际效果的实时预览。</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-editor-20270101-zh.png" alt="规则 origin-ar 的优先级为 0，适用于来源代码为 AR 的发票。" width="750"><figcaption><p>规则 origin-ar 的优先级为 0，适用于来源代码为 AR 的发票。</p></figcaption></figure>
 
 顶部的语句会在您构建规则时概括规则内容——“When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins.”
 
@@ -145,7 +140,7 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 | --- | --- |
 | **Rule Name** | 显示在规则列表中。请描述业务场景，例如“Project invoices”“E-invoices”“High value approval”。 |
 | **Rule key** | 根据名称生成；重命名规则后保持不变。 |
-| **Document Type** / **Layout type** | 规则适用的文档类型和界面。取决于您点击 **New rule** 的位置。 |
+| **Document Type** / **Layout type** | 规则适用的文档类型和界面。取决于您点击 **新规则** 的位置。 |
 | **Priority** | 数字越小，越早检查。请保留间隔（5、10、20……），以便稍后插入规则。 |
 | **Log execution** | 记录该规则的每次评估，便于日后追查文档为何匹配或未匹配。在需要该追踪前请保持关闭。请参阅[规则执行日志](../rule-execution-logs.md)。 |
 
@@ -183,26 +178,25 @@ DocBits 会把现有的基于来源地的布局转换为规则——每个文档
 
 ### 为一个供应商添加额外字段
 
-界面 **Field Validation** · 优先级 **5** · _Supplier ID is 10020_ · 目标布局 _Invoice with project fields_（标准布局的克隆版本，额外包含项目和成本中心字段）。
+界面 **字段验证** · 优先级 **5** · _Supplier ID is 10020_ · 目标布局 _Invoice with project fields_（标准布局的克隆版本，额外包含项目和成本中心字段）。
 
 ### 多个国家共用一个布局
 
-界面 **Field Validation** · 优先级 **100** · **ANY of**：_Document Origin is Deutsch_、_Document Origin is Austria_、_Document Origin is Switzerland_ · 目标布局 _DACH invoice_。如果迁移的“Layout for AT”和“Layout for CH”规则指向旧副本，请停用这些规则。
+界面 **字段验证** · 优先级 **100** · **ANY of**：_Document Origin is Deutsch_、_Document Origin is Austria_、_Document Origin is Switzerland_ · 目标布局 _DACH invoice_。如果迁移的“Layout for AT”和“Layout for CH”规则指向旧副本，请停用这些规则。
 
 ### 电子发票使用更简单的界面
 
-界面 **Field Validation** · 优先级 **10** · _Extraction Method is ELECTRONIC\_DOCUMENT_ · 目标布局 _E-invoice_（不含与 OCR 相关的字段）。
+界面 **字段验证** · 优先级 **10** · _Extraction Method is ELECTRONIC\_DOCUMENT_ · 目标布局 _E-invoice_（不含与 OCR 相关的字段）。
 
 ### 高金额使用更严格的审批界面
 
-界面 **Approval** · 优先级 **10** · _Total Amount greater than 10000_ · 目标布局 _High value approval_（显示成本中心、预算负责人和合同编号）。
+界面 **赞同** · 优先级 **10** · _Total Amount greater than 10000_ · 目标布局 _High value approval_（显示成本中心、预算负责人和合同编号）。
 
 ### 首次审批和第二次审批使用不同界面 <a id="different-screens-for-first-and-second-approval"></a>
 
-界面 **Approval** · 优先级 **5** · _Document Status is Pending second approval_ · 目标布局 _Second Approval Layout_。处于首次审批阶段的文档不匹配此规则，会获得 Approval 的默认布局。
+界面 **赞同** · 优先级 **5** · _Document Status is Pending second approval_ · 目标布局 _Second Approval Layout_。处于首次审批阶段的文档不匹配此规则，会获得 Approval 的默认布局。
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="编辑器中的一条 Approval 选择规则：Rule name 为 Layout for DE，优先级 2000，条件为 Document Status is Pending second approval 和 Document Origin is Deutsch，目标布局为 Second Approval Layout (DE)，实时预览显示示例文档、matched_by rule、已解析布局以及优先级命中 2000。"><figcaption><p><em>图示语言 · 英语</em> — 用于第二个审批步骤的 Approval 规则——右侧的实时预览已显示该规则在优先级 2000 时胜出。</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-approval-20270101-zh.png" alt="优先级为 2000 的规则要求发票同时满足两个条件，即等待第二次审批且来源代码为 DE。" width="750"><figcaption><p>优先级为 2000 的规则要求发票同时满足两个条件，即等待第二次审批且来源代码为 DE。</p></figcaption></figure>
 
 ### 为部分供应商设置专用驳回界面
 

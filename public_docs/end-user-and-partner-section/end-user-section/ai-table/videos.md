@@ -6,13 +6,18 @@
 
 Krótkie filmy do codziennej pracy. Obejrzyj je po kolei lub przejdź do tego, którego potrzebujesz.
 
-### Poprawianie kolumny i uczenie DocBits <a href="#id-2.-poprawianie-kolumny-i-uczenie-docbits" id="id-2.-poprawianie-kolumny-i-uczenie-docbits"></a>
+### Jak poprawić kody nabywcy i dostawcy w tabeli <a href="#id-2.-poprawianie-kolumny-i-uczenie-docbits" id="id-2.-poprawianie-kolumny-i-uczenie-docbits"></a>
 
-*Język filmu · angielski*
+Kwota netto się zgadza, ale we wszystkich czterech wierszach w kolumnie dostawcy widnieją kody nabywcy. Zobacz, jak poprawić przypisanie bez ponownego wpisywania kodów. Po zapisaniu otwórz fakturę jeszcze raz i porównaj obie kolumny z oryginałem.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4" %}
 
-Jak wybrać właściwą kolumnę, przekazać AI instrukcje, przetestować zmianę i zachować ją dla kolejnych faktur. Około 1,7 minuty.
+[Obejrzyj film po polsku z napisami (4 min 00 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/7103e07879b0e67a/index.html?v=ai-table-part2) · [Pobierz napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.vtt) · [Otwórz plik wideo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4)
+
+* [0:00 · Jak wykryć błąd, gdy kwota netto się zgadza](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4#t=0.0)
+* [0:47 · Jak wskazać kolumnę w instrukcji dla AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4#t=47.458)
+* [1:24 · Jak sprawdzić, czy po zmianie w tabeli nadal widać numery zamówień](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4#t=84.625)
+* [2:28 · Jak przywrócić kolumnę, przypisać kody i sprawdzić zapisaną fakturę](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4#t=148.125)
 
 ### Trzy typowe problemy <a href="#id-3.-trzy-typowe-problemy" id="id-3.-trzy-typowe-problemy"></a>
 

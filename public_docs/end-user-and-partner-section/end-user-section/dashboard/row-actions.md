@@ -8,20 +8,9 @@ La colonna delle azioni della dashboard contiene due elementi per ogni documento
 
 Le voci visibili dipendono dalle autorizzazioni, dallo stato del documento, dalle impostazioni dell'organizzazione e dai moduli attivi. Una voce che non si applica a un documento non viene mostrata. Se manca una voce che ti aspetti, controlla prima le condizioni nella tabella qui sotto, poi chiedi all'amministratore.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-it.png" alt="Azioni per una fattura PDF da convalidare" width="255"><figcaption><p>Apri il menu con i tre puntini nella riga. Per questa fattura sono disponibili dieci azioni. Le opzioni del flusso di lavoro dipendono dalle condizioni descritte più avanti.</p></figcaption></figure>
 
 ## Tutte le voci in sintesi
 
@@ -66,11 +55,15 @@ Il modo in cui DocBits trova i duplicati si imposta per tipo di documento, vedi 
 
 La voce è visibile se puoi aggiornare il documento, questo non è completato, in un workflow, in elaborazione o in riavvio, e l'impostazione **Assegna a** della tua organizzazione te lo consente: **Solo per Admin** (solo gli amministratori, valore predefinito) oppure **Tutti gli Utenti**. Vedi [Impostazioni della dashboard](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-it.png" alt="Scelta della sotto-organizzazione e del destinatario" width="400"><figcaption><p>Scegli un utente o un gruppo e controlla il destinatario prima di salvare.</p></figcaption></figure>
+
 ## Flusso dei documenti
 
 **Scopo:** capire quali fasi di elaborazione ha attraversato un documento e dove si è fermato.
 
 **Flusso dei documenti** è disponibile per ogni documento e apre la cronologia di elaborazione in una pagina dedicata, come schede numerate con modulo, stato, durata e log per ogni fase. Vedi [Flusso del documento](document-flow.md) per come leggere le schede.
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-it.png" alt="Avanzamento della fattura nel flusso del documento" width="320"><figcaption><p>Su 15 passaggi, 12 sono completi e 3 sono in attesa. Il processo ha quindi raggiunto l’80%.</p></figcaption></figure>
 
 ## Scaricare
 
@@ -102,9 +95,13 @@ Il riavvio scarta i dati estratti e le tue correzioni. Controlla prima i messagg
 
 **Scopo:** elaborare solo le prime pagine di un documento molto lungo, oppure tutte le pagine di un documento che era stato troncato.
 
-**Riavvia con le pagine** fa lo stesso di **Riavvio**, ma prima chiede quante pagine elaborare. Nella finestra scegli **Tutte le pagine** oppure un intervallo **da 1 a** un numero (l'inizio è sempre la pagina 1; il valore predefinito è 5), poi seleziona **Riavvio**. Il documento viene elaborato di nuovo dal file originale, solo con le pagine fino a quel numero. Il limite viene memorizzato con il documento, quindi i successivi riavvii semplici lo mantengono finché non scegli **Tutte le pagine**. I valori non validi vengono rifiutati.
+**Riavvia con le pagine** fa lo stesso di **Riavvio**, ma prima chiede quante pagine elaborare. Scegli **Tutte le pagine** per elaborare l’intero file. Se scegli **Gamma da**, inserisci l’ultima pagina nel campo a destra. La prima pagina è sempre la 1 e l’ultima è impostata su 5 per impostazione predefinita. Seleziona **Riavvio**. Il documento viene elaborato di nuovo dal file originale, solo con le pagine fino a quel numero. Il limite viene memorizzato con il documento, quindi i successivi riavvii semplici lo mantengono finché non scegli **Tutte le pagine**. I valori non validi vengono rifiutati.
 
 Valgono le stesse regole di visibilità di **Riavvio**, e la voce non è disponibile mentre un documento è in attesa di conferma della qualità. Vale lo stesso avviso sui dati scartati.
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-it.png" alt="Intervallo limitato alla prima pagina" width="420"><figcaption><p>L’intervallo inizia sempre dalla pagina 1. Per elaborare solo questa pagina, inserisci 1 nel campo a destra.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-it.png" alt="Selezione di tutte le pagine" width="420"><figcaption><p>Seleziona tutte le pagine per rimuovere il limite precedente al prossimo riavvio.</p></figcaption></figure>
 
 ## Riavvia i flussi di lavoro
 
@@ -118,7 +115,9 @@ La voce è mostrata agli amministratori se i workflow sono attivi, e solo per i 
 
 **Scopo:** vedere cosa è successo a un documento e chi ne ha cambiato lo stato.
 
-**Registri dei documenti** apre un popup con le voci registrate (**Modificato da/il**, **Descrizione**, **Stato precedente**, **Stato attuale**). Per i dettagli del popup vedi [Registri dei documenti](README.md#registri-dei-documenti) nella guida della dashboard. La voce è sempre mostrata.
+**Registri dei documenti** apre un popup con le voci registrate (**Modificato Da/A**, **Descrizione**, **Stato Precedente**, **Stato Attuale**). Per i dettagli del popup vedi [Registri dei documenti](README.md#registri-dei-documenti) nella guida della dashboard. La voce è sempre mostrata.
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-it.png" alt="Intestazioni del registro del documento" width="800"><figcaption><p>Confronta le ultime due colonne per vedere come è cambiato lo stato. A sinistra trovi chi ha apportato la modifica, la data e la descrizione.</p></figcaption></figure>
 
 ## Registri del flusso di lavoro
 
@@ -132,11 +131,15 @@ La voce è mostrata agli amministratori se i workflow sono attivi, e solo per i 
 
 **Registri di esecuzione delle regole** apre il log delle regole del documento in una finestra a schermo intero; il documento e il suo tipo sono già compilati. La vista è di sola lettura. La voce è mostrata agli amministratori quando il tipo di documento usa Gestisci layout, Regole di trasformazione o Regole di convalida personalizzate. Vedi [Log di esecuzione delle regole](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-it.png" alt="Filtri per l’esecuzione delle regole" width="508"><figcaption><p>Scegli il tipo di regola e verifica se è stata eseguita e con quale risultato.</p></figcaption></figure>
+
 ## Analizzare
 
 **Scopo:** ottenere una spiegazione di come il documento è stato elaborato, compresi i tempi.
 
 **Analizzare** apre l'analisi del documento da parte dell'assistente in un pannello accanto alla tabella; nelle finestre strette il pannello si sovrappone alla tabella. Selezionando di nuovo **Analizzare** per lo stesso documento, l'analisi riparte da capo. La voce è disponibile quando un amministratore ha attivato l'**assistente di convalida** in **Impostazioni → Organizzazione e accesso → Informazioni sulla società → Assistenti**; vedi [Informazioni aziendali](../../../administration-and-setup/settings/global-settings/company-information/README.md). La stessa analisi si apre dal popup dello stato. Se per il documento non sono stati registrati tempi di elaborazione, il pannello lo segnala.
+
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-it.png" alt="Durata delle fasi di elaborazione" width="380"><figcaption><p>L’estrazione ha richiesto 4,46 secondi. I tempi di attesa sono riportati separatamente. Alcune fasi tecniche hanno nomi in inglese.</p></figcaption></figure>
 
 ## Cancellare
 
@@ -145,6 +148,8 @@ La voce è mostrata agli amministratori se i workflow sono attivi, e solo per i 
 **Cancellare** rimuove il documento dalla dashboard dopo che hai confermato l'avviso **Il documento verrà eliminato**. Serve l'autorizzazione a eliminare il documento. I documenti già esportati o completati e quelli in elaborazione (in esecuzione, in un workflow, in riavvio) non possono essere eliminati.
 
 L'eliminazione contrassegna il documento come eliminato (soft delete); vedi [Scadenza dei documenti](../../../administration-and-setup/settings/document-processing/documents-expiry.md) per sapere per quanto tempo i documenti eliminati vengono conservati. Se elimini più documenti insieme e alcuni non possono essere eliminati, un messaggio ne indica i motivi.
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-it.png" alt="Conferma prima di eliminare il documento" width="453"><figcaption><p>Annulla l’operazione per conservare il documento.</p></figcaption></figure>
 
 ## Voci condizionali
 

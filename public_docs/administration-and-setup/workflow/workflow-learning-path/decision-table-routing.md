@@ -6,14 +6,14 @@ description: 'P1 : suivre la table de décision jusqu’à l’affectation'
 
 Une table de décision détermine **qui traite un document** dans un workflow. Elle compare les champs du document à vos règles et renvoie des utilisateurs, des groupes ou les deux. Les cartes de workflow utilisent ensuite ces retours pour affecter le document ou créer des tâches.
 
-Elle fonctionne en **deux étapes** :
+Dans l’interface française, les cartes **And** et **Then** portent les noms **ET** et **DANS CE CAS**. Procédez en deux étapes.
 
-1. Une **carte And** exécute la table de décision et stocke ses retours.
-2. Les **cartes Then** lisent les retours stockés et affectent le document ou créent des tâches.
+1. La carte **ET** exécute la table de décision et enregistre ses résultats.
+2. La carte **DANS CE CAS** utilise ces résultats pour affecter le document ou créer des tâches.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4" %}
 
-**Vidéo :** Tables de décision dans les cartes d’affectation · 1:59 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.vtt)
+**Vidéo :** Tables de décision dans les cartes d’affectation · 2:02 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.vtt)
 
 <details>
 
@@ -21,27 +21,27 @@ Elle fonctionne en **deux étapes** :
 
 **Les tables de décision en deux étapes** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=0.25)
 
-Les tables de décision déterminent qui traite un document. Dans un workflow, elles fonctionnent en deux étapes. Une carte And exécute la table de décision et conserve ce qu’elle renvoie. Les cartes Then utilisent ces retours pour affecter le document ou créer des tâches.
+Les tables de décision décident qui traite un document. Dans un workflow, elles agissent en deux étapes. Une carte « Et » exécute la table de décision et garde ce qu’elle renvoie. Les cartes « Dans ce cas » utilisent ces retours pour attribuer le document ou créer des tâches.
 
-**Success, Failed condition ou Error** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=16.15)
+**Succès, condition échouée ou erreur** · [0:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=17.483)
 
-La carte And réussit lorsque la table renvoie au moins une correspondance pour le document. Sans correspondance, elle se termine en Failed condition et suit le chemin orange Failed condition. Sans table sélectionnée, ou si la table ne peut pas s’exécuter, elle se termine en Error.
+La carte « Et » réussit quand la table renvoie au moins une correspondance pour le document. Sans correspondance, elle finit en condition échouée et suit le chemin orange. Sans table choisie ou si la table ne peut pas s’exécuter, elle finit en erreur.
 
-**Exécuter la table et stocker ses retours** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=31.25)
+**Exécuter la table, garder les retours** · [0:34](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=34.316)
 
-Ajoutez la carte And Decision table has returns et choisissez la table de décision. Réglez-la ensuite pour qu’elle stocke les données renvoyées. Sans cela, les cartes qui suivent n’ont rien avec quoi travailler.
+Ajoutez la carte « Et » qui vérifie si la table de décision a des retours et choisissez la table. Réglez-la ensuite pour qu’elle stocke les données renvoyées. Sinon, les cartes suivantes n’ont rien avec quoi travailler.
 
-**Le premier utilisateur reçoit le document, chacun reçoit une tâche** · [0:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=46.283)
+**Le premier utilisateur reçoit le document** · [0:49](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=49.383)
 
-Sur le chemin de réussite, la carte Then Assign the document based on the first user return remet le document au premier utilisateur renvoyé par la table. Chaque utilisateur renvoyé, le premier compris, reçoit une tâche ou une notification. Donnez à la tâche un titre, une description et une priorité, et choisissez si un e-mail doit aussi être envoyé. Les groupes présents dans les retours sont ignorés.
+Sur le chemin du succès, la carte « Dans ce cas » qui attribue selon le premier utilisateur renvoyé donne le document au premier utilisateur de la table. Chaque utilisateur renvoyé, le premier compris, reçoit une tâche ou une notification. Donnez à la tâche un titre, une description et une priorité et choisissez d’envoyer aussi un e-mail ou non. Les groupes renvoyés sont ignorés.
 
-**Aucun champ : tout provient de la table** · [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=76.483)
+**Aucun champ : tout vient de la table** · [1:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=79.05)
 
-En revanche, la carte Assign the document sequentially to User or Group based on decision table n’a aucun champ. Elle prend les utilisateurs et les groupes de la table, chacun avec la priorité renvoyée par la table, ou une valeur par défaut. À la fin de l’exécution, l’entrée dont le numéro de priorité est le plus bas reçoit le document, sauf si une autre carte l’a déjà affecté directement.
+La carte qui attribue le document de façon séquentielle à un utilisateur ou groupe selon la table de décision n’a, elle, aucun champ. Elle prend les utilisateurs et les groupes de la table, chacun avec la priorité que renvoie la table ou une valeur par défaut. À la fin de l’exécution, l’entrée au plus petit numéro de priorité reçoit le document, sauf si une autre carte l’a déjà attribué directement.
 
-**Quelle carte pour quel besoin** · [1:38](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=98.916)
+**Quelle carte pour quel besoin** · [1:43](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/fr.mp4#t=103.483)
 
-En résumé : pour remettre le document à une seule personne et informer tous les autres, utilisez la carte du premier utilisateur. Pour laisser la table tout décider, priorités comprises, utilisez la carte séquentielle sans champ. Pour créer uniquement des tâches, utilisez la carte de tâche pour les retours de la table de décision.
+En bref, pour donner le document à une personne et informer tous les autres, utilisez la carte du premier utilisateur. Pour laisser la table tout décider, priorités comprises, utilisez la carte séquentielle sans champ. Pour créer seulement des tâches, utilisez la carte de tâche pour les retours de table de décision.
 
 </details>
 
@@ -49,12 +49,12 @@ En résumé : pour remettre le document à une seule personne et informer tous l
 
 ## Exemple utilisé sur cette page
 
-Les factures sont acheminées selon le centre de coûts et le montant :
+Dans cet exemple, le centre de coûts et le montant de la facture déterminent qui doit la valider.
 
 | Règle | Centre de coûts | Montant total        | Retours             |
 | ----- | --------------- | -------------------- | ------------------- |
-| 1     | 4711            | jusqu’à 1,000.00     | Validateur A (user) |
-| 2     | 4711            | au-delà de 1,000.00  | Validateur B (user) |
+| 1 | 4711 | jusqu’à 1 000,00 inclus | Validateur A (utilisateur) |
+| 2 | 4711 | plus de 1 000,00 | Validateur B (utilisateur) |
 
 Veillez à ce que les règles **ne se chevauchent pas**, afin que chaque document corresponde exactement à une règle. Utilisez des utilisateurs qui existent dans votre organisation.
 
@@ -62,91 +62,91 @@ Veillez à ce que les règles **ne se chevauchent pas**, afin que chaque documen
 
 ## Étape 1 : exécuter la table de décision (carte And)
 
-Ajoutez la carte AND **"Decision table … has returns for the document or supplier organisation. Store returned data for use in subsequent cards."**
+Ajoutez la carte **ET** qui vérifie si la table de décision renvoie des résultats pour le document ou l’organisation du fournisseur.
 
 | Paramètre      | Choix                                                    |
 | -------------- | -------------------------------------------------------- |
-| Decision table | La table que vous voulez exécuter, par ex. *Approval by cost center* |
-| Returned data  | **Store**                                                |
+| Table de décision | Sélectionnez votre table. Dans la vidéo, elle s’appelle *Approval by cost center*. |
+| Stocker Les Données | Sélectionnez **Stocker**. |
 
-> ⚠️ **Important :** si vous choisissez *Do not store*, les cartes Then qui suivent n’ont rien avec quoi travailler et n’affecteront personne.
+> ⚠️ Avec **Ne pas stocker**, les cartes **DANS CE CAS** ne peuvent pas utiliser les résultats de la table pour affecter le document.
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-en.png" alt="Concepteur de workflow : une condition When sur le type de document Invoice mène à la carte Logic Decision table, dont les données renvoyées sont réglées sur Store." width="800"><figcaption><p>La carte And exécute la table et stocke ses retours</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-fr.png" alt="La liste Stocker Les Données propose Stocker et Ne pas stocker." width="426"><figcaption><p>Choisissez Stocker pour transmettre les résultats à la carte suivante.</p></figcaption></figure>
 
 ### Les trois chemins de résultat
 
 | Chemin                        | Quand il se produit                                  | À relier                                  |
 | ----------------------------- | ---------------------------------------------------- | ----------------------------------------- |
-| **Success**                   | La table renvoie au moins une correspondance pour le document | Votre carte d’affectation ou de tâche (étape 2) |
-| **Failed condition** (orange) | Aucune règle ne correspond au document                | Un repli, par ex. affecter à un groupe par défaut |
-| **Error** (rouge)             | Aucune table de décision n’est sélectionnée, ou la table ne peut pas s’exécuter | Un repli et une notification à un administrateur |
+| **Succès** | La table trouve au moins une correspondance. | Reliez ce chemin à la carte d’affectation ou de tâche de l’étape 2. |
+| **Condition échouée** (orange) | Aucune règle ne correspond au document. | Prévoyez une solution de repli, par exemple un groupe par défaut. |
+| **Erreur** (rouge) | Aucune table n’est sélectionnée ou la table ne peut pas s’exécuter. | Prévoyez une solution de repli et prévenez un administrateur. |
 
-> ℹ️ Reliez toujours les chemins **Failed condition** et **Error**. Sinon, le document reste non affecté et personne n’est prévenu.
+> ℹ️ Reliez aussi les chemins **Condition échouée** et **Erreur**. Si vous les laissez sans suite, le document peut rester sans responsable et personne ne sera prévenu.
 
 ---
 
 ## Étape 2 : choisir ce qui se passe avec les retours (carte Then)
 
-Reliez l’une de ces cartes au chemin **Success** :
+Sur le chemin **Succès**, ajoutez la carte **DANS CE CAS** qui convient à votre objectif.
 
 | Votre objectif                                                    | Carte                                                                                                | Ce qu’elle fait                                                                                                                                                                                                                                           |
 | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Une personne prend en charge le document, tous les autres sont informés** | *Assign the document based on the first user return of the decision table and create a task for all* | Affecte le document au **premier** utilisateur renvoyé. **Chaque** utilisateur renvoyé reçoit une tâche ou une notification, le premier compris. Les groupes présents dans les retours sont ignorés.                                                        |
-| **La table décide de tout, y compris la priorité**                 | *Assign the document sequentially to User / Group based on decision table*                           | N’a aucun champ. Prend les utilisateurs et les groupes de la table, chacun avec la priorité renvoyée par la table ou une valeur par défaut. À la fin de l’exécution, l’entrée au **numéro de priorité le plus bas** reçoit le document, sauf si une autre carte l’a déjà affecté directement. |
-| **Créer uniquement des tâches, sans affectation**                  | *Assign task with title … to user/group return of decision table*                                    | Crée une tâche ou une notification pour chaque utilisateur ou groupe renvoyé. Le document lui-même n’est pas affecté.                                                                                                                                     |
-| **Affecter à un seul utilisateur ou groupe**                       | *Assign document to user/group based on decision table*                                              | Affecte le document à l’utilisateur ou au groupe renvoyé. Si plusieurs règles correspondent, la **dernière** correspondance l’emporte.                                                                                                                      |
+| **Confier le document à une personne et informer tous les utilisateurs** | Affectation au premier utilisateur avec création de tâches pour tous | Le premier utilisateur reçoit le document. Tous les utilisateurs renvoyés, y compris le premier, reçoivent une tâche ou une notification. La carte ignore les groupes. |
+| **Appliquer la priorité définie dans la table** | Affectation séquentielle aux utilisateurs ou aux groupes | Cette carte ne comporte aucun champ. Elle utilise la priorité de chaque résultat ou la valeur par défaut. À la fin, le plus petit numéro de priorité l’emporte, sauf si une autre carte a déjà affecté directement le document. |
+| **Créer uniquement des tâches** | Création de tâches à partir des résultats | Chaque utilisateur ou groupe reçoit une tâche ou une notification. Le document ne change pas de responsable. |
+| **Affecter le document à un utilisateur ou à un groupe** | Affectation directe selon la table | Si plusieurs règles correspondent, la dernière correspondance l’emporte. |
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-en.png" alt="Concepteur de workflow avec la carte Decision table reliée, sur son chemin Success, à la carte Assignee Assign the document based on the first user return of the decision table and create a task for all." width="800"><figcaption><p>La carte du premier utilisateur sur le chemin Success</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-fr.png" alt="Le chemin bleu relie la carte ET à la carte DANS CE CAS qui affecte le document et crée les tâches." width="670"><figcaption><p>Le premier utilisateur reçoit le document. Tous les utilisateurs renvoyés reçoivent aussi une tâche.</p></figcaption></figure>
 
 ### Paramètres de tâche
 
 | Paramètre           | Signification                                    |
 | ------------------- | ------------------------------------------------ |
-| Task / Notification | Une tâche demande une action ; une notification informe seulement |
-| Title / Description | Affichés à l’utilisateur dans sa liste de tâches |
-| Priority            | Low / Medium / High                              |
-| Notify via email    | Prévenir aussi l’utilisateur par e-mail         |
+| Tâche/Notification | Une tâche demande une action. Une notification informe le destinataire. |
+| Titre et description | Indiquez l’action à réaliser. Le destinataire voit ces informations dans sa liste de tâches. |
+| Priorité | Choisissez le niveau de priorité. La vidéo montre la valeur **Haut**. |
+| Envoyer un courriel | Sélectionnez **Vrai** pour prévenir aussi le destinataire par courriel. |
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-en.png" alt="Concepteur de workflow : la carte du premier utilisateur renseignée avec le titre Check invoice, la description Check the invoice and approve it, la priorité High et la notification par e-mail activée, plus une seconde carte Assignee Assign the document sequentially to User / Group based on decision table sans champ." width="800"><figcaption><p>La carte du premier utilisateur renseignée, plus la carte séquentielle sans champ</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-fr.png" alt="La tâche Vérifier la facture a la priorité Haut. L’envoi par courriel est activé." width="326"><figcaption><p>Saisissez un titre et une consigne, puis choisissez la priorité et indiquez si vous souhaitez prévenir le destinataire par courriel.</p></figcaption></figure>
 
 ### Autres cartes de table de décision
 
 | Carte                                                                                                  | Utilisation                                                                  |
 | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| *Assign the document sequentially to user/group based on decision table, with priority of …*          | Comme la carte séquentielle ci-dessus, mais vous définissez vous-même la priorité sur la carte |
-| *Assign the document to and create a task … return of decision table. Set an assignment priority of …* | Affectation séquentielle et tâche dans une seule carte                       |
-| *Assign the first returned user of the decision table to the supplier*                                 | Workflows fournisseur : définit l’utilisateur responsable du fournisseur     |
+| Affectation séquentielle avec priorité définie sur la carte | Vous fixez vous-même la priorité sur la carte. |
+| Affectation et création d’une tâche avec priorité | La même carte gère l’affectation séquentielle et la tâche. |
+| Affectation du premier utilisateur au fournisseur | Dans un workflow fournisseur, le premier utilisateur renvoyé devient responsable du fournisseur. |
 
 ---
 
 ## Quand plusieurs règles correspondent
 
-La personne qui reçoit le document dépend de la carte :
+Lorsque plusieurs règles correspondent, la carte choisie détermine le destinataire du document.
 
 | Carte                          | Qui reçoit le document                        |
 | ------------------------------ | -------------------------------------------- |
-| First user return + tasks      | Le **premier** utilisateur renvoyé            |
-| Assign based on decision table | Le **dernier** utilisateur ou groupe renvoyé  |
-| Sequential (user and/or group) | L’entrée au **numéro de priorité le plus bas** |
+| Premier utilisateur et tâches pour tous | Le **premier** utilisateur renvoyé |
+| Affectation directe selon la table | Le **dernier** utilisateur ou groupe renvoyé |
+| Affectation séquentielle | L’utilisateur ou le groupe dont le **numéro de priorité est le plus bas** |
 
 > ⚠️ Plusieurs correspondances ne **signifient pas** que tous ces utilisateurs doivent approuver. Ne vous fiez pas à l’ordre des lignes de la table. Si l’ordre compte, définissez des priorités dans la table et utilisez la carte séquentielle.
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-en.png" alt="Trois cartes Then comparées : affecter au premier utilisateur et créer des tâches, affecter séquentiellement sans champ, et créer des tâches à partir des retours, chacune avec une description en une ligne." width="800"><figcaption><p>Quelle carte Then pour quel besoin</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-fr.png" alt="Comparaison des trois options pour affecter le document au premier utilisateur, appliquer les priorités ou créer seulement des tâches." width="800"><figcaption><p>Choisissez la carte en fonction de la personne qui doit recevoir le document et des personnes qui doivent intervenir.</p></figcaption></figure>
 
 ---
 
 ## Tester votre configuration
 
-Testez uniquement avec des utilisateurs et des documents de test. La carte And exécute réellement la table de décision, même en mode test.
+Utilisez des comptes et des documents de test. Même en mode test, la carte **ET** exécute la table de décision.
 
 | #   | Test                                   | Résultat attendu                                     |
 | --- | -------------------------------------- | --------------------------------------------------- |
-| 1   | Centre de coûts 4711, montant 1,000.00 | Validateur A                                         |
-| 2   | Centre de coûts 4711, montant 1,000.01 | Validateur B                                         |
+| 1 | Centre de coûts 4711, montant de 1 000,00 | Validateur A |
+| 2 | Centre de coûts 4711, montant de 1 000,01 | Validateur B |
 | 3   | Centre de coûts 9999 (aucune règle ne correspond) | Chemin orange → repli                    |
 | 4   | Les deux règles correspondent (montants qui se chevauchent) | Cela dépend de la carte (voir « Quand plusieurs règles correspondent ») |
-| 5   | Returned data réglé sur *Do not store* | Rien n’est affecté                                    |
-| 6   | L’utilisateur renvoyé a été supprimé   | Error → repli                                        |
+| 5 | **Ne pas stocker** est sélectionné | La carte suivante ne peut pas affecter le document à partir de ces résultats. |
+| 6 | L’utilisateur renvoyé a été supprimé | Chemin **Erreur** puis solution de repli |
 
 Vérifiez le résultat sur le document lui-même (responsable et tâches) et dans le journal du workflow.
 

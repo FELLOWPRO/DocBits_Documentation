@@ -6,7 +6,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/fr.mp4" %}
 
-**Vidéo:** Carte: Attribuer successivement selon une table de décision · 0:48 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/fr.vtt)
+**Vidéo:** Carte: Attribuer successivement selon une table de décision · 0:44 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/fr.vtt)
 
 <details>
 
@@ -20,7 +20,7 @@ La carte Attribuer successivement selon une table de décision donne le document
 
 Elle a besoin avant elle d'une carte de table de décision qui enregistre les données renvoyées. Elle prend tous les utilisateurs et groupes renvoyés par la table, et la priorité la plus basse reçoit le document en premier. Les lignes sans priorité comptent comme priorité un. Si la table n'a renvoyé personne, la carte prend sa sortie d'erreur.
 
-**Exemple : deux approbateurs l'un après l'autre** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/fr.mp4#t=35.683)
+**Exemple : deux approbateurs l'un après l'autre** · [0:32](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-sequential-dt/v1/fr.mp4#t=32.65)
 
 Par exemple, la table Example approvers renvoie deux approbateurs de priorité un et deux. La facture va au premier, puis, après son approbation, au second.
 

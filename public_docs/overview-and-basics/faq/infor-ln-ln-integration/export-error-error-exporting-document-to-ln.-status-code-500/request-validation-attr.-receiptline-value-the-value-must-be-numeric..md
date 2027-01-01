@@ -1,5 +1,9 @@
 # wartość musi być numeryczna.
 
+**Komunikat o błędzie w LN**
+
+`Request validation; Attr. 'ReceiptLine', Value " " : the value must be numeric.`
+
 ## **Krok 1: Zbadaj zamówienie zakupu**
 
 **1. Sprawdź zamówienie zakupu z pulpitu nawigacyjnego**
@@ -45,11 +49,9 @@ Jeśli **Zamówienie zakupu** wydaje się poprawne i zawiera niezbędne szczegó
 2. Wyszukaj pole **IRF\_ReceiptLine**.
    * Jeśli pole **IRF\_ReceiptLine** jest obecne i ustawione na **nic** (puste), zaktualizuj je na **TF\_delivery\_line**.
    * Jeśli pole **IRF\_ReceiptLine** **nie jest obecne**, dodaj je do pliku i ustaw jego wartość na **TF\_delivery\_line**.
-3. Dla pola **InvoiceReceiptFields,** dodaj **ReceiptLine** do wartości.
+3. Sprawdź listę `InvoiceReceiptFields`. Jeśli brakuje na niej pola `ReceiptLine`, dodaj je, oddzielając je przecinkiem od pozostałych pól. Pozostałe wpisy, takie jak `PackingSlip`, pozostaw bez zmian.
 
-Powinno to wyglądać następująco:
-
-<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="Plik mapowania LN z polem ReceiptLine na liście i przypisaniem IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>Wyróżniono pole ReceiptLine na liście oraz w regule mapowania.</p></figcaption></figure>
 
 ## **Krok 4: Dodaj zaktualizowany plik z powrotem do DocBits**
 

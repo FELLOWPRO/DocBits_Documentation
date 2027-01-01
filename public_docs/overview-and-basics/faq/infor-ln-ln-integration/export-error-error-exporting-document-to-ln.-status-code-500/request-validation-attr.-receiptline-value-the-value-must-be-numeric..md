@@ -1,5 +1,9 @@
 # de waarde moet numeriek zijn.
 
+**Foutmelding in LN**
+
+`Request validation; Attr. 'ReceiptLine', Value " " : the value must be numeric.`
+
 ## **Stap 1: Onderzoek de Inkooporder**
 
 **1. Controleer de Inkooporder vanaf het Dashboard**
@@ -45,11 +49,9 @@ Als de **Inkooporder** er correct uitziet en de benodigde details bevat, kunt u 
 2. Zoek naar het veld **IRF\_ReceiptLine**.
    * Als het veld **IRF\_ReceiptLine** aanwezig is en is ingesteld op **niets** (leeg), update het dan naar **TF\_delivery\_line**.
    * Als het veld **IRF\_ReceiptLine** **niet aanwezig** is, voeg het toe aan het bestand en stel de waarde in op **TF\_delivery\_line**.
-3. Voeg voor het veld **InvoiceReceiptFields,** **ReceiptLine** toe aan de waarden.
+3. Controleer de lijst `InvoiceReceiptFields`. Ontbreekt `ReceiptLine`? Voeg het dan toe met een komma als scheidingsteken. Laat de andere vermeldingen zoals `PackingSlip` ongewijzigd.
 
-Het zou er als volgt uit moeten zien:
-
-<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="LN-toewijzingsbestand met ReceiptLine in de lijst en de toewijzing IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>De markeringen laten zien waar ReceiptLine in de lijst en in de toewijzing staat.</p></figcaption></figure>
 
 ## **Stap 4: Voeg het bijgewerkte bestand terug toe aan DocBits**
 

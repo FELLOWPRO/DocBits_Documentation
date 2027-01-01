@@ -96,9 +96,7 @@
 1. 打开 **设置 > 公司信息**。
 2. 展开 **审批工作流程中的授权** 部分，打开 **启用委托** 开关。
 
-![公司信息中的委托开关](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
-
-*图示语言 · 德语*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-zh.png" alt="公司信息中的委托开关" width="800"><figcaption></figcaption></figure>
 
 停用此功能后，相关菜单项和页面会消失。已保存的规则仍会保留。DocBits 会恢复启用前的审批检查方式。任何人都不能再代他人审批。
 

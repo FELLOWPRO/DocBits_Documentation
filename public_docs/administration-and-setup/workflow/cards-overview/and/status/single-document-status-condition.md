@@ -11,11 +11,11 @@ Diese Workflow-Karte ist darauf zugeschnitten, Operationen an Dokumenten auf Bas
 1. **Operator**
    * **Beschreibung**: Gibt die Methode zur Auswertung des Dokumentstatus anhand der ausgewählten Bedingung an.
    * **Optionen**:
-     * **Ist**: Löst die Operation aus, wenn der aktuelle Status des Dokuments mit dem ausgewählten Status übereinstimmt.
-     * **Ist nicht**: Löst die Operation aus, wenn der aktuelle Status des Dokuments nicht mit dem ausgewählten Status übereinstimmt.
+     * **Is**: Löst die Operation aus, wenn der aktuelle Status des Dokuments mit dem ausgewählten Status übereinstimmt.
+     * **Is Not**: Löst die Operation aus, wenn der aktuelle Status des Dokuments nicht mit dem ausgewählten Status übereinstimmt.
 2. **Status**
    * **Beschreibung**: Ermöglicht die Auswahl eines einzelnen Dokumentstatus zur Festlegung der Bedingung.
-   * **Auswählbare Status**: Fehler, Exportfehler, Abgeschlossen, Abgelehnt, Bereit zur Überprüfung, Bereit zur Validierung, Genehmigung ausstehend, Zweite Genehmigung ausstehend, Exportiert und VERTEX-STEUER ABGELEHNT.
+   * **Statuses you can choose**: Error, Export Error, Finished, Rejected, Ready for review, Ready for validation, Pending Approval, Pending second approval, Exported and VERTEX TAX REJECTED.
    * **Detailliert**: Benutzer wählen einen Status aus einem Dropdown oder einer Reihe von Optionsfeldern. Dieser Status dient dann als Kriterium für die Operation der Karte.
 
 **Funktionalität**
@@ -57,7 +57,7 @@ Dies ist eine beispielhafte Testkonfiguration und ein erwartetes Ergebnis; sie w
 
 **Dokumentstatus ist / ist nicht** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status/v1/de.mp4#t=0.25)
 
-Die Karte Dokumentstatus prüft den Status des Dokuments in dem Moment, in dem der Workflow läuft. Wählen Sie Ist oder Ist nicht und dann einen Status, zum Beispiel Bereit zur Validierung. Ist nicht trifft auf jeden anderen Status zu.
+Die Karte Dokumentstatus prüft den Status des Dokuments in dem Moment, in dem der Workflow läuft. Wählen Sie **Is** oder **Is Not** und dann einen Status, zum Beispiel Ready for validation. **Is Not** trifft auf jeden anderen Status zu.
 
 **Beispiel: nur zuweisen, wenn bereit zur Validierung** · [0:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status/v1/de.mp4#t=17.15)
 

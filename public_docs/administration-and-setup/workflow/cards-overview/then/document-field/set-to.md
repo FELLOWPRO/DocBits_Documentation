@@ -26,31 +26,31 @@ Zum Beispiel schreibt die Karte bei fehlgeschlagener Stückpreisprüfung Stückp
 
 ## **Zweck:**
 
-Diese Workflow-Karte ist darauf ausgelegt, ein angegebenes Feld im Dokument automatisch auf einen vordefinierten Textwert zu setzen, basierend auf den in den Abschnitten **„Wenn“** und **„Und“** definierten Bedingungen. Sie ermöglicht es Benutzern, die Dateneingabe zu optimieren, indem sichergestellt wird, dass Felder mit konsistenten Werten befüllt werden, wenn bestimmte Kriterien erfüllt sind.
+Diese Workflow-Karte ist darauf ausgelegt, ein angegebenes Feld im Dokument automatisch auf einen vordefinierten Textwert zu setzen, basierend auf den in den Abschnitten **"When"** und **"And"** definierten Bedingungen. Sie ermöglicht es Benutzern, die Dateneingabe zu optimieren, indem sichergestellt wird, dass Felder mit konsistenten Werten befüllt werden, wenn bestimmte Kriterien erfüllt sind.
 
 ## **Bestandteile der Karte:**
 
-1. **Feldname**
+1. **Field Name**
    * **Beschreibung**: Gibt das Feld an, das mit dem Textwert aktualisiert wird.
-   * **Detailliert**: Das ausgewählte Feld wird mit dem angegebenen Textwert aktualisiert, wenn die Bedingungen in den Abschnitten **„Wenn“** und **„Und“** erfüllt sind.
+   * **Detailliert**: Das ausgewählte Feld wird mit dem angegebenen Textwert aktualisiert, wenn die Bedingungen in den Abschnitten **"When"** und **"And"** erfüllt sind.
 2. **Text**
    * **Beschreibung**: Legt den Textwert fest, der im Zielfeld gesetzt wird, wenn die Bedingungen als erfüllt ausgewertet werden.
    * **Detailliert**: Dies kann eine benutzerdefinierte Nachricht, ein Status oder ein vordefinierter Wert sein, den der Benutzer in das Feld schreiben möchte. Der Text sollte dem erwarteten Eingabeformat des Feldes entsprechen (z. B. alphanumerisch, Datum oder andere Arten textueller Informationen).
 
 ## **Funktionalität:**
 
-* **Bedingungsauswertung**: Das System wertet die Bedingungen in den Abschnitten **„Wenn“** und **„Und“** aus:
-  * Sind **beide Bedingungen erfüllt**, werden die im **„Dann“-Abschnitt** definierten Aktionen ausgeführt. Konkret wird das Zielfeld (Feldname) mit dem angegebenen Text befüllt.
-  * Ist **entweder der "Where"- oder der "And"-Abschnitt nicht erfüllt**, wird keine Aktion ausgeführt, und das Feld bleibt unverändert. Die Aktionen des **„Dann“-Abschnitts** werden vollständig übersprungen, wenn eine der Bedingungen nicht erfüllt ist.
-* **Ausführung der Aktion**: Sind beide Bedingungen in den Abschnitten **„Wenn“** und **„Und“** erfüllt, befüllt das System das angegebene Feld automatisch mit dem gewählten Textwert. Sind die Bedingungen nicht erfüllt, werden keine Änderungen am Feld vorgenommen.
+* **Bedingungsauswertung**: Das System wertet die Bedingungen in den Abschnitten **"When"** und **"And"** aus:
+  * Sind **beide Bedingungen erfüllt**, werden die im **"Then Section"** definierten Aktionen ausgeführt. Konkret wird das Zielfeld (Field Name) mit dem angegebenen Text befüllt.
+  * Ist **entweder der "When"-Abschnitt oder der "And"-Abschnitt nicht erfüllt**, wird keine Aktion ausgeführt, und das Feld bleibt unverändert. Die Aktionen des **"Then Section"** werden vollständig übersprungen, wenn eine der Bedingungen nicht erfüllt ist.
+* **Ausführung der Aktion**: Sind beide Bedingungen in den Abschnitten **"When"** und **"And"** erfüllt, befüllt das System das angegebene Feld automatisch mit dem gewählten Textwert. Sind die Bedingungen nicht erfüllt, werden keine Änderungen am Feld vorgenommen.
 
 ## **Einrichtung und Konfiguration:**
 
 Um diese Karte einzurichten:
 
-1. **Wählen Sie das Feld aus** (Feldname), das mit dem Textwert aktualisiert wird. Die verfügbaren Felder im Dokument werden zur Auswahl aufgelistet.
+1. **Wählen Sie das Feld aus** (Field Name), das mit dem Textwert aktualisiert wird. Die verfügbaren Felder im Dokument werden zur Auswahl aufgelistet.
 2. **Geben Sie den Textwert an**, der in das Zielfeld geschrieben wird, wenn die Bedingungen erfüllt sind.
-3. Die Aktion wird nur ausgeführt, wenn sowohl die Bedingungen im **„Wenn“**- als auch im **„Und“**-Abschnitt als erfüllt ausgewertet werden.
+3. Die Aktion wird nur ausgeführt, wenn sowohl die Bedingungen im **"When"**- als auch im **"And"**-Abschnitt als erfüllt ausgewertet werden.
 
 ## **Fazit:**
 
@@ -68,4 +68,4 @@ Die Workflow-Karte **„Feld auf Text setzen“** bietet eine unkomplizierte Mö
 
 Dies ist eine beispielhafte Konfiguration und ein erwartetes Ergebnis. Verwenden Sie in Ihrer Testorganisation konfigurierte Felder, Benutzer und Gruppen; es ist keine Aussage, dass dieses Beispiel ausgeführt wurde.
 
-**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../../workflow-learning-path/field-conditions.md) · [Karten verstehen und zuverlässig konfigurieren](../../../workflow-learning-path/card-reference-standard.md)
+**Passende Anleitungen** · [Field is, Docfield is und zwei Felder vergleichen](../../../workflow-learning-path/field-conditions.md) · [Karten verstehen und konfigurieren](../../../workflow-learning-path/card-reference-standard.md)

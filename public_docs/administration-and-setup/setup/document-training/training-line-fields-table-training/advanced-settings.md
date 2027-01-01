@@ -10,7 +10,7 @@ Apri la schermata di estrazione delle tabelle e attiva **Modalità di allenament
 
 Conta le righe che contengono i nomi delle colonne e le unità di misura. Se nella prima riga compare «Prezzo» e subito sotto «in EUR», entrambe fanno parte dell’intestazione.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Nomi delle colonne nella prima riga dell’intestazione e valute nella seconda"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-it.png" alt="Nomi delle colonne nella prima riga dell’intestazione e valute nella seconda" width="700"><figcaption><p>Nomi delle colonne nella prima riga dell’intestazione e valute nella seconda</p></figcaption></figure>
 
 In questo esempio, inserisci **2** nel campo **Conteggio delle righe dell'intestazione**.
 
@@ -28,7 +28,7 @@ Se indichi una sola riga, DocBits potrebbe interpretare la seconda come un artic
 
 La descrizione di un articolo può continuare su più righe. Prima di scartarle, controlla se le righe successive contengono informazioni utili, ad esempio un codice articolo.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Articoli con descrizioni su più righe nel documento originale"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-it.png" alt="Articoli con descrizioni su più righe nel documento originale" width="700"><figcaption><p>Articoli con descrizioni su più righe nel documento originale</p></figcaption></figure>
 
 Se ti serve solo la prima riga di ogni articolo, seleziona **Rifiuti** nel campo **Spostare le righe extra in**.
 
@@ -68,7 +68,7 @@ Se lo stesso identificativo compare più volte, seleziona **Colonne di gruppo di
 
 Quando il numero di posizione si trova sotto la descrizione, le righe che lo precedono appartengono a quella posizione.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Descrizione sopra la riga con il numero di posizione e l’importo"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-it.png" alt="Descrizione sopra la riga con il numero di posizione e l’importo" width="700"><figcaption><p>Descrizione sopra la riga con il numero di posizione e l’importo</p></figcaption></figure>
 
 Seleziona **Raggruppamento inverso** e raggruppa le righe in base alla colonna che contiene l’identificativo. Controlla in particolare il primo e l’ultimo articolo.
 

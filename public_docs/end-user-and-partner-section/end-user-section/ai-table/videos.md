@@ -4,15 +4,20 @@
 
 ## 视频系列
 
-面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。演示视频使用英语。
+面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。《纠正物料号的列映射》和《AI 已经能正确读取的内容》提供中文解说，其余视频为英文。
 
-### 修一列并教会 DocBits <a href="#id-2.-xiu-yi-lie-bing-jiao-hui-docbits" id="id-2.-xiu-yi-lie-bing-jiao-hui-docbits"></a>
+### 纠正物料号的列映射 <a href="#id-2.-xiu-yi-lie-bing-jiao-hui-docbits" id="id-2.-xiu-yi-lie-bing-jiao-hui-docbits"></a>
 
-*视频语言 · 英语*
+四项净额合计 286 元，为什么四个物料号都错了？跟着示例发票，找出买方和供应商的编号分别在哪一列，再保存并重新打开发票，核对修改结果。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4" %}
 
-如何选择正确的列、向 AI 给出指令、测试更改并为后续发票保留它。约 1.7 分钟。
+[在视频库中观看（中文解说和字幕，3 分 20 秒）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/9f4833067156978c/index.html?v=ai-table-part2) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.vtt) · [打开视频文件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4)
+
+* [0:00　金额正确，物料号却填错了列](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4#t=0.0)
+* [0:32　测试 AI 建议，核对实际改动](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4#t=32.25)
+* [1:31　应用更改前，先检查采购订单匹配](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4#t=91.958)
+* [2:04　恢复已删除的列，重新映射并核对结果](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/627f6702d400/zh.mp4#t=124.333)
 
 ### 三个典型问题 <a href="#id-3.-san-ge-dian-xing-wen-ti" id="id-3.-san-ge-dian-xing-wen-ti"></a>
 

@@ -1,6 +1,6 @@
 # Por encima del importe máximo
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-approval-above-limit-es.png" alt="El total de la factura pendiente de aprobación supera el límite del responsable. El flujo envía la factura al siguiente nivel."><figcaption><p>En este ejemplo, «approver max amount» indica el límite y «next level approver» identifica a la persona que debe aprobar la factura. Adapte estos campos a su configuración y elija un sustituto antes de guardar.</p></figcaption></figure>
 
 Este título indica que la regla está diseñada para gestionar los casos en los que el total de la factura es mayor que el importe máximo que un aprobador está autorizado a tramitar.
 

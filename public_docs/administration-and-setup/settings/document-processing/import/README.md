@@ -124,22 +124,22 @@ Jeśli załącznika nie można zaimportować, a opcja **„Odpowiedz na ten e-ma
 
 ### Dodawanie nowego połączenia IMAP
 
-1. Kliknij **Nowy** w **Importowanie wiadomości e-mail** i wybierz **IMAP** w sekcji **Protocol**.
-2. W **Email Server Setup** wprowadź nazwę serwera, port, szyfrowanie (**SSL** lub **TLS**), nazwę użytkownika, adres e-mail i hasło. Użyj wartości wymaganych przez Twojego dostawcę poczty; port 993 jest typowym portem IMAP przez SSL, ale musi zgadzać się z ustawieniami dostawcy.
+1. Kliknij **Nowy** w **Importowanie wiadomości e-mail** i wybierz **IMAP** w sekcji **Protokół**.
+2. W **Konfiguracja serwera poczty e-mail** wprowadź nazwę serwera, port, szyfrowanie (**SSL** lub **TLS**), nazwę użytkownika, adres e-mail i hasło. Użyj wartości wymaganych przez Twojego dostawcę poczty; port 993 jest typowym portem IMAP przez SSL, ale musi zgadzać się z ustawieniami dostawcy.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="Konfiguracja serwera poczty IMAP z protokołem, serwerem, portem, szyfrowaniem, danymi konta i przyciskiem Next"><figcaption><p><em>Ilustracja · angielski</em> — Przed kliknięciem Next uzupełnij wymagane pola serwera i konta. Obszar hasła jest zasłonięty; w tym przykładzie nie przesłano danych logowania do skrzynki.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-server-20270101-pl.png" alt="Przykład połączenia IMAP z serwerem mail.example.com na porcie 993 z szyfrowaniem SSL. Użyj ustawień swojego dostawcy poczty." width="700"><figcaption><p>Przykład połączenia IMAP z serwerem mail.example.com na porcie 993 z szyfrowaniem SSL. Użyj ustawień swojego dostawcy poczty.</p></figcaption></figure>
 
 Ikona kopiowania obok **Hasło** kopiuje wprowadzone hasło do schowka. **Anulować** lub ikona zamknięcia opuszcza tego kreatora nowego połączenia bez zapisywania.
 
-3. Kliknij **Następny**, aby otworzyć **Options**. Zdecyduj, czy **Merge attached documents**, czy **Block duplicate filename import**. **Email Notification** włącza wiadomość potwierdzającą po imporcie; włączaj ją tylko wtedy, gdy takie zachowanie jest zamierzone.
+3. Kliknij **Następny**, aby otworzyć **Opcje**. Zdecyduj, czy **Połącz dołączone dokumenty**, czy **Blokuj importowanie duplikatów nazw plików**. **Powiadomienie e-mail** włącza wiadomość potwierdzającą po imporcie; włączaj ją tylko wtedy, gdy takie zachowanie jest zamierzone.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Krok Options połączenia IMAP z łączeniem załączników, filtrowaniem zduplikowanych nazw plików, powiadomieniem e-mail oraz przyciskami Back i Next"><figcaption><p><em>Ilustracja · angielski</em> — Options oddziela zachowanie importu od powiadomień e-mail. W tym niezapisanym przykładzie oba pola wyboru i przełącznik powiadomień są wyłączone.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-options-20270101-pl.png" alt="Wybierz, czy chcesz łączyć załączniki, blokować powtarzające się nazwy plików lub otrzymywać potwierdzenia e-mailem." width="700"><figcaption><p>Wybierz, czy chcesz łączyć załączniki, blokować powtarzające się nazwy plików lub otrzymywać potwierdzenia e-mailem.</p></figcaption></figure>
 
-4. Kliknij **Następny**, aby otworzyć **Config**. Wybierz wymagane **Podorganizacje**, sprawdź istniejący **Klucz API**, ustaw odbiorcę błędów importu i sprawdź **Document Routing**. Rozwiń **Advanced Settings** tylko wtedy, gdy proces wymaga dodatkowych opcji.
+4. Kliknij **Następny**, aby otworzyć **Konfiguracja**. Wybierz wymagane **Podorganizacje**, sprawdź istniejący **Klucz API**, ustaw odbiorcę błędów importu i sprawdź **Trasowanie dokumentów**. Rozwiń **Ustawienia zaawansowane** tylko wtedy, gdy proces wymaga dodatkowych opcji.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Krok Config połączenia IMAP z organizacją, zasłoniętym kluczem API, powiadomieniami o błędach, routingiem dokumentów, Advanced Settings i przyciskiem Save"><figcaption><p><em>Ilustracja · angielski</em> — Config łączy przypisanie organizacji, istniejący klucz, powiadomienia o błędach i routing. Klucz jest zasłonięty, a Save nie zostało użyte.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-config-20270101-pl.png" alt="Przed zapisaniem sprawdź podorganizację, powiadomienia o błędach i miejsce docelowe dokumentów. Klucz API jest ukryty." width="700"><figcaption><p>Przed zapisaniem sprawdź podorganizację, powiadomienia o błędach i miejsce docelowe dokumentów. Klucz API jest ukryty.</p></figcaption></figure>
 
-W **Config** ikona oka pokazuje lub ukrywa istniejący **Klucz API**, a **Kopia** kopiuje go do schowka. Żadna z tych kontrolek nie generuje nowego klucza.
+W **Konfiguracja** ikona oka pokazuje lub ukrywa istniejący **Klucz API**, a **Kopia** kopiuje go do schowka. Żadna z tych kontrolek nie generuje nowego klucza.
 
 5. Kliknij **Zapisz**, gdy konfiguracja jest gotowa. Następnie użyj **Activate** w menu **Actions** zapisanego połączenia, aby uruchomić automatyczne przetwarzanie.
 
@@ -151,13 +151,13 @@ Menu **Actions** zapisanego połączenia udostępnia **Test Connection**, **Conn
 
 ### Dodawanie nowego połączenia OAuth Office365
 
-1. Kliknij **Nowy** w **Importowanie wiadomości e-mail** i wybierz **OAuth Office365** w sekcji **Protocol**. W przypadku aplikacji dzierżawcy zarządzanej przez administratora wybierz **OAuth Office365 - Tenant** i postępuj zgodnie z opisem w [O365 Tenant](o365-tenant.md).
-2. Przed uwierzytelnieniem sprawdź **Document Routing**.
+1. Kliknij **Nowy** w **Importowanie wiadomości e-mail** i wybierz **OAuth Office365** w sekcji **Protokół**. W przypadku aplikacji dzierżawcy zarządzanej przez administratora wybierz **OAuth Office365 - Tenant** i postępuj zgodnie z opisem w [O365 Tenant](o365-tenant.md).
+2. Przed uwierzytelnieniem sprawdź **Trasowanie dokumentów**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="Konfiguracja OAuth Office365 z Document Routing i przyciskiem Authenticate przed uwierzytelnieniem Microsoft"><figcaption><p><em>Ilustracja · angielski</em> — Wybierz trasę przed Authenticate. Ten widok jest sprzed logowania; nie rozpoczęto żadnego uwierzytelniania Microsoft.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-oauth-20270101-pl.png" alt="W przypadku OAuth Office365 wybierz miejsce docelowe dokumentów przed rozpoczęciem uwierzytelniania w Microsoft." width="700"><figcaption><p>W przypadku OAuth Office365 wybierz miejsce docelowe dokumentów przed rozpoczęciem uwierzytelniania w Microsoft.</p></figcaption></figure>
 
-3. Kliknij **Authenticate**, gdy połączenie ze skrzynką jest autoryzowane. Ukończ logowanie Microsoft kodem urządzenia przy użyciu kodu wyświetlonego przez DocBits, następnie wróć i wybierz **Finish Authentication**.
-4. Po uwierzytelnieniu sprawdź opcje organizacji, folderu, skrzynki współdzielonej, folderu przenoszenia i powiadomień o błędach oferowane dla połączenia. Użyj **Następny**, aby przejść do **Config**, gdy stanie się dostępne, a następnie zapisz zamierzone ustawienia.
+3. Kliknij **Uwierzytelniać**, gdy połączenie ze skrzynką jest autoryzowane. Ukończ logowanie Microsoft kodem urządzenia przy użyciu kodu wyświetlonego przez DocBits, następnie wróć i wybierz **Finish Authentication**.
+4. Po uwierzytelnieniu sprawdź opcje organizacji, folderu, skrzynki współdzielonej, folderu przenoszenia i powiadomień o błędach oferowane dla połączenia. Użyj **Następny**, aby przejść do **Konfiguracja**, gdy stanie się dostępne, a następnie zapisz zamierzone ustawienia.
 5. Aktywuj zapisane połączenie, gdy automatyczne importy mają być uruchamiane. **Import**, jeśli jest oferowany dla zapisanego połączenia, uruchamia rzeczywisty import; używaj go świadomie.
 
 ### Działania dla OAuth Office365

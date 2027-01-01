@@ -1,6 +1,6 @@
 # Supérieur au montant maximal
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-approval-above-limit-fr.png" alt="Le montant total de la facture en attente d’approbation dépasse la limite de l’approbateur. Le workflow transmet la facture au niveau suivant."><figcaption><p>Dans cet exemple, « approver max amount » indique le plafond et « next level approver » désigne le prochain approbateur. Adaptez ces champs à votre configuration et choisissez un remplaçant avant d’enregistrer.</p></figcaption></figure>
 
 Ce titre indique que la règle est conçue pour gérer les cas où le total de la facture est supérieur au montant maximum qu'un approbateur est autorisé à traiter.
 

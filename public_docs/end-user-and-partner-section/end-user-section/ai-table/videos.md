@@ -38,11 +38,16 @@ Jedna kolumna wypełnia trzy pola, rabat, który nie został odczytany, i dodatk
 
 ### Rabat, podatek i wiersze z zerową ilością <a href="#id-4.-rabat-podatek-i-wiersze-z-zerowa-iloscia" id="id-4.-rabat-podatek-i-wiersze-z-zerowa-iloscia"></a>
 
-*Język filmu · angielski*
+Suma na kanadyjskiej fakturze się zgadza. Dlaczego w tabeli brakuje aż sześciu wartości? Zobacz, jak uzupełnić rabaty i kwoty podatku. Na brytyjskiej fakturze sprawdzisz, czy zmieniły się numery zamówień. Na amerykańskiej porównasz ilości zamówione z wysłanymi i sprawdzisz kwotę netto przed zapisaniem dokumentu.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4" %}
 
-Brakujący rabat i podatek na fakturach kanadyjskich i brytyjskich oraz wiersze, które nie zostały wysłane. Około 1,4 minuty.
+[Obejrzyj film z polskimi napisami (3 min 28 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/e7ff27ca5c2906b0/index.html?v=ai-table-part4) · [Pobierz napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.vtt) · [Otwórz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4)
+
+* [0:00 · Kanada · Odszukaj rabaty i kwoty podatku](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4#t=0.0)
+* [1:17 · Wielka Brytania · Sprawdź VAT i wykryj niezamierzone zmiany](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4#t=77.0)
+* [2:14 · USA · Pomiń niewysłane artykuły](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4#t=134.625)
+* [3:00 · Sprawdź kwotę netto przed zapisaniem faktury](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4#t=180.833)
 
 ### Co AI już odczytuje poprawnie <a href="#id-5.-co-ai-juz-odczytuje-poprawnie" id="id-5.-co-ai-juz-odczytuje-poprawnie"></a>
 

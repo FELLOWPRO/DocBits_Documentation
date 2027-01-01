@@ -10,7 +10,7 @@ Eine Bestellposition hat drei Zeilen, die nächste nur eine. Woran erkennt DocBi
 
 Zählen Sie die Zeilen mit Spaltennamen und Einheiten. Steht „Preis“ oben und „in EUR“ direkt darunter, gehören beide Zeilen zum Tabellenkopf.
 
-![Tabellenkopf mit Spaltennamen in der ersten Zeile und Währungsangaben in der zweiten](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Tabellenkopf mit Spaltennamen in der ersten Zeile und Währungsangaben in der zweiten"><figcaption></figcaption></figure>
 
 Setzen Sie **Anzahl der Kopfzeilen** in diesem Beispiel auf **2**.
 
@@ -20,21 +20,21 @@ Setzen Sie **Anzahl der Kopfzeilen** in diesem Beispiel auf **2**.
 
 Bei nur einer Kopfzeile kann die zweite Zeile als Position in der Tabelle landen. Vergleichen Sie die erste extrahierte Position mit dem Beleg.
 
-![Vor der Korrektur erscheint die zweite Kopfzeile als Datenzeile.](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png" alt="Vor der Korrektur erscheint die zweite Kopfzeile als Datenzeile."><figcaption></figcaption></figure>
 
-![Nach der Korrektur beginnt die Tabelle mit der ersten Position.](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png" alt="Nach der Korrektur beginnt die Tabelle mit der ersten Position."><figcaption></figcaption></figure>
 
 ## Zusätzliche Zeilen in den Papierkorb verschieben
 
 Manchmal läuft eine Beschreibung über mehrere Zeilen. Prüfen Sie vor dem Entfernen, ob die Folgezeilen wichtige Angaben wie Artikelnummern enthalten.
 
-![Artikel mit mehrzeiligen Beschreibungen im Beleg](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Artikel mit mehrzeiligen Beschreibungen im Beleg"><figcaption></figcaption></figure>
 
 Wenn nur die erste Zeile benötigt wird, wählen Sie unter **Zusätzliche Zeilen verschieben nach** den **Papierkorb**.
 
 <figure><img src="../../../../.gitbook/assets/training-advanced-trash-20270101-de.png" alt="Papierkorb als Ziel für zusätzliche Zeilen ausgewählt" width="700"><figcaption></figcaption></figure>
 
-![Extrahierte Tabelle mit einer Zeile pro Position](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png" alt="Extrahierte Tabelle mit einer Zeile pro Position"><figcaption></figcaption></figure>
 
 ## Mindestanzahl gruppierte Zeilen
 
@@ -48,9 +48,9 @@ Sind die zusätzlichen Zeilen nach der Zuordnung überflüssig, wählen Sie auch
 
 Öffnen Sie das Menü der Spalte mit dem Gruppenschlüssel, zum Beispiel *Position*, und wählen Sie **Zeilen gruppieren**. Prüfen Sie danach, ob jede Position nur einmal erscheint.
 
-![Spaltenmenü mit der Funktion zum Gruppieren der Zeilen](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png" alt="Spaltenmenü mit der Funktion zum Gruppieren der Zeilen"><figcaption></figcaption></figure>
 
-![Ergebnis der Gruppierung nach Position](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png" alt="Ergebnis der Gruppierung nach Position"><figcaption></figcaption></figure>
 
 ## Maximal gruppierte Zeilen
 
@@ -68,13 +68,13 @@ Taucht derselbe Gruppenschlüssel mehrfach auf, aktivieren Sie **Eindeutige Grup
 
 Steht die Positionsnummer unter der Beschreibung, gehören die Zeilen oberhalb des Schlüssels zu dieser Position.
 
-![Beschreibung oberhalb der Zeile mit Positionsnummer und Betrag](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Beschreibung oberhalb der Zeile mit Positionsnummer und Betrag"><figcaption></figcaption></figure>
 
 Aktivieren Sie **Gruppierung umkehren** und gruppieren Sie nach der Spalte mit dem Schlüssel. Kontrollieren Sie besonders die erste und die letzte Position.
 
 <figure><img src="../../../../.gitbook/assets/training-advanced-reverse-20270101-de.png" alt="Gruppierung umkehren aktiviert und Papierkorb für zusätzliche Zeilen ausgewählt" width="700"><figcaption></figcaption></figure>
 
-![Die Beschreibungen sind den darunterstehenden Positionen zugeordnet.](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png" alt="Die Beschreibungen sind den darunterstehenden Positionen zugeordnet."><figcaption></figcaption></figure>
 
 ## Texttrennung
 

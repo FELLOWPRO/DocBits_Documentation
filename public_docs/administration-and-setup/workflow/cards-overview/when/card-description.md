@@ -2,14 +2,12 @@
 
 ## **Wanneer-kaarten: Document type**
 
-Met deze twee kaarten kan een workflow worden gestart. Hier kunt u bepalen met welk documenttype de workflow begint of dat de workflow geselecteerde documenttypen niet mag beïnvloeden.
+Kies onder **Wanneer** een van de twee kaarten. De eerste vergelijkt het documenttype met één waarde. De tweede controleert een lijst. De voorbeelden tonen twee afzonderlijke startvoorwaarden.
 
-\\
+<figure><img src="../../../../.gitbook/assets/when-document-invoice-11643-nl.png" alt="Het documenttype is Factuur."><figcaption><p>Alleen een factuur voldoet aan deze voorwaarde. Een inkooporder voldoet er niet aan.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-card-d369b96a80e0-nl.png" alt="Kaartvelden in de getoonde versie. De velden zijn nog niet ingevuld." width="563"><figcaption><p>Kaartvelden in de getoonde versie. De velden zijn nog niet ingevuld.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/when-document-list-11643-nl.png" alt="De kaart sluit de documenttypen Inkooporder en Bevestiging van inkooporder uit."><figcaption><p>De kaart sluit beide geselecteerde typen uit. Een factuur voldoet aan de voorwaarde omdat deze niet op de lijst staat.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-nl.png" alt="Kaartvelden in de getoonde versie. De velden zijn nog niet ingevuld." width="563"><figcaption><p>Kaartvelden in de getoonde versie. De velden zijn nog niet ingevuld.</p></figcaption></figure>
-
-Deze kaart kan ook worden gebruikt om meerdere documenttypen op te geven waarop de workflow van toepassing moet zijn.
+[Eén type vergelijken](page.md) · [Een lijst controleren](document-type-one-of.md)
 
 **Gerelateerde handleidingen** · [Status wijzigen zonder uw Workflow opnieuw te starten](../../workflow-learning-path/status-and-reentry.md) · [Wanneer wordt mijn workflow uitgevoerd?](../../workflow-learning-path/workflow-execution-model.md)

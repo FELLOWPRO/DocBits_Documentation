@@ -15,7 +15,7 @@ La selección se realiza por tipo de documento. De forma predeterminada no hay n
 
 3. Abra el acordeón **Orden de compra** y localice **PO desactivar estados**.
 
-<figure><img src="../../../../../../.gitbook/assets/site-complete-invoice-disabled-po-statuses-es.png" alt="Campo PO desactivar estados con su selector desplegable"><figcaption><p>El campo PO desactivar estados y su selector. De forma predeterminada no hay ningún estado seleccionado. Los estados Open, Partially Invoiced y Partially Received se muestran en inglés.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-field-0101-es.png" alt="Campo «PO desactivar estados» con el botón «Aplicar»" width="800"><figcaption><p>De forma predeterminada no hay ningún estado seleccionado. Para excluir estados de la conciliación, abra el selector y marque las casillas correspondientes.</p></figcaption></figure>
 
 ### **Cómo identificar un pedido de compra desactivado**
 
@@ -34,7 +34,7 @@ En la [pantalla de conciliación de órdenes de compra](../../../../../../end-us
 
 **Estados disponibles**
 
-Son los estados de la línea del pedido de compra tal como los entrega su ERP. Normalmente se desactivan los estados que significan que el pedido ya no se puede facturar, como Canceled, Deleted o Closed. Estados como Open o Partially Received normalmente se dejan activados, porque las facturas se emparejan con ellos.
+Los estados de cada línea del pedido proceden del ERP. Normalmente se excluyen «Cancelado», «Eliminado» y «Cerrado» porque esas líneas ya no se pueden facturar. Las líneas con estado «Abierto» o «Parcialmente recibido» suelen mantenerse disponibles para la conciliación.
 
 * Cancelado
 * Eliminado

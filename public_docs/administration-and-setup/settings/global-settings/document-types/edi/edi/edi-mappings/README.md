@@ -4,13 +4,13 @@ De EDI-mappingpagina's zijn referentietabellen. Elke rij noemt een DocBits-veld,
 
 Zo vindt u de mappinghiërarchie in de huidige applicatie:
 
-1. Open **Instellingen → Documentverwerking → Documenttypen** en zoek het documenttype dat u voor het elektronische document gebruikt, zoals **Factuur**.
-2. Selecteer **E-Doc** op de kaart van dat documenttype. De volgende weergave groepeert de beschikbare mappingonderdelen per formaat van elektronische documenten.
-3. Zoek **EDI** in de formatenlijst en klap de groep uit. De afgebeelde hiërarchie bevat **Structure Descriptor**, **Transformation**, **Preview** en **Extraction Paths**. De kolommen tonen per onderdeel de naam, status, type, versie en datum van de laatste wijziging.
+1. Open **Instellingen → Documenttypen** en zoek het documenttype dat u voor het elektronische document gebruikt, zoals **Factuur**.
+2. Selecteer onderaan de kaart **Factuur** de koppeling **E-Doc** om de toewijzingen per indeling te zien.
+3. Zoek **EDI** in de formatenlijst en klap de groep uit. De afgebeelde hiërarchie bevat **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** en **EXTRACTION PATHS**. De kolommen tonen per onderdeel de naam, status, type, versie en datum van de laatste wijziging.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Kaart van het documenttype Invoice (Engelstalige interface) met de koppeling E-Doc in de voettekst"><figcaption>Selecteer E-Doc op de kaart van het betreffende documenttype. Dit voorbeeld gebruikt Invoice (Engelstalige interface).</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-invoice-0101-nl.png" alt="Kaart ‘Factuur’ met de koppeling ‘E-Doc’ onderaan" width="800"><figcaption><p>Selecteer ‘E-Doc’ op de kaart van het juiste documenttype voor de EDI-toewijzingen.</p></figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Uitgeklapte EDI-mappinggroep met Structure Descriptor, Transformation, Preview en Extraction Paths, met de typen JSON en XSLT"><figcaption>De uitgeklapte EDI-groep (Engelstalige interface). De kolom Status toont of een bestand de standaardversie of een aangepaste versie voor uw organisatie is.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-edi-0101-nl.png" alt="EDI-groep met structuurbeschrijving, transformatie, voorbeeld en extractiepaden" width="800"><figcaption><p>De kolom ‘Status’ laat zien of uw organisatie het standaardbestand of een aangepaste versie gebruikt.</p></figcaption></figure>
 
 Open de pagina voor het berichttype waarmee u werkt:
 

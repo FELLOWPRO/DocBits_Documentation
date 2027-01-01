@@ -34,6 +34,7 @@ Les **Settings** (Paramètres) permettent aux administrateurs de configurer DocB
 | Recevoir des documents par e-mail, FTP ou téléversement | Document Processing → Import | [Import](document-processing/import/README.md) |
 | Envoyer les documents traités vers l'ERP | Document Processing → Export | [Export](document-processing/export/README.md) |
 | Obtenir une clé d'API ou configurer l'authentification unique | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Connecter Infor ION ou Vertex Tax | Système et administration → Intégrations tierces | [Intégrations tierces](third-party-integrations.md) |
 | Modifier les destinataires des alertes e-mail | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Utilisez le champ de recherche en haut de la vue d'ensemble des Paramètres pour trouver une page par son nom ; les liens rapides mènent aux pages les plus utilisées.
@@ -84,7 +85,7 @@ Contrôlez la manière dont DocBits communique avec les utilisateurs.
 Gérez les intégrations, surveillez l'activité du système et maintenez la sécurité.
 
 * **Integration & SSO** : clés d'API pour les intégrations externes et Single Sign-On avec des fournisseurs d'identité. Voir [Integration](global-settings/integration/README.md).
-* **Third-party integrations** : connexions à des systèmes externes.
+* **[Intégrations tierces](third-party-integrations.md)** – Configurez les connexions à Infor ION et à Vertex Tax et choisissez les données Infor que DocBits peut consulter.
 * **Watchdog** : import automatique de documents depuis des répertoires locaux. Voir [Watchdog](../setup/watchdog/README.md).
 * **Dashboard** : comportement du tableau de bord, comme les filtres, les paramètres d'export, les permissions d'action et l'affichage des statuts. Voir [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit** : événements système et pistes d'audit des connexions et des modifications dans votre organisation. Voir [Access Audit](log-settings/access-audit.md) et [Analytics](log-settings/analytics.md).

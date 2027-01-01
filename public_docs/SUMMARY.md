@@ -524,6 +524,7 @@
   * [Gestion du Cache](administration-and-setup/settings/cache-management.md)
   * [Infrastructure](administration-and-setup/settings/infrastructure.md)
   * [Apparence](administration-and-setup/settings/appearance.md)
+  * [Intégrations tierces](administration-and-setup/settings/third-party-integrations.md)
 * [Indicateurs de performance](administration-and-setup/performance-metrics.md)
 * [Workflow](administration-and-setup/workflow/README.md)
   * [Parcours du débutant à l’expert](administration-and-setup/workflow/workflow-learning-path/README.md "Parcours – débutant à expert")

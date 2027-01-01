@@ -55,7 +55,9 @@ Speichern macht dieselben Prüfungen, speichert den Workflow aber auch, wenn Pro
 
 </details>
 
-Klicken Sie auf das Steuerelement **Validate** (das Häkchen-Kreis-Symbol oder drücken Sie <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). Die Validierung prüft den Graphen auf Probleme — nicht verbundene Knoten, fehlende Konfiguration und ungültige Verbindungen — und weist Sie darauf hin, damit Sie sie beheben können, bevor der Workflow auf echten Dokumenten ausgeführt wird.
+Klicken Sie auf das Häkchen im Kreis oder drücken Sie <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Fehler und Warnungen erscheinen über der Arbeitsfläche. Klicken Sie auf eine Meldung mit Knotenbezug, um direkt zur betroffenen Karte zu springen.
+
+Verbinden Sie **Start** oder **When** mit dem Ablauf und fügen Sie mindestens eine **Then**-Aktion ein. Entfernen Sie Schleifen und prüfen Sie die Ein- und Ausgänge. **Wait ALL** und **Wait ANY** benötigen mindestens zwei Eingänge, **OR** zwei verschiedene Quellen. Prüfen Sie auch fehlende Karten, Versionswarnungen und vorhandene Verzögerungen. Die Dauer muss über null liegen und darf 86.400 Sekunden nicht überschreiten.
 
 ## Test
 
@@ -101,7 +103,17 @@ Kurz gesagt: Grün bedeutet Erfolg, Orange eine gescheiterte Bedingung und Rot e
 
 </details>
 
-Klicken Sie auf das Steuerelement **Test** (das Abspielen-Symbol oder drücken Sie <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>), um den aktuellen Ablauf gegen ein Beispiel auszuführen und zu beobachten, wie er sich verhält, ohne Live-Dokumente zu beeinflussen. Dies ist der schnellste Weg, eine soeben auf der Arbeitsfläche vorgenommene Änderung zu überprüfen.
+Öffnen Sie **Testdokument auswählen** über das Wiedergabesymbol in der Werkzeugleiste oder mit <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. Das Wiedergabesymbol am Knoten **Start** führt den Test direkt aus und überspringt die Auswahl.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-de.png" alt="Dokumentsuche mit den Schaltflächen Test ohne Dokument und Test"><figcaption><p>Geben Sie unter Dokument suchen mindestens zwei Zeichen ein, wählen Sie ein Dokument aus und klicken Sie auf Test.</p></figcaption></figure>
+
+Verwenden Sie **Test ohne Dokument** nur für Schritte, die keine Dokumentfelder lesen. Unter **Benutzerdefinierte Daten** können Sie Grenzfälle gezielt prüfen. Geben Sie dafür gültiges JSON mit der vollständigen Datenstruktur des Dokuments ein.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-de.png" alt="Eingabefeld für Dokumentdaten im Reiter Benutzerdefinierte Daten"><figcaption><p>Der englische Platzhalter enthält nur einen Kommentar. Setzen Sie hier die vollständigen Dokumentdaten einschließlich Layout ein.</p></figcaption></figure>
+
+**Beispiel** – Prüfen Sie die Bedingung „Betrag größer als 500“ mit 499, 500 und 501. Nur bei 501 darf der Ja-Zweig laufen. Entfernen Sie dann das Betragsfeld und prüfen Sie, wie der Ablauf auf fehlende Daten reagiert.
+
+Der Test bezieht ungespeicherte Änderungen ein, simuliert destruktive Aktionen und überspringt Wartezeiten. Ein simulierter Versand bestätigt keine Zustellung. Grün bedeutet Erfolg, Orange eine falsche Bedingung, Rot einen Fehler und Grau einen übersprungenen Schritt. Lesen Sie Meldung und Laufzeit am Knoten. Wiederholen Sie einen Teiltest anschließend vom Einstieg aus, damit auch die vorherigen Schritte und Zusammenführungen geprüft werden.
 
 ## Wann was verwenden
 

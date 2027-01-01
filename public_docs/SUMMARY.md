@@ -845,6 +845,7 @@
 
 * [Wissensgraph-Explorer](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Company Brain unter macOS und Windows installieren](advanced-functions-and-tools/knowledge-assistant/install-company-brain.md)
   * [Lernpfad · Wissen weitergeben](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Multi-Agenten im Einsatz](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
   * [12 Praxisfälle mit mehreren Agenten](advanced-functions-and-tools/knowledge-assistant/multi-agent-use-cases.md)

@@ -1,5 +1,7 @@
 # Company Brain
 
+[Company Brain unter macOS und Windows installieren](install-company-brain.md)
+
 [12 Praxisfälle mit mehreren Agenten](multi-agent-use-cases.md)
 
 [Multi-Agenten im Einsatz](multi-agent.md)

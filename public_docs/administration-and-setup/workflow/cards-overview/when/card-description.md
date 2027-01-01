@@ -2,14 +2,12 @@
 
 ## **When Cards: Document type**
 
-A workflow can be started with these two cards. Here you can decide with which document type the workflow begins or whether it should not affect selected document types.
+Choose one of the two **When** cards. Use the first to test a single document type and the second to check a list. These are separate examples of how to start a workflow.
 
-\\
+<figure><img src="../../../../.gitbook/assets/when-document-invoice-11643-en.png" alt="Document type is Invoice."><figcaption><p>Only invoices meet this condition. A purchase order does not.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (16) (1).png" alt="Workflow When card reading Document type Is Invoice"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/when-document-list-11643-en.png" alt="Document type is not one of Purchase Order or Purchase Order Acknowledgment."><figcaption><p>This condition excludes both selected types. An invoice passes because it is absent from the list.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (17) (1).png" alt="Workflow When card reading Document type Is Not one of Order Confirmation, Purchase Order"><figcaption></figcaption></figure>
-
-This card can also be used to specify multiple document types that the workflow should affect.
+[Compare one type](page.md) · [Compare a list](document-type-one-of.md)
 
 **Related guides** · [Change status without restarting your workflow](../../workflow-learning-path/status-and-reentry.md) · [When does my workflow run?](../../workflow-learning-path/workflow-execution-model.md)

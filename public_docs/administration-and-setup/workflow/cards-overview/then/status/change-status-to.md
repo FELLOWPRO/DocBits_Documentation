@@ -1,66 +1,92 @@
 # Modifier le statut en
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_staus_change_v1-fr-fr.png" alt="Changer le statut en, Version 1" width="634"><figcaption><p>Version 1</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_staus_change_v1.png" alt="Workflow card Status: Change Status to Status, version 1" width="634"><figcaption><p>Version 1</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_staus_change_v2-fr-fr.png" alt="Changer le statut en, Version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_staus_change_v2.png" alt="Workflow card Status: Change Status to Status, version 2" width="634"><figcaption><p>Version 2</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/workflow_card_staus_change_v3-fr-fr.png" alt="Changer le statut en, Version 3" width="634"><figcaption><p>Version 3</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/workflow_card_staus_change_v3.png" alt="Workflow card Status: Change Status to Status, trigger Workflows, version 3" width="634"><figcaption><p>Version 3</p></figcaption></figure>
 
 ## Objectif
 
-La carte **Modifier le statut en** donne au document un nouveau statut, par exemple pour l'envoyer en approbation ou pour le marquer comme rejeté. Vous la trouverez dans le concepteur de Workflows sous **Dans ce cas → Statut**.
+La carte de Workflow **Change Status to** attribue au document un nouveau statut, par exemple pour l'envoyer en approbation ou pour le marquer comme rejeté. Vous la trouvez dans le workflow designer sous **Then → Status**.
 
-## Réglages
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4" %}
 
-### Statut
+**Vidéo :** carte Change status et prévention des boucles · 0:44 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.vtt)
 
-Le statut que reçoit le document. Vous pouvez choisir :
+<details>
 
-| Statut | Signification |
+<summary>Transcription</summary>
+
+**Change status** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=0.25)
+
+La carte Change status attribue un nouveau statut au document, par exemple Rejected.
+
+**Trigger workflows** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=10.116)
+
+Trigger workflows détermine ce qui se passe ensuite. Lorsqu'il est activé et que le nouveau statut est un statut qui démarre des processus, comme Ready for validation, les processus s'exécutent à nouveau pour ce document.
+
+**Désactivé : pas de boucle** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=23.05)
+
+Si un processus définit un statut qui démarre le même processus à nouveau, il peut s'exécuter en boucle. Désactivez trigger workflows lorsque le changement de statut ne doit démarrer aucun processus.
+
+**Exemple : rejet, pas de nouveau démarrage** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=35.416)
+
+Par exemple : une vérification échoue, cette carte définit le statut sur Rejected avec trigger workflows désactivé, de sorte que rien ne redémarre.
+
+</details>
+
+## Paramètres
+
+### Status
+
+Le statut que le document reçoit. Vous pouvez choisir :
+
+| Status | Signification |
 | --- | --- |
-| **Erreur** | Le document est marqué comme contenant une erreur. |
-| **Rejeté** | Le document est rejeté. |
-| **Prêt pour la validation** | Le document attend qu'un utilisateur le vérifie dans la validation. |
-| **Validé en attente d'approbation** | Le document attend l'approbation. |
-| **Approuvé en attente de deuxième approbation** | Le document attend la deuxième approbation. |
-| **Archivé** | Le document est déplacé dans l'archive. S'il est restauré, il retrouve son statut précédent. |
-| **Terminé** | Le traitement du document est terminé. |
-| **Exporté** | Le document a été exporté mais reste ouvert, par exemple pour pouvoir encore être renvoyé en approbation. |
+| **Error** | Le document est marqué comme comportant une erreur. |
+| **Rejected** | Le document est rejeté. |
+| **Ready for validation** | Le document attend qu'un utilisateur le contrôle lors de la validation. |
+| **Pending Approval** | Le document attend une approbation. |
+| **Pending second approval** | Le document attend la deuxième approbation. |
+| **Archived** | Le document est déplacé vers l'archive. Lorsqu'il est restauré, il retrouve son statut précédent. |
+| **Finished** | Le traitement du document est terminé. |
+| **Exported** | Le document a été exporté mais reste ouvert, par exemple pour pouvoir encore être renvoyé en approbation. |
 
-Définir un statut n'exécute pas l'étape correspondante. Par exemple, **Approuvé en attente de deuxième approbation** ne signifie pas que quelqu'un a donné la première approbation.
+Définir un statut n'exécute pas l'étape qui le sous-tend. Par exemple, **Pending second approval** ne signifie pas que quelqu'un a donné la première approbation.
 
-### Déclencher des flux de travail (version 3 uniquement)
+### Trigger Workflows (version 3 uniquement)
 
-Décide si le changement de statut peut lancer des Workflows.
+Détermine si le changement de statut peut démarrer des processus.
 
-* **Faux :** ce changement de statut ne lance aucun Workflow. Utilisez cette valeur, sauf si un autre Workflow doit poursuivre le traitement du document avec son nouveau statut.
-* **Vrai :** DocBits lance les Workflows dont les conditions correspondent au document avec son nouveau statut. Ils démarrent une fois le Workflow en cours terminé. La carte ne les attend pas et n'indique pas s'ils ont réussi ; consultez les **Journaux de flux de travail**.
+* **false:** aucun processus n'est démarré par ce changement de statut. Utilisez cette valeur, sauf si un autre processus doit poursuivre le document dans son nouveau statut.
+* **true:** DocBits démarre les processus dont les conditions correspondent au document dans son nouveau statut. Ils démarrent une fois le processus en cours terminé. La carte ne les attend pas et n'indique pas s'ils ont réussi ; voir les Workflow log.
 
-Choisissez toujours une valeur. Avec **Vrai**, assurez-vous que le Workflow qui contient cette carte ne correspond pas lui-même au nouveau statut, sinon il s'exécute une deuxième fois. Voir [Changer le statut sans relancer votre Workflow](../../../workflow-learning-path/status-and-reentry.md).
+Choisissez toujours une valeur. Avec **true**, assurez-vous que le processus qui contient cette carte ne correspond pas lui-même au nouveau statut, sinon il s'exécute une deuxième fois. Voir [Modifier le statut sans redémarrer votre processus](../../../workflow-learning-path/status-and-reentry.md).
 
 ## Versions de la carte
 
-| Version | Réglages | Lance des Workflows après le changement |
+| Version | Paramètres | Démarre des processus après la modification |
 | --- | --- | --- |
-| **1** | Statut | Oui, toujours |
-| **2** | Statut | Oui, toujours |
-| **3** | Statut, Déclencher des flux de travail | Uniquement si **Déclencher des flux de travail** = **Vrai** |
+| **1** | Status | Oui, toujours |
+| **2** | Status | Oui, toujours |
+| **3** | Status, Trigger Workflows | Uniquement avec **Trigger Workflows** = **true** |
 
-Les versions 1 et 2 fonctionnent de la même façon. La version 3 ajoute **Déclencher des flux de travail**, ce qui vous permet de décider si le nouveau statut lance d'autres Workflows. Utilisez la version 3 pour les nouveaux Workflows. Si vous repassez une carte existante de la version 3 à une version antérieure, **Déclencher des flux de travail** ne s'applique plus et chaque changement de statut peut de nouveau lancer des Workflows.
+Les versions 1 et 2 fonctionnent de la même manière. La version 3 ajoute **Trigger Workflows**, ce qui vous permet de décider si le nouveau statut démarre d'autres processus. Utilisez la version 3 pour les nouveaux processus. Si vous repassez une carte existante de la version 3 à une version plus ancienne, **Trigger Workflows** ne s'applique plus et chaque changement de statut peut redémarrer des processus.
 
 ## Bon à savoir
 
-* **Même statut, aucun effet.** Si le document a déjà le statut choisi, rien ne change et aucun Workflow ne démarre.
-* **Archivé ne lance jamais de Workflow**, quelle que soit la version.
-* **Les webhooks ne sont pas concernés.** Les webhooks de changement de statut sont envoyés quelle que soit la valeur de **Déclencher des flux de travail**.
-* **Un changement peut être refusé.** Si votre organisation verrouille les documents terminés, un document **Terminé** ne peut passer qu'à **Archivé** ou **Erreur**. Tout autre changement est refusé, le statut reste inchangé et le journal du Workflow affiche une erreur.
-* **Les tests ne font que simuler.** Dans un test de carte ou un Advanced Test du concepteur de Workflows, les cartes suivantes voient le nouveau statut, mais le statut n'est pas enregistré et aucun Workflow n'est lancé.
+* **Même statut, aucun effet.** Si le document a déjà le statut choisi, rien ne change et aucun processus ne démarre.
+* **Archived ne démarre jamais de processus**, dans aucune version.
+* **Les Webhooks ne sont pas concernés.** Les Webhooks pour les changements de statut sont envoyés quel que soit votre choix pour **Trigger Workflows**.
+* **Un changement peut être refusé.** Si votre organisation verrouille les documents terminés, un document **Finished** ne peut être déplacé que vers **Archived** ou **Error**. Tout autre changement est refusé, le statut reste tel qu'il était et le Workflow log affiche une erreur.
+* **Les tests ne font que simuler.** Dans un Test Card ou un Advanced Test du workflow designer, les cartes suivantes voient le nouveau statut, mais le statut n'est pas enregistré et aucun processus n'est démarré.
 
 ## Exemple
 
-**Objectif :** après les contrôles, envoyer une facture en approbation.
+**Objectif :** après les vérifications, envoyer une facture en approbation.
 
-1. Conditions : **Le type de document est** _Facture_ et **Le statut du document** **Est** **Prêt pour la validation**.
-2. **Modifier le statut en** (version 3) : **Statut** = **Validé en attente d'approbation**, **Déclencher des flux de travail** = **Faux**.
+1. Conditions : **Document type** est _Invoice_ et **Document status** **Is** **Ready for validation**.
+2. **Change Status to** (version 3) : **Status** = **Pending Approval**, **Trigger Workflows** = **false**.
 
-**Résultat :** la facture passe à **Validé en attente d'approbation** et attend l'approbation. Le changement ne lance aucun autre Workflow, et ce Workflow ne s'exécute pas à nouveau, car le document n'est plus **Prêt pour la validation**.
+**Résultat :** la facture passe à **Pending Approval** et attend une approbation. Aucun autre processus n'est démarré par le changement, et ce processus ne s'exécute pas à nouveau car le document n'est plus **Ready for validation**.

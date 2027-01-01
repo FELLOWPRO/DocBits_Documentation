@@ -2,7 +2,7 @@
 
 ## Przegląd
 
-**Układ** decyduje, które pola i grupy użytkownik widzi — i w jakiej kolejności — na ekranach **Field Validation**, **Approval**, **Reject** i **Review** dokumentu. Układy projektujesz w [Layout Manager](.).
+**Układ** decyduje, które pola i grupy użytkownik widzi — i w jakiej kolejności — na ekranach **Walidacja pola**, **Aprobata**, **Reject** i **Review** dokumentu. Układy projektujesz w [Layout Manager](.).
 
 Klasycznie DocBits wybierał układ na podstawie **pochodzenia** dokumentu: kraju lub regionu pobranego z ustawień językowych dokumentu, takiego jak `DE` czy `US`. Każde pochodzenie miało własną kopię układu i nic innego nie mogło wpłynąć na wybór.
 
@@ -28,12 +28,11 @@ Układy oparte na regułach włącza się **dla każdego typu dokumentu** osobno
 
 1. Przejdź do **Settings → Document Processing → Document Types**.
 2. Kliknij ikonę **ustawień** (koło zębate) na karcie typu dokumentu.
-3. Otwórz **Manage Layouts** i włącz przełącznik.
+3. Otwórz **Zarządzaj układami** i włącz przełącznik.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="Sekcja Manage Layouts w dodatkowych ustawieniach typu dokumentu, z podtytułem Enable Layout Management, z włączonym przełącznikiem Manage Layouts."><figcaption><p><em>Ilustracja · angielski</em> — Przełącznik Manage Layouts w dodatkowych ustawieniach typu dokumentu</p></figcaption></figure>
-<!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-toggle-20270101-pl.png" alt="Zarządzanie układami jest włączone dla faktur." width="750"><figcaption><p>Zarządzanie układami jest włączone dla faktur.</p></figcaption></figure>
 
-Link **Layouts** na karcie typu dokumentu zawsze otwiera **Layouts & Selection Rules**. Przełącznik zmienia to, jak wybierany jest układ i jak się otwiera: przy włączonym **Manage Layouts** [reguły wyboru](#jak-wybierany-jest-uklad) wybierają układ, a układy otwierają się w kreatorze opartym na regułach; przy wyłączonym strona pokazuje tylko układy, otwierają się one w kreatorze opartym na pochodzeniu ([Układy według pochodzenia](../../../../setup/document-types/origin-layouts.md)), a układ wybiera pochodzenie dokumentu. Zakładka **Selection rules** pozostaje widoczna w obu przypadkach.
+Link **Układy** na karcie typu dokumentu zawsze otwiera **Układy i zasady wyboru**. Przełącznik zmienia to, jak wybierany jest układ i jak się otwiera: przy włączonym **Zarządzaj układami** [reguły wyboru](#jak-wybierany-jest-uklad) wybierają układ, a układy otwierają się w kreatorze opartym na regułach; przy wyłączonym strona pokazuje tylko układy, otwierają się one w kreatorze opartym na pochodzeniu ([Układy według pochodzenia](../../../../setup/document-types/origin-layouts.md)), a układ wybiera pochodzenie dokumentu. Zakładka **Zasady wyboru** pozostaje widoczna w obu przypadkach.
 
 ### Co się dzieje po włączeniu
 
@@ -42,8 +41,7 @@ DocBits przekształca istniejące układy oparte na pochodzeniu w reguły — je
 * Układ o pochodzeniu **DEFAULT** staje się **układem domyślnym** (rozwiązaniem awaryjnym).
 * Każdy układ konkretnego pochodzenia staje się regułą **„Layout for XX”** z warunkiem *Document Origin is XX*, wskazującą na ten układ. Reguły te otrzymują priorytety w krokach po 10 (na przykład 2000, 2010, 2020 …), dzięki czemu własne reguły możesz umieścić przed nimi, między nimi lub po nich.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="Dół listy reguł wyboru: ostatnie reguły pochodzenia Layout for UY i Layout for VN, a po nich wiersz FALLBACK Default layout oznaczony is_default, używany, gdy żadna reguła powyżej nie pasuje."><figcaption><p><em>Ilustracja · angielski</em> — Reguły pochodzenia utworzone przy aktywacji, a po nich układ domyślny (FALLBACK)</p></figcaption></figure>
-<!-- English source image: lsr-default-layout-row-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-default-20270101-pl.png" alt="Ostatni wiersz pokazuje domyślny układ, który jest zawsze dostępny podczas weryfikacji pól." width="514"><figcaption><p>Ostatni wiersz pokazuje domyślny układ, który jest zawsze dostępny podczas weryfikacji pól.</p></figcaption></figure>
 
 Nic nie jest usuwane ani zmieniane w samych układach. Zaraz po aktywacji każdy dokument otrzymuje więc dokładnie ten układ, który otrzymywał wcześniej. Zachowanie zmienia się dopiero wtedy, gdy dodasz lub zmienisz reguły.
 
@@ -51,15 +49,14 @@ Nic nie jest usuwane ani zmieniane w samych układach. Zaraz po aktywacji każdy
 
 ## Ekran Layouts & Selection Rules
 
-<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Zakładka Layouts w Layouts & Selection Rules dla typu dokumentu INVOICE: zakładki ekranów Field Validation, Approval, Reject i Review, filtr All, My layouts i System, przycisk New layout oraz karty układów z akcjami Edit, Clone i Delete."><figcaption><p><em>Ilustracja · angielski</em> — Zakładka Layouts: każdy układ typu dokumentu jako karta</p></figcaption></figure>
-<!-- English source image: lsr-layouts-overview-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-overview-20270101-pl.png" alt="W przypadku faktur można przełączać się między układami a regułami wyboru." width="750"><figcaption><p>W przypadku faktur można przełączać się między układami a regułami wyboru.</p></figcaption></figure>
 
-* **Layouts / Selection rules** (w nagłówku strony) przełączają między listą układów a listą reguł. Liczby pokazują, ile ich jest.
-* **Field Validation / Approval / Reject / Review** przełączają **ekran**. Każdy ekran ma własne układy, własne reguły i własny układ domyślny — reguła Approval nigdy nie zmienia ekranu Field Validation.
-* Na zakładce **Layouts** możesz tworzyć, edytować, klonować i usuwać układy. Każda karta pokazuje, czy jakaś reguła używa układu („Not targeted by rules”, gdy żadna go nie używa). Filtruj za pomocą **All / My layouts / System**; układy systemowe są dostarczane z DocBits i można je przeglądać oraz klonować, ale nie zmieniać ani usuwać. Klon otrzymuje sugerowaną nazwę układu z dopiskiem **(Clone)**, z numerem, jeśli nazwa jest zajęta. Układu, na który nadal wskazuje reguła, nie można usunąć.
+* **Układy / Zasady wyboru** (w nagłówku strony) przełączają między listą układów a listą reguł. Liczby pokazują, ile ich jest.
+* **Walidacja pola / Aprobata / Odrzucić / Przegląd** przełączają **ekran**. Każdy ekran ma własne układy, własne reguły i własny układ domyślny — reguła Approval nigdy nie zmienia ekranu Field Validation.
+* Na zakładce **Układy** możesz tworzyć, edytować, klonować i usuwać układy. Każda karta pokazuje, czy jakaś reguła używa układu („Not targeted by rules”, gdy żadna go nie używa). Filtruj za pomocą **Wszystko / Moje układy / System**; układy systemowe są dostarczane z DocBits i można je przeglądać oraz klonować, ale nie zmieniać ani usuwać. Klon otrzymuje sugerowaną nazwę układu z dopiskiem **(Clone)**, z numerem, jeśli nazwa jest zajęta. Układu, na który nadal wskazuje reguła, nie można usunąć.
 
 {% hint style="info" %}
-Pierwsza i druga akceptacja współdzielą układy i reguły **Approval**. Aby nadać drugiemu etapowi akceptacji własny ekran, dodaj regułę Approval z warunkiem *Document Status is Pending second approval* — zobacz [przykład](layout-selection-rules.md#different-screens-for-first-and-second-approval).
+Pierwsza i druga akceptacja współdzielą układy i reguły **Aprobata**. Aby nadać drugiemu etapowi akceptacji własny ekran, dodaj regułę Approval z warunkiem *Document Status is Pending second approval* — zobacz [przykład](layout-selection-rules.md#different-screens-for-first-and-second-approval).
 {% endhint %}
 
 ## Jak wybierany jest układ
@@ -74,7 +71,7 @@ Reguły, których układ został usunięty lub jest pusty, są pomijane.
 
 ### Przykład krok po kroku
 
-Reguły ekranu **Field Validation**:
+Reguły ekranu **Walidacja pola**:
 
 | Priorytet | Reguła                | Warunek                                     | Układ                          |
 | -------- | --------------------- | ------------------------------------------- | ------------------------------ |
@@ -100,14 +97,13 @@ Układ jest zawsze wybierany na podstawie **bieżących** wartości dokumentu. J
 
 ## Zarządzanie regułami wyboru
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Zakładka Selection rules ekranu Field Validation: tabela z kolumnami Priority, Rule i warunki, Target layout, Source i Active, pierwszy wiersz oznaczony FIRST, uchwyty do przeciągania po lewej i menu trzech kropek w każdym wierszu."><figcaption><p><em>Ilustracja · angielski</em> — Zakładka Selection rules ekranu Field Validation</p></figcaption></figure>
-<!-- English source image: lsr-rules-list-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-list-20270101-pl.png" alt="Aktywne reguły sprawdzają kody pochodzenia AR, BE i AT z priorytetami odpowiednio 0, 10 i 20." width="750"><figcaption><p>Aktywne reguły sprawdzają kody pochodzenia AR, BE i AT z priorytetami odpowiednio 0, 10 i 20.</p></figcaption></figure>
 
-Każdy wiersz pokazuje **priorytet** (pierwszy wiersz jest oznaczony **FIRST**), **nazwę i klucz reguły** wraz z jej **warunkami**, **układ docelowy**, plakietkę **źródła** oraz przełącznik **Active**.
+Każdy wiersz pokazuje **priorytet** (pierwszy wiersz jest oznaczony **PIERWSZY**), **nazwę i klucz reguły** wraz z jej **warunkami**, **układ docelowy**, plakietkę **źródła** oraz przełącznik **Active**.
 
 | Zadanie                | Jak                                                                                |
 | ------------------- | ---------------------------------------------------------------------------------- |
-| Utworzenie reguły   | **New rule**                                                                       |
+| Utworzenie reguły   | **Nowa reguła**                                                                       |
 | Edycja reguły       | Kliknij wiersz                                                                      |
 | Zmiana kolejności    | Przeciągnij uchwyt po lewej stronie wiersza w górę lub w dół. Nowa kolejność jest zapisywana natychmiast. |
 | Wyłączenie reguły   | Przełącznik **Active**. Nieaktywne reguły są ignorowane.                                     |
@@ -132,10 +128,9 @@ Aby użyć innego układu awaryjnego, utwórz regułę **bez żadnego warunku** 
 
 ## Tworzenie reguły
 
-Kliknij **New rule** na zakładce Selection rules ekranu, który chcesz zmienić.
+Kliknij **Nowa reguła** na zakładce Zasady wyboru ekranu, który chcesz zmienić.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="Edytor reguły wyboru układu dla faktury: zdanie podsumowania u góry, następnie Step 1 Scope and priority z Rule name, Rule key, Document Type, Layout Type, Priority i polem wyboru Log execution, Step 2 Applies when z warunkiem Document Origin is AR oraz przyciskami Add Condition i Add nested group, Step 3 Target layout z wybranym Field Validation Layout (AR), a po prawej panel podglądu na żywo z Sample document, matched_by, Resolved layout, Priority hit i watched_fields."><figcaption><p><em>Ilustracja · angielski</em> — Edytor reguły: zakres i priorytet, warunki, układ docelowy oraz podgląd na żywo tego, co reguła by zrobiła.</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-editor-20270101-pl.png" alt="Reguła origin-ar ma priorytet 0 i dotyczy faktur z kodem pochodzenia AR." width="750"><figcaption><p>Reguła origin-ar ma priorytet 0 i dotyczy faktur z kodem pochodzenia AR.</p></figcaption></figure>
 
 Zdanie u góry podsumowuje regułę w trakcie jej budowania — „When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins.”
 
@@ -145,7 +140,7 @@ Zdanie u góry podsumowuje regułę w trakcie jej budowania — „When doc.doc_
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | **Rule Name**                       | Wyświetlana na liście reguł. Opisz przypadek biznesowy: „Project invoices”, „E-invoices”, „High value approval”. |
 | **Rule key**                        | Generowany z nazwy; pozostaje taki sam po zmianie nazwy reguły.                                                   |
-| **Document Type** / **Layout type** | Typ dokumentu i ekran, dla którego jest reguła. Przejmowane z miejsca, w którym kliknięto **New rule**.            |
+| **Document Type** / **Layout type** | Typ dokumentu i ekran, dla którego jest reguła. Przejmowane z miejsca, w którym kliknięto **Nowa reguła**.            |
 | **Priority**                        | Niższe numery są sprawdzane jako pierwsze. Zostawiaj odstępy (5, 10, 20 …), aby móc później wstawiać reguły.       |
 | **Log execution**                   | Zapisuje każde obliczenie reguły, abyś później mógł prześledzić, dlaczego dokument pasował lub nie. Pozostaw wyłączone, dopóki nie potrzebujesz tego śladu. |
 
@@ -183,26 +178,25 @@ Kliknij **Create Rule** (lub **Save rule** podczas edycji), aby zapisać. **Canc
 
 ### Dodatkowe pola dla jednego dostawcy
 
-Ekran **Field Validation** · priorytet **5** · *Supplier ID is 10020* · cel *Faktura z polami projektu* (klon standardowego układu z dodatkowymi polami projektu i miejsca powstawania kosztów).
+Ekran **Walidacja pola** · priorytet **5** · *Supplier ID is 10020* · cel *Faktura z polami projektu* (klon standardowego układu z dodatkowymi polami projektu i miejsca powstawania kosztów).
 
 ### Jeden układ dla kilku krajów
 
-Ekran **Field Validation** · priorytet **100** · **ANY of**: *Document Origin is Deutsch*, *Document Origin is Austria*, *Document Origin is Switzerland* · cel *Faktura DACH*. Dezaktywuj zmigrowane reguły „Layout for AT” i „Layout for CH”, jeśli wskazują na starsze kopie.
+Ekran **Walidacja pola** · priorytet **100** · **ANY of**: *Document Origin is Deutsch*, *Document Origin is Austria*, *Document Origin is Switzerland* · cel *Faktura DACH*. Dezaktywuj zmigrowane reguły „Layout for AT” i „Layout for CH”, jeśli wskazują na starsze kopie.
 
 ### Prostszy ekran dla e-faktur
 
-Ekran **Field Validation** · priorytet **10** · *Extraction Method is ELECTRONIC\_DOCUMENT* · cel *E-faktura* (bez pól związanych z OCR).
+Ekran **Walidacja pola** · priorytet **10** · *Extraction Method is ELECTRONIC\_DOCUMENT* · cel *E-faktura* (bez pól związanych z OCR).
 
 ### Bardziej rygorystyczny ekran Approval dla wysokich kwot
 
-Ekran **Approval** · priorytet **10** · *Total Amount greater than 10000* · cel *Akceptacja wysokich kwot* (pokazujący miejsce powstawania kosztów, właściciela budżetu i numer umowy).
+Ekran **Aprobata** · priorytet **10** · *Total Amount greater than 10000* · cel *Akceptacja wysokich kwot* (pokazujący miejsce powstawania kosztów, właściciela budżetu i numer umowy).
 
 ### Różne ekrany dla pierwszej i drugiej akceptacji
 
-Ekran **Approval** · priorytet **5** · *Document Status is Pending second approval* · cel *Second Approval Layout*. Dokumenty na etapie pierwszej akceptacji nie pasują i otrzymują domyślny układ Approval.
+Ekran **Aprobata** · priorytet **5** · *Document Status is Pending second approval* · cel *Second Approval Layout*. Dokumenty na etapie pierwszej akceptacji nie pasują i otrzymują domyślny układ Approval.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Reguła wyboru Approval w edytorze: Rule name Layout for DE, priorytet 2000, warunki Document Status is Pending second approval i Document Origin is Deutsch, układ docelowy Second Approval Layout (DE) oraz podgląd na żywo pokazujący przykładowy dokument, matched_by rule, rozwiązany układ i Priority hit 2000."><figcaption><p><em>Ilustracja · angielski</em> — Reguła Approval dla drugiego etapu akceptacji — podgląd na żywo po prawej pokazuje już, że ta reguła wygrywa przy priorytecie 2000.</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-approval-20270101-pl.png" alt="Reguła o priorytecie 2000 obowiązuje, gdy faktura czeka na drugie zatwierdzenie i ma kod pochodzenia DE." width="750"><figcaption><p>Reguła o priorytecie 2000 obowiązuje, gdy faktura czeka na drugie zatwierdzenie i ma kod pochodzenia DE.</p></figcaption></figure>
 
 ### Specjalny ekran Reject dla wybranych dostawców
 

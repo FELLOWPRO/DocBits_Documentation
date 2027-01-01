@@ -48,7 +48,7 @@ To create a mission, you can also press **New Mission** in the AI Workforce side
 
 ## Agent List
 
-The **Agent List** shows every agent in your organization at a glance — the **Router**, your **Orchestrators**, and all **Specialists** — grouped in that order.
+Select **All Agents** in the AI Workforce sidebar. The agent list shows every agent in your organization at a glance — the **Router**, your **Orchestrators**, and all **Specialists** — grouped in that order.
 
 <figure><img src="../../.gitbook/assets/ai-workforce-2-agent-list-en-20261012.png" alt="Agent List with Router, Orchestrator and Specialist sections and the Create Agent button"><figcaption><p>Agent List: Router on top, then Orchestrators, then Specialists; the legend marks system and custom agents</p></figcaption></figure>
 
@@ -77,14 +77,22 @@ The Activity log answers the question _"what did the AI Workforce just do, and w
 
 ## Dashboard
 
-The **Dashboard** is your overview of the AI Workforce — KPIs, charts, and activity lists at a glance. You choose which metrics are shown.
+Use the **Dashboard** to see which agents are working and how missions are progressing. Turn on **Agent Fleet** to see a card for each agent.
 
-To configure the active metrics, open the **Settings** (gear icon) and use the **Dashboard Widgets** panel. Toggle each widget on or off and **Save**; your selection is stored as a personal preference, so each user can tailor their own view.
+<figure><img src="../../.gitbook/assets/ai-workforce-cards-en-20270101.png" alt="Three agents with the Specialist role and idle status"><figcaption><p>Each card shows the agent’s name, role and current status. All three specialists are idle in this example.</p></figcaption></figure>
 
-Available widgets include:
+**Dashboard widget changes apply to the entire organization.** Check which information your team needs before saving.
 
-* **Fleet monitoring** — live status of all your agents.
-* **KPI cards** — Open Issues, Active Missions, Enabled Agents, Runs Today, Token Usage, and Pending Approvals.
+1. Open **Settings** in the AI Workforce sidebar.
+2. Under **Dashboard Widgets**, look for the two **Active Missions** switches. Turn on the KPI card to see how many missions are running. Turn on the list to open a mission and review its tasks. You can use both views together.
+3. Select **Save**, then return to the **Dashboard** to check the result.
+
+<figure><img src="../../.gitbook/assets/ai-workforce-scope-en-20270101.png" alt="Dashboard Widgets shows Agent Fleet on and all six KPI cards off. A notice explains that changes apply to the entire organization."><figcaption><p>This dashboard shows the agent fleet. The Active Missions count is off. You can still display the list of missions.</p></figcaption></figure>
+
+You can choose from these widgets.
+
+* **Agent Fleet** shows the current status of each agent.
+* **KPI cards** show Open Issues, Active Missions, Agents Enabled, Runs Today, Token Usage and Pending Approvals.
 * **Charts** — issue trend over time, missions by status, email intake, issues by priority, runs per day, and token usage by agent.
 * **Lists** — active missions, recent activity, pending approvals, your open issues, agents at work, and blocked items.
 

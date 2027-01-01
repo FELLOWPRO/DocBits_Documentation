@@ -1,5 +1,9 @@
 # el valor debe ser numérico.
 
+**Mensaje de error en LN**
+
+`Request validation; Attr. 'ReceiptLine', Value " " : the value must be numeric.`
+
 ## **Paso 1: Investigar la Orden de Compra**
 
 **1. Verificar la Orden de Compra desde el Tablero**
@@ -45,11 +49,9 @@ Si la **Orden de Compra** parece correcta y contiene los detalles necesarios, pu
 2. Busca el campo **IRF\_ReceiptLine**.
    * Si el campo **IRF\_ReceiptLine** está presente y configurado como **nada** (vacío), actualízalo a **TF\_delivery\_line**.
    * Si el campo **IRF\_ReceiptLine** **no está presente**, agrégalo al archivo y configura su valor como **TF\_delivery\_line**.
-3. Para el campo **Campos de Recepción de Factura**, agrega **ReceiptLine** a los valores.
+3. Comprueba la lista `InvoiceReceiptFields`. Si falta `ReceiptLine`, añádelo separado por una coma. Conserva las demás entradas, como `PackingSlip`.
 
-Debería lucir como sigue:
-
-<figure><img src="../../../../.gitbook/assets/docbits_settings_workflow_2.png" alt="DocBits Configuración Flujo de trabajo 2" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/docbits_settings_workflow_2.png" alt="Archivo de asignación de LN con ReceiptLine en la lista y la asignación IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>Las marcas indican dónde aparece ReceiptLine en la lista y en la asignación.</p></figcaption></figure>
 
 ## **Paso 4: Agregar el Archivo Actualizado de Vuelta a DocBits**
 

@@ -1,6 +1,6 @@
 # Facture d’achat : exportation après la deuxième approbation de quantité
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-export-fr.png" alt="Export d’une facture d’achat en attente de deuxième approbation lorsque toutes les quantités correspondent à la commande."><figcaption><p>Comparez chaque quantité à celle de la ligne correspondante du bon de commande. Une seule différence suffit à empêcher cet export.</p></figcaption></figure>
 
 Ce titre indique que la règle est mise en place pour gérer la seconde phase d'approbation des factures d'achat en mettant l'accent sur les détails de quantité, garantissant que les quantités figurant sur la facture correspondent à celles de la commande d'achat d'origine.
 

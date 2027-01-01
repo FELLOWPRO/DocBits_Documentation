@@ -1,6 +1,6 @@
 # Facture d’achat : exportation après la deuxième approbation du prix unitaire
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-export-fr.png" alt="Export d’une facture d’achat si chaque prix unitaire correspond à celui du bon de commande."><figcaption><p>La règle porte sur les prix unitaires de toutes les lignes. Deux montants totaux identiques ne suffisent pas à établir cette correspondance.</p></figcaption></figure>
 
 Ce titre indique que la règle est mise en place pour gérer la seconde phase d'approbation des factures d'achat en mettant l'accent sur le prix unitaire, garantissant qu'il correspond aux conditions convenues.
 

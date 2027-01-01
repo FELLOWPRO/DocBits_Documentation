@@ -1,6 +1,6 @@
 # Inférieur au montant maximal
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-less-than-max-amount-fr.png" alt="Le total de la facture est inférieur ou égal au plafond de l’approbateur."><figcaption><p>Le plafond est inclus. Adaptez les champs « approver max amount » et « approver name », puis choisissez un remplaçant avant d’enregistrer la règle.</p></figcaption></figure>
 
 Ce titre suggère que la règle ou la condition mise en place est conçue pour gérer les factures dont le montant total est inférieur ou égal à un montant maximum spécifié.
 

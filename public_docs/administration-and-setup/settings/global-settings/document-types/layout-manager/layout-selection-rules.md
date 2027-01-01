@@ -28,12 +28,11 @@ Regelbasierte Layouts werden **pro Dokumenttyp** von einem **Organisationsadmini
 
 1. Gehen Sie zu **Settings → Document Processing → Document Types**.
 2. Klicken Sie auf der Karte des Dokumenttyps auf das **Settings**-Symbol (Zahnrad).
-3. Öffnen Sie **Manage Layouts** und schalten Sie den Schalter ein.
+3. Öffnen Sie **Layouts verwalten** und schalten Sie den Schalter ein.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="Der Abschnitt Manage Layouts in den zusätzlichen Einstellungen eines Dokumenttyps, mit dem Untertitel Enable Layout Management und dem eingeschalteten Schalter Manage Layouts."><figcaption><p><em>Abbildung · Englisch</em> — Der Schalter Manage Layouts in den zusätzlichen Einstellungen eines Dokumenttyps</p></figcaption></figure>
-<!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-toggle-20270101-de.png" alt="Die Layoutverwaltung ist für den Dokumenttyp Rechnung eingeschaltet." width="750"><figcaption><p>Die Layoutverwaltung ist für den Dokumenttyp Rechnung eingeschaltet.</p></figcaption></figure>
 
-Der Link **Layouts** auf der Karte des Dokumenttyps öffnet immer **Layouts & Selection Rules**. Der Schalter ändert, wie das Layout gewählt wird und wie es sich öffnet: Mit eingeschaltetem **Manage Layouts** wählen [Auswahlregeln](#so-wird-ein-layout-ausgewahlt) das Layout, und die Layouts öffnen sich im regelbasierten Builder; ist der Schalter aus, zeigt die Seite nur die Layouts, sie öffnen sich im herkunftsbasierten Builder ([Origin-Layouts](../../../../setup/document-types/origin-layouts.md)), und die Origin des Dokuments wählt das Layout. Der Tab **Selection rules** bleibt in beiden Fällen sichtbar.
+Der Link **Layouts** auf der Karte des Dokumenttyps öffnet immer **Layout- und Auswahlregeln**. Der Schalter ändert, wie das Layout gewählt wird und wie es sich öffnet: Mit eingeschaltetem **Layouts verwalten** wählen [Auswahlregeln](#so-wird-ein-layout-ausgewahlt) das Layout, und die Layouts öffnen sich im regelbasierten Builder; ist der Schalter aus, zeigt die Seite nur die Layouts, sie öffnen sich im herkunftsbasierten Builder ([Origin-Layouts](../../../../setup/document-types/origin-layouts.md)), und die Origin des Dokuments wählt das Layout. Der Tab **Auswahlregeln** bleibt in beiden Fällen sichtbar.
 
 ### Was beim Einschalten passiert
 
@@ -42,8 +41,7 @@ DocBits wandelt Ihre vorhandenen herkunftsbasierten Layouts einmalig in Regeln u
 * Das Layout der Herkunft **DEFAULT** wird zum **Standardlayout** (dem Fallback).
 * Jedes Layout einer bestimmten Herkunft wird zu einer Regel **„Layout for XX“** mit der Bedingung *Document Origin is XX*, die auf dieses Layout verweist. Diese Regeln erhalten Prioritäten in Schritten von 10 (zum Beispiel 2000, 2010, 2020 …), sodass Sie eigene Regeln davor, dazwischen oder danach einordnen können.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="Das Ende der Liste der Auswahlregeln: die letzten Herkunftsregeln Layout for UY und Layout for VN, gefolgt von der FALLBACK-Zeile Default layout mit der Markierung is_default, die verwendet wird, wenn keine Regel darüber passt."><figcaption><p><em>Abbildung · Englisch</em> — Die bei der Aktivierung erzeugten Herkunftsregeln, gefolgt vom Standardlayout (FALLBACK)</p></figcaption></figure>
-<!-- English source image: lsr-default-layout-row-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-default-20270101-de.png" alt="Die letzte Zeile zeigt das immer verfügbare Standardlayout für die Feldvalidierung." width="514"><figcaption><p>Die letzte Zeile zeigt das immer verfügbare Standardlayout für die Feldvalidierung.</p></figcaption></figure>
 
 Es wird nichts gelöscht oder an den Layouts selbst geändert. Unmittelbar nach der Aktivierung erhält daher jedes Dokument genau das Layout, das es auch vorher erhalten hat. Erst wenn Sie Regeln hinzufügen oder ändern, ändert sich das Verhalten.
 
@@ -51,14 +49,14 @@ Es wird nichts gelöscht oder an den Layouts selbst geändert. Unmittelbar nach 
 
 ## Der Bildschirm „Layouts & Selection Rules“
 
-<figure><img src="../../../../../.gitbook/assets/settings-layout-rules-20261208-de.png" alt="Layout- und Auswahlregeln für Rechnungen mit den Reitern Layouts und Auswahlregeln, den Bildschirmtypen Feldvalidierung, Genehmigung, Ablehnen und Rezension sowie der Schaltfläche Neues Layout"><figcaption><p>Im Reiter Layouts verwalten Sie die Layouts je Bildschirmtyp. Über Auswahlregeln bestimmen Sie, wann ein Layout verwendet wird.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-overview-20270101-de.png" alt="Für Rechnungen können Sie zwischen den Layouts und ihren Auswahlregeln wechseln." width="750"><figcaption><p>Für Rechnungen können Sie zwischen den Layouts und ihren Auswahlregeln wechseln.</p></figcaption></figure>
 
-* **Layouts / Selection rules** (in der Kopfzeile der Seite) wechseln zwischen der Liste der Layouts und der Liste der Regeln. Die Zahlen zeigen, wie viele es jeweils gibt.
-* **Field Validation / Approval / Reject / Review** wechseln den **Bildschirm**. Jeder Bildschirm hat eigene Layouts, eigene Regeln und ein eigenes Standardlayout – eine Approval-Regel ändert niemals den Validierungsbildschirm.
-* Auf dem Tab **Layouts** können Sie Layouts erstellen, bearbeiten, klonen und löschen. Jede Karte zeigt, ob eine Regel das Layout verwendet („Not targeted by rules“, wenn keine es tut). Filtern Sie mit **All / My layouts / System**; Systemlayouts werden mit DocBits ausgeliefert und können angezeigt und geklont, aber nicht geändert oder gelöscht werden. Als Name eines Klons wird der Layoutname gefolgt von **(Clone)** vorgeschlagen, bei vergebenem Namen mit einer Nummer. Ein Layout, auf das noch eine Regel verweist, lässt sich nicht löschen.
+* **Layouts / Auswahlregeln** (in der Kopfzeile der Seite) wechseln zwischen der Liste der Layouts und der Liste der Regeln. Die Zahlen zeigen, wie viele es jeweils gibt.
+* **Feldvalidierung / Genehmigung / Ablehnen / Prüfung** wechseln den **Bildschirm**. Jeder Bildschirm hat eigene Layouts, eigene Regeln und ein eigenes Standardlayout – eine Approval-Regel ändert niemals den Validierungsbildschirm.
+* Auf dem Tab **Layouts** können Sie Layouts erstellen, bearbeiten, klonen und löschen. Jede Karte zeigt, ob eine Regel das Layout verwendet („Not targeted by rules“, wenn keine es tut). Filtern Sie mit **Alle / Meine Layouts / System**; Systemlayouts werden mit DocBits ausgeliefert und können angezeigt und geklont, aber nicht geändert oder gelöscht werden. Als Name eines Klons wird der Layoutname gefolgt von **(Clone)** vorgeschlagen, bei vergebenem Namen mit einer Nummer. Ein Layout, auf das noch eine Regel verweist, lässt sich nicht löschen.
 
 {% hint style="info" %}
-Erste und zweite Genehmigung teilen sich die Layouts und Regeln von **Approval**. Damit die zweite Genehmigungsstufe einen eigenen Bildschirm erhält, fügen Sie eine Approval-Regel mit der Bedingung *Document Status is Pending second approval* hinzu – siehe das [Beispiel](layout-selection-rules.md#different-screens-for-first-and-second-approval).
+Erste und zweite Genehmigung teilen sich die Layouts und Regeln von **Genehmigung**. Damit die zweite Genehmigungsstufe einen eigenen Bildschirm erhält, fügen Sie eine Approval-Regel mit der Bedingung *Document Status is Pending second approval* hinzu – siehe das [Beispiel](layout-selection-rules.md#different-screens-for-first-and-second-approval).
 {% endhint %}
 
 ## So wird ein Layout ausgewählt
@@ -73,7 +71,7 @@ Regeln, deren Layout gelöscht wurde oder leer ist, werden übersprungen.
 
 ### Ein durchgerechnetes Beispiel
 
-Regeln des Bildschirms **Field Validation**:
+Regeln des Bildschirms **Feldvalidierung**:
 
 | Priorität | Regel | Bedingung | Layout |
 | --- | --- | --- | --- |
@@ -99,14 +97,13 @@ Das Layout wird immer anhand der **aktuellen** Werte des Dokuments gewählt. Kor
 
 ## Auswahlregeln verwalten
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="Der Tab Selection rules des Bildschirms Field Validation: eine Tabelle mit den Spalten Priority, Rule and conditions, Target layout, Source und Active, die erste Zeile mit der Markierung FIRST, Ziehgriffe links und ein Drei-Punkte-Menü in jeder Zeile."><figcaption><p><em>Abbildung · Englisch</em> — Der Tab Selection rules des Bildschirms Field Validation</p></figcaption></figure>
-<!-- English source image: lsr-rules-list-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-list-20270101-de.png" alt="Die aktiven Regeln prüfen die Herkunft AR, BE und AT in der Reihenfolge 0, 10 und 20." width="750"><figcaption><p>Die aktiven Regeln prüfen die Herkunft AR, BE und AT in der Reihenfolge 0, 10 und 20.</p></figcaption></figure>
 
-Jede Zeile zeigt die **Priorität** (die erste Zeile ist mit **FIRST** markiert), den **Regelnamen und -schlüssel** mit den zugehörigen **Bedingungen**, das **Ziellayout**, das Badge **Source** und einen Schalter **Active**.
+Jede Zeile zeigt die **Priorität** (die erste Zeile ist mit **ERSTE** markiert), den **Regelnamen und -schlüssel** mit den zugehörigen **Bedingungen**, das **Ziellayout**, das Badge **Source** und einen Schalter **Active**.
 
 | Aufgabe | Vorgehen |
 | --- | --- |
-| Eine Regel erstellen | **New rule** |
+| Eine Regel erstellen | **Neue Regel** |
 | Eine Regel bearbeiten | Auf die Zeile klicken |
 | Die Reihenfolge ändern | Den Griff links in der Zeile nach oben oder unten ziehen. Die neue Reihenfolge wird sofort gespeichert. |
 | Eine Regel ausschalten | Schalter **Active**. Inaktive Regeln werden ignoriert. |
@@ -131,10 +128,9 @@ Um ein anderes Fallback-Layout zu verwenden, erstellen Sie eine Regel **ohne jed
 
 ## Eine Regel erstellen
 
-Klicken Sie auf dem Tab Selection rules des Bildschirms, den Sie ändern möchten, auf **New rule**.
+Klicken Sie auf dem Tab Auswahlregeln des Bildschirms, den Sie ändern möchten, auf **Neue Regel**.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="Der Editor für Layout-Auswahlregeln einer Rechnung: der zusammenfassende Satz oben, dann Step 1 Scope and priority mit Rule name, Rule key, Document Type, Layout Type, Priority und einem Kontrollkästchen Log execution, Step 2 Applies when mit der Bedingung Document Origin is AR und den Schaltflächen Add Condition und Add nested group, Step 3 Target layout mit dem gewählten Field Validation Layout (AR), und rechts das Live-Vorschau-Panel mit Sample document, matched_by, Resolved layout, Priority hit und watched_fields."><figcaption><p><em>Abbildung · Englisch</em> — Der Regeleditor: Geltungsbereich und Priorität, die Bedingungen, das Ziellayout und die Live-Vorschau dessen, was die Regel bewirken würde.</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-editor-20270101-de.png" alt="Die Regel origin-ar hat Priorität 0 und gilt für Rechnungen mit dem Herkunftscode AR." width="750"><figcaption><p>Die Regel origin-ar hat Priorität 0 und gilt für Rechnungen mit dem Herkunftscode AR.</p></figcaption></figure>
 
 Der Satz oben fasst die Regel zusammen, während Sie sie aufbauen: „When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins.“
 
@@ -144,7 +140,7 @@ Der Satz oben fasst die Regel zusammen, während Sie sie aufbauen: „When doc.d
 | --- | --- |
 | **Rule Name** | Wird in der Regelliste angezeigt. Beschreiben Sie den Geschäftsfall: „Project invoices“, „E-Rechnungen“, „Genehmigung hoher Beträge“. |
 | **Rule key** | Wird aus dem Namen erzeugt und bleibt gleich, wenn Sie die Regel umbenennen. |
-| **Document Type** / **Layout type** | Der Dokumenttyp und der Bildschirm, für den die Regel gilt. Wird von der Stelle übernommen, an der Sie **New rule** angeklickt haben. |
+| **Document Type** / **Layout type** | Der Dokumenttyp und der Bildschirm, für den die Regel gilt. Wird von der Stelle übernommen, an der Sie **Neue Regel** angeklickt haben. |
 | **Priority** | Niedrigere Zahlen werden zuerst geprüft. Lassen Sie Lücken (5, 10, 20 …), damit Sie später Regeln einfügen können. |
 | **Log execution** | Zeichnet jede Auswertung der Regel auf, damit Sie später nachvollziehen können, warum ein Dokument gepasst hat oder nicht. Lassen Sie es aus, bis Sie diese Spur brauchen. Siehe [Regelausführungsprotokolle](../rule-execution-logs.md). |
 
@@ -182,26 +178,25 @@ Klicken Sie auf **Create Rule** (beim Bearbeiten auf **Save rule**), um zu speic
 
 ### Zusätzliche Felder für einen Lieferanten
 
-Bildschirm **Field Validation** · Priorität **5** · *Supplier ID is 10020* · Ziel *Rechnung mit Projektfeldern* (ein Klon Ihres Standardlayouts mit den zusätzlichen Feldern für Projekt und Kostenstelle).
+Bildschirm **Feldvalidierung** · Priorität **5** · *Supplier ID is 10020* · Ziel *Rechnung mit Projektfeldern* (ein Klon Ihres Standardlayouts mit den zusätzlichen Feldern für Projekt und Kostenstelle).
 
 ### Ein Layout für mehrere Länder
 
-Bildschirm **Field Validation** · Priorität **100** · **ANY of**: *Document Origin is Deutsch*, *Document Origin is Austria*, *Document Origin is Switzerland* · Ziel *DACH-Rechnung*. Deaktivieren Sie die migrierten Regeln „Layout for AT“ und „Layout for CH“, falls sie auf ältere Kopien verweisen.
+Bildschirm **Feldvalidierung** · Priorität **100** · **ANY of**: *Document Origin is Deutsch*, *Document Origin is Austria*, *Document Origin is Switzerland* · Ziel *DACH-Rechnung*. Deaktivieren Sie die migrierten Regeln „Layout for AT“ und „Layout for CH“, falls sie auf ältere Kopien verweisen.
 
 ### Ein einfacherer Bildschirm für E-Rechnungen
 
-Bildschirm **Field Validation** · Priorität **10** · *Extraction Method is ELECTRONIC\_DOCUMENT_ · Ziel *E-Rechnung* (ohne OCR-bezogene Felder).
+Bildschirm **Feldvalidierung** · Priorität **10** · *Extraction Method is ELECTRONIC\_DOCUMENT_ · Ziel *E-Rechnung* (ohne OCR-bezogene Felder).
 
 ### Ein strengerer Genehmigungsbildschirm für hohe Beträge
 
-Bildschirm **Approval** · Priorität **10** · *Total Amount greater than 10000* · Ziel *Genehmigung hoher Beträge* (mit Kostenstelle, Budgetverantwortlichem und Vertragsnummer).
+Bildschirm **Genehmigung** · Priorität **10** · *Total Amount greater than 10000* · Ziel *Genehmigung hoher Beträge* (mit Kostenstelle, Budgetverantwortlichem und Vertragsnummer).
 
 ### Unterschiedliche Bildschirme für erste und zweite Genehmigung
 
-Bildschirm **Approval** · Priorität **5** · *Document Status is Pending second approval* · Ziel *Second Approval Layout*. Dokumente in der ersten Genehmigungsstufe passen nicht und erhalten das Standardlayout von Approval.
+Bildschirm **Genehmigung** · Priorität **5** · *Document Status is Pending second approval* · Ziel *Second Approval Layout*. Dokumente in der ersten Genehmigungsstufe passen nicht und erhalten das Standardlayout von Approval.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Eine Approval-Auswahlregel im Editor: Regelname Layout for DE, Priorität 2000, die Bedingungen Document Status is Pending second approval und Document Origin is Deutsch, das Ziellayout Second Approval Layout (DE), und die Live-Vorschau mit Beispieldokument, matched_by rule, aufgelöstem Layout und Priority hit 2000."><figcaption><p><em>Abbildung · Englisch</em> — Eine Approval-Regel für die zweite Genehmigungsstufe – die Live-Vorschau rechts zeigt bereits, dass diese Regel bei Priorität 2000 gewinnt.</p></figcaption></figure>
-<!-- English source image: lsr-rule-editor-approval-en-20261104.png -->
+<figure><img src="../../../../../.gitbook/assets/layout-rules-approval-20270101-de.png" alt="Die Regel mit Priorität 2000 setzt sowohl eine ausstehende zweite Genehmigung als auch den Herkunftscode DE voraus." width="750"><figcaption><p>Die Regel mit Priorität 2000 setzt sowohl eine ausstehende zweite Genehmigung als auch den Herkunftscode DE voraus.</p></figcaption></figure>
 
 ### Ein spezieller Ablehnungsbildschirm für bestimmte Lieferanten
 

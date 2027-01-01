@@ -839,6 +839,7 @@
   * [Importar e exportar dados com a API do DocBits](advanced-functions-and-tools/api-integration/import-and-export.md)
 * [Explorador de Gráficos de Conhecimento](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Instalar o Company Brain no macOS e no Windows](advanced-functions-and-tools/knowledge-assistant/install-company-brain.md)
   * [Percurso de aprendizagem · Transmitir conhecimento](advanced-functions-and-tools/knowledge-assistant/knowledge-transfer.md)
   * [Como trabalhar com vários agentes](advanced-functions-and-tools/knowledge-assistant/multi-agent.md)
   * [12 casos práticos com vários agentes](advanced-functions-and-tools/knowledge-assistant/multi-agent-use-cases.md)

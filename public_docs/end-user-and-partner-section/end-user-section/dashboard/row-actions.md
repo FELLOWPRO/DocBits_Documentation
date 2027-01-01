@@ -42,7 +42,7 @@ Repeat for the localized branches after the English page is merged. -->
 | **Analysieren** | Öffnet die Analyse des Dokuments durch den Assistenten. | Der **Validation assistant** ist eingeschaltet. |
 | **Löschen** | Löscht das Dokument nach Bestätigung. | Sie dürfen es löschen und es ist nicht abgeschlossen, nicht exportiert, nicht in einem Workflow, läuft nicht und wird nicht neu gestartet. |
 
-Weitere Einträge erscheinen nur in besonderen Situationen, siehe [Bedingte Einträge](#bedingte-eintraege).
+Weitere Einträge erscheinen nur in besonderen Situationen, siehe [Bedingte Einträge](#bedingte-eintrage).
 
 ## Duplikate anzeigen (oranges Symbol)
 
@@ -76,7 +76,7 @@ Sie sehen den Eintrag, wenn Sie das Dokument aktualisieren dürfen, das Dokument
 
 **Zweck:** die Originaldatei zurückerhalten.
 
-**Herunterladen** speichert die Originaldatei des Dokuments. Der Eintrag wird angezeigt, wenn Sie das Dokument ansehen dürfen und es nicht läuft und nicht neu gestartet wird. Weitere Einträge wie **ZugferdPDF herunterladen**, **Peppol BIS Billing herunterladen** oder **PDF mit Anmerkungen herunterladen** erscheinen nur, wenn das Dokument dieses Format hat; siehe [Bedingte Einträge](#bedingte-eintraege).
+**Herunterladen** speichert die Originaldatei des Dokuments. Der Eintrag wird angezeigt, wenn Sie das Dokument ansehen dürfen und es nicht läuft und nicht neu gestartet wird. Weitere Einträge wie **ZugferdPDF herunterladen**, **Peppol BIS Billing herunterladen** oder **PDF mit Anmerkungen herunterladen** erscheinen nur, wenn das Dokument dieses Format hat; siehe [Bedingte Einträge](#bedingte-eintrage).
 
 ## Vorschau-Dateien herunterladen
 

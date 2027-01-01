@@ -10,7 +10,7 @@ Eine Bestellposition hat drei Zeilen, die nächste nur eine. Woran erkennt DocBi
 
 Zählen Sie die Zeilen mit Spaltennamen und Einheiten. Steht „Preis“ oben und „in EUR“ direkt darunter, gehören beide Zeilen zum Tabellenkopf.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Tabellenkopf mit Spaltennamen in der ersten Zeile und Währungsangaben in der zweiten"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-de.png" alt="Tabellenkopf mit Spaltennamen in der ersten Zeile und Währungsangaben in der zweiten" width="700"><figcaption><p>Tabellenkopf mit Spaltennamen in der ersten Zeile und Währungsangaben in der zweiten</p></figcaption></figure>
 
 Setzen Sie **Anzahl der Kopfzeilen** in diesem Beispiel auf **2**.
 
@@ -28,7 +28,7 @@ Bei nur einer Kopfzeile kann die zweite Zeile als Position in der Tabelle landen
 
 Manchmal läuft eine Beschreibung über mehrere Zeilen. Prüfen Sie vor dem Entfernen, ob die Folgezeilen wichtige Angaben wie Artikelnummern enthalten.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Artikel mit mehrzeiligen Beschreibungen im Beleg"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-de.png" alt="Artikel mit mehrzeiligen Beschreibungen im Beleg" width="700"><figcaption><p>Artikel mit mehrzeiligen Beschreibungen im Beleg</p></figcaption></figure>
 
 Wenn nur die erste Zeile benötigt wird, wählen Sie unter **Zusätzliche Zeilen verschieben nach** den **Papierkorb**.
 
@@ -68,7 +68,7 @@ Taucht derselbe Gruppenschlüssel mehrfach auf, aktivieren Sie **Eindeutige Grup
 
 Steht die Positionsnummer unter der Beschreibung, gehören die Zeilen oberhalb des Schlüssels zu dieser Position.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Beschreibung oberhalb der Zeile mit Positionsnummer und Betrag"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-de.png" alt="Beschreibung oberhalb der Zeile mit Positionsnummer und Betrag" width="700"><figcaption><p>Beschreibung oberhalb der Zeile mit Positionsnummer und Betrag</p></figcaption></figure>
 
 Aktivieren Sie **Gruppierung umkehren** und gruppieren Sie nach der Spalte mit dem Schlüssel. Kontrollieren Sie besonders die erste und die letzte Position.
 

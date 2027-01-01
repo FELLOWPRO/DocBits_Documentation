@@ -18,7 +18,7 @@ Lesen Sie den technischen Feldnamen, bevor Sie eine Option ändern. Zwei Felder 
 
 Der Bereich gliedert seine Optionen in einklappbare Abschnitte. Es werden nur die Abschnitte angezeigt, die für das ausgewählte Element gelten – ein Textelement hat zum Beispiel keinen Abschnitt **Behaviour**. Wählen Sie eine Abschnittsüberschrift, um ihn zu öffnen oder zu schließen.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Bereich Properties des Feldes Invoice number mit geöffnetem Abschnitt Display: Label, Field Name, Display Label On Left, Element Width in Percentage mit den Voreinstellungen 25 bis 100 und Is Textarea, sowie geöffneter Abschnitt Behaviour mit Readonly, Hidden und Tab index"><figcaption><p><strong>Display</strong> und <strong>Behaviour</strong> des ausgewählten Feldes.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-display-20270101-de.png" alt="Die Rechnungsnummer belegt mit einer Breite von 50 % die halbe Zeile." width="340"><figcaption><p>Die Rechnungsnummer belegt mit einer Breite von 50 % die halbe Zeile.</p></figcaption></figure>
 
 | Abschnitt | Optionen | Was er ändert |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Der Bereich gliedert seine Optionen in einklappbare Abschnitte. Es werden nur di
 
 **Element Width in Percentage** nimmt eine Zahl; die Voreinstellungen **25**, **33**, **50**, **66**, **75** und **100** daneben setzen sie mit einem Klick. Ein Feld mit **50** füllt die Hälfte seiner Zeile; zwei Felder mit **50** passen nebeneinander.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Bereich Properties, gescrollt zu den Abschnitten Behaviour, Values & lists und Automation: Readonly, Hidden und Tab index, dann Select AI modeltype, Select list of values, Field length und Banned keywords, dann Run workflow on change und Run script on Change"><figcaption><p><strong>Values & lists</strong> und <strong>Automation</strong> für dasselbe Feld.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-values-20270101-de.png" alt="Unter den Einstellungen für Schreibschutz und Sichtbarkeit finden Sie Wertelisten und Aktionen bei einer Änderung." width="340"><figcaption><p>Unter den Einstellungen für Schreibschutz und Sichtbarkeit finden Sie Wertelisten und Aktionen bei einer Änderung.</p></figcaption></figure>
 
 **Banned keywords** akzeptiert eine kommagetrennte Liste, zum Beispiel `_, *`. **Field length** begrenzt, wie viele Zeichen das Feld annimmt.
 

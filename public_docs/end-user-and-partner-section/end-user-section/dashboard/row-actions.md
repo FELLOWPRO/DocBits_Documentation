@@ -8,20 +8,9 @@ Kolumna **Akcje** pulpitu zawiera dla każdego dokumentu dwa elementy: ikonę ws
 
 To, które pozycje widzisz, zależy od Twoich uprawnień, statusu dokumentu, ustawień organizacji i aktywnych modułów. Pozycja, która nie dotyczy danego dokumentu, nie jest wyświetlana. Jeśli brakuje oczekiwanej pozycji, sprawdź najpierw warunki w poniższej tabeli, a następnie zapytaj administratora.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-pl.png" alt="Działania dla faktury PDF oczekującej na weryfikację" width="248"><figcaption><p>Otwórz menu z trzema kropkami w wierszu faktury. Dla tej faktury dostępnych jest dziesięć działań. Opcje przepływu pracy zależą od warunków opisanych poniżej.</p></figcaption></figure>
 
 ## Wszystkie pozycje w skrócie
 
@@ -40,7 +29,7 @@ Repeat for the localized branches after the English page is merged. -->
 | **Dzienniki przepływu pracy** | Pokazuje uruchomienia przepływów pracy dla dokumentu. | Administratorzy, przy włączonych przepływach pracy. |
 | **Rejestry wykonywania reguł** | Pokazuje, co reguły zrobiły z dokumentem. | Administratorzy, gdy typ dokumentu korzysta z funkcji reguł. |
 | **Analizować** | Otwiera analizę dokumentu wykonaną przez asystenta. | Włączony jest **Asystent walidacji**. |
-| **Usuwać** | Usuwa dokument po potwierdzeniu. | Możesz go usunąć, a on nie jest zakończony, wyeksportowany, w przepływie pracy, przetwarzany ani ponownie uruchamiany. |
+| **Usuń** | Usuwa dokument po potwierdzeniu. | Możesz go usunąć, a on nie jest zakończony, wyeksportowany, w przepływie pracy, przetwarzany ani ponownie uruchamiany. |
 
 Dalsze pozycje pojawiają się tylko w szczególnych sytuacjach, zobacz [Pozycje warunkowe](#pozycje-warunkowe).
 
@@ -66,11 +55,15 @@ Sposób wykrywania duplikatów przez DocBits ustawia się dla każdego typu doku
 
 Pozycję widzisz, jeśli możesz aktualizować dokument, dokument nie jest zakończony, w przepływie pracy, przetwarzany ani ponownie uruchamiany, a ustawienie organizacji **Przypisz do** Ci na to pozwala: **Tylko dla administratora** (tylko administratorzy, ustawienie domyślne) lub **Wszyscy użytkownicy**. Zobacz [Ustawienia pulpitu](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-pl.png" alt="Wybór podorganizacji i odbiorcy" width="400"><figcaption><p>Wybierz użytkownika lub grupę. Przed zapisaniem sprawdź odbiorcę.</p></figcaption></figure>
+
 ## Przepływ dokumentów
 
 **Cel:** zrozumieć, przez jakie etapy przetwarzania przeszedł dokument i gdzie utknął.
 
 **Przepływ dokumentów** jest dostępny dla każdego dokumentu i otwiera historię przetwarzania na osobnej stronie jako ponumerowane karty z modułem, statusem, czasem trwania i dziennikami każdego etapu. Jak czytać karty, opisuje strona [Przepływ dokumentu](document-flow.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-pl.png" alt="Postęp przetwarzania faktury" width="320"><figcaption><p>Z 15 kroków ukończono 12, a 3 nadal oczekują. Dlatego postęp wynosi 80%.</p></figcaption></figure>
 
 ## Pobierać
 
@@ -102,9 +95,13 @@ Ponowne uruchomienie usuwa wyodrębnione dane i Twoje poprawki. Najpierw sprawd�
 
 **Cel:** przetworzyć tylko pierwsze strony bardzo długiego dokumentu albo wszystkie strony dokumentu, który został obcięty.
 
-**Uruchom ponownie ze stronami** działa tak samo jak **Uruchom ponownie**, ale najpierw pyta, ile stron przetworzyć. W oknie dialogowym wybierz **All pages** albo zakres **from 1 to** i liczbę (początek to zawsze strona 1; wartość domyślna to 5), a następnie wybierz **Restart**. Dokument jest przetwarzany ponownie z pliku oryginalnego, tylko do podanej strony. Limit jest zapisywany przy dokumencie, więc kolejne zwykłe ponowne uruchomienia go zachowują, dopóki nie wybierzesz **All pages**. Nieprawidłowe wartości są odrzucane.
+**Uruchom ponownie ze stronami** działa tak samo jak **Uruchom ponownie**, ale najpierw pyta, ile stron przetworzyć. Wybierz **Wszystkie strony**, aby przetworzyć cały plik. Jeśli wybierzesz **Zakres od**, w polu po prawej wpisz numer ostatniej strony. Przetwarzanie zaczyna się zawsze od strony 1 i domyślnie kończy się na stronie 5. Kliknij **Uruchom ponownie**. Dokument jest przetwarzany ponownie z pliku oryginalnego, tylko do podanej strony. Limit jest zapisywany przy dokumencie, więc kolejne zwykłe ponowne uruchomienia go zachowują, dopóki nie wybierzesz **Wszystkie strony**. Nieprawidłowe wartości są odrzucane.
 
 Obowiązują te same zasady widoczności co dla **Uruchom ponownie**, a pozycja nie jest dostępna, gdy dokument oczekuje na potwierdzenie jakości. Obowiązuje też to samo ostrzeżenie o usuwanych danych.
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-pl.png" alt="Zakres ograniczony do pierwszej strony" width="420"><figcaption><p>Zakres zawsze zaczyna się od strony 1. Aby przetworzyć tylko tę stronę, wpisz 1 w polu po prawej.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-pl.png" alt="Wybrane wszystkie strony" width="420"><figcaption><p>Wybierz wszystkie strony, aby przy ponownym uruchomieniu usunąć poprzednie ograniczenie.</p></figcaption></figure>
 
 ## Ponowne uruchamianie przepływów pracy
 
@@ -118,7 +115,9 @@ Pozycja jest widoczna dla administratorów, gdy przepływy pracy są włączone,
 
 **Cel:** zobaczyć, co się stało z dokumentem i kto zmienił jego status.
 
-**Dzienniki dokumentów** otwierają okno z zapisanymi wpisami (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Szczegóły okna opisuje sekcja [Dzienniki dokumentów](README.md#dzienniki-dokumentow) w przewodniku po pulpicie. Pozycja jest zawsze widoczna.
+**Dzienniki dokumentów** otwierają okno z zapisanymi wpisami (**Zmodyfikowano Przez/W Dniu**, **Opis**, **Poprzedni Status**, **Aktualny Status**). Szczegóły okna opisuje sekcja [Dzienniki dokumentów](README.md#dzienniki-dokumentow) w przewodniku po pulpicie. Pozycja jest zawsze widoczna.
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-pl.png" alt="Nagłówki kolumn dziennika dokumentu" width="800"><figcaption><p>Porównaj dwie ostatnie kolumny, aby sprawdzić zmianę statusu. Po lewej widać, kto i kiedy wprowadził zmianę, oraz jej opis.</p></figcaption></figure>
 
 ## Dzienniki przepływu pracy
 
@@ -132,19 +131,25 @@ Pozycja jest widoczna dla administratorów, gdy przepływy pracy są włączone,
 
 **Rejestry wykonywania reguł** otwierają dziennik reguł dla dokumentu w oknie pełnoekranowym; dokument i jego typ są już wypełnione. Widok jest tylko do odczytu. Pozycja jest widoczna dla administratorów, gdy typ dokumentu korzysta z funkcji Zarządzaj układami, Reguł transformacji lub Niestandardowych reguł walidacji. Zobacz [Rejestry wykonywania reguł](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-pl.png" alt="Filtry dziennika wykonania reguł" width="508"><figcaption><p>Wybierz typ reguły i sprawdź, czy została wykonana oraz z jakim wynikiem.</p></figcaption></figure>
+
 ## Analizować
 
 **Cel:** uzyskać wyjaśnienie, jak dokument został przetworzony, wraz z czasami.
 
 **Analizować** otwiera analizę dokumentu wykonaną przez asystenta w panelu obok tabeli; w wąskich oknach panel nakłada się na tabelę. Ponowny wybór **Analizować** dla tego samego dokumentu uruchamia analizę od nowa. Pozycja jest dostępna, gdy administrator włączył **Asystenta walidacji** w **Ustawienia → Organizacja i dostęp → Informacje o firmie → Asystenci**; zobacz [Informacje o firmie](../../../administration-and-setup/settings/global-settings/company-information/README.md). Ta sama analiza otwiera się z okna statusu. Jeśli dla dokumentu nie zapisano czasów przetwarzania, panel informuje o tym.
 
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-pl.png" alt="Czas trwania poszczególnych etapów przetwarzania" width="380"><figcaption><p>Ekstrakcja trwała 4,46 sekundy. Czas oczekiwania podano osobno. Niektóre etapy techniczne mają angielskie nazwy.</p></figcaption></figure>
+
 ## Usuwać
 
 **Cel:** usunąć niepotrzebne dokumenty, takie jak testowe wgrania lub duplikaty.
 
-**Usuwać** usuwa dokument z pulpitu po potwierdzeniu ostrzeżenia **Dokument zostanie usunięty** (*Document will be deleted*). Potrzebujesz uprawnienia do usuwania dokumentu. Dokumentów już wyeksportowanych lub zakończonych oraz dokumentów w trakcie przetwarzania (uruchomionych, w przepływie pracy, ponownie uruchamianych) nie można usunąć.
+**Usuń** usuwa dokument z pulpitu po potwierdzeniu ostrzeżenia **Dokument zostanie usunięty** (*Document will be deleted*). Potrzebujesz uprawnienia do usuwania dokumentu. Dokumentów już wyeksportowanych lub zakończonych oraz dokumentów w trakcie przetwarzania (uruchomionych, w przepływie pracy, ponownie uruchamianych) nie można usunąć.
 
 Usunięcie oznacza dokument jako usunięty (miękkie usuwanie); jak długo usunięte dokumenty są przechowywane, opisuje strona [Wygaśnięcie dokumentów](../../../administration-and-setup/settings/document-processing/documents-expiry.md). Gdy usuwasz kilka dokumentów naraz i niektórych nie można usunąć, komunikat podaje powody.
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-pl.png" alt="Potwierdzenie usunięcia dokumentu" width="466"><figcaption><p>Anuluj operację, aby zachować dokument.</p></figcaption></figure>
 
 ## Pozycje warunkowe
 

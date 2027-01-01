@@ -1,6 +1,6 @@
 # Factura de compra: segunda aprobación de cantidad
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-es.png" alt="La factura de compra se asigna al comprador si una cantidad difiere del pedido."><figcaption><p>Basta con una diferencia en una línea. Adapte el campo «buyer name» y elija un usuario suplente.</p></figcaption></figure>
 
 Este título indica que la regla se refiere específicamente al tratamiento de las facturas de compra durante una fase de aprobación secundaria, con énfasis en la verificación de la exactitud de las cantidades indicadas.
 

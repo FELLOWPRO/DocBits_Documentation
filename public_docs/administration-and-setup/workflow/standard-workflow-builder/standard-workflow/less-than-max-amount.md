@@ -1,6 +1,6 @@
 # Por debajo del importe máximo
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-less-than-max-amount-es.png" alt="El total de la factura es menor o igual que el límite de la persona que aprueba la factura."><figcaption><p>La regla incluye el importe límite. Adapte los campos «approver max amount» y «approver name» y seleccione un usuario suplente antes de guardar.</p></figcaption></figure>
 
 Este título sugiere que la regla o condición que se está configurando está diseñada para gestionar las facturas cuyo importe total es menor o igual que un importe máximo especificado.
 

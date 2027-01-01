@@ -1,8 +1,6 @@
 # Descripción del flujo de trabajo: Activador de exportación condicional
 
-
-
-
+<figure><img src="../../../.gitbook/assets/workflow-workflow-description-conditional-export-trigger-es.png" alt="La regla compara la confirmación pendiente de aprobación con el pedido antes de exportarla."><figcaption><p>En cada línea deben coincidir el precio unitario, el importe del descuento y la cantidad. Las tres condiciones se deben cumplir a la vez.</p></figcaption></figure>
 
 Este flujo de trabajo describe las condiciones bajo las cuales debe iniciarse un proceso de exportación. Garantiza que solo los documentos que cumplen todos los criterios especificados se procesen para su exportación, mejorando la integridad de los datos y la alineación con las reglas de negocio.
 

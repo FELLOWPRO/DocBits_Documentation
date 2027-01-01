@@ -1,5 +1,7 @@
 # Factura de compra: segunda aprobación del precio unitario
 
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-es.png" alt="Una diferencia en el precio unitario asigna la factura de compra al comprador."><figcaption><p>Si el precio unitario de una línea difiere del pedido, la regla utiliza el campo «buyer name». Seleccione también un usuario suplente.</p></figcaption></figure>
+
 Este ejemplo dirige una discrepancia de precio unitario a una revisión adicional. Las condiciones y los nombres de campos que aparecen a continuación pertenecen a la configuración descrita; no establecen valores predeterminados para todas las organizaciones.
 
 ## Condiciones de la regla

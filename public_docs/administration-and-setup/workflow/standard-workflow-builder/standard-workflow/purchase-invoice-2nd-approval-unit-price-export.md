@@ -1,6 +1,6 @@
 # Factura de compra: exportación tras la segunda aprobación del precio unitario
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-export-es.png" alt="La exportación requiere que todos los precios unitarios coincidan con los del pedido."><figcaption><p>Compare el precio unitario de cada línea. Que los totales sean iguales no garantiza que coincidan los precios unitarios.</p></figcaption></figure>
 
 Este título indica que la regla está configurada para gestionar la segunda fase de aprobación de las facturas de compra, con énfasis en el precio unitario, garantizando que coincida con los términos acordados.
 

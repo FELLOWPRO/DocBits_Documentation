@@ -28,14 +28,22 @@ Une fois activé, **AI Workforce** apparaît dans la barre de navigation princip
 
 ## Tableau de bord
 
-Le **Tableau de bord** est votre vue d'ensemble d'AI Workforce — KPI, graphiques et listes d'activité en un coup d'œil. Vous choisissez les indicateurs affichés.
+Le **Tableau de bord** vous permet de suivre le travail des agents et la progression des missions. Activez **Flotte d’agents** pour afficher une carte par agent.
 
-Pour configurer les indicateurs actifs, ouvrez les **Paramètres** (icône d'engrenage) et utilisez le panneau **Widgets du tableau de bord**. Activez ou désactivez chaque widget puis **Enregistrez** ; votre sélection est stockée comme préférence personnelle, de sorte que chaque utilisateur peut personnaliser sa propre vue.
+<figure><img src="../../.gitbook/assets/ai-workforce-cards-fr-20270101.png" alt="Trois agents avec le rôle Spécialiste et le statut inactif"><figcaption><p>Chaque carte indique le nom de l’agent, son rôle et son statut. Ici, les trois spécialistes sont inactifs.</p></figcaption></figure>
 
-Les widgets disponibles comprennent :
+**Le choix des widgets du tableau de bord s’applique à toute l’organisation.** Avant d’enregistrer vos modifications, vérifiez avec votre équipe quelles informations doivent rester visibles.
 
-* **Surveillance de la flotte** — l'état en temps réel de tous vos agents.
-* **Cartes KPI** — Problèmes ouverts, Missions actives, Agents activés, Exécutions du jour, Utilisation des jetons et Approbations en attente.
+1. Ouvrez les **Paramètres** d’AI Workforce.
+2. Dans **Widgets du tableau de bord**, deux options portent le nom **Missions actives**. Activez la carte KPI pour connaître le nombre de missions en cours. Activez la liste pour ouvrir une mission et consulter ses tâches. Vous pouvez activer les deux options.
+3. Cliquez sur **Enregistrer**, puis vérifiez le résultat dans le **Tableau de bord**.
+
+<figure><img src="../../.gitbook/assets/ai-workforce-scope-fr-20270101.png" alt="Flotte d’agents activée et six cartes KPI désactivées dans les widgets du tableau de bord"><figcaption><p>Ici, le tableau de bord affiche la flotte d’agents. La carte KPI Missions actives est désactivée. Vous pouvez afficher la liste des missions indépendamment de cette carte.</p></figcaption></figure>
+
+Vous pouvez notamment afficher les widgets suivants.
+
+* **Flotte d’agents** — le statut de chaque agent.
+* **Cartes KPI** — Questions ouvertes, Missions actives, Agents activés, Exécutions aujourd’hui, Utilisation des jetons et Approbations en attente.
 * **Graphiques** — tendance des problèmes au fil du temps, missions par statut, réception des e-mails, problèmes par priorité, exécutions par jour et utilisation des jetons par agent.
 * **Listes** — missions actives, activité récente, approbations en attente, vos problèmes ouverts, agents au travail et éléments bloqués.
 

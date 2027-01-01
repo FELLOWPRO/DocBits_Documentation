@@ -10,7 +10,7 @@ Abre la extracción de tablas y activa **Modo Formación**. Si aún no aparece n
 
 Cuenta las filas que contienen nombres de columnas y unidades. Si «Precio» aparece en la primera fila y «en EUR» justo debajo, ambas forman parte del encabezado.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Encabezado con nombres de columnas en la primera fila y monedas en la segunda"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-es.png" alt="Encabezado con nombres de columnas en la primera fila y monedas en la segunda" width="700"><figcaption><p>Encabezado con nombres de columnas en la primera fila y monedas en la segunda</p></figcaption></figure>
 
 En este ejemplo, escribe **2** en **Recuento de hileras de encabezado**.
 
@@ -28,7 +28,7 @@ Si indicas una sola fila, la segunda puede aparecer como una partida. Compara la
 
 Una descripción puede ocupar varias filas. Antes de descartar las siguientes, comprueba si contienen datos importantes, como códigos de artículo.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Artículos con descripciones de varias filas en el documento original"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-es.png" alt="Artículos con descripciones de varias filas en el documento original" width="700"><figcaption><p>Artículos con descripciones de varias filas en el documento original</p></figcaption></figure>
 
 Si solo necesitas la primera fila de cada partida, selecciona **Basura** en **Mover filas adicionales a**.
 
@@ -68,7 +68,7 @@ Si se repite el identificador de una partida, activa **Columnas de grupo distint
 
 Si el número de posición figura debajo de la descripción, las filas anteriores corresponden a esa posición.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Descripción encima de la fila con el número de posición y el importe"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-es.png" alt="Descripción encima de la fila con el número de posición y el importe" width="700"><figcaption><p>Descripción encima de la fila con el número de posición y el importe</p></figcaption></figure>
 
 Activa **Agrupación inversa** y agrupa las filas por la columna que contiene el identificador. Revisa en especial la primera y la última partida.
 

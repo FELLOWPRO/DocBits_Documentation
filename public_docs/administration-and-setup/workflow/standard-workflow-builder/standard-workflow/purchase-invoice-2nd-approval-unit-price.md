@@ -1,6 +1,6 @@
 # Inkoopfactuur: tweede goedkeuring van eenheidsprijs
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-nl.png" alt="De inkoper krijgt de factuur toegewezen als een eenheidsprijs afwijkt."><figcaption><p>Wijkt de eenheidsprijs op één regel af van de bestelling, dan gebruikt de regel het veld ‘buyer name’. Kies ook een vervanger.</p></figcaption></figure>
 
 Deze regel behandelt de tweede goedkeuringsfase van een inkoopfactuur en controleert specifiek de eenheidsprijs.
 

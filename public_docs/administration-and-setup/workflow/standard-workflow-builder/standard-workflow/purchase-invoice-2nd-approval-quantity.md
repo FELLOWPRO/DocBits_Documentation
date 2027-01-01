@@ -1,6 +1,6 @@
 # Inkoopfactuur: tweede goedkeuring van hoeveelheid
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-nl.png" alt="Bij een afwijkend aantal wordt de inkoopfactuur aan de inkoper toegewezen."><figcaption><p>Eén afwijkende regel is voldoende. Pas het veld ‘buyer name’ aan en selecteer een vervanger.</p></figcaption></figure>
 
 Deze regel behandelt inkoopfacturen tijdens een tweede goedkeuringsfase en richt zich op de juistheid van de vermelde aantallen.
 

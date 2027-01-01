@@ -1,11 +1,5 @@
 # Groepen en machtigingen
 
-{% embed url="https://youtu.be/xE4RQnbOMug" %}
-DocBits Zelfstudie Groepen en machtigingen: gebruikersrollen en toegangsrechten instellen en uw werkruimte beveiligen
-{% endembed %}
-
-<figure><img src="../../../../../.gitbook/assets/prior-t009-nl.png" alt="Details van de geselecteerde groep; persoonsgegevens zijn afgeschermd."><figcaption><p>Details van de geselecteerde groep; persoonsgegevens zijn afgeschermd.</p></figcaption></figure>
-
 Groepen en machtigingen bepalen wat gebruikers in DocBits mogen doen en welke documenten ze mogen zien. U verzamelt gebruikers in **groepen** (bijvoorbeeld ACCOUNTS_PAYABLE of PROCUREMENT) en geeft elke groep eigen rechten per documenttype en veld. Een gebruiker erft de rechten van elke groep waartoe hij behoort; verlenen meerdere groepen verschillende niveaus voor dezelfde actie, dan geldt het hoogste. Organisatiebeheerders worden nooit door groepen beperkt.
 
 Typisch gebruik: het team Crediteurenadministratie moet facturen kunnen zien en bewerken maar niet verwijderen, en het inkoopteam mag alleen inkooporders zien. U maakt één groep per team, voegt de gebruikers toe en stelt de machtigingen eenmalig in, in plaats van elke persoon afzonderlijk te configureren.
@@ -16,7 +10,7 @@ U opent de pagina onder **Settings → Organization & Access → Groups and Perm
 DocBits Zelfstudie Groepen en machtigingen: gebruikersrollen en toegangsrechten instellen en uw werkruimte beveiligen
 {% endembed %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-t009-nl.png" alt="Pagina Groepen en machtigingen met links de groepsnavigator en rechts de details van de geselecteerde groep"><figcaption><p>De groepsnavigator (links) en de details van de geselecteerde groep (rechts).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-t009-nl.png" alt="Details van een groep in een eerdere versie van DocBits. Persoonsgegevens zijn afgeschermd."><figcaption><p>Details van een groep in een eerdere versie van DocBits. Persoonsgegevens zijn afgeschermd.</p></figcaption></figure>
 
 ## Het systeem in- of uitschakelen
 
@@ -58,15 +52,15 @@ Kan een gebruiker een document of actie niet zien die hij wel zou moeten zien, r
 
 ## Menu Tab Access
 
-Selecteer een groep en ga in het detailvenster naar **Menutabbladen**. In dit voorbeeld kun je toegang geven tot twee tabbladen, **Analyse-dashboard** en **Orderverwerking**.
+Selecteer een groep en ga in het detailvenster naar **Menutabbladen**. In dit voorbeeld kunt u toegang geven tot twee tabbladen, **Analyse-dashboard** en **Orderverwerking**.
 
 * Vink het selectievakje naast een tabblad aan om het zichtbaar te maken voor de groepsleden.
 * Haal het vinkje weg om de toegang via deze groep in te trekken.
 
-DocBits slaat elke wijziging meteen op en toont een bevestiging. Je stelt de toegang voor elke groep afzonderlijk in.
+DocBits slaat elke wijziging meteen op en toont een bevestiging. U stelt de toegang voor elke groep afzonderlijk in.
 
 {% hint style="info" %}
-Als je beide vakjes leeg laat, geeft deze groep geen toegang tot deze tabbladen. Organisatiebeheerders houden toegang.
+Als u beide vakjes leeg laat, geeft deze groep geen toegang tot deze tabbladen. Organisatiebeheerders houden toegang.
 {% endhint %}
 
 <figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-20270101-nl.png" alt="Menutabbladen met lege selectievakjes voor Analyse-dashboard en Orderverwerking" width="507"><figcaption><p>Voor deze groep is geen van beide menutabbladen geselecteerd.</p></figcaption></figure>

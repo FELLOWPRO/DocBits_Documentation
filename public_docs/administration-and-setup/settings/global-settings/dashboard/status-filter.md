@@ -7,10 +7,10 @@
 打开 **设置 → 系统与管理 → 仪表板**，展开 **过滤器**，然后选择一种 **状态过滤器样式**：
 
 * **全部** 显示完整的状态列表。
-* **Static** 显示预定义的较短列表。
+* **静止的** 显示预定义的较短列表。
 * **自定义** 让您选择组织所需的状态。
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="状态过滤器样式下拉列表，显示全部、Static 和自定义选项"><figcaption><p><em>图示语言 · 英语</em> — 三种状态筛选器样式。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-20270101-zh.png" alt="状态过滤器样式下拉菜单，包含“全部”“静止的”和“自定义”三个选项" width="800"><figcaption><p>选择“自定义”，指定要显示的文档状态。</p></figcaption></figure>
 
 更改样式后，选择即会立即保存。
 
@@ -26,7 +26,7 @@
 4. 选择 **应用** 保存所选内容。空选择会恢复为 **全部**。
 5. 返回仪表板即可使用已配置的状态选项。
 
-<figure><img src="../../../../.gitbook/assets/prior-u015-zh.png" alt="仪表板状态筛选器设置，已选择自定义，并显示状态选择器和应用按钮。"><figcaption><p>已选择自定义，并显示状态选择器和应用按钮。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-custom-20270101-zh.png" alt="自定义状态过滤器中的状态选择框和应用按钮" width="800"><figcaption><p>选择所需的状态，然后单击“应用”保存设置。</p></figcaption></figure>
 
 ## 恢复标准选项
 

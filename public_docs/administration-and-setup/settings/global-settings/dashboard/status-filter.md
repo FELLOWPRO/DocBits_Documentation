@@ -6,11 +6,11 @@
 
 Otwórz **Ustawienia → System & Administration → Pulpit**, rozwiń **Filtry** i wybierz **Styl filtra statusu**:
 
-* **Wszystkie** pokazuje pełną listę statusów.
+* **Wszystko** pokazuje pełną listę statusów.
 * **Statyczny** pokazuje predefiniowaną, krótszą listę.
 * **Niestandardowy** pozwala wybrać statusy potrzebne w Twojej organizacji.
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Lista rozwijana Styl filtra statusu z opcjami Wszystkie, Statyczny i Niestandardowy"><figcaption><p>Trzy style filtra statusu (zrzut ekranu w języku angielskim).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-20270101-pl.png" alt="Lista Styl filtra statusu z opcjami Wszystko, Statyczny i Niestandardowy" width="800"><figcaption><p>Wybierz opcję Niestandardowy, aby określić, które statusy mają być widoczne.</p></figcaption></figure>
 
 Zmiana stylu jest zapisywana, gdy tylko ją wybierzesz.
 
@@ -23,13 +23,13 @@ Administratorzy organizacji ustawiają wartość domyślną dla organizacji. Je�
 1. Otwórz **Ustawienia → System & Administration → Pulpit** i rozwiń **Filtry**.
 2. Ustaw **Styl filtra statusu** na **Niestandardowy**. Poniżej pojawi się selektor **Niestandardowy filtr statusu**.
 3. Otwórz selektor statusów i wybierz statusy dokumentów, których potrzebuje Twój zespół.
-4. Wybierz **Zastosuj**, aby zapisać wybór. Pusty wybór przywraca **Wszystkie**.
+4. Wybierz **Zastosuj**, aby zapisać wybór. Pusty wybór przywraca **Wszystko**.
 5. Wróć do pulpitu, aby korzystać ze skonfigurowanych statusów.
 
-<figure><img src="../../../../.gitbook/assets/prior-u015-pl.png" alt="Ustawienia filtra statusu pulpitu z wybranym stylem Niestandardowy, selektorem statusów i przyciskiem Zastosuj."><figcaption><p>Wybrany styl Niestandardowy, selektor statusów i przycisk Zastosuj.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-custom-20270101-pl.png" alt="Niestandardowy filtr statusu z polem Status i przyciskiem Zastosuj" width="800"><figcaption><p>Wybierz statusy i kliknij Zastosuj, aby zapisać wybór.</p></figcaption></figure>
 
 ## Przywracanie standardowych wyborów
 
-Ustaw **Styl filtra statusu** z powrotem na **Wszystkie**. Niestandardowy selektor statusów i jego przycisk **Zastosuj** znikną. To przywraca standardowe statusy; nie zmienia samych dokumentów.
+Ustaw **Styl filtra statusu** z powrotem na **Wszystko**. Niestandardowy selektor statusów i jego przycisk **Zastosuj** znikną. To przywraca standardowe statusy; nie zmienia samych dokumentów.
 
 Informacje o resetowaniu filtrów, eksportach i uprawnieniach akcji znajdziesz w [ustawieniach pulpitu](README.md).

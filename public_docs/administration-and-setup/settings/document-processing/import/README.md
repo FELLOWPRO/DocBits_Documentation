@@ -124,24 +124,24 @@ Se un allegato non può essere importato e l'opzione **“Rispondere a questa e-
 
 ### Aggiungere una nuova connessione IMAP
 
-1. Fai clic su **Nuovo** in **Importazione di e-mail** e seleziona **IMAP** sotto **Protocol**.
-2. In **Email Server Setup**, inserisci il nome del server, la porta, la cifratura (**SSL** o **TLS**), il nome utente, l'indirizzo e-mail e la password. Usa i valori richiesti dal tuo provider di posta; la porta 993 è la porta abituale per IMAP su SSL, ma deve corrispondere al tuo provider.
+1. Fai clic su **Nuovo** in **Importazione di e-mail** e seleziona **IMAP** sotto **Protocollo**.
+2. In **Configurazione del server di posta elettronica**, inserisci il nome del server, la porta, la cifratura (**SSL** o **TLS**), il nome utente, l'indirizzo e-mail e la password. Usa i valori richiesti dal tuo provider di posta; la porta 993 è la porta abituale per IMAP su SSL, ma deve corrispondere al tuo provider.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup con protocollo, server, porta, cifratura, credenziali dell'account e Next"><figcaption><p><em>Immagine · inglese</em> — Completa i campi richiesti del server e dell'account prima di Next. L'area della password è oscurata; in questo esempio non è stata inviata alcuna credenziale della casella di posta.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-server-20270101-it.png" alt="Esempio di connessione IMAP con il server mail.example.com, la porta 993 e la cifratura SSL. Usa i parametri del tuo provider." width="700"><figcaption><p>Esempio di connessione IMAP con il server mail.example.com, la porta 993 e la cifratura SSL. Usa i parametri del tuo provider.</p></figcaption></figure>
 
-L'icona di copia accanto a **Password** copia la password inserita negli appunti. **Cancel** o l'icona di chiusura abbandona questa procedura guidata di nuova connessione senza salvarla.
+L'icona di copia accanto a **Password** copia la password inserita negli appunti. **Annulla** o l'icona di chiusura abbandona questa procedura guidata di nuova connessione senza salvarla.
 
-3. Fai clic su **Next** per aprire **Options**. Scegli se **Merge attached documents** o **Block duplicate filename import**. **Email Notification** abilita un'e-mail di conferma dopo l'importazione; attivala solo quando questo comportamento è desiderato.
+3. Fai clic su **Avanti** per aprire **Opzioni**. Scegli se **Unire documenti allegati** o **Blocca l'importazione di nomi di file duplicati**. **Notifica via e-mail** abilita un'e-mail di conferma dopo l'importazione; attivala solo quando questo comportamento è desiderato.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Passaggio IMAP Options con unione degli allegati, filtro dei nomi di file duplicati, notifica e-mail, Back e Next"><figcaption><p><em>Immagine · inglese</em> — Options separa il comportamento di importazione dalla notifica e-mail. In questo esempio non salvato entrambe le caselle di controllo e l'interruttore di notifica sono disattivati.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-options-20270101-it.png" alt="Scegli se unire gli allegati, bloccare i nomi di file duplicati o ricevere una conferma via e-mail." width="700"><figcaption><p>Scegli se unire gli allegati, bloccare i nomi di file duplicati o ricevere una conferma via e-mail.</p></figcaption></figure>
 
-4. Fai clic su **Next** per aprire **Config**. Seleziona le **Sub-Organizations** richieste, controlla la **API Key** esistente, imposta il destinatario per gli errori di importazione e verifica **Document Routing**. Espandi **Advanced Settings** solo quando il processo richiede opzioni aggiuntive.
+4. Fai clic su **Avanti** per aprire **Configurazione**. Seleziona le **Sotto-organizzazioni** richieste, controlla la **Chiave API** esistente, imposta il destinatario per gli errori di importazione e verifica **Instradamento dei documenti**. Espandi **Impostazioni avanzate** solo quando il processo richiede opzioni aggiuntive.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Passaggio IMAP Config con organizzazione, chiave API oscurata, notifiche di errore, instradamento dei documenti, Advanced Settings e Save"><figcaption><p><em>Immagine · inglese</em> — Config riunisce l'assegnazione dell'organizzazione, la chiave esistente, le notifiche di errore e l'instradamento. La chiave è oscurata e Save non è stato usato.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-config-20270101-it.png" alt="Prima di salvare, verifica la sotto-organizzazione, le notifiche di errore e la destinazione dei documenti. La chiave API è nascosta." width="700"><figcaption><p>Prima di salvare, verifica la sotto-organizzazione, le notifiche di errore e la destinazione dei documenti. La chiave API è nascosta.</p></figcaption></figure>
 
-In **Config**, l'icona a forma di occhio mostra o nasconde la **API Key** esistente e **Copy** la copia negli appunti. Nessuno dei due controlli genera una nuova chiave.
+In **Configurazione**, l'icona a forma di occhio mostra o nasconde la **Chiave API** esistente e **Copia** la copia negli appunti. Nessuno dei due controlli genera una nuova chiave.
 
-5. Fai clic su **Save** quando la configurazione è pronta. Poi usa **Activate** nel menu **Actions** della connessione salvata per avviare l'elaborazione automatica.
+5. Fai clic su **Salva** quando la configurazione è pronta. Poi usa **Activate** nel menu **Actions** della connessione salvata per avviare l'elaborazione automatica.
 
 Per una connessione IMAP salvata, **Edit** offre opzioni per la cartella e per la gestione successiva all'importazione. Seleziona la cartella di origine e la cartella di destinazione per le e-mail spostate solo dopo che la connessione è stata creata e le cartelle disponibili possono essere caricate.
 
@@ -151,13 +151,13 @@ Il menu **Actions** della connessione salvata offre **Test Connection**, **Conne
 
 ### Aggiungere una nuova connessione OAuth Office365
 
-1. Fai clic su **Nuovo** in **Importazione di e-mail** e seleziona **OAuth Office365** sotto **Protocol**. Per un'applicazione tenant gestita dall'amministratore, seleziona **OAuth Office365 - Tenant** e segui [O365 Tenant](o365-tenant.md).
-2. Controlla **Document Routing** prima dell'autenticazione.
+1. Fai clic su **Nuovo** in **Importazione di e-mail** e seleziona **OAuth Office365** sotto **Protocollo**. Per un'applicazione tenant gestita dall'amministratore, seleziona **OAuth Office365 - Tenant** e segui [O365 Tenant](o365-tenant.md).
+2. Controlla **Instradamento dei documenti** prima dell'autenticazione.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="Configurazione OAuth Office365 con Document Routing e il pulsante Authenticate prima dell'autenticazione Microsoft"><figcaption><p><em>Immagine · inglese</em> — Seleziona la route prima di Authenticate. Questa vista è precedente all'accesso; non è stata avviata alcuna autenticazione Microsoft.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-oauth-20270101-it.png" alt="Con OAuth Office365, scegli la destinazione dei documenti prima di avviare l’autenticazione di Microsoft." width="700"><figcaption><p>Con OAuth Office365, scegli la destinazione dei documenti prima di avviare l’autenticazione di Microsoft.</p></figcaption></figure>
 
-3. Fai clic su **Authenticate** quando la connessione alla casella di posta è autorizzata. Completa l'accesso con codice dispositivo Microsoft usando il codice mostrato da DocBits, poi torna e seleziona **Finish Authentication**.
-4. Dopo l'autenticazione, controlla l'organizzazione, la cartella, la casella condivisa, la cartella di spostamento e le opzioni di notifica degli errori offerte per la connessione. Usa **Next** per continuare verso **Config** quando diventa disponibile, poi salva le impostazioni desiderate.
+3. Fai clic su **Autenticare** quando la connessione alla casella di posta è autorizzata. Completa l'accesso con codice dispositivo Microsoft usando il codice mostrato da DocBits, poi torna e seleziona **Finish Authentication**.
+4. Dopo l'autenticazione, controlla l'organizzazione, la cartella, la casella condivisa, la cartella di spostamento e le opzioni di notifica degli errori offerte per la connessione. Usa **Avanti** per continuare verso **Configurazione** quando diventa disponibile, poi salva le impostazioni desiderate.
 5. Attiva la connessione salvata quando le importazioni automatiche devono essere eseguite. **Import**, dove offerto per una connessione salvata, avvia un'importazione reale; usalo con consapevolezza.
 
 ### Azioni per OAuth Office365

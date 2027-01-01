@@ -14,11 +14,9 @@ Apri **Delegazioni** nella barra laterale per accedere direttamente a **La mia d
 
 Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il tuo ruolo. Se la voce non compare, chiedi all’amministratore della tua organizzazione se la funzione è attiva.
 
-![Deleghe nella barra laterale compressa con il sottomenu aperto](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png" alt="Deleghe nella barra laterale compressa con il sottomenu aperto" width="282"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-it.png" alt="Le mie deleghe di dicembre. Ogni barra indica un periodo di sostituzione. Seleziona una barra per vedere i dettagli."><figcaption><p>Le mie deleghe di dicembre. Ogni barra indica un periodo di sostituzione. Seleziona una barra per vedere i dettagli.</p></figcaption></figure>
-
-*Immagine · tedesco*
 
 ## Pianificare la propria sostituzione
 
@@ -28,9 +26,7 @@ Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il 
 4. Controlla l’anteprima. Solo se il periodo comprende la giornata odierna, **Attualmente aperte: N** indica il numero di approvazioni attualmente in sospeso. Se il numero è zero, non viene visualizzato. Per i periodi futuri non sono previste stime.
 5. Seleziona **Salva il vice**. La delega termina automaticamente alla fine dell’ultimo giorno.
 
-![Nuova delega con e-mail attivata](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
-
-*Immagine · tedesco*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png" alt="Nuova delega con e-mail attivata" width="800"><figcaption></figcaption></figure>
 
 Solo una persona al giorno può sostituirti. Se i periodi si sovrappongono e la regola esistente è disponibile, DocBits mostra il nome di chi ti sostituisce e il relativo periodo. Seleziona **Aprire la delega esistente** o modifica le date.
 
@@ -52,17 +48,13 @@ Apri la voce nel calendario. Seleziona **vice responsabile editoriale** per modi
 Passa il puntatore sull’icona arancione della delega nella dashboard per vedere chi sostituisci. Fai clic per mostrare solo le approvazioni in sospeso che puoi gestire per queste persone. Fai di nuovo clic per rimuovere il filtro. Se tutte le deleghe iniziano in futuro, l’icona è grigia. Un clic filtra l’elenco nella dashboard. L’elenco resta vuoto fino all’inizio della prima delega. Per gestire le deleghe, usa il menu laterale.
 {% endhint %}
 
-![Dashboard filtrata per due persone](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
-
-*Immagine · tedesco*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png" alt="Dashboard filtrata per due persone" width="800"><figcaption></figcaption></figure>
 
 1. Apri il documento con il tuo account. Verifica nel modulo di approvazione per conto di chi agisci e a quale livello.
 2. Controlla il documento. Come delegato puoi usare solo **Approvare** e **Approvare e correggere**. Le opzioni **Rifiuto**, **In sospeso** e **Rifiutare e correggere** sono escluse.
 3. Consulta la cronologia delle approvazioni. Indica che hai preso tu la decisione e mostra per conto di chi hai approvato il documento.
 
-![Cronologia delle approvazioni con il delegato e la persona rappresentata](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
-
-*Immagine · tedesco*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png" alt="Cronologia delle approvazioni con il delegato e la persona rappresentata" width="521"><figcaption></figcaption></figure>
 
 ### Quando la delega non si applica
 
@@ -81,9 +73,7 @@ In una vista memorizzata nella cache, una nuova delega potrebbe comparire solo a
 2. Cerca per nome o seleziona un responsabile in **Ambito di applicazione**. Il calendario mostra il ramo di quel responsabile. Con **Stato** puoi filtrare, ad esempio, le persone con o senza delegato.
 3. Seleziona il primo giorno nella riga della persona. Imposta il periodo e scegli il delegato. Seleziona **Attiva ora** o, per iniziare più avanti, **Programma per …**.
 
-![Calendario del team di quattro settimane con filtri per ambito e stato](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
-
-*Immagine · tedesco*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png" alt="Calendario del team di quattro settimane con filtri per ambito e stato" width="800"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 **Senza vice** non implica automaticamente **Scoperto oggi**. Perché venga segnalata una mancata copertura, l’assenza della persona per oggi deve essere confermata e non deve esserci una delega efficace. In produzione non è attualmente collegata alcuna fonte di dati sulle assenze. Senza questi dati, la vista delle assenze scoperte non mostra alcun caso. Verifica personalmente le assenze note nel calendario.
@@ -114,8 +104,6 @@ Se la tua organizzazione ha attivato l’assistente per le impostazioni, come am
 DocBits rifiuta le assegnazioni che creano un ciclo, superano la profondità massima della gerarchia o attribuiscono a una persona più responsabili diretti. Le opzioni **Importa CSV** e **Suggerimenti dai gruppi** in **Creare organizzazione** offrono un punto di partenza. Controlla le assegnazioni prima di applicarle.
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-it.png" alt="Le linee dell’organigramma del team indicano a chi risponde ogni persona. A sinistra trovi le persone senza responsabile."><figcaption><p>Le linee dell’organigramma del team indicano a chi risponde ogni persona. A sinistra trovi le persone senza responsabile.</p></figcaption></figure>
-
-*Immagine · tedesco*
 
 ## Pagine correlate
 

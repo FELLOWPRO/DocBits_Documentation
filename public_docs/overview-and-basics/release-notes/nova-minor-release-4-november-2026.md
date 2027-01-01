@@ -61,11 +61,11 @@ Utilizzare queste guide passo-passo insieme alle note di rilascio per comprender
 
 ### AI Table: cinque brevi video
 
-I video 1, 4 e 5 sono in italiano. I video 2 e 3 sono in inglese.
+I video 1, 3, 4 e 5 sono in italiano. Il video 2 è in inglese.
 
 1. [Correggere i codici articolo del fornitore e dell’acquirente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/799f7bffe936/it.mp4)
 2. [Tre problemi tipici](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tre-problemi-tipici)
-3. [Righe di sconto, imposta e quantità zero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+3. [Verificare sconti, imposte e quantità spedite](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4)
 4. [Cosa legge già correttamente l'AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/9d096a7c82a7/it.mp4)
 5. [L'Assistente e chi può modificare cosa](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/877066ea1a29/it.mp4)
 

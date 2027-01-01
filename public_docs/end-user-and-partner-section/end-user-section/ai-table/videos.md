@@ -38,11 +38,16 @@ Una colonna che riempie tre campi, uno sconto che non viene letto e righe aggiun
 
 ### Sconto, imposte e righe con quantità zero <a href="#id-4.-sconto-imposte-e-righe-con-quantita-zero" id="id-4.-sconto-imposte-e-righe-con-quantita-zero"></a>
 
-*Lingua del video · inglese*
+Il totale della fattura canadese è corretto. Perché nella tabella mancano sei valori? Scoprite come recuperare sconti e imposte e come individuare quattro modifiche inattese sulla fattura britannica. Sulla fattura statunitense seguite i codici articolo per verificare quali righe restano dopo aver escluso gli articoli non spediti.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4" %}
 
-Sconto e imposte mancanti su fatture canadesi e britanniche, e righe non spedite. Circa 1,4 minuti.
+[Guarda il video in italiano con i sottotitoli (3 min 32 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/d9850303e0862edc/index.html?v=ai-table-part4) · [Scarica i sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.vtt) · [Apri il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4)
+
+* [0:00 · Canada · Recuperare lo sconto e l’importo dell’imposta](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4#t=0.0)
+* [1:22 · Regno Unito · Verificare l’IVA e le modifiche inattese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4#t=82.625)
+* [2:01 · Stati Uniti · Escludere gli articoli non spediti](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4#t=121.833)
+* [2:48 · Controllare i totali e distinguere il salvataggio dall’addestramento](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/49903769c195/it.mp4#t=168.708)
 
 ### Cosa l'AI legge già correttamente <a href="#id-5.-cosa-lai-legge-gia-correttamente" id="id-5.-cosa-lai-legge-gia-correttamente"></a>
 

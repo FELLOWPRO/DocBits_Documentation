@@ -124,22 +124,22 @@ Si une pièce jointe ne peut pas être importée et que l'option **« Répondez 
 
 ### Ajouter une nouvelle connexion IMAP
 
-1. Cliquez sur **Nouveau** dans **Importation d'e-mails** et sélectionnez **IMAP** sous **Protocol**.
-2. Dans **Email Server Setup**, saisissez le nom du serveur, le port, le chiffrement (**SSL** ou **TLS**), le nom d'utilisateur, l'adresse e-mail et le mot de passe. Utilisez les valeurs requises par votre fournisseur de messagerie ; le port 993 est le port habituel d'IMAP sur SSL, mais il doit correspondre à votre fournisseur.
+1. Cliquez sur **Nouveau** dans **Importation d'e-mails** et sélectionnez **IMAP** sous **Protocole**.
+2. Dans **Configuration du serveur de messagerie**, saisissez le nom du serveur, le port, le chiffrement (**SSL** ou **TLS**), le nom d'utilisateur, l'adresse e-mail et le mot de passe. Utilisez les valeurs requises par votre fournisseur de messagerie ; le port 993 est le port habituel d'IMAP sur SSL, mais il doit correspondre à votre fournisseur.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="Email Server Setup IMAP avec protocole, serveur, port, chiffrement, identifiants de compte et Next"><figcaption><p><em>Illustration · anglais</em> — Complétez les champs serveur et compte requis avant Next. La zone du mot de passe est masquée ; aucun identifiant de boîte aux lettres n'a été soumis dans cet exemple.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-server-20270101-fr.png" alt="Exemple de connexion IMAP avec le serveur mail.example.com, le port 993 et le chiffrement SSL. Utilisez les paramètres de votre fournisseur." width="700"><figcaption><p>Exemple de connexion IMAP avec le serveur mail.example.com, le port 993 et le chiffrement SSL. Utilisez les paramètres de votre fournisseur.</p></figcaption></figure>
 
 L'icône de copie à côté de **Mot de passe** copie le mot de passe saisi dans le presse-papiers. **Annuler** ou l'icône de fermeture quitte cet assistant de nouvelle connexion sans l'enregistrer.
 
-3. Cliquez sur **Suivant** pour ouvrir **Options**. Choisissez si vous souhaitez **Merge attached documents** ou **Block duplicate filename import**. **Email Notification** active un e-mail de confirmation après l'importation ; activez-le uniquement lorsque ce comportement est souhaité.
+3. Cliquez sur **Suivant** pour ouvrir **Options**. Choisissez si vous souhaitez **Fusionner les documents joints** ou **Bloquer l'importation de fichiers en double**. **Notification par e-mail** active un e-mail de confirmation après l'importation ; activez-le uniquement lorsque ce comportement est souhaité.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="Étape Options IMAP affichant la fusion des pièces jointes, le filtrage des noms de fichiers en double, la notification par e-mail, Back et Next"><figcaption><p><em>Illustration · anglais</em> — Options sépare le comportement d'importation de la notification par e-mail. Les deux cases à cocher et l'interrupteur de notification sont désactivés dans cet exemple non enregistré.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-options-20270101-fr.png" alt="Choisissez de regrouper les pièces jointes, de bloquer les noms de fichier en double ou de recevoir un e-mail de confirmation." width="700"><figcaption><p>Choisissez de regrouper les pièces jointes, de bloquer les noms de fichier en double ou de recevoir un e-mail de confirmation.</p></figcaption></figure>
 
-4. Cliquez sur **Suivant** pour ouvrir **Config**. Sélectionnez les **Sous-organisations** requises, vérifiez la **Clé API** existante, définissez le destinataire des erreurs d'importation et vérifiez **Document Routing**. Développez **Advanced Settings** uniquement lorsque le processus nécessite des options supplémentaires.
+4. Cliquez sur **Suivant** pour ouvrir **Configuration**. Sélectionnez les **Sous-organisations** requises, vérifiez la **Clé API** existante, définissez le destinataire des erreurs d'importation et vérifiez **Routage des documents**. Développez **Paramètres avancés** uniquement lorsque le processus nécessite des options supplémentaires.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="Étape Config IMAP avec organisation, clé API masquée, notifications d'erreur, routage des documents, Advanced Settings et Save"><figcaption><p><em>Illustration · anglais</em> — Config réunit l'affectation à l'organisation, la clé existante, les notifications d'erreur et le routage. La clé est masquée et Save n'a pas été utilisé.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-config-20270101-fr.png" alt="Vérifiez la sous-organisation, les notifications d’erreur et la destination des documents avant d’enregistrer. La clé API est masquée." width="700"><figcaption><p>Vérifiez la sous-organisation, les notifications d’erreur et la destination des documents avant d’enregistrer. La clé API est masquée.</p></figcaption></figure>
 
-Dans **Config**, l'icône en forme d'œil affiche ou masque la **Clé API** existante, et le bouton **Copier** la copie dans le presse-papiers. Aucun de ces deux contrôles ne génère de nouvelle clé.
+Dans **Configuration**, l'icône en forme d'œil affiche ou masque la **Clé API** existante, et le bouton **Copier** la copie dans le presse-papiers. Aucun de ces deux contrôles ne génère de nouvelle clé.
 
 5. Cliquez sur **Enregistrer** lorsque la configuration est prête. Utilisez ensuite **Activate** dans le menu **Actions** de la connexion enregistrée pour démarrer le traitement automatique.
 
@@ -151,13 +151,13 @@ Le menu **Actions** de la connexion enregistrée propose **Test Connection**, **
 
 ### Ajouter une nouvelle connexion OAuth Office365
 
-1. Cliquez sur **Nouveau** dans **Importation d'e-mails** et sélectionnez **OAuth Office365** sous **Protocol**. Pour une application de locataire gérée par un administrateur, sélectionnez **OAuth Office365 - Tenant** et suivez [O365 Tenant](o365-tenant.md).
-2. Vérifiez **Document Routing** avant l'authentification.
+1. Cliquez sur **Nouveau** dans **Importation d'e-mails** et sélectionnez **OAuth Office365** sous **Protocole**. Pour une application de locataire gérée par un administrateur, sélectionnez **OAuth Office365 - Tenant** et suivez [O365 Tenant](o365-tenant.md).
+2. Vérifiez **Routage des documents** avant l'authentification.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="Configuration OAuth Office365 affichant Document Routing et le bouton Authenticate avant l'authentification Microsoft"><figcaption><p><em>Illustration · anglais</em> — Sélectionnez la route avant Authenticate. Cette vue précède la connexion ; aucune authentification Microsoft n'a été démarrée.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-oauth-20270101-fr.png" alt="Avec OAuth Office365, choisissez la destination des documents avant de lancer l’authentification Microsoft." width="700"><figcaption><p>Avec OAuth Office365, choisissez la destination des documents avant de lancer l’authentification Microsoft.</p></figcaption></figure>
 
-3. Cliquez sur **Authenticate** lorsque la connexion à la boîte aux lettres est autorisée. Effectuez la connexion par code d'appareil Microsoft avec le code affiché par DocBits, puis revenez et sélectionnez **Finish Authentication**.
-4. Après l'authentification, vérifiez les options d'organisation, de dossier, de boîte aux lettres partagée, de dossier de déplacement et de notification d'erreur proposées pour la connexion. Utilisez **Suivant** pour continuer vers **Config** lorsqu'elle devient disponible, puis enregistrez les paramètres souhaités.
+3. Cliquez sur **Authentifier** lorsque la connexion à la boîte aux lettres est autorisée. Effectuez la connexion par code d'appareil Microsoft avec le code affiché par DocBits, puis revenez et sélectionnez **Finish Authentication**.
+4. Après l'authentification, vérifiez les options d'organisation, de dossier, de boîte aux lettres partagée, de dossier de déplacement et de notification d'erreur proposées pour la connexion. Utilisez **Suivant** pour continuer vers **Configuration** lorsqu'elle devient disponible, puis enregistrez les paramètres souhaités.
 5. Activez la connexion enregistrée lorsque des importations automatiques doivent s'exécuter. **Import**, lorsqu'il est proposé pour une connexion enregistrée, démarre une importation réelle ; utilisez-le délibérément.
 
 ### Actions pour OAuth Office365

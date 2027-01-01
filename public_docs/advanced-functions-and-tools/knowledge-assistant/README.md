@@ -1,5 +1,7 @@
 # Company Brain
 
+[Instalacja Company Brain w systemach macOS i Windows](install-company-brain.md)
+
 [12 przykładów współpracy kilku agentów](multi-agent-use-cases.md)
 
 [Jak zlecić zadanie kilku agentom](multi-agent.md)

@@ -67,7 +67,9 @@ Il salvataggio fa gli stessi controlli, ma salva il Workflow anche se restano pr
 
 </details>
 
-Fai clic sul controllo **Validate** (l'icona con il cerchio e la spunta, oppure premi <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). La validazione controlla il grafo alla ricerca di problemi — nodi non collegati, configurazione mancante e connessioni non valide — e li segnala così puoi correggerli prima che il workflow venga eseguito su documenti reali.
+Fai clic sul segno di spunta nel cerchio o premi <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Gli errori e gli avvisi compaiono sopra l’area di lavoro. Fai clic su un messaggio che indica un nodo per individuarlo.
+
+Collega **Start** o **When** al flusso e inserisci almeno un’azione **Then**. Elimina i cicli e controlla gli ingressi e le uscite. **Wait ALL** e **Wait ANY** richiedono almeno due ingressi, **OR** due origini diverse. Controlla le schede mancanti e gli avvisi di versione. La durata di ogni attesa deve essere superiore a zero e non può superare 86.400 secondi.
 
 ## Test
 
@@ -113,7 +115,17 @@ In breve: verde significa successo, arancione una condizione non riuscita e ross
 
 </details>
 
-Fai clic sul controllo **Test** (l'icona di riproduzione, oppure premi <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>) per eseguire il flusso corrente su un campione e osservare come si comporta, senza incidere sui documenti live. È il modo più rapido per fare un controllo di base su una modifica appena apportata sul canvas.
+Apri **Seleziona il documento di prova** con il pulsante di riproduzione nella barra degli strumenti o con <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. Il pulsante di riproduzione sul nodo **Start** avvia subito il test senza aprire la finestra.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-it.png" alt="Ricerca del documento con i pulsanti Test senza documenti e Test"><figcaption><p>In Cerca documento digita almeno due caratteri, seleziona un documento e fai clic su Test.</p></figcaption></figure>
+
+Usa **Test senza documenti** solo per i passaggi che non leggono i campi del documento. Per verificare i casi limite, apri **Dati personalizzati** e inserisci un JSON valido che rispetti la struttura completa dei dati del documento.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-it.png" alt="Campo JSON nella scheda Dati personalizzati"><figcaption><p>Il testo in inglese è solo un commento. Inserisci i dati completi del documento, comprese le informazioni sul layout.</p></figcaption></figure>
+
+**Esempio** – Prova la condizione «importo superiore a 500» con 499, 500 e 501. Solo 501 deve soddisfare la condizione. Poi rimuovi il campo dell’importo e verifica come reagisce il flusso quando il dato manca.
+
+Il test include le modifiche non salvate, simula le azioni distruttive e salta le attese. Un invio simulato non conferma la consegna. Il verde indica un esito positivo, l’arancione una condizione falsa, il rosso un errore e il grigio un passaggio saltato. Controlla messaggio e durata di ogni nodo. Dopo un test parziale, ripeti lo scenario dall’inizio per verificare anche i passaggi precedenti e i punti di unione dei rami.
 
 ## Quando usare l'uno o l'altro
 

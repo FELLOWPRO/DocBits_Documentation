@@ -8,20 +8,9 @@ A coluna **Ações** do painel contém duas coisas para cada documento: um ícon
 
 As entradas que vê dependem das suas permissões, do estado do documento, das definições da organização e dos módulos ativos. Uma entrada que não se aplica a um documento não é apresentada. Se faltar uma entrada que esperava, verifique primeiro as condições da tabela abaixo e depois fale com o administrador.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-pt.png" alt="Ações de uma fatura em PDF que aguarda validação" width="248"><figcaption><p>Abra o menu de três pontos na linha da fatura. Estão disponíveis dez ações. As opções de fluxo de trabalho dependem das condições descritas mais abaixo.</p></figcaption></figure>
 
 ## Todas as entradas num relance
 
@@ -66,11 +55,15 @@ A forma como o DocBits encontra duplicados é definida por tipo de documento; co
 
 Vê a entrada se pode atualizar o documento, se este não estiver concluído, num fluxo de trabalho, em processamento nem a reiniciar, e se a definição **Atribuir a** da sua organização o permitir: **Apenas para Admin** (apenas administradores, o valor predefinido) ou **Todos os usuários**. Consulte [Painel (definições)](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-pt.png" alt="Seleção da suborganização e do destinatário" width="400"><figcaption><p>Escolha um utilizador ou um grupo. Confirme o destinatário antes de guardar.</p></figcaption></figure>
+
 ## Fluxo de documentos
 
 **Finalidade:** perceber por que etapas de processamento um documento passou e onde ficou parado.
 
 **Fluxo de documentos** está disponível para todos os documentos e abre o histórico de processamento numa página própria, com cartões numerados que mostram módulo, estado, duração e registos de cada etapa. Consulte [Fluxo do documento](document-flow.md) para saber como ler os cartões.
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-pt.png" alt="Progresso da fatura no fluxo de documentos" width="320"><figcaption><p>Dos 15 passos, 12 estão concluídos e 3 estão em espera. Por isso, o progresso é de 80%.</p></figcaption></figure>
 
 ## Download
 
@@ -102,9 +95,13 @@ Reiniciar descarta os dados extraídos e as suas correções. Verifique primeiro
 
 **Finalidade:** processar apenas as primeiras páginas de um documento muito longo, ou todas as páginas de um documento que ficou cortado.
 
-**Reiniciar com páginas** faz o mesmo que **Reiniciar**, mas pergunta primeiro quantas páginas processar. Na caixa de diálogo escolha **Todas as páginas** ou um intervalo **de 1 a** um número (o início é sempre a página 1; o valor predefinido é 5) e selecione **Reiniciar**. O documento é processado novamente a partir do ficheiro original, apenas com as páginas até esse número. O limite fica guardado no documento, pelo que os reinícios simples seguintes o mantêm até escolher **Todas as páginas**. Os valores inválidos são recusados.
+**Reiniciar com páginas** faz o mesmo que **Reiniciar**, mas pergunta primeiro quantas páginas processar. Escolha **Todas as páginas** para processar o ficheiro completo. Se escolher **Variam de**, introduza a última página no campo da direita. O processamento começa sempre na página 1 e termina por predefinição na página 5. Selecione **Reiniciar**. O documento é processado novamente a partir do ficheiro original, apenas com as páginas até esse número. O limite fica guardado no documento, pelo que os reinícios simples seguintes o mantêm até escolher **Todas as páginas**. Os valores inválidos são recusados.
 
 Aplicam-se as mesmas regras de visibilidade de **Reiniciar**, e a entrada não está disponível enquanto o documento aguarda confirmação da qualidade. Aplica-se o mesmo aviso sobre os dados descartados.
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-pt.png" alt="Intervalo limitado à primeira página" width="420"><figcaption><p>O intervalo começa sempre na página 1. Para processar apenas essa página, introduza 1 no campo da direita.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-pt.png" alt="Todas as páginas selecionadas" width="420"><figcaption><p>Selecione todas as páginas para remover o limite anterior no próximo reinício.</p></figcaption></figure>
 
 ## Reiniciar fluxos de trabalho
 
@@ -118,7 +115,9 @@ Aplicam-se as mesmas regras de visibilidade de **Reiniciar**, e a entrada não e
 
 **Finalidade:** ver o que aconteceu a um documento e quem alterou o seu estado.
 
-**Registros de documentos** abre uma janela com as entradas registadas (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Consulte [Registros de documentos](README.md#registros-de-documentos) no guia do painel para os pormenores da janela. A entrada é sempre apresentada.
+**Registros de documentos** abre uma janela com as entradas registadas (**Modificado Por/Em**, **Descrição**, **Status Anterior**, **Status Atual**). Consulte [Registros de documentos](README.md#registros-de-documentos) no guia do painel para os pormenores da janela. A entrada é sempre apresentada.
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-pt.png" alt="Cabeçalhos do registo do documento" width="800"><figcaption><p>Compare as duas últimas colunas para identificar a mudança de estado. À esquerda pode ver quem fez a alteração, a data e a descrição.</p></figcaption></figure>
 
 ## Registros de fluxo de trabalho
 
@@ -132,11 +131,15 @@ Aplicam-se as mesmas regras de visibilidade de **Reiniciar**, e a entrada não e
 
 **Registros de execução de regras** abre o registo de regras do documento numa caixa de diálogo em ecrã completo; o documento e o respetivo tipo de documento já vêm preenchidos. A vista é só de leitura. É apresentado aos administradores quando o tipo de documento utiliza Gerir layouts, Regras de transformação ou Regras de validação personalizadas. Consulte [Registos de Execução de Regras](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-pt.png" alt="Filtros de execução das regras" width="508"><figcaption><p>Escolha o tipo de regra e verifique se a regra foi executada e com que resultado.</p></figcaption></figure>
+
 ## Analisar
 
 **Finalidade:** obter uma explicação de como o documento foi processado, incluindo os tempos.
 
 **Analisar** abre a análise do assistente ao documento num painel junto à tabela; em janelas estreitas o painel sobrepõe-se à tabela. Se selecionar **Analisar** novamente para o mesmo documento, a análise recomeça. A entrada está disponível quando um administrador ativou o **Assistente de validação** em **Configurações → Organização e Acesso → Informações da empresa → Assistentes**; consulte [Informações da empresa](../../../administration-and-setup/settings/global-settings/company-information/README.md). A mesma análise abre-se a partir da janela do estado. Se não foram registados tempos de processamento para o documento, o painel indica-o.
+
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-pt.png" alt="Duração de cada fase de processamento" width="380"><figcaption><p>A extração demorou 4,46 segundos. Os tempos de espera aparecem em separado. Algumas fases técnicas têm nomes em inglês.</p></figcaption></figure>
 
 ## Excluir
 
@@ -145,6 +148,8 @@ Aplicam-se as mesmas regras de visibilidade de **Reiniciar**, e a entrada não e
 **Excluir** remove o documento do painel depois de confirmar o aviso **Document will be deleted**. Precisa da permissão para eliminar o documento. Os documentos já exportados ou concluídos, e os documentos que estão a ser processados (em execução, num fluxo de trabalho, a reiniciar), não podem ser eliminados.
 
 A eliminação marca o documento como eliminado (eliminação lógica); consulte [Validade dos documentos](../../../administration-and-setup/settings/document-processing/documents-expiry.md) para saber durante quanto tempo os documentos eliminados são conservados. Se eliminar vários documentos de uma vez e alguns não puderem ser eliminados, uma mensagem indica os motivos.
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-pt.png" alt="Confirmação da eliminação do documento" width="470"><figcaption><p>Cancele a operação para manter o documento.</p></figcaption></figure>
 
 ## Entradas condicionais
 

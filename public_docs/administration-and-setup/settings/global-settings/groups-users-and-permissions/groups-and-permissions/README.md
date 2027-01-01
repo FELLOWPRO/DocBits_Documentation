@@ -50,16 +50,15 @@ Jeśli użytkownik nie widzi dokumentu lub akcji, które powinien, zobacz [Rozwi
 
 ## Dostęp do kart menu
 
-Administratorzy widzą w panelu szczegółów grupy sekcję **Menu tabs**. Określa ona, które karty menu mogą widzieć członkowie tej grupy:
+Wybierz grupę i w jej szczegółach odszukaj sekcję **Karty menu**. W tym przykładzie możesz przyznać dostęp do dwóch kart, **Panel analityczny** i **Przyjmowanie zamówień**.
 
-* Zaznacz kartę, aby przyznać ją tej grupie.
-* Odznacz kartę, aby ją tej grupie odebrać.
-* Każde kliknięcie jest zapisywane natychmiast; krótki komunikat to potwierdza.
+* Zaznacz pole obok nazwy karty, aby udostępnić ją członkom tej grupy.
+* Odznacz pole, aby odebrać dostęp przyznany przez tę grupę.
 
-Każda grupa jest konfigurowana osobno, więc dwie grupy mogą widzieć różne karty menu. Lista zawiera tylko karty, które administrator może przekazać grupie, obecnie **Analytics dashboard**.
+DocBits od razu zapisuje każdą zmianę i wyświetla potwierdzenie. Ustawienia każdej grupy są niezależne.
 
 {% hint style="info" %}
-**Puste = tylko administratorzy organizacji.** Jeśli dla grupy nie zaznaczono żadnej karty, członkowie tej grupy nie widzą żadnej z kart objętych ograniczeniem; dostęp do nich zachowują tylko administratorzy organizacji.
+Jeśli oba pola pozostaną puste, grupa nie przyznaje dostępu do żadnej z tych kart. Administratorzy organizacji nadal mają do nich dostęp.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Szczegóły grupy z sekcją Menu tabs"><figcaption><p><em>Ilustracja · angielski</em> — Wybranie grupy otwiera jej szczegóły, w tym sekcję <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-20270101-pl.png" alt="Karty menu z niezaznaczonymi polami Panel analityczny i Przyjmowanie zamówień" width="507"><figcaption><p>W tej grupie nie zaznaczono żadnej karty menu.</p></figcaption></figure>

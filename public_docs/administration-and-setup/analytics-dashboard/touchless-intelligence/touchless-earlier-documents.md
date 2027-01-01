@@ -12,6 +12,8 @@ Administrator uruchamia je w ustawieniach, a nie w raporcie:
 2. Upewnij się, że **Analytics dashboard** jest włączony. Karta skanowania pojawia się tylko wtedy, gdy jest włączony.
 3. Na karcie **Uwzględnij wcześniejsze dokumenty w raporcie Touchless** wybierz **Skanuj wcześniejsze dokumenty**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-pl.png" alt="Skanowanie wcześniejszych dokumentów ze stanem Jeszcze nie uruchomiono"><figcaption><p>Skanowanie jeszcze się nie rozpoczęło. Jeśli widzisz tylko stan, poproś administratora o uruchomienie skanowania w ustawieniach modułu.</p></figcaption></figure>
+
 Skanowanie obejmuje **ostatnie 12 miesięcy**. Tylko odczytuje historię dokumentów i dodaje dane raportu. Nie zmienia żadnego dokumentu ani ustawienia. Jeśli nie masz uprawnień do uruchomienia skanowania, DocBits odpowiada komunikatem **Nie masz uprawnień do rozpoczęcia skanowania.**
 
 ## Co widać w trakcie

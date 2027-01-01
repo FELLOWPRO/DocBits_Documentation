@@ -8,13 +8,13 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4" %}
 
-**Video:** Scheda: Assegna il documento a un utente · 0:53 · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.vtt)
+**Video:** Scheda: Assegna il documento a un utente · 0:52 · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.vtt)
 
 <details>
 
 <summary>Trascrizione</summary>
 
-**Assegna il documento a un utente** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4#t=0.25)
+**Assign document to a user** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4#t=0.25)
 
 La scheda Assegna il documento all'utente dà il documento a un utente: scegli l'utente. La versione tre, scelta con l'etichetta della versione, aggiunge una seconda impostazione: se una tabella delle decisioni può scegliere l'utente al suo posto.
 
@@ -22,7 +22,7 @@ La scheda Assegna il documento all'utente dà il documento a un utente: scegli l
 
 Con l'albero decisionale attivo, la scheda prende il primo utente restituito da una scheda tabella delle decisioni precedente nel Workflow. Se la tabella non ha restituito alcun utente, l'utente sulla scheda riceve il documento. La versione due assegna sempre l'utente sulla scheda.
 
-**Esempio: approvatore dalla tabella, riserva sulla scheda** · [0:39](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4#t=39.383)
+**Esempio: approvatore dalla tabella, riserva sulla scheda** · [0:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4#t=37.783)
 
 Per esempio, una tabella delle decisioni restituisce l'approvatore per l'importo della fattura, e la scheda di assegnazione lo usa. Se la tabella non trova nessuno, Alex Example riceve la fattura.
 
@@ -40,7 +40,7 @@ La scheda di workflow **"Assign Document to User"** consente agli utenti di asse
 
 ## **Componenti aggiuntivi nella Versione 3:**
 
-1. **Utilizza albero decisionale**
+1. **Use Decision Tree**
    * **Descrizione:** Se abilitata, la scheda utilizza una decision tree per determinare dinamicamente l'assegnazione dell'utente.
    * **Opzioni:**
      * **True:** Utilizza la decision tree per l'assegnazione dinamica dell'utente.
@@ -49,7 +49,7 @@ La scheda di workflow **"Assign Document to User"** consente agli utenti di asse
 ## **Funzionalità:**
 
 * **Valutazione della condizione:**\
-  La scheda esegue la sua azione solo se sia la sezione **"Quando"** che la sezione **"E"** risultano vere.
+  La scheda esegue la sua azione solo se sia la sezione **"When"** che la sezione **"And"** risultano vere.
 * **Assegnazione del documento:**\
   La scheda assegna il documento all'utente selezionato, garantendo che l'attività venga instradata alla persona appropriata per l'azione. Ciò favorisce la responsabilità e una gestione documentale efficace.
 * **Albero decisionale (Versione 3):**\
@@ -59,7 +59,7 @@ La scheda di workflow **"Assign Document to User"** consente agli utenti di asse
 
 * **Seleziona l'utente:**\
   Scegli l'**utente** dal menu a discesa a cui verrà assegnato il documento.
-* **Utilizza albero decisionale (Versione 3):**\
+* **Use Decision Tree (Versione 3):**\
   Abilita o disabilita l'utilizzo della decision tree per selezionare dinamicamente l'utente.
 
 ## **Conclusione:**

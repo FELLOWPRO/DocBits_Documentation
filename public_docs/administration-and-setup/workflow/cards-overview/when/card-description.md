@@ -2,14 +2,12 @@
 
 ## **Tarjetas When: Tipo de documento**
 
-Un flujo de trabajo puede iniciarse con estas dos tarjetas. Aquí puede decidir con qué tipo de documento comienza el flujo de trabajo o si no debe afectar a determinados tipos de documento.
+En **Cuando**, elija una de las dos tarjetas. La primera compara el tipo de documento con un valor. La segunda lo compara con una lista. Los ejemplos muestran dos condiciones de inicio alternativas.
 
-\\
+<figure><img src="../../../../.gitbook/assets/when-document-invoice-11643-es.png" alt="El tipo de documento es Factura."><figcaption><p>Solo una factura cumple esta condición. Una orden de compra no la cumple.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-card-d369b96a80e0-es.png" alt="Campos de la tarjeta en la versión mostrada. Los campos aún no están configurados." width="563"><figcaption><p>Campos de la tarjeta en la versión mostrada. Los campos aún no están configurados.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/when-document-list-11643-es.png" alt="El tipo de documento no es ni una orden de compra ni un acuse de recibo de la orden de compra."><figcaption><p>Se excluyen los dos tipos seleccionados. Una factura cumple la condición porque no figura en la lista.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-es.png" alt="Campos de la tarjeta en la versión mostrada. Los campos aún no están configurados." width="563"><figcaption><p>Campos de la tarjeta en la versión mostrada. Los campos aún no están configurados.</p></figcaption></figure>
-
-Esta tarjeta también se puede utilizar para especificar varios tipos de documento que el flujo de trabajo debe afectar.
+[Comparar un tipo](page.md) · [Comprobar una lista](document-type-one-of.md)
 
 **Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../../workflow-learning-path/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../../workflow-learning-path/workflow-execution-model.md)

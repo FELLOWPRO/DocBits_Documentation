@@ -12,8 +12,6 @@ De **Zwitserse QR Bill** is de nationale betalingsstandaard die sinds 30 juni 20
 
 Zwitserse QR Bills volgen de betalingsstandaard **ISO 20022** en worden in twee versies uitgegeven: **v1.0** (eerste uitrol) en **v2.0** (huidig). De DocBits-extractor ondersteunt beide. Herkende payloads worden gedecodeerd in een volledige set velden — crediteur, debiteur, IBAN / QR-IBAN, bedrag, valuta, referentietype (QRR, SCOR of NON), gestructureerde en vrije berichten, en alternatieve betalingsschema's.
 
-<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt="Een Zwitserse QR Bill-betaalslip met de QR-code die DocBits decodeert"><figcaption><p>Voorbeeld van een QR-code die DocBits omzet in betalingsvelden.</p></figcaption></figure>
-
 ***
 
 ### Detectie
@@ -64,4 +62,6 @@ Alle velden gebruiken de prefix `swissqr_`:
 
 ### Activeren
 
-Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode / QR-Code Extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#hoe-barcode--qr-code-extractie-in-te-schakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).
+Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode-/QR-code-extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#barcode-qr-code-extractie-inschakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-nl-11643.png" alt="De extractie is ingeschakeld en QRCODE is geselecteerd."><figcaption><p>Controleer voor Zwitserse QR-facturen of QRCODE is geselecteerd. Laat de andere formaten die uw team gebruikt geselecteerd.</p></figcaption></figure>

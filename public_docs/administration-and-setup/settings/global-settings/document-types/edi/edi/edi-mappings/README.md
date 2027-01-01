@@ -4,13 +4,13 @@ Strony mapowań EDI to tabele referencyjne. Każdy wiersz zawiera nazwę pola Do
 
 Aby znaleźć hierarchię mapowania w aktualnej aplikacji:
 
-1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i znajdź typ dokumentu, którego używasz dla dokumentu elektronicznego, na przykład **Faktura**.
-2. Wybierz **E-dokument** na karcie tego typu dokumentu. Kolejny widok grupuje dostępne części mapowania według formatu dokumentu elektronicznego.
-3. Znajdź **EDI** na liście formatów i rozwiń grupę. Przedstawiona hierarchia zawiera **Structure Descriptor**, **Transformację**, **Podgląd** i **Ścieżki ekstrakcji**. Kolumny pokazują nazwę każdej części, jej status, typ, wersję i datę ostatniej modyfikacji.
+1. Otwórz **Ustawienia → Typy dokumentów** i znajdź typ dokumentu, którego używasz dla dokumentu elektronicznego, na przykład **Faktura**.
+2. U dołu karty **Faktura** wybierz **E-dokument**, aby wyświetlić mapowania według formatu.
+3. Znajdź **EDI** na liście formatów i rozwiń grupę. Przedstawiona hierarchia zawiera **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** i **EXTRACTION PATHS**. Kolumny pokazują nazwę każdej części, jej status, typ, wersję i datę ostatniej modyfikacji.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Karta typu dokumentu Faktura z linkiem E-dokument w stopce"><figcaption>Wybierz E-dokument na karcie odpowiedniego typu dokumentu. Ten przykład używa typu Faktura (zrzut ekranu w języku angielskim).</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-invoice-0101-pl.png" alt="Karta „Faktura” z łączem „E-dokument” u dołu" width="800"><figcaption><p>Aby przejść do mapowań EDI, wybierz „E-dokument” na karcie właściwego typu dokumentu.</p></figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Rozwinięta grupa mapowania EDI ze Structure Descriptor, Transformacją, Podglądem i Ścieżkami ekstrakcji, z typami JSON i XSLT"><figcaption>Rozwinięta grupa EDI. Kolumna Status pokazuje, czy plik jest wersją domyślną (Default), czy niestandardową (Custom) dla Twojej organizacji (zrzut ekranu w języku angielskim).</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-edi-0101-pl.png" alt="Grupa EDI z opisem struktury, transformacją, podglądem i ścieżkami ekstrakcji" width="800"><figcaption><p>Kolumna „Status” pokazuje, czy organizacja korzysta z pliku domyślnego, czy z własnej wersji.</p></figcaption></figure>
 
 Otwórz stronę dla typu wiadomości, z którym pracujesz:
 

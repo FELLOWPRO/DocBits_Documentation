@@ -1,16 +1,16 @@
 # Zamówienie zakupu
 
-Karta **Purchase Order** w **More Settings** typu dokumentu określa, jak dokumenty tego typu są dopasowywane do zamówień zakupu. Ustawienia dotyczą jednego typu dokumentu naraz, więc najpierw otwórz typ dokumentu, który chcesz zmienić, w **Settings → Document Processing → Document Types**.
+W sekcji **Zamówienie zakupu** określasz dla każdego typu dokumentu, jak DocBits dopasowuje dokumenty do zamówień zakupu.
 
 Aby znaleźć na przykład ustawienia faktury:
 
-1. Otwórz **Settings → Document Processing → Document Types**.
-2. Znajdź kartę **Invoice** i wybierz jej ikonę koła zębatego (**More Settings**).
-3. Otwórz sekcję **Purchase Order**, aby przejrzeć opcje dopasowywania i walidacji.
+1. Otwórz **Ustawienia → Typy dokumentów**.
+2. Na karcie **Faktura** kliknij ikonę koła zębatego **Więcej ustawień** w prawym górnym rogu.
+3. Rozwiń sekcję **Zamówienie zakupu**, aby sprawdzić opcje dopasowywania i weryfikacji.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Ilustracja · angielski</em> — Karta Invoice. Ikona koła zębatego otwiera More Settings; pozostałe elementy sterujące dotyczą typu dokumentu.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-pl.png" alt="Karta „Faktura” z ikoną koła zębatego „Więcej ustawień” w prawym górnym rogu" width="800"><figcaption><p>Ikona koła zębatego otwiera ustawienia tego typu dokumentu.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Ilustracja · angielski</em> — Sekcja Purchase Order w More Settings, pokazana w stanie zwiniętym. Rozwiń jej nagłówek, aby zobaczyć opcje.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-po-0101-pl.png" alt="Zwinięta sekcja „Zamówienie zakupu” z podtytułem „Dopasowanie i walidacja zamówień”" width="800"><figcaption><p>Kliknij „Zamówienie zakupu”, aby wyświetlić opcje dopasowywania.</p></figcaption></figure>
 
 Zacznij od reguł dopasowania i tolerancji, a następnie dostosuj zachowanie dopasowania i eksportu:
 

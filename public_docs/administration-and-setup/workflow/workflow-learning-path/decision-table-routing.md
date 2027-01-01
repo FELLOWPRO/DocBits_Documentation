@@ -4,16 +4,16 @@ description: 'P1: od tabeli decyzyjnej do przypisania dokumentu'
 
 # P1: od tabeli decyzyjnej do przypisania dokumentu
 
-Tabela decyzyjna decyduje, **kto obsługuje dokument** w workflow. Porównuje pola dokumentu z Twoimi regułami i zwraca użytkowników, grupy lub jednych i drugich. Karty workflow używają potem tych wyników, aby przypisać dokument lub utworzyć zadania.
+Kto ma sprawdzić fakturę na 1 000,01, jeśli do kwoty 1 000,00 odpowiada za nią inna osoba? Tabela decyzyjna porównuje pola dokumentu z regułami i zwraca użytkowników lub grupy. Karta w przepływie pracy określa, komu przypisać dokument i kto otrzyma zadanie.
 
-Działa w **dwóch krokach**:
+W polskim interfejsie **And** to **I**, a **Then** to **NASTĘPNIE**. Skonfiguruj dwie karty.
 
-1. **Karta And** uruchamia tabelę decyzyjną i zapisuje jej wyniki.
-2. **Karty Then** odczytują zapisane wyniki i przypisują dokument lub tworzą zadania.
+1. Karta **I** uruchamia tabelę decyzyjną i zapisuje wyniki.
+2. Karta **NASTĘPNIE** odczytuje wyniki, aby przypisać dokument lub utworzyć zadania.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4" %}
 
-**Film:** Tabele decyzyjne w kartach przypisania · 1:59 · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.vtt)
+**Film:** Tabele decyzyjne w kartach przypisania · 2:30 · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.vtt)
 
 <details>
 
@@ -21,27 +21,27 @@ Działa w **dwóch krokach**:
 
 **Tabele decyzyjne w dwóch krokach** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=0.25)
 
-Tabele decyzyjne decydują, kto obsługuje dokument. W workflow działają w dwóch krokach. Karta And uruchamia tabelę decyzyjną i zachowuje to, co zwraca. Karty Then używają tych wyników, aby przypisać dokument lub utworzyć zadania.
+Tabele decyzyjne decydują, kto zajmuje się dokumentem. W workflow działają w dwóch krokach. Karta „I” uruchamia tabelę decyzyjną i zachowuje to, co zwraca. Karty „Następnie” używają tych wyników, aby przypisać dokument lub utworzyć zadania.
 
-**Success, failed condition lub error** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=16.15)
+**Sukces, Niespełniony warunek lub Błąd** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=25.483)
 
-Karta And kończy się statusem Success, gdy tabela zwróci co najmniej jedno dopasowanie dla dokumentu. Bez dopasowania kończy się statusem Failed condition i podąża pomarańczową ścieżką Failed condition. Bez wybranej tabeli lub gdy tabela nie może zostać uruchomiona, kończy się statusem Error.
+Karta „I” kończy się sukcesem, gdy tabela zwraca co najmniej jedno dopasowanie dla dokumentu. Bez dopasowania kończy się jako niespełniony warunek i idzie pomarańczową ścieżką. Bez wybranej tabeli albo gdy tabela nie może działać, kończy się błędem.
 
-**Uruchom tabelę i zapisz jej wyniki** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=31.25)
+**Uruchom tabelę i zapisz wyniki** · [0:48](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=48.583)
 
-Dodaj kartę And Decision table has returns i wybierz tabelę decyzyjną. Następnie ustaw ją tak, aby zapisywała zwracane dane. Bez tego karty po niej nie mają na czym pracować.
+Dodaj kartę „I” „Tabela decyzyjna zwraca wyniki” i wybierz tabelę decyzyjną. Potem ustaw w niej zapisywanie zwróconych danych. Bez tego karty poniżej nie mają z czym pracować.
 
-**Pierwszy użytkownik dostaje dokument, wszyscy zadanie** · [0:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=46.283)
+**Pierwszy użytkownik dostaje dokument, każdy zadanie** · [1:05](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=65.416)
 
-Na ścieżce Success karta Then Assign the document based on the first user return przekazuje dokument pierwszemu użytkownikowi zwróconemu przez tabelę. Każdy zwrócony użytkownik, w tym pierwszy, otrzymuje zadanie lub powiadomienie. Nadaj zadaniu tytuł, opis i priorytet oraz zdecyduj, czy wysłać także e-mail. Grupy w wynikach są ignorowane.
+Na ścieżce sukcesu karta „Następnie”, która przypisuje według pierwszego zwróconego użytkownika, daje dokument pierwszemu użytkownikowi z tabeli. Każdy zwrócony użytkownik, także pierwszy, dostaje zadanie lub powiadomienie. Nadaj zadaniu tytuł, opis i priorytet i wybierz, czy wysłać też e-mail. Grupy w wynikach są ignorowane.
 
-**Bez pól: wszystko z tabeli** · [1:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=76.483)
+**Bez pól: wszystko z tabeli** · [1:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=97.783)
 
-Zamiast tego karta Assign the document sequentially to User or Group based on decision table nie ma żadnych pól. Bierze użytkowników i grupy z tabeli, każdego z priorytetem zwróconym przez tabelę lub domyślnym. Na końcu przebiegu dokument otrzymuje pozycja z najniższym numerem priorytetu, chyba że inna karta przypisała go już bezpośrednio.
+Natomiast karta „Przypisz dokument sekwencyjnie do użytkownika lub grupy na podstawie tabeli decyzyjnej” nie ma żadnych pól. Bierze użytkowników i grupy z tabeli, każdego z priorytetem z tabeli lub domyślnym. Na końcu przebiegu dokument dostaje wpis z najniższym numerem priorytetu, chyba że inna karta już przypisała go bezpośrednio.
 
-**Która karta do jakiego zadania** · [1:38](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=98.916)
+**Która karta do jakiego zadania** · [2:05](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/decision-tables/v1/pl.mp4#t=125.816)
 
-W skrócie: aby przekazać dokument jednej osobie i poinformować pozostałych, użyj karty pierwszego użytkownika. Aby tabela decydowała o wszystkim, łącznie z priorytetami, użyj karty sekwencyjnej bez pól. Aby tylko tworzyć zadania, użyj karty Create a task for decision table returns.
+Krótko, aby dać dokument jednej osobie i poinformować wszystkich, użyj karty pierwszego użytkownika. Aby tabela decydowała o wszystkim, także o priorytetach, użyj karty sekwencyjnej bez pól. Aby utworzyć tylko zadania, użyj karty zadań dla wyników tabeli decyzyjnej.
 
 </details>
 
@@ -49,12 +49,12 @@ W skrócie: aby przekazać dokument jednej osobie i poinformować pozostałych, 
 
 ## Przykład użyty na tej stronie
 
-Faktury są kierowane według centrum kosztów i kwoty:
+W centrum kosztów 4711 o tym, kto sprawdzi fakturę, decyduje jej łączna kwota.
 
 | Reguła | Centrum kosztów | Kwota łączna | Wyniki           |
 | ---- | ----------- | ------------ | ----------------- |
-| 1    | 4711        | up to 1,000.00 | Reviewer A (user) |
-| 2    | 4711        | above 1,000.00 | Reviewer B (user) |
+| 1 | 4711 | do 1 000,00 włącznie | Recenzent A |
+| 2 | 4711 | powyżej 1 000,00 | Recenzent B |
 
 Upewnij się, że reguły **się nie nakładają**, tak aby każdy dokument pasował dokładnie do jednej reguły. Używaj użytkowników, którzy istnieją w Twojej organizacji.
 
@@ -62,60 +62,60 @@ Upewnij się, że reguły **się nie nakładają**, tak aby każdy dokument paso
 
 ## Krok 1: Uruchom tabelę decyzyjną (karta And)
 
-Dodaj kartę And **"Decision table … has returns for the document or supplier organisation. Store returned data for use in subsequent cards."**
+Dodaj kartę **I**, która sprawdza, czy tabela decyzyjna zwraca wyniki dla dokumentu lub organizacji dostawcy. Wybierz tabelę i włącz zapisywanie wyników.
 
 | Ustawienie        | Co wybrać                                           |
 | -------------- | -------------------------------------------------------- |
-| Decision table | Tabela, którą chcesz uruchomić, np. *Approval by cost center* |
-| Returned data  | **Store**                                                |
+| Tabela decyzyjna | W tym przykładzie wybierz *Approval by cost center*. |
+| Przechowuj Dane | **Zapisz** |
 
-> ⚠️ **Ważne:** jeśli wybierzesz *Do not store*, karty Then po niej nie mają na czym pracować i nikogo nie przypiszą.
+> ⚠️ Jeśli wybierzesz **Nie przechowywać**, kolejne karty **NASTĘPNIE** nie będą mogły przypisać dokumentu na podstawie tych wyników.
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-en.png" alt="Kreator workflow: warunek When dla Document type Invoice prowadzi do karty Logic Decision table z ustawieniem Returned data na Store." width="800"><figcaption><p>Karta And uruchamia tabelę i zapisuje jej wyniki</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-01-store-returns-pl.png" alt="Karta I z opcjami Zapisz i Nie przechowywać w polu Przechowuj Dane." width="444"><figcaption><p>Wybierz Zapisz, aby kolejna karta mogła odczytać wyniki tabeli.</p></figcaption></figure>
 
 ### Trzy ścieżki wynikowe
 
 | Ścieżka                          | Kiedy występuje                                      | Co podłączyć                           |
 | ----------------------------- | ---------------------------------------------------- | ----------------------------------------- |
-| **Success**                   | Tabela zwraca co najmniej jedno dopasowanie dla dokumentu | Twoja karta przypisania lub zadań (krok 2)     |
-| **Failed condition** (pomarańczowa) | Żadna reguła nie pasuje do dokumentu                         | Ścieżka zastępcza, np. przypisanie do grupy domyślnej |
-| **Error** (czerwona)               | Nie wybrano tabeli decyzyjnej lub tabela nie może zostać uruchomiona | Ścieżka zastępcza i powiadomienie do administratora  |
+| **Sukces** | Dokument spełnia co najmniej jedną regułę. | Podłącz kartę przypisania lub tworzenia zadań z kroku 2. |
+| **Niespełniony warunek** (pomarańczowa) | Dokument nie spełnia żadnej reguły. | Przypisz dokument np. do grupy domyślnej. |
+| **Błąd** (czerwona) | Nie wybrano tabeli lub nie można jej uruchomić. | Podłącz ścieżkę zastępczą i powiadom administratora. |
 
-> ℹ️ Zawsze podłączaj ścieżki **Failed condition** i **Error**. W przeciwnym razie dokument pozostaje nieprzypisany i nikt nie jest powiadamiany.
+> ℹ️ Podłącz obie ścieżki **Niespełniony warunek** i **Błąd**. W przeciwnym razie dokument może pozostać bez przypisania i nikt nie otrzyma powiadomienia.
 
 ---
 
 ## Krok 2: Wybierz, co ma się stać z wynikami (karta Then)
 
-Podłącz jedną z tych kart do ścieżki **Success**:
+Do ścieżki **Sukces** podłącz kartę **NASTĘPNIE** odpowiednią do celu.
 
 | Twój cel                                                   | Karta                                                                                                | Co robi                                                                                                                                                                                                                                              |
 | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Jedna osoba posiada dokument, pozostali są informowani** | *Assign the document based on the first user return of the decision table and create a task for all* | Przypisuje dokument **pierwszemu** zwróconemu użytkownikowi. **Każdy** zwrócony użytkownik otrzymuje zadanie lub powiadomienie, w tym pierwszy. Grupy w wynikach są ignorowane.                                                                                        |
-| **Tabela decyduje o wszystkim, łącznie z priorytetem**        | *Assign the document sequentially to User / Group based on decision table*                          | Nie ma żadnych pól. Bierze użytkowników i grupy z tabeli, każdego z priorytetem zwróconym przez tabelę lub domyślnym. Na końcu przebiegu dokument otrzymuje pozycja z **najniższym numerem priorytetu**, chyba że inna karta przypisała go już bezpośrednio. |
-| **Tylko tworzenie zadań, bez przypisania**                        | *Assign task with title … to user/group return of decision table*                                   | Tworzy zadanie lub powiadomienie dla każdego zwróconego użytkownika lub grupy. Sam dokument nie zostaje przypisany.                                                                                                                                                        |
-| **Przypisanie do jednego użytkownika lub grupy**                             | *Assign document to user/group based on decision table*                                             | Przypisuje dokument zwróconemu użytkownikowi lub grupie. Jeśli pasuje kilka reguł, wygrywa **ostatnie** dopasowanie.                                                                                                                                                        |
+| **Jedna osoba odpowiada za dokument, wszyscy otrzymują informację** | Przypisz dokument pierwszemu użytkownikowi i utwórz zadania dla wszystkich | Dokument otrzyma **pierwszy** użytkownik. Każdy użytkownik z wyników, także pierwszy, dostanie zadanie lub powiadomienie. Karta pomija grupy. |
+| **Tabela określa także priorytet** | Przypisz dokument sekwencyjnie do użytkownika lub grupy | Karta nie ma pól. Używa priorytetu z tabeli lub wartości domyślnej. Na końcu przebiegu dokument otrzyma użytkownik lub grupa z **najniższym numerem priorytetu**, chyba że inna karta przypisała już dokument bezpośrednio. |
+| **Tylko zadania** | Utwórz zadania na podstawie wyników tabeli | Każdy użytkownik lub grupa z wyników otrzyma zadanie lub powiadomienie. Przypisanie dokumentu pozostanie bez zmian. |
+| **Jedna osoba lub grupa** | Przypisz dokument na podstawie tabeli decyzyjnej | Karta przypisze dokument ostatniemu użytkownikowi lub grupie z wyników. |
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-en.png" alt="Kreator workflow z kartą Decision table połączoną na ścieżce Success z kartą Assignee Assign the document based on the first user return of the decision table and create a task for all." width="800"><figcaption><p>Karta pierwszego użytkownika na ścieżce Success</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-02-first-user-card-pl.png" alt="Niebieska linia łączy kartę I z kartą NASTĘPNIE w kategorii Osoba przypisana." width="670"><figcaption><p>Na ścieżce sukcesu przypisz dokument pierwszemu użytkownikowi i utwórz zadania dla wszystkich użytkowników z wyników.</p></figcaption></figure>
 
 ### Ustawienia zadania
 
 | Ustawienie             | Znaczenie                                          |
 | ------------------- | ------------------------------------------------ |
-| Task / Notification | Zadanie wymaga działania; powiadomienie tylko informuje |
-| Title / Description | Wyświetlane użytkownikowi na jego liście zadań             |
-| Priority            | Low / Medium / High                              |
-| Notify via email    | Dodatkowo powiadamia użytkownika e-mailem                    |
+| Zadanie / Powiadomienie | Zadanie wymaga działania. Powiadomienie przekazuje informację. |
+| Tytuł / Opis | Oba pola widać na liście zadań. |
+| Priorytet | W przykładzie wybrano **Wysoki**. |
+| Wyślij e-mail | Wybierz **PRAWDA**, aby wysłać także wiadomość e-mail. |
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-en.png" alt="Kreator workflow: karta pierwszego użytkownika wypełniona tytułem Check invoice, opisem Check the invoice and approve it, priorytetem High i włączonym powiadomieniem e-mail, oraz druga karta Assignee Assign the document sequentially to User / Group based on decision table bez pól." width="800"><figcaption><p>Karta pierwszego użytkownika wypełniona, plus karta sekwencyjna bez pól</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-04-task-settings-pl.png" alt="Zadanie Sprawdź fakturę z wysokim priorytetem i włączoną wysyłką wiadomości e-mail." width="326"><figcaption><p>W opisie wskaż, co trzeba zrobić. W tym przykładzie odbiorca ma sprawdzić fakturę i ją zatwierdzić.</p></figcaption></figure>
 
 ### Inne karty tabeli decyzyjnej
 
 | Karta                                                                                                  | Zastosowanie                                                                          |
 | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| *Assign the document sequentially to user/group based on decision table, with priority of …*          | Jak karta sekwencyjna powyżej, ale priorytet ustawiasz na karcie samodzielnie |
-| *Assign the document to and create a task … return of decision table. Set an assignment priority of …* | Przypisanie sekwencyjne oraz zadanie w jednej karcie                                |
-| *Assign the first returned user of the decision table to the supplier*                                 | Workflow dostawców: ustawia odpowiedzialnego użytkownika dostawcy                      |
+| Przypisanie sekwencyjne z określonym priorytetem | Priorytet ustawiasz na karcie. |
+| Przypisanie i utworzenie zadania z określonym priorytetem przypisania | Jedna karta łączy przypisanie sekwencyjne z utworzeniem zadania. |
+| Przypisanie pierwszego użytkownika do dostawcy | Pierwszy użytkownik z wyników odpowiada za dostawcę. |
 
 ---
 
@@ -131,23 +131,23 @@ To, która osoba otrzyma dokument, zależy od karty:
 
 > ⚠️ Kilka dopasowań **nie** oznacza, że wszyscy ci użytkownicy muszą zatwierdzić dokument. Nie polegaj na kolejności wierszy w tabeli. Jeśli kolejność ma znaczenie, ustaw priorytety w tabeli i użyj karty sekwencyjnej.
 
-<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-en.png" alt="Porównanie trzech kart Then: przypisanie pierwszemu użytkownikowi i utworzenie zadań, przypisanie sekwencyjne bez pól oraz utworzenie zadań z wyników, każda z jednolinijkowym opisem." width="800"><figcaption><p>Która karta Then do jakiego zadania</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/decision-table-routing-06-which-card-pl.png" alt="Porównanie przypisania pierwszemu użytkownikowi, przypisania sekwencyjnego i tworzenia zadań." width="800"><figcaption><p>Wybierz kartę w zależności od tego, kto ma otrzymać dokument i czy potrzebujesz zadań.</p></figcaption></figure>
 
 ---
 
 ## Przetestuj konfigurację
 
-Testuj wyłącznie z użytkownikami testowymi i dokumentami testowymi. Karta And naprawdę uruchamia tabelę decyzyjną, również w trybie testowym.
+Używaj wyłącznie testowych kont i dokumentów. Karta **I** uruchamia tabelę decyzyjną również w trybie testowym.
 
 | #   | Test                                   | Oczekiwany wynik                                     |
 | --- | -------------------------------------- | --------------------------------------------------- |
-| 1   | Centrum kosztów 4711, kwota 1,000.00       | Reviewer A                                          |
-| 2   | Centrum kosztów 4711, kwota 1,000.01       | Reviewer B                                          |
+| 1 | Centrum kosztów 4711, kwota 1 000,00 | Recenzent A |
+| 2 | Centrum kosztów 4711, kwota 1 000,01 | Recenzent B |
 | 3   | Centrum kosztów 9999 (żadna reguła nie pasuje)      | Pomarańczowa ścieżka → ścieżka zastępcza                              |
 | 4   | Pasują obie reguły (nakładające się kwoty)  | Zależy od karty (zob. "Gdy pasuje kilka reguł") |
-| 5   | Returned data ustawione na *Do not store*     | Nic nie zostaje przypisane                                 |
-| 6   | Zwrócony użytkownik został usunięty           | Error → ścieżka zastępcza                                    |
+| 5 | W polu **Przechowuj Dane** wybierasz **Nie przechowywać**. | Kolejna karta nie może przypisać dokumentu na podstawie wyników. |
+| 6 | Usunięto użytkownika z wyników tabeli. | Ścieżka **Błąd** uruchamia działanie zastępcze. |
 
-Sprawdź wynik na samym dokumencie (osoba przypisana i zadania) oraz w logu workflow.
+Sprawdź na dokumencie, komu go przypisano i jakie zadania powstały. Następnie sprawdź w dzienniku przepływu pracy, którą ścieżkę wybrał system.
 
 [Kontynuuj naukę](./) · [Pakiet szkoleniowy](workflow-training-kit.md)

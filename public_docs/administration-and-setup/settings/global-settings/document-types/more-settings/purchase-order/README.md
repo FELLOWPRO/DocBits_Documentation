@@ -1,16 +1,16 @@
 # Orden de compra
 
-La tarjeta **Purchase Order** de **More Settings** de un tipo de documento controla cómo se comparan los documentos de ese tipo con los pedidos de compra. La configuración se aplica a un tipo de documento cada vez, así que abra primero el tipo de documento que desea cambiar en **Settings → Document Processing → Document Types**.
+La sección **Orden de compra** permite configurar para cada tipo de documento cómo se concilia con los pedidos de compra.
 
 Para encontrar la configuración de una factura, por ejemplo:
 
-1. Abra **Settings → Document Processing → Document Types**.
-2. Busque la tarjeta **Invoice** y seleccione su icono de engranaje (**More Settings**).
-3. Abra la sección **Purchase Order** para revisar sus opciones de coincidencia y validación.
+1. Abra **Ajustes → Tipos de Documento**.
+2. En la tarjeta **Factura**, seleccione el engranaje **Más ajustes** de la esquina superior derecha.
+3. Despliegue **Orden de compra** para revisar las opciones de conciliación y validación.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Imagen · inglés</em> — La tarjeta Invoice. Use el icono de engranaje para abrir More Settings; los demás controles se aplican al tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-es.png" alt="Tarjeta «Factura» con el engranaje «Más ajustes» arriba a la derecha" width="800"><figcaption><p>El engranaje abre la configuración de este tipo de documento.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Imagen · inglés</em> — La sección Purchase Order en More Settings, mostrada cerrada. Despliegue su encabezado para ver las opciones.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-po-0101-es.png" alt="Sección «Orden de compra» contraída con el subtítulo «Coincidencia y validación de órdenes de compra»" width="800"><figcaption><p>Seleccione «Orden de compra» para ver las opciones de conciliación.</p></figcaption></figure>
 
 Empiece por las reglas de coincidencia y las tolerancias y después ajuste el comportamiento en torno a la coincidencia y la exportación:
 

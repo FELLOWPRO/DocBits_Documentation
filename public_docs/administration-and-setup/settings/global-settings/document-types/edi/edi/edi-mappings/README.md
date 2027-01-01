@@ -4,13 +4,13 @@ Las páginas de mapeo EDI son tablas de referencia. Cada fila nombra un campo de
 
 Para encontrar la jerarquía de mapeo en la aplicación actual:
 
-1. Abra **Ajustes → Procesamiento de documentos → Tipos de documentos** y busque el tipo de documento que utiliza para el documento electrónico, por ejemplo **Factura**.
-2. Seleccione **E-Doc** en la tarjeta de ese tipo de documento. La vista siguiente agrupa las partes de mapeo disponibles por formato de documento electrónico.
-3. Busque **EDI** en la lista de formatos y expanda el grupo. La jerarquía ilustrada contiene **Structure Descriptor**, **Transformation**, **Preview** y **Extraction Paths**. Las columnas muestran el nombre, el estado, el tipo, la versión y la fecha de la última modificación de cada parte.
+1. Abra **Ajustes → Tipos de Documento** y busque el tipo de documento que utiliza para el documento electrónico, por ejemplo **Factura**.
+2. En la parte inferior de la tarjeta **Factura**, seleccione **E-Doc** para ver las asignaciones por formato.
+3. Busque **EDI** en la lista de formatos y expanda el grupo. La jerarquía ilustrada contiene **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** y **EXTRACTION PATHS**. Las columnas muestran el nombre, el estado, el tipo, la versión y la fecha de la última modificación de cada parte.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="Tarjeta del tipo de documento Factura con el enlace E-Doc en su pie"><figcaption><em>Imagen · inglés</em> — Seleccione E-Doc en la tarjeta del tipo de documento correspondiente. Este ejemplo utiliza Factura.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-invoice-0101-es.png" alt="Tarjeta «Factura» con el enlace «E-Doc» al pie" width="800"><figcaption><p>Para ver las asignaciones EDI, seleccione «E-Doc» en el tipo de documento correspondiente.</p></figcaption></figure>
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc228-edi-hierarchy-en-20261030.png" alt="Grupo de mapeo EDI expandido con Structure Descriptor, Transformation, Preview y Extraction Paths, con los tipos JSON y XSLT"><figcaption><em>Imagen · inglés</em> — El grupo EDI expandido. La columna Status muestra si un archivo es la versión Default o una versión Custom de su organización.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/doc-type-edi-0101-es.png" alt="Grupo EDI con la descripción de la estructura, la transformación, la vista previa y las rutas de extracción" width="800"><figcaption><p>En la columna «Estado», «Defecto» indica que se usa el archivo predeterminado. Para ver si hay una versión personalizada, consulte el estado de cada archivo.</p></figcaption></figure>
 
 Abra la página del tipo de mensaje con el que trabaja:
 

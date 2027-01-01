@@ -8,7 +8,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4" %}
 
-**Video:** Scheda: Assegna il documento a un utente · 0:53 · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.vtt)
+**Video:** Scheda: Assegna il documento a un utente · 0:52 · [Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.vtt)
 
 <details>
 
@@ -22,7 +22,7 @@ La scheda Assegna il documento all'utente dà il documento a un utente: scegli l
 
 Con l'albero decisionale attivo, la scheda prende il primo utente restituito da una scheda tabella delle decisioni precedente nel Workflow. Se la tabella non ha restituito alcun utente, l'utente sulla scheda riceve il documento. La versione due assegna sempre l'utente sulla scheda.
 
-**Esempio: approvatore dalla tabella, riserva sulla scheda** · [0:39](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4#t=39.383)
+**Esempio: approvatore dalla tabella, riserva sulla scheda** · [0:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-assign-user/v1/it.mp4#t=37.783)
 
 Per esempio, una tabella delle decisioni restituisce l'approvatore per l'importo della fattura, e la scheda di assegnazione lo usa. Se la tabella non trova nessuno, Alex Example riceve la fattura.
 

@@ -24,11 +24,11 @@ Karta Change status ustawia dokument na nowy status, na przykład Rejected.
 
 **Trigger workflows** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/en.mp4#t=10.116)
 
-Trigger workflows decyduje, co dzieje się dalej. Gdy jest włączone, a nowy status należy do tych, które uruchamiają procesy, na przykład Ready for validation, procesy uruchamiają się ponownie dla tego dokumentu.
+Trigger workflows decyduje, co dzieje się dalej. Gdy jest włączone, a nowy status należy do tych, które uruchamiają Workflows, na przykład Ready for validation, Workflows uruchamiają się ponownie dla tego dokumentu.
 
 **Wyłączone: brak pętli** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/en.mp4#t=23.05)
 
-Jeśli proces ustawia status, który ponownie uruchamia ten sam proces, może on wpaść w pętlę. Wyłącz Trigger workflows, gdy zmiana statusu nie powinna uruchamiać żadnych procesów.
+Jeśli Workflow ustawia status, który ponownie uruchamia ten sam Workflow, może on wpaść w pętlę. Wyłącz Trigger workflows, gdy zmiana statusu nie powinna uruchamiać żadnych Workflows.
 
 **Przykład: odrzucenie, brak nowego startu** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/en.mp4#t=35.416)
 
@@ -57,30 +57,30 @@ Ustawienie statusu nie wykonuje kroku, który się za nim kryje. Na przykład **
 
 ### Trigger Workflows (tylko wersja 3)
 
-Decyduje, czy zmiana statusu może uruchamiać procesy.
+Decyduje, czy zmiana statusu może uruchamiać Workflows.
 
-* **false:** ta zmiana statusu nie uruchamia żadnego procesu. Użyj tej opcji, chyba że inny proces ma kontynuować pracę z dokumentem w jego nowym statusie.
-* **true:** DocBits uruchamia procesy, których warunki pasują do dokumentu w jego nowym statusie. Startują one po zakończeniu bieżącego procesu. Karta na nie nie czeka i nie pokazuje, czy się powiodły; zobacz Workflow log.
+* **false:** ta zmiana statusu nie uruchamia żadnego Workflow. Użyj tej opcji, chyba że inny Workflow ma kontynuować pracę z dokumentem w jego nowym statusie.
+* **true:** DocBits uruchamia Workflows, których warunki pasują do dokumentu w jego nowym statusie. Startują one po zakończeniu bieżącego Workflow. Karta na nie nie czeka i nie pokazuje, czy się powiodły; zobacz Workflow log.
 
-Zawsze wybierz wartość. Przy **true** upewnij się, że proces zawierający tę kartę sam nie pasuje do nowego statusu, bo w przeciwnym razie uruchomi się po raz drugi. Zobacz [Zmiana statusu bez ponownego uruchamiania procesu](../../../workflow-learning-path/status-and-reentry.md).
+Zawsze wybierz wartość. Przy **true** upewnij się, że Workflow zawierający tę kartę sam nie pasuje do nowego statusu, bo w przeciwnym razie uruchomi się po raz drugi. Zobacz [Zmiana statusu bez ponownego uruchamiania Workflow](../../../workflow-learning-path/status-and-reentry.md).
 
 ## Wersje karty
 
-| Wersja | Ustawienia | Uruchamia procesy po zmianie |
+| Wersja | Ustawienia | Uruchamia Workflows po zmianie |
 | --- | --- | --- |
 | **1** | Status | Tak, zawsze |
 | **2** | Status | Tak, zawsze |
 | **3** | Status, Trigger Workflows | Tylko z **Trigger Workflows** = **true** |
 
-Wersje 1 i 2 działają tak samo. Wersja 3 dodaje **Trigger Workflows**, dzięki czemu możesz zdecydować, czy nowy status uruchamia inne procesy. W nowych procesach używaj wersji 3. Jeśli istniejącą kartę przełączysz z wersji 3 z powrotem na starszą wersję, **Trigger Workflows** przestaje obowiązywać i każda zmiana statusu może ponownie uruchamiać procesy.
+Wersje 1 i 2 działają tak samo. Wersja 3 dodaje **Trigger Workflows**, dzięki czemu możesz zdecydować, czy nowy status uruchamia inne Workflows. W nowych Workflows używaj wersji 3. Jeśli istniejącą kartę przełączysz z wersji 3 z powrotem na starszą wersję, **Trigger Workflows** przestaje obowiązywać i każda zmiana statusu może ponownie uruchamiać Workflows.
 
 ## Warto wiedzieć
 
-* **Ten sam status, brak efektu.** Jeśli dokument ma już wybrany status, nic się nie zmienia i żaden proces nie startuje.
-* **Archived nigdy nie uruchamia procesów**, w żadnej wersji.
+* **Ten sam status, brak efektu.** Jeśli dokument ma już wybrany status, nic się nie zmienia i żaden Workflow nie startuje.
+* **Archived nigdy nie uruchamia Workflows**, w żadnej wersji.
 * **Webhooks nie są objęte zmianą.** Webhooks dla zmian statusu są wysyłane niezależnie od tego, co wybierzesz w **Trigger Workflows**.
 * **Zmiana może zostać odrzucona.** Jeśli Twoja organizacja blokuje zakończone dokumenty, dokument w statusie **Finished** można przenieść tylko do **Archived** lub **Error**. Każda inna zmiana jest odrzucana, status pozostaje bez zmian, a Workflow log pokazuje błąd.
-* **Testy tylko symulują.** W teście karty lub w Advanced Test w workflow designer kolejne karty widzą nowy status, ale status nie jest zapisywany i żaden proces nie startuje.
+* **Testy tylko symulują.** W teście karty lub w Advanced Test w workflow designer kolejne karty widzą nowy status, ale status nie jest zapisywany i żaden Workflow nie startuje.
 
 ## Przykład
 
@@ -89,4 +89,4 @@ Wersje 1 i 2 działają tak samo. Wersja 3 dodaje **Trigger Workflows**, dzięki
 1. Warunki: **Document type** to _Invoice_ i **Document status** **Is** **Ready for validation**.
 2. **Change Status to** (wersja 3): **Status** = **Pending Approval**, **Trigger Workflows** = **false**.
 
-**Wynik:** faktura przechodzi do **Pending Approval** i czeka na zatwierdzenie. Zmiana nie uruchamia żadnego innego procesu, a ten proces nie uruchamia się ponownie, bo dokument nie ma już statusu **Ready for validation**.
+**Wynik:** faktura przechodzi do **Pending Approval** i czeka na zatwierdzenie. Zmiana nie uruchamia żadnego innego Workflow, a ten Workflow nie uruchamia się ponownie, bo dokument nie ma już statusu **Ready for validation**.

@@ -10,7 +10,7 @@ Le panneau **Properties** à droite du générateur est toujours ouvert et suit 
 2. Sélectionnez **Edit** sur la mise en page à modifier. Le Layout Builder s’ouvre sur l’onglet **Fields**.
 3. Sélectionnez le champ sur le canevas, ou une ligne dans l’onglet **Structure** ou **Fields**. Le champ est mis en évidence sur le canevas et le panneau **Properties** l’affiche : le libellé et, juste sous le titre, le nom technique du champ avec une icône de copie.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder with the Invoice number field selected on the Invoice canvas; the Properties panel on the right shows the label Invoice number, the technical name invoice_id with a copy icon and the Display section with Element Width in Percentage 50 and the presets 25, 33, 50, 66, 75 and 100"><figcaption><p><em>Illustration · anglais</em> — Le panneau Properties affiche le champ sélectionné, ici <strong>Invoice number</strong> avec le nom technique <code>invoice_id</code>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-field-20270101-fr.png" alt="Le numéro de facture est sélectionné. Son nom technique, invoice_id, apparaît à droite." width="750"><figcaption><p>Le numéro de facture est sélectionné. Son nom technique, invoice_id, apparaît à droite.</p></figcaption></figure>
 
 Lisez le nom technique du champ avant de modifier une option. Deux champs peuvent porter le même libellé, par exemple deux champs nommés **Delivery date**, et seul le nom technique permet de les distinguer.
 
@@ -18,7 +18,7 @@ Lisez le nom technique du champ avant de modifier une option. Deux champs peuven
 
 Le panneau regroupe ses options en sections repliables. Seules les sections qui s’appliquent à l’élément sélectionné sont affichées — un élément de texte, par exemple, n’a pas de section **Behaviour**. Sélectionnez le titre d’une section pour l’ouvrir ou la fermer.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Properties panel of the Invoice number field with the Display section open showing Label, Field Name, Display Label On Left, Element Width in Percentage with the presets 25 to 100 and Is Textarea, and the Behaviour section open showing Readonly, Hidden and Tab index"><figcaption><p><em>Illustration · anglais</em> — <strong>Display</strong> et <strong>Behaviour</strong> du champ sélectionné.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-display-20270101-fr.png" alt="Avec une largeur de 50 %, le numéro de facture occupe la moitié de la ligne." width="340"><figcaption><p>Avec une largeur de 50 %, le numéro de facture occupe la moitié de la ligne.</p></figcaption></figure>
 
 | Section | Options | Ce qu’elle modifie |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Le panneau regroupe ses options en sections repliables. Seules les sections qui 
 
 **Element Width in Percentage** accepte un nombre ; les préréglages **25**, **33**, **50**, **66**, **75** et **100** à côté le définissent en un clic. Un champ à **50** occupe la moitié de sa ligne ; deux champs à **50** tiennent côte à côte.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties panel scrolled to the Behaviour, Values & lists and Automation sections: Readonly, Hidden and Tab index, then Select AI modeltype, Select list of values, Field length and Banned keywords, then Run workflow on change and Run script on Change"><figcaption><p><em>Illustration · anglais</em> — <strong>Values & lists</strong> et <strong>Automation</strong> pour le même champ.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-values-20270101-fr.png" alt="Sous les réglages de lecture seule et de visibilité figurent les listes de valeurs et les actions déclenchées en cas de modification." width="340"><figcaption><p>Sous les réglages de lecture seule et de visibilité figurent les listes de valeurs et les actions déclenchées en cas de modification.</p></figcaption></figure>
 
 **Banned keywords** accepte une liste séparée par des virgules, par exemple `_, *`. **Field length** limite le nombre de caractères que le champ accepte.
 

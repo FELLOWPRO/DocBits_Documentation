@@ -52,7 +52,7 @@ Dieser Aufbau funktioniert nicht. Zwei Pfade nebeneinander sehen gleich aus, abe
 
 Der Test führt zuerst beide Tabellen aus, dann beide Zuweisungskarten. Beide lesen das Ergebnis der zweiten Tabelle: Die Gruppe wird zweimal eingereiht, die Genehmiger gehen verloren. Jede Karte zeigt trotzdem Erfolg, nichts warnt Sie. Nutzen Sie die Kette.
 
-**Ein fester letzter Genehmiger: Priorität 99** · [2:21](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-two-step/v2/de.mp4#t=141.716)
+**Ein fester letzter Genehmiger: Priorität 99** · [2:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-two-step/v2/de.mp4#t=142.716)
 
 In einem Standard-Workflow kann ein fester Genehmiger immer zuletzt kommen: Weisen Sie die Benutzer der Entscheidungstabelle zu, dann fügen Sie eine Karte hinzu, die einen Benutzer mit hoher Priorität zuweist, zum Beispiel 99.
 

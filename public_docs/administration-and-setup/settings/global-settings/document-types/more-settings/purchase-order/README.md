@@ -1,16 +1,16 @@
 # Ordem de compra
 
-O cartão **Purchase Order** nas **More Settings** de um tipo de documento controla como documentos desse tipo são correspondidos com ordens de compra. As configurações valem para um tipo de documento por vez, então abra primeiro o tipo de documento que deseja alterar em **Settings → Document Processing → Document Types**.
+Na seção **Ordem de compra**, defina como o DocBits associa cada tipo de documento às ordens de compra.
 
 Para encontrar, por exemplo, as configurações de uma fatura:
 
-1. Abra **Settings → Document Processing → Document Types**.
-2. Localize o cartão **Invoice** e selecione o ícone de engrenagem (**More Settings**).
-3. Abra a seção **Purchase Order** para revisar as opções de correspondência e validação.
+1. Abra **Configurações → Tipos de documentos**.
+2. No cartão **Fatura**, selecione a engrenagem **Mais configurações** no canto superior direito.
+3. Expanda **Ordem de compra** para consultar as opções de correspondência e validação.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Imagem · inglês</em> — O cartão Invoice. Use o ícone de engrenagem para abrir as More Settings; os demais controles se aplicam ao tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-pt.png" alt="Cartão “Fatura” com a engrenagem “Mais configurações” no canto superior direito" width="800"><figcaption><p>A engrenagem abre as configurações desse tipo de documento.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Imagem · inglês</em> — A seção Purchase Order nas More Settings, mostrada fechada. Expanda o cabeçalho para ver as opções.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-po-0101-pt.png" alt="Seção “Ordem de compra” recolhida com o subtítulo “Conciliação e Validação de Pedidos de Compra”" width="800"><figcaption><p>Selecione “Ordem de compra” para ver as opções de correspondência.</p></figcaption></figure>
 
 Comece pelas regras de correspondência e pelas tolerâncias e depois ajuste o comportamento em torno da correspondência e da exportação:
 

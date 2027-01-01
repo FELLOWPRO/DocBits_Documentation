@@ -12,8 +12,6 @@ Die **Swiss QR Bill** ist der nationale Zahlungsbeleg-Standard, der seit dem 30.
 
 Swiss QR Bills folgen dem **ISO-20022**-Zahlungsstandard und werden in zwei Versionen ausgegeben: **v1.0** (früher Rollout) und **v2.0** (aktuell). Der DocBits-Extraktor unterstützt beide. Erkannte Payloads liefern ein vollständiges Feldset — Zahlungsempfänger, Einzahler, IBAN / QR-IBAN, Betrag, Währung, Referenztyp (QRR, SCOR oder NON), strukturierte und unstrukturierte Nachrichten sowie alternative Zahlungsverfahren.
 
-<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="Ein Swiss-QR-Bill-Zahlteil mit dem QR-Code, den DocBits decodiert"><figcaption><p>Beispiel eines QR-Codes, den DocBits in Zahlungsfelder decodiert.</p></figcaption></figure>
-
 ### Erkennung
 
 - Magic-Präfix: `SPC\n0100` (v1.0) oder `SPC\n0200` (v2.0)
@@ -64,4 +62,6 @@ Alle Felder verwenden das Präfix `swissqr_`:
 
 ### So aktivieren Sie die Funktion
 
-Eine standardspezifische Konfiguration ist nicht nötig. Die Erkennung ist Teil des allgemeinen Schalters **Bar-Code / QR-Code-Extraktion**. Die Schritte finden Sie unter [So aktivieren Sie die Bar-Code / QR-Code-Extraktion](README.md#so-aktivieren-sie-die-bar-code--qr-code-extraktion), eine Übersicht aller Payment-QR-Code-Standards unter [Payment-QR-Code-Standards](README.md#payment-qr-code-standards).
+Eine standardspezifische Konfiguration ist nicht nötig. Die Erkennung ist Teil des allgemeinen Schalters **Barcode-/QR-Code-Extraktion**. Die Schritte finden Sie unter [So aktivieren Sie die Bar-Code / QR-Code-Extraktion](README.md#so-aktivieren-sie-die-bar-code-qr-code-extraktion), eine Übersicht aller Payment-QR-Code-Standards unter [Payment-QR-Code-Standards](README.md#payment-qr-code-standards).
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-de-11643.png" alt="Die Extraktion ist aktiviert und QRCODE ist ausgewählt."><figcaption><p>Prüfen Sie für Schweizer QR-Rechnungen, ob QRCODE ausgewählt ist. Behalten Sie die anderen Formate bei, die Ihr Team verwendet.</p></figcaption></figure>

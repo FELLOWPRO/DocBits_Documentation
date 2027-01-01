@@ -16,17 +16,17 @@
 
 ## 开启审批
 
-打开 **Settings → Document Processing → Document Types**，选择文档类型卡片上的齿轮图标以打开 **More Settings**，然后展开 **Approval & Rejection**。更改开关时设置即被保存；请重新加载页面以检查所存储的内容。
+打开 **Settings → Document Processing → Document Types**，选择文档类型卡片上的齿轮图标以打开 **More Settings**，然后展开 **批准与拒绝**。更改开关时设置即被保存；请重新加载页面以检查所存储的内容。
 
 | 设置 | 作用 |
 | --- | --- |
-| Approve before export | 在文档继续导出之前需要审批决定。 |
-| Approve before export V2 | 使用较新的审批屏幕。开启 V2 后，**Ready for approval** 屏幕会显示重新构建的审批表单，可为审批人限制字段。若保持 V2 关闭，则沿用之前的审批屏幕。文档在哪里等待审批，请参阅[文档状态](../../../../../../end-user-and-partner-section/end-user-section/dashboard/document-status.md)。 |
-| Second Approval | 在配置的流程中添加第二个审批阶段。 |
-| [Approval History](approval-history.md) | 在审批屏幕和字段验证中显示谁批准或拒绝了文档、何时以及附有什么备注。 |
-| [Approval Stamp](approval-stamp.md) | 文档被批准时，在文档上盖上带有审批人姓名和日期的印章。 |
+| 导出前审批 | 在文档继续导出之前需要审批决定。 |
+| 导出前需批准 V2 | 使用较新的审批屏幕。开启 V2 后，**Ready for approval** 屏幕会显示重新构建的审批表单，可为审批人限制字段。若保持 V2 关闭，则沿用之前的审批屏幕。文档在哪里等待审批，请参阅[文档状态](../../../../../../end-user-and-partner-section/end-user-section/dashboard/document-status.md)。 |
+| 第二次批准 | 在配置的流程中添加第二个审批阶段。 |
+| [批准历史](approval-history.md) | 在审批屏幕和字段验证中显示谁批准或拒绝了文档、何时以及附有什么备注。 |
+| [批准印章](approval-stamp.md) | 文档被批准时，在文档上盖上带有审批人姓名和日期的印章。 |
 
-审核人看到的表单在同一张卡片中设计；请参阅下面的[设计审批表单](#设计审批表单)。
+审核人看到的表单在同一张卡片中设计；请参阅下面的[设计审批表单](#she-ji-shen-pi-biao-dan)。
 
 {% hint style="warning" %}
 开启审批会改变此类型每份新文档的流转路径。在获准的审核人采取行动之前，文档会一直等待决定，因此请先确认审核人和权限。仅有审批历史并不能证明文档已到达 ERP。
@@ -48,21 +48,21 @@
 
 ## 设计审批表单
 
-每个审批步骤都会向审核人显示自己的表单。请在开启该步骤之前设计好表单，这样审核人才能按正确的顺序看到正确的字段。
+请先配置好各阶段的表单，再用测试文档验证整个流程，确认无误后再处理实际发票。
 
-开启 **Approve before export** 后，面板会在每个审批步骤旁显示一个链接。选择该链接即可打开相应表单的表单构建器：
+选择相应阶段的链接，即可打开表单设计器。
 
 | 面板中的链接 | 位于 | 审核人看到的表单 |
 | --- | --- | --- |
-| **DESIGN APPROVAL FORM** | **Approve before export** | 等待审批的文档所用的标准审批表单。 |
-| **DESIGN APPROVAL FORM V2** | **Approve before export V2** | 较新审批屏幕的审批表单。 |
-| **DESIGN SECOND APPROVAL FORM** | **Second Approval** | 第二个审批步骤的表单。 |
-| **DESIGN IN REVIEW FORM** | 单独一行，**Approve before export** 开启时显示 | 审核人检查处于审核中的文档时使用的表单。 |
-| **DESIGN REJECT FORM** | 单独一行 | 审核人拒绝文档时使用的表单，用于记录理由。 |
+| **设计批准表** | **导出前审批** | 等待审批的文档所用的标准审批表单。 |
+| 审批表单 V2 | **导出前需批准 V2** | 较新审批屏幕的审批表单。 |
+| 二次审批表单 | **第二次批准** | 第二个审批步骤的表单。 |
+| **设计评审表** | 单独一行，**导出前审批** 开启时显示 | 审核人检查处于审核中的文档时使用的表单。 |
+| **设计拒绝表** | 单独一行 | 审核人拒绝文档时使用的表单，用于记录理由。 |
 
-只有在相应步骤开启时才会出现对应的链接。只要 **Approve before export** 开启，就会显示 **Design In Review Form** 一行；**Design Reject Form** 一行在面板中始终可用。上面示例中的面板已开启 **Approve before export**，因此已经显示 **DESIGN APPROVAL FORM** 链接以及 **Design In Review Form** 和 **Design Reject Form** 两行：
+启用二次审批后，面板旁边会显示对应的表单设计链接。即使未开启审批，仍可设计拒绝表单。
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Approval and Rejection 面板，显示 DESIGN APPROVAL FORM 链接以及 Design In Review Form 和 Design Reject Form 两行"><figcaption><em>图示语言 · 英语</em> — 各审批步骤及其 Design 链接。每个链接都会打开该步骤的表单构建器。</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-forms-20270101-zh.png" alt="审批、审核和拒绝表单的设计入口。"><figcaption><p>此示例中已开启导出前审批和审批历史记录。</p></figcaption></figure>
 
 选择链接会打开该表单的**表单构建器**。它与用于文档布局的构建器相同：顶部栏以语言-来源选择器（这里是 **DEFAULT**）开头，后面是一个彩色徽章，标明您正在编辑的表单：**Approval**、**Review** 或 **Reject**。左侧面板有三个选项卡：
 

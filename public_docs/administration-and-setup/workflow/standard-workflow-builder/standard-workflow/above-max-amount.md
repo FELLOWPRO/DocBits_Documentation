@@ -1,6 +1,6 @@
 # Powyżej maksymalnej kwoty
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-approval-above-limit-pl.png" alt="Kwota faktury oczekującej na zatwierdzenie przekracza limit osoby zatwierdzającej. Faktura trafia do osoby na wyższym poziomie akceptacji."><figcaption><p>W tym przykładzie pole „approver max amount” określa limit, a „next level approver” wskazuje kolejną osobę zatwierdzającą. Dostosuj pola do swojej konfiguracji i wybierz zastępcę przed zapisaniem.</p></figcaption></figure>
 
 Ten tytuł wskazuje, że reguła została zaprojektowana do obsługi przypadków, w których suma faktury jest większa niż maksymalna kwota, do której obsługi upoważniony jest osoba zatwierdzająca.
 

@@ -1,96 +1,93 @@
 # Impostazioni Avanzate
 
-In alcuni documenti, le strutture delle tabelle possono essere complesse, con più righe, contenenti informazioni raggruppate o includendo righe extra non necessarie. Le _Impostazioni Avanzate_ in modalità di addestramento ti consentono di ottimizzare l'estrazione delle tabelle per tali casi, migliorando precisione e coerenza.
+Il primo articolo di un ordine occupa tre righe, il successivo una sola. Come fa DocBits a capire quali righe appartengono allo stesso articolo? Durante l’addestramento puoi indicare dove finisce l’intestazione, come raggruppare le righe e dove separare il testo tra due colonne.
 
-Per accedere a queste impostazioni, attiva la **Modalità di Addestramento** e clicca sull'icona a ingranaggio **Impostazioni** nella barra delle azioni in alto:
+Apri la schermata di estrazione delle tabelle e attiva **Modalità di allenamento**. Se non vedi ancora una tabella, avvia il rilevamento automatico. Fai clic sull’ingranaggio **Impostazioni** sopra la tabella rilevata. Espandi **Impostazioni avanzate** per vedere le opzioni di raggruppamento.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-gear-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-gear-20270101-it.png" alt="Modalità di allenamento attiva e ingranaggio delle impostazioni sopra la tabella" width="593"><figcaption></figcaption></figure>
 
 ## Conteggio Righe Intestazione
 
-**Usa questa impostazione per definire quante righe compongono l'intestazione della tabella.**
+Conta le righe che contengono i nomi delle colonne e le unità di misura. Se nella prima riga compare «Prezzo» e subito sotto «in EUR», entrambe fanno parte dell’intestazione.
 
-Alcune tabelle hanno intestazioni su più righe. Ad esempio, l'intestazione di questa tabella si estende su due righe:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Nomi delle colonne nella prima riga dell’intestazione e valute nella seconda"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png)
+In questo esempio, inserisci **2** nel campo **Conteggio delle righe dell'intestazione**.
 
-Imposta il **Conteggio righe intestazione** di conseguenza:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-row-count-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-header-20270101-it.png" alt="Numero di righe dell’intestazione impostato su 2" width="700"><figcaption></figcaption></figure>
 
 ### Perché è importante?
 
-Se non imposti questo, DocBits potrebbe considerare la seconda riga come dati anziché parte dell'intestazione, portando a errori di estrazione:
+Se indichi una sola riga, DocBits potrebbe interpretare la seconda come un articolo. Confronta il primo articolo estratto con quello del documento originale.
 
-**Prima:**
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png" alt="Prima della correzione, la seconda riga dell’intestazione compare tra i dati."><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png)
-
-Dopo:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png" alt="Dopo la correzione, la tabella inizia con il primo articolo."><figcaption></figcaption></figure>
 
 ## Sposta Righe Extra nel Cestino
 
-**Usa questa opzione per eliminare voci su più righe non desiderate, come descrizioni troppo lunghe.**
+La descrizione di un articolo può continuare su più righe. Prima di scartarle, controlla se le righe successive contengono informazioni utili, ad esempio un codice articolo.
 
-In questo esempio, la descrizione si estende su più righe, ma solo la prima riga è rilevante:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Articoli con descrizioni su più righe nel documento originale"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png)
+Se ti serve solo la prima riga di ogni articolo, seleziona **Rifiuti** nel campo **Spostare le righe extra in**.
 
-Abilita **Sposta righe extra nel Cestino** per rimuovere il testo superfluo:
+<figure><img src="../../../../.gitbook/assets/training-advanced-trash-20270101-it.png" alt="Rifiuti selezionato come destinazione delle righe aggiuntive" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-move-extra-rows-en-20261014.png)
-
-**Risultato dopo la mappatura:**
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png" alt="Tabella estratta con una riga per articolo"><figcaption></figcaption></figure>
 
 ## Numero Minimo di Righe Raggruppate
 
-**Usa questa opzione quando le righe devono essere raggruppate sotto una riga principale (es. articoli con più sottorighe).**
+Se ogni articolo occupa due righe, sei righe corrispondono a tre articoli. Inserisci **2** in **Righe minime raggruppate**. Questo valore indica quante righe servono per formare un gruppo.
 
-Qui, solo tre righe su sei sono rilevanti. Due colonne chiave sono mappate (es. Posizione, Descrizione), mentre altre sono considerate campi personalizzati.
+<figure><img src="../../../../.gitbook/assets/training-advanced-min-20270101-it.png" alt="Minimo di due righe per gruppo" width="700"><figcaption></figcaption></figure>
 
-Inizia impostando il **Conteggio righe intestazione** e il **Numero minimo di righe raggruppate**:
+Per scartare anche le righe aggiuntive, seleziona **Rifiuti**.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-min-grouped-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-mintrash-20270101-it.png" alt="Due righe di intestazione, almeno due righe per gruppo e Rifiuti come destinazione" width="700"><figcaption></figcaption></figure>
 
-Abilita anche **Sposta righe extra nel Cestino** per pulire i dati non rilevanti.
+Apri il menu della colonna che identifica il gruppo, ad esempio *Posizione*. Scegli **File di gruppo** per raggruppare le righe. Verifica che ogni posizione compaia una volta sola.
 
-Successivamente, definisci la colonna chiave di raggruppamento, ad es. _Posizione_:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png" alt="Menu della colonna con il comando per raggruppare le righe"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png" alt="Risultato del raggruppamento per posizione"><figcaption></figcaption></figure>
 
-**Risultato:**
+## Massimo di righe raggruppate
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png)
+Se di solito ogni articolo occupa due o tre righe, inserisci **3** in **Massimo di righe raggruppate**. Un blocco di quattro righe rimane separato e puoi controllarlo a parte. Lascia il campo vuoto se non vuoi impostare un limite superiore.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-max-20270101-it.png" alt="Minimo di due righe e massimo di tre per gruppo" width="700"><figcaption></figcaption></figure>
+
+## Colonne di gruppo distinte
+
+Se lo stesso identificativo compare più volte, seleziona **Colonne di gruppo distinte**. DocBits mostra il valore solo la prima volta. Nei gruppi successivi con lo stesso identificativo, la cella corrispondente resta vuota. I valori nelle altre colonne rimangono invariati.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-unique-20270101-it.png" alt="Opzione Colonne di gruppo distinte selezionata" width="700"><figcaption></figcaption></figure>
 
 ## Raggruppamento Inverso
 
-**Usa questa opzione quando la riga di raggruppamento appare** _**dopo**_ **le righe che dovrebbe raggruppare.**
+Quando il numero di posizione si trova sotto la descrizione, le righe che lo precedono appartengono a quella posizione.
 
-Se la riga che dovrebbe essere raggruppata con altri dati appare _sopra_ la chiave di raggruppamento, abilita questa opzione:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Descrizione sopra la riga con il numero di posizione e l’importo"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png)
+Seleziona **Raggruppamento inverso** e raggruppa le righe in base alla colonna che contiene l’identificativo. Controlla in particolare il primo e l’ultimo articolo.
 
-Abilita il **Raggruppamento inverso**, raggruppa per una colonna principale (es. Importo Netto), e usa **Sposta righe extra nel Cestino** se necessario:
+<figure><img src="../../../../.gitbook/assets/training-advanced-reverse-20270101-it.png" alt="Raggruppamento inverso attivo e Rifiuti come destinazione delle righe aggiuntive" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-dialog-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png" alt="Descrizioni associate alle posizioni indicate sotto ciascuna di esse"><figcaption></figcaption></figure>
 
-**Risultato finale:**
+## Testo diviso
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png)
+Se la descrizione e la quantità finiscono nella stessa cella, verifica prima la posizione della linea che separa le colonne. Seleziona **Testo diviso**. Alla successiva estrazione DocBits separa il testo lungo quella linea.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-split-20270101-it.png" alt="Testo diviso selezionato in fondo alle impostazioni avanzate" width="700"><figcaption></figcaption></figure>
+
+Quando selezioni la casella, appare una richiesta di conferma. Fai clic su **Procedere** per estrarre di nuovo la tabella oppure su **Annulla** per tornare alle impostazioni. Dopo l’estrazione verifica i valori su entrambi i lati della linea.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-confirm-20270101-it.png" alt="Richiesta di conferma della nuova estrazione con i pulsanti Annulla e Procedere" width="324"><figcaption></figcaption></figure>
 
 ## Riassunto
 
-Utilizza le _Impostazioni Avanzate_ per insegnare a DocBits come gestire con precisione strutture di tabelle più complesse o inconsistenti. Queste impostazioni migliorano la precisione dell'estrazione tenendo conto di:
-
-* Intestazioni su più righe
-* Descrizioni su più righe
-* Articoli di linea raggruppati
-* Ordine inverso dei dati raggruppati
-
-Abilitare queste opzioni durante l'addestramento garantisce che DocBits ricordi la struttura corretta della tabella per i documenti futuri con lo stesso layout.
+Prima di salvare le regole, confronta il numero di articoli, la prima e l’ultima riga, le quantità e gli importi con il documento originale. Verifica anche un articolo con una descrizione su più righe. Le regole salvate possono essere applicate ad altri documenti dello stesso tipo con la stessa impaginazione.
 
 **Guide correlate** · [Addestramento dei campi di riga e delle tabelle](README.md) · [Addestramento dei documenti](../README.md)

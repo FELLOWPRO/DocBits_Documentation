@@ -61,12 +61,12 @@ Verwenden Sie diese Walkthroughs ergänzend zu den Versionshinweisen, um die zug
 
 ### AI Table: sechs kurze Videos
 
-Die Teile 1 bis 3, 5 und 6 sind auf Deutsch. Teil 4 ist auf Englisch.
+Alle sechs Videos sind auf Deutsch verfügbar.
 
 1. [Die AI-Tabelle lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/de.mp4)
 2. [Eine Spalte korrigieren und DocBits daraus lernen lassen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/de.mp4)
 3. [Zwei typische Probleme](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/de.mp4)
-4. [Rabatt-, Steuer- und Nullmengenzeilen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+4. [Rabatt, Steuer und Liefermenge prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/aba130f6f3fe/de.mp4)
 5. [Was die AI bereits korrekt liest](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/de.mp4)
 6. [Der Assistent und wer was ändern kann](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/de.mp4)
 

@@ -50,16 +50,15 @@ Se um usuário não consegue ver um documento ou uma ação que deveria, consult
 
 ## Acesso às abas do menu
 
-Os administradores veem uma secção **Abas do menu** no painel de detalhes do grupo. Define, para este grupo, que abas do menu os membros do grupo podem ver:
+Selecione um grupo e localize a seção **Abas do menu** no painel de detalhes. Neste exemplo, você pode dar acesso a duas abas, **Painel de análise** e **Entrada de Pedidos**.
 
-* Marque uma aba para a conceder a este grupo.
-* Desmarque uma aba para a retirar deste grupo.
-* Cada clique é salvo imediatamente; uma mensagem breve confirma-o.
+* Marque a caixa ao lado do nome da aba para que os membros do grupo possam vê-la.
+* Desmarque a caixa para remover o acesso concedido por esse grupo.
 
-Cada grupo é configurado individualmente, por isso dois grupos podem ver abas de menu diferentes. A lista contém apenas abas que um administrador pode entregar a um grupo, atualmente o **Painel de análise**.
+O DocBits salva cada alteração imediatamente e exibe uma confirmação. Você pode configurar cada grupo separadamente.
 
 {% hint style="info" %}
-**Vazio = apenas administradores da organização.** Se nenhuma aba estiver marcada para um grupo, os membros desse grupo não veem nenhuma das abas restritas; apenas os administradores da organização mantêm acesso a elas.
+Se as duas caixas ficarem desmarcadas, o grupo não dará acesso a nenhuma dessas abas. Os administradores da organização continuarão com acesso.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Detalhes do grupo com a secção Abas do menu"><figcaption><p><em>Imagem · inglês</em> — Selecionar um grupo abre os seus detalhes, incluindo a secção <strong>Abas do menu</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-20270101-pt.png" alt="Abas do menu com as caixas Painel de análise e Entrada de Pedidos desmarcadas" width="507"><figcaption><p>Nenhuma das duas abas está selecionada para este grupo.</p></figcaption></figure>

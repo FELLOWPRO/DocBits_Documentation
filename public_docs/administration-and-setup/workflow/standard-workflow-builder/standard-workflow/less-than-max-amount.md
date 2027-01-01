@@ -1,6 +1,6 @@
 # Abaixo do valor máximo
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-less-than-max-amount-pt.png" alt="O total da fatura é inferior ou igual ao limite de quem a aprova."><figcaption><p>A regra inclui o valor exato do limite. Adapte os campos «approver max amount» e «approver name» e selecione um substituto antes de guardar.</p></figcaption></figure>
 
 Este título sugere que a regra ou condição a configurar foi concebida para tratar faturas em que o montante total é inferior ou igual a um montante máximo especificado.
 

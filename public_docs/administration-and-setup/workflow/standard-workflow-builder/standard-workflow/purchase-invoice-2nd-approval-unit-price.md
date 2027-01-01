@@ -1,6 +1,6 @@
 # Fatura de compra — Segunda aprovação do preço unitário
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-pt.png" alt="Uma diferença no preço unitário leva à atribuição da fatura ao comprador."><figcaption><p>Se o preço unitário de uma linha diferir do da encomenda, a regra utiliza o campo «buyer name». Selecione também um substituto.</p></figcaption></figure>
 
 Este título indica que a regra está configurada para gerir a fase de segunda aprovação de uma fatura de compra, com enfoque específico na validação do preço unitário.
 

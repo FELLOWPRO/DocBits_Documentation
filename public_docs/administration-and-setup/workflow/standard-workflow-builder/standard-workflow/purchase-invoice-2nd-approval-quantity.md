@@ -1,6 +1,6 @@
 # Fatura de compra — Segunda aprovação da quantidade
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-pt.png" alt="Uma diferença na quantidade leva à atribuição da fatura de compra ao comprador."><figcaption><p>Basta uma diferença numa linha. Adapte o campo «buyer name» e selecione um utilizador substituto.</p></figcaption></figure>
 
 Este título indica que a regra se refere especificamente ao tratamento de faturas de compra durante uma fase de aprovação secundária, com enfoque na verificação da exatidão das quantidades indicadas.
 

@@ -26,13 +26,13 @@ Abra **Configurações → Processamento de documentos → Tipos de documentos**
 | [Histórico de aprovação](approval-history.md) | Mostra quem aprovou ou rejeitou o documento, quando e com que nota, na tela de aprovação e na validação de campos. |
 | [Selo de aprovação](approval-stamp.md) | Coloca no documento, quando é aprovado, um selo com o nome do aprovador e a data. |
 
-Os formulários que os revisores veem são desenhados no mesmo cartão; veja [Desenhar os formulários de aprovação](#desenhar-os-formulários-de-aprovação) abaixo.
+Os formulários que os revisores veem são desenhados no mesmo cartão; veja [Desenhar os formulários de aprovação](#desenhar-os-formularios-de-aprovacao) abaixo.
 
 {% hint style="warning" %}
 Ativar a aprovação muda o percurso de todos os novos documentos deste tipo. Os documentos aguardam uma decisão até que um revisor autorizado atue, por isso confirme primeiro os revisores e as permissões. O histórico de aprovação, por si só, não prova que um documento chegou ao ERP.
 {% endhint %}
 
-<figure><img src="../../../../../../.gitbook/assets/admin-options-en-2322c0ba802b.png" alt="Configurações de aprovação guardadas no cartão Aprovação e Rejeição de um tipo de documento"><figcaption><p>Configurações de aprovação de um tipo de documento (captura de ecrã com a interface em inglês).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-options-20270101-pt.png" alt="Painel de aprovação e rejeição com os quatro interruptores desligados."><figcaption><p>Antes de ativar a aprovação, confirme quem pode aprovar os documentos.</p></figcaption></figure>
 
 ## Verificar o processo com documentos de teste
 
@@ -44,25 +44,25 @@ Antes de usar o processo em documentos reais, passe um documento de teste por to
 4. Abra o histórico de aprovação e confirme os dois revisores, as horas e as notas.
 5. Rejeite outro documento de teste com um motivo e confirme essa decisão depois de recarregar. Primeira aprovação, segunda aprovação pendente e rejeição são resultados diferentes, e os valores da fatura devem permanecer inalterados após cada decisão.
 
-<figure><img src="../../../../../../.gitbook/assets/admin-second-en-2322c0ba802b.png" alt="Histórico de aprovação com dois revisores diferentes e as respectivas notas de revisão"><figcaption><p>Dois revisores diferentes e as suas notas de revisão guardadas (captura de ecrã com a interface em inglês).</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-reviews-20270101-pt.png" alt="Dois revisores aprovam a mesma fatura de teste e deixam notas separadas." width="400"><figcaption><p>O primeiro revisor verifica o original e o segundo confirma o montante.</p></figcaption></figure>
 
 ## Desenhar os formulários de aprovação
 
-Cada etapa de aprovação mostra o seu próprio formulário ao revisor. Desenhe o formulário antes de ativar a etapa, para que o revisor veja os campos certos na ordem certa.
+Configure os formulários e teste-os com documentos de exemplo antes de usar o processo com faturas reais.
 
-Com **Aprovar antes de exportar** ativado, o painel mostra um link junto a cada etapa de aprovação. Selecione o link para abrir o construtor desse formulário:
+Para abrir o editor de formulários, selecione a ligação da etapa que pretende configurar.
 
 | Link no painel | Junto a | Formulário que o revisor vê |
 | --- | --- | --- |
-| **DESIGN APPROVAL FORM** | **Aprovar antes de exportar** | O formulário de aprovação padrão de um documento que aguarda aprovação. |
-| **DESIGN APPROVAL FORM V2** | **Aprovar antes da exportação V2** | O formulário de aprovação da tela de aprovação mais recente. |
-| **DESIGN SECOND APPROVAL FORM** | **Segunda Aprovação** | O formulário da segunda etapa de aprovação. |
-| **DESIGN IN REVIEW FORM** | linha própria, exibida enquanto **Aprovar antes de exportar** está ativado | O formulário que um revisor usa ao verificar um documento em revisão. |
-| **DESIGN REJECT FORM** | linha própria | O formulário que um revisor usa para rejeitar um documento, para registrar um motivo. |
+| **FORMULÁRIO DE APROVAÇÃO DE DESIGN** | **Aprovar antes de exportar** | O formulário de aprovação padrão de um documento que aguarda aprovação. |
+| Formulário de aprovação V2 | **Aprovar antes da exportação V2** | O formulário de aprovação da tela de aprovação mais recente. |
+| Formulário de segunda aprovação | **Segunda Aprovação** | O formulário da segunda etapa de aprovação. |
+| **DESIGN EM FORMA DE REVISÃO** | linha própria, exibida enquanto **Aprovar antes de exportar** está ativado | O formulário que um revisor usa ao verificar um documento em revisão. |
+| **PROJETAR FORMULÁRIO DE REJEIÇÃO** | linha própria | O formulário que um revisor usa para rejeitar um documento, para registrar um motivo. |
 
-Um link só aparece quando a etapa correspondente está ativada. A linha **Design In Review Form** é exibida enquanto **Aprovar antes de exportar** estiver ativado; a linha **Design Reject Form** está sempre disponível no painel. O painel do exemplo acima tem **Aprovar antes de exportar** ativado, por isso já mostra o link **DESIGN APPROVAL FORM** e as linhas **Design In Review Form** e **Design Reject Form**:
+A ligação para a segunda aprovação aparece quando ativa essa etapa. Pode configurar o formulário de rejeição mesmo com a aprovação desativada.
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Painel Aprovação e Rejeição com o link DESIGN APPROVAL FORM e as linhas Design In Review Form e Design Reject Form"><figcaption>As etapas de aprovação e os seus links Design (interface em inglês). Cada link abre o construtor de formulários dessa etapa.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-forms-20270101-pt.png" alt="Ligações para configurar os formulários de aprovação, revisão e rejeição."><figcaption><p>Neste exemplo, a aprovação antes da exportação e o histórico de aprovação estão ativos.</p></figcaption></figure>
 
 Selecionar um link abre o **construtor de formulários** desse formulário. É o mesmo construtor usado para os layouts de documentos: a barra superior começa com o seletor de origem de idioma (aqui **DEFAULT**), seguido de um selo colorido que indica o formulário que está a editar — **Approval**, **Review** ou **Reject**. O painel esquerdo tem três separadores:
 

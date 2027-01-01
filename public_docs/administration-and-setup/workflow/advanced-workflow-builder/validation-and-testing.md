@@ -67,7 +67,9 @@ Guardar hace las mismas comprobaciones, pero guarda el flujo aunque queden probl
 
 </details>
 
-Haz clic en el control **Validate** (el icono de círculo con marca de verificación, o pulsa <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). La validación revisa el grafo en busca de problemas (nodos sin conectar, configuración faltante y conexiones no válidas) y los señala para que puedas corregirlos antes de que el flujo de trabajo se ejecute con documentos reales.
+Haz clic en el icono del círculo con la marca de verificación o pulsa <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Los errores y avisos aparecen encima del lienzo. Haz clic en un mensaje que indique un nodo para localizarlo.
+
+Conecta **Start** o **When** al flujo e incluye al menos una acción **Then**. Elimina los bucles y revisa las entradas y salidas. **Wait ALL** y **Wait ANY** requieren al menos dos entradas, y **OR** necesita dos orígenes distintos. Revisa las tarjetas que faltan y los avisos de versión. Las esperas deben durar más de cero segundos y como máximo 86.400.
 
 ## Test
 
@@ -113,7 +115,17 @@ En resumen: verde significa éxito, naranja una condición fallida y rojo un err
 
 </details>
 
-Haz clic en el control **Test** (el icono de reproducción, o pulsa <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>) para ejecutar el flujo actual con una muestra y observar cómo se comporta, sin afectar a los documentos en producción. Esta es la forma más rápida de comprobar un cambio que acabas de hacer en el lienzo.
+Para abrir **Seleccionar documento de prueba**, pulsa el botón de reproducción de la barra de herramientas o usa <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. El botón del nodo **Start** ejecuta la prueba directamente, sin abrir el selector.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-es.png" alt="Búsqueda de documentos con las opciones Prueba sin documento y Prueba"><figcaption><p>En Buscar documento, escribe al menos dos caracteres, selecciona un documento y pulsa Prueba.</p></figcaption></figure>
+
+Usa **Prueba sin documento** solo para los pasos que no lean campos del documento. Para comprobar casos límite, abre **Datos personalizados** e introduce un JSON válido con la estructura completa del documento.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-es.png" alt="Campo JSON de la pestaña Datos personalizados"><figcaption><p>El texto en inglés es solo un comentario. Introduce los datos completos del documento, incluida la información de diseño.</p></figcaption></figure>
+
+**Ejemplo** – Para probar «importe superior a 500», usa 499, 500 y 501. Solo 501 debe cumplir la condición. Después, quita el campo del importe y comprueba cómo responde el flujo cuando falta ese dato.
+
+La prueba incluye cambios sin guardar, simula las acciones destructivas y omite las esperas. Un envío simulado no confirma la entrega. El verde indica éxito, el naranja una condición falsa, el rojo un error y el gris un paso omitido. Revisa el mensaje y la duración de cada nodo. Tras una prueba parcial, repítela desde el inicio para comprobar también los pasos anteriores y la unión de las ramas.
 
 ## Cuándo usar cada uno
 

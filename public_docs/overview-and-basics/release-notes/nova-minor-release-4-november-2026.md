@@ -61,11 +61,11 @@ Korzystaj z tych przewodników równolegle z notami wydania, aby zrozumieć powi
 
 ### AI Table: pięć krótkich filmów
 
-Filmy 1 i 4 są dostępne po polsku. Filmy 2, 3 i 5 są po angielsku.
+Filmy 1, 3 i 4 są dostępne po polsku. Filmy 2 i 5 są po angielsku.
 
 1. [Jak poprawić kody nabywcy i dostawcy w tabeli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/367d91da99ba/pl.mp4)
 2. [Trzy typowe problemy](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trzy-typowe-problemy)
-3. [Linie rabatowe, podatkowe i z zerową ilością](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+3. [Jak sprawdzić rabaty, podatki i wysłane ilości](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/fbfbf214594c/pl.mp4)
 4. [Co AI już odczytuje poprawnie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/b20872dc5727/pl.mp4)
 5. [Asystent i zakres możliwości zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4)
 

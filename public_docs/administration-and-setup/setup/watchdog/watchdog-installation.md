@@ -1,6 +1,6 @@
 # WatchDog Installatie
 
-<figure><img src="../../../.gitbook/assets/watchdog-installation-nl.svg" alt="Installatie van WatchDog en de belangrijkste vereisten."><figcaption><p>Installatie van WatchDog en de belangrijkste vereisten.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-setup-1164-nl.svg" alt="WatchDog installeren in Windows"><figcaption><p>Voor versie 2 stelt u de API-sleutel in en beheert u de configuraties in DocBits.</p></figcaption></figure>
 
 > **Aanbevolen:** Gebruik de moderne installatie die hieronder wordt beschreven. WatchDog-configuraties worden nu rechtstreeks in de DocBits-applicatie aangemaakt, lokale configuratiebestanden zijn niet meer nodig.
 
@@ -9,7 +9,7 @@
 * Windows Server of Windows 10/11
 * Beheerderstoegang (Administrator)
 * Netwerkverbinding met de DocBits-API
-* DocBits API Key (beschikbaar onder Settings → System & Administration → Watchdog → tabblad General)
+* API-sleutel van DocBits. Open **Instellingen**, zoek naar **Waakhond** en selecteer **Algemeen**.
 
 ## Installatiestappen
 
@@ -90,7 +90,7 @@ Controleer bij een probleem ook het documentnummer en het tijdstip in **Logboeke
 
 | Opdracht | Beschrijving |
 | :--- | :--- |
-| `WatchDog.exe -api KEY` | API Key configureren |
+| `WatchDog.exe -api KEY` | API-sleutel instellen |
 | `WatchDog.exe install` | Installeren als Windows-service |
 | `WatchDog.exe start` | De service starten |
 | `WatchDog.exe stop` | De service stoppen |

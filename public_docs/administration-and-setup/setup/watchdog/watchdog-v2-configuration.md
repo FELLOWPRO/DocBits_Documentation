@@ -1,8 +1,8 @@
 # WatchDog Configuratie
 
-Deze handleiding legt uit hoe u de WatchDog-service binnen de DocBits-applicatie configureert. Alle configuraties worden rechtstreeks beheerd onder **Settings → System & Administration → Watchdog**.
+Deze handleiding legt uit hoe u de WatchDog-service binnen de DocBits-applicatie configureert. Open **Instellingen**, zoek naar **Waakhond** en ga naar **Configuraties**.
 
-<figure><img src="../../../.gitbook/assets/watchdog-configuration-nl.svg" alt="WatchDog-configuratie: functies van de vier tabbladen."><figcaption><p>WatchDog-configuratie: functies van de vier tabbladen.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-tabs-1164-nl.svg" alt="Waar vindt u welke instelling?"><figcaption><p>Open Configuraties om de import en export in te stellen.</p></figcaption></figure>
 
 ---
 

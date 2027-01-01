@@ -13,41 +13,38 @@ _Pełny przykład ze szczegółami segmentów znajdziesz w_ [_Przykład Structur
 
 #### **Otwieranie pliku**
 
-1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i otwórz **E-dokument** dla typu dokumentu, który chcesz skonfigurować (na przykład _Zamówienie zakupu_). Te pliki zwykle utrzymują administratorzy.
+1. W ustawieniach otwórz listę typów dokumentów. Znajdź zamówienie zakupu (`PURCHASE_ORDER`) i otwórz ustawienia e-dokumentu.
 
-    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Starszy widok strony E-Doc z rozwiniętym formatem EDI i wierszem STRUCTURE DESCRIPTOR (JSON) widocznym nad TRANSFORMATION, PREVIEW i EXTRACTION PATHS"><figcaption><em>Ilustracja · angielski</em> — Otwórz E-Doc dla swojego typu dokumentu; format EDI zawiera listę plików konfiguracyjnych.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/edi-structure-list-20270101-pl.png" alt="Konfiguracja EDI zamówienia zakupu z kartą JSON pod trzema etapami przetwarzania"><figcaption><p>Deskryptor znajduje się na dole po lewej stronie, pod kartą transformacji.</p></figcaption></figure>
 
-2. Rozwiń format **EDI**. Jego kroki są pokazane jako karty potoku, a Structure Descriptor jest wymieniony razem z pozostałymi atrybutami formatu.
-3. Wybierz **Structure Descriptor** (typ JSON), aby go otworzyć.
+2. Rozwiń **Międzynarodowe i inne**, a następnie **EDI**.
+3. Pod trzema etapami przetwarzania otwórz kartę JSON **Deskryptor struktury**. W edytorze odpowiada jej czwarta zakładka.
 
 #### **Zarządzanie wersjami roboczymi**
 
-Rozwijana lista **Wersja** w nagłówku wymienia wersje pliku. Wersja oznaczona jako **Active** to ta, której używa DocBits.
+Otwórz listę wersji u góry strony. W tym przykładzie kliknij **v1**. DocBits używa wersji ze statusem **Aktywny**.
 
-* **Utworzenie wersji roboczej**: kliknij **Edit** (lub ołówek ✏️ na liście), aby rozpocząć edycję. Samego aktywnego pliku nie można edytować bezpośrednio.
+* Wybierz **Edytuj**, aby utworzyć wersję roboczą. Aktywna wersja pozostanie bez zmian.
 * **Usuwanie wersji roboczych**: użyj ikony kosza 🗑️, aby usunąć nieużywane, nieaktywne wersje robocze.
 * **Zapisz** jest wyłączone, dopóki JSON jest nieprawidłowy.
 * **Aktywowanie zmian**: kliknij ikonę znacznika wyboru ✅ na wersji roboczej, aby zatwierdzić i opublikować zmiany.
   * <mark style="color:red;">**Uwaga**</mark>: aktywacja nowej wersji **automatycznie dezaktywuje** poprzednią.
 
-<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Starszy widok edytora JSON Structure Descriptor z listą wersji po lewej stronie, wersją 1 oznaczoną jako Active i ikoną ołówka do utworzenia wersji roboczej"><figcaption><em>Ilustracja · angielski</em> — Plik Structure Descriptor z listą wersji; ikona ołówka tworzy wersję roboczą, którą można edytować.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-detail-20270101-pl.png" alt="Edytor JSON z aktywną wersją v1 i polami grupy N1"><figcaption><p>W tym przykładzie segmenty N1, N2, N3, N4 i PER należą do tej samej grupy.</p></figcaption></figure>
 
 ## 3. Test z dokumentem przykładowym (wynik parsowania)
 
-Selektor **Dokument przykładowy** i **Uruchom wszystkie kroki** pozwalają sprawdzić, jak przesłany plik EDI jest parsowany przy użyciu aktualnie wyświetlanego pliku Structure Descriptor, przed aktywacją jakichkolwiek zmian.
+Przed aktywacją zmian sprawdź, jak DocBits grupuje segmenty zamówienia.
 
 #### Jak używać
 
-* Prześlij plik EDI w standardowym procesie przesyłania.
-* Otwórz plik **Structure Descriptor** w sposób opisany powyżej.
-* W **Dokument przykładowy** wybierz przesłany plik z listy najnowszych dokumentów albo wklej jego identyfikator lub adres URL.
+1. W polu **Dokument przykładowy** wybierz przykładowe zamówienie `Beispielbestellung EDI` (`edi_purchase_order.edi`). Aby przetestować własne dane, prześlij plik EDI tego samego typu i wybierz go w tym polu.
+2. Kliknij **Uruchom wszystkie kroki** i poczekaj na zakończenie przetwarzania.
+3. Otwórz zakładkę **Przepływ** i wybierz węzeł **XML źródłowy** z lewej strony.
 
-    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Starszy widok strony Structure Descriptor z otwartym panelem testowym, pokazującym pole Document Id i przycisk Test" width="560"><figcaption><em>Ilustracja · angielski</em> — Panel testowy w starszym widoku; obecnie wybierasz Dokument przykładowy i klikasz Uruchom wszystkie kroki.</figcaption></figure></div>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-preview-20270101-pl.png" alt="Schemat przepływu z wybranym węzłem źródłowego XML i początkiem przetworzonego pliku EDI pod diagramem"><figcaption><p>Źródłowy XML pokazuje grupy przed transformacją. XML DocBits pokazuje wynik transformacji.</p></figcaption></figure>
 
-* Kliknij **Uruchom wszystkie kroki**.
-* Wynikowe **strukturyzowane dane wyjściowe** są wyświetlane obok edytora.
-
-Jest to szczególnie przydatne do debugowania mapowań i weryfikowania grupowania struktur w czasie rzeczywistym. Wymagany jest reprezentatywny dokument EDI w danym formacie; wyświetlany wynik zależy od przesłanego pliku.
+Znajdź `N1` w źródłowym XML. Jeśli w zamówieniu jest kilka adresów, sprawdź, czy segmenty `N2`, `N3` i `N4` należą do właściwego adresu.
 
 ## 4. Omówienie wideo
 

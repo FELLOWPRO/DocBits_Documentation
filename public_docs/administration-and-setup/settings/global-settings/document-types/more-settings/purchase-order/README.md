@@ -1,16 +1,16 @@
 # 采购订单
 
-文档类型 **More Settings** 中的 **Purchase Order** 卡片决定该类型的文档如何与采购订单匹配。设置一次只对一个文档类型生效，因此请先在 **Settings → Document Processing → Document Types** 中打开要更改的文档类型。
+在 **采购订单** 部分，可以为每种文档类型分别设置 DocBits 如何将文档与采购订单匹配。
 
 例如，要查找发票的设置：
 
-1. 打开 **Settings → Document Processing → Document Types**。
-2. 找到 **Invoice** 卡片并选择其齿轮图标（**More Settings**）。
-3. 打开 **Purchase Order** 部分，查看其匹配和校验选项。
+1. 打开 **设置 → 文档类型**。
+2. 在 **发票** 卡片右上角，点击 **更多设置** 齿轮图标。
+3. 展开 **采购订单**，查看匹配与验证选项。
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>图示语言 · 英语</em> — Invoice 卡片。使用齿轮图标打开 More Settings；其他控件针对该文档类型。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-zh.png" alt="“发票”卡片右上角的“更多设置”齿轮图标" width="800"><figcaption><p>点击齿轮图标，打开该文档类型的设置。</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>图示语言 · 英语</em> — More Settings 中的 Purchase Order 部分（已折叠）。展开其标题可查看选项。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-po-0101-zh.png" alt="已折叠的“采购订单”部分，下方显示“采购订单匹配与验证”" width="800"><figcaption><p>点击“采购订单”即可查看匹配选项。</p></figcaption></figure>
 
 先从匹配规则和容差入手，然后调整匹配与导出相关的行为：
 

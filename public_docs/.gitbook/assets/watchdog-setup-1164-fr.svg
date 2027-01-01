@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" viewBox="0 0 944 432" width="944" height="432" role="img" aria-labelledby="heading" font-family="Arial, Helvetica, sans-serif">
+  <title id="heading">Installer WatchDog sous Windows</title>
+  <rect x="1" y="1" width="942" height="430" rx="18" fill="#f3f8fa" stroke="#cfdee5"/>
+  <text x="25" y="50" font-size="29" font-weight="700" fill="#112d3d">Installer WatchDog sous Windows</text>
+  <text x="906" y="49" text-anchor="end" font-size="18" font-weight="700" fill="#136581">WatchDog</text>
+  <g transform="translate(23 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">1</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Préparer les dossiers</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Vérifiez les chemins et les droits</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">du compte qui exécute le service.</text>
+  </g>
+  <g transform="translate(479 75)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Se connecter à DocBits</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Téléchargez WatchDog et configurez</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">la clé API de votre organisation.</text>
+  </g>
+  <g transform="translate(23 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">3</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Démarrer le service</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Installez et démarrez le service.</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">Définissez les règles dans DocBits.</text>
+  </g>
+  <g transform="translate(479 247)">
+    <rect width="442" height="157" fill="white" rx="12" stroke="#d7e5ea"/>
+    <circle cx="37" cy="38" r="20" fill="#096882"/>
+    <text x="37" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle">4</text>
+    <text x="72" y="46" font-weight="700" font-size="23" fill="#102e40">Vérifier l’installation</text>
+    <text x="23" y="96" font-size="21" fill="#26465b">Activez le démarrage automatique</text>
+    <text x="23" y="126" font-size="21" fill="#26465b">et vérifiez l’état dans Général.</text>
+  </g>
+</svg>

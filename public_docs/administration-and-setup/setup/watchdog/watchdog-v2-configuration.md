@@ -16,9 +16,9 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part4/v1/fr.mp4" %}
 
-Ouvrez **Paramètres → Système et administration → Watchdog**. La vue actuelle comprend quatre onglets : **Général**, **Configurations**, **Journaux** et **Modèles XSLT**. Le statut du service figure dans Général et les exportations se gèrent depuis Configurations.
+Dans **Paramètres**, recherchez **WatchDog**. Pour vérifier la connexion, ouvrez **Général**. Pour choisir les dossiers à surveiller et les destinations des fichiers, ouvrez **Configurations**.
 
-<figure><img src="../../../.gitbook/assets/watchdog-configuration-fr.svg" alt="Configuration de WatchDog : fonctions des quatre onglets."><figcaption><p>Configuration de WatchDog : fonctions des quatre onglets.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-tabs-1164-fr.svg" alt="Les quatre onglets de WatchDog"><figcaption><p>Les quatre onglets de WatchDog dans DocBits.</p></figcaption></figure>
 
 ## 1. Général : service, téléchargement et connexion
 
@@ -46,11 +46,15 @@ Ouvrez **Paramètres → Système et administration → Watchdog**. La vue actue
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-auto-update-part3/v1/fr.mp4" %}
 
-Examinez l’état de la connexion et les informations de version disponibles. Les instructions et le téléchargement correspondent à l’environnement actuel. Un état Hors ligne ne prouve pas une installation correcte.
+Consultez **Dernière connexion** et **Version actuelle** pour vérifier quand le service a communiqué avec DocBits et quelle version est installée. La version proposée au téléchargement peut être plus récente.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-online-1164-fr.png" alt="État du service WatchDog, dernière connexion, version actuelle et ressources disponibles"><figcaption><p>En ligne indique que le service communique avec DocBits. Pour vérifier le résultat d’une exportation, consultez les journaux.</p></figcaption></figure>
 
-Utilisez une clé API autorisée de votre organisation et remplacez le marqueur dans un terminal administrateur :
+Pour une nouvelle installation, cliquez sur **Télécharger maintenant**, puis suivez le [guide d’installation](watchdog-installation.md).
+
+<figure><img src="../../../.gitbook/assets/watchdog-download-1164-fr.png" alt="Section Télécharger WatchDog et bouton Télécharger maintenant"><figcaption><p>La capture provient d’un environnement de test. Utilisez le téléchargement proposé dans l’environnement DocBits de votre organisation.</p></figcaption></figure>
+
+Dans un terminal ouvert en tant qu’administrateur, remplacez `YOUR_API_KEY` par la clé API de votre organisation avant d’exécuter cette commande.
 
 ```powershell
 WatchDog.exe -api YOUR_API_KEY
@@ -60,9 +64,9 @@ Ne publiez pas une clé ni une commande qui la contient. Examinez les options de
 
 ## 2. Configurations : importations et exportations
 
-Les compteurs et les lignes concernent votre organisation ; ce ne sont pas des valeurs par défaut universelles.
+Repérez la règle correspondant au type de document et à la sous-organisation. Vérifiez qu’elle est active. Les compteurs reflètent les configurations de votre organisation.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-configurations-fr.png" alt="Onglet Configurations avec les actions de nouvelle importation et de nouvelle exportation. Les listes contiennent des configurations existantes dont les noms et les valeurs sont masqués ; les compteurs appartiennent à cet environnement."><figcaption><p>Onglet Configurations avec les actions de nouvelle importation et de nouvelle exportation. Les listes contiennent des configurations existantes dont les noms et les valeurs sont masqués ; les compteurs appartiennent à cet environnement.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-config-1164-fr.png" alt="Onglet Configurations et boutons de création des règles d’importation et d’exportation"><figcaption><p>Vérifiez le type de document, la sous-organisation et le statut de la règle.</p></figcaption></figure>
 
 ### 2.1 Créer une configuration d’importation
 
@@ -82,11 +86,11 @@ Les compteurs et les lignes concernent votre organisation ; ce ne sont pas des v
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-import-part4/v1/fr.mp4" %}
 
-Ouvrez **Nouvelle configuration d’importation** et l’action de création. Le formulaire permet d’indiquer le nom, la sous-organisation, le type de document et les chemins de surveillance et de réussite. Les options qui couvrent toutes les sous-organisations ou tous les types ont un périmètre plus large qu’une sélection précise : vérifiez ce périmètre avant de sauvegarder.
+Sélectionnez **Nouvelle configuration d’importation**, puis l’option du même nom. Nommez la règle et précisez la sous-organisation et le type de document. Les valeurs **Toutes les sous-organisations** et **Tous les types de documents** étendent la portée de la règle. Vérifiez ce périmètre avant d’enregistrer.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-import-dialog-fr.png" alt="Formulaire initial d’importation, sans enregistrement. Nouvelle configuration Importer est le titre maladroit affiché ; l’acronyme DBO du bloc de correspondances doit être compris comme BOD. Les chemins visibles sont des exemples du formulaire."><figcaption><p>Formulaire initial d’importation, sans enregistrement. Nouvelle configuration Importer est le titre maladroit affiché ; l’acronyme DBO du bloc de correspondances doit être compris comme BOD. Les chemins visibles sont des exemples du formulaire.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-import-1164-fr.png" alt="Nouvelle configuration d’importation avec les chemins du dossier de surveillance et du dossier de réussite" width="600"><figcaption><p>WatchDog lit les fichiers dans le dossier de surveillance. Si vous indiquez un dossier de réussite, il y déplace les fichiers après leur importation.</p></figcaption></figure>
 
-Les chemins `C:\WatchDog\import` et `C:\WatchDog\success` sont des exemples. Les dossiers doivent exister et être accessibles à l’identité du service. Le titre **Nouvelle configuration Importer** est une formulation native incorrecte ; le formulaire concerne l’importation. L’acronyme **DBO** affiché dans le bloc de correspondances désigne ici **BOD**.
+Les chemins `C:\WatchDog\import` et `C:\WatchDog\success` sont des exemples. Vérifiez que le compte qui exécute le service peut lire le dossier surveillé et déplacer les fichiers dans le dossier de réussite. Pour associer un fichier BOD, utilisez **Ajouter une entrée** dans la section de correspondance BOD.
 
 ### 2.2 Créer une configuration d’exportation
 
@@ -106,15 +110,15 @@ Les chemins `C:\WatchDog\import` et `C:\WatchDog\success` sont des exemples. Les
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-export-part4/v1/fr.mp4" %}
 
-**Nouvelle configuration d’exportation** ouvre l’assistant. Commencez par **Informations de base** : titre, périmètre de sous-organisation, **Type de document** et méthode du sélecteur **Exporter**.
+Cliquez sur **Nouvelle configuration d’exportation**. Renseignez le titre, la sous-organisation et le **Type de document**. Pour écrire dans un dossier, sélectionnez WatchDog, affiché sous le nom **Chien de garde** dans le champ **Exporter** de cette version.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-export-draft-fr.png" alt="Première étape d’une exportation : Informations de base, Titre de la configuration, Type de document et sélecteur Exporter. Les champs suivants dépendent de la méthode choisi. Aucun type ni destinataire n’a été sélectionné et rien n’a été enregistré."><figcaption><p>Première étape d’une exportation : Informations de base, Titre de la configuration, Type de document et sélecteur Exporter. Les champs suivants dépendent de la méthode choisi. Aucun type ni destinataire n’a été sélectionné et rien n’a été enregistré.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-export-1164-fr.png" alt="Configuration d’exportation avec le chemin du fichier XML et l’option Exporter le PDF"><figcaption><p>Dans cette version, la valeur Chien de garde du champ Exporter désigne WatchDog. Saisissez le chemin dans Exportation XML. Pour recevoir également le PDF, activez Exporter le PDF.</p></figcaption></figure>
 
-Un type de document (`doc_type`) est obligatoire pour l’exportation. Les champs suivants dépendent de la méthode : dossier, transformation XSLT ou identifiants ne figurent pas nécessairement dans ce premier écran. Contrôlez la destination et le périmètre avant de sauvegarder.
+Le type de document (`doc_type`) est obligatoire. Indiquez le chemin de destination dans **Exportation XML** et choisissez un modèle XSLT si les données doivent être transformées. Pour inclure le PDF, activez **Exporter le PDF**.
 
 Les exemples de méthodes comprennent le dossier local (`Folder`/`watcher`), Infor IDM, Infor BOD, ION API, GLS840MI et REST API. Ce sont des noms techniques ; leur disponibilité et les champs dépendent de la version et de la configuration. Infor BOD exige un message et un flux adaptés au système cible : sélectionner cette méthode ne convertit pas automatiquement tout document pour n’importe quel ERP. Pour REST, vérifiez le contrat et l’authentification de l’API concernée.
 
-Des fonctions comme **Barcode Divider** ou **DocBits Operator** appartiennent à leur configuration respective, pas à des onglets supplémentaires de WatchDog.
+Le séparateur par code-barres et DocBits Operator se configurent séparément.
 
 ## 3. Journaux : diagnostic
 
@@ -130,11 +134,13 @@ Des fonctions comme **Barcode Divider** ou **DocBits Operator** appartiennent à
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-monitoring-logging-part3/v1/fr.mp4" %}
 
-Utilisez **Niveau de journalisation**, **Période** et la recherche pour limiter les événements disponibles. La période sélectionnée définit la requête affichée, pas une politique universelle de conservation.
+Recherchez l’identifiant du document. Choisissez une **Période** couvrant l’incident et, si nécessaire, un **Niveau de journalisation**. Si aucun événement n’apparaît, élargissez la période.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-logs-fr.png" alt="Onglet Journaux avec Niveau de journalisation, Période et recherche. Les valeurs des événements sont masquées ; la période illustrée ne définit pas une règle universelle de conservation et ne prouve pas la santé du service."><figcaption><p>Onglet Journaux avec Niveau de journalisation, Période et recherche. Les valeurs des événements sont masquées ; la période illustrée ne définit pas une règle universelle de conservation et ne prouve pas la santé du service.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-logs-1164-fr.png" alt="Onglet Journaux avec le champ de recherche et les filtres de niveau et de période"><figcaption><p>Recherchez l’identifiant du document et comparez le début et le résultat de la même opération.</p></figcaption></figure>
 
-Les messages peuvent contenir des identifiants techniques tels que `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED` et `SERVICE_RESTART_COMPLETED`. Leur présence dans cette référence n’affirme pas que chacun de ces événements a été exécuté dans votre environnement. La recherche de texte n’est pas un sélecteur distinct de type d’événement.
+Pour une importation, rapprochez `FILE_IMPORT_STARTED` de `FILE_IMPORT_COMPLETED` ou de `FILE_IMPORT_FAILED` pour le même identifiant. Pour une exportation, cherchez `EXPORT_STARTED`, puis `EXPORT_COMPLETED` ou `EXPORT_FAILED`.
+
+Les événements `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED` et `SERVICE_RESTART_COMPLETED` aident à diagnostiquer les problèmes de dossier, de configuration ou de redémarrage. Consultez la [FAQ de WatchDog](watchdog-admin-faq.md) pour interpréter les erreurs.
 
 ## 4. Modèles XSLT : gestion et édition
 
@@ -150,14 +156,14 @@ Les messages peuvent contenir des identifiants techniques tels que `FILE_IMPORT_
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-xslt-templates-part3/v1/fr.mp4" %}
 
-**Modèles XSLT** affiche les modèles disponibles. **Nouveau modèle** ouvre le gestionnaire ; dans ce gestionnaire, **Nouveau modèle** ouvre un éditeur vide.
+Dans **Modèles XSLT**, cliquez sur **Nouveau modèle**, puis sur **Créer un nouveau modèle**.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-templates-fr.png" alt="Onglet Modèles XSLT avec Nouveau modèle et des modèles existants dont les noms sont masqués. Aucun menu de ligne n’a été ouvert et aucune transformation n’a été exécutée."><figcaption><p>Onglet Modèles XSLT avec Nouveau modèle et des modèles existants dont les noms sont masqués. Aucun menu de ligne n’a été ouvert et aucune transformation n’a été exécutée.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-xslt-1164-fr.png" alt="Onglet Modèles XSLT et bouton Nouveau modèle"><figcaption><p>Cliquez sur Nouveau modèle, puis sur Créer un nouveau modèle pour ouvrir l’éditeur.</p></figcaption></figure>
 
-Renseignez **Nom du modèle** et **Contenu XSLT**. **Valider par rapport à** choisit le contexte de **Valider XSLT**. Évaluez la validation avec des données et une structure compatibles ; ouvrir un éditeur ne démontre pas une transformation réussie.
+Saisissez le **Nom du modèle** et le **Contenu XSLT**. Dans **Valider par rapport à**, sélectionnez le type de document. Cliquez sur **Valider XSLT** et vérifiez le résultat avec un exemple représentatif.
 
-<figure><img src="../../../.gitbook/assets/site-complete-watchdog-xslt-new-dialog-fr.png" alt="Éditeur initial de Gérer les modèles XSLT, avec Nom du modèle, Contenu XSLT et Valider par rapport à. Les noms des modèles existants sont masqués ; l’éditeur est vide et aucune validation ni sauvegarde n’a été exécutée."><figcaption><p>Éditeur initial de Gérer les modèles XSLT, avec Nom du modèle, Contenu XSLT et Valider par rapport à. Les noms des modèles existants sont masqués ; l’éditeur est vide et aucune validation ni sauvegarde n’a été exécutée.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog-editor-1164-fr.png" alt="Éditeur XSLT avec le nom du modèle, le type de document et le contenu de la transformation"><figcaption><p>Dans Valider par rapport à, sélectionnez le type de document à utiliser pour la vérification. Cliquez ensuite sur Valider XSLT.</p></figcaption></figure>
 
-Associez le modèle depuis la configuration d’exportation lorsque la méthode le demande. Examinez les utilisations d’un modèle partagé avant de le modifier. Les images montrent des vues initiales ; aucune configuration n’a été enregistrée, aucune transformation n’a été exécutée et aucune exportation n’a été lancée pendant la prise de vue.
+Associez le modèle à la configuration d’exportation si la méthode le demande. Avant de modifier un modèle partagé, vérifiez quelles autres configurations l’utilisent. Faites un essai avec un document de test, puis vérifiez les journaux et la structure du fichier reçu.
 
 **Guides associés** · [WatchDog](README.md)

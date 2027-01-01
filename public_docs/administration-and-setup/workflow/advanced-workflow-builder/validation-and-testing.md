@@ -67,7 +67,9 @@ Enregistrer fait les mêmes vérifications, mais enregistre le Workflow même s'
 
 </details>
 
-Cliquez sur le contrôle **Validate** (l'icône cercle coché, ou appuyez sur <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>). La validation vérifie le graphe à la recherche de problèmes — nœuds non connectés, configuration manquante et connexions invalides — et les signale pour que vous puissiez les corriger avant que le workflow ne s'exécute sur des documents réels.
+Cliquez sur la coche entourée d’un cercle ou appuyez sur <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>. Les erreurs et les avertissements apparaissent au-dessus du canevas. Cliquez sur un message qui mentionne un nœud pour le retrouver.
+
+Reliez **Start** ou **When** au flux et ajoutez au moins une action **Then**. Supprimez les boucles et vérifiez les entrées et les sorties. **Wait ALL** et **Wait ANY** exigent au moins deux entrées, **OR** deux sources distinctes. Vérifiez les cartes manquantes et les avertissements de version. Chaque délai doit être supérieur à zéro et ne pas dépasser 86 400 secondes.
 
 ## Test
 
@@ -113,7 +115,17 @@ En bref : vert signifie succès, orange une condition échouée et rouge une err
 
 </details>
 
-Cliquez sur le contrôle **Test** (l'icône lecture, ou appuyez sur <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>) pour exécuter le flux actuel sur un exemple et observer son comportement, sans affecter les documents en production. C'est le moyen le plus rapide de vérifier une modification que vous venez d'apporter sur le canevas.
+Pour ouvrir **Sélectionner le document de test**, cliquez sur le bouton de lecture de la barre d’outils ou appuyez sur <kbd>Cmd/Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>. Le bouton de lecture du nœud **Start** lance directement le test sans ouvrir la fenêtre.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker-fr.png" alt="Recherche de documents avec les boutons Test sans document et Test"><figcaption><p>Dans Recherche de documents, saisissez au moins deux caractères, sélectionnez un document et cliquez sur Test.</p></figcaption></figure>
+
+Réservez **Test sans document** aux étapes qui ne lisent aucun champ du document. Pour vérifier les cas limites, ouvrez **Données personnalisées** et saisissez du JSON valide qui respecte la structure complète des données du document.
+
+<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data-fr.png" alt="Zone de saisie JSON dans l’onglet Données personnalisées"><figcaption><p>Le texte anglais est un simple commentaire. Saisissez les données complètes du document, y compris les informations de mise en page.</p></figcaption></figure>
+
+**Exemple** – Pour tester « montant supérieur à 500 », essayez 499, 500 et 501. Seul 501 doit satisfaire la condition. Supprimez ensuite le champ du montant pour vérifier le comportement du flux en l’absence de cette donnée.
+
+Le test inclut les modifications non enregistrées, simule les actions destructives et ignore les délais. Une simulation d’envoi ne confirme pas la livraison. Le vert indique une réussite, l’orange une condition fausse, le rouge une erreur et le gris une étape ignorée. Consultez le message et la durée de chaque nœud. Après un test partiel, relancez le scénario depuis le début pour vérifier les étapes précédentes et la jonction des branches.
 
 ## Quand utiliser lequel
 

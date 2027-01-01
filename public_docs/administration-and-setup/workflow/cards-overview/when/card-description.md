@@ -2,14 +2,12 @@
 
 ## **When 卡片：文档类型**
 
-工作流可以通过这两张卡片启动。在这里，您可以选择工作流以哪种文档类型开始，或者选择不让工作流影响指定的文档类型。
+在“当”区域选择一张卡片。第一张卡片将文档类型与单个值进行比较，第二张卡片则检查文档类型是否在列表中。以下是两种独立的工作流启动条件。
 
-\\
+<figure><img src="../../../../.gitbook/assets/when-document-invoice-11643-zh.png" alt="文档类型为发票。"><figcaption><p>只有发票满足此条件。采购订单不满足此条件。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-card-d369b96a80e0-zh.png" alt="所示版本的卡片字段。占位字段尚未配置。 此版本界面的部分标签尚未翻译或翻译不准确。本页说明使用正确术语；图片保留了实际界面。" width="563"><figcaption><p>所示版本的卡片字段。占位字段尚未配置。 此版本界面的部分标签尚未翻译或翻译不准确。本页说明使用正确术语；图片保留了实际界面。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/when-document-list-11643-zh.png" alt="文档类型既不是“采购订单”，也不是“采购订单确认”。"><figcaption><p>此条件排除所选的两种文档。发票不在列表中，因此满足条件。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/workflow-card-qa-20261021-card-da4216631693-zh.png" alt="所示版本的卡片字段。占位字段尚未配置。 此版本界面的部分标签尚未翻译或翻译不准确。本页说明使用正确术语；图片保留了实际界面。" width="563"><figcaption><p>所示版本的卡片字段。占位字段尚未配置。 此版本界面的部分标签尚未翻译或翻译不准确。本页说明使用正确术语；图片保留了实际界面。</p></figcaption></figure>
-
-此卡片还可用于指定工作流应影响的多种文档类型。
+[比较单个文档类型](page.md) · [检查文档类型列表](document-type-one-of.md)
 
 **相关指南** · [更改状态而不重新启动 Workflow](../../workflow-learning-path/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-learning-path/workflow-execution-model.md)

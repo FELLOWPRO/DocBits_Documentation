@@ -1,5 +1,9 @@
 # O valor deve ser numérico
 
+**Mensagem de erro no LN**
+
+`Request validation; Attr. 'ReceiptLine', Value " " : the value must be numeric.`
+
 ## **Passo 1: Investigar o Pedido de Compra**
 
 **1. Verificar o Pedido de Compra no Painel**
@@ -45,11 +49,9 @@ Se o **Pedido de Compra** parecer correto e contiver os detalhes necessários, v
 2. Procure pelo campo **IRF\_ReceiptLine**.
    * Se o campo **IRF\_ReceiptLine** estiver presente e definido como **nada** (vazio), atualize-o para **TF\_delivery\_line**.
    * Se o campo **IRF\_ReceiptLine** **não estiver presente**, adicione-o ao arquivo e defina seu valor como **TF\_delivery\_line**.
-3. Para o campo **Campos de Recebimento de Fatura**, adicione **ReceiptLine** aos valores.
+3. Confira a lista `InvoiceReceiptFields`. Se `ReceiptLine` estiver ausente, adicione esse campo usando uma vírgula como separador. Mantenha as outras entradas, como `PackingSlip`.
 
-Deve parecer com o seguinte:
-
-<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ReceiptLine.png" alt="Arquivo de mapeamento do LN com ReceiptLine na lista e o mapeamento IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>Os destaques mostram onde aparece ReceiptLine na lista e no mapeamento.</p></figcaption></figure>
 
 ## **Passo 5: Adicionar o Arquivo Atualizado de Volta ao DocBits**
 

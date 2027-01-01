@@ -6,13 +6,18 @@
 
 Korte video's voor dagelijks gebruik. Bekijk ze op volgorde of spring naar degene die u nodig hebt.
 
-### Een kolom corrigeren en DocBits leren <a href="#id-2.-een-kolom-corrigeren-en-docbits-leren" id="id-2.-een-kolom-corrigeren-en-docbits-leren"></a>
+### De artikelnummers van de koper en de leverancier corrigeren <a href="#id-2.-een-kolom-corrigeren-en-docbits-leren" id="id-2.-een-kolom-corrigeren-en-docbits-leren"></a>
 
-*Videotaal · Engels*
+De nettosom van 286 euro klopt. Toch staan op alle vier de regels de artikelnummers van de koper bij de leverancier. Hoe herstelt u de kolom zonder de codes over te typen? Volg de correctie en open de opgeslagen factuur opnieuw om beide kolommen te controleren.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4" %}
 
-Hoe u de juiste kolom kiest, de AI instructies geeft, een wijziging test en die bewaart voor de volgende facturen. Ongeveer 1,7 minuten.
+[Bekijk de Nederlandstalige video met ondertiteling (4 min 13 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/57a81f1931c17d21/index.html?v=ai-table-part2) · [Download de ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.vtt) · [Open het videobestand](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4)
+
+* [0:00 · Verwisselde artikelnummers herkennen bij een kloppend nettobedrag](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4#t=0.0)
+* [0:49 · Een instructie testen en controleren of de cellen veranderen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4#t=49.208)
+* [1:49 · De koppeling met de bestelling controleren voordat u een wijziging toepast](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4#t=109.75)
+* [2:35 · Een verwijderde kolom herstellen, de codes opnieuw koppelen en de factuur heropenen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/8bc2698b7cc2/nl.mp4#t=155.042)
 
 ### Drie typische problemen <a href="#id-3.-drie-typische-problemen" id="id-3.-drie-typische-problemen"></a>
 

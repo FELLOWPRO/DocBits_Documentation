@@ -524,6 +524,7 @@
   * [Cache-Verwaltung](administration-and-setup/settings/cache-management.md)
   * [Infrastruktur](administration-and-setup/settings/infrastructure.md)
   * [Erscheinungsbild](administration-and-setup/settings/appearance.md)
+  * [Drittanbieter-Integrationen](administration-and-setup/settings/third-party-integrations.md)
 * [Leistungskennzahlen](administration-and-setup/performance-metrics.md)
 * [Workflow](administration-and-setup/workflow/README.md)
   * [Lernweg vom Einstieg zum Experten](administration-and-setup/workflow/workflow-learning-path/README.md "Lernweg – Einstieg bis Experte")

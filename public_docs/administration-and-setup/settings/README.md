@@ -34,6 +34,7 @@ In den **Settings** konfigurieren Administratoren DocBits für ihre Organisation
 | Dokumente per E-Mail, FTP oder Upload empfangen | Dokumentenverarbeitung → Import | [Import](document-processing/import/README.md) |
 | Verarbeitete Dokumente an das ERP senden | Dokumentenverarbeitung → Export | [Export](document-processing/export/README.md) |
 | Einen API-Schlüssel erhalten oder Single Sign-On einrichten | System und Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Infor ION oder Vertex Tax einrichten | System & Administration → Drittanbieter-Integrationen | [Drittanbieter-Integrationen](third-party-integrations.md) |
 | Ändern, wer E-Mail-Benachrichtigungen erhält | Kommunikation & Benachrichtigungen → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
 
 Mit dem Suchfeld oben in der Einstellungsübersicht finden Sie jede Seite über ihren Namen; die Schnellzugriffe führen direkt zu den am häufigsten genutzten Seiten.
@@ -84,7 +85,7 @@ Steuern Sie, wie DocBits mit Benutzern kommuniziert.
 Verwalten Sie Integrationen, überwachen Sie die Systemaktivität und sorgen Sie für Sicherheit.
 
 * **Integration & SSO**: API-Schlüssel für externe Integrationen und Single Sign-On mit Identitätsanbietern. Siehe [Integration](global-settings/integration/README.md).
-* **Third-party integrations**: Verbindungen zu externen Systemen.
+* **[Drittanbieter-Integrationen](third-party-integrations.md)** – Verbindungen zu Infor ION und Vertex Tax einrichten und den Lesezugriff auf Infor-Daten festlegen.
 * **Watchdog**: automatischer Dokumentenimport aus lokalen Verzeichnissen. Siehe [Watchdog](../setup/watchdog/README.md).
 * **Dashboard**: Dashboard-Verhalten wie Filter, Exporteinstellungen, Aktionsberechtigungen und Statusanzeige. Siehe [Dashboard](global-settings/dashboard/README.md).
 * **Activity & Audit**: Systemereignisse und Audit-Trails zu Anmeldungen und Änderungen in Ihrer Organisation. Siehe [Access Audit](log-settings/access-audit.md) und [Analytics](log-settings/analytics.md).

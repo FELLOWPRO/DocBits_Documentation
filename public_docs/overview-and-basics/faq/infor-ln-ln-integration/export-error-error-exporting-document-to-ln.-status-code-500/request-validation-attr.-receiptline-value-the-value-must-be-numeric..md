@@ -36,9 +36,9 @@ Wenn die Bestellung korrekt ist und die erforderlichen Angaben enthält, fahren 
 2. Suchen Sie `IRF_ReceiptLine`.
    * Ist der Eintrag leer, setzen Sie ihn auf `TF_delivery_line`.
    * Fehlt der Eintrag, ergänzen Sie ihn mit dem Wert `TF_delivery_line`.
-3. Stellen Sie sicher, dass `InvoiceReceiptFields` den Eintrag `ReceiptLine` enthält.
+3. Prüfen Sie die Liste `InvoiceReceiptFields`. Falls `ReceiptLine` fehlt, ergänzen Sie es mit einem Komma als Trennzeichen. Lassen Sie andere Einträge wie `PackingSlip` unverändert.
 
-Die entscheidende Zuordnung ist `IRF_ReceiptLine = TF_delivery_line`. Die zuvor in dieser Seite beschriebene Zuordnung von `PackingSlip` betrifft ein anderes Feld und behebt diesen numerischen `ReceiptLine`-Fehler nicht.
+<figure><img src="../../../../.gitbook/assets/ln-receiptline-zuordnung-de-20270101.png" alt="LN-Zuordnungsdatei mit ReceiptLine in der Feldliste und der Zuordnung IRF_ReceiptLine=TF_delivery_line" width="563"><figcaption><p>Die Markierungen zeigen, wo ReceiptLine in der Liste und in der Zuordnung steht.</p></figcaption></figure>
 
 ## Schritt 5: Aktualisierte Datei hochladen
 

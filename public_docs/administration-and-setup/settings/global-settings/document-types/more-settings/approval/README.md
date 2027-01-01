@@ -32,7 +32,7 @@ De formulieren die beoordelaars zien, ontwerpt u in dezelfde kaart; zie [De goed
 Het inschakelen van goedkeuring wijzigt de route van elk nieuw document van dit type. Documenten wachten op een beslissing totdat een bevoegde beoordelaar handelt, dus bevestig eerst beoordelaars en machtigingen. De goedkeuringsgeschiedenis alleen bewijst niet dat een document het ERP heeft bereikt.
 {% endhint %}
 
-<figure><img src="../../../../../../.gitbook/assets/admin-options-en-2322c0ba802b.png" alt="Opgeslagen goedkeuringsinstellingen in de kaart Goedkeuring en afwijzing van een documenttype"><figcaption><p>Goedkeuringsinstellingen van een documenttype.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-options-20270101-nl.png" alt="Paneel voor goedkeuring en afwijzing met vier uitgeschakelde opties."><figcaption><p>Controleer wie documenten mag goedkeuren voordat u de goedkeuring inschakelt.</p></figcaption></figure>
 
 ## Het proces controleren met testdocumenten
 
@@ -44,25 +44,25 @@ Laat voordat u het proces op echte documenten gebruikt een testdocument door elk
 4. Open de goedkeuringsgeschiedenis en controleer beide beoordelaars, tijden en notities.
 5. Wijs een apart testdocument af met een reden en controleer die beslissing na het opnieuw laden. Eerste goedkeuring, openstaande tweede goedkeuring en afwijzing zijn verschillende uitkomsten, en de factuurwaarden moeten na elke beslissing ongewijzigd blijven.
 
-<figure><img src="../../../../../../.gitbook/assets/admin-second-en-2322c0ba802b.png" alt="Goedkeuringsgeschiedenis met twee verschillende beoordelaars en hun beoordelingsnotities"><figcaption><p>Twee verschillende beoordelaars en hun opgeslagen beoordelingsnotities.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-reviews-20270101-nl.png" alt="Twee beoordelaars keuren dezelfde testfactuur goed en voegen elk een opmerking toe." width="400"><figcaption><p>De eerste beoordelaar controleert het origineel. De tweede bevestigt dat het bedrag klopt.</p></figcaption></figure>
 
 ## De goedkeuringsformulieren ontwerpen
 
-Elke goedkeuringsstap toont de beoordelaar een eigen formulier. Ontwerp het formulier voordat u de stap inschakelt, zodat de beoordelaar de juiste velden in de juiste volgorde ziet.
+Stel de formulieren in en test ze met proefdocumenten voordat u echte facturen verwerkt.
 
-Met **Goedkeuren vóór export** aan toont het paneel naast elke goedkeuringsstap een link. Selecteer de link om de formulierbouwer voor dat formulier te openen:
+Kies de link bij de stap die u wilt instellen om het formulier te ontwerpen.
 
 | Link in het paneel | Naast | Formulier dat de beoordelaar ziet |
 | --- | --- | --- |
-| **DESIGN APPROVAL FORM** | **Goedkeuren vóór export** | Het standaardgoedkeuringsformulier voor een document dat op goedkeuring wacht. |
-| **DESIGN APPROVAL FORM V2** | **Goedkeuren voor export V2** | Het goedkeuringsformulier voor het nieuwere goedkeuringsscherm. |
-| **DESIGN SECOND APPROVAL FORM** | **Tweede goedkeuring** | Het formulier voor de tweede goedkeuringsstap. |
-| **DESIGN IN REVIEW FORM** | eigen rij, getoond zolang **Goedkeuren vóór export** aan staat | Het formulier dat een beoordelaar gebruikt tijdens het controleren van een document in beoordeling. |
-| **DESIGN REJECT FORM** | eigen rij | Het formulier dat een beoordelaar gebruikt om een document af te wijzen, zodat een reden kan worden vastgelegd. |
+| **ONTWERPGOEDKEURINGSFORMULIER** | **Goedkeuren vóór export** | Het standaardgoedkeuringsformulier voor een document dat op goedkeuring wacht. |
+| Goedkeuringsformulier V2 | **Goedkeuren voor export V2** | Het goedkeuringsformulier voor het nieuwere goedkeuringsscherm. |
+| Formulier voor de tweede goedkeuring | **Tweede goedkeuring** | Het formulier voor de tweede goedkeuringsstap. |
+| **ONTWERP IN BEOORDELINGSFORMULIER** | eigen rij, getoond zolang **Goedkeuren vóór export** aan staat | Het formulier dat een beoordelaar gebruikt tijdens het controleren van een document in beoordeling. |
+| **ONTWERP AFWIJZINGSFORMULIER** | eigen rij | Het formulier dat een beoordelaar gebruikt om een document af te wijzen, zodat een reden kan worden vastgelegd. |
 
-Een link verschijnt alleen wanneer de bijbehorende stap is ingeschakeld. De rij **Design In Review Form** wordt getoond zolang **Goedkeuren vóór export** aan staat; de rij **Design Reject Form** is altijd beschikbaar in het paneel. Het paneel in het voorbeeld hierboven heeft **Goedkeuren vóór export** aan, en toont dus al de link **DESIGN APPROVAL FORM** plus de rijen **Design In Review Form** en **Design Reject Form**:
+De link voor de tweede goedkeuring verschijnt zodra u die stap inschakelt. U kunt het afwijzingsformulier ook ontwerpen als de goedkeuring is uitgeschakeld.
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Paneel Goedkeuring en afwijzing met de link DESIGN APPROVAL FORM en de rijen Design In Review Form en Design Reject Form"><figcaption><em>Afbeelding · Engels</em> — De goedkeuringsstappen en hun Design-links. Elke link opent de formulierbouwer voor die stap.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-forms-20270101-nl.png" alt="Links naar de formulieren voor goedkeuring, beoordeling en afwijzing."><figcaption><p>In dit voorbeeld zijn goedkeuring vóór export en de goedkeuringsgeschiedenis ingeschakeld.</p></figcaption></figure>
 
 Een link selecteren opent de **formulierbouwer** voor dat formulier. Het is dezelfde bouwer die voor documentlay-outs wordt gebruikt: de bovenbalk begint met de keuzelijst voor taal en herkomst (hier **DEFAULT**), gevolgd door een gekleurde badge die het formulier noemt dat u bewerkt — **Approval**, **Review** of **Reject**. Het linkerpaneel heeft drie tabbladen:
 

@@ -24,11 +24,11 @@ La carte Change status attribue un nouveau statut au document, par exemple Rejec
 
 **Trigger workflows** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=10.116)
 
-Trigger workflows détermine ce qui se passe ensuite. Lorsqu'il est activé et que le nouveau statut est un statut qui démarre des processus, comme Ready for validation, les processus s'exécutent à nouveau pour ce document.
+Trigger workflows détermine ce qui se passe ensuite. Lorsqu'il est activé et que le nouveau statut est un statut qui démarre des Workflows, comme Ready for validation, les Workflows s'exécutent à nouveau pour ce document.
 
 **Désactivé : pas de boucle** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=23.05)
 
-Si un processus définit un statut qui démarre le même processus à nouveau, il peut s'exécuter en boucle. Désactivez trigger workflows lorsque le changement de statut ne doit démarrer aucun processus.
+Si un Workflow définit un statut qui démarre le même Workflow à nouveau, il peut s'exécuter en boucle. Désactivez trigger workflows lorsque le changement de statut ne doit démarrer aucun Workflow.
 
 **Exemple : rejet, pas de nouveau démarrage** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-status-change/v1/fr.mp4#t=35.416)
 
@@ -57,30 +57,30 @@ Définir un statut n'exécute pas l'étape qui le sous-tend. Par exemple, **Pend
 
 ### Trigger Workflows (version 3 uniquement)
 
-Détermine si le changement de statut peut démarrer des processus.
+Détermine si le changement de statut peut démarrer des Workflows.
 
-* **false:** aucun processus n'est démarré par ce changement de statut. Utilisez cette valeur, sauf si un autre processus doit poursuivre le document dans son nouveau statut.
-* **true:** DocBits démarre les processus dont les conditions correspondent au document dans son nouveau statut. Ils démarrent une fois le processus en cours terminé. La carte ne les attend pas et n'indique pas s'ils ont réussi ; voir les Workflow log.
+* **false:** aucun Workflow n'est démarré par ce changement de statut. Utilisez cette valeur, sauf si un autre Workflow doit poursuivre le document dans son nouveau statut.
+* **true:** DocBits démarre les Workflows dont les conditions correspondent au document dans son nouveau statut. Ils démarrent une fois le Workflow en cours terminé. La carte ne les attend pas et n'indique pas s'ils ont réussi ; voir les Workflow log.
 
-Choisissez toujours une valeur. Avec **true**, assurez-vous que le processus qui contient cette carte ne correspond pas lui-même au nouveau statut, sinon il s'exécute une deuxième fois. Voir [Modifier le statut sans redémarrer votre processus](../../../workflow-learning-path/status-and-reentry.md).
+Choisissez toujours une valeur. Avec **true**, assurez-vous que le Workflow qui contient cette carte ne correspond pas lui-même au nouveau statut, sinon il s'exécute une deuxième fois. Voir [Modifier le statut sans redémarrer votre Workflows](../../../workflow-learning-path/status-and-reentry.md).
 
 ## Versions de la carte
 
-| Version | Paramètres | Démarre des processus après la modification |
+| Version | Paramètres | Démarre des Workflows après la modification |
 | --- | --- | --- |
 | **1** | Status | Oui, toujours |
 | **2** | Status | Oui, toujours |
 | **3** | Status, Trigger Workflows | Uniquement avec **Trigger Workflows** = **true** |
 
-Les versions 1 et 2 fonctionnent de la même manière. La version 3 ajoute **Trigger Workflows**, ce qui vous permet de décider si le nouveau statut démarre d'autres processus. Utilisez la version 3 pour les nouveaux processus. Si vous repassez une carte existante de la version 3 à une version plus ancienne, **Trigger Workflows** ne s'applique plus et chaque changement de statut peut redémarrer des processus.
+Les versions 1 et 2 fonctionnent de la même manière. La version 3 ajoute **Trigger Workflows**, ce qui vous permet de décider si le nouveau statut démarre d'autres Workflows. Utilisez la version 3 pour les nouveaux Workflows. Si vous repassez une carte existante de la version 3 à une version plus ancienne, **Trigger Workflows** ne s'applique plus et chaque changement de statut peut redémarrer des Workflows.
 
 ## Bon à savoir
 
-* **Même statut, aucun effet.** Si le document a déjà le statut choisi, rien ne change et aucun processus ne démarre.
-* **Archived ne démarre jamais de processus**, dans aucune version.
+* **Même statut, aucun effet.** Si le document a déjà le statut choisi, rien ne change et aucun Workflow ne démarre.
+* **Archived ne démarre jamais de Workflows**, dans aucune version.
 * **Les Webhooks ne sont pas concernés.** Les Webhooks pour les changements de statut sont envoyés quel que soit votre choix pour **Trigger Workflows**.
 * **Un changement peut être refusé.** Si votre organisation verrouille les documents terminés, un document **Finished** ne peut être déplacé que vers **Archived** ou **Error**. Tout autre changement est refusé, le statut reste tel qu'il était et le Workflow log affiche une erreur.
-* **Les tests ne font que simuler.** Dans un Test Card ou un Advanced Test du workflow designer, les cartes suivantes voient le nouveau statut, mais le statut n'est pas enregistré et aucun processus n'est démarré.
+* **Les tests ne font que simuler.** Dans un Test Card ou un Advanced Test du workflow designer, les cartes suivantes voient le nouveau statut, mais le statut n'est pas enregistré et aucun Workflow n'est démarré.
 
 ## Exemple
 
@@ -89,4 +89,4 @@ Les versions 1 et 2 fonctionnent de la même manière. La version 3 ajoute **Tri
 1. Conditions : **Document type** est _Invoice_ et **Document status** **Is** **Ready for validation**.
 2. **Change Status to** (version 3) : **Status** = **Pending Approval**, **Trigger Workflows** = **false**.
 
-**Résultat :** la facture passe à **Pending Approval** et attend une approbation. Aucun autre processus n'est démarré par le changement, et ce processus ne s'exécute pas à nouveau car le document n'est plus **Ready for validation**.
+**Résultat :** la facture passe à **Pending Approval** et attend une approbation. Aucun autre Workflow n'est démarré par le changement, et ce Workflow ne s'exécute pas à nouveau car le document n'est plus **Ready for validation**.

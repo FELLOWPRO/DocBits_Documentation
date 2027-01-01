@@ -14,8 +14,6 @@ Te kody mają znaczenie tylko wtedy, gdy Twoje dokumenty faktycznie je zawieraj�
 
 Szwajcarskie QR Billy są zgodne ze standardem płatności **ISO 20022** i są wydawane w dwóch wersjach: **v1.0** (wczesne wdrożenie) i **v2.0** (aktualna). Ekstraktor DocBits obsługuje obie. Rozpoznane payloady są dekodowane do pełnego zestawu pól — wierzyciel, dłużnik, IBAN / QR-IBAN, kwota, waluta, typ referencji (QRR, SCOR lub NON), wiadomości strukturalne i swobodne oraz alternatywne schematy płatności.
 
-<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt="Przykład kodu QR, który DocBits dekoduje na pola płatności"><figcaption><p>Przykład kodu QR, który DocBits dekoduje na pola płatności.</p></figcaption></figure>
-
 ***
 
 ### Wykrywanie
@@ -66,4 +64,6 @@ Wszystkie pola używają prefiksu `swissqr_`:
 
 ### Jak włączyć
 
-Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych / QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-włączyć-ekstrakcję-kodów-kreskowych--qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-płatniczych-kodów-qr).
+Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych/kodów QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-wlaczyc-ekstrakcje-kodow-kreskowych-qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-platniczych-kodow-qr).
+
+<figure><img src="../../../../../.gitbook/assets/swiss-qr-extraction-pl-11643.png" alt="Opcja odczytu jest włączona, a lista wybranych formatów zawiera QRCODE."><figcaption><p>W przypadku szwajcarskich faktur QR sprawdź, czy wybrano QRCODE. Zachowaj pozostałe formaty używane przez zespół.</p></figcaption></figure>

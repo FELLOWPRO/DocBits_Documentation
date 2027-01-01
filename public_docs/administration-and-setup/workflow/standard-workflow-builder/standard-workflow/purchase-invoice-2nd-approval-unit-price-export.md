@@ -1,6 +1,6 @@
 # Inkoopfactuur: export na tweede goedkeuring van eenheidsprijs
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-export-nl.png" alt="Alle eenheidsprijzen moeten overeenkomen met de bestelling om de factuur te exporteren."><figcaption><p>Vergelijk de eenheidsprijs op elke regel. Ook als de totaalbedragen overeenkomen, kunnen de prijzen per regel verschillen.</p></figcaption></figure>
 
 Deze titel geeft aan dat de regel is opgezet om de tweede goedkeuringsfase van inkoopfacturen te beheren, met de nadruk op de eenheidsprijs, om ervoor te zorgen dat deze overeenkomt met de overeengekomen voorwaarden.
 

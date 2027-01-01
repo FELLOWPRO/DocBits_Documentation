@@ -1,6 +1,6 @@
 # Workflowvoorbeeld: voorwaardelijke exporttrigger
 
-
+<figure><img src="../../../.gitbook/assets/workflow-workflow-description-conditional-export-trigger-nl.png" alt="De orderbevestiging die op goedkeuring wacht, wordt vóór de export met de bestelling vergeleken."><figcaption><p>Op elke regel moeten de eenheidsprijs, het kortingsbedrag en het aantal overeenkomen. Alle drie de voorwaarden gelden tegelijk.</p></figcaption></figure>
 
 Deze workflow bepaalt onder welke voorwaarden een export wordt gestart. Alleen documenten die aan alle criteria voldoen, worden geëxporteerd. Dit ondersteunt de gegevensintegriteit en naleving van bedrijfsregels.
 

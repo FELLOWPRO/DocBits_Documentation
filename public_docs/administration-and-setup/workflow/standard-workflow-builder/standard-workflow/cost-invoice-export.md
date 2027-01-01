@@ -1,6 +1,6 @@
 # Kostenfactuur: export
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-cost-invoice-export-nl.png" alt="Kostenfactuur in afwachting van de tweede goedkeuring, met validatie bij de export."><figcaption><p>Gebruik het subtype uit uw eigen configuratie, hier ‘Cost Invoice’. Dit voorbeeld start de export terwijl de tweede goedkeuring nog uitstaat. Controleer of dat in uw proces is toegestaan.</p></figcaption></figure>
 
 Deze titel geeft aan dat de regel specifiek is geconfigureerd voor het beheren van kostenfacturen en een exportactie omvat, mogelijk voor rapportage, verdere verwerking of integratie met andere systemen.
 

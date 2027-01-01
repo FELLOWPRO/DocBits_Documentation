@@ -1,6 +1,6 @@
 # Onder het maximumbedrag
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-less-than-max-amount-nl.png" alt="Het factuurtotaal is lager dan of gelijk aan de limiet van de goedkeurder."><figcaption><p>De regel geldt ook als het bedrag precies op de limiet ligt. Pas de velden ‘approver max amount’ en ‘approver name’ aan en kies een vervanger voordat u de regel opslaat.</p></figcaption></figure>
 
 Deze titel duidt op een regel voor facturen waarvan het totaalbedrag kleiner dan of gelijk aan een ingesteld maximumbedrag is.
 

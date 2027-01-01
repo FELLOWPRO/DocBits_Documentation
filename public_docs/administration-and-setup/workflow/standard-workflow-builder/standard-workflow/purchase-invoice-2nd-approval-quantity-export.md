@@ -1,6 +1,6 @@
 # Inkoopfactuur: export na tweede goedkeuring van hoeveelheid
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-export-nl.png" alt="De inkoopfactuur wordt geëxporteerd als alle aantallen met de bestelling overeenkomen."><figcaption><p>Vergelijk het aantal op elke regel met de bijbehorende bestelregel. Bij één afwijking start deze regel de export al niet meer.</p></figcaption></figure>
 
 Deze titel geeft aan dat de regel is opgezet om de tweede goedkeuringsfase voor inkoopfacturen te beheren, met de nadruk op de hoeveelheidsgegevens, om ervoor te zorgen dat de hoeveelheden op de factuur overeenkomen met die op de oorspronkelijke inkooporder.
 

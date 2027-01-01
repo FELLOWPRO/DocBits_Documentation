@@ -10,7 +10,7 @@ Os exemplos usam o tipo de documento **Invoice** e um dos seus layouts de **Fiel
 
 O construtor tem três áreas: o painel à esquerda com os separadores **Structure**, **Fields** e **Elements**, a área de edição ao centro e o painel **Properties** à direita. O cabeçalho mostra o nome do layout juntamente com os seletores **Document Type** e **Layout type**.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="O Layout Builder de um layout Field Validation de Invoice: o painel esquerdo com os separadores Structure, Fields e Elements, a área de edição ao centro com os separadores Main layout e Table e o botão Document, e o painel Properties à direita."><figcaption><p>O Layout Builder: estrutura e campos à esquerda, a área de edição do layout ao centro, propriedades à direita (interface em inglês).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-builder-20270101-pt.png" alt="A estrutura aparece à esquerda da área de trabalho e as propriedades à direita." width="750"><figcaption><p>A estrutura aparece à esquerda da área de trabalho e as propriedades à direita.</p></figcaption></figure>
 
 ## A área de edição: Main layout e Table
 
@@ -38,17 +38,17 @@ Selecione **Upload** (o botão com a seta para cima) no cabeçalho do painel. O 
 
 Mantenha como exemplo um documento típico do tipo que está a configurar, para que o que vê corresponda ao aspeto dos documentos em produção. O botão de carregamento não é oferecido nos layouts **System** de leitura apenas.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="O painel Document do Layout Builder com a área de carregamento aberta: o cabeçalho do painel com os botões zoom in, zoom out, upload e close, e uma zona de largar identificada como Drag and Drop file(s) here com um botão Upload."><figcaption><p>Substituir o documento de exemplo no painel Document (interface em inglês).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-upload-20270101-pt.png" alt="Arraste um ficheiro de exemplo para o painel do documento ou utilize o botão de carregamento." width="712"><figcaption><p>Arraste um ficheiro de exemplo para o painel do documento ou utilize o botão de carregamento.</p></figcaption></figure>
 
 ## Adicionar elementos e ajustar campos
 
 - O separador **Elements** lista os **Groups** do layout e a paleta **Form Elements** — Text, Label, Check Box, Horizontal Separator, Multi Check Box, Table Of Checkboxes e outros. Arraste um elemento para a área de edição para o adicionar.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="O separador Elements do painel esquerdo do Layout Builder com a secção Groups e a paleta Form Elements, a listar Text, Label, Check Box, Horizontal Separator, Multi Check Box e Table Of Checkboxes."><figcaption><p>O separador Elements: grupos do layout e a paleta Form Elements (interface em inglês).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-elements-20270101-pt.png" alt="O separador de elementos mostra os grupos e, por baixo, os elementos de formulário disponíveis." width="300"><figcaption><p>O separador de elementos mostra os grupos e, por baixo, os elementos de formulário disponíveis.</p></figcaption></figure>
 
 - O painel **Properties**, à direita, mostra as definições do campo selecionado em quatro secções: **Display**, **Behaviour**, **Values & lists** e **Automation**. O nome técnico do campo aparece acima destas secções. As opções disponíveis estão descritas em [Configurar propriedades dos campos](configuring-field-properties.md).
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="O Layout Builder com o campo Invoice number selecionado na área de edição e o respetivo painel Properties à direita, com o nome do campo invoice_id e as secções Display, Behaviour, Values and lists e Automation."><figcaption><p>O painel Properties de um campo selecionado (interface em inglês).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-field-20270101-pt.png" alt="O número da fatura está selecionado. À direita aparece o nome técnico do campo, invoice_id." width="750"><figcaption><p>O número da fatura está selecionado. À direita aparece o nome técnico do campo, invoice_id.</p></figcaption></figure>
 
 ## Guardar as alterações
 

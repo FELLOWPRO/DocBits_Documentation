@@ -95,7 +95,7 @@ Pozycję widzisz, jeśli możesz aktualizować dokument, dokument nie jest zako�
 **Ograniczenia:** dokumentu, który jest już przetwarzany, nie można uruchomić ponownie, chyba że jest oznaczony jako wymagający ponownego uruchomienia. Jeśli organizacja blokuje zakończone dokumenty, zablokowany dokument zostanie odrzucony. Dokument oczekujący na potwierdzenie jakości jest tylko potwierdzany i nie jest wyodrębniany ponownie.
 
 {% hint style="warning" %}
-Ponowne uruchomienie usuwa wyodrębnione dane i Twoje poprawki. Najpierw sprawdź komunikaty przetwarzania (zobacz [Przepływ dokumentu](document-flow.md)) i użyj [Ponowne uruchamianie przepływów pracy](#ponowne-uruchamianie-przepływów-pracy), jeśli ponownie muszą zostać uruchomione tylko przepływy pracy.
+Ponowne uruchomienie usuwa wyodrębnione dane i Twoje poprawki. Najpierw sprawdź komunikaty przetwarzania (zobacz [Przepływ dokumentu](document-flow.md)) i użyj [Ponowne uruchamianie przepływów pracy](#ponowne-uruchamianie-przeplywow-pracy), jeśli ponownie muszą zostać uruchomione tylko przepływy pracy.
 {% endhint %}
 
 ## Uruchom ponownie ze stronami
@@ -118,7 +118,7 @@ Pozycja jest widoczna dla administratorów, gdy przepływy pracy są włączone,
 
 **Cel:** zobaczyć, co się stało z dokumentem i kto zmienił jego status.
 
-**Dzienniki dokumentów** otwierają okno z zapisanymi wpisami (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Szczegóły okna opisuje sekcja [Dzienniki dokumentów](README.md#dzienniki-dokumentów) w przewodniku po pulpicie. Pozycja jest zawsze widoczna.
+**Dzienniki dokumentów** otwierają okno z zapisanymi wpisami (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Szczegóły okna opisuje sekcja [Dzienniki dokumentów](README.md#dzienniki-dokumentow) w przewodniku po pulpicie. Pozycja jest zawsze widoczna.
 
 ## Dzienniki przepływu pracy
 

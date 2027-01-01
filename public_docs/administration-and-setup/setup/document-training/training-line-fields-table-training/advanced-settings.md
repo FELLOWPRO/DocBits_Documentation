@@ -10,7 +10,7 @@ Abra a tela de extração de tabelas e ative o **Modo de treinamento**. Se nenhu
 
 Conte as linhas que contêm os nomes das colunas e as unidades de medida. Se a primeira linha mostra “Preço” e a segunda indica “em EUR”, as duas fazem parte do cabeçalho.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Nomes das colunas na primeira linha do cabeçalho e moedas na segunda"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-pt.png" alt="Nomes das colunas na primeira linha do cabeçalho e moedas na segunda" width="700"><figcaption><p>Nomes das colunas na primeira linha do cabeçalho e moedas na segunda</p></figcaption></figure>
 
 Neste exemplo, digite **2** em **Contagem de linhas de cabeçalho**.
 
@@ -28,7 +28,7 @@ Se você indicar apenas uma linha, o DocBits poderá interpretar a segunda como 
 
 A descrição de um item pode ocupar várias linhas. Antes de descartar as linhas seguintes, verifique se elas contêm informações importantes, como o código do produto.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Itens com descrições de várias linhas no documento original"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-pt.png" alt="Itens com descrições de várias linhas no documento original" width="700"><figcaption><p>Itens com descrições de várias linhas no documento original</p></figcaption></figure>
 
 Se precisar apenas da primeira linha de cada item, selecione **Lixo** em **Mover linhas extras para**.
 
@@ -68,7 +68,7 @@ Quando a mesma chave de agrupamento aparece várias vezes, marque **Colunas de g
 
 Quando o número da posição aparece abaixo da descrição, as linhas acima do número pertencem a essa posição.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Descrição acima da linha que contém o número da posição e o valor"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-pt.png" alt="Descrição acima da linha que contém o número da posição e o valor" width="700"><figcaption><p>Descrição acima da linha que contém o número da posição e o valor</p></figcaption></figure>
 
 Marque **Agrupamento reverso** e agrupe as linhas pela coluna que contém a chave. Confira principalmente o primeiro e o último item.
 

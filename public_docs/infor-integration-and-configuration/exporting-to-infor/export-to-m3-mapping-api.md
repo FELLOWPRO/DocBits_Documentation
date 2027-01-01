@@ -35,17 +35,15 @@ Een veld verwijderen:
 
 #### **Beschikbare M3-API-velden:**
 
-* Open het bijbehorende scherm in M3 om de beschikbare velden te bekijken.
-
-
-
-
-
-* Op dezelfde manier kunt u de veldnamen voor regels vinden.
+1. Open in M3 het scherm voor de gegevens die u wilt koppelen. Voor een leveranciersfactuur vindt u het inkoopordernummer bijvoorbeeld in de factuurkop.
+2. Open de veldinformatie van het gewenste veld. Kijk naar de naam, de tabel en het veld. In het voorbeeld op paneel `APA450E0` is de naam `WEEORN`, de tabel `FAPIBH` en het veld `E5EORN`. De veldhulp vermeldt `EORN`. Het veld accepteert tekst van maximaal 30 tekens.
+3. Herhaal deze controle voor velden op regelniveau. Controleer in de API die u gebruikt welke veldnaam u in de mapping moet opnemen.
 
 ### Kop:
 
+Een vaste waarde geldt voor de hele factuur. Neem de veldnaam op in `StaticFields` en geef de waarde op een aparte regel met het voorvoegsel `SF_` op.
 
+<figure><img src="../../.gitbook/assets/m3-staticfields-nl-20270101.png" alt="M3-mapping met DIVI en TEPY in StaticFields en de bijbehorende regels SF_DIVI=PJA en SF_TEPY=J30" width="595"><figcaption><p>In dit voorbeeld krijgt DIVI de vaste waarde PJA en TEPY de waarde J30. Gebruik de waarden van uw eigen M3-omgeving.</p></figcaption></figure>
 
 Eigenschap van de veldenlijst: StaticFields
 

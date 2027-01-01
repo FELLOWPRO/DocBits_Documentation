@@ -12,6 +12,8 @@ Un amministratore la avvia nelle impostazioni, non nel report:
 2. Verifica che **Analytics dashboard** sia attivo. La scheda della scansione compare solo quando è attivo.
 3. Nella scheda **Includi i documenti precedenti nel report Touchless**, seleziona **Scansiona i documenti precedenti**.
 
+<figure><img src="../../../.gitbook/assets/touchless-earlier-documents-status-it.png" alt="Scansione dei documenti precedenti con lo stato Non ancora eseguito"><figcaption><p>La scansione non è ancora partita. Se vedi solo lo stato, chiedi a un amministratore di avviare la scansione nelle impostazioni del modulo.</p></figcaption></figure>
+
 La scansione copre gli **ultimi 12 mesi**. Legge soltanto la cronologia dei documenti e aggiunge dati al report. Non modifica alcun documento né alcuna impostazione. Se non hai il permesso di avviare la scansione, DocBits risponde con il messaggio **Non si dispone dell'autorizzazione per avviare la scansione.**
 
 ## Che cosa vedi mentre è in corso

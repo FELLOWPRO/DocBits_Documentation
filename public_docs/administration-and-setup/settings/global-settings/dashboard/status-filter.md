@@ -10,7 +10,7 @@ Der **Statusfilter** des Dashboards bietet Kurzwahlen zu Dokumenten in einem bes
 * **Statisch** zeigt eine vordefinierte, kürzere Liste.
 * **Benutzerdefiniert** lässt Sie die Status wählen, die Ihre Organisation benötigt.
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Auswahl „Statusfilter-Stil“ mit den Optionen Alle, Statisch und Benutzerdefiniert (englische Oberfläche)"><figcaption><p><em>Abbildung · Englisch</em> — Die drei Statusfilter-Stile.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-20270101-de.png" alt="Geöffnete Liste „Statusfilter-Stil“ mit Alle, Statisch und Benutzerdefiniert" width="800"><figcaption><p>Wählen Sie „Benutzerdefiniert“, um die angezeigten Status selbst festzulegen.</p></figcaption></figure>
 
 Eine Änderung des Stils wird gespeichert, sobald Sie ihn auswählen.
 
@@ -23,13 +23,13 @@ Organisationsadministratoren legen den Standard für die Organisation fest. Wo a
 1. Öffnen Sie **Einstellungen → System & Administration → Dashboard** und klappen Sie **Filter** auf.
 2. Setzen Sie **Statusfilter-Stil** auf **Benutzerdefiniert**. Darunter erscheint die Auswahl **Benutzerdefinierter Statusfilter**.
 3. Öffnen Sie die Statusauswahl und wählen Sie die Dokumentstatus, die Ihr Team benötigt.
-4. Wählen Sie **Übernehmen**, um die Auswahl zu speichern. Eine leere Auswahl stellt **Alle** wieder her.
+4. Wählen Sie **Anwenden**, um die Auswahl zu speichern. Eine leere Auswahl stellt **Alle** wieder her.
 5. Kehren Sie zum Dashboard zurück, um die konfigurierten Statusoptionen zu nutzen.
 
-<figure><img src="../../../../.gitbook/assets/prior-u015-en.png" alt="Dashboard-Einstellungen zum Statusfilter mit ausgewähltem Benutzerdefiniert, der Statusauswahl und der Schaltfläche Übernehmen (englische Oberfläche)"><figcaption><p><em>Abbildung · Englisch</em> — „Benutzerdefiniert“ ausgewählt, mit der Statusauswahl und der Schaltfläche „Übernehmen“.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-custom-20270101-de.png" alt="Benutzerdefinierter Statusfilter mit Statusauswahl und Schaltfläche „Anwenden“" width="800"><figcaption><p>Mit „Anwenden“ speichern Sie die ausgewählten Status.</p></figcaption></figure>
 
 ## Standardoptionen wiederherstellen
 
-Setzen Sie **Statusfilter-Stil** zurück auf **Alle**. Die benutzerdefinierte Statusauswahl und ihre Schaltfläche **Übernehmen** verschwinden. Dadurch werden die Standard-Statusoptionen wiederhergestellt; die Dokumente selbst ändern sich nicht.
+Wählen Sie unter **Statusfilter-Stil** die Option **Alle**. Die benutzerdefinierte Auswahl und die Schaltfläche **Anwenden** verschwinden. Die Dokumente bleiben unverändert.
 
 Zu zurückgesetzten Filtern, Exporten und Aktionsberechtigungen siehe [Dashboard-Einstellungen](README.md).

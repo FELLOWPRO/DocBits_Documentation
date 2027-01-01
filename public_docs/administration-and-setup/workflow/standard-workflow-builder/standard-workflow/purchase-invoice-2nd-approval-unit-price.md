@@ -1,6 +1,6 @@
 # Faktura zakupu — drugie zatwierdzenie ceny jednostkowej
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-pl.png" alt="Faktura trafia do kupującego, gdy cena jednostkowa różni się od ceny z zamówienia."><figcaption><p>Gdy cena jednostkowa choć jednej pozycji odbiega od zamówienia, reguła korzysta z pola „buyer name”. Wybierz też zastępcę.</p></figcaption></figure>
 
 Ten tytuł wskazuje, że reguła została skonfigurowana do zarządzania drugim etapem zatwierdzania faktury zakupowej, ze szczególnym naciskiem na walidację ceny jednostkowej.
 

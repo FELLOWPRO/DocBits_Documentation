@@ -1,6 +1,6 @@
 # Faktura zakupu — eksport po drugim zatwierdzeniu ceny jednostkowej
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-unit-price-export-pl.png" alt="Eksport wymaga zgodności wszystkich cen jednostkowych z zamówieniem."><figcaption><p>Porównaj cenę jednostkową w każdej pozycji. Nawet przy równych sumach ceny poszczególnych pozycji mogą się różnić.</p></figcaption></figure>
 
 Ten tytuł wskazuje, że reguła została skonfigurowana do zarządzania drugim etapem zatwierdzania faktur zakupowych z naciskiem na cenę jednostkową, zapewniając jej zgodność z uzgodnionymi warunkami.
 

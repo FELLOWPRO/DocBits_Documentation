@@ -1,6 +1,6 @@
 # Poniżej maksymalnej kwoty
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-less-than-max-amount-pl.png" alt="Łączna kwota faktury jest niższa od limitu osoby zatwierdzającej lub mu równa."><figcaption><p>Reguła obejmuje również kwotę równą limitowi. Dostosuj pola „approver max amount” i „approver name” i wybierz zastępcę przed zapisaniem reguły.</p></figcaption></figure>
 
 Ten tytuł sugeruje, że konfigurowana reguła lub warunek został zaprojektowany do obsługi faktur, w których łączna kwota jest mniejsza lub równa określonej maksymalnej kwocie.
 

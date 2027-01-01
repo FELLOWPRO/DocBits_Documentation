@@ -28,11 +28,11 @@ I layout basati su regole vengono attivati **per tipo di documento** da un **amm
 
 1. Vai su **Settings → Document Processing → Document Types**.
 2. Fai clic sull'icona **settings** (ingranaggio) sulla scheda del tipo di documento.
-3. Apri **Manage Layouts** e attiva l'interruttore.
+3. Apri **Gestisci i layout** e attiva l'interruttore.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="La sezione Manage Layouts nelle impostazioni aggiuntive di un tipo di documento, con il sottotitolo Enable Layout Management e l'interruttore Manage Layouts attivo."><figcaption><p><em>Immagine · inglese</em> — L'interruttore Manage Layouts nelle impostazioni aggiuntive di un tipo di documento</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-toggle-20270101-it.png" alt="La gestione dei layout è attiva per le fatture." width="750"><figcaption><p>La gestione dei layout è attiva per le fatture.</p></figcaption></figure>
 
-Il collegamento **Layouts** sulla scheda del tipo di documento apre sempre **Layouts & Selection Rules**. L’interruttore cambia il modo in cui il layout viene scelto e aperto: con **Manage Layouts** attivo, le [regole di selezione](#come-viene-scelto-un-layout) scelgono il layout e i layout si aprono nel builder basato su regole; con l’interruttore disattivato, la pagina mostra solo i layout, che si aprono nel builder basato sull’origine ([Layout per origine](../../../../setup/document-types/origin-layouts.md)), e il layout viene scelto in base all’origine del documento. La scheda **Selection rules** resta visibile in entrambi i casi.
+Il collegamento **Layout** sulla scheda del tipo di documento apre sempre **Layout e regole di selezione**. L’interruttore cambia il modo in cui il layout viene scelto e aperto: con **Gestisci i layout** attivo, le [regole di selezione](#come-viene-scelto-un-layout) scelgono il layout e i layout si aprono nel builder basato su regole; con l’interruttore disattivato, la pagina mostra solo i layout, che si aprono nel builder basato sull’origine ([Layout per origine](../../../../setup/document-types/origin-layouts.md)), e il layout viene scelto in base all’origine del documento. La scheda **Regole di selezione** resta visibile in entrambi i casi.
 
 ### Cosa succede quando si attiva
 
@@ -41,7 +41,7 @@ DocBits converte i layout esistenti basati sull'origine in regole — una sola v
 * Il layout dell'origine **DEFAULT** diventa il **layout predefinito** (il fallback).
 * Ogni layout di un'origine specifica diventa una regola **"Layout for XX"** con la condizione _Document Origin is XX_, che punta a quel layout. Queste regole ricevono priorità a passi di 10 (ad esempio 2000, 2010, 2020 …), così è possibile collocare le proprie regole prima, in mezzo o dopo di esse.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="La fine dell'elenco delle regole di selezione: le ultime regole di origine Layout for UY e Layout for VN, seguite dalla riga FALLBACK Default layout contrassegnata is_default, usata quando nessuna regola sopra corrisponde."><figcaption><p><em>Immagine · inglese</em> — Le regole di origine create all'attivazione, seguite dal layout predefinito (FALLBACK)</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-default-20270101-it.png" alt="L’ultima riga mostra il layout predefinito, sempre disponibile per la convalida dei campi." width="514"><figcaption><p>L’ultima riga mostra il layout predefinito, sempre disponibile per la convalida dei campi.</p></figcaption></figure>
 
 Nei layout stessi non viene eliminato né modificato nulla. Subito dopo l'attivazione ogni documento riceve quindi esattamente il layout che riceveva prima. Il comportamento cambia solo quando si aggiungono o si modificano delle regole.
 
@@ -49,14 +49,14 @@ Nei layout stessi non viene eliminato né modificato nulla. Subito dopo l'attiva
 
 ## La schermata Layouts & Selection Rules
 
-<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="La scheda Layouts di Layouts and Selection Rules per il tipo di documento INVOICE: le schede delle schermate Field Validation, Approval, Reject e Review, il filtro All, My layouts e System, il pulsante New layout e le schede dei layout con Edit, Clone e Delete."><figcaption><p><em>Immagine · inglese</em> — La scheda Layouts: ogni layout del tipo di documento come scheda</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-overview-20270101-it.png" alt="Per le fatture puoi passare dai layout alle regole di selezione." width="750"><figcaption><p>Per le fatture puoi passare dai layout alle regole di selezione.</p></figcaption></figure>
 
-* **Layouts / Selection rules** (nell'intestazione della pagina) consentono di passare dall'elenco dei layout all'elenco delle regole. I numeri indicano quanti ce ne sono.
-* **Field Validation / Approval / Reject / Review** cambiano la **schermata**. Ogni schermata ha i propri layout, le proprie regole e il proprio layout predefinito — una regola di approvazione non modifica mai la schermata di convalida.
-* Nella scheda **Layouts** è possibile creare, modificare, clonare ed eliminare layout. Ogni scheda indica se una regola utilizza il layout ("Not targeted by rules" se nessuna lo fa). Filtra con **All / My layouts / System**; i layout di sistema sono forniti con DocBits e possono essere visualizzati e clonati, ma non modificati né eliminati. Come nome del layout clonato viene proposto il nome del layout seguito da **(Clone)**, con un numero se il nome è già in uso. Un layout a cui una regola punta ancora non può essere eliminato.
+* **Layout / Regole di selezione** (nell'intestazione della pagina) consentono di passare dall'elenco dei layout all'elenco delle regole. I numeri indicano quanti ce ne sono.
+* **Convalida del campo / Approvazione / Rifiuto / Revisione** cambiano la **schermata**. Ogni schermata ha i propri layout, le proprie regole e il proprio layout predefinito — una regola di approvazione non modifica mai la schermata di convalida.
+* Nella scheda **Layout** è possibile creare, modificare, clonare ed eliminare layout. Ogni scheda indica se una regola utilizza il layout ("Not targeted by rules" se nessuna lo fa). Filtra con **Tutti / I miei layout / Sistema**; i layout di sistema sono forniti con DocBits e possono essere visualizzati e clonati, ma non modificati né eliminati. Come nome del layout clonato viene proposto il nome del layout seguito da **(Clone)**, con un numero se il nome è già in uso. Un layout a cui una regola punta ancora non può essere eliminato.
 
 {% hint style="info" %}
-La prima e la seconda approvazione condividono i layout e le regole **Approval**. Per assegnare alla seconda fase di approvazione una schermata propria, aggiungi una regola Approval con la condizione _Document Status is Pending second approval_ — vedi l'[esempio](layout-selection-rules.md#schermate-diverse-per-la-prima-e-la-seconda-approvazione).
+La prima e la seconda approvazione condividono i layout e le regole **Approvazione**. Per assegnare alla seconda fase di approvazione una schermata propria, aggiungi una regola Approval con la condizione _Document Status is Pending second approval_ — vedi l'[esempio](layout-selection-rules.md#schermate-diverse-per-la-prima-e-la-seconda-approvazione).
 {% endhint %}
 
 ## Come viene scelto un layout
@@ -71,7 +71,7 @@ Le regole il cui layout è stato eliminato o è vuoto vengono saltate.
 
 ### Un esempio pratico
 
-Regole della schermata **Field Validation**:
+Regole della schermata **Convalida del campo**:
 
 | Priorità | Regola                  | Condizione                                   | Layout                         |
 | -------- | ----------------------- | -------------------------------------------- | ------------------------------ |
@@ -97,13 +97,13 @@ Il layout viene sempre scelto in base ai valori **correnti** del documento. Se u
 
 ## Gestire le regole di selezione
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="La scheda Selection rules della schermata Field Validation: una tabella con le colonne Priority, Rule e condizioni, Target layout, Source e Active, la prima riga contrassegnata FIRST, maniglie di trascinamento a sinistra e un menu a tre punti su ogni riga."><figcaption><p><em>Immagine · inglese</em> — La scheda Selection rules della schermata Field Validation</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-list-20270101-it.png" alt="Le regole attive verificano le origini AR, BE e AT con priorità rispettivamente 0, 10 e 20." width="750"><figcaption><p>Le regole attive verificano le origini AR, BE e AT con priorità rispettivamente 0, 10 e 20.</p></figcaption></figure>
 
-Ogni riga mostra la **priorità** (la prima riga è contrassegnata da **FIRST**), il **nome e la chiave della regola** con le sue **condizioni**, il **layout di destinazione**, il badge della **origine** e un interruttore **Active**.
+Ogni riga mostra la **priorità** (la prima riga è contrassegnata da **PRIMO**), il **nome e la chiave della regola** con le sue **condizioni**, il **layout di destinazione**, il badge della **origine** e un interruttore **Active**.
 
 | Attività             | Come                                                                               |
 | -------------------- | ---------------------------------------------------------------------------------- |
-| Creare una regola    | **New rule**                                                                       |
+| Creare una regola    | **Nuova regola**                                                                       |
 | Modificare una regola | Fai clic sulla riga                                                               |
 | Cambiare l'ordine    | Trascina la maniglia a sinistra della riga verso l'alto o verso il basso. Il nuovo ordine viene salvato subito. |
 | Disattivare una regola | Interruttore **Active**. Le regole inattive vengono ignorate.                     |
@@ -128,9 +128,9 @@ Per usare un altro layout di fallback, crea una regola **senza alcuna condizione
 
 ## Creare una regola
 
-Fai clic su **New rule** nella scheda Selection rules della schermata che desideri modificare.
+Fai clic su **Nuova regola** nella scheda Regole di selezione della schermata che desideri modificare.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="L'editor delle regole di selezione del layout per una fattura: la frase riassuntiva in alto, poi Step 1 Scope and priority con Rule name, Rule key, Document Type, Layout Type, Priority e una casella Log execution, Step 2 Applies when con la condizione Document Origin is AR e i pulsanti Add Condition e Add nested group, Step 3 Target layout con il layout Field Validation Layout (AR) selezionato, e il pannello di anteprima in tempo reale a destra con Sample document, matched_by, Resolved layout, Priority hit e watched_fields."><figcaption><p><em>Immagine · inglese</em> — L'editor delle regole: ambito e priorità, le condizioni, il layout di destinazione e l'anteprima in tempo reale di ciò che la regola farebbe.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-editor-20270101-it.png" alt="La regola origin-ar ha priorità 0 e si applica alle fatture con codice di origine AR." width="750"><figcaption><p>La regola origin-ar ha priorità 0 e si applica alle fatture con codice di origine AR.</p></figcaption></figure>
 
 La frase in alto riassume la regola man mano che la costruisci — "When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins."
 
@@ -140,7 +140,7 @@ La frase in alto riassume la regola man mano che la costruisci — "When doc.doc
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | **Rule Name**                       | Mostrato nell'elenco delle regole. Descrivi il caso aziendale: "Fatture di progetto", "Fatture elettroniche", "Approvazione importi elevati". |
 | **Rule key**                        | Generata dal nome; resta invariata se rinomini la regola.                                                          |
-| **Document Type** / **Layout type** | Il tipo di documento e la schermata a cui si riferisce la regola. Ricavati dal punto in cui hai fatto clic su **New rule**. |
+| **Document Type** / **Layout type** | Il tipo di documento e la schermata a cui si riferisce la regola. Ricavati dal punto in cui hai fatto clic su **Nuova regola**. |
 | **Priority**                        | I numeri più bassi vengono verificati per primi. Lascia degli intervalli (5, 10, 20 …) per poter inserire regole in seguito. |
 | **Log execution**                   | Registra ogni valutazione della regola, così puoi ricostruire in seguito perché un documento ha corrisposto o no. Lasciala disattivata finché non ti serve questa traccia. Vedi [Log di esecuzione delle regole](../rule-execution-logs.md). |
 
@@ -178,25 +178,25 @@ Fai clic su **Create Rule** (o **Save rule** in modifica) per salvare. **Cancel*
 
 ### Campi aggiuntivi per un fornitore
 
-Schermata **Field Validation** · priorità **5** · _Supplier ID is 10020_ · destinazione _Fattura con campi progetto_ (un clone del tuo layout standard con i campi aggiuntivi progetto e centro di costo).
+Schermata **Convalida del campo** · priorità **5** · _Supplier ID is 10020_ · destinazione _Fattura con campi progetto_ (un clone del tuo layout standard con i campi aggiuntivi progetto e centro di costo).
 
 ### Un layout per più paesi
 
-Schermata **Field Validation** · priorità **100** · **ANY of**: _Document Origin is Deutsch_, _Document Origin is Austria_, _Document Origin is Switzerland_ · destinazione _Fattura DACH_. Disattiva le regole migrate "Layout for AT" e "Layout for CH" se puntano a copie più vecchie.
+Schermata **Convalida del campo** · priorità **100** · **ANY of**: _Document Origin is Deutsch_, _Document Origin is Austria_, _Document Origin is Switzerland_ · destinazione _Fattura DACH_. Disattiva le regole migrate "Layout for AT" e "Layout for CH" se puntano a copie più vecchie.
 
 ### Una schermata più semplice per le fatture elettroniche
 
-Schermata **Field Validation** · priorità **10** · _Extraction Method is ELECTRONIC\_DOCUMENT_ · destinazione _Fattura elettronica_ (senza i campi legati all'OCR).
+Schermata **Convalida del campo** · priorità **10** · _Extraction Method is ELECTRONIC\_DOCUMENT_ · destinazione _Fattura elettronica_ (senza i campi legati all'OCR).
 
 ### Una schermata di approvazione più rigorosa per importi elevati
 
-Schermata **Approval** · priorità **10** · _Total Amount greater than 10000_ · destinazione _Approvazione importi elevati_ (con centro di costo, responsabile del budget e numero di contratto).
+Schermata **Approvazione** · priorità **10** · _Total Amount greater than 10000_ · destinazione _Approvazione importi elevati_ (con centro di costo, responsabile del budget e numero di contratto).
 
 ### Schermate diverse per la prima e la seconda approvazione
 
-Schermata **Approval** · priorità **5** · _Document Status is Pending second approval_ · destinazione _Second Approval Layout_. I documenti nella prima fase di approvazione non corrispondono e ricevono il layout predefinito di Approval.
+Schermata **Approvazione** · priorità **5** · _Document Status is Pending second approval_ · destinazione _Second Approval Layout_. I documenti nella prima fase di approvazione non corrispondono e ricevono il layout predefinito di Approval.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Una regola di selezione Approval nell'editor: Rule name Layout for DE, priorità 2000, le condizioni Document Status is Pending second approval e Document Origin is Deutsch, il layout di destinazione Second Approval Layout (DE) e l'anteprima in tempo reale che mostra il documento di esempio, matched_by rule, il layout risolto e priority hit 2000."><figcaption><p><em>Immagine · inglese</em> — Una regola Approval per la seconda fase di approvazione — l'anteprima in tempo reale a destra mostra già che questa regola vince con priorità 2000.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-rules-approval-20270101-it.png" alt="La regola con priorità 2000 richiede sia la seconda approvazione in sospeso sia il codice di origine DE." width="750"><figcaption><p>La regola con priorità 2000 richiede sia la seconda approvazione in sospeso sia il codice di origine DE.</p></figcaption></figure>
 
 ### Una schermata di rifiuto speciale per alcuni fornitori
 

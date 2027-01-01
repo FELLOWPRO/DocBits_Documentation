@@ -96,9 +96,7 @@ Seuls les administrateurs de l’organisation peuvent activer et désactiver la 
 1. Ouvrez **Paramètres > Informations sur l'entreprise**.
 2. Ouvrez la section **Délégation dans le processus d'approbation** et activez **Activer les délégations**.
 
-![Interrupteur des délégations dans les informations sur l’entreprise](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
-
-*Illustration · allemand*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-fr.png" alt="Interrupteur des délégations dans les informations sur l’entreprise" width="800"><figcaption></figcaption></figure>
 
 La désactivation masque les entrées de menu et les pages. Les règles enregistrées sont conservées. DocBits vérifie à nouveau les approbations comme avant l’activation. Personne ne peut plus approuver par délégation.
 

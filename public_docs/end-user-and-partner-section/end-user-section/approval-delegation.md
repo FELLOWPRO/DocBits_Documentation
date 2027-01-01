@@ -14,11 +14,9 @@ Ouvrez **Délégations** dans la barre latérale pour accéder directement à **
 
 Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles avec votre rôle. Si l’entrée est absente, demandez à l’administrateur de votre organisation si la fonctionnalité est activée.
 
-![Délégations dans la barre latérale réduite avec le sous-menu ouvert](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png" alt="Délégations dans la barre latérale réduite avec le sous-menu ouvert" width="282"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-cal-dec26-fr.png" alt="Ma délégation en décembre. Les colonnes vont du lundi au dimanche. Sélectionnez une barre pour en voir les détails."><figcaption><p>Ma délégation en décembre. Les colonnes vont du lundi au dimanche. Sélectionnez une barre pour en voir les détails.</p></figcaption></figure>
-
-*Illustration · allemand*
 
 ## Prévoir votre remplacement
 
@@ -28,9 +26,7 @@ Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles
 4. Vérifiez l’aperçu. Le libellé **Actuellement en cours : N** indique le nombre d’approbations en attente uniquement si la période inclut la journée en cours. Si ce nombre est nul, il ne s’affiche pas. Aucune prévision n’est fournie pour les périodes à venir.
 5. Sélectionnez **Sauver le député**. La délégation prend fin automatiquement à l’issue du dernier jour.
 
-![Nouvelle délégation avec envoi par e-mail activé](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
-
-*Illustration · allemand*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png" alt="Nouvelle délégation avec envoi par e-mail activé" width="800"><figcaption></figcaption></figure>
 
 Une seule personne peut vous remplacer par jour. Si les périodes se chevauchent et que la règle existante est disponible, DocBits affiche le nom de la personne qui vous remplace et la période correspondante. Sélectionnez **Ouvrir la délégation existante** ou modifiez les dates.
 
@@ -52,17 +48,13 @@ Ouvrez l’entrée du calendrier. Sélectionnez **Adjoint de modification** pour
 Survolez l’icône orange de délégation du tableau de bord pour voir qui vous remplacez. Cliquez pour afficher uniquement les approbations en attente que vous pouvez traiter pour ces personnes. Cliquez à nouveau pour retirer le filtre. Si toutes vos délégations commencent plus tard, l’icône est grise. Un clic filtre la liste dans le tableau de bord. Elle reste vide jusqu’au début de la première délégation. Utilisez le menu latéral pour gérer vos délégations.
 {% endhint %}
 
-![Tableau de bord filtré sur deux personnes](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
-
-*Illustration · allemand*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png" alt="Tableau de bord filtré sur deux personnes" width="800"><figcaption></figcaption></figure>
 
 1. Ouvrez le document avec votre propre compte. Vérifiez dans le formulaire d’approbation au nom de qui et à quel niveau vous intervenez.
 2. Vérifiez le document. En tant que suppléant, vous ne pouvez utiliser que **Approuver** et **Approuver et corriger**. Les actions **Rejeter**, **En attente** et **Rejeter et corriger** sont exclues.
 3. Consultez l’historique des approbations. Il vous identifie comme l’auteur de la décision et indique au nom de qui vous avez approuvé le document.
 
-![Historique des approbations indiquant le suppléant et la personne représentée](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
-
-*Illustration · allemand*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png" alt="Historique des approbations indiquant le suppléant et la personne représentée" width="521"><figcaption></figcaption></figure>
 
 ### Quand la délégation ne s’applique pas
 
@@ -81,9 +73,7 @@ Dans une vue mise en cache, une nouvelle délégation peut n’apparaître qu’
 2. Recherchez un nom ou sélectionnez un responsable dans **Portée**. Le calendrier affiche alors la branche de ce responsable. Utilisez **Statut** pour afficher, par exemple, les personnes avec ou sans suppléant.
 3. Sélectionnez le premier jour sur la ligne de la personne. Définissez la période et choisissez le suppléant. Sélectionnez **Activer maintenant** ou, pour une date de début ultérieure, **Programme pour …**.
 
-![Calendrier d’équipe sur quatre semaines avec filtres de portée et de statut](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
-
-*Illustration · allemand*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png" alt="Calendrier d’équipe sur quatre semaines avec filtres de portée et de statut" width="800"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 Le statut **Sans adjoint** n’implique pas automatiquement **Découvert aujourd'hui**. Pour qu’une absence de couverture soit signalée, il faut que l’absence de la personne soit confirmée pour aujourd’hui et qu’aucun remplacement ne soit effectif. En production, aucune source de données sur les absences n’est actuellement connectée. Sans ces données, la vue des absences non couvertes ne présente aucun cas. Vérifiez vous-même les absences connues dans le calendrier.
@@ -114,8 +104,6 @@ Si votre organisation a activé l’assistant de configuration, vous pouvez l’
 DocBits refuse les rattachements qui créent une boucle, dépassent la profondeur maximale de la hiérarchie ou attribuent plusieurs responsables directs à une personne. Pour commencer, utilisez **Importer un fichier CSV** et **Suggestions de groupes** dans **Créer une organisation**. Vérifiez les rattachements avant de les appliquer.
 
 <figure><img src="../../.gitbook/assets/approval-delegation/delegation-org-dec26-fr.png" alt="Les lignes de l’organigramme de mon équipe indiquent les liens hiérarchiques. Les personnes sans responsable figurent à gauche."><figcaption><p>Les lignes de l’organigramme de mon équipe indiquent les liens hiérarchiques. Les personnes sans responsable figurent à gauche.</p></figcaption></figure>
-
-*Illustration · allemand*
 
 ## Pages connexes
 

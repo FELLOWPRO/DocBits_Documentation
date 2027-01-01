@@ -1,101 +1,93 @@
 # Ustawienia zaawansowane
 
-W niektórych dokumentach struktury tabel mogą być złożone — obejmować wiele wierszy, zawierać zgrupowane informacje lub zbędne dodatkowe wiersze. _Ustawienia zaawansowane_ w trybie trenowania pozwalają precyzyjnie dostroić ekstrakcję tabel w takich przypadkach, poprawiając dokładność i spójność.
+Pierwsza pozycja zamówienia zajmuje trzy wiersze, a następna tylko jeden. Skąd DocBits wie, które wiersze tworzą jedną pozycję? W trybie szkoleniowym możesz wskazać koniec nagłówka tabeli, ustawić zasady grupowania wierszy i wybrać miejsce podziału tekstu między kolumnami.
 
-Aby uzyskać dostęp do tych ustawień, włącz **Tryb trenowania** i kliknij ikonę koła zębatego **Ustawienia** na górnym pasku akcji:
+Otwórz widok wyodrębniania tabel i włącz **Tryb szkoleniowy**. Jeśli tabela nie jest jeszcze widoczna, uruchom automatyczne wykrywanie tabel. Nad wykrytą tabelą kliknij ikonę koła zębatego **Ustawienia**. Rozwiń **Ustawienia zaawansowane**, aby zobaczyć opcje grupowania.
 
-![advanced-settings](https://lh7-us.googleusercontent.com/W1cBx4IOjycKv6IZM9AX8Wggj1eEBgzBVJWgsyWkutX9dRRJuEjQtSCsPaNZuRndd9ewMVvfqSXr45C-2cO-pxXkYFdl_9eEGVW6-UBqqZCsuhia6alJjD1ZuZawwSbjS9Yeywe1wDK5yAcIOUH5QAw)
+<figure><img src="../../../../.gitbook/assets/training-advanced-gear-20270101-pl.png" alt="Włączony tryb szkoleniowy i ikona ustawień nad tabelą" width="599"><figcaption></figcaption></figure>
 
 ### Liczba wierszy nagłówka
 
-**Użyj tego ustawienia, aby określić, ile wierszy tworzy nagłówek tabeli.**
+Policz wiersze zawierające nazwy kolumn i jednostki. Jeśli w pierwszym wierszu widnieje „Cena”, a tuż pod nią „w EUR”, oba wiersze należą do nagłówka.
 
-Niektóre tabele mają wielowierszowe nagłówki. Na przykład nagłówek tej tabeli obejmuje dwa wiersze:
+<figure><img src="https://lh7-us.googleusercontent.com/J_nYZKzUSJHcpJuNp1ykf6shnfetOuiIPhyhyTfSqh_cTsDT5obwOSIc21OsLkjF9tMBP7Q1GQ1ZQfBsEmQIrJpfX3QpdjHnLkzInsjpngeg2L7i_TAyl9MdVmgHsDpUvoURdxfqp8FOdJxuRAMCwhk" alt="Nazwy kolumn w pierwszym wierszu nagłówka i waluty w drugim"><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/J_nYZKzUSJHcpJuNp1ykf6shnfetOuiIPhyhyTfSqh_cTsDT5obwOSIc21OsLkjF9tMBP7Q1GQ1ZQfBsEmQIrJpfX3QpdjHnLkzInsjpngeg2L7i_TAyl9MdVmgHsDpUvoURdxfqp8FOdJxuRAMCwhk)
+W tym przykładzie wpisz **2** w polu **Liczba wierszy nagłówka**.
 
-Ustaw **Liczbę wierszy nagłówka** tak, aby pasowała:
-
-![header row count](https://lh7-us.googleusercontent.com/G8-QpKxnRin9PGPmkbtJ35r1EugXsD4_Yd5QvTkdbb7sXqRVC3a9t0cIlNILJHLr--GsykgAlMJmMYbJaUoMqHEPvAT3PlPNf-syCmPz_GVMFEMsbhcHI2DQBbT4MJXjS2Sx7M3xl4zAzcw3aa-XNms)
+<figure><img src="../../../../.gitbook/assets/training-advanced-header-20270101-pl.png" alt="Liczba wierszy nagłówka ustawiona na 2" width="700"><figcaption></figcaption></figure>
 
 #### Dlaczego jest to ważne?
 
-Jeśli tego nie ustawisz, DocBits może potraktować drugi wiersz jako dane zamiast jako część nagłówka, co prowadzi do błędów ekstrakcji:
+Jeśli podasz tylko jeden wiersz, DocBits może potraktować drugi jako pozycję zamówienia. Porównaj pierwszą wyodrębnioną pozycję z oryginałem.
 
-**Przed:**
+<figure><img src="https://lh7-us.googleusercontent.com/35BElgcq-zbs8wcGcguVSKHRpwQXqQG9dQmBaYa8BT4RNwJxd6g-jL5wlQgrnVLrMxtpncr8ayaasWVV3snGpBiDUWs4Zx7Tn2Dck-YFBpanlcN500yIWkVz9RJXQhoq6op0WbYcgklp_LsmE9LXt9k" alt="Przed korektą drugi wiersz nagłówka pojawia się wśród danych."><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/35BElgcq-zbs8wcGcguVSKHRpwQXqQG9dQmBaYa8BT4RNwJxd6g-jL5wlQgrnVLrMxtpncr8ayaasWVV3snGpBiDUWs4Zx7Tn2Dck-YFBpanlcN500yIWkVz9RJXQhoq6op0WbYcgklp_LsmE9LXt9k)
-
-Po:
-
-![](https://lh7-us.googleusercontent.com/bPGn9eWPK3Mmbu_ab2N3tVVP8ODho4MW6r6ynSKJWiPxq-IPlP_0Q1ghfcwjN56Sp_HA0nV-fedAfzkZoAXsj5O5ata32PCXPHJQ-dizWZ1OdpdEPS5wSPNW9jjc7TSPKQiNnCGPjLtnXQDLCbwEj3U)
+<figure><img src="https://lh7-us.googleusercontent.com/bPGn9eWPK3Mmbu_ab2N3tVVP8ODho4MW6r6ynSKJWiPxq-IPlP_0Q1ghfcwjN56Sp_HA0nV-fedAfzkZoAXsj5O5ata32PCXPHJQ-dizWZ1OdpdEPS5wSPNW9jjc7TSPKQiNnCGPjLtnXQDLCbwEj3U" alt="Po korekcie tabela zaczyna się od pierwszej pozycji."><figcaption></figcaption></figure>
 
 ### Przenieś dodatkowe wiersze do kosza
 
-**Użyj tej opcji, aby odrzucić niechciane wielowierszowe wpisy, takie jak nadmiarowe opisy.**
+Opis może zajmować kilka wierszy. Zanim pominiesz kolejne wiersze, sprawdź, czy zawierają ważne informacje, na przykład numery artykułów.
 
-W tym przykładzie opis rozlewa się na wiele wierszy, ale tylko pierwszy wiersz jest istotny:
+<figure><img src="https://lh7-us.googleusercontent.com/AEFanKF7uUtS_78nxi5zESPW8WOESa0Do_sCQCsttC21KoFK-sB9TQgFHboJB7CMEpc_auEbeXINU4BpEh8XuNMBHDYhuwjVX40cRyygxECs3XogrurWKNdw4s4F1kxWXLGrrF4jSqd1bba0dKPVO2E" alt="Pozycje z opisami w kilku wierszach w dokumencie źródłowym"><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/AEFanKF7uUtS_78nxi5zESPW8WOESa0Do_sCQCsttC21KoFK-sB9TQgFHboJB7CMEpc_auEbeXINU4BpEh8XuNMBHDYhuwjVX40cRyygxECs3XogrurWKNdw4s4F1kxWXLGrrF4jSqd1bba0dKPVO2E)
+Jeśli potrzebujesz tylko pierwszego wiersza każdej pozycji, w polu **Przenieś dodatkowe wiersze do** wybierz **Śmieci**.
 
-Włącz opcję **Przenieś dodatkowe wiersze do kosza**, aby usunąć nadmiar:
+<figure><img src="../../../../.gitbook/assets/training-advanced-trash-20270101-pl.png" alt="Śmieci jako miejsce docelowe dodatkowych wierszy" width="700"><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/QdYUZ0ANpuFRkvNxVZzYfEhTRVf2fk1jPmoNUZcNotdkgL6VDHV1BgBXU2xqFfjBJ7W6uvB8TRZcpKEk7Qk_c0mIohiS4Jl9ZPRpG7HdS_EktuCcAtJ4KjJ_vYvYok7lv0nz2MfVMG08oDFqRSyFHy4)
-
-**Wynik po zmapowaniu:**
-
-![](https://lh7-us.googleusercontent.com/zto-P_Knp1YQmCUBU6_vCg2IEwaBiBeAao8Jvu30-89x_Sj2BLDSTQu31vUNBlaQp73DPVy2F-UZawn8j4hxycD6bpfCf_KXZYvrqH5w0cwGwsjatBelIh6gdenY-NpzmQ372jtthucHpMrsXNz3DcA)
-
-
+<figure><img src="https://lh7-us.googleusercontent.com/zto-P_Knp1YQmCUBU6_vCg2IEwaBiBeAao8Jvu30-89x_Sj2BLDSTQu31vUNBlaQp73DPVy2F-UZawn8j4hxycD6bpfCf_KXZYvrqH5w0cwGwsjatBelIh6gdenY-NpzmQ372jtthucHpMrsXNz3DcA" alt="Wyodrębniona tabela z jednym wierszem na pozycję"><figcaption></figcaption></figure>
 
 ### Minimalna liczba zgrupowanych wierszy
 
-**Użyj tej opcji, gdy wiersze muszą być grupowane razem pod jednym głównym wierszem (np. pozycje z wieloma podwierszami).**
+Jeśli każda pozycja zajmuje dwa wiersze, sześć wierszy tworzy trzy pozycje. W polu **Minimalna liczba wierszy zgrupowanych** wpisz **2**. Wartość ta określa, ile wierszy potrzeba do utworzenia grupy.
 
-W tym przypadku tylko trzy z sześciu wierszy są istotne. Dwie kluczowe kolumny są zmapowane (np. Pozycja, Opis), podczas gdy pozostałe są traktowane jako pola niestandardowe.
+<figure><img src="../../../../.gitbook/assets/training-advanced-min-20270101-pl.png" alt="Minimum dwa wiersze w każdej grupie" width="700"><figcaption></figcaption></figure>
 
-Zacznij od ustawienia **Liczby wierszy nagłówka** oraz **Minimalnej liczby zgrupowanych wierszy**:
+Jeśli chcesz również pominąć dodatkowe wiersze, wybierz **Śmieci**.
 
-![](https://lh7-us.googleusercontent.com/p0k-n1IG3_FHexG4iAlISSmN4Yaq9xUjRO2cLpV3w6a67DpULRnxj4x291DOXBVx2SHqKp6Zs-ZXxr8KHKzT9O6oCwgEOkvfMqwpDGZUrfFpozdR16sbaybtrMEqDOXO1TsNmuPFz6mOKX0pR8I5RO8)
+<figure><img src="../../../../.gitbook/assets/training-advanced-mintrash-20270101-pl.png" alt="Dwa wiersze nagłówka, minimum dwa wiersze w grupie i przenoszenie dodatkowych wierszy do kosza" width="700"><figcaption></figcaption></figure>
 
-Włącz również opcję **Przenieś dodatkowe wiersze do kosza**, aby usunąć nieistotne dane:
+Otwórz menu kolumny zawierającej klucz grupowania, na przykład *Pozycja*, i wybierz **Grupuj wiersze**. Sprawdź, czy każda pozycja występuje tylko raz.
 
-![](https://lh7-us.googleusercontent.com/P9Mbga3kWRkhRFYPRQKN6IXCYTnMHpfXr7GIBqbuwz-RYyq7fMuKRxJgzU0HVdxFxkI_5S2DA8ThYNveXlgrDYZ7JP_jOYf9wd9ldDzg1abzMD7HE0sN8NC-wrWdoZvm5M2q_XVWTi6epBMBtHvbFe0)
+<figure><img src="https://lh7-us.googleusercontent.com/5hy2YTNQRZ6plQZnc1HwAbAUXU7LKfNpLdlfr8sPnDXMryv0KoAGgkcqAWqjvznvBa1YwW0ecTrpStpm5AIc0qiFX1zB-I_y_crIx0jKS2t6QVKdAz66Wb3XMt9sRsEUHKIuk51_AatHNCRZjOghn4A" alt="Menu kolumny z poleceniem grupowania wierszy"><figcaption></figcaption></figure>
 
-Następnie zdefiniuj kolumnę będącą kluczem grupowania, np. _Pozycja_:
+<figure><img src="https://lh7-us.googleusercontent.com/xaorEjiOEeypLMAAOXvm3VAc5BVzhIujUeLdSt0SPwrEz5x_hd8sb3Hhc7OpnUpzj6qvjWWptOsefhxjF5pIzf12RVXah1wPhlMoa3Wwx7T3s_D7Pzw8cryaAzgh8SpN-uTxpl1FWke8v33dh2VNgJ0" alt="Wynik grupowania według numeru pozycji" width="563"><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/5hy2YTNQRZ6plQZnc1HwAbAUXU7LKfNpLdlfr8sPnDXMryv0KoAGgkcqAWqjvznvBa1YwW0ecTrpStpm5AIc0qiFX1zB-I_y_crIx0jKS2t6QVKdAz66Wb3XMt9sRsEUHKIuk51_AatHNCRZjOghn4A)
+### Maksymalna liczba zgrupowanych wierszy
 
-**Wynik:**
+Jeśli jedna pozycja zajmuje zwykle dwa lub trzy wiersze, w polu **Maksymalna liczba zgrupowanych wierszy** wpisz **3**. Blok czterech wierszy pozostanie niezgrupowany, więc możesz go sprawdzić osobno. Pozostaw pole puste, jeśli nie chcesz ustalać górnego limitu.
 
-<figure><img src="https://lh7-us.googleusercontent.com/xaorEjiOEeypLMAAOXvm3VAc5BVzhIujUeLdSt0SPwrEz5x_hd8sb3Hhc7OpnUpzj6qvjWWptOsefhxjF5pIzf12RVXah1wPhlMoa3Wwx7T3s_D7Pzw8cryaAzgh8SpN-uTxpl1FWke8v33dh2VNgJ0" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-advanced-max-20270101-pl.png" alt="Od dwóch do trzech wierszy w grupie" width="700"><figcaption></figcaption></figure>
+
+### Odrębne kolumny grupowe
+
+Jeśli ten sam klucz grupowania pojawia się wielokrotnie, zaznacz **Odrębne kolumny grupowe**. DocBits wyświetli wartość klucza tylko za pierwszym razem. W kolejnych grupach z tym samym kluczem odpowiednia komórka pozostanie pusta. Wartości w pozostałych kolumnach się nie zmienią.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-unique-20270101-pl.png" alt="Zaznaczona opcja Odrębne kolumny grupowe" width="700"><figcaption></figcaption></figure>
 
 ### Grupowanie odwrócone
 
-**Użyj tej opcji, gdy wiersz grupujący pojawia się&#x20;**_**po**_**&#x20;wierszach, które ma grupować.**
+Jeśli numer pozycji znajduje się pod opisem, wiersze nad numerem należą do tej pozycji.
 
-Jeśli wiersz, który powinien być zgrupowany z innymi danymi, pojawia się _nad_ kluczem grupowania, włącz tę opcję:
+<figure><img src="https://lh7-us.googleusercontent.com/iH7rDa637FWtr8wWtXpdqSh68xsaOFrb_vIWf-ZOpAjExmFPHVRaDGGipdwNy30gpLmEWT0UujjqlbcSlHU7ldQ5zhAy15pMxuqbDpS2xFSuL35EjbaXfFQTOSSO3QE_I37kvdL3i5k-N7F_9tedMss" alt="Opis nad wierszem zawierającym numer pozycji i kwotę"><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/iH7rDa637FWtr8wWtXpdqSh68xsaOFrb_vIWf-ZOpAjExmFPHVRaDGGipdwNy30gpLmEWT0UujjqlbcSlHU7ldQ5zhAy15pMxuqbDpS2xFSuL35EjbaXfFQTOSSO3QE_I37kvdL3i5k-N7F_9tedMss)
+Zaznacz **Grupowanie odwrotne** i pogrupuj wiersze według kolumny z kluczem. Sprawdź szczególnie pierwszą i ostatnią pozycję.
 
-Włącz **Grupowanie odwrócone**, grupuj według głównej kolumny (np. Kwota netto) i w razie potrzeby użyj opcji **Przenieś dodatkowe wiersze do kosza**:
+<figure><img src="../../../../.gitbook/assets/training-advanced-reverse-20270101-pl.png" alt="Włączone grupowanie odwrotne i przenoszenie dodatkowych wierszy do kosza" width="700"><figcaption></figcaption></figure>
 
-![](https://lh7-us.googleusercontent.com/FJNKYXmELlMFi-Zh_0Pjgc0pcKI2-_UbDhF7b4D5p7GA4f9r-FqjruzkJw3nfJH4NA0G_BC2xQpJEzl26GbOlPt9fPyOkGowtGWgRWt5GJ62Vj-Qd04rDP0kzDFiJnRlpWF13d9YQ1e-FurQI-gHJx4)
+<figure><img src="https://lh7-us.googleusercontent.com/e8x8gIUV10Y_FmPeW_X-UZw6uJ8P7alQTDy_m5OGGLZ8Ev7Ip-C-6fqtTixiSU0ZnLMIc4VR_f0xJV6beDnl7bFBIh4U2dME8KHB3qokj__SrQGp-3BXeOsN63SabFNd5miRCtK-jlf49nzcbbe8UJw" alt="Opisy przypisane do pozycji znajdujących się pod nimi"><figcaption></figcaption></figure>
 
-**Końcowy wynik:**\\
+### Podziel tekst
 
+Jeśli opis i ilość trafiają do jednej komórki, najpierw sprawdź położenie linii rozdzielającej kolumny. Zaznacz **Podziel tekst**. Podczas ponownego wyodrębniania tabeli DocBits rozdzieli tekst wzdłuż tej linii.
 
-<figure><img src="https://lh7-us.googleusercontent.com/e8x8gIUV10Y_FmPeW_X-UZw6uJ8P7alQTDy_m5OGGLZ8Ev7Ip-C-6fqtTixiSU0ZnLMIc4VR_f0xJV6beDnl7bFBIh4U2dME8KHB3qokj__SrQGp-3BXeOsN63SabFNd5miRCtK-jlf49nzcbbe8UJw" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-advanced-split-20270101-pl.png" alt="Zaznaczona opcja Podziel tekst na dole ustawień zaawansowanych" width="700"><figcaption></figcaption></figure>
+
+Po zaznaczeniu pola pojawi się prośba o potwierdzenie. Kliknij **Przystępować**, aby ponownie wyodrębnić tabelę, lub **Anuluj**, aby wrócić do ustawień. Po wyodrębnieniu sprawdź wartości po obu stronach linii.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-confirm-20270101-pl.png" alt="Potwierdzenie ponownego wyodrębnienia tabeli z przyciskami Anuluj i Przystępować" width="428"><figcaption></figcaption></figure>
 
 ### Podsumowanie
 
-Skorzystaj z _Ustawień zaawansowanych_, aby nauczyć DocBits dokładnego obsługiwania bardziej złożonych lub niespójnych struktur tabel. Ustawienia te poprawiają precyzję ekstrakcji, uwzględniając:
-
-* Wielowierszowe nagłówki
-* Wielowierszowe opisy
-* Zgrupowane pozycje
-* Odwróconą kolejność zgrupowanych danych
-
-Włączenie tych opcji podczas trenowania sprawia, że DocBits zapamiętuje prawidłową strukturę tabeli dla przyszłych dokumentów o tym samym układzie.
+Przed zapisaniem reguł porównaj z oryginałem liczbę pozycji, pierwszy i ostatni wiersz, ilości oraz kwoty. Sprawdź też pozycję z opisem zajmującym kilka wierszy. Zapisane reguły mogą obejmować inne dokumenty tego samego typu o takim samym układzie.
 
 **Powiązane instrukcje** · [Trenowanie pól pozycji i tabel](README.md) · [Trenowanie dokumentów](../README.md)

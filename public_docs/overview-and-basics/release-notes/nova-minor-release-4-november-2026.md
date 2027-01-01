@@ -61,12 +61,12 @@ Utilice estos recorridos junto con las notas de la versión para comprender las 
 
 ### AI Table: seis videos breves
 
-Los vídeos 1, 2, 3, 5 y 6 están en español. El vídeo 4 está en inglés.
+Los seis vídeos de la serie están disponibles en español.
 
 1. [Leer la tabla de AI](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part1/v1/es.mp4)
 2. [Corregir una columna y enseñar a DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/i-table-part2/v1/es.mp4)
 3. [Dos problemas típicos](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-tres-problemas-tipicos)
-4. [Líneas de descuento, impuesto y cantidad cero](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+4. [Comprobar descuentos, impuestos y cantidades entregadas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/7c5b31ebbcc5/es.mp4)
 5. [Lo que la IA ya lee correctamente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part5/v1/es.mp4)
 6. [El asistente y quién puede cambiar qué](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
 

@@ -8,21 +8,21 @@ Cette carte est conçue pour contrôler les actions du workflow en fonction du s
 
 **Composants de la carte**
 
-1. **Opérateur**
+1. **Operator**
    * **Descriptif** : détermine comment le statut du document sera évalué par rapport à une condition spécifiée.
    * **Possibilités** :
-     * **Est** : déclenche les actions associées si le statut actuel du document correspond à l'un des statuts spécifiés.
-     * **N'est pas** : déclenche les actions si le statut du document ne correspond à aucun des statuts spécifiés.
-2. **Statut (Liste)**
+     * **Is** : déclenche les actions associées si le statut actuel du document correspond à l'un des statuts spécifiés.
+     * **Is Not** : déclenche les actions si le statut du document ne correspond à aucun des statuts spécifiés.
+2. **Status ( List )**
    * **Descriptif** : liste les statuts spécifiques auxquels le statut actuel du document sera comparé.
-   * **Statuts disponibles** : Erreur, Erreur d'exportation, Terminé, Rejeté, Prêt pour la révision, Prêt pour la validation, Validé en attente d'approbation, Approuvé en attente de deuxième approbation, Exporté et TVA VERTEX REJETÉE. Vous pouvez en sélectionner plusieurs.
+   * **Statuts disponibles** : Error, Export Error, Finished, Rejected, Ready for review, Ready for validation, Pending Approval, Pending second approval, Exported et VERTEX TAX REJECTED. Vous pouvez en sélectionner plusieurs.
 
 **Fonctionnalité**
 
 * **Identification du statut** : identifie automatiquement le statut actuel d'un document à mesure qu'il progresse dans le workflow du système ERP.
-* **Évaluation de la condition** : applique l'opérateur choisi (**Est** ou **N'est pas**) au statut du document par rapport aux statuts listés :
-  * Si **Est**, elle vérifie si le statut du document correspond à un statut de la liste.
-  * Si **N'est pas**, elle vérifie si le statut du document n'apparaît pas dans la liste.
+* **Évaluation de la condition** : applique l'opérateur choisi (**is** ou **is not**) au statut du document par rapport aux statuts listés :
+  * Si **is**, elle vérifie si le statut du document correspond à un statut de la liste.
+  * Si **is not**, elle vérifie si le statut du document n'apparaît pas dans la liste.
 * **Exécution de l'action** : selon le résultat de l'évaluation de la condition :
   * **True** : exécute des actions ou des workflows prédéfinis si la condition est satisfaite.
   * **False** : ignore ou déclenche des workflows alternatifs si la condition n'est pas satisfaite.
@@ -42,14 +42,14 @@ La carte de workflow « Document Status Condition » est essentielle pour garant
 
 ### Exemple de liste d'état
 
-**Configuration :** Choisissez l'opérateur qui nécessite que l'état actuel soit dans la liste. Sélectionnez **Validé en attente d'approbation** et **Approuvé en attente de deuxième approbation** dans la liste des statuts.
+**Configuration :** Choisissez l'opérateur qui nécessite que l'état actuel soit dans la liste. Sélectionnez `Pending Approval` et `Pending second approval` dans la liste des statuts.
 
-**Résultat attendu et contre-exemple :** La condition est vraie pour un document avec l'un ou l'autre statut sélectionné. C'est faux pour un document de statut **Prêt pour la validation**. Avec l'opérateur qui exige que le statut soit en dehors de la liste, ces résultats de condition s'inversent. Inspectez la liste réelle plutôt que de comparer une valeur de texte libre séparée par des virgules.
+**Résultat attendu et contre-exemple :** La condition est vraie pour un document avec l'un ou l'autre statut sélectionné. C'est faux pour un document de statut `Ready for validation`. Avec l'opérateur qui exige que le statut soit en dehors de la liste, ces résultats de condition s'inversent. Inspectez la liste réelle plutôt que de comparer une valeur de texte libre séparée par des virgules.
 
 Il s'agit d'une configuration de test illustrative et du résultat attendu ; il n'a pas été exécuté. Utilisez les données et les destinataires configurés dans votre organisation de test.
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.mp4" %}
 
-**Vidéo:** Carte: Statut du document : l'un d'une liste · 0:35 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.vtt)
+**Vidéo:** Carte: Statut du document : l'un d'une liste · 0:37 · [Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.vtt)
 
 <details>
 
@@ -57,11 +57,11 @@ Il s'agit d'une configuration de test illustrative et du résultat attendu ; il
 
 **Statut du document : l'un d'une liste** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.mp4#t=0.25)
 
-La carte Statut du document dans une liste compare le statut du document à plusieurs statuts à la fois. Choisissez Est ou N'est pas, puis les statuts. Est réussit quand le document a l'un d'eux.
+La carte Statut du document dans une liste compare le statut du document à plusieurs statuts à la fois. Choisissez is ou is not, puis les statuts. Is réussit quand le document a l'un d'eux.
 
-**Exemple : deux statuts, un rappel** · [0:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.mp4#t=18.25)
+**Exemple : deux statuts, un rappel** · [0:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.mp4#t=19.35)
 
-Par exemple, le rappel part tant qu'une facture est Prêt pour la validation ou Validé en attente d'approbation : la carte Quand pour les factures, puis Statut du document dans cette liste, puis le rappel. Dans tout autre statut, le document n'atteint pas le rappel.
+Par exemple, le rappel part tant qu'une facture est Ready for validation ou Pending Approval : la carte When pour les factures, puis Document status in this list, puis le rappel. Dans tout autre statut, le document n'atteint pas le rappel.
 
 </details>
 

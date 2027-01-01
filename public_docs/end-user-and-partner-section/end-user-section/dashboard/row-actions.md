@@ -8,20 +8,9 @@ Die Spalte **Aktionen** des Dashboards enthält pro Dokument zwei Dinge: ein Sym
 
 Welche Einträge Sie sehen, hängt von Ihren Berechtigungen, dem Dokumentstatus, den Einstellungen Ihrer Organisation und den aktiven Modulen ab. Ein Eintrag, der für ein Dokument nicht zutrifft, wird nicht angezeigt. Fehlt ein erwarteter Eintrag, prüfen Sie zuerst die Bedingungen in der folgenden Tabelle und fragen Sie dann Ihren Administrator.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots pending: duplicate panel, restart workflows confirmation, workflow log panel, e-invoice download options -->
+
+<figure><img src="../../../.gitbook/assets/row-actions-menu-0101-de.png" alt="Aktionen einer PDF-Rechnung vor der Validierung" width="248"><figcaption><p>Öffnen Sie die drei Punkte in der Dokumentzeile. Bei dieser Rechnung sind zehn Aktionen verfügbar. Einträge für Workflows erscheinen nur unter den unten beschriebenen Bedingungen.</p></figcaption></figure>
 
 ## Alle Einträge im Überblick
 
@@ -66,11 +55,15 @@ Wie DocBits Duplikate findet, wird pro Dokumenttyp festgelegt, siehe [Duplikater
 
 Sie sehen den Eintrag, wenn Sie das Dokument aktualisieren dürfen, das Dokument nicht abgeschlossen, nicht in einem Workflow, nicht in Verarbeitung und nicht im Neustart ist und die Einstellung **Zuweisen an** Ihrer Organisation es Ihnen erlaubt: **Nur für Admin** (nur Administratoren, Standard) oder **Alle Benutzer**. Siehe [Dashboard-Einstellungen](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-assign-0101-de.png" alt="Leere Auswahl für Unterorganisation und Empfänger" width="400"><figcaption><p>Wählen Sie, ob eine Person oder eine Gruppe das Dokument bearbeiten soll. Prüfen Sie den Empfänger vor dem Speichern.</p></figcaption></figure>
+
 ## Dokumentenfluss
 
 **Zweck:** verstehen, welche Verarbeitungsschritte ein Dokument durchlaufen hat und wo es hängt.
 
 **Dokumentenfluss** ist für jedes Dokument verfügbar und öffnet den Verarbeitungsverlauf auf einer eigenen Seite als nummerierte Karten mit Modul, Status, Dauer und Logs je Schritt. Wie Sie die Karten lesen, steht unter [Dokumentenfluss](document-flow.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-flow-0101-de.png" alt="Prozessstatistik mit 12 abgeschlossenen und 3 wartenden Schritten" width="320"><figcaption><p>12 von 15 Schritten sind abgeschlossen. Die drei wartenden Schritte erklären, warum der Fortschritt bei 80 % liegt.</p></figcaption></figure>
 
 ## Herunterladen
 
@@ -102,9 +95,13 @@ Ein Neustart verwirft die extrahierten Daten und Ihre Korrekturen. Prüfen Sie z
 
 **Zweck:** nur die ersten Seiten eines sehr langen Dokuments verarbeiten oder alle Seiten eines Dokuments, das abgeschnitten wurde.
 
-**Mit Seitenauswahl neu starten** macht dasselbe wie **Neustart**, fragt aber zuerst, wie viele Seiten verarbeitet werden sollen. Wählen Sie im Dialog **All pages** oder einen Bereich **from 1 to** mit einer Zahl (der Start ist immer Seite 1; der Standardwert ist 5) und wählen Sie dann **Restart**. Das Dokument wird erneut aus der Originaldatei verarbeitet, aber nur mit den Seiten bis zu dieser Zahl. Die Begrenzung wird am Dokument gespeichert, spätere einfache Neustarts behalten sie also bei, bis Sie **All pages** wählen. Ungültige Werte werden abgelehnt.
+**Mit Seitenauswahl neu starten** macht dasselbe wie **Neustart**, fragt aber zuerst, wie viele Seiten verarbeitet werden sollen. Wählen Sie **Alle Seiten** für die gesamte Datei. Für einen Ausschnitt wählen Sie **Bereich von** und geben rechts neben **bis** die letzte Seite ein. Die erste Seite ist immer 1, die letzte ist standardmäßig 5. Bestätigen Sie mit **Neustart**. Das Dokument wird erneut aus der Originaldatei verarbeitet, aber nur mit den Seiten bis zu dieser Zahl. Die Begrenzung wird am Dokument gespeichert, spätere einfache Neustarts behalten sie also bei, bis Sie **Alle Seiten** wählen. Ungültige Werte werden abgelehnt.
 
 Es gelten dieselben Sichtbarkeitsregeln wie bei **Neustart**; der Eintrag ist nicht verfügbar, solange ein Dokument auf die Qualitätsbestätigung wartet. Dieselbe Warnung zu verworfenen Daten gilt auch hier.
+
+<figure><img src="../../../.gitbook/assets/row-actions-range-0101-de.png" alt="Seitenbereich von 1 bis 1" width="420"><figcaption><p>Die Startseite ist fest vorgegeben. Tragen Sie für die erste Seite allein rechts eine 1 ein.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/row-actions-all-0101-de.png" alt="Neustart mit allen Seiten" width="420"><figcaption><p>Wählen Sie „Alle Seiten“, um eine frühere Seitenbegrenzung aufzuheben. Die Änderung wird erst beim Neustart wirksam.</p></figcaption></figure>
 
 ## Workflows neu starten
 
@@ -118,7 +115,9 @@ Der Eintrag wird Administratoren angezeigt, wenn Workflows aktiviert sind, und n
 
 **Zweck:** sehen, was mit einem Dokument passiert ist und wer seinen Status geändert hat.
 
-**Dokumenten-Logs** öffnet ein Popup mit den aufgezeichneten Einträgen (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). Details zum Popup stehen im Abschnitt [Dokumenten-Logs](README.md#dokumenten-logs) der Dashboard-Anleitung. Der Eintrag wird immer angezeigt.
+**Dokumenten-Logs** öffnet ein Popup mit den aufgezeichneten Einträgen (**Geändert Von/An**, **Beschreibung**, **Vorheriger Status**, **Aktueller Stand**). Details zum Popup stehen im Abschnitt [Dokumenten-Logs](README.md#dokumenten-logs) der Dashboard-Anleitung. Der Eintrag wird immer angezeigt.
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0101-de.png" alt="Spaltenüberschriften der Dokumenten-Logs" width="800"><figcaption><p>Vergleichen Sie die beiden rechten Spalten. Links davon stehen Zeitpunkt, Person und Beschreibung der Änderung.</p></figcaption></figure>
 
 ## Workflow-Logs
 
@@ -132,11 +131,15 @@ Der Eintrag wird Administratoren angezeigt, wenn Workflows aktiviert sind, und n
 
 **Regelausführungsprotokolle** öffnet das Regelprotokoll des Dokuments in einem Vollbild-Dialog; Dokument und Dokumenttyp sind bereits eingetragen. Die Ansicht ist schreibgeschützt. Der Eintrag wird Administratoren angezeigt, wenn der Dokumenttyp Manage Layouts, Transformationsregeln oder Custom Validation Rules nutzt. Siehe [Regelausführungsprotokolle](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+<figure><img src="../../../.gitbook/assets/row-actions-rules-0101-de.png" alt="Filter für Regeltyp, Ergebnis und Ausführung" width="508"><figcaption><p>Wählen Sie den Regeltyp. Über „Ausgeführt“ können Sie prüfen, welche Regeln tatsächlich liefen.</p></figcaption></figure>
+
 ## Analysieren
 
 **Zweck:** eine Erklärung erhalten, wie das Dokument verarbeitet wurde, einschließlich Zeiten.
 
 **Analysieren** öffnet die Analyse des Dokuments durch den Assistenten in einem Panel neben der Tabelle; bei schmalen Fenstern überlagert das Panel die Tabelle. Wählen Sie **Analysieren** für dasselbe Dokument erneut, startet die Analyse neu. Der Eintrag ist verfügbar, wenn ein Administrator den **Validation assistant** unter **Einstellungen → Organization & Access → Company Information → Assistants** eingeschaltet hat; siehe [Firmeninformationen](../../../administration-and-setup/settings/global-settings/company-information/README.md). Dieselbe Analyse lässt sich auch aus dem Status-Popup öffnen. Wurden für das Dokument keine Verarbeitungszeiten aufgezeichnet, weist das Panel darauf hin.
+
+<figure><img src="../../../.gitbook/assets/row-actions-analysis-0101-de.png" alt="Verarbeitungszeiten der Beispielrechnung nach Phasen" width="380"><figcaption><p>Die Extraktion dauerte 4,46 Sekunden. Wartezeiten vor der Verarbeitung stehen in eigenen Zeilen. Einige technische Phasen tragen englische Namen.</p></figcaption></figure>
 
 ## Löschen
 
@@ -145,6 +148,8 @@ Der Eintrag wird Administratoren angezeigt, wenn Workflows aktiviert sind, und n
 **Löschen** entfernt das Dokument aus dem Dashboard, nachdem Sie die Warnung **Document will be deleted** bestätigt haben. Sie benötigen die Berechtigung, das Dokument zu löschen. Bereits exportierte oder abgeschlossene Dokumente sowie Dokumente in Verarbeitung (laufend, in einem Workflow, im Neustart) können nicht gelöscht werden.
 
 Beim Löschen wird das Dokument als gelöscht markiert (Soft Delete); wie lange gelöschte Dokumente aufbewahrt werden, steht unter [Dokumentenablauf](../../../administration-and-setup/settings/document-processing/documents-expiry.md). Löschen Sie mehrere Dokumente gleichzeitig und einige können nicht gelöscht werden, nennt eine Meldung die Gründe.
+
+<figure><img src="../../../.gitbook/assets/row-actions-delete-0101-de.png" alt="Warnung vor dem Löschen des Dokuments" width="547"><figcaption><p>Mit „Abbrechen“ bleibt das Dokument erhalten.</p></figcaption></figure>
 
 <a id="bedingte-eintraege"></a>
 

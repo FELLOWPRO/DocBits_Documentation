@@ -1,96 +1,93 @@
 # Configuración Avanzada
 
-En algunos documentos, las estructuras de tabla pueden ser complejas, abarcando múltiples líneas, conteniendo información agrupada o incluyendo filas adicionales innecesarias. Los _Ajustes Avanzados_ en modo de entrenamiento te permiten ajustar la extracción de tablas para estos casos, mejorando la precisión y consistencia.
+Una partida ocupa tres filas y la siguiente, solo una. ¿Cómo sabe DocBits qué filas van juntas? En el modo de formación puedes indicar dónde termina el encabezado, agrupar las filas de cada partida y separar el texto en el límite entre dos columnas.
 
-Para acceder a estos ajustes, activa el **Modo de Entrenamiento** y haz clic en el ícono de engranaje **Configuración** en la barra de acciones superior:
+Abre la extracción de tablas y activa **Modo Formación**. Si aún no aparece ninguna tabla, usa la detección automática. Haz clic en el engranaje **Ajustes** situado encima de la tabla y despliega **Ajustes avanzados** para ver las opciones de agrupación.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-gear-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-gear-20270101-es.png" alt="Modo Formación activado y engranaje de Ajustes sobre la tabla" width="574"><figcaption></figcaption></figure>
 
 ## Cantidad de Filas de Encabezado
 
-**Utiliza esta configuración para definir cuántas líneas componen el encabezado de la tabla.**
+Cuenta las filas que contienen nombres de columnas y unidades. Si «Precio» aparece en la primera fila y «en EUR» justo debajo, ambas forman parte del encabezado.
 
-Algunas tablas tienen encabezados de varias líneas. Por ejemplo, el encabezado de esta tabla abarca dos líneas:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Encabezado con nombres de columnas en la primera fila y monedas en la segunda"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png)
+En este ejemplo, escribe **2** en **Recuento de hileras de encabezado**.
 
-Ajusta la **Cantidad de filas de encabezado** para que coincida:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-row-count-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-header-20270101-es.png" alt="Recuento de hileras de encabezado fijado en 2" width="700"><figcaption></figcaption></figure>
 
 ### ¿Por qué es importante?
 
-Si no configuras esto, DocBits puede tratar la segunda línea como datos en lugar de parte del encabezado, lo que lleva a errores de extracción:
+Si indicas una sola fila, la segunda puede aparecer como una partida. Compara la primera partida extraída con el documento original.
 
-**Antes:**
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png" alt="Antes de corregir el encabezado, la segunda fila aparece como dato."><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png)
-
-Después:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png" alt="Después de la corrección, la tabla empieza por la primera partida."><figcaption></figcaption></figure>
 
 ## Mover Filas Adicionales a la Papelera
 
-**Utiliza esto para descartar entradas de varias líneas no deseadas, como descripciones que desbordan.**
+Una descripción puede ocupar varias filas. Antes de descartar las siguientes, comprueba si contienen datos importantes, como códigos de artículo.
 
-En este ejemplo, la descripción se extiende a múltiples filas, pero solo la primera línea es relevante:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Artículos con descripciones de varias filas en el documento original"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png)
+Si solo necesitas la primera fila de cada partida, selecciona **Basura** en **Mover filas adicionales a**.
 
-Habilita **Mover Filas Adicionales a la Papelera** para eliminar el exceso:
+<figure><img src="../../../../.gitbook/assets/training-advanced-trash-20270101-es.png" alt="Basura como destino de las filas adicionales" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-move-extra-rows-en-20261014.png)
-
-**Resultado después de mapear:**
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png" alt="Tabla extraída con una fila por partida"><figcaption></figcaption></figure>
 
 ## Mínimo de Filas Agrupadas
 
-**Utiliza esto cuando las filas necesitan agruparse bajo una fila principal (por ejemplo, elementos de línea con múltiples sublíneas).**
+Si cada partida ocupa dos filas, seis filas forman tres partidas. Escribe **2** en **Filas mínimas agrupadas**. Este valor indica cuántas filas hacen falta para formar un grupo.
 
-Aquí, solo tres de seis filas son relevantes. Dos columnas clave están mapeadas (por ejemplo, Posición, Descripción), mientras que otras se tratan como campos personalizados.
+<figure><img src="../../../../.gitbook/assets/training-advanced-min-20270101-es.png" alt="Mínimo de dos filas por grupo" width="700"><figcaption></figcaption></figure>
 
-Comienza configurando la **Cantidad de filas de encabezado** y el **Mínimo de filas agrupadas**:
+Si también quieres descartar las filas adicionales, selecciona **Basura**.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-min-grouped-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-mintrash-20270101-es.png" alt="Dos filas de encabezado, un mínimo de dos por grupo y Basura como destino" width="700"><figcaption></figcaption></figure>
 
-También habilita **Mover Filas Adicionales a la Papelera** para limpiar datos irrelevantes.
+Abre el menú de la columna que identifica cada partida, por ejemplo, *Posición*, y elige **Hileras grupales**. Comprueba que cada partida aparezca una sola vez.
 
-Luego define la columna clave de agrupamiento, por ejemplo, _Posición_:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png" alt="Menú de la columna con la opción para agrupar filas"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png" alt="Resultado de agrupar las filas por posición"><figcaption></figcaption></figure>
 
-**Resultado:**
+## Filas agrupadas máximas
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png)
+Si una partida suele ocupar dos o tres filas, escribe **3** en **Filas agrupadas máximas**. Un bloque de cuatro filas quedará sin agrupar para que puedas revisarlo. Deja el campo en blanco si no necesitas un límite superior.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-max-20270101-es.png" alt="Mínimo de dos filas y máximo de tres por grupo" width="700"><figcaption></figcaption></figure>
+
+## Columnas de grupo distintas
+
+Si se repite el identificador de una partida, activa **Columnas de grupo distintas**. DocBits muestra el identificador la primera vez y deja su celda en blanco en los grupos siguientes con el mismo identificador. Los valores de las demás columnas se conservan.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-unique-20270101-es.png" alt="Opción Columnas de grupo distintas activada" width="700"><figcaption></figcaption></figure>
 
 ## Agrupamiento Inverso
 
-**Utiliza esto cuando la fila de agrupamiento aparece** _**después**_ **de las filas que debería agrupar.**
+Si el número de posición figura debajo de la descripción, las filas anteriores corresponden a esa posición.
 
-Si la fila que debería agruparse con otros datos aparece _encima_ de la clave de agrupamiento, habilita esta opción:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Descripción encima de la fila con el número de posición y el importe"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png)
+Activa **Agrupación inversa** y agrupa las filas por la columna que contiene el identificador. Revisa en especial la primera y la última partida.
 
-Habilita **Agrupamiento Inverso**, agrupa por una columna principal (por ejemplo, Monto neto) y utiliza **Mover Filas Adicionales a la Papelera** si es necesario:
+<figure><img src="../../../../.gitbook/assets/training-advanced-reverse-20270101-es.png" alt="Agrupación inversa activada y Basura como destino de las filas adicionales" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-dialog-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png" alt="Las descripciones se han asignado a las posiciones que aparecen debajo."><figcaption></figcaption></figure>
 
-**Resultado final:**
+## Texto dividido
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png)
+Si la descripción y la cantidad aparecen en la misma celda, comprueba primero la ubicación de la línea que separa ambas columnas. Activa **Texto dividido**. Al volver a extraer la tabla, DocBits separará el texto por esa línea.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-split-20270101-es.png" alt="Texto dividido seleccionado al final de los ajustes avanzados" width="700"><figcaption></figcaption></figure>
+
+Al marcar la casilla aparece una solicitud de confirmación. Pulsa **Proceder** para volver a extraer la tabla o **Cancelar** para regresar a los ajustes. Después de la extracción, revisa los valores a ambos lados de la línea.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-confirm-20270101-es.png" alt="Confirmación de la nueva extracción con los botones Cancelar y Proceder" width="358"><figcaption></figcaption></figure>
 
 ## Resumen
 
-Utiliza la _Configuración Avanzada_ para enseñar a DocBits cómo manejar con precisión estructuras de tabla más complejas o inconsistentes. Estos ajustes mejoran la precisión de la extracción al tener en cuenta:
-
-* Encabezados de varias líneas
-* Descripciones de varias filas
-* Elementos de línea agrupados
-* Orden inverso de datos agrupados
-
-Habilitar estas opciones durante el entrenamiento asegura que DocBits recuerde la estructura de tabla correcta para futuros documentos con el mismo diseño.
+Antes de guardar las reglas, compara el número de partidas, la primera y la última fila, las cantidades y los importes con el original. Revisa también una partida con una descripción de varias líneas. Las reglas guardadas pueden aplicarse a otros documentos del mismo tipo y con el mismo diseño.
 
 **Guías relacionadas** · [Entrenamiento de campos de línea y tablas](README.md) · [Entrenamiento de documentos](../README.md)

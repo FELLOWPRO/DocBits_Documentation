@@ -1,98 +1,93 @@
 # Geavanceerde instellingen
 
-In sommige documenten kunnen tabelstructuren complex zijn - meerdere regels beslaan, gegroepeerde informatie bevatten of onnodige extra rijen bevatten. De _Geavanceerde instellingen_ in trainingsmodus stellen u in staat om de tabeluitvoer voor dergelijke gevallen nauwkeuriger en consistenter af te stemmen.
+Een artikel op een bestelling beslaat drie regels, het volgende maar één. Hoe weet DocBits welke regels bij elkaar horen? In de trainingsmodus geef je aan waar de tabelkop eindigt, welke rijen één artikel vormen en waar DocBits tekst moet splitsen.
 
-Om toegang te krijgen tot deze instellingen, activeert u **Trainingsmodus** en klikt u op het **Instellingen** tandwielicoon in de bovenste actiebalk:
+Open de tabelextractie en schakel de **Trainingsmodus** in. Zie je nog geen tabel? Laat DocBits dan automatisch tabellen detecteren. Klik boven de herkende tabel op het tandwiel **Instellingen**. Klap **Geavanceerde instellingen** open om de opties voor het groeperen van rijen te bekijken.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-gear-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-gear-20270101-nl.png" alt="Trainingsmodus ingeschakeld en tandwiel voor de instellingen boven de tabel" width="593"><figcaption></figcaption></figure>
 
 ## Aantal koptekstrijen
 
-**Gebruik deze instelling om te definiëren uit hoeveel regels de tabelkop bestaat.**
+Tel de rijen met kolomnamen en eenheden. Staat er ‘Prijs’ op de eerste regel en ‘in EUR’ direct daaronder, dan horen beide rijen bij de tabelkop.
 
-Sommige tabellen hebben meerdere regels in de kop. Bijvoorbeeld, de kop van deze tabel beslaat twee regels:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Tabelkop met kolomnamen in de eerste rij en valuta in de tweede"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png)
+Vul in dit voorbeeld **2** in bij **Aantal koprijen**.
 
-Stel het **Aantal koptekstrijen** in om overeen te komen:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-row-count-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-header-20270101-nl.png" alt="Aantal koprijen ingesteld op 2" width="700"><figcaption></figcaption></figure>
 
 ### Waarom is dit belangrijk?
 
-Als u dit niet instelt, kan DocBits de tweede regel behandelen als gegevens in plaats van als onderdeel van de koptekst, wat leidt tot extractiefouten:
+Als je maar één koprij opgeeft, kan DocBits de tweede rij als artikel opnemen. Vergelijk het eerste artikel in de tabel met het origineel.
 
-**Voor:**
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png" alt="Vóór de correctie staat de tweede koprij tussen de artikelgegevens."><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-before-en-20261014.png)
-
-Na:
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-after-en-20261014.png" alt="Na de correctie begint de tabel met het eerste artikel."><figcaption></figcaption></figure>
 
 ## Verplaats extra rijen naar prullenbak
 
-**Gebruik dit om ongewenste meerregelige vermeldingen te negeren, zoals overloopbeschrijvingen.**
+Een omschrijving kan meerdere regels beslaan. Controleer eerst of de volgende regels belangrijke informatie bevatten, zoals een artikelnummer.
 
-In dit voorbeeld loopt de beschrijving over meerdere rijen, maar alleen de eerste regel is relevant:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Artikelen met omschrijvingen van meerdere regels in het brondocument"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png)
+Heb je alleen de eerste rij per artikel nodig? Kies dan **Afval** bij **Verplaats extra rijen naar**.
 
-Activeer **Verplaats extra rijen naar prullenbak** om de overloop te verwijderen:
+<figure><img src="../../../../.gitbook/assets/training-advanced-trash-20270101-nl.png" alt="Afval geselecteerd als bestemming voor extra rijen" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-move-extra-rows-en-20261014.png)
-
-**Resultaat na mapping:**
-
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-trash-result-en-20261014.png" alt="Uitgelezen tabel met één rij per artikel"><figcaption></figcaption></figure>
 
 ## Minimum gegroepeerde rijen
 
-**Gebruik dit wanneer rijen onder één hoofdrij moeten worden gegroepeerd (bijv. regelitems met meerdere subregels).**
+Als elk artikel twee rijen beslaat, vormen zes rijen drie artikelen. Vul **2** in bij **Minimaal gegroepeerde rijen**. Hiermee geef je aan hoeveel rijen er minimaal nodig zijn om een groep te vormen.
 
-Hier zijn slechts drie van de zes rijen relevant. Twee belangrijke kolommen zijn toegewezen (bijv. Positie, Beschrijving), terwijl andere worden behandeld als aangepaste velden.
+<figure><img src="../../../../.gitbook/assets/training-advanced-min-20270101-nl.png" alt="Minimaal twee rijen per groep" width="700"><figcaption></figcaption></figure>
 
-Begin met het instellen van **Aantal koptekstrijen** en de **Minimum gegroepeerde rijen**:
+Wil je ook de extra rijen weglaten? Kies dan **Afval**.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-min-grouped-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-mintrash-20270101-nl.png" alt="Twee koprijen, minimaal twee rijen per groep en Afval als bestemming" width="700"><figcaption></figcaption></figure>
 
-Schakel ook **Verplaats extra rijen naar prullenbak** in om irrelevante gegevens op te ruimen:
+Open het menu van de kolom waaraan je een groep herkent, bijvoorbeeld *Positie*. Kies **Groepsrijen** om de rijen te groeperen. Controleer daarna of elke positie maar één keer voorkomt.
 
-<figure><img src="../../../../.gitbook/assets/docbits_purchase_order_supplier.png" alt="DocBits Aankoop Bestelling Leverancier" width="522"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png" alt="Kolommenu met de optie om rijen te groeperen"><figcaption></figcaption></figure>
 
-Definieer vervolgens de groeperingssleutelkolom, bijv. _Positie_:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png" alt="Resultaat na het groeperen op positienummer"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-group-key-en-20261014.png)
+## Maximaal aantal gegroepeerde rijen
 
-**Resultaat:**
+Beslaat een artikel meestal twee of drie rijen? Vul dan **3** in bij **Maximaal aantal gegroepeerde rijen**. Een blok van vier rijen blijft apart, zodat je het kunt controleren. Laat het veld leeg als je geen bovengrens wilt instellen.
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-grouped-result-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/training-advanced-max-20270101-nl.png" alt="Minimaal twee en maximaal drie rijen per groep" width="700"><figcaption></figcaption></figure>
+
+## Verschillende groepskolommen
+
+Komt dezelfde groepssleutel vaker voor? Schakel dan **Verschillende groepskolommen** in. DocBits toont de sleutel alleen bij de eerste vermelding. Bij volgende groepen met dezelfde sleutel blijft die cel leeg. De waarden in de andere kolommen blijven staan.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-unique-20270101-nl.png" alt="Verschillende groepskolommen ingeschakeld" width="700"><figcaption></figcaption></figure>
 
 ## Omgekeerde groepering
 
-**Gebruik dit wanneer de groeperingsrij** _**na**_ **de rijen verschijnt die het moet groeperen.**
+Staat het positienummer onder de omschrijving? Dan horen de regels boven het nummer bij die positie.
 
-Als de rij die met andere gegevens moet worden gegroepeerd _boven_ de groeperingssleutel verschijnt, schakel dan deze optie in:
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Omschrijving boven de regel met het positienummer en het bedrag"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png)
+Schakel **Omgekeerde groepering** in en groepeer de rijen op de kolom met de sleutel. Controleer vooral het eerste en het laatste artikel.
 
-Schakel **Omgekeerde groepering** in, groepeer op een hoofdkolom (bijv. Netto bedrag), en gebruik **Verplaats extra rijen naar prullenbak** indien nodig:
+<figure><img src="../../../../.gitbook/assets/training-advanced-reverse-20270101-nl.png" alt="Omgekeerde groepering ingeschakeld en Afval geselecteerd voor extra rijen" width="700"><figcaption></figcaption></figure>
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-dialog-en-20261014.png)
+<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png" alt="Omschrijvingen gekoppeld aan de posities die eronder staan"><figcaption></figcaption></figure>
 
-**Definitief resultaat:**
+## Tekst splitsen
 
-![](../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-result-en-20261014.png)
+Komen de omschrijving en de hoeveelheid in dezelfde cel terecht? Controleer eerst waar de scheidingslijn tussen beide kolommen staat. Schakel **Tekst splitsen** in. Als DocBits de tabel opnieuw uitleest, splitst het de tekst op die lijn.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-split-20270101-nl.png" alt="Tekst splitsen aangevinkt onderaan de geavanceerde instellingen" width="700"><figcaption></figcaption></figure>
+
+Zodra je het vakje aanvinkt, vraagt DocBits om bevestiging. Klik op **Doorgaan** om de tabel opnieuw uit te lezen of op **Annuleren** om terug te gaan naar de instellingen. Controleer na de extractie de waarden aan beide kanten van de scheidingslijn.
+
+<figure><img src="../../../../.gitbook/assets/training-advanced-confirm-20270101-nl.png" alt="Bevestigingsvenster met de knoppen Annuleren en Doorgaan" width="392"><figcaption></figcaption></figure>
 
 ## Samenvatting
 
-Gebruik de _Geavanceerde instellingen_ om DocBits te leren hoe om te gaan met meer complexe of inconsistente tabelstructuren. Deze instellingen verbeteren de precisie van extractie door rekening te houden met:
-
-* Meerregelige kopteksten
-* Meerrijige beschrijvingen
-* Gegroepeerde regelitems
-* Omgekeerde volgorde van gegroepeerde gegevens
-
-Door deze opties in te schakelen tijdens de training, zorgt u ervoor dat DocBits de juiste tabelstructuur onthoudt voor toekomstige documenten met dezelfde lay-out.
+Vergelijk het aantal artikelen, de eerste en laatste rij, de hoeveelheden en de bedragen met het origineel voordat je de regels opslaat. Controleer ook een artikel met een omschrijving van meerdere regels. Opgeslagen regels kunnen ook gelden voor andere documenten van hetzelfde type met dezelfde indeling.
 
 **Gerelateerde handleidingen** · [Regelvelden trainen/Tabel Training](README.md) · [Documenttraining](../README.md)

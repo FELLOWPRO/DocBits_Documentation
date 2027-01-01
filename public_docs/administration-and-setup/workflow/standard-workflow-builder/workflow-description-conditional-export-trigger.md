@@ -1,8 +1,6 @@
 # Opis przepływu pracy: warunkowy wyzwalacz eksportu
 
-
-
-
+<figure><img src="../../../.gitbook/assets/workflow-workflow-description-conditional-export-trigger-pl.png" alt="Przed eksportem reguła porównuje oczekujące na akceptację potwierdzenie zamówienia z zamówieniem."><figcaption><p>W każdej pozycji muszą zgadzać się cena jednostkowa, kwota rabatu i ilość. Wszystkie trzy warunki muszą być spełnione jednocześnie.</p></figcaption></figure>
 
 Ten przepływ pracy określa warunki, w jakich należy zainicjować proces eksportu. Zapewnia, że tylko dokumenty spełniające wszystkie określone kryteria są przetwarzane do eksportu, co zwiększa integralność danych i zgodność z regułami biznesowymi.
 

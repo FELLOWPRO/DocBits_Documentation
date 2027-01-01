@@ -1,6 +1,6 @@
 # Faktura zakupu — drugie zatwierdzenie ilości
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-pl.png" alt="Różnica w ilości powoduje przypisanie faktury zakupu do kupującego."><figcaption><p>Wystarczy rozbieżność w jednej pozycji. Dostosuj pole „buyer name” i wybierz zastępcę.</p></figcaption></figure>
 
 Ten tytuł wskazuje, że reguła dotyczy konkretnie obsługi faktur zakupowych podczas drugiego etapu zatwierdzania, z naciskiem na weryfikację dokładności wymienionych ilości.
 

@@ -1,6 +1,6 @@
 # Faktura zakupu — eksport po drugim zatwierdzeniu ilości
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-purchase-invoice-2nd-approval-quantity-export-pl.png" alt="Eksport faktury zakupu wymaga zgodności ilości we wszystkich pozycjach zamówienia."><figcaption><p>Porównaj ilości w każdej pozycji z zamówieniem. Jeśli choć jedna z nich się różni, ta reguła nie uruchomi eksportu.</p></figcaption></figure>
 
 Ten tytuł wskazuje, że reguła została skonfigurowana do zarządzania drugim etapem zatwierdzania faktur zakupowych z naciskiem na szczegóły ilości, zapewniając, że ilości na fakturze są zgodne z tymi w oryginalnym zamówieniu zakupu.
 

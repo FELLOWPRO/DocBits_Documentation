@@ -1,6 +1,6 @@
 # Faktura kosztowa — eksport
 
-
+<figure><img src="../../../../.gitbook/assets/workflow-cost-invoice-export-pl.png" alt="Faktura kosztowa oczekuje na drugą akceptację. Przy eksporcie włączono walidację."><figcaption><p>Użyj podtypu z własnej konfiguracji. W przykładzie jest to „Cost Invoice”. Eksport rozpoczyna się jeszcze przed drugą akceptacją. Sprawdź, czy pozwala na to Twoja procedura.</p></figcaption></figure>
 
 Ten tytuł wskazuje, że reguła została specjalnie skonfigurowana do zarządzania fakturami kosztowymi i obejmuje akcję eksportu, prawdopodobnie na potrzeby raportowania, dalszego przetwarzania lub integracji z innymi systemami.
 

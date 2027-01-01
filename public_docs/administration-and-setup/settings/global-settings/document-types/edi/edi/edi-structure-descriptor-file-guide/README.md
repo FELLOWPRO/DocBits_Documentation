@@ -13,45 +13,42 @@ _Per un esempio completo con i dettagli dei segmenti, vedi_ [_Esempio di Structu
 
 #### **Accedere al file**
 
-1. Vai su **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e apri **E-Doc** per il tipo di documento che vuoi configurare (ad esempio _Purchase Order_). Questi file vengono normalmente gestiti dagli amministratori.
+1. Nelle impostazioni apri l’elenco dei tipi di documento. Cerca l’ordine di acquisto (`PURCHASE_ORDER`) e apri **E-Doc**.
 
-    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Vista precedente della pagina E-Doc con il formato EDI espanso e la riga STRUCTURE DESCRIPTOR JSON elencata sopra TRANSFORMATION, PREVIEW ed EXTRACTION PATHS"><figcaption><em>Immagine · inglese</em> — Apri E-Doc per il tuo tipo di documento; il formato EDI elenca i suoi file di configurazione.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/edi-structure-list-20270101-it.png" alt="Configurazione EDI di un ordine di acquisto con la scheda JSON sotto le tre fasi"><figcaption><p>Il descrittore si trova in basso a sinistra, sotto la trasformazione.</p></figcaption></figure>
 
-2. Espandi il formato **EDI**. I suoi passaggi sono mostrati come schede della pipeline e lo Structure Descriptor è elencato con gli altri attributi del formato.
-3. Seleziona lo **Structure Descriptor** (tipo JSON) per aprirlo.
+2. Espandi **Internazionale e altro**, poi **EDI**.
+3. Sotto le tre fasi di elaborazione, apri la scheda JSON **Descrittore di struttura**. Nell’editor corrisponde alla quarta scheda.
 
 #### **Gestione delle bozze**
 
-Il menu a tendina **Version** nell'intestazione elenca le versioni del file. La versione contrassegnata come **Active** è quella utilizzata da DocBits.
+Apri l’elenco delle versioni in alto facendo clic su **v1** in questo esempio. DocBits usa la versione con lo stato **Attivo**.
 
-* **Creare una bozza**: fai clic su **Edit** (oppure sulla matita ✏️ nel menu a tendina) per iniziare a modificare. Il file attivo non può essere modificato direttamente.
+* Seleziona **Modifica** per creare una bozza. La versione attiva rimane invariata.
 * **Eliminare le bozze**: usa l'icona del cestino 🗑️ per rimuovere le bozze inattive non utilizzate.
 * **Attivare le modifiche**: fai clic sul segno di spunta ✅ di una bozza per approvare e pubblicare le modifiche.
 * **Save** è disattivato finché il JSON non è valido.
   * <mark style="color:red;">**Nota**</mark>: l'attivazione di una nuova versione **disattiva automaticamente** quella precedente.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Vista precedente dell'editor JSON dello Structure Descriptor con l'elenco delle versioni a sinistra, con la versione 1 contrassegnata come Active e un'icona a matita per creare una bozza"><figcaption><em>Immagine · inglese</em> — Il file Structure Descriptor con il suo elenco di versioni; la matita crea una bozza che puoi modificare.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-detail-20270101-it.png" alt="Editor JSON con la versione attiva v1 e i campi del gruppo N1"><figcaption><p>Nell’esempio N1, N2, N3, N4 e PER appartengono allo stesso gruppo.</p></figcaption></figure>
 
 ## 3. Testare con un documento di esempio (output analizzato)
 
-Il selettore **Sample document** e **Run all steps** consentono di testare come un file EDI caricato viene analizzato con lo Structure Descriptor attualmente mostrato, prima di attivare qualsiasi modifica.
+Prima di attivare le modifiche, verifica come DocBits raggruppa i segmenti dell’ordine.
 
 #### Utilizzo
 
-* Carica un file EDI tramite il normale processo di caricamento.
-* Apri il file **Structure Descriptor** come descritto sopra.
-* In **Sample document**, scegli il file caricato dall'elenco degli ultimi documenti oppure incolla il suo ID o URL.
+1. In **Documento di esempio** scegli l’ordine di esempio `Beispielbestellung EDI` (`edi_purchase_order.edi`). Per usare i tuoi dati, carica un file EDI dello stesso tipo e selezionalo qui.
+2. Fai clic su **Esegui tutti i passaggi** e attendi il completamento dell’elaborazione.
+3. Apri **Flusso** e seleziona **XML sorgente** all’estrema sinistra.
 
-    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Vista precedente della pagina dello Structure Descriptor con il pannello di test aperto, che mostra il campo Document Id e il pulsante Test" width="560"><figcaption><em>Immagine · inglese</em> — Il pannello di test nella vista precedente; oggi si sceglie un Sample document e si fa clic su Run all steps.</figcaption></figure></div>
+<figure><img src="../../../../../../../.gitbook/assets/edi-structure-preview-20270101-it.png" alt="Flusso con il nodo XML sorgente selezionato e le prime righe del file EDI analizzato sotto il diagramma"><figcaption><p>L’XML sorgente mostra i gruppi prima della trasformazione. L’XML di DocBits mostra il risultato della trasformazione.</p></figcaption></figure>
 
-* Fai clic su **Run all steps**.
-* L'**output strutturato** risultante viene mostrato accanto all'editor.
-
-Questo è particolarmente utile per il debug delle mappature e per convalidare i raggruppamenti strutturali in tempo reale. È necessario un documento EDI rappresentativo del tuo formato; il risultato mostrato dipende dal file caricato.
+Cerca `N1` nell’XML sorgente. Se sono presenti più indirizzi, verifica che i segmenti `N2`, `N3` e `N4` siano associati all’indirizzo corretto.
 
 ## 4. Guida video
 
 Una guida video per questo tipo di file è disponibile nella [pagina dei video.](../edi-videos.md)\
 Usala per seguire la configurazione, la modifica e l'anteprima.
 
-**Rischio:** l'attivazione di una bozza sostituisce immediatamente la versione attiva per i nuovi documenti EDI. Convalida le modifiche in una bozza con **Run all steps** prima di attivare.
+**Rischio:** l'attivazione di una bozza sostituisce immediatamente la versione attiva per i nuovi documenti EDI. Convalida le modifiche in una bozza con **Esegui tutti i passaggi** prima di attivare.

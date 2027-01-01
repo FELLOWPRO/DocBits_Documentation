@@ -96,9 +96,7 @@ Solo gli amministratori dell’organizzazione possono attivare e disattivare la 
 1. Apri **Impostazioni > Informazioni sulla società**.
 2. Apri la sezione **Delega nel flusso di lavoro di approvazione** e attiva **Abilitare le deleghe**.
 
-![Interruttore delle deleghe nelle informazioni sulla società](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
-
-*Immagine · tedesco*
+<figure><img src="../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-it.png" alt="Interruttore delle deleghe nelle informazioni sulla società" width="800"><figcaption></figcaption></figure>
 
 Se disattivi la funzione, le voci di menu e le pagine scompaiono. Le regole salvate vengono mantenute. DocBits torna a verificare le approvazioni come prima dell’attivazione. Nessuno può più approvare per delega.
 

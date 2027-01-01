@@ -1,5 +1,7 @@
 # Company Brain
 
+[Install Company Brain on macOS and Windows](install-company-brain.md)
+
 [12 business cases for multiple agents](multi-agent-use-cases.md)
 
 [How to work with multiple agents](multi-agent.md)

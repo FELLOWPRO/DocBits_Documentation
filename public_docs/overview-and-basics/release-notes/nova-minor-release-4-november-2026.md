@@ -61,11 +61,11 @@ Utilisez ces démonstrations en complément des notes de version pour comprendre
 
 ### AI Table : cinq vidéos courtes
 
-Les vidéos 1, 4 et 5 sont en français. Les vidéos 2 et 3 sont en anglais.
+Les vidéos 1, 3, 4 et 5 sont en français. La vidéo 2 est en anglais.
 
 1. [Corriger les références du fournisseur et de l’acheteur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part2/cf5559ab8d6c/fr.mp4)
 2. [Trois problèmes typiques](../../end-user-and-partner-section/end-user-section/ai-table/videos.md#id-3.-trois-problemes-typiques)
-3. [Lignes de remise, de taxe et de quantité nulle](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4)
+3. [Vérifier les remises, les taxes et les quantités livrées](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/1e12b09599cf/fr.mp4)
 4. [Ce que l'IA lit déjà correctement](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part5/ac03bc00f594/fr.mp4)
 5. [L'Assistant et qui peut modifier quoi](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/de1d88080b39/fr.mp4)
 

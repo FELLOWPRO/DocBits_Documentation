@@ -2,20 +2,20 @@
 
 ## **Visão Geral**
 
-A definição **Statuses de Desativação de PO** especifica quais status de linhas de ordem de compra (PO) são excluídos da correspondência. Uma linha com um status desativado é apresentada riscada no ecrã de correspondência e não pode ser arrastada para uma correspondência. Utilize-a para impedir que faturas sejam correspondidas a linhas que o seu processo trata como encerradas, por exemplo linhas canceladas ou eliminadas.
+A definição **Status de desativação de PO** especifica quais status de linhas de ordem de compra (PO) são excluídos da correspondência. Uma linha com um status desativado é apresentada riscada no ecrã de correspondência e não pode ser arrastada para uma correspondência. Utilize-a para impedir que faturas sejam correspondidas a linhas que o seu processo trata como encerradas, por exemplo linhas canceladas ou eliminadas.
 
 A seleção é feita por tipo de documento. Por predefinição nenhum status está selecionado, pelo que todas as linhas podem ser correspondidas.
 
 ## **Passos de Ativação**
 
-1. Abra **Configurações → Processamento de documentos → Tipos de documentos**.
-2. Localize o tipo de documento que deseja configurar. O exemplo abaixo utiliza **Fatura**. Abra o botão de engrenagem (**Mais configurações**).
+1. Abra **Configurações → Tipos de documentos**.
+2. No cartão **Fatura**, selecione a engrenagem **Mais configurações** no canto superior direito.
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-invoice-card-native-en-20261102.png" alt="Cartão do tipo de documento Fatura com a engrenagem Mais configurações"><figcaption><p><em>Imagem · inglês</em> — O cartão Fatura e a sua engrenagem Mais configurações.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-invoice-0101-pt.png" alt="Cartão “Fatura” com a engrenagem “Mais configurações” no canto superior direito" width="800"><figcaption><p>A engrenagem abre as configurações desse tipo de documento.</p></figcaption></figure>
 
-3. Abra o acordeão **Ordem de compra** e localize **Statuses de Desativação de PO**.
+3. Abra o acordeão **Ordem de compra** e localize **Status de desativação de PO**.
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-field-native-en-20261102.png" alt="Campo Statuses de Desativação de PO com a seta do menu suspenso e o botão Aplicar"><figcaption><p><em>Imagem · inglês</em> — O campo Statuses de Desativação de PO e o seu botão Aplicar. Nenhum status está selecionado por predefinição.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-field-0101-pt.png" alt="Campo “Status de desativação de PO” com o botão “Aplicar”" width="800"><figcaption><p>Selecione os status que deseja excluir da correspondência.</p></figcaption></figure>
 
 ### **Como Identificar um Pedido de Compra Desativado**
 
@@ -25,25 +25,25 @@ No [ecrã de correspondência de ordens de compra](../../../../../../end-user-an
 
 ### **Como configurá-lo**
 
-1. Clique no campo **Statuses de Desativação de PO** para abrir os status disponíveis.
+1. Clique no campo **Status de desativação de PO** para abrir os status disponíveis.
 2. Marque as caixas dos status que o seu processo exclui da correspondência. Desmarque uma caixa para remover esse status da seleção.
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Menu suspenso Statuses de Desativação de PO com as onze caixas de status e o botão Aplicar"><figcaption><p><em>Imagem · inglês</em> — Os status disponíveis, cada um com uma caixa, e o botão Aplicar.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-options-0101-pt.png" alt="Lista “Status de desativação de PO” com onze status e nenhuma caixa marcada" width="290"><figcaption><p>Marque apenas os status a excluir e confirme com “Aplicar”.</p></figcaption></figure>
 
 3. Clique em **Aplicar** para guardar a seleção para este tipo de documento. Abrir o menu suspenso, por si só, não guarda uma alteração.
 
-**Statuses Disponíveis**
+**Status disponíveis**
 
-Estes são os status da linha da ordem de compra, tal como entregues pelo seu ERP. Normalmente desativam-se os status que significam que a encomenda já não pode ser faturada, como Cancelado, Excluído ou Fechado. Status como Aberto ou Parcialmente Recebido costumam ficar ativados, porque as faturas são correspondidas com eles.
+Os status das linhas vêm do ERP. Em geral, exclua “Cancelado”, “Excluído” e “Fechado” se essas linhas já não puderem ser faturadas. Mantenha “Aberto” e “Parcialmente recebido” disponíveis para correspondência. A opção “Segurar” indica que a linha está em espera (Hold).
 
 * Cancelado
 * Excluído
 * Faturado
 * Aberto
-* Parcialmente Faturado
-* Parcialmente Recebido
+* Parcialmente faturado
+* Parcialmente recebido
 * Recebido
 * Rejeitado
-* Não Aprovado
-* Hold
+* Não aprovado
+* Segurar
 * Fechado

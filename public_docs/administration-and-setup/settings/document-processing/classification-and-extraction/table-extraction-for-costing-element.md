@@ -4,14 +4,14 @@ Os elementos de custo são encargos ou outros montantes que aparecem como linhas
 
 ## Ativar a configuração
 
-1. Abra **Settings → Document Processing → Classification and Extraction** (grupo **Document Processing** da barra lateral).
-2. Mantenha-se em **General** e expanda **Extraction**.
-3. Localize **Table extraction for costing element** abaixo dos campos pedidos para a extração de tabelas. Um administrador pode ativar este interruptor para a organização.
+1. Como administrador, abra **Classificação E Extração** nas configurações. Se essa opção não aparecer no menu, abra `/settings/classify-extract` no seu ambiente DocBits.
+2. Na aba **Em geral**, expanda **Extração**.
+3. Abaixo dos campos solicitados, ative **Extração de tabela para elemento de custeio**.
 
-<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p><em>Imagem · inglês</em> — O interruptor <strong>Table extraction for costing element</strong> situa-se entre <strong>Use Structured Extraction (AI)</strong> e <strong>Auto extract tax code</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-charge-0101-pt.png" alt="Opção “Extração de tabela para elemento de custeio” acima de “Extração automática do código tributário”" width="800"><figcaption><p>A primeira opção ativa o reconhecimento dos elementos de custo. No exemplo, ela está desativada.</p></figcaption></figure>
 
 {% hint style="info" %}
-O interruptor por si só não cria elementos de custo nem linhas de fatura. Configure primeiro os elementos e importe os dados necessários. O [guia de configuração de elementos de custo](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) explica o exemplo M3. Consulte [Classification and Extraction](README.md) para os restantes controlos de extração.
+O interruptor por si só não cria elementos de custo nem linhas de fatura. Configure primeiro os elementos e importe os dados necessários. O [guia de configuração de elementos de custo](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) explica o exemplo M3. Consulte [Classificação E Extração](README.md) para os restantes controlos de extração.
 {% endhint %}
 
 ## Rever ou corrigir uma linha

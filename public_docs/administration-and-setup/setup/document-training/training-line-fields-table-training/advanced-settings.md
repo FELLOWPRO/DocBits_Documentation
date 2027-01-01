@@ -10,7 +10,7 @@ Ouvrez l’extraction de tableaux et activez le **Mode de formation**. Si aucun 
 
 Comptez les lignes qui contiennent les noms des colonnes et les unités. Si « Prix » figure sur la première ligne et « en EUR » juste en dessous, les deux lignes font partie de l’en-tête.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-header-two-lines-en-20261014.png" alt="Noms des colonnes sur la première ligne de l’en-tête et devises sur la seconde"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-header-two-lines-20270101-fr.png" alt="Noms des colonnes sur la première ligne de l’en-tête et devises sur la seconde" width="700"><figcaption><p>Noms des colonnes sur la première ligne de l’en-tête et devises sur la seconde</p></figcaption></figure>
 
 Dans cet exemple, saisissez **2** dans **Nombre de lignes d'en-tête**.
 
@@ -28,7 +28,7 @@ Si vous ne comptez qu’une ligne, la seconde risque d’être interprétée com
 
 Une description peut s’étendre sur plusieurs lignes. Avant d’écarter les lignes suivantes, vérifiez si elles contiennent des informations utiles, comme une référence d’article.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-overflow-doc-en-20261014.png" alt="Document comportant des descriptions d’articles sur plusieurs lignes"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-overflow-doc-20270101-fr.png" alt="Document comportant des descriptions d’articles sur plusieurs lignes" width="700"><figcaption><p>Document comportant des descriptions d’articles sur plusieurs lignes</p></figcaption></figure>
 
 Pour ne conserver que la première ligne de chaque article, sélectionnez **Corbeille** dans **Déplacer les lignes supplémentaires vers**.
 
@@ -68,7 +68,7 @@ Si le même identifiant revient plusieurs fois, cochez **Colonnes de groupe dist
 
 Si le numéro de position se trouve sous la description, les lignes qui précèdent ce numéro appartiennent à cette position.
 
-<figure><img src="../../../../.gitbook/assets/a-training-line-fields-table-training-advanced-settings-reverse-doc-en-20261014.png" alt="Description au-dessus de la ligne qui indique le numéro de position et le montant"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/training-example-reverse-doc-20270101-fr.png" alt="Description au-dessus de la ligne qui indique le numéro de position et le montant" width="700"><figcaption><p>Description au-dessus de la ligne qui indique le numéro de position et le montant</p></figcaption></figure>
 
 Cochez **Groupement inversé**, puis regroupez les lignes par la colonne contenant l’identifiant. Vérifiez en particulier le premier et le dernier article.
 

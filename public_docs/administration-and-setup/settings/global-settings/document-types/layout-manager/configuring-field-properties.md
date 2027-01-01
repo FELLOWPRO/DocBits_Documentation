@@ -10,7 +10,7 @@ Il pannello **Properties** a destra del builder è sempre aperto e segue ciò ch
 2. Seleziona **Edit** sul layout che vuoi cambiare. Il Layout Builder si apre sulla scheda **Fields**.
 3. Seleziona il campo nell’area di lavoro oppure una riga nella scheda **Structure** o **Fields**. Il campo viene evidenziato nell’area di lavoro e il pannello **Properties** lo mostra: l’etichetta e, subito sotto il titolo, il nome tecnico del campo con un’icona di copia.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder with the Invoice number field selected on the Invoice canvas; the Properties panel on the right shows the label Invoice number, the technical name invoice_id with a copy icon and the Display section with Element Width in Percentage 50 and the presets 25, 33, 50, 66, 75 and 100"><figcaption><p>Il pannello Proprietà mostra il campo selezionato, qui <strong>Invoice number</strong> con il nome tecnico <code>invoice_id</code> (schermata in inglese).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-field-20270101-it.png" alt="Il numero di fattura è selezionato. A destra compare il nome tecnico del campo, invoice_id." width="750"><figcaption><p>Il numero di fattura è selezionato. A destra compare il nome tecnico del campo, invoice_id.</p></figcaption></figure>
 
 Leggi il nome tecnico del campo prima di modificare un’opzione. Due campi possono avere la stessa etichetta, ad esempio due campi chiamati **Delivery date**, e solo il nome tecnico li distingue.
 
@@ -18,7 +18,7 @@ Leggi il nome tecnico del campo prima di modificare un’opzione. Due campi poss
 
 Il pannello raggruppa le sue opzioni in sezioni comprimibili. Vengono mostrate solo le sezioni che si applicano all’elemento selezionato: un elemento di testo, ad esempio, non ha la sezione **Behaviour**. Seleziona il titolo di una sezione per aprirla o chiuderla.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Properties panel of the Invoice number field with the Display section open showing Label, Field Name, Display Label On Left, Element Width in Percentage with the presets 25 to 100 and Is Textarea, and the Behaviour section open showing Readonly, Hidden and Tab index"><figcaption><p><strong>Visualizzazione</strong> e <strong>Comportamento</strong> del campo selezionato (schermata in inglese).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-display-20270101-it.png" alt="Con una larghezza del 50%, il numero di fattura occupa metà riga." width="340"><figcaption><p>Con una larghezza del 50%, il numero di fattura occupa metà riga.</p></figcaption></figure>
 
 | Sezione | Opzioni | Che cosa modifica |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Il pannello raggruppa le sue opzioni in sezioni comprimibili. Vengono mostrate s
 
 **Element Width in Percentage** accetta un numero; i valori predefiniti **25**, **33**, **50**, **66**, **75** e **100** accanto al campo lo impostano con un clic. Un campo a **50** riempie metà della sua riga; due campi a **50** stanno affiancati.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties panel scrolled to the Behaviour, Values & lists and Automation sections: Readonly, Hidden and Tab index, then Select AI modeltype, Select list of values, Field length and Banned keywords, then Run workflow on change and Run script on Change"><figcaption><p><strong>Valori ed elenchi</strong> e <strong>Automazione</strong> per lo stesso campo (schermata in inglese).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-values-20270101-it.png" alt="Sotto le opzioni di sola lettura e visibilità trovi gli elenchi di valori e le azioni da eseguire quando il campo cambia." width="340"><figcaption><p>Sotto le opzioni di sola lettura e visibilità trovi gli elenchi di valori e le azioni da eseguire quando il campo cambia.</p></figcaption></figure>
 
 **Banned keywords** accetta un elenco separato da virgole, ad esempio `_, *`. **Field length** limita il numero di caratteri che il campo accetta.
 

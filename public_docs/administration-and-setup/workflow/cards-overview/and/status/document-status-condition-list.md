@@ -61,7 +61,7 @@ La carte Statut du document dans une liste compare le statut du document à plus
 
 **Exemple : deux statuts, un rappel** · [0:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/card-doc-status-list/v1/fr.mp4#t=19.35)
 
-Par exemple, le rappel part tant qu'une facture est Ready for validation ou Pending Approval : la carte Quand pour les factures, puis Statut du document dans cette liste, puis le rappel. Dans tout autre statut, le document n'atteint pas le rappel.
+Par exemple, le rappel part tant qu'une facture est Ready for validation ou Pending Approval : la carte When pour les factures, puis Document status in this list, puis le rappel. Dans tout autre statut, le document n'atteint pas le rappel.
 
 </details>
 

@@ -62,6 +62,24 @@ solicita una confirmación cada vez que se inicia.
 Si alguien ha guardado entretanto la misma versión de esta plantilla (por ejemplo, en otra pestaña), DocBits conserva su
 borrador y ofrece **Guardar como la siguiente versión disponible** o **Recargar la última versión**.
 
+## Crear una prueba de regresión de extracción
+
+¿Sigue reconociendo DocBits los mismos números de factura e importes después de una actualización? Una prueba de regresión compara los valores extraídos con los esperados. En la pestaña **Plantillas**, haga clic en **Nueva regresión de extracción**, junto a **Nueva plantilla**.
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-entry-0102-es.png" alt="Botones Importar JSON, Nueva plantilla y Nueva regresión de extracción en la pestaña Plantillas" width="610"><figcaption><p>Seleccione Nueva regresión de extracción a la derecha de Nueva plantilla.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Ejecute la prueba en un entorno o una organización de pruebas. En cada ejecución, DocBits sube los archivos como documentos nuevos. Esto activa la extracción, las reglas de validación y los flujos de trabajo. Según la configuración, también pueden activarse exportaciones y notificaciones. La prueba puede consumir parte de su cuota.
+{% endhint %}
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-wizard-0102-es.png" alt="Asistente de regresión de extracción con el paso Archivos y campos y el aviso sobre el entorno de pruebas"><figcaption><p>Primero elija los archivos de prueba y los campos que desea comparar.</p></figcaption></figure>
+
+1. **Archivos y campos**. Seleccione hasta 50 archivos de prueba de su organización. Para añadir más, pulse **Subir archivos de prueba**. Elija el tipo de documento y hasta 20 campos por plantilla. También puede introducir el nombre técnico del campo.
+2. **Valores esperados**. Cada fila corresponde a un archivo y cada columna a un campo. Introduzca los valores como en la validación o cópielos de un documento ya validado de su organización. Si deja una celda vacía, DocBits solo comprueba si el campo contiene un valor. Cuando no hay ambigüedad, DocBits reconoce números y fechas en distintos formatos. Por ejemplo, 1.234,50 equivale a 1234.50 y 31.01.2026 equivale a 2026-01-31.
+3. **Nombre y guardado**. Asigne un nombre a la plantilla y guárdela. Si hay demasiados archivos o campos, el asistente reparte la prueba entre varias plantillas numeradas y las guarda a la vez.
+
+Ejecute la plantilla guardada como de costumbre. Tras el procesamiento, DocBits comprueba todos los campos seleccionados aunque detecte alguna discrepancia. Después elimina los documentos de prueba sin discrepancias. Puede abrir los demás desde la tabla de discrepancias. Consulte los resultados en [Registros e historial](logs.md).
+
 ## Importar una plantilla desde JSON
 
 1. Seleccione **Importar JSON**.

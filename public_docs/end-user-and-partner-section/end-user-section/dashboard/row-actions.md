@@ -41,6 +41,8 @@ description: "仪表板所有行操作的参考：重复项图标和操作菜单
 
 DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md)。该图标与菜单后面的红色感叹号是不同的控件，红色感叹号表示文档需要重启。
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-zh.png" alt="疑似重复文档的文件名、页数、导入日期和状态" width="518"><figcaption><p>请将列表中的文件与所选文档进行比较。仅凭搜索结果还不能确定文档是否重复。</p></figcaption></figure>
+
 ## 证实
 
 **用途：** 检查并更正文档。
@@ -113,6 +115,10 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 
 该条目仅对管理员显示，并且需要已启用工作流程，同时仅适用于等待审核或审批、已被拒绝或处于错误状态的文档。已导出的文档被有意排除，以避免重复导出。结果显示在[工作流日志](../../../administration-and-setup/workflow/workflow-logs.md)中。
 
+在 **所有匹配的工作流程** 下，取消勾选不需要重启的工作流。确认前，请核对按钮上显示的工作流数量。如需关闭窗口且不重启任何工作流，请点击 **取消**。
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-zh.png" alt="一张发票对应两个已勾选的工作流，分别为“发票审批”和“检查付款期限”" width="560"><figcaption><p>本例中，提示语中的数字 1 表示选中了一个文档，按钮上的数字 2 表示将重启两个工作流。</p></figcaption></figure>
+
 ## 文档日志
 
 **用途：** 查看文档发生了什么，以及谁更改了它的状态。
@@ -126,6 +132,8 @@ DocBits 如何识别重复项按文档类型设置，请参阅[重复检测](../
 **用途：** 检查文档运行了哪些工作流程以及结果如何。
 
 **工作流日志**会在表格旁打开侧边面板，显示该文档的工作流程运行记录；也可以作为整页打开。管理员在已启用工作流程时可看到它。请参阅[工作流日志](../../../administration-and-setup/workflow/workflow-logs.md)。
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-zh.png" alt="“发票审批”工作流成功运行的记录，包含日期、时间和耗时" width="635"><figcaption><p>绿色对勾表示工作流已成功运行。点击名称左侧的箭头，查看本次运行的详细信息。</p></figcaption></figure>
 
 ## 规则执行日志
 

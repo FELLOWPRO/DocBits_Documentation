@@ -77,6 +77,8 @@ Vê a entrada se pode atualizar o documento, se este não estiver concluído, nu
 
 **Baixar arquivos de visualização** guarda o PDF de pré-visualização legível que o DocBits criou para um documento eletrónico. A entrada só é apresentada para documentos que tenham esse ficheiro de pré-visualização; documentos digitalizados ou PDF simples normalmente não o têm.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-pt.png" alt="Menu de ações de uma fatura XML com duas opções de download" width="246"><figcaption><p>Selecione “Download” para guardar o ficheiro XML original. Para ler a fatura em PDF, selecione “Baixar arquivos de visualização”.</p></figcaption></figure>
+
 ## Reiniciar
 
 **Finalidade:** processar um documento novamente de raiz, por exemplo depois de alterar definições que afetam a extração ou quando o processamento terminou com erro.

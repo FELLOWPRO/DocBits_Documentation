@@ -2,7 +2,7 @@
 
 Dertien korte films leiden u door **Quick Search**, de zoekbalk op het DocBits-dashboard. De serie gebruikt de werktitel *Advanced Search*; in de applicatie heet de functie **Quick Search**. Elke film toont de echte interface met testgegevens.
 
-Elf video’s zijn beschikbaar in het Nederlands. De hoofdstukken 01 en 09 zijn in het Engels. Open onder elke video de speler met ondertiteling of download het videobestand en de ondertitels afzonderlijk. De twee Engelse video’s zijn voorvertoningen zonder gesproken kantoorintro.
+Twaalf video’s zijn beschikbaar in het Nederlands. Alleen hoofdstuk 09 is nog in het Engels. Onder elke video kunt u de speler met ondertiteling openen of de video en de ondertitels afzonderlijk downloaden.
 
 ## Niveau 1 — Begrijpen
 
@@ -14,11 +14,13 @@ Elf video’s zijn beschikbaar in het Nederlands. De hoofdstukken 01 en 09 zijn 
 
 ### 01 · Met of zonder Advanced Search
 
-*Videotaal · Engels*
+Waarom levert hetzelfde woord eerst geen resultaten op en daarna twee documenten? Met **Alleen zichtbare kolommen** zoekt u bijvoorbeeld in de bestandsnaam en bij de leverancier. Kies **Voeg altijd de documentinhoud toe** om ook in de uitgelezen tekst te zoeken. **Automatisch** doorzoekt eerst de kolommen en daarna, als er geen resultaat is en de functie beschikbaar is, de documentinhoud.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4" %}
+Een deel van het factuurnummer kan al een resultaat opleveren. Controleer altijd het volledige nummer. Op status kunt u ook zonder de module filteren. Met de module kunt u die status combineren met een bedrag uit het document. Met `total_amount>1000 AND status=ready_for_validation` vindt u documenten met een totaalbedrag boven 1.000 die klaarstaan voor validatie.
 
-[De film openen met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.html) · [Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4)
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/19668461ed05/nl.mp4" %}
+
+[Bekijken met Nederlandse ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/4bba37d740c9ed77/index.html?v=docs-01-with-or-without-advanced-search) · [Ondertiteling (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/19668461ed05/nl.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/19668461ed05/nl.mp4)
 
 ### 02 · De rondleiding door het dashboard
 

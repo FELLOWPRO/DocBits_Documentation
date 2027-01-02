@@ -20,9 +20,11 @@ La detección de duplicados le protege de pagar o contabilizar dos veces el mism
 2. Seleccione los campos que deben coincidir. Para una factura, puede elegir **Nombre del proveedor** y **Número de factura**. Elija campos que identifiquen el mismo documento en su propio proceso. Con muy pocos campos (por ejemplo, solo **Nombre del proveedor**) se marcan como duplicados muchos documentos legítimos; con demasiados campos (por ejemplo, incluida la fecha) pasan duplicados reales cuando un valor se lee de forma distinta.
 3. Elija un intervalo: **1 mes**, **3 meses (recomendado)**, **6 meses** o **1 año**. Un intervalo más largo comprueba un rango de fechas más amplio y puede tardar más en cargar.
 
-Cada cambio se guarda al realizarlo; no hay ningún botón Guardar independiente en esta sección. Si desactiva la detección, los selectores de campos e intervalo se ocultan.
+DocBits guarda cada cambio de inmediato. En las facturas, los menús de selección de campos e intervalo siguen visibles mientras esté activa al menos una de las opciones «Detección de documentos duplicados» y «Detección de facturas duplicadas». Los menús solo se ocultan al desactivar ambas opciones.
 
 <figure><img src="../../../../../.gitbook/assets/more-settings-duplicate-document-handling-settings-on-es-20261011.png" alt="Detección de documentos duplicados activada, mostrando los selectores de campos e intervalo"><figcaption><p>Active la detección antes de seleccionar los campos de comparación y el intervalo de tiempo.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-es.png" alt="Lista de campos de comparación con Número de factura seleccionado y opciones como Fecha de entrega y Orden de compra" width="350"><figcaption><p>El número de factura ya está seleccionado. Añada otro campo solo si su valor debe coincidir en ambos documentos.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/more-settings-duplicate-document-handling-interval-options-es-20261011.png" alt="Menú Intervalo de detección de duplicados con un mes, tres meses, seis meses y un año"><figcaption><p>Tres meses aparece marcado como el intervalo recomendado en el menú.</p></figcaption></figure>
 

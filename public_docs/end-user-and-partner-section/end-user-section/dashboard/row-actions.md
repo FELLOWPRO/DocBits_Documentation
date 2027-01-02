@@ -77,6 +77,8 @@ Vous voyez l’entrée si vous pouvez mettre le document à jour, si le document
 
 **Télécharger les fichiers de prévisualisation** enregistre le PDF d’aperçu lisible que DocBits a créé pour un document électronique. L’entrée n’est affichée que pour les documents qui possèdent un tel fichier d’aperçu ; les documents numérisés ou les PDF simples n’en ont normalement pas.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-fr.png" alt="Menu des actions d’une facture XML avec deux options de téléchargement" width="304"><figcaption><p>« Télécharger » enregistre le fichier XML d’origine. Pour lire la facture au format PDF, choisissez « Télécharger les fichiers de prévisualisation ».</p></figcaption></figure>
+
 ## Redémarrer
 
 **Objet :** traiter à nouveau un document depuis le début, par exemple après avoir modifié des réglages qui influencent l’extraction, ou lorsque le traitement s’est terminé par une erreur.

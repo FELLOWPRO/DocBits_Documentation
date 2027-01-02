@@ -6,29 +6,29 @@ Questo è un esempio illustrativo di una mappatura configurata, non un comportam
 
 ## Scenario:
 
-L'addebito per unità sulla fattura rientra nell'intervallo di tolleranza accettabile rispetto all'ordine di acquisto.
+L'addebito per unitàà sulla fattura rientra nell'intervallo di tolleranza accettabile rispetto all'ordine di acquisto.
 
 ## Azione:
 
-La mappatura di esempio accetta l'addebito per unità come fatturato ed elabora la transazione senza rettifiche.
+La mappatura di esempio accetta l'addebito per unitàà come fatturato ed elabora la transazione senza rettifiche.
 
 ## Esempio:
 
 * **Ordine di acquisto (PO):**
-  * Addebito per unità: $5.00
+  * Addebito per unitàà: 5,00 USD
   * Quantità: 500 unità
-  * Importo totale dell'addebito: $2,500.00
+  * Importo totale dell'addebito: 2.500,00 USD
 * **Fattura ricevuta:**
-  * Addebito per unità: $5.10 — 2% sopra il valore del PO, entro la tolleranza configurata di ±3%.
+  * Addebito per unitàà: 5,10 USD — 2% sopra il valore del PO, entro la tolleranza configurata di ±3%.
   * Quantità: 500 unità
-  * Importo totale dell'addebito: $2,550.00
+  * Importo totale dell'addebito: 2.550,00 USD
 * **Livelli di tolleranza:**
-  * Tolleranza dell'addebito per unità: ±3%
+  * Tolleranza dell'addebito per unitàà: ±3%
 
-Poiché l'addebito per unità ($5.10) rientra nell'intervallo di tolleranza accettabile del 3% rispetto all'ordine di acquisto, la mappatura di esempio esegue le operazioni seguenti:
+Poiché l'addebito per unitàà (5,10 USD) rientra nell'intervallo di tolleranza accettabile del 3% rispetto all'ordine di acquisto, la mappatura di esempio esegue le operazioni seguenti:
 
-1. **Accettare l'addebito per unità:** la mappatura di esempio accetta l'addebito fatturato per unità di $5.10, poiché rientra nel limite di tolleranza definito.
-2. **Elaborare la transazione:** la mappatura di esempio elabora la fattura con l'importo totale dell'addebito calcolato in base all'addebito fatturato per unità e alla quantità:
-   * **Importo totale dell'addebito = Quantità × Addebito per unità**
-   * **Importo totale dell'addebito = 500 unità × $5.10 = $2,550.00**
+1. **Accettare l'addebito per unitàà:** la mappatura di esempio accetta l'addebito fatturato per unitàà di 5,10 USD, poiché rientra nel limite di tolleranza definito.
+2. **Elaborare la transazione:** la mappatura di esempio elabora la fattura con l'importo totale dell'addebito calcolato in base all'addebito fatturato per unitàà e alla quantità:
+   * **Importo totale dell'addebito = Quantità × Addebito per unitàà**
+   * **Importo totale dell'addebito = 500 unità × 5,10 USD = 2.550,00 USD**
 3. **Finalizzare la fattura:** la mappatura di esempio elabora la transazione senza alcuna rettifica, accettando la fattura così com'è.

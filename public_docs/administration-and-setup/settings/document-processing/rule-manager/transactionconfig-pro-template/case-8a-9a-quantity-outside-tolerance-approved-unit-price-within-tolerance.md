@@ -16,21 +16,21 @@ La mappatura di esempio accetta la quantità approvata e il prezzo unitario come
 
 * **Ordine di acquisto (PO):**
   * Quantità: 150 unità
-  * Prezzo unitario: $12.00 per unità
-  * Importo totale: $1,800.00
+  * Prezzo unitario: 12,00 USD per unitàà
+  * Importo totale: 1.800,00 USD
 * **Fattura ricevuta:**
   * Quantità: 160 unità — 6,67% sopra il valore del PO, fuori dalla tolleranza configurata di ±5%; approvata.
-  * Prezzo unitario: $12.00 per unità (entro la tolleranza)
-  * Importo totale: $1,920.00
+  * Prezzo unitario: 12,00 USD per unitàà (entro la tolleranza)
+  * Importo totale: 1.920,00 USD
 * **Livelli di tolleranza:**
   * Tolleranza della quantità: ±5%
   * Tolleranza del prezzo unitario: ±2%
 
-Poiché la quantità (160 unità) supera il limite di tolleranza accettabile ma è stata approvata e il prezzo unitario ($12.00) rientra nell'intervallo accettabile, la mappatura di esempio esegue le operazioni seguenti:
+Poiché la quantità (160 unità) supera il limite di tolleranza accettabile ma è stata approvata e il prezzo unitario (12,00 USD) rientra nell'intervallo accettabile, la mappatura di esempio esegue le operazioni seguenti:
 
 1. **Accettare la quantità approvata:** la mappatura di esempio riconosce che la quantità è stata approvata nonostante sia fuori dal normale intervallo di tolleranza.
-2. **Accettare il prezzo unitario:** il prezzo unitario di $12.00 per unità rientra nella tolleranza accettabile, quindi viene accettato come fatturato.
+2. **Accettare il prezzo unitario:** il prezzo unitario di 12,00 USD per unitàà rientra nella tolleranza accettabile, quindi viene accettato come fatturato.
 3. **Elaborare la transazione:** la mappatura di esempio calcola l'importo totale utilizzando la quantità approvata e il prezzo unitario:
    * **Importo totale = Quantità × Prezzo unitario**
-   * **Importo totale = 160 unità × $12.00 per unità = $1,920.00**
-4. **Finalizzare la fattura:** la mappatura di esempio elabora la fattura con l'importo totale di $1,920.00, che riflette la quantità approvata e il prezzo unitario accettato.
+   * **Importo totale = 160 unità × 12,00 USD per unitàà = 1.920,00 USD**
+4. **Finalizzare la fattura:** la mappatura di esempio elabora la fattura con l'importo totale di 1.920,00 USD, che riflette la quantità approvata e il prezzo unitario accettato.

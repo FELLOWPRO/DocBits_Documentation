@@ -14,50 +14,50 @@ Przykładowe mapowanie dostosowuje cenę jednostkową do zamówienia i stosuje n
 
 ## Przykład:
 
-**Purchase Order (PO):**
+**Zamówienie:**
 
-Quantity: 100 units
+Ilość: 100 szt.
 
-Unit Price: $10.00 per unit
+Cena jednostkowa: 10,00 USD za sztukę
 
-Total Amount: $1,000.00
+Kwota całkowita: 1 000,00 USD
 
-**Invoice Received:**
+**Otrzymana faktura:**
 
-Quantity: 100 units (w granicach tolerancji)
+Ilość: 100 szt. (w granicach tolerancji)
 
-Unit Price: $11.00 per unit (poza tolerancją ±5%)
+Cena jednostkowa: 11,00 USD za sztukę (poza tolerancją ±5%)
 
-Total Amount: $1,100.00
+Kwota całkowita: 1 100,00 USD
 
-**Tolerance Levels:**
+**Progi tolerancji:**
 
-Quantity Tolerance: ±2%
+Tolerancja ilości: ±2%
 
-Unit Price Tolerance: ±5% (oczekiwany zakres: $9.50 do $10.50)
+Tolerancja ceny jednostkowej: ±5% (oczekiwany zakres: 9,50 USD do 10,50 USD)
 
-**Approval:**
+**Zatwierdzenie:**
 
-* Cena jednostkowa $11.00 wykracza poza zakres tolerancji, ale została ręcznie zatwierdzona przez odpowiedni dział.
+* Cena jednostkowa 11,00 USD wykracza poza zakres tolerancji, ale została ręcznie zatwierdzona przez odpowiedni dział.
 
 Ponieważ ilość mieści się w tolerancji, a cena jednostkowa wykracza poza tolerancję (choć została zatwierdzona), przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Dostosuj cenę jednostkową**: Przykładowe mapowanie przywraca cenę jednostkową z PO, ponieważ odchylenie zostało zatwierdzone:
+1. **Dostosuj cenę jednostkową**: Przykładowe mapowanie przywraca cenę jednostkową z zamówienia, ponieważ odchylenie zostało zatwierdzone:
 
-* **Adjusted Unit Price = $10.00 per unit**
+* **Skorygowana cena jednostkowa = 10,00 USD za sztukę**
 
-* **Adjusted Total Amount = 100 units × $10.00 per unit = $1,000.00**
+* **Skorygowana kwota całkowita = 100 szt. × 10,00 USD za sztukę = 1 000,00 USD**
 
-2. **Zastosuj opłatę pozycyjną za różnicę**: Ponieważ zatwierdzona cena jednostkowa $11.00 jest wyższa niż cena jednostkowa z PO wynosząca $10.00, przykładowe mapowanie stosuje opłatę pozycyjną w celu uwzględnienia tej różnicy:
+2. **Zastosuj opłatę pozycyjną za różnicę**: Ponieważ zatwierdzona cena jednostkowa 11,00 USD jest wyższa niż cena jednostkowa z zamówienia wynosząca 10,00 USD, przykładowe mapowanie stosuje opłatę pozycyjną w celu uwzględnienia tej różnicy:
 
-* **Line Charge Amount = (Approved Invoice Unit Price - PO Unit Price) × Quantity**
+* **Kwota opłaty za pozycję = (Zatwierdzona cena jednostkowa z faktury - Cena jednostkowa z zamówienia) × Ilość**
 
-* **Line Charge Amount = ($11.00 - $10.00) × 100 units = $100.00**
+* **Kwota opłaty za pozycję = (11,00 USD - 10,00 USD) × 100 szt. = 100,00 USD**
 
 3. **Przetwórz fakturę**: Przykładowe mapowanie przetwarza fakturę z następującymi wartościami:
 
-* **Base Amount:** $1,000.00
+* **Kwota bazowa:** 1 000,00 USD
 
-* **Line Charge:** $100.00
+* **Opłata za pozycję:** 100,00 USD
 
-* **Total Processed Amount:** $1,100.00
+* **Łączna przetworzona kwota:** 1 100,00 USD

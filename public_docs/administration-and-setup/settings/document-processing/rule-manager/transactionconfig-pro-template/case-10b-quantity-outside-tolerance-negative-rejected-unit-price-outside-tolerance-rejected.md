@@ -14,29 +14,29 @@ Przykładowe mapowanie odrzuca dane faktury, dostosowuje wartości do zamówieni
 
 ## Przykład:
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $30.00 per unit
-  * Total Amount: $4,500.00
-* **Invoice Received:**
-  * Quantity: 140 units — 6.67% below the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $33.00 per unit — 10% above the PO value, outside the configured ±2% tolerance; rejected.
-  * Total Amount: $4,620.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Zamówienie:**
+  * Ilość: 150 szt.
+  * Cena jednostkowa: 30,00 USD za sztukę
+  * Kwota całkowita: 4 500,00 USD
+* **Otrzymana faktura:**
+  * Ilość: 140 szt. — 6,67% poniżej wartości z zamówienia, poza granicami ustalonej tolerancji ±5%. Odchylenie odrzucono.
+  * Cena jednostkowa: 33,00 USD za sztukę — 10% powyżej wartości z zamówienia, poza granicami ustalonej tolerancji ±2%. Odchylenie odrzucono.
+  * Kwota całkowita: 4 620,00 USD
+* **Progi tolerancji:**
+  * Tolerancja ilości: ±5%
+  * Tolerancja ceny jednostkowej: ±2%
 
-Ponieważ zarówno ilość (140 jednostek), jak i cena jednostkowa ($33.00) wykraczają poza dopuszczalne granice tolerancji i żadna z nich nie została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
+Ponieważ zarówno ilość (140 jednostek), jak i cena jednostkowa (33,00 USD) wykraczają poza dopuszczalne granice tolerancji i żadna z nich nie została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
 
 1. **Odrzuć dane do faktury:** Przykładowe mapowanie nie akceptuje zafakturowanej ilości lub ceny jednostkowej ze względu na ich odchylenie od granic tolerancji.
 2. **Dostosuj ilość:** Przykładowe mapowanie dostosowuje ilość, aby odpowiadała pierwotnej ilości zamówienia.
-   * Adjusted Quantity = 150 units (from PO)
+   * Skorygowana ilość = 150 szt. (z zamówienia)
 3. **Dostosuj cenę jednostkową:** Przykładowe mapowanie dostosowuje cenę jednostkową, aby odpowiadała cenie jednostkowej pierwotnego zamówienia zakupu.
-   * Adjusted Unit Price = $30.00 per unit (from PO)
+   * Skorygowana cena jednostkowa = 30,00 USD za sztukę (z zamówienia)
 4. **Przelicz kwotę całkowitą:** Przykładowe mapowanie przelicza całkowitą kwotę na podstawie skorygowanej ilości i ceny jednostkowej:
-   * **Corrected Total Amount = Adjusted Quantity × Adjusted Unit Price**
-   * **Corrected Total Amount = 150 units × $30.00 per unit = $4,500.00**
+   * **Skorygowana kwota całkowita = Skorygowana ilość × Skorygowana cena jednostkowa**
+   * **Skorygowana kwota całkowita = 150 szt. × 30,00 USD za sztukę = 4 500,00 USD**
 5. **Zmapuj różnicę:** Ponieważ pierwotna suma faktury była wyższa niż suma skorygowana, zawyżoną kwotę można zmapować na notę debetową lub kredytową, jeśli przewiduje to mapowanie eksportu.
-   * **Overcharged Amount = Original Invoice Total - Corrected Total Amount**
-   * **Overcharged Amount = $4,620.00 - $4,500.00 = $120.00**
-6. **Przetwórz fakturę:** Przykładowe mapowanie przetwarza fakturę na skorygowaną łączną kwotę $4,500.00 i, jeśli zmapowano, obsługuje zawyżenie o $120.00 jako notę debetową lub kredytową.
+   * **Kwota naliczona w nadmiarze = Pierwotna kwota faktury - Skorygowana kwota całkowita**
+   * **Kwota naliczona w nadmiarze = 4 620,00 USD - 4 500,00 USD = 120,00 USD**
+6. **Przetwórz fakturę:** Przykładowe mapowanie przetwarza fakturę na skorygowaną łączną kwotę 4 500,00 USD i, jeśli zmapowano, obsługuje zawyżenie o 120,00 USD jako notę debetową lub kredytową.

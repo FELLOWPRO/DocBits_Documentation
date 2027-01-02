@@ -14,21 +14,21 @@ Przykładowe mapowanie akceptuje opłatę za jednostkę i stosuje zatwierdzone o
 
 ## Przykład:
 
-* **Purchase Order (PO):**
-  * Charge Per Unit: $4.50
-  * Quantity: 1,000 units
-  * Total Charge Amount: $4,500.00
-* **Invoice Received:**
-  * Charge Per Unit: $5.00 — 11.11% powyżej wartości z PO, poza skonfigurowaną tolerancją ±5%; zatwierdzona.
-  * Quantity: 1,000 units
-  * Total Charge Amount: $5,000.00
-* **Tolerance Levels:**
-  * Charge Per Unit Tolerance: ±5%
+* **Zamówienie:**
+  * Opłata za jednostkę: 4,50 USD
+  * Ilość: 1 000 szt.
+  * Łączna kwota opłaty: 4 500,00 USD
+* **Otrzymana faktura:**
+  * Opłata za jednostkę: 5,00 USD — 11,11% powyżej wartości z zamówienia, poza skonfigurowaną tolerancją ±5%. Odchylenie zatwierdzono.
+  * Ilość: 1 000 szt.
+  * Łączna kwota opłaty: 5 000,00 USD
+* **Progi tolerancji:**
+  * Tolerancja opłaty za jednostkę: ±5%
 
-Ponieważ opłata za jednostkę ($5.00) jest poza dopuszczalnym zakresem tolerancji wynoszącym 5%, ale została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
+Ponieważ opłata za jednostkę (5,00 USD) jest poza dopuszczalnym zakresem tolerancji wynoszącym 5%, ale została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Zaakceptuj zatwierdzoną opłatę za jednostkę:** Przykładowe mapowanie akceptuje zafakturowaną opłatę za jednostkę $5.00, ponieważ została zatwierdzona mimo przekroczenia limitu tolerancji.
+1. **Zaakceptuj zatwierdzoną opłatę za jednostkę:** Przykładowe mapowanie akceptuje zafakturowaną opłatę za jednostkę 5,00 USD, ponieważ została zatwierdzona mimo przekroczenia limitu tolerancji.
 2. **Przetwórz transakcję:** Przykładowe mapowanie przetwarza fakturę z użyciem zatwierdzonej opłaty za jednostkę i ilości:
-   * **Total Charge Amount = Quantity × Approved Charge Per Unit**
-   * **Total Charge Amount = 1,000 units × $5.00 = $5,000.00**
-3. **Sfinalizuj fakturę:** Przykładowe mapowanie przetwarza transakcję z zatwierdzonymi opłatami, uwzględniając łączną kwotę $5,000.00.
+   * **Łączna kwota opłaty = Ilość × Zatwierdzona opłata za jednostkę**
+   * **Łączna kwota opłaty = 1 000 szt. × 5,00 USD = 5 000,00 USD**
+3. **Sfinalizuj fakturę:** Przykładowe mapowanie przetwarza transakcję z zatwierdzonymi opłatami, uwzględniając łączną kwotę 5 000,00 USD.

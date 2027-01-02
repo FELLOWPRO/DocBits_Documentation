@@ -14,26 +14,26 @@ Przykładowe mapowanie dostosowuje opłatę nagłówkową do zamówienia, odpowi
 
 ## Przykład:
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $4.00
-  * Quantity: 1,500 units
-  * Total Header Charge Amount: $6,000.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $5.00 — 25% powyżej wartości z PO, poza skonfigurowaną tolerancją ±5%; odrzucona.
-  * Quantity: 1,500 units
-  * Total Header Charge Amount: $7,500.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±5%
+* **Zamówienie:**
+  * Opłata nagłówkowa za jednostkę: 4,00 USD
+  * Ilość: 1 500 szt.
+  * Łączna kwota opłaty nagłówkowej: 6 000,00 USD
+* **Otrzymana faktura:**
+  * Opłata nagłówkowa za jednostkę: 5,00 USD — 25% powyżej wartości z zamówienia, poza skonfigurowaną tolerancją ±5%. Odchylenie odrzucono.
+  * Ilość: 1 500 szt.
+  * Łączna kwota opłaty nagłówkowej: 7 500,00 USD
+* **Progi tolerancji:**
+  * Tolerancja opłaty nagłówkowej za jednostkę: ±5%
 
-Ponieważ opłata nagłówkowa za jednostkę ($5.00) przekracza dopuszczalny zakres tolerancji wynoszący 5% i nie została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
+Ponieważ opłata nagłówkowa za jednostkę (5,00 USD) przekracza dopuszczalny zakres tolerancji wynoszący 5% i nie została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Odrzuć zafakturowaną opłatę nagłówkową za jednostkę:** Przykładowe mapowanie nie akceptuje zafakturowanej opłaty nagłówkowej za jednostkę w wysokości $5.00, ponieważ odchylenie przekracza limit tolerancji.
+1. **Odrzuć zafakturowaną opłatę nagłówkową za jednostkę:** Przykładowe mapowanie nie akceptuje zafakturowanej opłaty nagłówkowej za jednostkę w wysokości 5,00 USD, ponieważ odchylenie przekracza limit tolerancji.
 2. **Dostosuj opłatę nagłówkową za jednostkę:** Przykładowe mapowanie dostosowuje opłatę za jednostkę do pierwotnego zamówienia lub do zatwierdzonej opłaty za jednostkę:
-   * Adjusted Header Charge Per Unit = $4.00 (z PO)
+   * Skorygowana opłata nagłówkowa za jednostkę = 4,00 USD (z zamówienia)
 3. **Oblicz ponownie łączną kwotę opłaty nagłówkowej:** Przykładowe mapowanie ponownie oblicza łączną kwotę opłaty na podstawie skorygowanej opłaty jednostkowej:
-   * **Corrected Total Header Charge Amount = Quantity × Adjusted Header Charge Per Unit**
-   * **Corrected Total Header Charge Amount = 1,500 units × $4.00 = $6,000.00**
+   * **Skorygowana łączna kwota opłaty nagłówkowej = Ilość × Skorygowana opłata nagłówkowa za jednostkę**
+   * **Skorygowana łączna kwota opłaty nagłówkowej = 1 500 szt. × 4,00 USD = 6 000,00 USD**
 4. **Zmapuj różnicę:** Ponieważ pierwotna suma faktury była wyższa niż suma skorygowana, nadwyżkę można zmapować na notę obciążeniową lub uznaniową, jeśli przewiduje to mapowanie eksportu:
-   * **Overcharged Amount = Original Invoice Total - Corrected Total Header Charge Amount**
-   * **Overcharged Amount = $7,500.00 - $6,000.00 = $1,500.00**
-5. **Przetwórz fakturę:** Przykładowe mapowanie przetwarza fakturę ze skorygowaną łączną kwotą opłaty wynoszącą $6,000.00 i, jeśli zostało to zmapowane, obsługuje nadwyżkę $1,500.00 jako notę obciążeniową lub uznaniową.
+   * **Kwota naliczona w nadmiarze = Pierwotna kwota faktury - Skorygowana łączna kwota opłaty nagłówkowej**
+   * **Kwota naliczona w nadmiarze = 7 500,00 USD - 6 000,00 USD = 1 500,00 USD**
+5. **Przetwórz fakturę:** Przykładowe mapowanie przetwarza fakturę ze skorygowaną łączną kwotą opłaty wynoszącą 6 000,00 USD i, jeśli zostało to zmapowane, obsługuje nadwyżkę 1 500,00 USD jako notę obciążeniową lub uznaniową.

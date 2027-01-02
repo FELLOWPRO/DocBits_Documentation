@@ -14,38 +14,38 @@ La asignación de ejemplo acepta los valores de la factura y calcula el monto to
 
 ## Ejemplo:
 
-**Purchase Order (PO):**
+**Orden de compra:**
 
-Quantity: 100 units
+Cantidad: 100 unidades
 
-Unit Price: $10.00 per unit
+Precio unitario: 10,00 USD por unidad
 
-Total Amount: $1,000.00
+Monto total: 1 000,00 USD
 
-**Invoice Received:**
+**Factura recibida:**
 
-Quantity: 101 units — 1% above the PO value, within the configured ±2% tolerance.
+Cantidad: 101 unidades — 1 % por encima del valor de la orden de compra, dentro de la tolerancia configurada de ±2 %.
 
-Unit Price: $10.05 per unit — 0.5% above the PO value, within the configured ±1% tolerance.
+Precio unitario: 10,05 USD por unidad — 0,5 % por encima del valor de la orden de compra, dentro de la tolerancia configurada de ±1 %.
 
-Total Amount: $1,015.05
+Monto total: 1 015,05 USD
 
-**Tolerance Levels:**
+**Límites de tolerancia:**
 
-Quantity Tolerance: ±2%
+Tolerancia de cantidad: ±2 %
 
-Unit Price Tolerance: ±1%
+Tolerancia de precio unitario: ±1 %
 
 
-Dado que la cantidad (101 unidades) y el precio unitario ($10.05) están dentro de los niveles de tolerancia aceptables en comparación con la orden de compra, la asignación de ejemplo hace lo siguiente:
+Dado que la cantidad (101 unidades) y el precio unitario (10,05 USD) están dentro de los niveles de tolerancia aceptables en comparación con la orden de compra, la asignación de ejemplo hace lo siguiente:
 
 
 1. **Aceptar los valores de la factura:** La cantidad y el precio unitario de la factura se aceptan como válidos porque se encuentran dentro de los límites de tolerancia definidos.
 
 2. **Calcular el monto total:** El monto total se calcula utilizando los valores aceptados:
 
-* Total Amount = Quantity × Unit Price
+* Monto total = Cantidad × Precio unitario
 
-* Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Monto total = 101 unidades × 10,05 USD por unidad = 1 015,05 USD
 
-3. **Procesar la factura:** La factura se procesa por un monto total de $1,015.05 y los registros financieros se actualizan en consecuencia.
+3. **Procesar la factura:** La factura se procesa por un monto total de 1 015,05 USD y los registros financieros se actualizan en consecuencia.

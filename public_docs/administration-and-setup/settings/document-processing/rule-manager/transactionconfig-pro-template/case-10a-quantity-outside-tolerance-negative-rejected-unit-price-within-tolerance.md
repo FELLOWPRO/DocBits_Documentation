@@ -14,25 +14,25 @@ La asignación de ejemplo ajusta la cantidad para que coincida con el nivel apro
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $20.00 per unit
-  * Total Amount: $3,000.00
-* **Invoice Received:**
-  * Quantity: 140 units — 6.67% below the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $20.00 per unit (within tolerance)
-  * Total Amount: $2,800.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Orden de compra:**
+  * Cantidad: 150 unidades
+  * Precio unitario: 20,00 USD por unidad
+  * Monto total: 3 000,00 USD
+* **Factura recibida:**
+  * Cantidad: 140 unidades — 6,67 % por debajo del valor de la orden de compra, fuera de la tolerancia configurada de ±5 %. Se rechaza la desviación.
+  * Precio unitario: 20,00 USD por unidad (dentro de la tolerancia)
+  * Monto total: 2 800,00 USD
+* **Límites de tolerancia:**
+  * Tolerancia de cantidad: ±5 %
+  * Tolerancia de precio unitario: ±2 %
 
-Dado que la cantidad (140 unidades) está por debajo del límite de tolerancia aceptable (variación negativa de -6.67%) y no está aprobada, pero el precio unitario ($20.00) está dentro de la tolerancia, la asignación de ejemplo hace lo siguiente:
+Dado que la cantidad (140 unidades) está por debajo del límite de tolerancia aceptable (variación negativa de -6,67 %) y no está aprobada, pero el precio unitario (20,00 USD) está dentro de la tolerancia, la asignación de ejemplo hace lo siguiente:
 
 1. **Rechazar la cantidad inferior:** La asignación de ejemplo no acepta la cantidad inferior porque está fuera del rango de tolerancia aprobado.
 2. **Ajustar la cantidad:** La asignación de ejemplo ajusta la cantidad para que coincida con el nivel aprobado especificado en la orden de compra.
-   * Approved Quantity = 150 units (from PO)
-3. **Mantener el precio unitario:** El precio unitario de $20.00 por unidad está dentro de la tolerancia y permanece sin cambios.
+   * Cantidad aprobada = 150 unidades (según la orden de compra)
+3. **Mantener el precio unitario:** El precio unitario de 20,00 USD por unidad está dentro de la tolerancia y permanece sin cambios.
 4. **Recalcular el monto total:** La asignación de ejemplo calcula el monto total utilizando la cantidad aprobada y el precio unitario aceptado:
-   * **Total Amount = Approved Quantity × Unit Price**
-   * **Total Amount = 150 units × $20.00 per unit = $3,000.00**
-5. **Procesar la factura:** La asignación de ejemplo procesa la factura con el monto total ajustado de $3,000.00, reflejando la cantidad aprobada y el precio unitario. Se espera que el proveedor facture la cantidad total aprobada.
+   * **Monto total = Cantidad aprobada × Precio unitario**
+   * **Monto total = 150 unidades × 20,00 USD por unidad = 3 000,00 USD**
+5. **Procesar la factura:** La asignación de ejemplo procesa la factura con el monto total ajustado de 3 000,00 USD, reflejando la cantidad aprobada y el precio unitario. Se espera que el proveedor facture la cantidad total aprobada.

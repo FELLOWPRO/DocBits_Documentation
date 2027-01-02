@@ -14,25 +14,25 @@ La asignación de ejemplo ajusta la cantidad y el precio unitario para que coinc
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Quantity: 200 units
-  * Unit Price: $50.00 per unit
-  * Total Amount: $10,000.00
-* **Invoice Received:**
-  * Quantity: 220 units — 10% above the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $55.00 per unit — 10% above the PO value, outside the configured ±2% tolerance; rejected.
-  * Total Amount: $12,100.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Orden de compra:**
+  * Cantidad: 200 unidades
+  * Precio unitario: 50,00 USD por unidad
+  * Monto total: 10 000,00 USD
+* **Factura recibida:**
+  * Cantidad: 220 unidades — 10 % por encima del valor de la orden de compra, fuera de la tolerancia configurada de ±5 %. Se rechaza la desviación.
+  * Precio unitario: 55,00 USD por unidad — 10 % por encima del valor de la orden de compra, fuera de la tolerancia configurada de ±2 %. Se rechaza la desviación.
+  * Monto total: 12 100,00 USD
+* **Límites de tolerancia:**
+  * Tolerancia de cantidad: ±5 %
+  * Tolerancia de precio unitario: ±2 %
 
-Dado que tanto la cantidad (220 unidades) como el precio unitario ($55.00) exceden los límites de tolerancia aceptables y ninguno ha sido aprobado, la asignación de ejemplo hace lo siguiente:
+Dado que tanto la cantidad (220 unidades) como el precio unitario (55,00 USD) exceden los límites de tolerancia aceptables y ninguno ha sido aprobado, la asignación de ejemplo hace lo siguiente:
 
 1. **Rechazar la cantidad en exceso:** La asignación de ejemplo no acepta la cantidad facturada de 220 unidades y la ajusta para que coincida con la orden de compra original.
-   * Adjusted Quantity = 200 units (from PO)
-2. **Rechazar el precio unitario de la factura:** La asignación de ejemplo no acepta el precio unitario facturado de $55.00 y lo ajusta para que coincida con la orden de compra original.
-   * Adjusted Unit Price = $50.00 per unit (from PO)
+   * Cantidad ajustada = 200 unidades (según la orden de compra)
+2. **Rechazar el precio unitario de la factura:** La asignación de ejemplo no acepta el precio unitario facturado de 55,00 USD y lo ajusta para que coincida con la orden de compra original.
+   * Precio unitario ajustado = 50,00 USD por unidad (según la orden de compra)
 3. **Recalcular el monto total:** La asignación de ejemplo calcula el monto total utilizando la cantidad ajustada y el precio unitario:
-   * **Corrected Total Amount = Adjusted Quantity × Adjusted Unit Price**
-   * **Corrected Total Amount = 200 units × $50.00 per unit = $10,000.00**
-4. **Procesar la factura:** La asignación de ejemplo procesa la factura con el monto total corregido de $10,000.00, rechazando la cantidad excedente y el precio unitario mayor.
+   * **Monto total corregido = Cantidad ajustada × Precio unitario ajustado**
+   * **Monto total corregido = 200 unidades × 50,00 USD por unidad = 10 000,00 USD**
+4. **Procesar la factura:** La asignación de ejemplo procesa la factura con el monto total corregido de 10 000,00 USD, rechazando la cantidad excedente y el precio unitario mayor.

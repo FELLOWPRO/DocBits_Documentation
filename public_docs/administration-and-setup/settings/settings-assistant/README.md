@@ -44,7 +44,7 @@ Em todas as páginas da área Configurações, um pequeno **botão de lâmpada d
 2. Clique numa das três perguntas sugeridas para a página atual, ou escreva a sua própria pergunta e prima **Enter**. Por exemplo: «Onde posso alterar as regras de validação das faturas?»
 3. Leia a resposta. Use **Configuração aberta** para saltar para a configuração, ou a ligação para a documentação para o procedimento completo.
 
-Mencione a configuração ou a tarefa que quer concluir. Se uma resposta não tiver uma fonte útil, torne a pergunta mais específica ou pesquise diretamente na [Documentação do DocBits](https://docs.docbits.com).
+Mencione a configuração ou a tarefa que quer concluir. Se uma resposta não tiver uma fonte útil, torne a pergunta mais específica ou pesquise diretamente na [documentação do DocBits](https://docs.docbits.com/portuguese).
 
 ## O que o assistente conhece
 

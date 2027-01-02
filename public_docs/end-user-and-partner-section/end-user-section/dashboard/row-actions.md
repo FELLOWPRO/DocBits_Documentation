@@ -77,6 +77,8 @@ Sie sehen den Eintrag, wenn Sie das Dokument aktualisieren dürfen, das Dokument
 
 **Vorschau-Dateien herunterladen** speichert das lesbare Vorschau-PDF, das DocBits für ein elektronisches Dokument erstellt hat. Der Eintrag wird nur für Dokumente mit einer solchen Vorschaudatei angezeigt; gescannte oder normale PDF-Dokumente haben in der Regel keine.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-de.png" alt="Aktionsmenü einer XML-Rechnung mit zwei Downloadoptionen" width="246"><figcaption><p>Mit „Herunterladen“ erhalten Sie die XML-Originaldatei. „Vorschau-Dateien herunterladen“ speichert dieselbe Rechnung als lesbares PDF.</p></figcaption></figure>
+
 ## Neustart
 
 **Zweck:** ein Dokument von Grund auf neu verarbeiten, zum Beispiel nachdem Sie Einstellungen geändert haben, die die Extraktion beeinflussen, oder wenn die Verarbeitung mit einem Fehler endete.

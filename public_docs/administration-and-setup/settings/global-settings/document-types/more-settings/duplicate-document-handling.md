@@ -20,9 +20,11 @@ La détection des doublons vous évite de payer ou de comptabiliser deux fois le
 2. Sélectionnez les champs qui doivent correspondre. Pour une facture, vous pouvez choisir par exemple le numéro de la facture et le nom du fournisseur. Choisissez des champs qui identifient le même document dans votre propre processus. Trop peu de champs (par exemple uniquement **ID fournisseur**) signalent à tort de nombreux documents légitimes comme doublons ; trop de champs (par exemple en incluant la date) laissent passer de vrais doublons lorsqu'une valeur est lue différemment.
 3. Choisissez un intervalle : **1 mois**, **3 mois (recommandé)**, **6 mois** ou **1 an**. Un intervalle plus long vérifie une plage de dates plus large et peut allonger le temps de chargement.
 
-Chaque modification est enregistrée dès que vous la faites ; il n'y a pas de bouton d'enregistrement séparé dans cette section. Si vous désactivez la détection, les sélecteurs de champs et d'intervalle sont masqués.
+DocBits enregistre chaque modification immédiatement. Pour les factures, les menus de sélection des champs et de l’intervalle restent visibles tant que la détection des documents en double ou la détection des factures en double est activée. Ils disparaissent lorsque les deux options sont désactivées.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc662-duplicate-settings-on-fr-20261011.png" alt="Détection des documents en double activée, avec les sélecteurs de champs et d'intervalle"><figcaption><p>Activez la détection avant de choisir les champs de comparaison et l'intervalle de temps.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-fr.png" alt="Liste des champs de comparaison avec le numéro de facture sélectionné et les dates de livraison et de commande proposées" width="350"><figcaption><p>Le numéro de facture est déjà sélectionné. Ajoutez un champ uniquement si sa valeur doit être identique sur les deux documents.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc662-duplicate-interval-options-fr-20261011.png" alt="Menu Intervalle de détection des doublons avec un mois, trois mois, six mois et un an"><figcaption><p>Trois mois est marqué comme intervalle recommandé dans le menu.</p></figcaption></figure>
 

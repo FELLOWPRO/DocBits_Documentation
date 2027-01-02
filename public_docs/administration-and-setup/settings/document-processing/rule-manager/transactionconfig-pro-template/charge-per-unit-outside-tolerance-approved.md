@@ -14,21 +14,21 @@ Die Beispielzuordnung übernimmt den genehmigten Zuschlag je Einheit in die Tran
 
 ## Beispiel:
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $2.50
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $5,000.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $3.00 — 20% above the PO value, outside the configured ±5% tolerance; approved.
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $6,000.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±5%
+* **Bestellung:**
+  * Kopfzuschlag je Einheit: 2,50 USD
+  * Menge: 2.000 Einheiten
+  * Kopfzuschlag insgesamt: 5.000,00 USD
+* **Eingangsrechnung:**
+  * Kopfzuschlag je Einheit: 3,00 USD — 20 % über dem vereinbarten Zuschlag, außerhalb der eingestellten Toleranz von ±5 %. Die Abweichung wurde genehmigt.
+  * Menge: 2.000 Einheiten
+  * Kopfzuschlag insgesamt: 6.000,00 USD
+* **Toleranzgrenzen:**
+  * Toleranz für den Kopfzuschlag je Einheit: ±5 %
 
-Der Zuschlag auf Kopfebene je Einheit ($3.00) überschreitet die zulässige Toleranz von 5%, wurde jedoch genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
+Der Zuschlag auf Kopfebene je Einheit (3,00 USD) überschreitet die zulässige Toleranz von 5 %, wurde jedoch genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Accept the Approved Header Charge Per Unit:** Die Beispielzuordnung akzeptiert den berechneten Zuschlag von $3.00, da er trotz Überschreitung der Toleranzgrenze genehmigt wurde.
-2. **Process the Header Charge:** Die Beispielzuordnung verarbeitet die Rechnung anhand des genehmigten Zuschlags je Einheit und der Menge:
-   * **Total Header Charge Amount = Quantity × Approved Header Charge Per Unit**
-   * **Total Header Charge Amount = 2,000 units × $3.00 = $6,000.00**
-3. **Finalize the Invoice:** Die Beispielzuordnung verarbeitet die Transaktion mit den genehmigten Zuschlägen und dem Gesamtbetrag von $6,000.00.
+1. **Genehmigten Kopfzuschlag je Einheit übernehmen:** Die Beispielzuordnung akzeptiert den berechneten Zuschlag von 3,00 USD, da er trotz Überschreitung der Toleranzgrenze genehmigt wurde.
+2. **Kopfzuschlag verarbeiten:** Die Beispielzuordnung verarbeitet die Rechnung anhand des genehmigten Zuschlags je Einheit und der Menge:
+   * **Kopfzuschlag insgesamt = Menge × Genehmigter Kopfzuschlag je Einheit**
+   * **Kopfzuschlag insgesamt = 2.000 Einheiten × 3,00 USD = 6.000,00 USD**
+3. **Rechnung abschließen:** Die Beispielzuordnung verarbeitet die Transaktion mit den genehmigten Zuschlägen und dem Gesamtbetrag von 6.000,00 USD.

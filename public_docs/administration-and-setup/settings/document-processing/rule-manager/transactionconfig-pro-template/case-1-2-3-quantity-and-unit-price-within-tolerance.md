@@ -14,38 +14,38 @@ Die Beispielzuordnung akzeptiert die Rechnungswerte und berechnet den Gesamtbetr
 
 ## Beispiel:
 
-**Purchase Order (PO):**
+**Bestellung:**
 
-Quantity: 100 units
+Menge: 100 Einheiten
 
-Unit Price: $10.00 per unit
+Stückpreis: 10,00 USD je Einheit
 
-Total Amount: $1,000.00
+Gesamtbetrag: 1.000,00 USD
 
-**Invoice Received:**
+**Eingangsrechnung:**
 
-Quantity: 101 units — 1% above the PO value, within the configured ±2% tolerance.
+Menge: 101 Einheiten — 1 % über der Bestellmenge, innerhalb der eingestellten Toleranz von ±2 %.
 
-Unit Price: $10.05 per unit — 0.5% above the PO value, within the configured ±1% tolerance.
+Stückpreis: 10,05 USD je Einheit — 0,5 % über dem vereinbarten Stückpreis, innerhalb der eingestellten Toleranz von ±1 %.
 
-Total Amount: $1,015.05
+Gesamtbetrag: 1.015,05 USD
 
-**Tolerance Levels:**
+**Toleranzgrenzen:**
 
-Quantity Tolerance: ±2%
+Mengentoleranz: ±2 %
 
-Unit Price Tolerance: ±1%
-
-
-Die Menge (101 Einheiten) und der Stückpreis ($10.05) liegen im Vergleich zur Bestellung innerhalb der zulässigen Toleranz. Die Beispielzuordnung führt folgende Schritte aus:
+Stückpreistoleranz: ±1 %
 
 
-1. **Accept the Invoice Values:** Menge und Stückpreis der Rechnung werden als gültig akzeptiert, da sie innerhalb der festgelegten Toleranzgrenzen liegen.
+Die Menge (101 Einheiten) und der Stückpreis (10,05 USD) liegen im Vergleich zur Bestellung innerhalb der zulässigen Toleranz. Die Beispielzuordnung führt folgende Schritte aus:
 
-2. **Calculate the Total Amount:** Der Gesamtbetrag wird anhand der akzeptierten Werte berechnet:
 
-* Total Amount = Quantity × Unit Price
+1. **Rechnungswerte übernehmen:** Menge und Stückpreis der Rechnung werden als gültig akzeptiert, da sie innerhalb der festgelegten Toleranzgrenzen liegen.
 
-* Total Amount = 101 units × $10.05 per unit = $1,015.05
+2. **Gesamtbetrag berechnen:** Der Gesamtbetrag wird anhand der akzeptierten Werte berechnet:
 
-3. **Process the Invoice:** Die Rechnung wird mit dem Gesamtbetrag von $1,015.05 verarbeitet. Die Finanzdaten werden entsprechend aktualisiert.
+* Gesamtbetrag = Menge × Stückpreis
+
+* Gesamtbetrag = 101 Einheiten × 10,05 USD je Einheit = 1.015,05 USD
+
+3. **Rechnung verarbeiten:** Die Rechnung wird mit dem Gesamtbetrag von 1.015,05 USD verarbeitet. Die Finanzdaten werden entsprechend aktualisiert.

@@ -6,7 +6,7 @@ Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Stan
 
 ## Szenario:
 
-Sowohl die Quantity als auch der Unit Price liegen außerhalb der Toleranz; keiner der Werte wurde genehmigt.
+Sowohl die Menge als auch der Stückpreis liegen außerhalb der Toleranz. Keiner der Werte wurde genehmigt.
 
 ## Aktion:
 
@@ -14,29 +14,29 @@ Die Beispielzuordnung lehnt die Rechnungsdaten ab, passt die Werte an die Bestel
 
 ## Beispiel:
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $30.00 per unit
-  * Total Amount: $4,500.00
-* **Invoice Received:**
-  * Quantity: 140 units — 6.67% below the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $33.00 per unit — 10% above the PO value, outside the configured ±2% tolerance; rejected.
-  * Total Amount: $4,620.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Bestellung:**
+  * Menge: 150 Einheiten
+  * Stückpreis: 30,00 USD je Einheit
+  * Gesamtbetrag: 4.500,00 USD
+* **Eingangsrechnung:**
+  * Menge: 140 Einheiten — 6,67 % unter der Bestellmenge, außerhalb der eingestellten Toleranz von ±5 %. Die Abweichung wurde abgelehnt.
+  * Stückpreis: 33,00 USD je Einheit — 10 % über dem vereinbarten Stückpreis, außerhalb der eingestellten Toleranz von ±2 %. Die Abweichung wurde abgelehnt.
+  * Gesamtbetrag: 4.620,00 USD
+* **Toleranzgrenzen:**
+  * Mengentoleranz: ±5 %
+  * Stückpreistoleranz: ±2 %
 
-Sowohl die Quantity (140 Einheiten) als auch der Unit Price ($33.00) liegen außerhalb der zulässigen Toleranzgrenzen; keiner der Werte wurde genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
+Sowohl die Menge (140 Einheiten) als auch der Stückpreis (33,00 USD) liegen außerhalb der zulässigen Toleranzgrenzen. Keiner der Werte wurde genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Reject the Invoice Data:** Die Beispielzuordnung akzeptiert weder die berechnete Menge noch den Stückpreis, da beide von den Toleranzgrenzen abweichen.
-2. **Adjust the Quantity:** Die Beispielzuordnung setzt die Menge auf den ursprünglichen Bestellwert.
-   * Adjusted Quantity = 150 units (from PO)
-3. **Adjust the Unit Price:** Die Beispielzuordnung setzt den Stückpreis auf den ursprünglichen Wert aus der Bestellung.
-   * Adjusted Unit Price = $30.00 per unit (from PO)
-4. **Recalculate the Total Amount:** Die Beispielzuordnung berechnet den Total Amount anhand der angepassten Quantity und des angepassten Unit Price neu:
-   * **Corrected Total Amount = Adjusted Quantity × Adjusted Unit Price**
-   * **Corrected Total Amount = 150 units × $30.00 per unit = $4,500.00**
-5. **Map the Difference:** Da der ursprüngliche Rechnungsbetrag höher als der korrigierte Gesamtbetrag war, kann der zu viel berechnete Betrag einer Belastungsanzeige oder Gutschrift zugeordnet werden, wenn die Exportzuordnung das vorsieht.
-   * **Overcharged Amount = Original Invoice Total - Corrected Total Amount**
-   * **Overcharged Amount = $4,620.00 - $4,500.00 = $120.00**
-6. **Process the Invoice:** Die Beispielzuordnung verarbeitet die Rechnung mit dem korrigierten Gesamtbetrag von $4,500.00 und behandelt, sofern zugeordnet, den Mehrbetrag von $120.00 als Belastungsanzeige oder Gutschrift.
+1. **Rechnungsdaten ablehnen:** Die Beispielzuordnung akzeptiert weder die berechnete Menge noch den Stückpreis, da beide von den Toleranzgrenzen abweichen.
+2. **Menge anpassen:** Die Beispielzuordnung setzt die Menge auf die ursprünglich bestellte Menge.
+   * Angepasste Menge = 150 Einheiten (laut Bestellung)
+3. **Stückpreis anpassen:** Die Beispielzuordnung setzt den Stückpreis auf den ursprünglichen Wert aus der Bestellung.
+   * Angepasster Stückpreis = 30,00 USD je Einheit (laut Bestellung)
+4. **Gesamtbetrag neu berechnen:** Die Beispielzuordnung berechnet den Gesamtbetrag anhand der angepassten Menge und des angepassten Stückpreis neu:
+   * **Korrigierter Gesamtbetrag = Angepasste Menge × Angepasster Stückpreis**
+   * **Korrigierter Gesamtbetrag = 150 Einheiten × 30,00 USD je Einheit = 4.500,00 USD**
+5. **Differenz zuordnen:** Da der ursprüngliche Rechnungsbetrag höher als der korrigierte Gesamtbetrag war, kann der zu viel berechnete Betrag einer Belastungsanzeige oder Gutschrift zugeordnet werden, wenn die Exportzuordnung das vorsieht.
+   * **Zu viel berechneter Betrag = Ursprünglicher Rechnungsbetrag - Korrigierter Gesamtbetrag**
+   * **Zu viel berechneter Betrag = 4.620,00 USD - 4.500,00 USD = 120,00 USD**
+6. **Rechnung verarbeiten:** Die Beispielzuordnung verarbeitet die Rechnung mit dem korrigierten Gesamtbetrag von 4.500,00 USD und behandelt, sofern zugeordnet, den Mehrbetrag von 120,00 USD als Belastungsanzeige oder Gutschrift.

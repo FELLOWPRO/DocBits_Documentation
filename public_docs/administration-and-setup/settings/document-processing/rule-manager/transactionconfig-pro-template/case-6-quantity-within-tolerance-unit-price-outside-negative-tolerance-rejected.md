@@ -16,22 +16,22 @@ Eine Zuordnung, die nach der Ablehnung den Bestellpreis verwendet, würde die Me
 
 * **Bestellung (PO):**
   * Menge: 100 Einheiten
-  * Stückpreis: $10.00 je Einheit
-  * Gesamtbetrag: $1,000.00
+  * Stückpreis: 10,00 USD je Einheit
+  * Gesamtbetrag: 1.000,00 USD
 * **Eingegangene Rechnung:**
-  * Menge: 100 Einheiten — tatsächliche Mengenabweichung 0%, innerhalb der konfigurierten Toleranz von ±2%.
-  * Stückpreis: $9.00 — tatsächliche Preisabweichung -10%, außerhalb der konfigurierten Toleranz von ±1%; abgelehnt.
-  * Gesamtbetrag: $900.00
+  * Menge: 100 Einheiten — tatsächliche Mengenabweichung 0 %, innerhalb der konfigurierten Toleranz von ±2 %.
+  * Stückpreis: 9,00 USD — tatsächliche Preisabweichung -10 %, außerhalb der konfigurierten Toleranz von ±1 %. Die Abweichung wurde abgelehnt.
+  * Gesamtbetrag: 900,00 USD
 * **Konfigurierte Toleranzgrenzen:**
-  * Menge: ±2%
-  * Stückpreis: ±1%
+  * Menge: ±2 %
+  * Stückpreis: ±1 %
 
 Für diese beispielhafte Zuordnung gilt:
 
-1. Der Rechnungsstückpreis von $9.00 wird abgelehnt, da die Preisabweichung außerhalb der Toleranz liegt und nicht genehmigt wurde.
-2. Es wird der Bestellstückpreis von $10.00 verwendet.
-3. Der Beispielgesamtbetrag wird neu berechnet: **100 Einheiten × $10.00 = $1,000.00**.
-4. Die vorzeichenbehaftete Abweichung wird als Rechnungsgesamtbetrag minus neu berechnetem Gesamtbetrag ermittelt: **$900.00 - $1,000.00 = -$100.00**.
-5. Anschließend greifen die konfigurierte Exportzuordnung und das Genehmigungsergebnis. Der Wert -$100.00 ist eine vorzeichenbehaftete Abweichung und keine unbedingte Anweisung, eine Gutschrift auszustellen. Betrag, Vorzeichen und Dokumenttyp einer Anpassung legt die Zuordnung fest.
+1. Der Rechnungsstückpreis von 9,00 USD wird abgelehnt, da die Preisabweichung außerhalb der Toleranz liegt und nicht genehmigt wurde.
+2. Es wird der Bestellstückpreis von 10,00 USD verwendet.
+3. Der Beispielgesamtbetrag wird neu berechnet: **100 Einheiten × 10,00 USD = 1.000,00 USD**.
+4. Die vorzeichenbehaftete Abweichung wird als Rechnungsgesamtbetrag minus neu berechnetem Gesamtbetrag ermittelt: **900,00 USD - 1.000,00 USD = -100,00 USD**.
+5. Anschließend greifen die konfigurierte Exportzuordnung und das Genehmigungsergebnis. Der Wert -100,00 USD ist eine vorzeichenbehaftete Abweichung und keine unbedingte Anweisung, eine Gutschrift auszustellen. Betrag, Vorzeichen und Dokumenttyp einer Anpassung legt die Zuordnung fest.
 
 Verstehen Sie dieses Beispiel nicht so, dass eine Gutschrift eine zu niedrige Berechnung automatisch rückgängig macht. Prüfen Sie die vorgesehene buchhalterische Behandlung in der aktiven Exportzuordnung, bevor Sie die Regel einsetzen.

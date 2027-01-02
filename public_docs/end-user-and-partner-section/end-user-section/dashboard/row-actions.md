@@ -41,6 +41,8 @@ Pomarańczowa ikona duplikatów pojawia się obok menu Akcje przy dokumencie, kt
 
 Sposób wykrywania duplikatów przez DocBits ustawia się dla każdego typu dokumentu, zobacz [Wykrywanie duplikatów](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). Ikona to inny element niż czerwony wykrzyknik za menu, który sygnalizuje, że dokument wymaga ponownego uruchomienia.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-pl.png" alt="Możliwy duplikat z nazwą pliku, liczbą stron, datą importu i statusem" width="624"><figcaption><p>Porównaj znaleziony plik z wybranym dokumentem. Sam wynik wyszukiwania nie przesądza o tym, że dokument jest duplikatem.</p></figcaption></figure>
+
 ## Uprawomocnić
 
 **Cel:** sprawdzić i poprawić dokument.
@@ -113,6 +115,10 @@ Obowiązują te same zasady widoczności co dla **Uruchom ponownie**, a pozycja 
 
 Pozycja jest widoczna dla administratorów, gdy przepływy pracy są włączone, i tylko dla dokumentów, które oczekują na sprawdzenie lub zatwierdzenie, zostały odrzucone albo mają status błędu. Dokumenty wyeksportowane są celowo wyłączone, aby uniknąć podwójnego eksportu. Wyniki znajdziesz w [dziennikach przepływów pracy](../../../administration-and-setup/workflow/workflow-logs.md).
 
+Na liście **Wszystkie pasujące przepływy pracy** odznacz te przepływy, których nie chcesz uruchamiać ponownie. Przed potwierdzeniem sprawdź liczbę przepływów na przycisku. Wybierz **Anuluj**, aby zamknąć okno bez ponownego uruchamiania przepływów.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-pl.png" alt="Dwa przepływy pracy wybrane dla jednej faktury, „Akceptacja faktury” i „Sprawdzenie terminu płatności”" width="560"><figcaption><p>W tym przykładzie liczba 1 w pytaniu oznacza jeden wybrany dokument. Liczba 2 na przycisku wskazuje, ile przepływów pracy zostanie ponownie uruchomionych.</p></figcaption></figure>
+
 ## Dzienniki dokumentów
 
 **Cel:** zobaczyć, co się stało z dokumentem i kto zmienił jego status.
@@ -126,6 +132,8 @@ Pozycja jest widoczna dla administratorów, gdy przepływy pracy są włączone,
 **Cel:** sprawdzić, które przepływy pracy zostały uruchomione dla dokumentu i z jakim wynikiem.
 
 **Dzienniki przepływu pracy** otwierają obok tabeli panel boczny z uruchomieniami przepływów pracy dla dokumentu; można go otworzyć jako pełną stronę. Pozycja jest widoczna dla administratorów, gdy przepływy pracy są włączone. Zobacz [Dzienniki przepływów pracy](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-pl.png" alt="Wiersz dziennika z datą, godziną i czasem trwania pomyślnie zakończonego przepływu „Akceptacja faktury”" width="635"><figcaption><p>Zielony znacznik oznacza, że przepływ pracy zakończył się pomyślnie. Kliknij strzałkę po lewej stronie nazwy, aby zobaczyć szczegóły tego uruchomienia.</p></figcaption></figure>
 
 ## Rejestry wykonywania reguł
 

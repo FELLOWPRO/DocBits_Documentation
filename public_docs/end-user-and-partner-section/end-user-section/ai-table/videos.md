@@ -21,20 +21,23 @@ Kwota netto się zgadza, ale we wszystkich czterech wierszach w kolumnie dostawc
 
 ### Trzy typowe problemy <a href="#id-3.-trzy-typowe-problemy" id="id-3.-trzy-typowe-problemy"></a>
 
-*Język filmu · angielski*
+Dlaczego zamiast 1 020 USD w tabeli pojawia się 867 USD? Na przykładzie trzech faktur zobaczysz, jak wybrać ilość wysłaną, uniknąć podwójnego rabatu i oddzielić opłaty od artykułów. W podglądzie sprawdź też, czy po zmianie instrukcji z innych kolumn nie zniknęły potrzebne wartości.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.mp4" %}
+
+[Obejrzyj film po polsku z napisami (3 min 21 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/95b6e7ccc9cbebf1/index.html?v=ai-table-part3) · [Pobierz napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.vtt) · [Otwórz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.mp4)
+
+* [0:00 · Ilość wysłana a ilość zamówiona](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.mp4#t=0.0)
+* [1:03 · Cena przed rabatem i po rabacie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.mp4#t=63.167)
+* [2:21 · Dwa artykuły i cztery opłaty](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.mp4#t=141.792)
+* [3:10 · Co sprawdzić przed zapisaniem zmian](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/91f540154e87/pl.mp4#t=190.708)
 
 {% hint style="warning" %}
-**Nie stosuj porady z tego filmu dotyczącej problemu 2 (rabat).** Zamiast tego zrób tak:
+**Rabat uwzględnij tylko raz.** Przy 10 wiertarkach po 120 USD i rabacie 15% wartość pozycji wynosi 1 020 USD.
 
-* **Faktura zawiera cenę katalogową i rabat:** wpisz cenę katalogową w kolumnie **Cena jednostkowa**. Rabat wpisz w kolumnie **Procent rabatu** albo w kolumnie **Kwota rabatu**, jeśli jest to kwota za cały wiersz.
-* **Faktura zawiera tylko cenę netto po rabacie albo chcesz użyć tej ceny:** wpisz ją w kolumnie **Cena jednostkowa** i pozostaw kolumny rabatu puste.
-
-Nigdy nie używaj ceny po rabacie razem z rabatem, bo DocBits odejmie rabat dwa razy. Przykład: 10 sztuk, cena katalogowa 100, rabat 10%, kwota wiersza 900. Przy cenie po rabacie 90 i rabacie 10% DocBits oczekuje 810 i zgłasza błąd.
+* Jeśli chcesz pokazać rabat osobno, w polu **Cena jednostkowa** wpisz 120, a w polu **Procent rabatu** wpisz 15. Jeśli faktura podaje rabat kwotowy za cały wiersz, użyj pola **Kwota rabatu** zamiast pola procentowego.
+* Jeśli korzystasz z ceny po rabacie, w polu **Cena jednostkowa** wpisz 102 i pozostaw pola rabatu puste. Ponowne odjęcie 15% dałoby błędną kwotę 867 USD.
 {% endhint %}
-
-Jedna kolumna wypełnia trzy pola, rabat, który nie został odczytany, i dodatkowe wiersze na fracht i dopłatę. Co widać, co wpisać, jak sprawdzić. Około 1,7 minuty.
 
 ### Rabat, podatek i wiersze z zerową ilością <a href="#id-4.-rabat-podatek-i-wiersze-z-zerowa-iloscia" id="id-4.-rabat-podatek-i-wiersze-z-zerowa-iloscia"></a>
 

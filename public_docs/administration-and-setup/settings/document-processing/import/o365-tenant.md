@@ -6,7 +6,7 @@ Gebruik deze handleiding om een postvak van de organisatie in Microsoft 365 te k
 
 Open in het [Microsoft Entra-beheercentrum](https://entra.microsoft.com/) in de beoogde tenant **Identity → Applications → App registrations → New registration**. Kies een herkenbare naam en het accounttype dat uw identiteitsbeheerder heeft goedgekeurd. Een toepassing die alleen binnen uw organisatie wordt gebruikt, gebruikt normaal gesproken de optie voor één tenant. Noteer de **Directory (tenant) ID** en de **Application (client) ID**. Volg voor de stappen in de portal de [actuele registratie-instructies](https://learn.microsoft.com/en-us/graph/auth-register-app-v2) van Microsoft.
 
-Het DocBits-tenantformulier vraagt om een clientgeheim. Maak onder **Certificates & secrets** het geheim aan volgens het goedgekeurde verloopbeleid en noteer de **Value** zolang die beschikbaar is. Bewaar het veilig en wijs de verantwoordelijkheid voor vernieuwing vóór het verlopen toe. Voer deze Value in bij **Client App Value** in DocBits. Houd geheimen buiten schermafbeeldingen, tickets en documentatie.
+Het DocBits-tenantformulier vraagt om een clientgeheim. Maak onder **Certificates & secrets** het geheim aan volgens het goedgekeurde verloopbeleid en noteer de **Value** zolang die beschikbaar is. Bewaar het veilig en wijs de verantwoordelijkheid voor vernieuwing vóór het verlopen toe. Voer deze waarde in bij **Waarde van de client-app** in DocBits. Houd geheimen buiten schermafbeeldingen, tickets en documentatie.
 
 Laat publiekeclientstromen uitgeschakeld voor deze op een geheim gebaseerde opzet, tenzij uw identiteitsbeheerder een afzonderlijke eis heeft vastgesteld. De [richtlijnen van Microsoft over clienttypen](https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications) leggen uit waarom publieke clienttoepassingen applicatiegeheimen niet veilig kunnen bewaren.
 
@@ -28,19 +28,19 @@ Open in de beoogde DocBits-organisatie **Instellingen** → **Documentverwerking
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-nl.png" alt="Kaart E-mail importeren met Nieuw, de logboekknop en de verbindingslijst"><figcaption><p>De kaart <strong>E-mail importeren</strong>: <strong>Nieuw</strong> start de verbindingswizard. Postvaknamen en adressen zijn voorbeeldwaarden.</p></figcaption></figure>
 
-Selecteer **OAuth Office365 - Tenant** onder **Protocol** en kies **Document Routing** voor de beoogde bestemming. Vul de tenantvelden in die uw beheerder aanlevert:
+Kies bij **Protocol** de optie **OAuth Office365 - Tenant**. Selecteer de bestemming bij **Documentroutering**. Vul onder **Azure Tenant-configuratie** de gegevens in die u van uw beheerder hebt gekregen. Met ‘huurder’ wordt hier de Microsoft Entra-tenant bedoeld.
 
 | DocBits-veld     | Invoer                                                                |
 | ---------------- | --------------------------------------------------------------------- |
-| Tenant ID        | Directory (tenant) ID van de beoogde Entra-tenant.                    |
-| Client App ID    | Application (client) ID van de geregistreerde toepassing.             |
-| Client App Value | De Value van het clientgeheim uit die registratie.                    |
-| Tenant Type      | De cloudomgeving van de tenant, bijvoorbeeld Commercial of GCC High. Kies de waarde die bij uw Microsoft 365-cloud past; de vervolgkeuzelijst in DocBits toont de beschikbare typen. |
+| Huurder-ID        | Directory (tenant) ID van de beoogde Entra-tenant.                    |
+| Client-app-ID    | Application (client) ID van de geregistreerde toepassing.             |
+| Waarde van de client-app | De waarde (Value) van het clientgeheim uit die registratie.                    |
+| Huurderstype      | De cloudomgeving van de tenant, bijvoorbeeld Commercieel (Commercial) of GCC High. Kies de waarde die bij uw Microsoft 365-cloud past; de vervolgkeuzelijst in DocBits toont de beschikbare typen. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Wizard met OAuth Office365 - Tenant, DocBits-routering, drie lege velden voor inloggegevens, tenanttype Commercial, Test connection en Save."><figcaption><p><em>Afbeelding · Engels</em> — De Tenant-variant heeft een eigen formulier voor inloggegevens. Dit voorbeeld gebruikt de DocBits-route en het tenanttype Commercial; alle drie de velden voor inloggegevens zijn leeg. Test connection en Save zijn voor deze documentatieopname niet gebruikt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/o365-tenant-wizard-nl-20270102.png" alt="Formulier voor OAuth Office365 - Tenant met drie lege velden voor aanmeldgegevens en de knoppen Testverbinding, Opslaan en Annuleren."><figcaption><p>In dit voorbeeld gaan de documenten naar DocBits en staat Huurderstype op Commercieel. De drie velden voor aanmeldgegevens zijn leeg.</p></figcaption></figure>
 
-Gebruik **Test connection** met de geautoriseerde tenantgegevens vóór **Save**. Testen maakt contact met de geconfigureerde dienst; Save verzendt de tenantconfiguratie. Een geslaagde verbindingstest bewijst niet dat een bericht of document is geïmporteerd. Als u het formulier alleen bekijkt, gebruik dan **Cancel** of de sluitknop.
+Klik op **Testverbinding** om met de goedgekeurde aanmeldgegevens van de tenant verbinding te maken met de ingestelde dienst. Klik na een geslaagde test op **Opslaan** om de instellingen te bewaren. De test bevestigt nog niet dat er een bericht of document is geïmporteerd. Wilt u het formulier alleen bekijken? Klik dan op **Annuleren** of sluit het venster.
 
 ## 4. De opgeslagen bron controleren
 
-Gebruik voor een geautoriseerde uitrol een aangewezen testpostvak en een onschuldige voorbeeldbijlage. Stuur na het opslaan van de bron een testbericht naar dat postvak, controleer de lijst Email Import en de importlogboeken en bevestig dat het document op de gekozen bestemming aankomt. Bespreek zo nodig opties voor gedeelde postvakken en het verplaatsen van berichten met de beheerder. Leg de route, het postvak en de eigenaar van het verlopen van het geheim vast in het interne runbook, zonder het geheim.
+Gebruik voor een geautoriseerde uitrol een aangewezen testpostvak en een onschuldige voorbeeldbijlage. Stuur na het opslaan van de bron een testbericht naar dat postvak, controleer de lijst E-mail importeren en de importlogboeken en bevestig dat het document op de gekozen bestemming aankomt. Bespreek zo nodig opties voor gedeelde postvakken en het verplaatsen van berichten met de beheerder. Leg de route, het postvak en de eigenaar van het verlopen van het geheim vast in het interne runbook, zonder het geheim.

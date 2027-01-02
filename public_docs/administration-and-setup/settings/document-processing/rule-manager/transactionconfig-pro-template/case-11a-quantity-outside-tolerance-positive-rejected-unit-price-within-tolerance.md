@@ -14,25 +14,25 @@ La asignación de ejemplo ajusta la cantidad al nivel aprobado, mantiene el prec
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Quantity: 100 units
-  * Unit Price: $8.00 per unit
-  * Total Amount: $800.00
-* **Invoice Received:**
-  * Quantity: 110 units — 10% above the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $8.00 per unit (within tolerance)
-  * Total Amount: $880.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Orden de compra:**
+  * Cantidad: 100 unidades
+  * Precio unitario: 8,00 USD por unidad
+  * Monto total: 800,00 USD
+* **Factura recibida:**
+  * Cantidad: 110 unidades — 10 % por encima del valor de la orden de compra, fuera de la tolerancia configurada de ±5 %. Se rechaza la desviación.
+  * Precio unitario: 8,00 USD por unidad (dentro de la tolerancia)
+  * Monto total: 880,00 USD
+* **Límites de tolerancia:**
+  * Tolerancia de cantidad: ±5 %
+  * Tolerancia de precio unitario: ±2 %
 
-Dado que la cantidad (110 unidades) excede el límite de tolerancia aceptable (variación positiva del 10%) y no está aprobada, pero el precio unitario ($8.00) está dentro de la tolerancia, la asignación de ejemplo hace lo siguiente:
+Dado que la cantidad (110 unidades) excede el límite de tolerancia aceptable (variación positiva del 10 %) y no está aprobada, pero el precio unitario (8,00 USD) está dentro de la tolerancia, la asignación de ejemplo hace lo siguiente:
 
 1. **Rechazar la cantidad en exceso:** La asignación de ejemplo rechaza la cantidad que excede el nivel de tolerancia aprobado.
 2. **Ajustar la cantidad:** La asignación de ejemplo ajusta la cantidad para que coincida con el nivel aprobado especificado en la orden de compra.
-   * Approved Quantity = 100 units (from PO)
-3. **Mantener el precio unitario:** El precio unitario de $8.00 por unidad está dentro de la tolerancia y permanece sin cambios.
+   * Cantidad aprobada = 100 unidades (según la orden de compra)
+3. **Mantener el precio unitario:** El precio unitario de 8,00 USD por unidad está dentro de la tolerancia y permanece sin cambios.
 4. **Recalcular el monto total:** La asignación de ejemplo calcula el monto total utilizando la cantidad aprobada y el precio unitario aceptado:
-   * **Total Amount = Approved Quantity × Unit Price**
-   * **Total Amount = 100 units × $8.00 per unit = $800.00**
-5. **Procesar la factura:** La asignación de ejemplo procesa la factura con el monto total ajustado de $800.00, reflejando solo la cantidad aprobada y el precio unitario. La cantidad sobrante de 10 unidades se rechaza y no se factura.
+   * **Monto total = Cantidad aprobada × Precio unitario**
+   * **Monto total = 100 unidades × 8,00 USD por unidad = 800,00 USD**
+5. **Procesar la factura:** La asignación de ejemplo procesa la factura con el monto total ajustado de 800,00 USD, reflejando solo la cantidad aprobada y el precio unitario. La cantidad sobrante de 10 unidades se rechaza y no se factura.

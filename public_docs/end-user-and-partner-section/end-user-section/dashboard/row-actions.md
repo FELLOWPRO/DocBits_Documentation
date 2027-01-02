@@ -41,6 +41,8 @@ O ícone laranja de duplicados aparece junto ao menu Ações de um documento com
 
 A forma como o DocBits encontra duplicados é definida por tipo de documento; consulte [Detecção de duplicatas](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). O ícone é um controlo diferente do ponto de exclamação vermelho a seguir ao menu, que indica que o documento precisa de ser reiniciado.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-pt.png" alt="Possível duplicado com o nome do ficheiro, o número de páginas, a data de importação e o estado" width="638"><figcaption><p>Compare o ficheiro apresentado com o documento selecionado. Um resultado por si só não confirma que se trata de um duplicado.</p></figcaption></figure>
+
 ## Validar
 
 **Finalidade:** rever e corrigir o documento.
@@ -113,6 +115,10 @@ Aplicam-se as mesmas regras de visibilidade de **Reiniciar**, e a entrada não e
 
 É apresentada aos administradores se os Fluxos de trabalho estiverem ativados, e apenas para documentos que aguardam revisão ou aprovação, que foram rejeitados ou que estão num estado de erro. Os documentos exportados são excluídos de propósito, para evitar exportar duas vezes. Os resultados aparecem em [Registos do Fluxo de Trabalho](../../../administration-and-setup/workflow/workflow-logs.md).
 
+Em **Todos os fluxos de trabalho correspondentes**, desmarque os fluxos que pretende excluir do reinício. Antes de confirmar, verifique o número de fluxos indicado no botão. Selecione **Cancelar** para fechar a janela sem reiniciar nenhum fluxo.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-pt.png" alt="Dois fluxos de trabalho selecionados para uma fatura, «Aprovação da fatura» e «Verificar o prazo de pagamento»" width="560"><figcaption><p>Neste exemplo, o número 1 na pergunta indica que selecionou um documento. O número 2 no botão indica quantos fluxos de trabalho vão ser reiniciados.</p></figcaption></figure>
+
 ## Registros de documentos
 
 **Finalidade:** ver o que aconteceu a um documento e quem alterou o seu estado.
@@ -126,6 +132,8 @@ Aplicam-se as mesmas regras de visibilidade de **Reiniciar**, e a entrada não e
 **Finalidade:** verificar que fluxos de trabalho foram executados para o documento e com que resultado.
 
 **Registros de fluxo de trabalho** abre um painel lateral junto à tabela com as execuções de fluxos de trabalho do documento; pode ser aberto como página completa. É apresentado aos administradores quando os Fluxos de trabalho estão ativados. Consulte [Registos do Fluxo de Trabalho](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-pt.png" alt="Execução bem-sucedida de «Aprovação da fatura» com data, hora e duração" width="635"><figcaption><p>O visto verde indica que o fluxo de trabalho foi concluído com êxito. Selecione a seta à esquerda do nome para ver os detalhes desta execução.</p></figcaption></figure>
 
 ## Registros de execução de regras
 

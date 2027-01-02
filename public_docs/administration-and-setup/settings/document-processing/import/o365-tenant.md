@@ -6,7 +6,7 @@ Utilisez ce guide pour connecter une boîte aux lettres Microsoft 365 appartenan
 
 Dans le [centre d'administration Microsoft Entra](https://entra.microsoft.com/), ouvrez **Identity → Applications → App registrations → New registration** dans le tenant concerné. Choisissez un nom reconnaissable et le type de compte approuvé par votre administrateur d'identité. Une application utilisée uniquement au sein de votre organisation utilise normalement l'option de compte à tenant unique. Notez son **Directory (tenant) ID** et son **Application (client) ID**. Suivez les [instructions d'enregistrement actuelles](https://learn.microsoft.com/en-us/graph/auth-register-app-v2) de Microsoft pour les étapes du portail.
 
-Le formulaire de tenant DocBits demande un secret client. Sous **Certificates & secrets**, créez le secret en respectant la politique d'expiration approuvée et notez sa **Value** tant qu'elle est disponible. Conservez-la en lieu sûr et désignez un responsable de sa rotation avant l'expiration. Saisissez cette valeur dans **Client App Value** dans DocBits. Ne laissez aucun secret apparaître dans des captures d'écran, des tickets ou la documentation.
+Le formulaire de tenant DocBits demande un secret client. Sous **Certificates & secrets**, créez le secret en respectant la politique d'expiration approuvée et notez sa **Value** tant qu'elle est disponible. Conservez-la en lieu sûr et désignez un responsable de sa rotation avant l'expiration. Saisissez cette valeur dans **Valeur de l'application client** dans DocBits. Ne laissez aucun secret apparaître dans des captures d'écran, des tickets ou la documentation.
 
 Laissez désactivés les flux de client public pour cette configuration basée sur un secret, sauf si votre administrateur d'identité a établi une exigence distincte. Les [indications de Microsoft sur le type de client](https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications) expliquent pourquoi les applications de client public ne peuvent pas conserver des secrets d'application en toute sécurité.
 
@@ -28,20 +28,19 @@ Ouvrez **Paramètres** → **Traitement des documents** → **Importer** → **I
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-fr.png" alt="Carte Importation d'e-mails avec Nouveau, le bouton du journal d'importation et la liste des connexions"><figcaption><p>La carte <strong>Importation d'e-mails</strong> : <strong>Nouveau</strong> lance l'assistant de connexion. Les noms de boîte aux lettres et les adresses sont des valeurs d'exemple.</p></figcaption></figure>
 
-Sélectionnez **OAuth Office365 - Tenant** sous **Protocol** et choisissez **Document Routing** pour la destination prévue. Renseignez les champs de tenant fournis par votre administrateur :
+Dans **Protocole**, sélectionnez **OAuth Office365 - Tenant**. Choisissez la destination sous **Routage des documents**. Dans **Configuration du locataire Azure**, saisissez les informations fournies par votre administrateur.
 
 | Champ DocBits | À saisir |
 | --- | --- |
-| Tenant ID | Directory (tenant) ID du tenant Entra concerné. |
-| Client App ID | Application (client) ID de l'application enregistrée. |
-| Client App Value | La Value du secret client de cet enregistrement. |
-| Tenant Type | L'environnement cloud du tenant, par exemple Commercial ou GCC High. Sélectionnez la valeur qui correspond à votre cloud Microsoft 365 ; la liste déroulante de DocBits propose les types disponibles. |
+| ID du locataire | Directory (tenant) ID du tenant Entra concerné. |
+| ID de l'application client | Application (client) ID de l'application enregistrée. |
+| Valeur de l'application client | La valeur (Value) du secret client de cet enregistrement. |
+| Type de locataire | L'environnement cloud du tenant, par exemple Commercial ou GCC High. Sélectionnez la valeur qui correspond à votre cloud Microsoft 365 ; la liste déroulante de DocBits propose les types disponibles. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Assistant avec OAuth Office365 - Tenant, routage DocBits, trois champs d'identifiants vides, type de tenant Commercial, Test connection et Save."><figcaption><p><em>Illustration · anglais</em> — La variante Tenant possède son propre formulaire d'identifiants. Cet exemple utilise la route DocBits et le type de tenant Commercial ; les trois champs d'identifiants sont vides. Test connection et Save n'ont pas été utilisés pour cette capture de documentation.</p></figcaption></figure>
-<!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/o365-tenant-wizard-fr-20270102.png" alt="Formulaire OAuth Office365 - Tenant avec trois champs vides pour les identifiants et les boutons Test de connexion, Enregistrer et Annuler."><figcaption><p>Dans cet exemple, les documents sont acheminés vers DocBits et le type de locataire sélectionné est Commercial. Les trois champs réservés aux identifiants sont vides.</p></figcaption></figure>
 
-Utilisez **Test connection** avec les identifiants de tenant autorisés avant **Save**. Le test contacte le service configuré ; Save soumet la configuration du tenant. Un test de connexion réussi ne prouve pas qu'un message ou un document a été importé. Si vous ne faites qu'examiner le formulaire, utilisez **Cancel** ou la commande de fermeture.
+Cliquez sur **Test de connexion** pour contacter le service configuré avec les identifiants autorisés du locataire. Si le test réussit, cliquez sur **Enregistrer** pour sauvegarder la configuration. Le test seul ne confirme pas l’importation d’un message ou d’un document. Pour quitter le formulaire sans enregistrer, cliquez sur **Annuler** ou fermez la fenêtre.
 
 ## 4. Vérifier la source enregistrée
 
-Pour un déploiement autorisé, utilisez une boîte aux lettres de test désignée et une pièce jointe d'exemple inoffensive. Après avoir enregistré la source, envoyez un message de test à cette boîte aux lettres, examinez la liste Email Import et les journaux d'importation, et vérifiez que le document arrive à la destination sélectionnée. Examinez avec l'administrateur les options de boîte aux lettres partagée et de déplacement des messages si nécessaire. Consignez dans le manuel d'exploitation interne la route, la boîte aux lettres et le responsable de l'expiration du secret, sans le secret.
+Pour un déploiement autorisé, utilisez une boîte aux lettres de test désignée et une pièce jointe d'exemple inoffensive. Après avoir enregistré la source, envoyez un message de test à cette boîte aux lettres, examinez la liste Importation d’e-mails et les journaux d'importation, et vérifiez que le document arrive à la destination sélectionnée. Examinez avec l'administrateur les options de boîte aux lettres partagée et de déplacement des messages si nécessaire. Consignez dans le manuel d'exploitation interne la route, la boîte aux lettres et le responsable de l'expiration du secret, sans le secret.

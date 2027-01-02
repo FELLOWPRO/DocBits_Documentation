@@ -62,6 +62,24 @@ richiede una conferma a ogni avvio.
 Se nel frattempo qualcun altro ha salvato la stessa versione di questo modello (ad esempio in un'altra scheda), DocBits conserva la
 bozza e offre **Salva come prossima versione libera** o **Ricarica l'ultima versione**.
 
+## Creare un test di regressione dell’estrazione
+
+Dopo un aggiornamento DocBits estrae ancora gli stessi numeri di fattura e gli stessi importi? Per confrontare i risultati con valori noti, aprire la scheda **Modelli** e selezionare **Nuova regressione di estrazione** accanto a **Nuovo modello**.
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-entry-0102-it.png" alt="Comandi Importa JSON, Nuovo modello e Nuova regressione di estrazione nella scheda Modelli" width="615"><figcaption><p>Aprire il test di regressione a destra di Nuovo modello.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Usare un ambiente di test o un’organizzazione di prova. A ogni esecuzione DocBits carica i file come nuovi documenti e avvia l’estrazione, le regole di convalida e i flussi di lavoro. In base alla configurazione, il test può anche attivare esportazioni e notifiche e consumare parte della quota disponibile.
+{% endhint %}
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-wizard-0102-it.png" alt="Procedura guidata con il primo passaggio File e campi e le informazioni sugli effetti del test"><figcaption><p>Scegliere i file di test e i campi di cui confrontare i valori.</p></figcaption></figure>
+
+1. **File e campi**. Selezionare fino a 50 file dell’organizzazione. Per aggiungerne altri, scegliere **Carica file di test**. Selezionare il tipo di documento e fino a 20 campi da verificare per modello. È possibile anche digitare il nome tecnico di un campo.
+2. **Valori attesi**. Ogni riga corrisponde a un file e ogni colonna a un campo. Inserire i valori come appaiono in fase di convalida oppure riprenderli da un documento già convalidato nell’organizzazione. Se la cella è vuota, il test verifica solo che il campo contenga un valore. DocBits riconosce numeri e date in formati diversi se non ci sono ambiguità, ad esempio 1.234,50 e 1234.50 oppure 31.01.2026 e 2026-01-31.
+3. **Nome e salvataggio**. Assegnare un nome al modello e salvarlo. Se i file o i campi superano la capacità di un modello, l’assistente li distribuisce tra più modelli numerati e li salva insieme.
+
+Eseguire il modello come di consueto. Al termine dell’elaborazione DocBits confronta i valori di ogni campo selezionato. Uno scostamento non interrompe la verifica degli altri file. DocBits elimina quindi i documenti di prova, tranne quelli con scostamenti, che si possono aprire dalla tabella degli scostamenti. Consultare i risultati in [Log e cronologia](logs.md).
+
 ## Importare un modello da JSON
 
 1. Selezionare **Importa JSON**.

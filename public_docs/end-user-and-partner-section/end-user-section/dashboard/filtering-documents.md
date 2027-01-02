@@ -1,22 +1,24 @@
 # Documenten filteren
 
-Gebruik de zoekbalk van het Dashboard, het filterpaneel, het datumbereik en de tabbladen voor documenttypen om de documentlijst te beperken. De bedieningselementen werken samen: een document moet overeenkomen met de actieve zoekopdracht en filters om in de tabel te blijven.
+Op het dashboard kun je zoeken op naam en tegelijk filteren op status, toewijzing, importdatum en documenttype. De tabel toont alleen documenten die aan alle gekozen criteria voldoen.
 
 ## Zoek een document op naam
 
 1. Open het **Dashboard**.
-2. Typ een deel van een documentnaam in de zoekbalk boven de tabel en druk op **Enter**. Het aantal in de dashboardbadge en de tabel worden bijgewerkt met de overeenkomende documenten.
-3. Vervang de zoekterm wanneer je een ander document zoekt. Voor zoekopdrachten op veld en de zoeksyntaxis, zie [Snel zoeken](quick-search.md).
+2. Typ een deel van de documentnaam in de zoekbalk boven de tabel en druk op **Enter**. In de tabel zie je de gevonden documenten. De teller geeft aan hoeveel het er zijn.
+3. Vervang de zoekterm om een ander document te zoeken. In [Snel zoeken](quick-search.md) lees je hoe je in specifieke velden zoekt en welke zoekopdrachten je kunt gebruiken.
 
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-search-result-nl-20261011.png" alt="Dashboard in het Nederlands met één overeenkomend testdocument na een zoekopdracht op documentnaam"><figcaption><p>Een zoekopdracht op documentnaam beperkt de documentlijst.</p></figcaption></figure>
 
 ## Filter op status, toewijzing of herstart
 
-1. Selecteer het pictogram **Filters** (schuifregelaars) rechtsbovenaan de zoekbalk.
-2. Kies een of meer **Status**-waarden. Je kunt meerdere statussen tegelijk selecteren.
-3. In **Toegewezen Aan** selecteer je de gebruikers waarvan je documenten wilt zien. Als je organisatie groepsrechten heeft ingeschakeld, kunnen groepen in dezelfde lijst verschijnen. In dit paneel bestaat geen apart veld **Toegewezen aan groep**.
-4. Selecteer **Opnieuw Opstarten Vereist** om documenten te tonen die een herstart nodig hebben.
-5. Selecteer **Toepassen**. Selecteer **Filters wissen** in dit paneel om deze selecties te verwijderen; de zoektekst en het datumbereik zijn afzonderlijke bedieningselementen.
+<figure><img src="../../../.gitbook/assets/documentfilters-detail-nl-20270102.png" alt="Filterpaneel van het dashboard met Status, Toegewezen Aan en Opnieuw Opstarten Vereist"><figcaption><p>Klik op Toepassen om de lijst te filteren. Met Filters wissen maak je de keuzes in dit paneel ongedaan.</p></figcaption></figure>
+
+1. Klik rechts in de zoekbalk op het pictogram met de schuifregelaars.
+2. Kies bij **Status** een of meer verwerkingsstatussen.
+3. Selecteer bij **Toegewezen Aan** de gebruikers van wie je de documenten wilt zien. Als je organisatie groepsrechten heeft ingeschakeld, kun je ook de groepen kiezen die in deze lijst staan.
+4. Vink **Opnieuw Opstarten Vereist** aan om alleen documenten te zien waarvan je de verwerking opnieuw moet starten.
+5. Klik op **Toepassen**. Klik op **Filters wissen** om de keuzes in dit paneel ongedaan te maken. De zoektekst en het datumbereik blijven behouden.
 
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-filter-panel-nl-20261011.png" alt="Filterpaneel in het Nederlands met Status, Toegewezen Aan, Opnieuw Opstarten Vereist, Filters wissen en Toepassen"><figcaption><p>Het huidige filterpaneel heeft drie criteria en twee acties.</p></figcaption></figure>
 
@@ -38,7 +40,7 @@ Boven de zoekbalk selecteer je **30D**, **90D**, **180D**, **365D** of **Alle** 
 2. Selecteer een type, bijvoorbeeld **Factuur**, om het tabblad toe te voegen. Selecteer daarna het nieuwe tabblad om de tabel tot dat type te beperken. **Alle** verwijdert de typebeperking zonder het tabblad te verwijderen.
 3. Om een typetabblad te verwijderen, selecteer je de **×**. Het tabblad **Alle** kan niet worden verwijderd.
 
-DocBits bewaart uw tabbladen in uw gebruikersinstellingen, zodat ze er bij het volgende openen van het dashboard weer zijn. Een toegevoegd tabblad blijft staan tot u het verwijdert.
+DocBits slaat je tabbladen op in je gebruikersinstellingen. Ze blijven zichtbaar als je het dashboard opnieuw opent, totdat je ze zelf verwijdert.
 
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-document-type-menu-nl-20261011.png" alt="Menu met plusteken op het Dashboard in het Nederlands met Factuur als beschikbaar documenttype"><figcaption><p>Voeg een typetabblad toe via het menu met het plusteken.</p></figcaption></figure>
 

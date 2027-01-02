@@ -1,10 +1,14 @@
 # Analytics
 
-> **This page describes a screen that DocBits no longer shows.** DocBits replaced the **Analytics** page with **Activity & Audit**, and `/settings/analytics` now opens the **Sign-ins** tab there. See [Sign-ins (Activity & Audit)](../global-settings/groups-users-and-permissions/users/login-analytics.md). The sections below describe the old screen.
+> **The old Analytics page has been replaced.** The address `/settings/analytics` now opens the **Sign-ins** tab in **Activity & Audit**. To investigate a failed attempt, see [Sign-ins](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Open **Settings → Activity Logging → Analytics** with an organization administrator account. The page brings together log activity, authentication events, API usage, and an executive overview. Start with **Logs Analytics**. Choose **View Event Logs** to open the underlying event list when you need to investigate an individual entry.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207.png" alt="Daily sign-ins chart and a list showing the outcome of each attempt"><figcaption><p>Choose a time range and filter the list by result.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-en-20261030-final.png" alt="English Dev Analytics showing four tabs, Time Range, Severity and Service filters, and four summary cards"><figcaption><p>Current English Dev view. The counts belong to the test environment and will differ in your organization.</p></figcaption></figure>
+**Previous interface**
+
+Use the following sections to interpret older reports. On the old Analytics page, administrators could review logs, authentication events and API usage. **View Event Logs** opened individual events.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-en-20261030-final.png" alt="Former Analytics page with four tabs, log filters and four summary cards"><figcaption><p>Sample data from the old Analytics page.</p></figcaption></figure>
 
 ## Tabs
 
@@ -52,7 +56,7 @@ In **Logs Analytics**, select one of the three chart buttons:
 
 For the **Timeline** chart, open the menu at the upper right of the chart and choose **Download SVG**, **Download PNG**, or **Download CSV**. These options concern the displayed chart; other charts may not provide the same toolbar.
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-timeline-menu-en-20261030.png" alt="English Dev Timeline chart with its menu open showing Download SVG, Download PNG and Download CSV"><figcaption><p>Timeline chart menu in Dev.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-13-timeline-menu-en-20261030.png" alt="Former Timeline chart with SVG, PNG and CSV download options"><figcaption><p>The old Timeline menu offered three download formats.</p></figcaption></figure>
 
 If a chart says that no data is available, try a wider **Time Range** or fewer **Severity** filters.
 
@@ -62,6 +66,6 @@ Where this card is available, its environment badge identifies the scope of the 
 
 For an available entry, click its message to expand the stack trace. The row actions copy that entry as JSON or copy its stack trace. A trace link appears only when the entry has a trace ID.
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-js-errors-controls-en-20261030.png" alt="English Dev JS Errors with Stack Traces card showing no entries and a disabled Copy all JSON button"><figcaption><p>Empty Dev error list: Copy all JSON is disabled.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-13-js-errors-controls-en-20261030.png" alt="Empty JS Errors with Stack Traces card with the Copy all JSON button disabled"><figcaption><p>In the previous interface, Copy all JSON was disabled when the list was empty.</p></figcaption></figure>
 
 **Related guides** · [Activity Logging](README.md)

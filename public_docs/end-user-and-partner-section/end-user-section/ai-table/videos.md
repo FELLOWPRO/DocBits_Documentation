@@ -21,20 +21,25 @@
 
 ### 三个典型问题 <a href="#id-3.-san-ge-dian-xing-wen-ti" id="id-3.-san-ge-dian-xing-wen-ti"></a>
 
-*视频语言 · 英语*
+十台电钻折后共计 1,020 美元，为什么表里只算出 867 美元？跟着三张美国发票，核对实际发货量，找出少算的 153 美元，再把运费、托盘费和材料附加费与商品金额分开核对。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.mp4" %}
+
+[在视频库中观看（中文解说和字幕，2 分 52 秒）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/57228b0fd5c0d226/index.html?v=ai-table-part3) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.vtt) · [打开视频文件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.mp4)
+
+* [0:00 · 核对发货量和计价单位](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.mp4#t=0.0)
+* [0:55 · 避免重复扣除折扣](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.mp4#t=55.167)
+* [1:59 · 区分商品和附加费用](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.mp4#t=119.917)
+* [2:42 · 选择只更改当前发票或保存为训练](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/e5287195f70c/zh.mp4#t=162.375)
 
 {% hint style="warning" %}
-**请不要采用本视频中关于问题 2（折扣）的建议。** 请改为这样做：
+**折扣只能扣一次。** 每台电钻的标价是 120 美元，折扣为 15%，折后单价为 102 美元。以下两种填法任选一种。
 
-* **发票上有标价和折扣：** 将标价填入**单价**列。将折扣填入**折扣百分比**列；如果折扣是整行的金额，则填入**折扣金额**列。
-* **发票上只有折后净价，或者您想使用净价：** 将净价填入**单价**列，并将折扣列留空。
-
-切勿同时使用净价和折扣，否则 DocBits 会重复扣除折扣。示例：10 件，标价 100，折扣 10%，行金额 900。如果填入净价 90 和折扣 10%，DocBits 的预期金额为 810，并会报错。
+* **单独记录折扣**。在**单价**栏填 120，在**折扣百分比**栏填 15。如果发票列出的是整行的折扣金额，请改用**折扣金额**栏。
+* **使用折后单价**。在**单价**栏填 102，将折扣栏留空。如果再扣除 15%，十台电钻就只算了 867 美元，比发票上的金额少了 153 美元。
 {% endhint %}
 
-一列填充三个字段、折扣未被读取，以及运费和附加费的额外行。您看到什么、要写什么、如何检查。约 1.7 分钟。
+点击“试用此更改”，也要检查原本无需更改的列。如果折扣百分比正确，单价却消失了，请点击“丢弃”，在提示词中说明要保留标价，然后重新测试。
 
 ### 折扣、税额和数量为零的行 <a href="#id-4.-zhe-kou-shuiehe-shu-liang-wei-ling-de-xing" id="id-4.-zhe-kou-shuiehe-shu-liang-wei-ling-de-xing"></a>
 

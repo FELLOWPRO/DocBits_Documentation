@@ -4,7 +4,7 @@
 
 ## 视频系列
 
-面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。《纠正物料号的列映射》《折扣、税额和数量为零的行》和《AI 已经能正确读取的内容》提供中文解说，其余视频为英文。
+面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。《纠正物料号的列映射》《折扣、税额和数量为零的行》《AI 已经能正确读取的内容》和《助手以及谁可以更改什么》提供中文解说，其余视频为英文。
 
 ### 纠正物料号的列映射 <a href="#id-2.-xiu-yi-lie-bing-jiao-hui-docbits" id="id-2.-xiu-yi-lie-bing-jiao-hui-docbits"></a>
 
@@ -59,11 +59,16 @@
 
 ### 助手以及谁可以更改什么 <a href="#id-6.-zhu-shou-yi-ji-shui-ke-yi-geng-gai-shen-me" id="id-6.-zhu-shou-yi-ji-shui-ke-yi-geng-gai-shen-me"></a>
 
-*视频语言 · 英语*
+发票上明明有四个产品编号，为什么助手还提示缺少供应商 ID？跟着示例回到原件，先分清要核对的是表格中的商品，还是发票上的供应商。再试着调整提取指令，看看什么时候只需修改当前文档，什么时候需要管理员审核。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.mp4" %}
 
-助手如何协助处理 AI 表格、如何提出改进建议，以及只有管理员才能更改的内容。
+[在视频库中观看（中文解说和字幕，2 分 12 秒）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/ec1a1a25588ca5e0/index.html?v=ai-table-part6) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.vtt) · [直接播放](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.mp4)
+
+* [0:00 · 为什么有四个产品编号，供应商 ID 却是空的？](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.mp4#t=0.0)
+* [0:36 · 测试指令，区分应用到本文档和另存为训练](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.mp4#t=36.792)
+* [1:08 · 提交字段建议，按提示审核和记录处理结果](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.mp4#t=68.542)
+* [1:51 · 检查 AI 表格提取和结构化提取设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/122519aa7ec6/zh.mp4#t=111.417)
 
 ## 管理员视频：更改一列
 

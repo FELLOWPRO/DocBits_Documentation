@@ -1,6 +1,6 @@
 # Filtraggio dei documenti
 
-Usa la barra di ricerca del Cruscotto, il pannello dei filtri, l'intervallo di date e le schede dei tipi di documento per restringere l'elenco dei documenti. I controlli funzionano insieme: un documento deve corrispondere alla ricerca e ai filtri attivi per restare nella tabella.
+Nel Cruscotto puoi cercare un documento per nome e filtrare i risultati per stato, assegnatario, data di importazione e tipo di documento. La tabella mostra solo i documenti che soddisfano tutti i criteri selezionati.
 
 ## Trova un documento per nome
 
@@ -12,11 +12,13 @@ Usa la barra di ricerca del Cruscotto, il pannello dei filtri, l'intervallo di d
 
 ## Filtra per stato, assegnatario o riavvio richiesto
 
-1. Seleziona l'icona **Filtri** (cursori) all'estremità destra della barra di ricerca.
-2. Scegli uno o più valori di **Stato**. Puoi selezionare più stati contemporaneamente.
-3. In **Assegnato A**, seleziona gli utenti di cui vuoi vedere i documenti. Se la tua organizzazione ha abilitato i permessi di gruppo, i gruppi possono comparire nello stesso elenco. In questo pannello non esiste un campo separato **Assegnato al gruppo**.
-4. Seleziona **Riavvio Richiesto** per mostrare i documenti che richiedono un riavvio.
-5. Seleziona **Applicare**. Seleziona **Cancella i filtri** in questo pannello per rimuovere queste selezioni; il testo di ricerca e l'intervallo di date sono controlli separati.
+<figure><img src="../../../.gitbook/assets/filtri-documenti-dettaglio-it-20270102.png" alt="Pannello dei filtri in italiano con Stato, Assegnato A e Riavvio Richiesto"><figcaption><p>Seleziona i filtri e fai clic su Applicare. Per annullare le selezioni in questo pannello, scegli Cancella i filtri.</p></figcaption></figure>
+
+1. Fai clic sull’icona con i cursori a destra della barra di ricerca.
+2. In **Stato**, seleziona uno o più stati di elaborazione.
+3. In **Assegnato A**, seleziona gli utenti di cui vuoi vedere i documenti. Se la tua organizzazione ha attivato le autorizzazioni di gruppo, puoi selezionare anche i gruppi disponibili nello stesso elenco.
+4. Seleziona **Riavvio Richiesto** per vedere solo i documenti che richiedono un riavvio.
+5. Fai clic su **Applicare**. Con **Cancella i filtri** rimuovi le selezioni in questo pannello. Il testo della ricerca e l’intervallo di date restano invariati.
 
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-filter-panel-it-20261011.png" alt="Pannello dei filtri in italiano con Stato, Assegnato A, Riavvio Richiesto, Cancella i filtri e Applicare"><figcaption><p>Il pannello dei filtri attuale ha tre criteri e due azioni.</p></figcaption></figure>
 
@@ -38,12 +40,12 @@ Sopra la barra di ricerca, seleziona **30D**, **90D**, **180D**, **365D** o **Tu
 2. Seleziona un tipo, ad esempio **Fattura**, per aggiungere la sua scheda. Poi seleziona la nuova scheda per filtrare la tabella su quel tipo. **Tutti** rimuove la restrizione del tipo senza eliminare la scheda.
 3. Per rimuovere una scheda di tipo, seleziona la sua **×**. La scheda **Tutti** non può essere rimossa.
 
-DocBits salva le tue schede nelle impostazioni utente, quindi sono di nuovo presenti alla successiva apertura della dashboard. Una scheda aggiunta resta finché non la rimuovi.
+DocBits salva le schede nelle impostazioni utente. Quando riapri il Cruscotto, ritrovi le schede che hai aggiunto finché non le rimuovi.
 
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-document-type-menu-it-20261011.png" alt="Menu più del Cruscotto in italiano con Fattura tra i tipi di documento disponibili"><figcaption><p>Aggiungi una scheda di tipo di documento dal menu più.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/dbdc167-filtering-invoice-tab-it-20261011.png" alt="Scheda del tipo di documento Fattura selezionata nel Cruscotto in italiano con l'icona di rimozione visibile"><figcaption><p>Scegli la scheda per applicare il filtro di tipo; usa × per rimuovere la scheda.</p></figcaption></figure>
 
-Se il menu **+** non mostra tipi, chiedi a un amministratore di verificare quali tipi di documento sono attivi per la tua organizzazione. Vedi [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md). Per salvare una combinazione di filtri per dopo, vedi [Cruscotti personali](personal-dashboards.md).
+Se il menu **+** non mostra tipi, chiedi a un amministratore di verificare quali tipi di documento sono attivi per la tua organizzazione. Vedi [Tipi di documento](../../../administration-and-setup/settings/global-settings/document-types/README.md). Per salvare una combinazione di filtri e riutilizzarla in seguito, vedi [Cruscotti personali](personal-dashboards.md).
 
 **Quale filtro nasconde il documento?** · [Importazione e ricerca](../../../practice/50-cases.md#set-1)

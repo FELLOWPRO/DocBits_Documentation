@@ -1,10 +1,14 @@
 # Análise
 
-> **This page describes a screen that DocBits no longer shows.** O DocBits substituiu a página **Analytics** por **Activity & Audit**, e `/settings/analytics` abre agora o separador **Sign-ins**. Consulte [Análise de Logins](../global-settings/groups-users-and-permissions/users/login-analytics.md). As seções abaixo descrevem o ecrã antigo.
+> **A página de análise mudou.** O endereço `/settings/analytics` abre agora o separador **Logins** em **Atividade e Auditoria**. Para investigar tentativas de acesso falhadas, consulte [Registos de acesso](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Abra **Settings → Activity Logging → Analytics** com uma conta de administrador da organização. A página reúne a atividade dos logs, eventos de autenticação, uso da API e uma visão executiva. Comece por **Logs Analytics**. Selecione **View Event Logs** para abrir a lista de eventos e investigar uma entrada específica.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-pt.png" alt="Gráfico de acessos diários e lista de tentativas com os respetivos resultados"><figcaption><p>Selecione um período e filtre a lista por resultado.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-pt-20261030-final.png" alt="Visão atual de Análise em português no Dev com quatro abas, filtros de tempo, gravidade e serviço e quatro cartões de resumo"><figcaption><p>Visão atual do Dev em português. As contagens pertencem ao ambiente de teste e serão diferentes na sua organização.</p></figcaption></figure>
+**Vista anterior**
+
+As secções seguintes ajudam a interpretar relatórios antigos. Na página anterior, os administradores podiam analisar registos, tentativas de acesso e utilização da API. A opção **View Event Logs** permitia consultar cada evento.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-pt-20261030-final.png" alt="Página de análise anterior com quatro separadores, filtros de registos e quatro indicadores"><figcaption><p>Dados de exemplo na página de análise anterior.</p></figcaption></figure>
 
 ## Abas
 

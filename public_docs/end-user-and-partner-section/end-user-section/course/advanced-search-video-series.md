@@ -2,7 +2,7 @@
 
 Treze filmes curtos guiam-no pela **Quick Search**, a barra de pesquisa do Dashboard do DocBits. A série usa o título de trabalho *Advanced Search*; na aplicação, a funcionalidade chama-se **Quick Search**. Cada filme mostra a interface real com dados de teste.
 
-Onze vídeos estão disponíveis em português. Os capítulos 01 e 09 estão em inglês. Por baixo de cada vídeo, pode abrir o leitor com legendas ou descarregar o vídeo e as legendas em separado. Os dois vídeos em inglês são pré-visualizações sem a introdução falada no escritório.
+Doze vídeos estão disponíveis em português. Apenas o capítulo 09 está em inglês. Por baixo de cada vídeo, pode abrir o leitor com legendas ou descarregar o vídeo e as legendas em separado.
 
 ## Nível 1 — Compreender
 
@@ -14,11 +14,19 @@ Onze vídeos estão disponíveis em português. Os capítulos 01 e 09 estão em 
 
 ### 01 · Com ou sem Advanced Search
 
-*Idioma do vídeo · inglês*
+Porque é que a mesma palavra dá um resultado numa pesquisa e nenhum noutra? Escreva **demo**, clique na lupa ao lado do ponto de interrogação e escolha onde procurar.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4" %}
+* **Somente colunas visíveis** procura a palavra em campos como o nome do ficheiro e o nome do fornecedor.
+* **Inclua sempre o conteúdo do documento** permite encontrar a palavra também no texto do documento. No exemplo, surge a indicação **Encontrado no conteúdo do documento** ao lado do contador.
+* No modo automático, o DocBits começa pelas colunas visíveis. Se não encontrar resultados, procura também no texto dos documentos, desde que esta função esteja disponível.
 
-[Abrir o filme com legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.html) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4)
+No exemplo do vídeo, mesmo depois de retirar os dois últimos carateres do número da fatura, continuam visíveis oito resultados. Antes de abrir a fatura, confirme o número completo e o nome do fornecedor.
+
+Sem o módulo de pesquisa avançada, pode filtrar os documentos por estado. Com o módulo, pode acrescentar uma condição sobre o montante. Clique no ícone `<>`, escreva `total_amount>1000 AND status=ready_for_validation` e prima Enter. A lista mostra apenas os documentos que aguardam validação e cujo valor é superior a 1000. Um documento de valor igual a 1000 fica de fora.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/85ff3f90a869/pt.mp4" %}
+
+[Ver com legendas em português](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pt/2fa3310119e63870/index.html?v=docs-01-with-or-without-advanced-search) · [Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/85ff3f90a869/pt.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/85ff3f90a869/pt.mp4)
 
 ### 02 · A visita ao Dashboard
 

@@ -44,7 +44,7 @@ Na każdej stronie obszaru Settings mały **przycisk z lampą dżina** obok pola
 2. Kliknij jedno z trzech sugerowanych pytań dla bieżącej strony albo napisz własne pytanie i naciśnij **Enter**. Na przykład: „Gdzie mogę zmienić reguły walidacji faktur?"
 3. Przeczytaj odpowiedź. Użyj **Open setting**, aby przejść do ustawienia, albo linku do dokumentacji, aby poznać pełną procedurę.
 
-Wspomnij o ustawieniu lub zadaniu, które chcesz wykonać. Jeśli odpowiedź nie ma użytecznego źródła, sformułuj pytanie bardziej szczegółowo lub przeszukaj bezpośrednio [Dokumentację DocBits](https://docs.docbits.com).
+Wspomnij o ustawieniu lub zadaniu, które chcesz wykonać. Jeśli odpowiedź nie ma użytecznego źródła, sformułuj pytanie bardziej szczegółowo lub przeszukaj bezpośrednio [dokumentację DocBits](https://docs.docbits.com/polish).
 
 ## Co wie asystent
 

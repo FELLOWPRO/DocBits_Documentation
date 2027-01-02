@@ -62,6 +62,24 @@ vraagt bij elke start om een bevestiging.
 Als iemand in de tussentijd dezelfde versie van dit sjabloon heeft opgeslagen (bijvoorbeeld in een ander tabblad), bewaart DocBits uw
 concept en biedt het **Opslaan als de volgende vrije versie** of **Herlaad de nieuwste versie.**
 
+## Een regressietest voor extractie maken
+
+Herkent DocBits na een update nog steeds dezelfde factuurnummers en bedragen? Met een regressietest vergelijkt u de geëxtraheerde waarden met de waarden die u verwacht. Ga naar **Sjablonen** en klik naast **Nieuw sjabloon** op **Nieuwe extractieregressie**.
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-entry-0102-nl.png" alt="Knoppen JSON importeren, Nieuw sjabloon en Nieuwe extractieregressie op het tabblad Sjablonen" width="601"><figcaption><p>Klik rechts van Nieuw sjabloon op Nieuwe extractieregressie.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Voer de test uit in een testomgeving of testorganisatie. Bij elke uitvoering uploadt DocBits de bestanden als nieuwe documenten. Daardoor starten de extractie, de validatieregels en de workflows. Afhankelijk van uw instellingen kan DocBits ook gegevens exporteren en meldingen versturen. De test kan meetellen voor uw quotum.
+{% endhint %}
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-wizard-0102-nl.png" alt="Wizard voor extractieregressie met de stap Bestanden en velden en de waarschuwing over de testomgeving"><figcaption><p>Kies eerst de testbestanden en de velden die u wilt vergelijken.</p></figcaption></figure>
+
+1. **Bestanden en velden**. Selecteer maximaal 50 testbestanden van uw organisatie. Gebruik **Testbestanden uploaden** om bestanden toe te voegen. Kies het documenttype en maximaal 20 velden per sjabloon. U kunt ook de technische veldnaam invoeren.
+2. **Verwachte waarden**. Elke rij staat voor een bestand en elke kolom voor een veld. Vul de waarden in zoals bij de validatie of neem ze over uit een al gevalideerd document van uw organisatie. Laat u een cel leeg, dan controleert DocBits alleen of het veld een waarde bevat. Bij eenduidige getallen en datums maakt de schrijfwijze geen verschil. Zo zijn 1.234,50 en 1234.50 gelijk, net als 31.01.2026 en 2026-01-31.
+3. **Naam en opslaan**. Geef het sjabloon een naam en sla het op. Bij te veel bestanden of velden verdeelt de wizard de test over meerdere genummerde sjablonen en slaat deze tegelijk op.
+
+Start het opgeslagen sjabloon zoals gebruikelijk. Na de verwerking controleert DocBits alle geselecteerde velden, ook als er al een afwijking is gevonden. DocBits verwijdert daarna de testdocumenten zonder afwijkingen. Documenten met afwijkingen kunt u openen vanuit de tabel met afwijkingen. De resultaten staan in [Logboek en geschiedenis](logs.md).
+
 ## Een sjabloon importeren uit JSON
 
 1. Selecteer **JSON importeren**.

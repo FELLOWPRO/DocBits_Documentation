@@ -1,6 +1,6 @@
 # 使用您自己的 Entra 应用（租户）连接 Microsoft 365 邮箱
 
-本指南说明如何通过您自行注册并控制的 Microsoft Entra 应用程序（**OAuth Office365 - Tenant**），连接组织自有的 Microsoft 365 邮箱。这与标准的 **OAuth Office365** 选项不同：在后者中，用户通过设备代码登录，不需要您自己的 Entra 应用程序；请参阅 [Import](README.md#add-new-oauth-office365-connection)。管理员需要有权访问目标 Entra 租户和对应的 DocBits 组织。在启用导入之前，请先就邮箱、文档目的地和凭证负责人达成一致。
+本指南说明如何通过您自行注册并控制的 Microsoft Entra 应用程序（**OAuth Office365 - Tenant**），连接组织自有的 Microsoft 365 邮箱。这与标准的 **OAuth Office365** 选项不同：在后者中，用户通过设备代码登录，不需要您自己的 Entra 应用程序；请参阅 [导入](README.md#tian-jia-xin-de-oauth-office365-lian-jie)。管理员需要有权访问目标 Entra 租户和对应的 DocBits 组织。在启用导入之前，请先就邮箱、文档目的地和凭证负责人达成一致。
 
 ## 1. 准备 Entra 应用程序 <a href="#register-app-on-azure-a-d" id="register-app-on-azure-a-d"></a>
 
@@ -28,19 +28,19 @@ DocBits 租户表单需要一个客户端密码。在 **Certificates & secrets**
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-zh.png" alt="电子邮件导入卡片，带有“新的”、导入日志按钮和连接列表"><figcaption><p><strong>电子邮件导入</strong>卡片：<strong>新的</strong>会打开电子邮件设置向导。此示例中的现有连接已替换为示例值。</p></figcaption></figure>
 
-在 **Protocol** 下选择 **OAuth Office365 - Tenant**，并为预期的目的地选择 **Document Routing**。填写管理员提供的租户字段：
+在 **协议** 中选择 **OAuth Office365 - Tenant**，然后在 **文件路由** 中选择导入文档的目标位置。在 **Azure 租户配置** 下填写管理员提供的信息。
 
 | DocBits 字段 | 输入内容 |
 | --- | --- |
-| Tenant ID | 目标 Entra 租户的 Directory (tenant) ID。 |
-| Client App ID | 已注册应用程序的 Application (client) ID。 |
-| Client App Value | 该注册中的客户端密码 Value。 |
-| Tenant Type | 租户的云环境，例如 Commercial 或 GCC High。请选择与您的 Microsoft 365 云相符的值；DocBits 中的下拉列表列出了可用的类型。 |
+| 租户 ID | 目标 Entra 租户的 Directory (tenant) ID。 |
+| 客户端应用程序 ID | 已注册应用程序的 Application (client) ID。 |
+| 客户端应用值 | 应用注册中客户端密码的值（Value）。 |
+| 租户类型 | 租户的云环境，例如 商业的 (Commercial) 或 GCC High。请选择与您的 Microsoft 365 云相符的值；DocBits 中的下拉列表列出了可用的类型。 |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="当前英文版向导，包含 OAuth Office365 - Tenant、DocBits 路由、三个空白的凭证字段、Commercial 租户类型、Test connection 和 Save。"><figcaption><p><em>图示语言 · 英语</em> — Tenant 变体有自己的凭证表单。此示例使用 DocBits 路由和 Commercial 租户类型；三个凭证字段均为空白。截取此文档图片时没有使用 Test connection 和 Save。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/o365-tenant-wizard-zh-20270102.png" alt="OAuth Office365 - Tenant 设置窗口，显示三个空白凭据字段以及“测试连接”和“保存”按钮。"><figcaption><p>本例将文件路由到 DocBits，租户类型为“商业的”。截图中的三个凭据字段均为空白。</p></figcaption></figure>
 
-在 **Save** 之前，请使用获得授权的租户凭证执行 **Test connection**。测试会联系所配置的服务；Save 会提交租户配置。连接测试成功并不能证明消息或文档已被导入。如果您只是查看表单，请使用 **Cancel** 或关闭控件。
+填写经过授权的租户凭据后，选择 **测试连接**。DocBits 会连接到指定的服务。测试成功后，选择 **保存** 来保存配置。连接成功并不代表已导入邮件或文档。如果只是查看表单，请选择 **取消** 或关闭窗口。
 
 ## 4. 验证已保存的来源
 
-对于经授权的上线，请使用指定的测试邮箱和无害的示例附件。保存来源后，向该邮箱发送一封测试邮件，检查 Email Import 列表和导入日志，并确认文档到达所选的目的地。根据需要与管理员一起审查共享邮箱和邮件移动选项。请在内部运行手册中记录路由、邮箱和密码到期负责人，但不要记录密码本身。
+对于经授权的上线，请使用指定的测试邮箱和无害的示例附件。保存来源后，向该邮箱发送一封测试邮件，检查电子邮件导入列表和导入日志，并确认文档到达所选的目的地。根据需要与管理员一起审查共享邮箱和邮件移动选项。请在内部运行手册中记录路由、邮箱和密码到期负责人，但不要记录密码本身。

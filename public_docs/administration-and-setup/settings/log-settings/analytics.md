@@ -1,10 +1,14 @@
 # Analytique
 
-> **This page describes a screen that DocBits no longer shows.** DocBits a remplacé la page **Analytics** par **Activity & Audit**, et `/settings/analytics` ouvre désormais l’onglet **Sign-ins** dans cette page. Voir [Statistiques de connexion](../global-settings/groups-users-and-permissions/users/login-analytics.md). Les sections ci-dessous décrivent l’ancien écran.
+> **La page d’analyse a changé.** L’adresse `/settings/analytics` ouvre désormais l’onglet **Connexions** de la page **Activité et audit**. Pour examiner un échec de connexion, consultez [Connexions](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Ouvrez **Settings → Activity Logging → Analytics** avec un compte administrateur de l’organisation. Cette page réunit l’activité des journaux, les événements d’authentification, l’utilisation de l’API et une vue d’ensemble pour la direction. Commencez par **Logs Analytics**. Sélectionnez **View Event Logs** pour ouvrir la liste des événements et examiner une entrée précise.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-fr.png" alt="Graphique des connexions par jour et liste des tentatives avec leur résultat"><figcaption><p>Choisissez une période et filtrez la liste par résultat.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-fr-20261030-final.png" alt="Vue actuelle d’Analytique en français dans Dev avec quatre onglets, les filtres de période, gravité et service, et quatre cartes de synthèse"><figcaption><p>Vue actuelle de Dev en français. Les compteurs appartiennent à l’environnement de test et seront différents dans votre organisation.</p></figcaption></figure>
+**Ancienne interface**
+
+Les sections suivantes vous aident à interpréter les anciens rapports. Les administrateurs pouvaient y analyser les journaux, les tentatives de connexion et l’utilisation de l’API. **View Event Logs** permettait de consulter chaque événement.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-fr-20261030-final.png" alt="Ancienne page d’analyse avec quatre onglets, des filtres de journaux et quatre indicateurs"><figcaption><p>Exemple de données sur l’ancienne page d’analyse.</p></figcaption></figure>
 
 ## Onglets
 

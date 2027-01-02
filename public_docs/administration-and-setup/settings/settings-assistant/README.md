@@ -44,7 +44,7 @@ Sur chaque page de la zone Paramètres, un petit **bouton en forme de lampe de g
 2. Cliquez sur l'une des trois questions suggérées pour la page actuelle, ou rédigez votre propre question et appuyez sur **Enter**. Par exemple : « Où puis-je modifier les règles de validation des factures ? »
 3. Lisez la réponse. Utilisez **Open setting** pour aller au paramètre, ou le lien de documentation pour la procédure complète.
 
-Mentionnez le paramètre ou la tâche que vous voulez accomplir. Si une réponse n'a pas de source utile, rendez la question plus précise ou recherchez directement dans la [DocBits Documentation](https://docs.docbits.com).
+Mentionnez le paramètre ou la tâche que vous voulez accomplir. Si une réponse n'a pas de source utile, rendez la question plus précise ou recherchez directement dans la [documentation de DocBits](https://docs.docbits.com/french).
 
 ## Ce que l'assistant connaît
 

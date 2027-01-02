@@ -20,9 +20,11 @@ Il rilevamento dei duplicati ti protegge dal rischio di pagare o registrare due 
 2. Seleziona i campi che devono corrispondere. Per una fattura puoi scegliere **Nome del fornitore** e **Numero di fattura**. Scegli campi che identificano lo stesso documento nel tuo processo. Con pochi campi (ad esempio solo **Nome del fornitore**) molti documenti legittimi vengono segnalati come duplicati; con troppi campi (ad esempio includendo la data) i veri duplicati passano inosservati quando un valore viene letto in modo diverso.
 3. Scegli un intervallo: **1 mese**, **3 mesi (consigliato)**, **6 mesi** o **1 anno**. Un intervallo più lungo controlla un periodo di date più ampio e può richiedere più tempo per il caricamento.
 
-Ogni modifica viene salvata quando la effettui; in questa sezione non esiste un pulsante di salvataggio separato. Se disattivi il rilevamento, i selettori di campo e di intervallo vengono nascosti.
+DocBits salva subito ogni modifica. Per le fatture, i menu per scegliere i campi e l’intervallo restano visibili se è attiva almeno una delle opzioni «Rilevamento di documenti doppi» e «Rilevamento di fatture doppie». I menu scompaiono solo quando disattivi entrambe le opzioni.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc663-duplicate-settings-on-it-20261011.png" alt="Rilevamento di documenti doppi attivato, con i selettori dei campi e dell'intervallo"><figcaption><p>Attiva il rilevamento prima di selezionare i campi di confronto e l'intervallo di tempo.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-it.png" alt="Elenco dei campi di confronto con il numero di fattura selezionato e le opzioni per la data di consegna e la data dell’ordine" width="350"><figcaption><p>Il numero di fattura è già selezionato. Aggiungi un campo solo se il suo valore deve coincidere nei due documenti.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc663-duplicate-interval-options-it-20261011.png" alt="Menu Intervallo di rilevamento duplicati con un mese, tre mesi, sei mesi e un anno"><figcaption><p>Nel menu, l'intervallo di tre mesi è contrassegnato come consigliato.</p></figcaption></figure>
 

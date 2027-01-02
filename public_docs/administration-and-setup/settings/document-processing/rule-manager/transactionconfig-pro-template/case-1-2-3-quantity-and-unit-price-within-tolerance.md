@@ -14,38 +14,38 @@ O mapeamento de exemplo aceita os valores da fatura e calcula o total a partir d
 
 ## Exemplo:
 
-**Purchase Order (PO):**
+**Pedido de compra:**
 
-Quantity: 100 units
+Quantidade: 100 unidades
 
-Unit Price: $10.00 per unit
+Preço unitário: 10,00 USD por unidade
 
-Total Amount: $1,000.00
+Montante total: 1 000,00 USD
 
-**Invoice Received:**
+**Fatura recebida:**
 
-Quantity: 101 units — 1% above the PO value, within the configured ±2% tolerance.
+Quantidade: 101 unidades — 1 % acima do valor do pedido de compra, dentro da tolerância definida de ±2 %.
 
-Unit Price: $10.05 per unit — 0.5% above the PO value, within the configured ±1% tolerance.
+Preço unitário: 10,05 USD por unidade — 0,5 % acima do valor do pedido de compra, dentro da tolerância definida de ±1 %.
 
-Total Amount: $1,015.05
+Montante total: 1 015,05 USD
 
-**Tolerance Levels:**
+**Limites de tolerância:**
 
-Quantity Tolerance: ±2%
+Tolerância de quantidade: ±2 %
 
-Unit Price Tolerance: ±1%
+Tolerância de preço unitário: ±1 %
 
 
-Como a quantidade (101 unidades) e o preço unitário ($10.05) estão dentro da tolerância aceite em relação ao pedido de compra, o mapeamento de exemplo faz o seguinte:
+Como a quantidade (101 unidades) e o preço unitário (10,05 USD) estão dentro da tolerância aceite em relação ao pedido de compra, o mapeamento de exemplo faz o seguinte:
 
 
 1. **Aceitar os valores da fatura:** a quantidade e o preço unitário são aceites por estarem dentro dos limites de tolerância definidos.
 
 2. **Calcular o valor total:** o total é calculado com os valores aceites:
 
-* Total Amount = Quantity × Unit Price
+* Montante total = Quantidade × Preço unitário
 
-* Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Montante total = 101 unidades × 10,05 USD por unidade = 1 015,05 USD
 
-3. **Processar a fatura:** a fatura é processada com o total de $1,015.05 e os registos financeiros são atualizados.
+3. **Processar a fatura:** a fatura é processada com o total de 1 015,05 USD e os registos financeiros são atualizados.

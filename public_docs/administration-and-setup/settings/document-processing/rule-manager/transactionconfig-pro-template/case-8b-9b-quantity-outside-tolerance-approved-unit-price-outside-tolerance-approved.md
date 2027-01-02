@@ -16,22 +16,22 @@ O mapeamento de exemplo processa a transação com os valores da fatura, tanto p
 
 * **Pedido de compra (PO):**
   * Quantidade: 200 unidades
-  * Preço unitário: $25.00 por unidade
-  * Valor total: $5,000.00
+  * Preço unitário: 25,00 USD por unidade
+  * Valor total: 5 000,00 USD
 * **Fatura recebida:**
-  * Quantidade: 220 unidades — 10% acima do valor do pedido de compra, fora da tolerância configurada de ±5%; aprovada.
-  * Preço unitário: $27.00 por unidade — 8% acima do valor do pedido de compra, fora da tolerância configurada de ±2%; aprovado.
-  * Valor total: $5,940.00
+  * Quantidade: 220 unidades — 10 % acima do valor do pedido de compra, fora da tolerância configurada de ±5 %; aprovada.
+  * Preço unitário: 27,00 USD por unidade — 8 % acima do valor do pedido de compra, fora da tolerância configurada de ±2 %; aprovado.
+  * Valor total: 5 940,00 USD
 * **Níveis de tolerância:**
-  * Tolerância da quantidade: ±5%
-  * Tolerância do preço unitário: ±2%
+  * Tolerância da quantidade: ±5 %
+  * Tolerância do preço unitário: ±2 %
 
-Como a quantidade (220 unidades) e o preço unitário ($27.00) estão fora dos limites de tolerância aceites, mas foram aprovados, o mapeamento de exemplo faz o seguinte:
+Como a quantidade (220 unidades) e o preço unitário (27,00 USD) estão fora dos limites de tolerância aceites, mas foram aprovados, o mapeamento de exemplo faz o seguinte:
 
 1. **Aceitar a quantidade aprovada:** o mapeamento de exemplo aceita a quantidade faturada de 220 unidades, pois foi aprovada apesar de estar fora do intervalo de tolerância.
-2. **Aceitar o preço unitário aprovado:** o mapeamento de exemplo aceita o preço unitário faturado de $27.00 por unidade, pois foi aprovado apesar de estar fora do intervalo de tolerância.
+2. **Aceitar o preço unitário aprovado:** o mapeamento de exemplo aceita o preço unitário faturado de 27,00 USD por unidade, pois foi aprovado apesar de estar fora do intervalo de tolerância.
 3. **Calcular o valor total:** o mapeamento de exemplo calcula o valor total com base nos valores aprovados da fatura:
    * **Valor total = Quantidade × Preço unitário**
-   * **Valor total = 220 unidades × $27.00 por unidade = $5,940.00**
+   * **Valor total = 220 unidades × 27,00 USD por unidade = 5 940,00 USD**
 4. **Aplicar os ajustes ou encargos de linha necessários:** se aplicável, o mapeamento de exemplo pode aplicar encargos de linha ou ajustes adicionais, de acordo com as políticas da organização para o tratamento de desvios aprovados.
-5. **Processar a fatura:** o mapeamento de exemplo processa a fatura com os valores aprovados de quantidade e de preço unitário, finalizando a transação com o valor total de $5,940.00.
+5. **Processar a fatura:** o mapeamento de exemplo processa a fatura com os valores aprovados de quantidade e de preço unitário, finalizando a transação com o valor total de 5 940,00 USD.

@@ -59,11 +59,16 @@ Pięć nietypowych układów faktur, które DocBits odczytuje poprawnie bez żad
 
 ### Asystent i kto może co zmieniać <a href="#id-6.-asystent-i-kto-moze-co-zmieniac" id="id-6.-asystent-i-kto-moze-co-zmieniac"></a>
 
-*Język filmu · angielski*
+Która z czterech pozycji straciła numer zamówienia? W podglądzie po zmianie instrukcji numer zniknął ze wszystkich czterech. Zobacz, jak odrzucić błędny wynik i sprawdzić poprawione kolumny. Dowiesz się też, kiedy wystarczy zapisać fakturę, a kiedy warto poprosić administratora o zmianę reguły.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.mp4" %}
 
-Jak Asystent pomaga w tabeli AI, jak zaproponować usprawnienie i co mogą zmieniać tylko administratorzy.
+[Obejrzyj film po polsku z napisami (2 min 26 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/f5b8a369eaa6d0ab/index.html?v=ai-table-part6) · [Pobierz napisy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.vtt) · [Otwórz film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.mp4)
+
+* [0:00 · Jak odróżnić indeks produktu od identyfikatora dostawcy](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.mp4#t=0.0)
+* [0:39 · Jak przetestować instrukcję i kiedy zapisać ją jako szkolenie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.mp4#t=39.208)
+* [1:15 · Jak zgłosić problem z polem i sprawdzić zgłoszenie](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.mp4#t=75.333)
+* [2:00 · Gdzie włączyć odczyt tabel i ekstrakcję strukturalną](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part6/502ab9b5d4de/pl.mp4#t=120.333)
 
 ## Film dla administratorów: zmiana kolumny {#admin-column}
 

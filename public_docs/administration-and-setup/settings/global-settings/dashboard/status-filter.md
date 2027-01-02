@@ -1,33 +1,33 @@
 # Filtre de statut du tableau de bord
 
-Le **filtre de statut** du tableau de bord propose des raccourcis vers les documents d’un statut donné, par exemple **Nouveau** ou **En validation**. Ce paramètre détermine quels statuts sont proposés. Il est distinct des commandes de recherche et de filtrage que chaque utilisateur applique à la liste de documents ; pour celles-ci, consultez [Filtrer les documents](../../../../end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md).
+Le **filtre de statut** permet d’accéder directement aux documents qui ont un statut donné, par exemple **Nouveau** ou **Prêt pour la validation**. Vous pouvez choisir les statuts proposés sur le tableau de bord. Pour affiner les résultats d’une recherche dans la liste des documents, consultez [Filtrer les documents](../../../../end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md).
 
 ## Style du filtre de statut
 
-Ouvrez **Paramètres → Tableau de bord**, développez **Filtres** et choisissez un **Style de filtre d’état** :
+Ouvrez **Paramètres → Système et administration → Tableau de bord** et développez **Filtres**. Dans **Style du filtre de statut**, choisissez une option.
 
 * **Tous** affiche la liste complète des statuts.
 * **Statique** affiche une liste prédéfinie plus courte.
-* **Personnalisé** (**Custom**) vous permet de choisir les statuts dont votre organisation a besoin.
+* **Personnalisé** vous permet de choisir les statuts utiles à votre équipe.
 
-<figure><img src="../../../../.gitbook/assets/site-complete-dashboard-status-filters-fr.png" alt="Réglages Filtres du tableau de bord. Custom reste en anglais et Filtre d’état Style est le libellé actuel."><figcaption><p>Réglages Filtres du tableau de bord avec le style de filtre de statut.</p></figcaption></figure>
-
-Une modification du style est enregistrée dès que vous la sélectionnez.
+<figure><img src="../../../../.gitbook/assets/settings-style-fr-20270102.png" alt="Menu du style de filtre avec les options Tous, Statique et Personnalisé"><figcaption><p>Le changement de style est enregistré dès que vous sélectionnez une option.</p></figcaption></figure>
 
 ## Utilisateurs concernés
 
-Les administrateurs de l’organisation définissent la valeur par défaut de l’organisation. Lorsque d’autres utilisateurs ont accès à ces commandes, leur sélection est enregistrée comme préférence personnelle, qui prévaut sur la valeur par défaut de l’organisation.
+Les administrateurs définissent le style par défaut de l’organisation. Les autres utilisateurs qui ont accès à ces réglages peuvent enregistrer une préférence personnelle. Elle est prioritaire sur le réglage de l’organisation.
 
 ## Choisir les statuts
 
-1. Ouvrez **Paramètres → Tableau de bord** et développez **Filtres**.
-2. Réglez le style du filtre de statut sur **Personnalisé**. Le sélecteur de statuts personnalisés apparaît en dessous.
-3. Ouvrez le sélecteur et choisissez les statuts de documents dont votre équipe a besoin.
-4. Sélectionnez **Appliquer** pour enregistrer la sélection. Une sélection vide rétablit **Tous**.
-5. Revenez au tableau de bord pour utiliser les statuts configurés.
+1. Dans **Paramètres → Système et administration → Tableau de bord**, développez **Filtres**.
+2. Sélectionnez **Personnalisé** dans **Style du filtre de statut**.
+3. Sur la ligne **Filtre d’état personnalisé**, ouvrez **Statut** et sélectionnez les statuts à proposer.
+4. Cliquez sur **Appliquer** pour enregistrer la sélection. Si vous ne sélectionnez aucun statut, le style **Tous** est rétabli.
+5. Revenez au tableau de bord pour utiliser le filtre.
+
+<figure><img src="../../../../.gitbook/assets/settings-custom-fr-20270102.png" alt="Section Filtres avec le style Personnalisé, le champ Statut et le bouton Appliquer"><figcaption><p>Après avoir choisi les statuts, cliquez sur Appliquer.</p></figcaption></figure>
 
 ## Rétablir les choix standard
 
-Remettez le style du filtre de statut sur **Tous**. Le sélecteur personnalisé et le bouton **Appliquer** disparaissent. Cela rétablit les choix de statut standard sans modifier les documents eux-mêmes.
+Sélectionnez **Tous** dans **Style du filtre de statut**. Le sélecteur de statuts et le bouton **Appliquer** disparaissent. Les documents conservent leur statut.
 
-Pour la réinitialisation des filtres, les exports et les droits d’action, consultez [Paramètres du tableau de bord](README.md).
+Pour en savoir plus sur la réinitialisation des filtres, les exports et les droits d’action, consultez [Paramètres du tableau de bord](README.md).

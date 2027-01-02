@@ -1,10 +1,14 @@
 # 分析
 
-> **This page describes a screen that DocBits no longer shows.** DocBits 已用 **Analytics** 替换 **Activity & Audit** 页面，`/settings/analytics` 现在会打开其中的 **Sign-ins** 选项卡。请参阅[登录记录（活动与审计）](../global-settings/groups-users-and-permissions/users/login-analytics.md)。以下各节描述旧屏幕。
+> **原来的分析页面已由活动与审计页面取代。** 打开 `/settings/analytics` 会进入**活动与审计**页面的**登录**选项卡。要排查登录失败的原因，请参阅[登录记录](../global-settings/groups-users-and-permissions/users/login-analytics.md)。
 
-使用组织管理员账户打开 **Settings → Activity Logging → Analytics**。此页面汇总日志活动、身份验证事件、API 使用情况和管理概览。请先查看 **Logs Analytics**。需要调查某条记录时，选择 **View Event Logs** 打开事件列表。
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-zh.png" alt="每日登录次数图表和列出每次登录尝试及其结果的表格"><figcaption><p>选择时间范围，再按登录结果筛选记录。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-zh-20261030-final.png" alt="当前 Dev 环境的中文分析页面，显示四个选项卡、时间范围、严重程度和服务筛选器以及四张汇总卡片"><figcaption><p>当前 Dev 环境的中文界面。计数来自测试环境，与您的组织不同。</p></figcaption></figure>
+**旧版界面**
+
+以下内容可帮助您解读旧版报告。组织管理员以前可以在分析页面查看日志、登录尝试和 API 使用情况，并通过 **View Event Logs** 查看单个事件。
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-zh-20261030-final.png" alt="旧版分析页面中的四个选项卡、日志筛选器和四张汇总卡片"><figcaption><p>此图显示旧版分析页面中的示例数据。</p></figcaption></figure>
 
 ## 选项卡
 

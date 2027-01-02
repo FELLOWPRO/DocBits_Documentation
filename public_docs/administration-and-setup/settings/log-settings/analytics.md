@@ -1,10 +1,14 @@
 # Analisi
 
-> **This page describes a screen that DocBits no longer shows.** DocBits ha sostituito la pagina **Analytics** con **Activity & Audit** e `/settings/analytics` ora apre la scheda **Sign-ins**. Vedere [Analisi degli accessi](../global-settings/groups-users-and-permissions/users/login-analytics.md). Le sezioni seguenti descrivono la schermata precedente.
+> **La pagina di analisi è cambiata.** L’indirizzo `/settings/analytics` ora apre la scheda **Accesso** in **Attività e audit**. Per esaminare un tentativo non riuscito, consulta [Accessi](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Aprite **Settings → Activity Logging → Analytics** con un account amministratore dell’organizzazione. La pagina riunisce attività dei log, eventi di autenticazione, utilizzo delle API e una panoramica direzionale. Iniziate da **Logs Analytics**. Selezionate **View Event Logs** per aprire l’elenco degli eventi e analizzare una voce specifica.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-it.png" alt="Grafico degli accessi giornalieri ed elenco dei tentativi con i relativi esiti"><figcaption><p>Seleziona un intervallo di tempo e filtra l’elenco per esito.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-it-20261030-final.png" alt="Vista attuale di Analisi in Dev in italiano con quattro schede, filtri temporali, gravità e servizio e quattro riepiloghi"><figcaption><p>Vista attuale di Dev in italiano. I conteggi appartengono all’ambiente di test e saranno diversi nella vostra organizzazione.</p></figcaption></figure>
+**Vista precedente**
+
+Le sezioni seguenti aiutano a interpretare i report precedenti. Gli amministratori potevano analizzare i log, i tentativi di accesso e l’uso delle API. **View Event Logs** consentiva di esaminare i singoli eventi.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-it-20261030-final.png" alt="Pagina di analisi precedente con quattro schede, filtri dei log e quattro indicatori"><figcaption><p>Dati di esempio nella pagina di analisi precedente.</p></figcaption></figure>
 
 ## Schede
 

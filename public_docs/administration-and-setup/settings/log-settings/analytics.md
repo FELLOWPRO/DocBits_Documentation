@@ -1,10 +1,14 @@
 # Analítica
 
-> **This page describes a screen that DocBits no longer shows.** DocBits sustituyó la página **Analytics** por **Activity & Audit**, y `/settings/analytics` abre ahora el tab **Sign-ins** en ella. Consulte [Análisis de inicios de sesión](../global-settings/groups-users-and-permissions/users/login-analytics.md). Las secciones siguientes describen la pantalla anterior.
+> **La página de análisis anterior se ha sustituido.** La dirección `/settings/analytics` abre ahora la pestaña **Iniciar sesión** de **Actividad y auditoría**. Para investigar un intento fallido, consulte [Inicios de sesión](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Abra **Settings → Activity Logging → Analytics** con una cuenta de administrador de la organización. Esta página reúne la actividad de los registros, los eventos de autenticación, el uso de la API y una vista ejecutiva. Empiece por **Logs Analytics**. Seleccione **View Event Logs** para abrir la lista de eventos e investigar una entrada concreta.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-es.png" alt="Gráfico de inicios de sesión por día y lista de intentos con sus resultados"><figcaption><p>Seleccione un periodo y filtre la lista por resultado.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-es-20261030-final.png" alt="Vista actual de Analítica en Dev en español con cuatro pestañas, filtros de tiempo, gravedad y servicio, y cuatro tarjetas de resumen"><figcaption><p>Vista actual de Dev en español. Los contadores pertenecen al entorno de pruebas y serán distintos en su organización.</p></figcaption></figure>
+**Vista anterior**
+
+Las secciones siguientes ayudan a interpretar informes antiguos. En la página anterior, los administradores podían analizar registros, intentos de inicio de sesión y uso de la API. **View Event Logs** permitía consultar cada evento.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-es-20261030-final.png" alt="Página de análisis anterior con cuatro pestañas, filtros de registro y cuatro indicadores"><figcaption><p>Datos de ejemplo en la antigua página de análisis.</p></figcaption></figure>
 
 ## Pestañas
 

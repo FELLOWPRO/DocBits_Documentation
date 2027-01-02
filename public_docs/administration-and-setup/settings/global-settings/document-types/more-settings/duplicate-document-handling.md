@@ -20,9 +20,11 @@ Duplicaatdetectie behoedt u ervoor hetzelfde document twee keer te betalen of te
 2. Selecteer de velden die moeten overeenkomen. Voor een factuur kunt u bijvoorbeeld **Factuurnummer** en **Leveranciersnaam** kiezen. Kies velden die in uw eigen proces hetzelfde document identificeren. Te weinig velden (bijvoorbeeld alleen **Leveranciers-ID**) markeren veel echte documenten als duplicaat; te veel velden (bijvoorbeeld inclusief de datum) laten echte duplicaten door wanneer één waarde anders wordt gelezen.
 3. Kies een interval: **1 maand**, **3 maanden (aanbevolen)**, **6 maanden** of **1 jaar**. Een langer interval controleert een breder datumbereik en kan langer laden.
 
-Elke wijziging wordt direct bij het uitvoeren opgeslagen; er is geen aparte Save-knop in dit onderdeel. Als u de detectie uitschakelt, worden de selectors voor velden en interval verborgen.
+DocBits slaat elke wijziging direct op. Bij facturen blijven de keuzemenu’s voor de velden en het interval zichtbaar zolang de detectie van dubbele documenten of van dubbele facturen is ingeschakeld. De menu’s verdwijnen pas als u beide opties uitschakelt.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc664-duplicate-settings-on-nl-20261011.png" alt="Detectie van dubbele documenten ingeschakeld, met selectors voor velden en interval"><figcaption><p>Schakel de detectie in voordat u de vergelijkingvelden en het tijdsinterval kiest.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-nl.png" alt="Keuzelijst met Factuurnummer geselecteerd en onder meer Leverdatum en Besteldatum als opties" width="350"><figcaption><p>Factuurnummer is al geselecteerd. Voeg alleen een veld toe als de waarde op beide documenten gelijk moet zijn.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc664-duplicate-interval-options-nl-20261011.png" alt="Menu Duplicaatdetectie-interval met 1 maand, 3 maanden, 6 maanden en 1 jaar"><figcaption><p>3 maanden staat in het menu gemarkeerd als aanbevolen interval.</p></figcaption></figure>
 

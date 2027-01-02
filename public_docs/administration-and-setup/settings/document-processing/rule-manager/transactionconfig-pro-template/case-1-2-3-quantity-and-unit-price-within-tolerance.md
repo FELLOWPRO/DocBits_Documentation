@@ -14,38 +14,38 @@ La mappatura di esempio accetta i valori della fattura e calcola l'importo total
 
 ## Esempio:
 
-**Purchase Order (PO):**
+**Ordine di acquisto:**
 
-Quantity: 100 units
+Quantità: 100 unità
 
-Unit Price: $10.00 per unit
+Prezzo unitario: 10,00 USD per unità
 
-Total Amount: $1,000.00
+Importo totale: 1.000,00 USD
 
-**Invoice Received:**
+**Fattura ricevuta:**
 
-Quantity: 101 units — 1% above the PO value, within the configured ±2% tolerance.
+Quantità: 101 unità — 1% in più rispetto all’ordine di acquisto, entro la tolleranza impostata di ±2%.
 
-Unit Price: $10.05 per unit — 0.5% above the PO value, within the configured ±1% tolerance.
+Prezzo unitario: 10,05 USD per unità — 0,5% in più rispetto all’ordine di acquisto, entro la tolleranza impostata di ±1%.
 
-Total Amount: $1,015.05
+Importo totale: 1.015,05 USD
 
-**Tolerance Levels:**
+**Soglie di tolleranza:**
 
-Quantity Tolerance: ±2%
+Tolleranza sulla quantità: ±2%
 
-Unit Price Tolerance: ±1%
+Tolleranza sul prezzo unitario: ±1%
 
 
-Poiché la quantità (101 unità) e il prezzo unitario ($10.05) rientrano entrambi nei livelli di tolleranza accettabili rispetto all'ordine di acquisto, la mappatura di esempio esegue quanto segue:
+Poiché la quantità (101 unità) e il prezzo unitario (10,05 USD) rientrano entrambi nei livelli di tolleranza accettabili rispetto all'ordine di acquisto, la mappatura di esempio esegue quanto segue:
 
 
 1. **Accetta i valori della fattura:** La quantità e il prezzo unitario sulla fattura vengono accettati come validi perché rientrano nei limiti di tolleranza definiti.
 
 2. **Calcola l'importo totale:** L'importo totale viene calcolato utilizzando i valori accettati:
 
-* Total Amount = Quantity × Unit Price
+* Importo totale = Quantità × Prezzo unitario
 
-* Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Importo totale = 101 unità × 10,05 USD per unità = 1.015,05 USD
 
-3. **Elabora la fattura:** La fattura viene elaborata con l'importo totale di $1,015.05 e i record finanziari vengono aggiornati di conseguenza.
+3. **Elabora la fattura:** La fattura viene elaborata con l'importo totale di 1.015,05 USD e i record finanziari vengono aggiornati di conseguenza.

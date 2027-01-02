@@ -14,29 +14,29 @@ La mappatura di esempio rifiuta i dati della fattura, rettifica i valori in modo
 
 ## Esempio:
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $30.00 per unit
-  * Total Amount: $4,500.00
-* **Invoice Received:**
-  * Quantity: 140 units — 6.67% below the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $33.00 per unit — 10% above the PO value, outside the configured ±2% tolerance; rejected.
-  * Total Amount: $4,620.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Ordine di acquisto:**
+  * Quantità: 150 unità
+  * Prezzo unitario: 30,00 USD per unità
+  * Importo totale: 4.500,00 USD
+* **Fattura ricevuta:**
+  * Quantità: 140 unità — 6,67% in meno rispetto all’ordine di acquisto, oltre la tolleranza impostata di ±5%. Scostamento rifiutato.
+  * Prezzo unitario: 33,00 USD per unità — 10% in più rispetto all’ordine di acquisto, oltre la tolleranza impostata di ±2%. Scostamento rifiutato.
+  * Importo totale: 4.620,00 USD
+* **Soglie di tolleranza:**
+  * Tolleranza sulla quantità: ±5%
+  * Tolleranza sul prezzo unitario: ±2%
 
-Poiché sia la quantità (140 unità) che il prezzo unitario ($33.00) non rientrano nei limiti di tolleranza accettabili e nessuno dei due è stato approvato, la mappatura di esempio esegue quanto segue:
+Poiché sia la quantità (140 unità) che il prezzo unitario (33,00 USD) non rientrano nei limiti di tolleranza accettabili e nessuno dei due è stato approvato, la mappatura di esempio esegue quanto segue:
 
 1. **Rifiuta i dati della fattura:** La mappatura di esempio non accetta la quantità fatturata o il prezzo unitario a causa della loro deviazione dai limiti di tolleranza.
 2. **Rettifica la quantità:** La mappatura di esempio rettifica la quantità in modo che corrisponda alla quantità dell'ordine d'acquisto originale.
-   * Adjusted Quantity = 150 units (from PO)
+   * Quantità rettificata = 150 unità (come da ordine di acquisto)
 3. **Rettifica il prezzo unitario:** La mappatura di esempio rettifica il prezzo unitario in modo che corrisponda al prezzo unitario dell'ordine di acquisto originale.
-   * Adjusted Unit Price = $30.00 per unit (from PO)
+   * Prezzo unitario rettificato = 30,00 USD per unità (come da ordine di acquisto)
 4. **Ricalcola l'importo totale:** La mappatura di esempio ricalcola l'importo totale utilizzando la quantità rettificata e il prezzo unitario:
-   * **Corrected Total Amount = Adjusted Quantity × Adjusted Unit Price**
-   * **Corrected Total Amount = 150 units × $30.00 per unit = $4,500.00**
+   * **Importo totale corretto = Quantità rettificata × Prezzo unitario rettificato**
+   * **Importo totale corretto = 150 unità × 30,00 USD per unità = 4.500,00 USD**
 5. **Associa la differenza:** Poiché il totale della fattura originale era superiore al totale corretto, l'importo addebitato in eccesso può essere associato a una nota di addebito o di accredito, se la mappatura di esportazione lo prevede.
    * **Importo addebitato in eccesso = Totale fattura originale - Totale corretto**
-   * **Importo addebitato in eccesso = $4,620.00 - $4,500.00 = $120.00**
-6. **Elabora la fattura:** La mappatura di esempio elabora la fattura con l'importo totale corretto di $4,500.00 e, dove associato, gestisce l'addebito in eccesso di $120.00 come nota di addebito o di accredito.
+   * **Importo addebitato in eccesso = 4.620,00 USD - 4.500,00 USD = 120,00 USD**
+6. **Elabora la fattura:** La mappatura di esempio elabora la fattura con l'importo totale corretto di 4.500,00 USD e, dove associato, gestisce l'addebito in eccesso di 120,00 USD come nota di addebito o di accredito.

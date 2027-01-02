@@ -1,6 +1,6 @@
 # Połączenie skrzynki Microsoft 365 z własną aplikacją Entra (Tenant)
 
-Skorzystaj z tego przewodnika, aby połączyć należącą do organizacji skrzynkę Microsoft 365 za pomocą aplikacji Microsoft Entra, którą sam rejestrujesz i kontrolujesz (**OAuth Office365 - Tenant**). Różni się to od standardowej opcji **OAuth Office365**, w której użytkownik loguje się kodem urządzenia i nie potrzebuje własnej aplikacji Entra; zobacz [Import](README.md#dodawanie-nowego-połączenia-oauth-office365). Administrator potrzebuje dostępu do właściwego tenanta Entra i odpowiedniej organizacji DocBits. Przed włączeniem importu uzgodnij skrzynkę, miejsce docelowe dokumentów i właściciela poświadczeń.
+Skorzystaj z tego przewodnika, aby połączyć należącą do organizacji skrzynkę Microsoft 365 za pomocą aplikacji Microsoft Entra, którą sam rejestrujesz i kontrolujesz (**OAuth Office365 - Tenant**). Różni się to od standardowej opcji **OAuth Office365**, w której użytkownik loguje się kodem urządzenia i nie potrzebuje własnej aplikacji Entra; zobacz [Import](README.md#dodawanie-nowego-polaczenia-oauth-office365). Administrator potrzebuje dostępu do właściwego tenanta Entra i odpowiedniej organizacji DocBits. Przed włączeniem importu uzgodnij skrzynkę, miejsce docelowe dokumentów i właściciela poświadczeń.
 
 ## 1. Przygotuj aplikację Entra <a href="#register-app-on-azure-a-d" id="register-app-on-azure-a-d"></a>
 
@@ -28,18 +28,18 @@ Otwórz **Ustawienia** → **Przetwarzanie dokumentów** → **Import** → **Im
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-pl.png" alt="Karta Importowanie wiadomości e-mail z przyciskiem Nowy, przyciskiem dziennika importu i listą połączeń"><figcaption><p>Karta <strong>Importowanie wiadomości e-mail</strong>: <strong>Nowy</strong> uruchamia kreatora połączenia. Nazwy skrzynek i adresy to przykładowe wartości.</p></figcaption></figure>
 
-Wybierz **OAuth Office365 - Tenant** w polu **Protocol** i wybierz **Document Routing** dla zamierzonego miejsca docelowego. Wypełnij pola tenanta otrzymane od administratora:
+W polu **Protokół** wybierz **OAuth Office365 - Tenant**. W sekcji **Trasowanie dokumentów** wskaż, dokąd mają trafiać dokumenty. Następnie w sekcji **Konfiguracja dzierżawy platformy Azure** wpisz dane od administratora. W tym formularzu „najemca” oznacza dzierżawę Microsoft Entra.
 
 | Pole DocBits | Wpisz |
 | --- | --- |
-| Tenant ID | Directory (tenant) ID właściwego tenanta Entra. |
-| Client App ID | Application (client) ID zarejestrowanej aplikacji. |
-| Client App Value | Wartość (Value) klucza tajnego klienta z tej rejestracji. |
-| Tenant Type | Środowisko chmurowe tenanta, na przykład Commercial lub GCC High. Wybierz wartość odpowiadającą Twojej chmurze Microsoft 365; lista rozwijana w DocBits zawiera dostępne typy. |
+| ID najemcy | Directory (tenant) ID właściwego tenanta Entra. |
+| Identyfikator aplikacji klienckiej | Application (client) ID zarejestrowanej aplikacji. |
+| Wartość aplikacji klienckiej | Wartość (Value) klucza tajnego klienta z tej rejestracji. |
+| Typ najemcy | Środowisko chmurowe tenanta, na przykład Handlowy (Commercial) lub GCC High. Wybierz wartość odpowiadającą Twojej chmurze Microsoft 365; lista rozwijana w DocBits zawiera dostępne typy. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Kreator z opcjami OAuth Office365 - Tenant, routing DocBits, trzy puste pola poświadczeń, typ tenanta Commercial, Test connection i Save."><figcaption><p><em>Ilustracja · angielski</em> — Wariant Tenant ma własny formularz poświadczeń. Ten przykład używa trasy DocBits i typu tenanta Commercial; wszystkie trzy pola poświadczeń są puste.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/o365-tenant-wizard-pl-20270102.png" alt="Formularz OAuth Office365 - Tenant z trzema pustymi polami poświadczeń i przyciskami „Test połączenia” oraz „Zapisz”."><figcaption><p>Na przykładzie dokumenty trafiają do DocBits, a pole „Typ najemcy” ma wartość „Handlowy”. Wszystkie trzy pola poświadczeń są puste.</p></figcaption></figure>
 
-Użyj **Test connection** z autoryzowanymi poświadczeniami tenanta przed **Save**. Test kontaktuje się ze skonfigurowaną usługą; Save zapisuje konfigurację tenanta. Pomyślny test połączenia nie dowodzi, że wiadomość lub dokument został zaimportowany. Jeśli tylko przeglądasz formularz, użyj **Cancel** lub kontrolki zamykania.
+Przed zapisaniem wybierz **Test połączenia**. DocBits użyje podanych poświadczeń, aby połączyć się z usługą. Jeśli test się powiedzie, wybierz **Zapisz**. Sam test nie potwierdza jeszcze importu wiadomości ani dokumentów. Jeśli tylko przeglądasz formularz, wybierz **Anuluj** lub zamknij okno.
 
 ## 4. Zweryfikuj zapisane źródło
 

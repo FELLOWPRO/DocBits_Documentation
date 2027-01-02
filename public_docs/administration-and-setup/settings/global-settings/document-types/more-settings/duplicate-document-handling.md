@@ -20,9 +20,11 @@ Wykrywanie duplikatów chroni przed dwukrotną zapłatą lub zaksięgowaniem teg
 2. Wybierz pola, które muszą się zgadzać. Dla faktury możesz wybrać **ID dostawcy** i **Numer faktury**. Wybierz pola, które identyfikują ten sam dokument w Twoim procesie. Zbyt mało pól (na przykład tylko **ID dostawcy**) powoduje oznaczanie wielu prawdziwych dokumentów jako duplikatów; zbyt wiele pól (na przykład z datą) sprawia, że prawdziwe duplikaty przechodzą, gdy jedna wartość zostanie odczytana inaczej.
 3. Wybierz interwał: **1 miesiąc**, **3 miesiące (zalecane)**, **6 miesięcy** lub **1 rok**. Dłuższy interwał sprawdza szerszy zakres dat i może wydłużać ładowanie.
 
-Każda zmiana jest zapisywana od razu po jej dokonaniu; w tej sekcji nie ma osobnego przycisku zapisu. Po wyłączeniu wykrywania selektory pól i interwału są ukrywane.
+DocBits od razu zapisuje każdą zmianę. W przypadku faktur menu wyboru pól i interwału są widoczne, gdy włączona jest co najmniej jedna z opcji „Wykrywanie duplikatów dokumentów” i „Wykrywanie duplikatów faktur”. Menu znikają dopiero po wyłączeniu obu opcji.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc665-duplicate-settings-on-pl-20261011.png" alt="Wykrywanie duplikatów dokumentów włączone, widoczne selektory pól i interwału"><figcaption><p>Włącz wykrywanie, zanim wybierzesz pola porównania i interwał czasowy.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-pl.png" alt="Lista pól porównania z zaznaczoną opcją Numer faktury oraz dostępnymi opcjami Data dostawy i Data zamówienia" width="350"><figcaption><p>Numer faktury jest już zaznaczony. Dodaj kolejne pole tylko wtedy, gdy jego wartość musi być taka sama w obu dokumentach.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc665-duplicate-interval-options-pl-20261011.png" alt="Menu Interwał wykrywania duplikatów z opcjami jeden miesiąc, trzy miesiące, sześć miesięcy i jeden rok"><figcaption><p>Trzy miesiące są w menu oznaczone jako interwał zalecany.</p></figcaption></figure>
 

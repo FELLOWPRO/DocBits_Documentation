@@ -1,10 +1,14 @@
 # Analytik
 
-> **This page describes a screen that DocBits no longer shows.** DocBits hat die Seite **Analytics** durch **Activity & Audit** ersetzt, und `/settings/analytics` öffnet dort jetzt den Tab **Sign-ins**. Siehe [Anmelde-Analyse](../global-settings/groups-users-and-permissions/users/login-analytics.md). Die Abschnitte unten beschreiben den alten Bildschirm.
+> **Die frühere Analyseseite wurde ersetzt.** Die Adresse `/settings/analytics` öffnet jetzt unter **Aktivität & Audit** den Reiter **Anmeldungen**. Wie Sie fehlgeschlagene Anmeldeversuche prüfen, erfahren Sie unter [Anmeldungen](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Öffnen Sie als Organisationsadministrator **Settings → Activity Logging → Analytics**. Die Seite bündelt Protokollaktivität, Authentifizierungsereignisse, API-Nutzung und eine Übersicht für die Leitung. Beginnen Sie mit **Logs Analytics**. Über **View Event Logs** öffnen Sie die Ereignisliste, um einen einzelnen Eintrag zu untersuchen.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-de.png" alt="Anmeldungen pro Tag mit einer Liste der einzelnen Versuche und ihrer Ergebnisse"><figcaption><p>Wählen Sie einen Zeitraum und filtern Sie die Liste nach Ergebnis.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-de-20261030-final.png" alt="Aktuelle deutsche Dev-Ansicht der Analytik mit vier Reitern, Zeitbereich, Schweregrad- und Service-Filtern sowie vier Zusammenfassungskarten"><figcaption><p>Aktuelle deutsche Dev-Ansicht. Die Zahlen stammen aus der Testumgebung und weichen in Ihrer Organisation ab.</p></figcaption></figure>
+**Frühere Ansicht**
+
+Die folgenden Abschnitte helfen Ihnen, ältere Berichte einzuordnen. In der früheren Ansicht konnten Administratoren Protokolle, Anmeldeversuche und API-Nutzung auswerten. Über **View Event Logs** ließen sich einzelne Ereignisse prüfen.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-de-20261030-final.png" alt="Frühere Analyseseite mit vier Reitern, Protokollfiltern und vier Kennzahlen"><figcaption><p>Archivbild mit Beispieldaten aus der früheren Analyseseite.</p></figcaption></figure>
 
 ## Reiter
 

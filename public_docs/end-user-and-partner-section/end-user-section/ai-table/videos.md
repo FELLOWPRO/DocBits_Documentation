@@ -4,7 +4,7 @@
 
 ## 视频系列
 
-面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。《纠正物料号的列映射》和《AI 已经能正确读取的内容》提供中文解说，其余视频为英文。
+面向日常使用的短视频。按顺序观看，或直接跳到您需要的那一集。《纠正物料号的列映射》《折扣、税额和数量为零的行》和《AI 已经能正确读取的内容》提供中文解说，其余视频为英文。
 
 ### 纠正物料号的列映射 <a href="#id-2.-xiu-yi-lie-bing-jiao-hui-docbits" id="id-2.-xiu-yi-lie-bing-jiao-hui-docbits"></a>
 
@@ -38,11 +38,16 @@
 
 ### 折扣、税额和数量为零的行 <a href="#id-4.-zhe-kou-shuiehe-shu-liang-wei-ling-de-xing" id="id-4.-zhe-kou-shuiehe-shu-liang-wei-ling-de-xing"></a>
 
-*视频语言 · 英语*
+发票总额分毫不差，明细表里却少了六个数。怎么找出来？先对照原件，区分折扣百分比、税额和税率。再查看预览，确认补齐两列时没有丢失订单号和单位。最后核对实际发货数量，看看为什么修正明细后还要检查发票抬头的净额。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.mp4" %}
 
-加拿大和英国发票上缺失的折扣和税额，以及未发货的行。约 1.4 分钟。
+[在视频库中观看（中文解说和字幕，3 分 41 秒）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/9212298dfe9841b6/index.html?v=ai-table-part4) · [下载中文字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.vtt) · [直接播放](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.mp4)
+
+* [0:00 · 加拿大 · 补齐折扣百分比和税额](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.mp4#t=0.0)
+* [1:25 · 英国 · 核对增值税率、订单号和单位](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.mp4#t=85.5)
+* [2:21 · 美国 · 排除未发货的商品](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.mp4#t=141.417)
+* [3:10 · 保存前核对净额，区分保存文档和保存训练](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part4/52bbc7420795/zh.mp4#t=190.875)
 
 ### AI 已经能正确读取的内容 <a href="#id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong" id="id-5.-ai-yi-jing-neng-zheng-que-du-qu-de-nei-rong"></a>
 

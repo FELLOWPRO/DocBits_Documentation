@@ -16,22 +16,22 @@ Una asignación configurada para utilizar el precio del PO tras el rechazo conse
 
 * **Pedido de compra (PO):**
   * Cantidad: 100 unidades
-  * Precio unitario: $10.00 por unidad
-  * Total: $1,000.00
+  * Precio unitario: 10,00 USD por unidad
+  * Total: 1 000,00 USD
 * **Factura recibida:**
-  * Cantidad: 100 unidades — desviación real del 0%, dentro de la tolerancia configurada de ±2%.
-  * Precio unitario: $9.00 — desviación real del -10%, fuera de la tolerancia configurada de ±1%; rechazada.
-  * Total: $900.00
+  * Cantidad: 100 unidades — desviación real del 0 %, dentro de la tolerancia configurada de ±2 %.
+  * Precio unitario: 9,00 USD — desviación real del -10 %, fuera de la tolerancia configurada de ±1 %; rechazada.
+  * Total: 900,00 USD
 * **Tolerancias configuradas:**
-  * Cantidad: ±2%
-  * Precio unitario: ±1%
+  * Cantidad: ±2 %
+  * Precio unitario: ±1 %
 
 En esta asignación ilustrativa:
 
-1. Se rechaza el precio unitario facturado de $9.00 porque la desviación supera la tolerancia y no está aprobada.
-2. Se utiliza el precio unitario del PO de $10.00.
-3. Se recalcula el total del ejemplo: **100 unidades × $10.00 = $1,000.00**.
-4. Se calcula la diferencia con signo como total facturado menos total recalculado: **$900.00 - $1,000.00 = -$100.00**.
-5. Se aplica la asignación de exportación y la decisión de aprobación configuradas. El valor -$100.00 es una diferencia con signo, no una instrucción incondicional de emitir una nota de crédito. La asignación determina el importe, el signo y el tipo de documento de cualquier ajuste.
+1. Se rechaza el precio unitario facturado de 9,00 USD porque la desviación supera la tolerancia y no está aprobada.
+2. Se utiliza el precio unitario del PO de 10,00 USD.
+3. Se recalcula el total del ejemplo: **100 unidades × 10,00 USD = 1 000,00 USD**.
+4. Se calcula la diferencia con signo como total facturado menos total recalculado: **900,00 USD - 1 000,00 USD = -100,00 USD**.
+5. Se aplica la asignación de exportación y la decisión de aprobación configuradas. El valor -100,00 USD es una diferencia con signo, no una instrucción incondicional de emitir una nota de crédito. La asignación determina el importe, el signo y el tipo de documento de cualquier ajuste.
 
 Este ejemplo no significa que una nota de crédito revierta automáticamente un importe cobrado de menos. Confirme el tratamiento contable previsto en la asignación de exportación activa antes de utilizar la regla.

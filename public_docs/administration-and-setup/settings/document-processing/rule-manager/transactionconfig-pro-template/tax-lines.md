@@ -15,15 +15,15 @@ La asignación de ejemplo ajusta las líneas de impuestos según las tasas y los
 ## Ejemplo:
 
 * **Orden de compra (PO):**
-  * Importe del subtotal: $10,000.00
+  * Importe del subtotal: 10 000,00 USD
   * Tasa de impuesto: 8 %
-  * Importe de impuesto esperado: $800.00
-  * Importe total con impuesto: $10,800.00
+  * Importe de impuesto esperado: 800,00 USD
+  * Importe total con impuesto: 10 800,00 USD
 * **Factura recibida:**
-  * Importe del subtotal: $10,000.00
+  * Importe del subtotal: 10 000,00 USD
   * Tasa de impuesto: 10 % (discrepancia)
-  * Importe de impuesto facturado: $1,000.00
-  * Importe total con impuesto: $11,000.00
+  * Importe de impuesto facturado: 1 000,00 USD
+  * Importe total con impuesto: 11 000,00 USD
 
 Dado que la tasa de impuesto de la factura (10 %) difiere de la tasa esperada (8 %) y no está aprobada, la asignación de ejemplo hace lo siguiente:
 
@@ -32,11 +32,11 @@ Dado que la tasa de impuesto de la factura (10 %) difiere de la tasa esperada (8
    * Tasa de impuesto ajustada = 8 % (de la PO)
 3. **Recalcular el importe del impuesto:** La asignación de ejemplo recalcula el importe del impuesto con la tasa ajustada:
    * **Importe de impuesto corregido = Importe del subtotal × Tasa de impuesto ajustada**
-   * **Importe de impuesto corregido = $10,000.00 × 8 % = $800.00**
+   * **Importe de impuesto corregido = 10 000,00 USD × 8 % = 800,00 USD**
 4. **Recalcular el importe total:** La asignación de ejemplo recalcula el importe total con impuesto:
    * **Importe total corregido con impuesto = Importe del subtotal + Importe de impuesto corregido**
-   * **Importe total corregido con impuesto = $10,000.00 + $800.00 = $10,800.00**
+   * **Importe total corregido con impuesto = 10 000,00 USD + 800,00 USD = 10 800,00 USD**
 5. **Asignar la diferencia:** Si la asignación de exportación lo prevé, el impuesto cobrado de más puede asignarse a una nota de crédito o de débito:
    * **Impuesto cobrado de más = Importe de impuesto de la factura original - Importe de impuesto corregido**
-   * **Impuesto cobrado de más = $1,000.00 - $800.00 = $200.00**
-6. **Procesar la factura:** La asignación de ejemplo procesa la factura con el importe de impuesto corregido de $800.00 y el importe total de $10,800.00 y, si está asignado, gestiona la discrepancia de impuesto de $200.00 como nota de crédito o de débito.
+   * **Impuesto cobrado de más = 1 000,00 USD - 800,00 USD = 200,00 USD**
+6. **Procesar la factura:** La asignación de ejemplo procesa la factura con el importe de impuesto corregido de 800,00 USD y el importe total de 10 800,00 USD y, si está asignado, gestiona la discrepancia de impuesto de 200,00 USD como nota de crédito o de débito.

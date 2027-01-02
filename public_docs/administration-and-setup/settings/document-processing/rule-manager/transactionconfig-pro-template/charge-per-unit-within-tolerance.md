@@ -6,29 +6,29 @@
 
 ## 场景：
 
-发票上的 Charge Per Unit 与采购订单相比，处于可接受的容差范围内。
+发票上的单位费用 与采购订单相比，处于可接受的容差范围内。
 
 ## 操作：
 
-示例映射接受发票上的 Charge Per Unit，并且不做调整，直接处理该交易。
+示例映射接受发票上的单位费用，并且不做调整，直接处理该交易。
 
 ## 示例：
 
-* **Purchase Order (PO):**
-  * Charge Per Unit: $5.00
-  * Quantity: 500 units
-  * Total Charge Amount: $2,500.00
-* **Invoice Received:**
-  * Charge Per Unit: $5.10 — 2% above the PO value, within the configured ±3% tolerance.
-  * Quantity: 500 units
-  * Total Charge Amount: $2,550.00
-* **Tolerance Levels:**
-  * Charge Per Unit Tolerance: ±3%
+* **采购订单：**
+  * 单位费用： $5.00
+  * 数量： 500 件
+  * 费用总额： $2,500.00
+* **收到的发票：**
+  * 单位费用： $5.10 — 比采购订单高 2%，在设定的 ±3% 容差范围内。
+  * 数量： 500 件
+  * 费用总额： $2,550.00
+* **容差设置：**
+  * 单位费用容差： ±3%
 
-由于 Charge Per Unit（$5.10）与采购订单相比处于 3% 的可接受容差范围内，示例映射执行以下操作：
+由于单位费用（$5.10）与采购订单相比处于 3% 的可接受容差范围内，示例映射执行以下操作：
 
-1. **Accept the Charge Per Unit:**示例映射接受发票上的 Charge Per Unit $5.10，因为它处于定义的容差限值内。
-2. **Process the Transaction:**示例映射根据发票上的 Charge Per Unit 和 Quantity，按 Total Charge Amount 处理发票：
-   * **Total Charge Amount = Quantity × Charge Per Unit**
-   * **Total Charge Amount = 500 units × $5.10 = $2,550.00**
-3. **Finalize the Invoice:**示例映射不做任何调整，直接处理该交易并接受发票内容。
+1. **接受单位费用：**示例映射接受发票上的单位费用 $5.10，因为它处于定义的容差限值内。
+2. **处理交易：**示例映射根据发票上的单位费用和数量，按费用总额处理发票：
+   * **费用总额 = 数量 × 单位费用**
+   * **费用总额 = 500 件 × $5.10 = $2,550.00**
+3. **完成发票处理：**示例映射不做任何调整，直接处理该交易并接受发票内容。

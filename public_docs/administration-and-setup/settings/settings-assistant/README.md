@@ -44,7 +44,7 @@ Auf jeder Seite des Einstellungsbereichs blendet eine kleine **Wunderlampen-Scha
 2. Klicken Sie auf eine der drei vorgeschlagenen Fragen für die aktuelle Seite oder schreiben Sie Ihre eigene Frage und drücken Sie **Enter**. Zum Beispiel: „Wo kann ich die Validierungsregeln für Rechnungen ändern?“
 3. Lesen Sie die Antwort. Mit **Open setting** springen Sie zur Einstellung, über den Dokumentationslink erreichen Sie das vollständige Vorgehen.
 
-Nennen Sie die Einstellung oder die Aufgabe, die Sie abschließen möchten. Hat eine Antwort keine brauchbare Quelle, formulieren Sie die Frage genauer oder suchen Sie direkt in der [DocBits Documentation](https://docs.docbits.com).
+Nennen Sie die Einstellung oder die Aufgabe, die Sie abschließen möchten. Hat eine Antwort keine brauchbare Quelle, formulieren Sie die Frage genauer oder suchen Sie direkt in der [DocBits-Dokumentation](https://docs.docbits.com/deutsch).
 
 ## Was der Assistent weiß
 

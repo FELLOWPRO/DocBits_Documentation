@@ -20,7 +20,7 @@ Duplicate Detection protects you from paying or booking the same document twice,
 2. Select the fields that must match. For an invoice, you might choose **Supplier ID** and **Invoice number**. Choose fields that identify the same document in your own process. Too few fields (for example only **Supplier ID**) flag many genuine documents as duplicates; too many fields (for example including the date) let real duplicates pass when one value is read differently.
 3. Choose an interval: **1 Month**, **3 Months (Recommended)**, **6 Months**, or **1 Year**. A longer interval checks a wider date range and may take longer to load.
 
-Each change is saved when you make it; there is no separate Save button in this section. If you switch detection off, the field and interval selectors are hidden.
+DocBits saves each change immediately. For invoices, the field and interval menus stay visible while either Duplicate Document Detection or Duplicate Invoice Detection is on. To hide the menus, turn both options off.
 
 <figure><img src="../../../../../.gitbook/assets/s150-duplicatedocument_3.png" alt="English duplicate-document detection settings."><figcaption><p>English duplicate-document detection settings.</p></figcaption></figure>
 

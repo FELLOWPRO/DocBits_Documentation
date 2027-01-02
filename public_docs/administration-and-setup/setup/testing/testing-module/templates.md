@@ -62,6 +62,24 @@ demande une confirmation à chaque démarrage.
 Si quelqu'un a entre-temps enregistré la même version de ce modèle (par exemple dans un autre onglet), DocBits conserve votre
 brouillon et propose **Enregistrer comme prochaine version libre** ou **Rechargez la dernière version**.
 
+## Créer un test de régression de l’extraction
+
+Après une mise à jour, DocBits retrouve-t-il les mêmes numéros de facture et les mêmes montants ? Pour comparer les résultats à des valeurs connues, ouvrez l’onglet **Modèles** et sélectionnez **Nouvelle régression d'extraction** à côté de **Nouveau modèle**.
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-entry-0102-fr.png" alt="Commandes Importer du JSON, Nouveau modèle et Nouvelle régression d&#x27;extraction dans l’onglet Modèles" width="652"><figcaption><p>Ouvrez le test de régression à droite de Nouveau modèle.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Utilisez un environnement ou une organisation de test. À chaque exécution, DocBits importe les fichiers comme de nouveaux documents et déclenche l’extraction, les règles de validation et les workflows. Selon la configuration, le test peut aussi déclencher des exports et des notifications et consommer une partie du quota.
+{% endhint %}
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-wizard-0102-fr.png" alt="Assistant de régression affichant la première étape Fichiers et champs et les effets d’une exécution"><figcaption><p>Choisissez les fichiers de test et les champs dont vous voulez comparer les valeurs.</p></figcaption></figure>
+
+1. **Fichiers et champs**. Sélectionnez jusqu’à 50 fichiers de votre organisation. Pour en ajouter, choisissez **Importer des fichiers de test**. Sélectionnez le type de document et jusqu’à 20 champs à vérifier par modèle. Vous pouvez aussi saisir le nom technique d’un champ.
+2. **Valeurs attendues**. Chaque ligne représente un fichier et chaque colonne un champ. Saisissez les valeurs telles qu’elles apparaissent lors de la validation ou reprenez celles d’un document déjà validé dans votre organisation. Si vous laissez une cellule vide, le test vérifie uniquement que le champ est renseigné. DocBits reconnaît les nombres et les dates sans ambiguïté malgré les différences de format, par exemple 1.234,50 et 1234.50 ou 31.01.2026 et 2026-01-31.
+3. **Nom et enregistrement**. Nommez le modèle et enregistrez-le. Si un seul modèle ne suffit pas, l’assistant répartit les fichiers et les champs entre plusieurs modèles numérotés et les enregistre ensemble.
+
+Lancez le modèle comme d’habitude. Après le traitement, DocBits compare les valeurs de chaque champ sélectionné. Un écart ne bloque pas les autres fichiers. DocBits supprime ensuite les documents de test, sauf ceux qui présentent un écart. Vous pouvez les ouvrir depuis le tableau des écarts. Consultez les résultats dans [Journaux et historique](logs.md).
+
 ## Importer un modèle depuis du JSON
 
 1. Sélectionnez **Importer du JSON**.

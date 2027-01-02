@@ -16,13 +16,15 @@ A detecção de duplicatas protege-o de pagar ou lançar duas vezes o mesmo docu
 
 ## Escolher o que conta como duplicata
 
-1. Ative **Detecção de documentos duplicados**. Os seletores **Campos de deteção duplicados** e **Intervalo de deteção de duplicatas** aparecem.
+1. Ative **Detecção de documentos duplicados**. Os seletores **Campos de detecção duplicados** e **Intervalo de detecção de duplicatas** aparecem.
 2. Selecione os campos que devem coincidir. Para uma fatura, pode escolher **ID do fornecedor** e **Número da fatura**. Escolha os campos que identificam o mesmo documento no seu próprio processo. Poucos campos (por exemplo apenas **ID do fornecedor**) marcam como duplicatas muitos documentos legítimos; campos em excesso (por exemplo incluindo a data) deixam passar duplicatas reais quando um valor é lido de forma diferente.
 3. Escolha um intervalo: **1 mês**, **3 meses (recomendado)**, **6 meses** ou **1 ano**. Um intervalo mais longo verifica um período maior e pode demorar mais a carregar.
 
-Cada alteração é guardada ao fazê-la; não existe um botão Guardar separado nesta secção. Se desativar a deteção, os seletores de campos e de intervalo ficam ocultos.
+O DocBits guarda cada alteração de imediato. Nas faturas, os menus de seleção dos campos e do intervalo ficam visíveis enquanto pelo menos uma das opções «Detecção de documentos duplicados» ou «Detecção de faturas duplicadas» estiver ativa. Os menus só desaparecem quando desativar as duas opções.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc666-duplicate-settings-on-pt-20261011.png" alt="Detecção de documentos duplicados ativada, com os seletores de campos e de intervalo visíveis"><figcaption><p>Ative a deteção antes de selecionar os campos de comparação e o intervalo de tempo.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-pt.png" alt="Lista de campos de comparação com o número da fatura selecionado e opções como a data de entrega e a data do pedido" width="350"><figcaption><p>O número da fatura já está selecionado. Adicione outro campo apenas se o valor tiver de ser igual nos dois documentos.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc666-duplicate-interval-options-pt-20261011.png" alt="Menu do intervalo de deteção de duplicatas com um mês, três meses, seis meses e um ano"><figcaption><p>O intervalo de três meses está assinalado como recomendado no menu.</p></figcaption></figure>
 

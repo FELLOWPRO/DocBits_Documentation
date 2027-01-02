@@ -14,24 +14,24 @@
 
 ## 示例：
 
-* **Purchase Order (PO):**
-  * Quantity: 200 units
-  * Unit Price: $25.00 per unit
-  * Total Amount: $5,000.00
-* **Invoice Received:**
-  * Quantity: 220 units — 10% above the PO value, outside the configured ±5% tolerance; approved.
-  * Unit Price: $27.00 per unit — 8% above the PO value, outside the configured ±2% tolerance; approved.
-  * Total Amount: $5,940.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **采购订单：**
+  * 数量： 200 件
+  * 单价： $25.00/件
+  * 总金额： $5,000.00
+* **收到的发票：**
+  * 数量： 220 件 — 比采购订单高 10%，超出设定的 ±5% 容差范围，偏差已获批准。
+  * 单价： $27.00/件 — 比采购订单高 8%，超出设定的 ±2% 容差范围，偏差已获批准。
+  * 总金额： $5,940.00
+* **容差设置：**
+  * 数量容差： ±5%
+  * 单价容差： ±2%
 
 由于数量（220 件）和单价（$27.00）均超出可接受的容差范围，但已获审批，示例映射执行以下操作：
 
 1. **接受已审批的数量：** 尽管发票数量超出容差范围，示例映射仍会接受 220 件这一数量，因为该数量已获审批。
 2. **接受已审批的单价：** 尽管发票单价超出容差范围，示例映射仍会接受每件 $27.00 的单价，因为该单价已获审批。
 3. **计算总金额：** 示例映射根据已审批的发票值计算总金额：
-   * **Total Amount = Quantity × Unit Price**
-   * **Total Amount = 220 units × $27.00 per unit = $5,940.00**
+   * **总金额 = 数量 × 单价**
+   * **总金额 = 220 件 × $27.00/件 = $5,940.00**
 4. **应用必要的调整或行项目费用：** 如适用，示例映射可能会根据组织处理已审批差异的政策，应用任何额外的行项目费用或调整。
 5. **处理发票：** 示例映射使用已审批的数量和单价处理发票，并以 $5,940.00 的总金额完成交易。

@@ -14,23 +14,23 @@
 
 ## 示例：
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $12.00 per unit
-  * Total Amount: $1,800.00
-* **Invoice Received:**
-  * Quantity: 160 units — 6.67% above the PO value, outside the configured ±5% tolerance; approved.
-  * Unit Price: $12.00 per unit (within tolerance)
-  * Total Amount: $1,920.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **采购订单：**
+  * 数量： 150 件
+  * 单价： $12.00/件
+  * 总金额： $1,800.00
+* **收到的发票：**
+  * 数量： 160 件 — 比采购订单高 6.67%，超出设定的 ±5% 容差范围，偏差已获批准。
+  * 单价： $12.00/件（在容差范围内）
+  * 总金额： $1,920.00
+* **容差设置：**
+  * 数量容差： ±5%
+  * 单价容差： ±2%
 
 由于数量（160 件）超出了可接受的容差上限，但已获批准；而单价（$12.00）在可接受范围内，示例映射执行以下操作：
 
 1. **接受已批准的数量：**示例映射确认该数量已获批准，尽管它超出了常规容差范围。
 2. **接受单价：**每件 $12.00 的单价在可接受的容差范围内，因此按发票所列单价接受。
 3. **处理交易：**示例映射使用已批准的数量和单价计算总金额：
-   * **Total Amount = Quantity × Unit Price**
-   * **Total Amount = 160 units × $12.00 per unit = $1,920.00**
+   * **总金额 = 数量 × 单价**
+   * **总金额 = 160 件 × $12.00/件 = $1,920.00**
 4. **完成发票处理：**示例映射按总金额 $1,920.00 处理发票，该金额反映了已批准的数量和接受的单价。

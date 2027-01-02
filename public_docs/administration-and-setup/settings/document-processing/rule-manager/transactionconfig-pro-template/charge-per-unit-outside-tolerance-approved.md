@@ -6,7 +6,7 @@
 
 ## 场景：
 
-Header Charge Per Unit超出容差，但已获得审批。
+抬头单位费用超出容差，但已获得审批。
 
 ## 操作：
 
@@ -14,21 +14,21 @@ Header Charge Per Unit超出容差，但已获得审批。
 
 ## 示例：
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $2.50
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $5,000.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $3.00 — 20% above the PO value, outside the configured ±5% tolerance; approved.
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $6,000.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±5%
+* **采购订单：**
+  * 抬头单位费用： $2.50
+  * 数量： 2,000 件
+  * 抬头费用总额： $5,000.00
+* **收到的发票：**
+  * 抬头单位费用： $3.00 — 比采购订单高 20%，超出设定的 ±5% 容差范围，偏差已获批准。
+  * 数量： 2,000 件
+  * 抬头费用总额： $6,000.00
+* **容差设置：**
+  * 抬头单位费用容差： ±5%
 
-由于Header Charge Per Unit（$3.00）超出 5% 的可接受容差范围，但已获得审批，示例映射执行以下操作：
+由于抬头单位费用（$3.00）超出 5% 的可接受容差范围，但已获得审批，示例映射执行以下操作：
 
-1. **接受已审批的Header Charge Per Unit：** 尽管超出容差限值，示例映射仍接受已审批的发票Header Charge Per Unit $3.00。
+1. **接受已审批的抬头单位费用：** 尽管超出容差限值，示例映射仍接受已审批的发票抬头单位费用 $3.00。
 2. **处理抬头费用：** 示例映射使用已审批的单位费用和数量处理发票：
-   * **Total Header Charge Amount = Quantity × Approved Header Charge Per Unit**
-   * **Total Header Charge Amount = 2,000 units × $3.00 = $6,000.00**
+   * **抬头费用总额 = 数量 × 已批准的抬头单位费用**
+   * **抬头费用总额 = 2,000 件 × $3.00 = $6,000.00**
 3. **完成发票处理：** 示例映射使用已审批的费用处理交易，反映 $6,000.00 的总金额。

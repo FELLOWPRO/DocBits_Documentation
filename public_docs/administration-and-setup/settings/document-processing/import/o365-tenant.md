@@ -6,7 +6,7 @@ Use este guia para ligar uma caixa de correio Microsoft 365 da organização atr
 
 No [Microsoft Entra admin center](https://entra.microsoft.com/), abra **Identity → Applications → App registrations → New registration** no tenant pretendido. Escolha um nome reconhecível e o tipo de conta aprovado pelo seu administrador de identidade. Uma aplicação usada apenas dentro da sua organização usa normalmente a opção de conta de tenant único. Anote o **Directory (tenant) ID** e o **Application (client) ID**. Siga as [instruções de registo atuais](https://learn.microsoft.com/en-us/graph/auth-register-app-v2) da Microsoft para os passos no portal.
 
-O formulário de tenant do DocBits pede um segredo de cliente. Em **Certificates & secrets**, crie o segredo segundo a política de validade aprovada e anote o seu **Value** enquanto estiver disponível. Guarde-o em segurança e atribua a responsabilidade pela rotação antes de expirar. Introduza este Value em **Client App Value** no DocBits. Mantenha os segredos fora de capturas de ecrã, tickets e documentação.
+O formulário de tenant do DocBits pede um segredo de cliente. Em **Certificates & secrets**, crie o segredo segundo a política de validade aprovada e anote o seu **Value** enquanto estiver disponível. Guarde-o em segurança e atribua a responsabilidade pela rotação antes de expirar. Introduza este valor em **Valor do aplicativo do cliente** no DocBits. Mantenha os segredos fora de capturas de ecrã, tickets e documentação.
 
 Mantenha desativados os fluxos de cliente público (public-client flows) para esta configuração baseada em segredo, a menos que o seu administrador de identidade tenha estabelecido um requisito separado. As [orientações da Microsoft sobre tipos de cliente](https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications) explicam porque é que as aplicações de cliente público não podem guardar segredos de aplicação com segurança.
 
@@ -28,19 +28,19 @@ Abra **Configurações** → **Processamento de Documentos** → **Importar** �
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-pt.png" alt="Cartão Importação de e-mail com Novo, o botão de log e a lista de ligações"><figcaption><p>O cartão <strong>Importação de e-mail</strong>: <strong>Novo</strong> inicia o assistente de ligação. Os nomes das caixas de correio e os endereços são valores de exemplo.</p></figcaption></figure>
 
-Selecione **OAuth Office365 - Tenant** em **Protocol** e escolha **Document Routing** para o destino pretendido. Preencha os campos de tenant fornecidos pelo seu administrador:
+Em **Protocolo**, selecione **OAuth Office365 - Tenant**. Escolha o destino em **Roteamento de Documentos**. Em **Configuração do locatário do Azure**, introduza os dados fornecidos pelo seu administrador. Neste formulário, «locatário» e «tenant» referem-se à mesma entidade do Microsoft Entra.
 
 | Campo no DocBits | Introduza                                                             |
 | ---------------- | --------------------------------------------------------------------- |
-| Tenant ID        | Directory (tenant) ID do tenant Entra pretendido.                     |
-| Client App ID    | Application (client) ID da aplicação registada.                       |
-| Client App Value | O Value do segredo de cliente desse registo.                          |
-| Tenant Type      | O ambiente cloud do tenant, por exemplo Commercial ou GCC High. Selecione o valor que corresponde à sua cloud Microsoft 365; a lista pendente no DocBits mostra os tipos disponíveis. |
+| ID do tenant        | Directory (tenant) ID do tenant Entra pretendido.                     |
+| ID do aplicativo do cliente    | Application (client) ID da aplicação registada.                       |
+| Valor do aplicativo do cliente | O valor (Value) do segredo de cliente desse registo.                          |
+| Tipo de tenant      | O ambiente cloud do tenant, por exemplo Comercial (Commercial) ou GCC High. Selecione o valor que corresponde à sua cloud Microsoft 365; a lista pendente no DocBits mostra os tipos disponíveis. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Assistente atual em inglês com OAuth Office365 - Tenant, encaminhamento DocBits, três campos de credenciais em branco, tipo de tenant Commercial, Test connection e Save."><figcaption><p><em>Imagem · inglês</em> — A variante Tenant tem o seu próprio formulário de credenciais. Este exemplo usa a rota DocBits e o tipo de tenant Commercial; os três campos de credenciais estão em branco. Test connection e Save não foram usados nesta captura para a documentação.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/o365-tenant-wizard-pt-20270102.png" alt="Formulário OAuth Office365 - Tenant com três campos de credenciais em branco e os botões Teste de conexão, Salvar e Cancelar."><figcaption><p>Neste exemplo, o destino dos documentos é o DocBits e o tipo de tenant selecionado é Comercial. Os três campos de credenciais estão em branco.</p></figcaption></figure>
 
-Use **Test connection** com as credenciais autorizadas do tenant antes de **Salvar**. O teste contacta o serviço configurado; Save submete a configuração do tenant. Um teste de ligação bem-sucedido não prova que uma mensagem ou um documento foi importado. Se estiver apenas a inspecionar o formulário, use **Cancelar** ou o controlo de fechar.
+Clique em **Teste de conexão** para contactar o serviço configurado com as credenciais autorizadas do tenant. Se o teste for bem-sucedido, clique em **Salvar** para guardar a configuração. O teste por si só não confirma a importação de uma mensagem ou de um documento. Se quiser apenas consultar o formulário, clique em **Cancelar** ou feche a janela.
 
 ## 4. Verificar a origem guardada
 
-Numa implementação autorizada, use uma caixa de correio de teste designada e um anexo de exemplo inofensivo. Depois de guardar a origem, envie uma mensagem de teste para essa caixa de correio, inspecione a lista Email Import e os registos de importação e confirme que o documento chega ao destino selecionado. Reveja com o administrador, conforme necessário, as opções de caixas de correio partilhadas e de movimentação de mensagens. Registe a rota, a caixa de correio e o responsável pela validade do segredo no runbook interno, sem o segredo.
+Numa implementação autorizada, use uma caixa de correio de teste designada e um anexo de exemplo inofensivo. Depois de guardar a origem, envie uma mensagem de teste para essa caixa de correio, inspecione a lista Importação de e-mail e os registos de importação e confirme que o documento chega ao destino selecionado. Reveja com o administrador, conforme necessário, as opções de caixas de correio partilhadas e de movimentação de mensagens. Registe a rota, a caixa de correio e o responsável pela validade do segredo no runbook interno, sem o segredo.

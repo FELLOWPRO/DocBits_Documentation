@@ -77,6 +77,8 @@ Ve la entrada si puede actualizar el documento, este no está terminado, en un f
 
 **Descargar archivos de vista previa** guarda el PDF de vista previa legible que DocBits creó para un documento electrónico. La entrada se muestra solo para los documentos que tienen ese archivo de vista previa; los documentos escaneados o en PDF simple normalmente no lo tienen.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-es.png" alt="Menú de acciones de una factura XML con dos opciones de descarga" width="256"><figcaption><p>«Descargar» guarda el archivo XML original. «Descargar archivos de vista previa» guarda una copia de la factura en PDF para que pueda leerla.</p></figcaption></figure>
+
 ## Reiniciar
 
 **Finalidad:** procesar un documento de nuevo desde cero, por ejemplo después de modificar ajustes que afectan a la extracción o cuando el procesamiento terminó con un error.

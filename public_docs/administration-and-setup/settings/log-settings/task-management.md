@@ -4,24 +4,26 @@
 
 La página está disponible para los administradores en `/settings/log-settings`. No aparece en el menú de Ajustes, así que ábrala con esa dirección o desde un enlace proporcionado por el soporte de DocBits.
 
+<figure><img src="../../../.gitbook/assets/admin-task-list-0102-es.png" alt="Campo de búsqueda y cinco columnas de la lista de tareas con flechas de ordenación"><figcaption><p>Compare la hora de la última ejecución con la de la próxima. El intervalo indica con qué frecuencia se ejecuta la tarea.</p></figcaption></figure>
+
 ## La lista de tareas
 
 | Columna | Significado |
 | --- | --- |
-| **Task** | El nombre de la tarea en segundo plano. |
-| **Ran for the last time** | Fecha y hora de la última ejecución, en el formato de fecha configurado. |
-| **Interval** | Con qué frecuencia se ejecuta la tarea, por ejemplo cada día a una hora fija. |
-| **Run next time** | Cuándo está programada la siguiente ejecución de la tarea. |
-| **Start now** | El botón de actualizar ejecuta la tarea de nuevo de inmediato. |
+| **Tarea** | El nombre de la tarea en segundo plano. |
+| **Última hora de ejecución** | Fecha y hora de la última ejecución, en el formato de fecha configurado. |
+| **Intervalo** | Con qué frecuencia se ejecuta la tarea, por ejemplo cada día a una hora fija. |
+| **Próxima hora de ejecución** | Cuándo está programada la siguiente ejecución de la tarea. |
+| **Ejecutar** | El botón de actualizar ejecuta la tarea de nuevo de inmediato. |
 
-* **Buscar**: escriba en el campo **Search Task** para encontrar una tarea por su nombre.
+* **Filtrar por nombre**. Escriba el nombre de la tarea en el campo **Buscar**.
 * **Ordenar**: use las pequeñas flechas junto al encabezado de una columna para ordenar la lista.
 * **Reorganizar**: arrastre el encabezado de una columna para moverla.
-* **Paginación**: elija **Tasks per Page** (10, 15, 20 o 25) en la parte inferior y use los controles de página para recorrer la lista.
+* **Paginación**: elija **Tareas por página** (10, 15, 20 o 25) en la parte inferior y use los controles de página para recorrer la lista.
 
 ## Iniciar una tarea manualmente
 
-Seleccione el botón de actualizar de la columna **Start now**. DocBits confirma con el mensaje de que la tarea se ha vuelto a activar, o con un mensaje de error si no se pudo iniciar. La programación habitual no cambia.
+Seleccione el botón de actualizar de la columna **Ejecutar**. DocBits confirma con el mensaje de que la tarea se ha vuelto a activar, o con un mensaje de error si no se pudo iniciar. La programación habitual no cambia.
 
 {% hint style="warning" %}
 Una tarea iniciada manualmente se ejecuta para toda su organización, además de su programación normal. Inicie una tarea solo si sabe lo que hace y no inicie la misma tarea repetidamente mientras sigue en ejecución. Si no está seguro de qué tarea ejecutar, consulte primero al soporte de DocBits.

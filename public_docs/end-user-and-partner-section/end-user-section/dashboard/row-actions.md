@@ -77,6 +77,8 @@ U ziet de optie als u het document mag bijwerken, het document niet is voltooid,
 
 **Previewbestanden downloaden** slaat de leesbare preview-pdf op die DocBits voor een elektronisch document heeft gemaakt. De optie wordt alleen getoond voor documenten met zo'n previewbestand; gescande of gewone pdf-documenten hebben dat normaal gesproken niet.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-nl.png" alt="Actiemenu van een XML-factuur met twee downloadopties" width="243"><figcaption><p>Met ‘Download’ slaat u het oorspronkelijke XML-bestand op. Kies ‘Previewbestanden downloaden’ om de factuur als leesbaar pdf-bestand op te slaan.</p></figcaption></figure>
+
 ## Opnieuw starten
 
 **Doel:** een document helemaal opnieuw verwerken, bijvoorbeeld nadat u instellingen hebt gewijzigd die de extractie beïnvloeden, of wanneer de verwerking met een fout is geëindigd.

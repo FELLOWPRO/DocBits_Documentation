@@ -1,5 +1,19 @@
 # Modelli settoriali
 
+**Possiamo confermare l’intervento per venerdì?** La macchina è ferma. Per lo stesso ricambio, la copia del listino indica tre giorni di consegna e l’originale ne indica diciotto. Prima di fissare la data, l’ufficio acquisti deve chiarire la differenza.
+
+## Dalla prima domanda al controllo settimanale
+
+1. **Raccogli i documenti.** [Crea una base di conoscenza](../set-up-a-knowledge-base.md) per il progetto, assegnale un nome e scegli **Document-based** in **Advanced**. Aggiungi i due listini, i piani di manutenzione e i rapporti di intervento. Attendi che l’elaborazione sia completa.
+2. **Confronta le versioni.** Nella [chat](../chat-with-sources.md) seleziona la base e chiedi «Quali tempi di consegna indicano i due listini per il ricambio ET-2607-2048? Cita entrambe le fonti». La ricerca recupera i passaggi pertinenti e il modello li usa per formulare la risposta. È il principio del **RAG**. Apri le fonti e verifica codice, data e versione.
+3. **Individua la macchina.** Il **wiki** raccoglie le informazioni in pagine collegate. Il [grafo della conoscenza](../knowledge-graph.md), da attivare separatamente, può collegare il ricambio del listino alla macchina citata nel piano di manutenzione. Controlla il collegamento nei documenti originali.
+4. **Riutilizza il confronto.** Collega un [agente personalizzato](../agents.md) alla base e dagli questa istruzione «Confronta i tempi per codice, cita le fonti e segnala i dati mancanti». Per un altro ricambio, seleziona l’agente nella chat e inserisci il nuovo codice.
+5. **Programma i controlli.** Per individuare ogni settimana i contratti di manutenzione in scadenza, aggiungili alla base. Prova l’[automazione](../automations.md) in pausa con scadenze note e verifica i risultati nella cronologia prima di attivare la pianificazione.
+
+[Prova Company Brain con tre documenti di esempio sui certificati di una pompa](../README.md)
+
+## Scegli un modello e guarda la dimostrazione
+
 Un modello settoriale ti offre un punto di partenza: tre basi di conoscenza e tre agenti adatti alle attività tipiche del tuo settore. Un amministratore lo attiva con un clic in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Poi carichi i tuoi documenti e inizi a fare domande. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore).
 
 {% hint style="info" %}
@@ -8,17 +22,17 @@ Tutti gli esempi nelle pagine dei settori utilizzano **dati demo inventati**: 30
 
 <figure><img src="../../../.gitbook/assets/cb-templates-it.png" alt="Sezione Industry templates con nove schede di modelli, ciascuna con tre agenti e tre basi di conoscenza"><figcaption><p>I nove modelli settoriali in Company Brain, Impostazioni, Organisation.</p></figcaption></figure>
 
-| Settore | Documenti tipici |
-| --- | --- |
-| [Edilizia, costruzioni ed energia](construction.md) | Contratti di costruzione, ordini di modifica, diari di cantiere, certificati energetici |
-| [Commercio e ingrosso](trade.md) | Contratti di fornitura, anagrafiche articoli, reclami, certificati dei fornitori |
-| [Alimenti e bevande](food.md) | Certificati dei fornitori, specifiche, registrazioni CCP, entrate merci |
-| [Trasporti, dogana e ricambi aeronautici](transport.md) | Lettere di vettura, dichiarazioni doganali, certificati di rilascio |
-| [Ingegneria meccanica e impiantistica](mechanical-engineering.md) | Piani di manutenzione, distinte dei ricambi, accordi con i fornitori |
-| [Prodotti elettrici e industriali](electrical.md) | Certificati di collaudo, condizioni di garanzia, rapporti di assistenza |
-| [Diritto e contratti](legal-and-contracts.md) | Contratti e addendum, disdette, modelli di contratto, linee guida |
-| [Chimica](chemicals.md) | Schede di sicurezza, certificati di lotto, rapporti di ispezione, specifiche |
-| [Scienze della vita](life-sciences.md) | Rapporti di audit, accordi di qualità, estratti di linee guida, documenti dei fornitori |
+| Settore | Documenti tipici | Video in italiano |
+| --- | --- | --- |
+| [Edilizia, costruzioni ed energia](construction.md) | Contratti di costruzione, ordini di modifica, diari di cantiere, certificati energetici | [Quale penale si applica per ogni giorno lavorativo?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-construction) |
+| [Commercio e ingrosso](trade.md) | Contratti di fornitura, anagrafiche articoli, reclami, certificati dei fornitori | [Perché con dieci scatole mancano 390 pezzi?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-trade) |
+| [Alimenti e bevande](food.md) | Certificati dei fornitori, specifiche, registrazioni CCP, entrate merci | [Quale punteggio vale, 97,5% o 78,6%?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-food) |
+| [Trasporti, dogana e ricambi aeronautici](transport.md) | Lettere di vettura, dichiarazioni doganali, certificati di rilascio | [Che cosa dimostra la nota sul danno?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-transport) |
+| [Ingegneria meccanica e impiantistica](mechanical-engineering.md) | Piani di manutenzione, distinte dei ricambi, accordi con i fornitori | [Il ricambio arriva in tre o diciotto giorni?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-mechanical-engineering) |
+| [Prodotti elettrici e industriali](electrical.md) | Certificati di collaudo, condizioni di garanzia, rapporti di assistenza | [Perché ci sono due misure per lo stesso numero di colata?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-electrical) |
+| [Diritto e contratti](legal-and-contracts.md) | Contratti e addendum, disdette, modelli di contratto, linee guida | [Quando va lasciata vuota la data di scadenza?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-legal-and-contracts) |
+| [Chimica](chemicals.md) | Schede di sicurezza, certificati di lotto, rapporti di ispezione, specifiche | [Perché lo stesso lotto ha due valori di umidità?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-chemicals) |
+| [Scienze della vita](life-sciences.md) | Rapporti di audit, accordi di qualità, estratti di linee guida, documenti dei fornitori | [Il rapporto è ancora valido?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=company-brain-life-sciences) |
 
 ## Cosa hanno in comune tutti i modelli
 

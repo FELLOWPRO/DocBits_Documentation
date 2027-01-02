@@ -44,7 +44,7 @@ En cada página del área Settings, un pequeño **botón de lámpara de genio** 
 2. Haga clic en una de las tres preguntas sugeridas para la página actual, o escriba su propia pregunta y pulse **Enter**. Por ejemplo: «¿Dónde puedo cambiar las reglas de validación de facturas?».
 3. Lea la respuesta. Use **Open setting** para saltar al ajuste, o el enlace de documentación para ver el procedimiento completo.
 
-Mencione el ajuste o la tarea que quiere completar. Si una respuesta no tiene una fuente útil, haga la pregunta más concreta o busque directamente en la [DocBits Documentation](https://docs.docbits.com).
+Mencione el ajuste o la tarea que quiere completar. Si una respuesta no tiene una fuente útil, haga la pregunta más concreta o busque directamente en la [documentación de DocBits](https://docs.docbits.com/espanol).
 
 ## Qué sabe el asistente
 

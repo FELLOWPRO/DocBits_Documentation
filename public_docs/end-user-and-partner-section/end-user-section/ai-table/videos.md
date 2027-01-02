@@ -21,20 +21,25 @@ Le total hors taxes est bien de 286 €, mais les quatre références du fournis
 
 ### Trois problèmes typiques <a href="#id-3.-trois-problemes-typiques" id="id-3.-trois-problemes-typiques"></a>
 
-*Langue de la vidéo · anglais*
+Pourquoi le calcul donne-t-il 867 USD alors que les dix perceuses coûtent 1 020 USD ? Sur trois factures, vérifiez la quantité expédiée, repérez une remise déduite deux fois et séparez les frais des articles.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.mp4" %}
+
+[Voir la vidéo en français avec les sous-titres (3 min 54 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/5312e1b0c2cf2e6c/index.html?v=ai-table-part3) · [Télécharger les sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.vtt) · [Ouvrir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.mp4)
+
+* [0:00 · Retrouver la quantité expédiée](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.mp4#t=0.0)
+* [1:17 · Choisir entre prix net et prix catalogue](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.mp4#t=77.0)
+* [2:40 · Séparer les articles des frais](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.mp4#t=160.75)
+* [3:41 · Appliquer une correction ou enregistrer une règle](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/7490dfa55baa/fr.mp4#t=221.167)
 
 {% hint style="warning" %}
-**Ne suivez pas le conseil de cette vidéo sur le problème 2 (remise).** Procédez plutôt ainsi :
+**Ne déduisez la remise qu’une fois.** Pour dix perceuses à 120 USD avec une remise de 15 %, le montant net de la ligne est de 1 020 USD.
 
-* **La facture indique un prix catalogue et une remise :** mettez le prix catalogue dans **Prix unitaire**. Mettez la remise dans **Pourcentage de remise**, ou dans **Remise** s'il s'agit d'un montant pour toute la ligne.
-* **La facture n'indique que le prix net, ou vous voulez utiliser le prix net :** mettez le prix net dans **Prix unitaire** et laissez les colonnes de remise vides.
-
-N'utilisez jamais le prix net et la remise ensemble, sinon DocBits déduit la remise deux fois. Exemple : 10 pièces, prix catalogue 100, remise de 10 %, montant de la ligne 900. Avec le prix net 90 et 10 %, DocBits attend 810 et signale une erreur.
+* Pour afficher la remise séparément, saisissez 120 dans **Prix unitaire** et 15 dans **Pourcentage de remise**. Si la facture indique un montant de remise pour toute la ligne, utilisez **Remise** à la place du pourcentage.
+* Pour utiliser le prix net, saisissez 102 dans **Prix unitaire** et laissez les champs de remise vides. Déduire encore 15 % donnerait 867 USD.
 {% endhint %}
 
-Une colonne qui remplit trois champs, une remise qui n'est pas lue et des lignes supplémentaires pour le fret et la surcharge. Ce que vous voyez, ce que vous écrivez, comment vérifier. Environ 1,7 minute.
+Cliquez sur **Tester le changement** et contrôlez aussi les colonnes que vous n’avez pas demandé de modifier. Si une référence d’article apparaît comme numéro de ligne, cliquez sur **Abandonner** et précisez la consigne.
 
 ### Remise, taxes et lignes à quantité nulle <a href="#id-4.-remise-taxes-et-lignes-a-quantite-nulle" id="id-4.-remise-taxes-et-lignes-a-quantite-nulle"></a>
 

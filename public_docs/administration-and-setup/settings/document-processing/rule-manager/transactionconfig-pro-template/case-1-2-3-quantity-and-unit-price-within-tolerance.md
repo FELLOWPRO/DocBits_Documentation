@@ -14,38 +14,38 @@ Przykładowe mapowanie akceptuje wartości faktur i oblicza łączną kwotę na 
 
 ## Przykład:
 
-**Purchase Order (PO):**
+**Zamówienie:**
 
-Quantity: 100 units
+Ilość: 100 szt.
 
-Unit Price: $10.00 per unit
+Cena jednostkowa: 10,00 USD za sztukę
 
-Total Amount: $1,000.00
+Kwota całkowita: 1 000,00 USD
 
-**Invoice Received:**
+**Otrzymana faktura:**
 
-Quantity: 101 units — 1% above the PO value, within the configured ±2% tolerance.
+Ilość: 101 szt. — 1% powyżej wartości z zamówienia, w granicach ustalonej tolerancji ±2%.
 
-Unit Price: $10.05 per unit — 0.5% above the PO value, within the configured ±1% tolerance.
+Cena jednostkowa: 10,05 USD za sztukę — 0,5% powyżej wartości z zamówienia, w granicach ustalonej tolerancji ±1%.
 
-Total Amount: $1,015.05
+Kwota całkowita: 1 015,05 USD
 
-**Tolerance Levels:**
+**Progi tolerancji:**
 
-Quantity Tolerance: ±2%
+Tolerancja ilości: ±2%
 
-Unit Price Tolerance: ±1%
+Tolerancja ceny jednostkowej: ±1%
 
 
-Ponieważ ilość (101 sztuk) i cena jednostkowa ($10.05) mieszczą się w dopuszczalnych poziomach tolerancji w porównaniu z zamówieniem, przykładowe mapowanie wykonuje następujące kroki:
+Ponieważ ilość (101 sztuk) i cena jednostkowa (10,05 USD) mieszczą się w dopuszczalnych poziomach tolerancji w porównaniu z zamówieniem, przykładowe mapowanie wykonuje następujące kroki:
 
 
 1. **Zaakceptuj wartości z faktury:** Ilość i cena jednostkowa na fakturze są akceptowane jako ważne, ponieważ mieszczą się w zdefiniowanych granicach tolerancji.
 
 2. **Oblicz kwotę całkowitą:** Całkowita kwota jest obliczana przy użyciu zaakceptowanych wartości:
 
-* Total Amount = Quantity × Unit Price
+* Kwota całkowita = Ilość × Cena jednostkowa
 
-* Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Kwota całkowita = 101 szt. × 10,05 USD za sztukę = 1 015,05 USD
 
-3. **Przetwórz fakturę:** Faktura zostanie przetworzona na łączną kwotę $1,015.05, a zapisy finansowe zostaną odpowiednio zaktualizowane.
+3. **Przetwórz fakturę:** Faktura zostanie przetworzona na łączną kwotę 1 015,05 USD, a zapisy finansowe zostaną odpowiednio zaktualizowane.

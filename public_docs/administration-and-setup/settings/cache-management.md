@@ -1,21 +1,21 @@
 # Gerenciamento de Cache
 
-O DocBits guarda alguns dados temporariamente numa cache para que as páginas carreguem mais depressa. O **Gerenciamento de Cache** permite a um administrador limpar essa cache da organização. Use-o quando uma página continuar a mostrar informações desatualizadas depois de os dados ou as configurações subjacentes terem mudado, ou quando o suporte do DocBits lho pedir.
+O DocBits guarda temporariamente alguns dados na cache para que as páginas carreguem mais depressa. Se uma página continuar a apresentar valores antigos depois de alterar os dados ou as configurações, um administrador pode limpar a cache da organização. A equipa de suporte do DocBits também pode recomendar este passo.
 
-Abra **Configurações → Sistema e Administração → Licenças do Sistema → Gerenciamento de Cache**. A página está disponível para administradores.
+Abra **Configurações → Sistema e Administração → Licenças do Sistema → Gerenciamento de Cache**. Só os administradores têm acesso a esta página.
 
-<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Página Gerenciamento de Cache com o botão Clear Cache"><figcaption><p><em>Imagem · inglês</em> — Gerenciamento de Cache com o botão Clear Cache.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cache-management-pt-20270102.png" alt="Botão «Limpar cache» à direita do título do painel"><figcaption><p>O botão «Limpar cache» no painel «Gerenciamento de Cache» limpa a cache de toda a organização.</p></figcaption></figure>
 
 ## Limpar a cache
 
-1. Selecione **Clear Cache**, no canto superior direito do painel **Gerenciamento de Cache**.
-2. Aguarde a mensagem de confirmação **Cache cleared successfully**. Se a limpeza falhar, é apresentada uma mensagem de erro.
-3. Recarregue a vista que mostrava dados desatualizados e verifique se agora apresenta os valores esperados.
+1. No canto superior direito do painel, selecione **Limpar cache**.
+2. Aguarde a mensagem de confirmação. Se a operação falhar, o DocBits apresenta uma mensagem de erro.
+3. Volte a carregar a página que mostrava os dados desatualizados e verifique se os valores estão corretos.
 
-Limpar a cache não elimina documentos nem configurações. Os dados que estavam em cache têm de ser carregados de novo, por isso as primeiras vistas depois da limpeza podem ser um pouco mais lentas.
+Ao limpar a cache, os documentos e as configurações mantêm-se. As páginas podem demorar um pouco mais a abrir na primeira vez, porque o DocBits precisa de voltar a carregar os dados.
 
 {% hint style="info" %}
-**Clear Cache** é a única ação desta página. Não há interruptores nem limites de tempo para caches individuais.
+O botão **Limpar cache** atua sobre toda a organização. Nesta página não é possível ativar ou desativar caches individuais nem definir durante quanto tempo os dados ficam guardados.
 {% endhint %}
 
 **Guias relacionados** · [Infraestrutura](infrastructure.md)

@@ -1,6 +1,6 @@
 # Dokumente filtern
 
-Nutzen Sie die Suchleiste des Dashboards, den Filterbereich, den Datumsbereich und die Dokumenttyp-Tabs, um die Dokumentliste einzugrenzen. Die Steuerungen greifen zusammen: Ein Dokument muss sowohl der aktiven Suche als auch den aktiven Filtern entsprechen, um in der Tabelle zu bleiben.
+Grenzen Sie die Dokumentliste im Dashboard nach Suchbegriff, Status, Zuständigkeit, Importzeitraum und Dokumenttyp ein. Die Liste zeigt nur Dokumente, die alle ausgewählten Bedingungen erfüllen.
 
 ## Ein Dokument anhand des Namens suchen
 
@@ -12,11 +12,13 @@ Nutzen Sie die Suchleiste des Dashboards, den Filterbereich, den Datumsbereich u
 
 ## Nach Status, Zuständigkeit oder Neustart-Anforderung filtern
 
-1. Wählen Sie das **Filtersymbol** (Schieberegler) am rechten Ende der Suchleiste.
-2. Wählen Sie einen oder mehrere **Status**-Werte aus. Sie können mehrere Status gleichzeitig auswählen.
-3. Wählen Sie unter **Zugewiesen An** die Benutzer aus, deren Dokumente Sie sehen möchten. Wenn in Ihrer Organisation Gruppenberechtigungen aktiviert sind, können Gruppen in derselben Liste erscheinen. Ein separates Feld **Der Gruppe zugewiesen** gibt es in diesem Bereich nicht.
-4. Wählen Sie **Neustart Erforderlich** aus, um Dokumente anzuzeigen, die einen Neustart benötigen.
-5. Wählen Sie **Anwenden**. Wählen Sie in diesem Bereich **Filter löschen**, um diese Auswahlen zu entfernen; Suchtext und Datumsbereich sind davon unabhängige Steuerungen.
+<figure><img src="../../../.gitbook/assets/dokumentfilter-detail-de-20270102.png" alt="Deutscher Filterbereich mit Status, Zugewiesen An und Neustart Erforderlich"><figcaption><p>Wählen Sie die Filter aus und klicken Sie auf Anwenden. Mit Filter löschen setzen Sie die Auswahl in diesem Bereich zurück.</p></figcaption></figure>
+
+1. Klicken Sie rechts in der Suchleiste auf das Symbol mit den Schiebereglern.
+2. Wählen Sie unter **Status** einen oder mehrere Werte aus.
+3. Wählen Sie unter **Zugewiesen An** die Personen aus, deren Dokumente Sie sehen möchten. Wenn Ihre Organisation Gruppenberechtigungen verwendet, können Sie hier auch die verfügbaren Gruppen auswählen.
+4. Aktivieren Sie **Neustart Erforderlich**, wenn Sie nur Dokumente sehen möchten, die einen Neustart benötigen.
+5. Klicken Sie auf **Anwenden**. Mit **Filter löschen** entfernen Sie die Auswahl in diesem Bereich. Suchbegriff und Importzeitraum ändern Sie separat.
 
 <figure><img src="../../../.gitbook/assets/dbdc167_filter_panel_de_20261010.png" alt="Filterbereich des deutschen Dashboards mit Status, Zugewiesen An, Neustart Erforderlich, Filter löschen und Anwenden"><figcaption>Der aktuelle Filterbereich hat drei Kriterien und zwei Aktionen.</figcaption></figure>
 

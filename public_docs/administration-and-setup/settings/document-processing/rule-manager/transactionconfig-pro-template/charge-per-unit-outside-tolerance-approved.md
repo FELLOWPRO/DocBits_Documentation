@@ -15,20 +15,20 @@ La asignación de ejemplo procesa el recargo por unidad aprobado y lo aplica a l
 ## Ejemplo:
 
 * **Orden de compra (PO):**
-  * Recargo de cabecera por unidad: $2.50
-  * Cantidad: 2,000 unidades
-  * Importe total del recargo de cabecera: $5,000.00
+  * Recargo de cabecera por unidad: 2,50 USD
+  * Cantidad: 2 000 unidades
+  * Importe total del recargo de cabecera: 5 000,00 USD
 * **Factura recibida:**
-  * Recargo de cabecera por unidad: $3.00 — 20 % por encima del valor de la PO, fuera de la tolerancia configurada de ±5 %; aprobado.
-  * Cantidad: 2,000 unidades
-  * Importe total del recargo de cabecera: $6,000.00
+  * Recargo de cabecera por unidad: 3,00 USD — 20 % por encima del valor de la PO, fuera de la tolerancia configurada de ±5 %; aprobado.
+  * Cantidad: 2 000 unidades
+  * Importe total del recargo de cabecera: 6 000,00 USD
 * **Niveles de tolerancia:**
   * Tolerancia del recargo de cabecera por unidad: ±5 %
 
-Dado que el recargo de cabecera por unidad ($3.00) supera el rango de tolerancia aceptable del 5 % pero ha sido aprobado, la asignación de ejemplo hace lo siguiente:
+Dado que el recargo de cabecera por unidad (3,00 USD) supera el rango de tolerancia aceptable del 5 % pero ha sido aprobado, la asignación de ejemplo hace lo siguiente:
 
-1. **Aceptar el recargo de cabecera por unidad aprobado:** La asignación de ejemplo acepta el recargo de cabecera facturado por unidad de $3.00, ya que ha sido aprobado a pesar de superar el límite de tolerancia.
+1. **Aceptar el recargo de cabecera por unidad aprobado:** La asignación de ejemplo acepta el recargo de cabecera facturado por unidad de 3,00 USD, ya que ha sido aprobado a pesar de superar el límite de tolerancia.
 2. **Procesar el recargo de cabecera:** La asignación de ejemplo procesa la factura con el recargo por unidad aprobado y la cantidad:
    * **Importe total del recargo de cabecera = Cantidad × Recargo de cabecera por unidad aprobado**
-   * **Importe total del recargo de cabecera = 2,000 unidades × $3.00 = $6,000.00**
-3. **Finalizar la factura:** La asignación de ejemplo procesa la transacción con los cargos aprobados, que reflejan el importe total de $6,000.00.
+   * **Importe total del recargo de cabecera = 2 000 unidades × 3,00 USD = 6 000,00 USD**
+3. **Finalizar la factura:** La asignación de ejemplo procesa la transacción con los cargos aprobados, que reflejan el importe total de 6 000,00 USD.

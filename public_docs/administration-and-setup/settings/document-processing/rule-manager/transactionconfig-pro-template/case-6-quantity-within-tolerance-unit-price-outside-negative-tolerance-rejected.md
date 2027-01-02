@@ -16,22 +16,22 @@ Un mappage configuré pour retenir le prix du PO après rejet conserverait la qu
 
 * **Commande d’achat (PO) :**
   * Quantité : 100 unités
-  * Prix unitaire : $10.00 par unité
-  * Total : $1,000.00
+  * Prix unitaire : 10,00 USD par unité
+  * Total : 1 000,00 USD
 * **Facture reçue :**
-  * Quantité : 100 unités — écart réel de 0%, dans la tolérance configurée de ±2%.
-  * Prix unitaire : $9.00 — écart réel de -10%, hors de la tolérance configurée de ±1% ; rejeté.
-  * Total : $900.00
+  * Quantité : 100 unités — écart réel de 0 %, dans la tolérance configurée de ±2 %.
+  * Prix unitaire : 9,00 USD — écart réel de -10 %, hors de la tolérance configurée de ±1 % ; rejeté.
+  * Total : 900,00 USD
 * **Tolérances configurées :**
-  * Quantité : ±2%
-  * Prix unitaire : ±1%
+  * Quantité : ±2 %
+  * Prix unitaire : ±1 %
 
 Dans ce mappage illustratif :
 
-1. Rejeter le prix unitaire facturé de $9.00, car l’écart dépasse la tolérance et n’a pas été approuvé.
-2. Retenir le prix unitaire du PO de $10.00.
-3. Recalculer le total de l’exemple : **100 unités × $10.00 = $1,000.00**.
-4. Calculer l’écart signé comme le total facturé moins le total recalculé : **$900.00 - $1,000.00 = -$100.00**.
-5. Appliquer le mappage d’export et la décision d’approbation configurés. La valeur -$100.00 est un écart signé, et non une instruction inconditionnelle d’émettre une note de crédit. Le mappage détermine le montant, le signe et le type de document de tout ajustement.
+1. Rejeter le prix unitaire facturé de 9,00 USD, car l’écart dépasse la tolérance et n’a pas été approuvé.
+2. Retenir le prix unitaire du PO de 10,00 USD.
+3. Recalculer le total de l’exemple : **100 unités × 10,00 USD = 1 000,00 USD**.
+4. Calculer l’écart signé comme le total facturé moins le total recalculé : **900,00 USD - 1 000,00 USD = -100,00 USD**.
+5. Appliquer le mappage d’export et la décision d’approbation configurés. La valeur -100,00 USD est un écart signé, et non une instruction inconditionnelle d’émettre une note de crédit. Le mappage détermine le montant, le signe et le type de document de tout ajustement.
 
 Cet exemple ne signifie pas qu’une note de crédit annule automatiquement une sous-facturation. Vérifiez le traitement comptable attendu dans le mappage d’export actif avant d’utiliser la règle.

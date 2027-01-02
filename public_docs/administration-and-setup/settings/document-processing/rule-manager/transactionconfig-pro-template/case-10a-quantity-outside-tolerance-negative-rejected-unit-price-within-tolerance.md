@@ -26,7 +26,7 @@ Le mappage d'exemple ajuste la quantité pour qu'elle corresponde au niveau appr
   * Tolérance sur la quantité : ±5 %
   * Tolérance sur le prix unitaire : ±2 %
 
-Étant donné que la quantité (140 unités) est inférieure à la limite de tolérance acceptable (écart négatif de -6.67 %) et n'est pas approuvée, mais que le prix unitaire (20,00 USD) est dans la tolérance, le mappage d'exemple procède ainsi :
+Étant donné que la quantité (140 unités) est inférieure à la limite de tolérance acceptable (écart négatif de -6,67 %) et n'est pas approuvée, mais que le prix unitaire (20,00 USD) est dans la tolérance, le mappage d'exemple procède ainsi :
 
 1. **Rejeter la quantité inférieure :** Le mappage d'exemple n'accepte pas la quantité inférieure car elle se situe en dehors de la plage de tolérance approuvée.
 2. **Ajuster la quantité :** Le mappage d'exemple ajuste la quantité pour qu'elle corresponde au niveau approuvé spécifié dans le bon de commande.

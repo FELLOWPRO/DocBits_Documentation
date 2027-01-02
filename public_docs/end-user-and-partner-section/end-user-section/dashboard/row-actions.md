@@ -41,6 +41,8 @@ El icono naranja de duplicados aparece junto al menú de acciones de un document
 
 Cómo detecta DocBits los duplicados se configura por tipo de documento; consulte [Detección de duplicados](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). El icono es un control distinto del signo de exclamación rojo situado tras el menú, que indica que el documento necesita un reinicio.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-es.png" alt="Posible duplicado con el nombre del archivo, el número de páginas, la fecha de importación y el estado" width="661"><figcaption><p>Compara el archivo que aparece en la lista con el documento seleccionado. Un resultado por sí solo no confirma que se trate de un duplicado.</p></figcaption></figure>
+
 ## Validar
 
 **Finalidad:** revisar y corregir el documento.
@@ -113,6 +115,10 @@ Se aplican las mismas reglas de visibilidad que en **Reiniciar**, y la entrada n
 
 Se muestra a los administradores si los flujos de trabajo están activados, y solo para documentos que esperan revisión o aprobación, fueron rechazados o están en un estado de error. Los documentos exportados se excluyen a propósito para evitar exportar dos veces. Los resultados aparecen en [Registros de flujo de trabajo](../../../administration-and-setup/workflow/workflow-logs.md).
 
+En **Todos los flujos de trabajo coincidentes**, desmarca los flujos que no quieras reiniciar. Antes de confirmar, comprueba el número de flujos que indica el botón. Pulsa **Cancelar** para cerrar la ventana sin reiniciar ningún flujo.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-es.png" alt="Dos flujos seleccionados para una factura, «Aprobar factura» y «Verificar el vencimiento»" width="560"><figcaption><p>En este ejemplo, el 1 de la pregunta indica que has seleccionado un documento. El 2 del botón indica cuántos flujos de trabajo se reiniciarán.</p></figcaption></figure>
+
 ## Registros de documentos
 
 **Finalidad:** ver qué ocurrió con un documento y quién cambió su estado.
@@ -126,6 +132,8 @@ Se muestra a los administradores si los flujos de trabajo están activados, y so
 **Finalidad:** comprobar qué flujos de trabajo se ejecutaron para el documento y con qué resultado.
 
 **Registros de flujo de trabajo** abre un panel lateral junto a la tabla con las ejecuciones de flujos de trabajo del documento; puede abrirse como página completa. Se muestra a los administradores cuando los flujos de trabajo están activados. Consulte [Registros de flujo de trabajo](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-es.png" alt="Registro de una ejecución correcta de «Aprobar factura» con fecha, hora y duración" width="635"><figcaption><p>La marca verde indica que el flujo se completó correctamente. Haz clic en la flecha a la izquierda del nombre para ver los detalles de esta ejecución.</p></figcaption></figure>
 
 ## Registros de ejecución de reglas
 

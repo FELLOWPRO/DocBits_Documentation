@@ -14,21 +14,21 @@ De voorbeeldmapping verwerkt de goedgekeurde kosten per eenheid en past deze toe
 
 ## Voorbeeld:
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $2.50
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $5,000.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $3.00 — 20% above the PO value, outside the configured ±5% tolerance; approved.
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $6,000.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±5%
+* **Inkooporder:**
+  * Koptoeslag per eenheid: 2,50 USD
+  * Hoeveelheid: 2.000 eenheden
+  * Totale koptoeslag: 5.000,00 USD
+* **Ontvangen factuur:**
+  * Koptoeslag per eenheid: 3,00 USD — 20% boven de waarde op de inkooporder, buiten de ingestelde tolerantie van ±5%. De afwijking is goedgekeurd.
+  * Hoeveelheid: 2.000 eenheden
+  * Totale koptoeslag: 6.000,00 USD
+* **Tolerantiegrenzen:**
+  * Tolerantie voor de koptoeslag per eenheid: ±5%
 
-Aangezien de headertoeslag per eenheid ($3.00) het aanvaardbare tolerantiebereik van 5% overschrijdt, maar is goedgekeurd, doet de voorbeeldmapping het volgende:
+Aangezien de headertoeslag per eenheid (3,00 USD) het aanvaardbare tolerantiebereik van 5% overschrijdt, maar is goedgekeurd, doet de voorbeeldmapping het volgende:
 
-1. **Accepteer het goedgekeurde koptoeslag per eenheid:** De voorbeeldmapping accepteert het gefactureerde koptoeslag per eenheid van $3.00, aangezien dit is goedgekeurd ondanks het overschrijden van de tolerantielimiet.
+1. **Accepteer het goedgekeurde koptoeslag per eenheid:** De voorbeeldmapping accepteert het gefactureerde koptoeslag per eenheid van 3,00 USD, aangezien dit is goedgekeurd ondanks het overschrijden van de tolerantielimiet.
 2. **Verwerk de koptoeslag:** De voorbeeldmapping verwerkt de factuur met behulp van de goedgekeurde toeslag per eenheid en de hoeveelheid:
-   * **Total Header Charge Amount = Quantity × Approved Header Charge Per Unit**
-   * **Total Header Charge Amount = 2,000 units × $3.00 = $6,000.00**
-3. **De factuur afronden:** De voorbeeldmapping verwerkt de transactie met de goedgekeurde kosten, die het totale bedrag van $6,000.00 weerspiegelen.
+   * **Totale koptoeslag = Hoeveelheid × Goedgekeurde koptoeslag per eenheid**
+   * **Totale koptoeslag = 2.000 eenheden × 3,00 USD = 6.000,00 USD**
+3. **De factuur afronden:** De voorbeeldmapping verwerkt de transactie met de goedgekeurde kosten, die het totale bedrag van 6.000,00 USD weerspiegelen.

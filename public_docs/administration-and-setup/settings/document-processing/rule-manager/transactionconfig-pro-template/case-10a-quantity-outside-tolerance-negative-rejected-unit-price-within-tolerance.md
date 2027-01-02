@@ -14,25 +14,25 @@ De voorbeeldmapping past de hoeveelheid aan zodat deze overeenkomt met het goedg
 
 ## Voorbeeld:
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $20.00 per unit
-  * Total Amount: $3,000.00
-* **Invoice Received:**
-  * Quantity: 140 units — 6.67% below the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $20.00 per unit (within tolerance)
-  * Total Amount: $2,800.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Inkooporder:**
+  * Hoeveelheid: 150 eenheden
+  * Eenheidsprijs: 20,00 USD per eenheid
+  * Totaalbedrag: 3.000,00 USD
+* **Ontvangen factuur:**
+  * Hoeveelheid: 140 eenheden — 6,67% onder de waarde op de inkooporder, buiten de ingestelde tolerantie van ±5%. De afwijking is afgewezen.
+  * Eenheidsprijs: 20,00 USD per eenheid (binnen de tolerantie)
+  * Totaalbedrag: 2.800,00 USD
+* **Tolerantiegrenzen:**
+  * Tolerantie voor de hoeveelheid: ±5%
+  * Tolerantie voor de eenheidsprijs: ±2%
 
-Aangezien de hoeveelheid (140 eenheden) onder de aanvaardbare tolerantielimiet ligt (negatieve variantie van -6.67%) en niet is goedgekeurd, maar de eenheidsprijs ($20.00) binnen de tolerantie valt, doet de voorbeeldmapping het volgende:
+Aangezien de hoeveelheid (140 eenheden) onder de aanvaardbare tolerantielimiet ligt (negatieve variantie van -6,67%) en niet is goedgekeurd, maar de eenheidsprijs (20,00 USD) binnen de tolerantie valt, doet de voorbeeldmapping het volgende:
 
 1. **Weiger de lagere hoeveelheid:** De voorbeeldmapping accepteert de lagere hoeveelheid niet, omdat deze buiten het goedgekeurde tolerantiebereik ligt.
 2. **De hoeveelheid aanpassen:** De voorbeeldmapping past de hoeveelheid aan zodat deze overeenkomt met het goedgekeurde niveau dat is opgegeven in de inkooporder.
-   * Approved Quantity = 150 units (from PO)
-3. **Handhaaf de eenheidsprijs:** De eenheidsprijs van $20.00 per eenheid valt binnen de tolerantie en blijft ongewijzigd.
+   * Goedgekeurde hoeveelheid = 150 eenheden (volgens de inkooporder)
+3. **Handhaaf de eenheidsprijs:** De eenheidsprijs van 20,00 USD per eenheid valt binnen de tolerantie en blijft ongewijzigd.
 4. **Het totale bedrag opnieuw berekenen:** De voorbeeldmapping berekent het totale bedrag met behulp van de goedgekeurde hoeveelheid en de geaccepteerde eenheidsprijs:
-   * **Total Amount = Approved Quantity × Unit Price**
-   * **Total Amount = 150 units × $20.00 per unit = $3,000.00**
-5. **De factuur verwerken:** De voorbeeldmapping verwerkt de factuur met het aangepaste totaalbedrag van $3,000.00, wat de goedgekeurde hoeveelheid en eenheidsprijs weergeeft. Van de leverancier wordt verwacht dat hij de volledige goedgekeurde hoeveelheid factureert.
+   * **Totaalbedrag = Goedgekeurde hoeveelheid × Eenheidsprijs**
+   * **Totaalbedrag = 150 eenheden × 20,00 USD per eenheid = 3.000,00 USD**
+5. **De factuur verwerken:** De voorbeeldmapping verwerkt de factuur met het aangepaste totaalbedrag van 3.000,00 USD, wat de goedgekeurde hoeveelheid en eenheidsprijs weergeeft. Van de leverancier wordt verwacht dat hij de volledige goedgekeurde hoeveelheid factureert.

@@ -61,6 +61,24 @@ wymaga potwierdzenia przy każdym uruchomieniu.
 Jeśli w międzyczasie ktoś zapisał tę samą wersję tego szablonu (na przykład w innej karcie), DocBits zachowuje Twój
 szkic i proponuje **Zapisz jako następną wolną wersję** lub **Załaduj najnowszą wersję**.
 
+## Tworzenie testu regresji ekstrakcji
+
+Czy po aktualizacji DocBits nadal rozpoznaje te same numery faktur i kwoty? Test regresji pozwala porównać odczytane wartości z oczekiwanymi. Na karcie **Szablony** kliknij **Nowa regresja ekstrakcji** obok przycisku **Nowy szablon**.
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-entry-0102-pl.png" alt="Przyciski Importuj JSON, Nowy szablon i Nowa regresja ekstrakcji na karcie Szablony" width="568"><figcaption><p>Kliknij Nowa regresja ekstrakcji po prawej stronie przycisku Nowy szablon.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Uruchom test w środowisku testowym lub w organizacji testowej. Przy każdym uruchomieniu DocBits przesyła pliki jako nowe dokumenty. Uruchamia to ekstrakcję, reguły walidacji i procesy. W zależności od konfiguracji system może też wyeksportować dane i wysłać powiadomienia. Test może wykorzystać część dostępnego limitu.
+{% endhint %}
+
+<figure><img src="../../../../.gitbook/assets/testing-regression-wizard-0102-pl.png" alt="Kreator testu regresji ekstrakcji z krokiem Pliki i pola oraz ostrzeżeniem dotyczącym środowiska testowego"><figcaption><p>Najpierw wybierz pliki testowe i pola, których wartości chcesz porównać.</p></figcaption></figure>
+
+1. **Pliki i pola**. Wybierz maksymalnie 50 plików testowych ze swojej organizacji. Aby dodać kolejne, kliknij **Prześlij pliki testowe**. Wybierz typ dokumentu i maksymalnie 20 pól na szablon. Możesz też wpisać techniczną nazwę pola.
+2. **Oczekiwane wartości**. Każdy wiersz odpowiada jednemu plikowi, a każda kolumna jednemu polu. Wpisz wartości jak podczas walidacji lub skopiuj je z dokumentu po walidacji w swojej organizacji. Jeśli pozostawisz komórkę pustą, DocBits sprawdzi tylko, czy pole zawiera wartość. W przypadku jednoznacznych liczb i dat format zapisu nie ma znaczenia. Na przykład 1.234,50 i 1234.50 oznaczają tę samą liczbę, a 31.01.2026 i 2026-01-31 tę samą datę.
+3. **Nazwa i zapis**. Nadaj szablonowi nazwę i zapisz go. Jeśli plików lub pól jest zbyt wiele, kreator podzieli test na kilka ponumerowanych szablonów i zapisze je razem.
+
+Uruchom zapisany szablon tak jak każdy inny. Po przetworzeniu dokumentów DocBits sprawdzi wszystkie wybrane pola, nawet jeśli wykryje rozbieżność. Następnie usunie dokumenty testowe bez rozbieżności. Pozostałe dokumenty możesz otworzyć z tabeli rozbieżności. Wyniki znajdziesz w sekcji [Dziennik i historia](logs.md).
+
 ## Import szablonu z JSON
 
 1. Wybierz **Importuj JSON**.

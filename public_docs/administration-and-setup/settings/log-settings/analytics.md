@@ -1,10 +1,14 @@
 # Analityka
 
-> **This page describes a screen that DocBits no longer shows.** DocBits zastąpił stronę **Analytics** stroną **Activity & Audit**, a `/settings/analytics` otwiera teraz kartę **Sign-ins**. Zobacz [Logowania (aktywność i audyt)](../global-settings/groups-users-and-permissions/users/login-analytics.md). Poniższe sekcje opisują stary ekran.
+> **Dawna strona analityczna została zastąpiona.** Adres `/settings/analytics` otwiera teraz kartę **Logowania** w sekcji **Aktywność i audyt**. Aby sprawdzić nieudane próby logowania, zobacz [Logowania](../global-settings/groups-users-and-permissions/users/login-analytics.md).
 
-Otwórz **Settings → Activity Logging → Analytics** za pomocą konta administratora organizacji. Strona łączy aktywność dzienników, zdarzenia uwierzytelniania, użycie API i przegląd dla kierownictwa. Zacznij od **Logs Analytics**. Wybierz **View Event Logs**, aby otworzyć listę zdarzeń i zbadać konkretny wpis.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-pl.png" alt="Wykres dziennej liczby logowań i lista prób wraz z wynikami"><figcaption><p>Wybierz okres i przefiltruj listę według wyniku.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-pl-20261030-final.png" alt="Aktualny polski widok Analityki w Dev z czterema zakładkami, filtrami czasu, poziomu i usługi oraz czterema kartami podsumowania"><figcaption><p>Aktualny polski widok Dev. Liczniki pochodzą ze środowiska testowego i będą inne w Twojej organizacji.</p></figcaption></figure>
+**Poprzedni widok**
+
+Poniższe sekcje pomagają odczytać starsze raporty. Na dawnej stronie administratorzy mogli analizować dzienniki, próby logowania i użycie API. Opcja **View Event Logs** pozwalała sprawdzić pojedyncze zdarzenia.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-pl-20261030-final.png" alt="Dawna strona analityczna z czterema kartami, filtrami dzienników i czterema wskaźnikami"><figcaption><p>Przykładowe dane na dawnej stronie analitycznej.</p></figcaption></figure>
 
 ## Zakładki
 

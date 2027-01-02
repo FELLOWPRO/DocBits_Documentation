@@ -1,22 +1,24 @@
 # Filtrado de documentos
 
-Usa la barra de búsqueda del Panel, el panel de filtros, el rango de fechas y las pestañas de tipo de documento para acortar la lista de documentos. Los controles funcionan juntos: un documento debe coincidir con la búsqueda y los filtros activos para permanecer en la tabla.
+En el Panel puedes combinar la búsqueda por nombre con filtros de estado, responsable, fecha de importación y tipo de documento. La tabla solo muestra los documentos que cumplen todos los criterios seleccionados.
 
 ## Buscar un documento por nombre
 
 1. Abre el **Panel**.
-2. Escribe parte del nombre de un documento en la barra de búsqueda situada encima de la tabla y pulsa **Enter**. El contador de la insignia del Panel y la tabla se actualizan para mostrar los documentos coincidentes.
+2. Escribe parte del nombre de un documento en la barra de búsqueda situada encima de la tabla y pulsa **Enter**. La tabla muestra los documentos que coinciden con la búsqueda y el contador indica cuántos hay.
 3. Sustituye el término de búsqueda cuando quieras buscar otro documento. Para búsquedas por campo y la sintaxis de búsqueda, consulta [Búsqueda rápida](quick-search.md).
 
 <figure><img src="../../../.gitbook/assets/filtering-documents-search-result-es-20261010.png" alt="Panel en español que muestra una factura de prueba coincidente tras una búsqueda por nombre de documento"><figcaption>Una búsqueda por nombre de documento acorta la lista de documentos de prueba.</figcaption></figure>
 
 ## Filtrar por estado, asignación o necesidad de reinicio
 
-1. Selecciona el icono de **Filtros** (controles deslizantes) en el extremo derecho de la barra de búsqueda.
-2. Elige uno o varios valores de **Estado**. Puedes seleccionar varios estados a la vez.
-3. En **Asignado A**, selecciona los usuarios cuyos documentos quieres ver. Si tu organización tiene activados los permisos de grupo, los grupos también pueden aparecer en esta misma lista. No hay un campo **Asignado al grupo** aparte en este panel.
-4. Selecciona **Reinicio Necesario** para mostrar los documentos que necesitan un reinicio.
-5. Selecciona **Aplicar**. Selecciona **Borrar filtros** en este panel para quitar estas selecciones; el texto de búsqueda y el rango de fechas son controles independientes.
+<figure><img src="../../../.gitbook/assets/filtros-documentos-detalle-es-20270102.png" alt="Filtros del Panel en español con Estado, Asignado A y Reinicio Necesario"><figcaption><p>Selecciona los filtros y pulsa Aplicar. Para quitar la selección de este panel, pulsa Borrar filtros.</p></figcaption></figure>
+
+1. Pulsa el icono de los controles deslizantes situado a la derecha de la barra de búsqueda.
+2. En **Estado**, elige uno o varios estados de procesamiento.
+3. En **Asignado A**, selecciona los usuarios cuyos documentos quieres ver. Si tu organización tiene activados los permisos de grupo, también puedes seleccionar los grupos disponibles en esa lista.
+4. Marca **Reinicio Necesario** para ver solo los documentos que necesitan reiniciarse.
+5. Pulsa **Aplicar**. Con **Borrar filtros** quitas la selección de este panel. El texto de búsqueda y el rango de fechas se mantienen.
 
 <figure><img src="../../../.gitbook/assets/filtering-documents-filter-panel-es-20261010.png" alt="Panel de filtros del Panel en español con Estado, Asignado A, Reinicio Necesario, Borrar filtros y Aplicar"><figcaption>El panel de filtros actual tiene tres criterios y dos acciones.</figcaption></figure>
 
@@ -44,6 +46,6 @@ DocBits guarda tus pestañas en la configuración de usuario, por lo que vuelven
 
 <figure><img src="../../../.gitbook/assets/filtering-documents-invoice-tab-es-20261010.png" alt="Pestaña del tipo de documento Factura seleccionada en el Panel en español, con su icono de eliminación visible"><figcaption>Elige la pestaña para aplicar el filtro de tipo; usa × para quitar la pestaña.</figcaption></figure>
 
-Si el menú **+** no muestra tipos, pide a un administrador que compruebe qué tipos de documento están activos para tu organización. Consulta [Document Types](../../../administration-and-setup/settings/global-settings/document-types/README.md). Para guardar una combinación de filtros y reutilizarla más tarde, consulta [Paneles personales](personal-dashboards.md).
+Si el menú **+** no muestra tipos, pide a un administrador que compruebe qué tipos de documento están activos para tu organización. Consulta [Tipos de documento](../../../administration-and-setup/settings/global-settings/document-types/README.md). Para guardar una combinación de filtros y reutilizarla más tarde, consulta [Paneles personales](personal-dashboards.md).
 
 **¿Qué filtro oculta el documento?** · [Importación y búsqueda](../../../practice/50-cases.md#set-1)

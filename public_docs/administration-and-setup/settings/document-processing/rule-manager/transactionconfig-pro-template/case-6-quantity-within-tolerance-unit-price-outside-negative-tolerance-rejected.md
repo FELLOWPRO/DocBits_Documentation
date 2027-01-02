@@ -16,22 +16,22 @@ Um mapeamento configurado para utilizar o preço do pedido de compra após a rej
 
 * **Pedido de compra (PO):**
   * Quantidade: 100 unidades
-  * Preço unitário: $10.00 por unidade
-  * Total: $1,000.00
+  * Preço unitário: 10,00 USD por unidade
+  * Total: 1 000,00 USD
 * **Fatura recebida:**
-  * Quantidade: 100 unidades — desvio real da quantidade de 0%, dentro da tolerância configurada de ±2%.
-  * Preço unitário: $9.00 — desvio real do preço de -10%, fora da tolerância configurada de ±1%; rejeitado.
-  * Total: $900.00
+  * Quantidade: 100 unidades — desvio real da quantidade de 0 %, dentro da tolerância configurada de ±2 %.
+  * Preço unitário: 9,00 USD — desvio real do preço de -10 %, fora da tolerância configurada de ±1 %; rejeitado.
+  * Total: 900,00 USD
 * **Níveis de tolerância configurados:**
-  * Quantidade: ±2%
-  * Preço unitário: ±1%
+  * Quantidade: ±2 %
+  * Preço unitário: ±1 %
 
 Neste mapeamento ilustrativo:
 
-1. Rejeita-se o preço unitário da fatura de $9.00, porque o desvio de preço está fora da tolerância e não foi aprovado.
-2. Utiliza-se o preço unitário do pedido de compra de $10.00.
-3. Recalcula-se o total do exemplo: **100 unidades × $10.00 = $1,000.00**.
-4. Calcula-se o desvio com sinal como total da fatura menos o total recalculado: **$900.00 - $1,000.00 = -$100.00**.
-5. Aplica-se o mapeamento de exportação configurado e o resultado da aprovação. O valor de -$100.00 é um desvio com sinal, não uma instrução incondicional para emitir uma nota de crédito. O mapeamento determina o montante, o sinal e o tipo de documento de qualquer ajuste.
+1. Rejeita-se o preço unitário da fatura de 9,00 USD, porque o desvio de preço está fora da tolerância e não foi aprovado.
+2. Utiliza-se o preço unitário do pedido de compra de 10,00 USD.
+3. Recalcula-se o total do exemplo: **100 unidades × 10,00 USD = 1 000,00 USD**.
+4. Calcula-se o desvio com sinal como total da fatura menos o total recalculado: **900,00 USD - 1 000,00 USD = -100,00 USD**.
+5. Aplica-se o mapeamento de exportação configurado e o resultado da aprovação. O valor de -100,00 USD é um desvio com sinal, não uma instrução incondicional para emitir uma nota de crédito. O mapeamento determina o montante, o sinal e o tipo de documento de qualquer ajuste.
 
 Não interprete este exemplo como uma nota de crédito que reverte automaticamente um valor cobrado a menos. Confirme o tratamento contabilístico pretendido no mapeamento de exportação ativo antes de utilizar a regra.

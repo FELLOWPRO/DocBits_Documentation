@@ -14,25 +14,25 @@ O mapeamento de exemplo ajusta a quantidade ao valor aprovado, mantém o preço 
 
 ## Exemplo:
 
-* **Purchase Order (PO):**
-  * Quantity: 100 units
-  * Unit Price: $8.00 per unit
-  * Total Amount: $800.00
-* **Invoice Received:**
-  * Quantity: 110 units — 10% above the PO value, outside the configured ±5% tolerance; rejected.
-  * Unit Price: $8.00 per unit (within tolerance)
-  * Total Amount: $880.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Pedido de compra:**
+  * Quantidade: 100 unidades
+  * Preço unitário: 8,00 USD por unidade
+  * Montante total: 800,00 USD
+* **Fatura recebida:**
+  * Quantidade: 110 unidades — 10 % acima do valor do pedido de compra, fora da tolerância definida de ±5 %. O desvio foi rejeitado.
+  * Preço unitário: 8,00 USD por unidade (dentro da tolerância)
+  * Montante total: 880,00 USD
+* **Limites de tolerância:**
+  * Tolerância de quantidade: ±5 %
+  * Tolerância de preço unitário: ±2 %
 
-Como a quantidade (110 unidades) excede o limite superior de tolerância, com um desvio de 10% não aprovado, mas o preço unitário ($8.00) está dentro da tolerância, o mapeamento de exemplo faz o seguinte:
+Como a quantidade (110 unidades) excede o limite superior de tolerância, com um desvio de 10 % não aprovado, mas o preço unitário (8,00 USD) está dentro da tolerância, o mapeamento de exemplo faz o seguinte:
 
 1. **Rejeitar a quantidade excedente:** o mapeamento de exemplo rejeita a quantidade que excede a tolerância aprovada.
 2. **Ajustar a quantidade:** o mapeamento de exemplo ajusta a quantidade ao valor aprovado no pedido de compra.
-   * Approved Quantity = 100 units (from PO)
-3. **Manter o preço unitário:** o preço de $8.00 por unidade está dentro da tolerância e mantém-se.
+   * Quantidade aprovada = 100 unidades (conforme o pedido de compra)
+3. **Manter o preço unitário:** o preço de 8,00 USD por unidade está dentro da tolerância e mantém-se.
 4. **Recalcular o valor total:** o mapeamento de exemplo calcula o total com a quantidade aprovada e o preço unitário aceite:
-   * **Total Amount = Approved Quantity × Unit Price**
-   * **Total Amount = 100 units × $8.00 per unit = $800.00**
-5. **Processar a fatura:** o mapeamento de exemplo processa a fatura com o total ajustado de $800.00, refletindo apenas a quantidade e o preço aprovados. As 10 unidades excedentes são rejeitadas e não são faturadas.
+   * **Montante total = Quantidade aprovada × Preço unitário**
+   * **Montante total = 100 unidades × 8,00 USD por unidade = 800,00 USD**
+5. **Processar a fatura:** o mapeamento de exemplo processa a fatura com o total ajustado de 800,00 USD, refletindo apenas a quantidade e o preço aprovados. As 10 unidades excedentes são rejeitadas e não são faturadas.

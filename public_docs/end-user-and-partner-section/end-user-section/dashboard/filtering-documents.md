@@ -1,6 +1,6 @@
 # Filtrowanie dokumentów
 
-Użyj paska wyszukiwania w Panelu, panelu filtrów, zakresu dat i kart typów dokumentów, aby zawęzić listę dokumentów. Elementy te działają razem: dokument musi pasować do aktywnego wyszukiwania i filtrów, aby pozostać w tabeli.
+Na pulpicie możesz połączyć wyszukiwanie z filtrami, zakresem dat importu i typem dokumentu. Na liście pozostaną tylko dokumenty, które spełniają wszystkie wybrane warunki.
 
 ## Znajdź dokument po nazwie
 
@@ -12,13 +12,15 @@ Użyj paska wyszukiwania w Panelu, panelu filtrów, zakresu dat i kart typów do
 
 ## Filtruj według statusu, przypisania lub wymaganego ponownego uruchomienia
 
-1. Wybierz ikonę **Filters** (suwaki) na prawym końcu paska wyszukiwania.
-2. Wybierz jedną lub więcej wartości **Status**. Możesz wybrać kilka statusów jednocześnie.
-3. W polu **Przypisany Do** wybierz użytkowników, których dokumenty chcesz zobaczyć. Jeśli Twoja organizacja ma włączone uprawnienia grupowe, w tej samej liście mogą pojawić się grupy. W tym panelu nie ma osobnego pola **Przypisany do grupy**.
-4. Wybierz **Wymagane Ponowne Uruchomienie**, aby pokazać dokumenty wymagające ponownego uruchomienia.
-5. Wybierz **Stosować**. Wybierz **Wyczyść filtry** w tym panelu, aby usunąć te wybory; tekst wyszukiwania i zakres dat to osobne elementy.
+<figure><img src="../../../.gitbook/assets/filtry-dokumentow-panel-pl-20270102.png" alt="Filtry dokumentów z polami Status i Przypisany Do oraz opcją Wymagane Ponowne Uruchomienie"><figcaption><p>Wybierz kryteria i kliknij Zastosuj. Przycisk Wyczyść filtry usuwa wybór w tym panelu.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/filtering-documents-filter-panel-pl-20261010.png" alt="Polski panel filtrów w Panelu z polami Status, Przypisany Do, Wymagane Ponowne Uruchomienie, Wyczyść filtry i Stosować"><figcaption>Aktualny panel filtrów ma trzy kryteria i dwie akcje.</figcaption></figure>
+1. Kliknij ikonę suwaków po prawej stronie paska wyszukiwania.
+2. W polu **Status** wybierz jeden lub kilka statusów.
+3. W polu **Przypisany Do** wybierz osoby, do których przypisano dokumenty. Jeśli organizacja korzysta z uprawnień grupowych, na tej samej liście mogą pojawić się również grupy.
+4. Zaznacz **Wymagane Ponowne Uruchomienie**, jeśli interesują Cię tylko dokumenty wymagające ponownego uruchomienia.
+5. Kliknij **Zastosuj**. Aby usunąć te kryteria, wybierz **Wyczyść filtry**. Tekst wyszukiwania i zakres dat ustawiasz osobno.
+
+<figure><img src="../../../.gitbook/assets/filtering-documents-filter-panel-pl-20261010.png" alt="Położenie panelu filtrów na pulpicie nad listą dokumentów"><figcaption>Na starszym zrzucie ekranu przycisk Zastosuj ma etykietę Stosować.</figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/filtering-documents-status-options-pl-20261010.png" alt="Lista statusów w polskim panelu filtrów Panelu z wybieralnymi statusami przetwarzania"><figcaption>Wybierz potrzebne statusy przetwarzania.</figcaption></figure>
 

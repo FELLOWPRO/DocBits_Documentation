@@ -1,10 +1,14 @@
 # Analyse
 
-> **This page describes a screen that DocBits no longer shows.** DocBits heeft de pagina **Analytics** vervangen door **Activity & Audit**, en `/settings/analytics` opent nu het tabblad **Sign-ins**. Zie [Aanmeldingsanalyses](../global-settings/groups-users-and-permissions/users/login-analytics.md). De onderstaande secties beschrijven het oude scherm.
+> **De oude analysepagina is vervangen.** Het adres `/settings/analytics` opent nu het tabblad **Aanmelden** onder **Activiteiten en controle**. Zie [Aanmeldingen](../global-settings/groups-users-and-permissions/users/login-analytics.md) om mislukte aanmeldpogingen te onderzoeken.
 
-Open **Settings → Activity Logging → Analytics** met een account van een organisatiebeheerder. Deze pagina bundelt logactiviteit, authenticatiegebeurtenissen, API-gebruik en een managementoverzicht. Begin met **Logs Analytics**. Kies **View Event Logs** om de gebeurtenissenlijst te openen en een afzonderlijke vermelding te onderzoeken.
+<figure><img src="../../../.gitbook/assets/users-signins-20261207-nl.png" alt="Grafiek met aanmeldingen per dag en een lijst met het resultaat van elke poging"><figcaption><p>Kies een periode en filter de lijst op resultaat.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-nl-20261030-final.png" alt="Huidige Nederlandse Analyse-weergave in Dev met vier tabbladen, tijdsbereik-, ernst- en dienstfilters en vier samenvattingskaarten"><figcaption><p>Huidige Nederlandse Dev-weergave. De aantallen horen bij de testomgeving en zullen in uw organisatie anders zijn.</p></figcaption></figure>
+**Eerdere weergave**
+
+De volgende onderdelen helpen u oudere rapporten te lezen. Beheerders konden op de oude pagina logboeken, aanmeldpogingen en API-gebruik analyseren. Via **View Event Logs** konden ze afzonderlijke gebeurtenissen bekijken.
+
+<figure><img src="../../../.gitbook/assets/dbdc-13-analytics-overview-nl-20261030-final.png" alt="Oude analysepagina met vier tabbladen, logfilters en vier kerncijfers"><figcaption><p>Voorbeeldgegevens op de oude analysepagina.</p></figcaption></figure>
 
 ## Tabbladen
 

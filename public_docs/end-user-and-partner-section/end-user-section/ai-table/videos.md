@@ -21,20 +21,25 @@ De nettosom van 286 euro klopt. Toch staan op alle vier de regels de artikelnumm
 
 ### Drie typische problemen <a href="#id-3.-drie-typische-problemen" id="id-3.-drie-typische-problemen"></a>
 
-*Videotaal · Engels*
+Waarom komt het totaal op 867 dollar uit als de tien boormachines samen 1.020 dollar kosten? Aan de hand van drie facturen ziet u hoe u de verzonden hoeveelheid kiest, een dubbele korting herkent en vrachtkosten van artikelen onderscheidt.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.mp4" %}
+
+[Bekijk de Nederlandstalige video met ondertiteling (3 min 10 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/nl/9d6f9f7b55f4a6f9/index.html?v=ai-table-part3) · [Download de ondertiteling](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.vtt) · [Open de video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.mp4)
+
+* [0:00 · De verzonden hoeveelheid bepalen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.mp4#t=0.0)
+* [1:00 · Kiezen tussen nettoprijs en catalogusprijs](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.mp4#t=60.333)
+* [2:10 · Artikelen en kosten uit elkaar houden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.mp4#t=130.875)
+* [3:00 · Een wijziging toepassen of een regel bewaren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/9c2f17de62a2/nl.mp4#t=180.292)
 
 {% hint style="warning" %}
-**Volg het advies in deze video over probleem 2 (korting) niet.** Doe in plaats daarvan dit:
+**Pas de korting één keer toe.** Tien boormachines van 120 dollar per stuk kosten na 15% korting samen 1.020 dollar.
 
-* **De factuur toont een catalogusprijs en een korting:** zet de catalogusprijs in **Eenheidsprijs**. Zet de korting in **Kortingspercentage**, of in **Kortingsbedrag** als het een bedrag voor de hele regel is.
-* **De factuur toont alleen de nettoprijs, of u wilt de nettoprijs gebruiken:** zet de nettoprijs in **Eenheidsprijs** en laat de kortingskolommen leeg.
-
-Gebruik de nettoprijs en de korting nooit samen, anders trekt DocBits de korting twee keer af. Voorbeeld: 10 stuks, catalogusprijs 100, korting 10%, regelbedrag 900. Met nettoprijs 90 en 10% verwacht DocBits 810 en meldt het een fout.
+* **Met aparte korting**. Vul 120 in bij **Eenheidsprijs** en 15 bij **Kortingspercentage**. Staat er op uw factuur een vast kortingsbedrag voor de hele regel, gebruik dan **Kortingsbedrag** in plaats van het percentage.
+* **Met de nettoprijs**. Vul 102 in bij **Eenheidsprijs** en laat de kortingsvelden leeg. Trekt u nog eens 15% af, dan komt u op 867 dollar uit. Dat is 153 dollar te weinig.
 {% endhint %}
 
-Eén kolom vult drie velden, een korting die niet wordt gelezen en extra regels voor vracht en toeslag. Wat u ziet, wat u schrijft, hoe u het controleert. Ongeveer 1,7 minuten.
+Klik op **Wijziging testen**. Controleer ook de kolommen die u niet wilde wijzigen. Staat het kortingspercentage er nu wel, maar is de eenheidsprijs verdwenen? Klik dan op **Verwerpen**. Vraag om de catalogusprijs te behouden en test opnieuw.
 
 ### Korting, belasting en regels met hoeveelheid nul <a href="#id-4.-korting-belasting-en-regels-met-hoeveelheid-nul" id="id-4.-korting-belasting-en-regels-met-hoeveelheid-nul"></a>
 

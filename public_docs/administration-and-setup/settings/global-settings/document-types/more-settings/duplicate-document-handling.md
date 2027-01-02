@@ -20,9 +20,11 @@ Die Erkennung von Duplikaten schützt davor, dasselbe Dokument doppelt zu bezahl
 2. Wählen Sie die Felder aus, die übereinstimmen müssen. Bei einer Rechnung wählen Sie zum Beispiel **Lieferanten-ID** und **Rechnungsnummer**. Wählen Sie Felder, die dasselbe Dokument in Ihrem eigenen Prozess eindeutig kennzeichnen. Zu wenige Felder (zum Beispiel nur **Lieferanten-ID**) markieren viele echte Dokumente fälschlich als Duplikate; zu viele Felder (zum Beispiel inklusive Datum) lassen echte Duplikate durch, wenn ein Wert unterschiedlich gelesen wird.
 3. Wählen Sie ein Intervall: **1 Monat**, **3 Monate (empfohlen)**, **6 Monate** oder **1 Jahr**. Ein längeres Intervall prüft einen breiteren Datumsbereich und kann länger laden.
 
-Jede Änderung wird sofort gespeichert; dieser Abschnitt hat keine eigene Speichern-Schaltfläche. Wenn Sie die Erkennung ausschalten, werden die Auswahlmenüs für Felder und Intervall ausgeblendet.
+DocBits speichert jede Änderung sofort. Bei Rechnungen bleiben die Auswahlmenüs für Felder und Intervall sichtbar, solange die Erkennung von doppelten Dokumenten oder die Erkennung doppelter Rechnungen aktiv ist. Erst wenn beide Schalter aus sind, verschwinden die Menüs.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc660-duplicate-settings-on-de-20261011.png" alt="Erkennung von doppelten Dokumenten aktiviert, mit Auswahlmenüs für Felder und Intervall"><figcaption><p>Aktivieren Sie die Erkennung, bevor Sie die Vergleichsfelder und das Zeitintervall auswählen.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/duplicate-comparison-fields-0102-de.png" alt="Geöffnete Feldauswahl mit markierter Rechnungsnummer und weiteren Optionen wie Liefertermin und Bestelldatum" width="350"><figcaption><p>Die Rechnungsnummer ist bereits ausgewählt. Wählen Sie weitere Felder nur dann aus, wenn deren Werte bei beiden Belegen übereinstimmen müssen.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc660-duplicate-interval-options-de-20261011.png" alt="Menü Intervall zur Duplikaterkennung mit einem Monat, drei Monaten, sechs Monaten und einem Jahr"><figcaption><p>Drei Monate sind im Menü als empfohlenes Intervall markiert.</p></figcaption></figure>
 

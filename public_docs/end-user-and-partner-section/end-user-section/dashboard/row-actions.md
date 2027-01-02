@@ -77,6 +77,8 @@ La voce è visibile se puoi aggiornare il documento, questo non è completato, i
 
 **Scarica i file di anteprima** salva il PDF di anteprima leggibile che DocBits ha creato per un documento elettronico. La voce è mostrata solo per i documenti che hanno un file di anteprima; i documenti scansionati o i normali PDF di solito non lo hanno.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-it.png" alt="Menu delle azioni di una fattura XML con due opzioni di download" width="255"><figcaption><p>«Scaricare» salva il file XML originale. Per leggere la fattura in formato PDF, scegli «Scarica i file di anteprima».</p></figcaption></figure>
+
 ## Riavvio
 
 **Scopo:** elaborare di nuovo un documento da zero, ad esempio dopo aver modificato impostazioni che influiscono sull'estrazione, oppure quando l'elaborazione si è conclusa con un errore.

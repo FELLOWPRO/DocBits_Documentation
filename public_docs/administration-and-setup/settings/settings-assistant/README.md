@@ -45,7 +45,7 @@ Op elke pagina van het gedeelte Instellingen vindt u naast het zoekveld voor ins
 2. Klik op een van de drie voorgestelde vragen voor de huidige pagina, of typ uw eigen vraag en druk op **Enter**. Bijvoorbeeld: 'Waar kan ik de validatieregels voor facturen wijzigen?'
 3. Lees het antwoord. Gebruik **Open setting** om naar de instelling te springen, of de documentatielink voor de volledige procedure.
 
-Noem de instelling of de taak die u wilt afronden. Heeft een antwoord geen bruikbare bron, maak de vraag dan specifieker of zoek rechtstreeks in de [DocBits Documentation](https://docs.docbits.com).
+Noem de instelling of de taak die u wilt afronden. Heeft een antwoord geen bruikbare bron, maak de vraag dan specifieker of zoek rechtstreeks in de [DocBits-documentatie](https://docs.docbits.com/dutch).
 
 ## Wat de assistent weet
 

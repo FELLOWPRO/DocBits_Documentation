@@ -41,6 +41,8 @@ Het oranje duplicaatpictogram verschijnt naast het actiemenu van een document me
 
 Hoe DocBits duplicaten herkent, wordt per documenttype ingesteld, zie [Duplicaatdetectie](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). Het pictogram is een ander bedieningselement dan het rode uitroepteken achter het menu, dat aangeeft dat het document opnieuw moet worden gestart.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-nl.png" alt="Mogelijk dubbel document met bestandsnaam, aantal pagina’s, importdatum en status" width="599"><figcaption><p>Vergelijk het gevonden bestand met het geselecteerde document. Een zoekresultaat alleen bewijst nog niet dat het om een duplicaat gaat.</p></figcaption></figure>
+
 ## Valideren
 
 **Doel:** het document controleren en corrigeren.
@@ -113,6 +115,10 @@ Dezelfde zichtbaarheidsregels als bij **Opnieuw starten** gelden, en de optie is
 
 De optie wordt aan beheerders getoond als Workflows zijn ingeschakeld, en alleen voor documenten die op beoordeling of goedkeuring wachten, zijn afgewezen of een foutstatus hebben. Geëxporteerde documenten zijn bewust uitgesloten om dubbel exporteren te voorkomen. De resultaten staan in de [Workflowlogboeken](../../../administration-and-setup/workflow/workflow-logs.md).
 
+Schakel onder **Alle overeenkomende workflows** de workflows uit die je niet opnieuw wilt starten. Controleer het aantal op de knop voordat je bevestigt. Klik op **Annuleren** om het venster te sluiten zonder workflows opnieuw te starten.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-nl.png" alt="Twee geselecteerde workflows voor één factuur, ‘Factuur goedkeuren’ en ‘Betaaltermijn controleren’" width="560"><figcaption><p>In dit voorbeeld geeft de 1 in de vraag aan dat je één document hebt geselecteerd. De 2 op de knop geeft aan hoeveel workflows opnieuw starten.</p></figcaption></figure>
+
 ## Documentlogboeken
 
 **Doel:** zien wat er met een document is gebeurd en wie de status heeft gewijzigd.
@@ -126,6 +132,8 @@ De optie wordt aan beheerders getoond als Workflows zijn ingeschakeld, en alleen
 **Doel:** nagaan welke workflows voor het document zijn uitgevoerd en met welk resultaat.
 
 **Workflowlogboeken** opent een zijpaneel naast de tabel met de workflow-uitvoeringen van het document; het kan als volledige pagina worden geopend. De optie wordt aan beheerders getoond als Workflows zijn ingeschakeld. Zie [Workflowlogboeken](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-nl.png" alt="Geslaagde uitvoering van ‘Factuur goedkeuren’ met datum, tijd en duur" width="635"><figcaption><p>Het groene vinkje geeft aan dat de workflow is geslaagd. Klik op de pijl links van de naam om de details van deze uitvoering te bekijken.</p></figcaption></figure>
 
 ## Logboeken van regeluitvoering
 

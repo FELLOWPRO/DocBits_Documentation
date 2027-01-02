@@ -1,28 +1,28 @@
 # Preferencias de la empresa
 
-Las preferencias de la empresa establecen el formato de visualización de fechas e importes para toda la organización. Configúrelo una vez para que todos vean `31.12.2026` o `12/31/2026`, y `1.000,00` o `1,000.00`, tal como su empresa está acostumbrada a leerlos. Abra **Ajustes → Organización y Acceso → Información de la empresa** y expanda **Preferencias de la empresa**; la sección tiene dos ajustes.
+Para que todos los usuarios de la organización vean las fechas y los importes con el mismo formato, abra **Ajustes → Organización y acceso → Información de la empresa** y despliegue **Preferencias de la empresa**.
 
-| Ajuste | Qué define | Ejemplo |
+| Ajuste | Qué cambia | Ejemplo |
 |---|---|---|
-| **Patrón de fecha** | Orden y separador de las fechas mostradas | Una opción muestra 31.12.2026 (día, mes y año con puntos); otra muestra 12/31/2026 (primero el mes, con barras) |
-| **Formato de cantidad** | Formato numérico regional de los importes mostrados | El formato alemán muestra 1.000,00; el formato de Estados Unidos muestra 1,000.00 |
+| **Patrón de fecha** | El orden del día, el mes y el año y el separador entre ellos | 31/12/2026 o 12/31/2026 |
+| **Formato de cantidad** | Los separadores de miles y decimales | 1.000,00 o 1,000.00 |
 
-El cambio se aplica a toda la organización, así que avise a su equipo antes de modificarlo. Si sus documentos se exportan a otro sistema, compruebe una exportación de prueba después de cambiar estos valores.
-
-<figure><img src="../../../../.gitbook/assets/prior-i003-es.png" alt="Sección Preferencias de la empresa expandida con Patrón de fecha, Formato de cantidad y su propio botón Guardar"><figcaption><p>Las dos preferencias de la empresa y su botón Guardar.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-preferences-es-20270102.png" alt="Preferencias de la empresa con los campos Patrón de fecha y Formato de cantidad y el botón Guardar"><figcaption><p>Los dos formatos se guardan juntos en Preferencias de la empresa.</p></figcaption></figure>
 
 ## Elegir un patrón de fecha
 
-Abra **Patrón de fecha** y seleccione el orden y el separador que desea para las fechas mostradas. Por ejemplo, una opción muestra día, mes y año de cuatro cifras con puntos; otra pone el mes primero y usa barras. La lista de DocBits muestra todos los patrones disponibles, y las etiquetas proceden de DocBits.
+Abra **Patrón de fecha**. Para mostrar el 31 de diciembre de 2026 como `31/12/2026`, seleccione `%d/%m/%Y`. Si prefiere `31.12.2026`, seleccione `%d.%m.%Y`. Use `%Y` para mostrar el año con cuatro cifras y `%y` para mostrar solo las dos últimas.
 
-<figure><img src="../../../../.gitbook/assets/prior-i004-es.png" alt="Lista desplegable Patrón de fecha con los patrones de fecha disponibles"><figcaption><p>Seleccione un patrón de fecha adecuado para su organización.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-dates-es-20270102.png" alt="Lista de seis patrones de fecha con barras, puntos o espacios"><figcaption><p>El orden de %d (día), %m (mes) y %Y (año) determina cómo se muestra la fecha.</p></figcaption></figure>
 
 ## Elegir el formato de cantidad
 
-Abra **Formato de cantidad** y seleccione el formato regional que utiliza su organización. La lista ofrece los formatos regionales disponibles, por ejemplo para Alemania, Estados Unidos, Gran Bretaña o Francia; las etiquetas exactas proceden de DocBits.
+Abra **Formato de cantidad** y seleccione la opción que corresponda a su organización. Por ejemplo, elija **Deutsch** para mostrar `1.000,00` o **United States** para mostrar `1,000.00`.
 
-Haga clic en **Guardar** dentro de **Preferencias de la empresa** después de realizar un cambio. Este botón es independiente del botón Guardar de **Información de la empresa**, situado encima.
+<figure><img src="../../../../.gitbook/assets/settings-amount-es-20270102.png" alt="Lista de formatos regionales para los importes con Deutsch seleccionado"><figcaption><p>Los nombres de las opciones pueden aparecer en distintos idiomas.</p></figcaption></figure>
+
+Avise a su equipo antes de cambiar los formatos. Para aplicar los cambios, pulse **Guardar** en **Preferencias de la empresa**. El botón **Guardar** de la sección superior corresponde a los datos de la empresa. Si exporta documentos a otro sistema, compruebe una exportación de prueba después del cambio.
 
 ## Canal de lanzamiento
 
-El **Canal de lanzamiento** (Vesta o Nova) es una sección independiente de la misma página **Información de la empresa** (solo para administradores de la organización). Se describe en [Información de la empresa](README.md#canal-de-lanzamiento).
+Los administradores pueden elegir entre Vesta y Nova en una sección independiente. Consulte [Información de la empresa](README.md#canal-de-lanzamiento).

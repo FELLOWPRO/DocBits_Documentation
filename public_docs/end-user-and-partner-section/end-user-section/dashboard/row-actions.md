@@ -41,6 +41,8 @@ Das orange Duplikatsymbol erscheint neben dem Aktionsmenü eines Dokuments mit m
 
 Wie DocBits Duplikate findet, wird pro Dokumenttyp festgelegt, siehe [Duplikaterkennung](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). Das Symbol ist ein anderes Bedienelement als das rote Ausrufezeichen hinter dem Menü, das anzeigt, dass das Dokument neu gestartet werden muss.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-de.png" alt="Bereich „Erkennung von doppelten Dokumenten“ mit Dateiname, Seitenzahl, Importzeit und Status" width="593"><figcaption><p>Beispiel für einen möglichen Treffer. Vergleichen Sie die angezeigte Datei mit dem ausgewählten Dokument, bevor Sie entscheiden, ob sie doppelt vorliegt.</p></figcaption></figure>
+
 ## Validiere
 
 **Zweck:** das Dokument prüfen und korrigieren.
@@ -113,6 +115,10 @@ Es gelten dieselben Sichtbarkeitsregeln wie bei **Neustart**; der Eintrag ist ni
 
 Der Eintrag wird Administratoren angezeigt, wenn Workflows aktiviert sind, und nur für Dokumente, die auf Prüfung oder Freigabe warten, abgelehnt wurden oder einen Fehlerstatus haben. Exportierte Dokumente sind bewusst ausgenommen, um einen doppelten Export zu vermeiden. Die Ergebnisse erscheinen in den [Workflow-Logs](../../../administration-and-setup/workflow/workflow-logs.md).
 
+Prüfen Sie im Dialog unter **Alle passenden Workflows**, welche Abläufe ausgewählt sind. Entfernen Sie das Häkchen bei jedem Workflow, den Sie nicht erneut ausführen möchten. Prüfen Sie vor dem Bestätigen die Anzahl auf der Schaltfläche. Mit **Abbrechen** schließen Sie den Dialog, ohne einen Workflow zu starten.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-de.png" alt="Neustart für ein Dokument mit den ausgewählten Workflows „Rechnungen zur Freigabe“ und „Zahlungsziel prüfen“" width="560"><figcaption><p>Im Beispiel sind für ein Dokument zwei Workflows ausgewählt. Die Schaltfläche zeigt die Zahl der Workflows an.</p></figcaption></figure>
+
 ## Dokumenten-Logs
 
 **Zweck:** sehen, was mit einem Dokument passiert ist und wer seinen Status geändert hat.
@@ -126,6 +132,8 @@ Der Eintrag wird Administratoren angezeigt, wenn Workflows aktiviert sind, und n
 **Zweck:** prüfen, welche Workflows für das Dokument gelaufen sind und mit welchem Ergebnis.
 
 **Workflow-Logs** öffnet ein Seitenpanel neben der Tabelle mit den Workflow-Läufen des Dokuments; es kann als volle Seite geöffnet werden. Der Eintrag wird Administratoren angezeigt, wenn Workflows aktiviert sind. Siehe [Workflow-Logs](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-de.png" alt="Erfolgreicher Lauf des Workflows „Rechnungen zur Freigabe“ mit Zeitstempel und Laufzeit" width="635"><figcaption><p>Das grüne Häkchen zeigt, dass der Workflow erfolgreich lief. Der Pfeil links neben dem Namen öffnet die Details.</p></figcaption></figure>
 
 ## Regelausführungsprotokolle
 

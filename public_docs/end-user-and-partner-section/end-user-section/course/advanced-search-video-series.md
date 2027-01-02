@@ -2,7 +2,7 @@
 
 Trzynaście krótkich filmów prowadzi Cię przez **Quick Search**, pasek wyszukiwania na pulpicie DocBits. Seria nosi roboczy tytuł *Advanced Search*; w aplikacji ta funkcja nazywa się **Quick Search**. Każdy film pokazuje prawdziwy interfejs z danymi testowymi.
 
-Jedenaście filmów jest dostępnych po polsku. Rozdziały 01 i 09 są po angielsku. Pod każdym filmem możesz otworzyć odtwarzacz z napisami lub pobrać osobno film i napisy. Oba filmy po angielsku to wersje podglądowe bez wprowadzenia mówionego w biurze.
+Dwanaście filmów jest dostępnych po polsku. Tylko rozdział 09 jest po angielsku. Pod każdym filmem znajdziesz odtwarzacz z napisami oraz osobne pliki z filmem i napisami.
 
 ## Poziom 1 — Zrozumieć
 
@@ -14,11 +14,19 @@ Jedenaście filmów jest dostępnych po polsku. Rozdziały 01 i 09 są po angiel
 
 ### 01 · Z Advanced Search i bez niego
 
-*Język filmu · angielski*
+Dlaczego to samo słowo raz daje wynik, a innym razem nie? Wpisz **demo** i kliknij lupę obok znaku zapytania. Wybierz zakres wyszukiwania.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4" %}
+* **Tylko widoczne kolumny** sprawdza między innymi nazwę pliku i nazwę dostawcy.
+* **Zawsze uwzględniaj treść dokumentu** pozwala znaleźć słowo również w tekście odczytanym z dokumentu. Obok licznika pojawia się wtedy etykieta **Znaleziono w treści dokumentu**.
+* W trybie **Automatyczny** DocBits najpierw sprawdza widoczne kolumny. Jeśli nie znajdzie wyniku, przeszukuje również treść dokumentów, o ile ta funkcja jest dostępna.
 
-[Otwórz film z napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.html) · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4)
+W przykładzie z filmu po usunięciu dwóch ostatnich znaków numeru faktury nadal widać cztery wyniki. Przed otwarciem faktury sprawdź pełny numer i nazwę dostawcy.
+
+Bez modułu wyszukiwania zaawansowanego możesz filtrować dokumenty według statusu. Z modułem możesz także dodać warunek dotyczący kwoty. Kliknij ikonę `<>`, wpisz `total_amount>1000 AND status=ready_for_validation` i naciśnij Enter. Na liście pozostaną dokumenty gotowe do weryfikacji z kwotą powyżej 1000. Kwota równa 1000 nie spełnia tego warunku.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/4c94580295bf/pl.mp4" %}
+
+[Obejrzyj z polskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/pl/e10ff3cdb4afba12/index.html?v=docs-01-with-or-without-advanced-search) · [Napisy (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/4c94580295bf/pl.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/advanced-search/01-with-or-without-advanced-search/4c94580295bf/pl.mp4)
 
 ### 02 · Przewodnik po pulpicie
 

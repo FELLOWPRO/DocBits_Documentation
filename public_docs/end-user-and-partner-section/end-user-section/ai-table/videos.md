@@ -21,20 +21,25 @@ Il totale netto è corretto, ma i codici del fornitore sono sbagliati in tutte e
 
 ### Tre problemi tipici <a href="#id-3.-tre-problemi-tipici" id="id-3.-tre-problemi-tipici"></a>
 
-*Lingua del video · inglese*
+Perché il calcolo dà 867 dollari se i dieci trapani ne costano 1.020? Con tre fatture di esempio, impara a individuare la quantità spedita, riconoscere uno sconto applicato due volte e distinguere gli articoli dalle spese di trasporto.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.mp4" %}
+
+[Guarda il video in italiano con i sottotitoli (3 min 57 s)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/af2a7ad2f3e5fcb2/index.html?v=ai-table-part3) · [Scarica i sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.vtt) · [Apri il video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.mp4)
+
+* [0:00 · Individuare la quantità spedita](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.mp4#t=0.0)
+* [1:16 · Scegliere tra prezzo netto e prezzo di listino](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.mp4#t=76.292)
+* [2:45 · Distinguere gli articoli dalle spese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.mp4#t=165.875)
+* [3:45 · Applicare una modifica o salvare una regola](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/episodes/settings-assistant/ai-table-part3/fe32805607a8/it.mp4#t=225.458)
 
 {% hint style="warning" %}
-**Non seguire il consiglio di questo video sul problema 2 (sconto).** Procedi invece così:
+**Applica lo sconto una sola volta.** Per dieci trapani da 120 dollari con uno sconto del 15 %, il netto di riga è di 1.020 dollari.
 
-* **La fattura riporta un prezzo di listino e uno sconto:** inserisci il prezzo di listino in **Prezzo unitario**. Inserisci lo sconto in **Percentuale di sconto**, oppure in **Importo dello sconto** se è un importo per l'intera riga.
-* **La fattura riporta solo il prezzo netto, o vuoi usare il prezzo netto:** inserisci il prezzo netto in **Prezzo unitario** e lascia vuote le colonne dello sconto.
-
-Non usare mai insieme il prezzo netto e lo sconto, altrimenti DocBits detrae lo sconto due volte. Esempio: 10 pezzi, prezzo di listino 100, sconto 10%, importo della riga 900. Con il prezzo netto 90 e il 10%, DocBits si aspetta 810 e segnala un errore.
+* Se vuoi indicare lo sconto a parte, inserisci 120 in **Prezzo unitario** e 15 in **Percentuale di sconto**. Se la fattura indica uno sconto in denaro per l’intera riga, usa **Importo dello sconto** al posto della percentuale.
+* Se usi il prezzo netto, inserisci 102 in **Prezzo unitario** e lascia vuoti i campi dello sconto. Applicare di nuovo il 15 % porterebbe il totale a 867 dollari.
 {% endhint %}
 
-Una colonna che riempie tre campi, uno sconto che non viene letto e righe aggiuntive per trasporto e supplemento. Cosa vedi, cosa scrivere, come verificare. Circa 1,7 minuti.
+Seleziona **Prova la modifica** e controlla anche le colonne che non hai chiesto di modificare. Se compare la percentuale corretta ma scompare il prezzo unitario, seleziona **Scartare**. Chiedi di mantenere il prezzo di listino e ripeti la prova.
 
 ### Sconto, imposte e righe con quantità zero <a href="#id-4.-sconto-imposte-e-righe-con-quantita-zero" id="id-4.-sconto-imposte-e-righe-con-quantita-zero"></a>
 

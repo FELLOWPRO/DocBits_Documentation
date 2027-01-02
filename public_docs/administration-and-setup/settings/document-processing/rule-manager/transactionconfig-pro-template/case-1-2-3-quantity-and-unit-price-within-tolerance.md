@@ -14,38 +14,38 @@ Le mappage d'exemple accepte les valeurs de la facture et calcule le montant tot
 
 ## Exemple :
 
-**Purchase Order (PO):**
+**Bon de commande :**
 
-Quantity: 100 units
+Quantité : 100 unités
 
-Unit Price: $10.00 per unit
+Prix unitaire : 10,00 USD par unité
 
-Total Amount: $1,000.00
+Montant total : 1 000,00 USD
 
-**Invoice Received:**
+**Facture reçue :**
 
-Quantity: 101 units — 1% above the PO value, within the configured ±2% tolerance.
+Quantité : 101 unités — 1 % au-dessus de la valeur du bon de commande, dans la limite de tolérance fixée à ±2 %.
 
-Unit Price: $10.05 per unit — 0.5% above the PO value, within the configured ±1% tolerance.
+Prix unitaire : 10,05 USD par unité — 0,5 % au-dessus de la valeur du bon de commande, dans la limite de tolérance fixée à ±1 %.
 
-Total Amount: $1,015.05
+Montant total : 1 015,05 USD
 
-**Tolerance Levels:**
+**Seuils de tolérance :**
 
-Quantity Tolerance: ±2%
+Tolérance sur la quantité : ±2 %
 
-Unit Price Tolerance: ±1%
+Tolérance sur le prix unitaire : ±1 %
 
 
-Étant donné que la quantité (101 unités) et le prix unitaire ($10.05) se situent tous deux dans les niveaux de tolérance acceptables par rapport au bon de commande, le mappage d'exemple procède ainsi :
+Étant donné que la quantité (101 unités) et le prix unitaire (10,05 USD) se situent tous deux dans les niveaux de tolérance acceptables par rapport au bon de commande, le mappage d'exemple procède ainsi :
 
 
 1. **Accepter les valeurs de la facture :** La quantité et le prix unitaire sur la facture sont acceptés comme valides car ils se situent dans les limites de tolérance définies.
 
 2. **Calculer le Montant Total :** Le montant total est calculé à partir des valeurs acceptées :
 
-* Total Amount = Quantity × Unit Price
+* Montant total = Quantité × Prix unitaire
 
-* Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Montant total = 101 unités × 10,05 USD par unité = 1 015,05 USD
 
-3. **Traiter la facture :** La facture est traitée pour un montant total de $1,015.05 et les écritures comptables sont mises à jour en conséquence.
+3. **Traiter la facture :** La facture est traitée pour un montant total de 1 015,05 USD et les écritures comptables sont mises à jour en conséquence.

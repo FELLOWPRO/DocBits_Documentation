@@ -1,14 +1,18 @@
 # Zmiana kolumn dokumentu
 
-1. Wybierz koło zębate **Ustawienia zaawansowane** po prawej stronie paska wyszukiwania pulpitu.
-2. Wybierz przycisk **Ustawienia kolumn** w menu.
-3. Wyszukaj kolumny na liście ukrytych lub widocznych. Zaznacz je i przenieś strzałkami.
-4. Przeciągaj uchwyty widocznych kolumn, aby ustawić kolejność.
-5. W razie potrzeby dodaj pola, wybierając typ dokumentu i wymagane pola.
-6. Wybierz **Zrobione**, aby zastosować konfigurację.
+1. Na pulpicie wybierz ikonę koła zębatego **Ustawienia zaawansowane** po prawej stronie paska wyszukiwania.
+2. Wybierz **Ustawienia kolumn**. Ikona przedstawia tabelę z kołem zębatym.
+3. Wyszukaj kolumnę na liście po lewej (ukryte kolumny) lub po prawej (widoczne kolumny). Aby wyświetlić kolumnę, zaznacz ją i kliknij strzałkę w prawo. Aby ją ukryć, użyj strzałki w lewo.
+4. Aby zmienić kolejność widocznych kolumn, przeciągnij uchwyt obok nazwy kolumny.
+5. Aby dodać inne pola, wybierz **Dodaj pole z typu dokumentu**. Wskaż typ dokumentu i potrzebne pola.
+6. Wybierz **Zrobione**, aby zastosować zmiany, lub **Anuluj**, aby je odrzucić.
+
+<figure><img src="../../../.gitbook/assets/dashboard-columns-menu-0102-pl.png" alt="Menu z wyróżnioną ikoną ustawień kolumn" width="223"><figcaption><p>Wybierz ikonę tabeli obok przycisku zamykania.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/dashboard-columns-dialog-0102-pl.png" alt="Dwie listy kolumn z polami wyszukiwania i strzałkami między listami"><figcaption><p>Każde pole wyszukiwania filtruje tylko listę bezpośrednio pod nim.</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/dashboard-columns-choice-0102-pl.png" alt="Kolumna Priorytet zaznaczona na liście ukrytych kolumn obok dwóch strzałek" width="467"><figcaption><p>Aby wyświetlić kolumnę „Priorytet”, zaznacz ją po lewej i kliknij strzałkę w prawo.</p></figcaption></figure>
 
 We własnym zapisanym pulpicie zapisz również zmiany przed eksportem tabeli. Eksportowane kolumny pochodzą z zapisanego widoku. Zamknij lub anuluj okno, aby wyjść bez zmian. Dostępne kolumny zależą od typu dokumentu i konfiguracji organizacji.
-
-<figure><img src="../../../.gitbook/assets/dashboard-columns-pl.png" alt="W ustawieniach kolumn wybierzesz i uporządkujesz informacje widoczne w tabeli."><figcaption><p>W ustawieniach kolumn wybierzesz i uporządkujesz informacje widoczne w tabeli.</p></figcaption></figure>
 
 **Powiązane instrukcje** · [Szybkie wyszukiwanie](quick-search.md) · [Status dokumentów](document-status.md)

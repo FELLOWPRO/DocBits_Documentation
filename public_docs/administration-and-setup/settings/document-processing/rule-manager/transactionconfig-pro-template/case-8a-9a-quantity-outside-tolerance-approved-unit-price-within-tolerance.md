@@ -14,23 +14,23 @@ Die Beispielzuordnung akzeptiert die genehmigte Menge und den Stückpreis aus de
 
 ## Beispiel:
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $12.00 per unit
-  * Total Amount: $1,800.00
-* **Invoice Received:**
-  * Quantity: 160 units — 6.67% above the PO value, outside the configured ±5% tolerance; approved.
-  * Unit Price: $12.00 per unit (within tolerance)
-  * Total Amount: $1,920.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Bestellung:**
+  * Menge: 150 Einheiten
+  * Stückpreis: 12,00 USD je Einheit
+  * Gesamtbetrag: 1.800,00 USD
+* **Eingangsrechnung:**
+  * Menge: 160 Einheiten — 6,67 % über der Bestellmenge, außerhalb der eingestellten Toleranz von ±5 %. Die Abweichung wurde genehmigt.
+  * Stückpreis: 12,00 USD je Einheit (innerhalb der Toleranz)
+  * Gesamtbetrag: 1.920,00 USD
+* **Toleranzgrenzen:**
+  * Mengentoleranz: ±5 %
+  * Stückpreistoleranz: ±2 %
 
-Die Menge (160 Einheiten) überschreitet die zulässige Toleranzgrenze, wurde jedoch genehmigt. Der Stückpreis ($12.00) liegt innerhalb des zulässigen Bereichs. Die Beispielzuordnung führt folgende Schritte aus:
+Die Menge (160 Einheiten) überschreitet die zulässige Toleranzgrenze, wurde jedoch genehmigt. Der Stückpreis (12,00 USD) liegt innerhalb des zulässigen Bereichs. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Accept the Approved Quantity:** Die Beispielzuordnung berücksichtigt, dass die Menge trotz Überschreitung des normalen Toleranzbereichs genehmigt wurde.
-2. **Accept the Unit Price:** Der Stückpreis von $12.00 je Einheit liegt innerhalb der zulässigen Toleranz und wird daher aus der Rechnung übernommen.
-3. **Process the Transaction:** Die Beispielzuordnung berechnet den Gesamtbetrag anhand der genehmigten Menge und des Stückpreises:
-   * **Total Amount = Quantity × Unit Price**
-   * **Total Amount = 160 units × $12.00 per unit = $1,920.00**
-4. **Finalize the Invoice:** Die Beispielzuordnung verarbeitet die Rechnung mit dem Gesamtbetrag von $1,920.00, der die genehmigte Menge und den akzeptierten Stückpreis widerspiegelt.
+1. **Genehmigte Menge übernehmen:** Die Beispielzuordnung berücksichtigt, dass die Menge trotz Überschreitung des normalen Toleranzbereichs genehmigt wurde.
+2. **Stückpreis übernehmen:** Der Stückpreis von 12,00 USD je Einheit liegt innerhalb der zulässigen Toleranz und wird daher aus der Rechnung übernommen.
+3. **Transaktion verarbeiten:** Die Beispielzuordnung berechnet den Gesamtbetrag anhand der genehmigten Menge und des Stückpreises:
+   * **Gesamtbetrag = Menge × Stückpreis**
+   * **Gesamtbetrag = 160 Einheiten × 12,00 USD je Einheit = 1.920,00 USD**
+4. **Rechnung abschließen:** Die Beispielzuordnung verarbeitet die Rechnung mit dem Gesamtbetrag von 1.920,00 USD, der die genehmigte Menge und den akzeptierten Stückpreis widerspiegelt.

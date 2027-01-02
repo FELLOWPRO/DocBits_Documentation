@@ -14,50 +14,50 @@ Die Beispielzuordnung passt den Stückpreis an die Bestellung an und berücksich
 
 ## Beispiel:
 
-**Purchase Order (PO):**
+**Bestellung:**
 
-Quantity: 100 units
+Menge: 100 Einheiten
 
-Unit Price: $10.00 per unit
+Stückpreis: 10,00 USD je Einheit
 
-Total Amount: $1,000.00
+Gesamtbetrag: 1.000,00 USD
 
-**Invoice Received:**
+**Eingangsrechnung:**
 
-Quantity: 100 units (within tolerance)
+Menge: 100 Einheiten (innerhalb der Toleranz)
 
-Unit Price: $11.00 per unit (outside tolerance of ±5%)
+Stückpreis: 11,00 USD je Einheit (außerhalb der Toleranz von ±5 %)
 
-Total Amount: $1,100.00
+Gesamtbetrag: 1.100,00 USD
 
-**Tolerance Levels:**
+**Toleranzgrenzen:**
 
-Quantity Tolerance: ±2%
+Mengentoleranz: ±2 %
 
-Unit Price Tolerance: ±5% (expected range: $9.50 to $10.50)
+Stückpreistoleranz: ±5 % (zulässiger Bereich: 9,50 USD bis 10,50 USD)
 
-**Approval:**
+**Genehmigung:**
 
-* The $11.00 unit price is outside the tolerance range but has been manually approved by the appropriate department.
+* Der Stückpreis von 11,00 USD liegt außerhalb der Toleranz. Die zuständige Abteilung hat ihn manuell genehmigt.
 
 Die Menge liegt innerhalb der Toleranz. Der Stückpreis liegt außerhalb der Toleranz, wurde jedoch genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Adjust the Unit Price**: Die Beispielzuordnung setzt den Stückpreis auf den Bestellwert zurück, da die Abweichung genehmigt wurde:
+1. **Stückpreis anpassen**: Die Beispielzuordnung setzt den Stückpreis auf den vereinbarten Bestellpreis zurück, da die Abweichung genehmigt wurde:
 
-* **Adjusted Unit Price = $10.00 per unit**
+* **Angepasster Stückpreis = 10,00 USD je Einheit**
 
-* **Adjusted Total Amount = 100 units × $10.00 per unit = $1,000.00**
+* **Angepasster Gesamtbetrag = 100 Einheiten × 10,00 USD je Einheit = 1.000,00 USD**
 
-2. **Apply a Line Charge for the Difference**: Der genehmigte Stückpreis von $11.00 liegt über dem Bestellstückpreis von $10.00. Die Beispielzuordnung berücksichtigt diese Differenz daher als Positionszuschlag:
+2. **Differenz als Positionszuschlag erfassen**: Der genehmigte Stückpreis von 11,00 USD liegt über dem Bestellstückpreis von 10,00 USD. Die Beispielzuordnung berücksichtigt diese Differenz daher als Positionszuschlag:
 
-* **Line Charge Amount = (Approved Invoice Unit Price - PO Unit Price) × Quantity**
+* **Positionszuschlag = (Genehmigter Stückpreis der Rechnung - Stückpreis der Bestellung) × Menge**
 
-* **Line Charge Amount = ($11.00 - $10.00) × 100 units = $100.00**
+* **Positionszuschlag = (11,00 USD - 10,00 USD) × 100 Einheiten = 100,00 USD**
 
-3. **Process the Invoice**: Die Beispielzuordnung verarbeitet die Rechnung mit folgenden Beträgen:
+3. **Rechnung verarbeiten**: Die Beispielzuordnung verarbeitet die Rechnung mit folgenden Beträgen:
 
-* **Base Amount:** $1,000.00
+* **Grundbetrag:** 1.000,00 USD
 
-* **Line Charge:** $100.00
+* **Positionszuschlag:** 100,00 USD
 
-* **Total Processed Amount:** $1,100.00
+* **Verarbeiteter Gesamtbetrag:** 1.100,00 USD

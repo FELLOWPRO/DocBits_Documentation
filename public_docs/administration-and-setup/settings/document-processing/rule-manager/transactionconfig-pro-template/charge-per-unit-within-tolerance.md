@@ -14,21 +14,21 @@ Die Beispielzuordnung übernimmt den Zuschlag je Einheit aus der Rechnung und ve
 
 ## Beispiel:
 
-* **Purchase Order (PO):**
-  * Charge Per Unit: $5.00
-  * Quantity: 500 units
-  * Total Charge Amount: $2,500.00
-* **Invoice Received:**
-  * Charge Per Unit: $5.10 — 2% above the PO value, within the configured ±3% tolerance.
-  * Quantity: 500 units
-  * Total Charge Amount: $2,550.00
-* **Tolerance Levels:**
-  * Charge Per Unit Tolerance: ±3%
+* **Bestellung:**
+  * Zuschlag je Einheit: 5,00 USD
+  * Menge: 500 Einheiten
+  * Gesamtzuschlag: 2.500,00 USD
+* **Eingangsrechnung:**
+  * Zuschlag je Einheit: 5,10 USD — 2 % über dem vereinbarten Zuschlag, innerhalb der eingestellten Toleranz von ±3 %.
+  * Menge: 500 Einheiten
+  * Gesamtzuschlag: 2.550,00 USD
+* **Toleranzgrenzen:**
+  * Toleranz für den Zuschlag je Einheit: ±3 %
 
-Da der Zuschlag je Einheit ($5.10) im Vergleich zur Bestellung innerhalb der zulässigen Toleranz von 3% liegt, führt die Beispielzuordnung folgende Schritte aus:
+Da der Zuschlag je Einheit (5,10 USD) im Vergleich zur Bestellung innerhalb der zulässigen Toleranz von 3 % liegt, führt die Beispielzuordnung folgende Schritte aus:
 
-1. **Accept the Charge Per Unit:** Die Beispielzuordnung akzeptiert den berechneten Zuschlag je Einheit von $5.10, da er innerhalb der festgelegten Toleranzgrenze liegt.
-2. **Process the Transaction:** Die Beispielzuordnung verarbeitet die Rechnung mit dem Gesamtzuschlag, der sich aus Zuschlag je Einheit und Menge der Rechnung ergibt:
-   * **Total Charge Amount = Quantity × Charge Per Unit**
-   * **Total Charge Amount = 500 units × $5.10 = $2,550.00**
-3. **Finalize the Invoice:** Die Beispielzuordnung verarbeitet die Transaktion ohne Anpassungen und übernimmt die Rechnung unverändert.
+1. **Zuschlag je Einheit übernehmen:** Die Beispielzuordnung akzeptiert den berechneten Zuschlag je Einheit von 5,10 USD, da er innerhalb der festgelegten Toleranzgrenze liegt.
+2. **Transaktion verarbeiten:** Die Beispielzuordnung verarbeitet die Rechnung mit dem Gesamtzuschlag, der sich aus Zuschlag je Einheit und Menge der Rechnung ergibt:
+   * **Gesamtzuschlag = Menge × Zuschlag je Einheit**
+   * **Gesamtzuschlag = 500 Einheiten × 5,10 USD = 2.550,00 USD**
+3. **Rechnung abschließen:** Die Beispielzuordnung verarbeitet die Transaktion ohne Anpassungen und übernimmt die Rechnung unverändert.

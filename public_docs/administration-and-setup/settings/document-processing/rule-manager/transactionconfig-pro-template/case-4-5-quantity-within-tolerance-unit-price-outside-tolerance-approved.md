@@ -14,50 +14,50 @@ De voorbeeldmapping past de eenheidsprijs aan zodat deze overeenkomt met de inko
 
 ## Voorbeeld:
 
-**Purchase Order (PO):**
+**Inkooporder:**
 
-Quantity: 100 units
+Hoeveelheid: 100 eenheden
 
-Eenheidsprijs: $10.00 per eenheid
+Eenheidsprijs: 10,00 USD per eenheid
 
-Total Amount: $1,000.00
+Totaalbedrag: 1.000,00 USD
 
-**Invoice Received:**
+**Ontvangen factuur:**
 
-Aantal: 100 eenheden (binnen tolerantie)
+Hoeveelheid: 100 eenheden (binnen tolerantie)
 
-Eenheidsprijs: $11.00 per eenheid (buiten tolerantie van ±5%)
+Eenheidsprijs: 11,00 USD per eenheid (buiten tolerantie van ±5%)
 
-Total Amount: $1,100.00
+Totaalbedrag: 1.100,00 USD
 
-**Tolerance Levels:**
+**Tolerantiegrenzen:**
 
-Quantity Tolerance: ±2%
+Tolerantie voor de hoeveelheid: ±2%
 
-Tolerantie per eenheidsprijs: ±5% (verwacht bereik: $9.50 tot $10.50)
+Tolerantie voor de eenheidsprijs: ±5% (verwacht bereik: 9,50 USD tot 10,50 USD)
 
-**Approval:**
+**Goedkeuring:**
 
-* De eenheidsprijs van $11.00 valt buiten het tolerantiebereik, maar is handmatig goedgekeurd door de betreffende afdeling.
+* De eenheidsprijs van 11,00 USD valt buiten het tolerantiebereik, maar is handmatig goedgekeurd door de betreffende afdeling.
 
 Aangezien de hoeveelheid binnen de tolerantie valt, maar de eenheidsprijs buiten de tolerantie valt (toch goedgekeurd), doet de voorbeeldmapping het volgende:
 
-1. **Pas de eenheidsprijs aan**: De voorbeeldmapping past de eenheidsprijs terug aan de eenheidsprijs van PO aan, omdat de afwijking is goedgekeurd:
+1. **Pas de eenheidsprijs aan**: De voorbeeldmapping gebruikt de eenheidsprijs van de inkooporder, omdat de afwijking is goedgekeurd:
 
-* **Aangepaste eenheidsprijs = $10.00 per eenheid**
+* **Aangepaste eenheidsprijs = 10,00 USD per eenheid**
 
-* **Aangepast totaalbedrag = 100 eenheden × $10.00 per eenheid = $1,000.00**
+* **Aangepast totaalbedrag = 100 eenheden × 10,00 USD per eenheid = 1.000,00 USD**
 
-2. **Pas regeltoeslagen toe voor het verschil**: Omdat de goedgekeurde eenheidsprijs van $11.00 hoger is dan de PO eenheidsprijs van $10.00, past de voorbeeldmapping regeltoeslagen toe om rekening te houden met dit verschil:
+2. **Pas regeltoeslagen toe voor het verschil**: Omdat de goedgekeurde eenheidsprijs van 11,00 USD hoger is dan de eenheidsprijs op de inkooporder van 10,00 USD, past de voorbeeldmapping regeltoeslagen toe om rekening te houden met dit verschil:
 
-* **Bedrag regelkosten = (goedgekeurde eenheidsprijs factuur - PO eenheidsprijs) × hoeveelheid**
+* **Regeltoeslag = (goedgekeurde eenheidsprijs factuur - eenheidsprijs op de inkooporder) × hoeveelheid**
 
-* **Bedrag regeltoeslagen = ($11.00 - $10.00) × 100 eenheden = $100.00**
+* **Regeltoeslag = (11,00 USD - 10,00 USD) × 100 eenheden = 100,00 USD**
 
 3. **De factuur verwerken**: De voorbeeldmapping verwerkt de factuur met:
 
-* **Base Amount:** $1,000.00
+* **Basisbedrag:** 1.000,00 USD
 
-* **Line Charge:** $100.00
+* **Regeltoeslag:** 100,00 USD
 
-* **Totaal verwerkt bedrag:** $1,100.00
+* **Totaal verwerkt bedrag:** 1.100,00 USD

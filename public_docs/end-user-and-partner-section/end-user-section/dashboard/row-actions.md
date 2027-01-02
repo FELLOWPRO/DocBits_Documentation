@@ -41,6 +41,8 @@ L’icône orange de doublons apparaît à côté du menu Actions d’un documen
 
 La manière dont DocBits détecte les doublons se règle par type de document, voir [Détection des doublons](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). L’icône est un contrôle différent du point d’exclamation rouge placé derrière le menu, qui signale que le document doit être redémarré.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-fr.png" alt="Volet de détection des documents en double avec le nom du fichier, le nombre de pages, la date d’importation et le statut" width="610"><figcaption><p>Comparez le fichier proposé au document sélectionné. La présence d’un résultat ne suffit pas à confirmer un doublon.</p></figcaption></figure>
+
 ## Valider
 
 **Objet :** vérifier et corriger le document.
@@ -113,6 +115,10 @@ Les mêmes règles de visibilité que pour **Redémarrer** s’appliquent, et l�
 
 L’entrée est affichée aux administrateurs si les workflows sont activés, et uniquement pour les documents qui attendent une vérification ou une approbation, qui ont été rejetés ou qui sont en statut d’erreur. Les documents exportés sont volontairement exclus afin d’éviter un double export. Les résultats apparaissent dans les [Journaux de flux de travail](../../../administration-and-setup/workflow/workflow-logs.md).
 
+Sous **Tous les flux de travail correspondants**, décochez les flux que vous ne souhaitez pas relancer. Vérifiez le nombre de flux indiqué sur le bouton avant de confirmer. Cliquez sur **Annuler** pour fermer la fenêtre sans relancer de flux.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-fr.png" alt="Deux flux sélectionnés pour une facture, « Approbation de facture » et « Vérifier l’échéance »" width="560"><figcaption><p>Dans cet exemple, le chiffre 1 dans la question désigne le document sélectionné. Le chiffre 2 sur le bouton indique combien de flux vont redémarrer.</p></figcaption></figure>
+
 ## Registres des documents
 
 **Objet :** voir ce qui est arrivé à un document et qui a modifié son statut.
@@ -126,6 +132,8 @@ L’entrée est affichée aux administrateurs si les workflows sont activés, et
 **Objet :** vérifier quels workflows se sont exécutés pour le document et avec quel résultat.
 
 **Journaux de flux de travail** ouvre un panneau latéral à côté du tableau avec les exécutions de workflow du document ; il peut être ouvert en pleine page. L’entrée est affichée aux administrateurs lorsque les workflows sont activés. Voir [Journaux de flux de travail](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-fr.png" alt="Exécution réussie du flux « Approbation de facture » avec la date, l’heure et la durée" width="635"><figcaption><p>La coche verte indique que le flux a abouti. Utilisez la flèche à gauche du nom pour afficher les détails de cette exécution.</p></figcaption></figure>
 
 ## Journaux d'exécution des règles
 

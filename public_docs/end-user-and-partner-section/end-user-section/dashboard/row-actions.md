@@ -77,6 +77,8 @@ Pozycję widzisz, jeśli możesz aktualizować dokument, dokument nie jest zako�
 
 **Pobierz pliki podglądu** zapisuje czytelny plik PDF z podglądem, który DocBits utworzył dla dokumentu elektronicznego. Pozycja jest widoczna tylko dla dokumentów, które mają taki plik podglądu; zeskanowane dokumenty i zwykłe pliki PDF zwykle go nie mają.
 
+<figure><img src="../../../.gitbook/assets/row-actions-xml-0102-pl.png" alt="Menu akcji dla faktury XML z dwiema opcjami pobierania" width="241"><figcaption><p>Wybierz „Pobierać”, aby zapisać oryginalny plik XML. Opcja „Pobierz pliki podglądu” zapisuje tę samą fakturę jako czytelny plik PDF.</p></figcaption></figure>
+
 ## Uruchom ponownie
 
 **Cel:** przetworzyć dokument od początku, na przykład po zmianie ustawień wpływających na ekstrakcję lub gdy przetwarzanie zakończyło się błędem.

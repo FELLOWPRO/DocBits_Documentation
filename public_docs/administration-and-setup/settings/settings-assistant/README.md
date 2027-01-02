@@ -44,7 +44,7 @@ In ogni pagina dell'area Impostazioni un piccolo **pulsante a forma di lampada d
 2. Fai clic su una delle tre domande suggerite per la pagina attuale, oppure scrivi la tua domanda e premi **Enter**. Ad esempio: «Dove posso modificare le regole di validazione delle fatture?»
 3. Leggi la risposta. Usa **Open setting** per saltare all'impostazione, oppure il collegamento alla documentazione per la procedura completa.
 
-Indica l'impostazione o l'attività che vuoi completare. Se una risposta non ha una fonte utile, rendi la domanda più specifica oppure cerca direttamente nella [DocBits Documentation](https://docs.docbits.com).
+Indica l'impostazione o l'attività che vuoi completare. Se una risposta non ha una fonte utile, rendi la domanda più specifica oppure cerca direttamente nella [documentazione di DocBits](https://docs.docbits.com/italian).
 
 ## Che cosa conosce l'assistente
 

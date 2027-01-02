@@ -41,6 +41,8 @@ L'icona arancione dei duplicati compare accanto al menu delle azioni di un docum
 
 Il modo in cui DocBits trova i duplicati si imposta per tipo di documento, vedi [Rilevamento dei duplicati](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). L'icona è un controllo diverso dal punto esclamativo rosso dopo il menu, che segnala che il documento deve essere riavviato.
 
+<figure><img src="../../../.gitbook/assets/row-actions-dup-0102-it.png" alt="Possibile duplicato con nome del file, numero di pagine, data di importazione e stato" width="640"><figcaption><p>Confronta il file indicato con il documento selezionato. La presenza di un risultato non basta per confermare che si tratti di un duplicato.</p></figcaption></figure>
+
 ## Convalidare
 
 **Scopo:** controllare e correggere il documento.
@@ -113,6 +115,10 @@ Valgono le stesse regole di visibilità di **Riavvio**, e la voce non è disponi
 
 La voce è mostrata agli amministratori se i workflow sono attivi, e solo per i documenti in attesa di verifica o approvazione, rifiutati o in uno stato di errore. I documenti esportati sono esclusi di proposito per evitare una doppia esportazione. I risultati compaiono nei [Registri dei flussi di lavoro](../../../administration-and-setup/workflow/workflow-logs.md).
 
+In **Tutti i flussi di lavoro corrispondenti**, togli la spunta ai flussi che vuoi escludere dal riavvio. Prima di confermare, controlla il numero di flussi sul pulsante. Seleziona **Annulla** per chiudere la finestra senza riavviare alcun flusso.
+
+<figure><img src="../../../.gitbook/assets/row-actions-bulk-0102-it.png" alt="Due flussi selezionati per una fattura, «Approvazione fattura» e «Verifica scadenza»" width="560"><figcaption><p>In questo esempio il numero 1 nella domanda indica che hai selezionato un documento. Il numero 2 sul pulsante indica quanti flussi di lavoro verranno riavviati.</p></figcaption></figure>
+
 ## Registri dei documenti
 
 **Scopo:** vedere cosa è successo a un documento e chi ne ha cambiato lo stato.
@@ -126,6 +132,8 @@ La voce è mostrata agli amministratori se i workflow sono attivi, e solo per i 
 **Scopo:** verificare quali workflow sono stati eseguiti per il documento e con quale risultato.
 
 **Registri del flusso di lavoro** apre un pannello laterale accanto alla tabella con le esecuzioni dei workflow del documento; può essere aperto come pagina intera. La voce è mostrata agli amministratori quando i workflow sono attivi. Vedi [Registri dei flussi di lavoro](../../../administration-and-setup/workflow/workflow-logs.md).
+
+<figure><img src="../../../.gitbook/assets/row-actions-logs-0102-it.png" alt="Esecuzione riuscita del flusso «Approvazione fattura» con data, ora e durata" width="635"><figcaption><p>La spunta verde indica che il flusso si è concluso correttamente. Seleziona la freccia a sinistra del nome per vedere i dettagli di questa esecuzione.</p></figcaption></figure>
 
 ## Registri di esecuzione delle regole
 
